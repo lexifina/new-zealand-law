@@ -115,7 +115,7 @@
 - Section HL 2: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section HL 2(2) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 106(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 2(2): substituted (with effect from 1 October 2007), on 19 December 2007, by section 106(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 2(7)(c)(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 106(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 2(7)(d): added (with effect from 1 October 2007), on 19 December 2007, by section 106(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 2(7)(e): added (with effect from 1 October 2007), on 19 December 2007, by section 106(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 2(7)(f): added (with effect from 1 October 2007), on 19 December 2007, by section 106(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 2(7)﻿(c)﻿(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 106(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 2(7)﻿(d): added (with effect from 1 October 2007), on 19 December 2007, by section 106(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 2(7)﻿(e): added (with effect from 1 October 2007), on 19 December 2007, by section 106(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 2(7)﻿(f): added (with effect from 1 October 2007), on 19 December 2007, by section 106(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

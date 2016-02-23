@@ -34,6 +34,6 @@
 
 ## History
 
-- Subsection (3)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
-- Section EX 11(3)(b): amended (with effect from 1 April 2005), on 19 December 2007, by section 76(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (4)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (3)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Section EX 11(3)﻿(b): amended (with effect from 1 April 2005), on 19 December 2007, by section 76(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Subsection (4)﻿(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

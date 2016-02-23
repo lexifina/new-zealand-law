@@ -6,8 +6,8 @@ For the purpose of determining under section MZ 1 whether, and if so to what ext
 
   - **(i)** the account is to be treated as maintained as a single account for the period from its establishment until 17 August 1995, and not as a separate account for each imputation year; and
 
-  - **(ii)** sections ME 3(2)(b), ME 10(2)(b), MG 3(2)(b), and MG 13(3)(b) do not apply; and
+  - **(ii)** sections ME 3(2)﻿(b), ME 10(2)﻿(b), MG 3(2)﻿(b), and MG 13(3)﻿(b) do not apply; and
 
-  - **(iii)** sections ME 5(1)(l) to (n), ME 12(1)(l) and (m), MG 5(1)(k), and MG 15(1)(l) apply as if the relevant amendments or inserting of those provisions enacted by the Income Tax Act 1994 Amendment Act (No 4) 1995 had not come into force before 17 August 1995; and
+  - **(iii)** sections ME 5(1)﻿(l) to (n), ME 12(1)﻿(l) and (m), MG 5(1)﻿(k), and MG 15(1)﻿(l) apply as if the relevant amendments or inserting of those provisions enacted by the Income Tax Act 1994 Amendment Act (No 4) 1995 had not come into force before 17 August 1995; and
 
 - **(b)** the amount of any credits is offset successively (in the order in which those credits arise) against the amounts recorded as debits (in the order in which those debits arise).

@@ -1,6 +1,6 @@
 # Section ME 36: Amount of imputation credit to be attached to cash distribution
 
-- **(1)** Where a co-operative company determines under section ME 35(1)(a) to attach an imputation credit to a cash distribution, the aggregate of all imputation credits to be attached in respect of the distribution is an amount calculated in accordance with the following formula:
+- **(1)** Where a co-operative company determines under section ME 35(1)﻿(a) to attach an imputation credit to a cash distribution, the aggregate of all imputation credits to be attached in respect of the distribution is an amount calculated in accordance with the following formula:
 
   where—
 
@@ -12,7 +12,7 @@
 
     - **(b)** schedule 1, part A, clause 2 if the co-operative company is a Maori authority.
 
-- **(2)** Where a co-operative company determines under section ME 35(1)(a) to attach an imputation credit to a cash distribution, the amount of the imputation credit attached is, in relation to each person who was a shareholder of the co-operative company during the year of determination, an amount calculated in accordance with the following formula:
+- **(2)** Where a co-operative company determines under section ME 35(1)﻿(a) to attach an imputation credit to a cash distribution, the amount of the imputation credit attached is, in relation to each person who was a shareholder of the co-operative company during the year of determination, an amount calculated in accordance with the following formula:
 
   where—
 

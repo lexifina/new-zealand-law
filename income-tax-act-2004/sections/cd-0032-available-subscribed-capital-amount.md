@@ -58,7 +58,7 @@
 
 - **(7)** The subscriptions amount does not include—
 
-  - **(a)** an amount for a bonus issue if neither subsection (6)(a) nor (b) applies; or
+  - **(a)** an amount for a bonus issue if neither subsection (6)﻿(a) nor (b) applies; or
 
   - **(b)** an amount for a taxable bonus issue made to a shareholder to whom the bonus issue was exempt income under section CW 9 (Dividend derived by company from overseas) or CW 10 (Dividend within New Zealand wholly-owned group) (or under a corresponding repealed provision) except to the extent to which the taxable bonus issue is fully credited.
 
@@ -126,7 +126,7 @@
 
   - **(a)** the total of the available subscribed capital per share calculated under the slice rule of the shares in the acquired company that is attributable to the shares issued in anticipation (except to the extent to which the shares issued in anticipation are a fully credited taxable bonus issue); and
 
-  - **(b)** the total additional amount paid by the acquiring company referred to in subsection (13)(d).
+  - **(b)** the total additional amount paid by the acquiring company referred to in subsection (13)﻿(d).
 
 ### Subscriptions amount: amalgamated company
 
@@ -216,5 +216,5 @@
 
 - Subsection (15) (excluding the heading) was substituted, as from 1 April 2005, by section 11(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (15B) was inserted, as from 3 April 2006, by section 11(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
-- Section CD 32(26)(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 12 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CD 32(26)﻿(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 12 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 32 list of defined terms *consideration*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 740 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

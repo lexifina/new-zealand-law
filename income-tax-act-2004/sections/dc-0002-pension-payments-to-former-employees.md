@@ -57,15 +57,15 @@
 
 ## History
 
-- Subsection (1)(d) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse in each place it occurs.
-- Subsection (1)(d) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting enters a new marriage or civil union for remarries.
-- Subsection (1)(d) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner in each place it occurs.
-- Subsection (1)(d) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting enters a new marriage, civil union partner or de facto relationship for enters a new marriage or civil union.
+- Subsection (1)﻿(d) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse in each place it occurs.
+- Subsection (1)﻿(d) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting enters a new marriage or civil union for remarries.
+- Subsection (1)﻿(d) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner in each place it occurs.
+- Subsection (1)﻿(d) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting enters a new marriage, civil union partner or de facto relationship for enters a new marriage or civil union.
 - Subsection (2) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
 - Subsection (2) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
-- Subsection (3)(f) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse in each place it occurs.
-- Subsection (3)(f) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting enters a new marriage or civil union for remarries.
-- Subsection (3)(f) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner in each place it occurs.
-- Subsection (3)(f) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting enters a new marriage, civil union or de facto relationship for enters a new marriage or civil union.
+- Subsection (3)﻿(f) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse in each place it occurs.
+- Subsection (3)﻿(f) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting enters a new marriage or civil union for remarries.
+- Subsection (3)﻿(f) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner in each place it occurs.
+- Subsection (3)﻿(f) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting enters a new marriage, civil union or de facto relationship for enters a new marriage or civil union.
 - Subsection (4) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
 - Subsection (4) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.

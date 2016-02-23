@@ -12,7 +12,7 @@
 
   - **(d)** the provisional tax that is due by the person and unpaid for any tax year after the tax year and, if more than 1, in the order of those years.
 
-- **(3)** If the credit of tax under subsection (1) exceeds the total of the amounts referred to by subsection (2)(a) to (d), the Commissioner must refund to the person, under section MD 1 and under the Tax Administration Act 1994, the amount of the surplus as if it were tax paid in excess.
+- **(3)** If the credit of tax under subsection (1) exceeds the total of the amounts referred to by subsection (2)﻿(a) to (d), the Commissioner must refund to the person, under section MD 1 and under the Tax Administration Act 1994, the amount of the surplus as if it were tax paid in excess.
 
 - **(4)** A credit of tax to which a person is entitled under this section must be credited so far as it extends, after allowing for any credit of tax allowable in accordance with sections LB 2 and LC 1, and subpart LE.
 

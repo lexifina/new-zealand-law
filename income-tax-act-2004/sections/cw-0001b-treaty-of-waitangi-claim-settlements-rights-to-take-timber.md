@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person's right to take timber (the *old right*) is extinguished, and new rights (the *new rights*) to take timber are granted to the person in place of the old right, if––
+- **(1)** This section applies when a person's right to take timber (the *old right*) is extinguished, and new rights (the *new rights*) to take timber are granted to the person in place of the old right, if—
 
   - **(a)** the sole reason for the new rights replacing the old right is to facilitate a Treaty of Waitangi claim settlement process; and
 
@@ -10,7 +10,7 @@
 
 ### Exempt income
 
-- **(2)** An amount under section CB 22(1)(b) (Disposal of timber or right to take timber) for the extinguishing of the old right, or for the granting of the new rights, is exempt income of the relevant person.
+- **(2)** An amount under section CB 22(1)﻿(b) (Disposal of timber or right to take timber) for the extinguishing of the old right, or for the granting of the new rights, is exempt income of the relevant person.
   The amount is not income under that section.
 
 ### Exception

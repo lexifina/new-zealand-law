@@ -13,4 +13,4 @@
 ## History
 
 - The heading to section FC 17 was amended, as from 1 April 2005, by section 52(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by omitting the words and the Netherlands with application as from the 2005–06 income year.
-- Subsection (1)(c) was substituted, as from 1 April 2005, by section 52(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Subsection (1)﻿(c) was substituted, as from 1 April 2005, by section 52(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

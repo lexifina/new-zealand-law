@@ -72,4 +72,4 @@
 
 ## History
 
-- Subsection (2)(db) was inserted, as from 1 October 2005, by section 221 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (2)﻿(db) was inserted, as from 1 October 2005, by section 221 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

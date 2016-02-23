@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (2)(a) was amended, as from 1 October 2006, by section 108(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression MB 34 for the expression MB 11 with application as from the income year corresponding to the 2007–08 tax year.
+- Subsection (2)﻿(a) was amended, as from 1 October 2006, by section 108(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression MB 34 for the expression MB 11 with application as from the income year corresponding to the 2007–08 tax year.

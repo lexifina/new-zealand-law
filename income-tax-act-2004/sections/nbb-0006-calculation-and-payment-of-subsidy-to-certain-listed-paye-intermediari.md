@@ -1,6 +1,6 @@
 # Section NBB 6: Calculation and payment of subsidy to certain listed PAYE intermediaries
 
-- **(1)** The Commissioner may pay a subsidy to a listed PAYE intermediary in respect of payroll services provided to an employer to whom sections NC 15(1)(c) or (d) applies if the listed PAYE intermediary—
+- **(1)** The Commissioner may pay a subsidy to a listed PAYE intermediary in respect of payroll services provided to an employer to whom sections NC 15(1)﻿(c) or (d) applies if the listed PAYE intermediary—
 
   - **(a)** has contracted with the employer for the provision of those services; and
 

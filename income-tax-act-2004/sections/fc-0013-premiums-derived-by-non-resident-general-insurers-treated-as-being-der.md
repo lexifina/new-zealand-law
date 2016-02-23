@@ -8,15 +8,15 @@
 
   - **(c)** the premium is not excluded from the application of this section by subsection (8).
 
-- **(2)** For the purposes of subsection (1)(a), the first kind of insurance is general insurance.
+- **(2)** For the purposes of subsection (1)﻿(a), the first kind of insurance is general insurance.
 
-- **(3)** For the purposes of subsection (1)(a), the second kind of insurance is a guarantee against risk given by an insurer to an insured person, if—
+- **(3)** For the purposes of subsection (1)﻿(a), the second kind of insurance is a guarantee against risk given by an insurer to an insured person, if—
 
   - **(a)** the insured person is liable to pay a premium to the insurer for the guarantee; and
 
   - **(b)** the insured person is associated with the insurer.
 
-- **(4)** For the purposes of subsection (1)(a), the third kind of insurance is a guarantee against risk given by an insurer to an insured person, if—
+- **(4)** For the purposes of subsection (1)﻿(a), the third kind of insurance is a guarantee against risk given by an insurer to an insured person, if—
 
   - **(a)** the insured person is liable to pay a premium to the insurer for the guarantee; and
 
@@ -26,11 +26,11 @@
 
   - **(d)** the effect of the guarantee on the amounts payable is more than an incidental effect, or comes about as more than an incidental purpose, of the insurer's giving the guarantee.
 
-- **(5)** For the purposes of subsection (1)(b), the premium is derived by an insurer who is not resident in New Zealand when the insurer derives it.
+- **(5)** For the purposes of subsection (1)﻿(b), the premium is derived by an insurer who is not resident in New Zealand when the insurer derives it.
 
-- **(6)** For the purposes of subsection (1)(b), the premium is not attributable to a fixed establishment of the insurer in New Zealand through which the insurer carries on business in New Zealand.
+- **(6)** For the purposes of subsection (1)﻿(b), the premium is not attributable to a fixed establishment of the insurer in New Zealand through which the insurer carries on business in New Zealand.
 
-- **(7)** For the purposes of subsection (1)(b), at least 1 of the following applies to the premium:
+- **(7)** For the purposes of subsection (1)﻿(b), at least 1 of the following applies to the premium:
 
   - **(a)** the insured person from whom the premium is derived is resident in New Zealand; or
 
@@ -38,7 +38,7 @@
 
   - **(c)** the insurance contract from which the premium is derived is entered into for the purposes of a business carried on by the insured person in New Zealand through a fixed establishment in New Zealand.
 
-- **(8)** For the purposes of subsection (1)(c), the premium is excluded from the application of this section if—
+- **(8)** For the purposes of subsection (1)﻿(c), the premium is excluded from the application of this section if—
 
   - **(a)** all risk covered by the premium is located outside New Zealand; and
 

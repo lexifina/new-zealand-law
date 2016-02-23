@@ -28,5 +28,5 @@
 
 ## History
 
-- Subsections (1)(a)(i) and (2)(a) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsections (1)﻿(a)﻿(i) and (2)﻿(a) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Section CW 33 list of defined terms *associated person*: repealed (with effect on 1 April 2005), on 6 October 2009, by section 748 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

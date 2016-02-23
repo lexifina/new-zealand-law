@@ -14,7 +14,7 @@
 
   - **(c)** in the case of the comparative value method, it is impossible to find out the end-of-year market value of the interest:
 
-  - **(d)** in the case of the deemed rate of return method, if the person was entitled to use that method only by falling under the $250,000 threshold in section EX 40(4)(b), the threshold is exceeded:
+  - **(d)** in the case of the deemed rate of return method, if the person was entitled to use that method only by falling under the $250,000 threshold in section EX 40(4)﻿(b), the threshold is exceeded:
 
   - **(e)** in the case of the deemed rate of return method, if it was the default method under section EX 41, it ceases to be the default method.
 
@@ -44,7 +44,7 @@
 
   - **(c)** be given before the end of the first income year or accounting period for which the change is to take effect, unless the Commissioner agrees to a retrospective notice; and
 
-  - **(d)** in the case of a natural person relying on the $250,000 threshold test in subsection (3)(b)(i), be given before the end of the year or period that is before the one from the end of which the change takes effect.
+  - **(d)** in the case of a natural person relying on the $250,000 threshold test in subsection (3)﻿(b)﻿(i), be given before the end of the year or period that is before the one from the end of which the change takes effect.
 
 ### Natural person: $250,000 threshold
 
@@ -95,12 +95,12 @@
 ## History
 
 - Section EX 50(1): amended (with effect from 1 April 2007), on 19 December 2007, by section 94(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (2)(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
-- Subsection (2)(f) and (g) was inserted, as from 1 April 2007, by section 75(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 75(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
-- Subsection (6)(a)(ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (2)﻿(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (2)﻿(f) and (g) was inserted, as from 1 April 2007, by section 75(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 75(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
+- Subsection (6)﻿(a)﻿(ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Subsection (8) was inserted, as from 1 April 2007, by section 75(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 75(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
-- Section EX 50(8)(a): substituted (with effect from 1 April 2007), on 19 December 2007, by section 94(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 50(8)(b): substituted (with effect from 1 April 2007), on 19 December 2007, by section 94(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 50(8)(c): substituted (with effect from 1 April 2007), on 19 December 2007, by section 94(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 50(8)(d): substituted (with effect from 1 April 2007), on 19 December 2007, by section 94(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 50(8)﻿(a): substituted (with effect from 1 April 2007), on 19 December 2007, by section 94(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 50(8)﻿(b): substituted (with effect from 1 April 2007), on 19 December 2007, by section 94(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 50(8)﻿(c): substituted (with effect from 1 April 2007), on 19 December 2007, by section 94(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 50(8)﻿(d): substituted (with effect from 1 April 2007), on 19 December 2007, by section 94(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - The list of defined terms was amended, as from 1 April 2007, by section 75(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting cost method, exempt income, fair dividend rate method, qualifying trust, settlor, superannuation scheme, and trustee.

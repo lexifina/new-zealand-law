@@ -51,8 +51,8 @@
 - Section EW 15C: inserted (with effect from 1 April 2007), on 19 December 2007, by section 60(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15C(2B) heading: inserted (with effect on 1 April 2007), on 6 October 2009, by section 781(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15C(2B): inserted (with effect on 1 April 2007), on 6 October 2009, by section 781(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15C(2B)(b): substituted (with effect on 1 April 2007), on 29 August 2011, by section 200(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EW 15C(3)(a): substituted (with effect on 1 April 2007), on 6 October 2009, by section 781(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15C(3)(ab): inserted (with effect on 1 April 2007), on 6 October 2009, by section 781(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15C(2B)﻿(b): substituted (with effect on 1 April 2007), on 29 August 2011, by section 200(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EW 15C(3)﻿(a): substituted (with effect on 1 April 2007), on 6 October 2009, by section 781(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15C(3)﻿(ab): inserted (with effect on 1 April 2007), on 6 October 2009, by section 781(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15C list of defined terms *derivative instrument*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 781(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15C list of defined terms *NZIAS 23*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 781(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

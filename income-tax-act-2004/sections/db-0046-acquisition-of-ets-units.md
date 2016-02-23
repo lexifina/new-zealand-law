@@ -24,12 +24,12 @@
 
 - **(5)** The link between this section and subpart DA (General rules) is as follows:
 
-  - **(a)** subsections (2) and (4)(a) override the general permission:
+  - **(a)** subsections (2) and (4)﻿(a) override the general permission:
 
   - **(b)** subsection (3) overrides the capital limitation.
     The other general limitations still apply:
 
-  - **(c)** subsection (4)(b) supplements the general permission and overrides the capital limitation.
+  - **(c)** subsection (4)﻿(b) supplements the general permission and overrides the capital limitation.
     The other general limitations still apply.
 
 *Defined in this Act: capital limitation, convert, ETS unit, forest land unit, general limitation, general permission, Kyoto unit, loss, New Zealand unit*

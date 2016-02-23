@@ -8,7 +8,7 @@
 
     - **(i)** mining exploration expenditure or mining development expenditure:
 
-    - **(ii)** the exploration expenditure or development expenditure referred to in section DZ 12(2)(a) (Mineral mining: 1954 to 2005); and
+    - **(ii)** the exploration expenditure or development expenditure referred to in section DZ 12(2)﻿(a) (Mineral mining: 1954 to 2005); and
 
   - **(b)** to the extent to which the mining company uses the share or interest for the purpose of deriving income from mining.
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Subsection (1)(a)(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.
+- Subsection (1)﻿(a)﻿(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

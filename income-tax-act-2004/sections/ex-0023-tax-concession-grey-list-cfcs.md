@@ -20,6 +20,6 @@
 
     - **(ii)** adjusted to exclude the benefit of concessions listed in schedule 3, part B (International tax rules: grey list countries); and
 
-    - **(iii)** converted to New Zealand dollars under section EX 21(4)(b).
+    - **(iii)** converted to New Zealand dollars under section EX 21(4)﻿(b).
 
 *Defined in this Act: accounting period, amount, branch equivalent income, CFC, grey list, income tax, loss, net income, net loss, New Zealand*

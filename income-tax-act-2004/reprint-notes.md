@@ -12,6 +12,8 @@ This eprint is not an official version of the legislation under section 18 of th
 
 ### 3: Amendments incorporated in this eprint
 
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): sections 284–288
+
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): sections 197–204
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): sections 141, 142

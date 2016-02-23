@@ -29,6 +29,6 @@
 ## History
 
 - Section DD 4(3) heading: substituted (with effect on 1 April 2005), on 6 October 2009, by section 760(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DD 4(3)(a): substituted (with effect on 1 April 2005), on 6 October 2009, by section 760(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (3)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.
+- Section DD 4(3)﻿(a): substituted (with effect on 1 April 2005), on 6 October 2009, by section 760(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Subsection (3)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.
 - Section DD 4 list of defined terms *amount*: inserted (with effect on 1 April 2005), on 6 October 2009, by section 760(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).

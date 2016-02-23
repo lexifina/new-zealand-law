@@ -24,7 +24,7 @@
 
   - **(a)** all non-resident withholding tax deductions made by the Commissioner from that interest are deemed to have been paid to the Commissioner on the date on which they are made; and
 
-  - **(b)** the provisions of sections 50, 55, and 100, and Part 9 of the Tax Administration Act 1994 do not apply in relation to the Commissioner and any such interest; and
+  - **(b)** the provisions of section 100 and Part 9 of the Tax Administration Act 1994 do not apply in relation to the Commissioner and any such interest; and
 
   - **(c)** the other provisions of the non-resident withholding tax rules apply in respect of the Commissioner and any such interest so far as applicable and with all necessary modifications.
 
@@ -32,8 +32,9 @@
 
 - Subsection (2) was amended, as from 1 April 2005, by section 187(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting apply to assessable income for apply to income with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (2) was amended, as from 1 April 2005, by section 152(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting income for assessable income with application as from the 2005–06 income year.
-- Section NG 1(2)(a): amended, on 1 October 2007, by section 48(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section NG 1(2)(a): amended, on 1 October 2007, by section 152(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Subsection (2)(d) was amended, as from 1 April 2005, by section 152(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting applies; or for applies. with application as from the 2005–06 income year.
-- Subsection (2)(e) and (f) was inserted, as from 1 April 2005, by section 152(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
-- Section NG 1(2)(f): amended, on 1 October 2007, by section 48(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section NG 1(2)﻿(a): amended, on 1 October 2007, by section 48(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section NG 1(2)﻿(a): amended, on 1 October 2007, by section 152(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Subsection (2)﻿(d) was amended, as from 1 April 2005, by section 152(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting applies; or for applies. with application as from the 2005–06 income year.
+- Subsection (2)﻿(e) and (f) was inserted, as from 1 April 2005, by section 152(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
+- Section NG 1(2)﻿(f): amended, on 1 October 2007, by section 48(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section NG 1(4)﻿(b): amended (with effect on 1 April 2005), on 24 February 2016, by section 287 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

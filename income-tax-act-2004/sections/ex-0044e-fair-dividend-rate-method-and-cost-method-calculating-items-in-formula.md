@@ -6,9 +6,9 @@
 
   - **(a)** the item **quick sales**, for the purposes of the formulas in sections EX 44C(7), EX 44D(9), and EX 45B(2):
 
-  - **(b)** the item **average cost**, for the purposes of the formulas in sections EX 44C(7), EX 44D(9), and EX 45B(2) and (7)(b):
+  - **(b)** the item **average cost**, for the purposes of the formulas in sections EX 44C(7), EX 44D(9), and EX 45B(2) and (7)﻿(b):
 
-  - **(c)** the item **change**, for the purposes of the formula in section EX 45B(7)(b).
+  - **(c)** the item **change**, for the purposes of the formula in section EX 45B(7)﻿(b).
 
 ### Treatment of affected period in which share reorganisation occurs
 

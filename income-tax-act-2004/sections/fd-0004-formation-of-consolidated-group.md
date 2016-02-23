@@ -44,13 +44,13 @@
 
   those companies are treated for the purposes of this Act as members of a consolidated group from that date of first entitlement provided that adequate part income year accounts in respect of each company's net income or net loss for each relevant part income year are furnished to the Commissioner in accordance with section FD 9.
 
-- **(6)** The Commissioner may in any particular case extend the period of 63 working days specified in any of subsections (3)(b), (4)(b), and (5)(b) where the relevant company or companies satisfy the Commissioner that in all the circumstances the notice of election could not reasonably be expected to be, or to have been, furnished within that period.
+- **(6)** The Commissioner may in any particular case extend the period of 63 working days specified in any of subsections (3)﻿(b), (4)﻿(b), and (5)﻿(b) where the relevant company or companies satisfy the Commissioner that in all the circumstances the notice of election could not reasonably be expected to be, or to have been, furnished within that period.
 
 - **(7)** Nothing in this section applies to treat as members of a consolidated group any 2 companies that have made an election under this section, unless,—
 
-  - **(a)** in the case of companies to which subsection (3)(a) would apply, the companies remain eligible companies entitled to be members of the same consolidated group at the beginning of the income year referred to in that provision; or
+  - **(a)** in the case of companies to which subsection (3)﻿(a) would apply, the companies remain eligible companies entitled to be members of the same consolidated group at the beginning of the income year referred to in that provision; or
 
-  - **(b)** in the case of companies to which any of subsections (3)(b), (4), and (5) would apply, the companies (once in existence) are eligible companies entitled to be members of the same consolidated group throughout the period that—
+  - **(b)** in the case of companies to which any of subsections (3)﻿(b), (4), and (5) would apply, the companies (once in existence) are eligible companies entitled to be members of the same consolidated group throughout the period that—
 
     - **(i)** commences with the date on which they would, under the relevant one of those provisions, be treated as being members of a consolidated group; and
 

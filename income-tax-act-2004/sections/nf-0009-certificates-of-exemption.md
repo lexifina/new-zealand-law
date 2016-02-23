@@ -46,15 +46,15 @@
 
 - **(5)** In the event that any certificate of exemption issued is lost or destroyed, on receipt of satisfactory evidence of that fact the Commissioner may issue a replacement certificate of exemption.
 
-- **(6)** Any person to whom is issued a certificate of exemption on the basis that subsection (1)(h) applies to that person must, within 3 months after the end of the accounting year last referred to in that paragraph, furnish to the Commissioner evidence, to the satisfaction of the Commissioner, of that person's annual gross income for the relevant accounting year, and must provide such supporting information or further evidence as the Commissioner may require for the purposes of this section and section NF 11.
+- **(6)** Any person to whom is issued a certificate of exemption on the basis that subsection (1)﻿(h) applies to that person must, within 3 months after the end of the accounting year last referred to in that paragraph, furnish to the Commissioner evidence, to the satisfaction of the Commissioner, of that person's annual gross income for the relevant accounting year, and must provide such supporting information or further evidence as the Commissioner may require for the purposes of this section and section NF 11.
 
 - **(7)** In the event that any person to whom subsection (6) applies has during the relevant 12 month period less than $2,000,000 of annual income, that person (in this subsection referred to as the first person) is liable for late payment penalties in relation to amounts received or derived by the first person that would, had the first person not held that certificate of exemption, have been deducted under the RWT rules from payments made by any other person, and section 139B of the Tax Administration Act 1994 must apply to the first person as if the first person had failed to make a deduction under the RWT rules, and as if that default had occurred on each day that the first person received or derived a payment from which a deduction would otherwise have been made under the RWT rules.
 
-- **(8)** When calculating the annual gross income of any company for the purposes of subsection (1)(g), being a company that was for the relevant tax year under section IG 1 a member of a group of companies, the annual gross income of that company is deemed to include all of the annual gross income in that tax year of any other members of that group.
+- **(8)** When calculating the annual gross income of any company for the purposes of subsection (1)﻿(g), being a company that was for the relevant tax year under section IG 1 a member of a group of companies, the annual gross income of that company is deemed to include all of the annual gross income in that tax year of any other members of that group.
 
-- **(9)** When calculating the estimated annual gross income of any company for the purposes of subsections (1)(h), (6), and (7), being a company which anticipates that it will be a member of a group of companies under section IG 1 for the relevant 12 month period, the estimated annual gross income in that period of that company is deemed to include the estimated annual gross income of all other companies in that group.
+- **(9)** When calculating the estimated annual gross income of any company for the purposes of subsections (1)﻿(h), (6), and (7), being a company which anticipates that it will be a member of a group of companies under section IG 1 for the relevant 12 month period, the estimated annual gross income in that period of that company is deemed to include the estimated annual gross income of all other companies in that group.
 
-- **(10)** For the purposes of subsections (1)(g) and (h) and (6) to (9), when calculating the annual gross income of any company, there is excluded from the annual gross income calculations any assessable income derived by that company (or derived by another company in the same group of companies) from any transaction or series of related or connected transactions with another company in the same group of companies.
+- **(10)** For the purposes of subsections (1)﻿(g) and (h) and (6) to (9), when calculating the annual gross income of any company, there is excluded from the annual gross income calculations any assessable income derived by that company (or derived by another company in the same group of companies) from any transaction or series of related or connected transactions with another company in the same group of companies.
 
 - **(11)** The Commissioner may—
 
@@ -64,7 +64,7 @@
 
   - **(c)** remit the whole or any part of any late payment penalty payable by virtue of subsection (7),—
 
-  notwithstanding the failure of the applicant for the certificate or the holder of the certificate to satisfy the basis of exemption in subsection (1)(h) or to derive during the relevant 12 month period referred to in subsection (7) annual gross income of at least $2,000,000, where the Commissioner is satisfied that the failure is solely as a consequence of extraordinary circumstances that are—
+  notwithstanding the failure of the applicant for the certificate or the holder of the certificate to satisfy the basis of exemption in subsection (1)﻿(h) or to derive during the relevant 12 month period referred to in subsection (7) annual gross income of at least $2,000,000, where the Commissioner is satisfied that the failure is solely as a consequence of extraordinary circumstances that are—
 
   - **(d)** beyond the reasonable control of the applicant or holder of the certificate of exemption; and
 
@@ -90,7 +90,7 @@
 
 ## History
 
-- Section NF 9(1)(c): inserted, on 1 October 2007, by section 150 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section NF 9(1)(e)(iii): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section NF 9(1)(f): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Subsection (1)(i) was amended, as from 1 October 2005, by section 85 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the expression CW 44 for the expression CW 43 with application as from the 2005–06 income year.
+- Section NF 9(1)﻿(c): inserted, on 1 October 2007, by section 150 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section NF 9(1)﻿(e)﻿(iii): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section NF 9(1)﻿(f): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Subsection (1)﻿(i) was amended, as from 1 October 2005, by section 85 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the expression CW 44 for the expression CW 43 with application as from the 2005–06 income year.

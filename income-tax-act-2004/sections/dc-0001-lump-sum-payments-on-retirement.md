@@ -14,7 +14,7 @@
 
 ### Exclusion
 
-- **(3)** This section does not apply to the extent to which the person has accepted a liability, as described in section DC 9(1)(c), to pay an amount of employment income.
+- **(3)** This section does not apply to the extent to which the person has accepted a liability, as described in section DC 9(1)﻿(c), to pay an amount of employment income.
 
 ### Timing of deduction
 
@@ -29,4 +29,4 @@
 
 ## History
 
-- Subsection (2)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.
+- Subsection (2)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

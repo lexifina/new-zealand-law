@@ -70,4 +70,4 @@
 
 ## History
 
-- Section GC 9(4)(c): amended (with effect from 1 April 2005), on 19 December 2007, by section 102(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GC 9(4)﻿(c): amended (with effect from 1 April 2005), on 19 December 2007, by section 102(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

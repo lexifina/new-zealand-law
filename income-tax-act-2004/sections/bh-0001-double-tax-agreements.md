@@ -36,7 +36,7 @@
 
 ### Entry into force
 
-- **(3)** An agreement to which subsection (1)(a) and (b) apply enters into force on the date specified by the Governor-General by Order in Council.
+- **(3)** An agreement to which subsection (1)﻿(a) and (b) apply enters into force on the date specified by the Governor-General by Order in Council.
 
 ### Overriding effect
 
@@ -46,7 +46,7 @@
 
   - **(b)** any other tax imposed by this Act:
 
-  - **(c)** the exchange of information that relates to a tax, as defined in paragraphs (a)(i) to (v) of the definition of *tax* in section 3 of the Tax Administration Act 1994.
+  - **(c)** the exchange of information that relates to a tax, as defined in paragraphs (a)﻿(i) to (v) of the definition of *tax* in section 3 of the Tax Administration Act 1994.
 
 ### Agreement for recovery of tax
 
@@ -61,4 +61,4 @@
 ## History
 
 - Subsection (4) was amended, as from 3 April 2006, by section 4 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words any other Inland Revenue Act or the Official Information Act 1982 or the Privacy Act 1993, for the words any other enactment,.
-- Subsections (4)(a) and (b) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.
+- Subsections (4)﻿(a) and (b) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

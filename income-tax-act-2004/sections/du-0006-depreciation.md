@@ -8,7 +8,7 @@
 
     - **(i)** mining exploration expenditure or mining development expenditure; or
 
-    - **(ii)** the exploration expenditure or development expenditure referred to in section DZ 12(2)(a) (Mineral mining: 1954 to 2005); and
+    - **(ii)** the exploration expenditure or development expenditure referred to in section DZ 12(2)﻿(a) (Mineral mining: 1954 to 2005); and
 
   - **(b)** the company is allowed a deduction for the expenditure; and
 

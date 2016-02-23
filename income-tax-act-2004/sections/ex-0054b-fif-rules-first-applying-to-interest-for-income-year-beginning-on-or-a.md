@@ -45,9 +45,9 @@
 - Section EX 54B was inserted, as from 1 April 2007, by section 79(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 79(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
 - Section EX 54B(1) heading: substituted (with effect from 1 April 2007), on 19 December 2007, by section 96(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 54B(1): substituted (with effect from 1 April 2007), on 19 December 2007, by section 96(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 54B(2)(b): substituted (with effect from 1 April 2007), on 19 December 2007, by section 96(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 54B(3): amended (with effect from 1 April 2007), on 19 December 2007, by section 96(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 54B(3)(a)(i): amended (with effect from 1 April 2007), on 19 December 2007, by section 96(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 54B(3)(a)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 96(3)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 54B(3)(a)(iii): amended (with effect from 1 April 2007), on 19 December 2007, by section 96(3)(d) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 54B(3)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 96(3)(e) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 54B(2)﻿(b): substituted (with effect from 1 April 2007), on 19 December 2007, by section 96(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 54B(3): amended (with effect from 1 April 2007), on 19 December 2007, by section 96(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 54B(3)﻿(a)﻿(i): amended (with effect from 1 April 2007), on 19 December 2007, by section 96(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 54B(3)﻿(a)﻿(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 96(3)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 54B(3)﻿(a)﻿(iii): amended (with effect from 1 April 2007), on 19 December 2007, by section 96(3)﻿(d) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 54B(3)﻿(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 96(3)﻿(e) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

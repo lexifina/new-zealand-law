@@ -18,4 +18,4 @@ Where an employer or PAYE intermediary fails to make any deduction of specified 
 
   - **(ii)** subject to subparagraph (iii), where the specified superannuation contribution was made during the second PAYE period, on the 5th of the month following the month in which that contribution was made:
 
-  - **(iii)** notwithstanding subparagraphs (i) and (ii), where the employer or PAYE intermediary is required to pay tax deductions to the Commissioner in accordance with section NC 15(1)(c), on the 20th of the month following the month in which that contribution was so made.
+  - **(iii)** notwithstanding subparagraphs (i) and (ii), where the employer or PAYE intermediary is required to pay tax deductions to the Commissioner in accordance with section NC 15(1)﻿(c), on the 20th of the month following the month in which that contribution was so made.

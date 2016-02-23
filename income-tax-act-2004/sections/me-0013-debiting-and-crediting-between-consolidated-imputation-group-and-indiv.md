@@ -14,15 +14,15 @@
 
   - **(b)** a debit arises under section ME 12 to be recorded in the imputation credit account of the consolidated imputation group; and
 
-  - **(c)** that debit is not offset, determined by applying the procedure set out in section ME 5(4)(c), against any credit in the consolidated imputation group's imputation credit account which arose before the date or on the same date upon which the company credit arose,—
+  - **(c)** that debit is not offset, determined by applying the procedure set out in section ME 5(4)﻿(c), against any credit in the consolidated imputation group's imputation credit account which arose before the date or on the same date upon which the company credit arose,—
 
-  the company credit is, to the extent of that debit, credited to the imputation credit account of the consolidated imputation group, and that credit to the group's imputation credit account is, for the purposes of section ME 12(1)(h), deemed to have been cancelled out by that debit notwithstanding section ME 5.
+  the company credit is, to the extent of that debit, credited to the imputation credit account of the consolidated imputation group, and that credit to the group's imputation credit account is, for the purposes of section ME 12(1)﻿(h), deemed to have been cancelled out by that debit notwithstanding section ME 5.
 
 - **(3)** Where at any time all or part of any credit in a company's imputation credit account is credited to the imputation credit account of a consolidated imputation group, an amount equal to the credit so arising arises as a debit at that time to be recorded under section ME 5 in the company's imputation credit account.
 
 - **(4)** Where under subsection (2) credits in the individual imputation credit accounts of 2 or more members of a consolidated imputation group would, but for this subsection, be required to be credited to the group's imputation credit account, those credits must be credited—
 
-  - **(a)** in the order in which those credits arose, determined by applying the procedure set out in section ME 5(4)(c); and
+  - **(a)** in the order in which those credits arose, determined by applying the procedure set out in section ME 5(4)﻿(c); and
 
   - **(b)** if 2 or more credits arose at the same time,—
 
@@ -58,4 +58,4 @@
 
 ## History
 
-- Section ME 13(6)(e): amended, on 1 October 2007, by section 149(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section ME 13(6)﻿(e): amended, on 1 October 2007, by section 149(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

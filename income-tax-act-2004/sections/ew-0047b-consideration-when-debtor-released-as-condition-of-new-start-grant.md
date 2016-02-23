@@ -26,7 +26,7 @@
 
     - **(ii)** before the declaration of the state of emergency that relates to the qualifying event; and
 
-  - **(d)** the liability referred to in paragraph (c)(i) is forgiven or otherwise remitted—
+  - **(d)** the liability referred to in paragraph (c)﻿(i) is forgiven or otherwise remitted—
 
     - **(i)** as a prerequisite for the payment of the new start grant; and
 
@@ -58,7 +58,7 @@
 
 ### Loss incurred by associated person from business or land
 
-- **(4)** The loss referred to in subsection (3)(d)—
+- **(4)** The loss referred to in subsection (3)﻿(d)—
 
   - **(a)** is incurred by a person who—
 
@@ -70,7 +70,7 @@
 
   - **(b)** is incurred in respect of—
 
-    - **(i)** the business referred to in paragraph (a)(i):
+    - **(i)** the business referred to in paragraph (a)﻿(i):
 
     - **(ii)** land that is used in the business; and
 
@@ -84,7 +84,7 @@
 
 ### Notice to associated person
 
-- **(5)** The Commissioner must give to the associated person a written notice of a determination under subsection (4)(d).
+- **(5)** The Commissioner must give to the associated person a written notice of a determination under subsection (4)﻿(d).
 
 *Defined in this Act: business, deduction, diminished value, income, income year, qualifying event*
 

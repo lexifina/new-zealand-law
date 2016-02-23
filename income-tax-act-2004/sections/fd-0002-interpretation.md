@@ -22,11 +22,11 @@
 
   - **(c)** subpart MF; and
 
-  - **(d)** sections GC 24, GC 26, HB 2(1)(a)(vi), ME 10 to ME 14, MG 13 to MG 16, NH 5, and NH 6; and
+  - **(d)** sections GC 24, GC 26, HB 2(1)﻿(a)﻿(vi), ME 10 to ME 14, MG 13 to MG 16, NH 5, and NH 6; and
 
   - **(e)** sections 73 and 74 of the Tax Administration Act 1994.
 
-- **(4)** For the purposes of sections GC 24, ME 10 to ME 14, ME 25 to ME 28, MF 7 to MF 10, MG 13 to MG 16, NH 5, and NH 6, and sections 73 and 74 of the Tax Administration Act 1994, unless the context otherwise requires, sections ME 2, MG 1, and OB 6(1)(f) apply as if references in those provisions—
+- **(4)** For the purposes of sections GC 24, ME 10 to ME 14, ME 25 to ME 28, MF 7 to MF 10, MG 13 to MG 16, NH 5, and NH 6, and sections 73 and 74 of the Tax Administration Act 1994, unless the context otherwise requires, sections ME 2, MG 1, and OB 6(1)﻿(f) apply as if references in those provisions—
 
   - **(a)** to the imputation rules were references to sections ME 10 to ME 14:
 

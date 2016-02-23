@@ -2,7 +2,7 @@
 
 An amount of income derived in an income year by a natural person from providing a standard-cost household service is exempt income if—
 
-- **(a)** the amount is exempt income under a determination made under section 91AA(2)(a) of the Tax Administration Act 1994:
+- **(a)** the amount is exempt income under a determination made under section 91AA(2)﻿(a) of the Tax Administration Act 1994:
 
 - **(b)** the person—
 

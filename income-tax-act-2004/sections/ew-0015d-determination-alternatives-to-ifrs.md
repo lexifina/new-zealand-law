@@ -10,7 +10,7 @@
 
   - **(c)** the terms of the relevant method, as modified by subsection (3), allow the person to use it for the financial arrangement; and
 
-  - **(d)** the financial arrangement––
+  - **(d)** the financial arrangement—
 
     - **(i)** is not treated under IFRSs by the person as a hedge; or
 
@@ -31,7 +31,7 @@
   - **(c)** *Determination G27:
     Swaps* or a determination that succeeds it:
 
-  - **(d)** a determination made by the Commissioner under section 90AC(1)(bb) of the Tax Administration Act 1994:
+  - **(d)** a determination made by the Commissioner under section 90AC(1)﻿(bb) of the Tax Administration Act 1994:
 
   - **(e)** an alternative method to 1 of those described in paragraphs (a) to (d), if that alternative—
 
@@ -62,7 +62,7 @@
 ## History
 
 - Section EW 15D: inserted (with effect from 1 April 2007), on 19 December 2007, by section 60(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 15D(1)(d): substituted (with effect on 1 April 2007), on 6 October 2009, by section 782(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15D(1)(d)(ii): amended (with effect on 1 April 2007), on 7 September 2010, by section 200(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EW 15D(1)(d)(iii): added (with effect on 1 April 2007), on 7 September 2010, by section 200(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 15D(1)﻿(d): substituted (with effect on 1 April 2007), on 6 October 2009, by section 782(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15D(1)﻿(d)﻿(ii): amended (with effect on 1 April 2007), on 7 September 2010, by section 200(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 15D(1)﻿(d)﻿(iii): added (with effect on 1 April 2007), on 7 September 2010, by section 200(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 15D(2): amended (with effect on 1 April 2007), on 6 October 2009, by section 782(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

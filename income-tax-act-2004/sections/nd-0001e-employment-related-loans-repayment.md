@@ -17,4 +17,4 @@
 
 ## History
 
-- Section ND 1E(2)(b): substituted (with effect on 1 April 2005), on 21 December 2010 (applying for the 2005–06 and later income years), by section 168(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section ND 1E(2)﻿(b): substituted (with effect on 1 April 2005), on 21 December 2010 (applying for the 2005–06 and later income years), by section 168(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

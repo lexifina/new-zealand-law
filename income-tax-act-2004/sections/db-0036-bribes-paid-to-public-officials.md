@@ -54,7 +54,7 @@
 
 ## History
 
-- The heading to subsection (1) was substituted, as from 1 April 2005, by section 20(1)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
-- Subsection (1)(b) was amended, as from 18 December 2006, by section 20(1)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by omitting New Zealand with application as from the 2005–06 income year.
-- Subsection (3) was substituted, as from 18 December 2006, by section 20(1)(c) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
-- Subsection (4) was repealed, as from 18 December 2006, by section 20(1)(c) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
+- The heading to subsection (1) was substituted, as from 1 April 2005, by section 20(1)﻿(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
+- Subsection (1)﻿(b) was amended, as from 18 December 2006, by section 20(1)﻿(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by omitting New Zealand with application as from the 2005–06 income year.
+- Subsection (3) was substituted, as from 18 December 2006, by section 20(1)﻿(c) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
+- Subsection (4) was repealed, as from 18 December 2006, by section 20(1)﻿(c) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.

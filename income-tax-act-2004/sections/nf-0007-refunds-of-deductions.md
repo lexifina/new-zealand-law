@@ -14,7 +14,7 @@
 
   - **(a)** the person deriving the amount from which the deduction was made; or
 
-  - **(b)** the person who made the excess deduction, if that person has, in accordance with section NF 6(2), paid the excess to the person deriving the amount from which the deduction was made and has not offset that amount under section NF 6(3)(c).
+  - **(b)** the person who made the excess deduction, if that person has, in accordance with section NF 6(2), paid the excess to the person deriving the amount from which the deduction was made and has not offset that amount under section NF 6(3)﻿(c).
 
 - **(3)** Any person who becomes entitled to a refund under this section may make an application for the refund in such form as may be approved by the Commissioner.
 

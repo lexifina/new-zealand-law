@@ -42,7 +42,7 @@
 
 - **(5)** If the application of subsection (2) or (4) to require a person's ownership interest in a company to be calculated on a basis of aggregation with associated persons results in the same percentage shares or rights in respect of the company being counted more than once, the person's ownership interest in the company is adjusted to the extent necessary to avoid multiple counting.
 
-- **(6)** For the purposes of subsections (1)(a)(ii) and (2), a person not resident in New Zealand who does not hold any direct or indirect ownership interests in the company and any relative of that person resident in New Zealand are not associated persons in respect of that company.
+- **(6)** For the purposes of subsections (1)﻿(a)﻿(ii) and (2), a person not resident in New Zealand who does not hold any direct or indirect ownership interests in the company and any relative of that person resident in New Zealand are not associated persons in respect of that company.
 
 - **(7)**
 

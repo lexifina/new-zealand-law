@@ -80,4 +80,4 @@
 ## History
 
 - Sections EE 33 and EE 34 were substituted, as from 1 April 2005, by section 40(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year.
-- Subsection (3)(a)(ii) was substituted, as from 18 December 2006, by section 41(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006-07 income year.
+- Subsection (3)﻿(a)﻿(ii) was substituted, as from 18 December 2006, by section 41(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006-07 income year.

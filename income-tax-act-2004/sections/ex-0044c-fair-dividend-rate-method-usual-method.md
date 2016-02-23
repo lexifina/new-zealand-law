@@ -26,7 +26,7 @@
 
 ### Exclusion for certain managed funds
 
-- **(4B)** Subsection (4)(c) does not apply if—
+- **(4B)** Subsection (4)﻿(c) does not apply if—
 
   - **(a)** the person is a portfolio investment entity, an entity eligible to be a portfolio investment entity, or a life insurance company; and
 
@@ -112,7 +112,7 @@
 
 ### Identifying attributing interests disposed of in income year
 
-- **(12)** For the purpose of calculating the quick sale gains under subsection (5)(b)(ii), attributing interests in a FIF are treated as being disposed of in the reverse order of their acquisition.
+- **(12)** For the purpose of calculating the quick sale gains under subsection (5)﻿(b)﻿(ii), attributing interests in a FIF are treated as being disposed of in the reverse order of their acquisition.
 
 ### Treatment of deemed transaction under section EX 51 or EX 54B
 
@@ -123,18 +123,18 @@
 ## History
 
 - Sections EX 44B to EX 44E were inserted, as from 1 April 2007, by section 70(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 70(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
-- Section EX 44C(4)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 89(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 44C(4)(c): added (with effect from 1 April 2007), on 19 December 2007, by section 89(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 44C(4)﻿(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 89(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 44C(4)﻿(c): added (with effect from 1 April 2007), on 19 December 2007, by section 89(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C(4B) heading: inserted (with effect on 1 April 2007), on 6 October 2009, by section 796(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 44C(4B): inserted (with effect on 1 April 2007), on 6 October 2009, by section 796(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 44C(5)(b)(ii): substituted (with effect from 1 April 2007), on 19 December 2007, by section 89(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 44C(10)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 89(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 44C(5)﻿(b)﻿(ii): substituted (with effect from 1 April 2007), on 19 December 2007, by section 89(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 44C(10)﻿(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 89(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C(10B) heading: inserted (with effect from 1 April 2007), on 19 December 2007, by section 89(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C(10B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 89(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C(10C) heading: inserted (with effect from 1 April 2007), on 19 December 2007, by section 89(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C(10C): inserted (with effect from 1 April 2007), on 19 December 2007, by section 89(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C(11): amended (with effect from 1 April 2007), on 19 December 2007, by section 89(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 44C(11)(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 89(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 44C(11)﻿(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 89(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C(13) heading: added (with effect from 1 April 2007), on 19 December 2007, by section 89(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C(13): added (with effect from 1 April 2007), on 19 December 2007, by section 89(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 44C list of defined terms *company*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 796(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

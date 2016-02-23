@@ -26,7 +26,7 @@
 
     and the trustee has no discretion as to the source nature and amount of distributions to beneficiaries, including but not limited to the classification of trust property as capital or income; or
 
-  - **(c)** to any distribution that is a distribution only by virtue of the application of paragraph (b)(i) or (ii) of the definition of *distribution* and not by virtue of the application of any other part of that definition; or
+  - **(c)** to any distribution that is a distribution only by virtue of the application of paragraph (b)﻿(i) or (ii) of the definition of *distribution* and not by virtue of the application of any other part of that definition; or
 
   - **(d)** to any distribution from a trust which is one to which section HH 2(2) applies (except where the trust is deemed to be a non-qualifying trust under paragraph (b) of that subsection)—
 

@@ -24,6 +24,6 @@
 
 ## History
 
-- Subsection (1)(e) was amended, as from 1 October 2005, by section 210 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting consideration: for consideration:.
-- Subsection (1)(f) was inserted, as from 1 October 2005, by section 210 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (1)﻿(e) was amended, as from 1 October 2005, by section 210 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting consideration: for consideration:.
+- Subsection (1)﻿(f) was inserted, as from 1 October 2005, by section 210 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (3) was amended, as from 1 April 2005, by section 96 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting ME 35 for ME 5.

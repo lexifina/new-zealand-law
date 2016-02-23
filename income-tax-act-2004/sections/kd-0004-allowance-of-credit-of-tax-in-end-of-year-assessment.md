@@ -18,7 +18,7 @@
 
   - **(f)** in any case where paragraph (d) applies, and where, after the crediting in payment of any tax payable under that paragraph, there remains a balance of the excess referred to in that paragraph, that balance is deemed to be tax paid by the person in respect of the tax year and is refundable by the Commissioner to the person as if it were tax paid in excess.
 
-- **(2A)** A credit of tax in respect of a child is not allowed under subsection (2)(c) or (d) if the person does not provide the Commissioner with—
+- **(2A)** A credit of tax in respect of a child is not allowed under subsection (2)﻿(c) or (d) if the person does not provide the Commissioner with—
 
   - **(a)** the tax file number of the child for whom the credit is claimed; or
 

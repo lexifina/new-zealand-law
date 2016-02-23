@@ -14,7 +14,7 @@ In this subpart,—
 
 - **(b)** if the person is in partnership, does not include other partners in the partnership
 
-> business contacts: paragraph (a)(i) and (ii) of this definition was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
+> business contacts: paragraph (a)﻿(i) and (ii) of this definition was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
 
 **business premises** —
 

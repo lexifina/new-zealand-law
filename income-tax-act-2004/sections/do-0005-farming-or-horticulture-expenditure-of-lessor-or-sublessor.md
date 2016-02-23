@@ -23,7 +23,7 @@
 ## History
 
 - The heading was amended, as from 1 October 2005, by section 184(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or horticulture after the word Farming.
-- Subsection (1)(c)(i) was amended, as from 1 October 2005, by section 184(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or DO 4B or DO 4C after the expression DO 4.
-- Subsection (1)(c)(i) was amended, as from 1 October 2005, by section 184(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or DO 4B(2) or DO 4C after the expression DO 4(2).
+- Subsection (1)﻿(c)﻿(i) was amended, as from 1 October 2005, by section 184(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or DO 4B or DO 4C after the expression DO 4.
+- Subsection (1)﻿(c)﻿(i) was amended, as from 1 October 2005, by section 184(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or DO 4B(2) or DO 4C after the expression DO 4(2).
 - Subsection (2) was amended, as from 1 October 2005, by section 184(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or DO 4B or DO 4C after the expression *DO 4*.
 - Subsection (2) was amended, as from 1 October 2005, by section 184(5) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words or DO 4B or DO 4C after the expression DO 4.

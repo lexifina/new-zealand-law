@@ -56,9 +56,9 @@
 
 ## History
 
-- Subsection (1)(a) and (b) was substituted, as from 1 April 2007, by section 76(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 76(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
+- Subsection (1)﻿(a) and (b) was substituted, as from 1 April 2007, by section 76(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 76(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
 - Subsections (3) and (4) were substituted, as from 1 April 2007, by section 76(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 76(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
-- Section EX 51(4)(c)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 95(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 51(4)﻿(c)﻿(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 95(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 51(5) heading: added (with effect from 1 April 2007), on 19 December 2007, by section 95(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 51(5): added (with effect from 1 April 2007), on 19 December 2007, by section 95(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - The list of defined terms was amended, as from 1 April 2007, by section 76(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting cost method and fair dividend rate method.

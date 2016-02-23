@@ -59,9 +59,9 @@
 ## History
 
 - Sections EX 33B to EX 33D were inserted, as from 1 April 2007, by section 61(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 61(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
-- Section EX 33D(1)(c): substituted (with effect from 1 April 2007), on 19 December 2007, by section 83(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 33D(1)(d): substituted (with effect from 1 April 2007), on 19 December 2007, by section 83(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 33D(1)(e): substituted (with effect from 1 April 2007), on 19 December 2007, by section 83(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33D(1)﻿(c): substituted (with effect from 1 April 2007), on 19 December 2007, by section 83(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33D(1)﻿(d): substituted (with effect from 1 April 2007), on 19 December 2007, by section 83(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33D(1)﻿(e): substituted (with effect from 1 April 2007), on 19 December 2007, by section 83(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33D(2) heading: substituted (with effect from 1 April 2007), on 19 December 2007, by section 83(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33D(2): substituted (with effect from 1 April 2007), on 19 December 2007, by section 83(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33D(3) heading: substituted (with effect from 1 April 2007), on 19 December 2007, by section 83(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

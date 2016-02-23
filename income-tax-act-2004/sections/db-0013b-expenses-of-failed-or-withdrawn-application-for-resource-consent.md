@@ -24,4 +24,4 @@
 ## History
 
 - Section DB 13B was inserted, as from 1 October 2005, by section 178 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (1)(b) was amended, as from 1 October 2005, by section 14 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting depreciable property, or otherwise a deduction, for a resource consent that is depreciable property with application as from the 2005–06 income year.
+- Subsection (1)﻿(b) was amended, as from 1 October 2005, by section 14 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting depreciable property, or otherwise a deduction, for a resource consent that is depreciable property with application as from the 2005–06 income year.

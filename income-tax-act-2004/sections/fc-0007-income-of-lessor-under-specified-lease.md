@@ -12,4 +12,4 @@
 
   - **(b)** in relation to the term of the lease, such amount as is equal to the sum of the amounts of the personal property lease payments in relation to the specified lease and the amount of the guaranteed residual value (if any) in relation to the specified lease, reduced by the cost price of the personal property lease asset.
 
-- **(3)** The interest so derived by any lessor is, in relation to any income year, deemed to be an amount equal to the sum of such of the amounts (being amounts calculated in accordance with subsection (2)(a)) as are calculated in relation to the initial period (if any) and to each instalment period that ends in that income year.
+- **(3)** The interest so derived by any lessor is, in relation to any income year, deemed to be an amount equal to the sum of such of the amounts (being amounts calculated in accordance with subsection (2)﻿(a)) as are calculated in relation to the initial period (if any) and to each instalment period that ends in that income year.

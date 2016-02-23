@@ -63,5 +63,5 @@
 ## History
 
 - Section DC 14(1) *employee* paragraph (a): replaced (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years), by section 244(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section DC 14(1) *employee* paragraph (b)(ii): amended (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years), by section 244(2)(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section DC 14(1) *employee* paragraph (b)(iii): repealed (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years), by section 244(2)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DC 14(1) *employee* paragraph (b)﻿(ii): amended (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years), by section 244(2)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DC 14(1) *employee* paragraph (b)﻿(iii): repealed (with effect on 1 April 2005), on 2 November 2012 (applying for the 2005–06 and later income years), by section 244(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

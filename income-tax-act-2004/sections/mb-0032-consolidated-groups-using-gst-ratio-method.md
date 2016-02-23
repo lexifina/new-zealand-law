@@ -4,11 +4,11 @@ Sections MB 7, MB 8(5), MB 10, and MB 15 to MB 18 apply to a consolidated group 
 
 - **(a)** if a consolidated group that is eligible to use, or is using, a GST ratio for a tax year is joined by a new member, the following subparagraphs apply:
 
-  - **(i)** if the new member joins at the start of the tax year and, as a result, the threshold in section MB 15(2)(a) is exceeded, the group is no longer eligible to use a GST ratio:
+  - **(i)** if the new member joins at the start of the tax year and, as a result, the threshold in section MB 15(2)﻿(a) is exceeded, the group is no longer eligible to use a GST ratio:
 
   - **(ii)** if the new member joins at the start of the tax year, and the group, allowing for the inclusion of the new member, is eligible under section MB 15(1), the group may use a GST ratio, subject to the recalculation of the ratio under paragraph (c):
 
-  - **(iii)** if the new member joins at some time in the tax year, the group may continue to use a GST ratio for the tax year, as recalculated under paragraph (c), provided the requirements for eligibility other than the threshold in section MB 15(2)(a) are met:
+  - **(iii)** if the new member joins at some time in the tax year, the group may continue to use a GST ratio for the tax year, as recalculated under paragraph (c), provided the requirements for eligibility other than the threshold in section MB 15(2)﻿(a) are met:
 
 - **(b)** if a consolidated group that does not determine provisional tax payable for a tax year using a GST ratio is joined by a new member that is using a GST ratio for the tax year, the group may not start using a GST ratio for this purpose for the tax year:
 

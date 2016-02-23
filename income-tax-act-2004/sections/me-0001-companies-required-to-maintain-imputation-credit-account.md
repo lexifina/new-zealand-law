@@ -28,9 +28,9 @@
 
 ## History
 
-- Subsection (2)(a) was substituted, as from 1 October 2005, by section 227 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the income year corresponding to the 2005–06 income year.
-- Subsection (2)(a) was repealed, as from 1 October 2005, by section 141(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
-- Subsection (2)(b) was substituted, as from 17 May 2006, by section 131(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application for income years beginning on or after 1 October 2007.
-- Section ME 1(2)(i): amended (with effect from 1 April 2005), on 19 December 2007, by section 154 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section ME 1(2)(j): amended, on 1 October 2007, by section 131(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section ME 1(2)(k): added, on 1 October 2007, by section 131(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Subsection (2)﻿(a) was substituted, as from 1 October 2005, by section 227 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the income year corresponding to the 2005–06 income year.
+- Subsection (2)﻿(a) was repealed, as from 1 October 2005, by section 141(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
+- Subsection (2)﻿(b) was substituted, as from 17 May 2006, by section 131(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application for income years beginning on or after 1 October 2007.
+- Section ME 1(2)﻿(i): amended (with effect from 1 April 2005), on 19 December 2007, by section 154 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ME 1(2)﻿(j): amended, on 1 October 2007, by section 131(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section ME 1(2)﻿(k): added, on 1 October 2007, by section 131(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

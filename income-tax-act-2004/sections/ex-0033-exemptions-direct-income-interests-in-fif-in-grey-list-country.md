@@ -129,18 +129,18 @@
 - Subsection (1) (excluding the heading) was substituted, as from 1 April 2006, by section 92(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2006–07 tax year.
 - Subsections (1B) and (1C) were inserted, as from 1 April 2006, by section 92(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2006–07 tax year.
 - Section EX 33 was substituted, as from 1 April 2007, by section 61(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 61(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
-- Section EX 33(3)(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 80(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 33(3)(d)(i): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 33(3)(g)(i): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 33(3)(g)(ii): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 33(4)(c): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 33(4)(d): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 33(4)(d): amended (with effect on 1 April 2007), on 6 October 2009, by section 793(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 33(4)(e): amended (with effect on 1 April 2007), on 6 October 2009, by section 793(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 33(4)(f)(i): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 33(4)(f)(ii): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(3)﻿(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 80(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(3)﻿(d)﻿(i): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(3)﻿(g)﻿(i): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(3)﻿(g)﻿(ii): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(4)﻿(c): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(4)﻿(d): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(4)﻿(d): amended (with effect on 1 April 2007), on 6 October 2009, by section 793(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 33(4)﻿(e): amended (with effect on 1 April 2007), on 6 October 2009, by section 793(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 33(4)﻿(f)﻿(i): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(4)﻿(f)﻿(ii): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33(4B) heading: inserted (with effect from 1 April 2007), on 19 December 2007, by section 80(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33(4B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 80(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 33(5)(f): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(5)﻿(f): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33 list of defined terms *non-resident*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 80(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 33 list of defined terms *voting interest*: amended (with effect on 1 April 2007), on 6 October 2009, by section 793(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

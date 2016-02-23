@@ -31,5 +31,5 @@
 
 ## History
 
-- Section CX 16(4)(a): amended (with effect on 21 December 2004), on 7 September 2010, by section 198(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Subsection (4)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Section CX 16(4)﻿(a): amended (with effect on 21 December 2004), on 7 September 2010, by section 198(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Subsection (4)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

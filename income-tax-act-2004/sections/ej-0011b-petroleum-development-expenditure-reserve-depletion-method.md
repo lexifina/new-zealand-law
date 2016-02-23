@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a petroleum miner's petroleum development expenditure that relates to petroleum mining developments in a permit area, if the expenditure is incurred––
+- **(1)** This section applies when a petroleum miner's petroleum development expenditure that relates to petroleum mining developments in a permit area, if the expenditure is incurred—
 
   - **(a)** on or after 1 April 2008; and
 
@@ -15,7 +15,7 @@
 
 ### Reserve depletion method expense allocation rule
 
-- **(3)** For the purposes of section DT 5(2)(b) (Petroleum development expenditure), the deduction allocated to an income year for the petroleum development expenditure that relates to a petroleum mining development in the relevant permit area is the amount calculated using the following formula, if the amount is positive:
+- **(3)** For the purposes of section DT 5(2)﻿(b) (Petroleum development expenditure), the deduction allocated to an income year for the petroleum development expenditure that relates to a petroleum mining development in the relevant permit area is the amount calculated using the following formula, if the amount is positive:
 
 |  | (reserve expenditure − previous expenditure) | × | reserve depletion for the year |
 | --- | --- | --- | --- |

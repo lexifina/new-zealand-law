@@ -10,7 +10,7 @@
 
   - **(d)** amounts of underlying foreign tax credits arising under section LF 2 with respect to those dividends.
 
-- **(2)** Notwithstanding any provision in section NH 3 or in section 102 or 139B of the Tax Administration Act 1994, the Commissioner may not assess any company for dividend withholding payment or late payment penalty for late payment of dividend withholding payment, to the extent such assessment is made only by reason of the Commissioner disputing details provided by the company to the Commissioner under subsection (1) or (6)(c), after the expiration of 4 years from the later of—
+- **(2)** Notwithstanding any provision in section NH 3 or in section 102 or 139B of the Tax Administration Act 1994, the Commissioner may not assess any company for dividend withholding payment or late payment penalty for late payment of dividend withholding payment, to the extent such assessment is made only by reason of the Commissioner disputing details provided by the company to the Commissioner under subsection (1) or (6)﻿(c), after the expiration of 4 years from the later of—
 
   - **(a)** the date upon which the details were provided; and
 
@@ -20,7 +20,7 @@
 
 - **(3)** Where—
 
-  - **(a)** a taxpayer furnishes under subsection (1) details in respect of an accounting year of a company to which paragraph (c)(i) or (ii) of the definition of eligible accounting year does not apply; and
+  - **(a)** a taxpayer furnishes under subsection (1) details in respect of an accounting year of a company to which paragraph (c)﻿(i) or (ii) of the definition of eligible accounting year does not apply; and
 
   - **(b)** the company is at any time in the accounting year a low tax jurisdiction company,—
 

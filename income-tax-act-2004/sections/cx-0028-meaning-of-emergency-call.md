@@ -16,6 +16,6 @@
 
 - **(c)** the employer, their client or customer, or a member of the public requests the services; and
 
-- **(d)** except when paragraph (b)(iv) applies, the services are required to be performed between the hours of 6.00 pm and 6.00 am on days other than a Saturday, Sunday, or statutory public holiday, and at any time on other days.
+- **(d)** except when paragraph (b)﻿(iv) applies, the services are required to be performed between the hours of 6.00 pm and 6.00 am on days other than a Saturday, Sunday, or statutory public holiday, and at any time on other days.
 
 *Defined in this Act: business, emergency call, employee, employer, employment, local authority, public authority*

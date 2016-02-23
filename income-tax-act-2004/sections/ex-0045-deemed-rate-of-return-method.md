@@ -134,8 +134,8 @@
 
 ## History
 
-- Subsection (6)(b) was amended, as from 1 April 2006, by section 98(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the definition of costs with application as from the income year corresponding to the 2006–07 tax year.
-- Subsection (8)(b) was amended, as from 1 April 2006, by section 98(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the definition of costs with application as from the income year corresponding to the 2006–07 tax year.
-- Subsection (11)(b)(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
-- Subsection (14)(b)(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (6)﻿(b) was amended, as from 1 April 2006, by section 98(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the definition of costs with application as from the income year corresponding to the 2006–07 tax year.
+- Subsection (8)﻿(b) was amended, as from 1 April 2006, by section 98(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the definition of costs with application as from the income year corresponding to the 2006–07 tax year.
+- Subsection (11)﻿(b)﻿(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (14)﻿(b)﻿(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Subsection (15) the words before paragraph (a) were substituted, as from 1 April 2007, by section 71(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 71(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.

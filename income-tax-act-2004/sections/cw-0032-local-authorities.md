@@ -34,4 +34,4 @@
 
 ## History
 
-- Section CW 32(4)(c)(i): substituted (with effect from 1 April 2005), on 19 December 2007, by section 22 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 32(4)﻿(c)﻿(i): substituted (with effect from 1 April 2005), on 19 December 2007, by section 22 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

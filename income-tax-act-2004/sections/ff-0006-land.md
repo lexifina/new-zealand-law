@@ -22,11 +22,11 @@
 
     - **(ii)** where the land is acquired from any transferor to whom subparagraph (i) applies, the transferee is—
 
-      - **(A)** deemed to have incurred expenditure, in the acquisition of that land, of an amount equal to the market value referred to in subparagraph (i)(A); and
+      - **(A)** deemed to have incurred expenditure, in the acquisition of that land, of an amount equal to the market value referred to in subparagraph (i)﻿(A); and
 
-      - **(B)** deemed to have incurred expenditure, in the carrying on or carrying out of the undertaking or scheme which was carried on or carried out by the transferor prior to the transfer, of an amount equal to the expenditure referred to in subparagraph (i)(B):
+      - **(B)** deemed to have incurred expenditure, in the carrying on or carrying out of the undertaking or scheme which was carried on or carried out by the transferor prior to the transfer, of an amount equal to the expenditure referred to in subparagraph (i)﻿(B):
 
-    - **(iii)** where the land is acquired from any transferor to whom subparagraph (i) does not apply, the transferee is deemed to have incurred expenditure, in the acquisition of that land, of an amount equal to the consideration for which that land is, under paragraph (a)(i), deemed to have been disposed of by the transferor:
+    - **(iii)** where the land is acquired from any transferor to whom subparagraph (i) does not apply, the transferee is deemed to have incurred expenditure, in the acquisition of that land, of an amount equal to the consideration for which that land is, under paragraph (a)﻿(i), deemed to have been disposed of by the transferor:
 
     - **(iv)** where the transferor and the transferee are not associated persons and the transferee subsequently sells or otherwise disposes of that land, section CB 13(1) has effect as if the transferor and the transferee were associated persons.
 

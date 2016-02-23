@@ -7,5 +7,5 @@ A person who is not required to use the IFRS taxpayer method and who may use the
 ## History
 
 - Section EW 19 heading: amended (with effect from 1 April 2007), on 19 December 2007, by section 64(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 19: amended (with effect from 1 April 2007), on 19 December 2007, by section 64(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 19 list of defined terms *IFRS taxpayer method*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 64(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 19: amended (with effect from 1 April 2007), on 19 December 2007, by section 64(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 19 list of defined terms *IFRS taxpayer method*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 64(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

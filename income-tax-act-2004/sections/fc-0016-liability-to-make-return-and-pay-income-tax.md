@@ -10,13 +10,13 @@
 
   - **(a)** a person, including a broker or agent, who pays the premium to the insurer or to some other person not carrying on a business through a fixed establishment in New Zealand; or
 
-  - **(b)** a person described in subsection (7)(b).
+  - **(b)** a person described in subsection (7)﻿(b).
 
 - **(5)** The person who is liable in the second place as an agent of the insurer to make a return of income and pay income tax on the income is a person who pays the premium, whether or not through a broker or agent.
 
 - **(6)** The person who is liable in the third place as an agent of the insurer to make a return of income and pay income tax on the income is the insured person.
 
-- **(7)** When a bank or other body to whom any of section NF 9(1)(a) and (b) applies pays the premium on behalf of another person to the insurer or to some other person not carrying on a business through a fixed establishment in New Zealand,—
+- **(7)** When a bank or other body to whom any of section NF 9(1)﻿(a) and (b) applies pays the premium on behalf of another person to the insurer or to some other person not carrying on a business through a fixed establishment in New Zealand,—
 
   - **(a)** the bank or other body is not an agent of the insurer; and
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Subsection (7) was amended, as from 1 April 2005, by section 105(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting section NF 9(1)(a) and (b) for section NF 9(1)(a) to (c) with application as from the income year corresponding to the 2005–06 tax year.
+- Subsection (7) was amended, as from 1 April 2005, by section 105(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting section NF 9(1)﻿(a) and (b) for section NF 9(1)﻿(a) to (c) with application as from the income year corresponding to the 2005–06 tax year.

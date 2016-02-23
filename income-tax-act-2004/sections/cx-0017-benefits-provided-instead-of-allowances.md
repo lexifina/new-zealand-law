@@ -22,20 +22,20 @@
 
 - **(2)** A benefit that an employer provides to an employee is not a fringe benefit if it—
 
-  - **(a)** is in substitution for an allowance described in subsection (1)(b); and
+  - **(a)** is in substitution for an allowance described in subsection (1)﻿(b); and
 
   - **(b)** is brought about because the employee has a temporary change in their place of work while in the same employment; and
 
   - **(c)** reimburses the employee for transport costs that would have been incurred relating to travel by one or more of the employee's spouse, civil union partner, or de facto partner, and relatives for the purpose of visiting the employee in the temporary place of work; and
 
-  - **(d)** has a value that is no more than the amount that would be provided under the allowance described in subsection (1)(b).
+  - **(d)** has a value that is no more than the amount that would be provided under the allowance described in subsection (1)﻿(b).
 
 *Defined in this Act: employee, employer, employment, exempt income, fringe benefit, relative*
 
 ## History
 
 - The heading to subsection (1) was inserted, as from 1 April 2006, by section 31(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3). *See* section 31(3) of that Act as to the application of this amendment for a person and a period beginning as from 1 April 2006 for which the person or the person's employer is required to forward a return to the Commissioner under subpart ND (Fringe benefit tax).
-- Section CX 17(1)(b)(ii): amended (with effect on 1 April 2005), on 6 October 2009, by section 749 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CX 17(1)(c): added (with effect on 1 April 2005), on 6 October 2009, by section 749 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 17(1)﻿(b)﻿(ii): amended (with effect on 1 April 2005), on 6 October 2009, by section 749 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 17(1)﻿(c): added (with effect on 1 April 2005), on 6 October 2009, by section 749 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (2) was inserted, as from 1 April 2006, by section 31(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3). *See* section 31(3) of that Act as to the application of this amendment for a person and a period beginning as from 1 April 2006 for which the person or the person's employer is required to forward a return to the Commissioner under subpart ND (Fringe benefit tax).
 - The list of defined terms was amended, as from 1 April 2006, by section 31(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by adding the expression , relative. *See* section 31(3) of that Act as to the application of this amendment for a person and a period beginning as from 1 April 2006 for which the person or the person's employer is required to forward a return to the Commissioner under subpart ND (Fringe benefit tax).

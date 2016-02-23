@@ -43,5 +43,5 @@
 
 ## History
 
-- Section DU 12(3)(a): amended (with effect on 1 April 2005), on 6 October 2009, by section 767(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DU 12(3)(b): substituted (with effect on 1 April 2005), on 6 October 2009, by section 767(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DU 12(3)﻿(a): amended (with effect on 1 April 2005), on 6 October 2009, by section 767(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DU 12(3)﻿(b): substituted (with effect on 1 April 2005), on 6 October 2009, by section 767(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

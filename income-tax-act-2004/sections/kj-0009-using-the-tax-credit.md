@@ -34,7 +34,7 @@
 
 ### Treatment of tax credit used
 
-- **(3)** An amount of tax credit used or paid under subsection (2)(a) is treated as an amount of compulsory employer contribution—
+- **(3)** An amount of tax credit used or paid under subsection (2)﻿(a) is treated as an amount of compulsory employer contribution—
 
   - **(a)** received by the Commissioner for the PAYE period, for the purposes of calculating an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006:
 

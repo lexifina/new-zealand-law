@@ -18,7 +18,7 @@
 
 ### Formula
 
-- **(4)** The maximum amount of portfolio entity formation loss under subsection (3)(b) that a portfolio tax rate entity may allocate to a relevant period is calculated using the formula—
+- **(4)** The maximum amount of portfolio entity formation loss under subsection (3)﻿(b) that a portfolio tax rate entity may allocate to a relevant period is calculated using the formula—
 
   initial loss days 1095 loss used
 
@@ -48,7 +48,7 @@
 
 ### Definition of items in formula
 
-- **(7)** In the formula in subsection (6)(b),—
+- **(7)** In the formula in subsection (6)﻿(b),—
 
   - **(a)** **class net income** is the amount of portfolio class net income for the portfolio investor class for the portfolio allocation period:
 

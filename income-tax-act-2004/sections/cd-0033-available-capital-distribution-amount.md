@@ -61,7 +61,7 @@
 
   - **(b)** after 31 March 1988, it receives a capital gain, including a gift, and no part is assessable income of the company; the capital gain amount is the amount of the capital gain; or
 
-  - **(c)** an amount is derived by the company from another company on liquidation of the other company that is excluded from being a dividend as a result of section CD 18(2)(b) and this section; or
+  - **(c)** an amount is derived by the company from another company on liquidation of the other company that is excluded from being a dividend as a result of section CD 18(2)﻿(b) and this section; or
 
   - **(d)** an amount is derived by the company that is attributable to a revaluation of livestock in the 1992-93 or a later tax year under section 86D of the Income Tax Act 1976 or section EC 16 (Valuation under herd scheme) or EC 20 (Herd livestock disposed of before values determined); or
 
@@ -91,7 +91,7 @@
 ### Related person transactions
 
 - **(11)** No capital gain amount is derived or capital loss amount is incurred by a company after 31 March 1988 on disposing of property under an arrangement with a related person.
-  This subsection is overridden by subsections (7)(c) and (12).
+  This subsection is overridden by subsections (7)﻿(c) and (12).
 
 ### Close companies liquidations
 
@@ -105,7 +105,7 @@
 
 ### Reinvested exempt dividends
 
-- **(13)** When a capital gain amount, a capital loss amount, or the cost of capital property is determined, the cost of any shares subscribed for by the company in another company does not include any consideration for the subscribed shares that is excluded from the available subscribed capital of the other company under section CD 32(7)(b) or (8).
+- **(13)** When a capital gain amount, a capital loss amount, or the cost of capital property is determined, the cost of any shares subscribed for by the company in another company does not include any consideration for the subscribed shares that is excluded from the available subscribed capital of the other company under section CD 32(7)﻿(b) or (8).
 
 ### Amounts written up
 
@@ -115,9 +115,9 @@
 
   - **(b)** because it was attributed to the write-up,—
 
-    - **(i)** an amount paid before 11 June 1965 is treated as described in section CZ 9(2)(a) (Available capital distribution amount: 1965 and 1985 to 1992); or
+    - **(i)** an amount paid before 11 June 1965 is treated as described in section CZ 9(2)﻿(a) (Available capital distribution amount: 1965 and 1985 to 1992); or
 
-    - **(ii)** an issue of a share before 1 April 1988 is treated as described in section CZ 9(2)(b) (Available capital distribution amount: 1965 and 1985 to 1992).
+    - **(ii)** an issue of a share before 1 April 1988 is treated as described in section CZ 9(2)﻿(b) (Available capital distribution amount: 1965 and 1985 to 1992).
 
 ### Meaning of related person
 
@@ -153,7 +153,7 @@
 
 ### Look-through interposed companies
 
-- **(17)** For the purposes of subsection (15)(e), if shares or voting rights in a company are owned or controlled by another company, a look-through approach must be applied.
+- **(17)** For the purposes of subsection (15)﻿(e), if shares or voting rights in a company are owned or controlled by another company, a look-through approach must be applied.
   The lookthrough approach requires that—
 
   - **(a)** the shares or voting rights are treated as if owned or controlled by the shareholders in the other company; and
@@ -170,14 +170,14 @@
 
 ## History
 
-- Subsection (2)(c) was amended, as from 1 April 2005, by section 12(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting capital gain amounts available for capital gain available with application as from the income year corresponding to the 2005–06 tax year.
-- Subsection (7)(b) was substituted, as from 1 April 2005, by section 12(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
+- Subsection (2)﻿(c) was amended, as from 1 April 2005, by section 12(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting capital gain amounts available for capital gain available with application as from the income year corresponding to the 2005–06 tax year.
+- Subsection (7)﻿(b) was substituted, as from 1 April 2005, by section 12(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Section CD 33(11): amended (with effect on 1 April 2005), on 7 December 2009, by section 149 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Subsection (16)(a) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
-- Subsection (16)(a) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
-- Subsection (16)(c) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
-- Subsection (16)(c) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
-- Subsection (16)(d) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
-- Subsection (16)(d) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting a child of their spouse or civil union partner for their spouse's child.
-- Subsection (16)(d) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
-- Subsection (16)(d) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting a child of their spouse, civil union partner or de facto partner for a child of their spouse or civil union partner.
+- Subsection (16)﻿(a) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
+- Subsection (16)﻿(a) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
+- Subsection (16)﻿(c) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
+- Subsection (16)﻿(c) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
+- Subsection (16)﻿(d) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
+- Subsection (16)﻿(d) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting a child of their spouse or civil union partner for their spouse's child.
+- Subsection (16)﻿(d) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
+- Subsection (16)﻿(d) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting a child of their spouse, civil union partner or de facto partner for a child of their spouse or civil union partner.

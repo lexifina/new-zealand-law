@@ -22,7 +22,7 @@
 
 ### Investment types
 
-- **(4)** For the purposes of subsection (3)(a)(i), the investment must be—
+- **(4)** For the purposes of subsection (3)﻿(a)﻿(i), the investment must be—
 
   - **(a)** an investment in land:
 
@@ -36,6 +36,6 @@
 
 - Section HL 30: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section HL 30(1): amended, on 1 October 2007, by section 35 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 30(3)(a)(i): substituted (with effect on 1 October 2007), on 7 September 2010, by section 204(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HL 30(3)﻿(a)﻿(i): substituted (with effect on 1 October 2007), on 7 September 2010, by section 204(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HL 30(4) heading: added (with effect on 1 October 2007), on 7 September 2010, by section 204(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HL 30(4): added (with effect on 1 October 2007), on 7 September 2010, by section 204(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

@@ -6,11 +6,11 @@
 
   - **(a)** for the 2008–09 income year,—
 
-    - **(i)** 105% is treated as 95% in section MB 4(3)(a):
+    - **(i)** 105% is treated as 95% in section MB 4(3)﻿(a):
 
-    - **(ii)** 110% is treated as 100% in section MB 4(3)(b):
+    - **(ii)** 110% is treated as 100% in section MB 4(3)﻿(b):
 
-  - **(b)** for the 2009–10 income year, 110% is treated as 100% in section MB 4(3)(b).
+  - **(b)** for the 2009–10 income year, 110% is treated as 100% in section MB 4(3)﻿(b).
 
 ## History
 

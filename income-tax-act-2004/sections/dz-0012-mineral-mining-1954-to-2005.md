@@ -1,8 +1,8 @@
 # Section DZ 12: Mineral mining: 1954 to 2005
 
-### Section CU 4(1)(b)(ii)
+### Section CU 4(1)﻿(b)﻿(ii)
 
-- **(1)** For the purposes of section CU 4(1)(b)(ii) (Compensation for lost, destroyed, or damaged assets),—
+- **(1)** For the purposes of section CU 4(1)﻿(b)﻿(ii) (Compensation for lost, destroyed, or damaged assets),—
 
   - **(a)** for a mining company, the deduction is under—
 
@@ -24,17 +24,17 @@
 
     - **(iv)** section DN 1(5) of the Income Tax Act 1994.
 
-### Sections CU 11(1)(a)(ii) and DU 6(1)(a)(ii)
+### Sections CU 11(1)﻿(a)﻿(ii) and DU 6(1)﻿(a)﻿(ii)
 
-- **(2)** For the purposes of sections CU 11(1)(a)(ii) (Meaning of asset for sections CU 3 to CU 10) and DU 6(1)(a)(ii) (Depreciation),—
+- **(2)** For the purposes of sections CU 11(1)﻿(a)﻿(ii) (Meaning of asset for sections CU 3 to CU 10) and DU 6(1)﻿(a)﻿(ii) (Depreciation),—
 
-  - **(a)** for a mining company, the expenditure is that referred to in section 27(3)(a) of the Land and Income Tax Amendment Act 1971; and
+  - **(a)** for a mining company, the expenditure is that referred to in section 27(3)﻿(a) of the Land and Income Tax Amendment Act 1971; and
 
   - **(b)** for a resident mining operator or a non-resident mining operator,—
 
-    - **(i)** the expenditure, for section CU 11(1)(a)(ii), is that referred to in paragraph (i) of item a of the formula in section 31(3) of the Land and Income Tax Amendment Act (No 2) 1972; and
+    - **(i)** the expenditure, for section CU 11(1)﻿(a)﻿(ii), is that referred to in paragraph (i) of item a of the formula in section 31(3) of the Land and Income Tax Amendment Act (No 2) 1972; and
 
-    - **(ii)** the asset, for section DU 6(1)(a)(ii), is that referred to in paragraph (i) of item a of the formula in section 31(3) of the Land and Income Tax Amendment Act (No 2) 1972.
+    - **(ii)** the asset, for section DU 6(1)﻿(a)﻿(ii), is that referred to in paragraph (i) of item a of the formula in section 31(3) of the Land and Income Tax Amendment Act (No 2) 1972.
 
 ### Section DU 12
 

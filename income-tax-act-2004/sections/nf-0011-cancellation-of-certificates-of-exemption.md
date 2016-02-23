@@ -14,7 +14,7 @@
 
   - **(b)** if that person is not within the basis of exemption specified in the application made by that person for that certificate of exemption and obtained that certificate of exemption on the basis of misleading information or otherwise should not have been issued with a certificate of exemption; or
 
-  - **(c)** where the basis of exemption for that certificate of exemption was section NF 9(1)(h), if—
+  - **(c)** where the basis of exemption for that certificate of exemption was section NF 9(1)﻿(h), if—
 
     - **(i)** the evidence required to be furnished by that person under section NF 9(6) shows that that person did not derive annual gross income in excess of $2,000,000 in the relevant accounting year; or
 

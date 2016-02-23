@@ -18,4 +18,4 @@
 ## History
 
 - Subsection (3) was amended, as from 1 April 2005, by section 138(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the benefit is the greatest of— for the benefit is the greater of— with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
-- Subsection (3)(aa) was inserted, as from 1 April 2005, by section 138(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
+- Subsection (3)﻿(aa) was inserted, as from 1 April 2005, by section 138(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.

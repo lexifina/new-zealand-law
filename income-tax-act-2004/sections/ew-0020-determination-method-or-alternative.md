@@ -2,7 +2,7 @@
 
 ### Who may use determination method
 
-- **(1)** A person who is a party to a financial arrangement may use a determination method, that is, a method in a determination made by the Commissioner under section 90AC(1)(d) of the Tax Administration Act 1994 and applying to the arrangement, if—
+- **(1)** A person who is a party to a financial arrangement may use a determination method, that is, a method in a determination made by the Commissioner under section 90AC(1)﻿(d) of the Tax Administration Act 1994 and applying to the arrangement, if—
 
   - **(a)** the person cannot use the yield to maturity method or an alternative; and
 
@@ -40,7 +40,7 @@
 
 ## History
 
-- Section EW 20(1)(b)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 65(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 20(1)(c): added (with effect from 1 April 2007), on 19 December 2007, by section 65(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 20(2)(bb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 65(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 20(1)﻿(b)﻿(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 65(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 20(1)﻿(c): added (with effect from 1 April 2007), on 19 December 2007, by section 65(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 20(2)﻿(bb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 65(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 20 list of defined terms *IFRS taxpayer method*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 65(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

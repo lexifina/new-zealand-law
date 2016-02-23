@@ -25,5 +25,5 @@
 ## History
 
 - Section NH 1(1): amended, on 1 October 2007, by section 154 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Subsection (2)(a) was substituted, as from 1 April 2005, by section 259(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (2)﻿(a) was substituted, as from 1 April 2005, by section 259(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (3) was repealed, as from 1 April 2005, by section 259(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

@@ -36,5 +36,5 @@
 
 ## History
 
-- Subsection (4)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for ; or.
-- Section CG 2(4)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Subsection (4)﻿(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for ; or.
+- Section CG 2(4)﻿(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

@@ -8,7 +8,7 @@
 
   - **(b)** if the New Zealand banking group of the reporting bank has a group funding debt for the tax year of zero, the annual total deduction for the tax year that the taxpayer would have had in the absence of this section and section FG 3(2).
 
-- **(2)** In the formula in subsection (1)(a),—
+- **(2)** In the formula in subsection (1)﻿(a),—
 
   - **(a)** **unadjusted annual total deduction** is the annual total deduction for the tax year that the taxpayer would have had in the absence of this section and section FG 3(2):
 

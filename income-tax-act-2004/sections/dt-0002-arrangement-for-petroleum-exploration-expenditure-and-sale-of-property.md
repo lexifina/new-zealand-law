@@ -24,13 +24,13 @@
 
 ### Amount of deduction
 
-- **(2)** The person is allowed a deduction in an income year for the expenditure described in subsection (1)(a) but only to the extent of an amount equal to the greater of zero and the amount calculated using the formula—
+- **(2)** The person is allowed a deduction in an income year for the expenditure described in subsection (1)﻿(a) but only to the extent of an amount equal to the greater of zero and the amount calculated using the formula—
 
 > expenditure – (consideration – lesser amount)
 
 ### Exclusion
 
-- **(3)** If consideration for the property is derived in an income year, the person's deductions in previous income years for the expenditure described in subsection (1)(a) are reduced so that the total of those deductions is equal to the greater of zero and the amount calculated using the formula—
+- **(3)** If consideration for the property is derived in an income year, the person's deductions in previous income years for the expenditure described in subsection (1)﻿(a) are reduced so that the total of those deductions is equal to the greater of zero and the amount calculated using the formula—
 
 > previous expenditure – consideration.
 
@@ -79,7 +79,7 @@
 
 ## History
 
-- Section DT 2(1)(c)(ii): substituted (with effect on 1 December 2007), on 6 October 2009, by section 764(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DT 2(1)(c)(iii): substituted (with effect on 1 December 2007), on 6 October 2009, by section 764(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 2(1)﻿(c)﻿(ii): substituted (with effect on 1 December 2007), on 6 October 2009, by section 764(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 2(1)﻿(c)﻿(iii): substituted (with effect on 1 December 2007), on 6 October 2009, by section 764(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2(5B) heading: inserted (with effect on 1 April 2005), on 6 October 2009, by section 764(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 2(5B): inserted (with effect on 1 April 2005), on 6 October 2009, by section 764(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

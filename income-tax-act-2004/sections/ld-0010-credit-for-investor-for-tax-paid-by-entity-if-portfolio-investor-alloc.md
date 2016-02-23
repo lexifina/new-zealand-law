@@ -4,7 +4,7 @@
 
   - **(a)** is not excluded income of the taxpayer; and
 
-  - **(b)** would be excluded income of the taxpayer in the absence of section CX 44D(1)(b) (Portfolio investor allocated income and distributions of income by portfolio tax rate entities).
+  - **(b)** would be excluded income of the taxpayer in the absence of section CX 44D(1)﻿(b) (Portfolio investor allocated income and distributions of income by portfolio tax rate entities).
 
 - **(2)** The taxpayer is entitled to a credit of tax against the taxpayer's income tax liability for the tax year equal to the amount of income tax liability satisfied by the portfolio tax rate entity in relation to the portfolio investor allocated income referred to in subsection (1).
 

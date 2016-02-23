@@ -28,8 +28,8 @@
 
 - **(4)** The debits referred to in subsection (3) arise,—
 
-  - **(a)** in the case of a debit referred to in subsection (3)(a), on the date the person makes the election in accordance with section MF 14:
+  - **(a)** in the case of a debit referred to in subsection (3)﻿(a), on the date the person makes the election in accordance with section MF 14:
 
-  - **(b)** in the case of a debit referred to in subsection (3)(b), on the date the refund is paid:
+  - **(b)** in the case of a debit referred to in subsection (3)﻿(b), on the date the refund is paid:
 
-  - **(c)** in the case of a debit referred to in subsection (3)(c), on the date the person ceases to be resident in New Zealand.
+  - **(c)** in the case of a debit referred to in subsection (3)﻿(c), on the date the person ceases to be resident in New Zealand.

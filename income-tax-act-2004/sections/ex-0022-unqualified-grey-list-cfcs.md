@@ -10,7 +10,7 @@
 
 ### No attributed income or loss
 
-- **(2)** Sections CQ 2(1)(g) (When attributed CFC income arises) and DN 2(g) (When attributed CFC loss arises) provide that no attributed CFC income or attributed CFC loss arises from an unqualified grey list CFC.
+- **(2)** Sections CQ 2(1)﻿(g) (When attributed CFC income arises) and DN 2(g) (When attributed CFC loss arises) provide that no attributed CFC income or attributed CFC loss arises from an unqualified grey list CFC.
 
 ### CFCs with interest in FIFs: look-through approach
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 April 2005, by section 60(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting CQ 2(1)(g) for CQ 2(g) with application as from the 2005-06 income year.
+- Subsection (2) was amended, as from 1 April 2005, by section 60(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting CQ 2(1)﻿(g) for CQ 2(g) with application as from the 2005-06 income year.

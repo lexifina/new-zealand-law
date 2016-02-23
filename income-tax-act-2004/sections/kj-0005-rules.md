@@ -36,7 +36,7 @@
 
 ### Recovery of claw-back
 
-- **(7)** A fund provider has an amount of tax credit paid in excess of that properly payable to the extent to which they fail to comply with subsection (6)(b).
+- **(7)** A fund provider has an amount of tax credit paid in excess of that properly payable to the extent to which they fail to comply with subsection (6)﻿(b).
 
 *Defined in this Act: amount, complying fund rules, complying superannuation fund, employee's superannuation accumulation, fund provider, KiwiSaver scheme.*
 
@@ -44,4 +44,4 @@
 
 - Subpart KJ (sections KJ 1 to KJ 5) was inserted, as from 1 July 2007, by section 39 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section KJ 5(3): amended (with effect from 1 July 2007), on 19 December 2007, by section 9(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section KJ 5(6)(a)(i): amended (with effect from 1 July 2007), on 19 December 2007, by section 9(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section KJ 5(6)﻿(a)﻿(i): amended (with effect from 1 July 2007), on 19 December 2007, by section 9(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

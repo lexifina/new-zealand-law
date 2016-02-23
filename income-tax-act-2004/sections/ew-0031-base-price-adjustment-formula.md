@@ -68,10 +68,10 @@
 ## History
 
 - Section EW 31(4): amended (with effect on 1 April 2005), on 29 August 2011 (applying for the 2005–06 and later income years), by section 201(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EW 31(7): amended (with effect on 1 April 2007), on 6 October 2009, by section 789(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 31(7): amended (with effect on 1 April 2007), on 6 October 2009, by section 789(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 31(7): amended (with effect on 1 April 2007), on 6 October 2009, by section 789(1)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 31(7): amended (with effect on 1 April 2007), on 6 October 2009, by section 789(1)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31(7): amended (with effect from 1 April 2007), on 19 December 2007, by section 73(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 31(7)(i): added (with effect from 1 April 2007), on 19 December 2007, by section 73(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 31(7)(ii): added (with effect from 1 April 2007), on 19 December 2007, by section 73(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 31(9)(a): amended (with effect on 1 April 2005), on 6 October 2009, by section 789(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 31(7)﻿(i): added (with effect from 1 April 2007), on 19 December 2007, by section 73(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 31(7)﻿(ii): added (with effect from 1 April 2007), on 19 December 2007, by section 73(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 31(9)﻿(a): amended (with effect on 1 April 2005), on 6 October 2009, by section 789(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31 list of defined terms *non-integral fee*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 73(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -26,11 +26,11 @@
 
 - **(4)** The Commissioner must transfer under subsection (3) the amount that is in the person's environmental restoration account—
 
-  - **(a)** on the date on which the person dies, if subsection (1)(b)(i) applies:
+  - **(a)** on the date on which the person dies, if subsection (1)﻿(b)﻿(i) applies:
 
-  - **(b)** on the date on which the person becomes bankrupt, if subsection (1)(b)(ii) applies:
+  - **(b)** on the date on which the person becomes bankrupt, if subsection (1)﻿(b)﻿(ii) applies:
 
-  - **(c)** on the date on which the person is put into liquidation, if subsection (1)(b)(iii) applies.
+  - **(c)** on the date on which the person is put into liquidation, if subsection (1)﻿(b)﻿(iii) applies.
 
 ### Section EK 17 overrides subsection (4)
 

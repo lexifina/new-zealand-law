@@ -32,17 +32,17 @@
 
   - **(g)** in the case of a credit transfer debit, immediately before the end of the imputation year.
 
-- **(3)** For the purposes of subsection (1)(e), in determining whether a credit has been cancelled by a subsequent debit,—
+- **(3)** For the purposes of subsection (1)﻿(e), in determining whether a credit has been cancelled by a subsequent debit,—
 
   - **(a)** section MI 15 does not apply; and
 
-  - **(b)** a credit arising under section MI 17(1)(e) is treated as arising on the date on which the corresponding credit arose in the conduit tax relief account of the group member; and
+  - **(b)** a credit arising under section MI 17(1)﻿(e) is treated as arising on the date on which the corresponding credit arose in the conduit tax relief account of the group member; and
 
   - **(c)** an amount of debit can cancel out a credit only once; and
 
   - **(d)** a debit is offset against credits in the order in which the credits arise.
 
-- **(4)** A debit arises under subsection (1)(e) if it would have arisen but for an arrangement that affects the shares of a company in the consolidated group, if a purpose or effect of the arrangement is to defeat the intent and application of subsection (1)(e).
+- **(4)** A debit arises under subsection (1)﻿(e) if it would have arisen but for an arrangement that affects the shares of a company in the consolidated group, if a purpose or effect of the arrangement is to defeat the intent and application of subsection (1)﻿(e).
 
 - **(5)**
 

@@ -22,7 +22,7 @@
 
   - **(f)** the intermediary, if not a natural person, has been put into liquidation or receivership.
 
-- **(3)** If the Commissioner intends to rely on subsection (2)(d) when requiring an intermediary to wind up a tax pooling account, the Commissioner must give 30 days' notice to the intermediary of the intended action.
+- **(3)** If the Commissioner intends to rely on subsection (2)﻿(d) when requiring an intermediary to wind up a tax pooling account, the Commissioner must give 30 days' notice to the intermediary of the intended action.
 
 - **(4)** When a tax pooling account is wound up, the Commissioner may, at the Commissioner's discretion,—
 

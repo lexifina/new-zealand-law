@@ -16,9 +16,9 @@
 
     - **(maximum imputation ratio)** is the ratio calculated using the formula set out in section ME 8(1), as if the words in which the dividend is paid in item a were read as in which the start date occurs.
 
-- **(3)** In subsection (2)(b), tax must be calculated under the item *further income tax on liquidation* based on an orderly realisation of assets in the ordinary course of business.
+- **(3)** In subsection (2)﻿(b), tax must be calculated under the item *further income tax on liquidation* based on an orderly realisation of assets in the ordinary course of business.
 
-- **(4)** For the purpose of subsection (2)(b), the structural features of the taxation and imputation systems that would not allow a company that does not issue shares on terms subject to section CD 14(4) to fully impute a distribution made on the liquidation of the company include, for example, the tax effects of—
+- **(4)** For the purpose of subsection (2)﻿(b), the structural features of the taxation and imputation systems that would not allow a company that does not issue shares on terms subject to section CD 14(4) to fully impute a distribution made on the liquidation of the company include, for example, the tax effects of—
 
   - **(a)** non-taxable gains and losses, including exempt income but excluding dividends subject to section NH 1; and
 

@@ -30,10 +30,10 @@
 
   that part of the shareholder company's market value interest in the issuing company which is calculated by multiplying the shareholder company's market value interest in the issuing company by the person's market value interest in the shareholder company.
 
-- **(4)** For the purposes of the application of subsection (3)(d), and notwithstanding any other provision of this section, where—
+- **(4)** For the purposes of the application of subsection (3)﻿(d), and notwithstanding any other provision of this section, where—
 
   - **(a)** in respect of any company (referred to in this subsection as the first company) at any time no direct market value circumstance exists; and
 
-  - **(b)** it is necessary to determine the direct market value interest of a person in the first company in order to apply subsection (3)(d) in respect of an issuing company (as referred to in subsection (3)(d), and whether that issuing company is the first company or any other company) because a direct market value circumstance exists at that time in respect of some other relevant company,—
+  - **(b)** it is necessary to determine the direct market value interest of a person in the first company in order to apply subsection (3)﻿(d) in respect of an issuing company (as referred to in subsection (3)﻿(d), and whether that issuing company is the first company or any other company) because a direct market value circumstance exists at that time in respect of some other relevant company,—
 
   the direct market value interest of the person in the first company is equal to the direct voting interest of the person in the first company.

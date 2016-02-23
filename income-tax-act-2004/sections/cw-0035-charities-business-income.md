@@ -26,7 +26,7 @@
 
   - **(a)** the trustee derives rents, fines, premiums, or other revenues from an asset of the trust; and
 
-  - **(b)** the asset was disposed of to the trust by a person of a kind described in subsection (5)(b); and
+  - **(b)** the asset was disposed of to the trust by a person of a kind described in subsection (5)﻿(b); and
 
   - **(c)** either—
 
@@ -36,12 +36,12 @@
 
 ### Charitable purposes in New Zealand and overseas
 
-- **(4)** For the purposes of subsection (1)(a), if the charitable purposes of the trust, society, or institution are not limited to New Zealand, income derived from the business in a tax year is apportioned reasonably between those purposes in New Zealand and those outside New Zealand.
+- **(4)** For the purposes of subsection (1)﻿(a), if the charitable purposes of the trust, society, or institution are not limited to New Zealand, income derived from the business in a tax year is apportioned reasonably between those purposes in New Zealand and those outside New Zealand.
   Only the part apportioned to the New Zealand purposes is exempt income.
 
 ### Control over business
 
-- **(5)** For the purposes of subsection (1)(b) for a tax year, a person is treated as having some control over the business, and as being able to direct or divert amounts from the business to their own benefit or advantage if, in the tax year,—
+- **(5)** For the purposes of subsection (1)﻿(b) for a tax year, a person is treated as having some control over the business, and as being able to direct or divert amounts from the business to their own benefit or advantage if, in the tax year,—
 
   - **(a)** they are, in any way, whether directly or indirectly, able to determine, or materially influence the determination of,—
 
@@ -69,7 +69,7 @@
 
 ### No control
 
-- **(7)** For the purposes of subsection (1)(b), a person is not treated as having some control over the business merely because—
+- **(7)** For the purposes of subsection (1)﻿(b), a person is not treated as having some control over the business merely because—
 
   - **(a)** they provide professional services to the trust or company by which the business is carried on; and
 
@@ -85,7 +85,7 @@
 
 ### Benefit or advantage
 
-- **(8)** For the purposes of subsection (1)(b), a benefit or advantage to a person—
+- **(8)** For the purposes of subsection (1)﻿(b), a benefit or advantage to a person—
 
   - **(a)** may or may not be something that is convertible into money:
 
@@ -115,14 +115,14 @@
 
 ### Non-exempt business income
 
-- **(9)** If an amount derived from the carrying on of a business by or for a trust is not exempt income because of a failure to comply with subsection (1)(b), the amount is trustee income.
+- **(9)** If an amount derived from the carrying on of a business by or for a trust is not exempt income because of a failure to comply with subsection (1)﻿(b), the amount is trustee income.
 
 *Defined in this Act: amount, associated person, business, charitable purpose, company, council-controlled organisation, director, exempt income, income, interest, local authority, money lent, New Zealand, shareholder, tax year, trustee, trustee company, trustee income*
 
 ## History
 
-- Section CW 35(1)(ab): inserted, on 1 July 2008, by section 66 of the Charities Act 2005 (2005 No 39).
+- Section CW 35(1)﻿(ab): inserted, on 1 July 2008, by section 66 of the Charities Act 2005 (2005 No 39).
 - Section CW 35(2): substituted (with effect from 1 April 2005), on 19 December 2007, by section 24 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (8)(a), (b)(ix), and (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
-- Subsection (8)(b)(i) to (viii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
-- Subsection (8)(b)(v) was amended, as from 1 April 2005, by section 13(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting Dividend for Income with application as from the 2005–06 income year.
+- Subsection (8)﻿(a), (b)﻿(ix), and (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (8)﻿(b)﻿(i) to (viii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (8)﻿(b)﻿(v) was amended, as from 1 April 2005, by section 13(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting Dividend for Income with application as from the 2005–06 income year.

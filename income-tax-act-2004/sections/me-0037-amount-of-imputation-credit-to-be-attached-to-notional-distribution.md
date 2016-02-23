@@ -1,6 +1,6 @@
 # Section ME 37: Amount of imputation credit to be attached to notional distribution
 
-Where a co-operative company determines under section ME 35(1)(b) to make a notional distribution with an imputation credit attached, the amount of the imputation credit is, in relation to each person who was a shareholder of the cooperative company during the year of determination, an amount calculated in accordance with the following formula:
+Where a co-operative company determines under section ME 35(1)﻿(b) to make a notional distribution with an imputation credit attached, the amount of the imputation credit is, in relation to each person who was a shareholder of the cooperative company during the year of determination, an amount calculated in accordance with the following formula:
 
 where—
 

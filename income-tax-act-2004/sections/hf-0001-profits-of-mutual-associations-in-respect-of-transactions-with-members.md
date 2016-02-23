@@ -20,17 +20,17 @@
 
     - **(b)** is the total of the deductions to which the association is entitled other than under this subsection and which are attributable to that assessable income
 
-    - **(c)** is the total of any amounts distributed to members in that income year by way of a cash distribution in respect of which a determination is made under section ME 35(1)(a).
+    - **(c)** is the total of any amounts distributed to members in that income year by way of a cash distribution in respect of which a determination is made under section ME 35(1)﻿(a).
 
 - **(3)** Where an association to which this section applies is a statutory producer board,—
 
-  - **(a)** any amount allowed as a deduction under subsection (2) in respect of rebates paid by the producer board is the amount specified in subsection (2)(a), and nothing in subsection (2)(b) or (4) or the proviso to subsection (5) applies in relation to any such deduction; and
+  - **(a)** any amount allowed as a deduction under subsection (2) in respect of rebates paid by the producer board is the amount specified in subsection (2)﻿(a), and nothing in subsection (2)﻿(b) or (4) or the proviso to subsection (5) applies in relation to any such deduction; and
 
   - **(b)** the statutory producer board may elect whether the amount is allowed as a deduction in the income year in which the rebates were paid or for the income year in which occurred the transactions in respect of which the rebates were paid; and
 
   - **(c)** where any member of the statutory producer board to whom such a rebate is paid is itself a mutual association to which this section applies, the amount of the rebate is deemed to be income of that association derived in the income year in which the rebate is allowed as a deduction to the statutory producer board in accordance with its election under paragraph (b).
 
-- **(4)** In subsection (2)(b), any expenditure or loss (being expenditure or loss that is allowed as a deduction under this Act) incurred by the association in the income year must be apportioned between the transactions referred to in paragraph (a)(i) of that subsection and the transactions (being transactions that are taken into account in determining the net income or net loss of the association) in that income year with persons other than its members.
+- **(4)** In subsection (2)﻿(b), any expenditure or loss (being expenditure or loss that is allowed as a deduction under this Act) incurred by the association in the income year must be apportioned between the transactions referred to in paragraph (a)﻿(i) of that subsection and the transactions (being transactions that are taken into account in determining the net income or net loss of the association) in that income year with persons other than its members.
 
 - **(5)** Where any rebate or part of a rebate paid to any member by an association to which this section applies is paid in respect of any transactions which are of such a nature that any payments in respect of those transactions by that member to the association, or by the association to that member, would be taken into account in determining the taxable income of that member, that rebate, or that part of a rebate, is income (otherwise than as a dividend) of that member:
 
@@ -78,4 +78,4 @@
 
   - **(b)** is made not later than 6 months after the end of the trading year of the association in respect of which the payment is made,—
 
-  but does not include any such payment to the extent that it forms part of a cash distribution in respect of which the association has made a determination under section ME 30(1)(a) or ME 35(1)(a) or any distribution described in section CD 18 or CD 24.
+  but does not include any such payment to the extent that it forms part of a cash distribution in respect of which the association has made a determination under section ME 30(1)﻿(a) or ME 35(1)﻿(a) or any distribution described in section CD 18 or CD 24.

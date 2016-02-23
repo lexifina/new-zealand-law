@@ -48,5 +48,5 @@
 
 ## History
 
-- Subsection (4)(c) was substituted, as from 1 April 2007, by section 73(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 73(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
+- Subsection (4)﻿(c) was substituted, as from 1 April 2007, by section 73(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 73(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
 - Subsection (7) was amended, as from 3 April 2006, by section 99(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting 2011-12 for 2006–07 with application as from the income year corresponding to the 2006–07 tax year.

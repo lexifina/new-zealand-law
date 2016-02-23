@@ -32,7 +32,7 @@
 
 ## History
 
-- Subsection (3)(a) was amended, as from 1 October 2005, by section 234(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting and not a member of a consolidated group.
-- Subsection (3)(b) was amended, as from 1 October 2005, by section 234(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting or of a consolidated group that is a consolidated imputation group.
-- Subsection (4)(b)(i) was amended, as from 1 October 2005, by section 234(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting and not a member of a consolidated group.
-- Subsection (4)(b)(ii) was amended, as from 1 October 2005, by section 234(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting , if the company is not a member of an imputation group or of a consolidated group that is a consolidated imputation group.
+- Subsection (3)﻿(a) was amended, as from 1 October 2005, by section 234(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting and not a member of a consolidated group.
+- Subsection (3)﻿(b) was amended, as from 1 October 2005, by section 234(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting or of a consolidated group that is a consolidated imputation group.
+- Subsection (4)﻿(b)﻿(i) was amended, as from 1 October 2005, by section 234(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting and not a member of a consolidated group.
+- Subsection (4)﻿(b)﻿(ii) was amended, as from 1 October 2005, by section 234(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting , if the company is not a member of an imputation group or of a consolidated group that is a consolidated imputation group.

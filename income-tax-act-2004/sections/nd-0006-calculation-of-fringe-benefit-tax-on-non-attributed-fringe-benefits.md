@@ -4,7 +4,7 @@
 
   - **(a)** have a taxable value of less than $1,000 per category per year, being benefits to which any 1 of sections CX 8 and CX 12 to CX 15 applies, and have not been attributed to a particular employee; or
 
-  - **(b)** have a taxable value of less than $2,000 per year, being benefits to which section CX 2(1)(b)(ii) applies, and have not been attributed to a particular employee; or
+  - **(b)** have a taxable value of less than $2,000 per year, being benefits to which section CX 2(1)﻿(b)﻿(ii) applies, and have not been attributed to a particular employee; or
 
   - **(c)** fall within section ND 4, being benefits that have a taxable value of $1,000 or more per year to which section CX 8 applies; or
 

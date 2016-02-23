@@ -4,11 +4,11 @@
 
   - **(a)** entered before 20 June 2007; and
 
-  - **(b)** that is or is part of an arrangement meeting on 20 June 2007 the requirements of paragraph (c)(i) to (iii) of the definition of *finance lease*; and
+  - **(b)** that is or is part of an arrangement meeting on 20 June 2007 the requirements of paragraph (c)﻿(i) to (iii) of the definition of *finance lease*; and
 
   - **(c)** with a term of the lease ending after the end of the income year including 20 June 2007; and
 
-  - **(d)** that does not meet the requirements of section FC 8H(1)(a) before the end of the income year after the income year including 20 June 2007.
+  - **(d)** that does not meet the requirements of section FC 8H(1)﻿(a) before the end of the income year after the income year including 20 June 2007.
 
 - **(2)** The lessor must—
 

@@ -12,6 +12,6 @@
 
   - **(b)** any other tax imposed by this Act; or
 
-  - **(c)** the exchange of information that relates to a tax, as defined in paragraphs (a)(i) to (v) of the definition of *tax* in section 3 of the Tax Administration Act 1994.
+  - **(c)** the exchange of information that relates to a tax, as defined in paragraphs (a)﻿(i) to (v) of the definition of *tax* in section 3 of the Tax Administration Act 1994.
 
 *Defined in this Act: Commissioner, double tax agreement, income tax, tax, tax avoidance arrangement*

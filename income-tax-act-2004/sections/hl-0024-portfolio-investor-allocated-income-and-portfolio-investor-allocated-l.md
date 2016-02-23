@@ -67,13 +67,13 @@
 - Section HL 24(2): substituted, on 1 October 2007, by section 31(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 24(3) heading: substituted, on 1 October 2007, by section 31(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 24(3): substituted, on 1 October 2007, by section 31(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 24(4): amended, on 1 October 2007, by section 31(2)(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 24(4)(a): amended, on 1 October 2007, by section 31(2)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 24(4): amended, on 1 October 2007, by section 31(2)﻿(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 24(4)﻿(a): amended, on 1 October 2007, by section 31(2)﻿(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 24(5) formula: substituted, on 1 October 2007, by section 31(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 24(5) formula: amended (with effect from 1 October 2007), on 19 December 2007, by section 123(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 24(6)(b): amended, on 1 October 2007, by section 31(4)(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 24(6)(c): amended, on 1 October 2007, by section 31(4)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 24(6)(d): amended, on 1 October 2007, by section 31(4)(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 24(6)(e): substituted (with effect from 1 October 2007), on 19 December 2007, by section 123(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 24(6)(e): added, on 1 October 2007, by section 31(4)(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 24(6)(f): added, on 1 October 2007, by section 31(4)(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 24(6)﻿(b): amended, on 1 October 2007, by section 31(4)﻿(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 24(6)﻿(c): amended, on 1 October 2007, by section 31(4)﻿(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 24(6)﻿(d): amended, on 1 October 2007, by section 31(4)﻿(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 24(6)﻿(e): substituted (with effect from 1 October 2007), on 19 December 2007, by section 123(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 24(6)﻿(e): added, on 1 October 2007, by section 31(4)﻿(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 24(6)﻿(f): added, on 1 October 2007, by section 31(4)﻿(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

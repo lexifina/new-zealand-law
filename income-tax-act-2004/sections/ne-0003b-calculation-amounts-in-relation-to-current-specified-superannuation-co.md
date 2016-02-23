@@ -1,10 +1,10 @@
 # Section NE 3B: Calculation amounts in relation to current specified superannuation contribution for complying superannuation fund
 
-- **(1)** For the current specified superannuation contribution, in section NE 3(2B)(c)(i) the amount is calculated using the formula—
+- **(1)** For the current specified superannuation contribution, in section NE 3(2B)﻿(c)﻿(i) the amount is calculated using the formula—
 
 > 0.04 × total salary or wages − previous exempt contributions.
 
-- **(2)** For the current specified superannuation contribution, in section NE 3(2B)(c)(ii) the amount is calculated using the formula—
+- **(2)** For the current specified superannuation contribution, in section NE 3(2B)﻿(c)﻿(ii) the amount is calculated using the formula—
 
 > total complying fund contributions − previous exempt complying fund contributions.
 

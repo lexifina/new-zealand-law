@@ -28,9 +28,9 @@
 
     - **(ii)** the amount in a tax pooling account that has been provided by or for the benefit of the joining company and would exceed the liability at the time of the joining company to pay income tax and provisional tax:
 
-  - **(b)** the total of the amounts referred to in paragraph (a)(i) and (ii), if at the time there is no credit balance in the imputation credit account of the joining company:
+  - **(b)** the total of the amounts referred to in paragraph (a)﻿(i) and (ii), if at the time there is no credit balance in the imputation credit account of the joining company:
 
-  - **(c)** the amount by which the credit balance in the imputation credit account of the joining company at the time is exceeded by the total of the amounts referred to in paragraph (a)(i) and (ii), if neither of paragraphs (a) and (b) applies.
+  - **(c)** the amount by which the credit balance in the imputation credit account of the joining company at the time is exceeded by the total of the amounts referred to in paragraph (a)﻿(i) and (ii), if neither of paragraphs (a) and (b) applies.
 
 - **(5)** If the joining company at the time has an excess entitlement, the joining company must pay an amount of tax by way of additional income tax equal to the amount of the excess entitlement.
 

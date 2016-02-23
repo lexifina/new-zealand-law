@@ -24,11 +24,11 @@
 
 ### Consistency requirement
 
-- **(4)** A life insurer, in using the policyholder income formula, must calculate the item *FDR adjustment* by always applying whichever of subsection (3)(a) or (b) they first apply.
+- **(4)** A life insurer, in using the policyholder income formula, must calculate the item *FDR adjustment* by always applying whichever of subsection (3)﻿(a) or (b) they first apply.
 
 ### Formula
 
-- **(5)** The formula described in subsection (3)(a) for the calculation of the item *FDR adjustment* is—
+- **(5)** The formula described in subsection (3)﻿(a) for the calculation of the item *FDR adjustment* is—
 
 > 0.6 × (FIF result - FDR income).
 

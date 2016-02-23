@@ -53,6 +53,6 @@
 ## History
 
 - Section HL 31: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section HL 31(3)(d): amended (with effect from 1 October 2007), on 19 December 2007, by section 126 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 31(3)(e)(ii): amended, on 1 October 2007, by section 36 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 31(3)(f): added, on 1 October 2007, by section 36 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 31(3)﻿(d): amended (with effect from 1 October 2007), on 19 December 2007, by section 126 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 31(3)﻿(e)﻿(ii): amended, on 1 October 2007, by section 36 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 31(3)﻿(f): added, on 1 October 2007, by section 36 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

@@ -8,7 +8,7 @@
 
   - **(c)** each day of the income year, if the reporting bank elects that the New Zealand banking group have such measurement periods.
 
-- **(2)** For the New Zealand banking group and income year of a reporting bank, the **measurement days** are each last day of each measurement period if the measurement periods are given by subsection (1)(a) or (b).
+- **(2)** For the New Zealand banking group and income year of a reporting bank, the **measurement days** are each last day of each measurement period if the measurement periods are given by subsection (1)﻿(a) or (b).
 
 - **(3)** If there is a change in the identity of the reporting bank for a New Zealand banking group, the measurement period corresponding to the first measurement day for the new reporting bank begins on the day after the last measurement day for the former reporting bank.
 

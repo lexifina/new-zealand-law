@@ -20,4 +20,4 @@
 
     - **(DWPA balance)** is the balance of the company's dividend withholding payment account at the end of the 1997-98 imputation year
 
-    - **(March DWP)** is the amount of the credit that arises under section MG 4(1)(a) after 31 March 1998 on account of dividends paid to the company in the quarter ended 31 March 1998.
+    - **(March DWP)** is the amount of the credit that arises under section MG 4(1)﻿(a) after 31 March 1998 on account of dividends paid to the company in the quarter ended 31 March 1998.

@@ -6,7 +6,7 @@
 
 ### Meaning of expenditure
 
-- **(2)** In subsection (1), **expenditure** includes a provision that is treated as expenditure or loss in the nature of interest under section OC 1(2)(h) (Airport operators).
+- **(2)** In subsection (1), **expenditure** includes a provision that is treated as expenditure or loss in the nature of interest under section OC 1(2)﻿(h) (Airport operators).
 
 ### Link with subpart DA
 

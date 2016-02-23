@@ -14,7 +14,7 @@ For the purposes of section KJ 1(1), the requirements are that the person—
 
   - **(i)** the person works for a charitable organisation named in regulations made under the Student Loan Scheme Act 1992; and
 
-  - **(ii)** the work meets 1 or more of the requirements in sections 38AEA(a)(i) to (iii) of the Student Loan Scheme Act 1992; and
+  - **(ii)** the work meets 1 or more of the requirements in sections 38AEA(a)﻿(i) to (iii) of the Student Loan Scheme Act 1992; and
 
 - **(f)** where they meet the requirements of paragraph (e), they give the relevant fund provider evidence, in writing, of why and for what period in a member credit year they meet the relevant requirements of paragraph (e).
 

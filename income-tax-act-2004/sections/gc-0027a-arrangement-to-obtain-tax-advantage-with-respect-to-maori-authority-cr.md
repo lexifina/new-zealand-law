@@ -34,17 +34,17 @@
 
   - **(b)** a debit arises to the Maori authority credit account of a Maori authority that, but for this paragraph, would obtain both a tax credit advantage and an account advantage from the arrangement; and
 
-  - **(c)** the amount of the credit of tax or refund to which the member is not entitled and the debit that arises must both be the same amount as the Maori authority credit determined under subsection (4)(c) to be the subject of the arrangement; and
+  - **(c)** the amount of the credit of tax or refund to which the member is not entitled and the debit that arises must both be the same amount as the Maori authority credit determined under subsection (4)﻿(c) to be the subject of the arrangement; and
 
-  - **(d)** the debit arises in the imputation year determined under subsection (4)(d) to be that in which the arrangement occurred or commenced.
+  - **(d)** the debit arises in the imputation year determined under subsection (4)﻿(d) to be that in which the arrangement occurred or commenced.
 
 - **(6)** If the Commissioner determines that there is an arrangement to obtain a tax advantage to which subsection (2) applies and to which only the Maori authority referred to in that subsection is a party, or if the Commissioner determines that there is an arrangement within the meaning of that subsection and that this subsection should apply in respect of the arrangement, the following provisions apply:
 
   - **(a)** a further debit arises to the Maori authority's Maori authority credit account; and
 
-  - **(b)** the further debit is equal to the amount of the Maori authority credit determined under subsection (4)(c) to be the subject of the arrangement; and
+  - **(b)** the further debit is equal to the amount of the Maori authority credit determined under subsection (4)﻿(c) to be the subject of the arrangement; and
 
-  - **(c)** the further debit arises in the imputation year determined under subsection (4)(d) to be that in which the arrangement occurred or commenced; and
+  - **(c)** the further debit arises in the imputation year determined under subsection (4)﻿(d) to be that in which the arrangement occurred or commenced; and
 
   - **(d)** to the extent to which this subsection applies to the arrangement, subsection (5) does not apply to the arrangement.
 

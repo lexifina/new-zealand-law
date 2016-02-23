@@ -18,7 +18,7 @@
 
   and for the purposes of this Act that trading stock is deemed to have been purchased by the transferee, during the tax year of transfer, at a price equal to the amount which that trading stock is so deemed to have realised.
 
-- **(2)** Where any trading stock to which subsection (1)(a) or (b) applies is not used by the transferee in the carrying on by the transferee of any business and is in any tax year sold or otherwise disposed of by the transferee, that sale or other disposal is, for the purposes of this Act, deemed to be a sale of trading stock used by the transferee in the carrying on by the transferee of a business.
+- **(2)** Where any trading stock to which subsection (1)﻿(a) or (b) applies is not used by the transferee in the carrying on by the transferee of any business and is in any tax year sold or otherwise disposed of by the transferee, that sale or other disposal is, for the purposes of this Act, deemed to be a sale of trading stock used by the transferee in the carrying on by the transferee of a business.
 
 - **(3)** Section GD 1 does not apply in respect of any trading stock which is transferred to any person in accordance with a relationship agreement.
 

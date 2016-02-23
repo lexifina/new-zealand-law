@@ -12,7 +12,7 @@
 
 - **(2)** A person who derives assessable income from a financial arrangement to which the financial arrangements rules apply is allowed a deduction for an amount owing under the financial arrangement, but only to the extent to which—
 
-  - **(a)** the amount is a bad debt and subsection (1)(a) is satisfied; and
+  - **(a)** the amount is a bad debt and subsection (1)﻿(a) is satisfied; and
 
   - **(b)** the amount is attributable to the income; and
 
@@ -22,7 +22,7 @@
 
 - **(3)** A person is allowed a deduction for an amount owing under a financial arrangement to which the financial arrangements rules apply, but only to the extent to which—
 
-  - **(a)** the amount is a bad debt and subsection (1)(a) is satisfied; and
+  - **(a)** the amount is a bad debt and subsection (1)﻿(a) is satisfied; and
 
   - **(b)** the person carries on a business for the purpose of deriving assessable income that includes dealing in or holding financial arrangements that are the same as, or similar to, the financial arrangement; and
 
@@ -34,7 +34,7 @@
 
 - **(4)** A person is allowed a deduction for an amount owing under a financial arrangement to which the financial arrangements rules apply, but only to the extent to which—
 
-  - **(a)** the amount is a bad debt and subsection (1)(a) is satisfied; and
+  - **(a)** the amount is a bad debt and subsection (1)﻿(a) is satisfied; and
 
   - **(b)** the financial arrangement is an agreement for the sale and purchase of property or services; and
 
@@ -76,6 +76,10 @@
 
     - **(ii)** they override the general permission, to the extent to which they deny a deduction that is allowed under the general permission; and
 
-    - **(iii)** the other general limitations still apply.
+    - **(iii)** the general limitations still apply, except that subsection (3) overrides the capital limitation for a financial arrangement held as part of a business that includes dealing in or holding financial arrangements.
 
 *Defined in this Act: agreement for the sale and purchase of property or services, amount, assessable income, associated person, business, company, deduction, financial arrangement, financial arrangements rules, general limitation, general permission, group of companies, income year, net loss, supplement, tax year*
+
+## History
+
+- Section DB 23(6)﻿(b)﻿(iii): replaced (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 24 February 2016, by section 285 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

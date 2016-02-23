@@ -16,7 +16,7 @@
 
 ### Social assistance suspensory loan
 
-- **(2)** A loan referred to in subsection (1)(b)(iii) is a loan that—
+- **(2)** A loan referred to in subsection (1)﻿(b)﻿(iii) is a loan that—
 
   - **(a)** is made by a department or instrument of the executive government of New Zealand; and
 
@@ -36,4 +36,4 @@
 
 ## History
 
-- Section EW 47(1)(b)(i): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section EW 47(1)﻿(b)﻿(i): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

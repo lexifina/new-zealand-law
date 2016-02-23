@@ -26,7 +26,7 @@
 
 - **(2)** A company that is a member of a consolidated group is eligible at a time to be a member of an imputation group with other companies if, at the time,—
 
-  - **(a)** all the requirements of subsection (1)(a) to (f) are or would be satisfied by the imputation group; and
+  - **(a)** all the requirements of subsection (1)﻿(a) to (f) are or would be satisfied by the imputation group; and
 
   - **(ab)** all members of the consolidated group are or would be members of the imputation group; and
 
@@ -38,6 +38,6 @@
 
 ## History
 
-- Subsection (1)(e) was repealed, as from 1 October 2005, by section 202(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (2)(ab) was inserted, as from 1 October 2005, by section 202(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (2)(b) was amended, as from 1 October 2005, by section 202(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting for an imputation group that contains or will contain members of more than 1 consolidated group, all the members of the consolidated groups have been members of a single wholly-owned group of companies throughout the period that— for the company and the other companies that are each a member of a consolidated group and are, or would be, members of the imputation group have been members of a single wholly-owned group of companies throughout the period that—.
+- Subsection (1)﻿(e) was repealed, as from 1 October 2005, by section 202(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (2)﻿(ab) was inserted, as from 1 October 2005, by section 202(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (2)﻿(b) was amended, as from 1 October 2005, by section 202(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting for an imputation group that contains or will contain members of more than 1 consolidated group, all the members of the consolidated groups have been members of a single wholly-owned group of companies throughout the period that— for the company and the other companies that are each a member of a consolidated group and are, or would be, members of the imputation group have been members of a single wholly-owned group of companies throughout the period that—.

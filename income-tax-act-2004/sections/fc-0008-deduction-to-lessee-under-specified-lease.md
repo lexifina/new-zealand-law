@@ -4,4 +4,4 @@ No deduction is allowed for any expenditure incurred by the lessee under a speci
 
 - **(a)** would be allowed as a deduction to the lessee under section BD 2; and
 
-- **(b)** does not exceed the sum of such of the amounts (being amounts calculated in accordance with section FC 7(2)(a)) as are calculated in relation to the initial period (if any) and to each instalment period that ends in that income year.
+- **(b)** does not exceed the sum of such of the amounts (being amounts calculated in accordance with section FC 7(2)﻿(a)) as are calculated in relation to the initial period (if any) and to each instalment period that ends in that income year.

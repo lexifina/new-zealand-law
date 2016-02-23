@@ -26,4 +26,4 @@
 
 - Section DB 43B: substituted, on 1 October 2007, by section 11 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section DB 43B: inserted, on 1 October 2007, by section 21 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section DB 43B(2)(a): substituted (with effect from 1 October 2007), on 19 December 2007, by section 34 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 43B(2)﻿(a): substituted (with effect from 1 October 2007), on 19 December 2007, by section 34 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

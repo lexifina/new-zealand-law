@@ -26,7 +26,7 @@
 
   - **(a)** in any case where the nominated company for the group has elected to maintain a dividend withholding payment account, may only be made during an imputation year subsequent to the imputation year in which the election to maintain the account was made; and
 
-  - **(b)** is of no effect if the group is required to maintain a dividend withholding payment account under subsection (1)(a) in respect of the imputation year from the commencement of which the election to cease would otherwise take effect; and
+  - **(b)** is of no effect if the group is required to maintain a dividend withholding payment account under subsection (1)﻿(a) in respect of the imputation year from the commencement of which the election to cease would otherwise take effect; and
 
   - **(c)** is of no effect unless—
 
@@ -50,5 +50,5 @@
 
 ## History
 
-- Subsection (5)(c)(i) was amended, as from 3 April 2006, by section 154(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the word account after the words dividend withholding payment with application as from the 2005–06 imputation year.
+- Subsection (5)﻿(c)﻿(i) was amended, as from 3 April 2006, by section 154(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the word account after the words dividend withholding payment with application as from the 2005–06 imputation year.
 - Subsections (6) and (7) were inserted, as from 3 April 2006, by section 154(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the 2005–06 imputation year.

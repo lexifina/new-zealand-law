@@ -18,4 +18,4 @@ A person's rights in a FIF are not an attributing interest if and to the extent 
 
 ## History
 
-- The list of provisions for comparison was amended, as from 1 April 2005, by section 93(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting CG 15(2)(e) for CG 15(2)(c), (e) with application as from the income year corresponding to the 2005–06 tax year.
+- The list of provisions for comparison was amended, as from 1 April 2005, by section 93(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting CG 15(2)﻿(e) for CG 15(2)﻿(c), (e) with application as from the income year corresponding to the 2005–06 tax year.

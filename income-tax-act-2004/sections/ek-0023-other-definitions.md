@@ -12,7 +12,7 @@
 
 ### Definitions of items in formula
 
-- **(2)** In the formula in subsection (1)(b)—
+- **(2)** In the formula in subsection (1)﻿(b)—
 
   - **(a)** **provision** is the provision in the person's financial statements for future expenditure that—
 

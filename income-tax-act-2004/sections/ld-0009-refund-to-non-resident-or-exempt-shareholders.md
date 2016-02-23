@@ -29,6 +29,6 @@
 ## History
 
 - Subsection (1B) was inserted, as from 1 July 2006, by section 130(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (1B)(b) was repealed, as from 1 July 2006, by section 117 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Subsection (2)(b) was amended, as from 1 July 2006, by section 130(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting tax: for tax..
-- Subsection (2)(c) was inserted, as from 1 July 2006, by section 130(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1B)﻿(b) was repealed, as from 1 July 2006, by section 117 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Subsection (2)﻿(b) was amended, as from 1 July 2006, by section 130(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting tax: for tax..
+- Subsection (2)﻿(c) was inserted, as from 1 July 2006, by section 130(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

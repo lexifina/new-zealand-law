@@ -44,6 +44,6 @@
 - Section CX 44D(1): substituted (with effect from 1 October 2007), on 19 December 2007, by section 29(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CX 44D(2): amended (with effect from 1 October 2007), on 19 December 2007, by section 29(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CX 44D(3): amended (with effect from 1 October 2007), on 19 December 2007, by section 29(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 44D(3)(a)(i): substituted (with effect from 1 October 2007), on 19 December 2007, by section 29(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 44D(3)(a)(i): substituted, on 1 October 2007, by section 8(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section CX 44D(3)(b): substituted, on 1 October 2007, by section 8(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section CX 44D(3)﻿(a)﻿(i): substituted (with effect from 1 October 2007), on 19 December 2007, by section 29(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CX 44D(3)﻿(a)﻿(i): substituted, on 1 October 2007, by section 8(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section CX 44D(3)﻿(b): substituted, on 1 October 2007, by section 8(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

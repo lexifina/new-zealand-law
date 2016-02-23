@@ -12,6 +12,6 @@
 
 ### Excluded income
 
-- **(2)** Income that the natural person or persons derive from carrying on the business outside New Zealand is excluded income to the extent to which it is income not referred to in section OE 4(1)(e) or (f) or (g) or (h) or (l) or (m) or (n) (Classes of income treated as having source in New Zealand).
+- **(2)** Income that the natural person or persons derive from carrying on the business outside New Zealand is excluded income to the extent to which it is income not referred to in section OE 4(1)﻿(e) or (f) or (g) or (h) or (l) or (m) or (n) (Classes of income treated as having source in New Zealand).
 
 *Defined in this Act: amount, business, excluded income, general insurance, income, insurance contract, New Zealand, payment, resident in New Zealand*

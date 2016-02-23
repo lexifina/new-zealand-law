@@ -78,9 +78,9 @@
 
 - **(4)** For the purposes of subsection (1), the portfolio investor interests of a person who is associated under section OD 8(3) with an investor in a portfolio investor class are included with the portfolio investor interests of the investor if—
 
-  - **(a)** the investor is not listed in subsection (1)(b) to (ib); and
+  - **(a)** the investor is not listed in subsection (1)﻿(b) to (ib); and
 
-  - **(b)** the associated person is not listed in subsection (1)(b) to (ib); and
+  - **(b)** the associated person is not listed in subsection (1)﻿(b) to (ib); and
 
   - **(c)** the associated person has a portfolio investor interest fraction of 5% or more.
 
@@ -91,20 +91,20 @@
 - Section HL 6: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section HL 6(1A) heading: inserted (with effect from 1 October 2007), on 19 December 2007, by section 110(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 6(1A): inserted (with effect from 1 October 2007), on 19 December 2007, by section 110(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(1) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 110(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(1): amended (with effect from 1 October 2007), on 19 December 2007, by section 110(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(1)(a): substituted, on 1 October 2007, by section 16 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 6(1)(ib): inserted (with effect on 1 October 2007), on 6 October 2009, by section 812(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(1)(j)(iii): amended (with effect on 1 October 2007), on 6 October 2009, by section 812(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(1)(j)(iii): amended (with effect from 1 October 2007), on 19 December 2007, by section 110(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(1)(k): repealed (with effect on 1 October 2007), on 6 October 2009, by section 812(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(1)(k): added (with effect from 1 October 2007), on 19 December 2007, by section 110(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6(1) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 110(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6(1): amended (with effect from 1 October 2007), on 19 December 2007, by section 110(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6(1)﻿(a): substituted, on 1 October 2007, by section 16 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 6(1)﻿(ib): inserted (with effect on 1 October 2007), on 6 October 2009, by section 812(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 6(1)﻿(j)﻿(iii): amended (with effect on 1 October 2007), on 6 October 2009, by section 812(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 6(1)﻿(j)﻿(iii): amended (with effect from 1 October 2007), on 19 December 2007, by section 110(2)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6(1)﻿(k): repealed (with effect on 1 October 2007), on 6 October 2009, by section 812(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 6(1)﻿(k): added (with effect from 1 October 2007), on 19 December 2007, by section 110(2)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 6(3) heading: substituted (with effect on 1 October 2007), on 6 October 2009, by section 812(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 6(3): substituted (with effect on 1 October 2007), on 6 October 2009, by section 812(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 6(3): amended (with effect from 1 October 2007), on 19 December 2007, by section 110(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(3)(c): amended (with effect from 1 October 2007), on 19 December 2007, by section 110(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 6(3)(d): added (with effect from 1 October 2007), on 19 December 2007, by section 110(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6(3)﻿(c): amended (with effect from 1 October 2007), on 19 December 2007, by section 110(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6(3)﻿(d): added (with effect from 1 October 2007), on 19 December 2007, by section 110(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 6(3B) heading: inserted (with effect on 1 October 2007), on 6 October 2009, by section 812(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 6(3B): inserted (with effect on 1 October 2007), on 6 October 2009, by section 812(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(4)(a): substituted (with effect on 1 October 2007), on 6 October 2009, by section 812(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HL 6(4)(b): substituted (with effect on 1 October 2007), on 6 October 2009, by section 812(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 6(4)﻿(a): substituted (with effect on 1 October 2007), on 6 October 2009, by section 812(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HL 6(4)﻿(b): substituted (with effect on 1 October 2007), on 6 October 2009, by section 812(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -16,7 +16,7 @@
 
   - **(a)** in which 1 or more non-residents have a direct voting interest; and
 
-  - **(b)** that has a 100% voting interest (calculated as if section OD 3(3)(d) did not apply to deem the company's interests to be held by others) in the company first mentioned in this subsection.
+  - **(b)** that has a 100% voting interest (calculated as if section OD 3(3)﻿(d) did not apply to deem the company's interests to be held by others) in the company first mentioned in this subsection.
 
 - **(3)** The percentage of shareholders not resident in New Zealand is the lowest of—
 
@@ -26,9 +26,9 @@
 
   - **(c)** the percentage of total dividends payable by the company (if the shares in the company are not all shares of the same class) that would be derived by non-residents, if the company were liquidated at the relevant time.
 
-- **(4)** For the purposes of subsection (1)(a), a company with more than 1 class of shares that pays a dividend to all shareholders of each class of shares in a tax year is treated as if a dividend had been paid to all shareholders on the latest date on which it paid a dividend to all holders of shares of 1 of the classes.
+- **(4)** For the purposes of subsection (1)﻿(a), a company with more than 1 class of shares that pays a dividend to all shareholders of each class of shares in a tax year is treated as if a dividend had been paid to all shareholders on the latest date on which it paid a dividend to all holders of shares of 1 of the classes.
 
-- **(5)** For the purposes of determining direct voting interests under subsection (3)(a) or direct market value interests under subsection (3)(b),—
+- **(5)** For the purposes of determining direct voting interests under subsection (3)﻿(a) or direct market value interests under subsection (3)﻿(b),—
 
   - **(a)** the relevant time is the date on which the company is treated as having paid a dividend to all shareholders under subsection (4); and
 

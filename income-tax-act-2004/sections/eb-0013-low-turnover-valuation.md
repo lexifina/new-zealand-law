@@ -12,7 +12,7 @@
 
 ### Meaning of low-turnover trader
 
-- **(2)** In this subpart, low-turnover trader means a person who carries on a business when, in an income year, the total of the turnover of the business and the turnover of associated persons, as defined in section OD 8(1)(a) or (b) (Further definitions of associated persons), is no more than the greater of—
+- **(2)** In this subpart, low-turnover trader means a person who carries on a business when, in an income year, the total of the turnover of the business and the turnover of associated persons, as defined in section OD 8(1)﻿(a) or (b) (Further definitions of associated persons), is no more than the greater of—
 
   - **(a)** $3,000,000; and
 
@@ -20,6 +20,6 @@
 
 ### Increase in specified sum
 
-- **(3)** The Governor-General may make an Order in Council increasing the sum specified in subsection (2)(a).
+- **(3)** The Governor-General may make an Order in Council increasing the sum specified in subsection (2)﻿(a).
 
 *Defined in this Act: associated person, business, closing stock, income year, low-turnover trader, turnover*

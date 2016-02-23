@@ -24,13 +24,13 @@
 
     - **(ii)** a person associated at the time (under any of the other provisions of this subsection) with a partner in the partnership.
 
-- **(2)** For the purposes of subsection (1)(a) and (b), where any person (referred to in this subsection as the *nominee*) holds any rights at any time,—
+- **(2)** For the purposes of subsection (1)﻿(a) and (b), where any person (referred to in this subsection as the *nominee*) holds any rights at any time,—
 
   - **(b)** being a relative at the time of another person,—
 
   the rights are deemed to be held at the time by the other person as well as by the nominee, as if the nominee, the other person, and all other such nominees of the other person were at the time a single person.
 
-- **(3)** Subsection (1)(a)(iii) does not apply to a company that is or was—
+- **(3)** Subsection (1)﻿(a)﻿(iii) does not apply to a company that is or was—
 
   - **(a)** a State enterprise; or
 
@@ -40,4 +40,4 @@
 
   - **(e)** a member of the same group of companies as a company that meets any of paragraphs (a) to (d).
 
-- **(4)** Subsection (1)(c) does not apply for the purposes of sections HH 3C and HH 3D.
+- **(4)** Subsection (1)﻿(c) does not apply for the purposes of sections HH 3C and HH 3D.

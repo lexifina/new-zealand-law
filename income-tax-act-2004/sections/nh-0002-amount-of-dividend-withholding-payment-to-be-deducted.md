@@ -30,7 +30,7 @@
 
   the amount to be deducted by the company under subsection (1) is reduced by such amount of the credit balance in the company's or such other company's branch equivalent tax account, being a credit balance that exists at the time the foreign dividend is paid, as the company or such other company elects under section MF 5(1) to use for the purpose.
 
-- **(3)** For the purposes of subsection (2)(a), a foreign withholding payment dividend paid to a company is deemed to have been paid in respect of an income interest in a controlled foreign company where the company held the income interest in the controlled foreign company—
+- **(3)** For the purposes of subsection (2)﻿(a), a foreign withholding payment dividend paid to a company is deemed to have been paid in respect of an income interest in a controlled foreign company where the company held the income interest in the controlled foreign company—
 
   - **(a)** at any time during the period commencing with the start of the income year of the company in which the dividend was paid and ending with the date of payment of the dividend; or
 

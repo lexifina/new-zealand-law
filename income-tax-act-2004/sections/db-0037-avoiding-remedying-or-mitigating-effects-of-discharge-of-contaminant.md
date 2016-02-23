@@ -28,7 +28,7 @@
 
 ### Definition of items in formula
 
-- **(3)** The items in the formula in subsection (2)(a) are defined in subsections (4) and (5).
+- **(3)** The items in the formula in subsection (2)﻿(a) are defined in subsections (4) and (5).
 
 ### Rate
 
@@ -46,7 +46,7 @@
 
 ### Banded straight-line rate or corresponding diminishing value rate
 
-- **(5)** The rate for expenditure if subsection (4)(b) is satisfied is—
+- **(5)** The rate for expenditure if subsection (4)﻿(b) is satisfied is—
 
   - **(a)** the straight-line rate given in schedule 11, column 2 that is nearest to the rate calculated for the expenditure using the formula in subsection (7), if the person elects to use the straight-line method:
 
@@ -62,7 +62,7 @@
 
 ### Formula for rate for expenditure with assumed life
 
-- **(7)** The formula for the straight-line rate for a type of expenditure to which subsection (4)(b) applies is—
+- **(7)** The formula for the straight-line rate for a type of expenditure to which subsection (4)﻿(b) applies is—
 
 ### Definition of item in formula
 
@@ -81,5 +81,5 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 1 October 2005, by section 18(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting waste for industrial waste with application for expenditure incurred by a person in the 2005–06 income year if the income year starts before 10 June 2005.
+- Subsection (1)﻿(b) was amended, as from 1 October 2005, by section 18(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting waste for industrial waste with application for expenditure incurred by a person in the 2005–06 income year if the income year starts before 10 June 2005.
 - Section DB 37 was substituted, as from 1 October 2005, by section 19(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.

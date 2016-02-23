@@ -4,4 +4,4 @@ No credit or debit arises in an imputation credit account or dividend withholdin
 
 - **(a)** credited under section MD 2 against an amount of income tax or provisional tax that is payable by the company:
 
-- **(b)** credited under section NH 4(2)(b) or NH 5(5)(b) in payment of a dividend withholding payment that is payable by the company.
+- **(b)** credited under section NH 4(2)﻿(b) or NH 5(5)﻿(b) in payment of a dividend withholding payment that is payable by the company.

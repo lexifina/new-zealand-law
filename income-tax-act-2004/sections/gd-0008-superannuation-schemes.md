@@ -38,17 +38,17 @@
 
       - **(B)** the National Provident Fund Act 1950 and which, but for the fact that a small number of the total employers to which the fund relates do not agree to or are not required to make contributions to the fund, would be a superannuation fund which satisfied the requirements of subparagraph (ii); or
 
-      - **(C)** the National Provident Fund Restructuring Amendment Act 1997 for the purpose of providing benefits to persons (and relatives, dependants, and nominated beneficiaries of persons) who, immediately prior to becoming members of that superannuation fund, were members of a superannuation fund which satisfied the requirements of either subparagraph (ii) or (iii)(B); and
+      - **(C)** the National Provident Fund Restructuring Amendment Act 1997 for the purpose of providing benefits to persons (and relatives, dependants, and nominated beneficiaries of persons) who, immediately prior to becoming members of that superannuation fund, were members of a superannuation fund which satisfied the requirements of either subparagraph (ii) or (iii)﻿(B); and
 
   - **(d)** the only beneficiaries of the superannuation fund are natural persons to whom—
 
-    - **(i)** any of paragraph (c)(i)(A) to (C) or (ii)(A) to (C) applies; or
+    - **(i)** any of paragraph (c)﻿(i)﻿(A) to (C) or (ii)﻿(A) to (C) applies; or
 
-    - **(ii)** paragraph (c)(iii) applies—
+    - **(ii)** paragraph (c)﻿(iii) applies—
 
   except to the extent that an employer of employees who are members of the superannuation fund may have a contingent interest in any surplus in the superannuation fund; and
 
-  - **(e)** except in the case of a superannuation fund to which paragraph (c)(iii) applies, and subject to subsection (5), each employer—
+  - **(e)** except in the case of a superannuation fund to which paragraph (c)﻿(iii) applies, and subject to subsection (5), each employer—
 
     - **(i)** is required by the trust deed of the superannuation fund or by any Act under which the superannuation fund is constituted to make; or
 
@@ -62,13 +62,13 @@
 
   and where an application in writing has been made for the purposes of this subsection to the Government Actuary by the trustee of that superannuation fund and the Government Actuary is satisfied that the superannuation fund is in respect of that tax year a superannuation fund to which the preceding paragraphs of this subsection apply.
 
-- **(5)** Where in respect of any tax year a superannuation fund fails to meet the requirements of subsection (4)(e), that fund is nevertheless treated as complying with that paragraph if the Government Actuary is satisfied that each employer would be required by the trust deed of the superannuation fund, or by any Act under which the superannuation fund is constituted, to make superannuation contributions to the superannuation fund to provide to a significant extent the benefits payable by the superannuation fund, not being merely nominal contributions or contributions only to meet the costs of administration and management of investments of the superannuation fund, were it not that the assets of the fund exceed the accrued benefits of all members and other beneficiaries of the fund.
+- **(5)** Where in respect of any tax year a superannuation fund fails to meet the requirements of subsection (4)﻿(e), that fund is nevertheless treated as complying with that paragraph if the Government Actuary is satisfied that each employer would be required by the trust deed of the superannuation fund, or by any Act under which the superannuation fund is constituted, to make superannuation contributions to the superannuation fund to provide to a significant extent the benefits payable by the superannuation fund, not being merely nominal contributions or contributions only to meet the costs of administration and management of investments of the superannuation fund, were it not that the assets of the fund exceed the accrued benefits of all members and other beneficiaries of the fund.
 
-- **(6)** Where the Government Actuary ceases to be satisfied that any superannuation fund is a superannuation fund to which subsection (4)(a) to (f) apply, that superannuation fund ceases to be a qualifying superannuation scheme from such date as the Government Actuary may specify.
+- **(6)** Where the Government Actuary ceases to be satisfied that any superannuation fund is a superannuation fund to which subsection (4)﻿(a) to (f) apply, that superannuation fund ceases to be a qualifying superannuation scheme from such date as the Government Actuary may specify.
 
 - **(7)** The Government Actuary must, as soon as practicable after determining under subsection (4) or (6)—
 
-  - **(a)** whether or not a superannuation fund is in respect of any tax year a fund to which subsection (4)(a) to (f) apply; or
+  - **(a)** whether or not a superannuation fund is in respect of any tax year a fund to which subsection (4)﻿(a) to (f) apply; or
 
   - **(b)** that a superannuation fund has ceased to be a fund to which those paragraphs apply,—
 

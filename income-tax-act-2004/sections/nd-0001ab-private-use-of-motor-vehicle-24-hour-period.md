@@ -2,13 +2,13 @@
 
 - **(1)** This section applies for the purposes of the calculation of the value of a benefit under section ND 1A.
 
-- **(2)** In section ND 1A(5)(a) and (b), in relation to a motor vehicle and the item *days* in the formulas in section ND 1A(2) and (4), a day is—
+- **(2)** In section ND 1A(5)﻿(a) and (b), in relation to a motor vehicle and the item *days* in the formulas in section ND 1A(2) and (4), a day is—
 
   - **(a)** a 24-hour period starting at midnight, if the person who owns or leases the motor vehicle does not make an election under paragraph (b):
 
   - **(b)** a 24-hour period starting from the time in a day that is elected under this section by the person who owns or leases the motor vehicle.
 
-- **(3)** For the purposes of subsection (2)(b), the person must—
+- **(3)** For the purposes of subsection (2)﻿(b), the person must—
 
   - **(a)** choose a starting point for the day that is a whole number of hours after midnight; and
 

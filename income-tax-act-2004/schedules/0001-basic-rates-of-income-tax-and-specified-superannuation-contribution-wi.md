@@ -8,7 +8,7 @@
 
 On the amount of schedular taxable income in respect of policyholder income of a person, the basic rate of income tax is 30 cents for every $1 of that schedular taxable income.
 
-> Clause 1 was amended, as from 21 May 2007, by section 50(1)(a) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting 30 cents for 33 cents with application as from the 2008–09 income year.
+> Clause 1 was amended, as from 21 May 2007, by section 50(1)﻿(a) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting 30 cents for 33 cents with application as from the 2008–09 income year.
 
 ## 2: Maori authorities
 
@@ -18,23 +18,23 @@ The basic rate of income tax for the taxable income of a Maori authority is 19.5
 
 On the taxable income of a trustee (whether or not the trustee is a company or a corporation), where such taxable income is not included within any of the provisions of clause 7, 8, or 8B, the basic rate of income tax is 33 cents for every $1 of that taxable income.
 
-> Clause 4 was amended, as from 21 May 2007, by section 50(1)(b) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting clause 7, 8, or 8B for clause 7 or 8 with application as from the 2008–09 income year.
+> Clause 4 was amended, as from 21 May 2007, by section 50(1)﻿(b) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting clause 7, 8, or 8B for clause 7 or 8 with application as from the 2008–09 income year.
 
 ## 5: Companies
 
 On all taxable income not included within any of the provisions of clause 1 or 2, the basic rate of income tax on the taxable income of a company is 30 cents for every $1 of that taxable income.
 
-> Clause 5 was amended, as from 21 May 2007, by section 50(1)(c) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting 30 cents for 33 cents with application as from the 2008–09 income year.
+> Clause 5 was amended, as from 21 May 2007, by section 50(1)﻿(c) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting 30 cents for 33 cents with application as from the 2008–09 income year.
 
 ## 6: Portfolio tax rate entity
 
-> Schedule 1 clause 6: repealed, on 1 October 2007, by section 50(1)(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+> Schedule 1 clause 6: repealed, on 1 October 2007, by section 50(1)﻿(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
 ## 7: Trustees of group investment funds
 
 On the amount of schedular taxable income in respect of category A income of a trustee, the basic rate of tax is 30 cents for every $1 of that schedular taxable income.
 
-> Clause 7 was amended, as from 21 May 2007, by section 50(1)(e) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting 30 cents for 33 cents with application as from the 2008–09 income year.
+> Clause 7 was amended, as from 21 May 2007, by section 50(1)﻿(e) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting 30 cents for 33 cents with application as from the 2008–09 income year.
 
 ## 8: Taxable distributions from non-qualifying trusts
 
@@ -50,7 +50,7 @@ To the extent to which taxable income of a trustee is not included in the provis
 
 - **(c)** a widely-held GIF.
 
-> Clause 8B was inserted, as from 21 May 2007, by section 50(1)(f) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) with application as from the 2008–09 income year.
+> Clause 8B was inserted, as from 21 May 2007, by section 50(1)﻿(f) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) with application as from the 2008–09 income year.
 
 ## 9: Other taxpayers
 
@@ -90,8 +90,8 @@ On the amount of a specified superannuation contribution (being the gross amount
 
 > The heading to part C was amended, as from 1 April 2007, by section 160(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting (a) for (aa).
 
-> Part C was amended, as from 1 April 2007, by section 160(4)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the heading for the first column.
+> Part C was amended, as from 1 April 2007, by section 160(4)﻿(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the heading for the first column.
 
-> Part C was amended, as from 1 April 2007, by section 160(4)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting $11,400 for $9,500 in both places it appears.
+> Part C was amended, as from 1 April 2007, by section 160(4)﻿(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting $11,400 for $9,500 in both places it appears.
 
-> Part C was amended, as from 1 April 2007, by section 160(4)(c) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting $45,600 for $38,000 in both places it appears.
+> Part C was amended, as from 1 April 2007, by section 160(4)﻿(c) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting $45,600 for $38,000 in both places it appears.

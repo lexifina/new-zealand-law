@@ -18,7 +18,7 @@
 
 - Section HL 25: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section HL 25(2): amended (with effect from 1 October 2007), on 19 December 2007, by section 124(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 25 list of defined terms *income tax*: inserted (with effect from 1 October 2007), on 19 December 2007, by section 124(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 25 list of defined terms *portfolio allocation period*: omitted (with effect from 1 October 2007), on 19 December 2007, by section 124(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 25 list of defined terms *portfolio investor allocated income*: omitted (with effect from 1 October 2007), on 19 December 2007, by section 124(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 25 list of defined terms *portfolio tax rate entity*: inserted (with effect from 1 October 2007), on 19 December 2007, by section 124(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 25 list of defined terms *income tax*: inserted (with effect from 1 October 2007), on 19 December 2007, by section 124(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 25 list of defined terms *portfolio allocation period*: omitted (with effect from 1 October 2007), on 19 December 2007, by section 124(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 25 list of defined terms *portfolio investor allocated income*: omitted (with effect from 1 October 2007), on 19 December 2007, by section 124(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 25 list of defined terms *portfolio tax rate entity*: inserted (with effect from 1 October 2007), on 19 December 2007, by section 124(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

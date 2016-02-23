@@ -14,7 +14,7 @@
 
 ### Expected costs of selling
 
-- **(3)** For the purposes of subsection (2)(b), the expected costs of selling the stock are the costs that the person usually incurs for the following:
+- **(3)** For the purposes of subsection (2)﻿(b), the expected costs of selling the stock are the costs that the person usually incurs for the following:
 
   - **(a)** transport:
 
@@ -43,4 +43,4 @@
 
 ## History
 
-- Subsection (3)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (3)﻿(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

@@ -56,7 +56,7 @@
 
 ### Increase in specified sum
 
-- **(7)** The Governor-General may make an Order in Council increasing the sum specified in subsection (1)(a) and (f).
+- **(7)** The Governor-General may make an Order in Council increasing the sum specified in subsection (1)﻿(a) and (f).
 
 *Defined in this Act: acquire, amount, assessable income, business, deduction, depreciable property, depreciation loss, depreciation recovery income, dispose, fringe benefit tax, income year, property, return of income, trading stock*
 

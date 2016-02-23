@@ -60,7 +60,7 @@
 ## History
 
 - Section EC 41 heading: amended, on 19 December 2007, by section 48(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EC 41(1)(b): substituted, on 19 December 2007, by section 48(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EC 41(1)﻿(b): substituted, on 19 December 2007, by section 48(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EC 41(1B) heading: inserted, on 19 December 2007, by section 48(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EC 41(1B): inserted, on 19 December 2007, by section 48(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2) was amended, as from 1 August 2006, by section 63(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting 50% for 25%.

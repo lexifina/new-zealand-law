@@ -134,7 +134,7 @@ For the purposes of this Act, unless the context otherwise requires,—
 
 **adverse event income equalisation account** is defined in section EH 64 (Other definitions)
 
-**adverse event income equalisation scheme** means the scheme referred to in section EH 1(2)(b) (Income equalisation schemes)
+**adverse event income equalisation scheme** means the scheme referred to in section EH 1(2)﻿(b) (Income equalisation schemes)
 
 **adverse event maximum deposit** is defined in section EH 62 (Meaning of adverse event maximum deposit)
 
@@ -314,7 +314,7 @@ where—
 
 **association** is defined in section HF 1(9) (Profits of mutual associations in respect of transactions with members) for the purposes of that section
 
-**at all relevant times** is defined in section OD 5(6C) (Modifications to measurement of voting and market value interests in case of continuity provisions) for the purposes of section OD 5(6A)(c)(ii)
+**at all relevant times** is defined in section OD 5(6C) (Modifications to measurement of voting and market value interests in case of continuity provisions) for the purposes of section OD 5(6A)﻿(c)﻿(ii)
 
 **attributed CFC income** is defined in section CQ 2 (When attributed CFC income arises)
 
@@ -421,7 +421,7 @@ where—
 
   - **(ii)** income of a trustee to which section CC 3(2) (Financial arrangements) applies
 
-> beneficiary income: paragraph (b)(ii) of this definition was amended by section 87(3) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the expression section CC 3(2) for the expression section CC 3 with application as from the 2005–06 income year.
+> beneficiary income: paragraph (b)﻿(ii) of this definition was amended by section 87(3) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the expression section CC 3(2) for the expression section CC 3 with application as from the 2005–06 income year.
 
 **benefit** is defined in section DB 36(5) (Bribes paid to public officials) for the purposes of that section
 
@@ -605,7 +605,7 @@ where—
 
 - **(a)** the rate of a spot contract for the purchase of New Zealand dollars using the foreign currency at any time on that day on a market approved, with the rate ascertained from the sources of information approved, by the Commissioner in determination G6D made under section 64E of the Income Tax Act 1976 (or a determination issued in substitution for that determination) and, if such a rate cannot be ascertained for that day, then the rate on the next day on which it can be ascertained and that is no later than 5 working days after the first day; or
 
-- **(b)** if, for any foreign currency, no such rate of a spot contract can be so ascertained, the cross rate determined as at 3.00 pm New Zealand time on that day by applying the method outlined in paragraph 6(3)(c) of determination G6D made under section 64E of the Income Tax Act 1976 (or in the corresponding paragraph of a determination issued in substitution for that determination); or
+- **(b)** if, for any foreign currency, no such rate of a spot contract can be so ascertained, the cross rate determined as at 3.00 pm New Zealand time on that day by applying the method outlined in paragraph 6(3)﻿(c) of determination G6D made under section 64E of the Income Tax Act 1976 (or in the corresponding paragraph of a determination issued in substitution for that determination); or
 
 - **(c)** if, for any foreign currency, paragraphs (a) and (b) do not apply, the rate determined by applying the method specified in paragraph 6(2) of determination G9A made under section 64E of the Income Tax Act 1976 (or in the corresponding paragraph of a determination issued in substitution for that determination)
 
@@ -845,13 +845,13 @@ where—
 
   - **(ii)** section EX 21(11) (Branch equivalent income or loss: calculation rules):
 
-  - **(iii)** section FC 10(8)(a) (Taxation of hire purchase agreements):
+  - **(iii)** section FC 10(8)﻿(a) (Taxation of hire purchase agreements):
 
-  - **(iv)** section FD 10(4A)(b)(i) (Special provisions relating to dispositions of property):
+  - **(iv)** section FD 10(4A)﻿(b)﻿(i) (Special provisions relating to dispositions of property):
 
-  - **(v)** section FE 6(6)(b)(i) (Acquisition of property by amalgamated company on qualifying amalgamation):
+  - **(v)** section FE 6(6)﻿(b)﻿(i) (Acquisition of property by amalgamated company on qualifying amalgamation):
 
-  - **(vi)** section FE 7(2)(b)(i) (Succession of obligations of amalgamating company under financial arrangement on amalgamation):
+  - **(vi)** section FE 7(2)﻿(b)﻿(i) (Succession of obligations of amalgamating company under financial arrangement on amalgamation):
 
   - **(vii)** section FE 10(6) (Treatment of financial arrangements between amalgamating companies):
 
@@ -923,15 +923,15 @@ where—
 
   - **(iv)** section IF 1 (Net losses may be offset against future net income); and
 
-  - **(v)** section IG 2(1) and (2)(e) (Net loss offset between group companies); and
+  - **(v)** section IG 2(1) and (2)﻿(e) (Net loss offset between group companies); and
 
   - **(vi)** section LE 2(7) (Credits in respect of dividends to non-resident investors); and
 
-  - **(vii)** section ME 5(1)(i) (Debits arising to imputation credit account); and
+  - **(vii)** section ME 5(1)﻿(i) (Debits arising to imputation credit account); and
 
-  - **(viii)** section MF 4(1)(e) and (3)(d) (Credits and debits arising to branch equivalent tax account of company); and
+  - **(viii)** section MF 4(1)﻿(e) and (3)﻿(d) (Credits and debits arising to branch equivalent tax account of company); and
 
-  - **(ix)** section MG 5(1)(i) (Debits arising to dividend withholding payment account):
+  - **(ix)** section MG 5(1)﻿(i) (Debits arising to dividend withholding payment account):
 
 - **(b)** for a Maori authority that is a company, means—
 
@@ -943,13 +943,13 @@ where—
 
   - **(iv)** section IF 1 (Net losses may be offset against future net income); and
 
-  - **(v)** section IG 2(1) and (2)(e) (Net loss offset between group companies); and
+  - **(v)** section IG 2(1) and (2)﻿(e) (Net loss offset between group companies); and
 
-  - **(vi)** section MF 4(1)(e) and (3)(d) (Credits and debits arising to branch equivalent tax account of company); and
+  - **(vi)** section MF 4(1)﻿(e) and (3)﻿(d) (Credits and debits arising to branch equivalent tax account of company); and
 
-  - **(vii)** section MG 5(1)(i) (Debits arising to dividend withholding payment account); and
+  - **(vii)** section MG 5(1)﻿(i) (Debits arising to dividend withholding payment account); and
 
-  - **(viii)** section MK 5(1)(f) (Debits arising to Maori authority credit account)
+  - **(viii)** section MK 5(1)﻿(f) (Debits arising to Maori authority credit account)
 
 **contract of service** is defined in section DC 4(5) (Payments to working partners) for the purposes of that section **contribution**, in the FBT rules, means a contribution made—
 
@@ -972,7 +972,7 @@ CFCs)
 
 - **(a)** 90% or more in value of its outstanding shares are held, directly or indirectly, by or for 5 or fewer persons; and
 
-- **(b)** the market value of a petroleum permit, including an asset of the kind described in section CT 7(1)(b) or (c) (Meaning of petroleum mining asset) attributable to the permit, held by the company is at least 75% of the value of its assets minus its liabilities, as shown in the company's audited financial statement or accounts prepared under generally accepted accounting practice
+- **(b)** the market value of a petroleum permit, including an asset of the kind described in section CT 7(1)﻿(b) or (c) (Meaning of petroleum mining asset) attributable to the permit, held by the company is at least 75% of the value of its assets minus its liabilities, as shown in the company's audited financial statement or accounts prepared under generally accepted accounting practice
 
 **controlled petroleum mining entity** means—
 
@@ -1016,7 +1016,7 @@ CFCs)
 
 - **(a)** 90% or more in value of the trust is owned, directly or indirectly, by or for 5 or fewer persons; and
 
-- **(b)** the market value of a petroleum permit, including an asset of the kind described in section CT 7(1)(b) or (c) (Meaning of petroleum mining asset) attributable to the permit, held by the trust is at least 75% of the value of its assets minus its liabilities, as shown in the trust's accounts prepared under generally accepted accounting practice
+- **(b)** the market value of a petroleum permit, including an asset of the kind described in section CT 7(1)﻿(b) or (c) (Meaning of petroleum mining asset) attributable to the permit, held by the trust is at least 75% of the value of its assets minus its liabilities, as shown in the trust's accounts prepared under generally accepted accounting practice
 
 **controlling shareholder** is defined in section HK 11(10) (Liability for tax payable by company left with insufficient assets) for the purposes of that section
 
@@ -1136,7 +1136,7 @@ CFCs)
 
   - **(ii)** is not a company:
 
-- **(b)** a company that is a council-controlled organisation, under paragraph (a)(i) of the definition of *council-controlled organisation* in section 6(1) of the Local Government Act 2002:
+- **(b)** a company that is a council-controlled organisation, under paragraph (a)﻿(i) of the definition of *council-controlled organisation* in section 6(1) of the Local Government Act 2002:
 
 - **(c)** an organisation that is a council-controlled organisation, under paragraph (b) of the definition of *council-controlled organisation* in section 6(1) of the Local Government Act 2002, and that has, in an organisation of a kind described in paragraph (a) or (b),—
 
@@ -1144,7 +1144,7 @@ CFCs)
 
   - **(ii)** the right to appoint at least 50% of the directors, managers, or trustees of the organisation (however the positions are described):
 
-- **(d)** an organisation that would be a council-controlled organisation of a kind described in paragraph (a) or (b) or (c) if it did not have an exemption granted under section 6(4)(i) of the Local Government Act 2002:
+- **(d)** an organisation that would be a council-controlled organisation of a kind described in paragraph (a) or (b) or (c) if it did not have an exemption granted under section 6(4)﻿(i) of the Local Government Act 2002:
 
 - **(e)** the New Zealand Local Government Association Incorporated:
 
@@ -1164,11 +1164,11 @@ but does not include the Auckland Regional Transport Authority (as established b
 
 **credit account continuity provisions** means—
 
-- **(a)** section ME 5(1)(i) (Debits arising to imputation credit account); and
+- **(a)** section ME 5(1)﻿(i) (Debits arising to imputation credit account); and
 
-- **(b)** section MF 4(1)(e) and (3)(d) (Credits and debits arising to branch equivalent tax account of company); and
+- **(b)** section MF 4(1)﻿(e) and (3)﻿(d) (Credits and debits arising to branch equivalent tax account of company); and
 
-- **(c)** section MG 5(1)(i) (Debits arising to dividend withholding payment account)
+- **(c)** section MG 5(1)﻿(i) (Debits arising to dividend withholding payment account)
 
 **credit of tax** is defined in section GB 1(2C) (Agreements purporting to alter incidence of tax to be void) for the purposes of that section
 
@@ -1188,7 +1188,7 @@ but does not include the Auckland Regional Transport Authority (as established b
 
   - **(iii)** for the period beginning on 1 July 2007 and ending on the day on which securities are first allotted by the KiwiSaver scheme for the person, the days in the month that the KiwiSaver scheme receives a valid application for membership from the person and any remaining days in that period, if the person makes contributions in relation to the KiwiSaver scheme before 1 November 2007:
 
-- **(c)** the period referred to in paragraph (b)(i) is the period ending on the day on which securities are first allotted by the KiwiSaver scheme for the person and beginning on the earliest of—
+- **(c)** the period referred to in paragraph (b)﻿(i) is the period ending on the day on which securities are first allotted by the KiwiSaver scheme for the person and beginning on the earliest of—
 
   - **(i)** the first day of the month in which contributions are first received by the Commissioner for the person:
 
@@ -1252,7 +1252,7 @@ but does not include the Auckland Regional Transport Authority (as established b
 
 **deferred military pay** is defined in section CW 20(2) (Deferred military pay for active service) for the purposes of that section
 
-**defined benefit fund** means a superannuation scheme, registered under the Superannuation Schemes Act 1989, that must comply with section 15(1)(a) of that Act
+**defined benefit fund** means a superannuation scheme, registered under the Superannuation Schemes Act 1989, that must comply with section 15(1)﻿(a) of that Act
 
 **dependent child**, for a child and for a person, means a child—
 
@@ -1314,7 +1314,7 @@ but does not include the Auckland Regional Transport Authority (as established b
 
 - **(a)** a group investment fund whose investments and funds—
 
-  - **(i)** are invested wholly in investments authorised by section 4(1)(a) to (j) of the Trustee Act 1956 (which is interpreted as if the Trustee Amendment Act 1988 had not been enacted); and
+  - **(i)** are invested wholly in investments authorised by section 4(1)﻿(a) to (j) of the Trustee Act 1956 (which is interpreted as if the Trustee Amendment Act 1988 had not been enacted); and
 
   - **(ii)** are not investments authorised solely by the instrument (if any) creating the trust under which the group investment fund is established; or
 
@@ -1344,15 +1344,15 @@ where—
 
   - **(b)** in the income year under this Act, except an amount allowed in the income year under section DB 37 (Avoiding, remedying, or mitigating effects of discharge of contaminant), section DO 4 (Improvements to farm land), DO 4B (Expenditure on land: planting of listed horticultural plants), DO 4C (Expenditure on land: horticultural replacement planting), DO 6 (Improvements to aquacultural business), or DP 3 (Improvements to forestry land)
 
-> diminished value: this definition was amended, as from 1 April 2005, by section 261(5)(a) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words DO 4B (Expenditure on land: planting of listed horticultural plants), DO 4C (Expenditure on land: horticultural replacement planting), before the expression DO 6.
+> diminished value: this definition was amended, as from 1 April 2005, by section 261(5)﻿(a) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words DO 4B (Expenditure on land: planting of listed horticultural plants), DO 4C (Expenditure on land: horticultural replacement planting), before the expression DO 6.
 
-> diminished value: paragraph (b) of this definition was amended, as from 1 April 2005, by section 261(5)(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words DO 4B (Expenditure on land: planting of listed horticultural plants), DO 4C (Expenditure on land: horticultural replacement planting), before the expression DO 6.
+> diminished value: paragraph (b) of this definition was amended, as from 1 April 2005, by section 261(5)﻿(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words DO 4B (Expenditure on land: planting of listed horticultural plants), DO 4C (Expenditure on land: horticultural replacement planting), before the expression DO 6.
 
 > diminished value: this definition was substituted, as from 1 October 2005, by section 87(6) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 
-> diminished value: item a paragraph (a) of this definition was substituted, as from 18 December 2006, by section 155(8)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> diminished value: item a paragraph (a) of this definition was substituted, as from 18 December 2006, by section 155(8)﻿(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
-> diminished value: item c paragraph (b) of this definition was substituted, as from 18 December 2006, by section 155(8)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> diminished value: item c paragraph (b) of this definition was substituted, as from 18 December 2006, by section 155(8)﻿(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 **diminishing value equivalent** is defined in section EC 34(4) (General rule) for the purposes of that section
 
@@ -1366,9 +1366,9 @@ where—
 
 **direct market value circumstance** means a market value circumstance for a company other than a market value circumstance described in paragraph (g) of the definition of *market value circumstance*
 
-**direct market value interest** means a market value interest of a person in a company other than a market value interest of the person in the company to the extent to which it is treated as arising only under section OD 4(3)(d) (Market value interests)
+**direct market value interest** means a market value interest of a person in a company other than a market value interest of the person in the company to the extent to which it is treated as arising only under section OD 4(3)﻿(d) (Market value interests)
 
-**direct voting interest** means a voting interest of a person in a company other than a voting interest of the person in the company to the extent to which it is treated as arising only under section OD 3(3)(d) (Voting interests)
+**direct voting interest** means a voting interest of a person in a company other than a voting interest of the person in the company to the extent to which it is treated as arising only under section OD 3(3)﻿(d) (Voting interests)
 
 **director**—
 
@@ -1503,19 +1503,19 @@ CFCs), in the trust rules, and in the definitions of *corpus*, *foreign trust*, 
 
 - **(a)** is defined in sections CD 2 to CD 13 (which relate to income from equity) for the purposes of this Act, except for the definition of investment society dividend:
 
-- **(b)** for the purposes of resident withholding income and in the RWT rules, does not include any dividend of the kind listed in section NF 1(2)(b)(i) to (viii) (Application of RWT rules), as subject to the proviso to that subsection:
+- **(b)** for the purposes of resident withholding income and in the RWT rules, does not include any dividend of the kind listed in section NF 1(2)﻿(b)﻿(i) to (viii) (Application of RWT rules), as subject to the proviso to that subsection:
 
 - **(c)** in the NRWT rules,—
 
   - **(i)** includes a dividend withholding payment credit attached to the dividend; and
 
-  - **(ii)** includes an amount paid to a shareholder that is a company and a related person under section CD 33(15) to (17) (Available capital distribution amount) of the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of sections CD 18(2)(b) (Capital distributions on liquidation) and CD 33; and
+  - **(ii)** includes an amount paid to a shareholder that is a company and a related person under section CD 33(15) to (17) (Available capital distribution amount) of the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of sections CD 18(2)﻿(b) (Capital distributions on liquidation) and CD 33; and
 
   - **(iii)** does not include the amount of any imputation credit attached to the dividend:
 
 - **(d)** in subpart LE (Non-resident investors),—
 
-  - **(i)** includes an amount paid to a shareholder that is a company and a related person under section CD 33(15) to (17) (Available capital distribution amount) of the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of sections CD 18(2)(b) (Capital distributions on liquidation) and CD 33; and
+  - **(i)** includes an amount paid to a shareholder that is a company and a related person under section CD 33(15) to (17) (Available capital distribution amount) of the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of sections CD 18(2)﻿(b) (Capital distributions on liquidation) and CD 33; and
 
   - **(ii)** does not include any non-cash dividend; and
 
@@ -1571,7 +1571,7 @@ where—
 
   - **(viii)** sections NH 1 to NH 4 (which relate to dividend withholding payments):
 
-  - **(ix)** section OB 6(1)(d) and (e) (Meaning of income tax); and
+  - **(ix)** section OB 6(1)﻿(d) and (e) (Meaning of income tax); and
 
 - **(b)** sections 30, 68, 71, 72, and 102 to 104, Part 7, and sections 139B, 140C, 140D(1) and (3), 181, and 185 of the Tax Administration Act 1994
 
@@ -1709,7 +1709,7 @@ where—
 
 - **(c)** in the FBT rules, and in the definition of shareholderemployee (paragraph (b)), means a person who (whether in the past, present, or future) receives or is entitled to receive a source deduction payment, but this reference to a source deduction payment does not include—
 
-  - **(i)** a payment described in the definition of *salary or wages* in any of paragraph (b)(iii) or (ix) to (xvi); or
+  - **(i)** a payment described in the definition of *salary or wages* in any of paragraph (b)﻿(iii) or (ix) to (xvi); or
 
   - **(ii)** a withholding payment specified in Part E of the Income Tax (Withholding Payments) Regulations 1979 for which the person is liable for income tax under section BB 1 (Imposition of income tax):
 
@@ -1749,7 +1749,7 @@ where—
 
 - **(c)** in the FBT rules, means a person who pays or is liable to pay (whether in the past, present, or future) a source deduction payment, but this reference to a source deduction payment does not include—
 
-  - **(i)** a payment described in the definition of *salary or wages* in any of paragraph (b)(iii) or (ix) to (xvi); or
+  - **(i)** a payment described in the definition of *salary or wages* in any of paragraph (b)﻿(iii) or (ix) to (xvi); or
 
   - **(ii)** a withholding payment specified in Part E of the Income Tax (Withholding Payments) Regulations 1979:
 
@@ -1813,7 +1813,7 @@ where—
 
   - **(ii)** for all other superannuation funds, reserves
 
-> employer's contributions to superannuation savings: paragraph (a)(ii) of this definition was substituted, as from 1 April 2007, by section 155(13) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> employer's contributions to superannuation savings: paragraph (a)﻿(ii) of this definition was substituted, as from 1 April 2007, by section 155(13) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 **employer's premises** is defined in section CX 20(2) (Benefits provided on premises) for the purposes of that section
 
@@ -1829,13 +1829,13 @@ where—
 
 - **(c)** in the FBT rules, means the activity that entitled, entitles, or will entitle a person performing it to receive a source deduction payment, but this reference to a source deduction payment does not include—
 
-  - **(i)** a payment described in the definition of *salary or wages* in any of paragraph (b)(iii) or (ix) to (xvi); or
+  - **(i)** a payment described in the definition of *salary or wages* in any of paragraph (b)﻿(iii) or (ix) to (xvi); or
 
   - **(ii)** a withholding payment specified in Part E of the Income Tax (Withholding Payments) Regulations 1979:
 
 - **(d)** in subpart KD (Tax credits for families), and in the definitions of *full employment*, *full-time earner*, and *fully employed person*,—
 
-  - **(i)** means the activity that entitles or will entitle a person performing it to receive a source deduction payment, but this reference to a source deduction payment does not include a payment described in the definition of *salary or wages* in any of paragraph (b)(iii), (ix), and (xi) or a withholding payment specified in Part E of the Income Tax (Withholding Payments) Regulations 1979; and
+  - **(i)** means the activity that entitles or will entitle a person performing it to receive a source deduction payment, but this reference to a source deduction payment does not include a payment described in the definition of *salary or wages* in any of paragraph (b)﻿(iii), (ix), and (xi) or a withholding payment specified in Part E of the Income Tax (Withholding Payments) Regulations 1979; and
 
   - **(ii)** includes non-activity on a day by a person who receives a source deduction payment for the day because the person is treated as having performed the activity on the day to an extent determined by the Commissioner, having regard to the day, the pay period in which it occurs, the circumstances giving rise to the source deduction payment, and any other circumstances that the Commissioner considers relevant; and
 
@@ -2077,7 +2077,7 @@ where—
 
 **farm ownership requirements** means farm ownership requirements as defined in the Farm Ownership Savings Act 1974
 
-**farmer** is defined in section EH 3(1)(a) (Persons to whom main income equalisation scheme applies) for the purposes of the main income equalisation scheme
+**farmer** is defined in section EH 3(1)﻿(a) (Persons to whom main income equalisation scheme applies) for the purposes of the main income equalisation scheme
 
 **farm-in expenditure** means expenditure that a farm-in party under a farm-out arrangement agrees that they will incur
 
@@ -2243,7 +2243,7 @@ where—
 
 **first publication** is defined in section EI 3(6) (Assigning or granting copyright) for the purposes of that section
 
-**fisher** is defined in section EH 3(1)(b) (Persons to whom main income equalisation scheme applies)
+**fisher** is defined in section EH 3(1)﻿(b) (Persons to whom main income equalisation scheme applies)
 
 **fishing boat** is defined in section EJ 2(6) (Spreading forward of deductions for repairs to fishing boats) for the purposes of that section
 
@@ -2291,11 +2291,11 @@ where—
 
   - **(ii)** is not set with a purpose and does not have an effect of defeating the intent and application of any provision of this Act whose application is dependent on the measurement of voting and market value interests:
 
-- **(b)** for the purposes of paragraph (a)(i), the rate is a specific fixed percentage of the amount subscribed for the issue of the share:
+- **(b)** for the purposes of paragraph (a)﻿(i), the rate is a specific fixed percentage of the amount subscribed for the issue of the share:
 
-- **(c)** for the purposes of paragraph (a)(i), the rate is a percentage of the amount subscribed for the issue of the share that is determined by a fixed relationship to commodity, economic, financial, or industrial indices, or to banking rates or general commercial rates of interest:
+- **(c)** for the purposes of paragraph (a)﻿(i), the rate is a percentage of the amount subscribed for the issue of the share that is determined by a fixed relationship to commodity, economic, financial, or industrial indices, or to banking rates or general commercial rates of interest:
 
-- **(d)** for the purposes of paragraph (a)(i), the rate is a percentage that could be of a kind referred to in paragraph (b) or (c) but for any variation in the rate of dividend that may occur only—
+- **(d)** for the purposes of paragraph (a)﻿(i), the rate is a percentage that could be of a kind referred to in paragraph (b) or (c) but for any variation in the rate of dividend that may occur only—
 
   - **(i)** by a fixed relationship to a rate of income tax; or
 
@@ -2313,13 +2313,13 @@ where—
 
   - **(iii)** a share for which the dividend payable is the equivalent of the payment of interest for money lent, having regard to the factors set out in paragraph (h):
 
-- **(g)** for the purposes of paragraph (f)(ii), the causes are—
+- **(g)** for the purposes of paragraph (f)﻿(ii), the causes are—
 
   - **(i)** a change in value of the other share occurs in a period that starts no more than 30 days before the share is converted and ends when the share is converted, and the period was a term or condition of the share when the share was first issued:
 
   - **(ii)** a term or condition of the share that existed when the share was first issued, and the term or condition sets the gain at a fixed percentage equal to 5% or a lesser percentage of the amount subscribed for the share:
 
-- **(h)** for the purposes of paragraph (f)(iii), the factors are—
+- **(h)** for the purposes of paragraph (f)﻿(iii), the factors are—
 
   - **(i)** whether or not the share is redeemable:
 
@@ -2431,7 +2431,7 @@ where—
 
 **forest land unit** means a pre-1990 forest land unit or a post-1989 forest land unit
 
-**forester** is defined in section EH 3(1)(c) (Persons to whom main income equalisation scheme applies)
+**forester** is defined in section EH 3(1)﻿(c) (Persons to whom main income equalisation scheme applies)
 
 **forestry business** includes the forestry activities carried on by a person who, as landowner, is subject to obligations under a forest sink covenant referred to in section 67X of the Forests Act 1949 in relation to the land specified in the covenant
 
@@ -2469,7 +2469,7 @@ where—
 
 - **(b)** section 93, Part 7, and section 139B of the Tax Administration Act 1994
 
-> fringe benefit tax rules: paragraph (a)(ii) of this definition was amended, as from 1 April 2006, by section 191(22) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression GC 17B for the expression GC 17 with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
+> fringe benefit tax rules: paragraph (a)﻿(ii) of this definition was amended, as from 1 April 2006, by section 191(22) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression GC 17B for the expression GC 17 with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
 
 **full employment** means—
 
@@ -2515,9 +2515,9 @@ where—
 
   - **(viii)** weekly compensation as defined in section 6 of the Injury Prevention, Rehabilitation, and Compensation Act 2001:
 
-- **(e)** for the purposes of paragraph (c), the consequence is that the person is unable to be engaged in any week in the employment or employments in which, but for the incapacity, they would, the Commissioner is satisfied, have been engaged in in the week for the number of hours specified in paragraph (a)(i) or (ii) or (iii) or to the extent of the engagement specified in paragraph (a)(iv):
+- **(e)** for the purposes of paragraph (c), the consequence is that the person is unable to be engaged in any week in the employment or employments in which, but for the incapacity, they would, the Commissioner is satisfied, have been engaged in in the week for the number of hours specified in paragraph (a)﻿(i) or (ii) or (iii) or to the extent of the engagement specified in paragraph (a)﻿(iv):
 
-- **(f)** for the purposes of paragraph (c), the person is treated as having been engaged in the week in the employment or employments for the number of hours specified in paragraph (a)(i) or (ii) or (iii) or to the extent of the engagement specified in paragraph (a)(iv):
+- **(f)** for the purposes of paragraph (c), the person is treated as having been engaged in the week in the employment or employments for the number of hours specified in paragraph (a)﻿(i) or (ii) or (iii) or to the extent of the engagement specified in paragraph (a)﻿(iv):
 
 - **(g)** if a person described in paragraph (a) as being engaged in employment is unable to be engaged in employment in the week because they are on a period of parental leave under the Parental Leave and Employment Protection Act 1987 for which a parental leave payment under Part 7A of the Act is payable, they are treated as having been engaged in the week in the employment for the number of hours in which, the Commissioner is satisfied, they would have been engaged but for the period of parental leave:
 
@@ -2881,7 +2881,7 @@ where—
 
   - **(ix)** subpart MZ (Terminating provisions):
 
-  - **(x)** section OB 6(1)(d) (Meaning of income tax); and
+  - **(x)** section OB 6(1)﻿(d) (Meaning of income tax); and
 
 - **(b)** sections 29, 64, 67, 69, 70, 97, 101, 139B, 140B, 140D(1) and (2), and 180 of the Tax Administration Act 1994
 
@@ -2895,7 +2895,7 @@ where—
 
 - **(a)** means salary or wages or an extra pay:
 
-- **(b)** in sections DA 2 (General limitations) and DE 1 (What this subpart does), means salary or wages or an extra pay, except for payments referred to in the definition of *salary or wages* in any of paragraph (b)(xii) to (xvi) to the extent to which those payments are made to 1 of the following:
+- **(b)** in sections DA 2 (General limitations) and DE 1 (What this subpart does), means salary or wages or an extra pay, except for payments referred to in the definition of *salary or wages* in any of paragraph (b)﻿(xii) to (xvi) to the extent to which those payments are made to 1 of the following:
 
   - **(i)** under the Accident Compensation Act 1982, a self-employed person, as defined in section 2 of the Act; or
 
@@ -3037,13 +3037,13 @@ where—
 
   - **(i)** includes expenditure incurred under the financial arrangements rules or the old financial arrangements rules; and
 
-  - **(ii)** does not include interest to which section DB 1(1)(c) (Taxes, other than GST, and penalties) applies:
+  - **(ii)** does not include interest to which section DB 1(1)﻿(c) (Taxes, other than GST, and penalties) applies:
 
 - **(e)** in the definition of exempt interest, includes a redemption payment:
 
 - **(f)** for land, has the same meaning as estate
 
-> interest: paragraph (d)(ii) of this definition was amended, as from 1 April 2005, by section 87(16) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting (Taxes, other than GST, and penalties) for (Taxes, other than GST, and penalties) with application as from the 2005–06 income year.
+> interest: paragraph (d)﻿(ii) of this definition was amended, as from 1 April 2005, by section 87(16) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting (Taxes, other than GST, and penalties) for (Taxes, other than GST, and penalties) with application as from the 2005–06 income year.
 
 **interest instalment date** means an instalment date
 
@@ -3106,7 +3106,7 @@ where—
 
   - **(xx)** section MF 15 (Extension of branch equivalent tax account provisions to certain FIF income):
 
-  - **(xxi)** section OB 6(1)(c) (Meaning of income tax):
+  - **(xxi)** section OB 6(1)﻿(c) (Meaning of income tax):
 
   - **(xxii)** section OD 8(3) (Further definitions of associated persons):
 
@@ -3190,7 +3190,7 @@ where—
 
   - **(iii)** includes an option to acquire land:
 
-- **(d)** in sections EB 2(3)(a) (Meaning of trading stock), FE 6(3A) and (3B) (Acquisition of property by amalgamated company on qualifying amalgamation), FF 6 (Land), and GD 2 (Distribution of trading stock to shareholders of company),—
+- **(d)** in sections EB 2(3)﻿(a) (Meaning of trading stock), FE 6(3A) and (3B) (Acquisition of property by amalgamated company on qualifying amalgamation), FF 6 (Land), and GD 2 (Distribution of trading stock to shareholders of company),—
 
   - **(i)** includes an estate or interest in land, whether legal or equitable, corporeal or incorporeal, or freehold or chattel; and
 
@@ -3312,7 +3312,7 @@ where—
 
 - **(d)** is defined in section GD 10(4) (Leases for inadequate rent) for the purposes of that section
 
-> lessee: paragraph (b)(i) of this definition was amended, as from 1 October 2005, by section 261(14) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words , hires, or bails.
+> lessee: paragraph (b)﻿(i) of this definition was amended, as from 1 October 2005, by section 261(14) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words , hires, or bails.
 
 **lessee's acquisition cost** —
 
@@ -3328,7 +3328,7 @@ where—
 
 where—
 
-- **(a)** is the amount that, on the termination or expiry of the hire purchase agreement, is the net balance due on the agreement, but the costs and expenses referred to in section 31(2)(c) and (d) of the Credit (Repossession) Act 1997 are excluded
+- **(a)** is the amount that, on the termination or expiry of the hire purchase agreement, is the net balance due on the agreement, but the costs and expenses referred to in section 31(2)﻿(c) and (d) of the Credit (Repossession) Act 1997 are excluded
 
 - **(b)** is an amount that is—
 
@@ -3378,7 +3378,7 @@ where—
 
 where—
 
-- **(a)** is the amount that, on the termination or expiry of the hire purchase agreement, is the net balance due on the agreement, but the costs and expenses referred to in section 31(2)(c) and (d) of the Credit (Repossession) Act 1997 are excluded
+- **(a)** is the amount that, on the termination or expiry of the hire purchase agreement, is the net balance due on the agreement, but the costs and expenses referred to in section 31(2)﻿(c) and (d) of the Credit (Repossession) Act 1997 are excluded
 
 - **(b)** b is an amount that is—
 
@@ -3476,7 +3476,7 @@ where—
 
 - **(b)** includes, in references in this Act to anything occurring on liquidation, anything occurring—
 
-  - **(i)** during the period that starts with a step that is legally necessary to achieve liquidation, including the appointment of a liquidator or a request of the kind referred to in section 318(1)(d) of the Companies Act 1993; and
+  - **(i)** during the period that starts with a step that is legally necessary to achieve liquidation, including the appointment of a liquidator or a request of the kind referred to in section 318(1)﻿(d) of the Companies Act 1993; and
 
   - **(ii)** for the purpose of enabling liquidation
 
@@ -3570,11 +3570,11 @@ where—
 
   - **(viii)** other than for the purposes of section CW 32(4), Auckland Regional Holdings as established by section 18 of the Local Government (Auckland) Amendment Act 2004
 
-> local authority: paragraph (b)(vii) of this definition was substituted by section 47 Local Government (Auckland) Amendment Act 2004 (2004 No 57), with application as from 1 April 2005.
+> local authority: paragraph (b)﻿(vii) of this definition was substituted by section 47 Local Government (Auckland) Amendment Act 2004 (2004 No 57), with application as from 1 April 2005.
 
-> local authority: paragraph (b)(viii) of this definition was inserted by section 47 Local Government (Auckland) Amendment Act 2004 (2004 No 57), with application as from 1 April 2005.
+> local authority: paragraph (b)﻿(viii) of this definition was inserted by section 47 Local Government (Auckland) Amendment Act 2004 (2004 No 57), with application as from 1 April 2005.
 
-> local authority: paragraph (b)(viii) of this definition was amended, as from 1 April 2005, by section 261(17) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting section CW 32(4) (Local authorities) for section CW 32(4)(c).
+> local authority: paragraph (b)﻿(viii) of this definition was amended, as from 1 April 2005, by section 261(17) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting section CW 32(4) (Local authorities) for section CW 32(4)﻿(c).
 
 **logbook term** is defined in section DE 8 (Logbook term)
 
@@ -3602,7 +3602,7 @@ where—
 
 **main income equalisation account** is defined in section EH 37 (Other definitions)
 
-**main income equalisation scheme** means the scheme referred to in section EH 1(2)(a) (Income equalisation schemes)
+**main income equalisation scheme** means the scheme referred to in section EH 1(2)﻿(a) (Income equalisation schemes)
 
 **main maximum deposit** is defined in section EH 35 (Meaning of main maximum deposit)
 
@@ -3726,7 +3726,7 @@ where—
 
   - **(ii)** the shareholder company is associated with the company; and
 
-  - **(iii)** under section OD 4(3)(d) (Market value interests), any fraction of any market value interest held (or treated under section OD 4(3)(d) as held) by the shareholder company in the company is treated as held by any other person
+  - **(iii)** under section OD 4(3)﻿(d) (Market value interests), any fraction of any market value interest held (or treated under section OD 4(3)﻿(d) as held) by the shareholder company in the company is treated as held by any other person
 
 **market value interest**,—
 
@@ -4088,7 +4088,7 @@ where—
 
   - **(ii)** a living alone payment paid or payable to a New Zealand superannuitant under section 18A of the Social Welfare (Transitional Provisions) Act 1990; and
 
-  - **(iii)** an amount paid under section 70(3)(b) of the Social Security Act 1964; and
+  - **(iii)** an amount paid under section 70(3)﻿(b) of the Social Security Act 1964; and
 
   - **(iv)** national superannuation paid or payable, before 1 April 1994, under Part 1 of the Social Welfare (Transitional Provisions) Act 1990; and
 
@@ -4100,9 +4100,9 @@ where—
 
   - **(iii)** a supplement or benefit paid or payable under any of sections 61DB, 61DC, 61DD, 61DE, 61EA, 61G, and 69C of the Social Security Act 1964
 
-> New Zealand superannuation: paragraphs (a)(i) and (b)(i) of this definition were amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001.
+> New Zealand superannuation: paragraphs (a)﻿(i) and (b)﻿(i) of this definition were amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001.
 
-> New Zealand superannuation: paragraph (c)(ii) was repealed, as from 15 April 2005, by section 16(3) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+> New Zealand superannuation: paragraph (c)﻿(ii) was repealed, as from 15 April 2005, by section 16(3) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 
 **New Zealand superannuitant**, for a tax year,—
 
@@ -4114,7 +4114,7 @@ where—
 
   - **(ii)** schedule 1, clause 2 of the Social Welfare (Transitional Provisions) Act 1990
 
-> New Zealand superannuitant: paragraph (b)(i) of this definition was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001.
+> New Zealand superannuitant: paragraph (b)﻿(i) of this definition was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001.
 
 **New Zealand tax** means income tax imposed by this Act or any earlier Act
 
@@ -4192,7 +4192,7 @@ where—
 
 - **(a)** a credit allowed to a person under Part L (Credits) for tax paid in a country or territory outside New Zealand:
 
-- **(ab)** a credit allowed under section HL 27(7)(a) (Credits received by portfolio investment entity or portfolio investor proxy) to an investor who is allocated a credit under subpart LC (Foreign tax) received by a portfolio investment entity or portfolio investor proxy:
+- **(ab)** a credit allowed under section HL 27(7)﻿(a) (Credits received by portfolio investment entity or portfolio investor proxy) to an investor who is allocated a credit under subpart LC (Foreign tax) received by a portfolio investment entity or portfolio investor proxy:
 
 - **(b)** an amount in a person's branch equivalent tax account or policyholder credit account that the person elects, under Part M (Tax payments), to credit in payment of income tax
 
@@ -4332,7 +4332,7 @@ where—
 
 - **(c)** the acquisition is not a treasury stock acquisition to which section CD 17 (Treasury stock acquisitions) applies (but this paragraph does not limit the application of section CD 17(2) to (6))
 
-**operating lease** means, except in section EW 15B(4)(b)(iib) (IFRS taxpayer method), a lease that—
+**operating lease** means, except in section EW 15B(4)﻿(b)﻿(iib) (IFRS taxpayer method), a lease that—
 
 - **(a)** is not a finance lease; and
 
@@ -4534,9 +4534,9 @@ where—
 
   - **(iii)** has entered agreements that have been approved by the Commissioner under section NBA 3 (Approval by Commissioner of employer arrangements with PAYE intermediary) with not less than 10 employers:
 
-> PAYE intermediary: paragraph (a)(ii) of this definition was amended, as from 1 April 2005, by section 261(22) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting PAYE intermediary); and for PAYE intermediary); or.
+> PAYE intermediary: paragraph (a)﻿(ii) of this definition was amended, as from 1 April 2005, by section 261(22) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting PAYE intermediary); and for PAYE intermediary); or.
 
-> PAYE intermediary: paragraph (a)(iii) of this definition was inserted, as from 1 April 2005, by section 261(22) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+> PAYE intermediary: paragraph (a)﻿(iii) of this definition was inserted, as from 1 April 2005, by section 261(22) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 **PAYE period**,—
 
@@ -4562,7 +4562,7 @@ where—
 
 - **(b)** sections 24, 48, and 133, Part 9, and sections 167 to 169 of the Tax Administration Act 1994
 
-> PAYE rules: paragraph (a)(ivb) of this definition was inserted, as from 3 April 2006, by section 191(41) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+> PAYE rules: paragraph (a)﻿(ivb) of this definition was inserted, as from 3 April 2006, by section 191(41) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 **payer**, in the RWT rules, means a person who makes a payment of resident withholding income
 
@@ -4620,9 +4620,9 @@ where—
 
 - **(c)** in providing to the person a key aspect of social rehabilitation referred to in—
 
-  - **(i)** section 81(1)(b), (c), (e), or (g) (relating to attendant care, child care, home help, and training for independence) of that Act:
+  - **(i)** section 81(1)﻿(b), (c), (e), or (g) (relating to attendant care, child care, home help, and training for independence) of that Act:
 
-  - **(ii)** section 81(1)(h) (relating to transport for independence) of that Act to the extent given by paragraph (a)(i) of the definition of *transport for independence* in schedule 1, clause 12 of that Act
+  - **(ii)** section 81(1)﻿(h) (relating to transport for independence) of that Act to the extent given by paragraph (a)﻿(i) of the definition of *transport for independence* in schedule 1, clause 12 of that Act
 
 **petroleum** is defined in section 2 of the Crown Minerals Act 1991
 
@@ -4968,7 +4968,7 @@ where—
 
   - **(i)** none of paragraphs (b) and (c) applies to the person:
 
-  - **(ii)** the person is a resident who derives income as a trustee of a trust other than a trust referred to in paragraph (c)(i) and who chooses to be subject to this paragraph for the tax year; or
+  - **(ii)** the person is a resident who derives income as a trustee of a trust other than a trust referred to in paragraph (c)﻿(i) and who chooses to be subject to this paragraph for the tax year; or
 
 - **(b)** 19.5%, unless paragraph (c) applies to the person, if the person is a resident who had, in either of the 2 income years immediately before the tax year,—
 
@@ -4980,11 +4980,11 @@ where—
 
   - **(i)** is an organisation or trust with income that is exempt income under section CW 34 (Charities: non-business income) or CW 35 (Charities: business income):
 
-  - **(ii)** is a portfolio investment entity other than a person to whom paragraph (a)(ii) applies:
+  - **(ii)** is a portfolio investment entity other than a person to whom paragraph (a)﻿(ii) applies:
 
   - **(iii)** is a company:
 
-  - **(iv)** is a superannuation fund other than a person to whom paragraph (a)(ii) applies:
+  - **(iv)** is a superannuation fund other than a person to whom paragraph (a)﻿(ii) applies:
 
   - **(v)** derives income as a trustee and does not choose to be subject to paragraph (a) for the tax year:
 
@@ -5264,17 +5264,21 @@ where—
 
 **qualifying superannuation scheme** is defined in section GD 8(4) (Superannuation schemes) for the purposes of that section
 
-**qualifying trust**—
+**qualifying trust**, for a distribution and a time, means a trust—
 
-- **(a)** for a trust that is not a superannuation fund, and for a distribution that is made by the trustee of the trust, and for a time, means a trust if, in the tax years in the period starting with the tax year in which a settlement was first made to, for the benefit of, or on the terms of, the trust and ending with the tax year in which the distribution is made, all the trustee's obligations for the trustee's income tax liability for the tax years have been satisfied at the time and—
+- **(a)** that is not a superannuation fund and, for the period starting with the tax year in which a settlement was first made to, for the benefit of, or on the terms of, the trust and ending with the tax year in which the distribution is made,—
 
-  - **(i)** no amount of trustee income was only non-resident withholding income; or
+  - **(i)** the tax obligations at the time, relating to the trustee’s income tax liability for each tax year, have been satisfied at the time; and
 
-  - **(ii)** neither section BD 1(4) (Income, exempt income, excluded income, non-residents' foreign-sourced income, and assessable income) nor HH 4(3B) (Trustee income) has applied to the trustee of the trust to exclude from income an amount derived from outside New Zealand; and
+  - **(ii)** no trustee income derived before or at the time includes an amount of non-resident withholding income, or non-residents’ foreign-sourced income, or exempt income under section HH 4(3B) (Trustee income):
 
-- **(b)** includes a superannuation fund
+- **(b)** that is not a superannuation fund and, for the period starting with the tax year in which a settlement was first made to, for the benefit of, or on the terms of, the trust and ending with the tax year in which the distribution is made, at the time—
 
-> qualifying trust: paragraph (a)(ii) of this definition was amended, as from 1 April 2005, by section 191(49) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression section BD 1(4) for the expression section BD 1(2) with application as from the income year corresponding to the 2005–06 tax year.
+  - **(i)** for each tax year, the trust has met the requirements of paragraph (a) or a person has made an election under section HH 4(7B); and
+
+  - **(ii)** the tax obligations at the time, relating to the trustee’s income tax liability for each tax year, have been satisfied:
+
+- **(c)** that is a superannuation fund
 
 **qualifying unit trust** means—
 
@@ -5438,17 +5442,17 @@ where—
 
 > relative: paragraph (a) of this definition was amended, as from 1 April 2006, by section 191(51) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting CX 17 (Benefits provided instead of allowances), after sections with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
 
-> relative: paragraph (a)(i) of this definition was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting other: for other; or.
+> relative: paragraph (a)﻿(i) of this definition was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting other: for other; or.
 
-> relative: paragraph (a)(ii) of this definition was substituted, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11).
+> relative: paragraph (a)﻿(ii) of this definition was substituted, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11).
 
-> relative: paragraph (a)(ii) of this definition was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting marriage, civil union or de facto relationship for marriage or civil union.
+> relative: paragraph (a)﻿(ii) of this definition was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting marriage, civil union or de facto relationship for marriage or civil union.
 
-> relative: paragraph (c)(i) of this definition was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting other: for other; or.
+> relative: paragraph (c)﻿(i) of this definition was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting other: for other; or.
 
-> relative: paragraph (c)(ii) of this definition was substituted, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11).
+> relative: paragraph (c)﻿(ii) of this definition was substituted, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11).
 
-> relative: paragraph (c)(ii) of this definition was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting marriage, civil union or de facto relationship for marriage or civil union.
+> relative: paragraph (c)﻿(ii) of this definition was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting marriage, civil union or de facto relationship for marriage or civil union.
 
 **relevant associate** is defined in section LF 5(5) (Dividends from grey list companies) for the purposes of that section
 
@@ -5494,7 +5498,7 @@ where—
 
 > remittance certificate: paragraph (g) of this definition was amended, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40) by inserting the words (other than that shown in paragraph (fc)) after the words tax deducted. *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
 
-**removal or restoration operations**, for a petroleum miner, means removing petroleum mining assets of the kind described in section CT 7(1)(b) or (c) (Meaning of petroleum mining asset), or restoring the site of petroleum mining operations, because of the relinquishment of the petroleum permit relating to the assets or the operations
+**removal or restoration operations**, for a petroleum miner, means removing petroleum mining assets of the kind described in section CT 7(1)﻿(b) or (c) (Meaning of petroleum mining asset), or restoring the site of petroleum mining operations, because of the relinquishment of the petroleum permit relating to the assets or the operations
 
 **remuneration** is defined in section ND 7(4) (Definition of cash remuneration) for the purposes of that section
 
@@ -5626,7 +5630,7 @@ where—
 
 - **(c)** the amount of any credit set off against the income tax under section LC 1 (Credits in respect of tax paid in country or territory outside New Zealand):
 
-- **(d)** the amount of any credit allowed against the income tax under section LC 4(4)(a) or (b) (Foreign tax credits:
+- **(d)** the amount of any credit allowed against the income tax under section LC 4(4)﻿(a) or (b) (Foreign tax credits:
   CFCs):
 
 - **(e)** the amount of any credit allowed against the income tax under section LC 5(1) (Group of companies CFC tax credits):
@@ -5639,7 +5643,7 @@ where—
 
 - **(i)** the amount of a Maori authority credit credited against the income tax under section LD 3A (Maori authority credit to be credited against income tax assessed):
 
-- **(j)** the amount of any credit against the income tax arising under subpart LE (Non-resident investors), other than because of section LE 2(4)(b) (Credits in respect of dividends to non-resident investors):
+- **(j)** the amount of any credit against the income tax arising under subpart LE (Non-resident investors), other than because of section LE 2(4)﻿(b) (Credits in respect of dividends to non-resident investors):
 
 - **(jb)** the amount of any tax credit under section LD 12 (Credit for retirement scheme contribution withholding tax if retirement scheme contribution not excluded income) credited against the income tax:
 
@@ -5781,7 +5785,7 @@ where—
 
   - **(v)** subpart NEB (Retirement scheme contribution withholding tax):
 
-  - **(vi)** section NF 1(2)(b)(xi) and (c) (Application of RWT rules):
+  - **(vi)** section NF 1(2)﻿(b)﻿(xi) and (c) (Application of RWT rules):
 
   - **(vii)** section NG 16B (Person withholding amount as retirement scheme contribution withholding tax when liable for non-resident withholding tax):
 
@@ -5839,7 +5843,7 @@ where—
 
   - **(xiv)** under the Accident Insurance Act 1998, payments made under it by an insurer, as defined in the Act, of weekly compensation, as defined in the Act; and
 
-  - **(xv)** under the Accident Insurance Act 1998, any other payments of compensation for loss of earnings or loss of potential earning capacity in so far as they relate to a work-related personal injury, as defined in the Act, made by an insurer under a policy of personal accident or sickness insurance to which section 188(1)(a) (as it read immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000) applies; and
+  - **(xv)** under the Accident Insurance Act 1998, any other payments of compensation for loss of earnings or loss of potential earning capacity in so far as they relate to a work-related personal injury, as defined in the Act, made by an insurer under a policy of personal accident or sickness insurance to which section 188(1)﻿(a) (as it read immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000) applies; and
 
   - **(xvi)** under the Injury Prevention, Rehabilitation, and Compensation Act 2001, payments made under it by the Corporation, as defined in the Act, of weekly compensation, as defined in the Act; and
 
@@ -6001,11 +6005,11 @@ where—
 
 - **(c)** in sections HH 3C (Source of beneficiary income) and HH 3D (Treatment of various settlements), is defined in paragraph (a), with the following qualifications:
 
-  - **(i)** property in paragraph (a)(ii), when it refers to the provision of financial assistance by way of a loan for less than market value, means loans existing on or after 1 April 2002 for which the interest rate on the amount borrowed is at any time during a tax year less than the interest rate set out in the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations on 31 March of the previous tax year; and
+  - **(i)** property in paragraph (a)﻿(ii), when it refers to the provision of financial assistance by way of a loan for less than market value, means loans existing on or after 1 April 2002 for which the interest rate on the amount borrowed is at any time during a tax year less than the interest rate set out in the Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations on 31 March of the previous tax year; and
 
-  - **(ii)** property in paragraph (a)(ii) does not include the reference to the provision of financial assistance by way of a guarantee that was not called on or the provision of security that was not called on; and
+  - **(ii)** property in paragraph (a)﻿(ii) does not include the reference to the provision of financial assistance by way of a guarantee that was not called on or the provision of security that was not called on; and
 
-  - **(iii)** service in paragraph (a)(iii) does not include services that are incidental to the operation of the trust, such as bookkeeping or accounting services or those provided in being a trustee
+  - **(iii)** service in paragraph (a)﻿(iii) does not include services that are incidental to the operation of the trust, such as bookkeeping or accounting services or those provided in being a trustee
 
 **share**—
 
@@ -6037,7 +6041,7 @@ where—
 
 - **(b)** the terms and conditions of the arrangement, including the share-lending collateral, are ordinary commercial terms and conditions consistent with those that would apply between parties negotiating at arm's length; and
 
-- **(c)** the amount of resident withholding tax given by section NF 2(1)(g) (Liability to pay resident withholding tax) for a replacement payment, if any, is paid; and
+- **(c)** the amount of resident withholding tax given by section NF 2(1)﻿(g) (Liability to pay resident withholding tax) for a replacement payment, if any, is paid; and
 
 - **(d)** the share user disposes of the original share or an identical share to the share supplier during the agreed term of the arrangement or within a further period allowed by the Commissioner; and
 
@@ -6095,11 +6099,11 @@ where—
 
 - **(d)** in subparts HG (Qualifying companies) and MF (Branch equivalent tax accounts) and sections ME 15 to ME 24 (which relate to policyholder credit accounts), in the dividend withholding payment rules and the imputation rules, and in the definition of *shareholder dividend statement*, includes a sharemilker (as defined in section 2 of the Sharemilking Agreements Act 1937), in so far as the sharemilker derives payment for produce transactions directly from a co-operative dairy or milk company
 
-**shareholder agreement**, for a company,––
+**shareholder agreement**, for a company,—
 
 - **(a)** includes an arrangement to which the shareholders of the company are parties, in their capacity of shareholders; but
 
-- **(b)** does not include an arrangement that is––
+- **(b)** does not include an arrangement that is—
 
   - **(i)** the company's constitution:
 
@@ -6341,7 +6345,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
   - **(iii)** a company all the income of which is exempt income otherwise than under section CW 9 (Dividend derived by company from overseas) or CW 10 (Dividend within New Zealand whollyowned group); or
 
-  - **(iv)** a company that, in New Zealand, is engaged solely in the business of life insurance referred to in section EY 8(2)(c) (Meaning of life insurance) and is not a company that maintains a dividend withholding payment account because of an election made under section MG 2 (Company may elect to maintain dividend withholding payment account); or
+  - **(iv)** a company that, in New Zealand, is engaged solely in the business of life insurance referred to in section EY 8(2)﻿(c) (Meaning of life insurance) and is not a company that maintains a dividend withholding payment account because of an election made under section MG 2 (Company may elect to maintain dividend withholding payment account); or
 
 - **(b)** dividends in relation to the amount of which a deduction has been allowed under section FZ 1(4) (Deduction for dividends paid on certain preference shares)
 
@@ -6413,7 +6417,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 - **(d)** a basic grant or an independent circumstances grant, made under regulations made under section 193 of the Education Act 1964, section 303 of the Education Act 1989, or an enactment substituted for those sections; or
 
-- **(e)** compensation described in any of paragraph (b)(xii) to (xvi) of the definition of *salary or wages*, if the compensation relates to a day forming part of a continuous period of eligibility for such compensation and the day falls after the earlier of—
+- **(e)** compensation described in any of paragraph (b)﻿(xii) to (xvi) of the definition of *salary or wages*, if the compensation relates to a day forming part of a continuous period of eligibility for such compensation and the day falls after the earlier of—
 
   - **(i)** the day having the same date as the first day of the continuous period of eligibility for compensation and occurring in the third calendar month after that first day; and
 
@@ -6545,9 +6549,9 @@ short-term agreement for the sale and purchase of property or services means an 
 
 - **(d)** the amount (if any) the employee pays is less than the highest amount the employer or group company charges the public, in the quarter or income year in which the provision to the employee occurs, for transport that is equivalent in terms of class, extent, and occasion to the transport or entitlement the employer or group company provides to the employee
 
-> subsidised transport: this definition was amended, as from 3 April 2006, by section 191(64)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting to an employee by the employer, or by a company (**group company**) in the same group of companies as the employer, for by an employer to an employee.
+> subsidised transport: this definition was amended, as from 3 April 2006, by section 191(64)﻿(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting to an employee by the employer, or by a company (**group company**) in the same group of companies as the employer, for by an employer to an employee.
 
-> subsidised transport: paragraphs (a), (b), and (d) of this definition were amended, as from 3 April 2006, by section 191(64)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting employer or group company for employer wherever it appears.
+> subsidised transport: paragraphs (a), (b), and (d) of this definition were amended, as from 3 April 2006, by section 191(64)﻿(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting employer or group company for employer wherever it appears.
 
 **substantial business assets** is defined in section GC 14C(6) (Definitions for use in section GC 14B) for the purposes of section GC 14B (Attribution rule for personal services)
 
@@ -6615,7 +6619,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 **tax**—
 
-- **(a)** means income tax, except in sections BB 3(2)(b) and (c) (Overriding effect of certain matters) and BH 1(4)(b) and (c) (Double tax agreements):
+- **(a)** means income tax, except in sections BB 3(2)﻿(b) and (c) (Overriding effect of certain matters) and BH 1(4)﻿(b) and (c) (Double tax agreements):
 
 - **(b)** is defined in section MZ 5(4) (Application of excess tax to nil period) for the purposes of that section:
 
@@ -6701,7 +6705,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 **taxable activity**,—
 
-- **(a)** in the provisional tax rules, the RWT rules, and the NRWT rules, is defined in section 6 of the Goods and Services Tax Act 1985, except that section 6(3)(d) does not apply:
+- **(a)** in the provisional tax rules, the RWT rules, and the NRWT rules, is defined in section 6 of the Goods and Services Tax Act 1985, except that section 6(3)﻿(d) does not apply:
 
 - **(b)** is defined in section DB 3(3) (Determining tax liabilities) for the purposes of that section
 
@@ -6775,7 +6779,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 - **(b)** if the term is indefinite, means the period of time during which the lessee is unable, under the lease, to cancel, terminate, or withdraw from the lease without incurring a penalty:
 
-- **(c)** if 2 or more consecutive leases are treated under paragraph (d)(iv) of the definition of *lease* as 1 lease of a personal property lease asset, the term of the lease runs from the start of the first term of the lease to the end of the last of the leases:
+- **(c)** if 2 or more consecutive leases are treated under paragraph (d)﻿(iv) of the definition of *lease* as 1 lease of a personal property lease asset, the term of the lease runs from the start of the first term of the lease to the end of the last of the leases:
 
 - **(d)** is defined in section EZ 6(5) (Premium paid on land leased before 1 April 1993) for the purposes of that section
 
@@ -6795,7 +6799,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 **thinning operations income equalisation account** is defined in section EH 81 (Other definitions)
 
-**thinning operations income equalisation scheme** means the scheme referred to in section EH 1(2)(c) (Income equalisation schemes)
+**thinning operations income equalisation scheme** means the scheme referred to in section EH 1(2)﻿(c) (Income equalisation schemes)
 
 **thinning operations maximum deposit** is defined in section EH 80 (Meaning of thinning operations maximum deposit)
 
@@ -6821,7 +6825,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
   - **(vii)** the definition of **right to take timber**:
 
-  - **(viii)** the definition of **trading stock**, paragraph (b)(iv)
+  - **(viii)** the definition of **trading stock**, paragraph (b)﻿(iv)
 
 **time bar** means the provisions of sections 108 and 108B of the Tax Administration Act 1994
 
@@ -6927,7 +6931,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 - **(d)** is defined in section FB 4(5) (Income derived from disposal of trading stock together with other assets of business) for the purposes of that section
 
-> trading stock: paragraph (a)(ia) of this definition was inserted, as from 1 October 2006, by section 191(68) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+> trading stock: paragraph (a)﻿(ia) of this definition was inserted, as from 1 October 2006, by section 191(68) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 **trans-Tasman imputation group** means an imputation group that has—
 
@@ -7133,7 +7137,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 - **(a)** Part 6 of the War Pensions Act 1954; or
 
-- **(b)** section 70(3)(b) of the Social Security Act 1964; or
+- **(b)** section 70(3)﻿(b) of the Social Security Act 1964; or
 
 - **(c)** Part 1 of the Social Welfare (Transitional Provisions) Act 1990
 
@@ -7262,29 +7266,29 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *child* paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - child: paragraph (b) of this definition was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by omitting between a man and a woman.
 - child: paragraph (b) of this definition was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting a person who is not in a marriage, civil union, or de facto relationship between a man and a woman, and who for an unmarried person who.
-- Section OB 1 *child* paragraph (b)(iii): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *child* paragraph (b)﻿(iii): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - civil union partner: this definition was inserted, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11).
 - Section OB 1 *civil union partner*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - complying fund rules: this definition was inserted, as from 18 December 2006, by section 155(6) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section OB 1 *complying fund rules* paragraph (a): amended, on 1 April 2008, by section 12(2)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 *complying fund rules* paragraph (a): amended, on 1 April 2008, by section 12(2)﻿(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - complying fund rules: paragraph (a) of this definition was amended, as from 1 July 2007, by section 49(3) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting 7, 9, and 17 for 7, and 9.
-- Section OB 1 *complying fund rules* paragraph (b): amended (with effect from 1 July 2007), on 19 December 2007, by section 12(2)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 *complying fund rules* paragraph (b): amended (with effect from 1 July 2007), on 19 December 2007, by section 12(2)﻿(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - complying fund rules: paragraph (cb) of this definition was inserted, as from 21 May 2007, by section 49(4) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19). *See* section 49(19) of that Act as to the application of this amendment for a superannuation fund and an employee's superannuation accumulation, on and after 1 July 2007, unless the fund is approved by the Government Actuary as a complying superannuation fund before 17 May 2007. Section 49(20) of that Act states, If subsection (4) does not apply, because of subsection (19), the law that would apply if subsection (4) did not exist applies instead.
-- Section OB 1 *complying fund rules* paragraph (cc): inserted, on 1 April 2008, by section 12(2)(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 *complying fund rules* paragraph (cc): inserted, on 1 April 2008, by section 12(2)﻿(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - complying fund rules: paragraph (eb) of this definition was inserted, as from 1 July 2007, by section 49(5) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *complying fund rules* paragraph (i): substituted, on 1 April 2008, by section 12(2)(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section OB 1 *complying fund rules* paragraph (j): substituted, on 1 April 2008, by section 12(2)(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section OB 1 *complying fund rules* paragraph (k): repealed, on 1 April 2008, by section 12(2)(e) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section OB 1 *complying fund rules* paragraph (l): amended, on 1 April 2008, by section 12(2)(f) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 *complying fund rules* paragraph (i): substituted, on 1 April 2008, by section 12(2)﻿(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 *complying fund rules* paragraph (j): substituted, on 1 April 2008, by section 12(2)﻿(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 *complying fund rules* paragraph (k): repealed, on 1 April 2008, by section 12(2)﻿(e) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 *complying fund rules* paragraph (l): amended, on 1 April 2008, by section 12(2)﻿(f) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 *compulsory employer contribution*: inserted, on 1 April 2008, by section 12(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 *consideration* paragraph (aa): inserted (with effect on 25 February 2008), on 6 October 2009, by section 844(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 1 *consolidation rules* paragraph (a)(vii): amended, on 1 October 2007, by section 191(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *consolidation rules* paragraph (a)﻿(vii): amended, on 1 October 2007, by section 191(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 *convert*: inserted, on 26 September 2008, by section 66(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *cost of timber*: substituted (with effect on 1 April 2005), on 7 December 2009, by section 162(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - cost of timber: this definition was inserted, as from 1 April 2005, by section 261(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section OB 1 *creditable membership*: inserted (with effect from 1 July 2007), on 19 December 2007, by section 12(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 *creditable membership* paragraph (b): substituted (with effect on 1 July 2007), on 7 December 2009, by section 162(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section OB 1 *creditable membership* paragraph (b)(i): substituted (with effect on 1 July 2007), on 6 October 2009, by section 844(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *creditable membership* paragraph (b)﻿(i): substituted (with effect on 1 July 2007), on 6 October 2009, by section 844(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *creditable membership* paragraph (c): added (with effect on 1 July 2007), on 7 December 2009, by section 162(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *debt security*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 844(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *dependent child* paragraph (da): inserted, on 24 August 2010 (applying for the 2005–06 and later income years and only for the purpose of validating payments of credits of tax made under subpart KD of the Income Tax Act 2004 made in relation to any of those income years), by section 6(1) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
@@ -7302,8 +7306,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *employee* paragraph (b): amended (with effect on 1 April 2005), on 6 October 2009, by section 844(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - employee's superannuation accumulation: this definition was inserted, as from 18 December 2006, by section 155(12) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *employee's superannuation accumulation* paragraph (a): substituted, on 1 April 2008, by section 12(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- employee's superannuation accumulation: paragraph (a) of this definition was amended, as from 1 July 2007, by section 49(6)(a) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by omitting completely.
-- employee's superannuation accumulation: paragraph (ab) of this definition was inserted, as from 1 July 2007, by section 49(6)(b) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- employee's superannuation accumulation: paragraph (a) of this definition was amended, as from 1 July 2007, by section 49(6)﻿(a) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by omitting completely.
+- employee's superannuation accumulation: paragraph (ab) of this definition was inserted, as from 1 July 2007, by section 49(6)﻿(b) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *employer contribution*: inserted, on 1 April 2008, by section 12(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 *employment* paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *employment* paragraph (e): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(11) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -7327,10 +7331,10 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *financial statements*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(19) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - financial statements: this definition was amended, as from 1 April 2007, by section 155(18) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting , section EG 3 (Allocation of income and deductions by portfolio tax rate entity), before and section ME 5 with application for income years beginning as from 1 October 2007.
 - Section OB 1 *first instalment date*: repealed, on 1 October 2007, by section 191(16) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- fixed rate share: paragraph (a) of this definition was amended, as from 1 April 2005, by section 155(19)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting and any imputation credits or dividend withholding payment credits attached to any dividend after issue of the share with application as from the 2005–06 income year.
+- fixed rate share: paragraph (a) of this definition was amended, as from 1 April 2005, by section 155(19)﻿(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting and any imputation credits or dividend withholding payment credits attached to any dividend after issue of the share with application as from the 2005–06 income year.
 - fixed rate share: paragraph (e) of this definition was substituted, as from 1 July 2005, by section 87(13) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Section OB 1 *fixed rate share* paragraph (e): amended (with effect on 25 February 2008), on 6 October 2009, by section 844(12) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- fixed rate share: paragraph (e) of this definition was amended, as from 1 April 2007, by section 155(19)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting EX 40 (Limits on choice of calculation methods), FG 8G (New Zealand net equity of New Zealand banking group), for FG 8G (New Zealand net equity of New Zealand banking group) with application for income years beginning as from 1 October 2007.
+- fixed rate share: paragraph (e) of this definition was amended, as from 1 April 2007, by section 155(19)﻿(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting EX 40 (Limits on choice of calculation methods), FG 8G (New Zealand net equity of New Zealand banking group), for FG 8G (New Zealand net equity of New Zealand banking group) with application for income years beginning as from 1 October 2007.
 - Section OB 1 *fixed rate share* paragraph (f): substituted (with effect on 25 February 2008), on 7 December 2009, by section 162(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *fixed rate share* paragraph (f): added (with effect on 25 February 2008), on 6 October 2009, by section 844(12) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *fixed rate share* paragraph (g): substituted (with effect on 25 February 2008), on 7 December 2009, by section 162(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -7359,16 +7363,16 @@ Australian wine producer rebate) for the purposes of that section
 - in-work payment: this definition was inserted, as from 1 April 2006, by section 19(3) Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section OB 1 *in-work tax credit*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(24) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *Kyoto unit*: inserted, on 26 September 2008, by section 66(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section OB 1 *land* paragraph (a)(i): repealed (with effect from 1 April 2005), on 19 December 2007, by section 182(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *land* paragraph (a)﻿(i): repealed (with effect from 1 April 2005), on 19 December 2007, by section 182(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - lease: paragraph (ab) of this definition was inserted, as from 1 April 2006, by section 191(31) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
 - lease: paragraph (ab) of this definition was repealed, as from 18 December 2006, by section 155(28) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *lease* paragraph (d): amended (with effect from 20 June 2007), on 19 December 2007, by section 182(26) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- lease: paragraph (d) of this definition (the words before subpara (i)) was amended, as from 1 October 2005, by section 261(13(a)(i) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression FC 8I for the expression FC 8G.
-- lease: paragraph (d) of this definition was amended, as from 1 October 2005, by section 261(13(a)(ii) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words operating lease, before the words outstanding balance,.
-- lease: paragraph (d)(iib) of this definition was inserted, as from 1 October 2005, by section 261(13(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section OB 1 *market value circumstance* paragraph (a)(ii): amended (with effect on 25 February 2008), on 6 October 2009, by section 844(16) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- lease: paragraph (d) of this definition (the words before subpara (i)) was amended, as from 1 October 2005, by section 261(13(a)﻿(i) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression FC 8I for the expression FC 8G.
+- lease: paragraph (d) of this definition was amended, as from 1 October 2005, by section 261(13(a)﻿(ii) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words operating lease, before the words outstanding balance,.
+- lease: paragraph (d)﻿(iib) of this definition was inserted, as from 1 October 2005, by section 261(13(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section OB 1 *market value circumstance* paragraph (a)﻿(ii): amended (with effect on 25 February 2008), on 6 October 2009, by section 844(16) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *member credit contributions*: substituted (with effect from 1 July 2007), on 19 December 2007, by section 12(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section OB 1 *member credit contributions* paragraph (a)(iib): inserted (with effect on 1 July 2007), on 6 October 2009, by section 844(17) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *member credit contributions* paragraph (a)﻿(iib): inserted (with effect on 1 July 2007), on 6 October 2009, by section 844(17) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *minimum family tax credit*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(27) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *new reporting standard*: inserted (with effect on 1 April 2005), on 7 December 2009, by section 162(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *new tax rate person*: inserted, on 1 October 2007, by section 49(10) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
@@ -7418,30 +7422,30 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *portfolio investor class*: substituted (with effect from 1 October 2007), on 19 December 2007, by section 182(37) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *portfolio investor class*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *portfolio investor exit period*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section OB 1 *portfolio investor exit period*: amended, on 1 October 2007, by section 49(12)(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *portfolio investor exit period* paragraph (a)(ii): amended, on 1 October 2007, by section 49(12)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *portfolio investor exit period* paragraph (a)(ii): amended, on 1 October 2007, by section 49(12)(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *portfolio investor exit period* paragraph (a)(ii): amended, on 1 October 2007, by section 49(12)(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *portfolio investor exit period* paragraph (a)(iii): added, on 1 October 2007, by section 49(12)(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *portfolio investor exit period* paragraph (b)(i): amended, on 1 October 2007, by section 49(12)(e) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *portfolio investor exit period* paragraph (b)(ii): substituted (with effect from 1 October 2007), on 19 December 2007, by section 182(38) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OB 1 *portfolio investor exit period* paragraph (b)(ii): substituted, on 1 October 2007, by section 49(12)(f) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor exit period*: amended, on 1 October 2007, by section 49(12)﻿(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor exit period* paragraph (a)﻿(ii): amended, on 1 October 2007, by section 49(12)﻿(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor exit period* paragraph (a)﻿(ii): amended, on 1 October 2007, by section 49(12)﻿(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor exit period* paragraph (a)﻿(ii): amended, on 1 October 2007, by section 49(12)﻿(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor exit period* paragraph (a)﻿(iii): added, on 1 October 2007, by section 49(12)﻿(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor exit period* paragraph (b)﻿(i): amended, on 1 October 2007, by section 49(12)﻿(e) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor exit period* paragraph (b)﻿(ii): substituted (with effect from 1 October 2007), on 19 December 2007, by section 182(38) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *portfolio investor exit period* paragraph (b)﻿(ii): substituted, on 1 October 2007, by section 49(12)﻿(f) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *portfolio investor interest*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *portfolio investor interest fraction*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *portfolio investor proxy*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *portfolio investor rate*: substituted (with effect from 1 October 2007), on 19 December 2007, by section 182(39) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *portfolio investor rate*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *portfolio investor rate* paragraph (a): amended (with effect on 1 April 2005), on 6 October 2009, by section 844(25) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 1 *portfolio investor rate* paragraph (a): amended, on 1 October 2007, by section 49(13)(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *portfolio investor rate* paragraph (b)(i): substituted, on 1 October 2007, by section 49(13)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *portfolio investor rate* paragraph (b)(ii): substituted, on 1 October 2007, by section 49(13)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *portfolio investor rate* paragraph (b)(iii): added, on 1 October 2007, by section 49(13)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *portfolio investor rate* paragraph (b)(iv): added, on 1 October 2007, by section 49(13)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor rate* paragraph (a): amended, on 1 October 2007, by section 49(13)﻿(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor rate* paragraph (b)﻿(i): substituted, on 1 October 2007, by section 49(13)﻿(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor rate* paragraph (b)﻿(ii): substituted, on 1 October 2007, by section 49(13)﻿(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor rate* paragraph (b)﻿(iii): added, on 1 October 2007, by section 49(13)﻿(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor rate* paragraph (b)﻿(iv): added, on 1 October 2007, by section 49(13)﻿(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *portfolio land company*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section OB 1 *portfolio land company* paragraph (b): amended (with effect from 1 October 2007), on 19 December 2007, by section 182(40)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *portfolio land company* paragraph (b): amended (with effect from 1 October 2007), on 19 December 2007, by section 182(40)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *portfolio land company* paragraph (b): amended, on 1 October 2007, by section 49(14) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *portfolio land company* paragraph (b)(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 182(40)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OB 1 *portfolio land company* paragraph (c): added (with effect from 1 October 2007), on 19 December 2007, by section 182(40)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *portfolio land company* paragraph (b)﻿(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 182(40)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *portfolio land company* paragraph (c): added (with effect from 1 October 2007), on 19 December 2007, by section 182(40)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *portfolio listed company*: substituted, on 1 October 2007, by section 49(15) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *portfolio listed company* paragraph (d): amended (with effect from 1 October 2007), on 19 December 2007, by section 182(41) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *portfolio listed company* paragraph (e): added (with effect from 1 October 2007), on 19 December 2007, by section 182(41) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -7455,22 +7459,23 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *pre-1990 forest land*: inserted, on 26 September 2008, by section 66(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *pre-1990 forest land unit*: inserted, on 26 September 2008, by section 66(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *prescribed investor rate*: inserted, on 1 October 2007, by section 155(37) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section OB 1 *prescribed investor rate* paragraph (a): amended, on 1 October 2007, by section 49(17)(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *prescribed investor rate* paragraph (a)(ii): substituted (with effect on 1 October 2007), on 6 October 2009, by section 844(26) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 1 *prescribed investor rate* paragraph (b)(ii): amended, on 1 October 2007, by section 49(17)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *prescribed investor rate* paragraph (c)(ii): substituted, on 1 October 2007, by section 49(17)(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section OB 1 *prescribed investor rate* paragraph (c)(iv): substituted, on 1 October 2007, by section 49(17)(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *prescribed investor rate* paragraph (a): amended, on 1 October 2007, by section 49(17)﻿(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *prescribed investor rate* paragraph (a)﻿(ii): substituted (with effect on 1 October 2007), on 6 October 2009, by section 844(26) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *prescribed investor rate* paragraph (b)﻿(ii): amended, on 1 October 2007, by section 49(17)﻿(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *prescribed investor rate* paragraph (c)﻿(ii): substituted, on 1 October 2007, by section 49(17)﻿(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *prescribed investor rate* paragraph (c)﻿(iv): substituted, on 1 October 2007, by section 49(17)﻿(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *proportional-stapling company*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 844(27) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 1 *provisional tax rules* paragraph (a)(iii): amended, on 1 October 2007, by section 191(44)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section OB 1 *provisional tax rules* paragraph (a)(iv): amended, on 1 October 2007, by section 191(44)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section OB 1 *provisional tax rules* paragraph (a)(v): repealed, on 1 October 2007, by section 191(44)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *provisional tax rules* paragraph (a)﻿(iii): amended, on 1 October 2007, by section 191(44)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *provisional tax rules* paragraph (a)﻿(iv): amended, on 1 October 2007, by section 191(44)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *provisional tax rules* paragraph (a)﻿(v): repealed, on 1 October 2007, by section 191(44)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 *provisional taxpayer*: substituted, on 1 October 2007, by section 191(45) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- qualifying person: paragraph (a)(iib) and (iic) of this definition was inserted, as from 1 October 2005, by section 191(47) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident on or after 1 April 2006; and as from the income year corresponding to the 2005–06 tax year.
-- qualifying person: paragraph (a)(iib) of this definition was substituted, as from 18 December 2006, by section 155(40)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- qualifying person: paragraph (a)(iic) of this definition was repealed, as from 18 December 2006, by section 155(40)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section OB 1 *qualifying person* paragraph (a)(iii): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(43) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- qualifying person: paragraph (a)﻿(iib) and (iic) of this definition was inserted, as from 1 October 2005, by section 191(47) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident on or after 1 April 2006; and as from the income year corresponding to the 2005–06 tax year.
+- qualifying person: paragraph (a)﻿(iib) of this definition was substituted, as from 18 December 2006, by section 155(40)﻿(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- qualifying person: paragraph (a)﻿(iic) of this definition was repealed, as from 18 December 2006, by section 155(40)﻿(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *qualifying person* paragraph (a)﻿(iii): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(43) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *qualifying person* paragraph (c): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(43) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- qualifying person: paragraph (c) of this definition was amended, as from 18 December 2006, by section 155(40)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting that section and section KD 3A (Rules for family tax credit) for that section.
+- qualifying person: paragraph (c) of this definition was amended, as from 18 December 2006, by section 155(40)﻿(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting that section and section KD 3A (Rules for family tax credit) for that section.
+- Section OB 1 *qualifying trust*: replaced (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 24 February 2016, by section 288 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section OB 1 *ratio instalment date*: inserted, on 1 October 2007, by section 191(50) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 *redundancy payment*: inserted (with effect from 1 December 2006), on 19 December 2007, by section 182(44) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - refundable credit: paragraph (c) of this definition was amended, as from 18 December 2006, by section 155(41) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting credit; or for credit.
@@ -7481,8 +7486,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *registered as a charitable entity*: inserted, on 1 July 2008, by section 68 of the Charities Act 2005 (2005 No 39).
 - Section OB 1 *replacement ETS unit*: inserted, on 26 September 2008, by section 66(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *resident*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(47) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OB 1 *residual income tax*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(48)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OB 1 *residual income tax* paragraph (jb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(48)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *residual income tax*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(48)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *residual income tax* paragraph (jb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(48)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *retirement savings scheme*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *retirement scheme contribution*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *retirement scheme contribution withholding tax*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -7493,8 +7498,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *revenue account property* paragraph (b): amended, on 26 September 2008, by section 66(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *revenue account property* paragraph (c): added, on 26 September 2008, by section 66(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *RSCWT rules*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(50) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- salary or wages: paragraph (b)(v) of this definition was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting wife, husband, civil union partner for wife or husband.
-- salary or wages: paragraph (b)(v) of this definition was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting wife, husband, civil union partner, de facto partner for wife, husband, civil union partner.
+- salary or wages: paragraph (b)﻿(v) of this definition was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting wife, husband, civil union partner for wife or husband.
+- salary or wages: paragraph (b)﻿(v) of this definition was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting wife, husband, civil union partner, de facto partner for wife, husband, civil union partner.
 - Section OB 1 *salary or wages* paragraph (d): substituted, on 1 April 2008, by section 12(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - salary or wages: paragraph (d) of this definition was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
 - Section OB 1 *schedular income* paragraph (db): inserted, on 1 October 2007, by section 155(43) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -7511,9 +7516,9 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *spouse*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(54) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *stapled*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 844(30) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *stapled debt security*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 844(30) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 1 *superannuation scheme* paragraph (a)(ib): repealed, on 19 December 2007, by section 12(10) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- superannuation scheme: paragraph (a)(ib) of this definition was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
-- Section OB 1 *superannuation scheme* paragraph (a)(iv): amended (with effect on 1 April 2005), on 27 February 2014, by section 142 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section OB 1 *superannuation scheme* paragraph (a)﻿(ib): repealed, on 19 December 2007, by section 12(10) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- superannuation scheme: paragraph (a)﻿(ib) of this definition was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section OB 1 *superannuation scheme* paragraph (a)﻿(iv): amended (with effect on 1 April 2005), on 27 February 2014, by section 142 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 1 *surrender*: inserted, on 26 September 2008, by section 66(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *taxable period*: substituted, on 1 October 2007, by section 191(65) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 *third instalment date*: repealed, on 1 October 2007, by section 191(66) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

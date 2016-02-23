@@ -32,7 +32,7 @@
 - Section HL 16 heading: substituted, on 1 October 2007, by section 25(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 16(2) heading: substituted, on 1 October 2007, by section 25(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 16(2): amended, on 1 October 2007, by section 25(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 16(2)(b): amended, on 1 October 2007, by section 25(4) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 16(2)(e): substituted (with effect from 1 October 2007), on 19 December 2007, by section 118 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 16(2)(e)(ii): amended, on 1 October 2007, by section 25(5) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 16(2)(f): added (with effect from 1 October 2007), on 19 December 2007, by section 118 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 16(2)﻿(b): amended, on 1 October 2007, by section 25(4) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 16(2)﻿(e): substituted (with effect from 1 October 2007), on 19 December 2007, by section 118 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 16(2)﻿(e)﻿(ii): amended, on 1 October 2007, by section 25(5) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 16(2)﻿(f): added (with effect from 1 October 2007), on 19 December 2007, by section 118 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

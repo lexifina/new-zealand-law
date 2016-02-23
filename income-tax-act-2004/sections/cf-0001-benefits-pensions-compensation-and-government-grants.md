@@ -44,11 +44,11 @@
 
   - **(d)** a payment under the Accident Insurance Act 1998 of weekly compensation that is not recovered or recoverable:
 
-  - **(e)** a payment under a policy of personal accident or sickness insurance under section 188(1)(a) of the Accident Insurance Act 1998 (as it was immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000) of compensation for loss of earnings or loss of potential earning capacity as it relates to workrelated personal injury:
+  - **(e)** a payment under a policy of personal accident or sickness insurance under section 188(1)﻿(a) of the Accident Insurance Act 1998 (as it was immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000) of compensation for loss of earnings or loss of potential earning capacity as it relates to workrelated personal injury:
 
   - **(f)** a payment under the Injury Prevention, Rehabilitation, and Compensation Act 2001 paid by the Corporation as defined in that Act, of weekly compensation that is not recovered or recoverable under section 248 of that Act:
 
-  - **(g)** a payment under section 81(1)(b) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 paid by the Corporation as defined in that Act, for attendant care as defined in schedule 1, clause 12 of that Act.
+  - **(g)** a payment under section 81(1)﻿(b) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 paid by the Corporation as defined in that Act, for attendant care as defined in schedule 1, clause 12 of that Act.
 
   **education grant** means a basic grant or an independent circumstances grant under regulations made under section 303 of the Education Act 1989
 
@@ -66,7 +66,7 @@
 
 ## History
 
-- Subsection (1)(a) to (g) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (1)﻿(a) to (g) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
 - accident compensation payment: paragraphs (a), (b), (d), and (e) of this definition were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Section CF 1(2) *accident compensation payment* paragraph (f): substituted (with effect on 1 April 2005), on 6 October 2009, by section 743 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CF 1(2) *accident compensation payment* paragraph (g): substituted (with effect on 1 April 2005), on 6 October 2009, by section 743 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

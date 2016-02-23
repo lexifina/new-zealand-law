@@ -30,11 +30,11 @@
 
   - **(a)** the date of instalment B, if section MB 13 would have applied had the tax year not been a transitional year; or
 
-  - **(b)** the dates of instalments B and D, if section MB 14(1)(a) and (b) would have applied had the tax year not been a transitional year; or
+  - **(b)** the dates of instalments B and D, if section MB 14(1)﻿(a) and (b) would have applied had the tax year not been a transitional year; or
 
   - **(c)** the dates of instalments B, D, and F, if the taxpayer is a new provisional taxpayer whose first business day occurs after the day that is 30 days before the date of instalment F; or
 
-  - **(d)** the date of instalment C, if section MB l4(1)(c) would have applied had the tax year not been a transitional year; or
+  - **(d)** the date of instalment C, if section MB l4(1)﻿(c) would have applied had the tax year not been a transitional year; or
 
   - **(e)** the dates of instalments C and F, if the taxpayer is a new provisional taxpayer who pays GST on a 6-monthly basis whose first business day occurs after the day that is 30 days before the date of instalment F.
 
@@ -53,8 +53,8 @@
 ## History
 
 - Section MB 20: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section MB 20(2)(a): substituted (with effect from 1 October 2007), on 19 December 2007, by section 150(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MB 20(2)(b): substituted (with effect from 1 October 2007), on 19 December 2007, by section 150(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MB 20(2)(c): added (with effect from 1 October 2007), on 19 December 2007, by section 150(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MB 20(3)(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 150(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MB 20(3)(c): added (with effect from 1 October 2007), on 19 December 2007, by section 150(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 20(2)﻿(a): substituted (with effect from 1 October 2007), on 19 December 2007, by section 150(1)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 20(2)﻿(b): substituted (with effect from 1 October 2007), on 19 December 2007, by section 150(1)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 20(2)﻿(c): added (with effect from 1 October 2007), on 19 December 2007, by section 150(1)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 20(3)﻿(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 150(1)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 20(3)﻿(c): added (with effect from 1 October 2007), on 19 December 2007, by section 150(1)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

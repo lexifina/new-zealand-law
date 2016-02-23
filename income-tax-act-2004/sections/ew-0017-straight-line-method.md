@@ -34,7 +34,7 @@
 
 ## History
 
-- Section EW 17(1)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 62(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 17(1)(c): added (with effect from 1 April 2007), on 19 December 2007, by section 62(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (2)(b)(i) and (ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Section EW 17(1)﻿(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 62(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 17(1)﻿(c): added (with effect from 1 April 2007), on 19 December 2007, by section 62(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Subsection (2)﻿(b)﻿(i) and (ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Section EW 17 list of defined terms *IFRS taxpayer method*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 62(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

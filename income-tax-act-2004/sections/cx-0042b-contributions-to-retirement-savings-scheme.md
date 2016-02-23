@@ -14,7 +14,7 @@
 
 ### Exclusion
 
-- **(2)** Subsection (1)(a) does not apply if the person for whose benefit the retirement scheme contribution is provided—
+- **(2)** Subsection (1)﻿(a) does not apply if the person for whose benefit the retirement scheme contribution is provided—
 
   - **(a)** supplies to the retirement scheme contributor, or to the retirement savings scheme, a retirement scheme withholding rate that is less than the retirement scheme prescribed rate for the person:
 

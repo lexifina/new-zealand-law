@@ -24,7 +24,7 @@
 
   - **(d)** if permitted under generally accepted accounting practice, a combination of the financial account values and net current values.
 
-- **(4)** Except where either subsection (3)(c) or (ca) applies, the amount of total assets must be calculated under generally accepted accounting practice.
+- **(4)** Except where either subsection (3)﻿(c) or (ca) applies, the amount of total assets must be calculated under generally accepted accounting practice.
 
 - **(5)** The amount of total debt and total assets for the income year must be measured, at the election of the taxpayer, on the basis of—
 
@@ -68,11 +68,11 @@
 
       - **(B)** not resident in New Zealand but carrying on business in New Zealand through a fixed establishment in New Zealand; and
 
-    - **(ii)** that has, under the rules set out in section FG 2 (but applied as if the rules for aggregation of the interests of associates set out in section FG 2(2)(b) and (d) were omitted), an ownership interest in the taxpayer; and
+    - **(ii)** that has, under the rules set out in section FG 2 (but applied as if the rules for aggregation of the interests of associates set out in section FG 2(2)﻿(b) and (d) were omitted), an ownership interest in the taxpayer; and
 
     - **(iii)** in which a person not resident in New Zealand has, under those rules, a direct ownership interest; and
 
-    - **(iv)** in which, if paragraph (b)(i)(A) applies, a person not resident in New Zealand (being a person who has, under those rules, a 50% or greater ownership interest in the taxpayer) has a 50% or greater ownership interest; and
+    - **(iv)** in which, if paragraph (b)﻿(i)﻿(A) applies, a person not resident in New Zealand (being a person who has, under those rules, a 50% or greater ownership interest in the taxpayer) has a 50% or greater ownership interest; and
 
     - **(v)** in which no company satisfying the conditions of subparagraphs (i) to (iv) has, under those rules set out in section FG 2, a direct ownership interest:
 
@@ -82,15 +82,15 @@
 
     - **(i)** the aggregate direct ownership interests held in that company by persons not resident in New Zealand who also have a 50% or greater ownership interest in the taxpayer; and
 
-    - **(ii)** the ownership interest of that company in the taxpayer calculated under the rules set out in section FG 2 (but applied as if the rules for aggregation of the interests of associates set out in section FG 2(2)(b) and (d) were omitted):
+    - **(ii)** the ownership interest of that company in the taxpayer calculated under the rules set out in section FG 2 (but applied as if the rules for aggregation of the interests of associates set out in section FG 2(2)﻿(b) and (d) were omitted):
 
   - **(e)** if more than 1 company is identified under paragraph (d), the company out of that set of companies that was incorporated at the earliest time—
 
   (the party identified under paragraphs (a) to (e) being referred to in subsections (12) to (14D) as the **New Zealand parent**).
 
-- **(11)** If a taxpayer is subject to the interest apportionment rule in section FG 8 solely by virtue of section FG 2(1)(b)(ii), section FG 4(10)(b) applies as if subparagraph (iii) were omitted and subparagraph (iv) read—
+- **(11)** If a taxpayer is subject to the interest apportionment rule in section FG 8 solely by virtue of section FG 2(1)﻿(b)﻿(ii), section FG 4(10)﻿(b) applies as if subparagraph (iii) were omitted and subparagraph (iv) read—
 
-  - **(iv)** in which, if paragraph (b)(i)(A) applies, a person not resident in New Zealand who, under those rules, has control of the taxpayer by any other means whatsoever, has control by any other means whatsoever; and.
+  - **(iv)** in which, if paragraph (b)﻿(i)﻿(A) applies, a person not resident in New Zealand who, under those rules, has control of the taxpayer by any other means whatsoever, has control by any other means whatsoever; and.
 
 - **(12)** Subject to subsections (14C) and (14D), the taxpayer's New Zealand group comprises the taxpayer, the New Zealand parent (if different from the taxpayer), and all companies that—
 
@@ -180,9 +180,9 @@
 
 ## History
 
-- Section FG 4(2)(b): substituted (with effect on 25 February 2008), on 6 October 2009, by section 806 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (12)(b) was amended, as from 1 July 2005, by section 56(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting New Zealand parent; and for New Zealand parent. with application as from the 2005–06 income year.
-- Subsection (12)(c) was inserted, as from 1 July 2005, by section 56(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
-- Subsection (14)(b)(iii) was amended, as from 1 July 2005, by section 56(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting New Zealand parent; and for New Zealand parent. with application as from the 2005–06 income year.
-- Subsection (14)(c) was inserted, as from 1 July 2005, by section 56(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
-- Subsection (14D)(aa) was inserted, as from 1 July 2005, by section 56(3) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Section FG 4(2)﻿(b): substituted (with effect on 25 February 2008), on 6 October 2009, by section 806 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Subsection (12)﻿(b) was amended, as from 1 July 2005, by section 56(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting New Zealand parent; and for New Zealand parent. with application as from the 2005–06 income year.
+- Subsection (12)﻿(c) was inserted, as from 1 July 2005, by section 56(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Subsection (14)﻿(b)﻿(iii) was amended, as from 1 July 2005, by section 56(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting New Zealand parent; and for New Zealand parent. with application as from the 2005–06 income year.
+- Subsection (14)﻿(c) was inserted, as from 1 July 2005, by section 56(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Subsection (14D)﻿(aa) was inserted, as from 1 July 2005, by section 56(3) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

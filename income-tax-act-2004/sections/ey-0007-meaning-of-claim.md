@@ -13,7 +13,7 @@
 
 ### Includes cash and non-cash benefits
 
-- **(2)** For the purposes of subsection (1)(a), the amount that a life insurer is liable to pay includes—
+- **(2)** For the purposes of subsection (1)﻿(a), the amount that a life insurer is liable to pay includes—
 
   - **(a)** a payment on the death of a life insured:
 
@@ -29,7 +29,7 @@
 
 ### Does not include advance or amount in actuarial reserves
 
-- **(3)** For the purposes of subsection (1)(a), the amount that a life insurer is liable to pay does not include—
+- **(3)** For the purposes of subsection (1)﻿(a), the amount that a life insurer is liable to pay does not include—
 
   - **(a)** an advance against the security of the policy; or
 
@@ -37,7 +37,7 @@
 
 ### Means amount before certain subtractions
 
-- **(4)** For the purposes of subsection (1)(a), the amount that a life insurer is liable to pay means the amount before the subtraction of the following amounts payable to the life insurer:
+- **(4)** For the purposes of subsection (1)﻿(a), the amount that a life insurer is liable to pay means the amount before the subtraction of the following amounts payable to the life insurer:
 
   - **(a)** an advance against the security of the policy; and
 
@@ -47,11 +47,11 @@
 
 ### Amount may be zero
 
-- **(5)** For the purposes of subsection (1)(a), the amount that a life insurer is liable to pay may be zero.
+- **(5)** For the purposes of subsection (1)﻿(a), the amount that a life insurer is liable to pay may be zero.
 
 *Defined in this Act: actuarial reserves, amount, business, claim, interest, life insurance, life insurance policy, life insurance rules, life insured, life insurer, pay, payment, premium*
 
 ## History
 
-- Subsection (1)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
-- Subsection (2)(a) to (e) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (1)﻿(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (2)﻿(a) to (e) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

@@ -10,7 +10,7 @@
 
     - **(ii)** in a way that is subject to fringe benefit tax; and
 
-  - **(c)** at the same time, the item is partly used, or is partly available for use, by the person for a use that falls outside both paragraph (b)(i) and (ii); and
+  - **(c)** at the same time, the item is partly used, or is partly available for use, by the person for a use that falls outside both paragraph (b)﻿(i) and (ii); and
 
   - **(d)** the item is not a motor vehicle to which subpart DE applies.
 
@@ -20,7 +20,7 @@
 
   - **(a)** **depreciation loss** means the amount of depreciation loss for the income year:
 
-  - **(b)** **qualifying use days** means the number of days in the income year on which the person owns the item and uses it, or has it available for use, for a use that falls within subsection (1)(b)(i) or (ii):
+  - **(b)** **qualifying use days** means the number of days in the income year on which the person owns the item and uses it, or has it available for use, for a use that falls within subsection (1)﻿(b)﻿(i) or (ii):
 
   - **(c)** **all days** means the number of days in the income year on which the person owns the item and uses it or has it available for use.
 
@@ -70,7 +70,7 @@
 
   - **(a)** **disposal depreciation loss** is the amount resulting from a calculation made for the item under section EE 41(2):
 
-  - **(b)** **qualifying use days** means the number of days in the income year on which the person owns the item and uses it, or has it available for use, for a use that falls within subsection (8)(c)(i) or (ii):
+  - **(b)** **qualifying use days** means the number of days in the income year on which the person owns the item and uses it, or has it available for use, for a use that falls within subsection (8)﻿(c)﻿(i) or (ii):
 
   - **(c)** **all days** means the number of days in the income year on which the person owns the item and uses it or has it available for use, for any purpose.
 

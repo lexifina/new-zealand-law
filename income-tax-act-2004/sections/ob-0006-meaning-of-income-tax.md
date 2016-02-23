@@ -50,7 +50,7 @@
 
     - **(ii)** sections BB 3(1) and (2), BG 1, and BH 1, for the purposes of the fringe benefit tax rules; and
 
-  - **(b)** sections CB 13(1), CD 11, CF 2, CH 4, CQ 2(1) and (3), CQ 5, CR 1(4) and (5), CU 1 to CU 13, CU 21 to CU 25, CW 1, CW 3 to CW 20, CW 23 to CW 27 (except subsection (1)(c) and (d)), CW 28 to CW 30, CW 33 to CW 45, CW 47, CW 48, CW 50, CZ 2, CZ 5, CZ 16, and CZ 17; and
+  - **(b)** sections CB 13(1), CD 11, CF 2, CH 4, CQ 2(1) and (3), CQ 5, CR 1(4) and (5), CU 1 to CU 13, CU 21 to CU 25, CW 1, CW 3 to CW 20, CW 23 to CW 27 (except subsection (1)﻿(c) and (d)), CW 28 to CW 30, CW 33 to CW 45, CW 47, CW 48, CW 50, CZ 2, CZ 5, CZ 16, and CZ 17; and
 
   - **(c)** sections DB 1, DB 43, DD 1 to DD 3, DD 10, DN 2, DN 6, DP 7, DP 8, DU 1 to DU 10 and DZ 12(1) and (2); and
 
@@ -72,7 +72,7 @@
 
   - **(l)** section NH 5; and
 
-  - **(m)** sections OB 6(1)(b), (c), and (i), OE 2, and OE 5; and
+  - **(m)** sections OB 6(1)﻿(b), (c), and (i), OE 2, and OE 5; and
 
   - **(n)** the definitions of corpus, eligible company, qualifying trust, tax avoidance, and taxable distribution in section OB 1; and
 
@@ -80,9 +80,9 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 1 October 2005, by section 262 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the expression CW 11B, after the expression CD 11, with application as from the income year corresponding to the 2005–06 income year.
-- Subsection (1)(b) was amended, as from 1 April 2006, by section 194(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression CD 10B, CD 11, CW 11B, CW 45, EG 1, EX 44, EX 45 for the expression CD 11, CW 11B, CW 45, EG 1.
-- Section OB 6(1)(d)(i): amended (with effect from 1 April 2007), on 19 December 2007, by section 184(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (3)(a) was substituted, as from 1 April 2006, by section 194(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
-- Section OB 6(3)(k): amended, on 1 October 2007, by section 194(3) of theTaxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section OB 6(3)(o): amended (with effect from 1 April 2007), on 19 December 2007, by section 184(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Subsection (1)﻿(b) was amended, as from 1 October 2005, by section 262 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the expression CW 11B, after the expression CD 11, with application as from the income year corresponding to the 2005–06 income year.
+- Subsection (1)﻿(b) was amended, as from 1 April 2006, by section 194(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression CD 10B, CD 11, CW 11B, CW 45, EG 1, EX 44, EX 45 for the expression CD 11, CW 11B, CW 45, EG 1.
+- Section OB 6(1)﻿(d)﻿(i): amended (with effect from 1 April 2007), on 19 December 2007, by section 184(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Subsection (3)﻿(a) was substituted, as from 1 April 2006, by section 194(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
+- Section OB 6(3)﻿(k): amended, on 1 October 2007, by section 194(3) of theTaxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 6(3)﻿(o): amended (with effect from 1 April 2007), on 19 December 2007, by section 184(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

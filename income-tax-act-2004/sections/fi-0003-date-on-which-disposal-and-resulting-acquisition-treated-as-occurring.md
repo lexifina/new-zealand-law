@@ -2,7 +2,7 @@
 
 - **(1)** Unless subsection (2) applies, the person who disposes of property in a transaction to which section FI 1 refers and the person who receives the property must treat the disposal as occurring on the date on which the transaction occurs.
 
-- **(2)** On the happening of a transaction to which section FI 1(3)(d) refers, the personal representatives of the deceased person and the recipient of the property must treat the disposal as occurring immediately before the person died.
+- **(2)** On the happening of a transaction to which section FI 1(3)﻿(d) refers, the personal representatives of the deceased person and the recipient of the property must treat the disposal as occurring immediately before the person died.
 
 ## History
 

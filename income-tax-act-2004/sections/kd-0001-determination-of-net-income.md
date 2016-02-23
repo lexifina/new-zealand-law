@@ -2,7 +2,7 @@
 
 - **(1)** Notwithstanding any other provision of this Act, for the purposes of this subpart, in calculating under this Act the net income or net loss of any person in any income year,—
 
-  - **(a)** amounts referred to in sections CW 23(1)(e) and CW 26, derived by the person in the income year, are deemed not to be exempt income; and
+  - **(a)** amounts referred to in sections CW 23(1)﻿(e) and CW 26, derived by the person in the income year, are deemed not to be exempt income; and
 
   - **(b)** the person is allowed a deduction for—
 
@@ -22,7 +22,7 @@
 
     - **(vii)** any amount of a net loss of a qualifying company that is attributed to the person as a shareholder of that company under section HG 16; and
 
-    - **(viii)** any amount of portfolio investor allocated income that is not excluded income of the person and would be excluded income of the person in the absence of section CX 44D(1)(b) and (c); and
+    - **(viii)** any amount of portfolio investor allocated income that is not excluded income of the person and would be excluded income of the person in the absence of section CX 44D(1)﻿(b) and (c); and
 
     - **(ix)** any amount of retirement scheme contribution that is not excluded income of the person and would be excluded income of the person in the absence of section CX 42B(2); and
 
@@ -54,9 +54,9 @@
 
   - **(i)** the Commissioner must have regard to the gross amounts of all income sources known to the Commissioner and, if the person has been issued an income statement under Part 3A of the Tax Administration Act 1994, the sum of all amounts of assessable income included in an income statement issued to the person.
 
-- **(2)** For the purposes of subsection (1)(f),—
+- **(2)** For the purposes of subsection (1)﻿(f),—
 
-  - **(a)** where, in the income year, any asset of the person is used in the carrying on by the person of a business and another business or other businesses, there is allowed, in the making, in relation to that first-mentioned business, of the specified calculation, a deduction of such part (and no other part) of the expenditure incurred and of an amount (if any) of depreciation loss (being the expenditure and being the amount of depreciation loss that, apart from subsection (1)(f), would for the purposes of this subpart, in the income year, be allowed as a deduction in respect of or in relation to the asset), as the Commissioner thinks fit; and
+  - **(a)** where, in the income year, any asset of the person is used in the carrying on by the person of a business and another business or other businesses, there is allowed, in the making, in relation to that first-mentioned business, of the specified calculation, a deduction of such part (and no other part) of the expenditure incurred and of an amount (if any) of depreciation loss (being the expenditure and being the amount of depreciation loss that, apart from subsection (1)﻿(f), would for the purposes of this subpart, in the income year, be allowed as a deduction in respect of or in relation to the asset), as the Commissioner thinks fit; and
 
   - **(b)** where, the Commissioner is satisfied, 2 or more businesses that are carried on by the person in the income year are businesses of the kind that are normally carried on in association with each other or, as the case may be, one another, the Commissioner may determine that the carrying on of those businesses is deemed to constitute the carrying on by the person of a single business in the income year.
 
@@ -86,12 +86,12 @@
 
 ## History
 
-- Subsection (1)(e)(ii) was amended, as from 1 October 2005, by section 218(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting EI 1, EI 3, and EI 7 for EI 3, EI 7, and EJ 1.
-- Section KD 1(1)(e)(viii): inserted, on 1 October 2007, by section 103(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section KD 1(1)(e)(viii): amended (with effect from 1 April 2007), on 19 December 2007, by section 132(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section KD 1(1)(e)(ix): added (with effect from 1 April 2007), on 19 December 2007, by section 132(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (1)(g)(ii) formula was amended, as from 18 December 2006, by section 103(2)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting c for (c − d).
-- Subsection (1)(g)(ii) the definition of item c was amended, as from 18 December 2006, by section 103(2)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting corresponds; and for corresponds.
-- Subsection (1)(g)(ii) the definition of item d was repealed, as from 18 December 2006, by section 103(2)(c) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section KD 1(1)(hb): added (with effect from 1 April 2007), on 19 December 2007, by section 132(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (3)(c)(ii) was amended, as from 1 October 2005, by section 218(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting assessable income for counted income.
+- Subsection (1)﻿(e)﻿(ii) was amended, as from 1 October 2005, by section 218(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting EI 1, EI 3, and EI 7 for EI 3, EI 7, and EJ 1.
+- Section KD 1(1)﻿(e)﻿(viii): inserted, on 1 October 2007, by section 103(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section KD 1(1)﻿(e)﻿(viii): amended (with effect from 1 April 2007), on 19 December 2007, by section 132(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KD 1(1)﻿(e)﻿(ix): added (with effect from 1 April 2007), on 19 December 2007, by section 132(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Subsection (1)﻿(g)﻿(ii) formula was amended, as from 18 December 2006, by section 103(2)﻿(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting c for (c − d).
+- Subsection (1)﻿(g)﻿(ii) the definition of item c was amended, as from 18 December 2006, by section 103(2)﻿(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting corresponds; and for corresponds.
+- Subsection (1)﻿(g)﻿(ii) the definition of item d was repealed, as from 18 December 2006, by section 103(2)﻿(c) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section KD 1(1)﻿(hb): added (with effect from 1 April 2007), on 19 December 2007, by section 132(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Subsection (3)﻿(c)﻿(ii) was amended, as from 1 October 2005, by section 218(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting assessable income for counted income.

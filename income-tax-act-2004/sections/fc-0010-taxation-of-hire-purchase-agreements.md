@@ -44,7 +44,7 @@
 
   - **(a)** the amount calculated in accordance with subsection (2) and, if applicable, subsection (3) or (4) is taken into account as consideration paid by the lessee to the lessor in relation to the hire purchase agreement for the purposes of section EW 31, and as consideration derived by the lessor in respect of the hire purchase agreement for the purposes of section EW 31; and
 
-  - **(b)** the costs and expenses referred to in section 31(2)(c) and (d) of the Credit (Repossession) Act 1997 (being, generally, storage and repossession and other costs and expenses associated with a breach of a hire purchase agreement by the lessee) are not taken into account by the lessor or the lessee for the purposes of the old financial arrangements rules; and
+  - **(b)** the costs and expenses referred to in section 31(2)﻿(c) and (d) of the Credit (Repossession) Act 1997 (being, generally, storage and repossession and other costs and expenses associated with a breach of a hire purchase agreement by the lessee) are not taken into account by the lessor or the lessee for the purposes of the old financial arrangements rules; and
 
   - **(c)** the lessor is denied a deduction under section DB 11 or DB 23 for bad debts in relation to any amount owing or to become owing in respect of the hire purchase agreement, if the amount calculated for the lessor under subsection (2) and, if applicable, subsection (3) in relation to the hire purchase agreement is taken into account by the lessor—
 
@@ -84,4 +84,4 @@
 
 ## History
 
-- Subsection (8)(a) was amended, as from 1 October 2005, by section 199 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting consideration provided to the lessee under the hire purchase agreement for consideration paid to the lessee for the hire purchase agreement.
+- Subsection (8)﻿(a) was amended, as from 1 October 2005, by section 199 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting consideration provided to the lessee under the hire purchase agreement for consideration paid to the lessee for the hire purchase agreement.

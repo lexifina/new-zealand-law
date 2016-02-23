@@ -26,15 +26,15 @@
 
     - **(i)** related to FIF income under the fair dividend rate method:
 
-    - **(ii)** dividends or distributions for shares described subsection (1)(b), other than distributions from a portfolio tax rate entity to which section CX 44D(2) (Portfolio investor allocated income and distributions of income by portfolio tax rate entities) applies.
+    - **(ii)** dividends or distributions for shares described subsection (1)﻿(b), other than distributions from a portfolio tax rate entity to which section CX 44D(2) (Portfolio investor allocated income and distributions of income by portfolio tax rate entities) applies.
 
 ### Consistency requirement
 
-- **(4)** A life insurer, in using the policyholder income formula, must calculate the item *PILF adjustment* by always applying whichever of subsection (3)(a) or (b) they first apply.
+- **(4)** A life insurer, in using the policyholder income formula, must calculate the item *PILF adjustment* by always applying whichever of subsection (3)﻿(a) or (b) they first apply.
 
 ### Formula
 
-- **(5)** The formula described in subsection (3)(a) for the calculation of the item *PILF adjustment* is—
+- **(5)** The formula described in subsection (3)﻿(a) for the calculation of the item *PILF adjustment* is—
 
 > 0.9 × (FIF result - FDR income) + 0.9 × excluded shares.
 
@@ -44,19 +44,19 @@
 
 ### FIF result
 
-- **(7)** **FIF result** is the life insurer's gains and losses for the income year, for the property described in subsection (1)(a), calculated using accepted accounting practice.
+- **(7)** **FIF result** is the life insurer's gains and losses for the income year, for the property described in subsection (1)﻿(a), calculated using accepted accounting practice.
 
 ### FDR income
 
-- **(8)** **FDR income** is the amount for the income year of the life insurer's income related to FIF income under the fair dividend rate method for the property described in subsection (1)(a), calculated using any reasonable method for the information available to the life insurer.
+- **(8)** **FDR income** is the amount for the income year of the life insurer's income related to FIF income under the fair dividend rate method for the property described in subsection (1)﻿(a), calculated using any reasonable method for the information available to the life insurer.
 
 ### Excluded shares
 
-- **(9)** **Excluded shares** is the total for the life insurer, for shares described in subsection (1)(b), of—
+- **(9)** **Excluded shares** is the total for the life insurer, for shares described in subsection (1)﻿(b), of—
 
   - **(a)** the positive amount of income excluded by section CX 44C(2):
 
-  - **(b)** the negative amount of a deduction not allowed by section DB 17(3)(b) (Cost of revenue account property):
+  - **(b)** the negative amount of a deduction not allowed by section DB 17(3)﻿(b) (Cost of revenue account property):
 
   - **(c)** the gains and losses for the shares, calculated using accepted accounting practice, but excluding—
 

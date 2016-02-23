@@ -25,7 +25,7 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
+- Subsection (1)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
 - Section DB 32(3) heading: substituted (with effect on 19 December 2007), on 6 October 2009, by section 757(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 32(3): substituted (with effect on 19 December 2007), on 7 December 2009, by section 154 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 32(3): substituted (with effect on 19 December 2007), on 6 October 2009, by section 757(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

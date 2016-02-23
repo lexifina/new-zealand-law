@@ -80,7 +80,7 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 1 October 2005, by section 182(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting land; and for the word land. with application as from income years corresponding to the 2005–06 tax year.
-- Subsection (1)(c) was inserted, as from 1 October 2005, by section 182(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from income years corresponding to the 2005–06 tax year.
+- Subsection (1)﻿(b) was amended, as from 1 October 2005, by section 182(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting land; and for the word land. with application as from income years corresponding to the 2005–06 tax year.
+- Subsection (1)﻿(c) was inserted, as from 1 October 2005, by section 182(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from income years corresponding to the 2005–06 tax year.
 - Subsection (6) was amended, as from 1 October 2005, by section 182(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting non-listed horticultural plants for vines or trees with application as from income years corresponding to the 2005–06 tax year.
 - Subsection (8) was inserted, as from 1 October 2005, by section 53(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.

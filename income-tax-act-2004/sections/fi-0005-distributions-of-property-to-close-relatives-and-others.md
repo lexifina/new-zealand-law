@@ -1,6 +1,6 @@
 # Section FI 5: Distributions of property to close relatives and others
 
-- **(1)** This section applies to a transaction to which section FI 1(3)(e) refers if persons who are related within the second degree of relationship to the deceased person, or persons who are exempt under section CW 36, are—
+- **(1)** This section applies to a transaction to which section FI 1(3)﻿(e) refers if persons who are related within the second degree of relationship to the deceased person, or persons who are exempt under section CW 36, are—
 
   - **(a)** the sole beneficiaries of the property of the deceased person:
 

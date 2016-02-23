@@ -29,4 +29,4 @@
 ## History
 
 - Subpart EK (sections EK 1 to EK 23) was inserted, as from 1 October 2005, by section 42(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.
-- Subsection (1)(b) was amended, as from 1 October 2005, by section 54(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting section EK 15, EK 16, or EK 19 for section EK 15 or EK 19 with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.
+- Subsection (1)﻿(b) was amended, as from 1 October 2005, by section 54(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting section EK 15, EK 16, or EK 19 for section EK 15 or EK 19 with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.

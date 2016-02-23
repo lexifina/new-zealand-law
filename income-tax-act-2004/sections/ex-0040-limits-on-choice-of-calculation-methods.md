@@ -86,7 +86,7 @@
 
   - **(a)** the person's direct income interest in the FIF, increased for the purposes of this paragraph by each direct income interest of a person associated with the person, is 10% or more at any time in the income year:
 
-  - **(b)** the attributing interest does not meet the requirements of subsection (8)(a):
+  - **(b)** the attributing interest does not meet the requirements of subsection (8)﻿(a):
 
   - **(c)** the person is a natural person:
 
@@ -126,7 +126,7 @@
 
 ### Fair dividend rate method: interests for which method not applicable
 
-- **(9)** An attributing interest of a person (the **investor**) for which the Commissioner has not made a determination referred to in subsection (8)(a)(i) does not meet the requirements of subsection (8) if the interest is—
+- **(9)** An attributing interest of a person (the **investor**) for which the Commissioner has not made a determination referred to in subsection (8)﻿(a)﻿(i) does not meet the requirements of subsection (8) if the interest is—
 
   - **(a)** of a type that the Commissioner has determined under section 91AAO of the Tax Administration Act 1994 to be an interest for which the fair dividend rate method may not be used:
 
@@ -148,7 +148,7 @@
 
 - **(9B)** A **gifting settlor**, for a trust (the **relevant trust**), is a person who is—
 
-  - **(a)** a settlor, under section HH 1(1) (Interpretation) or paragraph (a)(i) of the definition of the term, of—
+  - **(a)** a settlor, under section HH 1(1) (Interpretation) or paragraph (a)﻿(i) of the definition of the term, of—
 
     - **(i)** the relevant trust:
 
@@ -172,12 +172,12 @@
 
 ## History
 
-- Subsection (4)(b)(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
-- Subsection (4)(bb) was inserted, as from 1 April 2007, by section 65(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 65(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
+- Subsection (4)﻿(b)﻿(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (4)﻿(bb) was inserted, as from 1 April 2007, by section 65(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 65(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
 - Subsections (5) to (10) were inserted, as from 1 April 2007, by section 65(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 65(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
-- Section EX 40(6)(b): substituted (with effect from 1 April 2007), on 19 December 2007, by section 84(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 40(6)(d): substituted (with effect from 1 April 2007), on 19 December 2007, by section 84(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 40(8)(a): substituted (with effect from 1 April 2007), on 19 December 2007, by section 84(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 40(6)﻿(b): substituted (with effect from 1 April 2007), on 19 December 2007, by section 84(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 40(6)﻿(d): substituted (with effect from 1 April 2007), on 19 December 2007, by section 84(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 40(8)﻿(a): substituted (with effect from 1 April 2007), on 19 December 2007, by section 84(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 40(9) heading: substituted (with effect from 1 April 2007), on 19 December 2007, by section 84(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 40(9): substituted (with effect from 1 April 2007), on 19 December 2007, by section 84(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 40(9B) heading: inserted (with effect from 1 April 2007), on 19 December 2007, by section 84(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

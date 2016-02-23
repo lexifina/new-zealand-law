@@ -10,12 +10,12 @@
 
   - **(a)** the deceased is a cash basis person; and
 
-  - **(b)** the financial arrangements in the deceased's estate meet the requirements of section EW 56(1)(a) and (b).
+  - **(b)** the financial arrangements in the deceased's estate meet the requirements of section EW 56(1)﻿(a) and (b).
 
 ### Period
 
 - **(3)** The period is the income year in which the deceased dies and in each of the 4 following income years.
-  However, if at any time in those 5 income years the financial arrangements in the deceased's estate cease to meet the requirements of section EW 56(1)(a) and (b), the trustee ceases to be a cash basis person for financial arrangements in the estate and cannot again be a cash basis person for them.
+  However, if at any time in those 5 income years the financial arrangements in the deceased's estate cease to meet the requirements of section EW 56(1)﻿(a) and (b), the trustee ceases to be a cash basis person for financial arrangements in the estate and cannot again be a cash basis person for them.
 
 ### Modifications to be read in
 

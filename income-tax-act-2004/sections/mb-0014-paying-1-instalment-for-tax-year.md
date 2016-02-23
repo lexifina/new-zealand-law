@@ -16,7 +16,7 @@
 
     - **(i)** their first business day occurs in the period that starts 30 days before the date of instalment C and ends at the end of the corresponding income year:
 
-    - **(ii)** they meet the requirements of paragraph (b)(i) and (ii) as if the reference to instalment D in paragraph (b)(i) were a reference to instalment C.
+    - **(ii)** they meet the requirements of paragraph (b)﻿(i) and (ii) as if the reference to instalment D in paragraph (b)﻿(i) were a reference to instalment C.
 
 ### When instalment due
 

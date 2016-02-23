@@ -1,10 +1,10 @@
 # Section EW 21: Financial reporting method
 
-A person who is a party to a financial arrangement may use a financial reporting method if––
+A person who is a party to a financial arrangement may use a financial reporting method if—
 
 - **(a)** the person cannot use the yield to maturity method or an alternative; and
 
-- **(b)** the person––
+- **(b)** the person—
 
   - **(i)** may not use the straight-line method or a market valuation method; or
 
@@ -12,7 +12,7 @@ A person who is a party to a financial arrangement may use a financial reporting
 
 - **(c)** the person is not required to use the IFRS taxpayer method by section EW 15B; and
 
-- **(d)** the Commissioner has not made a determination for the financial arrangement under section 90AC(1)(d) of the Tax Administration Act 1994; and
+- **(d)** the Commissioner has not made a determination for the financial arrangement under section 90AC(1)﻿(d) of the Tax Administration Act 1994; and
 
 - **(e)** the method conforms with commercially acceptable practice; and
 

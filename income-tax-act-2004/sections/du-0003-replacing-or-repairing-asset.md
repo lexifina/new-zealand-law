@@ -48,7 +48,7 @@
 
 ### Limitation on calculation of excess amount
 
-- **(7)** The expenditure incurred after the last day of the period must not be taken into account to determine the existence or amount of an excess amount for the purposes of subsection (1)(c).
+- **(7)** The expenditure incurred after the last day of the period must not be taken into account to determine the existence or amount of an excess amount for the purposes of subsection (1)﻿(c).
 
 ### Mining expenditure
 

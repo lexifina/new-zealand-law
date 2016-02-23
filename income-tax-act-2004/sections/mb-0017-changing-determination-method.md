@@ -10,12 +10,12 @@
 
 ### Notifying Commissioner of decision to change
 
-- **(2)** The taxpayer must notify the Commissioner of their decision under subsection (1)(a), and may do this either in writing or by telephone.
+- **(2)** The taxpayer must notify the Commissioner of their decision under subsection (1)﻿(a), and may do this either in writing or by telephone.
   Subsection (4) or (5) then applies for the remaining instalments for the income year.
 
 ### Date on which use of GST ratio discontinued
 
-- **(3)** For the purposes of subsection (1)(b), the date on which the taxpayer discontinues their use of a GST ratio is, as applicable,
+- **(3)** For the purposes of subsection (1)﻿(b), the date on which the taxpayer discontinues their use of a GST ratio is, as applicable,
 
   - **(a)** the date their GST registration ends; or
 

@@ -2,7 +2,7 @@
 
 - **(1)** In sections HH 3C and HH 3D, **guardian** has the corresponding meaning to the definition of *guardianship* as set out in section 15 of the Care of Children Act 2004, but does not include a guardian appointed under—
 
-  - **(a)** section 110(1)(a), (b), (c), or (d) of the Children, Young Persons, and Their Families Act 1989; or
+  - **(a)** section 110(1)﻿(a), (b), (c), or (d) of the Children, Young Persons, and Their Families Act 1989; or
 
   - **(b)** section 31 of the Care of Children Act 2004; or
 
@@ -29,6 +29,6 @@
 ## History
 
 - Subsection (1) was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting section 15 of the Care of Children Act 2004 for section 3 of the Guardianship Act 1968.
-- Subsection (1)(b) was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting section 31 of the Care of Children Act 2004 for section 10B of the Guardianship Act 1968.
+- Subsection (1)﻿(b) was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting section 31 of the Care of Children Act 2004 for section 10B of the Guardianship Act 1968.
 - Subsection (3) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting marriage or partnership for marriage.
-- Subsection (4)(b) was substituted, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11).
+- Subsection (4)﻿(b) was substituted, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11).

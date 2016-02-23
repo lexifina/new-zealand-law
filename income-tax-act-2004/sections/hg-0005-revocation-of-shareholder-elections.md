@@ -2,7 +2,7 @@
 
 - **(1)** A shareholder election made by any person may be revoked by that person by notice furnished to both the Commissioner and the company in such form as the Commissioner may allow, and any such revocation, subject to sections HG 6 and HG 7, takes effect,—
 
-  - **(a)** for the purposes only of section OB 3(1)(f),—
+  - **(a)** for the purposes only of section OB 3(1)﻿(f),—
 
     - **(i)** if no later income year has been specified in the notice of revocation, on the first day of the income year in which the notice is received by the Commissioner; or
 
@@ -24,4 +24,4 @@
 
   - **(f)** in the case of an election jointly made by 2 or more persons, upon any revocation or deemed revocation taking effect in respect of any 1 of those persons and that election,—
 
-  and any such deemed revocation, subject to sections HG 6 and HG 7, takes effect for the purposes of section OB 3(1)(f) on the first day of the income year in which occurred the event giving rise to the deemed revocation.
+  and any such deemed revocation, subject to sections HG 6 and HG 7, takes effect for the purposes of section OB 3(1)﻿(f) on the first day of the income year in which occurred the event giving rise to the deemed revocation.

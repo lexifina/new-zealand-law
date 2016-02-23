@@ -1,8 +1,8 @@
 # Section KZ 3: Continuation of rebates in respect of certain specified development projects
 
-- **(1)** Notwithstanding the repeal of sections KF 1, NF 1(2)(a)(vi), NG 1(2)(f), and OB 5 by sections 13, 21, 22, and 26 of the Income Tax Act 1994 Amendment Act (No 3) 1995, a non-resident investment company, in relation to the development projects specified in subsection (4), continues to be eligible for the rebates specified in subsections (2) and (3) and, accordingly,—
+- **(1)** Notwithstanding the repeal of sections KF 1, NF 1(2)﻿(a)﻿(vi), NG 1(2)﻿(f), and OB 5 by sections 13, 21, 22, and 26 of the Income Tax Act 1994 Amendment Act (No 3) 1995, a non-resident investment company, in relation to the development projects specified in subsection (4), continues to be eligible for the rebates specified in subsections (2) and (3) and, accordingly,—
 
-  - **(a)** sections NF 1(2)(a)(vi) and NG 1(2)(f) continue to apply in respect of the company; and
+  - **(a)** sections NF 1(2)﻿(a)﻿(vi) and NG 1(2)﻿(f) continue to apply in respect of the company; and
 
   - **(b)** section OB 5 and the definitions of any terms relevant to those rebates are treated as continuing in force for the purposes of this section.
 

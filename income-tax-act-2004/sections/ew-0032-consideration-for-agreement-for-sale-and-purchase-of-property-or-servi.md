@@ -23,7 +23,7 @@
 
 ### Future or discounted value
 
-- **(5)** The value of the property or services is the future value, or the discounted value, or a combination of both the future and discounted values, of the amounts paid or payable on the date on which the first right in the property is transferred or the services are provided, as determined by the Commissioner under a determination under section 90AC(1)(i) of the Tax Administration Act 1994.
+- **(5)** The value of the property or services is the future value, or the discounted value, or a combination of both the future and discounted values, of the amounts paid or payable on the date on which the first right in the property is transferred or the services are provided, as determined by the Commissioner under a determination under section 90AC(1)﻿(i) of the Tax Administration Act 1994.
 
 ### Determined by Commissioner
 
@@ -39,4 +39,4 @@
 ## History
 
 - Subsection (1) was amended, as from 1 April 2005, by section 58 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting property or services for property and services.
-- Subsection (3)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (3)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

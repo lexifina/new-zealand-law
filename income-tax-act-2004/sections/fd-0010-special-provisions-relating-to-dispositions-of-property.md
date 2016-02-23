@@ -102,7 +102,7 @@
 
   - **(a)** a company ceases to be a member of a consolidated group (other than by virtue only of being liquidated); and
 
-  - **(b)** the company holds any property (whether that property is held as a separate item of property or is part of some other property) which has at any time been the subject of a disposition between members of that consolidated group to which any of subsections (1), (2), (4)(a), (4)(b), and (5) has applied,—
+  - **(b)** the company holds any property (whether that property is held as a separate item of property or is part of some other property) which has at any time been the subject of a disposition between members of that consolidated group to which any of subsections (1), (2), (4)﻿(a), (4)﻿(b), and (5) has applied,—
 
   then, for the purposes of this Act, the company is deemed to have disposed of that item of property immediately prior to that time to a person not associated with the company and to have immediately thereafter reacquired it, in each case for a consideration equal to the market value of that property at that time.
 
@@ -112,7 +112,7 @@
 
   - **(b)** its market value at that time cannot separately be determined,—
 
-  it is treated as if disposed of and reacquired for a consideration equal to its market value at the time of the disposition to which any of subsections (1), (2), (4)(a), (4)(b), and (5) has applied (or, if there has been more than 1 such disposition between members of the consolidated group, equal to its market value at the time of the latest in time of those dispositions at which its market value can separately be determined), and the treatment under this Act of that other property is adjusted accordingly.
+  it is treated as if disposed of and reacquired for a consideration equal to its market value at the time of the disposition to which any of subsections (1), (2), (4)﻿(a), (4)﻿(b), and (5) has applied (or, if there has been more than 1 such disposition between members of the consolidated group, equal to its market value at the time of the latest in time of those dispositions at which its market value can separately be determined), and the treatment under this Act of that other property is adjusted accordingly.
 
 - **(8)** Where and to the extent that—
 
@@ -132,7 +132,7 @@
 
   - **(c)** after joining the consolidated group, the company disposes of the property to another member of the consolidated group; and
 
-  - **(d)** any of subsections (1), (2), (4)(a), (4)(b), and (5) would apply to that disposition but for the application of this subsection; and
+  - **(d)** any of subsections (1), (2), (4)﻿(a), (4)﻿(b), and (5) would apply to that disposition but for the application of this subsection; and
 
   - **(e)** after the time of that disposition, the company ceases to be a member of the consolidated group (including by virtue of being liquidated); and
 
@@ -142,4 +142,4 @@
 
 ## History
 
-- Subsection (3)(b) was amended, as from 1 October 2005, by section 201 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the expressions DO 4B, DO 4C, after the expression DO 4,.
+- Subsection (3)﻿(b) was amended, as from 1 October 2005, by section 201 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the expressions DO 4B, DO 4C, after the expression DO 4,.

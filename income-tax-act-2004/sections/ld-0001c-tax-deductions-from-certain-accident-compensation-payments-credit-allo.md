@@ -18,7 +18,7 @@
 
   - **(a)** **total tax deductions** is the total of deductions of tax for the personal service rehabilitation payment paid to the claimant for the period:
 
-  - **(b)** **amount paid** is the amount paid to the provider, described in subsections (1)(b) and (c):
+  - **(b)** **amount paid** is the amount paid to the provider, described in subsections (1)﻿(b) and (c):
 
   - **(c)** **tax rate** is the rate at which tax is deducted from the personal service rehabilitation payment paid to the claimant for the period.
 

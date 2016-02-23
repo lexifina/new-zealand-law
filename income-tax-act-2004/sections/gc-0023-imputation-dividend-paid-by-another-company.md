@@ -14,4 +14,4 @@
 
   - **(b)** is not treated as an imputation credit for the purposes of section LB 2:
 
-  - **(c)** notwithstanding anything in subsection (1), is a debit in accordance with section ME 5(1)(a) to the imputation credit account of the company that is deemed by subsection (1) to have paid the dividend.
+  - **(c)** notwithstanding anything in subsection (1), is a debit in accordance with section ME 5(1)﻿(a) to the imputation credit account of the company that is deemed by subsection (1) to have paid the dividend.

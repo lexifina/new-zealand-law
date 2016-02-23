@@ -18,7 +18,7 @@
 
   - **(a)** an employer transfers from paying fringe benefit tax on an income year basis to paying fringe benefit tax on a quarterly basis; and
 
-  - **(b)** the day specified in subsection (2) or (4)(b) as the day on and after which fringe benefit tax is payable on a quarterly basis is not the same day as the first day of a quarter.
+  - **(b)** the day specified in subsection (2) or (4)﻿(b) as the day on and after which fringe benefit tax is payable on a quarterly basis is not the same day as the first day of a quarter.
 
 - **(6)** The employer must furnish a return and pay fringe benefit tax in accordance with sections ND 9 and ND 10 as if the period beginning on the day specified and ending on the day before the first day of the quarter that begins after that specified day were a quarter.
 

@@ -33,6 +33,6 @@
 
 ## History
 
-- Section DS 1(2)(c): amended (with effect from 1 April 2005), on 19 December 2007, by section 39(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DS 1(2)(d): added (with effect from 1 April 2005), on 19 December 2007, by section 39(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DS 1(2)﻿(c): amended (with effect from 1 April 2005), on 19 December 2007, by section 39(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DS 1(2)﻿(d): added (with effect from 1 April 2005), on 19 December 2007, by section 39(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DS 1(4): amended (with effect from 1 April 2005), on 19 December 2007, by section 39(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

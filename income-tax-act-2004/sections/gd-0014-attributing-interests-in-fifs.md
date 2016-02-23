@@ -22,6 +22,6 @@
 
 ## History
 
-- Subsection (1)(b) was substituted, as from 1 April 2007, by section 93(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 93(3) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
-- Subsection (3)(b) was substituted, as from 1 April 2007, by section 93(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 93(3) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
-- Subsection (3)(c) was substituted, as from 1 October 2005, by section 62 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Subsection (1)﻿(b) was substituted, as from 1 April 2007, by section 93(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 93(3) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- Subsection (3)﻿(b) was substituted, as from 1 April 2007, by section 93(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 93(3) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- Subsection (3)﻿(c) was substituted, as from 1 October 2005, by section 62 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

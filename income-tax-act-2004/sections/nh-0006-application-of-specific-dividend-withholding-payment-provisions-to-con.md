@@ -43,4 +43,4 @@
 ## History
 
 - Subsections (3) and (4) were repealed, as from 1 April 2005, by section 260(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (6)(a)(ii) was amended, as from 1 April 2005, by section 260(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the word payment after the words dividend withholding.
+- Subsection (6)﻿(a)﻿(ii) was amended, as from 1 April 2005, by section 260(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the word payment after the words dividend withholding.

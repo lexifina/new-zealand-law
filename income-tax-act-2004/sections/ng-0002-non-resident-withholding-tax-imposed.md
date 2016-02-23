@@ -16,7 +16,7 @@
 
     - **(vi)** fully conduit tax relief credited:
 
-  - **(ab)** if it is interest that is derived by 2 or more persons jointly and at least 1 of those persons is a New Zealand resident, at the rate of resident withholding tax that applies under section NF 2(1)(a) as if the non-resident withholding income were resident withholding income from which the payer must deduct resident withholding tax and the other rules in section NF 2 do not apply:
+  - **(ab)** if it is interest that is derived by 2 or more persons jointly and at least 1 of those persons is a New Zealand resident, at the rate of resident withholding tax that applies under section NF 2(1)﻿(a) as if the non-resident withholding income were resident withholding income from which the payer must deduct resident withholding tax and the other rules in section NF 2 do not apply:
 
   - **(b)** at the rate of zero % of so much of that non-resident withholding income as consists of—
 
@@ -52,4 +52,4 @@
 
 ## History
 
-- Subsection (1)(b)(ib) was inserted, as from 1 October 2005, by section 188(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section 188(2) and (3) of that Act as to the application of this amendment.
+- Subsection (1)﻿(b)﻿(ib) was inserted, as from 1 October 2005, by section 188(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section 188(2) and (3) of that Act as to the application of this amendment.

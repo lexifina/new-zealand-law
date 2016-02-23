@@ -8,9 +8,9 @@
 
 - **(4)** For the purposes of this section,—
 
-  - **(a)** the creation or grant of any right to take timber is treated as a sale or other disposition of trading stock of a kind referred to in subsection (5)(d):
+  - **(a)** the creation or grant of any right to take timber is treated as a sale or other disposition of trading stock of a kind referred to in subsection (5)﻿(d):
 
-  - **(b)** where there is a sale or other disposition of land with standing timber on the land, that sale or other disposition is deemed to include a sale or other disposition of trading stock of a kind referred to in subsection (5)(d), except to the extent that the timber is—
+  - **(b)** where there is a sale or other disposition of land with standing timber on the land, that sale or other disposition is deemed to include a sale or other disposition of trading stock of a kind referred to in subsection (5)﻿(d), except to the extent that the timber is—
 
     - **(i)** timber comprised in ornamental or incidental trees, as evidenced by a certificate given under section 44C of the Tax Administration Act 1994; or
 

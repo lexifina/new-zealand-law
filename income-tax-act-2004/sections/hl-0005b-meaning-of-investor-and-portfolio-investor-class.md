@@ -26,7 +26,7 @@
 
   - **(c)** the investment proportion for each investor and each portfolio entity investment differs from the average value of the investment proportion, for the investors in the group and the portfolio entity investment, by less than 2.5% of that average value except if subsection (3) applies.
 
-### Exception to requirement of subsection (2)(c)
+### Exception to requirement of subsection (2)﻿(c)
 
 - **(3)** The investment proportion for an investor in a group referred to in subsection (2) and a portfolio entity investment may differ by 2.5% or more from the average value for the group and the investment if—
 

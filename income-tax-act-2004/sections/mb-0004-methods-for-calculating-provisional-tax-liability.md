@@ -40,7 +40,7 @@
 ### Commissioner's determination
 
 - **(7)** If the Commissioner determines a taxpayer's provisional tax liability under section 119 of the Tax Administration Act 1994, the amount is that last determined by the Commissioner and notified to the taxpayer at least 30 days before the instalment date.
-  The 30-day requirement does not apply in a case to which section 119(1)(d) applies (which relates to an estimate of residual income tax that is not fair and reasonable).
+  The 30-day requirement does not apply in a case to which section 119(1)﻿(d) applies (which relates to an estimate of residual income tax that is not fair and reasonable).
 
 ### Life insurance business
 

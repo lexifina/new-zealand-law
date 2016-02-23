@@ -16,7 +16,7 @@
 
 ### How activities carried on
 
-- **(2)** The person must carry on the activities described in subsection (1)(c), or propose to carry them on,—
+- **(2)** The person must carry on the activities described in subsection (1)﻿(c), or propose to carry them on,—
 
   - **(a)** personally and actively in the field; and
 
@@ -26,7 +26,7 @@
 
 ### Service for reward
 
-- **(3)** An activity described in subsection (1)(c) does not include an activity done or to be done as a service to another person for reward unless the reward—
+- **(3)** An activity described in subsection (1)﻿(c) does not include an activity done or to be done as a service to another person for reward unless the reward—
 
   - **(a)** is wholly or mainly related to and dependent on the production of the specified mineral; or
 

@@ -4,7 +4,7 @@
 
   **employment** means the activity a person performs that gives rise, or will give rise, to an entitlement to a source deduction payment other than—
 
-  - **(a)** a payment of any of the kinds referred to in paragraph (b)(iii), (ix), and (xi) of the definition of *salary or wages*:
+  - **(a)** a payment of any of the kinds referred to in paragraph (b)﻿(iii), (ix), and (xi) of the definition of *salary or wages*:
 
   - **(b)** a withholding payment of the kind specified in part E of the schedule of the Income Tax (Withholding Payments) Regulations 1979:
 

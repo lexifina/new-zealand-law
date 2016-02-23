@@ -38,12 +38,12 @@
 
 ### Relationship with subject matter: election under section EE 26B
 
-- **(3)** Subsection (1)(a), (c), and (d) are overridden by section EE 26B.
+- **(3)** Subsection (1)﻿(a), (c), and (d) are overridden by section EE 26B.
 
 *Defined in this Act: depreciable property, economic rate, estimated residual market value, excluded depreciable property, fixed life intangible property*
 
 ## History
 
-- Subsection (2)(b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting 91AAF for 91AD.
+- Subsection (2)﻿(b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting 91AAF for 91AD.
 - Section EE 25 was substituted, as from 3 April 2006, by section 69(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (3) was substituted, as from 3 April 2006, by section 34(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.

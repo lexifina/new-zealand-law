@@ -32,7 +32,7 @@
 
 - **(7)** For the purpose of subsection (1), if an employer ceases business and begins a new business, or operates 2 or more businesses simultaneously, the gross tax deductions and specified superannuation contribution withholding tax deductions relating to all business carried on by the employer must be aggregated.
 
-- **(8)** If an amalgamating company ceases to exist on an amalgamation, subsection (1)(a) applies on and after the date of amalgamation as if gross tax deductions and specified superannuation contribution withholding tax deductions payable by the amalgamating company in the income year preceding the income year in which the amalgamation takes place were payable by the amalgamated company.
+- **(8)** If an amalgamating company ceases to exist on an amalgamation, subsection (1)﻿(a) applies on and after the date of amalgamation as if gross tax deductions and specified superannuation contribution withholding tax deductions payable by the amalgamating company in the income year preceding the income year in which the amalgamation takes place were payable by the amalgamated company.
 
 - **(9)** In this section, preceding year means, in relation to an employer and an income year,—
 
@@ -44,9 +44,9 @@
 
     - **(i)** the year beginning on 1 April before the beginning of the employer's income year and ending on the 31 March that occurs within the employer's income year; or
 
-    - **(ii)** for the purpose of subsections (1)(a)(ii) and (3)(b) only, that part of the year referred to in paragraph (c)(i) that begins on 1 April and ends on the day before the beginning of the employer's income year.
+    - **(ii)** for the purpose of subsections (1)﻿(a)﻿(ii) and (3)﻿(b) only, that part of the year referred to in paragraph (c)﻿(i) that begins on 1 April and ends on the day before the beginning of the employer's income year.
 
 ## History
 
-- Subsection (2) was amended, as from 1 April 2006, by section 178(1)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words Commissioner, either in writing or by telephone, for the word Commissioner with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
-- Subsection (2B) was inserted, as from 1 April 2006, by section 178(1)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
+- Subsection (2) was amended, as from 1 April 2006, by section 178(1)﻿(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words Commissioner, either in writing or by telephone, for the word Commissioner with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
+- Subsection (2B) was inserted, as from 1 April 2006, by section 178(1)﻿(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.

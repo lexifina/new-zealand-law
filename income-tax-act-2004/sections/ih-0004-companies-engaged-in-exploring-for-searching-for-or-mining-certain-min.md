@@ -28,7 +28,7 @@
 
     - **(d)** has the same meaning as in paragraph (b):
 
-  - **(d)** paragraphs (b) and (c) do not apply to any balance of a net loss, being a balance to which section IH 1(1)(b) applies:
+  - **(d)** paragraphs (b) and (c) do not apply to any balance of a net loss, being a balance to which section IH 1(1)﻿(b) applies:
 
   - **(e)** where—
 

@@ -166,7 +166,7 @@
 
     - **(v)** that payment is a replacement payment paid under a share-lending arrangement.
 
-- **(4B)** A person (**payer**) who is not resident in New Zealand for the purposes of this Act and is carrying on a taxable activity in New Zealand through a fixed establishment in New Zealand is treated as not satisfying subsection (4)(a) in relation to a payment if,—
+- **(4B)** A person (**payer**) who is not resident in New Zealand for the purposes of this Act and is carrying on a taxable activity in New Zealand through a fixed establishment in New Zealand is treated as not satisfying subsection (4)﻿(a) in relation to a payment if,—
 
   - **(a)** in the case of a payment of interest or of dividends payable in respect of shares issued by another person, the payer satisfies the Commissioner that—
 
@@ -176,13 +176,13 @@
 
   - **(b)** in the case of a payment of dividends payable in respect of shares issued by the payer, the payer satisfies the Commissioner that the payer is not required by generally accepted accounting practice to express its financial statements in New Zealand currency.
 
-- **(5)** Notwithstanding subsection (4)(b), any person who makes a payment of resident withholding income, being interest, and—
+- **(5)** Notwithstanding subsection (4)﻿(b), any person who makes a payment of resident withholding income, being interest, and—
 
   - **(a)** is either—
 
     - **(i)** a person who does not hold at the time of payment a valid certificate of exemption; or
 
-    - **(ii)** a person who holds at the time of payment a certificate of exemption issued in accordance with section NF 9(1)(i) or (j) or (12); and
+    - **(ii)** a person who holds at the time of payment a certificate of exemption issued in accordance with section NF 9(1)﻿(i) or (j) or (12); and
 
   - **(b)** has made payments of resident withholding income, being interest, totalling less than $5,000 in the tax year immediately preceding the tax year during which the time of payment falls; and
 
@@ -202,9 +202,9 @@
 
   - **(c)** either—
 
-    - **(i)** the first person has taken reasonable steps to confirm that the second person is a person to whom at the time of payment any of section NF 9(1)(a) to (d) applies; or
+    - **(i)** the first person has taken reasonable steps to confirm that the second person is a person to whom at the time of payment any of section NF 9(1)﻿(a) to (d) applies; or
 
-    - **(ii)** except in any case where the second person is a person to whom either section NF 9(1)(i) or (j) applies or a person holding a certificate of exemption issued in accordance with section NF 9(12), the first person has been provided with the second person's tax file number and has been notified by the second person that the second person holds a certificate of exemption; or
+    - **(ii)** except in any case where the second person is a person to whom either section NF 9(1)﻿(i) or (j) applies or a person holding a certificate of exemption issued in accordance with section NF 9(12), the first person has been provided with the second person's tax file number and has been notified by the second person that the second person holds a certificate of exemption; or
 
     - **(iii)** the first person has sighted a certificate of exemption issued to the second person and has taken reasonable steps to confirm that the second person is the person named in that certificate; and
 
@@ -224,7 +224,7 @@
 
   - **(g)** the first person does not have any other grounds for believing that the second person is a person not eligible to be issued with a certificate of exemption; and
 
-  - **(h)** in any case where the second person is a person to whom any of section NF 9(1)(a) to (c) applies and the payment is not interest, dividends, or a taxable Maori authority distribution derived by the second person as trustee holding an asset on behalf of some third person, the first person does not have any grounds for believing that the interest, dividends, or taxable Maori authority distribution is income derived by any person other than the second person.
+  - **(h)** in any case where the second person is a person to whom any of section NF 9(1)﻿(a) to (c) applies and the payment is not interest, dividends, or a taxable Maori authority distribution derived by the second person as trustee holding an asset on behalf of some third person, the first person does not have any grounds for believing that the interest, dividends, or taxable Maori authority distribution is income derived by any person other than the second person.
 
 - **(7B)** A person (the **first person**) who receives as agent or bare trustee for another person (the **second person**) a payment that is or includes resident withholding income is not liable to make a deduction of resident withholding tax from the payment if—
 
@@ -240,7 +240,7 @@
 
   - **(d)** the first person does not have reasonable grounds for believing that the payment is not exempt income of the second person under section CW 22B.
 
-- **(8)** Where any person (in this subsection referred to as the first person), being a person to whom any of section NF 9(1)(a) to (c) applies, in relation to any other person (in this subsection referred to as the second person),—
+- **(8)** Where any person (in this subsection referred to as the first person), being a person to whom any of section NF 9(1)﻿(a) to (c) applies, in relation to any other person (in this subsection referred to as the second person),—
 
   - **(a)** receives a payment from that second person; or
 
@@ -257,15 +257,15 @@
 - The heading to section NF 2 was substituted, as from 1 October 2005, by section 81(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year with application as from the 2005–06 income year.
 - Subsections (1A) and (1AB) were inserted, as from 1 October 2005, by section 81(3) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsection (1) was amended, as from 1 October 2005, by section 81(4) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words If a person makes a payment that is or includes resident withholding income and is required to deduct resident withholding tax from the payment, the person must make a deduction— for the words Subject to this section, where a person makes a payment which consists in whole or in part of resident withholding income, that person must, at the time of making the payment, make a deduction of tax (in this Act referred to as resident withholding tax) from the resident withholding income— with application as from the 2005–06 income year.
-- Subsection (1)(b) item c was substituted by section 180(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (1)(c) item c was substituted, as from 1 April 2005, by section 180(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (1)(d) item c was substituted, as from 1 April 2005, by section 180(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (1)(f) was amended, as from 3 April 2006, by section 180(4) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words zero; and for the expression zero..
-- Subsection (1)(g) was inserted, as from 3 April 2006, by section 180(4) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1)﻿(b) item c was substituted by section 180(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1)﻿(c) item c was substituted, as from 1 April 2005, by section 180(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1)﻿(d) item c was substituted, as from 1 April 2005, by section 180(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1)﻿(f) was amended, as from 3 April 2006, by section 180(4) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words zero; and for the expression zero..
+- Subsection (1)﻿(g) was inserted, as from 3 April 2006, by section 180(4) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1B) was inserted, as from 1 October 2005, by section 81(5) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
-- Subsection (4)(a) proviso was repealed, as from 3 April 2006, by section 180(5) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (4)(a)(ii) was substituted, as from 3 April 2006, by section 180(5) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (4)(b)(iv) was amended, as from 1 July 2006, by section 180(6) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words distribution; or for the expression distribution..
-- Subsection (4)(b)(v) was inserted, as from 1 July 2006, by section 180(6) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (4)﻿(a) proviso was repealed, as from 3 April 2006, by section 180(5) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (4)﻿(a)﻿(ii) was substituted, as from 3 April 2006, by section 180(5) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (4)﻿(b)﻿(iv) was amended, as from 1 July 2006, by section 180(6) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words distribution; or for the expression distribution..
+- Subsection (4)﻿(b)﻿(v) was inserted, as from 1 July 2006, by section 180(6) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (4B) was inserted, as from 1 April 2007, by section 180(7) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (7B) was inserted, as from 1 October 2005, by section 148(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.

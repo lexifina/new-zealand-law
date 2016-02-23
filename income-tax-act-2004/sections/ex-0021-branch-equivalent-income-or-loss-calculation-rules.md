@@ -43,7 +43,7 @@
 
 - **(7)** Despite subsections (4) to (6), New Zealand currency calculations must be used to calculate that part of the branch equivalent income or loss attributable to financial arrangements if—
 
-  - **(a)** the total value of financial arrangements to which the CFC is a party is more than $1,000,000 at any time during the relevant accounting period (applying section EW 17(2)(b) (Straight-line method) to measure the values); or
+  - **(a)** the total value of financial arrangements to which the CFC is a party is more than $1,000,000 at any time during the relevant accounting period (applying section EW 17(2)﻿(b) (Straight-line method) to measure the values); or
 
   - **(b)** the CFC's total net foreign exchange loss attributable to financial arrangements, calculated under subsections (4) to (6) for the accounting period, is more than $100,000.
 
@@ -53,7 +53,7 @@
 
   - **(a)** it is a variable principal debt instrument; and
 
-  - **(b)** all the rights and obligations of all the parties to the financial arrangement are expressed in the currency chosen under subsection (4)(b); and
+  - **(b)** all the rights and obligations of all the parties to the financial arrangement are expressed in the currency chosen under subsection (4)﻿(b); and
 
   - **(c)** no other party to the financial arrangement is associated with the CFC; and
 
@@ -250,10 +250,10 @@
 
 ## History
 
-- Subsection (13)(a) to (j) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
-- Subsection (14)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
-- Subsection (14)(b) was amended, as from 1 October 2005, by section 197 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting to DO 4D, after the expression DO 4 with application as from the 2005–06 income year.
-- Subsection (14)(b) and (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (13)﻿(a) to (j) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (14)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (14)﻿(b) was amended, as from 1 October 2005, by section 197 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting to DO 4D, after the expression DO 4 with application as from the 2005–06 income year.
+- Subsection (14)﻿(b) and (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
 - Section EX 21(26): amended (with effect on 1 April 2005), on 7 December 2009, by section 157(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21(30): amended (with effect from 20 June 2007), on 19 December 2007, by section 78 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (35) was amended, as from 3 April 2006, by section 90(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting 2011–12 for 2006–07 with application as from the income year corresponding to the 2006–07 tax year.

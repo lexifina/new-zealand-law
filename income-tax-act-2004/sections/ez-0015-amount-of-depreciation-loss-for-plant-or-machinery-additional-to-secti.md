@@ -40,16 +40,16 @@
 
 - **(5)** The rate of the additional amount of depreciation loss is,—
 
-  - **(a)** for plant or machinery described in subsection (1)(b)(i),
+  - **(a)** for plant or machinery described in subsection (1)﻿(b)﻿(i),
 
   3% of the diminishing value of the plant or machinery in each income year:
 
-  - **(b)** for plant or machinery described in subsection (1)(b)(ii), 6% of the diminishing value of the plant or machinery in each income year.
+  - **(b)** for plant or machinery described in subsection (1)﻿(b)﻿(ii), 6% of the diminishing value of the plant or machinery in each income year.
 
 *Defined in this Act: amount, assessable income, business, Commissioner, depreciation loss, excluded depreciable property, income year, motorcar, New Zealand, petroleum, working day*
 
 ## History
 
-- Subsection (1)(b)(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
-- Subsection (2)(a) to (e) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
-- Subsection (5)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (1)﻿(b)﻿(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (2)﻿(a) to (e) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (5)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

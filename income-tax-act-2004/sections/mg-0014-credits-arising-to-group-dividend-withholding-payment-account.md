@@ -14,25 +14,25 @@
 
   - **(c)** the amount of any further dividend withholding payment paid during the imputation year in respect of the group's dividend withholding payment account under section MG 9:
 
-  - **(d)** the amount of any debit arising to the account under section MG 15(1)(h), to the extent that it is subsequently established that the relevant dividend withholding payment credit should not have been determined to be the subject of an arrangement to which that paragraph applies:
+  - **(d)** the amount of any debit arising to the account under section MG 15(1)﻿(h), to the extent that it is subsequently established that the relevant dividend withholding payment credit should not have been determined to be the subject of an arrangement to which that paragraph applies:
 
   - **(e)** the amount of any credit arising during the imputation year to the dividend withholding payment account under section MG 16(2):
 
-  - **(f)** the amount debited to the group's imputation credit account under section ME 12(1)(n) on account of net foreign attributed income.
+  - **(f)** the amount debited to the group's imputation credit account under section ME 12(1)﻿(n) on account of net foreign attributed income.
 
 - **(2)** The credits referred to in subsection (1) arise,—
 
-  - **(a)** in the case of the credits referred to in subsection (1)(a), (b), and (c), on the date the relevant dividend withholding payment, dividend, or further dividend withholding payment is paid:
+  - **(a)** in the case of the credits referred to in subsection (1)﻿(a), (b), and (c), on the date the relevant dividend withholding payment, dividend, or further dividend withholding payment is paid:
 
-  - **(ab)** in the case of the credit referred to in subsection (1)(bb), on the date the credit transfer notice is issued:
+  - **(ab)** in the case of the credit referred to in subsection (1)﻿(bb), on the date the credit transfer notice is issued:
 
-  - **(b)** in the case of a credit referred to in subsection (1)(d), on the date that the relevant debit under section MG 15(1)(h) arose:
+  - **(b)** in the case of a credit referred to in subsection (1)﻿(d), on the date that the relevant debit under section MG 15(1)﻿(h) arose:
 
-  - **(c)** in the case of the credit referred to in subsection (1)(e), immediately before the relevant debit referred to in section MG 16(2)(b) arose to the dividend withholding payment account:
+  - **(c)** in the case of the credit referred to in subsection (1)﻿(e), immediately before the relevant debit referred to in section MG 16(2)﻿(b) arose to the dividend withholding payment account:
 
-  - **(d)** in the case of a debit referred to in subsection (1)(f), on the date the debit arises in the group's imputation credit account.
+  - **(d)** in the case of a debit referred to in subsection (1)﻿(f), on the date the debit arises in the group's imputation credit account.
 
 ## History
 
-- Subsection (1)(bb) was inserted, as from 1 July 2006, by section 155(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (2)(ab) was inserted, as from 1 July 2006, by section 155(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1)﻿(bb) was inserted, as from 1 July 2006, by section 155(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (2)﻿(ab) was inserted, as from 1 July 2006, by section 155(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

@@ -6,11 +6,11 @@
 
   - **(a)** for the 2008–09 income year,—
 
-    - **(i)** section MB 9(3)(a)(i) is treated as requiring a 5% reduction of the taxpayer's residual income tax for the preceding tax year, not a 5% uplift:
+    - **(i)** section MB 9(3)﻿(a)﻿(i) is treated as requiring a 5% reduction of the taxpayer's residual income tax for the preceding tax year, not a 5% uplift:
 
-    - **(ii)** section MB 9(3)(a)(ii) is treated as requiring the taxpayer's residual income tax for the tax year immediately before the preceding tax year, not a 10% uplift:
+    - **(ii)** section MB 9(3)﻿(a)﻿(ii) is treated as requiring the taxpayer's residual income tax for the tax year immediately before the preceding tax year, not a 10% uplift:
 
-  - **(b)** for the 2009–10 income year, section MB 9(3)(a)(ii) is treated as requiring the taxpayer's residual income tax for the tax year immediately before the preceding tax year, not a 10% uplift.
+  - **(b)** for the 2009–10 income year, section MB 9(3)﻿(a)﻿(ii) is treated as requiring the taxpayer's residual income tax for the tax year immediately before the preceding tax year, not a 10% uplift.
 
 ## History
 

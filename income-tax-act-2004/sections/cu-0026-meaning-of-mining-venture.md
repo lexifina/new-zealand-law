@@ -20,7 +20,7 @@
 
 ### Service for reward
 
-- **(2)** An activity described in subsection (1)(b) does not include an activity done or to be done as a service to another person for reward unless the reward—
+- **(2)** An activity described in subsection (1)﻿(b) does not include an activity done or to be done as a service to another person for reward unless the reward—
 
   - **(a)** is wholly or mainly related to and dependent on the production of the specified mineral; or
 
@@ -28,6 +28,6 @@
 
 ### Activities not carried on jointly
 
-- **(3)** If 2 or more persons carry on, or propose to carry on, a joint mining venture, but 1 or more of them carries on an activity of the kind described in subsection (1)(b) outside the joint mining venture, the carrying on of the activity is not part of the joint mining venture.
+- **(3)** If 2 or more persons carry on, or propose to carry on, a joint mining venture, but 1 or more of them carries on an activity of the kind described in subsection (1)﻿(b) outside the joint mining venture, the carrying on of the activity is not part of the joint mining venture.
 
 *Defined in this Act: business, mining venture, New Zealand, specified mineral*

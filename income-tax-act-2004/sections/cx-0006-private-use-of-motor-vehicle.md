@@ -34,4 +34,4 @@
 
 ## History
 
-- Subsection (1)(b) was substituted, as from 1 April 2006, by section 28 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1)﻿(b) was substituted, as from 1 April 2006, by section 28 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

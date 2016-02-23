@@ -67,7 +67,7 @@
   - **(b)** *Determination G26:
     Variable rate financial arrangements* or a determination that succeeds it:
 
-  - **(c)** a determination made by the Commissioner under section 90AC(1)(bb) of the Tax Administration Act 1994:
+  - **(c)** a determination made by the Commissioner under section 90AC(1)﻿(bb) of the Tax Administration Act 1994:
 
   - **(d)** an alternative method to 1 of those methods described in paragraphs (a) to (c), if that alternative—
 
@@ -102,5 +102,5 @@
 - Section EW 15B(2B): inserted (with effect on 1 April 2007), on 6 October 2009, by section 780(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15B(2C) heading: inserted (with effect on 1 April 2007), on 6 October 2009, by section 780(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15B(2C): inserted (with effect on 1 April 2007), on 6 October 2009, by section 780(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15B(4)(b)(iib): inserted (with effect on 1 April 2007), on 6 October 2009, by section 780(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15B(4)﻿(b)﻿(iib): inserted (with effect on 1 April 2007), on 6 October 2009, by section 780(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15B list of defined terms *NZIAS 17*: inserted (with effect on 1 April 2007), on 6 October 2009, by section 780(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -6,4 +6,4 @@ For the purposes only of the application of the credit account continuity provis
 
 - **(b)** the definition of *market value circumstance* applies as if, in paragraphs (a), (b), and (f) of that definition, the words an excluded security or were omitted from each place where they appear, and the word a substituted; and
 
-- **(c)** sections OD 3(3)(c)(i) and OD 4(3)(c)(i) do not apply.
+- **(c)** sections OD 3(3)﻿(c)﻿(i) and OD 4(3)﻿(c)﻿(i) do not apply.

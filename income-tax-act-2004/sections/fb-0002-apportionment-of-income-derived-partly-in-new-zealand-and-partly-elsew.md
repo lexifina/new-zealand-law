@@ -20,9 +20,9 @@
 
   - **(a)** income of any of the classes referred to in section OE 4(1) (except paragraphs (a) and (q)); or
 
-  - **(b)** income of any of the classes referred to in section OE 4(1)(a) or (q) to the extent that that income consists of income of any of the classes referred to in any of the other provisions of that subsection.
+  - **(b)** income of any of the classes referred to in section OE 4(1)﻿(a) or (q) to the extent that that income consists of income of any of the classes referred to in any of the other provisions of that subsection.
 
 ## History
 
-- Subsection (2)(a) was amended, as from 1 April 2005, by section 104(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression section OE 4(1) for the expression section OE (1) with application as from the income year corresponding to the 2005–06 tax year.
-- Subsection (2)(b) was amended, as from 1 April 2005, by section 104(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression section OE 4(1)(a) for the expression section OE (1)(a) with application as from the income year corresponding to the 2005–06 tax year.
+- Subsection (2)﻿(a) was amended, as from 1 April 2005, by section 104(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression section OE 4(1) for the expression section OE (1) with application as from the income year corresponding to the 2005–06 tax year.
+- Subsection (2)﻿(b) was amended, as from 1 April 2005, by section 104(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression section OE 4(1)﻿(a) for the expression section OE (1)﻿(a) with application as from the income year corresponding to the 2005–06 tax year.

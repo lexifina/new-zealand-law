@@ -18,7 +18,7 @@
 
 ### Exclusion for interests in grey list companies
 
-- **(2)** Subsection (1)(b)(iv) does not apply if—
+- **(2)** Subsection (1)﻿(b)﻿(iv) does not apply if—
 
   - **(a)** the FIF is a grey list company; and
 
@@ -41,8 +41,8 @@
 - Section CD 26(1): substituted (with effect on 19 December 2007), on 7 September 2010, by section 197 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 26(b): substituted, on 19 December 2007, by section 11 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Paragraph (b) was amended, as from 1 April 2007, by section 5(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting comparative value method, the deemed rate of return method, the cost method, or the fair dividend rate method for comparative value method or the deemed rate of return method. *See* section 5(3) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
-- Section CD 26(1)(b)(iv): amended (with effect on 1 April 2007), on 6 October 2009, by section 739(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 26(1)(c): repealed (with effect on 1 April 2007), on 6 October 2009, by section 739(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 26(1)﻿(b)﻿(iv): amended (with effect on 1 April 2007), on 6 October 2009, by section 739(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 26(1)﻿(c): repealed (with effect on 1 April 2007), on 6 October 2009, by section 739(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 26(2) heading: added (with effect on 1 April 2007), on 6 October 2009, by section 739(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 26(2): added (with effect on 1 April 2007), on 6 October 2009, by section 739(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 26(3) heading: added (with effect on 1 April 2007), on 6 October 2009, by section 739(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

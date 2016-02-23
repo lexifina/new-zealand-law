@@ -10,7 +10,7 @@
 
 ### Reversion to on-market cancellation treatment
 
-- **(2)** Subsections (4) to (6) apply in the case of an acquisition of a share to which subsection (1) or section CF 3(1)(d) or (da) of the Income Tax Act 1994 applies if,—
+- **(2)** Subsections (4) to (6) apply in the case of an acquisition of a share to which subsection (1) or section CF 3(1)﻿(d) or (da) of the Income Tax Act 1994 applies if,—
 
   - **(a)** before the first anniversary of the acquisition, the company cancels the share; or
 
@@ -20,7 +20,7 @@
 
 ### Requirement for arm's length transfers
 
-- **(3)** When subsection (2)(b) is applied,—
+- **(3)** When subsection (2)﻿(b) is applied,—
 
   - **(a)** a transfer is arm's length only if it is—
 
@@ -40,7 +40,7 @@
 
 ### Imputation credit account debit
 
-- **(5)** If subsection (2) applies, then, with effect from the date of the acquisition by the company, section ME 5(1)(c) and (2)(c) (Debits arising to imputation credit account) apply as if the original acquisition were an on-market cancellation but item a of the formula in section ME 5(1)(c) were equal to only the excess of the amount received by the shareholder over the reduction described in subsection (4).
+- **(5)** If subsection (2) applies, then, with effect from the date of the acquisition by the company, section ME 5(1)﻿(c) and (2)﻿(c) (Debits arising to imputation credit account) apply as if the original acquisition were an on-market cancellation but item a of the formula in section ME 5(1)﻿(c) were equal to only the excess of the amount received by the shareholder over the reduction described in subsection (4).
 
 ### Relief from imputation penalty tax
 

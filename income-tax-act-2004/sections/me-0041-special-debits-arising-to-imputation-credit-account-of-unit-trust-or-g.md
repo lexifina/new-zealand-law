@@ -24,7 +24,7 @@
 
 - **(2)** The amount of the debit referred to in subsection (1) is the greater of—
 
-  - **(a)** the aggregate of the amounts of imputation credits and dividend withholding payment credits attached to the dividends, excluding imputation credits that have been included in a debit to the company's or consolidated group's imputation credit account arising under section ME 5(1)(i) in the income year, being imputation credits attached to dividends derived by the company or group company in the circumstances described in subsection (1); and
+  - **(a)** the aggregate of the amounts of imputation credits and dividend withholding payment credits attached to the dividends, excluding imputation credits that have been included in a debit to the company's or consolidated group's imputation credit account arising under section ME 5(1)﻿(i) in the income year, being imputation credits attached to dividends derived by the company or group company in the circumstances described in subsection (1); and
 
   - **(b)** the amount calculated in accordance with the following formula:
 
@@ -36,6 +36,6 @@
 
     - **(c)** is the income tax liability of the company or, as the case may be, the consolidated group for the income year
 
-    - **(d)** is the amount of imputation credits attached to dividends that have been included in a debit to the company's or consolidated group's imputation credit account that arises under section ME 5(1)(i) in the income year, being imputation credits attached to dividends derived by the company or group company in the circumstances described in subsection (1).
+    - **(d)** is the amount of imputation credits attached to dividends that have been included in a debit to the company's or consolidated group's imputation credit account that arises under section ME 5(1)﻿(i) in the income year, being imputation credits attached to dividends derived by the company or group company in the circumstances described in subsection (1).
 
 - **(3)** The debit referred to in subsection (1) arises on the date on which the company or nominated group company files a return of income for the income year in which the dividends are derived.

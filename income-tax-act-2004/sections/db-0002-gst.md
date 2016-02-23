@@ -45,4 +45,4 @@
 ## History
 
 - Section DB 2(2): amended (with effect on 1 April 2005), on 21 December 2010 (applying for the 2005–06 and later income years), by section 165 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Subsection (5)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
+- Subsection (5)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.

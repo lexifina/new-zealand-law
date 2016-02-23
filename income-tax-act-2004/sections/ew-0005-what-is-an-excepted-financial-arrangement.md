@@ -15,7 +15,7 @@
 
   - **(a)** an annuity for a term contingent on human life:
 
-  - **(b)** an annuity for a term not contingent on human life to which section EY 8(2)(c) (Meaning of life insurance) applies.
+  - **(b)** an annuity for a term not contingent on human life to which section EY 8(2)﻿(c) (Meaning of life insurance) applies.
 
 ### Bet
 
@@ -164,15 +164,15 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
-- Subsection (2)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
-- Subsection (3)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (1)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (2)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (3)﻿(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
 - Section EW 5(3B) heading: inserted, on 26 September 2008, by section 64(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section EW 5(3B): inserted, on 26 September 2008, by section 64(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Subsection (11B) was inserted, as from 1 July 2006, by section 83(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (15B) was inserted, as from 1 October 2005, by section 83(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section 83(4) and (5) of that Act as to the application of this amendment.
 - Section EW 5 list of defined terms *ETS unit*: inserted, on 26 September 2008, by section 64(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- The list of defined terms was amended, as from 3 April 2006, by section 83(3)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting New Zealand resident.
-- The list of defined terms was amended, as from 3 April 2006, by section 83(3)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting non-resident.
-- The list of defined terms was amended, as from 3 April 2006, by section 83(3)(c) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting share-lending arrangement.
-- The list of defined terms was amended, as from 3 April 2006, by section 83(3)(d) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting transitional resident.
+- The list of defined terms was amended, as from 3 April 2006, by section 83(3)﻿(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting New Zealand resident.
+- The list of defined terms was amended, as from 3 April 2006, by section 83(3)﻿(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting non-resident.
+- The list of defined terms was amended, as from 3 April 2006, by section 83(3)﻿(c) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting share-lending arrangement.
+- The list of defined terms was amended, as from 3 April 2006, by section 83(3)﻿(d) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting transitional resident.

@@ -33,9 +33,9 @@
 
 - **(4)** Additional transport costs are quantified as follows:
 
-  - **(a)** when the additional transport costs are attributed to a factor described in any of subsection (3)(a) to (e), the amount by which the costs are more than the employee's ordinarily expected travel costs without reference to that factor:
+  - **(a)** when the additional transport costs are attributed to a factor described in any of subsection (3)﻿(a) to (e), the amount by which the costs are more than the employee's ordinarily expected travel costs without reference to that factor:
 
-  - **(b)** when the additional transport costs are attributed to the factor described in subsection (3)(f), the amount by which the costs are more than $5 for each day on which the employee attends work:
+  - **(b)** when the additional transport costs are attributed to the factor described in subsection (3)﻿(f), the amount by which the costs are more than $5 for each day on which the employee attends work:
 
   - **(c)** except in special circumstances, the costs of travelling any distance over 70 kilometres in 1 day are not taken into account in calculating additional transport costs.
 
@@ -43,5 +43,5 @@
 
 ## History
 
-- Subsection (3)(a) to (e) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
-- Subsection (4)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (3)﻿(a) to (e) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (4)﻿(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

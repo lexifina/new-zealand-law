@@ -10,7 +10,7 @@
 
 - **(5)** A company makes an election under subsection (4) by recording the amount in respect of which the election is made as a credit in the company's branch equivalent tax account.
 
-- **(5B)** An election made for a company (the **first company**) by the first company or any other company under section MF 5(4) for an income year is invalid to the extent to which the total of all those elections and any other elections for the first company under section MF 10(4) for the year is greater than an amount calculated for the first company for the year using the formula in section MF 4(1)(a) (but treating item *e* as zero).
+- **(5B)** An election made for a company (the **first company**) by the first company or any other company under section MF 5(4) for an income year is invalid to the extent to which the total of all those elections and any other elections for the first company under section MF 10(4) for the year is greater than an amount calculated for the first company for the year using the formula in section MF 4(1)﻿(a) (but treating item *e* as zero).
 
 - **(5C)** An amount of election that is invalid under subsection (5B)—
 
@@ -22,7 +22,7 @@
 
 - **(6)** Where a company has made an election under subsection (4) in respect of the income tax liability for any income year, the amount of debit balance in respect of which the election is made is set off against any income tax liability of the company or the relevant other company for that income year to the extent that—
 
-  - **(a)** the amount set off does not exceed an amount equal to the company's income tax liability that would arise if no income were derived by the company other than the attributed CFC income referred to in subsection (4), such amount to be calculated under the formula set out in section MF 4(1)(a) (but applying as if item e were nil); and
+  - **(a)** the amount set off does not exceed an amount equal to the company's income tax liability that would arise if no income were derived by the company other than the attributed CFC income referred to in subsection (4), such amount to be calculated under the formula set out in section MF 4(1)﻿(a) (but applying as if item e were nil); and
 
   - **(b)** the company has made a proper election in accordance with this section; and
 

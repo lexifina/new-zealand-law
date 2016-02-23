@@ -50,7 +50,7 @@
 
     - **(ii)** satisfy subparagraph (i) after the application of subsection (4).
 
-### Increases disregarded under subsection (3)(b)(i) or (c)(i)
+### Increases disregarded under subsection (3)﻿(b)﻿(i) or (c)﻿(i)
 
 - **(4)** For the purposes of subsection (3), specified superannuation contributions to a superannuation fund that are 150% or more of the specified superannuation contributions made in the previous tax year are treated as not being so—
 

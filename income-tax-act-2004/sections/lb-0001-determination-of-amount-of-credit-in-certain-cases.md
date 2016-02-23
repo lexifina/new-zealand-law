@@ -4,7 +4,7 @@
 
   - **(a)** in the case of a beneficiary of a trust, other than to the extent specified in subsection (2), the amount of the imputation credit or dividend withholding payment credit calculated, in relation to the beneficiary, in accordance with the formula stated in subsection (3):
 
-  - **(ab)** in the case of a beneficiary of a trust who is a minor, the amount of the imputation credit or dividend withholding payment credit calculated, in relation to the beneficiary, in accordance with the formula in subsection (3) as if section HH 3A(1)(b) did not apply:
+  - **(ab)** in the case of a beneficiary of a trust who is a minor, the amount of the imputation credit or dividend withholding payment credit calculated, in relation to the beneficiary, in accordance with the formula in subsection (3) as if section HH 3A(1)﻿(b) did not apply:
 
   - **(b)** in the case of a partner of a partnership, the amount of the imputation credit or dividend withholding payment credit calculated, in relation to the partner, in accordance with the formula stated in subsection (4):
 
@@ -28,15 +28,15 @@
 
   - **(j)** in the case of an imputation credit attached to a dividend to which section GC 23 applies, a nil amount:
 
-  - **(k)** in the case of an imputation credit determined under section GC 22 to be the subject of an arrangement to obtain a tax advantage, so much of the imputation credit as remains after reduction by the amount referred to in subsection (5)(b) of that section:
+  - **(k)** in the case of an imputation credit determined under section GC 22 to be the subject of an arrangement to obtain a tax advantage, so much of the imputation credit as remains after reduction by the amount referred to in subsection (5)﻿(b) of that section:
 
-  - **(l)** in the case of a dividend withholding payment credit determined under section GC 22 to be the subject of an arrangement to obtain a tax advantage, so much of the dividend withholding payment credit as remains after reduction by the amount referred to in subsection (5)(b) of that section:
+  - **(l)** in the case of a dividend withholding payment credit determined under section GC 22 to be the subject of an arrangement to obtain a tax advantage, so much of the dividend withholding payment credit as remains after reduction by the amount referred to in subsection (5)﻿(b) of that section:
 
-  - **(m)** in the case of a Maori authority credit determined under section GC 27A to be the subject of an arrangement to obtain a tax advantage, so much of the Maori authority credit as remains after it is reduced by the amount referred to in section GC 27A(6)(b).
+  - **(m)** in the case of a Maori authority credit determined under section GC 27A to be the subject of an arrangement to obtain a tax advantage, so much of the Maori authority credit as remains after it is reduced by the amount referred to in section GC 27A(6)﻿(b).
 
-- **(2)** Subsection (1)(a) does not apply to a beneficiary who is an investor of a group investment fund in so far as the beneficiary derives an amount from the group investment fund that is category A income.
+- **(2)** Subsection (1)﻿(a) does not apply to a beneficiary who is an investor of a group investment fund in so far as the beneficiary derives an amount from the group investment fund that is category A income.
 
-- **(3)** The amount of an imputation credit, dividend withholding payment credit, or Maori authority credit, in relation to a beneficiary of a trust who, during an income year, derives dividends with an imputation credit or a dividend withholding payment credit attached, or distributions with a Maori authority credit attached, by reason of being a beneficiary of the trust is, for the purposes of subsection (1)(a), an amount calculated in accordance with the following formula:
+- **(3)** The amount of an imputation credit, dividend withholding payment credit, or Maori authority credit, in relation to a beneficiary of a trust who, during an income year, derives dividends with an imputation credit or a dividend withholding payment credit attached, or distributions with a Maori authority credit attached, by reason of being a beneficiary of the trust is, for the purposes of subsection (1)﻿(a), an amount calculated in accordance with the following formula:
 
   where—
 
@@ -52,7 +52,7 @@
 
   - **(b)** the amount of the imputation credit calculated with respect to that beneficiary were reduced by the amount of the supplementary dividend.
 
-- **(4)** The amount of an imputation credit or dividend withholding payment credit, in relation to a partner of a partnership that, during an income year, derives dividends with an imputation credit or dividend withholding payment credit attached by reason of being a partner of the partnership is, for the purposes of subsection (1)(b), an amount calculated in accordance with the following formula:
+- **(4)** The amount of an imputation credit or dividend withholding payment credit, in relation to a partner of a partnership that, during an income year, derives dividends with an imputation credit or dividend withholding payment credit attached by reason of being a partner of the partnership is, for the purposes of subsection (1)﻿(b), an amount calculated in accordance with the following formula:
 
   where—
 
@@ -74,16 +74,16 @@
 
 - **(5)** Where there is an excess credit amount in respect of a dividend with a combined imputation and dividend withholding payment ratio greater than the ratio calculated in accordance with the formula stated in section MG 10(1),—
 
-  - **(a)** the amount of the dividend withholding payment credit attached to the dividend is, for the purposes of section CD 9(1)(b), reduced by the amount of the excess credit amount in so far as the dividend withholding payment credit extends:
+  - **(a)** the amount of the dividend withholding payment credit attached to the dividend is, for the purposes of section CD 9(1)﻿(b), reduced by the amount of the excess credit amount in so far as the dividend withholding payment credit extends:
 
-  - **(b)** the amount of the imputation credit attached to the dividend is, for the purposes of section CD 9(1)(a), reduced by so much of the excess credit amount as remains after deduction from the excess credit amount of the amount of the reduction referred to in paragraph (a).
+  - **(b)** the amount of the imputation credit attached to the dividend is, for the purposes of section CD 9(1)﻿(a), reduced by so much of the excess credit amount as remains after deduction from the excess credit amount of the amount of the reduction referred to in paragraph (a).
 
 ## History
 
-- Section LB 1(1)(c): substituted (with effect on 1 October 2007), on 6 October 2009, by section 818 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LB 1(1)(c): amended (with effect from 1 October 2007), on 19 December 2007, by section 134(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 1(1)(c): amended (with effect from 1 October 2007), on 19 December 2007, by section 134(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 1(1)(d): substituted (with effect on 1 October 2007), on 6 October 2009, by section 818 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LB 1(1)(d): amended (with effect from 1 October 2007), on 19 December 2007, by section 134(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 1(1)(e): substituted (with effect on 1 October 2007), on 6 October 2009, by section 818 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Subsection (1)(hb) was inserted, as from 1 October 2005, by section 68 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Section LB 1(1)﻿(c): substituted (with effect on 1 October 2007), on 6 October 2009, by section 818 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LB 1(1)﻿(c): amended (with effect from 1 October 2007), on 19 December 2007, by section 134(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 1(1)﻿(c): amended (with effect from 1 October 2007), on 19 December 2007, by section 134(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 1(1)﻿(d): substituted (with effect on 1 October 2007), on 6 October 2009, by section 818 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LB 1(1)﻿(d): amended (with effect from 1 October 2007), on 19 December 2007, by section 134(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 1(1)﻿(e): substituted (with effect on 1 October 2007), on 6 October 2009, by section 818 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Subsection (1)﻿(hb) was inserted, as from 1 October 2005, by section 68 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

@@ -10,7 +10,7 @@
 
   - **(c)** if fringe benefit tax is paid on an income year basis, 10%.
 
-- **(3)** In subsection (2)(c) and section ND 1V(2)(c) and (3), if the period for which the employer accounts for fringe benefit tax differs from a normal income year for the reasons described in subsection (4), the amount by which the taxable value of the fringe benefit is reduced is a percentage of the cost price (determined including GST under schedule 2, part A, clause 4) of the motor vehicle to the employer or the associated person equal to the amount calculated using the formula—
+- **(3)** In subsection (2)﻿(c) and section ND 1V(2)﻿(c) and (3), if the period for which the employer accounts for fringe benefit tax differs from a normal income year for the reasons described in subsection (4), the amount by which the taxable value of the fringe benefit is reduced is a percentage of the cost price (determined including GST under schedule 2, part A, clause 4) of the motor vehicle to the employer or the associated person equal to the amount calculated using the formula—
 
 - **(4)** The period for which the employer has accounted may be longer or shorter than the normal income year because the employer has either—
 

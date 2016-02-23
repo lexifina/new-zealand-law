@@ -10,7 +10,7 @@
 
     - **(ii)** in the case of a company that is an imputation credit account company but is not a dividend withholding payment account company, the credit balance (if any) of the company's imputation credit account at the end of the imputation year preceding that in which the entitlement to the refund arises; or
 
-    - **(iii)** in the case of a company that has ceased to be resident in New Zealand, the credit balance (if any) of the company's dividend withholding payment account that arose as a debit to the account under section MG 5(1)(j) immediately before the company ceased to be so resident, or, where the company was an imputation credit account company but not a dividend withholding payment account company, the credit balance (if any) of the company's imputation credit account that arose as a debit under section ME 5(1)(k) immediately before the company ceased to be so resident; but
+    - **(iii)** in the case of a company that has ceased to be resident in New Zealand, the credit balance (if any) of the company's dividend withholding payment account that arose as a debit to the account under section MG 5(1)﻿(j) immediately before the company ceased to be so resident, or, where the company was an imputation credit account company but not a dividend withholding payment account company, the credit balance (if any) of the company's imputation credit account that arose as a debit under section ME 5(1)﻿(k) immediately before the company ceased to be so resident; but
 
   - **(b)** any amount of dividend withholding payment that is not refunded because it exceeds that credit balance is credited in payment of a dividend withholding payment payable by the company for any imputation year.
 
@@ -18,9 +18,9 @@
 
 - **(4)** Where any company is entitled to a refund of dividend withholding payment under section CD 39(10) to (13),—
 
-  - **(a)** for the purpose of applying subsections (1) and (2)(a) with respect to the refund, the amount of the credit balance referred to in subsection (2)(a)(i) or (ii) or (iii) is deemed to be increased by an amount equal to any debit in the company's dividend withholding payment account or imputation credit account which arose under section ME 5(1)(i) or MG 5(1)(i), as the case may be, after the date of payment of the dividend withholding payment and before the date upon which the credit balance is to be determined under subsection (2)(a)(i) or (ii) or (iii); and
+  - **(a)** for the purpose of applying subsections (1) and (2)﻿(a) with respect to the refund, the amount of the credit balance referred to in subsection (2)﻿(a)﻿(i) or (ii) or (iii) is deemed to be increased by an amount equal to any debit in the company's dividend withholding payment account or imputation credit account which arose under section ME 5(1)﻿(i) or MG 5(1)﻿(i), as the case may be, after the date of payment of the dividend withholding payment and before the date upon which the credit balance is to be determined under subsection (2)﻿(a)﻿(i) or (ii) or (iii); and
 
-  - **(b)** the amount of dividend withholding payment not refunded by reason of subsection (2)(a)(i) or (ii) or (iii)—
+  - **(b)** the amount of dividend withholding payment not refunded by reason of subsection (2)﻿(a)﻿(i) or (ii) or (iii)—
 
     - **(i)** is credited in payment of any income tax, provisional tax, or dividend withholding payment payable by the company after the entitlement to a refund arose:
 
@@ -36,13 +36,13 @@
 
   - **(b)** the first company has—
 
-    - **(i)** in any case to which paragraph (a)(i) applies, furnished a return under section 33 of the Tax Administration Act 1994 for the income year in respect of which the net loss arose; and
+    - **(i)** in any case to which paragraph (a)﻿(i) applies, furnished a return under section 33 of the Tax Administration Act 1994 for the income year in respect of which the net loss arose; and
 
     - **(ii)** furnished a return under section 33 of the Tax Administration Act 1994 for the current year; and
 
     - **(iii)** applied in writing to the Commissioner for a refund of the dividend withholding payment; and
 
-  - **(c)** in any case to which paragraph (a)(ii) applies, the group company has—
+  - **(c)** in any case to which paragraph (a)﻿(ii) applies, the group company has—
 
     - **(i)** furnished a return under section 33 of the Tax Administration Act 1994 for the income year in respect of which the net loss arose; and
 
@@ -64,7 +64,7 @@
 
   - **(a)** is the amount of the refund paid to the company under subsection (5)
 
-  - **(b)** is the basic rate of income tax for companies, expressed as a percentage, stated in schedule 1, part A, clause 5, and applying in respect of the income year that is concurrent with the imputation year referred to in subsection (5)(f).
+  - **(b)** is the basic rate of income tax for companies, expressed as a percentage, stated in schedule 1, part A, clause 5, and applying in respect of the income year that is concurrent with the imputation year referred to in subsection (5)﻿(f).
 
 - **(8)** Where an amalgamating company ceases to exist upon a qualifying amalgamation, this section applies with effect from the time of the amalgamation, with any necessary modifications, in respect of any tax paid by the amalgamating company as if it and the amalgamated company were a single company.
 

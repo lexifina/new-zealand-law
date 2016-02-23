@@ -8,7 +8,7 @@
 
   - **(a)** debiting the available subscribed capital account with the amount of the credit balance so elected; and
 
-  - **(b)** crediting the imputation credit account with the amount allowed by section ME 4(1)(da).
+  - **(b)** crediting the imputation credit account with the amount allowed by section ME 4(1)﻿(da).
 
 - **(4)** The debit arises—
 

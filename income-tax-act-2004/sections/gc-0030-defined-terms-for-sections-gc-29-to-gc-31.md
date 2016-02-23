@@ -6,7 +6,7 @@
 
   - **(b)** the persons are associated under a provision of section OD 7 or OD 8(3).
 
-- **(2)** For the purposes of this section and sections GC 29 and GC 31, the **limited-recourse amount** for a limited-recourse loan means the total for the limited-recourse loan of the amounts for which the obligations of a borrower, as defined in subsection (3)(b), are affected in a way that is described in subsection (3)(c).
+- **(2)** For the purposes of this section and sections GC 29 and GC 31, the **limited-recourse amount** for a limited-recourse loan means the total for the limited-recourse loan of the amounts for which the obligations of a borrower, as defined in subsection (3)﻿(b), are affected in a way that is described in subsection (3)﻿(c).
 
 - **(3)** For the purposes of this section and sections GC 29 and GC 31, **limited-recourse loan** means a financial arrangement that—
 
@@ -34,5 +34,5 @@
 
 ## History
 
-- Subsection (3)(c) was amended, as from 1 October 2005, by section 205(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words a purpose or effect of achieving.
-- Subsection (3)(d) was substituted, as from 1 October 2005, by section 205(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (3)﻿(c) was amended, as from 1 October 2005, by section 205(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words a purpose or effect of achieving.
+- Subsection (3)﻿(d) was substituted, as from 1 October 2005, by section 205(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

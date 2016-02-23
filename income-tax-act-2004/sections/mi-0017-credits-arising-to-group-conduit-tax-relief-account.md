@@ -8,7 +8,7 @@
 
   - **(c)** a conduit tax relief credit attached to a dividend derived by a company that is a member of the consolidated group at the time it derives the dividend:
 
-  - **(d)** the amount of a debit that previously arose under section MI 18(1)(d), to the extent it is subsequently established that the relevant conduit tax relief credit was not part of an arrangement to obtain a tax advantage:
+  - **(d)** the amount of a debit that previously arose under section MI 18(1)﻿(d), to the extent it is subsequently established that the relevant conduit tax relief credit was not part of an arrangement to obtain a tax advantage:
 
   - **(e)** the amount transferred from a company's dividend withholding payment account under section MI 19:
 
@@ -22,11 +22,11 @@
 
       where—
 
-      - **(PROV)** is the amount debited on the last day of the imputation year under section ME 12(2)(l)(i)
+      - **(PROV)** is the amount debited on the last day of the imputation year under section ME 12(2)﻿(l)﻿(i)
 
-      - **(XFER)** is the total amount to be transferred from the imputation credit account to the dividend withholding payment account under section ME 12(1)(n)
+      - **(XFER)** is the total amount to be transferred from the imputation credit account to the dividend withholding payment account under section ME 12(1)﻿(n)
 
-      - **(CTR)** is the amount of income tax rebate to be credited under subsection (1)(a); and
+      - **(CTR)** is the amount of income tax rebate to be credited under subsection (1)﻿(a); and
 
     - **(ii)** to the extent that subparagraph (i) does not apply, on the date the company files its return of income for the tax year:
 
@@ -34,7 +34,7 @@
 
   - **(c)** in the case of a credit for a conduit tax relief credit attached to a dividend, on the date the dividend is paid:
 
-  - **(d)** in the case of a credit under section MI 17(1)(d), on the date the relevant debit arose under section MI 18(1)(d):
+  - **(d)** in the case of a credit under section MI 17(1)﻿(d), on the date the relevant debit arose under section MI 18(1)﻿(d):
 
   - **(e)** in the case of a credit transferred under section MI 19, on the date the credit was transferred:
 

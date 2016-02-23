@@ -42,5 +42,5 @@
 
 ## History
 
-- Subsection (2)(a) was amended, as from 1 October 2005, by section 7 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting patent, plant variety rights, for the expression patent, with application as from the 2005–06 income year.
-- Subsections (2)(a) to (h) and (3)(a) to (c) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.
+- Subsection (2)﻿(a) was amended, as from 1 October 2005, by section 7 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting patent, plant variety rights, for the expression patent, with application as from the 2005–06 income year.
+- Subsections (2)﻿(a) to (h) and (3)﻿(a) to (c) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

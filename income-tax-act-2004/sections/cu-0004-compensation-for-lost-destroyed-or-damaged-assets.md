@@ -10,7 +10,7 @@
 
     - **(i)** section DU 1 (Mining exploration expenditure and mining development expenditure); or
 
-    - **(ii)** section DZ 12(1)(a) (Mineral mining: 1954 to 2005); and
+    - **(ii)** section DZ 12(1)﻿(a) (Mineral mining: 1954 to 2005); and
 
   - **(c)** the asset is lost, destroyed, or damaged; and
 

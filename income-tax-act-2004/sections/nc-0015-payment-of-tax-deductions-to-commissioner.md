@@ -12,7 +12,7 @@
 
   - **(e)** not later than the 15th day of the second month after the month in a tax year in which the employer disposes of or otherwise stops carrying on a business in respect of which the employer or the PAYE intermediary has made tax deductions, notify the Commissioner of the disposal or cessation of conduct of the business in respect of which tax deductions were made.
 
-- **(2)** The Commissioner may exempt an employer, a class of employers, a PAYE intermediary, or a class of PAYE intermediaries from the requirement to provide a remittance certificate under section NC 15(1)(b) or (c) or (d) if the information required to be included in a remittance certificate is provided in an employer monthly schedule.
+- **(2)** The Commissioner may exempt an employer, a class of employers, a PAYE intermediary, or a class of PAYE intermediaries from the requirement to provide a remittance certificate under section NC 15(1)﻿(b) or (c) or (d) if the information required to be included in a remittance certificate is provided in an employer monthly schedule.
 
 - **(2B)** An employer monthly schedule or a remittance certificate that is delivered to the Commissioner by non-electronic means is required to be signed by the employer.
 
@@ -20,7 +20,7 @@
 
 - **(4)** The executor or administrator of a deceased employer must fulfil such of the obligations of the employer under this section as have not been fulfilled by the employer before the employer's death.
 
-- **(5)** For the purposes of subsection (1)(c),—
+- **(5)** For the purposes of subsection (1)﻿(c),—
 
   - **(a)** 2 or more companies where, at any time during the relevant tax year, those companies were a group of companies; and
 
@@ -30,8 +30,8 @@
 
   are deemed to be 1 employer.
 
-- **(6)** For the purposes of subsection (1)(c), where at any time during a tax year an employer ceases business and begins a new business, or operates 2 or more businesses simultaneously, the gross tax deductions relating to all businesses carried on by the employer must be aggregated.
+- **(6)** For the purposes of subsection (1)﻿(c), where at any time during a tax year an employer ceases business and begins a new business, or operates 2 or more businesses simultaneously, the gross tax deductions relating to all businesses carried on by the employer must be aggregated.
 
-- **(7)** Where any amalgamating company ceases to exist on an amalgamation, subsection (1)(c) applies from the time of the amalgamation as if gross tax deductions and specified superannuation contribution withholding tax deductions payable by the amalgamating company in the year preceding the year in which the amalgamation takes place were payable by the amalgamated company.
+- **(7)** Where any amalgamating company ceases to exist on an amalgamation, subsection (1)﻿(c) applies from the time of the amalgamation as if gross tax deductions and specified superannuation contribution withholding tax deductions payable by the amalgamating company in the year preceding the year in which the amalgamation takes place were payable by the amalgamated company.
 
 - **(8)** In this section, **PAYE period** means the first PAYE period or the second PAYE period, as the case may require.

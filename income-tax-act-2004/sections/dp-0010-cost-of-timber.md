@@ -42,6 +42,6 @@
 ## History
 
 - Section DP 10: substituted (with effect on 1 April 2005), on 7 December 2009, by section 155(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Subsection (1)(b) was substituted, as from 1 October 2005, by section 20(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.
+- Subsection (1)﻿(b) was substituted, as from 1 October 2005, by section 20(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application for expenditure incurred by a person in an income year starting on or after 10 June 2005.
 - Section DP 10(4B): inserted (with effect on 1 April 2005), on 29 August 2011, by section 196(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DP 10 list of defined terms *exempt income*: inserted (with effect on 1 April 2005), on 29 August 2011, by section 196(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

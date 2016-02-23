@@ -8,19 +8,19 @@
 
     - **(ii)** that policyholder credit account were an imputation credit account; and
 
-    - **(iii)** section ME 4(1)(d), (e), and (j) did not apply:
+    - **(iii)** section ME 4(1)﻿(d), (e), and (j) did not apply:
 
   - **(b)** any amount forming all of the credit balance in another company's or person's policyholder credit account that that other company or person elects, in accordance with section ME 19A, to transfer as a credit to the policyholder credit account of the person along with the transfer of the other company's or person's life insurance business to the person.
 
 - **(2)** Subject to subsection (3), any such credit arises,—
 
-  - **(a)** in the case of a credit referred to in subsection (1)(a), on the date on which the credit would have arisen to the imputation credit account of the policyholder credit account person if—
+  - **(a)** in the case of a credit referred to in subsection (1)﻿(a), on the date on which the credit would have arisen to the imputation credit account of the policyholder credit account person if—
 
     - **(i)** that policyholder credit account person were, in respect of the business of providing life insurance carried on by that person, an imputation credit account company; and
 
     - **(ii)** that policyholder credit account were an imputation credit account:
 
-  - **(b)** in the case of a credit referred to in subsection (1)(b), on the date of transfer of the life insurance business.
+  - **(b)** in the case of a credit referred to in subsection (1)﻿(b), on the date of transfer of the life insurance business.
 
 - **(3)** Where any amount of income tax is treated as being paid by the policyholder credit account person by virtue of section LB 2 or LD 8 or MF 14, for the purposes of this section the income tax is deemed to be paid on the date upon which the relevant dividend is paid.
 
@@ -34,21 +34,21 @@
 
     - **(ii)** that policyholder credit account were an imputation credit account; and
 
-    - **(iii)** section ME 5(1)(b), (c), and (i) did not apply:
+    - **(iii)** section ME 5(1)﻿(b), (c), and (i) did not apply:
 
   - **(c)** the amount of the credit balance in the account that the person elects in accordance with section ME 19A to transfer as a credit to the policyholder credit account of another company or person along with the transfer of the person's life insurance business to that other company or person.
 
 - **(5)** The debits referred to in subsection (4) arise,—
 
-  - **(a)** in the case of a debit referred to in subsection (4)(a), on the date the person makes the election in accordance with section ME 24:
+  - **(a)** in the case of a debit referred to in subsection (4)﻿(a), on the date the person makes the election in accordance with section ME 24:
 
-  - **(b)** in the case of a debit referred to in subsection (4)(b), on the date the debit would have arisen to the imputation credit account of the policyholder credit account person if—
+  - **(b)** in the case of a debit referred to in subsection (4)﻿(b), on the date the debit would have arisen to the imputation credit account of the policyholder credit account person if—
 
     - **(i)** that policyholder credit account person were, in respect of the business of providing life insurance carried on by that person, an imputation credit account company; and
 
     - **(ii)** that policyholder credit account were an imputation credit account:
 
-  - **(c)** in the case of a debit referred to in subsection (4)(c), on the date of transfer of the life insurance business.
+  - **(c)** in the case of a debit referred to in subsection (4)﻿(c), on the date of transfer of the life insurance business.
 
 - **(6)** Notwithstanding any provision of this section, in the case of any policyholder credit account person not resident in New Zealand to whom section EY 47 applies,—
 

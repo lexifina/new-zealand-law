@@ -10,4 +10,4 @@ Every employer or PAYE intemediary who makes a deduction of specified superannua
 
   - **(ii)** the 15th of January where the month in which the deduction was made is December:
 
-- **(c)** notwithstanding paragraphs (a) and (b), where the employer or PAYE intermediary is required to pay tax deductions to the Commissioner in accordance with section NC 15(1)(c), not later than the 20th of the month following the month in which that deduction was made.
+- **(c)** notwithstanding paragraphs (a) and (b), where the employer or PAYE intermediary is required to pay tax deductions to the Commissioner in accordance with section NC 15(1)﻿(c), not later than the 20th of the month following the month in which that deduction was made.

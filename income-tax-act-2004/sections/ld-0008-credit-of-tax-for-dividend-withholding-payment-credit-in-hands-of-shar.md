@@ -34,8 +34,8 @@
 
 ## History
 
-- Section LD 8(1)(a): substituted (with effect on 1 October 2007), on 6 October 2009, by section 820 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LD 8(1)(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 139 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LD 8(1)﻿(a): substituted (with effect on 1 October 2007), on 6 October 2009, by section 820 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LD 8(1)﻿(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 139 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - First section LD 8(1B): inserted, on 1 October 2007, by section 116 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - First section LD 8(1C): inserted, on 1 October 2007, by section 116 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsections (1B) and (1C) were inserted, as from 1 July 2006, by section 129 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

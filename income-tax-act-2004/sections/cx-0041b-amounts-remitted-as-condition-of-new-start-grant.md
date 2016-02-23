@@ -26,7 +26,7 @@
 
     - **(ii)** before the date that is 3 months after the end of the state of emergency, takes the liability into account in calculating the person's taxable income for an income year; and
 
-  - **(d)** the liability referred to in paragraph (c)(i) is forgiven or otherwise remitted—
+  - **(d)** the liability referred to in paragraph (c)﻿(i) is forgiven or otherwise remitted—
 
     - **(i)** as a prerequisite for the payment of the new start grant; and
 
@@ -58,7 +58,7 @@
 
 ### Loss incurred by associated person from business or land
 
-- **(4)** The loss referred to in subsection (3)(d)—
+- **(4)** The loss referred to in subsection (3)﻿(d)—
 
   - **(a)** is incurred by a person who—
 
@@ -70,7 +70,7 @@
 
   - **(b)** is incurred from—
 
-    - **(i)** the business referred to in paragraph (a)(i):
+    - **(i)** the business referred to in paragraph (a)﻿(i):
 
     - **(ii)** land that is used in the business; and
 
@@ -84,7 +84,7 @@
 
 ### Notice to associated person
 
-- **(5)** The Commissioner must give to the associated person written notice of a determination under subsection (4)(d).
+- **(5)** The Commissioner must give to the associated person written notice of a determination under subsection (4)﻿(d).
 
 *Defined in this Act: business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year, qualifying event*
 

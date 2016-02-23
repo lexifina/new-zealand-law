@@ -105,4 +105,4 @@
 - Section MB 8(1): amended, on 1 October 2007, by section 120(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section MB 8(6): amended (with effect from 1 October 2007), on 19 December 2007, by section 145(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 8(8): amended (with effect from 1 October 2007), on 19 December 2007, by section 145(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MB 8(8)(b)(ii): substituted (with effect from 1 October 2007), on 19 December 2007, by section 145(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 8(8)﻿(b)﻿(ii): substituted (with effect from 1 October 2007), on 19 December 2007, by section 145(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

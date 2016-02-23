@@ -4,7 +4,7 @@
 
   - **(a)** a company (in this subsection referred to as the **loss company**) had a net loss for the 1991-92 tax year; and
 
-  - **(b)** the loss company and another company would have been treated, under that section 191(3A), as a group of companies or a specified group to which section 191(4) of the Income Tax Act 1976 (as also in force before its repeal) applied, had the period specified in that section 191(3A)(c) and (d) been, instead of the period so specified, part only of the period so specified; and
+  - **(b)** the loss company and another company would have been treated, under that section 191(3A), as a group of companies or a specified group to which section 191(4) of the Income Tax Act 1976 (as also in force before its repeal) applied, had the period specified in that section 191(3A)﻿(c) and (d) been, instead of the period so specified, part only of the period so specified; and
 
   - **(c)** adequate accounts have been prepared by the loss company and furnished to the Commissioner relating to that part of that period which detail sufficiently such part of the net loss for the 1991-92 tax year which was reasonably and fairly attributable to that part of that period,—
 

@@ -28,7 +28,7 @@
 
 - **(3)** For the purposes of subsection (1) and notwithstanding subsection (2), where the taxpayer derives assessable income from New Zealand in the period (in the tax year) that precedes the taxpayer's arrival in, or, as the case may be, succeeds the taxpayer's departure from New Zealand (being the period in respect of which the taxpayer is deemed not to be resident in New Zealand), the Commissioner may determine the amount of the net income of the taxpayer for the tax year in such manner and in such amount as in all the circumstances of the case appear equitable having regard to the class or classes of the assessable income so derived by the taxpayer and to the circumstances of the derivation of that assessable income and to the tenor of this section.
 
-- **(4)** The amount on which a rebate calculated under subsection (1)(b) or (c) is determined is calculated in accordance with the following formula:
+- **(4)** The amount on which a rebate calculated under subsection (1)﻿(b) or (c) is determined is calculated in accordance with the following formula:
 
 > a – (b – c)
 

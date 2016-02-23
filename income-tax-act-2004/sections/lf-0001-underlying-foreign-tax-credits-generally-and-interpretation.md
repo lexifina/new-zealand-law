@@ -20,9 +20,9 @@
 
   - **(a)** the person has at the time—
 
-    - **(i)** a voting interest of 10% or greater in the company (determined as if paragraphs (a) to (c) of the definition of shareholder decision-making rights did not apply and section OD 3(3)(d) did not apply to deem any voting interest held or deemed to be held by the person to be held by any other person); and
+    - **(i)** a voting interest of 10% or greater in the company (determined as if paragraphs (a) to (c) of the definition of shareholder decision-making rights did not apply and section OD 3(3)﻿(d) did not apply to deem any voting interest held or deemed to be held by the person to be held by any other person); and
 
-    - **(ii)** in any case where at the time a market value circumstance exists in respect of the company, a market value interest of 10% or greater in the company (determined as if section OD 4(3)(d) did not apply to deem any market value interest held or deemed to be held by the person to be held by any other person)—
+    - **(ii)** in any case where at the time a market value circumstance exists in respect of the company, a market value interest of 10% or greater in the company (determined as if section OD 4(3)﻿(d) did not apply to deem any market value interest held or deemed to be held by the person to be held by any other person)—
 
     and, if the time is on or after 1 April 1993, the company is, at the time, either—
 
@@ -40,5 +40,5 @@
 
 ## History
 
-- Subsection (1)(a) was substituted, as from 1 April 2006, by section 131 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (1)(ab) was inserted, as from 1 April 2006, by section 131 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1)﻿(a) was substituted, as from 1 April 2006, by section 131 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1)﻿(ab) was inserted, as from 1 April 2006, by section 131 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

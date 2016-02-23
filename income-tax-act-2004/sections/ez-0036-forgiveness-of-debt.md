@@ -10,7 +10,7 @@
 
     - **(ii)** an organisation or a trust whose income is exempt under section CW 34 or CW 35; or
 
-    - **(iii)** a natural person that meets paragraph (b)(i) and an organisation or a trust that meets paragraph (b)(ii).
+    - **(iii)** a natural person that meets paragraph (b)﻿(i) and an organisation or a trust that meets paragraph (b)﻿(ii).
 
 - **(2)** Subsection (3) applies when a trustee makes a distribution, including a distribution of beneficiary income, to a beneficiary that is neither—
 
@@ -18,11 +18,11 @@
 
   - **(b)** an organisation or a trust whose income is exempt under section CW 34 or CW 35.
 
-- **(2A)** Subsection (3) does not apply when a trustee of a trust (trust A) to which subsection (1)(b) applies makes a distribution to another trust (trust B) if—
+- **(2A)** Subsection (3) does not apply when a trustee of a trust (trust A) to which subsection (1)﻿(b) applies makes a distribution to another trust (trust B) if—
 
-  - **(a)** trust B is a trust described in subparagraphs (i), (ii), or (iii) of subsection (1)(b); and
+  - **(a)** trust B is a trust described in subparagraphs (i), (ii), or (iii) of subsection (1)﻿(b); and
 
-  - **(b)** subsection (1)(b) would apply to trust B if, at the time the distribution is made, the creditor of trust A were a creditor of trust B, and the creditor had forgiven a debt owing by trust B.
+  - **(b)** subsection (1)﻿(b) would apply to trust B if, at the time the distribution is made, the creditor of trust A were a creditor of trust B, and the creditor had forgiven a debt owing by trust B.
 
 - **(3)** A distribution to the beneficiary is income derived by the trustee—
 

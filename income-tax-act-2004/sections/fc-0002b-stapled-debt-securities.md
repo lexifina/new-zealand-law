@@ -18,7 +18,7 @@
 
   - **(b)** the definition in section LF 2(3) of **fixed rate share**; and
 
-  - **(c)** the definition in section OB 1 of **fixed rate share**, except for the purposes of subsection (1)(b).
+  - **(c)** the definition in section OB 1 of **fixed rate share**, except for the purposes of subsection (1)﻿(b).
 
 - **(4)** In this section, **debt security** means a financial arrangement if—
 

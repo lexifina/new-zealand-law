@@ -66,7 +66,7 @@
 
 ### Application for extension of time for notice
 
-- **(7)** An application under subsection (6)(b)(iii) by a person, or by a tax agent for a person, for an extension of time to make an election is treated as if it were an application under section 37 of the Tax Administration Act 1994 by the person or tax agent in relation to a return of income for the later of the tax years referred to in subsection (6)(b)(i) and (ii).
+- **(7)** An application under subsection (6)﻿(b)﻿(iii) by a person, or by a tax agent for a person, for an extension of time to make an election is treated as if it were an application under section 37 of the Tax Administration Act 1994 by the person or tax agent in relation to a return of income for the later of the tax years referred to in subsection (6)﻿(b)﻿(i) and (ii).
 
 ## History
 

@@ -14,7 +14,7 @@
 
 ### Requirements relating to main activity of resident company
 
-- **(2)** A resident company satisfies this subsection if, throughout the period referred to in subsection (1)(c), the resident company does not have as a main activity 1 or more of—
+- **(2)** A resident company satisfies this subsection if, throughout the period referred to in subsection (1)﻿(c), the resident company does not have as a main activity 1 or more of—
 
   - **(a)** land development:
 
@@ -36,19 +36,19 @@
 
 - **(3)** A resident company that has a main activity of providing capital in the form of debt or equity funding to other companies satisfies this subsection if—
 
-  - **(a)** throughout the period referred to in subsection (1)(c), each other company that is resident in New Zealand—
+  - **(a)** throughout the period referred to in subsection (1)﻿(c), each other company that is resident in New Zealand—
 
-    - **(i)** does not have, as a main activity, an activity that is referred to in subsection (2)(a) to (c) and (e) to (g); and
+    - **(i)** does not have, as a main activity, an activity that is referred to in subsection (2)﻿(a) to (c) and (e) to (g); and
 
-    - **(ii)** does not have, as a main activity, an activity that is referred to in subsection (2)(d) and (h) and is not the provision of capital to other companies; and
+    - **(ii)** does not have, as a main activity, an activity that is referred to in subsection (2)﻿(d) and (h) and is not the provision of capital to other companies; and
 
-    - **(iii)** does not provide capital, directly or indirectly, to a company that is resident in New Zealand and has, as a main activity, an activity that is referred to in subsection (2)(a) to (c) and (e) to (g); and
+    - **(iii)** does not provide capital, directly or indirectly, to a company that is resident in New Zealand and has, as a main activity, an activity that is referred to in subsection (2)﻿(a) to (c) and (e) to (g); and
 
-    - **(iv)** does not provide capital, directly or indirectly, to a company that is resident in New Zealand and has, as a main activity, an activity that is referred to in subsection (2)(d) and (h) and is not the provision of capital to other companies; and
+    - **(iv)** does not provide capital, directly or indirectly, to a company that is resident in New Zealand and has, as a main activity, an activity that is referred to in subsection (2)﻿(d) and (h) and is not the provision of capital to other companies; and
 
-  - **(b)** throughout the period referred to in subsection (1)(c), each other company that is not resident in New Zealand does not provide capital, directly or indirectly, to a company that is resident in New Zealand and has, as a main activity, an activity that is referred to in subsection (2)(a) to (h); and
+  - **(b)** throughout the period referred to in subsection (1)﻿(c), each other company that is not resident in New Zealand does not provide capital, directly or indirectly, to a company that is resident in New Zealand and has, as a main activity, an activity that is referred to in subsection (2)﻿(a) to (h); and
 
-  - **(c)** for each other company there is a time in the period referred to in subsection (1)(c) at which—
+  - **(c)** for each other company there is a time in the period referred to in subsection (1)﻿(c) at which—
 
     - **(i)** the shares of the other company are quoted on no official list of a recognised exchange; and
 
@@ -175,17 +175,17 @@
 ## History
 
 - Section CW 11B was inserted, as from 1 October 2005, by section 174 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section CW 11B(4) *foreign exempt entity* paragraph (c): substituted, on 19 December 2007, by section 20(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 11B(4) *foreign exempt entity* paragraph (f)(iii): amended, on 19 December 2007, by section 20(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 11B(4) *foreign exempt entity* paragraph (f)(iii): amended, on 19 December 2007, by section 20(1)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 11B(4) *foreign exempt entity* paragraph (g): added, on 19 December 2007, by section 20(1)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 11B(4) *foreign exempt partnership* paragraph (c): substituted, on 19 December 2007, by section 20(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 11B(4) *foreign exempt partnership* paragraph (h)(ii): amended, on 19 December 2007, by section 20(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 11B(4) *foreign exempt partnership* paragraph (h)(ii): amended, on 19 December 2007, by section 20(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 11B(4) *foreign exempt partnership* paragraph (i): added, on 19 December 2007, by section 20(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 11B(4) *foreign exempt person* paragraph (d): substituted, on 19 December 2007, by section 20(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 11B(4) *foreign exempt person* paragraph (e)(ii): amended, on 19 December 2007, by section 20(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 11B(4) *foreign exempt person* paragraph (e)(ii): amended, on 19 December 2007, by section 20(3)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 11B(4) *foreign exempt person* paragraph (f): added, on 19 December 2007, by section 20(3)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 11B(5)(a): substituted, on 19 December 2007, by section 20(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 11B(5)(b): substituted, on 19 December 2007, by section 20(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(4) *foreign exempt entity* paragraph (c): substituted, on 19 December 2007, by section 20(1)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(4) *foreign exempt entity* paragraph (f)﻿(iii): amended, on 19 December 2007, by section 20(1)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(4) *foreign exempt entity* paragraph (f)﻿(iii): amended, on 19 December 2007, by section 20(1)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(4) *foreign exempt entity* paragraph (g): added, on 19 December 2007, by section 20(1)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(4) *foreign exempt partnership* paragraph (c): substituted, on 19 December 2007, by section 20(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(4) *foreign exempt partnership* paragraph (h)﻿(ii): amended, on 19 December 2007, by section 20(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(4) *foreign exempt partnership* paragraph (h)﻿(ii): amended, on 19 December 2007, by section 20(2)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(4) *foreign exempt partnership* paragraph (i): added, on 19 December 2007, by section 20(2)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(4) *foreign exempt person* paragraph (d): substituted, on 19 December 2007, by section 20(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(4) *foreign exempt person* paragraph (e)﻿(ii): amended, on 19 December 2007, by section 20(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(4) *foreign exempt person* paragraph (e)﻿(ii): amended, on 19 December 2007, by section 20(3)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(4) *foreign exempt person* paragraph (f): added, on 19 December 2007, by section 20(3)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(5)﻿(a): substituted, on 19 December 2007, by section 20(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 11B(5)﻿(b): substituted, on 19 December 2007, by section 20(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

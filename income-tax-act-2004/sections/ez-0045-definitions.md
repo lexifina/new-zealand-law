@@ -52,7 +52,7 @@ For the purposes of the old financial arrangements rules, each of the following 
 
     - **(ii)** if subparagraph (i) is not applicable, the lowest price at which the specified goods or services could be purchased under a short term trade credit; or
 
-    - **(iii)** if subparagraphs (i) and (ii) are not applicable, the discounted value of the amounts payable for the specified goods or services, as determined under a determination made by the Commissioner under section 90(1)(h) of the Tax Administration Act 1994
+    - **(iii)** if subparagraphs (i) and (ii) are not applicable, the discounted value of the amounts payable for the specified goods or services, as determined under a determination made by the Commissioner under section 90(1)﻿(h) of the Tax Administration Act 1994
 
   - **(v)** is—
 
@@ -70,7 +70,7 @@ For the purposes of the old financial arrangements rules, each of the following 
 
     - **(i)** the lowest price (determined in accordance with section EZ 46, if the consideration payable under the relevant financial arrangement is denominated in a foreign currency) that the parties would have agreed upon for the property that is the subject of the agreement for the sale and purchase of property or the specified option (referred to in this item and item x as the *specified property*) at the time at which the agreement for the sale and purchase of property was entered into or the specified option was granted on the basis of payment in full at the time at which the first right in the specified property is to be transferred; or
 
-    - **(ii)** if subparagraph (i) is not applicable, the discounted value of the amounts payable for the specified property as determined under a determination made by the Commissioner under section 90(1)(h) of the Tax Administration Act 1994
+    - **(ii)** if subparagraph (i) is not applicable, the discounted value of the amounts payable for the specified property as determined under a determination made by the Commissioner under section 90(1)﻿(h) of the Tax Administration Act 1994
 
   - **(x)** is—
 
@@ -108,7 +108,7 @@ For the purposes of the old financial arrangements rules, each of the following 
 
     - **(d)** is—
 
-      - **(A)** the discounted value of all hire purchase payments payable under the hire purchase agreement, as determined under a determination made by the Commissioner under section 90(1)(i) of the Tax Administration Act 1994; or
+      - **(A)** the discounted value of all hire purchase payments payable under the hire purchase agreement, as determined under a determination made by the Commissioner under section 90(1)﻿(i) of the Tax Administration Act 1994; or
 
       - **(B)** where either the holder or the issuer in relation to the hire purchase agreement applies to the Commissioner for a specific determination, an amount determined by the Commissioner in relation to that application (and the amount so determined applies for both the holder and the issuer to the exclusion of any determination made in respect of that hire purchase agreement under subsubparagraph (A) of this item)
 
@@ -126,7 +126,7 @@ For the purposes of the old financial arrangements rules, each of the following 
 
 **excepted financial arrangement**, other than an arrangement listed in paragraphs (p), (q), (r), (s), (t), (u), and (v) that a taxpayer has treated as a financial arrangement in a return of income already filed, means any of the following arrangements
 
-- **(a)** an annuity for a term contingent upon human life or an annuity for a term not contingent on human life to which section EY 8(2)(c) applies:
+- **(a)** an annuity for a term contingent upon human life or an annuity for a term not contingent on human life to which section EY 8(2)﻿(c) applies:
 
 - **(b)** an insurance contract or membership of a superannuation scheme:
 
@@ -336,7 +336,7 @@ provided that the mere right to enforce any agreement for the sale and purchase 
 
 - **(b)** because the supply of the goods or services is continuous and the vendor renders periodic invoices for the goods or services, within 63 days after the date of an invoice rendered for those goods or services
 
-**social assistance suspensory loan** is defined in section EZ 35(8)(c) for the purposes of that section
+**social assistance suspensory loan** is defined in section EZ 35(8)﻿(c) for the purposes of that section
 
 **specified option** means an option to purchase or otherwise acquire or sell or otherwise dispose of property, and the agreement for the sale and purchase of property, if any, entered into as a result of the exercise of the option is deemed to be part of the option
 

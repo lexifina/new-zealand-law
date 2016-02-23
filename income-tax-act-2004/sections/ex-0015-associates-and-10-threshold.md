@@ -13,5 +13,5 @@
 ## History
 
 - Section EX 15(1): substituted (with effect from 1 April 2005), on 19 December 2007, by section 77(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (1) was amended, as from 1 October 2005, by section 196 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting EX 46(1)(a) for EX 46(1)(b) with application as from the 2005-06 income year.
-- Subsection (1) was amended, as from 1 April 2005, by section 59(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting sections EX 32(b) and EX 46(1)(a) for section EX 46(1)(a) with application as from the 2005-06 income year.
+- Subsection (1) was amended, as from 1 October 2005, by section 196 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting EX 46(1)﻿(a) for EX 46(1)﻿(b) with application as from the 2005-06 income year.
+- Subsection (1) was amended, as from 1 April 2005, by section 59(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting sections EX 32(b) and EX 46(1)﻿(a) for section EX 46(1)﻿(a) with application as from the 2005-06 income year.

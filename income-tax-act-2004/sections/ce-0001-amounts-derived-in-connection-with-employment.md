@@ -35,7 +35,7 @@
 ## History
 
 - Section CE 1(1) heading: inserted (with effect on 1 April 2005), on 6 October 2009, by section 741(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CE 1(1)(c): repealed (with effect on 1 April 2005), on 21 December 2010 (applying for the 2005–06 and later income years), by section 164(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CE 1(1)﻿(c): repealed (with effect on 1 April 2005), on 21 December 2010 (applying for the 2005–06 and later income years), by section 164(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CE 1(1B) heading: inserted (with effect on 1 April 2005), on 21 December 2010 (applying for the 2005–06 and later income years), by section 164(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CE 1(1B): inserted (with effect on 1 April 2005), on 21 December 2010 (applying for the 2005–06 and later income years), by section 164(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CE 1(2) heading: added (with effect on 1 April 2005), on 6 October 2009, by section 741(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

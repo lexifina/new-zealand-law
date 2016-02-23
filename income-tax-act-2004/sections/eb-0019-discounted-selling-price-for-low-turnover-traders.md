@@ -38,5 +38,5 @@
 
 ## History
 
-- Section EB 19(4)(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 46(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 19(4)﻿(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 46(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EB 19 list of defined terms *NZIAS 2*: inserted (with effect from 1 April 2007), on 19 December 2007, pursuant to section 46(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -32,7 +32,7 @@
 
 ### Limit on transitional deferral
 
-- **(5)** If, in order to make the transition, the transitional accounting period is more than 1 year and ends in a later income year than the old accounting year ends in, and that would result in an amount of FIF income being derived in the later income year, subsection (6) applies and section CQ 5(1)(f) (When FIF income arises) does not.
+- **(5)** If, in order to make the transition, the transitional accounting period is more than 1 year and ends in a later income year than the old accounting year ends in, and that would result in an amount of FIF income being derived in the later income year, subsection (6) applies and section CQ 5(1)﻿(f) (When FIF income arises) does not.
 
 ### Income pro-rated over whole period
 

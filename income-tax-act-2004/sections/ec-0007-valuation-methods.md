@@ -37,7 +37,7 @@
 
 ## History
 
-- Subsection (1)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (1)﻿(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
 - Section EC 7(5) heading: replaced (with effect on 1 April 2005, applying for the 2005–06 and later income years), on 17 July 2013, by section 157(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 7(5): replaced (with effect on 1 April 2005, applying for the 2005–06 and later income years), on 17 July 2013, by section 157(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 7(6) heading: inserted (with effect on 1 April 2005, applying for the 2005–06 and later income years), on 17 July 2013, by section 157(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

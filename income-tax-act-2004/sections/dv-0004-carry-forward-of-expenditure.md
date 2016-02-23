@@ -8,9 +8,9 @@
 
   - **(b)** the member superannuation fund chooses to deal with the surplus expenditure under this section, rather than deducting it itself; and
 
-  - **(c)** the member superannuation fund has funds invested in the master superannuation fund at the time referred to in section DV 2(1)(b) and while its election under section DV 2(3) continues and while it deals with the surplus expenditure under this section.
+  - **(c)** the member superannuation fund has funds invested in the master superannuation fund at the time referred to in section DV 2(1)﻿(b) and while its election under section DV 2(3) continues and while it deals with the surplus expenditure under this section.
 
-- **(1A)** For the avoidance of doubt, section 144 of the KiwiSaver Act 2006 applies to a registered superannuation scheme that converts to a KiwiSaver scheme for the purpose of determining if subsection (1)(c) applies.
+- **(1A)** For the avoidance of doubt, section 144 of the KiwiSaver Act 2006 applies to a registered superannuation scheme that converts to a KiwiSaver scheme for the purpose of determining if subsection (1)﻿(c) applies.
 
 ### Surplus carried forward
 
@@ -38,7 +38,7 @@
 
 ### Deduction allowed to master superannuation fund
 
-- **(4)** Expenditure treated under subsection (2)(c)(i) as incurred by the master superannuation fund in deriving income is allowed as a deduction in the tax year in which it is so treated.
+- **(4)** Expenditure treated under subsection (2)﻿(c)﻿(i) as incurred by the master superannuation fund in deriving income is allowed as a deduction in the tax year in which it is so treated.
   The amount of the deduction is limited by subsection (5).
 
 ### Amount of deduction
@@ -67,5 +67,5 @@
 ## History
 
 - Subsection (1A) was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
-- Subsection (2)(a), (b), and (c)(ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
-- Subsection (8)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
+- Subsection (2)﻿(a), (b), and (c)﻿(ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
+- Subsection (8)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.

@@ -26,13 +26,13 @@
 
 ### Rounding percentages
 
-- **(4)** In the determination of the value of the supply of the asset under subsection (1)(b)(i), the amount must be rounded to a whole percentage number.
+- **(4)** In the determination of the value of the supply of the asset under subsection (1)﻿(b)﻿(i), the amount must be rounded to a whole percentage number.
 
 *Defined in this Act: amount, base amount, business, Commissioner, GST ratio, income year, instalment date, notify, provisional taxpayer, revenue account property, taxable period, taxable supply*
 
 ## History
 
 - Section MB 18: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section MB 18(2): amended (with effect from 1 October 2007), on 19 December 2007, by section 149(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MB 18(2)(a): substituted (with effect from 1 October 2007), on 19 December 2007, by section 149(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MB 18(2)(b): substituted (with effect from 1 October 2007), on 19 December 2007, by section 149(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 18(2): amended (with effect from 1 October 2007), on 19 December 2007, by section 149(1)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 18(2)﻿(a): substituted (with effect from 1 October 2007), on 19 December 2007, by section 149(1)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 18(2)﻿(b): substituted (with effect from 1 October 2007), on 19 December 2007, by section 149(1)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

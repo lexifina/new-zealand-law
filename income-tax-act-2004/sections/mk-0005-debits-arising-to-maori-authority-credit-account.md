@@ -4,7 +4,7 @@
 
   - **(a)** the amount of a Maori authority credit attached to a distribution made by the Maori authority during the imputation year:
 
-  - **(b)** the amount of any provisional tax allocated by the Maori authority under section MB 33(5)(b) to another Maori authority that is an underpaid company (as referred to in that section):
+  - **(b)** the amount of any provisional tax allocated by the Maori authority under section MB 33(5)﻿(b) to another Maori authority that is an underpaid company (as referred to in that section):
 
   - **(c)** the amount of a refund of income tax paid to the Maori authority during the imputation year, except to the extent that—
 
@@ -48,33 +48,33 @@
 
 - **(2)** The debits referred to in subsection (1) arise at the following times:
 
-  - **(a)** in the case of a debit referred to in subsection (1)(a), on the date the distribution is made:
+  - **(a)** in the case of a debit referred to in subsection (1)﻿(a), on the date the distribution is made:
 
-  - **(b)** in the case of a debit referred to in subsection (1)(b), on the date that the Maori authority gives the Commissioner notice in writing of the allocation of tax under section MB 33(4):
+  - **(b)** in the case of a debit referred to in subsection (1)﻿(b), on the date that the Maori authority gives the Commissioner notice in writing of the allocation of tax under section MB 33(4):
 
-  - **(c)** in the case of a debit referred to in subsection (1)(c), (e), or (g), on the date the refund is paid:
+  - **(c)** in the case of a debit referred to in subsection (1)﻿(c), (e), or (g), on the date the refund is paid:
 
-  - **(d)** in the case of a debit referred to in subsection (1)(d), at the end of the imputation year in respect of which the allocation debit arises:
+  - **(d)** in the case of a debit referred to in subsection (1)﻿(d), at the end of the imputation year in respect of which the allocation debit arises:
 
-  - **(f)** in the case of a debit referred to in subsection (1)(f), at the specified time referred to in that subsection:
+  - **(f)** in the case of a debit referred to in subsection (1)﻿(f), at the specified time referred to in that subsection:
 
-  - **(g)** in the case of a debit referred to in subsection (1)(h), at the end of the imputation year in respect of which it is determined under section GC 27A that the arrangement to obtain a tax advantage occurred or commenced:
+  - **(g)** in the case of a debit referred to in subsection (1)﻿(h), at the end of the imputation year in respect of which it is determined under section GC 27A that the arrangement to obtain a tax advantage occurred or commenced:
 
-  - **(h)** in the case of a debit referred to in subsection (1)(i), immediately before the Maori authority ceases to be a Maori authority:
+  - **(h)** in the case of a debit referred to in subsection (1)﻿(i), immediately before the Maori authority ceases to be a Maori authority:
 
-  - **(i)** in the case of a debit referred to in subsection (1)(j), on the date that the Commissioner applies the amount of overpaid income tax in satisfaction of the amount that is referred to in those paragraphs as due and payable.
+  - **(i)** in the case of a debit referred to in subsection (1)﻿(j), on the date that the Commissioner applies the amount of overpaid income tax in satisfaction of the amount that is referred to in those paragraphs as due and payable.
 
-- **(3)** Subject to the express provisions of this Act, subsection (1)(f) is intended to limit the circumstances in which a taxpayer, being a Maori authority, may carry forward a credit for use if the tax benefit arising from its use is obtained or available to be obtained (directly or indirectly), at least to the extent of 66%, only by the same natural persons holding (directly or indirectly) rights in relation to the Maori authority who—
+- **(3)** Subject to the express provisions of this Act, subsection (1)﻿(f) is intended to limit the circumstances in which a taxpayer, being a Maori authority, may carry forward a credit for use if the tax benefit arising from its use is obtained or available to be obtained (directly or indirectly), at least to the extent of 66%, only by the same natural persons holding (directly or indirectly) rights in relation to the Maori authority who—
 
   - **(a)** by virtue of holding, directly or indirectly, such rights, bore the tax liability giving rise to the credit; or
 
   - **(b)** held, directly or indirectly, such rights at the time of the event giving rise to the credit.
 
-- **(4)** For the purposes of subsection (1)(f),—
+- **(4)** For the purposes of subsection (1)﻿(f),—
 
   - **(a)** in respect of any period referred to in that paragraph, the minimum voting interest or market value interest that a person holds in the Maori authority in the period is equal to the lowest voting interest or market value interest (as the case may be) that the person holds in the Maori authority during the period; and
 
-  - **(b)** section MK 3(2)(b) does not apply and a credit in the Maori authority's Maori authority credit account is treated as continuing to exist until treated as being cancelled out by a prior or subsequent debit in accordance with paragraph (c); and
+  - **(b)** section MK 3(2)﻿(b) does not apply and a credit in the Maori authority's Maori authority credit account is treated as continuing to exist until treated as being cancelled out by a prior or subsequent debit in accordance with paragraph (c); and
 
   - **(c)** in determining whether any credit in the Maori authority's Maori authority credit account has been cancelled out by a prior or subsequent debit,—
 
@@ -84,5 +84,5 @@
 
 ## History
 
-- Section MK 5(1)(b): amended, on 1 October 2007, by section 161(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section MK 5(2)(b): amended, on 1 October 2007, by section 161(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MK 5(1)﻿(b): amended, on 1 October 2007, by section 161(1)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MK 5(2)﻿(b): amended, on 1 October 2007, by section 161(1)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

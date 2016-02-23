@@ -6,7 +6,7 @@
 
   - **(b)** perform in a timely manner the obligations of an accredited PAYE intermediary; and
 
-  - **(c)** continuously meet the standards listed in section NBB 2(1)(c) to (g).
+  - **(c)** continuously meet the standards listed in section NBB 2(1)﻿(c) to (g).
 
 - **(2)** A listed PAYE intermediary must, throughout the period of their listing, maintain working access to administrative and information technology systems that will enable the listed PAYE intermediary to correctly return by electronic means a listed PAYE intermediary claim form that—
 

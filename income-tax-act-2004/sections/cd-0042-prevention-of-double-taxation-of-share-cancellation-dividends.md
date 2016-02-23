@@ -30,9 +30,9 @@
 
   - **(b)** section NH 1 (Liability to make deduction in respect of foreign withholding payment dividend) does not require the person to deduct a dividend withholding payment from the dividend.
 
-### Subsection (3)(b): formula
+### Subsection (3)﻿(b): formula
 
-- **(4)** For the purposes of subsection (3)(b), the extent to which a person is required to deduct a dividend withholding payment is calculated using the formula—
+- **(4)** For the purposes of subsection (3)﻿(b), the extent to which a person is required to deduct a dividend withholding payment is calculated using the formula—
 
 ### Definition of items in formula
 

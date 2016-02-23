@@ -52,5 +52,5 @@
 
 ## History
 
-- Subsection (1)(d) was amended, as from 3 April 2006, by section 48(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting exist; and for the expression exist. with application as from the income year corresponding to the 2005–06 tax year.
-- Subsection (1)(e) was inserted, as from 3 April 2006, by section 48(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
+- Subsection (1)﻿(d) was amended, as from 3 April 2006, by section 48(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting exist; and for the expression exist. with application as from the income year corresponding to the 2005–06 tax year.
+- Subsection (1)﻿(e) was inserted, as from 3 April 2006, by section 48(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.

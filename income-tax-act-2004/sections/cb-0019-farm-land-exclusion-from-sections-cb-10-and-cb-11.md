@@ -12,7 +12,7 @@
 
   - **(d)** the land was disposed of mainly for the purpose of using it in a farming or agricultural business.
 
-### Circumstances for purposes of subsection (1)(d)
+### Circumstances for purposes of subsection (1)﻿(d)
 
 - **(2)** The circumstances of the disposal of the land are relevant to the decision on whether the land was disposed of mainly for the purpose of using it in a farming or agricultural business.
   The circumstances include—
@@ -31,6 +31,6 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
-- Subsection (1)(b) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
-- Subsection (2)(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (1)﻿(b) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
+- Subsection (1)﻿(b) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
+- Subsection (2)﻿(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

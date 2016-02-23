@@ -18,7 +18,7 @@
 
 - **(2)** Any person who becomes entitled to a refund under this section may make an application for the refund in such form as may be approved by the Commissioner.
 
-- **(3)** The Commissioner may not pay a refund under this section unless the Commissioner receives such evidence as the Commissioner considers necessary that the requirements of subsection (1) (and, where appropriate, subsection (1A)(b)) have been met.
+- **(3)** The Commissioner may not pay a refund under this section unless the Commissioner receives such evidence as the Commissioner considers necessary that the requirements of subsection (1) (and, where appropriate, subsection (1A)﻿(b)) have been met.
 
 - **(4)** If, but for this subsection, a person would be entitled to an amount as a refund under this section, the Commissioner may apply the amount, in accordance with a request under section 173T of the Tax Administration Act 1994 or in the absence of such a request in such order or manner as the Commissioner may determine, in payment of—
 

@@ -18,10 +18,10 @@
 
     - **(ii)** pay fringe benefit tax at the rate of 64% of the taxable value of a fringe benefit.
 
-- **(3)** An employer who applies subsection (2)(c)(i) must apply sections ND 5 and ND 6 as if references to the final quarter of the year were read as being to the tax year, or the income year, as the case may be.
+- **(3)** An employer who applies subsection (2)﻿(c)﻿(i) must apply sections ND 5 and ND 6 as if references to the final quarter of the year were read as being to the tax year, or the income year, as the case may be.
 
-- **(4)** An employer who has elected to pay fringe benefit tax under subsection (2)(b)(ii) may request the Commissioner to amend the fringe benefit tax liability calculated by providing the Commissioner with the necessary information to amend the fringe benefit liability so that it is calculated under subsection (2)(b)(i).
+- **(4)** An employer who has elected to pay fringe benefit tax under subsection (2)﻿(b)﻿(ii) may request the Commissioner to amend the fringe benefit tax liability calculated by providing the Commissioner with the necessary information to amend the fringe benefit liability so that it is calculated under subsection (2)﻿(b)﻿(i).
 
-- **(5)** An employer who has elected to pay fringe benefit tax under subsection (2)(c)(ii) may request the Commissioner to amend the fringe benefit tax liability calculated by providing the Commissioner with the necessary information to amend the fringe benefit liability so that it is calculated under subsection (2)(c)(i).
+- **(5)** An employer who has elected to pay fringe benefit tax under subsection (2)﻿(c)﻿(ii) may request the Commissioner to amend the fringe benefit tax liability calculated by providing the Commissioner with the necessary information to amend the fringe benefit liability so that it is calculated under subsection (2)﻿(c)﻿(i).
 
 - **(6)** An employer must provide the information to the Commissioner during the 2 months that occur after the date of the notice advising that an assessment for the final quarter, or the year, has been made.

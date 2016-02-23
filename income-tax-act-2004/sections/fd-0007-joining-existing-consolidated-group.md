@@ -46,17 +46,17 @@
 
   the company is treated for the purposes of this Act as a member of the consolidated group from that date of first entitlement provided that adequate part income year accounts in respect of the company's net income or net loss for each relevant part income year are furnished to the Commissioner in accordance with section FD 9.
 
-- **(6)** The Commissioner may in any particular case extend the period of 63 working days specified in any of subsections (3)(b), (4)(b), and (5)(b) where the company satisfies the Commissioner that in all the circumstances the notice of election could not reasonably be expected to be, or to have been, furnished within that period.
+- **(6)** The Commissioner may in any particular case extend the period of 63 working days specified in any of subsections (3)﻿(b), (4)﻿(b), and (5)﻿(b) where the company satisfies the Commissioner that in all the circumstances the notice of election could not reasonably be expected to be, or to have been, furnished within that period.
 
 - **(7)** Nothing in this section applies to treat a company as a member of a consolidated group, unless,—
 
-  - **(a)** in the case of a company to which subsection (3)(a) would apply,—
+  - **(a)** in the case of a company to which subsection (3)﻿(a) would apply,—
 
     - **(i)** the company remains an eligible company entitled to be a member of the consolidated group at the beginning of the income year referred to in that provision; and
 
     - **(ii)** at least 1 other company remains a member of the consolidated group until the beginning of that income year; or
 
-  - **(b)** in the case of a company to which any of subsections (3)(b), (4), and (5) would apply, the company is an eligible company entitled to be a member of the consolidated group throughout the period that—
+  - **(b)** in the case of a company to which any of subsections (3)﻿(b), (4), and (5) would apply, the company is an eligible company entitled to be a member of the consolidated group throughout the period that—
 
     - **(i)** commences with the date on which the company would, under the relevant one of those subsections, be treated as being a member of the consolidated group; and
 

@@ -33,10 +33,10 @@
 
 ## History
 
-- Subsection (1)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.
-- Subsection (1)(c) was amended, as from 1 July 2006, by section 44(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression arrangements): for the expression arrangements)..
-- Subsection (1)(d) was inserted, as from 1 July 2006, by section 44(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1)﻿(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.
+- Subsection (1)﻿(c) was amended, as from 1 July 2006, by section 44(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression arrangements): for the expression arrangements)..
+- Subsection (1)﻿(d) was inserted, as from 1 July 2006, by section 44(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (4) was amended, as from 1 July 2006, by section 44(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting arrangements or share-lending right had for arrangements had.
-- The list of defined terms was amended, as from 1 July 2006, by section 44(3)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the words original share..
-- The list of defined terms was amended, as from 1 July 2006, by section 44(3)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the words share-lending right..
-- The list of defined terms was amended, as from 1 July 2006, by section 44(3)(c) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the words share supplier..
+- The list of defined terms was amended, as from 1 July 2006, by section 44(3)﻿(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the words original share..
+- The list of defined terms was amended, as from 1 July 2006, by section 44(3)﻿(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the words share-lending right..
+- The list of defined terms was amended, as from 1 July 2006, by section 44(3)﻿(c) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the words share supplier..

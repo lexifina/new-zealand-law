@@ -8,9 +8,9 @@
 
     - **(a)** is,—
 
-      - **(i)** in the case of conduit tax relief additional dividends paid as a result of subpart LG or dividends to the extent fully conduit tax relief credited, the rate of non-resident withholding tax, expressed as a percentage, specified in section NG 2(1)(c); and
+      - **(i)** in the case of conduit tax relief additional dividends paid as a result of subpart LG or dividends to the extent fully conduit tax relief credited, the rate of non-resident withholding tax, expressed as a percentage, specified in section NG 2(1)﻿(c); and
 
-      - **(ii)** in any other case, the rate of non-resident withholding tax, expressed as a percentage, specified in section NG 2(1)(a)
+      - **(ii)** in any other case, the rate of non-resident withholding tax, expressed as a percentage, specified in section NG 2(1)﻿(a)
 
     - **(b)** is the amount of the dividends paid—
 
@@ -18,7 +18,7 @@
 
       - **(ii)** disregarding any deduction of non-resident withholding tax
 
-    - **(c)** is the rate of non-resident withholding tax, expressed as a percentage, specified in section NG 2(1)(c)
+    - **(c)** is the rate of non-resident withholding tax, expressed as a percentage, specified in section NG 2(1)﻿(c)
 
     - **(d)** is the amount of the dividends paid—
 
@@ -32,7 +32,7 @@
 
     where—
 
-    - **(a)** is the rate of non-resident withholding tax, expressed as a percentage, specified in section NG 2(1)(a)
+    - **(a)** is the rate of non-resident withholding tax, expressed as a percentage, specified in section NG 2(1)﻿(a)
 
     - **(e)** is the amount of the dividends, other than dividends referred to in item g, calculated under section CD 6(2) or CD 7(3)—
 
@@ -40,7 +40,7 @@
 
       - **(ii)** before any deduction of non-resident withholding tax
 
-    - **(c)** is the rate of non-resident withholding tax, expressed as a percentage, specified in section NG 2(1)(c)
+    - **(c)** is the rate of non-resident withholding tax, expressed as a percentage, specified in section NG 2(1)﻿(c)
 
     - **(f)** is the amount of the dividends calculated under section CD 6(2) or CD 7(3) together with the amount of any dividend withholding payment credit attached to the dividends—
 

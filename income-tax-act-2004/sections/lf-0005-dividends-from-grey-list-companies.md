@@ -66,7 +66,7 @@
 
       - **(v)** any amount, not being a dividend, paid by a relevant associate, which would be assessable income of the company if the company were at all times resident in New Zealand and in respect of which the company is not liable to income tax; and
 
-    - **(b)** in any case where the effective date is determined by subsection (1)(e)(iii), credited with the retained earnings of the company at the end of the accounting year immediately preceding the accounting year in respect of which the taxpayer makes the election; and
+    - **(b)** in any case where the effective date is determined by subsection (1)﻿(e)﻿(iii), credited with the retained earnings of the company at the end of the accounting year immediately preceding the accounting year in respect of which the taxpayer makes the election; and
 
     - **(c)** debited with the aggregate of amounts (not being dividends to which paragraph (d) of this item applies) paid by the company on or after the effective date and before the end of the accounting year and derived by another company as applicable payments where and to the extent that—
 
@@ -82,7 +82,7 @@
 
 - **(3)** For the purposes of subsection (2), a company is treated as not being liable to income tax of a country or territory in respect of an amount derived by the company where and to the extent that the derivation of the amount gives rise, under the taxation law of the country or territory, to a rebate, credit, deduction, subsidy, or similar benefit (not being in any case merely the deduction of a current year loss to offset the amount or the operation merely, under the taxation law of the country or territory, of provisions equivalent to this subpart or any of sections BH 1, IE 1, IF 1, IG 2, LC 1, and MF 5) which has the direct or indirect effect of rebating to the company the income tax for which the company is liable in respect of the amount.
 
-- **(3A)** Where a company carries on the business of providing life insurance, subsection (2) applies as if the amounts referred to in paragraph (a)(i) to (v) of item a in that subsection were limited to such amounts as are actuarially determined to be part of the profit or loss of the company which the shareholders (and not the policyholders in the company) are attributed with, except where the Commissioner—
+- **(3A)** Where a company carries on the business of providing life insurance, subsection (2) applies as if the amounts referred to in paragraph (a)﻿(i) to (v) of item a in that subsection were limited to such amounts as are actuarially determined to be part of the profit or loss of the company which the shareholders (and not the policyholders in the company) are attributed with, except where the Commissioner—
 
   - **(a)** considers that the amounts so determined are not a reasonable and fair reflection of the relevant part of the profit or loss; or
 
@@ -108,11 +108,11 @@
 
   - **(b)** the company's share premium account; and
 
-  - **(c)** any amount subscribed by the company, prior to the time, for shares issued by another company and credited, under paragraph (a)(iii) of item a of the formula in subsection (2), to the tracking account maintained with respect to another company; and
+  - **(c)** any amount subscribed by the company, prior to the time, for shares issued by another company and credited, under paragraph (a)﻿(iii) of item a of the formula in subsection (2), to the tracking account maintained with respect to another company; and
 
-  - **(d)** any principal balance outstanding, at the time, of a loan by the company which has been credited, under paragraph (a)(iv) of item a of the formula in subsection (2), to the tracking account maintained with respect to another company; and
+  - **(d)** any principal balance outstanding, at the time, of a loan by the company which has been credited, under paragraph (a)﻿(iv) of item a of the formula in subsection (2), to the tracking account maintained with respect to another company; and
 
-  - **(e)** any amount, not being an amount previously or otherwise deducted in calculating the aggregate at the time of the company's shareholders' funds, paid by the company prior to the time and credited, under paragraph (a)(v) of item a of the formula in subsection (2), to the tracking account maintained with respect to another company,—
+  - **(e)** any amount, not being an amount previously or otherwise deducted in calculating the aggregate at the time of the company's shareholders' funds, paid by the company prior to the time and credited, under paragraph (a)﻿(v) of item a of the formula in subsection (2), to the tracking account maintained with respect to another company,—
 
   not being amounts of the company's paid-up share capital or share premium account resulting from—
 
@@ -122,7 +122,7 @@
 
   except to the extent to which such bonus issues or distributions were—
 
-  - **(h)** derived by another company as applicable payments (as defined in paragraph (a) of item a of the formula in subsection (2)) where the taxpayer maintains, with respect to that other company, a tracking account with an effective date (as defined in subsection (1)(e)) earlier than the time of derivation of the bonus issue or distribution; or
+  - **(h)** derived by another company as applicable payments (as defined in paragraph (a) of item a of the formula in subsection (2)) where the taxpayer maintains, with respect to that other company, a tracking account with an effective date (as defined in subsection (1)﻿(e)) earlier than the time of derivation of the bonus issue or distribution; or
 
   - **(i)** foreign withholding payment dividends; or
 
@@ -130,5 +130,5 @@
 
 ## History
 
-- Subsection (1)(b) was substituted, as from 1 April 2006, by section 133(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (1)(c) was amended, as from 1 April 2006, by section 133(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting for all eligible accounting years, the income of the company that is liable to income tax in the country or territory is calculated for the company has in respect of all eligible accounting years, for the purposes of income tax in the country or territory, calculated its income liable to income tax.
+- Subsection (1)﻿(b) was substituted, as from 1 April 2006, by section 133(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1)﻿(c) was amended, as from 1 April 2006, by section 133(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting for all eligible accounting years, the income of the company that is liable to income tax in the country or territory is calculated for the company has in respect of all eligible accounting years, for the purposes of income tax in the country or territory, calculated its income liable to income tax.

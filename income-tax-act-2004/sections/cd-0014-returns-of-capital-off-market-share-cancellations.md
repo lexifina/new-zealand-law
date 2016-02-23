@@ -16,7 +16,7 @@
 
 ### Bright line tests
 
-- **(3)** The bright line tests referred to in subsection (2)(a) are as follows:
+- **(3)** The bright line tests referred to in subsection (2)﻿(a) are as follows:
 
   - **(a)** the cancellation is part of a pro rata cancellation that results in a fifteen percent capital reduction for the company:
 
@@ -127,6 +127,6 @@
 
 ## History
 
-- Subsection (3)(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for ; or.
+- Subsection (3)﻿(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for ; or.
 - Subsection (5) (excluding the heading) was substituted, as from 1 October 2005, by section 9 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
-- Section CD 14(9) *non-participating redeemable share* paragraph (b)(iii): amended (with effect on 25 February 2008), on 6 October 2009, by section 737 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 14(9) *non-participating redeemable share* paragraph (b)﻿(iii): amended (with effect on 25 February 2008), on 6 October 2009, by section 737 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

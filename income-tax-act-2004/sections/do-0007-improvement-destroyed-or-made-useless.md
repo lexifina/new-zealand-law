@@ -6,7 +6,7 @@
 
   - **(a)** the person carries on an aquacultural business in New Zealand—
 
-    - **(i)** that satisfies section DO 6(1)(b); and
+    - **(i)** that satisfies section DO 6(1)﻿(b); and
 
     - **(ii)** for the purposes of which an improvement described in schedule 7 (Expenditure on farming, aquacultural, and forestry improvements) has been made; and
 

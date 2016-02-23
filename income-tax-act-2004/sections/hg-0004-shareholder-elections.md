@@ -32,7 +32,7 @@
 
     - **(ii)** elected to be personally and (in the case of more than 1 majority shareholder) jointly and severally liable for each income year during which the election remains in effect for such percentage of any income tax liability for that income year of the company and of any income tax payable by the company in respect of that income year by virtue of an election by the company under this section as a shareholder in another company as is equal to the minority shareholder's effective interest in the company at the time of election and subsequently from time to time,—
 
-    the minority shareholder is, for the purposes only of section OB 3(1)(f), treated as having made an election in accordance with subsection (1) in respect of the minority shareholder's shareholding in the company at the time of election.
+    the minority shareholder is, for the purposes only of section OB 3(1)﻿(f), treated as having made an election in accordance with subsection (1) in respect of the minority shareholder's shareholding in the company at the time of election.
 
 - **(4)** Any election made in accordance with this section in relation to any company takes effect,—
 
@@ -44,4 +44,4 @@
 
   - **(b)** in the case of an election made at a time when the company is already a qualifying company, on the date on which the Commissioner receives notice of the election.
 
-- **(5)** Notwithstanding subsection (4)(a), any election under this section in relation to any company that has not previously been required to furnish an annual return of income under the Income Tax Act 1976 or the Tax Administration Act 1994 may take effect on the first day of the company's first income year if the notice of election so requests and is received by the Commissioner not later than the time allowed in accordance with section 37 of the Tax Administration Act 1994 for the furnishing of a return of income in respect of that first income year of the company.
+- **(5)** Notwithstanding subsection (4)﻿(a), any election under this section in relation to any company that has not previously been required to furnish an annual return of income under the Income Tax Act 1976 or the Tax Administration Act 1994 may take effect on the first day of the company's first income year if the notice of election so requests and is received by the Commissioner not later than the time allowed in accordance with section 37 of the Tax Administration Act 1994 for the furnishing of a return of income in respect of that first income year of the company.

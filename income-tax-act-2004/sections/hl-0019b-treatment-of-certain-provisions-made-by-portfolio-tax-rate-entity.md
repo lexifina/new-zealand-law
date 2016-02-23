@@ -20,13 +20,13 @@
 
 - **(2)** For the purposes of determining an amount for a portfolio allocation period under section HL 19(3), a portfolio tax rate entity may take account of an amount of future income or future expenditure or loss that is—
 
-  - **(a)** for future income, an amount that, when derived, would be class assessable income under section HL 19(4)(a):
+  - **(a)** for future income, an amount that, when derived, would be class assessable income under section HL 19(4)﻿(a):
 
   - **(b)** for future expenditure or loss,—
 
     - **(i)** an expense likely to be incurred by the entity in the tax year in which the portfolio allocation period falls, or within 93 days after the end of the tax year; and
 
-    - **(ii)** an amount that, when incurred, would be a class deduction under section HL 19(4)(b).
+    - **(ii)** an amount that, when incurred, would be a class deduction under section HL 19(4)﻿(b).
 
 ### Reasonable estimation
 
@@ -39,7 +39,7 @@
 ### Credit impairment provisions
 
 - **(4)** A portfolio tax rate entity may take account of a credit impairment provision under this section but only if the provision is counted as a credit impairment provision under NZIAS 39.
-  However, the time limit set out in subsection (2)(b)(i) does not apply in relation to a credit impairment provision.
+  However, the time limit set out in subsection (2)﻿(b)﻿(i) does not apply in relation to a credit impairment provision.
 
 *Defined in this Act: amount, deduction, income, NZIAS 39, portfolio allocation period, portfolio investor interest, portfolio tax rate entity, tax year*
 

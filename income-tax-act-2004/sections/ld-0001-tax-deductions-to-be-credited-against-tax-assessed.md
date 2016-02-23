@@ -22,7 +22,7 @@
 
   - **(b)** the amount of tax deductions from source deduction payments shown in the employer monthly schedule was deducted from source deduction payments made to the employee by the employer.
 
-- **(3)** If the amount credited under subsection (2)(b) is less than the income tax liability referred to in that subsection, the amount credited must be applied in satisfaction, so far as the amount extends, of the income tax liability.
+- **(3)** If the amount credited under subsection (2)﻿(b) is less than the income tax liability referred to in that subsection, the amount credited must be applied in satisfaction, so far as the amount extends, of the income tax liability.
 
 - **(4)** A tax deduction must not be credited against an income tax liability, nor must a tax deduction made in relation to an employee be refunded, if the Commissioner considers that a particular in an employer monthly schedule is incorrect.
 
@@ -42,7 +42,7 @@
 
 - Subsection (2) was amended, as from 3 April 2006, by section 126(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words before para (a).
 - Subsection (2A) was amended, as from 3 April 2006, by section 126(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words before para (a).
-- Subsection (2A)(aa) was inserted, as from 3 April 2006, by section 126(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (2A)(a) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for the word spouse.
-- Subsection (2A)(a) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
-- Subsection (6)(b) was substituted, as from 3 April 2006, by section 126(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (2A)﻿(aa) was inserted, as from 3 April 2006, by section 126(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (2A)﻿(a) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for the word spouse.
+- Subsection (2A)﻿(a) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
+- Subsection (6)﻿(b) was substituted, as from 3 April 2006, by section 126(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

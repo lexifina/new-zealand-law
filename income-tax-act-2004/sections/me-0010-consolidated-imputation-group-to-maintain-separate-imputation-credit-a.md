@@ -32,4 +32,4 @@
 
 ## History
 
-- Subsection (1C)(b) was substituted, as from 1 October 2005, by section 230 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (1C)﻿(b) was substituted, as from 1 October 2005, by section 230 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

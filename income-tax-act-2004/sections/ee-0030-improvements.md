@@ -22,11 +22,11 @@
 
 ### Improvement treated as separate item
 
-- **(4)** For the purposes of subsection (3)(a), a person may choose to treat the improvement as a separate item of depreciable property.
+- **(4)** For the purposes of subsection (3)﻿(a), a person may choose to treat the improvement as a separate item of depreciable property.
 
 ### Improvement treated as part of item
 
-- **(5)** For the purposes of subsection (3)(a), a person may choose to treat the improvement as part of the item of depreciable property that was improved.
+- **(5)** For the purposes of subsection (3)﻿(a), a person may choose to treat the improvement as part of the item of depreciable property that was improved.
   They must do 1 of the following for the first income year, after the income year in which they made the improvement, in which they use the improvement or have it available for use:
 
   - **(a)** if they use the diminishing value method for the item, add the improvement's adjusted tax value at the start of the income year to the item's adjusted tax value at the start of the income year:
@@ -39,7 +39,7 @@
 
 ### Pool method
 
-- **(6)** For the purposes of subsection (3)(b), a person who uses the pool method for the item that was improved must treat the improvement as a separate item of depreciable property.
+- **(6)** For the purposes of subsection (3)﻿(b), a person who uses the pool method for the item that was improved must treat the improvement as a separate item of depreciable property.
   If its cost is equal to or less than its maximum pooling value, they must include it in a pool in the first income year, after the income year in which they made the improvement, in which they use the improvement or have it available for use.
 
 ### Adjustment of pool's value
@@ -54,5 +54,5 @@
 
 ## History
 
-- Subsection (3)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
-- Subsection (5)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (3)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (5)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

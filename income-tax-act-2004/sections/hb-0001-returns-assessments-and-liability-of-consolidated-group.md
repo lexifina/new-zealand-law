@@ -40,4 +40,4 @@
 
 ## History
 
-- Section HB 1(5)(b): amended, on 1 October 2007, by section 114(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section HB 1(5)﻿(b): amended, on 1 October 2007, by section 114(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

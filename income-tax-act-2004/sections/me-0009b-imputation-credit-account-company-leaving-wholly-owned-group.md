@@ -30,9 +30,9 @@
 
     - **(ii)** the amount in a tax pooling account that has been provided by or for the benefit of the leaving company and would exceed the liability at the time of the leaving company to pay income tax or provisional tax:
 
-  - **(b)** the total of the amounts referred to in paragraph (a)(i) and (ii), if at the time there is no credit balance in the imputation credit account of the leaving company:
+  - **(b)** the total of the amounts referred to in paragraph (a)﻿(i) and (ii), if at the time there is no credit balance in the imputation credit account of the leaving company:
 
-  - **(c)** the amount by which the credit balance in the imputation credit account of the leaving company at the time is exceeded by the total of the amounts referred to in paragraph (a)(i) and (ii), if neither of paragraphs (a) and (b) applies.
+  - **(c)** the amount by which the credit balance in the imputation credit account of the leaving company at the time is exceeded by the total of the amounts referred to in paragraph (a)﻿(i) and (ii), if neither of paragraphs (a) and (b) applies.
 
 - **(4)** If the leaving company at the time has an excess entitlement, the leaving company—
 
@@ -50,7 +50,7 @@
 
 - **(5)** A leaving company or a former group may satisfy a liability to pay additional income tax under subsection (2) or (4) by treating an excess tax payment of the leaving company or the former group as a payment towards the satisfaction of the liability.
 
-- **(6)** If the leaving company elects to pay an amount of additional income tax under subsection (2)(b) or (4)(b) that exceeds the amount of any payment under subsection (5), the additional income tax must be paid to the Commissioner by the 20th day of the month following the month in which the leaving company leaves the former group.
+- **(6)** If the leaving company elects to pay an amount of additional income tax under subsection (2)﻿(b) or (4)﻿(b) that exceeds the amount of any payment under subsection (5), the additional income tax must be paid to the Commissioner by the 20th day of the month following the month in which the leaving company leaves the former group.
 
 - **(7)** The former group is jointly liable with the leaving company for additional income tax payable under subsection (6).
 

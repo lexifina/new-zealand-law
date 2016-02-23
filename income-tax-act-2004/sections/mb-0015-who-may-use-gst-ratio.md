@@ -16,7 +16,7 @@
 
 ### Requirement for current year
 
-- **(3)** For the tax year in which the taxpayer uses a GST ratio, they must be liable to file a return under the Goods and Services Tax Act 1985 for a 2-month or a 1-month period under section 15(1)(b) and (c) of that Act.
+- **(3)** For the tax year in which the taxpayer uses a GST ratio, they must be liable to file a return under the Goods and Services Tax Act 1985 for a 2-month or a 1-month period under section 15(1)﻿(b) and (c) of that Act.
 
 ### When election applies
 
@@ -45,19 +45,19 @@
 
 - **(7)** If a taxpayer is required by subsection (6) to discontinue the use of a GST ratio for a determination method, the taxpayer must make provisional tax instalments as required by section MB 17 for instalment periods
 
-  - **(a)** beginning on or after the due date for filing of the return for which the taxpayer becomes in default under subsection (6)(b); and
+  - **(a)** beginning on or after the due date for filing of the return for which the taxpayer becomes in default under subsection (6)﻿(b); and
 
   - **(b)** not affected by a notice issued by the Commissioner under subsection (8).
 
 ### Further use of GST ratio
 
-- **(8)** A taxpayer who would otherwise be prohibited by subsection (6) from using a GST ratio for a determination method for an instalment period referred to in subsection (7)(a) may nevertheless use that determination method for the instalment period if the taxpayer
+- **(8)** A taxpayer who would otherwise be prohibited by subsection (6) from using a GST ratio for a determination method for an instalment period referred to in subsection (7)﻿(a) may nevertheless use that determination method for the instalment period if the taxpayer
 
   - **(a)** applies in writing or by telephone for the Commissioner to issue a notice under this subsection; and
 
   - **(b)** satisfies the Commissioner that
 
-    - **(i)** the failure referred to in subsection (6)(b) is a result of an event or circumstance beyond the control of the taxpayer; and
+    - **(i)** the failure referred to in subsection (6)﻿(b) is a result of an event or circumstance beyond the control of the taxpayer; and
 
     - **(ii)** as a consequence of that event or circumstance, the taxpayer has a reasonable justification or excuse for the failure; and
 
@@ -67,7 +67,7 @@
 
 ### Standard of satisfaction
 
-- **(9)** The taxpayer must satisfy the Commissioner under subsection (8)(b) to a standard that would justify the remission of a penalty under section 183A of the Tax Administration Act 1994.
+- **(9)** The taxpayer must satisfy the Commissioner under subsection (8)﻿(b) to a standard that would justify the remission of a penalty under section 183A of the Tax Administration Act 1994.
 
 ### Effect of later default
 
@@ -88,7 +88,7 @@
 ## History
 
 - Section MB 15: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section MB 15(2): amended (with effect from 1 October 2007), on 19 December 2007, by section 147(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MB 15(2)(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 147(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MB 15(8)(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 147(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 15(2): amended (with effect from 1 October 2007), on 19 December 2007, by section 147(1)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 15(2)﻿(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 147(1)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 15(8)﻿(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 147(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 15(11): amended (with effect from 1 October 2007), on 19 December 2007, by section 147(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -38,7 +38,7 @@
 
     - **(ii)** the issue of shares by the holding company; and
 
-  - **(c)** the persons referred to in section OD 5(5)(a) and (b) whose direct voting interests or direct market value interests are deemed under section OD 5(5) to be those of the notional single person resulting in the notional single person's interest in the life insurer—
+  - **(c)** the persons referred to in section OD 5(5)﻿(a) and (b) whose direct voting interests or direct market value interests are deemed under section OD 5(5) to be those of the notional single person resulting in the notional single person's interest in the life insurer—
 
     - **(i)** were members of the life insurer immediately prior to the life insurer ceasing to be a special corporate entity on the demutualisation, or are trustees for any such members; and
 
@@ -80,4 +80,4 @@
 
   - **(b)** the insurer (or another member of the same group of companies) has, at the time of the commencement of the process of demutualisation, a credit in its imputation credit account, dividend withholding payment account, or branch equivalent tax account which arose before 1 April 1992,—
 
-  then, notwithstanding sections ME 5(4)(e), MF 4(6)(f), and MG 5(4)(e), for the purposes of Part M, with effect from the date on which the insurer ceases to be a special corporate entity on the demutualisation, the credit is deemed first to have arisen in the account on 1 April 1992 and not when it actually arose.
+  then, notwithstanding sections ME 5(4)﻿(e), MF 4(6)﻿(f), and MG 5(4)﻿(e), for the purposes of Part M, with effect from the date on which the insurer ceases to be a special corporate entity on the demutualisation, the credit is deemed first to have arisen in the account on 1 April 1992 and not when it actually arose.

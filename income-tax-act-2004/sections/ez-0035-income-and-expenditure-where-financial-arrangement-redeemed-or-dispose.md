@@ -86,7 +86,7 @@
 
     - **(ii)** under any of the Inland Revenue Acts (and whether the relief arises through remission, waiver, or cancellation); or
 
-    - **(iii)** under a social assistance suspensory loan by virtue of that person satisfying the conditions referred to in section EZ 35(8)(c)(ii); and
+    - **(iii)** under a social assistance suspensory loan by virtue of that person satisfying the conditions referred to in section EZ 35(8)﻿(c)﻿(ii); and
 
   - **(b)** that amount would, but for this subsection, be taken into account in determining the income derived by or expenditure incurred by that person under the old financial arrangements rules,— that amount is, for the purpose of determining the income derived by or expenditure incurred by that person, and notwithstanding the old financial arrangements rules (other than this subsection), deemed to have been paid under that financial arrangement when the obligation to make payment has been so released.
 
@@ -126,5 +126,5 @@
 
 ## History
 
-- Section EZ 35(6)(a)(i): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section EZ 35(8)(d)(ii): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section EZ 35(6)﻿(a)﻿(i): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section EZ 35(8)﻿(d)﻿(ii): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

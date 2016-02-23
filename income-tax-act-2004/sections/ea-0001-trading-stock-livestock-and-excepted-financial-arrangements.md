@@ -34,9 +34,9 @@
 
 ## History
 
-- Subsection (1)(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
-- Subsection (1)(c) was amended, as from 1 July 2006, by section 59(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting arrangements): for arrangements)..
-- Subsection (1)(d) was inserted, as from 1 July 2006, by section 59(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- The list of defined terms was amended, as from 1 July 2006, by section 59(2)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting original share..
-- The list of defined terms was amended, as from 1 July 2006, by section 59(2)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting share-lending right..
-- The list of defined terms was amended, as from 1 July 2006, by section 59(2)(c) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting share supplier..
+- Subsection (1)﻿(a) and (b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (1)﻿(c) was amended, as from 1 July 2006, by section 59(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting arrangements): for arrangements)..
+- Subsection (1)﻿(d) was inserted, as from 1 July 2006, by section 59(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- The list of defined terms was amended, as from 1 July 2006, by section 59(2)﻿(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting original share..
+- The list of defined terms was amended, as from 1 July 2006, by section 59(2)﻿(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting share-lending right..
+- The list of defined terms was amended, as from 1 July 2006, by section 59(2)﻿(c) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting share supplier..

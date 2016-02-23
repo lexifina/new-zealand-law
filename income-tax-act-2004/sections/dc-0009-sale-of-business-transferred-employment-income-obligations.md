@@ -34,7 +34,7 @@
 
 - **(4)** The link between this section and subpart DA (General rules) is as follows:
 
-  - **(a)** subsection (2)(a) supplements the general permission.
+  - **(a)** subsection (2)﻿(a) supplements the general permission.
     The general limitations still apply:
 
   - **(b)** subsections (3) and (3B) override the capital limitation.
@@ -44,10 +44,10 @@
 
 ## History
 
-- Section DC 9(2)(a): amended (with effect from 1 April 2005), on 19 December 2007, by section 35(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DC 9(2)(b): amended (with effect from 1 April 2005), on 19 December 2007, by section 35(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DC 9(2)﻿(a): amended (with effect from 1 April 2005), on 19 December 2007, by section 35(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DC 9(2)﻿(b): amended (with effect from 1 April 2005), on 19 December 2007, by section 35(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DC 9(3): substituted (with effect from 1 April 2005), on 19 December 2007, by section 35(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DC 9(3B) heading: inserted (with effect from 1 April 2005), on 19 December 2007, by section 35(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DC 9(3B): inserted (with effect from 1 April 2005), on 19 December 2007, by section 35(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (4)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
-- Section DC 9(4)(b): amended (with effect from 1 April 2005), on 19 December 2007, by section 35(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Subsection (4)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
+- Section DC 9(4)﻿(b): amended (with effect from 1 April 2005), on 19 December 2007, by section 35(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

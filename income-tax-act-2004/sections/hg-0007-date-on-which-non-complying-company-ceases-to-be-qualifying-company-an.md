@@ -8,9 +8,9 @@
 
     - **(i)** a reasonable expectation that the company would continue to qualify as a qualifying company by virtue of a substitute election or other appropriate event occurring within any period specified in or allowed under section HG 6 or HG 15(3); or
 
-    - **(ii)** a reasonable expectation that the company would not fail to comply with section OB 3(1)(d); or
+    - **(ii)** a reasonable expectation that the company would not fail to comply with section OB 3(1)﻿(d); or
 
-    - **(iii)** a reasonable belief that qualifying company dividend income derived by a trustee referred to in section OB 3(1)(c)(ii) would be distributed, and qualify, as beneficiary income,—
+    - **(iii)** a reasonable belief that qualifying company dividend income derived by a trustee referred to in section OB 3(1)﻿(c)﻿(ii) would be distributed, and qualify, as beneficiary income,—
 
   or otherwise; and
 

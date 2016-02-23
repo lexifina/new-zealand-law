@@ -23,5 +23,5 @@
 ## History
 
 - Section MB 19: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section MB 19(1)(a): amended, on 1 October 2007, by section 125(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section MB 19(1)(b): amended, on 1 October 2007, by section 125(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section MB 19(1)﻿(a): amended, on 1 October 2007, by section 125(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section MB 19(1)﻿(b): amended, on 1 October 2007, by section 125(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

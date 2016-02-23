@@ -62,4 +62,4 @@
 
 - Subsection (1) was amended, as from 1 October 2005, by section 25 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting loss, and includes a rate determined by the Commissioner under section 91AAF, 91AAG, or 91AAL of the Tax Administration Act 1994. for loss. with application as from the 2005–06 income year.
 - Subsection (1) was substituted, as from 1 April 2005, by section 31(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
-- Subsection (2)(a)(ii) and (b)(ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (2)﻿(a)﻿(ii) and (b)﻿(ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

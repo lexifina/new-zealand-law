@@ -27,6 +27,6 @@
 
 ## History
 
-- Subsection (1)(a) to (e) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.
-- Subsection (1)(f) was amended, as from 3 April 2006, by section 52(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression rabbit-proof: for the expression rabbit-proof. with application to expenditure incurred as from 1 April 2005.
-- Subsection (1)(g) was inserted, as from 3 April 2006, by section 52(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application to expenditure incurred as from 1 April 2005.
+- Subsection (1)﻿(a) to (e) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.
+- Subsection (1)﻿(f) was amended, as from 3 April 2006, by section 52(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression rabbit-proof: for the expression rabbit-proof. with application to expenditure incurred as from 1 April 2005.
+- Subsection (1)﻿(g) was inserted, as from 3 April 2006, by section 52(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application to expenditure incurred as from 1 April 2005.

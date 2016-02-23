@@ -46,4 +46,4 @@
 
 ## History
 
-- Subsection (4)(b) was amended, as from 1 October 2005, by section 86 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words late payment penalty under section 139B for the words penalty under section 150 with application as from the 2005–06 income year.
+- Subsection (4)﻿(b) was amended, as from 1 October 2005, by section 86 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words late payment penalty under section 139B for the words penalty under section 150 with application as from the 2005–06 income year.

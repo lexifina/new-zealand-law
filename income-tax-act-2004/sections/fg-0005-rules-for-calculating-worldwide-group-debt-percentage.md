@@ -16,7 +16,7 @@
 
   - **(a)** to measure total debt applying the definition of total debt in section FG 4(2) (applying that provision as if paragraph (b) referred also to a deduction which could be claimed if the taxpayer or another group member were resident in New Zealand):
 
-  - **(b)** to measure total debt and total assets on 1 of the bases listed in section FG 4(5)(a) or (b) (applying that provision as if the accounting year were the income year referred to).
+  - **(b)** to measure total debt and total assets on 1 of the bases listed in section FG 4(5)﻿(a) or (b) (applying that provision as if the accounting year were the income year referred to).
 
 - **(6)** The amount of total debt and total assets calculated must be in New Zealand currency and, subject to section FG 7, any necessary currency conversions must be made at the close of trading spot exchange rate on the date as at which the amount is being calculated.
 
@@ -44,7 +44,7 @@
 
   - **(d)** the ultimate non-resident parent and all persons not resident in New Zealand required to be included in consolidated group accounts with the ultimate non-resident parent under,—
 
-    - **(i)** if an accounting standard of the ultimate non-resident parent's country applies under subsection (8)(c)(ii), that standard; and
+    - **(i)** if an accounting standard of the ultimate non-resident parent's country applies under subsection (8)﻿(c)﻿(ii), that standard; and
 
     - **(ii)** in any other case, under generally accepted accounting practice; and
 
@@ -76,7 +76,7 @@
 
 - **(10)** If the taxpayer is a company, the amount of total debt and total assets must be calculated, for the group identified under subsections (8) and (9), on a consolidated basis for elimination of intra-group balances, under,—
 
-  - **(a)** if an accounting standard of the ultimate non-resident parent's country applies under subsection (8)(c)(ii), that standard; and
+  - **(a)** if an accounting standard of the ultimate non-resident parent's country applies under subsection (8)﻿(c)﻿(ii), that standard; and
 
   - **(b)** in any other case, under generally accepted accounting practice.
 

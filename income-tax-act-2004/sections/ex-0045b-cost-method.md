@@ -46,11 +46,11 @@
 
     - **(ii)** the person has used the cost method for the interest for a period of 4 or more income years ending before the relevant income year and has not applied this paragraph to the interest for any of those income years; or
 
-  - **(c)** the amount calculated using the formula in subsection (7)(a), if paragraphs (a), (ab), (ac), and (b) do not apply and the person's attributing interest (the **current opening interest**) at the beginning of the relevant income year is the same as the person's attributing interest (the **preceding opening interest**) at the beginning of the income year before the relevant income year; or
+  - **(c)** the amount calculated using the formula in subsection (7)﻿(a), if paragraphs (a), (ab), (ac), and (b) do not apply and the person's attributing interest (the **current opening interest**) at the beginning of the relevant income year is the same as the person's attributing interest (the **preceding opening interest**) at the beginning of the income year before the relevant income year; or
 
-  - **(d)** the amount calculated using the formula in subsection (7)(b), if paragraphs (a), (ab), (ac), and (b) do not apply and the person's current opening interest is more than the preceding opening interest; or
+  - **(d)** the amount calculated using the formula in subsection (7)﻿(b), if paragraphs (a), (ab), (ac), and (b) do not apply and the person's current opening interest is more than the preceding opening interest; or
 
-  - **(e)** the amount calculated using the formula in subsection (7)(c), if paragraphs (a), (ab), (ac), and (b) do not apply and the person's current opening interest is less than the preceding opening interest.
+  - **(e)** the amount calculated using the formula in subsection (7)﻿(c), if paragraphs (a), (ab), (ac), and (b) do not apply and the person's current opening interest is less than the preceding opening interest.
 
 ### Quick sales
 
@@ -141,18 +141,18 @@
 ## History
 
 - Section EX 45B was inserted, as from 1 April 2007, by section 72(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 72(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
-- Section EX 45B(4)(ab): inserted (with effect from 1 April 2007), on 19 December 2007, by section 92(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 45B(4)(ac): inserted (with effect from 1 April 2007), on 19 December 2007, by section 92(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 45B(4)(ac)(ii): amended (with effect on 1 April 2007), on 6 October 2009, by section 798(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 45B(4)(ac)(iii): inserted (with effect on 1 April 2007), on 6 October 2009, by section 798(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 45B(4)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 45B(4)(b)(i): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 45B(4)(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 45B(4)(d): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 45B(4)(e): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 45B(6)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 45B(6)(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 45B(11)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 45B(12)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 45B(12)(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(11) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B(4)﻿(ab): inserted (with effect from 1 April 2007), on 19 December 2007, by section 92(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B(4)﻿(ac): inserted (with effect from 1 April 2007), on 19 December 2007, by section 92(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B(4)﻿(ac)﻿(ii): amended (with effect on 1 April 2007), on 6 October 2009, by section 798(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 45B(4)﻿(ac)﻿(iii): inserted (with effect on 1 April 2007), on 6 October 2009, by section 798(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 45B(4)﻿(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B(4)﻿(b)﻿(i): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B(4)﻿(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B(4)﻿(d): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B(4)﻿(e): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B(6)﻿(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B(6)﻿(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B(11)﻿(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B(12)﻿(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 45B(12)﻿(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 92(11) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 45B list of defined terms *attributing interest*: amended (with effect on 1 April 2007), on 6 October 2009, by section 798(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

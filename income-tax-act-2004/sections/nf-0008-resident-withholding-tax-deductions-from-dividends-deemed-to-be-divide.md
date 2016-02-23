@@ -26,5 +26,5 @@
 
 ## History
 
-- Section NF 8(1)(a): amended (with effect on 1 October 2007), on 6 October 2009, by section 843 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section NF 8(1)(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 180(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section NF 8(1)﻿(a): amended (with effect on 1 October 2007), on 6 October 2009, by section 843 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section NF 8(1)﻿(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 180(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

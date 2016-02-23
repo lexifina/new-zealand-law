@@ -1,6 +1,6 @@
 # Section EZ 52: Transitional rule for changes from the fair value method
 
-- **(1)** This section applies for a financial arrangement when––
+- **(1)** This section applies for a financial arrangement when—
 
   - **(a)** the person chooses to apply the IFRS taxpayer method in a return of income for the 2005–06 income year; and
 

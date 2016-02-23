@@ -36,6 +36,6 @@
 | --- | --- |
 | tax on cash remuneration | is the amount of tax calculated under either subsection (1) or (2), as the case may be. |
 
-- **(5)** An employer who applies section ND 5A(2)(a) must deduct from the result of the formula the fringe benefit tax payable at the rate of 49% on attributable fringe benefits in the tax year in which this section is applied to the benefits.
+- **(5)** An employer who applies section ND 5A(2)﻿(a) must deduct from the result of the formula the fringe benefit tax payable at the rate of 49% on attributable fringe benefits in the tax year in which this section is applied to the benefits.
 
 - **(6)** Despite subsections (1) to (5), an employer may disregard the calculations required by this section and instead pay fringe benefit tax at the rate of 63.93% on the taxable value of the attributed fringe benefits.

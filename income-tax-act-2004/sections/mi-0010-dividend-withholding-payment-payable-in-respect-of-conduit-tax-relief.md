@@ -1,10 +1,10 @@
 # Section MI 10: Dividend withholding payment payable in respect of conduit tax relief account debits
 
-- **(1)** If a debit arises to a company's conduit tax relief account under section MI 5(1)(c), (d), or (e), the company must pay, to the Commissioner, an amount of dividend withholding payment equal to that debit within 20 days of the end of the quarter in which the debit arises.
+- **(1)** If a debit arises to a company's conduit tax relief account under section MI 5(1)﻿(c), (d), or (e), the company must pay, to the Commissioner, an amount of dividend withholding payment equal to that debit within 20 days of the end of the quarter in which the debit arises.
 
 - **(2)** The amount of dividend withholding payment does not give rise to a credit in the company's dividend withholding payment credit account.
 
-- **(3)** If a debit arises to a company's conduit tax relief account under section MI 5(1)(f), (g), or (h), the company must pay the Commissioner an amount of dividend withholding payment equal to that debit within 20 days of the end of the quarter in which the debit arises.
+- **(3)** If a debit arises to a company's conduit tax relief account under section MI 5(1)﻿(f), (g), or (h), the company must pay the Commissioner an amount of dividend withholding payment equal to that debit within 20 days of the end of the quarter in which the debit arises.
 
 - **(4)** If a credit balance is transferred from a company's conduit tax relief account to its dividend withholding payment account under section MI 6(2), the company must pay the Commissioner an amount of dividend withholding payment equal to the amount transferred by 20 June after the imputation year for which the transfer is made.
 

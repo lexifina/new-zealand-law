@@ -12,7 +12,7 @@
 
   - **(TNZD)** is the total debt of the taxpayer's New Zealand group for the income year, calculated under section FG 4 before allowing for any adjustment under section FG 6
 
-  - **(NZDA)** is the amount, if any, deducted under section FG 6 in calculating the total debt of the taxpayer's New Zealand group for the income year (which amount must be averaged in circumstances where section FG 4(5)(a) or (b) applies)
+  - **(NZDA)** is the amount, if any, deducted under section FG 6 in calculating the total debt of the taxpayer's New Zealand group for the income year (which amount must be averaged in circumstances where section FG 4(5)﻿(a) or (b) applies)
 
   - **(NZDP)** is the taxpayer's New Zealand group debt percentage for the income year
 

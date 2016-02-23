@@ -28,8 +28,8 @@
 - Section CX 44C heading: amended, on 1 October 2007, by section 7(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section CX 44C(1): amended (with effect from 1 October 2007), on 19 December 2007, by section 28(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CX 44C(1): amended, on 1 October 2007, by section 7(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section CX 44C(1)(a)(i): substituted (with effect from 1 October 2007), on 19 December 2007, by section 28(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 44C(1)(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 28(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CX 44C(1)(c): added (with effect from 1 October 2007), on 19 December 2007, by section 28(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CX 44C(1)﻿(a)﻿(i): substituted (with effect from 1 October 2007), on 19 December 2007, by section 28(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CX 44C(1)﻿(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 28(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CX 44C(1)﻿(c): added (with effect from 1 October 2007), on 19 December 2007, by section 28(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CX 44C(2): amended, on 1 October 2007, by section 7(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section CX 44C list of defined terms *portfolio investment-linked life fund*: inserted (with effect from 1 October 2007), on 19 December 2007, by section 28(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

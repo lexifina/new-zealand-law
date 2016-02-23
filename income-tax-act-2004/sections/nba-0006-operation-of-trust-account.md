@@ -38,9 +38,9 @@
 
 ## History
 
-- Subsection (2)(aa) was repealed, as from 1 April 2005, by section 253(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (2)(ab) was substituted, as from 1 April 2005, by section 253(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (2)(ac) and (2)(ad) were inserted, as from 21 December 2004, by section 253(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (3)(aa) was repealed, as from 1 April 2005, by section 253(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (3)(ab) was substituted, as from 1 April 2005, by section 253(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (3)(ac) was inserted, as from 21 December 2004, by section 253(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (2)﻿(aa) was repealed, as from 1 April 2005, by section 253(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (2)﻿(ab) was substituted, as from 1 April 2005, by section 253(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (2)﻿(ac) and (2)﻿(ad) were inserted, as from 21 December 2004, by section 253(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (3)﻿(aa) was repealed, as from 1 April 2005, by section 253(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (3)﻿(ab) was substituted, as from 1 April 2005, by section 253(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (3)﻿(ac) was inserted, as from 21 December 2004, by section 253(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

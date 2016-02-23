@@ -6,7 +6,7 @@
 
   - **(a)** a company derives an amount from disposing of a mining share, including a disposal described in section CU 20; and
 
-  - **(b)** an amount of the company's reinvestment profit is used in calculating the deduction for the cost of the mining share under section DU 11(2)(b) (Disposal of mining shares by company).
+  - **(b)** an amount of the company's reinvestment profit is used in calculating the deduction for the cost of the mining share under section DU 11(2)﻿(b) (Disposal of mining shares by company).
 
 ### Income
 

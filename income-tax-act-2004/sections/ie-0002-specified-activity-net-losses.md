@@ -16,7 +16,7 @@
 
 - **(4)** Subsection (6) does not apply in respect of any specified activity net loss for any income year of any taxpayer, who is an existing farmer, in the conduct of any established activity.
 
-- **(5)** Where, in relation to a taxpayer and to any income year, this section would have effect more favourably if the words not including crops for which the preparation of the land, and the planting and cultivation of the tree or plant, and the harvesting of the crop are accomplished within 12 months were omitted from paragraph (c)(iii) of the definition of *specified activity*, this section, in relation to the taxpayer and to the income year, applies as if those words were omitted.
+- **(5)** Where, in relation to a taxpayer and to any income year, this section would have effect more favourably if the words not including crops for which the preparation of the land, and the planting and cultivation of the tree or plant, and the harvesting of the crop are accomplished within 12 months were omitted from paragraph (c)﻿(iii) of the definition of *specified activity*, this section, in relation to the taxpayer and to the income year, applies as if those words were omitted.
 
 - **(5A)** Sections IE 1, IF 1, and IG 2, subject to subsection (6), apply to any specified activity net loss carried forward from a preceding income year as if it were a net loss carried forward from a preceding income year.
 

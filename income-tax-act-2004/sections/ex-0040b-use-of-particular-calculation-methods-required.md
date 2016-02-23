@@ -1,6 +1,6 @@
 # Section EX 40B: Use of particular calculation methods required
 
-A person who is not allowed to use the fair dividend rate method to calculate FIF income from an attributing interest in a FIF for an income year but would be allowed to use the method in the absence of section EX 40(8)(a)(ii) must calculate FIF income from the interest for the income year using—
+A person who is not allowed to use the fair dividend rate method to calculate FIF income from an attributing interest in a FIF for an income year but would be allowed to use the method in the absence of section EX 40(8)﻿(a)﻿(ii) must calculate FIF income from the interest for the income year using—
 
 - **(a)** the comparative value method; or
 

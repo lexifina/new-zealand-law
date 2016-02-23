@@ -8,7 +8,7 @@
 
     - **(i)** if subparagraph (ii) does not apply, the employee's gross salary or wages for the pay period after deduction of any amount that is owed by the employee to the employer and may be lawfully withheld by the employer from the salary or wages:
 
-    - **(ii)** if the employer has paid salary or wages to the employee in the way authorised by subsection (4), the amount that the employer is required by subsection (4)(d) to make available to the PAYE intermediary:
+    - **(ii)** if the employer has paid salary or wages to the employee in the way authorised by subsection (4), the amount that the employer is required by subsection (4)﻿(d) to make available to the PAYE intermediary:
 
     - **(iii)** if the PAYE intermediary has agreed to assume obligations of the employer under the SSCWT rules, the specified superannuation contributions that are made in the pay period by the employer on behalf of the employee.
 
@@ -47,4 +47,4 @@
 - Subsection (1) was substituted, as from 1 April 2005, by section 251(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (2) was amended, as from 1 April 2005, by section 251(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words subsections (1) and (1B) for the words subsection (1).
 - Subsection (3) was amended, as from 1 April 2005, by section 251(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words subsections (1) and (1B) for the words subsection (1).
-- Subsection (4)(c) and (d) was substituted, as from 1 April 2005, by section 251(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (4)﻿(c) and (d) was substituted, as from 1 April 2005, by section 251(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

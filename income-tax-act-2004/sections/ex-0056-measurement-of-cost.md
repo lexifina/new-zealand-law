@@ -4,7 +4,7 @@ When this section applies
 
 - **(1)** This section applies when the cost of a person's attributing interest in a FIF is being measured for the purposes of—
 
-  - **(a)** the natural person $50,000 exemption in sections CQ 5(1)(d) or (db) (When FIF income arises) and DN 6(1)(d) or (db) (When FIF loss arises):
+  - **(a)** the natural person $50,000 exemption in sections CQ 5(1)﻿(d) or (db) (When FIF income arises) and DN 6(1)﻿(d) or (db) (When FIF loss arises):
 
   - **(b)** the comparative value method:
 
@@ -56,11 +56,11 @@ When this section applies
 
 ## History
 
-- Subsection (1)(a) was amended, as from 1 April 2005, by section 80(1)(c) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting arises): for arises); and with application as from the 2005–06 income year.
-- Subsection (1)(a) was amended, as from 1 April 2007, by section 80(1)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting or (db) after CQ 5(1)(d). *See* section 80(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
-- Subsection (1)(a) was amended, as from 1 April 2007, by section 80(1)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting or (db) after DN 6(1)(d). *See* section 80(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
-- Subsection (1)(b) was amended, as from 1 April 2005, by section 80(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting method: for method; and with application as from the 2005–06 income year.
-- Subsection (1)(d) and (e) was inserted, as from 1 April 2007, by section 80(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 80(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- Subsection (1)﻿(a) was amended, as from 1 April 2005, by section 80(1)﻿(c) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting arises): for arises); and with application as from the 2005–06 income year.
+- Subsection (1)﻿(a) was amended, as from 1 April 2007, by section 80(1)﻿(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting or (db) after CQ 5(1)﻿(d). *See* section 80(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- Subsection (1)﻿(a) was amended, as from 1 April 2007, by section 80(1)﻿(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting or (db) after DN 6(1)﻿(d). *See* section 80(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- Subsection (1)﻿(b) was amended, as from 1 April 2005, by section 80(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting method: for method; and with application as from the 2005–06 income year.
+- Subsection (1)﻿(d) and (e) was inserted, as from 1 April 2007, by section 80(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 80(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 - Section EX 56(2) heading: substituted (with effect from 1 April 2007), on 19 December 2007, by section 97 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(2): substituted (with effect from 1 April 2007), on 19 December 2007, by section 97 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2) and the preceding heading were substituted, as from 1 April 2007, by section 80(4) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 80(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.

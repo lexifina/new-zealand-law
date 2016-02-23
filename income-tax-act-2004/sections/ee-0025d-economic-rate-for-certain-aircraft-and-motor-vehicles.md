@@ -35,5 +35,5 @@
 ## History
 
 - Sections EE 25B to EE 25E were inserted, as from 3 April 2006, by section 70(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
-- Subsection (2)(cb) was inserted, as from 3 April 2006, by section 35(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year.
+- Subsection (2)﻿(cb) was inserted, as from 3 April 2006, by section 35(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year.
 - Subsection (3) was amended, as from 3 April 2006, by section 35(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting that is designed exclusively or mainly to carry persons, and has seats for no more than 12 persons, for having seats for no more than 12 persons with application as from the 2005-06 income year.

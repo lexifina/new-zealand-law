@@ -4,7 +4,7 @@
 
   - **(a)** resident in Australia; and
 
-  - **(b)** not a company referred to in section ME 1(2)(c) to (k); and
+  - **(b)** not a company referred to in section ME 1(2)﻿(c) to (k); and
 
   - **(c)** not treated as being resident in a country other than Australia under and for the purposes of an agreement that—
 
@@ -63,4 +63,4 @@
 ## History
 
 - Section ME 1A(1): substituted, on 19 December 2007, by section 155(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (4)(a) was substituted, as from 1 October 2005, by section 228 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (4)﻿(a) was substituted, as from 1 October 2005, by section 228 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

@@ -26,7 +26,7 @@
 
 - **(7)** For the purpose of subsection (1), if an employer ceases business and begins a new business, or operates 2 or more businesses simultaneously, the gross tax deductions and specified superannuation contribution withholding tax deductions relating to all business carried on by the employer must be aggregated.
 
-- **(8)** If an amalgamating company ceases to exist on an amalgamation, subsection (1)(a) applies on and after the date of amalgamation as if gross tax deductions and specified superannuation contribution withholding tax deductions payable by the amalgamating company in the tax year preceding the tax year in which the amalgamation takes place were payable by the amalgamated company.
+- **(8)** If an amalgamating company ceases to exist on an amalgamation, subsection (1)﻿(a) applies on and after the date of amalgamation as if gross tax deductions and specified superannuation contribution withholding tax deductions payable by the amalgamating company in the tax year preceding the tax year in which the amalgamation takes place were payable by the amalgamated company.
 
 ## History
 

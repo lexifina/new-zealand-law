@@ -10,6 +10,6 @@
 
 ### Application posted or received before 29 July 1983
 
-- **(2)** For the purposes of subsection (1)(b), a loan entered into on or after 29 July 1983 is treated as having been entered into before that date if an exemption of a kind referred to in that provision was authorised as a result of an application received by or posted to the government of New Zealand before 29 July 1983.
+- **(2)** For the purposes of subsection (1)﻿(b), a loan entered into on or after 29 July 1983 is treated as having been entered into before that date if an exemption of a kind referred to in that provision was authorised as a result of an application received by or posted to the government of New Zealand before 29 July 1983.
 
 *Defined in this Act: amount, arrangement, debentures, exempt income, income tax, interest, local authority, money lent, New Zealand, non-resident, pay, public authority*

@@ -12,7 +12,7 @@
 
 ### Buildings
 
-- **(1B)** This section applies to a building that satisfies subsection (1)(a) and (c) if—
+- **(1B)** This section applies to a building that satisfies subsection (1)﻿(a) and (c) if—
 
   - **(a)** the building has been irreparably damaged and rendered useless for the purpose of deriving income; and
 
@@ -53,5 +53,5 @@
 ## History
 
 - Subsection (1) was substituted, as from 1 October 2005, by section 30 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
-- Subsection (1)(a) was substituted, as from 17 May 2006, by section 39(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application to a geothermal well for the 2006–07 and later income years, if the well is completed or acquired on or after 1 April 2003.
+- Subsection (1)﻿(a) was substituted, as from 17 May 2006, by section 39(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application to a geothermal well for the 2006–07 and later income years, if the well is completed or acquired on or after 1 April 2003.
 - Subsection (1B) was inserted, as from 1 October 2005, by section 30 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

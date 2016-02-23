@@ -20,4 +20,4 @@
 
 - **(6)** Subsection (7) applies if an employer has elected to pay fringe benefit tax at the rate of 49% of the taxable value of a fringe benefit for the quarter beginning 1 October 2000 and the employer does not have the necessary records and systems to calculate and pay fringe benefit tax for the final quarter of the year in accordance with sections ND 5 and ND 6.
 
-- **(7)** For the final quarter of the year, the employer must furnish a return and pay fringe benefit tax in accordance with this section as if all the fringe benefits provided or granted during the year were pooled fringe benefits to which section ND 6(2)(b)(i) applies.
+- **(7)** For the final quarter of the year, the employer must furnish a return and pay fringe benefit tax in accordance with this section as if all the fringe benefits provided or granted during the year were pooled fringe benefits to which section ND 6(2)﻿(b)﻿(i) applies.

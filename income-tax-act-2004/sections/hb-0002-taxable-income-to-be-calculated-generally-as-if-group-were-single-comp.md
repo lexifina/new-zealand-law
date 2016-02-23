@@ -62,6 +62,6 @@
 
 ## History
 
-- Subsection (1)(c)(i) was amended, as from 1 April 2005, by section 94(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting ; and for ; or with application as from the 2005–06 income year.
-- Subsection (1)(d)(i) was amended, as from 1 April 2005, by section 94(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting ; and for ; or with application as from the 2005–06 income year.
-- Subsection (1)(e)(i) was amended, as from 1 April 2005, by section 94(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting ; and for ; or with application as from the 2005–06 income year.
+- Subsection (1)﻿(c)﻿(i) was amended, as from 1 April 2005, by section 94(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting ; and for ; or with application as from the 2005–06 income year.
+- Subsection (1)﻿(d)﻿(i) was amended, as from 1 April 2005, by section 94(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting ; and for ; or with application as from the 2005–06 income year.
+- Subsection (1)﻿(e)﻿(i) was amended, as from 1 April 2005, by section 94(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting ; and for ; or with application as from the 2005–06 income year.

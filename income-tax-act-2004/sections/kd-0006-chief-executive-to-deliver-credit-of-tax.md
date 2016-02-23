@@ -32,6 +32,6 @@
 
 ## History
 
-- Section KD 6(1A)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (1A)(b) was amended, as from 1 April 2005, by section 9(1) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting section KD 2 for the expression section KD 5B.
+- Section KD 6(1A)﻿(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Subsection (1A)﻿(b) was amended, as from 1 April 2005, by section 9(1) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting section KD 2 for the expression section KD 5B.
 - Subsection (4) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner, or de facto partner for spouse.

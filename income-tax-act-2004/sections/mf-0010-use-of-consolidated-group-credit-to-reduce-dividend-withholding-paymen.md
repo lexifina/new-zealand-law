@@ -28,9 +28,9 @@
 
 - **(4)** Where a company (referred to in this section as the **first company**) derives attributed CFC income in an income year, the nominated company of a consolidated group, which group would be, if the consolidated group were a single company, in the same group of companies as the first company for the income year, may elect (by crediting the account) that all or part of any debit balance in the branch equivalent tax account of the consolidated group at the time of the election is to be set off against the income tax liability of the first company for the income year.
 
-- **(4B)** An election made for a consolidated group under section MF 10(3) by any company described in section MF 10(3)(a) to (c) for an income year is invalid to the extent to which the total of all those elections is greater than an amount calculated for the consolidated group for the year using the formula in section MF 8(2)(a) (but treating item *e* as zero).
+- **(4B)** An election made for a consolidated group under section MF 10(3) by any company described in section MF 10(3)﻿(a) to (c) for an income year is invalid to the extent to which the total of all those elections is greater than an amount calculated for the consolidated group for the year using the formula in section MF 8(2)﻿(a) (but treating item *e* as zero).
 
-- **(4C)** An election made for a company (the **first company**) by any consolidated group under section MF 10(4) for an income year is invalid to the extent to which the total of all those elections and any other elections for the first company under section MF 5(4) for the year is greater than an amount calculated for the first company for the year using the formula in section MF 4(1)(a) (but treating the item *e* as zero).
+- **(4C)** An election made for a company (the **first company**) by any consolidated group under section MF 10(4) for an income year is invalid to the extent to which the total of all those elections and any other elections for the first company under section MF 5(4) for the year is greater than an amount calculated for the first company for the year using the formula in section MF 4(1)﻿(a) (but treating the item *e* as zero).
 
 - **(4D)** An amount of election that is invalid under subsections (4B) or (4C)—
 
@@ -42,7 +42,7 @@
 
 - **(5)** Where a company has made an election under subsection (3) or (4) in respect of an income tax liability for any income year, the amount of debit balance in respect of which the election is made must be set off against the income tax liability to the extent that—
 
-  - **(a)** the amount set off does not exceed an amount equal to the income tax liability that would arise if no income were derived in that income year by the consolidated group or the first company, as the case may be, other than attributed CFC income referred to in subsection (3) or (4), such amount to be calculated under the formula set out in section MF 8(2)(a) (but applying as if item e were nil); and
+  - **(a)** the amount set off does not exceed an amount equal to the income tax liability that would arise if no income were derived in that income year by the consolidated group or the first company, as the case may be, other than attributed CFC income referred to in subsection (3) or (4), such amount to be calculated under the formula set out in section MF 8(2)﻿(a) (but applying as if item e were nil); and
 
   - **(b)** the company has made a proper election in accordance with this section; and
 

@@ -20,11 +20,11 @@
 
 ### Second situation
 
-- **(3)** The second situation is that in the later tax year the mining company disposes of an asset in circumstances to which section CU 3 or CZ 2(1)(b) (Mining company's 1970-71 tax year) applies and the amount received or receivable for the asset is the amount determined under subsection (4) or (5).
+- **(3)** The second situation is that in the later tax year the mining company disposes of an asset in circumstances to which section CU 3 or CZ 2(1)﻿(b) (Mining company's 1970-71 tax year) applies and the amount received or receivable for the asset is the amount determined under subsection (4) or (5).
 
 ### Amount for which asset disposed of: most cases
 
-- **(4)** If any of section CU 3(3)(a), (4), or (5) applies to the disposal of the asset, the amount is the consideration determined under whichever one of the provisions applies.
+- **(4)** If any of section CU 3(3)﻿(a), (4), or (5) applies to the disposal of the asset, the amount is the consideration determined under whichever one of the provisions applies.
 
 ### Amount for which asset disposed of: election of section CU 3(7)
 
@@ -61,4 +61,4 @@
 
 ## History
 
-- Subsection (6)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (6)﻿(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

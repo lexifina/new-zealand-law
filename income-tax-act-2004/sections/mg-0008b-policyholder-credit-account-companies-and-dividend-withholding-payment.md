@@ -60,7 +60,7 @@
 
     - **(b)** schedule 1, part A, clause 2, if the company is a Maori authority
 
-> Subsection (4) policyholder DWP ratio item c was amended, as from 1 October 2005, by section 80(1)(a) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting dividend withholding payment account for dividend withholding payment credit account with application from the 2005–06 income year.
+> Subsection (4) policyholder DWP ratio item c was amended, as from 1 October 2005, by section 80(1)﻿(a) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting dividend withholding payment account for dividend withholding payment credit account with application from the 2005–06 income year.
 
   **reduced deficit debit** means the quantity that is given by the following formula
 
@@ -82,7 +82,7 @@
 
     - **(b)** schedule 1, part A, clause 2, if the company is a Maori authority
 
-> Subsection (4) reduced deficit debit item c was amended, as from 1 October 2005, by section 80(1)(b) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting dividend withholding payment account for imputation credit account with application from the 2005–06 income year.
+> Subsection (4) reduced deficit debit item c was amended, as from 1 October 2005, by section 80(1)﻿(b) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting dividend withholding payment account for imputation credit account with application from the 2005–06 income year.
 
   **shareholder DWP ratio** means the quantity given by the following formula
 

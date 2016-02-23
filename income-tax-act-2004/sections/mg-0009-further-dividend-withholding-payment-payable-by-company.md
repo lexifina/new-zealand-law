@@ -36,4 +36,4 @@
 
 ## History
 
-- Subsection (5A)(b) was amended, as from 1 October 2005, by section 243 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting dividend withholding payment for payment of income tax.
+- Subsection (5A)﻿(b) was amended, as from 1 October 2005, by section 243 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting dividend withholding payment for payment of income tax.

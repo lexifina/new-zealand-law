@@ -38,6 +38,6 @@
 
 ### Limitation on calculation of excess amount
 
-- **(5)** Expenditure incurred after the day on which the work is treated as completed is not taken into account to determine the existence or amount of an excess amount for the purposes of subsection (1)(c).
+- **(5)** Expenditure incurred after the day on which the work is treated as completed is not taken into account to determine the existence or amount of an excess amount for the purposes of subsection (1)﻿(c).
 
 *Defined in this Act: amount, asset, Commissioner, company, income, income from mining, income year, mining company, mining operations*

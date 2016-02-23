@@ -66,7 +66,7 @@
 
 ## History
 
-- Subsection (2)(a) to (g) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (2)﻿(a) to (g) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Subsection (4) (except the heading) was substituted, as from 1 October 2005, by section 191 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section EA 3(7): amended (with effect on 1 April 2005), on 6 October 2009, by section 769 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Subsection (8) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting 91AAC for 91AAA.

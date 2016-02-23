@@ -54,9 +54,9 @@ From every extra pay, tax is deductible at the rate of—
 
 - **(a)** 21 cents per $1 of extra pay; or
 
-- **(b)** 33 cents per $1 of extra pay if either section NC 2(5)(a) or NC 8(1A) applies; or
+- **(b)** 33 cents per $1 of extra pay if either section NC 2(5)﻿(a) or NC 8(1A) applies; or
 
-- **(c)** 39 cents per $1 of extra pay if either section NC 2(5)(b) or NC 8(1A) applies.
+- **(c)** 39 cents per $1 of extra pay if either section NC 2(5)﻿(b) or NC 8(1A) applies.
 
 ### Appendix: Tax deductions from payments for weekly pay periods
 

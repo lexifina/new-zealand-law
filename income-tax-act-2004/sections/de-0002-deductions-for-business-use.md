@@ -30,7 +30,7 @@
 
 ### Calculation of deduction: depreciation loss generally
 
-- **(5)** The formula referred to in subsection (4)(a) is—
+- **(5)** The formula referred to in subsection (4)﻿(a) is—
 
 > standard calculation x business proportion
 
@@ -52,7 +52,7 @@
 
 ### Calculation of deduction: depreciation loss on disposal
 
-- **(7)** The formula referred to in subsection (4)(b) is—
+- **(7)** The formula referred to in subsection (4)﻿(b) is—
 
 ### Definition of items in formula
 
@@ -76,7 +76,7 @@
 
 ### Calculation of deduction: depreciation loss on disposal in certain circumstances
 
-- **(8C)** The formula referred to in subsection (4)(c) is—
+- **(8C)** The formula referred to in subsection (4)﻿(c) is—
 
 > disposal depreciation loss × business proportion.
 
@@ -97,9 +97,9 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 3 April 2006, by section 46 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting : for ; or.
-- Subsection (4)(a) was amended, as from 18 December 2006, by section 23(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting paragraph (b) or (c) for paragraph (b) with application as from the 2006-07 income year.
-- Subsection (4)(b) was substituted, as from 18 December 2006, by section 23(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006-07 income year.
-- Subsection (4)(c) was inserted, as from 18 December 2006, by section 23(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006-07 income year.
+- Subsection (1)﻿(a) was amended, as from 3 April 2006, by section 46 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting : for ; or.
+- Subsection (4)﻿(a) was amended, as from 18 December 2006, by section 23(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting paragraph (b) or (c) for paragraph (b) with application as from the 2006-07 income year.
+- Subsection (4)﻿(b) was substituted, as from 18 December 2006, by section 23(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006-07 income year.
+- Subsection (4)﻿(c) was inserted, as from 18 December 2006, by section 23(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006-07 income year.
 - Subsection (6B) was inserted, as from 18 December 2006, by section 23(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006-07 income year.
 - Subsections (8B) to (8D) were inserted, as from 18 December 2006, by section 23(4) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006-07 income year.

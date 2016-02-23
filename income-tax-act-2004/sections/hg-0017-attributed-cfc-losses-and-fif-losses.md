@@ -2,7 +2,7 @@
 
 - **(1)** Where a foreign loss election is deemed in accordance with this section to be in effect in respect of a loss attributing qualifying company in any income year,—
 
-  - **(a)** the amount of any attributed CFC loss and any FIF loss of the company for the income year is not included within any net loss attributed to and deemed to be incurred by shareholders under section HG 16(1)(a) and (b); and
+  - **(a)** the amount of any attributed CFC loss and any FIF loss of the company for the income year is not included within any net loss attributed to and deemed to be incurred by shareholders under section HG 16(1)﻿(a) and (b); and
 
   - **(b)** the company may carry that amount of attributed CFC loss or FIF loss forward to a succeeding income year subject to and in accordance with section IE 3 or IE 4.
 

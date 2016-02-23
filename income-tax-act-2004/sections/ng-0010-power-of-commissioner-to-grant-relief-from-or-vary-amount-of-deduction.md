@@ -6,6 +6,6 @@
 
   - **(b)** vary the amount to be deducted under section NG 8 by any person from any payments consisting of non-resident withholding income or from any class or classes of such payments.
 
-- **(1A)** Subsection (1)(b) does not apply to non-resident withholding income to which section NG 2(1)(ab) applies.
+- **(1A)** Subsection (1)﻿(b) does not apply to non-resident withholding income to which section NG 2(1)﻿(ab) applies.
 
 - **(2)** In every such case the NRWT rules apply as if they had been amended in accordance with the decisions or requirements of the Commissioner for the time being in force under this section.

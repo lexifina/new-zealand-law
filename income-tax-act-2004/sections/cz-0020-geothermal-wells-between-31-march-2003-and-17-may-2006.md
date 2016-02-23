@@ -20,9 +20,9 @@
 
 - **(2)** The person has, for the first income year in which this section applies, income equal to,—
 
-  - **(a)** if subsection (1)(b)(i) applies, the total amount of deductions that the person is allowed for the well under section DZ 7 of the Income Tax Act 1994 and section DZ 15 (Geothermal wells between 31 March 2003 and 17 May 2006) for all income years; or
+  - **(a)** if subsection (1)﻿(b)﻿(i) applies, the total amount of deductions that the person is allowed for the well under section DZ 7 of the Income Tax Act 1994 and section DZ 15 (Geothermal wells between 31 March 2003 and 17 May 2006) for all income years; or
 
-  - **(b)** if subsection (1)(b)(ii) applies, the lesser of—
+  - **(b)** if subsection (1)﻿(b)﻿(ii) applies, the lesser of—
 
     - **(i)** the amount derived from disposing of the well; and
 

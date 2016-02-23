@@ -1,6 +1,6 @@
 # Section NG 4: Non-resident withholding tax to be minimum tax in certain cases
 
-Where a person derives in any tax year non-resident withholding income that consists of interest, or of an investment society dividend (other than interest or an investment society dividend referred to in section NG 3(1)(c)), or of a royalty (not being a royalty referred to in section NG 3(1)(b)), the income tax liability of that person for that tax year is the greater of—
+Where a person derives in any tax year non-resident withholding income that consists of interest, or of an investment society dividend (other than interest or an investment society dividend referred to in section NG 3(1)﻿(c)), or of a royalty (not being a royalty referred to in section NG 3(1)﻿(b)), the income tax liability of that person for that tax year is the greater of—
 
 - **(a)** the sum of—
 

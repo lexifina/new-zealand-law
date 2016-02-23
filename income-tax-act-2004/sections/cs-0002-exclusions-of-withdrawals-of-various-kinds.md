@@ -10,7 +10,7 @@
 
   - **(a)** the employer increases the level of the employer's specified superannuation contributions on and after 1 April 2000, as compared with the level in the last pay period ending before 1 April 2000; and
 
-  - **(b)** the employer does not come within any of subsection (3)(a) to (c).
+  - **(b)** the employer does not come within any of subsection (3)﻿(a) to (c).
 
 ### Increase not treated as such
 
@@ -73,4 +73,4 @@
 - Section CS 2(4B) heading: repealed, on 19 December 2007, by section 17 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CS 2(4B): repealed, on 19 December 2007, by section 17 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (4B) and the heading were inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
-- Subsection (9)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (9)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

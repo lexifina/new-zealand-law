@@ -14,7 +14,7 @@
 
 - **(4)** If the taxpayer is a non-resident and the retirement scheme contribution is a taxable Maori authority distribution, the taxpayer is entitled to a credit of tax against the taxpayer's income tax liability for the tax year equal to the amount paid as retirement scheme contribution withholding tax in relation to the retirement scheme contribution.
 
-- **(5)** For the purposes of section BC 10(2)(a) and (b), if a taxpayer has surplus credits from a tax credit under this section for the tax year, the Commissioner must—
+- **(5)** For the purposes of section BC 10(2)﻿(a) and (b), if a taxpayer has surplus credits from a tax credit under this section for the tax year, the Commissioner must—
 
   - **(a)** first, use the tax credit to satisfy the taxpayer's income tax liability for a tax year before the tax year:
 

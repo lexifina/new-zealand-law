@@ -6,7 +6,7 @@
 
   - **(b)** a debit arises under this section to be recorded in the policyholder credit account of the consolidated group; and
 
-  - **(c)** that debit is not offset, determined by applying the procedure set out in section ME 5(4)(c) as if that policyholder credit account were an imputation credit account, against any credit in the consolidated group's policyholder credit account which arose before the date or on the same date upon which the company credit arose,—
+  - **(c)** that debit is not offset, determined by applying the procedure set out in section ME 5(4)﻿(c) as if that policyholder credit account were an imputation credit account, against any credit in the consolidated group's policyholder credit account which arose before the date or on the same date upon which the company credit arose,—
 
   the company credit is, to the extent of that debit, credited to the policyholder credit account of the consolidated group.
 
@@ -14,7 +14,7 @@
 
 - **(3)** Where under subsection (1) credits in the individual policyholder credit accounts of 2 or more members of a consolidated group would, but for this subsection, be required to be credited to the group's policyholder credit account, those credits must be credited—
 
-  - **(a)** in the order in which those credits arose, determined having regard to the procedure set out in section ME 5(4)(c) as if that policyholder credit account were an imputation credit account; and
+  - **(a)** in the order in which those credits arose, determined having regard to the procedure set out in section ME 5(4)﻿(c) as if that policyholder credit account were an imputation credit account; and
 
   - **(b)** if 2 or more credits arose at the same time,—
 

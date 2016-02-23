@@ -38,7 +38,7 @@
 
   - **(g)** the company has not ceased in that income year to be a qualifying company under section HG 18 by virtue of ceasing to be a loss attributing qualifying company.
 
-- **(3)** For the purposes only of subsection (1)(b)(i) and this subsection,—
+- **(3)** For the purposes only of subsection (1)﻿(b)﻿(i) and this subsection,—
 
   - **(a)** shares in a company that are held by another company are, notwithstanding section HG 2(a), deemed to be held by the shareholders in that latter company; and
 
@@ -60,13 +60,13 @@
 
   (whichever group of persons is greater in number) are deemed to be shareholders in the company at that time in substitution for the trustee, who is not counted as a shareholder at that time.
 
-- **(3A)** A company does not cease to be a qualifying company in an income year by reason only of a failure to comply with subsection (1)(c)(ii) if—
+- **(3A)** A company does not cease to be a qualifying company in an income year by reason only of a failure to comply with subsection (1)﻿(c)﻿(ii) if—
 
-  - **(a)** as much of the dividends of the kind specified in subsection (1)(c)(ii) as is available to be distributed under general trust law is beneficiary income of beneficiaries (not being trustees or companies other than qualifying companies); and
+  - **(a)** as much of the dividends of the kind specified in subsection (1)﻿(c)﻿(ii) as is available to be distributed under general trust law is beneficiary income of beneficiaries (not being trustees or companies other than qualifying companies); and
 
   - **(b)** at any time since the company attained qualifying company status, at least some dividends derived by the trustee from the company have vested or been distributed as beneficiary income of beneficiaries (not being trustees or companies other than qualifying companies).
 
-- **(4)** Any Order in Council made for the purposes of subsection (1)(d) may have retrospective effect to the extent that the order may be expressed to apply—
+- **(4)** Any Order in Council made for the purposes of subsection (1)﻿(d) may have retrospective effect to the extent that the order may be expressed to apply—
 
   - **(a)** from the commencement of the income year in which the order is made; or
 
@@ -74,8 +74,8 @@
 
 ## History
 
-- Subsection (1)(b)(i) was amended, as from 1 April 2005, by section 193(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting subsection (3) for subsection (2) with application as from the income year corresponding to the 2005–06 tax year.
-- Subsection (3)(b) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting marriage or civil union for marriage.
-- Subsection (3)(b) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting marriage, civil union or de facto relationship for marriage or civil union.
-- Subsection (3)(c) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting dissolution of marriage or civil union for marriage dissolution.
-- Subsection (3)(c) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting ending of a marriage, civil union or de facto relationship for dissolution of marriage or civil union.
+- Subsection (1)﻿(b)﻿(i) was amended, as from 1 April 2005, by section 193(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting subsection (3) for subsection (2) with application as from the income year corresponding to the 2005–06 tax year.
+- Subsection (3)﻿(b) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting marriage or civil union for marriage.
+- Subsection (3)﻿(b) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting marriage, civil union or de facto relationship for marriage or civil union.
+- Subsection (3)﻿(c) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting dissolution of marriage or civil union for marriage dissolution.
+- Subsection (3)﻿(c) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting ending of a marriage, civil union or de facto relationship for dissolution of marriage or civil union.

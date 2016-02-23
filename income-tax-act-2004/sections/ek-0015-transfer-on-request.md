@@ -24,7 +24,7 @@
 
 ### Commissioner to reverse transfer if not satisfied under subsection (3)
 
-- **(4)** If the nominated person does not satisfy the requirements of subsection (3) in relation to an amount, the Commissioner must transfer the amount to the environmental restoration account of the person who made the application under subsection (1)(a).
+- **(4)** If the nominated person does not satisfy the requirements of subsection (3) in relation to an amount, the Commissioner must transfer the amount to the environmental restoration account of the person who made the application under subsection (1)﻿(a).
 
 ### Timing of reversal
 

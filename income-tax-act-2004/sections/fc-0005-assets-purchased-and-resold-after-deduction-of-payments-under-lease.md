@@ -22,5 +22,5 @@
 
 ## History
 
-- Subsection (1)(b)(ii) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting relationship agreement for matrimonial agreement.
-- Subsection (3)(b) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting relationship agreement for matrimonial agreement.
+- Subsection (1)﻿(b)﻿(ii) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting relationship agreement for matrimonial agreement.
+- Subsection (3)﻿(b) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting relationship agreement for matrimonial agreement.

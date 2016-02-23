@@ -14,7 +14,7 @@
 
   - **(b)** references to provisions of this Act were references to the equivalent provisions that apply to equivalent accounts.
 
-- **(4)** If a credit balance is transferred to a consolidated group's conduit tax relief account from its dividend withholding payment account under section MI 20(1)(b),—
+- **(4)** If a credit balance is transferred to a consolidated group's conduit tax relief account from its dividend withholding payment account under section MI 20(1)﻿(b),—
 
   - **(a)** the consolidated group is entitled to a refund of the amount of the transfer; and
 

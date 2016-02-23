@@ -36,7 +36,7 @@
 
   - **(c)** shares in a company or interests in a partnership deemed to be held by a person by reason of the application of paragraph (a) are, for the purposes of applying paragraph (a) or (b), treated as being held directly by that person, but shares or interests deemed to be held by a person by reason of the application of paragraph (b) are not treated as being held by that person for the purpose of again applying paragraph (b) in order to make another person the deemed holder of those shares or interests.
 
-- **(3)** In sections CX 6(1)(b), CX 6B, DB 10, DS 4, DT 2, EC 10(4)(b), EE 33 to EE 36, EE 50, EE 51, EW 45, EW 50, EZ 11, EZ 38, and FC 13, subpart FG, sections FH 1(2), GC 14B, GD 13, HK 11, HL 6, HL 9, KC 6, KH 2, and LC 1, subpart LF, and section NH 7, the definitions in section OB 1 of *returning share transfer* and *share-lending arrangement*, and sections OE 7, and OE 8, and in the international tax rules, associated persons or persons associated with each other are—
+- **(3)** In sections CX 6(1)﻿(b), CX 6B, DB 10, DS 4, DT 2, EC 10(4)﻿(b), EE 33 to EE 36, EE 50, EE 51, EW 45, EW 50, EZ 11, EZ 38, and FC 13, subpart FG, sections FH 1(2), GC 14B, GD 13, HK 11, HL 6, HL 9, KC 6, KH 2, and LC 1, subpart LF, and section NH 7, the definitions in section OB 1 of *returning share transfer* and *share-lending arrangement*, and sections OE 7, and OE 8, and in the international tax rules, associated persons or persons associated with each other are—
 
   - **(a)** any 2 companies where—
 
@@ -82,7 +82,7 @@
 
   - **(j)** any 2 persons who habitually act in concert with respect to the holding or exercise of any of the things in section EX 5(1): provided that the persons are associated persons only in respect of the thing or things in relation to which they act in concert.
 
-- **(3A)** Despite subsection (3)(a), in the international tax rules (apart from sections CD 34 to CD 41 and CZ 10), 2 companies are not associated persons or persons associated with each other if 1 company, but not both companies, is not resident in New Zealand.
+- **(3A)** Despite subsection (3)﻿(a), in the international tax rules (apart from sections CD 34 to CD 41 and CZ 10), 2 companies are not associated persons or persons associated with each other if 1 company, but not both companies, is not resident in New Zealand.
 
 - **(4)** In sections CB 6 to CB 9, CB 13, and FF 6, associated persons or persons associated with each other are—
 
@@ -112,7 +112,7 @@
 
   - **(e)** a partnership and any person, where that person and any partner in that partnership are, in accordance with this subsection, associated persons.
 
-- **(6)** Subsections (1)(a)(iii), (3)(a)(i)(C) and (ii) and (b), and (4)(a)(iii) do not apply to a company that is or was—
+- **(6)** Subsections (1)﻿(a)﻿(iii), (3)﻿(a)﻿(i)﻿(C) and (ii) and (b), and (4)﻿(a)﻿(iii) do not apply to a company that is or was—
 
   - **(a)** a State enterprise; or
 
@@ -129,11 +129,11 @@
 - Section OD 8(3): amended (with effect from 1 April 2005), on 19 December 2007, by section 185(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OD 8(3): amended, on 1 October 2007, by section 158(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (3) was amended, as from 1 April 2005, by section 158(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting EE 33 for EE 34.
-- Subsection (3) was amended, as from 1 April 2006, by section 197(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting CX 6(1)(b), CX 6B, before DB 10.
+- Subsection (3) was amended, as from 1 April 2006, by section 197(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting CX 6(1)﻿(b), CX 6B, before DB 10.
 - Subsection (3) was amended, as from 1 July 2006, by section 197(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting section NH 7, the definitions in section OB 1 of *returning share transfer* and *share-lending arrangement*, and sections for sections NH 7,.
-- Subsection (4)(b)(ii) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
-- Subsection (4)(b)(ii) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
-- Subsection (4)(b)(iv) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting person, spouse, civil union partner for person or spouse.
-- Subsection (4)(b)(iv) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting civil union partner, de facto partner for civil union partner.
-- Subsection (4)(c) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner for spouse in both places it occurs.
-- Subsection (4)(c) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting civil union partner, de facto partner for civil union partner in both places it occurs.
+- Subsection (4)﻿(b)﻿(ii) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
+- Subsection (4)﻿(b)﻿(ii) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
+- Subsection (4)﻿(b)﻿(iv) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting person, spouse, civil union partner for person or spouse.
+- Subsection (4)﻿(b)﻿(iv) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting civil union partner, de facto partner for civil union partner.
+- Subsection (4)﻿(c) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner for spouse in both places it occurs.
+- Subsection (4)﻿(c) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting civil union partner, de facto partner for civil union partner in both places it occurs.

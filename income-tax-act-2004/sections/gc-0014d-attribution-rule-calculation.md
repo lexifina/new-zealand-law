@@ -12,9 +12,9 @@
 
   - **(a)** if person B is a trustee of a trust, the trustees are treated as not having made a distribution to a beneficiary during the tax year or before the end of 6 months after the end of the tax year:
 
-  - **(b)** if person B is a partnership, person B is treated as a taxpayer and section HD 1(1)(b) does not apply.
+  - **(b)** if person B is a partnership, person B is treated as a taxpayer and section HD 1(1)﻿(b) does not apply.
 
-- **(3)** For the purpose of calculating person B's net income for the tax year under subsection (1)(a),—
+- **(3)** For the purpose of calculating person B's net income for the tax year under subsection (1)﻿(a),—
 
   - **(a)** person B is allowed a deduction for employment income paid to person C during the tax year:
 

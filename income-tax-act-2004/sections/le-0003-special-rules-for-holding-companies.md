@@ -14,7 +14,7 @@
 
   - **(b)** has not revoked that notice before the dividend is paid.
 
-- **(3)** A notice given under subsection (2)(a) is treated as having been revoked by the company which gave it (referred to in this section as the **former section LE 3 holding company**), and the former section LE 3 holding company must give notice to the company of the revocation as soon as is practicable, if—
+- **(3)** A notice given under subsection (2)﻿(a) is treated as having been revoked by the company which gave it (referred to in this section as the **former section LE 3 holding company**), and the former section LE 3 holding company must give notice to the company of the revocation as soon as is practicable, if—
 
   - **(a)** more than 7 years have passed since the end of the income year in which the notice was given; or
 
@@ -64,6 +64,6 @@
 
 ## History
 
-- Subsection (3)(e) was amended, as from 1 April 2005, by section 72 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting are exempt income other than for are exempt income with application as from the 2005–06 income year.
+- Subsection (3)﻿(e) was amended, as from 1 April 2005, by section 72 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting are exempt income other than for are exempt income with application as from the 2005–06 income year.
 - Section LE 3(6) item T: substituted (with effect on 1 October 2007), on 6 October 2009, by section 822 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 3(6) item T: amended (with effect from 1 October 2007), on 19 December 2007, by section 142 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

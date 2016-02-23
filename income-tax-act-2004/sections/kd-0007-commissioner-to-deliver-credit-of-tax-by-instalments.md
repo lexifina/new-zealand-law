@@ -30,7 +30,7 @@
 
     - **(ii)** a period of not more than 8 weeks, commencing on the first day referred to in paragraph (a).
 
-- **(2C)** If under section KD 6(1B) a credit payable under subsection (2B) is paid for part of the 8 week period referred to in subsection (2B)(b)(ii) by the chief executive of the department currently responsible for administering the Social Security Act 1964, the 8 week period is reduced by the period in respect of which payments were made by the chief executive of that department.
+- **(2C)** If under section KD 6(1B) a credit payable under subsection (2B) is paid for part of the 8 week period referred to in subsection (2B)﻿(b)﻿(ii) by the chief executive of the department currently responsible for administering the Social Security Act 1964, the 8 week period is reduced by the period in respect of which payments were made by the chief executive of that department.
 
 - **(3)** Where, following receipt by the Commissioner of an application for a certificate of entitlement under section KD 5(2), the issue of a certificate of entitlement has in the opinion of the Commissioner been unduly delayed, the Commissioner may pay such amounts by way of interim instalments of credit of tax as, having regard to the circumstances of the case, the Commissioner determines should be so paid.
 

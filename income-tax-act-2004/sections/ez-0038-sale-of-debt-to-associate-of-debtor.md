@@ -12,7 +12,7 @@
 
   - **(c)** an event that occurred which reduced or cancelled the original debtor's obligations under the debt.
 
-- **(4)** For the purposes of subsection (2), a debt's market value is determined as if its market value were not influenced by a factor listed in subsection (3)(a) to (c).
+- **(4)** For the purposes of subsection (2), a debt's market value is determined as if its market value were not influenced by a factor listed in subsection (3)﻿(a) to (c).
 
 - **(5)** For the purposes of subsection (2), associated person has the meaning set out in section OD 8(3).
 

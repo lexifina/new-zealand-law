@@ -14,7 +14,7 @@
 
   - **(d)** the recipient of that payment is, in relation to that payment, an agent or a trustee for another person or persons,—
 
-  the recipient of that payment must (subject to this section and section NF 2, with the exception of section NF 2(4)(b)) at the time of receiving that payment make a deduction from that payment of the amount of the resident withholding tax or, as the case may be, the amount of the deficiency in that tax, and must pay to the Commissioner the amount of that deduction no later than the 20th of the month following the month in which the payment is received.
+  the recipient of that payment must (subject to this section and section NF 2, with the exception of section NF 2(4)﻿(b)) at the time of receiving that payment make a deduction from that payment of the amount of the resident withholding tax or, as the case may be, the amount of the deficiency in that tax, and must pay to the Commissioner the amount of that deduction no later than the 20th of the month following the month in which the payment is received.
 
 - **(2)** Subsection (1) does not apply to require a recipient of a payment of resident withholding income to make a deduction of resident withholding tax if—
 

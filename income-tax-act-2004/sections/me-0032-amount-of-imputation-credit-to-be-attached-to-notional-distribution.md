@@ -1,6 +1,6 @@
 # Section ME 32: Amount of imputation credit to be attached to notional distribution
 
-- **(1)** Where a statutory producer board determines under section ME 30(1)(b) to make a notional distribution with an imputation credit attached, the amount of the imputation credit in relation to each person who was a member of the producer board during the year of determination is, having regard to any produce transactions of the member during that year of determination and to any levies payable by the member for that year of determination, calculated by the producer board—
+- **(1)** Where a statutory producer board determines under section ME 30(1)﻿(b) to make a notional distribution with an imputation credit attached, the amount of the imputation credit in relation to each person who was a member of the producer board during the year of determination is, having regard to any produce transactions of the member during that year of determination and to any levies payable by the member for that year of determination, calculated by the producer board—
 
   - **(a)** in accordance with the formula in subsection (2) (which relates to produce transactions of the member); or
 
@@ -36,6 +36,6 @@
 
   - **(b)** any other circumstances that the Commissioner considers relevant,—
 
-  that a calculation made by a producer board under this section does not result in a fair and reasonable allocation of an imputation credit to a person who was a member of the producer board during the relevant year of determination, the Commissioner may determine the extent to which the producer board should have made the calculation under any of subsection (1)(a) to (d).
+  that a calculation made by a producer board under this section does not result in a fair and reasonable allocation of an imputation credit to a person who was a member of the producer board during the relevant year of determination, the Commissioner may determine the extent to which the producer board should have made the calculation under any of subsection (1)﻿(a) to (d).
 
 - **(5)** Where and to the extent that the Commissioner makes a determination under subsection (4), the amount of the imputation credit attached to the notional distribution is, notwithstanding any calculation made by the producer board, the amount calculated under the determination of the Commissioner.

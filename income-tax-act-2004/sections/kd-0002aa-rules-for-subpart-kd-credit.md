@@ -16,7 +16,7 @@
 
 - **(2B)** A person (**person A**) is a principal caregiver of a child for an eligible period under section KD 2AAA(1) if person A lives apart from another qualifying person for that dependent child, and person A has the dependent child in their exclusive care for periods totalling at least one-third of a 4-month period or the tax year, whether or not those periods coincide with the eligible period.
 
-- **(2C)** When subsection (2B) applies, section KD 2AAA(1)(b) is to be read as applying to the periods during which the principal caregiver has exclusive care of the child.
+- **(2C)** When subsection (2B) applies, section KD 2AAA(1)﻿(b) is to be read as applying to the periods during which the principal caregiver has exclusive care of the child.
 
 - **(2D)** A person who is a principal caregiver under subsection (2) or (2B) must inform the Commissioner forthwith upon the occurrence of a change in the arrangements for the care of the child which has, or will have, the effect of ending the person's status as a principal caregiver.
 

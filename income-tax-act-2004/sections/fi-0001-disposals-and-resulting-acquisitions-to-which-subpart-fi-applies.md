@@ -14,7 +14,7 @@
 
     - **(ii)** to which section CD 5 applies; and
 
-    - **(iii)** that is a transfer of value to which section CD 3(1)(a) refers:
+    - **(iii)** that is a transfer of value to which section CD 3(1)﻿(a) refers:
 
   - **(c)** a gift made by one person to another person:
 

@@ -28,7 +28,7 @@
 
   - **(b)** if subsection (6) applies in respect of the company, the beginning of the day on which the cessation of entitlement occurred.
 
-- **(5)** Where at any time during an income year there is no nominated company for a consolidated group, all the companies in the group are treated as having ceased to be members of the group with effect from the beginning of the income year: provided that neither this subsection nor subsection (1)(d) applies where—
+- **(5)** Where at any time during an income year there is no nominated company for a consolidated group, all the companies in the group are treated as having ceased to be members of the group with effect from the beginning of the income year: provided that neither this subsection nor subsection (1)﻿(d) applies where—
 
   - **(a)** the nominated company ceases to be such by reason of being liquidated; and
 

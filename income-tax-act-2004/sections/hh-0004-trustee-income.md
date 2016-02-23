@@ -16,7 +16,7 @@
 
   - **(c)** any trustee of the trust was resident in New Zealand and the trust is a testamentary trust or an inter vivos trust where any settlor of the trust died resident in New Zealand, whether in that tax year or otherwise.
 
-- **(3A)** In calculating the taxable income of a trustee to whom subsection (3) applies, and for no other purpose, the trustee is deemed not to be a non-resident for the purposes of section BD 1(4)(b) and is deemed to be resident in New Zealand for the purposes of sections EW 9, EW 11, LC 1, and MF 11, the FIF rules, and the international tax rules.
+- **(3A)** In calculating the taxable income of a trustee to whom subsection (3) applies, and for no other purpose, the trustee is deemed not to be a non-resident for the purposes of section BD 1(4)﻿(b) and is deemed to be resident in New Zealand for the purposes of sections EW 9, EW 11, LC 1, and MF 11, the FIF rules, and the international tax rules.
 
 - **(3B)** If a trustee resident in New Zealand derives in a tax year any foreign-sourced amount, that amount is exempt income if no settlor of the trust is at any time in the tax year a New Zealand resident who is not a transitional resident and that trust is neither—
 
@@ -24,7 +24,7 @@
 
   - **(b)** a testamentary trust or an inter vivos trust where any settlor of the trust died resident in New Zealand, whether in that tax year or otherwise.
 
-- **(3BB)** Subsection (3B) does not apply for an income year to the resident foreign trustees of a foreign trust to which sections 22(2)(fb) and (m) and 59B of the Tax Administration Act 1994 apply if a resident foreign trustee—
+- **(3BB)** Subsection (3B) does not apply for an income year to the resident foreign trustees of a foreign trust to which sections 22(2)﻿(fb) and (m) and 59B of the Tax Administration Act 1994 apply if a resident foreign trustee—
 
   - **(a)** is not a qualifying resident foreign trustee for the income year; and
 
@@ -32,7 +32,7 @@
 
   - **(c)** has committed the offence in relation to information relating to the income year.
 
-- **(3BC)** Subsection (3BB) does not apply for an income year to the resident foreign trustees of a foreign trust if a resident foreign trustee is convicted of an offence under section 143A(1)(b) of the Tax Administration Act 1994 if—
+- **(3BC)** Subsection (3BB) does not apply for an income year to the resident foreign trustees of a foreign trust if a resident foreign trustee is convicted of an offence under section 143A(1)﻿(b) of the Tax Administration Act 1994 if—
 
   - **(a)** the conviction is in relation to information relating to the income year; and
 
@@ -72,10 +72,22 @@
 
 - **(7)** In relation to any trust and any tax year, any trustee, settlor, or beneficiary of a trust may furnish to the Commissioner within the prescribed period for furnishing an annual return of income for that tax year, or within such other period as may be specified in section HH 2, an election to satisfy the income tax liability of the trustee for that tax year or from the date of the election and, if an election is so made, the trustee, settlor, or beneficiary is liable for any income tax payable by the trustee (other than income tax payable in the trustee's capacity as agent) and that election applies in respect of that tax year or from the date of the election, and in respect of all succeeding tax years.
 
+- **(7B)** In relation to any trust and a distribution, a trustee is treated as electing to satisfy the income tax liability (other than income tax payable in the capacity of agent) of the trustee, determined as if the trustee were a New Zealand resident and the trust had a settlor who is a New Zealand resident, if—
+
+  - **(a)** the trust is a qualifying trust for the period beginning at the start of the income year in which a settlement is first made to, for the benefit of, or on the terms of, the trust and ending before the date on which the trust ceases to be a qualifying trust as described in paragraph (b); and
+
+  - **(b)** the trust ceases to be a qualifying trust because the trust does not meet the requirements in paragraph (a)﻿(i) and (ii) of the definition of **qualifying trust**; and
+
+  - **(c)** the trustee indicates that the trust is a qualifying trust in the return of income for each income year ending after the trust ceases to be a complying trust, as described in paragraph (b), and before the distribution.
+
+- **(7C)** A trustee who is treated under subsection (7B) as choosing to satisfy an income tax liability has the income tax liability referred to in that subsection for the income years in the period beginning at the start of the income year in which the trust ceases to be a complying trust, as described in subsection (7B)﻿(b), and ending on the date of the distribution.
+
 - **(8)** This section does not apply to a Maori authority.
 
 ## History
 
-- Subsection (3)(a) was substituted, as from 1 October 2005, by section 117(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
+- Subsection (3)﻿(a) was substituted, as from 1 October 2005, by section 117(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (3B) was amended, as from 1 October 2005, by section 117(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting at any time in the tax year a New Zealand resident who is not a transitional resident for resident in New Zealand at any time during the tax year with application as from the income year corresponding to the 2005–06 tax year.
 - Subsections (3BB) and (3BC) were inserted, as from 1 October 2006, by section 117(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section HH 4(7B): inserted (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 24 February 2016, by section 286 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HH 4(7C): inserted (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 24 February 2016, by section 286 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

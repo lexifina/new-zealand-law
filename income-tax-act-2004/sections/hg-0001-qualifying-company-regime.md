@@ -4,7 +4,7 @@ Subject to the express provisions of this subpart, any company that—
 
 - **(a)** is owned by 5 or fewer natural persons as counted in accordance with section OB 3; or
 
-- **(b)** is a flat-owning company within the meaning of subsection (1)(b)(ii) of that section—and that otherwise meets the requirements of that section may, by making the appropriate elections,—
+- **(b)** is a flat-owning company within the meaning of subsection (1)﻿(b)﻿(ii) of that section—and that otherwise meets the requirements of that section may, by making the appropriate elections,—
 
 - **(c)** make distributions to its shareholders of its gains in such a fashion that the distributed gains are treated for taxation purposes; and
 

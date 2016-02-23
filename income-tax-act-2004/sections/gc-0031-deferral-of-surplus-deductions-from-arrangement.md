@@ -52,14 +52,14 @@
 
 ## History
 
-- Subsection (1)(a)(i) was substituted, as from 1 October 2005, by section 206(1)(a) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (1)(a)(ii) was amended, as from 1 October 2005, by section 206(1)(b)(i) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the word assessable before the word income.
-- Subsection (1)(a)(ii) was amended, as from 1 October 2005, by section 206(1)(b)(ii) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words and losses.
-- Subsection (1)(b)(i) was substituted, as from 1 October 2005, by section 206(1)(c) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (1)(b)(ii) was amended, as from 1 October 2005, by section 206(1)(d)(i) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the word assessable before the word income.
-- Subsection (1)(b)(ii) was amended, as from 1 October 2005, by section 206(1)(d)(ii) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words and losses.
-- Subsection (2) was amended, as from 1 October 2005, by section 206(2)(a) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the word assessable before the word income.
-- Subsection (2), items a and b of the formula, were substituted, as from 1 October 2005, by section 206(2)(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Subsection (2), paragraph (a) of item c of the formula, was substituted, as from 1 October 2005, by section 206(2)(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (1)﻿(a)﻿(i) was substituted, as from 1 October 2005, by section 206(1)﻿(a) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (1)﻿(a)﻿(ii) was amended, as from 1 October 2005, by section 206(1)﻿(b)﻿(i) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the word assessable before the word income.
+- Subsection (1)﻿(a)﻿(ii) was amended, as from 1 October 2005, by section 206(1)﻿(b)﻿(ii) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words and losses.
+- Subsection (1)﻿(b)﻿(i) was substituted, as from 1 October 2005, by section 206(1)﻿(c) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (1)﻿(b)﻿(ii) was amended, as from 1 October 2005, by section 206(1)﻿(d)﻿(i) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the word assessable before the word income.
+- Subsection (1)﻿(b)﻿(ii) was amended, as from 1 October 2005, by section 206(1)﻿(d)﻿(ii) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words and losses.
+- Subsection (2) was amended, as from 1 October 2005, by section 206(2)﻿(a) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the word assessable before the word income.
+- Subsection (2), items a and b of the formula, were substituted, as from 1 October 2005, by section 206(2)﻿(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Subsection (2), paragraph (a) of item c of the formula, was substituted, as from 1 October 2005, by section 206(2)﻿(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (3) was amended, as from 1 October 2005, by section 206(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words amount of assessable income for the words amount of income.
-- Subsection (4)(b) was amended, as from 1 October 2005, by section 206(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the word assessable before the word income.
+- Subsection (4)﻿(b) was amended, as from 1 October 2005, by section 206(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the word assessable before the word income.

@@ -14,7 +14,7 @@
 
     - **(ii)** the disposition of the estate was a disposition and acquisition of the property at values given by subpart FF for property of that type; or
 
-    - **(iii)** the value of the property was a combination of the values given by paragraphs (d)(i) or (ii); and
+    - **(iii)** the value of the property was a combination of the values given by paragraphs (d)﻿(i) or (ii); and
 
   - **(e)** the beneficiary adopted for taxation purposes the value referred to in paragraph (d) for the property.
 

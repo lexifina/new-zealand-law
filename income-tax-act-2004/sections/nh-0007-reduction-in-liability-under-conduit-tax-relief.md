@@ -28,7 +28,7 @@
 
   - **(a)** in which 1 or more non-residents have a direct voting interest; and
 
-  - **(b)** that has a 100% voting interest (calculated as if section OD 3(3)(d) did not apply to deem the company's interests to be held by others) in the first company.
+  - **(b)** that has a 100% voting interest (calculated as if section OD 3(3)﻿(d) did not apply to deem the company's interests to be held by others) in the first company.
 
 - **(3B)** Subsection (3A) does not apply if the date that would be determined for measuring non-resident shareholders under that subsection is before the date of incorporation of the first company.
 
@@ -40,9 +40,9 @@
 
   - **(c)** the percentage of total dividends payable by a company (if the shares in the company are not all shares of the same class) that would be derived by non-residents, if the company were liquidated at the relevant time.
 
-- **(5)** For the purposes of subsection (2)(a), a company with more than 1 class of shares that pays a dividend to all shareholders of each class of shares in a tax year is treated as if a dividend had been paid to all shareholders on the latest date on which it paid a dividend to all holders of shares of 1 of the classes.
+- **(5)** For the purposes of subsection (2)﻿(a), a company with more than 1 class of shares that pays a dividend to all shareholders of each class of shares in a tax year is treated as if a dividend had been paid to all shareholders on the latest date on which it paid a dividend to all holders of shares of 1 of the classes.
 
-- **(6)** For the purposes of determining direct voting interests under subsection (4)(a) or direct market value interests under subsection (4)(b),—
+- **(6)** For the purposes of determining direct voting interests under subsection (4)﻿(a) or direct market value interests under subsection (4)﻿(b),—
 
   - **(a)** the relevant time is the date on which the company is treated as having paid a dividend to all shareholders under subsection (5); and
 

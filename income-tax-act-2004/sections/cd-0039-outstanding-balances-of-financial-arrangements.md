@@ -30,7 +30,7 @@
 
 ### Accruing amounts
 
-- **(8)** For the purposes of subsections (6) and (10)(c)(i), an amount accrued (including interest and discount on issue) on a financial arrangement is treated as—
+- **(8)** For the purposes of subsections (6) and (10)﻿(c)﻿(i), an amount accrued (including interest and discount on issue) on a financial arrangement is treated as—
 
   - **(a)** a new financial arrangement entered into on the date of accrual; and
 
@@ -60,9 +60,9 @@
 
 - **(11)** If a person with an income interest in the CFC notifies the Commissioner in writing of the maturity or dividend, for the purposes of calculating the dividend amount which the person has derived under section CD 13 from the CFC,—
 
-  - **(a)** the financial arrangement is disregarded, if subsection (10)(c)(i) applies; or
+  - **(a)** the financial arrangement is disregarded, if subsection (10)﻿(c)﻿(i) applies; or
 
-  - **(b)** the amount remitted or released is disregarded, if subsection (10)(c)(ii) applies.
+  - **(b)** the amount remitted or released is disregarded, if subsection (10)﻿(c)﻿(ii) applies.
 
 ### Amendment of assessments and refunds
 
@@ -74,7 +74,7 @@
 
 ### Substitution of financial arrangements
 
-- **(13)** For the purposes of subsection (10)(c)(i), a financial arrangement (**first financial arrangement**) to which a CFC is a party is not treated as maturing within 5 years of the date on which it was entered into if—
+- **(13)** For the purposes of subsection (10)﻿(c)﻿(i), a financial arrangement (**first financial arrangement**) to which a CFC is a party is not treated as maturing within 5 years of the date on which it was entered into if—
 
   - **(a)** on or after the date of maturity, another financial arrangement (**second financial arrangement**) is entered into by the CFC or a CFC associated with the first CFC at any time during the term of the second financial arrangement; and
 
@@ -86,4 +86,4 @@
 
 ## History
 
-- Subsection (12)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression 113C for 113B.
+- Subsection (12)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression 113C for 113B.

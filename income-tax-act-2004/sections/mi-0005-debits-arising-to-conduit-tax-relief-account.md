@@ -14,19 +14,19 @@
 
   - **(f)** a credit in the account at any time (that is not previously cancelled by a debit) if and to the extent that—
 
-    - **(i)** the credit arose under section MI 4(1)(a) or (b); and
+    - **(i)** the credit arose under section MI 4(1)﻿(a) or (b); and
 
-    - **(ii)** the credit would not have arisen but for sections OE 7 and OE 8(3)(b) applying to deem a conduit tax relief group member to be a non-resident; and
+    - **(ii)** the credit would not have arisen but for sections OE 7 and OE 8(3)﻿(b) applying to deem a conduit tax relief group member to be a non-resident; and
 
-    - **(iii)** the conduit tax relief group member ceases to be a conduit tax relief group member because section OE 7(3)(c) is no longer satisfied:
+    - **(iii)** the conduit tax relief group member ceases to be a conduit tax relief group member because section OE 7(3)﻿(c) is no longer satisfied:
 
   - **(g)** a credit in the account at any time (that is not previously cancelled by a debit) if—
 
     - **(i)** the company is a conduit tax relief group member in respect of another conduit tax relief company; and
 
-    - **(ii)** the credit arose under section MI 4(1)(c) when the company received a dividend with a conduit tax relief credit attached from the other conduit tax relief company; and
+    - **(ii)** the credit arose under section MI 4(1)﻿(c) when the company received a dividend with a conduit tax relief credit attached from the other conduit tax relief company; and
 
-    - **(iii)** the company ceases at that time to be a conduit tax relief group member because section OE 7(3)(c) is no longer satisfied:
+    - **(iii)** the company ceases at that time to be a conduit tax relief group member because section OE 7(3)﻿(c) is no longer satisfied:
 
   - **(h)** the credit balance (if any) of the account if the company ceases to be a conduit tax relief company during the imputation year:
 
@@ -46,7 +46,7 @@
 
   - **(e)** in the case of a resident shareholder percentage debit, at the time the 34 percentage point change threshold is first reached:
 
-  - **(f)** in the case of the chain break debits referred to in subsection (1)(f) and (g), at the time the group relationship ceases:
+  - **(f)** in the case of the chain break debits referred to in subsection (1)﻿(f) and (g), at the time the group relationship ceases:
 
   - **(g)** in the case of a termination debit, immediately before the company ceases to be a conduit tax relief company:
 
@@ -62,19 +62,19 @@
 
   - **(c)** the percentage of total dividends payable by a company (if the shares in the company are not all shares of the same class) that would be derived by residents, if the company were liquidated at the relevant time.
 
-- **(4)** Subsection (1)(e) does not apply to the extent that the increase in shareholders resident in New Zealand is solely because section OE 7(1)(c) is not satisfied.
+- **(4)** Subsection (1)﻿(e) does not apply to the extent that the increase in shareholders resident in New Zealand is solely because section OE 7(1)﻿(c) is not satisfied.
 
-- **(5)** For the purposes of subsection (1)(e), (f), and (g), in determining whether a credit has been cancelled out by a subsequent debit,—
+- **(5)** For the purposes of subsection (1)﻿(e), (f), and (g), in determining whether a credit has been cancelled out by a subsequent debit,—
 
-  - **(a)** section MI 3(2)(b) does not apply; and
+  - **(a)** section MI 3(2)﻿(b) does not apply; and
 
   - **(b)** an amount of debit can only cancel out a credit once; and
 
   - **(c)** a debit is offset against credits in the order in which the credits arise.
 
-- **(6)** A debit arises under subsection (1)(e) if it would have arisen but for an arrangement that affects the shares in the company, if a purpose or effect of the arrangement is to defeat the intent and application of subsection (1)(e).
+- **(6)** A debit arises under subsection (1)﻿(e) if it would have arisen but for an arrangement that affects the shares in the company, if a purpose or effect of the arrangement is to defeat the intent and application of subsection (1)﻿(e).
 
-- **(7)** The rules for determining residence in sections OE 7 and OE 8 apply for the purposes of subsections (1)(f) and (2).
+- **(7)** The rules for determining residence in sections OE 7 and OE 8 apply for the purposes of subsections (1)﻿(f) and (2).
 
 - **(8)**
 

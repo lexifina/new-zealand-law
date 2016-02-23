@@ -12,7 +12,7 @@ For the purposes of this section and sections CU 12, DU 9, and IH 5, where any a
 
 - **(b)** in any case where paragraph (a) applies, the transferee is deemed to have incurred expenditure in the acquisition of that asset, when so transferred to the transferee, of an amount equal to the amount of the consideration for which the transferor is, under paragraph (a), deemed to have sold or otherwise disposed of that asset:
 
-- **(c)** where, in any case where paragraph (a) applies, the transferor is deemed to have sold or otherwise disposed of that asset for a consideration equal to the amount calculated in accordance with paragraph (a)(iii), and the transferee, being a transferee who, immediately after that transfer, is not a resident mining operator, at any time sells or otherwise disposes of that asset,—
+- **(c)** where, in any case where paragraph (a) applies, the transferor is deemed to have sold or otherwise disposed of that asset for a consideration equal to the amount calculated in accordance with paragraph (a)﻿(iii), and the transferee, being a transferee who, immediately after that transfer, is not a resident mining operator, at any time sells or otherwise disposes of that asset,—
 
   - **(i)** the transferee is, in relation to that sale or other disposal, deemed to be a resident mining operator; and
 
@@ -28,7 +28,7 @@ For the purposes of this section and sections CU 12, DU 9, and IH 5, where any a
 
   - **(iii)** where that asset is an asset acquired as a result of mining exploration expenditure or mining development expenditure incurred by the transferor in respect of which the transferor has been allowed any deduction under sections DU 1 and DU 9(1), the amount of that mining exploration expenditure or that mining development expenditure reduced by an amount equal to the sum of the amounts of all such deductions:
 
-- **(e)** where, in any case where paragraph (d) applies, the transferee is deemed to have incurred expenditure in the acquisition of that asset of an amount calculated in accordance with paragraph (d)(iii), the transferee is, for the purposes of sections CU 3, CU 10, DU 2, and DU 6, deemed to have acquired that asset as a result of mining exploration expenditure or mining development expenditure incurred by the transferee.
+- **(e)** where, in any case where paragraph (d) applies, the transferee is deemed to have incurred expenditure in the acquisition of that asset of an amount calculated in accordance with paragraph (d)﻿(iii), the transferee is, for the purposes of sections CU 3, CU 10, DU 2, and DU 6, deemed to have acquired that asset as a result of mining exploration expenditure or mining development expenditure incurred by the transferee.
 
 ## History
 

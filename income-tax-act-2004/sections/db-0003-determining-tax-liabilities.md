@@ -46,7 +46,7 @@
 
     - **(ii)** an amount referred to in section 17(2) or 51B of the Goods and Services Tax Act 1985
 
-> GST payable: paragraph (b)(ii) of this definition was substituted, as from 1 October 2005, by section 177 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+> GST payable: paragraph (b)﻿(ii) of this definition was substituted, as from 1 October 2005, by section 177 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
   **taxable activity** is defined in section 6 of the Goods and Services Tax Act 1985
 
@@ -61,7 +61,7 @@
 
 ## History
 
-- Subsection (1)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
-- Subsection (2)(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.
+- Subsection (1)﻿(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; and.
+- Subsection (2)﻿(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.
 - Section DB 3(4): substituted (with effect on 1 April 2005), on 6 October 2009, by section 754(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 3 list of defined terms *capital limitation*: inserted (with effect on 1 April 2005), on 6 October 2009, by section 754(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

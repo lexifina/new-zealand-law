@@ -12,7 +12,7 @@
 ### Cost reduced: input tax
 
 - **(3)** This subsection applies to an item that was not acquired or produced for the principal purpose of making taxable supplies but is applied in an income year principally for that purpose.
-  The item's cost is reduced by subtracting a proportion of the amount (if any) calculated under sections 21F and 21G, and deductible under section 20(3)(e), of the Goods and Services Tax Act 1985.
+  The item's cost is reduced by subtracting a proportion of the amount (if any) calculated under sections 21F and 21G, and deductible under section 20(3)﻿(e), of the Goods and Services Tax Act 1985.
   The proportion is the proportion of the amount that arises from the application of the item in the income year principally for the purpose of making taxable supplies.
 
 ### Cost increased: output tax

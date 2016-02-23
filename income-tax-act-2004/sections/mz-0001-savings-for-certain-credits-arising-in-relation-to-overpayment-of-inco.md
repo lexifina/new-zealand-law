@@ -12,7 +12,7 @@
 
   then that credit is not denied to the company or consolidated group by reason of the enactment of section 38 of the Income Tax Act 1994 Amendment Act (No 4) 1995.
 
-- **(2)** No debit arises to a company's or consolidated group's imputation credit account or dividend withholding payment account under any of sections ME 5(1)(l) to (n), ME 12(1)(l) and (m), MG 5(1)(k), and MG 15(1)(l) to the extent that—
+- **(2)** No debit arises to a company's or consolidated group's imputation credit account or dividend withholding payment account under any of sections ME 5(1)﻿(l) to (n), ME 12(1)﻿(l) and (m), MG 5(1)﻿(k), and MG 15(1)﻿(l) to the extent that—
 
   - **(a)** the amount of income tax or dividend withholding payment that is referred to in those provisions as being applied by the Commissioner has, before 17 August 1995, given rise to a credit to that imputation credit account or dividend withholding payment account of the company or group; and
 

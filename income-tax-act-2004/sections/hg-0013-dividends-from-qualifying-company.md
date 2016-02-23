@@ -30,7 +30,7 @@
 
     the dividend is, notwithstanding section 38 of the Tax Administration Act 1994, treated for the purposes of this Act as if derived by the shareholder immediately following that balance date.
 
-- **(1A)** For the avoidance of doubt, a dividend that is paid by a qualifying company to any trustee shareholder and that is, or that becomes, beneficiary income of a beneficiary resident in New Zealand is exempt income of the beneficiary to the same extent as if the beneficiary were the shareholder referred to in section HG 13(1)(a) and the company had paid the dividend to the beneficiary.
+- **(1A)** For the avoidance of doubt, a dividend that is paid by a qualifying company to any trustee shareholder and that is, or that becomes, beneficiary income of a beneficiary resident in New Zealand is exempt income of the beneficiary to the same extent as if the beneficiary were the shareholder referred to in section HG 13(1)﻿(a) and the company had paid the dividend to the beneficiary.
 
 - **(2)** Notwithstanding the imputation rules or the dividend withholding payment rules, no qualifying company may attach—
 
@@ -86,7 +86,7 @@
 
   - **(e)** in addition to the information to be included in a shareholder dividend statement under paragraph (d), the company must, where it is requested to do so by the shareholder, include in the shareholder dividend statement a statement of the amount of non-cash dividends paid to the shareholder during the imputation year.
 
-- **(6)** Sections ME 5(1)(i) and MG 5(1)(i) do not apply in the case of any qualifying company but, in the event that any qualifying company ceases to be a qualifying company,—
+- **(6)** Sections ME 5(1)﻿(i) and MG 5(1)﻿(i) do not apply in the case of any qualifying company but, in the event that any qualifying company ceases to be a qualifying company,—
 
   - **(a)** subsections (3) and (4) apply with respect to the imputation year in which occurs the day (in this subsection referred to as the **relevant date**) that immediately precedes the day on which the company ceases to be a qualifying company as if references in those subsections to an imputation year were references to the period commencing with the first day of the imputation year and ending with the close of the relevant date; and
 
@@ -94,17 +94,17 @@
 
     - **(i)** the excess (if any) of the balance in the company's imputation credit account on the relevant date (being that balance before the attachment of any imputation credits in accordance with subsection (3)) over the amount of such credits attached in accordance with subsection (3); and
 
-    - **(ii)** any debit (and, if more than 1, the greatest in amount) which would have arisen before the relevant date to the company's imputation credit account by virtue of the application of section ME 5(1)(i) had this subsection not applied; and
+    - **(ii)** any debit (and, if more than 1, the greatest in amount) which would have arisen before the relevant date to the company's imputation credit account by virtue of the application of section ME 5(1)﻿(i) had this subsection not applied; and
 
   - **(c)** there is a debit recorded in the company's dividend withholding payment credit account on the relevant date equal to the lesser of—
 
     - **(i)** the excess (if any) of the balance in the company's dividend withholding payment credit account on the relevant date (being that balance before the attachment of any dividend withholding payment credits in accordance with subsection (4)) over the amount of such credits attached in accordance with subsection (4); and
 
-    - **(ii)** any debit (and, if more than 1, the greatest in amount) which would have arisen before the relevant date to the company's dividend withholding payment credit account by virtue of the application of section MG 5(1)(i) had this subsection not applied.
+    - **(ii)** any debit (and, if more than 1, the greatest in amount) which would have arisen before the relevant date to the company's dividend withholding payment credit account by virtue of the application of section MG 5(1)﻿(i) had this subsection not applied.
 
 ## History
 
-- Section HG 13(3)(a): substituted (with effect on 1 October 2007), on 6 October 2009, by section 809(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HG 13(3)(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 105(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HG 13(4)(a): substituted (with effect on 1 October 2007), on 6 October 2009, by section 809(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HG 13(4)(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 105(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HG 13(3)﻿(a): substituted (with effect on 1 October 2007), on 6 October 2009, by section 809(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 13(3)﻿(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 105(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HG 13(4)﻿(a): substituted (with effect on 1 October 2007), on 6 October 2009, by section 809(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 13(4)﻿(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 105(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

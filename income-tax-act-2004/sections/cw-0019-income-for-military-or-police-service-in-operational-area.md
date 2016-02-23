@@ -14,7 +14,7 @@
 
 ### Ministerial committee
 
-- **(3)** A ministerial committee that includes the Prime Minister, the Minister of Defence, the Minister of Police, the Minister of Finance, and the Minister of Foreign Affairs may, for the purposes of subsection (2)(b), decide to exempt an amount of income derived by a member for being in an operational area.
+- **(3)** A ministerial committee that includes the Prime Minister, the Minister of Defence, the Minister of Police, the Minister of Finance, and the Minister of Foreign Affairs may, for the purposes of subsection (2)﻿(b), decide to exempt an amount of income derived by a member for being in an operational area.
 
 ### Some definitions
 

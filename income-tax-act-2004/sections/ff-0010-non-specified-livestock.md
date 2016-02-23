@@ -18,20 +18,20 @@
 
   - **(b)** the transferee was not, immediately before the transfer, deriving income from non-specified livestock; and
 
-  - **(c)** if the livestock had been retained by the transferor and had not been so transferred, section EC 31(2)(a) or (b) would have applied to the valuation of that livestock in the hands of the transferor,—
+  - **(c)** if the livestock had been retained by the transferor and had not been so transferred, section EC 31(2)﻿(a) or (b) would have applied to the valuation of that livestock in the hands of the transferor,—
 
   then the value to be taken into account under section EC 31 by the transferee in respect of that livestock is, notwithstanding section EC 31(2) (but subject to subsection (1)), increased,—
 
   - **(d)** for the income year of transfer, by an amount equal to either—
 
-    - **(i)** the amount that would have been the transferor's amount of two-thirds of the difference between the cost price of the livestock and the standard value in relation to that livestock and the income year of transfer, where that income year is the income year in which section EC 31(2)(a) would have applied to the transferor if the transferor had retained the livestock; or
+    - **(i)** the amount that would have been the transferor's amount of two-thirds of the difference between the cost price of the livestock and the standard value in relation to that livestock and the income year of transfer, where that income year is the income year in which section EC 31(2)﻿(a) would have applied to the transferor if the transferor had retained the livestock; or
 
-    - **(ii)** one-third of the amount that would have been the transferor's amount of two-thirds of the difference between the cost price of the livestock and the standard value in relation to that livestock and the income year of transfer where that income year is the income year in which section EC 31(2)(b) would have applied to the transferor if the transferor had retained the livestock:
+    - **(ii)** one-third of the amount that would have been the transferor's amount of two-thirds of the difference between the cost price of the livestock and the standard value in relation to that livestock and the income year of transfer where that income year is the income year in which section EC 31(2)﻿(b) would have applied to the transferor if the transferor had retained the livestock:
 
-  - **(e)** for the income year following the income year of transfer, by an amount equal to one-third of the amount (if any) that would have been the transferor's amount of two-thirds of the difference between the cost price of the livestock and the standard value in relation to that livestock and that following income year if, had the transferor retained the livestock, section EC 31(2)(b) would have applied in relation to the transferor and that livestock.
+  - **(e)** for the income year following the income year of transfer, by an amount equal to one-third of the amount (if any) that would have been the transferor's amount of two-thirds of the difference between the cost price of the livestock and the standard value in relation to that livestock and that following income year if, had the transferor retained the livestock, section EC 31(2)﻿(b) would have applied in relation to the transferor and that livestock.
 
 ## History
 
-- Subsection (1)(a)(i) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting relationship agreement for matrimonial agreement.
-- Subsection (1)(b) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting relationship agreement for matrimonial agreement.
-- Subsection (2)(a) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting relationship agreement for matrimonial agreement.
+- Subsection (1)﻿(a)﻿(i) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting relationship agreement for matrimonial agreement.
+- Subsection (1)﻿(b) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting relationship agreement for matrimonial agreement.
+- Subsection (2)﻿(a) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting relationship agreement for matrimonial agreement.

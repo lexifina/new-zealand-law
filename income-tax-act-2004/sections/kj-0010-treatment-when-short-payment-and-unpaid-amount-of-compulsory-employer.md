@@ -4,7 +4,7 @@
 
 - **(1)** This section applies, for an employer, if—
 
-  - **(a)** the Commissioner has used an amount of tax credit, under 1 or both of section KJ 9(2)(c) and (d), to pay an amount payable that is described in those paragraphs; and
+  - **(a)** the Commissioner has used an amount of tax credit, under 1 or both of section KJ 9(2)﻿(c) and (d), to pay an amount payable that is described in those paragraphs; and
 
   - **(b)** after the amount of tax credit has been used by the Commissioner under those paragraphs, there is, for the PAYE period to which the amount of tax credit relates,—
 
@@ -18,15 +18,15 @@
 
   - **(a)** the amount of tax credit used that relates to the PAYE period; and
 
-  - **(b)** the amounts described in subsections (1)(b)(i) and (ii) for that PAYE period.
+  - **(b)** the amounts described in subsections (1)﻿(b)﻿(i) and (ii) for that PAYE period.
 
 ### Treatment of liability
 
-- **(3)** The employer's liability under subsection (2) is treated as a liability to pay a tax deduction for the PAYE period in which the relevant amounts in subsections (1)(b)(i) and (ii) are notified to the employer.
+- **(3)** The employer's liability under subsection (2) is treated as a liability to pay a tax deduction for the PAYE period in which the relevant amounts in subsections (1)﻿(b)﻿(i) and (ii) are notified to the employer.
 
 ### New tax credit granted
 
-- **(4)** An amount equal to the employer's liability under this section is treated as a tax credit to be used under section KJ 9(2)(a).
+- **(4)** An amount equal to the employer's liability under this section is treated as a tax credit to be used under section KJ 9(2)﻿(a).
 
 *Defined in this Act: amount, Commissioner, employer, PAYE period, tax deduction*
 

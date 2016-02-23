@@ -20,6 +20,6 @@
 
   - **(a)** in any case where the nominated company for the group has elected to maintain a branch equivalent tax account, may only be made during an imputation year subsequent to the imputation year in which the election to maintain the account was made; and
 
-  - **(b)** is of no effect if the group is required to maintain a branch equivalent tax account under subsection (1)(a) in respect of the imputation year from the commencement of which the election to cease would otherwise take effect; and
+  - **(b)** is of no effect if the group is required to maintain a branch equivalent tax account under subsection (1)﻿(a) in respect of the imputation year from the commencement of which the election to cease would otherwise take effect; and
 
   - **(c)** is of no effect unless the annual group imputation return required in respect of the imputation year in which the election was made is furnished within the time provided for in section 69 of the Tax Administration Act 1994.

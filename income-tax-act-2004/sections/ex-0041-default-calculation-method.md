@@ -30,8 +30,8 @@
 
 ## History
 
-- Subection (1)(b) was amended, as from 1 April 2007, by section 67(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81 by inserting , EX 40B, after EX 40.
+- Subection (1)﻿(b) was amended, as from 1 April 2007, by section 67(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81 by inserting , EX 40B, after EX 40.
 - Subsection (2) was substituted, as from 1 April 2007, by section 67(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81. *See* section 67(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
-- Section EX 41(2)(b)(ii): substituted, on 19 December 2007, by section 86 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 41(2)(b)(iii): substituted, on 19 December 2007, by section 86 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 41(2)﻿(b)﻿(ii): substituted, on 19 December 2007, by section 86 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 41(2)﻿(b)﻿(iii): substituted, on 19 December 2007, by section 86 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - The list of defined terms was amended, as from 18 December 2006, by section 67(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting cost method and fair dividend rate method. *See* section 67(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.

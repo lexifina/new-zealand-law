@@ -8,9 +8,9 @@
 
   - **(b)** the trustee chooses to allocate some or all of the amount that is in the person's main income equalisation account on the date of the person's death to a tax year or years after that date.
 
-### Tax year or years referred to in subsection (1)(b)
+### Tax year or years referred to in subsection (1)﻿(b)
 
-- **(2)** The tax year or years referred to in subsection (1)(b) must be within the earlier of—
+- **(2)** The tax year or years referred to in subsection (1)﻿(b) must be within the earlier of—
 
   - **(a)** the 3 years after the date of the person's death; and
 
@@ -48,4 +48,4 @@
 
 ## History
 
-- Subsection (5)(b)(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (5)﻿(b)﻿(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

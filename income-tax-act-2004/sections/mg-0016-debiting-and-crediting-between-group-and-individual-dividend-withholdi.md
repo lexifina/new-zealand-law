@@ -14,15 +14,15 @@
 
   - **(b)** a debit arises under section MG 15 to be recorded in the dividend withholding payment account of the consolidated group; and
 
-  - **(c)** that debit is not offset, determined by applying the procedure set out in section MG 5(4)(c), against any credit in the consolidated group's dividend withholding payment account which arose before the date or on the same date upon which the company credit arose,—
+  - **(c)** that debit is not offset, determined by applying the procedure set out in section MG 5(4)﻿(c), against any credit in the consolidated group's dividend withholding payment account which arose before the date or on the same date upon which the company credit arose,—
 
-  the company credit is, to the extent of that debit, credited to the dividend withholding payment account of the consolidated group, and that credit to the group's dividend withholding payment account is, for the purposes of section MG 15(1)(i), deemed to have been cancelled out by that debit notwithstanding section MG 5.
+  the company credit is, to the extent of that debit, credited to the dividend withholding payment account of the consolidated group, and that credit to the group's dividend withholding payment account is, for the purposes of section MG 15(1)﻿(i), deemed to have been cancelled out by that debit notwithstanding section MG 5.
 
 - **(3)** Where at any time all or part of any credit in a company's dividend withholding payment account is credited to the dividend withholding payment account of a consolidated group, an amount equal to the credit so arising arises as a debit at that time to be recorded under section MG 5 in the company's dividend withholding payment account.
 
 - **(4)** Where under subsection (2) credits in the individual dividend withholding payment accounts of 2 or more members of a consolidated group would, but for this subsection, be required to be credited to the group's dividend withholding payment account, those credits must be credited—
 
-  - **(a)** in the order in which those credits arose, determined by applying the procedure set out in section MG 5(4)(c); and
+  - **(a)** in the order in which those credits arose, determined by applying the procedure set out in section MG 5(4)﻿(c); and
 
   - **(b)** if 2 or more credits arose at the same time,—
 

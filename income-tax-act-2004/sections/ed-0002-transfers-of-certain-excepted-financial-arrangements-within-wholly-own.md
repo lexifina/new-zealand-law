@@ -28,4 +28,4 @@
 
 ## History
 
-- Subsection (1)(ab) was inserted, as from 1 July 2006, by section 67 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1)﻿(ab) was inserted, as from 1 July 2006, by section 67 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

@@ -6,6 +6,6 @@
 
 ### Termination payment
 
-- **(2)** In using the discontinuance profit formula (existing policies), the life insurer must reduce termination payment by the claim receivable by the life insurer under the life reinsurance policy on the occurrence of the event described in section EY 34(2)(a) or (b).
+- **(2)** In using the discontinuance profit formula (existing policies), the life insurer must reduce termination payment by the claim receivable by the life insurer under the life reinsurance policy on the occurrence of the event described in section EY 34(2)﻿(a) or (b).
 
 *Defined in this Act: claim, discontinuance profit formula, life insurer, life reinsurance policy, partial reinsurance*

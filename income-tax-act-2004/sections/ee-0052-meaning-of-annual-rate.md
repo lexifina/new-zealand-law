@@ -7,7 +7,7 @@
 
 ### 1995-96 income year or later
 
-- **(2)** The rate is the rate set by section EE 26(2)(a) or (b) if both the following apply to the item:
+- **(2)** The rate is the rate set by section EE 26(2)﻿(a) or (b) if both the following apply to the item:
 
   - **(a)** the person acquires it in their 1995-96 income year or a later income year; and
 
@@ -15,7 +15,7 @@
 
 ### 1995-96 income year or later: international aircraft
 
-- **(3)** The rate is the rate set by section EE 26(2)(c) if the item is an international aircraft that the person acquires in their 1995-96 income year or a later income year.
+- **(3)** The rate is the rate set by section EE 26(2)﻿(c) if the item is an international aircraft that the person acquires in their 1995-96 income year or a later income year.
 
 ### Fixed life intangible property
 

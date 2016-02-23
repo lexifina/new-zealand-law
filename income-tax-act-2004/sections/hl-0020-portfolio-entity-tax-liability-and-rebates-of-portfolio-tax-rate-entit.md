@@ -89,15 +89,15 @@
 ## History
 
 - Section HL 20: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section HL 20(1)(a): amended, on 1 October 2007, by section 27(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 20(2)(a): amended, on 1 October 2007, by section 27(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 20(3): amended, on 1 October 2007, by section 27(3)(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 20(3)(b): amended, on 1 October 2007, by section 27(3)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 20(3)(c): repealed, on 1 October 2007, by section 27(3)(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 20(1)﻿(a): amended, on 1 October 2007, by section 27(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 20(2)﻿(a): amended, on 1 October 2007, by section 27(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 20(3): amended, on 1 October 2007, by section 27(3)﻿(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 20(3)﻿(b): amended, on 1 October 2007, by section 27(3)﻿(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 20(3)﻿(c): repealed, on 1 October 2007, by section 27(3)﻿(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(4) formula: substituted, on 1 October 2007, by section 27(4) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(4) formula: amended (with effect from 1 October 2007), on 19 December 2007, by section 119(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 20(5): amended, on 1 October 2007, by section 27(5) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 20(9)(b): amended, on 1 October 2007, by section 27(6) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 20(9)﻿(b): amended, on 1 October 2007, by section 27(6) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(9B): inserted (with effect on 1 October 2007), on 2 November 2012, by section 248(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HL 20(11) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 119(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 20(11) heading: added, on 1 October 2007, by section 27(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

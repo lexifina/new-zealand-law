@@ -67,4 +67,4 @@
 - Subsection (3) was amended, as from 1 October 2005, by section 172(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting subsections (4) to (5) for subsections (4) and (5) with application as from the 2005–06 income year.
 - Subsection (4) was substituted, as from 1 October 2005, by section 172(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (4B) was inserted, as from 1 October 2005, by section 172(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2005–06 income year.
-- Subsection (7)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (7)﻿(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

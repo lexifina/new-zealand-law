@@ -42,7 +42,7 @@ Notwithstanding anything in sections DB 6 to DB 8, or any other provision of thi
 
   - **(iv)** in any case where at the time a market value circumstance exists in respect of the company, market value interests,—
 
-  aggregating 50% or greater in the first foreign company and, in any case to which paragraph (d)(ii) applies, the associate; and
+  aggregating 50% or greater in the first foreign company and, in any case to which paragraph (d)﻿(ii) applies, the associate; and
 
 - **(f)** at the time at which—
 
@@ -50,7 +50,7 @@ Notwithstanding anything in sections DB 6 to DB 8, or any other provision of thi
 
   - **(ii)** the dividend is paid,—
 
-  the recipient (referred to in paragraph (d)(i) and (ii)) of the direct or indirect payment of interest or consideration (referred to in that paragraph) is not a controlled foreign company,—
+  the recipient (referred to in paragraph (d)﻿(i) and (ii)) of the direct or indirect payment of interest or consideration (referred to in that paragraph) is not a controlled foreign company,—
 
 the company is denied any deduction in calculating the net income of the company for such interest or expenditure incurred in the tax year except where and to the extent that the aggregate of such interest or expenditure incurred in the tax year exceeds the amount calculated in accordance with the following formula:
 

@@ -16,7 +16,7 @@
 
   - **(b)** the total of the amounts described in subsections (3) and (4).
 
-### First amount for purposes of subsection (2)(b)
+### First amount for purposes of subsection (2)﻿(b)
 
 - **(3)** The amount is the cost of the item to—
 
@@ -24,7 +24,7 @@
 
   - **(b)** whoever owned the item, whether person A or the associated person, at the start of an unbroken chain of ownership made up of person A and 1 or more persons associated with person A.
 
-### Second amount for purposes of subsection (2)(b)
+### Second amount for purposes of subsection (2)﻿(b)
 
 - **(4)** The amount is all expenditure incurred for the item by person A and the associated person or associated persons before the date on which person A acquired the item.
 
@@ -44,4 +44,4 @@
 
 ## History
 
-- Subsection (5)(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (5)﻿(a) to (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

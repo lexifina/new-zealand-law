@@ -6,9 +6,9 @@
 
 - **(3)** If the amalgamated company has no conduit tax relief account, the credit or debit referred to in subsection (2) must be treated as a credit or debit in the amalgamated company's imputation credit account.
 
-- **(4)** Section MI 5(1)(e) applies to an amalgamated company as if, at all times prior to the amalgamation, the amalgamated company did not separately exist and was instead the amalgamating company with the same holders of shares and options over shares as the amalgamating company and with each holding the same number and class of shares and options over shares as they held in the amalgamating company.
+- **(4)** Section MI 5(1)﻿(e) applies to an amalgamated company as if, at all times prior to the amalgamation, the amalgamated company did not separately exist and was instead the amalgamating company with the same holders of shares and options over shares as the amalgamating company and with each holding the same number and class of shares and options over shares as they held in the amalgamating company.
 
-- **(5)** If a credit or debit (not being a debit arising under section MI 5(1)(e)) would have arisen and, but for the amalgamation, been recorded in the conduit tax credit account of the amalgamating company on a date after the date of amalgamation, the credit or debit must be recorded in the conduit tax relief account of the amalgamated company.
+- **(5)** If a credit or debit (not being a debit arising under section MI 5(1)﻿(e)) would have arisen and, but for the amalgamation, been recorded in the conduit tax credit account of the amalgamating company on a date after the date of amalgamation, the credit or debit must be recorded in the conduit tax relief account of the amalgamated company.
 
 - **(6)** If the amalgamated company referred to in subsection (5) has no conduit tax relief account, the debit must instead be recorded in that company's imputation credit account.
 

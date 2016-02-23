@@ -18,6 +18,6 @@
 
 ## History
 
-- Section MC 1(1)(a): amended, on 1 October 2007, by section 138(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section MC 1(1)(b): substituted, on 1 October 2007, by section 138(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MC 1(1)﻿(a): amended, on 1 October 2007, by section 138(1)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MC 1(1)﻿(b): substituted, on 1 October 2007, by section 138(1)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section MC 1(2): substituted, on 1 October 2007, by section 138(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

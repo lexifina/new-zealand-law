@@ -58,7 +58,7 @@
 
   - **(u)** income derived directly or indirectly from any other source in New Zealand.
 
-- **(1A)** Subsection (1)(m) and (n) apply to—
+- **(1A)** Subsection (1)﻿(m) and (n) apply to—
 
   - **(a)** interest derived from money lent under a binding contract entered into on or after 29 July 1983:
 

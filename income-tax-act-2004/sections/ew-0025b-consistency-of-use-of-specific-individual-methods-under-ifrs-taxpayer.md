@@ -10,7 +10,7 @@
 
 ### Exception: change allowed
 
-- **(2)** Subsection (1)(a) does not apply, and a change in specific individual method under the IFRS taxpayer method is allowed, if—
+- **(2)** Subsection (1)﻿(a) does not apply, and a change in specific individual method under the IFRS taxpayer method is allowed, if—
 
   - **(a)** the person may use the new specific individual method under the IFRS taxpayer method; and
 

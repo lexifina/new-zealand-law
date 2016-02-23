@@ -57,5 +57,5 @@
 ## History
 
 - Subsection (4B) was inserted, as from 1 October 2005, by section 68(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year
-- The list of defined terms was amended, as from 1 October 2005, by section 68(2)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting development with application as from the income year corresponding to the 2005–06 tax year.
-- The list of defined terms was amended, as from 1 October 2005, by section 68(2)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting research with application as from the income year corresponding to the 2005–06 tax year.
+- The list of defined terms was amended, as from 1 October 2005, by section 68(2)﻿(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting development with application as from the income year corresponding to the 2005–06 tax year.
+- The list of defined terms was amended, as from 1 October 2005, by section 68(2)﻿(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting research with application as from the income year corresponding to the 2005–06 tax year.

@@ -6,7 +6,7 @@
 
 ### Additional modification of section DU 6
 
-- **(2)** For the purposes of subsection (1), section DU 6(1)(a)(ii) applies as described in section DZ 12(2)(b) (Mineral mining: 1954 to 2005).
+- **(2)** For the purposes of subsection (1), section DU 6(1)﻿(a)﻿(ii) applies as described in section DZ 12(2)﻿(b) (Mineral mining: 1954 to 2005).
 
 ### Application of section DU 7
 

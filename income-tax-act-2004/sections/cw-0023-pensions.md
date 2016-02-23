@@ -24,11 +24,11 @@
 
     - **(ii)** a monetary benefit, other than New Zealand superannuation or a veteran's pension, paid under the Social Welfare (Transitional Provisions) Act 1990:
 
-  - **(b)** an overseas pension to the extent to which it is subject to an arrangement under section 70(3) of the Social Security Act 1964 but not to the extent of the equivalent amount of New Zealand superannuation, veteran's pension, or income-tested benefit paid under section 70(3)(b) of the Act.
+  - **(b)** an overseas pension to the extent to which it is subject to an arrangement under section 70(3) of the Social Security Act 1964 but not to the extent of the equivalent amount of New Zealand superannuation, veteran's pension, or income-tested benefit paid under section 70(3)﻿(b) of the Act.
 
 *Defined in this Act: amount, exempt income, income-tested benefit, New Zealand superannuation, overseas pension, portable New Zealand superannuation, portable veteran's pension, veteran's pension*
 
 ## History
 
-- Subsection (1)(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
-- Subsection (2)(a)(ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (1)﻿(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Subsection (2)﻿(a)﻿(ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

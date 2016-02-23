@@ -27,4 +27,4 @@
 ## History
 
 - Section MB 2: substituted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (1)(aa) and (ab) was repealed, as from 1 April 2005, by section 73 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Subsection (1)﻿(aa) and (ab) was repealed, as from 1 April 2005, by section 73 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

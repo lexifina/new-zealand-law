@@ -16,9 +16,9 @@ In section 20, repeal subsection (1).
 
 ### Animal Products Act 1999 (1999 No 93)
 
-In section 22(1)(c), Income Tax Act 1994 by Income Tax Act 2004.
+In section 22(1)﻿(c), Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 54(3)(a), Income Tax Act 1994 by Income Tax Act 2004.
+In section 54(3)﻿(a), Income Tax Act 1994 by Income Tax Act 2004.
 
 ### Carter Observatory Act 1938 (1938 No 9)
 
@@ -54,23 +54,23 @@ In section 2(3), replace income year in all places in which it appears by tax ye
 
 In section 2(4), replace income year by year.
 
-In section 14(1)(ea), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 14(1)﻿(ea), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 29(1)(b), in the definition of *child support income amount*, replace income year in all places in which it appears by tax year.
+In section 29(1)﻿(b), in the definition of *child support income amount*, replace income year in all places in which it appears by tax year.
 
-In section 29(1)(b), omit the definition of *income year*.
+In section 29(1)﻿(b), omit the definition of *income year*.
 
-In section 29(1)(b), in the definition of *relevant average weekly earnings amount*, replace income year in all places in which it appears by tax year.
+In section 29(1)﻿(b), in the definition of *relevant average weekly earnings amount*, replace income year in all places in which it appears by tax year.
 
-In section 29(1)(b), insert in its appropriate alphabetical order:
+In section 29(1)﻿(b), insert in its appropriate alphabetical order:
 
 **tax year** has the same meaning as in section OB 1 of the Income Tax Act 2004.
 
-In section 29(1)(b), in the definition of *taxable income*, replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 29(1)﻿(b), in the definition of *taxable income*, replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 29(1)(b), in the definition of *taxable income*, replace an income year in all places in which it appears by a tax year.
+In section 29(1)﻿(b), in the definition of *taxable income*, replace an income year in all places in which it appears by a tax year.
 
-In section 30(4)(b), replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
+In section 30(4)﻿(b), replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
 In section 30(5), replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
@@ -84,9 +84,9 @@ In section 39A(3), replace income year in all places in which it appears by tax 
 
 In section 40, replace income year in all places in which it appears by tax year.
 
-In section 40(3)(ba)(ii), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 40(3)﻿(ba)﻿(ii), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 42(2A)(b), replace income year by tax year.
+In section 42(2A)﻿(b), replace income year by tax year.
 
 In section 44(1), replace Income Tax Act 1994 by Income Tax Act 2004.
 
@@ -94,11 +94,11 @@ In section 44(1), replace an income year in all places in which it appears by a 
 
 In section 44A(1), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 44A(1)(b) and (5)(b), replace income year in all places in which it appears by tax year.
+In section 44A(1)﻿(b) and (5)﻿(b), replace income year in all places in which it appears by tax year.
 
 In section 45(3), replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
-In section 55(1)(da), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 55(1)﻿(da), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 73(1), omit gross in all places in which it appears.
 
@@ -112,7 +112,7 @@ In section 77, replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 81(1), replace income year in all places in which it appears by tax year.
 
-In section 90(1)(ca), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 90(1)﻿(ca), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 106(1), replace income year by tax year.
 
@@ -124,7 +124,7 @@ In section 166(3), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 216(5), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 236(2)(b)(i), replace income year by tax year.
+In section 236(2)﻿(b)﻿(i), replace income year by tax year.
 
 ### Companies Act 1993 (1993 No 105)
 
@@ -142,7 +142,7 @@ In section 37, replace sections DJ 14 and DL 1 of the Income Tax Act 1994 by Par
 
 ### Consumer Guarantees Act 1993 (1993 No 91)
 
-In section 5(1)(c)(i), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 5(1)﻿(c)﻿(i), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 ### Co-operative Companies Act 1996 (1996 No 24)
 
@@ -184,11 +184,11 @@ In section 156(1), (2), (3), and (6), replace Income Tax Act 1994 by Income Tax 
 
 In section 156(3), replace income year in all places in which it appears by tax year.
 
-In section 156(3), replace (as defined in section CB 4(2) of that Act) by referred to in section CW 35(5)(b) of that Act.
+In section 156(3), replace (as defined in section CB 4(2) of that Act) by referred to in section CW 35(5)﻿(b) of that Act.
 
-In section 156(3), replace section CB 4(1)(g) in all places in which it appears by section CW 43.
+In section 156(3), replace section CB 4(1)﻿(g) in all places in which it appears by section CW 43.
 
-In section 156(3)(a), omit gross.
+In section 156(3)﻿(a), omit gross.
 
 In section 157(1), replace Income Tax Act 1994 by Income Tax Act 2004.
 
@@ -282,13 +282,13 @@ In section 74B, replace subsections (13) and (14) of section CF 2 by section CD 
 
 In section 74C(1), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 75(1)(b)(ii), replace per share (as defined in section OB 1 of the Income Tax Act 1994) by (as defined in section OB 1 of the Income Tax Act 2004) per share.
+In section 75(1)﻿(b)﻿(ii), replace per share (as defined in section OB 1 of the Income Tax Act 1994) by (as defined in section OB 1 of the Income Tax Act 2004) per share.
 
-In section 75(1)(c)(ii), replace per share (as defined in section OB 1 of the Income Tax Act 1994) by (as defined in section OB 1 of the Income Tax Act 2004) per share.
+In section 75(1)﻿(c)﻿(ii), replace per share (as defined in section OB 1 of the Income Tax Act 1994) by (as defined in section OB 1 of the Income Tax Act 2004) per share.
 
 In section 75(1), repeal paragraph (d).
 
-In section 75(1)(e), replace section DF 5 of the Income Tax Act 1994 by section DC 1 of the Income Tax Act 2004.
+In section 75(1)﻿(e), replace section DF 5 of the Income Tax Act 1994 by section DC 1 of the Income Tax Act 2004.
 
 In section 75(2), replace an employee share purchase scheme (within the meaning of section DF 7 of the Income Tax Act 1994) by a share purchase scheme as defined in section OB 1 of the Income Tax Act 2004.
 
@@ -302,7 +302,7 @@ In section 75B, replace subsection (1) by:
 
   - **(b)** dividend means a dividend derived by a person from the release of an obligation to repay an amount lent:
 
-  - **(c)** financial arrangement is defined in section EW 3(3)(a) or (b) of the Income Tax Act 2004.
+  - **(c)** financial arrangement is defined in section EW 3(3)﻿(a) or (b) of the Income Tax Act 2004.
 
 In section 75B(2), replace accrual by financial arrangements.
 
@@ -328,11 +328,11 @@ In section 14K, replace Part ID of the Income Tax Act 1994 in all places in whic
 
 In section 14L(1), replace Part ID of the Income Tax Act 1994 by subpart ID of the Income Tax Act 2004.
 
-In section 19(3)(b), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 19(3)﻿(b), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 20(3)(b), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 20(3)﻿(b), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 20(4)(b), replace Part IZ of the Income Tax Act 1996 by subpart IZ of the Income Tax Act 2004.
+In section 20(4)﻿(b), replace Part IZ of the Income Tax Act 1996 by subpart IZ of the Income Tax Act 2004.
 
 ### Fencing of Swimming Pools Act 1987 (1987 No 178)
 
@@ -392,9 +392,9 @@ Repeal section 8.
 
 ### Fisheries Act 1996 (1996 No 88)
 
-In section 59(10)(c), replace paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994 by paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004.
+In section 59(10)﻿(c), replace paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994 by paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004.
 
-In section 59(10)(d), replace 1994, except that subparagraph (a)(v) by 2004, except that paragraph (e).
+In section 59(10)﻿(d), replace 1994, except that subparagraph (a)﻿(v) by 2004, except that paragraph (e).
 
 ### Fishing Industry Board Repeal Act 2001 (2001 No 34)
 
@@ -410,15 +410,15 @@ In section 24, replace Part ID of the Income Tax Act 1994 in the 2 places in whi
 
 In section 25(1), replace Part ID of the Income Tax Act 1994 by subpart ID of the Income Tax Act 2004.
 
-In section 30(3)(b), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 30(3)﻿(b), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 31(3)(b), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 31(3)﻿(b), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 ### Goods and Services Tax Act 1985 (1985 No 141)
 
 In section 2, in the definition of *hire purchase agreement*, replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 2, in the definition of *hire purchase agreement*, replace paragraph (b)(iii) by paragraph (g).
+In section 2, in the definition of *hire purchase agreement*, replace paragraph (b)﻿(iii) by paragraph (g).
 
 In section 2, in the definition of *New Zealand*, replace Income Tax Act 1994 by Income Tax Act 2004.
 
@@ -428,23 +428,23 @@ In section 2, in the definition of *tax file number*, replace Income Tax Act 199
 
 In section 2A(2), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 2A(3)(a), replace Income Tax Act 1994, as if the reference to this Act in paragraph (a)(v) by Income Tax Act 2004, as if the reference to this Act in paragraph (e).
+In section 2A(3)﻿(a), replace Income Tax Act 1994, as if the reference to this Act in paragraph (a)﻿(v) by Income Tax Act 2004, as if the reference to this Act in paragraph (e).
 
-In section 2A(3)(b), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 2A(3)﻿(b), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 2A(3)(c), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 2A(3)﻿(c), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 2A(7), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 5(6E)(b)(ii), replace paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994 by paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004.
+In section 5(6E)﻿(b)﻿(ii), replace paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994 by paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004.
 
-In section 10(3)(c), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 10(3)﻿(c), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 10(3C), (3D), and (15C), replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
 In section 10(7), replace section CI 4 of the Income Tax Act 1994 by sections CX 23, and ND 1S to ND 1V of the Income Tax Act 2004.
 
-In section 11A(1)(r), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 11A(1)﻿(r), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 15(8), replace Income Tax Act 1994 by Income Tax Act 2004.
 
@@ -474,9 +474,9 @@ In section 21I(5), replace section CB 12 of the Income Tax Act 1994 by section C
 
 In section 23A, replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
-In section 48A(3)(a), replace section EZ 9(3) of the Income Tax Act 1994 by section CX 41B(4) or EW 47B(4) of the Income Tax Act 2004.
+In section 48A(3)﻿(a), replace section EZ 9(3) of the Income Tax Act 1994 by section CX 41B(4) or EW 47B(4) of the Income Tax Act 2004.
 
-In the words after section 48A(3)(c), replace section EZ 9(3) and (4) of the Income Tax Act 1994 by section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004.
+In the words after section 48A(3)﻿(c), replace section EZ 9(3) and (4) of the Income Tax Act 1994 by section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004.
 
 In section 55(1), replace Income Tax Act 1994 by Income Tax Act 2004.
 
@@ -496,15 +496,15 @@ In section 4, replace income year by tax year.
 
 In section 10, replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
-In section 10(2)(b), replace income year by tax year.
+In section 10(2)﻿(b), replace income year by tax year.
 
-In section 32(1)(b), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 32(1)﻿(b), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 33, replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
-In section 33(2)(b), replace income year by tax year.
+In section 33(2)﻿(b), replace income year by tax year.
 
-In section 36(2)(b), replace income year by tax year.
+In section 36(2)﻿(b), replace income year by tax year.
 
 ### Government Superannuation Fund Amendment Act 2001 (2001 No 47)
 
@@ -516,7 +516,7 @@ In schedule 2, repeal the item about the Income Tax Act 1994.
 
 ### Health and Safety in Employment Act 1992 (1992 No 96)
 
-In section 59(2)(c), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 59(2)﻿(c), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 ### Health Sector (Transfers) Act 1993 (1993 No 23)
 
@@ -538,13 +538,13 @@ In section 14M(1), replace Part ID of the Income Tax Act 1994 by subpart ID of t
 
 ### Hop Industry Restructuring Act 2003 (2003 No 16)
 
-In section 11(1)(c), omit gross.
+In section 11(1)﻿(c), omit gross.
 
 In section 11, replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
 ### Housing Corporation Act 1974 (1974 No 19)
 
-In section 56(2)(a), replace subparagraphs (v) and (vi) of section FE 6(5)(a) and subparagraphs (iv) and (v) of section FE 7(1)(a) of the Income Tax Act 1994 by sections FE 6(5)(a)(v) and (vi) and FE 7(1)(a)(iv) and (v) of the Income Tax Act 2004.
+In section 56(2)﻿(a), replace subparagraphs (v) and (vi) of section FE 6(5)﻿(a) and subparagraphs (iv) and (v) of section FE 7(1)﻿(a) of the Income Tax Act 1994 by sections FE 6(5)﻿(a)﻿(v) and (vi) and FE 7(1)﻿(a)﻿(iv) and (v) of the Income Tax Act 2004.
 
 ### Housing Corporation Amendment Act 2001 (2001 No 37)
 
@@ -558,13 +558,13 @@ In section 41, replace Subject to section YB 2 of the Income Tax Act 1994, the b
 
 In section 42(1), in the definition of *standard tax*, replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 46(2)(c), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 46(2)﻿(c), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 46(3)(b), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 46(3)﻿(b), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In schedule 1, repeal the item about the Income Tax Act 1976.
 
-In schedule 2, clauses 5, 9(c), and 10(a)(ii), replace Income Tax Act 1994 by Income Tax Act 2004.
+In schedule 2, clauses 5, 9(c), and 10(a)﻿(ii), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 ### Immigration Amendment Act 2002 (2002 No 22)
 
@@ -584,13 +584,13 @@ In section 6, in paragraph (b) of the definition of *employee*, omit gross.
 
 In section 6, in the definition of employer, before the paragraphs, replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 6, in paragraph (a)(i) of the definition of *employer*, replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 6, in paragraph (a)﻿(i) of the definition of *employer*, replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 6, in paragraph (a)(ii) of the definition of *employer*, replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 6, in paragraph (a)﻿(ii) of the definition of *employer*, replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 6, in paragraph (a)(ii) of the definition of *employer*, omit gross.
+In section 6, in paragraph (a)﻿(ii) of the definition of *employer*, omit gross.
 
-In section 6, in paragraph (b) of the definition of *employer*, replace paragraphs (f), (g), (h), (i), (ia), (ib), or (iba) of the definition of salary or wages in section OB 1 of the Income Tax Act 1994 by paragraph (b)(ix) or (xi) to (xvi) of the definition of salary or wages in section OB 1 of the Income Tax Act 2004.
+In section 6, in paragraph (b) of the definition of *employer*, replace paragraphs (f), (g), (h), (i), (ia), (ib), or (iba) of the definition of salary or wages in section OB 1 of the Income Tax Act 1994 by paragraph (b)﻿(ix) or (xi) to (xvi) of the definition of salary or wages in section OB 1 of the Income Tax Act 2004.
 
 In section 6, omit the definition of *income year*.
 
@@ -608,7 +608,7 @@ In section 10(1), replace income year by tax year.
 
 In section 10(2), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 10(4)(c), replace gross income for the purposes of the Income Tax Act 1994 by income for the purposes of the Income Tax Act 2004.
+In section 10(4)﻿(c), replace gross income for the purposes of the Income Tax Act 1994 by income for the purposes of the Income Tax Act 2004.
 
 In section 11, replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
@@ -618,13 +618,13 @@ In section 14(1) and (2), replace income year in all places in which it appears 
 
 In section 14(2), omit gross.
 
-In section 14(2)(a), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 14(2)﻿(a), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 14(3), replace allowable as deductions to the person for the purposes of the Income Tax Act 1994 by that the person is allowed as deductions for the purposes of the Income Tax Act 2004.
 
 In section 15(1) to (3) and (6), replace income year in all places in which it appears by tax year.
 
-In section 15(2)(b), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 15(2)﻿(b), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 99(b), replace Income Tax Act 1994 by Income Tax Act 2004.
 
@@ -690,13 +690,13 @@ In section 74(4), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 ### Investment Advisers (Disclosure) Act 1996 (1996 No 104)
 
-In section 2(3)(a), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 2(3)﻿(a), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 ### Kiwifruit Industry Restructuring Act 1999 (1999 No 95)
 
-In section 23(1)(b), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 23(1)﻿(b), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 23(1)(c), replace gross income of the person for the purposes of the Income Tax Act 1994 by income of the person for the purposes of the Income Tax Act 2004.
+In section 23(1)﻿(c), replace gross income of the person for the purposes of the Income Tax Act 1994 by income of the person for the purposes of the Income Tax Act 2004.
 
 In section 23(2) to (4), replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
@@ -718,7 +718,7 @@ In schedule 3, repeal the item about the Income Tax Act 1994.
 
 ### Local Government Act 1974 (1974 No 66)
 
-In section 707ZZZS(2)(b), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 707ZZZS(2)﻿(b), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 707ZZZT, replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
@@ -748,7 +748,7 @@ In schedule 18, repeal the item about the Income Tax Act 1994.
 
 ### Maori Reserved Land Amendment Act 1997 (1997 No 101)
 
-In section 22(2), replace section CB 5(1)(p) of the Income Tax Act 1994 (as added by section 31 of this Act) by section CW 28(1)(g) of the Income Tax Act 2004.
+In section 22(2), replace section CB 5(1)﻿(p) of the Income Tax Act 1994 (as added by section 31 of this Act) by section CW 28(1)﻿(g) of the Income Tax Act 2004.
 
 Repeal section 31.
 
@@ -772,11 +772,11 @@ In section 6(1), in the definition of *hire purchase agreement*, replace Income 
 
 ### National Provident Fund Restructuring Act 1990 (1990 No 126)
 
-In section 25(1)(c), replace paragraph (b) of the definition of *excepted financial arrangement* in section OB 1 of the Income Tax Act 1994 by section EW 5(14) or paragraph (b) of the definition of **excepted financial arrangement** in section EZ 45 of the Income Tax Act 2004.
+In section 25(1)﻿(c), replace paragraph (b) of the definition of *excepted financial arrangement* in section OB 1 of the Income Tax Act 1994 by section EW 5(14) or paragraph (b) of the definition of **excepted financial arrangement** in section EZ 45 of the Income Tax Act 2004.
 
 In section 35(2), replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
-In section 73(1)(f), replace income year by tax year.
+In section 73(1)﻿(f), replace income year by tax year.
 
 Repeal section 74.
 
@@ -846,7 +846,7 @@ In section 3(4), replace gross income for the purposes of the Income Tax Act 199
 
 ### Port Companies Act 1988 (1988 No 91)
 
-In section 38(4)(a), replace section 2 of the Income Tax Act 1976 by section OB 1 of the Income Tax Act 2004.
+In section 38(4)﻿(a), replace section 2 of the Income Tax Act 1976 by section OB 1 of the Income Tax Act 2004.
 
 ### Privacy Act 1993 (1993 No 28)
 
@@ -902,7 +902,7 @@ In section 2(1), in the defined term *preceding income year*, replace income yea
 
 In section 2(2), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 3(1)(a)(ii), replace income year by tax year.
+In section 3(1)﻿(a)﻿(ii), replace income year by tax year.
 
 In section 4, replace income year in all places in which it appears by tax year.
 
@@ -914,7 +914,7 @@ In section 2, in the definition of *convertible note*, replace Income Tax Act 19
 
 In section 2, in the definition of *relative*, replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 5(1)(h), replace an employee share purchase scheme (as defined in section OB 1 of the Income Tax Act 1994) by a share purchase scheme as defined in section OB 1 of the Income Tax Act 2004.
+In section 5(1)﻿(h), replace an employee share purchase scheme (as defined in section OB 1 of the Income Tax Act 1994) by a share purchase scheme as defined in section OB 1 of the Income Tax Act 2004.
 
 ### Sentencing Act 2002 (2002 No 9)
 
@@ -928,13 +928,13 @@ In section 2, in the definition of *manufacturer*, replace Income Tax Act 1994 b
 
 In section 3(1), in the definition of *income tax*, replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 3(3)(c), replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
+In section 3(3)﻿(c), replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
 In section 11A(10), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 69E, in the definition of *income*, replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 70(4), replace section CB 5(1)(a) and (f) and Subpart JB of the Income Tax Act 1994 by section CW 23 of the Income Tax Act 2004.
+In section 70(4), replace section CB 5(1)﻿(a) and (f) and Subpart JB of the Income Tax Act 1994 by section CW 23 of the Income Tax Act 2004.
 
 In section 80B, in the definition of *income*, replace Income Tax Act 1994 by Income Tax Act 2004.
 
@@ -998,11 +998,11 @@ In section 13(4), replace income year in all places in which it appears by tax y
 
 ### State-Owned Enterprises Act 1986 (1986 No 124)
 
-In section 10A(2)(c), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 10A(2)﻿(c), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 12(2)(d), replace Income Tax Act 1994 in the first place in which it appears by Income Tax Act 2004.
+In section 12(2)﻿(d), replace Income Tax Act 1994 in the first place in which it appears by Income Tax Act 2004.
 
-In section 12(2)(d), replace section CF 2(1) of the Income Tax Act 1994 by subpart CD of the Income Tax Act 2004.
+In section 12(2)﻿(d), replace section CF 2(1) of the Income Tax Act 1994 by subpart CD of the Income Tax Act 2004.
 
 ### State-Owned Enterprises Amendment Act 1987 (1987 No 117)
 
@@ -1106,7 +1106,7 @@ In section 17(2), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 17B, replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 18(2)(b), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 18(2)﻿(b), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 18, replace income year by tax year.
 
@@ -1124,7 +1124,7 @@ In section 25(1), replace Income Tax Act 1994 in all places in which it appears 
 
 In section 25(1), replace section OZ 1(1) by section OB 1.
 
-In section 25(2), omit and sections 143A(1)(d) and (e) and 143B(1)(d), and Part 9 (except section 146) of the Tax Administration Act 1994.
+In section 25(2), omit and sections 143A(1)﻿(d) and (e) and 143B(1)﻿(d), and Part 9 (except section 146) of the Tax Administration Act 1994.
 
 In section 25(2), replace sections BC 2, LD 1(2), LD 1(3), NC 2(1), NC 6, NC 7, and NC 16 of the Income Tax Act 1994 by sections BC 1, LD 1(2) and (3), NC 2(1), NC 6, NC 7, NC 16, and NC 17 of the Income Tax Act 2004.
 
@@ -1188,7 +1188,7 @@ In section 38C, replace income year in all places in which it appears by tax yea
 
 In section 38D, replace an income year in all places in which it appears by a tax year.
 
-In section 38D(1)(c), replace income year by tax year.
+In section 38D(1)﻿(c), replace income year by tax year.
 
 In section 39(1), replace an income year by a tax year.
 
@@ -1238,7 +1238,7 @@ In the heading of section 61, replace income year by tax year.
 
 In section 65, replace an income year by a tax year.
 
-In section 87(1)(a), (2), and (3), replace income year in all places in which it appears by tax year.
+In section 87(1)﻿(a), (2), and (3), replace income year in all places in which it appears by tax year.
 
 Repeal the heading Amendment to District Courts Act 1947.
 
@@ -1294,7 +1294,7 @@ Repeal Part 1.
 
 Repeal Part 1.
 
-In section 131(2)(b), replace section EH 14 of the Income Tax Act 1994 by section EZ 45 of the Income Tax Act 2004.
+In section 131(2)﻿(b), replace section EH 14 of the Income Tax Act 1994 by section EZ 45 of the Income Tax Act 2004.
 
 ### Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122)
 
@@ -1410,13 +1410,13 @@ In section 6C, replace Income Tax Act 1994 by Income Tax Act 2004.
 
 In section 14, repeal subsection (4).
 
-In section 15(1), replace provisions amended by section 14(1)(b) and (4) by removing from those provisions by provision amended by section 14(1)(b) and schedule 18 of the Income Tax Act 2004 by removing from that provision and schedule.
+In section 15(1), replace provisions amended by section 14(1)﻿(b) and (4) by removing from those provisions by provision amended by section 14(1)﻿(b) and schedule 18 of the Income Tax Act 2004 by removing from that provision and schedule.
 
 ### War Pensions Act 1954 (1954 No 54)
 
-In section 67(1), in paragraph (a)(i) of the definition of *employment income*, replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 67(1), in paragraph (a)﻿(i) of the definition of *employment income*, replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 67(1), in paragraph (a)(ii) of the definition of *employment income*, replace section CH 2 of the Income Tax Act 1994 by section CE 1(d) of the Income Tax Act 2004.
+In section 67(1), in paragraph (a)﻿(ii) of the definition of *employment income*, replace section CH 2 of the Income Tax Act 1994 by section CE 1(d) of the Income Tax Act 2004.
 
 In section 67(1), in paragraph (b) of the definition of *employment income*, replace employer superannuation contribution (within the meaning of section OB 1 of the Income Tax Act 1994 by employer's superannuation contribution (within the meaning of section OB 1 of the Income Tax Act 2004.
 
@@ -1424,9 +1424,9 @@ In section 74C(1), in the definition of *standard tax*, replace Income Tax Act 1
 
 ### Wool Industry Restructuring Act 2003 (2003 No 40)
 
-In section 36(1)(b), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 36(1)﻿(b), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 36(1)(c), replace gross income of the person for the purposes of the Income Tax Act 1994 by income of the person for the purposes of the Income Tax Act 2004.
+In section 36(1)﻿(c), replace gross income of the person for the purposes of the Income Tax Act 1994 by income of the person for the purposes of the Income Tax Act 2004.
 
 In section 36(2), replace Income Tax Act 1994 in all places in which it appears by Income Tax Act 2004.
 
@@ -1448,7 +1448,7 @@ In section 39, replace Income Tax Act 1994 in all places in which it appears by 
 
 ### ANZ Banking Group (New Zealand) Act 1979 (1979 No 1)
 
-In section 7(4), replace section 243(2)(1) of the Income Tax Act 1976 by section OE 4(1)(m) of the Income Tax Act 2004.
+In section 7(4), replace section 243(2)﻿(1) of the Income Tax Act 1976 by section OE 4(1)﻿(m) of the Income Tax Act 2004.
 
 ### Countrywide Banking Corporation Limited Act 1994 (1994 No 1)
 
@@ -1476,9 +1476,9 @@ In section 18, replace Income Tax Act 1994 in all places in which it appears by 
 
 ### Te Runanga O Ngai Tahu Act 1996 (1996 No 1)
 
-In section 30(1)(c), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 30(1)﻿(c), replace Income Tax Act 1994 by Income Tax Act 2004.
 
-In section 31(3)(c), replace Income Tax Act 1994 by Income Tax Act 2004.
+In section 31(3)﻿(c), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 ### Tower Corporation Act 1990 (1990 No 2)
 
@@ -1512,7 +1512,7 @@ In section 17(2), (4), and (5), replace Income Tax Act 1994 in the 3 places in w
 
 ### Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001 (SR 2001/334)
 
-In regulation 34(1)(c), replace Income Tax Act 1994 by Income Tax Act 2004.
+In regulation 34(1)﻿(c), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 ### Co-operative Dairy Companies Income Tax Regulations 1955 (SR 1955/55)
 
@@ -1606,7 +1606,7 @@ In regulation 8, replace Income Tax Act 1994 in all places in which it appears b
 
 In regulation 8, replace Part KD in all places in which it appears by subpart KD.
 
-In regulation 8(4)(b), replace income year by tax year.
+In regulation 8(4)﻿(b), replace income year by tax year.
 
 ### Income Tax Act (Exempt Unit Trusts) Order 1990 (SR 1990/254)
 
@@ -1702,9 +1702,9 @@ In regulation 2, in the definition of *The Act*, replace Income Tax Act 1994 by 
 
 In regulation 2, in the definition of *associated persons*, omit paragraph (a) of the definition of that term in.
 
-In regulation 4(2)(a), replace emolument by pay.
+In regulation 4(2)﻿(a), replace emolument by pay.
 
-In regulation 5(3)(a), omit gross.
+In regulation 5(3)﻿(a), omit gross.
 
 In the schedule, clause 4, replace section DO 3 or section DZ 3 by section DO 1 or DO 2.
 
@@ -1720,7 +1720,7 @@ In regulation 7, replace income year in all places in which it appears by tax ye
 
 ### Injury Prevention, Rehabilitation, and Compensation (Employer Levy) Regulations 2003 (SR 2003/64)
 
-In regulation 4(1)(b), replace income years by tax years.
+In regulation 4(1)﻿(b), replace income years by tax years.
 
 In regulation 5(1), replace an income year by a tax year.
 
@@ -1762,7 +1762,7 @@ In regulation 10, replace income year in all places in which it appears by tax y
 
 ### Parental Leave and Employment Protection Regulations 2002 (SR 2002/98)
 
-In regulation 8(1)(d), replace Income Tax Act 1994 by Income Tax Act 2004.
+In regulation 8(1)﻿(d), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 ### Securities Regulations 1983 (SR 1983/121)
 
@@ -1846,7 +1846,7 @@ In the schedule, Part 2, clause 1, replace Income Tax Act 1994 by Income Tax Act
 
 ### Tax Administration (Binding Rulings) Regulations 1999 (SR 1999/236)
 
-In regulation 3(1A)(a), replace Income Tax Act 1994 by Income Tax Act 2004.
+In regulation 3(1A)﻿(a), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 ### Taxation Review Authorities Regulations 1998 (SR 1998/460)
 
@@ -1862,15 +1862,15 @@ In regulation 3(1), replace Income Tax Act 1994 by Income Tax Act 2004.
 
 ### Taxation (Use of Money Interest Rates) Regulations 1998 (SR 1998/105)
 
-In regulation 1(2)(a), after 1994, insert or the Income Tax Act 2004.
+In regulation 1(2)﻿(a), after 1994, insert or the Income Tax Act 2004.
 
-In regulation 1(2)(a), replace income year by tax year.
+In regulation 1(2)﻿(a), replace income year by tax year.
 
 ### Taxation (Use of Money Interest Rates Setting Process) Regulations 1997 (SR 1997/7)
 
-In regulation 1(2)(a), after 1994, insert or the Income Tax Act 2004.
+In regulation 1(2)﻿(a), after 1994, insert or the Income Tax Act 2004.
 
-In regulation 1(2)(a), replace income year by tax year.
+In regulation 1(2)﻿(a), replace income year by tax year.
 
 ### Telecommunications (Information Disclosure) Regulations 1999 (SR 1999/383)
 

@@ -1,10 +1,10 @@
 # Section MI 21: Dividend with-holding payment payable in respect of group conduit tax relief account debits
 
-- **(1)** If a debit arises to a consolidated group's conduit tax relief account under section MI 18(1)(c), (d), or (e), the group must pay to the Commissioner an amount of dividend withholding payment equal to the debit not later than 20 days after the end of the quarter in which the debit arises.
+- **(1)** If a debit arises to a consolidated group's conduit tax relief account under section MI 18(1)﻿(c), (d), or (e), the group must pay to the Commissioner an amount of dividend withholding payment equal to the debit not later than 20 days after the end of the quarter in which the debit arises.
 
 - **(2)** The amount of dividend withholding payment does not give rise to a credit in the group's dividend withholding payment credit account.
 
-- **(3)** If a debit arises to a consolidated group's conduit tax relief account under section MI 18(1)(f), the group must pay to the Commissioner an amount of dividend withholding payment equal to the debit not later than 20 days after the end of the quarter in which the debit arises.
+- **(3)** If a debit arises to a consolidated group's conduit tax relief account under section MI 18(1)﻿(f), the group must pay to the Commissioner an amount of dividend withholding payment equal to the debit not later than 20 days after the end of the quarter in which the debit arises.
 
 - **(4)** If a credit balance is transferred from a consolidated group's conduit tax relief account to its dividend withholding payment account under section MI 20(2), the consolidated group must pay to the Commissioner an amount of dividend withholding payment equal to the amount transferred by 20 June after the imputation year in which the transfer is made.
 

@@ -18,7 +18,7 @@
 
   - **(b)** section GD 11, because the former taxation law to which it corresponds has been re-enacted as section EZ 47.
 
-- **(4)** Section HB 2(1)(a)(v) applies to a financial arrangement to which the old financial arrangements rules apply as if—
+- **(4)** Section HB 2(1)﻿(a)﻿(v) applies to a financial arrangement to which the old financial arrangements rules apply as if—
 
   - **(a)** the reference to section EW 31 were to section EZ 35; and
 

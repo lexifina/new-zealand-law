@@ -68,7 +68,7 @@
 
 ### Amount of credit for foreign tax — zero-rated portfolio investors, other than portfolio tax rate entities, portfolio investor proxies, and investors having portfolio investor exit period
 
-- **(8)** An investor to whom subsection (7)(a) applies is treated as receiving for the tax year, for credits under subpart LC, a credit that is the lesser of—
+- **(8)** An investor to whom subsection (7)﻿(a) applies is treated as receiving for the tax year, for credits under subpart LC, a credit that is the lesser of—
 
   - **(a)** the amount of the allocated credits:
 
@@ -128,7 +128,7 @@
 
     - **(i)** the amount of the credits:
 
-    - **(ii)** the amount referred to in subsection (10C)(b), reduced by the amount of the credit given subsection (10C):
+    - **(ii)** the amount referred to in subsection (10C)﻿(b), reduced by the amount of the credit given subsection (10C):
 
   - **(b)** a rebate of tax under section KI 1 (Rebate for portfolio tax rate entity relating to certain investors), for the entity and the portfolio calculation period, of the amount of the credits that is not used under paragraph (a).
 
@@ -141,13 +141,13 @@
 - Section HL 27(6) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 125(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 27(6): substituted (with effect from 1 October 2007), on 19 December 2007, by section 125(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 27(6): amended, on 1 October 2007, by section 33(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 27(6)(a): substituted, on 1 October 2007, by section 33(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 27(6)﻿(a): substituted, on 1 October 2007, by section 33(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(7) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 125(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 27(7): substituted (with effect from 1 October 2007), on 19 December 2007, by section 125(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 27(7): amended (with effect on 1 October 2007), on 6 October 2009, by section 817 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 27(7): amended, on 1 October 2007, by section 33(4) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 27(7)(a): substituted, on 1 October 2007, by section 33(5) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 27(7)(b): amended, on 1 October 2007, by section 33(6) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 27(7)﻿(a): substituted, on 1 October 2007, by section 33(5) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 27(7)﻿(b): amended, on 1 October 2007, by section 33(6) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(8) heading: substituted, on 1 October 2007, by section 33(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(8) heading: amended (with effect from 1 October 2007), on 19 December 2007, by section 125(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 27(8): substituted, on 1 October 2007, by section 33(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
@@ -156,12 +156,12 @@
 - Section HL 27(10): substituted, on 1 October 2007, by section 33(8) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(10B) heading: inserted, on 1 October 2007, by section 33(8) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(10B): inserted, on 1 October 2007, by section 33(8) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 27(10B)(a)(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 125(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 27(10B)(b): substituted (with effect from 1 October 2007), on 19 December 2007, by section 125(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 27(10B)﻿(a)﻿(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 125(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 27(10B)﻿(b): substituted (with effect from 1 October 2007), on 19 December 2007, by section 125(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 27(10C) heading: inserted, on 1 October 2007, by section 33(8) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(10C): inserted, on 1 October 2007, by section 33(8) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(11): amended, on 1 October 2007, by section 33(9) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 27(11)(a)(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 125(7)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 27(11)(a)(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 125(7)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HL 27(11)(a)(ii): amended, on 1 October 2007, by section 33(10)(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section HL 27(11)(a)(ii): amended, on 1 October 2007, by section 33(10)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 27(11)﻿(a)﻿(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 125(7)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 27(11)﻿(a)﻿(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 125(7)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 27(11)﻿(a)﻿(ii): amended, on 1 October 2007, by section 33(10)﻿(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 27(11)﻿(a)﻿(ii): amended, on 1 October 2007, by section 33(10)﻿(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

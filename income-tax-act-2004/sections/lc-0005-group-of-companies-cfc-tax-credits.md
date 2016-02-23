@@ -18,7 +18,7 @@
 
   - **(g)** each reference in that section (other than the references in subsection (9)) to sections IE 1 and IF 1 to be treated as if it were a reference to section LC 4; and
 
-  - **(h)** the reference in section IG 2(2)(f) to any net loss which is available to the profit company under this section to be treated as if it were a reference to any other amount allowed to the member company under this section; and
+  - **(h)** the reference in section IG 2(2)﻿(f) to any net loss which is available to the profit company under this section to be treated as if it were a reference to any other amount allowed to the member company under this section; and
 
   - **(i)** section IG 2(4), (5), and (10) to be treated as if omitted; and
 

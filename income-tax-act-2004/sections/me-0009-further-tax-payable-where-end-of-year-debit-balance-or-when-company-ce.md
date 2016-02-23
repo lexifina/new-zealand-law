@@ -2,7 +2,7 @@
 
 - **(1)** Where there is a debit balance in a company's imputation credit account at the end of any imputation year, and the company is not a company that is liable to pay further income tax under subsection (3), then, subject to subsections (7) and (9), the company is liable to pay to the Commissioner an amount of tax by way of further income tax of an amount equal to that debit balance.
 
-- **(1A)** Subsection (1) does not apply if the debit balance in the company's imputation credit account arises solely because of a debit amount that is recorded in the account after applying section ME 5(1)(jb).
+- **(1A)** Subsection (1) does not apply if the debit balance in the company's imputation credit account arises solely because of a debit amount that is recorded in the account after applying section ME 5(1)﻿(jb).
 
 - **(2)** A company must pay any further income tax for which it is liable under subsection (1) not later than the 20 June following the end of the imputation year for which there was the debit balance.
 
@@ -50,7 +50,7 @@
 
   - **(a)** is the sum of all such refunds of amounts of income tax paid to the company on or before the date on which the relevant debit balance giving rise to the liability for further income tax is determined
 
-  - **(b)** is the sum of any credits arising in accordance with sections ME 3(2)(b)(i) and ME 4(1) in the company's imputation credit account during the imputation year in which the amount of any such refund first arose as a debit to the company's imputation credit account and during any subsequent imputation year.
+  - **(b)** is the sum of any credits arising in accordance with sections ME 3(2)﻿(b)﻿(i) and ME 4(1) in the company's imputation credit account during the imputation year in which the amount of any such refund first arose as a debit to the company's imputation credit account and during any subsequent imputation year.
 
 - **(8)** A company that has a debit balance in the company's imputation credit account at the end of an imputation year may request the Commissioner, by notice, for a reduction of the company's liability for further income tax relating to the imputation year if—
 
