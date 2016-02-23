@@ -1,0 +1,35 @@
+# Section 234: New cross-heading (Tax pooling intermediaries) and section RZ 12 inserted (Adjustments to interest in requests made after commencement)
+
+After section RZ 11, insert:
+
+### Tax pooling intermediaries
+
+## RZ 12: Adjustments to interest in requests made after commencement
+
+### When this section applies
+
+- **(1)** This section applies when a tax pooling intermediary makes a request (the *original request*) to the Commissioner for a person under section RP 17B(5) or (6) (Tax pooling accounts and their use) after 2 July 2014 and before the date on which the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 receives the Royal assent.
+
+### Amendment request
+
+- **(2)** The tax pooling intermediary, if authorised by the person, may make a request (the *amendment request*) to the Commissioner for the original request to be amended by adjusting the amount included to pay interest under Part 7 of the Tax Administration Act 1994.
+
+### Permitted changes
+
+- **(3)** The amendments to the original request are limited to changes in—
+
+  - **(a)** the details required by section RP 19(4)﻿(a) (Transfers from tax pooling accounts):
+
+  - **(b)** the details required by section RP 19(4)﻿(b).
+
+### Maximum amount unchanged
+
+- **(4)** The original request as amended must not request the transfer of an amount exceeding the maximum amount specified in section RP 17B(7).
+
+### Time limit for amendment request
+
+- **(5)** The amendment request must be received by the Commissioner within 60 days from the date on which the Commissioner notifies the person of the amount of interest payable under Part 7 of the Tax Administration Act 1994.
+
+### Timing of effect
+
+- **(6)** The original request as amended is treated as being made on the date on which the original request was made.

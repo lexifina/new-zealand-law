@@ -1,0 +1,33 @@
+# Section 178: Section FO 13 amended (Financial arrangements: resident’s restricted amalgamation, calculation method unchanged)
+
+- **(1)** Replace section FO 13(2) with:
+
+### Disposal and acquisition
+
+  - **(2)** The amalgamating company is treated as having disposed of the financial arrangement for consideration, and the amalgamated company is treated as having acquired the financial arrangement for that consideration.
+
+### Base price adjustment and income or expenditure
+
+  - **(3)** For the income year of the amalgamation,—
+
+    - **(a)** the amalgamating company must calculate a base price adjustment under section EW 31 (Base price adjustment formula) as modified by subsection (4); and
+
+    - **(b)** the amalgamated company has an amount of income or expenditure determined under subsection (5).
+
+### Base price adjustment for amalgamating company
+
+  - **(4)** For the income year of the amalgamation, the consideration for the disposal and acquisition of the financial arrangement is an amount that results in the base price adjustment for the amalgamating company under section EW 31 representing for the amalgamating company an allocation that is fair and reasonable, as between the amalgamating company and the amalgamated company, of the income or expenditure relating to the financial arrangement that the amalgamating company would have derived or incurred in the income year if the amalgamation had not taken place.
+
+### Income or expenditure of amalgamated company
+
+  - **(5)** For the income year of the amalgamation, the amalgamated company has an amount of income or expenditure that represents for the amalgamated company an allocation that is fair and reasonable, as between the amalgamating company and the amalgamated company, of the income or expenditure relating to the financial arrangement that the amalgamating company would have derived or incurred in the income year if the amalgamation had not taken place.
+
+- **(2)** Subsection (1) applies for the 2008–09 and later income years, unless subsection (3) applies.
+
+- **(3)** Subsection (1) does not apply for a person and a financial arrangement if the person has taken a tax position for the financial arrangement—
+
+  - **(a)** relying on section FO 13 in the absence of the amendment made by subsection (1); and
+
+  - **(b)** for the 2008–09 or a later income year; and
+
+  - **(c)** in a tax return filed before the date on which the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Bill is introduced.
