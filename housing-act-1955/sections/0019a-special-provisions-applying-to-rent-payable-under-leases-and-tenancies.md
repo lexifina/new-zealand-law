@@ -11,4 +11,4 @@
 ## History
 
 - Section 19A: inserted, on 18 August 1992, by section 2(1) of the Housing Amendment Act 1992 (1992 No 77).
-- Section 19A(1): amended, on 1 July 2006, by section 5(2)(a) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 19A(1): amended, on 1 July 2006, by section 5(2)﻿(a) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).

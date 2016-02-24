@@ -6,6 +6,7 @@
 
 - [Section 1: Short title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Minister may exclusively administer land declared subject to this section](sections/0002a-minister-may-exclusively-administer-land-declared-subject-to-this-sect.md)
 
 ### Part 1: State houses
 

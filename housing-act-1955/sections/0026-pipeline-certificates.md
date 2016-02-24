@@ -41,6 +41,6 @@
 
 ## History
 
-- Section 26(1)(b): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 26(3)(b): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 26(3)(d): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 26(1)﻿(b): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 26(3)﻿(b): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 26(3)﻿(d): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).

@@ -14,6 +14,8 @@
 
   **Minister** means the Minister of Housing
 
+  **Ministry** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of this Act
+
   **owner**, in relation to any land in respect of which there is registered an easement certificate issued under section 25, means the person (including the Crown) for the time being entitled to the rack rent thereof or who would be so entitled if the land were let at a rack rent; and does not include the Crown in any case where any agreement for sale or licence to occupy under section 16 or section 17 is for the time being in force in respect of the land
 
   **pipeline** means any system of pipes for the passage or disposal of water or storm water or sewage; and includes a septic tank system and a communal water supply system
@@ -41,3 +43,4 @@
 - Section 2(1) *Corporation*: amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2(1) *district*: inserted, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *Ministry*: inserted, on 25 February 2016, by section 4 of the Housing Amendment Act 2016 (2016 No 3).

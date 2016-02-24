@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 40(2)(e): amended, on 1 April 1968, pursuant to section 126(1) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
-- Section 40(2)(e): amended, on 1 April 1968, pursuant to section 126(6) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
+- Section 40(2)﻿(e): amended, on 1 April 1968, pursuant to section 126(1) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
+- Section 40(2)﻿(e): amended, on 1 April 1968, pursuant to section 126(6) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
 - Section 40(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

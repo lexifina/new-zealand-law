@@ -13,7 +13,7 @@
 - Section 21 heading: amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
 - Section 21(1): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 21(1): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 21(1)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 21(1)(a): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 21(1)﻿(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 21(1)﻿(a): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
 - Section 21(2): amended, on 1 February 1987, by section 144(3) of the Residential Tenancies Act 1986 (1986 No 120).
 - Section 21(2): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).

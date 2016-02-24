@@ -22,9 +22,9 @@
 
 - Section 16(1): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
 - Section 16(2): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 16(2)(b): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 16(2)(c): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 16(2)(d): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 16(2)(e): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 16(2)(f): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 16(2)(g): inserted, on 23 December 1980, by section 2 of the Housing Amendment Act 1980 (1980 No 114).
+- Section 16(2)﻿(b): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 16(2)﻿(c): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 16(2)﻿(d): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 16(2)﻿(e): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 16(2)﻿(f): amended, on 19 October 1965, by section 45(2) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 16(2)﻿(g): inserted, on 23 December 1980, by section 2 of the Housing Amendment Act 1980 (1980 No 114).
