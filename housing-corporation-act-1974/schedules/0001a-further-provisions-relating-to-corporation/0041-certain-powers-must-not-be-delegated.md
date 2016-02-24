@@ -2,7 +2,7 @@
 
 - **(1)** Despite section 73 of the Crown Entities Act 2004, the Corporation must not delegate the power to grant a power of attorney.
 
-- **(2)** Despite sections 73(4) and 74(1)⁠(b)⁠(i) of the Crown Entities Act 2004,—
+- **(2)** Despite sections 73(4) and 74(1)﻿(b)﻿(i) of the Crown Entities Act 2004,—
 
   - **(a)** the Corporation may delegate its general power of delegation to the chief executive; but
 

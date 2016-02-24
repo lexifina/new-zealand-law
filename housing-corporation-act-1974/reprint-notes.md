@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Housing Corporation (Social Housing Reform) Amendment Act 2016
+
 Housing Corporation (Social Housing Reform) Amendment Act 2015
 
 Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50): section 15
@@ -34,13 +36,13 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 Affordable Housing:
 Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): section 6
 
-Māori Trustee Amendment Act 2009 (2009 No 12): section 30(2)⁠(a)
+Māori Trustee Amendment Act 2009 (2009 No 12): section 30(2)﻿(a)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Property Law Act 2007 (2007 No 91): section 364(1)
 
-Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): section 5(2)⁠(b)
+Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): section 5(2)﻿(b)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 

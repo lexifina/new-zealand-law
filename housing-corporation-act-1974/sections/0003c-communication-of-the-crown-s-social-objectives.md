@@ -15,6 +15,6 @@
 - Section 3C: inserted, on 1 July 2001, by section 6 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 3C(1): amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 3C(2): amended, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 3C(2)⁠(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 3C(2)﻿(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 3C(3): amended, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 3C(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

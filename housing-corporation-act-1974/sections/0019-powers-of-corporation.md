@@ -43,8 +43,8 @@
 - Section 19(1B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 19(2): repealed, on 1 July 2001, by section 8(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 19(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 19(4)⁠(b): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 19(4)⁠(c): inserted, on 29 April 1987, by section 3 of the Housing Corporation Amendment Act 1987 (1987 No 68).
-- Section 19(4)⁠(c)⁠(i): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 19(4)⁠(c)⁠(ii): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 19(4)﻿(b): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(4)﻿(c): inserted, on 29 April 1987, by section 3 of the Housing Corporation Amendment Act 1987 (1987 No 68).
+- Section 19(4)﻿(c)﻿(i): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 19(4)﻿(c)﻿(ii): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 19(6): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

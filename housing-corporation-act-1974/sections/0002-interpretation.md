@@ -12,7 +12,7 @@ In this Act, unless the context otherwise requires,—
 
 **Corporation** means Housing New Zealand Corporation established (as the Housing Corporation of New Zealand) by section 3(1)
 
-**Crown entity subsidiary** has the same meaning as in the second column of section 7(1)⁠(c) of the Crown Entities Act 2004
+**Crown entity subsidiary** has the same meaning as in the second column of section 7(1)﻿(c) of the Crown Entities Act 2004
 
 **existing company**—
 
@@ -59,7 +59,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Director-General*: repealed, on 1 May 1993, by section 2(1) of the Housing Corporation Amendment Act 1992 (1992 No 78).
 - Section 2 *existing company*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 *HNZ*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2 *HNZ*: amended, on 1 July 2006, by section 5(2)⁠(b) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 2 *HNZ*: amended, on 1 July 2006, by section 5(2)﻿(b) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 2 *land*: replaced, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 *Minister*: replaced, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 *Minister of Housing*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).

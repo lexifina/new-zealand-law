@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 1A: Purpose](sections/0001a-purpose.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Act binds the Crown](sections/0002a-act-binds-the-crown.md)
 
 ### Part 1: Housing New Zealand Corporation
 
@@ -89,6 +90,55 @@
 - [Section 49: Corporation to succeed State Advances Corporation](sections/0049-corporation-to-succeed-state-advances-corporation.md)
 - [Section 49A: References to Housing Corporation of New Zealand](sections/0049a-references-to-housing-corporation-of-new-zealand.md)
 - [Section 50: Amendments to other enactments, repeals, and savings](sections/0050-amendments-to-other-enactments-repeals-and-savings.md)
+
+### Part 5A: Social housing reform
+
+> Part 5A: inserted, on 25 February 2016, by section 6 of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+> Heading: inserted, on 25 February 2016, by section 6 of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+> Heading: inserted, on 25 February 2016, by section 6 of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+> Heading: inserted, on 25 February 2016, by section 6 of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+> Heading: inserted, on 25 February 2016, by section 6 of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+> Heading: inserted, on 25 February 2016, by section 6 of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+
+*Purpose, overview, and interpretation*
+
+- [Section 50A: Purpose of this Part](sections/0050a-purpose-of-this-part.md)
+- [Section 50B: Overview of this Part](sections/0050b-overview-of-this-part.md)
+- [Section 50C: Interpretation](sections/0050c-interpretation.md)
+
+*Entry into and implementation of social housing transactions*
+
+- [Section 50D: Meaning and relevance of social housing reform objectives](sections/0050d-meaning-and-relevance-of-social-housing-reform-objectives.md)
+- [Section 50E: Minister may enter into transfer contracts as Corporation or subsidiary](sections/0050e-minister-may-enter-into-transfer-contracts-as-corporation-or-subsidiar.md)
+- [Section 50F: Minister may enter into transitional services contracts as Corporation or subsidiary](sections/0050f-minister-may-enter-into-transitional-services-contracts-as-corporation.md)
+- [Section 50G: Minister may do other things as Corporation or subsidiary relating to and to implement social housing transactions](sections/0050g-minister-may-do-other-things-as-corporation-or-subsidiary-relating-to.md)
+- [Section 50H: Provisions applying to things Minister may do](sections/0050h-provisions-applying-to-things-minister-may-do.md)
+- [Section 50I: Application of Public Works Act 1981](sections/0050i-application-of-public-works-act-1981.md)
+
+*Facilitation and implementation of social housing transactions*
+
+- [Section 50J: Objectives of Corporation for this Part](sections/0050j-objectives-of-corporation-for-this-part.md)
+- [Section 50K: Functions of Corporation for this Part](sections/0050k-functions-of-corporation-for-this-part.md)
+
+*Miscellaneous*
+
+- [Section 50L: Publication of social housing transaction](sections/0050l-publication-of-social-housing-transaction.md)
+- [Section 50M: Minister must notify Corporation or subsidiary of intention to enter into transitional services contract](sections/0050m-minister-must-notify-corporation-or-subsidiary-of-intention-to-enter-i.md)
+- [Section 50N: Minister must notify Corporation or subsidiary of social housing transaction](sections/0050n-minister-must-notify-corporation-or-subsidiary-of-social-housing-trans.md)
+- [Section 50O: Corporation or subsidiary must supply information](sections/0050o-corporation-or-subsidiary-must-supply-information.md)
+- [Section 50P: Method of contracting](sections/0050p-method-of-contracting.md)
+- [Section 50Q: Delegation](sections/0050q-delegation.md)
+
+*Legal effect*
+
+- [Section 50R: Legal effect of things done by Minister](sections/0050r-legal-effect-of-things-done-by-minister.md)
+- [Section 50S: Protection from liability for board, members, individuals, etc](sections/0050s-protection-from-liability-for-board-members-individuals-etc.md)
 
 ### Part 6: Restructuring of housing entities
 
