@@ -12,7 +12,7 @@
 
   - **(b)** the child support payable is payable under the formula assessment in respect of more than 1 receiving carer.
 
-- **(2A)** When this subsection applies, the annual rate of child support payable in the child support year to each receiving carer is the minimum annual rate under section 72(1)﻿(a) divided between the receiving carers on the basis of the number of qualifying children of the liable parent that each receiving carer provides care for.
+- **(2A)** When this subsection applies, the annual rate of child support payable in the child support year to each receiving carer is the minimum annual rate under section 72(1)﻿(a) divided between the receiving carers on the basis of the number of the liable parent’s qualifying children in respect of whom a formula assessment applies that each receiving carer provides care for.
 
 - **(3)** Subsection (2A) applies notwithstanding—
 
@@ -25,4 +25,5 @@
 - Section 98(1): substituted, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 98(2): replaced, on 1 April 2015, by section 213(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 98(2A): inserted, on 1 April 2015, by section 213(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 98(2A): amended, on 25 February 2016, by section 36 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 98(3): amended, on 1 April 2015, by section 213(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

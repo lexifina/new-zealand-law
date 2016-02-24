@@ -1,6 +1,6 @@
 # Section 4A: Overview of child support payable under formula assessment
 
-- **(1)** A parent or non-parent carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable for that child by a liable parent.
+- **(1)** A parent or non-parent carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable for that child.
 
 - **(2)** The Commissioner will then determine the proportion of care that each carer of the child provides, and the income of each parent of the child, and, using that information, will identify the parent or parents who are liable to pay child support, and the carer or carers who are entitled to receive child support, in respect of the child.
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 4A: inserted, on 1 April 2015, by section 8 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 4A: amended, on 25 February 2016, by section 6 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

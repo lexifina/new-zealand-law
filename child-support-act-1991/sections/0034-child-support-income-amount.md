@@ -1,6 +1,6 @@
 # Section 34: Child support income amount
 
-- **(1)** A parent's **child support income amount** for a child support year in relation to a child is the person's adjusted taxable income (determined under section 35) for the relevant tax year minus each of the following:
+- **(1)** A parent's **child support income amount** for a child support year in relation to a child is the person's adjusted taxable income (determined under section 35) for the child support year minus each of the following:
 
   - **(a)** the person's living allowance (as determined under section 35A) for the child support year:
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 34: replaced, on 1 April 2015, by section 12 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 34(1): amended, on 25 February 2016, by section 13 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -102,7 +102,7 @@
 
   **last relevant tax year** means,—
 
-  - **(a)** in a case where a parent's taxable income for the most recent tax year was derived solely from withholding income, and has no adjustments of the sort referred to in section 35(1), the calendar year ending in that tax year:
+  - **(a)** in a case where a parent's taxable income for the most recent tax year was derived solely from withholding income, the calendar year ending in that tax year:
 
   - **(b)** in any other case, the tax year immediately preceding the most recent tax year
 
@@ -150,7 +150,11 @@
 
   **qualifying voluntary agreement** means a voluntary agreement that, under section 48, qualifies for acceptance by the Commissioner
 
-  **receiving carer** means a carer of a qualifying child who the Commissioner determines under section 17 is a receiving carer of the child
+  **receiving carer** means—
+
+  - **(a)** a carer of a qualifying child who the Commissioner determines under section 17 is a receiving carer of the child; or
+
+  - **(b)** a person who is entitled to receive child support under section 58(1) or 68(1)
 
   **social security benefit** means—
 
@@ -247,6 +251,7 @@
 - Section 2(1) *inflation percentage*: replaced, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *last relevant income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) *last relevant tax year*: replaced, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *last relevant tax year* paragraph (a): amended, on 25 February 2016, by section 4(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) *liable parent*: replaced, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *liable spouse*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *liable spouse or partner*: inserted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
@@ -263,7 +268,7 @@
 - Section 2(1) *proceeding*: amended (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
 - Section 2(1) *properly made*: replaced, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *qualifying custodian*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 2(1) *receiving carer*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *receiving carer*: replaced, on 25 February 2016, by section 4(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) *relevant average weekly earnings amount*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *shared custody child*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *social security benefit* paragraph (a): amended, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

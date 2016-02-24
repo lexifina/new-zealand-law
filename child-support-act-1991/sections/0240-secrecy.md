@@ -16,7 +16,7 @@
 
     - **(i)** any threat made by a liable parent against the welfare of any carer of any child of that person or the welfare of that child; or
 
-    - **(ii)** any threat made by a liable parent against the welfare of the person to whom the liable parent is required to make payments under this Act; or
+    - **(ii)** any threat made by a liable spouse or partner against the welfare of the person to whom the liable spouse or partner is required to make payments under this Act; or
 
     - **(iii)** any threat made by a liable person against the welfare of an officer of the Inland Revenue Department:
 
@@ -103,6 +103,7 @@
 - Section 240(2): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 240(2)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 240(2)﻿(a)﻿(i): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 240(2)﻿(a)﻿(ii): amended, on 25 February 2016, by section 53 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 240(2)﻿(a)﻿(ii): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 240(2)﻿(a)﻿(ii): amended, of 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 240(2)﻿(ba): inserted, on 1 February 1999, by section 80 of the Social Security Amendment Act 1998 (1998 No 19).

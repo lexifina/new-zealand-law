@@ -1,18 +1,47 @@
 # Section 27: Election by receiving carer to end formula assessment
 
-- **(1)** A receiving carer who is not in receipt of a social security benefit may, by notice to the Commissioner (in any form acceptable to the Commissioner), elect that the liability of every liable parent to pay child support to the receiving carer in respect of a child under a formula assessment is to end from a specified future date.
+- **(1)** Where a formula assessment applies in respect of a qualifying child (**child C**), a person may by notice to the Commissioner elect to end the formula assessment as it applies in respect of child C.
 
-- **(2)** The notice must be—
+- **(2)** If a person (**person P**) does so, the Commissioner must accept the election if satisfied that the election qualifies for acceptance (and may refuse to accept the election if not so satisfied) (*see* section 25(4) and (5) for the effect of the Commissioner’s acceptance of the election).
 
-  - **(a)** in the appropriate approved form; and
+- **(3)** The election qualifies for acceptance if—
 
-  - **(b)** verified as required by the form of notice; and
+  - **(a)** person P is a recognised carer of child C by virtue of subsection (6)﻿(a); and
 
-  - **(c)** accompanied by such documents (if any) as are required by the form of notice to accompany the notice.
+  - **(b)** every other recognised carer of child C (if any) agrees to the election.
 
-- **(3)** A document that accompanies the notice must also be verified as required by the form of notice.
+- **(4)** However, the election does not qualify for acceptance if a recognised carer of child C is, or is expected to be, on the day referred to in section 25(5)﻿(a) or (b) (as the case may be),—
+
+  - **(a)** a social security beneficiary by virtue of paragraph (a), (c), or (d) of the definition of social security benefit in section 2(1); or
+
+  - **(b)** a social security beneficiary by virtue of paragraph (b) of that definition where the unsupported child’s benefit is granted in respect of child C.
+
+- **(5)** In determining whether to accept the election, the Commissioner—
+
+  - **(a)** may act on the basis of any information accompanying the notice of election and any other information in the Commissioner’s possession; and
+
+  - **(b)** is not required to conduct any enquiries or investigations into the matter.
+
+- **(6)** For the purposes of this section, a **recognised carer of child C** is a person who is either of the following at the time the Commissioner receives the notice of election:
+
+  - **(a)** a receiving carer of child C under the formula assessment:
+
+  - **(b)** a parent of child C who is not a receiving carer of child C under the formula assessment but who provides at least 28% of ongoing daily care to child C.
+
+- **(7)** The Commissioner’s acceptance of the election is final, unless overturned in accordance with subsection (8) or (9).
+
+- **(8)** The acceptance may be overturned, wholly on the basis of information in the Commissioner’s possession at the time of the acceptance,—
+
+  - **(a)** under Part 6, on an objection to the acceptance made under section 90(1)﻿(bb); or
+
+  - **(b)** under Part 7, on an appeal against the Commissioner’s disallowance of an objection to the acceptance made under section 90(1)﻿(bb).
+
+- **(9)** The Commissioner may overturn the acceptance if a person whom the Commissioner regarded as being a recognised carer of child C when accepting the election is a social security beneficiary of the kind referred to in subsection (4)﻿(a) or (b) on the day referred to in section 25(5)﻿(a) or (b) (as the case may be).
+
+- **(10)** Without affecting the acceptance, subsequent changes may be made to the receiving carers or liable parents, or to their entitlements or liabilities, under the formula assessment in respect of times before the day referred to in section 25(5)﻿(a) or (b) (as the case may be) (and the acceptance does not prevent a person applying for a new formula assessment in respect of child C).
+
+- **(11)** A notice of election must be given using an approved form or given in another way approved by the Commissioner.
 
 ## History
 
-- Section 27 heading: amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 27(1): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 27: replaced, on 25 February 2016, by section 11 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

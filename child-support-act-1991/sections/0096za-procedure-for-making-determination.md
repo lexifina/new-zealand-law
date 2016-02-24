@@ -14,7 +14,7 @@
 
   - **(b)** applies if the Commissioner refuses to make a determination under section 96ZC.
 
-- **(4)** Despite subsection (2), if a receiving carer or liable parent who is not the subject parent who elects to become a party in accordance with section 96Y fails to file any written representations within the prescribed time, the Commissioner may refuse to hear that person.
+- **(4)** Despite subsection (2), if a relevant person (*see* section 96Y(8)) who elects to become a party in accordance with section 96Y fails to file any written representations within the prescribed time, the Commissioner may refuse to hear that person.
 
 - **(5)** Any hearing before the Commissioner, and any enquiry or investigation carried out by the Commissioner, must be carried out as the Commissioner thinks fit and the Commissioner is not bound by any rules of evidence.
 
@@ -24,4 +24,4 @@
 
 - Section 96ZA: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 96ZA(2): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 96ZA(4): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96ZA(4): amended, on 25 February 2016, by section 35 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

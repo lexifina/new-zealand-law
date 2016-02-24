@@ -10,7 +10,11 @@
 
   - **(a)** under subsection (1)﻿(a) or subsection (1)﻿(b), if the payee is or was a social security beneficiary at the time the child support is or was payable; or
 
-  - **(b)** under subsection (1)﻿(b), if the payee is not a social security beneficiary at the time the child support is payable unless, at the time of making the election, the payee also elects that the liability of the liable parent to pay child support is to end under section 27 or section 64 or section 70.
+  - **(b)** under subsection (1)﻿(b), if the payee is not a social security beneficiary at the time the child support is payable unless, at the time of the making of the election,—
+
+    - **(i)** the Commissioner has accepted an election under section 27 that covers the liability of the liable parent to pay child support; or
+
+    - **(ii)** the payee elects that the liability of the liable parent to pay child support is to end under section 64 or 70.
 
 - **(3)** Where the Commissioner receives an election under subsection (1) that complies with the requirements of this section, the amount of money that is or becomes unpaid and in arrear, to the extent that the payee has elected that the Commissioner not pursue payment,—
 
@@ -26,4 +30,5 @@
 
 - Section 180: substituted, on 24 July 1999, by section 31 of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 180(1): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 180(2)﻿(b): replaced, on 25 February 2016, by section 52 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 180(4): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

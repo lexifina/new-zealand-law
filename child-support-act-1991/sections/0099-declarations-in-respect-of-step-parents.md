@@ -1,10 +1,16 @@
 # Section 99: Declarations in respect of step-parents
 
-- **(1)** A parent or receiving carer of a child may apply to a Family Court for a declaration that a specified person is a step-parent of the child.
+- **(1)** A parent or carer of a child may apply to a Family Court for a declaration that a specified person is a step-parent of the child.
 
 - **(2)** Any person who wishes to be declared to be a step-parent of a child for the purposes of this Act may apply to a Family Court for a declaration to that effect.
 
-- **(3)** Subject to section 125, the parties to the proceeding are the applicant for the declaration under this section and the person whom the application seeks to be declared to be a step-parent of the child.
+- **(3)** Subject to section 125, the parties to the proceeding are—
+
+  - **(a)** the applicant for the declaration under this section; and
+
+  - **(b)** the person whom the application seeks to be declared to be a step-parent of the child (if that person is not the applicant); and
+
+  - **(c)** any other person who is a parent or carer of the child when the application is made.
 
 - **(4)** In determining whether to grant a declaration that a person is a step-parent of a child, the court shall have regard to the following circumstances:
 
@@ -24,6 +30,7 @@
 
 ## History
 
+- Section 99(1): amended, on 25 February 2016, by section 37(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 99(1): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 99(3): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 99(3): replaced, on 25 February 2016, by section 37(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 99(4)﻿(d): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

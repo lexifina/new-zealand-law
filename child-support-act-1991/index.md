@@ -7,7 +7,7 @@
 - [Section 1: Title and commencement](sections/0001-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
-- [Section 3A: Transitional and savings provisions relating to amendments to this Act](sections/0003a-transitional-and-savings-provisions-relating-to-amendments-to-this-act.md)
+- [Section 3A: Application, transitional, and savings provisions relating to amendments to this Act](sections/0003a-application-transitional-and-savings-provisions-relating-to-amendments.md)
 - [Section 4: Objects](sections/0004-objects.md)
 - [Section 4A: Overview of child support payable under formula assessment](sections/0004a-overview-of-child-support-payable-under-formula-assessment.md)
 
@@ -47,6 +47,7 @@
 - [Section 11: Multiple applications in single form](sections/0011-multiple-applications-in-single-form.md)
 - [Section 12: Deemed application by beneficiary](sections/0012-deemed-application-by-beneficiary.md)
 - [Section 13: Notification by Commissioner of application](sections/0013-notification-by-commissioner-of-application.md)
+- [Section 13A: Cases where formula assessment to be refused](sections/0013a-cases-where-formula-assessment-to-be-refused.md)
 
 *Determining care cost percentages*
 
@@ -96,6 +97,8 @@
 > Heading: inserted, on 1 April 2015, by section 13 of the Child Support Amendment Act 2013 (2013 No 12).
 
 > Heading: repealed, on 1 April 2015, by section 13 of the Child Support Amendment Act 2013 (2013 No 12).
+
+> Heading: repealed (with effect on 1 April 2015), on 25 February 2016, pursuant to section 23 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 - [Section 28: This Part sets out rates of child support](sections/0028-this-part-sets-out-rates-of-child-support.md)
 - [Section 29: Commissioner to assess child support payable under formula assessment](sections/0029-commissioner-to-assess-child-support-payable-under-formula-assessment.md)
@@ -148,7 +151,7 @@
 
 *Penalties for underestimation*
 
-- [Section 45: Penalty if estimated income less than 80% of actual income](sections/0045-penalty-if-estimated-income-less-than-80-of-actual-income.md)
+- [Section 45: Penalty if estimated income less than 80% of actual income](sections/0045-penalty-if-estimated-income-less-than-80-of-actual-income.md) *(repealed)*
 - [Section 46: Interest to be charged on underestimations](sections/0046-interest-to-be-charged-on-underestimations.md) *(repealed)*
 
 ### Part 3: Voluntary agreements
@@ -160,7 +163,7 @@
 - [Section 48: Voluntary agreements that qualify for acceptance](sections/0048-voluntary-agreements-that-qualify-for-acceptance.md)
 - [Section 49: Minimum instalment required before agreement can be accepted](sections/0049-minimum-instalment-required-before-agreement-can-be-accepted.md)
 - [Section 50: Exception where payee is social security beneficiary](sections/0050-exception-where-payee-is-social-security-beneficiary.md)
-- [Section 51: Exception in respect of child support voluntary agreement where formula assessment in force](sections/0051-exception-in-respect-of-child-support-voluntary-agreement-where-formul.md)
+- [Section 51: Exception in respect of child support voluntary agreement where formula assessment applies](sections/0051-exception-in-respect-of-child-support-voluntary-agreement-where-formul.md)
 - [Section 52: Exception in respect of spousal voluntary agreement where court order in force](sections/0052-exception-in-respect-of-spousal-voluntary-agreement-where-court-order.md)
 - [Section 53: Dual-purpose voluntary agreements](sections/0053-dual-purpose-voluntary-agreements.md)
 - [Section 54: Act not to affect other provisions of agreement](sections/0054-act-not-to-affect-other-provisions-of-agreement.md)
@@ -370,8 +373,8 @@
 - [Section 96U: Written response by subject parent](sections/0096u-written-response-by-subject-parent.md)
 - [Section 96V: Decision by Commissioner to start proceedings under this Part](sections/0096v-decision-by-commissioner-to-start-proceedings-under-this-part.md)
 - [Section 96W: Commissioner to notify subject parent](sections/0096w-commissioner-to-notify-subject-parent.md)
-- [Section 96X: Commissioner to notify receiving carers and liable parent who is not subject parent](sections/0096x-commissioner-to-notify-receiving-carers-and-liable-parent-who-is-not-s.md)
-- [Section 96Y: Election by receiving carer or by liable parent who is not subject parent to become party or discontinue proceedings](sections/0096y-election-by-receiving-carer-or-by-liable-parent-who-is-not-subject-par.md)
+- [Section 96X: Commissioner to notify receiving carers and liable parent with rights of election under section 96Y](sections/0096x-commissioner-to-notify-receiving-carers-and-liable-parent-with-rights.md)
+- [Section 96Y: Election by receiving carer or by liable parent to become party or discontinue proceedings](sections/0096y-election-by-receiving-carer-or-by-liable-parent-to-become-party-or-dis.md)
 - [Section 96Z: Written representations by parties](sections/0096z-written-representations-by-parties.md)
 - [Section 96ZA: Procedure for making determination](sections/0096za-procedure-for-making-determination.md)
 - [Section 96ZB: Determinations that may be made](sections/0096zb-determinations-that-may-be-made.md)
@@ -414,6 +417,7 @@
 - [Section 104: Application for departure from formula assessment in special circumstances](sections/0104-application-for-departure-from-formula-assessment-in-special-circumsta.md)
 - [Section 105: Matters as to which court must be satisfied before making order](sections/0105-matters-as-to-which-court-must-be-satisfied-before-making-order.md)
 - [Section 106: Orders that may be made](sections/0106-orders-that-may-be-made.md)
+- [Section 106A: Further provision on orders for re-establishment costs situations if income increases](sections/0106a-further-provision-on-orders-for-re-establishment-costs-situations-if-i.md)
 - [Section 107: Implementation of orders](sections/0107-implementation-of-orders.md)
 
 *Orders for provision of child support in form of lump sum*
@@ -461,6 +465,8 @@
 
 > Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
+> Heading: inserted, on 25 February 2016, by section 41 of the Child Support Amendment Act 2013 (2013 No 12).
+
 > Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 
 > Heading: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
@@ -476,7 +482,7 @@
 
 *Method in which financial support to be collected*
 
-- [Section 129: Right to choose payment method](sections/0129-right-to-choose-payment-method.md)
+- [Section 129: Right to choose voluntary automatic deductions or other payment method](sections/0129-right-to-choose-voluntary-automatic-deductions-or-other-payment-method.md)
 - [Section 130: Defaulters to pay child support by automatic deduction](sections/0130-defaulters-to-pay-child-support-by-automatic-deduction.md)
 - [Section 131: Social security beneficiaries to pay financial support by automatic deduction](sections/0131-social-security-beneficiaries-to-pay-financial-support-by-automatic-de.md)
 
@@ -488,17 +494,22 @@
 
 *Interpretation provision relating to relief from penalties*
 
-- [Section 135: Interpretation for purposes of sections 135A to 135O](sections/0135-interpretation-for-purposes-of-sections-135a-to-135o.md)
+- [Section 135: Interpretation for purposes of sections 135AA to 135O](sections/0135-interpretation-for-purposes-of-sections-135aa-to-135o.md)
+
+*Sufficient reason for declining to enter into or make payment agreement*
+
+- [Section 135AA: Non-compliance without reasonable cause with previous payment agreements](sections/0135aa-non-compliance-without-reasonable-cause-with-previous-payment-agreemen.md)
 
 *Discretionary relief in respect of penalties*
 
-- [Section 135A: Application of sections 135B to 135G](sections/0135a-application-of-sections-135b-to-135g.md)
+- [Section 135A: Application of sections 135B to 135GA](sections/0135a-application-of-sections-135b-to-135ga.md)
 - [Section 135B: Discretionary relief if reasonable cause](sections/0135b-discretionary-relief-if-reasonable-cause.md)
 - [Section 135C: Discretionary relief if failure of another person to make deduction](sections/0135c-discretionary-relief-if-failure-of-another-person-to-make-deduction.md)
 - [Section 135D: Discretionary relief if honest oversight by liable person with no history of default](sections/0135d-discretionary-relief-if-honest-oversight-by-liable-person-with-no-hist.md)
 - [Section 135E: Discretionary relief if error made by Department](sections/0135e-discretionary-relief-if-error-made-by-department.md)
 - [Section 135F: Discretionary relief if debt waived or uplifted](sections/0135f-discretionary-relief-if-debt-waived-or-uplifted.md)
-- [Section 135G: Discretionary relief for residual incremental penalty debt](sections/0135g-discretionary-relief-for-residual-incremental-penalty-debt.md)
+- [Section 135G: Discretionary relief from payment of incremental penalties](sections/0135g-discretionary-relief-from-payment-of-incremental-penalties.md)
+- [Section 135GA: Discretionary relief for residual penalty-only debt](sections/0135ga-discretionary-relief-for-residual-penalty-only-debt.md)
 
 *Mandatory relief in respect of initial late payment penalty*
 
@@ -788,10 +799,10 @@
 - [Section 272: Transitional date for calculating living allowance](sections/0272-transitional-date-for-calculating-living-allowance.md)
 - [Section 273: Transitional date for departure order and lump sum order applications](sections/0273-transitional-date-for-departure-order-and-lump-sum-order-applications.md)
 - [Section 275: Application of repealed provisions of Tax Administration Act 1994](sections/0275-application-of-repealed-provisions-of-tax-administration-act-1994.md)
-- [Section 276: Transitional and savings provisions relating to amendments to Act](sections/0276-transitional-and-savings-provisions-relating-to-amendments-to-act.md)
+- [Section 276: Application, transitional, and savings provisions relating to amendments to Act](sections/0276-application-transitional-and-savings-provisions-relating-to-amendments.md)
 
 ### Schedules
 
-- [Schedule 1: Transitional and savings provisions relating to amendments to Act made on or after 1 April 2015](schedules/0001-transitional-and-savings-provisions-relating-to-amendments-to-act-made/index.md)
+- [Schedule 1: Application, transitional, and savings provisions relating to amendments to Act made on or after 1 April 2015](schedules/0001-application-transitional-and-savings-provisions-relating-to-amendments/index.md)
 - [Schedule 2: Care cost percentage](schedules/0002-care-cost-percentage.md)
 - [Schedule 3: Expenditure on children](schedules/0003-expenditure-on-children.md)

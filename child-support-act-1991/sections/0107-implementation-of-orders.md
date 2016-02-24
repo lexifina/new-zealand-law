@@ -10,9 +10,12 @@
 
   - **(b)** in subsequently making a formula assessment in relation to the child, the receiving carer, and the liable parent concerned while the order is in force, act on the basis of the provisions of this Act as modified to reflect the tenor of the order and the change in circumstances that has occurred since the order was made.
 
+- **(4)** Without limiting subsections (1) to (3), the Commissioner may, in taking action under any of those subsections, apply some or all of the provisions of this Act relating to the amount of child support payable in relation to a receiving carer under a formula assessment (for example, sections 36A to 36C) with the modifications the Commissioner considers necessary to achieve fully the intention of the court’s order.
+
 ## History
 
 - Section 107(1): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 107(2): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 107(3)﻿(a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 107(3)﻿(b): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 107(4): inserted, on 25 February 2016, by section 42 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -1,8 +1,8 @@
-# Section 135G: Discretionary relief for residual incremental penalty debt
+# Section 135G: Discretionary relief from payment of incremental penalties
 
 - **(1)** The Commissioner may grant relief to a liable person from the payment of incremental penalties in the manner prescribed by section 135A if—
 
-  - **(a)** the liable person has paid all of the financial support debt and initial late payment penalties to which the incremental penalties relate; and
+  - **(a)** the liable person has paid some or all of the financial support debt and initial late payment penalties to which the incremental penalties relate; and
 
   - **(b)** the Commissioner is satisfied that recovery of the incremental penalties—
 
@@ -12,7 +12,7 @@
 
 - **(2)** Before making a decision under subsection (1)﻿(b), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
 
-- **(3)** In this section,—
+- **(3)** In this section and sections 135GA and 180A(1)﻿(b)﻿(i),—
 
   **serious hardship**, in relation to a liable person,—
 
@@ -39,3 +39,6 @@
 ## History
 
 - Section 135G: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 135G heading: amended, on 25 February 2016, by section 44(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135G(1)﻿(a): amended, on 25 February 2016, by section 44(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135G(3): amended, on 25 February 2016, by section 44(3) of the Child Support Amendment Act 2013 (2013 No 12).

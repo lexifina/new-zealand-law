@@ -42,9 +42,25 @@
 
     - **(ii)** any payments, and any transfer or settlement of property, previously made (whether under this Act, the Property (Relationships) Act 1976 or otherwise) by the liable parent or a receiving carer to the child, to a liable parent or a receiving carer, or to any other person for the benefit of the child; or
 
-    - **(iii)** an entitlement of the liable parent or receiving carer to the continued occupancy of a property in which the liable parent or receiving carer has a financial interest.
+    - **(iii)** an entitlement of the liable parent or receiving carer to the continued occupancy of a property in which the liable parent or receiving carer has a financial interest; or.
+
+### Re-establishment costs situation if income increases
+
+  - **(d)** that the application in relation to the child of the provisions of this Act relating to formula assessment of child support would result in an unjust and inequitable determination of the level of child support to be provided by the liable parent for the child in respect of a child support year because—
+
+    - **(i)** the adjusted taxable income of a parent of the child for the child support year includes income from relevant additional work (*see* subsections (3A) to (3C)); and
+
+    - **(ii)** some or all of the income from relevant additional work has been used, or will be used, by the parent to meet, wholly or partly, actual and reasonable costs incurred to re-establish himself or herself, and any child or other person that he or she has a duty to maintain, after the child's parents ceased to live together in a marriage, civil union, or de facto relationship.
 
 - **(3)** For the purposes of subsection (2)﻿(b)﻿(i), costs incurred in enabling a parent or receiving carer to have contact with the child are not to be taken to be high unless the total of those costs during a child support year is more than 5% of the adjusted taxable income for the year of the person incurring the costs.
+
+- **(3A)** In subsection (2)﻿(d), **relevant additional work** means work done by the parent during the relevant 3-year period that, in quantity or nature or both, is additional to work that he or she did before the child's parents ceased to live together in a marriage, civil union, or de facto relationship.
+
+- **(3B)** In subsection (3A), **the relevant 3-year period** means the 3-year period starting on the date on which the child’s parents ceased to live together in a marriage, civil union, or de facto relationship.
+
+- **(3C)** For the purpose of calculating that 3-year period, the court may exclude a period or periods of resumed cohabitation with, or each with, the sole or main motive of reconciliation if that period does not exceed, or those periods in aggregate do not exceed, 3 months.
+
+- **(3D)** The ground in subsection (2)﻿(d) applies only in relation to child support in respect of the child support year starting on 1 April 2016 or a later child support year.
 
 - **(4)** In determining whether it would be just and equitable as regards the child, a receiving carer, and the liable parent to make a particular order of the type specified in section 106, the court shall have regard to—
 
@@ -88,8 +104,15 @@
 - Section 105(2)﻿(b)﻿(i): replaced, on 1 April 2015, by section 25(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(2)﻿(c)﻿(ii): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(2)﻿(c)﻿(ii): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 105(2)﻿(c)﻿(iii): amended, on 25 February 2016, by section 40(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(2)﻿(c)﻿(iii): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(2)﻿(d) heading: inserted, on 25 February 2016, by section 40(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 105(2)﻿(d): inserted, on 25 February 2016, by section 40(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(3): replaced, on 1 April 2015, by section 25(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(3A): inserted, on 25 February 2016, by section 40(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 105(3B): inserted, on 25 February 2016, by section 40(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 105(3C): inserted, on 25 February 2016, by section 40(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 105(3D): inserted, on 25 February 2016, by section 40(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(4): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(4)﻿(f): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(4)﻿(g)﻿(i): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

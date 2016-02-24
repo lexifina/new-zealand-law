@@ -4,7 +4,7 @@
 
 - **(2)** The appeal must be lodged within 2 months after the date upon which notice of disallowance of the objection is given to the objector by or on behalf of the Commissioner.
 
-- **(3)** Subject to section 125, the parties to any appeal against a decision of the Commissioner under Part 3 to accept, or to refuse to accept, a voluntary agreement are the objector and the Commissioner.
+- **(3)** Subject to section 125, the parties to the appeal are the objector and the Commissioner.
 
 - **(4)** A court hearing such an appeal may make such order as it considers appropriate in relation to the decision to which the appeal relates, including an order confirming or varying the decision.
 
@@ -14,3 +14,4 @@
 
 - Section 102 heading: amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 102(1): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 102(3): replaced, on 25 February 2016, by section 38 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

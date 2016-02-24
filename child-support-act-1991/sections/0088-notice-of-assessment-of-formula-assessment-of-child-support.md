@@ -12,7 +12,9 @@
 
   - **(c)** at the beginning of each later child support year.
 
-- **(2)** The notice of assessment must set out, as a minimum, the relevant matters identified in section 88A, but in no case may a notice of assessment reveal any more detail about another person who is a parent or carer than the person's name (subject to subsection (5)) and, in relation to a qualifying child, the person's proportion of care and care cost percentage.
+- **(2)** As a minimum, the notice of assessment must set out, in relation to each qualifying child to whom the notice relates, the matters identified in section 88A so far as they are relevant to the assessment as it applies in respect of the child.
+
+- **(2A)** However, in no case may a notice of assessment reveal any more detail about another person who is a parent or carer than the person’s name (subject to subsection (5)) and, in relation to a qualifying child, the person’s proportion of care and care cost percentage.
 
 - **(3)** Without limiting subsection (2), the notice of assessment must contain sufficient information to enable the recipient to exercise his or her rights to object under section 90 or 91.
 
@@ -33,3 +35,5 @@
 ## History
 
 - Section 88: replaced, on 1 April 2015, by section 17 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 88(2): replaced, on 25 February 2016, by section 25 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88(2A): inserted, on 25 February 2016, by section 25 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

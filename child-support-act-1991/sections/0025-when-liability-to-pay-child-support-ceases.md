@@ -36,10 +36,21 @@
 
   - **(d)** in any case to which section 8(2) applies, the day before the date on which the carer ceases to be under a duty to make payments under section 363 of the Children, Young Persons, and Their Families Act 1989 in respect of the child:
 
-  - **(e)** the day specified in a notice of election, given under section 27, to end the liability of the liable parent to the carer (except that this paragraph does not apply in respect of any carer who is in receipt of a social security benefit):
+  - **(e)**
 
   - **(f)** in a case where a voluntary agreement made in relation to the child between the liable parent and the carer is accepted by the Commissioner, the day before the date on which that voluntary agreement first applies, in accordance with section 59.
+
+- **(4)** Subsection (5) applies if the Commissioner accepts an election under section 27 to end a formula assessment as it applies in respect of a qualifying child.
+
+- **(5)** A liable parent ceases to be liable to pay child support in respect of the qualifying child under the formula assessment on—
+
+  - **(a)** the day on which the Commissioner received the notice of election; or
+
+  - **(b)** if the notice of election specified a later day on which the formula assessment as it applies in respect of the qualifying child is to end, that later day.
 
 ## History
 
 - Section 25: replaced, on 1 April 2015, by section 11 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 25(3)﻿(e): repealed, on 25 February 2016, by section 10(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 25(4): inserted, on 25 February 2016, by section 10(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 25(5): inserted, on 25 February 2016, by section 10(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

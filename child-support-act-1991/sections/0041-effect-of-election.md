@@ -1,10 +1,6 @@
 # Section 41: Effect of election
 
-- **(1)** If the Commissioner accepts an election made by a person, the Commissioner must determine the person's adjusted taxable income by—
-
-  - **(a)** calculating the person’s annualised estimated taxable income; and
-
-  - **(b)** adjusting the annualised estimated taxable income by the adjustments referred to in section 35, based on the adjustments applying to the tax year immediately preceding the most recent tax year, and applying those adjustments at a uniform daily rate throughout the election period.
+- **(1)** If the Commissioner accepts an election made by a person, the Commissioner must determine the person's adjusted taxable income by calculating the person’s annualised estimated taxable income.
 
 - **(2)** The Commissioner must then adjust any formula assessment applying to the person during the election period and take whatever steps are necessary to ensure that the amount of child support payable per day during the election period reflects the adjusted assessment.
 
@@ -13,3 +9,4 @@
 ## History
 
 - Section 41: replaced, on 1 April 2015, by section 13 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 41(1): replaced, on 25 February 2016, by section 19 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
