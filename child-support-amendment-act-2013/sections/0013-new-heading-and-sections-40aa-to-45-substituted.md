@@ -10,9 +10,7 @@ In sections 40 to 45, unless the context otherwise requires,—
 
 **annualised estimated taxable income** means the amount that a person estimates will be their taxable income in an election period, annualised (if the estimate does not cover a full child support year) in accordance with the following formula:
 
-| a |  | × 365 |
-| --- | --- | --- |
-| b |  |  |
+> (a ÷ b) × 365
 
 where—
 
@@ -122,9 +120,7 @@ where—
 
 - **(3)** The formula for annualising a person's actual taxable income in an election period is—
 
-| a |  | × 365 |
-| --- | --- | --- |
-| b |  |  |
+> (a ÷ b) × 365
 
   where—
 

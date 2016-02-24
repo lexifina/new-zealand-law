@@ -1,4 +1,4 @@
-# Section 60: New sections 180A to 180C inserted
+# Section 60: New sections 180A to 180D inserted
 
 The following sections are inserted after section 180:
 
@@ -14,7 +14,7 @@ The following sections are inserted after section 180:
 
     - **(ii)** involve an inefficient use of the Commissioner's resources.
 
-- **(2)** The **benefit component** of an amount of child support, in subsection (1), means so much of that amount as is not payable to the receiving carer under section 142(1)﻿(f).
+- **(2)** The **benefit component** of an amount of child support, in subsection (1), means the proportion of that amount that is deductible under section 142 or 143 in respect of social security benefit or unsupported child’s benefit (or any lesser amount that would be deductible in lieu of that proportion under those sections).
 
 ## 180B: Commissioner may write off child support debt if liable person has died and his or her estate is insufficient
 
@@ -33,3 +33,19 @@ The Commissioner may write off some or all of an amount of child support debt th
 - **(a)** the receiving carer has died; and
 
 - **(b)** the Commissioner is satisfied that the part, or all, of the amount is for any reason likely to be unable to be recovered.
+
+## 180D: Sections 180B and 180C to cover child support penalties
+
+In sections 180B and 180C, **child support debt** includes the following:
+
+- **(a)** an initial late payment penalty (as defined in section 135) imposed in relation to child support:
+
+- **(b)** an incremental penalty (as defined in section 135) imposed in relation to child support:
+
+- **(c)** a penalty imposed under section 45 as in force before 1 April 2015 (including as applied on and after that date by clauses 1A and 2A of Schedule 1).
+
+## History
+
+- Section 60 heading: amended, on 25 February 2016, by section 66(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 60: amended, on 25 February 2016, by section 66(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 60: amended, on 25 February 2016, by section 66(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

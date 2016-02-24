@@ -95,14 +95,20 @@
 
 ### Part 2: Departures from formula assessment, collection, penalties, and relief
 
+> Heading: repealed, on 25 February 2016, by section 58 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+> Heading: repealed, on 25 February 2016, by section 59 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+> Heading: repealed, on 25 February 2016, by section 64 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
 
 *Amendments to Part 7 (grounds for departure from formula assessment)*
 
-- [Section 37: Matters as to which court must be satisfied before making order](sections/0037-matters-as-to-which-court-must-be-satisfied-before-making-order.md)
+- [Section 37: Matters as to which court must be satisfied before making order](sections/0037-matters-as-to-which-court-must-be-satisfied-before-making-order.md) *(repealed)*
 
 *Amendments to Part 8 (automatic deduction)*
 
-- [Section 38: New heading and sections 129 to 131B substituted](sections/0038-new-heading-and-sections-129-to-131b-substituted.md)
+- [Section 38: New heading and sections 129 to 131B substituted](sections/0038-new-heading-and-sections-129-to-131b-substituted.md) *(repealed)*
 
 *Amendments to Part 8 (penalties)*
 
@@ -142,21 +148,21 @@
 - [Section 54: Section 151A repealed](sections/0054-section-151a-repealed.md)
 - [Section 55: Relief in cases of serious hardship](sections/0055-relief-in-cases-of-serious-hardship.md)
 - [Section 56: Relief in case of exemption granted to liable person](sections/0056-relief-in-case-of-exemption-granted-to-liable-person.md)
-- [Section 57: New section 152B inserted](sections/0057-new-section-152b-inserted.md)
+- [Section 57: New section 152B inserted](sections/0057-new-section-152b-inserted.md) *(repealed)*
 
 *Amendment to Part 10 (automatic deductions)*
 
-- [Section 58: Deduction notice](sections/0058-deduction-notice.md)
+- [Section 58: Deduction notice](sections/0058-deduction-notice.md) *(repealed)*
 
 *Amendments to Part 11 (discretion to write off certain child support debt and recognition of qualifying payments for child's direct benefit)*
 
 - [Section 59: Payee may uplift financial support debt](sections/0059-payee-may-uplift-financial-support-debt.md)
-- [Section 60: New sections 180A to 180C inserted](sections/0060-new-sections-180a-to-180c-inserted.md)
-- [Section 61: Direct payment to payee](sections/0061-direct-payment-to-payee.md)
+- [Section 60: New sections 180A to 180D inserted](sections/0060-new-sections-180a-to-180d-inserted.md)
+- [Section 61: Direct payment to payee](sections/0061-direct-payment-to-payee.md) *(repealed)*
 
 *Amendment to Part 16 (transitional and savings provisions)*
 
-- [Section 62: New section 276 substituted](sections/0062-new-section-276-substituted.md)
+- [Section 62: Section 276 amended](sections/0062-section-276-amended.md)
 
 *Amendments to Schedule 1*
 

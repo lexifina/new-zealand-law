@@ -33,9 +33,7 @@ Sections 29 to 36 and the heading above section 32 are repealed and the followin
 
 - **(2)** The **child expenditure amount** for a qualifying child in a child support year is—
 
-| e |
-| --- |
-| n |
+> e ÷ n
 
   where—
 
@@ -177,9 +175,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 - **(2)** The amount of a parent's dependent child allowance, in relation to each dependent child, is—
 
-|  | c% × | e |  |
-| --- | --- | --- | --- |
-|  | n |  |  |
+> c% × (e ÷ n)
 
   where—
 
@@ -213,9 +209,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 - **(4)** The multi-group cost of child D is—
 
-|  | e |  |
-| --- | --- | --- |
-|  | n |  |
+> e ÷ n
 
   where—
 
@@ -253,9 +247,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 - **(3)** If the liable parent is liable to pay child support in respect of 2 non-parent receiving carers, the amount of child support payable in respect of each carer is—
 
-|  | f × | c% |  |
-| --- | --- | --- | --- |
-|  | g% |  |  |
+> f × c% ÷ g%
 
   where—
 

@@ -1,3 +1,7 @@
 # Section 58: Deduction notice
 
-Section 154(1) is amended by omitting section 130 or section 131 and substituting section 129.
+*[repealed]*
+
+## History
+
+- Section 58: repealed, on 25 February 2016, by section 64 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
