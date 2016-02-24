@@ -8,4 +8,10 @@
 
 - **(4)** Nothing in sections 40 to 42 of the Public Works Act 1981 shall apply to the vesting of land in the company pursuant to this Part.
 
+- **(4A)** To avoid doubt, sections 40 to 42 of the Public Works Act 1981 do not apply (and have never applied) to the sale or disposal by the company of land vested in the company pursuant to this Part.
+
 - **(5)** Nothing in this Part or in any vesting of land in the company pursuant to this Part shall derogate from the provisions of section 10 or section 11 of the Crown Minerals Act 1991.
+
+## History
+
+- Section 27(4A): inserted, on 25 February 2016, by section 4 of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2016 (2016 No 5).

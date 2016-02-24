@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2016
+
 Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015
 
 Veterans' Support Act 2014 (2014 No 56): section 278
