@@ -27,8 +27,8 @@
 ## History
 
 - Section 8A: inserted, on 1 August 1987, by section 5 of the Minimum Wage Amendment Act 1987 (1987 No 83).
-- Section 8A(1)(e): substituted, on 15 May 1991, by section 5(1) of the Minimum Wage Amendment Act 1991 (1991 No 27).
-- Section 8A(1)(f): substituted, on 15 May 1991, by section 5(1) of the Minimum Wage Amendment Act 1991 (1991 No 27).
-- Section 8A(2): amended, on 15 May 1991, by section 5(2)(a) of the Minimum Wage Amendment Act 1991 (1991 No 27).
-- Section 8A(2): amended, on 15 May 1991, by section 5(2)(b) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8A(1)﻿(e): substituted, on 15 May 1991, by section 5(1) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8A(1)﻿(f): substituted, on 15 May 1991, by section 5(1) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8A(2): amended, on 15 May 1991, by section 5(2)﻿(a) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8A(2): amended, on 15 May 1991, by section 5(2)﻿(b) of the Minimum Wage Amendment Act 1991 (1991 No 27).
 - Section 8A(3): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

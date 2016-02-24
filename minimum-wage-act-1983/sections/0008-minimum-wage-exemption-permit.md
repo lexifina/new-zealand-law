@@ -8,7 +8,7 @@
 
   - **(c)** it is reasonable and appropriate to grant the permit.
 
-- **(2)** To avoid doubt, nothing in subsection (1)(b) limits or affects any legal obligations that the employer has towards a worker.
+- **(2)** To avoid doubt, nothing in subsection (1)﻿(b) limits or affects any legal obligations that the employer has towards a worker.
 
 - **(3)** A permit—
 
@@ -20,7 +20,7 @@
 
 - **(5)** A Labour Inspector may revoke a permit at any time if the Inspector considers it is no longer reasonable and appropriate for the permit to remain in force.
 
-- **(6)** In this section, **disability** has the same meaning as in section 21(1)(h) of the Human Rights Act 1993.
+- **(6)** In this section, **disability** has the same meaning as in section 21(1)﻿(h) of the Human Rights Act 1993.
 
 ## History
 

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2): section 30
+
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): section 23
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): sections 86, 97, 129

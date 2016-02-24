@@ -24,19 +24,19 @@
 
   - **(b)** a percentage of the minimum adult rate.
 
-- **(3)** If a minimum starting-out rate is prescribed under subsection (1) by reference to a factor specified in subsection (1)(c)(i) or (ii) (or both), an employer of a worker to whom that rate applies—
+- **(3)** If a minimum starting-out rate is prescribed under subsection (1) by reference to a factor specified in subsection (1)﻿(c)﻿(i) or (ii) (or both), an employer of a worker to whom that rate applies—
 
   - **(a)** may pay the worker in accordance with that rate only until the earlier of—
 
     - **(i)** the date on which the worker has completed 6 months' continuous employment (or any shorter period of continuous employment specified in the order) with any employer or the worker's current employer (as the case requires):
 
-    - **(ii)** the day before the date on which the worker ceases to satisfy one or both of the criteria in subsection (1)(a) and (b); and
+    - **(ii)** the day before the date on which the worker ceases to satisfy one or both of the criteria in subsection (1)﻿(a) and (b); and
 
   - **(b)** then must pay the worker no less than the minimum adult rate prescribed under section 4.
 
 - **(4)** To avoid doubt, if more than 1 minimum starting-out rate prescribed under subsection (1) applies to a worker, only the higher or the highest rate applies.
 
-- **(5)** For the purposes of subsection (1)(c)(i), a worker is to be treated as having been continuously paid a specified social security benefit—
+- **(5)** For the purposes of subsection (1)﻿(c)﻿(i), a worker is to be treated as having been continuously paid a specified social security benefit—
 
   - **(a)** whether or not the benefit has been reduced due to any sanction imposed under the Social Security Act 1964 or for any other reason:
 
@@ -54,7 +54,7 @@
 
     - **(ii)** the commencement of the Minimum Wage (Starting-out Wage) Amendment Act 2013
 
-  **continuously paid 1 or more specified social security benefits**, in relation to a worker to whom an Order in Council made under subsection (1)(c)(i) applies, includes any time spent by the worker on 1 or more specified social security benefits before the worker reached the age defined in the order
+  **continuously paid 1 or more specified social security benefits**, in relation to a worker to whom an Order in Council made under subsection (1)﻿(c)﻿(i) applies, includes any time spent by the worker on 1 or more specified social security benefits before the worker reached the age defined in the order
 
   **specified social security benefit** means any of the following benefits paid or payable under the Social Security Act 1964:
 
