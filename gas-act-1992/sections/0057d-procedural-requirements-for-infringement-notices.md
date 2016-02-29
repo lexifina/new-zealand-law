@@ -8,7 +8,7 @@
 
   - **(b)** by sending it, or a copy of it, by post, addressed to the person at the person’s last known place of residence or business.
 
-- **(3)** An infringement notice sent under subsection (2)(b) must be treated as having been served on the person on the date it was posted.
+- **(3)** An infringement notice sent under subsection (2)﻿(b) must be treated as having been served on the person on the date it was posted.
 
 - **(4)** An infringement notice must be in the prescribed form and must contain—
 

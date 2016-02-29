@@ -30,6 +30,6 @@
 - Section 43ZQ heading: amended, on 12 December 2012, by section 11(1) of the Gas Amendment Act 2012 (2012 No 103).
 - Section 43ZQ(1): amended, on 12 December 2012, by section 11(2) of the Gas Amendment Act 2012 (2012 No 103).
 - Section 43ZQ(2): amended, on 12 December 2012, by section 11(3) of the Gas Amendment Act 2012 (2012 No 103).
-- Section 43ZQ(2)(g): amended, on 12 December 2012, by section 11(2) of the Gas Amendment Act 2012 (2012 No 103).
+- Section 43ZQ(2)﻿(g): amended, on 12 December 2012, by section 11(2) of the Gas Amendment Act 2012 (2012 No 103).
 - Section 43ZQ(3): amended, on 12 December 2012, by section 11(3) of the Gas Amendment Act 2012 (2012 No 103).
 - Section 43ZQ(4): amended, on 12 December 2012, by section 11(3) of the Gas Amendment Act 2012 (2012 No 103).

@@ -17,6 +17,6 @@
 ## History
 
 - Section 43(1): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 43(2)(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 43(3)(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 43(3)(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 43(2)﻿(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 43(3)﻿(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 43(3)﻿(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

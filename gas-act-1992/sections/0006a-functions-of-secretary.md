@@ -20,9 +20,9 @@
 
 - **(6)** In this section,—
 
-  **specified matter** means a matter that is specified in a *Gazette* notice under subsection (2)(a)
+  **specified matter** means a matter that is specified in a *Gazette* notice under subsection (2)﻿(a)
 
-  **specified provision** means a provision that is specified in a *Gazette* notice under subsection (2)(b).
+  **specified provision** means a provision that is specified in a *Gazette* notice under subsection (2)﻿(b).
 
 ## History
 

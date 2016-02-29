@@ -60,5 +60,5 @@
 
 ## History
 
-- Section 34(2)(a)(iv): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 34(2)﻿(a)﻿(iv): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 34(4): amended, on 6 August 2010, by section 20 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).

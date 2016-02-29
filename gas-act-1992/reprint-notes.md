@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
+
 Consumer Guarantees Amendment Act 2013 (2013 No 144): section 16
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
@@ -49,7 +51,7 @@ Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99)
 
 Gas Amendment Act 2010
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Commerce Amendment Act 2008 (2008 No 70): section 31(2)
 

@@ -27,5 +27,5 @@
 ## History
 
 - Section 43ZW: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
-- Section 43ZW(1)(a): amended, on 12 December 2012, by section 17 of the Gas Amendment Act 2012 (2012 No 103).
-- Section 43ZW(1)(c): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 43ZW(1)﻿(a): amended, on 12 December 2012, by section 17 of the Gas Amendment Act 2012 (2012 No 103).
+- Section 43ZW(1)﻿(c): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

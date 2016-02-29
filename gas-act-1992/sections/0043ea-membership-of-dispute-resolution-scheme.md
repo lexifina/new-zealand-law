@@ -22,7 +22,7 @@
 
   - **(b)** is satisfied that the amendment or revocation is necessary or desirable in order to meet the purpose of the dispute resolution scheme.
 
-- **(6)** To avoid doubt, an individual exemption notice issued under subsection (3)(b) is not a regulation for any purpose.
+- **(6)** To avoid doubt, an individual exemption notice issued under subsection (3)﻿(b) is not a regulation for any purpose.
 
 - **(7)** The Ministry must include on its Internet site a list of all current class and individual exemptions.
 

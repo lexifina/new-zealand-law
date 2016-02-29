@@ -10,7 +10,7 @@
 
   - **(c)** the Minister has considered any comments made to the Minister concerning those effects.
 
-- **(3)** The Minister may approve a gas code of practice or any amendment or revocation of that code without complying with the requirements of subsection (2)(a) or (b) if the Minister is satisfied that sufficient consultation has already taken place in respect of the matters in the code or amendment or revocation.
+- **(3)** The Minister may approve a gas code of practice or any amendment or revocation of that code without complying with the requirements of subsection (2)﻿(a) or (b) if the Minister is satisfied that sufficient consultation has already taken place in respect of the matters in the code or amendment or revocation.
 
 - **(4)** When the Minister approves a gas code of practice or an amendment or revocation of that code, the Minister shall—
 
@@ -18,8 +18,8 @@
 
   - **(b)** show the date of the approval on the code, amendment, or revocation and promulgate it in such manner as the Minister thinks fit.
 
-- **(5)** The fact that the Minister has published in the *Gazette* a notice under subsection (4)(a) shall be conclusive proof that the requirements of this section have been complied with in respect of the approval specified in the notice.
+- **(5)** The fact that the Minister has published in the *Gazette* a notice under subsection (4)﻿(a) shall be conclusive proof that the requirements of this section have been complied with in respect of the approval specified in the notice.
 
 ## History
 
-- Section 39(2)(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 39(2)﻿(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

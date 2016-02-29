@@ -16,5 +16,5 @@
 - Section 43ZT heading: amended, on 12 December 2012, by section 14(1) of the Gas Amendment Act 2012 (2012 No 103).
 - Section 43ZT(1): amended, on 12 December 2012, by section 14(2) of the Gas Amendment Act 2012 (2012 No 103).
 - Section 43ZT(2): amended, on 12 December 2012, by section 14(2) of the Gas Amendment Act 2012 (2012 No 103).
-- Section 43ZT(2)(a): amended, on 12 December 2012, by section 14(2) of the Gas Amendment Act 2012 (2012 No 103).
-- Section 43ZT(2)(c): amended, on 12 December 2012, by section 14(2) of the Gas Amendment Act 2012 (2012 No 103).
+- Section 43ZT(2)﻿(a): amended, on 12 December 2012, by section 14(2) of the Gas Amendment Act 2012 (2012 No 103).
+- Section 43ZT(2)﻿(c): amended, on 12 December 2012, by section 14(2) of the Gas Amendment Act 2012 (2012 No 103).

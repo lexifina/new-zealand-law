@@ -16,7 +16,7 @@
 
   - **(d)** prepare a statement of the proposal for the purpose of consultation under section 43L(1).
 
-- **(2)** The statement of the proposal referred to in subsection (1)(d) must contain—
+- **(2)** The statement of the proposal referred to in subsection (1)﻿(d) must contain—
 
   - **(a)** a detailed statement of the proposal; and
 

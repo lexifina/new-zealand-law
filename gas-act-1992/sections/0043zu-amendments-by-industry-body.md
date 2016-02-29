@@ -30,4 +30,4 @@
 - Section 43ZU(1): amended, on 12 December 2012, by section 15 of the Gas Amendment Act 2012 (2012 No 103).
 - Section 43ZU(2): amended, on 12 December 2012, by section 15 of the Gas Amendment Act 2012 (2012 No 103).
 - Section 43ZU(4): amended, on 12 December 2012, by section 15 of the Gas Amendment Act 2012 (2012 No 103).
-- Section 43ZU(4)(d): amended, on 12 December 2012, by section 15 of the Gas Amendment Act 2012 (2012 No 103).
+- Section 43ZU(4)﻿(d): amended, on 12 December 2012, by section 15 of the Gas Amendment Act 2012 (2012 No 103).

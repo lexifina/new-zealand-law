@@ -6,10 +6,10 @@
 
   - **(b)** any further statements, reports, agreements, particulars, and other information requested in writing by the Secretary for the purpose of monitoring the person’s compliance with those regulations.
 
-- **(2)** Every person to whom a request is made pursuant to subsection (1)(b) shall comply with that request within 30 days after receiving the request or within such further period as the Secretary in any particular case may allow.
+- **(2)** Every person to whom a request is made pursuant to subsection (1)﻿(b) shall comply with that request within 30 days after receiving the request or within such further period as the Secretary in any particular case may allow.
 
-- **(3)** All statements, reports, agreements, particulars, and information supplied to the Secretary under paragraph (a) or paragraph (b) of subsection (1) shall be verified by statutory declaration in the form and by the persons prescribed by regulations made under section 55(1)(f).
+- **(3)** All statements, reports, agreements, particulars, and information supplied to the Secretary under paragraph (a) or paragraph (b) of subsection (1) shall be verified by statutory declaration in the form and by the persons prescribed by regulations made under section 55(1)﻿(f).
 
 ## History
 
-- Section 56(1)(a): amended, on 28 July 1997, by section 3 of the Gas Amendment Act 1997 (1997 No 46).
+- Section 56(1)﻿(a): amended, on 28 July 1997, by section 3 of the Gas Amendment Act 1997 (1997 No 46).

@@ -2,7 +2,7 @@
 
 - **(1)** The Minister must decide, within 90 days of receiving a recommendation from the industry body in relation to gas governance regulations under section 43F, either to accept or reject the recommendation.
 
-- **(2)** Subsection (1) does not apply to regulations made under section 43F(2)(c) prescribing terms and conditions for access to the Maui pipeline.
+- **(2)** Subsection (1) does not apply to regulations made under section 43F(2)﻿(c) prescribing terms and conditions for access to the Maui pipeline.
 
 - **(3)** The Minister must publish a notice in the *Gazette* stating his or her decision under subsection (1) and explaining the reasons for it or where copies of that explanation may be obtained.
 

@@ -2,7 +2,7 @@
 
 - **(1)** If there is an industry body but no Commission, the Minister may recommend only—
 
-  - **(a)** regulations prescribing terms and conditions for access to the Maui pipeline under section 43F(2)(c):
+  - **(a)** regulations prescribing terms and conditions for access to the Maui pipeline under section 43F(2)﻿(c):
 
   - **(b)** other gas governance regulations under section 43F but only if the recommendation—
 

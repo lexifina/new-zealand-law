@@ -16,7 +16,7 @@
 
   - **(b)** does not differ from that recommendation in any material way (for example, other than in matters of drafting style or minor detail).
 
-- **(3)** Before making a recommendation concerning regulations under section 43G(2)(a) to (h) or section 43H, the Minister must consult with the Minister of Consumer Affairs.
+- **(3)** Before making a recommendation concerning regulations under section 43G(2)﻿(a) to (h) or section 43H, the Minister must consult with the Minister of Consumer Affairs.
 
 - **(4)** This section is subject to section 43P in the case of urgent regulations.
 

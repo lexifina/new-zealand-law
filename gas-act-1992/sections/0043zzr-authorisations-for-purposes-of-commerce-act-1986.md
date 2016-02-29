@@ -19,5 +19,5 @@ The following are specifically authorised for the purpose of section 43 of the C
 ## History
 
 - Section 43ZZR: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
-- Section 43ZZR(a)(i): amended, on 12 December 2012, by section 20 of the Gas Amendment Act 2012 (2012 No 103).
+- Section 43ZZR(a)﻿(i): amended, on 12 December 2012, by section 20 of the Gas Amendment Act 2012 (2012 No 103).
 - Section 43ZZR(c): amended, on 12 December 2012, by section 20 of the Gas Amendment Act 2012 (2012 No 103).

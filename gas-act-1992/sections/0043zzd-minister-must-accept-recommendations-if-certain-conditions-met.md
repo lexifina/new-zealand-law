@@ -13,4 +13,4 @@
 ## History
 
 - Section 43ZZD: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
-- Section 43ZZD(2)(a): amended, on 12 December 2012, by section 18 of the Gas Amendment Act 2012 (2012 No 103).
+- Section 43ZZD(2)﻿(a): amended, on 12 December 2012, by section 18 of the Gas Amendment Act 2012 (2012 No 103).

@@ -10,7 +10,7 @@
 
   - **(d)** the Minister must, before making a recommendation for gas governance regulations for which a recommendation of the industry body is not required under section 43J, have regard to any recommendation that the industry body may have made about those regulations.
 
-- **(2)** Subsection (1)(c) is subject to section 43P in the case of urgent regulations.
+- **(2)** Subsection (1)﻿(c) is subject to section 43P in the case of urgent regulations.
 
 ## History
 

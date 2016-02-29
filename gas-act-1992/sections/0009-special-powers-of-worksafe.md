@@ -32,11 +32,11 @@
 - Section 9(1): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 9(2): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 9(3): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 9(3): amended, on 4 May 2010, by section 7(1)(a) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 9(3): amended, on 4 May 2010, by section 7(1)(b) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 9(3): amended, on 4 May 2010, by section 7(1)﻿(a) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 9(3): amended, on 4 May 2010, by section 7(1)﻿(b) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 9(3A): inserted, on 4 May 2010, by section 7(2) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 9(3A): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 9(3A)(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 9(3A)(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 9(3A)﻿(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 9(3A)﻿(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 9(3B): inserted, on 4 May 2010, by section 7(2) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 9(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

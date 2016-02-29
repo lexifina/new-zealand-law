@@ -2,7 +2,7 @@
 
 - **(1)** To avoid doubt, a person required by a safety management system to take all practicable steps is required to take those steps only in respect of circumstances that the person knows or ought reasonably to know about.
 
-- **(2)** Different requirements may be prescribed under section 54(1)(bb) in respect of different classes of persons.
+- **(2)** Different requirements may be prescribed under section 54(1)﻿(bb) in respect of different classes of persons.
 
 ## History
 

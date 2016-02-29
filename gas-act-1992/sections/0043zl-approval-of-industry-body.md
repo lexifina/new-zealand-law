@@ -30,7 +30,7 @@
 
   - **(c)** is otherwise directly or indirectly materially interested in an industry participant.
 
-- **(4)** The references to industry participants in subsection (2)(a) and (e) do not include service providers appointed under any gas governance regulations.
+- **(4)** The references to industry participants in subsection (2)﻿(a) and (e) do not include service providers appointed under any gas governance regulations.
 
 ## History
 
