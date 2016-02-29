@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
+
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015
 
 Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59): section 30

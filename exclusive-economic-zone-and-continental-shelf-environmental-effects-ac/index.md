@@ -426,7 +426,7 @@
 - [Section 152: Proof of material incorporated by reference](sections/0152-proof-of-material-incorporated-by-reference.md)
 - [Section 153: Effect of expiry of material incorporated by reference](sections/0153-effect-of-expiry-of-material-incorporated-by-reference.md)
 - [Section 154: Access to material incorporated by reference](sections/0154-access-to-material-incorporated-by-reference.md)
-- [Section 155: Application of Standards Act 1988 not affected](sections/0155-application-of-standards-act-1988-not-affected.md)
+- [Section 155: Application of Standards and Accreditation Act 2015 not affected](sections/0155-application-of-standards-and-accreditation-act-2015-not-affected.md)
 - [Section 156: Acts and Regulations Publication Act 1989 not applicable to material incorporated by reference](sections/0156-acts-and-regulations-publication-act-1989-not-applicable-to-material-i.md)
 - [Section 157: Application of Regulations (Disallowance) Act 1989](sections/0157-application-of-regulations-disallowance-act-1989.md)
 
