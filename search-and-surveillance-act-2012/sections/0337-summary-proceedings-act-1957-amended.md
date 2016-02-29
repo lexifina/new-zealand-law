@@ -2,7 +2,7 @@
 
 - **(1)** This section amends the Summary Proceedings Act 1957.
 
-- **(2)** Section 3(1)⁠(h) is repealed.
+- **(2)** Section 3(1)﻿(h) is repealed.
 
 - **(3)** The heading above section 198 and sections 198 to 200 are repealed.
 

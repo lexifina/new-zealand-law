@@ -28,6 +28,6 @@
 
 - **(3)** For the purposes of this subpart, the *appropriate court* is,—
 
-  - **(a)** in any case that involves the applicability of the rights of journalists recognised by subsection (1)⁠(i), the High Court:
+  - **(a)** in any case that involves the applicability of the rights of journalists recognised by subsection (1)﻿(i), the High Court:
 
   - **(b)** in any other case, the District Court.

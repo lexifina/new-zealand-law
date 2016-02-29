@@ -2,7 +2,7 @@
 
 - **(1)** This section amends the Aviation Crimes Act 1972.
 
-- **(2)** Section 13(1)⁠(b) is amended by adding and that a search of the first-mentioned person will disclose evidential material about that offence,.
+- **(2)** Section 13(1)﻿(b) is amended by adding and that a search of the first-mentioned person will disclose evidential material about that offence,.
 
 - **(3)** Section 13 is amended by repealing subsections (3) and (4) and substituting the following subsection:
 

@@ -8,4 +8,4 @@
 
 - **(3)** Section 159 is amended by adding the following subsection:
 
-  - **(5)** Subparts 1, 3, 5, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply in respect of an application for, and issue of, a warrant under subsection (1)⁠(e).
+  - **(5)** Subparts 1, 3, 5, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply in respect of an application for, and issue of, a warrant under subsection (1)﻿(e).

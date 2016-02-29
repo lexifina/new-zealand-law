@@ -66,7 +66,7 @@
 #### Subpart 9: Warrantless powers in relation to offences against section 202A of Crimes Act 1961
 
 - [Section 26: Meaning of disabling substance and offensive weapon in this subpart](sections/0026-meaning-of-disabling-substance-and-offensive-weapon-in-this-subpart.md)
-- [Section 27: Searching people in public places without search warrant if offence against section 202A(4)⁠(a) of Crimes Act 1961 suspected](sections/0027-searching-people-in-public-places-without-search-warrant-if-offence-ag.md)
+- [Section 27: Searching people in public places without search warrant if offence against section 202A(4)﻿(a) of Crimes Act 1961 suspected](sections/0027-searching-people-in-public-places-without-search-warrant-if-offence-ag.md)
 - [Section 28: Stopping and searching vehicles without warrant if offence against section 202A of Crimes Act 1961 suspected](sections/0028-stopping-and-searching-vehicles-without-warrant-if-offence-against-sec.md)
 
 #### Subpart 10: Warrantless search of vehicle for stolen property

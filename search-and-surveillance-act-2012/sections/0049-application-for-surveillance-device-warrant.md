@@ -18,7 +18,7 @@
 
   - **(h)** the period for which the warrant is sought.
 
-- **(2)** If the enforcement officer cannot provide all the information required under subsection (1)⁠(f) and (g), the application must instead state the circumstances in which the surveillance is proposed to be undertaken in enough detail to identify the parameters of, and objectives to be achieved by, the proposed use of the surveillance device.
+- **(2)** If the enforcement officer cannot provide all the information required under subsection (1)﻿(f) and (g), the application must instead state the circumstances in which the surveillance is proposed to be undertaken in enough detail to identify the parameters of, and objectives to be achieved by, the proposed use of the surveillance device.
 
 - **(3)** The applicant must disclose in the application—
 

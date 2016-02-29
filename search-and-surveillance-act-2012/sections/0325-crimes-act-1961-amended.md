@@ -34,15 +34,15 @@
 
   - **(1)** An *unlawful disclosure* is the intentional and unauthorised disclosure of any information gained when undertaking maintenance of a communication service.
 
-- **(8)** Section 216F(2) is amended by omitting subsection (1)⁠(b)⁠(i) and substituting subsection (1).
+- **(8)** Section 216F(2) is amended by omitting subsection (1)﻿(b)﻿(i) and substituting subsection (1).
 
 - **(9)** Part 11A is repealed.
 
-- **(10)** Section 216B(2)⁠(b) is amended by repealing subparagraph (i) and substituting the following subparagraph:
+- **(10)** Section 216B(2)﻿(b) is amended by repealing subparagraph (i) and substituting the following subparagraph:
 
   - **(i)** the Search and Surveillance Act 2012; or
 
-- **(11)** Section 216B(2)⁠(b) is amended by repealing subparagraph (iv).
+- **(11)** Section 216B(2)﻿(b) is amended by repealing subparagraph (iv).
 
 - **(12)** Section 216B(3) is repealed.
 

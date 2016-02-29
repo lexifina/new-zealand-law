@@ -18,7 +18,7 @@
 
       - **(iii)** an enforcement officer believes on reasonable grounds that the vehicle was about to be used in the commission of a crime; and
 
-    - **(b)** if, because of the time of the day or the locality, it was impracticable to obtain a warrant without creating an opportunity for the person to do anything referred to in paragraph (a)⁠(ii) or (iii).
+    - **(b)** if, because of the time of the day or the locality, it was impracticable to obtain a warrant without creating an opportunity for the person to do anything referred to in paragraph (a)﻿(ii) or (iii).
 
 - **(4)** Section 119(5) is amended by omitting apply on oath to a District Court Judge and substituting apply, in the manner provided for an application for a search warrant in subpart 3 of Part 4 of the Search and Surveillance Act 2012, to an issuing officer (within the meaning of section 3 of that Act),.
 

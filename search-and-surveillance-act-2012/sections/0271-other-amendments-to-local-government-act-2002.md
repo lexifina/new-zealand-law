@@ -12,11 +12,11 @@
 
 - **(4)** Section 171(2) and (3) are repealed.
 
-- **(5)** Section 172(3)⁠(a) is amended by omitting a District Court Judge on written application on oath and substituting an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) on application made in the manner provided for an application for a search warrant in subpart 3 of Part 4 of that Act.
+- **(5)** Section 172(3)﻿(a) is amended by omitting a District Court Judge on written application on oath and substituting an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) on application made in the manner provided for an application for a search warrant in subpart 3 of Part 4 of that Act.
 
 - **(6)** Section 172 is amended by repealing subsection (4) and substituting the following subsections:
 
-  - **(4)** Subject to subsections (3)⁠(b) and (5), the provisions of Part 4 of the Search and Surveillance Act 2012 apply.
+  - **(4)** Subject to subsections (3)﻿(b) and (5), the provisions of Part 4 of the Search and Surveillance Act 2012 apply.
 
   - **(5)** Despite subsection (4), sections 118 and 119 of the Search and Surveillance Act 2012 apply only in respect of a constable.
 

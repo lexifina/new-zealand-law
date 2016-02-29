@@ -46,10 +46,10 @@
 
   - **(n)** may take photographs, sound and video recordings, and drawings of any thing carried or in the physical possession or immediate control of the person if the person exercising the power has reasonable grounds to believe that the photographs or sound or video recordings or drawings may be relevant to the purposes of the search.
 
-- **(2)** Subsection (1)⁠(a), (b), and (c) do not apply in respect of a search conducted under section 11(3).
+- **(2)** Subsection (1)﻿(a), (b), and (c) do not apply in respect of a search conducted under section 11(3).
 
 - **(3)** A person who carries out a strip search, rub-down search, or any other personal search must conduct the search with decency and sensitivity and in a manner that affords to the person being searched the degree of privacy and dignity that is consistent with achieving the purpose of the search.
 
 - **(4)** If a person exercises a power to search a person, or searches a person with his or her consent, the person exercising the power must ensure that an inventory of any items seized as a result of the search is prepared promptly and that a copy is given to the person searched.
 
-- **(5)** Nothing in subsection (1)⁠(f) permits a person carrying out a rub-down search under sections 85 to 87 (rub-down search of arrested or detained person) to carry out a more intrusive search than is described in those sections.
+- **(5)** Nothing in subsection (1)﻿(f) permits a person carrying out a rub-down search under sections 85 to 87 (rub-down search of arrested or detained person) to carry out a more intrusive search than is described in those sections.

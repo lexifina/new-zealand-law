@@ -1,8 +1,8 @@
 # Section 195: Amendments to sections 130 to 136
 
-- **(1)** Section 130(1)⁠(a) is amended by inserting (including, if necessary, destroying or arranging for the destruction of the animal) after animal.
+- **(1)** Section 130(1)﻿(a) is amended by inserting (including, if necessary, destroying or arranging for the destruction of the animal) after animal.
 
-- **(2)** Section 130(1)⁠(b) is amended by adding (including, if necessary, destroying or arranging for the destruction of the animal).
+- **(2)** Section 130(1)﻿(b) is amended by adding (including, if necessary, destroying or arranging for the destruction of the animal).
 
 - **(3)** Section 131(1) is amended by omitting District Court Judge or Justice or Community Magistrate or any Registrar (not being a member of the police) who, on an application in writing made on oath and substituting issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who, on an application made in the manner provided in subpart 3 of Part 4 of that Act.
 
@@ -28,4 +28,4 @@
 
   - **(2)** Despite anything in subpart 6 of Part 4 of the Search and Surveillance Act 2012, a constable or an inspector who has custody of an animal may place that animal in the care of any other person.
 
-- **(9)** Section 136(3) is amended by omitting section 199(3) of the Summary Proceedings Act 1957 and substituting section 154(2)⁠(c) of the Search and Surveillance Act 2012.
+- **(9)** Section 136(3) is amended by omitting section 199(3) of the Summary Proceedings Act 1957 and substituting section 154(2)﻿(c) of the Search and Surveillance Act 2012.

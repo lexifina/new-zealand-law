@@ -6,4 +6,4 @@
 
   - **(b)** refers to the specified provision.
 
-- **(2)** The specified provisions are sections 14(2) and 18(2), the definition of *document* in section 79, sections 81(2)⁠(a) to (d), 98(2), 99 to 101, 105, and 107, and columns 1 and 2 of the Schedule.
+- **(2)** The specified provisions are sections 14(2) and 18(2), the definition of *document* in section 79, sections 81(2)﻿(a) to (d), 98(2), 99 to 101, 105, and 107, and columns 1 and 2 of the Schedule.

@@ -54,7 +54,7 @@ The following section is inserted after section 91:
 
   - **(i)** any other matters the court considers relevant.
 
-- **(5)** If an animal is or animals are sold under an order made under subsection (2)⁠(a) or animal products are sold under an order made under subsection (2)⁠(c), the proceeds of sale (if any) must be held by the Ministry (after deducting (in order) the costs of transport and processing, the cost of sale, any sums required to be paid to a security holder or any other person under a condition of the order for sale, and any costs incurred by the Crown in caring for the animal or animals or providing veterinary treatment to that animal or those animals).
+- **(5)** If an animal is or animals are sold under an order made under subsection (2)﻿(a) or animal products are sold under an order made under subsection (2)﻿(c), the proceeds of sale (if any) must be held by the Ministry (after deducting (in order) the costs of transport and processing, the cost of sale, any sums required to be paid to a security holder or any other person under a condition of the order for sale, and any costs incurred by the Crown in caring for the animal or animals or providing veterinary treatment to that animal or those animals).
 
 - **(6)** The Ministry must, unless the proceeds of sale are otherwise forfeited to the Crown or the owner of the animal or animals is unknown or cannot be contacted, pay the proceeds of sale to the owner as soon as practicable—
 

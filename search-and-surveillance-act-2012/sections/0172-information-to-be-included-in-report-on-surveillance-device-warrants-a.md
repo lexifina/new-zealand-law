@@ -1,6 +1,6 @@
 # Section 172: Information to be included in report on surveillance device warrants and declaratory orders
 
-The information required to be included in an annual report by section 170(1)⁠(f) or 171(1)⁠(e) is the following:
+The information required to be included in an annual report by section 170(1)﻿(f) or 171(1)﻿(e) is the following:
 
 - **(a)** the number of applications for surveillance device warrants and declaratory orders granted or refused in the period covered by the report:
 

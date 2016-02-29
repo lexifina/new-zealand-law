@@ -12,4 +12,4 @@
 
     - **(ii)** is seen fleeing from the vehicle before he or she can be arrested.
 
-- **(2)** Before conducting a search under a power conferred by subsection (1)⁠(c), a constable must tell the driver the object of the proposed search, if the driver is not the person referred to in section 9.
+- **(2)** Before conducting a search under a power conferred by subsection (1)﻿(c), a constable must tell the driver the object of the proposed search, if the driver is not the person referred to in section 9.

@@ -6,7 +6,7 @@
 
   - **(b)** enter any place for the purpose of apprehending the person or vehicle.
 
-- **(2)** A person may not exercise the powers conferred by subsection (1)⁠(a) or (b) unless—
+- **(2)** A person may not exercise the powers conferred by subsection (1)﻿(a) or (b) unless—
 
   - **(a)** the person was freshly pursuing the person to be searched from the location of the intended search when the person was apprehended; and
 

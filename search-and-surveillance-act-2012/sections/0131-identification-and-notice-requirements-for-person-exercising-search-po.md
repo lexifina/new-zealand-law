@@ -20,7 +20,7 @@
 
   - **(a)** no person is lawfully present in or on the place, vehicle, or other thing to be searched; or
 
-  - **(b)** compliance with subsection (1)⁠(a) would—
+  - **(b)** compliance with subsection (1)﻿(a) would—
 
     - **(i)** endanger the safety of any person; or
 
@@ -62,7 +62,7 @@
 
     - **(ii)** any person who the person executing the warrant has reasonable grounds to believe is not the occupier of the place or person in charge of the vehicle or other thing:
 
-  - **(b)** every reference to a copy of the authority referred to in subsection (1)⁠(b) means, in a case where a search is undertaken without a search warrant, written advice about the enactment that authorises the search.
+  - **(b)** every reference to a copy of the authority referred to in subsection (1)﻿(b) means, in a case where a search is undertaken without a search warrant, written advice about the enactment that authorises the search.
 
 - **(7)** Subsections (4) and (5) are subject to sections 134 and 135.
 

@@ -18,7 +18,7 @@
 
   - **(6)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except for sections 118 and 119) apply.
 
-- **(7)** Section 112(1)⁠(a)⁠(ii) is amended by inserting or copy of the warrant after warrant in each place where it appears.
+- **(7)** Section 112(1)﻿(a)﻿(ii) is amended by inserting or copy of the warrant after warrant in each place where it appears.
 
 - **(8)** Section 118(2) is amended by omitting Section 199 of the Summary Proceedings Act 1957 and substituting Subpart 6 of Part 4 of the Search and Surveillance Act 2012.
 

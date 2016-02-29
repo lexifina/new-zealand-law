@@ -6,7 +6,7 @@
 
   **issuing officer** is defined in sections 16(7) and 16C(8) for the purposes of those sections
 
-- **(3)** Section 16(2) is amended by omitting The occupier of land and substituting Despite section 103(3)⁠(b)⁠(ii) of the Search and Surveillance Act 2012, the occupier of land.
+- **(3)** Section 16(2) is amended by omitting The occupier of land and substituting Despite section 103(3)﻿(b)﻿(ii) of the Search and Surveillance Act 2012, the occupier of land.
 
 - **(4)** Section 16(4) is amended by omitting A judicial officer who, on written application made on oath and substituting An issuing officer who, on application made in the manner provided for an application for a search warrant in subpart 3 of Part 4 of the Search and Surveillance Act 2012.
 

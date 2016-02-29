@@ -2,7 +2,7 @@
 
 - **(1)** This section amends the Wildlife Act 1953.
 
-- **(2)** The proviso to section 39(1)⁠(f) is amended by—
+- **(2)** The proviso to section 39(1)﻿(f) is amended by—
 
   - **(a)** omitting Justice or Community Magistrate who is satisfied on oath that there is probable cause to suspect and substituting issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who is satisfied on reasonable grounds; and
 
