@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
+Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
+
 Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3): section 21(1)
 
 Companies Amendment Act 2013 (2013 No 111): section 14
