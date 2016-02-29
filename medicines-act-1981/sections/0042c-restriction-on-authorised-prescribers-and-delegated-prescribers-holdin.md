@@ -12,5 +12,5 @@
 - Section 42C heading: amended, on 1 July 2014, by section 22(1) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 42C(1): amended, on 1 July 2014, by section 22(2) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 42C(2): amended, on 1 July 2014, by section 22(3) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 42C(3): amended, on 1 July 2014, by section 22(4)(a) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 42C(3): amended, on 1 July 2014, by section 22(4)(b) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 42C(3): amended, on 1 July 2014, by section 22(4)﻿(a) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 42C(3): amended, on 1 July 2014, by section 22(4)﻿(b) of the Medicines Amendment Act 2013 (2013 No 141).

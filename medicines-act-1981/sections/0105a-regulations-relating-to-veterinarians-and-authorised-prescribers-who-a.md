@@ -1,6 +1,6 @@
 # Section 105A: Regulations relating to veterinarians and authorised prescribers who are not designated prescribers
 
-- **(1)** Without limiting the generality of section 105(1)(d), regulations may be made under that provision—
+- **(1)** Without limiting the generality of section 105(1)﻿(d), regulations may be made under that provision—
 
   - **(a)** requiring any veterinarian, or authorised prescriber who is not a designated prescriber, or a specified class of such persons, before commencing for the first time to prescribe prescription medicines or prescription medicines of a specified class or description, to satisfy 1 or more of the following requirements:
 
@@ -28,11 +28,11 @@
 
 - Section 105A: inserted, on 15 October 1999, by section 15 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 105A heading: replaced, on 1 July 2014, by section 36(1) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105A(1)(a): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105A(1)(b): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105A(1)(c): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105A(1)(c): amended, on 17 May 2005, by section 3 of the Medicines Amendment Act 2005 (2005 No 60).
-- Section 105A(1)(d): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105A(1)(e): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105A(2)(a): replaced, on 1 July 2014, by section 36(3) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105A(2)(b): replaced, on 1 July 2014, by section 36(3) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105A(1)﻿(a): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105A(1)﻿(b): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105A(1)﻿(c): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105A(1)﻿(c): amended, on 17 May 2005, by section 3 of the Medicines Amendment Act 2005 (2005 No 60).
+- Section 105A(1)﻿(d): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105A(1)﻿(e): amended, on 1 July 2014, by section 36(2) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105A(2)﻿(a): replaced, on 1 July 2014, by section 36(3) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105A(2)﻿(b): replaced, on 1 July 2014, by section 36(3) of the Medicines Amendment Act 2013 (2013 No 141).

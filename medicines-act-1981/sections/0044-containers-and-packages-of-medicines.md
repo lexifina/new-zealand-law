@@ -14,7 +14,7 @@
 
   - **(b)** if the container is enclosed in a package that is required to be of a prescribed character or type, or to be labelled in a prescribed manner, the package is of that character or type, or is labelled in that manner.
 
-- **(2)** Notwithstanding subsection (1)(a)(ii), where—
+- **(2)** Notwithstanding subsection (1)﻿(a)﻿(ii), where—
 
   - **(a)** the container bears a label with directions to the effect that the whole of the contents must be used immediately on opening; and
 

@@ -18,7 +18,7 @@
 
 - **(2)** For the purposes of subsection (1), any words that must be included in an advertisement in order to avoid a contravention of that subsection shall, where they appear in an advertisement published by television or otherwise in a transitory manner on a screen, be disregarded unless they are exposed in clearly legible lettering for a length of time sufficient to enable them to be read by the ordinary viewer.
 
-- **(3)** For the purposes of subsection (1)(f), a medical advertisement shall be deemed to be likely to mislead any person with regard to the uses or effects of medicines or medical devices of a particular description, kind, or class, or of any ingredient or component thereof, if it is likely to mislead with regard to—
+- **(3)** For the purposes of subsection (1)﻿(f), a medical advertisement shall be deemed to be likely to mislead any person with regard to the uses or effects of medicines or medical devices of a particular description, kind, or class, or of any ingredient or component thereof, if it is likely to mislead with regard to—
 
   - **(a)** any purposes for which medicines or medical devices of that description, kind, or class, or any ingredient or component thereof, can be used with reasonable safety; or
 

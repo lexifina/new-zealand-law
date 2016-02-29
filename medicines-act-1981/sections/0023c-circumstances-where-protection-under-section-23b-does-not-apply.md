@@ -12,7 +12,7 @@
 
     - **(i)** an advisory or technical committee appointed under section 8; or
 
-    - **(ii)** the Medicines Classifications Committee appointed under section 9; or
+    - **(ii)** the Medicines Classification Committee appointed under section 9; or
 
     - **(iii)** the Medicines Review Committee established under section 10; or
 
@@ -30,7 +30,7 @@
 
     - **(iv)** any person or organisation, or a person or organisation within a class or classes of persons or organisations, approved by regulations made under this Act.
 
-- **(2)** The power to grant consent under subsection (1)(a)(i) may be exercised by a person other than the applicant referred to in that subsection if—
+- **(2)** The power to grant consent under subsection (1)﻿(a)﻿(i) may be exercised by a person other than the applicant referred to in that subsection if—
 
   - **(a)** that applicant—
 

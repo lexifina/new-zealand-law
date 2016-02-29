@@ -1,12 +1,12 @@
 # Section 55B: Licensing authority may require further information
 
-- **(1)** The licensing authority, may for 1 or more of the purposes set out in subsection (2), require an applicant for a licence to operate a pharmacy to supply information additional to that contained in the application.
+- **(1)** The licensing authority may, for 1 or more of the purposes set out in subsection (2), require an applicant for a licence to operate a pharmacy to supply information additional to that contained in the application.
 
 - **(2)** The purposes referred to in subsection (1) are—
 
   - **(a)** the determination of the nature of the interest held by any person in the pharmacy:
 
-  - **(b)** the assessment required by section 51(1)(b) (which requires an applicant who is an individual to be a fit and proper person and an applicant who is a body corporate to be of good repute):
+  - **(b)** the assessment required by section 51(1)﻿(b) (which requires an applicant who is an individual to be a fit and proper person and an applicant who is a body corporate to be of good repute):
 
   - **(c)** the assessment required by section 55A(1).
 

@@ -14,7 +14,7 @@
 
 - **(4)** The members of the Committee shall hold office—
 
-  - **(a)** in the case of any member appointed under subsection (3)(c), during the pleasure of the Minister:
+  - **(a)** in the case of any member appointed under subsection (3)﻿(c), during the pleasure of the Minister:
 
   - **(b)** in the case of any other member, for a term of 3 years, subject to subsection (5), but any such member may be reappointed for 1 further term.
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 9(3)(c): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 9(3)﻿(c): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).

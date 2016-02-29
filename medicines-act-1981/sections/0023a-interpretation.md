@@ -10,7 +10,7 @@ In this section, and in sections 23B and 23C, unless the context otherwise requi
 
 **application** means an application for the consent of the Minister under section 20, or for the provisional consent of the Minister under section 23, in relation to a medicine
 
-**commencement date** means the date this section, and sections 23B, and 23C come into force
+**commencement date** means the date this section and sections 23B and 23C come into force
 
 **confidential information** includes—
 

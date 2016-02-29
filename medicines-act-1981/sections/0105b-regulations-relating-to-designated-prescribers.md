@@ -1,8 +1,8 @@
 # Section 105B: Regulations relating to designated prescribers
 
-- **(1)** Without limiting the generality of section 105(1)(d) or (qa), regulations may be made under section 105(1)(qa)—
+- **(1)** Without limiting the generality of section 105(1)﻿(d) or (qa), regulations may be made under section 105(1)﻿(qa)—
 
-  - **(a)** requiring any person who belongs to any class of registered health professional authorised to prescribe prescription medicines of any specified class or description by regulations made under section 105(1)(qa), or a specified class of such persons, before commencing for the first time to prescribe prescription medicines or prescription medicines of a specified class or description, to satisfy 1 or more of the following requirements:
+  - **(a)** requiring any person who belongs to any class of registered health professional authorised to prescribe prescription medicines of any specified class or description by regulations made under section 105(1)﻿(qa), or a specified class of such persons, before commencing for the first time to prescribe prescription medicines or prescription medicines of a specified class or description, to satisfy 1 or more of the following requirements:
 
     - **(i)** to obtain any specified qualification or any qualification specified from time to time by notice in the *Gazette* by the Minister, or by the relevant professional organisation:
 
@@ -23,5 +23,5 @@
 ## History
 
 - Section 105B: inserted, on 15 October 1999, by section 15 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 105B(1)(c): amended, on 17 May 2005, by section 4 of the Medicines Amendment Act 2005 (2005 No 60).
+- Section 105B(1)﻿(c): amended, on 17 May 2005, by section 4 of the Medicines Amendment Act 2005 (2005 No 60).
 - Section 105B(2): amended, on 18 September 2004, by section 20 of the Medicines Amendment Act 2003 (2003 No 50).

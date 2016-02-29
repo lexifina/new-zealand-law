@@ -2,9 +2,9 @@
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister,—
 
-  - **(a)** exempt any person or class of person from any of the requirements of section 55D(2)(a) or section 55E(1)(a):
+  - **(a)** exempt any person or class of person from any of the requirements of section 55D(2)﻿(a) or section 55E(1)﻿(a):
 
-  - **(b)** modify the application of the provisions of section 55D(2)(a) or section 55E(1)(a) in respect of any person or class of person.
+  - **(b)** modify the application of the provisions of section 55D(2)﻿(a) or section 55E(1)﻿(a) in respect of any person or class of person.
 
 - **(2)** The Minister must not recommend the making of any Order in Council under subsection (1) unless in the opinion of the Minister—
 

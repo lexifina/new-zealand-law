@@ -10,7 +10,7 @@
 
   - **(d)** generally regulating medical advertisements or any particular class of medical advertisements, or medical advertisements relating to medicines of a particular description, or to medical devices of a particular kind, or to a particular method of treatment, or relating to particular classes of medicines, medical devices, or methods of treatment.
 
-- **(2)** Any regulations made under subsection (1)(a)—
+- **(2)** Any regulations made under subsection (1)﻿(a)—
 
   - **(a)** shall be made only on the recommendation of the Minister after consultation with such organisations or bodies as the Minister considers likely to be substantially affected by the regulations; and
 

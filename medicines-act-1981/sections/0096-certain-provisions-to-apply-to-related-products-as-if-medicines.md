@@ -6,11 +6,11 @@
 
   - **(a)** the reference in subsection (1) to the efficacy of the medicine shall be read as a reference only to the efficacy of the related product for a therapeutic purpose:
 
-  - **(b)** subsection (2)(a) shall be read as applying only to the recommended dosage or the recommended manner of administration or use for a therapeutic purpose:
+  - **(b)** subsection (2)﻿(a) shall be read as applying only to the recommended dosage or the recommended manner of administration or use for a therapeutic purpose:
 
-  - **(c)** subsection (2)(b) shall be read as applying only to any labelling or descriptive matter relating to a therapeutic purpose:
+  - **(c)** subsection (2)﻿(b) shall be read as applying only to any labelling or descriptive matter relating to a therapeutic purpose:
 
-  - **(d)** subsection (2)(c) and subsection (2)(d) shall be read as applying only to a material change that is relevant to a therapeutic purpose.
+  - **(d)** subsection (2)﻿(c) and subsection (2)﻿(d) shall be read as applying only to a material change that is relevant to a therapeutic purpose.
 
 - **(3)** Subsections (3) to (6) of section 24, and sections 37, 40, and 44, Parts 4 and 5 (except section 83), Part 6, and sections 98 and 107, with all necessary modifications, shall apply to related products in the same manner and to the same extent as they apply to medicines.
 

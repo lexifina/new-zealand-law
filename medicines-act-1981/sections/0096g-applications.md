@@ -4,7 +4,7 @@
 
 - **(2)** An application under subsection (1) must be in a form approved by the Director-General and must be accompanied by the prescribed fee.
 
-- **(3)** If the Minister has, under section 96F(1)(c), requested a person who applies under subsection (1) to obtain any advice, the Minister may defer consideration of the person's application until the person has obtained that advice.
+- **(3)** If the Minister has, under section 96F(1)﻿(c), requested a person who applies under subsection (1) to obtain any advice, the Minister may defer consideration of the person's application until the person has obtained that advice.
 
 ## History
 

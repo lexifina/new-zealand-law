@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 1(2): this Act (except section 21(1)(a)) brought into force, on 1 August 1984, by the Medicines Act Commencement Order 1984 (SR 1984/142).
+- Section 1(2): this Act (except section 21(1)﻿(a)) brought into force, on 1 August 1984, by the Medicines Act Commencement Order 1984 (SR 1984/142).

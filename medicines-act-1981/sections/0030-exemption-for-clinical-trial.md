@@ -14,7 +14,7 @@
 
   - **(d)** state, or be accompanied by a statement of, the particulars set out in subsection (3).
 
-- **(3)** The particulars required by subsection (2)(d) are the following:
+- **(3)** The particulars required by subsection (2)﻿(d) are the following:
 
   - **(a)** the nature of the medicine, its identifying name or mark, and its chemical formula:
 
@@ -65,4 +65,4 @@
 ## History
 
 - Section 30(1): amended, on 1 October 1990, by section 57 of the Health Research Council Act 1990 (1990 No 68).
-- Section 30(2)(ca): inserted, on 8 August 1990, by section 5 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).
+- Section 30(2)﻿(ca): inserted, on 8 August 1990, by section 5 of the Medicines Amendment Act (No 2) 1990 (1990 No 97).

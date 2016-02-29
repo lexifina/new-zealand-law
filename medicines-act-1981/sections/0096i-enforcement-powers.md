@@ -1,14 +1,14 @@
 # Section 96I: Enforcement powers
 
-- **(1)** Sections 63(1), 63(2)(a) to (d), (h), (k), and (3), 66, 68, 74(1), and 85 apply to any investigation or, as the case requires, any prosecution of an offence against section 96B as if—
+- **(1)** Sections 63(1), 63(2)﻿(a) to (d), (h), (k), and (3), 66, 68, 74(1), and 85 apply to any investigation or, as the case requires, any prosecution of an offence against section 96B as if—
 
   - **(a)** **medical device** included any substance or thing used as part of, or in connection with, a specified biotechnical procedure (within the meaning of this Part):
 
-  - **(b)** there were inserted in section 63(2)(a), after the word manufactured, the word used,:
+  - **(b)** there were inserted in section 63(2)﻿(a), after the word manufactured, the word used,:
 
-  - **(c)** there were inserted in section 63(2)(b), after the word manufacture, the word use,:
+  - **(c)** there were inserted in section 63(2)﻿(b), after the word manufacture, the word use,:
 
-  - **(d)** there were inserted in section 66(1)(a), after the word sale, the words or for use in a specified biotechnical procedure (within the meaning of Part 7A):
+  - **(d)** there were inserted in section 66(1)﻿(a), after the word sale, the words or for use in a specified biotechnical procedure (within the meaning of Part 7A):
 
   - **(e)** there were inserted in section 66(1), after the words dealing with the importation, the word use,.
 

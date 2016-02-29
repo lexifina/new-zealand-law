@@ -14,7 +14,7 @@
 
   - **(f)** that adequate arrangements have been made or are to be made for the making, maintaining, and safekeeping of adequate records in respect of medicines that are manufactured, stored, packed, labelled, or sold in pursuance of the licence or, in the case of an application for a licence to operate a pharmacy, in respect of medicines that are manufactured, stored, packed, labelled, or sold on the premises or in any other place for which the licence to operate is sought.
 
-- **(1A)** In determining, under subsection (1)(b), whether an applicant is a fit and proper person or of good repute (as the case requires), the licensing authority may take into account, among other things,—
+- **(1A)** In determining, under subsection (1)﻿(b), whether an applicant is a fit and proper person or of good repute (as the case requires), the licensing authority may take into account, among other things,—
 
   - **(a)** any conviction of the applicant for—
 
@@ -40,7 +40,7 @@
 
     - **(ii)** any conditions specified in regulations.
 
-- **(4A)** The licensing authority may, by written notice to the holder of a licence, revoke or amend any condition imposed under subsection (4)(b)(i) or add any new condition.
+- **(4A)** The licensing authority may, by written notice to the holder of a licence, revoke or amend any condition imposed under subsection (4)﻿(b)﻿(i) or add any new condition.
 
 - **(5)** A licence to sell a medicine may be combined with a licence to pack that medicine.
 
@@ -65,7 +65,7 @@
 ## History
 
 - Section 51(1): amended, on 18 September 2004, by section 14(1) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 51(1)(f): amended, on 18 September 2004, by section 14(2) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 51(1)﻿(f): amended, on 18 September 2004, by section 14(2) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 51(1A): inserted, on 1 July 2014, by section 28(1) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 51(2): amended, on 18 September 2004, by section 14(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 51(4): replaced, on 1 July 2014, by section 28(2) of the Medicines Amendment Act 2013 (2013 No 141).

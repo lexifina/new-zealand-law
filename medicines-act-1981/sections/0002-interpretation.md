@@ -100,7 +100,7 @@
 
   **delegated prescribing order** means a written instruction, issued in accordance with regulations by an authorised prescriber, authorising a health practitioner to prescribe prescription medicines
 
-  **delegated prescribing rights** means prescribing rights granted by regulations made under section 105(1)(qaa)
+  **delegated prescribing rights** means prescribing rights granted by regulations made under section 105(1)﻿(qaa)
 
   **dentifrice** means any substance or mixture of substances used or represented for use for the purpose of cleansing the mouths or teeth (natural or artificial) of human beings; and includes any denture fixative
 
@@ -188,7 +188,7 @@
 
   - **(b)** for whom the Nursing Council has authorised a scope of practice that includes prescribing medicines
 
-  **Nursing Council** means the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003
+  **Nursing Council** means the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003
 
   **officer** means—
 
@@ -202,11 +202,11 @@
 
   - **(b)** for whom the Optometrists and Dispensing Opticians Board has authorised a scope of practice that includes prescribing medicines
 
-  **Optometrists and Dispensing Opticians Board** means the Optometrists and Dispensing Opticians Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003
+  **Optometrists and Dispensing Opticians Board** means the Optometrists and Dispensing Opticians Board continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003
 
   **pack** means to enclose in a container for the purpose of sale or supply
 
-  **package**, in relation to any medicine or medical device, means any box, packet, or other receptacle in which 1 or more containers of the medicine or device, are or are to be enclosed; and, where any such box, packet, or other receptacle is or is to be itself enclosed in 1 or more other boxes, packets, or other receptacles, includes every such box, packet, or other receptacle
+  **package**, in relation to any medicine or medical device, means any box, packet, or other receptacle in which 1 or more containers of the medicine or device are or are to be enclosed; and, where any such box, packet, or other receptacle is or is to be itself enclosed in 1 or more other boxes, packets, or other receptacles, includes every such box, packet, or other receptacle
 
   **pharmacist** means a health practitioner who is, or is deemed to be, registered with the Pharmacy Council established by the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of pharmacy
 
@@ -296,8 +296,8 @@
 - Section 2(1) *delegated prescribing rights*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *dentist*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *designated prescriber*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 2(1) *designated prescriber*: amended, on 1 July 2014, by section 4(2)(a) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 2(1) *designated prescriber* paragraph (a): amended, on 1 July 2014, by section 4(2)(b) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) *designated prescriber*: amended, on 1 July 2014, by section 4(2)﻿(a) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) *designated prescriber* paragraph (a): amended, on 1 July 2014, by section 4(2)﻿(b) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *Director-General*: substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *dispensing*: inserted, on 18 September 2004, by section 3(2) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *EPA*: inserted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).

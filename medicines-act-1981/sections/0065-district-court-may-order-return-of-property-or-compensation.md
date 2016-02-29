@@ -1,6 +1,6 @@
 # Section 65: District Court may order return of property or compensation
 
-- **(1)** Any person claiming an interest in any substance or article seized under section 63(2)(i), may, within 7 days thereafter, apply to a District Court for an order—
+- **(1)** Any person claiming an interest in any substance or article seized under section 63(2)﻿(i), may, within 7 days thereafter, apply to a District Court for an order—
 
   - **(a)** that the seizure be disallowed and that the article be returned or otherwise made available to him:
 

@@ -14,7 +14,7 @@
 
     - **(iv)** any matters that the decision-maker must take into account when determining the application:
 
-  - **(aa)** approving persons or organisations, or classes of persons or organisations, for the purposes of section 23C(1)(c)(iv):
+  - **(aa)** approving persons or organisations, or classes of persons or organisations, for the purposes of section 23C(1)﻿(c)﻿(iv):
 
   - **(b)** prescribing qualifications for and conditions of licences under this Act; and providing for or regulating the custody, production, suspension, or revocation of licences:
 
@@ -96,7 +96,7 @@
 
 - **(5)** All or any of the powers conferred by paragraphs (g), (h), (k), and (l) of subsection (1) may be exercised in respect of any cosmetic or dentifrice (whether or not it is a related product within the meaning of Part 7).
 
-- **(5A)** For the purposes of subsection (1)(qa),—
+- **(5A)** For the purposes of subsection (1)﻿(qa),—
 
   - **(a)** **specified prescription medicines** means prescription medicines specified by the Director-General by notice in the *Gazette*; and
 
@@ -110,15 +110,15 @@
 
 ## History
 
-- Section 105(1)(a): amended, on 1 July 2014, by section 35(1) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105(1)(aaa): inserted, on 1 July 2014, by section 35(2) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105(1)(aa): inserted, on 1 January 1995, by section 3 of the Medicines Amendment Act 1994 (1994 No 128).
-- Section 105(1)(i): replaced, on 1 July 2014, by section 35(3) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105(1)(q): substituted, on 15 October 1999, by section 14 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 105(1)(q): amended, on 1 July 2014, by section 35(4) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105(1)(qa): replaced, on 1 July 2014, by section 35(5) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105(1)(qaa): inserted, on 1 July 2014, by section 35(5) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 105(1)(qb): inserted, on 15 October 1999, by section 14 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 105(2)(c): amended, on 22 October 2003, by section 5 of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
+- Section 105(1)﻿(a): amended, on 1 July 2014, by section 35(1) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(1)﻿(aaa): inserted, on 1 July 2014, by section 35(2) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(1)﻿(aa): inserted, on 1 January 1995, by section 3 of the Medicines Amendment Act 1994 (1994 No 128).
+- Section 105(1)﻿(i): replaced, on 1 July 2014, by section 35(3) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(1)﻿(q): substituted, on 15 October 1999, by section 14 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 105(1)﻿(q): amended, on 1 July 2014, by section 35(4) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(1)﻿(qa): replaced, on 1 July 2014, by section 35(5) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(1)﻿(qaa): inserted, on 1 July 2014, by section 35(5) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(1)﻿(qb): inserted, on 15 October 1999, by section 14 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 105(2)﻿(c): amended, on 22 October 2003, by section 5 of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 105(5A): inserted, on 1 July 2014, by section 35(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 105(5B): inserted, on 1 July 2014, by section 35(6) of the Medicines Amendment Act 2013 (2013 No 141).

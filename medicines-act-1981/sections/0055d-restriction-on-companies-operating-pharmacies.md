@@ -14,7 +14,7 @@
 
   - **(e)** it is a company that, at the commencement of this section, was lawfully operating a pharmacy.
 
-- **(3)** Subsection (2)(e) ceases to apply to a company if there is or are a change or changes in the ownership of shares representing 25% of the share capital of the company after the commencement of this section.
+- **(3)** Subsection (2)﻿(e) ceases to apply to a company if there is or are a change or changes in the ownership of shares representing 25% of the share capital of the company after the commencement of this section.
 
 - **(4)** For the purposes of subsection (2), **pharmacist** includes an administrator of the estate of a deceased pharmacist, and an assignee within the meaning of the Insolvency Act 2006 of the estate of a pharmacist, until—
 
