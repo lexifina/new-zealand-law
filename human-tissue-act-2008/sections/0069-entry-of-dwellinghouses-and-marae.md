@@ -1,6 +1,6 @@
 # Section 69: Entry of dwellinghouses and marae
 
-- **(1)** An authorised person must not enter a dwellinghouse or marae under section 68(1)(a), except—
+- **(1)** An authorised person must not enter a dwellinghouse or marae under section 68(1)﻿(a), except—
 
   - **(a)** with the consent of an occupier of the dwellinghouse or marae; or
 

@@ -16,4 +16,4 @@
 
   - **(b)** for a purpose that is an offence against, or prohibited by, any law (other than sections 22, 23, and 24).
 
-- **(3)** An example of collection or use of the kind referred to in subsection (2)(b) is any collection or use that is an improper or indecent interference with, or offering of an indignity to, any dead human body or human remains, whether buried or not, contrary to section 150(b) of the Crimes Act 1961.
+- **(3)** An example of collection or use of the kind referred to in subsection (2)﻿(b) is any collection or use that is an improper or indecent interference with, or offering of an indignity to, any dead human body or human remains, whether buried or not, contrary to section 150(b) of the Crimes Act 1961.

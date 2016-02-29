@@ -14,8 +14,8 @@
 
 - **(3)** Every inspector of a school of anatomy who was in office immediately before the repeal of the Human Tissue Act 1964 continues in office after that repeal as if appointed by the Director-General—
 
-  - **(a)** under section 80(1) and (2)(a), if the inspector is a member of the police; and
+  - **(a)** under section 80(1) and (2)﻿(a), if the inspector is a member of the police; and
 
-  - **(b)** under section 80(1) and (2)(b), in every other case.
+  - **(b)** under section 80(1) and (2)﻿(b), in every other case.
 
 - **(4)** Every direction by the Minister to an inspector of a school of anatomy under section 8(1) of the Human Tissue Act 1964 and in force on the repeal of that Act must after that repeal be treated as a direction by the Director-General under section 83, and may be amended, revoked, or revoked and replaced under that section accordingly.

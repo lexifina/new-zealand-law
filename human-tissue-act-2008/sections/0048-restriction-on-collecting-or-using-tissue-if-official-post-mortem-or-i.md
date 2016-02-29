@@ -12,7 +12,7 @@
 
 - **(3)** A person commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $20,000, if—
 
-  - **(a)** the person intentionally or knowingly collects or uses tissue that is, or is from, a body, and the person knows, or ought reasonably to know, what is specified in subsection (1)(a), (b), or (c); and
+  - **(a)** the person intentionally or knowingly collects or uses tissue that is, or is from, a body, and the person knows, or ought reasonably to know, what is specified in subsection (1)﻿(a), (b), or (c); and
 
   - **(b)** that act contravenes subsection (2).
 

@@ -2,7 +2,7 @@
 
 - **(1)** This section amends the Land Transport Act 1998.
 
-- **(2)** Section 28(1)(i) is repealed.
+- **(2)** Section 28(1)﻿(i) is repealed.
 
 - **(3)** The following section is inserted after section 28A:
 
@@ -12,7 +12,7 @@
 
 - **(2)** This section does not limit or affect section 199(9) to (11).
 
-- **(4)** Section 199(2)(q) is repealed.
+- **(4)** Section 199(2)﻿(q) is repealed.
 
 - **(5)** Section 199(5) is repealed; and section 199(7) and (8) are consequentially amended by omitting any of subsections (4) to (6) and substituting in each case subsection (4) or (6).
 

@@ -9,5 +9,3 @@
   - **(a)** transplantation, or another therapeutic purpose, for the benefit of 1 or more persons other than A:
 
   - **(b)** educational purposes or research purposes
-
-  .

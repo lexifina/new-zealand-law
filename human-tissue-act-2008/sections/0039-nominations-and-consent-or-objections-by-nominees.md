@@ -1,6 +1,6 @@
 # Section 39: Nominations and consent or objections by nominees
 
-- **(1)** An individual may, for the purposes of this Act, nominate 1 or more nominees if the individual is, under section 31(2)(a) or 32(3)(a), entitled to give informed consent, or to raise an informed objection, to collection or use of human tissue that is, or is from, his or her body.
+- **(1)** An individual may, for the purposes of this Act, nominate 1 or more nominees if the individual is, under section 31(2)﻿(a) or 32(3)﻿(a), entitled to give informed consent, or to raise an informed objection, to collection or use of human tissue that is, or is from, his or her body.
 
 - **(2)** A nomination in respect of an individual to whom subsection (1) applies may, whether or not that individual is capable, be made, amended, revoked, or revoked and replaced by any person who is, under a law other than this Act, entitled to give consent on that individual’s behalf.
 

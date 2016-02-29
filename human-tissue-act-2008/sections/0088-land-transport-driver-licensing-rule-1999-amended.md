@@ -2,4 +2,4 @@
 
 - **(1)** This section amends the Land Transport (Driver Licensing) Rule 1999.
 
-- **(2)** Rules 9(h) and 63(1)(k) are revoked.
+- **(2)** Rules 9(h) and 63(1)﻿(k) are revoked.

@@ -14,7 +14,7 @@
 
   - **(d)** search for and seize—
 
-    - **(i)** any equipment or device referred to in paragraph (b)(i):
+    - **(i)** any equipment or device referred to in paragraph (b)﻿(i):
 
     - **(ii)** any human tissue:
 
@@ -34,9 +34,9 @@
 
 ## History
 
-- Section 68(1)(c): repealed, on 1 October 2012, by section 258(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 68(1)(f): repealed, on 1 October 2012, by section 258(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 68(1)(g): repealed, on 1 October 2012, by section 258(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 68(1)(h): repealed, on 1 October 2012, by section 258(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(1)﻿(c): repealed, on 1 October 2012, by section 258(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(1)﻿(f): repealed, on 1 October 2012, by section 258(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(1)﻿(g): repealed, on 1 October 2012, by section 258(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 68(1)﻿(h): repealed, on 1 October 2012, by section 258(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 68(2): replaced, on 1 October 2012, by section 258(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 68(3): repealed, on 1 October 2012, by section 258(3) of the Search and Surveillance Act 2012 (2012 No 24).

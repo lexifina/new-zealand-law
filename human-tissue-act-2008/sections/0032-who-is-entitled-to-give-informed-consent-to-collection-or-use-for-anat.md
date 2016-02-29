@@ -20,7 +20,7 @@
 
 - **(4)** Informed consent to which this section applies may be given by the following people in the following circumstances:
 
-  - **(a)** a member of the immediate family of the individual referred to in subsection (3)(a) and on its behalf after that individual’s death:
+  - **(a)** a member of the immediate family of the individual referred to in subsection (3)﻿(a) and on its behalf after that individual’s death:
 
   - **(b)** a close available relative of that individual after his or her death, if—
 

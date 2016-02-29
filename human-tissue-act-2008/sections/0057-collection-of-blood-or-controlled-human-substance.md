@@ -16,7 +16,7 @@
 
 - **(4)** For the purposes of subsection (3), an appointed entity is authorised to collect blood and controlled human substances, and has the power to authorise employees and agents of the entity to do so, unless the notice by which the entity is appointed provides otherwise.
 
-- **(5)** Every appointed entity described in subsection (3)(a) and every employee or agent described in subsection (3)(b) who collects blood or any controlled human substance must give due recognition to the fact that the blood or controlled human substance has been donated.
+- **(5)** Every appointed entity described in subsection (3)﻿(a) and every employee or agent described in subsection (3)﻿(b) who collects blood or any controlled human substance must give due recognition to the fact that the blood or controlled human substance has been donated.
 
 ## History
 
