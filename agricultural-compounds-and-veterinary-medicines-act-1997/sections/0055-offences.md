@@ -54,7 +54,7 @@
 
   - **(e)** interferes with any samples taken or tests carried out for the purposes of this Act.
 
-- **(3)** Every veterinarian commits an offence who knowingly fails to provide any client with information to prevent the occurrence, in any primary produce from any animal treated with an agricultural compound, of residues of that compound which contravene any requirements of the Dairy Industry Act 1952, the Meat Act 1981, the Animal Products Act 1999, or the Food Act 1981 or any regulations or notices in force under those Acts.
+- **(3)** Every veterinarian commits an offence who knowingly fails to provide any client with information to prevent the occurrence, in any primary produce from any animal treated with an agricultural compound, of residues of that compound which contravene any requirements of the Dairy Industry Act 1952, the Meat Act 1981, the Animal Products Act 1999, or the Food Act 2014 or any regulations or notices in force under those Acts.
 
 - **(4)** Every person commits an offence against this Act who—
 
@@ -85,5 +85,6 @@
 - Section 55(2)﻿(d): amended, on 31 August 2012, by section 12(2)﻿(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 55(2)﻿(d): amended, on 31 August 2012, by section 12(2)﻿(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 55(2)﻿(d): amended, on 18 October 2007, by section 30(5)﻿(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(3): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 55(3): amended, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 55(5): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

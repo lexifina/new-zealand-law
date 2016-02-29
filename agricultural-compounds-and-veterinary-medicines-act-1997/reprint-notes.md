@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
+Food Act 2014 (2014 No 32): section 447
+
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): section 16
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
@@ -48,7 +50,5 @@ Agricultural Compounds and Veterinary Medicines Amendment Act 2003
 Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001
 
 Agricultural Compounds and Veterinary Medicines Amendment Act 2000
-
-Animal Welfare Act 1999 (1999 No 142): section 194
 
 Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): section 8(1)

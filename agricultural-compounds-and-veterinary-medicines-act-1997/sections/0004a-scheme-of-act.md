@@ -17,14 +17,16 @@
 
 - **(4)** The Director-General may also issue notices that set out the technical detail of how compliance with conditions imposed by regulations can be achieved.
 
-- **(5)** This Act, by its subject matter, has a relationship with other Acts such as the Animal Products Act 1999, the Food Act 1981, the Wine Act 2003, the Animal Welfare Act 1999, the Biosecurity Act 1993, the Medicines Act 1981, and the Hazardous Substances and New Organisms Act 1996.
+- **(5)** This Act, by its subject matter, has a relationship with other Acts such as the Animal Products Act 1999, the Food Act 2014, the Wine Act 2003, the Animal Welfare Act 1999, the Biosecurity Act 1993, the Medicines Act 1981, and the Hazardous Substances and New Organisms Act 1996.
   Generally, the outcomes for which this Act regulates are those set under the other related Acts.
   For example:
 
-  - **(a)** maximum residue limits for food products are set under the Food Act 1981; while
+  - **(a)** maximum residue limits for food products are set under the Food Act 2014; while
 
   - **(b)** this Act assesses and controls agricultural compounds to ensure the Food Act residue limit is not breached.
 
 ## History
 
 - Section 4A: inserted, on 18 October 2007, by section 6 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 4A(5): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4A(5)﻿(a): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

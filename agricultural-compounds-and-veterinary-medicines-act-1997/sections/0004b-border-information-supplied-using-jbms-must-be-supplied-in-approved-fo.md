@@ -14,8 +14,13 @@
 
   - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)﻿(j) of the Customs and Excise Act 1996.
 
-- **(4)** **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in section 41A(1) of the Biosecurity Act 1993.
+- **(4)** In this section,—
+
+  **border information** and **JBMS** have the meanings given or referred to in section 41A(1) of the Biosecurity Act 1993
+
+  **Ministry** has the meaning given in section 41A(1) of the Biosecurity Act 1993 and also has the meaning given in section 2(1) of this Act.
 
 ## History
 
 - Section 4B: inserted, on 24 June 2014, by section 16 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 4B(4): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
