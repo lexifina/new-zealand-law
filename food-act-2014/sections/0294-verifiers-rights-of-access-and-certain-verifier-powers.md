@@ -16,7 +16,7 @@
 
   - **(a)** give the operator reasonable notice of the verifier's intention to carry out the verification; and
 
-  - **(b)** identify himself or herself on entry to the place and when asked at any time by any person at the  place.
+  - **(b)** identify himself or herself on entry to the place and when asked at any time by any person at the place.
 
 - **(3)** A verifier is not required to comply with subsection (2)﻿(a) if giving notice would defeat the purpose of the particular visit.
 

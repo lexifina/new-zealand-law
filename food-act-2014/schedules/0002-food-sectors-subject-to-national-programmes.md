@@ -78,7 +78,7 @@ This food sector does not include—
 
 manufacturers of shelf-stable condiments (subject to national programme level 2):
 
-persons that are exempt from the requirement to  operate under a national programme under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003).
+persons that are exempt from the requirement to operate under a national programme under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003).
 
 ### Manufacturers of non-alcoholic beverages
 

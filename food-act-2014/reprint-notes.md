@@ -19,4 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Food Regulations 2015 (LI 2015/310):
+Schedule 1 clause 7
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14

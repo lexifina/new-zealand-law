@@ -8,7 +8,7 @@
 
 - **(4)** The Privacy Commissioner may require the chief executive to review an agreement and the arrangements for disclosure under it.
 
-- **(5)** The Privacy Commissioner may make the requirement  at intervals of at least 12 months.
+- **(5)** The Privacy Commissioner may make the requirement at intervals of at least 12 months.
 
 - **(6)** The chief executive must—
 
