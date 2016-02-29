@@ -20,7 +20,7 @@
 
   - **(f)** to give members and representatives of the immediate family of the person who is, or of a person who is suspected to be, the dead person concerned, and certain others, notice of significant matters in the carrying out of the duties and processes required by law to be performed or followed in relation to the death.
 
-- **(2)** The 3 purposes referred to in subsection (1)(e)(i) are—
+- **(2)** The 3 purposes referred to in subsection (1)﻿(e)﻿(i) are—
 
   - **(a)** to establish, so far as possible,—
 

@@ -1,6 +1,6 @@
 # Section 60: Deaths into which inquiries must be opened
 
-- **(1)** A coroner to whom a death is reported under section 15(2)(a) or section 16(2)(b) must open and conduct an inquiry into it—
+- **(1)** A coroner to whom a death is reported under section 15(2)﻿(a) or section 16(2)﻿(b) must open and conduct an inquiry into it—
 
   - **(a)** if it appears to have been—
 

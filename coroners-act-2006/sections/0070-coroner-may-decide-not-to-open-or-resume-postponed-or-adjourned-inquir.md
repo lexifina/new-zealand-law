@@ -6,7 +6,7 @@
 
   - **(b)** section 69 (procedure if some other investigation to be conducted).
 
-- **(2)** A coroner may decide not to open or resume an inquiry to which subsection (1) applies if satisfied that the matters specified in section 57(2)(a) to (e) (purposes of inquiries) have been adequately established in respect of the death concerned in the course of the criminal proceedings or investigation concerned.
+- **(2)** A coroner may decide not to open or resume an inquiry to which subsection (1) applies if satisfied that the matters specified in section 57(2)﻿(a) to (e) (purposes of inquiries) have been adequately established in respect of the death concerned in the course of the criminal proceedings or investigation concerned.
 
 - **(3)** Subsection (2) applies whether or not the criminal proceedings are finally concluded (as defined in section 68(6)) and overrides section 60 (deaths into which inquiries must be opened).
 

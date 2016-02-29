@@ -1,6 +1,6 @@
 # Section 68: Procedure if person charged with offence
 
-- **(1)** This subsection applies to a coroner to whom a death has been reported under section 15(2)(a) or section 16(2)(b) and who—
+- **(1)** This subsection applies to a coroner to whom a death has been reported under section 15(2)﻿(a) or section 16(2)﻿(b) and who—
 
   - **(a)** has been informed that some person has been, or may be, charged with a criminal offence relating to the death or its circumstances; and
 

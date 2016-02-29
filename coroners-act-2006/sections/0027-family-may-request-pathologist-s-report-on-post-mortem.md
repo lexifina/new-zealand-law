@@ -10,4 +10,4 @@
 
   - **(d)** the copy of the report is not, and does not (because of alterations or deletions) contain in legible form, information that the coroner has been asked by the New Zealand Police to withhold in order to avoid prejudicing the prevention, detection, investigation, prosecution, and punishment of criminal offences relating to the death concerned or its circumstances.
 
-- **(2)** A copy of the report (whether it is, or contains, information withheld under subsection (1)(d), or not) may be requested, and made available, in accordance with section 29.
+- **(2)** A copy of the report (whether it is, or contains, information withheld under subsection (1)﻿(d), or not) may be requested, and made available, in accordance with section 29.

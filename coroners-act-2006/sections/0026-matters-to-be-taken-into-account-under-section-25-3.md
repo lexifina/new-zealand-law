@@ -4,7 +4,7 @@
 
   - **(a)** whether to authorise a person under section 25(3) to view, touch, or remain with or near the body; and
 
-  - **(b)** any conditions imposed under section 25(3)(b) on the person's viewing, touching, or remaining with or near the body.
+  - **(b)** any conditions imposed under section 25(3)﻿(b) on the person's viewing, touching, or remaining with or near the body.
 
 - **(2)** The matters referred to in subsection (1) are—
 

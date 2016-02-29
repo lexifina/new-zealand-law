@@ -14,7 +14,7 @@
 
   - **(b)** the fact that the coroner has found the death to be self-inflicted.
 
-- **(3)** The only grounds on which a coroner may under this section authorise the making public of particulars of the death (other than those specified in subsection (2)(a) and (b)) are that the making public of particulars of that kind is unlikely to be detrimental to public safety.
+- **(3)** The only grounds on which a coroner may under this section authorise the making public of particulars of the death (other than those specified in subsection (2)﻿(a) and (b)) are that the making public of particulars of that kind is unlikely to be detrimental to public safety.
 
 - **(4)** In determining whether the grounds specified in subsection (3) are made out, a coroner must have regard to—
 

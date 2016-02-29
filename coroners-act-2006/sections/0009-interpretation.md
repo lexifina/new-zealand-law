@@ -44,9 +44,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means the coroner designated by the chief coroner under section 133 to receive reports of, and perform every other part of the coroner's role in relation to, all deaths in the area in which the death occurred or that fall into another specified class into which the death falls; and
 
-- **(b)** includes a replacement designated coroner designated by the chief coroner under sections 16(2)(a) and 133
+- **(b)** includes a replacement designated coroner designated by the chief coroner under sections 16(2)﻿(a) and 133
 
-**doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+**doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **immediate family**, in relation to a dead person,—
 
@@ -62,7 +62,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** child, parent, guardian, grandparent, brother, or sister of the dead person:
 
-  - **(iii)** stepchild, stepparent, stepbrother, or stepsister of the dead person
+  - **(iii)** stepchild, step-parent, stepbrother, or stepsister of the dead person
 
 **inquest** means a hearing held by a coroner in connection with an inquiry opened and conducted by a coroner under Part 3
 
@@ -104,7 +104,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(f)** the Health and Disability Commissioner appointed under section 8 of the Health and Disability Commissioner Act 1994:
 
-- **(g)** the Director or an officer as defined in section 2 of the Food Act 1981:
+- **(g)** a food safety officer as defined in section 8(1) of the Food Act 2014:
 
 - **(h)** an inspector appointed under section 29(1) of the Health and Safety in Employment Act 1992:
 
@@ -126,7 +126,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means a doctor who is competent to perform post-mortems because his or her scope of practice (as defined in section 5(1) of the Health Practitioners Competence Assurance Act 2003) includes the branch of medicine of pathology; and
 
-- **(b)** in relation to a post-mortem directed under section 31, means the pathologist directed to perform the post-mortem; and includes another pathologist who, with a coroner's authorisation under section 38(1)(b), is attending, participating in, and helping with, the post-mortem
+- **(b)** in relation to a post-mortem directed under section 31, means the pathologist directed to perform the post-mortem; and includes another pathologist who, with a coroner's authorisation under section 38(1)﻿(b), is attending, participating in, and helping with, the post-mortem
 
 **post-mortem** means a post-mortem examination
 
@@ -142,13 +142,14 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** the avoidance of circumstances similar to those in which the death occurred:
 
-- **(b)** the way in which any people should act in circumstances of that kind
+- **(b)** the way in which any person should act in circumstances of that kind
 
 **vehicle** means a conveyance for use on land, whether or not it is also capable of being used on or over water.
 
 ## History
 
 - Section 9 *body* paragraph (b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 9 *other investigating authority* paragraph (g): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 9 *other investigating authority* paragraph (i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9 *other investigating authority* paragraph (l): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 9 *other investigating authority* paragraph (o): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).

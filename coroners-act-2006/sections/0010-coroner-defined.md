@@ -20,7 +20,7 @@
 
   - **(e)** section 112 (resignation).
 
-- **(3)** In the following sections, *coroner* does not, except as provided in section 109(2)(a), include a person who (under section 8(d) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge:
+- **(3)** In the following sections, *coroner* does not, except as provided in section 109(2)﻿(a), include a person who (under section 8(d) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge:
 
   - **(a)** section 108 (coroners act full-time unless authorised to act part-time):
 

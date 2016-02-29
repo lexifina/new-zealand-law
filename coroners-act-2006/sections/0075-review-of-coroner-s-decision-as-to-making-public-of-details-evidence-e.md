@@ -16,4 +16,4 @@
 
   - **(b)** confirm, modify, or revoke the prohibition.
 
-- **(5)** An authority may be issued under subsection (4)(a) unconditionally, or subject to conditions the Judge thinks fit.
+- **(5)** An authority may be issued under subsection (4)﻿(a) unconditionally, or subject to conditions the Judge thinks fit.

@@ -16,7 +16,7 @@
 
   - **(b)** advise the objectors accordingly.
 
-- **(3)** The coroner may direct under section 31 that the post-mortem be performed if, 48 hours after the objectors were advised under subsection (2)(b) that the coroner still wishes to direct that the post-mortem be performed, none of them has lodged an objection under this subsection in the High Court.
+- **(3)** The coroner may direct under section 31 that the post-mortem be performed if, 48 hours after the objectors were advised under subsection (2)﻿(b) that the coroner still wishes to direct that the post-mortem be performed, none of them has lodged an objection under this subsection in the High Court.
 
 - **(4)** In calculating the 48-hour period in subsection (3), hours count only if they are hours of working days.
 

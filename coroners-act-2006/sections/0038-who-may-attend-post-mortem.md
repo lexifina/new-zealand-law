@@ -18,4 +18,4 @@
 
   - **(h)** any other person, if authorised to attend by a coroner.
 
-- **(2)** No doctor, nurse, or funeral director is responsible for the conduct of, or may participate in otherwise than by observing, a post-mortem just because he or she attends the post-mortem as a representative in accordance with subsection (1)(d) or (e).
+- **(2)** No doctor, nurse, or funeral director is responsible for the conduct of, or may participate in otherwise than by observing, a post-mortem just because he or she attends the post-mortem as a representative in accordance with subsection (1)﻿(d) or (e).

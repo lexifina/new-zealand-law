@@ -8,6 +8,6 @@
 
   - **(b)** has, at or after the end of the period referred to in subsection (3), received no notification of an intention to give evidence in person from a person who, under section 76, is a person from whom evidence is generally to be heard for the purposes of an inquiry.
 
-- **(3)** The notice given under subsection (2)(a) must state the period (which must be a period that the coroner considers reasonable in the circumstances) within which a person to whom the notice is to be given may notify the coroner of an intention to give evidence in person.
+- **(3)** The notice given under subsection (2)﻿(a) must state the period (which must be a period that the coroner considers reasonable in the circumstances) within which a person to whom the notice is to be given may notify the coroner of an intention to give evidence in person.
 
-- **(4)** A coroner who has given notice under subsection (2)(a) must hold an inquest instead of holding a hearing on the papers and making chambers findings if he or she receives a notification of the kind referred to in subsection (2)(b).
+- **(4)** A coroner who has given notice under subsection (2)﻿(a) must hold an inquest instead of holding a hearing on the papers and making chambers findings if he or she receives a notification of the kind referred to in subsection (2)﻿(b).

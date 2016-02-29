@@ -20,7 +20,7 @@
 
     - **(ii)** authorise the release of the body under section 42.
 
-- **(5)** The following sections apply to a direction under subsection (4)(a) as if it were a direction by a coroner under section 20:
+- **(5)** The following sections apply to a direction under subsection (4)﻿(a) as if it were a direction by a coroner under section 20:
 
   - **(a)** sections 128 to 130 (warrant for removal of body):
 

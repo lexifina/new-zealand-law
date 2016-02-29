@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to—
 
-  - **(a)** a death reported to a coroner under section 15(2)(a) or section 16(2)(b) (the *death*); and
+  - **(a)** a death reported to a coroner under section 15(2)﻿(a) or section 16(2)﻿(b) (the *death*); and
 
   - **(b)** the immediate family of the person who is, or of a person who is suspected to be, the dead person concerned (the *immediate family*).
 

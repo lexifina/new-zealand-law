@@ -12,7 +12,7 @@
 
 - **(2)** A copy may be obtained under subsection (1) despite a prohibition under section 74 (which empowers the coroner to prohibit the making public of evidence given at any part of inquiry proceedings), but nothing in this section permits a person to make public any information in contravention of section 71 (which relates to restrictions on the making public of details of self-inflicted deaths).
 
-- **(3)** Subsections (1) and (2) apply to the following certificates and notices given to the Secretary under the Coroners Act 1988 (but, for the purposes of this subsection, the references in subsection (2) to sections 74 and 71 must be read as references to sections 25(2)(b) and 29 of that Act respectively):
+- **(3)** Subsections (1) and (2) apply to the following certificates and notices given to the Secretary under the Coroners Act 1988 (but, for the purposes of this subsection, the references in subsection (2) to sections 74 and 71 must be read as references to sections 25(2)﻿(b) and 29 of that Act respectively):
 
   - **(a)** a notice under section 20(2) of that Act of a coroner's decision not to hold an inquest under that Act:
 

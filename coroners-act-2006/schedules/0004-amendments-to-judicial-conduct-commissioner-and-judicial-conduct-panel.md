@@ -14,23 +14,17 @@ Insert after the definition of *complaint* or *complaint about a Judge*:
 
 - **(b)** is exercising the judicial authority conferred on a coroner by the Coroners Act 2006
 
-.
-
 Paragraph (h) of the definition of *Head of Bench*: repeal and substitute:
 
 - **(h)** in relation to the Maori Land Court, the Chief Judge of the Maori Land Court:
 
 - **(i)** in relation to a coroner, the chief coroner
 
-.
-
-Paragraph (a)(viii) of the definition of *Judge*: repeal and substitute:
+Paragraph (a)﻿(viii) of the definition of *Judge*: repeal and substitute:
 
 - **(viii)** a Judge of the Maori Land Court; or
 
 - **(ix)** a coroner; and
-
-.
 
 ### Section 17
 

@@ -1,6 +1,6 @@
 # Section 59: Jurisdiction of coroners to open inquiries
 
-A coroner to whom a death is reported under section 15(2)(a) or section 16(2)(b) must not open an inquiry into it unless—
+A coroner to whom a death is reported under section 15(2)﻿(a) or section 16(2)﻿(b) must not open an inquiry into it unless—
 
 - **(a)** the body of the person concerned is in New Zealand; or
 

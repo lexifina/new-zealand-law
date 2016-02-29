@@ -56,8 +56,8 @@
 
   - **(c)** an aircraft or ship of the Armed Forces (as defined in section 2(1) of the Armed Forces Discipline Act 1971).
 
-- **(3)** Subsection (1)(e) and (f) and (h) to (j) apply to a death whether or not it occurred in the institution, residence, hospital, facility, or prison concerned.
+- **(3)** Subsection (1)﻿(e) and (f) and (h) to (j) apply to a death whether or not it occurred in the institution, residence, hospital, facility, or prison concerned.
 
 ## History
 
-- Section 13(1)(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 13(1)﻿(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

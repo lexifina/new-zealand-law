@@ -8,7 +8,7 @@
 
 - **(2)** The person on whom the notice is served must give or produce a thing (whether the thing is information, a class of information, a document, a class of documents, or any other thing) sought by the notice, except to the extent that the person is excused from doing so by section 121.
 
-- **(3)** Information given in response to a notice under subsection (1)(a) must be given in writing and,—
+- **(3)** Information given in response to a notice under subsection (1)﻿(a) must be given in writing and,—
 
   - **(a)** if given by a natural person, must be signed by the person; and
 

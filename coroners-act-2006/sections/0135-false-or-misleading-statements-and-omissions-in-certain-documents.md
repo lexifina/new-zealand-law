@@ -10,7 +10,7 @@
 
   - **(c)** reports commissioned by a coroner under section 118:
 
-  - **(d)** documents prepared under section 120(1)(a) (coroner may by written notice require person to supply information or documents or other things).
+  - **(d)** documents prepared under section 120(1)﻿(a) (coroner may by written notice require person to supply information or documents or other things).
 
 ## History
 

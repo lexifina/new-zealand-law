@@ -12,7 +12,7 @@
 
   - **(b)** with the concurrence of the chief coroner.
 
-- **(5)** In considering whether to concur under subsection (4)(b), the chief coroner must have regard to the need for coronial investigations to be conducted in an orderly and expeditious way.
+- **(5)** In considering whether to concur under subsection (4)﻿(b), the chief coroner must have regard to the need for coronial investigations to be conducted in an orderly and expeditious way.
 
 - **(6)** A coroner who is authorised to act part-time must resume acting full-time at the end of the authorised part-time period.
 

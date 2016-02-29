@@ -6,7 +6,7 @@
 
   - **(b)** the coroner authorised by the chief coroner if the order concerned specifies that the inquiry is to be opened and conducted by a coroner authorised by the chief coroner.
 
-- **(2)** Every other inquiry is conducted by the coroner to whom the death concerned has been reported under section 15(2)(a) or section 16(2)(b) (**coroner A**) unless under subsection (3) the chief coroner authorises a coroner other than coroner A to conduct the inquiry, in which case the other coroner conducts the inquiry instead of coroner A.
+- **(2)** Every other inquiry is conducted by the coroner to whom the death concerned has been reported under section 15(2)﻿(a) or section 16(2)﻿(b) (**coroner A**) unless under subsection (3) the chief coroner authorises a coroner other than coroner A to conduct the inquiry, in which case the other coroner conducts the inquiry instead of coroner A.
 
 - **(3)** The chief coroner may authorise a coroner other than coroner A to conduct an inquiry to which subsection (2) applies if the chief coroner is satisfied that—
 

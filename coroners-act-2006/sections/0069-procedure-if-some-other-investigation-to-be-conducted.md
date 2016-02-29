@@ -1,10 +1,10 @@
 # Section 69: Procedure if some other investigation to be conducted
 
-- **(1)** This subsection applies to a coroner to whom a death has been reported under section 15(2)(a) or section 16(2)(b) and who is satisfied that—
+- **(1)** This subsection applies to a coroner to whom a death has been reported under section 15(2)﻿(a) or section 16(2)﻿(b) and who is satisfied that—
 
   - **(a)** an investigation into the death or the circumstances in which it occurred is being or is likely to be conducted under some enactment other than this Act; and either
 
-  - **(b)** the matters specified in section 57(2)(a) to (e) (purposes of inquiries) are likely to be established in respect of the death by an investigation of that kind; or
+  - **(b)** the matters specified in section 57(2)﻿(a) to (e) (purposes of inquiries) are likely to be established in respect of the death by an investigation of that kind; or
 
   - **(c)** to open or continue with an inquiry would be likely to prejudice the investigation or any person interested in it.
 
@@ -20,7 +20,7 @@
 
   - **(b)** an investigation of that kind is being or is to be conducted, but—
 
-    - **(i)** the matters specified in section 57(2)(a) to (e) (purposes of inquiries) are unlikely to be established in respect of the death by the investigation; and
+    - **(i)** the matters specified in section 57(2)﻿(a) to (e) (purposes of inquiries) are unlikely to be established in respect of the death by the investigation; and
 
     - **(ii)** to open or resume the inquiry will not prejudice the investigation or any person interested in it.
 

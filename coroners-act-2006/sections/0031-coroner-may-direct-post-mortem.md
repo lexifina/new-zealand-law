@@ -6,7 +6,7 @@
 
   - **(b)** if the coroner is to open, or has opened and not completed, an inquiry into the death concerned.
 
-- **(2)** If a coroner proposes to direct a post-mortem under this section, section 33 (right in some cases to object to post-mortem) may apply to that post-mortem and section 34(1)(d) (procedure for objections under section 33) may prohibit the coroner from directing that the post-mortem be performed.
+- **(2)** If a coroner proposes to direct a post-mortem under this section, section 33 (right in some cases to object to post-mortem) may apply to that post-mortem and section 34(1)﻿(d) (procedure for objections under section 33) may prohibit the coroner from directing that the post-mortem be performed.
 
 - **(3)** The pathologist must be a listed pathologist.
 
