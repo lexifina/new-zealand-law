@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Legislation (Confirmable Instruments) Amendment Act 2015
 
+Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
+
 Legislation Act Commencement Order (No 2) 2013
 
 Legislation Amendment Act 2013

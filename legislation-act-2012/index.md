@@ -164,7 +164,7 @@
 - [Section 54: Proof of material incorporated by reference](sections/0054-proof-of-material-incorporated-by-reference.md)
 - [Section 55: Application of subpart 1 of Part 2 to instrument and material incorporated by reference](sections/0055-application-of-subpart-1-of-part-2-to-instrument-and-material-incorpor.md)
 - [Section 56: Application of subpart 1 of this Part to instrument incorporating material by reference](sections/0056-application-of-subpart-1-of-this-part-to-instrument-incorporating-mate.md)
-- [Section 57: Application of Standards Act 1988, other enactments, and rules of law not affected](sections/0057-application-of-standards-act-1988-other-enactments-and-rules-of-law-no.md)
+- [Section 57: Application of Standards and Accreditation Act 2015, other enactments, and rules of law not affected](sections/0057-application-of-standards-and-accreditation-act-2015-other-enactments-a.md)
 
 ### Part 4: Parliamentary Counsel Office
 
