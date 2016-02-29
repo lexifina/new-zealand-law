@@ -13,7 +13,7 @@
 - [Clause 7: Access to material incorporated](0007-access-to-material-incorporated.md)
 - [Clause 8: Application of Legislation Act 2012](0008-application-of-legislation-act-2012.md)
 - [Clause 9: Regulations (Disallowance) Act 1989](0009-regulations-disallowance-act-1989.md) *(repealed)*
-- [Clause 10: Standards Act 1988](0010-standards-act-1988.md)
+- [Clause 10: Standards and Accreditation Act 2015](0010-standards-and-accreditation-act-2015.md)
 
 ## History
 

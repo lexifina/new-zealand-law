@@ -2,9 +2,9 @@
 
 - **(1)** Subsection (2) applies if the Minister is satisfied, on the basis of the information reported to the Minister under subsection (4), that independent processors have, directly or indirectly, collected—
 
-  - **(a)** 20% or more of milksolids on or from dairy farms in the North Island of New Zealand in a season; or
+  - **(a)** 20% or more of milk solids on or from dairy farms in the North Island of New Zealand in a season; or
 
-  - **(b)** 20% or more of milksolids on or from dairy farms in the South Island of New Zealand in a season.
+  - **(b)** 20% or more of milk solids on or from dairy farms in the South Island of New Zealand in a season.
 
 - **(2)** If this subsection applies, the Minister must, as the case may be, sign a certificate that states that—
 
@@ -26,7 +26,7 @@
 
 - **(4)** For the purposes of subsection (1), new co-op and each independent processor—
 
-  - **(a)** must, in the form prescribed by the chief executive by notice in the *Gazette* and published on the Ministry's Internet site, but subject to any exemptions granted in the notice, keep a record of the total amount in kilograms of milksolids collected, directly or indirectly, on or from dairy farms in—
+  - **(a)** must, in the form prescribed by the chief executive by notice in the *Gazette* and published on the Ministry's Internet site, but subject to any exemptions granted in the notice, keep a record of the total amount in kilograms of milk solids collected, directly or indirectly, on or from dairy farms in—
 
     - **(i)** the North Island of New Zealand in each season; and
 

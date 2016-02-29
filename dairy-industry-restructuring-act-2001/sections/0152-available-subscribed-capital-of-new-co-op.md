@@ -1,6 +1,6 @@
 # Section 152: Available subscribed capital of new co-op
 
-For the purposes of the definition of the term available subscribed capital in section YA 1 of the Income Tax Act 2007, and despite anything in that definition,—
+For the purposes of the definition of the term available subscribed capital in section YA 1 of the Income Tax Act 2007, and despite anything in that definition,—
 
 - **(a)** new co-op is deemed to receive, on the amalgamation date, an aggregate amount of consideration in respect of the issue of its shares equal to the total available subscribed capital of the Board at that date (before the application of paragraph (e)); and
 
@@ -10,10 +10,10 @@ For the purposes of the definition of the term available subscribed capital in s
 
 - **(d)** the total available subscribed capital of the Board referred to in paragraph (a) includes any amount of consideration that the Board is deemed to have received by virtue of section 15ZE(2) of the Dairy Board Act 1961; and
 
-- **(e)** the Board is deemed to have no available subscribed capital for the purposes of the Income Tax Act 2007 on the amalgamation date, but is from that time onwards to have the available subscribed capital that it has according to the definition of available subscribed capital in section YA 1 of the Income Tax Act 2007 as if it had never received any consideration in respect of the issue of its shares before that time.
+- **(e)** the Board is deemed to have no available subscribed capital for the purposes of the Income Tax Act 2007 on the amalgamation date, but is from that time onwards to have the available subscribed capital that it has according to the definition of available subscribed capital in section YA 1 of the Income Tax Act 2007 as if it had never received any consideration in respect of the issue of its shares before that time.
 
 ## History
 
-- Section 152: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 152(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 152(e): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 152: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 152(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 152(e): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

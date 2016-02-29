@@ -2,9 +2,7 @@
 
 The price of a co-operative share set by new co-op under section 77(1) must be fair value calculated by using the following formula:
 
-|  | assets − debts |  | = |  | price |
-| --- | --- | --- | --- | --- | --- |
-| shares |  |  |  |  |  |
+> (assets − debts) ÷ shares = price
 
 where—
 

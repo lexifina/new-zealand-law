@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
+
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
@@ -43,13 +45,13 @@ Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Dairy Industry Restructuring Amendment Act 2007
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Dairy Industry Restructuring Amendment Act 2005
 
 Crown Entities Act 2004 (2004 No 115): section 200
 
-Income Tax Act 2004 (2004 No 35): section YA 2
+Income Tax Act 2004 (2004 No 35): section YA 2
 
 Supreme Court Act 2003 (2003 No 53): section 48(2)
 

@@ -4,7 +4,7 @@
 
 - **(2)** New co-op may offer new entrants and shareholding farmers longer-term contracts for milk supply if new co-op complies with subsection (3).
 
-- **(3)** New co-op must ensure that, at all times, 33% or a greater percentage of the milksolids produced within a 160 kilometre radius of any point in New Zealand—
+- **(3)** New co-op must ensure that, at all times, 33% or a greater percentage of the milk solids produced within a 160 kilometre radius of any point in New Zealand—
 
   - **(a)** is supplied under contracts with independent processors; or
 

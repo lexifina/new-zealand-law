@@ -12,7 +12,7 @@
 
   **associated person** has the meaning given by subsection (2)
 
-  **base milk price**, in relation to a season, means the price per kilogram of milksolids that is set by new co-op for that season
+  **base milk price**, in relation to a season, means the price per kilogram of milk solids that is set by new co-op for that season
 
   **Board** means the New Zealand Dairy Board established under the Dairy Board Act 1961; and, on and after the conversion date, means the company into which the Board converts
 
@@ -110,7 +110,7 @@
 
   **independent processor**—
 
-  - **(a)** means a processor of milk or milksolids or dairy products who is not an associated person of new co-op; and
+  - **(a)** means a processor of milk or milk solids or dairy products who is not an associated person of new co-op; and
 
   - **(b)** includes New Zealand Dairy Foods Limited and any associated person of that company other than new co-op
 
@@ -160,7 +160,7 @@
 
   **milk price manual** means the manual that must be maintained by new co-op under section 150F
 
-  **milksolids** means the milk-fat and protein components of raw milk
+  **milk solids** means the milk-fat and protein components of raw milk
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -277,7 +277,7 @@
 - Section 5(1) *marae*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *market maker in co-operative shares*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *milk price manual*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 5(1) *milksolids*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *milk solids*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *Ministry*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *new co-op fund*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *new co-op fund securities*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

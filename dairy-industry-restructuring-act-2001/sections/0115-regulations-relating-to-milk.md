@@ -64,9 +64,9 @@
 
   - **(f)** require new co-op and independent processors to provide—
 
-    - **(i)** periodic returns of milksolids collected from dairy farmers:
+    - **(i)** periodic returns of milk solids collected from dairy farmers:
 
-    - **(ii)** periodic forecasts of milksolids expected to be collected from dairy farmers; and
+    - **(ii)** periodic forecasts of milk solids expected to be collected from dairy farmers; and
 
   - **(g)** authorise new co-op to perform obligations imposed by the regulations through an associated person.
 

@@ -1,6 +1,6 @@
 # Section 29L: Disposal of property seized under search warrant
 
-Subpart 6 of Part 4 of the Search and Surveillance Act 2012 applies to any property seized by a constable under a search warrant and, with any necessary modifications, to property seized under a search warrant by the chief executive, or a person authorised by the chief executive, subject to the following provisions:
+Subpart 6 of Part 4 of the Search and Surveillance Act 2012 applies to any property seized by a constable under a search warrant and, with any necessary modifications, to property seized under a search warrant by the chief executive, or a person authorised by the chief executive, subject to the following provision:
 
 - **(a)**
 

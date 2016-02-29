@@ -4,15 +4,15 @@
 
 ## 1
 
-Export licences are allocated to eligible participants on the basis of the percentage of total milksolids collected by eligible participants, or their employees, contractors, or agents, directly from dairy farmers in New Zealand in the most recent season for which data is available, or the average of the 2 or 3 most recent seasons.
+Export licences are allocated to eligible participants on the basis of the percentage of total milk solids collected by eligible participants, or their employees, contractors, or agents, directly from dairy farmers in New Zealand in the most recent season for which data is available, or the average of the 2 or 3 most recent seasons.
 
 ## 2
 
-To be eligible to receive a share of export licences, participants must collect (or a participant’s employees, contractors, or agents may collect) and acquire legal title in at least 0.1% of total milksolids collected from dairy farmers in New Zealand, based on—
+To be eligible to receive a share of export licences, participants must collect (or a participant’s employees, contractors, or agents may collect) and acquire legal title in at least 0.1% of total milk solids collected from dairy farmers in New Zealand, based on—
 
-- **(a)** the most representative data of total milksolids collected in New Zealand, in the latest year for which data is available prior to an allocation period; and
+- **(a)** the most representative data of total milk solids collected in New Zealand, in the latest year for which data is available prior to an allocation period; and
 
-- **(b)** milksolids collection data submitted by each eligible participant by statutory declaration for—
+- **(b)** milk solids collection data submitted by each eligible participant by statutory declaration for—
 
   - **(i)** the most recent season; and
 
