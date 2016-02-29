@@ -12,7 +12,7 @@
 
     - **(ii)** of any maritime sporting or maritime recreational organisation; or
 
-    - **(iii)** of Standards New Zealand, or a body or organisation outside New Zealand that has functions corresponding to the functions of the New Zealand Standards Council; or
+    - **(iii)** of the NZ Standards Organisation, or a body or organisation outside New Zealand that has functions corresponding to the functions of the NZ Standards Organisation; or
 
     - **(iv)** of a specialist body or organisation:
 
@@ -52,8 +52,10 @@
 
 - **(8)** Nothing in section 41 of the Legislation Act 2012 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
 
-- **(9)** Subsections (1) to (8) do not affect the application of sections 22 to 24 of the Standards Act 1988.
+- **(9)** Subsections (1) to (8) do not affect the application of sections 29 to 32 of the Standards and Accreditation Act 2015.
 
 ## History
 
 - Section 452: replaced, on 23 October 2013, by section 82 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 452(1)﻿(c)﻿(iii): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Section 452(9): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).

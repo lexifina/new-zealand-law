@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
+
 Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015
 
 Companies Amendment Act 2013 (2013 No 111): section 14
