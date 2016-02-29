@@ -44,14 +44,14 @@
 
 ## History
 
-- Section 35(2)(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 35(2)(e): amended, on 1 January 1978, pursuant to section 61(1)(b) of the Nurses Act 1977 (1977 No 53).
-- Section 35(2)(e): amended, on 1 April 1965, pursuant to section 135(1) of the Social Security Act 1964 (1964 No 136).
-- Section 35(2)(i): repealed, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 35(2)(j): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 35(2)(j): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 35(2)(j): amended, on 1 April 1954, pursuant to section 53(1) of the Māori Trustee Act 1953 (1953 No 95).
-- Section 35(2)(k): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 35(2)(m): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 35(2)(m): amended, on 1 July 2001, pursuant to section 50(3)(a) of the Housing Corporation Act 1974 (1974 No 19).
-- Section 35(2)(m): amended, on 14 October 1974, pursuant to section 50(2) of the Housing Corporation Act 1974 (1974 No 19).
+- Section 35(2)﻿(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 35(2)﻿(e): amended, on 1 January 1978, pursuant to section 61(1)﻿(b) of the Nurses Act 1977 (1977 No 53).
+- Section 35(2)﻿(e): amended, on 1 April 1965, pursuant to section 135(1) of the Social Security Act 1964 (1964 No 136).
+- Section 35(2)﻿(i): repealed, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 35(2)﻿(j): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 35(2)﻿(j): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 35(2)﻿(j): amended, on 1 April 1954, pursuant to section 53(1) of the Māori Trustee Act 1953 (1953 No 95).
+- Section 35(2)﻿(k): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 35(2)﻿(m): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 35(2)﻿(m): amended, on 1 July 2001, pursuant to section 50(3)﻿(a) of the Housing Corporation Act 1974 (1974 No 19).
+- Section 35(2)﻿(m): amended, on 14 October 1974, pursuant to section 50(2) of the Housing Corporation Act 1974 (1974 No 19).

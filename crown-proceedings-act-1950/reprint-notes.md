@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Veterans’ Support Act 2014 (2014 No 56): section 278
 
+Food Act 2014 (2014 No 32): section 447
+
 Patents Act 2013 (2013 No 68): section 249
 
 State Sector Amendment Act 2013 (2013 No 49): section 62
@@ -57,7 +59,7 @@ Crown Proceedings Amendment Act 1988 (1988 No 115)
 
 Disputes Tribunals Act 1988 (1988 No 110): section 82(2)
 
-Insurance Law Reform Act 1985 (1985 No 117): section 4(1)(c)
+Insurance Law Reform Act 1985 (1985 No 117): section 4(1)﻿(c)
 
 Crown Proceedings Amendment Act 1982 (1982 No 165)
 
@@ -67,11 +69,11 @@ District Courts Amendment Act 1979 (1979 No 125): sections 2(3), 18(2)
 
 Judicature Amendment Act 1979 (1979 No 124): section 12
 
-Nurses Act 1977 (1977 No 53): section 61(1)(b)
+Nurses Act 1977 (1977 No 53): section 61(1)﻿(b)
 
 Crown Proceedings Amendment Act 1974 (1974 No 81)
 
-Housing Corporation Act 1974 (1974 No 19): section 50(2), (3)(a)
+Housing Corporation Act 1974 (1974 No 19): section 50(2), (3)﻿(a)
 
 Judicature Amendment Act 1972 (1972 No 130): sections 14(1), 18(3)
 

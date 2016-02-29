@@ -1,6 +1,6 @@
 # Section 6: Liability of the Crown in tort
 
-- **(1)** Subject to the provisions of this Act and any other Act, and except as provided in subsection (4A), the Crown shall be subject to all those liabilities in tort to which, if it were a private person of full age and capacity, it would be subject—
+- **(1)** Subject to the provisions of this Act and any other Act, and except as provided in subsection (4A) or (4B), the Crown shall be subject to all those liabilities in tort to which, if it were a private person of full age and capacity, it would be subject—
 
   - **(a)** in respect of torts committed by its servants or agents;
 
@@ -14,7 +14,7 @@
 
 - **(3)** Where any functions are conferred or imposed upon an officer of the Crown as such either by any rule of the common law or by statute, and that officer commits a tort while performing or purporting to perform those functions, the liabilities of the Crown in respect of the tort shall be such as they would have been if those functions had been conferred or imposed solely by virtue of instructions lawfully given by the Crown.
 
-- **(4)** Except as provided in subsection (4A), any enactment which negatives or limits the amount of the liability of any government department or officer of the Crown in respect of any tort committed by that department or officer shall, in the case of proceedings against the Crown under this section in respect of a tort committed by that department or officer, apply in relation to the Crown as it would have applied in relation to that department or officer if the proceedings against the Crown had been proceedings against that department or officer.
+- **(4)** Except as provided in subsection (4A) or (4B), any enactment which negatives or limits the amount of the liability of any government department or officer of the Crown in respect of any tort committed by that department or officer shall, in the case of proceedings against the Crown under this section in respect of a tort committed by that department or officer, apply in relation to the Crown as it would have applied in relation to that department or officer if the proceedings against the Crown had been proceedings against that department or officer.
 
 - **(4A)** Despite certain Crown servants being immune from liability under section 86 of the State Sector Act 1988,—
 
@@ -22,10 +22,19 @@
 
   - **(b)** for the purpose of determining whether the Crown is so liable, the court must disregard the immunity in section 86.
 
+- **(4B)** Despite specified persons being immune from liability under section 351 of the Food Act 2014,—
+
+  - **(a)** a court may find the Crown itself liable in tort in respect of the actions or omissions of those persons; and
+
+  - **(b)** for the purpose of determining whether the Crown is so liable, the court must disregard the immunity in section 351.
+
 - **(5)** No proceedings shall lie against the Crown by virtue of this section in respect of anything done or omitted to be done by any person while discharging or purporting to discharge any responsibilities of a judicial nature vested in him or her, or any responsibilities which he or she has in connection with the execution of judicial process.
 
 ## History
 
+- Section 6(1): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 6(1): amended, on 18 July 2013, by section 62(2) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 6(4): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 6(4): amended, on 18 July 2013, by section 62(3) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 6(4A): inserted, on 18 July 2013, by section 62(4) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 6(4B): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

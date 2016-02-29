@@ -36,7 +36,7 @@ Part 2
 
 ### Sea Carriage of Goods Act 1940 (1940 No 31)
 
-> Schedule 1: amended, on 1 April 1986, by section 4(1)(c) of the Insurance Law Reform Act 1985 (1985 No 117).
+> Schedule 1: amended, on 1 April 1986, by section 4(1)﻿(c) of the Insurance Law Reform Act 1985 (1985 No 117).
 
 > Schedule 1: amended, on 1 April 1983, by section 161(2) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).
 

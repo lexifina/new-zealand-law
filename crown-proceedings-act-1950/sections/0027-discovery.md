@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 27(1)(a): amended, on 1 July 1983, by section 2(1) of the Crown Proceedings Amendment Act 1982 (1982 No 165).
+- Section 27(1)﻿(a): amended, on 1 July 1983, by section 2(1) of the Crown Proceedings Amendment Act 1982 (1982 No 165).
 - Section 27(3): replaced, on 1 July 1983, by section 2(2) of the Crown Proceedings Amendment Act 1982 (1982 No 165).
