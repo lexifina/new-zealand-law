@@ -23,7 +23,7 @@ Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015
 
 Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015
 
-Standards and Accreditation Act 2015 (2015 No 91): section 45(2)
+Standards and Accreditation Act 2015 (2015 No 91): section 45
 
 Ombudsmen Amendment Act 2015
 

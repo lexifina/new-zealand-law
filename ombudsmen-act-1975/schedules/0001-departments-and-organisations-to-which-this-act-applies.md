@@ -502,8 +502,6 @@ Sponsors (within the meaning of section 2(1) of the Education Act 1989) when per
 
 Sport and Recreation New Zealand
 
-Standards Council
-
 State Services Commission
 
 Takeovers Panel
@@ -1049,6 +1047,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Sponsors (within the meaning of section 2(1) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function: inserted, on 13 June 2013, by section 49(3) of the Education Amendment Act 2013 (2013 No 34).
 
 > Schedule 1 Part 2 Sport and Recreation New Zealand: inserted, on 1 January 2003, by section 62 of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
+
+> Schedule 1 Part 2 Standards Council: repealed, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 > Schedule 1 Part 2 State Insurance Investment Board: repealed, on 28 June 1990, by section 21(2)﻿(b) of the State Insurance Act 1990 (1990 No 36).
 
