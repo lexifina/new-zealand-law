@@ -6,7 +6,7 @@
 
   - **(b)** remains in force in accordance with section 69ZZB, even if an emergency has been declared under another enactment.
 
-- **(2)** Despite subsection (1), if an emergency is declared under the Civil Defence Emergency Management Act 2002 or the Hazardous Substances and New Organisms Act 1996, unless the Director-General directs otherwise, any designated officer is, when exercising any powers conferred by section 69ZZD, subject to the direction of—
+- **(2)** Despite subsection (1), if an emergency is declared under the Civil Defence Emergency Management Act 2002 or the Hazardous Substances and New Organisms Act 1996, unless the Director-General directs otherwise, any designated officer is, when exercising any powers conferred by section 69ZZD, subject to the direction of,—
 
   - **(a)** in the case of an emergency declared under the Civil Defence Emergency Management Act 2002, the Controller (within the meaning of section 4 of the Civil Defence Emergency Management Act 2002); or
 

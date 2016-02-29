@@ -76,7 +76,7 @@ In this Part, unless the context otherwise requires,—
 
     - **(B)** supplied to people known by its supplier to have no reasonably available and affordable source of water suitable for drinking and other forms of domestic and food preparation use other than the supplier and to be likely to use some of it for drinking and other forms of domestic and food preparation use; but
 
-- **(b)** while standards applying to bottled water are in force under the Food Act 1981, does not include—
+- **(b)** while standards applying to bottled water are in force under the Food Act 2014, does not include—
 
   - **(i)** any bottled water that is covered by those standards; or
 
@@ -283,5 +283,6 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 69G: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69G *drinking water* paragraph (b): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 69G *public health risk management plan*: repealed, on 5 December 2013, by section 4(1) of the Health Amendment Act 2013 (2013 No 119).
 - Section 69G *water safety plan*: inserted, on 5 December 2013, by section 4(2) of the Health Amendment Act 2013 (2013 No 119).

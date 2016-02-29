@@ -470,7 +470,7 @@
 - [Section 112ZL: Access to standards incorporated by reference](sections/0112zl-access-to-standards-incorporated-by-reference.md)
 - [Section 112ZM: Application of Legislation Act 2012 to standards incorporated by reference](sections/0112zm-application-of-legislation-act-2012-to-standards-incorporated-by-refer.md)
 - [Section 112ZN: Application of Regulations (Disallowance) Act 1989 to standards incorporated by reference](sections/0112zn-application-of-regulations-disallowance-act-1989-to-standards-incorpor.md) *(repealed)*
-- [Section 112ZO: Application of Standards Act 1988 not affected](sections/0112zo-application-of-standards-act-1988-not-affected.md)
+- [Section 112ZO: Application of Standards and Accreditation Act 2015 not affected](sections/0112zo-application-of-standards-and-accreditation-act-2015-not-affected.md)
 - [Section 112ZP: Offences](sections/0112zp-offences.md)
 
 ### Part 5: Air pollution

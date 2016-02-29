@@ -6,7 +6,7 @@
 
 - **(3)** Notice of any application under subsection (2) shall be given to the person against whom it is sought to bring the proceedings, and that person shall be entitled to be heard against the application.
 
-- **(4)** Leave to bring such proceedings shall not be granted unless application for such leave is made within 6 months after the act, failure, or refusal, complained of, or, in the case of a continuance of injury or damage, within 6 months after the ceasing of the injury or damage.
+- **(4)** Leave to bring such proceedings shall not be granted unless application for such leave is made within 6 months after the act, failure, or refusal complained of, or, in the case of a continuance of injury or damage, within 6 months after the ceasing of the injury or damage.
 
 - **(5)** In granting leave to bring any such proceedings as aforesaid, the Judge may limit the time within which such leave may be exercised.
 

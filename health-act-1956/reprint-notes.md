@@ -19,9 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Standards and Accreditation Act 2015 (2015 No 91): section 45(2)
+Standards and Accreditation Act 2015 (2015 No 91): section 45
 
 Infectious and Notifiable Diseases Order 2014
+
+Food Act 2014 (2014 No 32): section 447
 
 Health Amendment Act 2013
 
