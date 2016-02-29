@@ -16,7 +16,7 @@
 
   - **(f)** seaweed of the class Rhodophyceae while it is unattached and cast ashore; or
 
-  - **(g)** samples of fish, aquatic life, or seaweed under the authority of section 20 of the Food Act 1981 by an officer as defined in that Act or by a person assisting such an officer; or
+  - **(g)** samples of fish, aquatic life, or seaweed under the authority of sections 304 and 312 of the Food Act 2014 by a food safety officer as defined in that Act or by a person assisting such an officer; or
 
   - **(h)** samples of fish, aquatic life, or seaweed under the authority of section 6 of the Meat Act 1981 by an inspector as defined in that Act or by a person assisting such an inspector; or
 
@@ -78,6 +78,7 @@
 
 ## History
 
+- Section 89(2)﻿(g): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 89(2)﻿(ha): inserted, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 89(2A): substituted, on 1 October 2004, by section 35 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 89(2B): repealed, on 1 October 2004, by section 35 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
