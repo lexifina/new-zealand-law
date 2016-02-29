@@ -89,8 +89,6 @@ Government Superannuation Fund Amendment Act 2001 (2001 No 47): section 40
 
 Property (Relationships) Amendment Act 2001 (2001 No 5): section 64(2)
 
-Social Security Amendment Act 2001 (2001 No 1): section 45
-
 Family Courts Amendment Act 2000 (2000 No 65): section 6
 
 Legal Services Act 2000 (2000 No 42): section 126(1)

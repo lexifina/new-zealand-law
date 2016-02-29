@@ -24,6 +24,7 @@
 
 > Schedule 1 Part 1A: inserted, on 25 February 2016, by section 55(9) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
+- [Clause 8AA: Amendment of definition of social security benefit in section 2](0008aa-amendment-of-definition-of-social-security-benefit-in-section-2.md)
 - [Clause 8A: Amendment of sections 4A, 8, and 13 and insertion of new section 13A (applications for formula assessments)](0008a-amendment-of-sections-4a-8-and-13-and-insertion-of-new-section-13a-app.md)
 - [Clause 8B: Amendment of sections 2(1), 34, 35, 40AA, 40, 41, 42, 44, and 44A (adjusted taxable income)](0008b-amendment-of-sections-2-1-34-35-40aa-40-41-42-44-and-44a-adjusted-taxa.md)
 - [Clause 8C: Amendment of sections 25, 51, 90(1), and 180 and replacement of section 27 (election by receiving carer to end formula assessment, etc)](0008c-amendment-of-sections-25-51-90-1-and-180-and-replacement-of-section-27.md)

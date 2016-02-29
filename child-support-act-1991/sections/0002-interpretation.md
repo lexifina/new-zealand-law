@@ -168,7 +168,7 @@
 
     - **(ii)** a supported living payment granted under section 40B on the ground of sickness, injury, disability, or total blindness of that Act:
 
-    - **(iii)** jobseeker support:
+    - **(iii)** subject to subsection (1A), jobseeker support:
 
     - **(iv)**
 
@@ -199,6 +199,8 @@
   - **(a)** income from employment that has a New Zealand source that is subject to the PAYE rules (as defined in section YA 1 of the Income Tax Act 2007):
 
   - **(b)** interest or a dividend that has a New Zealand source that is subject to the RWT rules (as defined in section YA 1 of the Income Tax Act 2007).
+
+- **(1A)** The reference to jobseeker support in paragraph (c)﻿(iii) of the definition of social security benefit in subsection (1) does not include jobseeker support granted under section 88C(2) or (3) of the Social Security Act 1964.
 
 - **(2)** Unless otherwise specified, the application of any provision of this Act to a person, assessment, payment, or other matter shall be determined in respect of each day in a child support year, and any assessment or other calculation shall be made on the basis of the circumstances existing in relation to that day.
 
@@ -274,8 +276,7 @@
 - Section 2(1) *social security benefit* paragraph (a): amended, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) *social security benefit* paragraph (c)﻿(i): repealed, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) *social security benefit* paragraph (c)﻿(ii): amended, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) *social security benefit* paragraph (c)﻿(iii): substituted, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 2(1) *social security benefit* paragraph (c)﻿(iii): amended, on 15 July 2013, by section 129 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 2(1) *social security benefit* paragraph (c)﻿(iii): replaced, on 1 March 2016, by section 4(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) *social security benefit* paragraph (c)﻿(iv): repealed, on 15 July 2013, by section 114 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) *social security benefit* paragraph (c)﻿(v): replaced, on 20 August 2012, by section 27(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 2(1) *source deduction payment*: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -286,6 +287,7 @@
 - Section 2(1) *withholding income*: added (with effect on 1 April 2001), on 7 November 2001, by section 3(1)﻿(b) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) *withholding income* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *withholding income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1A): inserted, on 1 March 2016, by section 4(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(3): added, on 24 July 1999, by section 2(3) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 2(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(3)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
