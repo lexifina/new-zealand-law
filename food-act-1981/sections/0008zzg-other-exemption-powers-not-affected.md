@@ -1,6 +1,6 @@
 # Section 8ZZG: Other exemption powers not affected
 
-Nothing in this Part limits section 42(1)(z) or any regulations made pursuant to that provision.
+Nothing in this Part limits section 42(1)﻿(z) or any regulations made pursuant to that provision.
 
 ## History
 

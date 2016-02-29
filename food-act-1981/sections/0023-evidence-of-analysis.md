@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 23(2)(a): amended, on 1 July 1996, by section 18(2) of the Food Amendment Act 1996 (1996 No 41).
+- Section 23(2)﻿(a): amended, on 1 July 1996, by section 18(2) of the Food Amendment Act 1996 (1996 No 41).
 - Section 23(4): amended, on 1 July 1996, by section 15 of the Food Amendment Act 1996 (1996 No 41).

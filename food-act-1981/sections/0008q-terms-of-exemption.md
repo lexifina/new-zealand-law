@@ -12,7 +12,7 @@
 
   - **(a)** pursuant to subsection (2) or subsection (4), on the application of the holder of the exemption and in accordance with the terms of that application; or
 
-  - **(b)** at the direction of the Director-General given under subsection (6)(b),—
+  - **(b)** at the direction of the Director-General given under subsection (6)﻿(b),—
 
   the territorial authority shall not vary the terms or conditions of any exemption under this section without first giving the holder of the exemption a reasonable opportunity to make written submissions to the territorial authority in relation to the matter.
 
@@ -22,7 +22,7 @@
 
   - **(b)** the territorial authority shall, if directed to do so by the Director-General, vary the terms or conditions of that exemption under this section in accordance with that direction.
 
-- **(7)** The Director-General shall not give a direction pursuant to subsection (6)(b) in relation to an exemption without first giving the holder of the exemption a reasonable opportunity to make written submissions to the Director-General in relation to the matter.
+- **(7)** The Director-General shall not give a direction pursuant to subsection (6)﻿(b) in relation to an exemption without first giving the holder of the exemption a reasonable opportunity to make written submissions to the Director-General in relation to the matter.
 
 ## History
 

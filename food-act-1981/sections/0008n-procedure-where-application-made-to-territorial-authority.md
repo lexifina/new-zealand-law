@@ -24,7 +24,7 @@
 
   shall refer the application to the Director-General for determination pursuant to section 8O.
 
-- **(3)** Where, pursuant to section 8O(3) or section 8X(1)(b), the Director-General directs a territorial authority to grant an exemption, the territorial authority shall, in accordance with that direction, grant the exemption accordingly.
+- **(3)** Where, pursuant to section 8O(3) or section 8X(1)﻿(b), the Director-General directs a territorial authority to grant an exemption, the territorial authority shall, in accordance with that direction, grant the exemption accordingly.
 
 ## History
 

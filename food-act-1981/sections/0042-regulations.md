@@ -96,17 +96,17 @@
 
 ## History
 
-- Section 42(1)(d): amended, on 18 June 2002, by section 16(1)(a) of the Food Amendment Act 2002 (2002 No 26).
-- Section 42(1)(e): amended, on 18 June 2002, by section 16(1)(b) of the Food Amendment Act 2002 (2002 No 26).
-- Section 42(1)(f): amended, on 18 June 2002, by section 16(1)(a) of the Food Amendment Act 2002 (2002 No 26).
-- Section 42(1)(g): amended, on 18 June 2002, by section 16(1)(a) of the Food Amendment Act 2002 (2002 No 26).
-- Section 42(1)(i): substituted, on 1 July 2002, by Schedule 1 of the Food Amendment Act 2002 (2002 No 26).
-- Section 42(1)(j): amended, on 18 June 2002, by section 16(1)(c) of the Food Amendment Act 2002 (2002 No 26).
-- Section 42(1)(q): amended, on 18 June 2002, by section 16(1)(d) of the Food Amendment Act 2002 (2002 No 26).
-- Section 42(1)(u): substituted, on 18 June 2002, by section 16(2) of the Food Amendment Act 2002 (2002 No 26).
-- Section 42(1)(y): amended, on 1 July 1996, by section 25(1) of the Food Amendment Act 1996 (1996 No 41).
-- Section 42(1)(zb): repealed, on 1 July 1996, by section 25(2) of the Food Amendment Act 1996 (1996 No 41).
-- Section 42(1)(zc): substituted, on 1 July 1996, by section 25(2) of the Food Amendment Act 1996 (1996 No 41).
+- Section 42(1)﻿(d): amended, on 18 June 2002, by section 16(1)﻿(a) of the Food Amendment Act 2002 (2002 No 26).
+- Section 42(1)﻿(e): amended, on 18 June 2002, by section 16(1)﻿(b) of the Food Amendment Act 2002 (2002 No 26).
+- Section 42(1)﻿(f): amended, on 18 June 2002, by section 16(1)﻿(a) of the Food Amendment Act 2002 (2002 No 26).
+- Section 42(1)﻿(g): amended, on 18 June 2002, by section 16(1)﻿(a) of the Food Amendment Act 2002 (2002 No 26).
+- Section 42(1)﻿(i): substituted, on 1 July 2002, by Schedule 1 of the Food Amendment Act 2002 (2002 No 26).
+- Section 42(1)﻿(j): amended, on 18 June 2002, by section 16(1)﻿(c) of the Food Amendment Act 2002 (2002 No 26).
+- Section 42(1)﻿(q): amended, on 18 June 2002, by section 16(1)﻿(d) of the Food Amendment Act 2002 (2002 No 26).
+- Section 42(1)﻿(u): substituted, on 18 June 2002, by section 16(2) of the Food Amendment Act 2002 (2002 No 26).
+- Section 42(1)﻿(y): amended, on 1 July 1996, by section 25(1) of the Food Amendment Act 1996 (1996 No 41).
+- Section 42(1)﻿(zb): repealed, on 1 July 1996, by section 25(2) of the Food Amendment Act 1996 (1996 No 41).
+- Section 42(1)﻿(zc): substituted, on 1 July 1996, by section 25(2) of the Food Amendment Act 1996 (1996 No 41).
 - Section 42(2A): inserted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 42(2A): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 42(6): added, on 8 March 1985, by section 2 of the Food Amendment Act 1985 (1985 No 18).

@@ -19,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Food Act 2014 (2014 No 32): section 420(1)
+Food Act 2014 (2014 No 32): section 420(1), (2)
 
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): section 16
 

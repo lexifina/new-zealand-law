@@ -1,6 +1,6 @@
 # Section 24: Special provisions relating to imported consignments
 
-- **(1)** Where, in any port, any officer takes any sample under section 20 from any imported consignment of any substance reasonably believed by him to be food, or takes any appliance under section 12(2)(e)(ii) or section 20, from any imported consignment the following provisions shall apply:
+- **(1)** Where, in any port, any officer takes any sample under section 20 from any imported consignment of any substance reasonably believed by him to be food, or takes any appliance under section 12(2)﻿(e)﻿(ii) or section 20, from any imported consignment the following provisions shall apply:
 
   - **(a)** the officer shall forthwith notify the importer that he has taken the sample or appliance:
 
@@ -20,7 +20,7 @@
 
     - **(iii)** permit the goods to be released subject to such conditions as he may specify, including a condition that a new label be substituted for any label on each or any package comprising part of the consignment:
 
-  - **(g)** nothing in paragraph (c) or paragraph (d) or paragraph (f)(iii) shall limit or affect the Customs and Excise Act 1996.
+  - **(g)** nothing in paragraph (c) or paragraph (d) or paragraph (f)﻿(iii) shall limit or affect the Customs and Excise Act 1996.
 
 - **(2)** Where an officer seizes any goods under this section, he shall serve notice of his action on the importer of the goods; and, if the goods are still under the control of the Customs, he shall also serve a copy of the notice on the Customs who shall ensure that the goods are not delivered from the control of the Customs without the written consent of the officer.
 
@@ -30,8 +30,8 @@
 
 ## History
 
-- Section 24(1)(b): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 24(1)(f): amended, on 1 July 1996, by section 16 of the Food Amendment Act 1996 (1996 No 41).
-- Section 24(1)(g): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 24(1)﻿(b): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 24(1)﻿(f): amended, on 1 July 1996, by section 16 of the Food Amendment Act 1996 (1996 No 41).
+- Section 24(1)﻿(g): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 24(2): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 24(4): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

@@ -23,4 +23,4 @@
 ## History
 
 - Section 8ZA: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
-- Section 8ZA(3)(a): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 8ZA(3)﻿(a): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

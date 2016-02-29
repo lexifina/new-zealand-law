@@ -8,7 +8,7 @@
 
   - **(c)** the same class of food, person, activity, or matter in different circumstances.
 
-- **(2)** Without limiting the generality of subsection (1)(b), a class of food may be defined by reference to the country, region, or locality in which the food is produced, or from which that food is imported or otherwise obtained.
+- **(2)** Without limiting the generality of subsection (1)﻿(b), a class of food may be defined by reference to the country, region, or locality in which the food is produced, or from which that food is imported or otherwise obtained.
 
 - **(3)** No food standard shall be invalid because it—
 

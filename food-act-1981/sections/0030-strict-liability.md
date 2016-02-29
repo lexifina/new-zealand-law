@@ -25,6 +25,6 @@
 ## History
 
 - Section 30(1): amended, on 1 July 1996, by section 21(1) of the Food Amendment Act 1996 (1996 No 41).
-- Section 30(2)(b)(i): amended, on 1 July 1996, by section 21(2) of the Food Amendment Act 1996 (1996 No 41).
-- Section 30(2)(b)(ii): amended, on 1 July 1996, by section 21(2) of the Food Amendment Act 1996 (1996 No 41).
+- Section 30(2)﻿(b)﻿(i): amended, on 1 July 1996, by section 21(2) of the Food Amendment Act 1996 (1996 No 41).
+- Section 30(2)﻿(b)﻿(ii): amended, on 1 July 1996, by section 21(2) of the Food Amendment Act 1996 (1996 No 41).
 - Section 30(5): added, on 1 July 1996, by section 21(3) of the Food Amendment Act 1996 (1996 No 41).
