@@ -23,6 +23,8 @@ Sale and Supply of Alcohol (Rugby World Cup 2015 Extended Trading Hours) Amendme
 
 Sale and Supply of Alcohol Amendment Act 2015
 
+Food Act 2014 (2014 No 32): section 447
+
 Auctioneers Act 2013 (2013 No 148): section 28(3)
 
 Sale and Supply of Alcohol Amendment Act 2013

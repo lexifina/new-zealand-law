@@ -20,7 +20,7 @@
 
 - **(3)** In subsection (1),—
 
-  **appropriate New Zealand food standard**, in relation to any kind of alcohol, means the standard for alcohol of that kind that is for the time being in force under section 11C of the Food Act 1981
+  **appropriate New Zealand food standard**, in relation to any kind of alcohol, means the standard for alcohol of that kind that is for the time being in force under the Food Act 2014
 
   **beer** means the product, characterised by the presence of hops or preparations of hops, prepared by the yeast fermentation of an aqueous extract of malted or unmalted cereals, or both
 
@@ -37,3 +37,7 @@
   **grape wine** means the product of the complete or partial fermentation of fresh grapes, or a mixture of that product and products derived solely from grapes
 
   **mead** means the product prepared from the complete or partial fermentation of honey.
+
+## History
+
+- Section 58(3): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
