@@ -4,7 +4,7 @@
 
   - **(a)** all risk management programmes registered under this Part; and
 
-  - **(b)** matters relating to the registration of food safety programmes as risk management programmes under section 34.
+  - **(b)** matters relating to the registration of food control plans as risk management programmes under section 34.
 
 - **(2)** The purpose of the register is—
 
@@ -27,3 +27,7 @@
   - **(b)** that permits the information so recorded to be readily inspected or reproduced in usable form; and
 
   - **(c)** that permits the information in the register to be accessed by electronic means, including (without limitation) by means of remote logon access.
+
+## History
+
+- Section 18(1)﻿(b): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

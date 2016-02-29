@@ -18,6 +18,18 @@
 
 - **(4)** If the Director-General considers it necessary in the circumstances, and after having notified the operator of the proposed extension and the reasons for it and having given the operator a reasonable opportunity to be heard, the period of suspension may be extended for such further period not exceeding 3 months as the Director-General notifies to the operator in writing before the expiry of the original suspension.
 
+- **(4A)** The operator of a registered risk management programme may suspend all or any operations under the programme for a minimum of 3 months and a maximum of 12 months.
+
+- **(4B)** An operator who suspends a programme under subsection (4A) must give the Director-General a notice in writing stating—
+
+  - **(a)** the date on which the suspension starts, which must be a date after the date of the notice; and
+
+  - **(b)** the date on which the suspension ends; and
+
+  - **(c)** which operations are suspended; and
+
+  - **(d)** how the operator intends to deal with any affected animal material or product.
+
 - **(5)** The Director-General must notify the appropriate recognised risk management programme verifying agency of any suspension under this section.
 
 - **(6)** The Director-General may notify any suspension under this section in the *Gazette*.
@@ -30,4 +42,6 @@
 
 ## History
 
+- Section 27(4A): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 27(4B): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 27(5): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).

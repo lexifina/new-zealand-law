@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-  - **(a)** prescribing requirements, criteria, specifications, procedures, and related matters in relation to risk management programmes and the amending and updating of risk management programmes, and to elections to operate under a risk management programme under section 32 or the registration of a food safety programme as a risk management programme under section 34:
+  - **(a)** prescribing requirements, criteria, specifications, procedures, and related matters in relation to risk management programmes and the amending and updating of risk management programmes, and to elections to operate under a risk management programme under section 32 or the registration of a food control plan as a risk management programme under section 34:
 
   - **(b)** prescribing requirements, criteria, specifications, and other related matters in respect of regulated control schemes in accordance with section 38:
 
@@ -64,6 +64,7 @@
 
 ## History
 
+- Section 166(1)﻿(a): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 166(1)﻿(e): replaced, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 166(1)﻿(ea): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 166(1)﻿(eb): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).

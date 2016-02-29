@@ -14,11 +14,11 @@ The register of risk management programmes must contain the following particular
 
 - **(f)** the location (if appropriate) and type of premises or place to which the programme applies (or, if more appropriate, a place where the general public can obtain up-to-date information of the location and type of premises or place to which the programme applies):
 
-- **(g)** the name of the recognised risk management programme verifying agency (and, if appropriate in the case of a food safety programme registered as a risk management programme under section 34, the approved auditor under the Food Act 1981) responsible for the verification function under the programme:
+- **(g)** the name of the recognised risk management programme verifying agency responsible for the verification function under the programme:
 
 - **(h)** identification of any risk management programme whose registration amounts to an election under section 32:
 
-- **(i)** identification of any food safety programme that is registered as a risk management programme under section 34:
+- **(i)** identification of any food control plan that is registered as a risk management programme under section 34:
 
 - **(j)** the date on which the most recent amendment to the risk management programme has been registered under section 25:
 
@@ -33,5 +33,7 @@ The register of risk management programmes must contain the following particular
 ## History
 
 - Section 19(f): amended, on 26 September 2002, by section 14 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 19(g): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 19(g): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 19(i): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 19(j): amended, on 26 September 2002, by section 16 of the Animal Products Amendment Act 2002 (2002 No 29).

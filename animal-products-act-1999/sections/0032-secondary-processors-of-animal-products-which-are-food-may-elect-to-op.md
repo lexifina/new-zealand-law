@@ -1,6 +1,6 @@
 # Section 32: Secondary processors of animal products which are food may elect to operate under risk management programme
 
-- **(1)** A secondary processor of an animal product which is a food within the meaning of the Food Act 1981 may elect under this section to operate under a registered risk management programme rather than under a food safety programme or under the Food Hygiene Regulations 1974 in respect of that product.
+- **(1)** A secondary processor of an animal product which is a food within the meaning of the Food Act 2014 may elect under this section to operate under a registered risk management programme rather than under the applicable risk-based measure under the Food Act 2014 in respect of that product.
 
 - **(2)** An election under this section—
 
@@ -20,8 +20,13 @@
 
 - **(6)** When the Director-General has registered a secondary processor's risk management programme following an election of the processor under this section, the Director-General must—
 
-  - **(a)** notify the chief executive of the agency for the time being responsible for the administration of the Food Act 1981 and any relevant territorial authority (as defined in section 8B of the Food Act 1981) of the election; and
+  - **(a)** notify the chief executive of the agency for the time being responsible for the administration of the Food Act 2014 and any relevant territorial authority (as defined in section 8(1) of the Food Act 2014) of the election; and
 
   - **(b)** note the election on the register of risk management programmes in accordance with section 19.
 
 - **(7)** Where an election is treated as revoked by subsection (5), the Director-General must similarly notify the chief executive and relevant territorial authority referred to in subsection (6)﻿(a), and must note the revocation on the register.
+
+## History
+
+- Section 32(1): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 32(6)﻿(a): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

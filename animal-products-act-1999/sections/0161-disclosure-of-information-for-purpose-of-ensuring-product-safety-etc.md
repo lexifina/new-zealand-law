@@ -1,6 +1,6 @@
 # Section 161: Disclosure of information for purpose of ensuring product safety, etc
 
-- **(1)** The purpose of this section is to ensure that government agencies and other persons and agencies involved in risk management programmes, food safety programmes, or in the administration of other requirements imposed by or under this Act, are able to disclose to each other such information as is desirable or necessary to ensure—
+- **(1)** The purpose of this section is to ensure that government agencies and other persons and agencies involved in risk management programmes, regulated control schemes, risk-based measures, or in the administration of other requirements imposed by or under this Act, are able to disclose to each other such information as is desirable or necessary to ensure—
 
   - **(a)** the health or well-being of producers, processors, consumers, and users of animal material and products; or
 
@@ -36,7 +36,7 @@
 
     - **(v)** the Meat Act 1981:
 
-    - **(vi)** the Food Act 1981:
+    - **(vi)**
 
     - **(vii)** the Medicines Act 1981:
 
@@ -56,6 +56,12 @@
 
     - **(xib)** the Dairy Industry Restructuring Act 2001:
 
+    - **(xic)** the Local Government Act 2002:
+
+    - **(xid)** the Wine Act 2003:
+
+    - **(xie)** the Food Act 2014:
+
     - **(xii)** any other Act enacted in substitution for any of the above enactments:
 
   - **(b)** any primary producer, processor, transporter of animal material or product, or exporter:
@@ -64,20 +70,29 @@
 
   - **(d)** any other person or body having functions or duties under this Act:
 
-  - **(e)** any other person or body having an involvement in 1 or more risk management programmes or food safety programmes whose proper performance of their functions or duties depends on the supply of the relevant information:
+  - **(e)** any other person or body having an involvement in 1 or more risk management programmes or food control plans whose proper performance of their functions or duties depends on the supply of the relevant information:
 
-  - **(f)** any management agency that is charged with the administration of pest management plans or pathway management plans under the Biosecurity Act 1993.
+  - **(f)** any management agency that is charged with the administration of pest management plans or pathway management plans under the Biosecurity Act 1993:
+
+  - **(g)** a territorial authority, as defined in the Local Government Act 2002.
 
 ## History
 
+- Section 161(1): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 161(5)﻿(a)﻿(ii): repealed, on 1 June 2005, by section 24(a) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)﻿(a)﻿(iva): inserted, on 1 June 2005, by section 24(b) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)﻿(a)﻿(ivb): inserted, on 1 June 2005, by section 24(b) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)﻿(a)﻿(ivb): amended, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Section 161(5)﻿(a)﻿(vi): repealed, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 161(5)﻿(a)﻿(viiia): replaced, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 161(5)﻿(a)﻿(viiib): inserted, on 1 June 2005, by section 24(c) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)﻿(a)﻿(xia): inserted, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 161(5)﻿(a)﻿(xib): inserted, on 1 June 2005, by section 24(d) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 161(5)﻿(a)﻿(xic): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 161(5)﻿(a)﻿(xid): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 161(5)﻿(a)﻿(xie): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 161(5)﻿(c): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)﻿(c): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 161(5)﻿(e): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 161(5)﻿(f): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(5)﻿(g): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

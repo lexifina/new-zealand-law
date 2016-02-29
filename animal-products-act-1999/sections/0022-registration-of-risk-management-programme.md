@@ -14,7 +14,8 @@
 
 - **(1A)** Nothing in subsection (1) requires the Director-General to register a risk management programme that purports to apply to a business or part-business of a person other than the applicant if the Director-General has not approved the programme's coverage of that business or part-business under section 17A.
 
-- **(2)** Registration may be subject to such reasonable conditions as the Director-General may specify, including conditions relating to the commencement of operations under the programme.
+- **(2)** Registration may be subject to any reasonable conditions that the Director-General specifies.
+  The conditions may include, but are not limited to, conditions relating to the commencement of operations under the programme.
 
 - **(3)** The Director-General must, as soon as practicable after registering a risk management programme, supply the applicant with—
 
@@ -26,7 +27,11 @@
 
   - **(d)** an authorised copy of the registered risk management programme.
 
-- **(3A)** The Director-General may, at any time during the 12-month period following the commencement of operations under a registered risk management programme, by written notice to the operator concerned, impose further conditions as if they were imposed on registration under subsection (2), or amend or revoke any conditions imposed under that subsection.
+- **(3A)** The Director-General may, at any time, give the operator a notice in writing—
+
+  - **(a)** imposing further conditions as if they were imposed on registration under subsection (2); or
+
+  - **(b)** amending or revoking any conditions imposed under that subsection.
 
 - **(4)** The Director-General must, as soon as practicable after registering a risk management programme, supply the operator's recognised risk management programme verifying agency with an authorised copy of the registered risk management programme.
 
@@ -36,5 +41,6 @@
 
 - Section 22(1)﻿(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1A): inserted, on 1 June 2005, by section 12(1) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 22(3A): inserted, on 1 June 2005, by section 12(2) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 22(2): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 22(3A): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 22(4): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).

@@ -18,7 +18,7 @@
 
     - **(vi)** a named person had or had not made an election under section 32 to operate under a registered risk management programme; or
 
-    - **(vii)** a specified food safety programme was or was not registered as a risk management programme, with specified conditions, pursuant to section 34; or
+    - **(vii)** a specified food control plan was or was not registered as a risk management programme, with specified conditions, pursuant to section 34; or
 
     - **(viii)** a specified document was or was not a copy of an official assurance given under this Act; or
 
@@ -63,6 +63,7 @@
 - Section 140(1)﻿(a)﻿(i): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 140(1)﻿(a)﻿(i): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 140(1)﻿(a)﻿(iia): inserted, on 1 June 2005, by section 23 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 140(1)﻿(a)﻿(vii): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 140(1)﻿(c): amended, on 31 August 2012, by section 13(1) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 140(1)﻿(c): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 140(3): amended, on 31 August 2012, by section 13(2) of the Animal Products Amendment Act 2012 (2012 No 59).

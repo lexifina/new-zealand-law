@@ -52,7 +52,7 @@
 
 - **(4)** A proposed risk management programme must also make appropriate provision for verification activities and the rights of recognised risk management programme verifiers, as specified by the Director-General by notice under section 167.
 
-- **(5)** A risk management programme may contain, as a component part, an appropriate food safety programme within the meaning of the Food Act 1981, provided the food safety programme is registered as a risk management programme under section 34.
+- **(5)** A risk management programme may contain, as a component part, an appropriate food control plan within the meaning of the Food Act 2014 or components of a national programme.
 
 ## History
 
@@ -62,3 +62,4 @@
 - Section 17(4): amended, on 7 July 2010, by section 5 of the Animal Products Amendment Act 2010 (2010 No 47).
 - Section 17(4): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 17(4): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 17(5): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

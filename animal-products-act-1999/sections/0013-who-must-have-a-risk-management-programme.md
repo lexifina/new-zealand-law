@@ -14,7 +14,7 @@
 
   - **(a)** such a person should be aware of the implications of not having a programme as set out in section 33; and
 
-  - **(b)** if the person elects under section 32 to operate under a registered risk management programme, or to register a food safety programme as a risk management programme under section 34 for the purposes of certain operations, they will be treated as a person who is required to have a registered risk management programme in respect of the animal products or operations concerned.
+  - **(b)** if the person elects under section 32 to operate under a registered risk management programme, or to register a food control plan as a risk management programme under section 34 for the purposes of certain operations, they will be treated as a person who is required to have a registered risk management programme in respect of the animal products or operations concerned.
 
 - **(3)** Nothing in subsection (1) requires a person to operate under a risk management programme in respect of—
 
@@ -37,5 +37,6 @@
 - Section 13(1): amended, on 1 June 2005, by section 8(1) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 13(1): amended, on 26 September 2002, by section 9(a) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 13(1)﻿(d): amended, on 26 September 2002, by section 9(a) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 13(2)﻿(b): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 13(3): amended, on 26 September 2002, by section 9(b) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 13(3)﻿(e): substituted, on 1 June 2005, by section 8(2) of the Animal Products Amendment Act 2005 (2005 No 26).

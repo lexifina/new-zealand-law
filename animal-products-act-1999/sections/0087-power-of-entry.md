@@ -2,7 +2,7 @@
 
 - **(1)** An animal product officer may, for the purpose of determining whether or not any person is complying with this Act or any animal material or animal product or associated thing is in compliance with the requirements of this Act, without a warrant enter any place (other than a dwellinghouse or marae) at, in, or from which—
 
-  - **(a)** any primary producer operates, or any animal product business that is subject to a risk management programme or a regulated control scheme or a food safety programme that is also registered as a risk management programme is operated; or
+  - **(a)** any primary producer operates, or any animal product business that is subject to a risk management programme or a regulated control scheme or a food control plan that is also registered as a risk management programme is operated; or
 
   - **(b)** any kind of goods that is or includes animal material or product is processed for sale or sold; or
 
@@ -27,6 +27,7 @@
 ## History
 
 - Section 87(1): amended, on 1 October 2012, by section 190(1) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 87(1)﻿(a): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 87(1)﻿(b): amended, on 26 September 2002, by section 37(1) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 87(1)﻿(e): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 87(1)﻿(f): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).

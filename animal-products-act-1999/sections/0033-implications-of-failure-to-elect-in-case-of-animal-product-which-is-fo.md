@@ -6,8 +6,9 @@
 
   - **(b)** if it does not, it cannot be the subject of an official assurance under this Act.
 
-- **(2)** For the purposes of subsection (1)﻿(a), the secondary processor must operate under either a registered risk management programme or a food safety programme that is registered as a risk management programme in accordance with section 34, and meet such additional requirements as may be notified or made available under section 60.
+- **(2)** For the purposes of subsection (1)﻿(a), the secondary processor must operate under either a registered risk management programme or a food control plan that is registered as a risk management programme in accordance with section 34, and meet such additional requirements as may be notified or made available under section 60.
 
 ## History
 
+- Section 33(2): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 33(2): amended, on 26 September 2002, by section 22 of the Animal Products Amendment Act 2002 (2002 No 29).

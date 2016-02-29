@@ -8,6 +8,10 @@
 
 - **(2)** The specific requirements of this Act apply principally to animal material and animal products that are intended for human or animal consumption, but may also apply or be made to apply to animal material and products intended for other purposes.
 
-- **(3)** This Act applies to the processing of animal products that are also foods within the meaning of the Food Act 1981 to the extent provided in sections 32 to 34.
+- **(3)** This Act applies to the processing of animal products that are also foods within the meaning of the Food Act 2014 to the extent provided in sections 32 to 34.
 
 - **(4)** This Act applies to the processing of animals that are homekill or recreational catch in the manner specified in Part 6.
+
+## History
+
+- Section 7(3): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

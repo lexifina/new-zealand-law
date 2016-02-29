@@ -128,15 +128,11 @@
 
   **fit for intended purpose**, used in relation to any animal product, is described in section 5
 
-  **Food Act regime** means the alternative regimes under the Food Act 1981 that consist of, or relate to,—
+  **Food Act regime** means the regime under the Food Act 2014
 
-  - **(a)** Part 1A of that Act and food safety programmes:
+  **food control plan** has the meaning given to it in the Food Act 2014
 
-  - **(b)** the Food Hygiene Regulations 1974
-
-  **food safety programme** means an appropriate food safety programme within the meaning of the Food Act 1981, being a programme whose adoption gives rise to an exemption from the Food Hygiene Regulations 1974 under Part 1A of that Act
-
-  **Food Standards Code** means the code incorporated into New Zealand law by the New Zealand (Australia New Zealand Food Standards Code) Food Standards 2002 and issued by the Minister under section 11C of the Food Act 1981
+  **Food Standards Code** has the same meaning as adopted joint food standard under the Food Act 2014
 
   **game estate** has the meaning given it by section 65B
 
@@ -169,6 +165,8 @@
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
   **Ministry** means the Ministry of Agriculture and Forestry or such other Ministry as has, with the authority of the Prime Minister, for the time being assumed responsibility for the administration of this Act
+
+  **national programme** has the meaning given to it in the Food Act 2014
 
   **notice of recognition** means, as applicable,—
 
@@ -278,13 +276,15 @@
 
   **registered risk management programme** means a risk management programme that is currently registered under Part 2
 
-  **regulated animal product** means animal material or product for trade or export that is processed, or has been or is required to be processed, in accordance with Parts 2 to 4 (or with the Food Act 1981); and does not include any homekill or recreational catch product, or any product processed by a homekill or recreational catch service provider that ceases to be regulated animal product in terms of section 72
+  **regulated animal product** means animal material or product for trade or export that is processed, or has been or is required to be processed, in accordance with Parts 2 to 4 (or with the Food Act 2014); and does not include any homekill or recreational catch product, or any product processed by a homekill or recreational catch service provider that ceases to be regulated animal product in terms of section 72
 
   **regulated control scheme** means a scheme of a kind described in section 38, and includes an emergency control scheme instituted under section 41
 
   **rendering** means the breaking down of animal tissues into constituent fat and protein elements, whether by the application of heat and pressure or otherwise
 
   **retail butcher** includes any type of butchery engaged in retail trade in regulated animal products
+
+  **risk-based measure** has the meaning given to it in the Food Act 2014
 
   **risk factors** means—
 
@@ -366,9 +366,13 @@
 - Section 4(1) *dairy product*: inserted, on 1 June 2005, by section 5(2) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *farm dairy*: inserted, on 1 June 2005, by section 5(3) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *farm dairy operator*: inserted, on 1 June 2005, by section 5(3) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 4(1) *Food Standards Code*: inserted, on 1 June 2005, by section 5(4) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) *Food Act regime*: replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(1) *food control plan*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(1) *food safety programme*: repealed, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(1) *Food Standards Code*: replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *game estate*: inserted, on 26 September 2002, by section 5(2) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *milk*: inserted, on 1 June 2005, by section 5(5) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) *national programme*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *notice of recognition*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *permissible functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *primary processor* paragraph (b): substituted, on 26 September 2002, by section 5(3) of the Animal Products Amendment Act 2002 (2002 No 29).
@@ -382,7 +386,9 @@
 - Section 4(1) *recognised risk management programme verifying agency*: replaced, on 31 August 2012, by section 4(1) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *recognised verifying agency*: repealed, on 26 September 2002, by section 5(5) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *recreational catch* paragraph (a): amended, on 26 September 2002, by section 5(6) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) *regulated animal product*: amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *rendering*: inserted, on 26 September 2002, by section 5(7) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) *risk-based measure*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *risk factors*: amended, on 26 September 2002, by section 5(8) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *specified functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *verification*: amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).

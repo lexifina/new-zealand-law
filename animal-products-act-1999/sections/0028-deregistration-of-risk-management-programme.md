@@ -20,11 +20,23 @@
 
     - **(iv)** the type of production or processing being carried out.
 
-- **(2)** The Director-General may not deregister a risk management programme under this section unless he or she has first—
+- **(2)** The Director-General may deregister a risk management programme under this section only if—
 
-  - **(a)** notified the operator of the programme (whether orally or in writing) of the intention to deregister and the reason for deregistration; and
+  - **(a)** the Director-General has given the operator of the programme notice orally or in writing—
 
-  - **(b)** given the operator an opportunity to be heard.
+    - **(i)** saying that the Director-General intends to deregister the programme; and
+
+    - **(ii)** stating the reason for deregistration; and
+
+    - **(iii)** setting a reasonable date by which the operator must respond to the Director-General; and
+
+    - **(iv)** stating that the operator’s response may be made orally or in writing; and
+
+  - **(b)** the Director-General—
+
+    - **(i)** has heard any representations that the operator wants to make; or
+
+    - **(ii)** has received no response from the operator by the date set.
 
 - **(3)** Where the Director-General determines to deregister a risk management programme, the Director-General must—
 
@@ -43,4 +55,5 @@
 ## History
 
 - Section 28(1)﻿(c): substituted, on 26 September 2002, by section 19 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 28(2): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 28(3)﻿(b): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
