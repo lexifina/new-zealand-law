@@ -8,7 +8,7 @@
 
   - **(c)**
 
-- **(2)** When appointing members under subsection (1)(b), the Minister must appoint from nominations made by nominating bodies as set out in regulations made under section 26.
+- **(2)** When appointing members under subsection (1)﻿(b), the Minister must appoint from nominations made by nominating bodies as set out in regulations made under section 26.
 
 - **(3)** Nothing in subsection (2) shall be construed as preventing any 2 or more of the bodies specified in the regulations from agreeing on a joint nomination.
 
@@ -26,8 +26,8 @@
 
 ## History
 
-- Section 4(1)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 4(1)(c): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(1)﻿(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(1)﻿(c): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 4(2): substituted, on 1 December 2006, by section 6(1) of the Standards Amendment Act 2006 (2006 No 44).
 - Section 4(3): amended, on 1 December 2006, by section 6(2) of the Standards Amendment Act 2006 (2006 No 44).
 - Section 4(6): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -42,11 +42,11 @@
 
 ## History
 
-- Section 10(1)(d): amended, on 26 September 2006, by section 7(1) of the Standards Amendment Act 2006 (2006 No 44).
-- Section 10(1)(e): added, on 26 September 2006, by section 7(1) of the Standards Amendment Act 2006 (2006 No 44).
-- Section 10(1)(f): added, on 26 September 2006, by section 7(1) of the Standards Amendment Act 2006 (2006 No 44).
-- Section 10(2)(ca): inserted, on 26 September 2006, by section 7(2) of the Standards Amendment Act 2006 (2006 No 44).
-- Section 10(2)(d): amended, on 26 September 2006, by section 7(3) of the Standards Amendment Act 2006 (2006 No 44).
-- Section 10(2)(f): amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
-- Section 10(2)(h): amended, on 26 September 2006, by section 7(4) of the Standards Amendment Act 2006 (2006 No 44).
-- Section 10(2)(i): amended, on 26 September 2006, by section 7(5) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 10(1)﻿(d): amended, on 26 September 2006, by section 7(1) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 10(1)﻿(e): added, on 26 September 2006, by section 7(1) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 10(1)﻿(f): added, on 26 September 2006, by section 7(1) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 10(2)﻿(ca): inserted, on 26 September 2006, by section 7(2) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 10(2)﻿(d): amended, on 26 September 2006, by section 7(3) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 10(2)﻿(f): amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
+- Section 10(2)﻿(h): amended, on 26 September 2006, by section 7(4) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 10(2)﻿(i): amended, on 26 September 2006, by section 7(5) of the Standards Amendment Act 2006 (2006 No 44).
