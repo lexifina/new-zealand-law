@@ -60,7 +60,7 @@ In this section and sections 282E to 282L, unless the context otherwise requires
 
 - **(c)** any function, duty, or power imposed or conferred on the Ministry by or under any of the following Acts in relation to the effective management of risks associated with the movement of goods, persons, or craft into or out of New Zealand:
 
-  - **(i)** the Food Act 1981:
+  - **(i)** the Food Act 2014:
 
   - **(ii)** the Hazardous Substances and New Organisms Act 1996:
 
@@ -80,3 +80,4 @@ In this section and sections 282E to 282L, unless the context otherwise requires
 - Section 282D *computer system*: repealed, on 24 June 2014, by section 27(3)﻿(a) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 282D *Joint Border Management System* or *JBMS*: repealed, on 24 June 2014, by section 27(3)﻿(b) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 282D *Ministry-related border management function*: inserted, on 24 June 2014, by section 27(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 282D *Ministry-related border management function* paragraph (c)﻿(i): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

@@ -248,7 +248,7 @@
 
     - **(iv)** the cost of production thereof where they were produced by the buyer or a person related to the buyer at the time of their production.
 
-- **(3)** For the purposes of paragraph (c) of subclause (1), the expression **carrier media** does not include integrated circuits, semi-conductors and similar devices, or articles incorporating such circuits or devices; and the expression **data or instructions** does not include sound, cinematic, or video recordings.
+- **(3)** For the purposes of paragraph (c) of subclause (1), the expression **carrier media** does not include integrated circuits, semiconductors and similar devices, or articles incorporating such circuits or devices; and the expression **data or instructions** does not include sound, cinematic, or video recordings.
 
 - **(4)** Where any adjustment in terms of the foregoing subclause cannot, in the opinion of the chief executive, be made because of the lack of sufficient information, the transaction value of the goods being valued cannot be determined under clause 2.
 

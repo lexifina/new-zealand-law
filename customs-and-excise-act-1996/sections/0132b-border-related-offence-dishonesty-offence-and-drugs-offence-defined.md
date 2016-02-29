@@ -8,7 +8,7 @@
 
   - **(c)** Biosecurity Act 1993:
 
-  - **(d)** Food Act 1981:
+  - **(d)** Food Act 2014:
 
   - **(e)** Hazardous Substances and New Organisms Act 1996:
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 132B: inserted, on 24 June 2014, by section 16 of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 132B(1)﻿(d): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

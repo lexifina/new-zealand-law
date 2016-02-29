@@ -54,7 +54,7 @@
 
   - **(e)** the Animal Products Act 1999 (*see* section 6A(3)﻿(b) of that Act); or
 
-  - **(f)** the Food Act 1981 (*see* section 8AAA(3)﻿(b) of that Act); or
+  - **(f)** the Food Act 2014 (*see* section 132 of that Act); or
 
   - **(g)** the Hazardous Substances and New Organisms Act 1996 (*see* section 97AA(3)﻿(b) of that Act); or
 
@@ -110,6 +110,7 @@
 - Section 288(1)﻿(i): amended, on 2 July 2004, by section 45(c) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 288(1)﻿(j): inserted, on 24 June 2014, by section 35(7) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 288(1A): inserted, on 24 June 2014, by section 35(8) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 288(1A)﻿(f): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 288(2A): inserted, on 24 June 2014, by section 35(9) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 288(5): amended, on 24 June 2014, by section 35(10) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 288(11): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
