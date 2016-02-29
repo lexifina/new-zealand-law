@@ -35,6 +35,8 @@ Financial Reporting Amendment Act 2014 (2014 No 64): section 17
 
 Victims' Orders Against Violent Offenders Act 2014 (2014 No 45): section 30
 
+Food Act 2014 (2014 No 32): section 447
+
 Privacy (Information Sharing Agreement between Inland Revenue and Internal Affairs) Order 2014 (LI 2014/223): clause 14
 
 Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Order 2014 (LI 2014/184): clause 14

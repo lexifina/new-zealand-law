@@ -27,6 +27,7 @@
 | Financial Reporting Act 2013 |  | Section 36N |
 | Financial Service Providers (Registration and Dispute Resolution) Act 2008 |  | Section 24 |
 | Fisheries Act 1996 |  | Sections 98 and 124 |
+| Food Act 2014 |  | Clauses 2, 5, 8, 11, and 14 of Schedule 5 |
 | Friendly Societies and Credit Unions Act 1982 |  | Sections 5, 40, and 130 |
 | Gambling Act 2003 |  | Section 204 |
 | Health and Safety in Employment Act 1992 |  | Section 19ZZB |
@@ -60,6 +61,8 @@
 | Trade Marks Act 2002 |  | Section 181 |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 82S |
+
+> Schedule 2 Part 1: amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 
 > Schedule 2 Part 1: amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
