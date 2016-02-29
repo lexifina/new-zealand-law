@@ -8,6 +8,4 @@
 
   Geographical indications committees established under the Geographical Indications (Wine and Spirits) Registration Act 2006
 
-  .
-
 - **(3)** Schedule 1 of the Trans-Tasman Mutual Recognition Act 1997 is amended by omitting the item Geographical Indications Act 1994 and substituting the item Geographical Indications (Wine and Spirits) Registration Act 2006.

@@ -10,9 +10,9 @@
 
   - **(c)** 1 or more persons who, in the Registrar's opinion, have appropriate knowledge of the wine or spirits industry, as the case may be.
 
-- **(3)** Subsection (2)(a) or (b) does not apply if the matter on which the Registrar requires advice does not relate to boundaries or place names respectively.
+- **(3)** Subsection (2)﻿(a) or (b) does not apply if the matter on which the Registrar requires advice does not relate to boundaries or place names respectively.
 
-- **(4)** In appointing a person under subsection (2)(c), the Registrar must first consult the relevant national and regional organisations representing the wine or spirits industry, as the case may be.
+- **(4)** In appointing a person under subsection (2)﻿(c), the Registrar must first consult the relevant national and regional organisations representing the wine or spirits industry, as the case may be.
 
 - **(5)** The Registrar may appoint as members of the committee any other persons who, in the opinion of the Registrar, have appropriate knowledge or expertise in relation to the matter to be considered by the committee.
 

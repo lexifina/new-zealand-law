@@ -6,13 +6,9 @@
 
   **registered geographical indication** has the same meaning as in section 7(1) of the Geographical Indications (Wine and Spirits) Registration Act 2006
 
-  .
-
 - **(3)** Section 11 of the Trade Marks Act 2002 is amended by inserting the following paragraph after paragraph (a):
 
   - **(ab)** are subject to any rights arising out of a registered geographical indication; and
-
-  .
 
 - **(4)** The Trade Marks Act 2002 is amended by repealing section 20 and substituting the following section:
 

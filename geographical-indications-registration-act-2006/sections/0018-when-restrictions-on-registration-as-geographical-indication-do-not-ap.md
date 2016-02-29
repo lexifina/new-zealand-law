@@ -6,7 +6,7 @@
 
   - **(b)** the Registrar considers that the geographical indication may co-exist with the trade mark.
 
-- **(2)** In making a decision under subsection (1)(b), the Registrar must have regard to the following factors:
+- **(2)** In making a decision under subsection (1)﻿(b), the Registrar must have regard to the following factors:
 
   - **(a)** the geographical indication's history of use in good faith in New Zealand:
 

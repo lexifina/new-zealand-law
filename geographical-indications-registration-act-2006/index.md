@@ -108,7 +108,7 @@
 - [Section 57: Regulations](sections/0057-regulations.md)
 - [Section 58: Act does not affect unregistered geographical indication](sections/0058-act-does-not-affect-unregistered-geographical-indication.md)
 - [Section 59: Act does not affect Wine Act 2003](sections/0059-act-does-not-affect-wine-act-2003.md)
-- [Section 60: Act does not affect New Zealand (Australia New Zealand Food Standards Code) Food Standards 2002](sections/0060-act-does-not-affect-new-zealand-australia-new-zealand-food-standards-c.md)
+- [Section 60: Act does not affect joint food standards](sections/0060-act-does-not-affect-joint-food-standards.md)
 - [Section 61: Act does not limit Fair Trading Act 1986](sections/0061-act-does-not-limit-fair-trading-act-1986.md)
 - [Section 62: Geographical Indications Act 1994 repealed](sections/0062-geographical-indications-act-1994-repealed.md)
 - [Section 63: Trade Marks Act 2002 amended](sections/0063-trade-marks-act-2002-amended.md)
