@@ -74,7 +74,7 @@
 
   - **(c)** any function, duty, or power imposed or conferred on the Ministry by or under any of the following Acts in relation to the effective management of risks associated with the movement of goods, persons, or craft into or out of New Zealand:
 
-    - **(i)** the Food Act 1981:
+    - **(i)** the Food Act 2014:
 
     - **(ii)** the Hazardous Substances and New Organisms Act 1996:
 
@@ -102,4 +102,5 @@
 - Section 41A(1) *computer system*: replaced, on 24 June 2014, by section 7(3) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 41A(1) *Joint Border Management System* or *JBMS*: replaced, on 24 June 2014, by section 7(4) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 41A(1) *Ministry-related border management function*: inserted, on 24 June 2014, by section 7(1) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) *Ministry-related border management function* paragraph (c)﻿(i): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 41A(2): inserted, on 24 June 2014, by section 7(5) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
