@@ -10,10 +10,8 @@
 
   - **(ca)** to recommend specifications other than standards:
 
-  .
+- **(3)** Section 10(2)﻿(d) is amended by adding and other specifications.
 
-- **(3)** Section 10(2)(d) is amended by adding and other specifications.
+- **(4)** Section 10(2)﻿(h) is amended by inserting and other specifications after standards.
 
-- **(4)** Section 10(2)(h) is amended by inserting and other specifications after standards.
-
-- **(5)** Section 10(2)(i) is amended by adding or that the Minister may direct it to perform in accordance with section 112 of the Crown Entities Act 2004.
+- **(5)** Section 10(2)﻿(i) is amended by adding or that the Minister may direct it to perform in accordance with section 112 of the Crown Entities Act 2004.
