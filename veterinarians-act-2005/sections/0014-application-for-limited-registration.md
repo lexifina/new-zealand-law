@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 14(2)(ab): inserted, on 27 March 2008, by section 8 of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 14(2)﻿(ab): inserted, on 27 March 2008, by section 8 of the Veterinarians Amendment Act 2008 (2008 No 19).

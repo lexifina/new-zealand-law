@@ -10,7 +10,7 @@
 
   - **(a)** the date that a new certificate is issued under section 26(1); or
 
-  - **(b)** the date that the Council notifies the applicant under section 26(3)(d) that it is not satisfied that he or she meets the requirements for the issue of a new certificate.
+  - **(b)** the date that the Council notifies the applicant under section 26(3)﻿(d) that it is not satisfied that he or she meets the requirements for the issue of a new certificate.
 
 ## History
 

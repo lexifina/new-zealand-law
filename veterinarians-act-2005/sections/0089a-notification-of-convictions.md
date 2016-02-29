@@ -12,7 +12,7 @@ A registrar of a court who knows that a person convicted in the court is a veter
 
   - **(iv)** the Biosecurity Act 1993; or
 
-  - **(v)** the Food Act 1981; or
+  - **(v)** the Food Act 2014; or
 
   - **(vi)** the Hazardous Substances and New Organisms Act 1996; or
 
@@ -25,3 +25,4 @@ A registrar of a court who knows that a person convicted in the court is a veter
 ## History
 
 - Section 89A: inserted, on 12 December 2012, by section 9 of the Veterinarians Amendment Act 2012 (2012 No 116).
+- Section 89A(a)﻿(v): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

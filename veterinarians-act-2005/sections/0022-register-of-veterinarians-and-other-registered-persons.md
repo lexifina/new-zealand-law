@@ -40,4 +40,4 @@
 
   - **(b)** supply a certified copy of an entry in the register to any person requesting it.
 
-- **(6)** Information entered in the register under subsection (2)(c) and (e)(iii) does not form part of the register for the purposes of subsection (3) or subsection (5)(b).
+- **(6)** Information entered in the register under subsection (2)﻿(c) and (e)﻿(iii) does not form part of the register for the purposes of subsection (3) or subsection (5)﻿(b).

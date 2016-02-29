@@ -6,13 +6,13 @@
 
   - **(b)** impose conditions of practice on the specified person.
 
-- **(2)** The committee may make a recommendation under subsection (1)(a) only if it is satisfied on reasonable grounds that—
+- **(2)** The committee may make a recommendation under subsection (1)﻿(a) only if it is satisfied on reasonable grounds that—
 
   - **(a)** the specified person cannot practise satisfactorily as a veterinarian because of a mental or physical condition; and
 
   - **(b)** because the specified person may continue to practise as a veterinarian, it is necessary in the public interest to suspend the specified person's practising certificate.
 
-- **(3)** The committee may make a recommendation under subsection (1)(b) only if it is satisfied that—
+- **(3)** The committee may make a recommendation under subsection (1)﻿(b) only if it is satisfied that—
 
   - **(a)** the specified person cannot practise satisfactorily as a veterinarian because of a mental or physical condition; but
 
@@ -36,7 +36,7 @@
 
   - **(c)** refuse to suspend or impose conditions of practice on the specified person, and require the committee to continue its procedure under section 43.
 
-- **(6)** However, if the Council acts under subsection (5)(a) or (b), it must complete the medical assessment no later than 50 working days after the suspension or conditions take effect.
+- **(6)** However, if the Council acts under subsection (5)﻿(a) or (b), it must complete the medical assessment no later than 50 working days after the suspension or conditions take effect.
 
 - **(7)** The suspension or conditions of practice, as the case may be, cease to apply—
 

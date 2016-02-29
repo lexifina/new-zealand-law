@@ -1,6 +1,6 @@
 # Clause 20A: Registrar's ability to delegate
 
-- **(1)** The Registrar may delegate 1 or more of his or her functions, duties, or powers to 1 or more employees of the Council except a function, duty, or power delegated to the Registrar by the Council under clause 17.
+- **(1)** The Registrar may delegate 1 or more of his or her functions, duties, or powers to 1 or more employees of the Council except a function, duty, or power delegated to the Registrar by the Council under clause 17.
 
 - **(2)** A delegation must be in writing and may be subject to any conditions that the Registrar thinks fit.
 

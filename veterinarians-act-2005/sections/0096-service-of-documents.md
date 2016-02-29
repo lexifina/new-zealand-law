@@ -8,8 +8,8 @@
 
 - **(2)** A summons must,—
 
-  - **(a)** if it is to be served under subsection (1)(a), be served at least 48 hours before the attendance of the witness is required:
+  - **(a)** if it is to be served under subsection (1)﻿(a), be served at least 48 hours before the attendance of the witness is required:
 
-  - **(b)** if it is to be served under subsection (1)(b), be served at least 10 days before the attendance of the witness is required.
+  - **(b)** if it is to be served under subsection (1)﻿(b), be served at least 10 days before the attendance of the witness is required.
 
 - **(3)** A document, notice, or summons that is posted is treated as having been served when it would have been delivered in the ordinary course of post.

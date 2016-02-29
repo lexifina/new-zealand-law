@@ -8,7 +8,7 @@
 
   - **(c)** the date on which the Council is satisfied that the specified person is able to comply with the relevant minimum standards of practice without the imposition of the condition.
 
-- **(2)** If subsection (1)(b) or (c) applies, the Council must give written notice to the specified person that the condition of practice is removed.
+- **(2)** If subsection (1)﻿(b) or (c) applies, the Council must give written notice to the specified person that the condition of practice is removed.
 
 - **(3)** The notice must be served on the specified person and takes effect as from the date on which the notice is served.
 

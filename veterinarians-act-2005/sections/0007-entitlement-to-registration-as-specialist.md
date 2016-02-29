@@ -15,4 +15,4 @@
 ## History
 
 - Section 7(1): amended, on 27 March 2008, by section 5(1) of the Veterinarians Amendment Act 2008 (2008 No 19).
-- Section 7(1)(b): amended, on 27 March 2008, by section 5(2) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 7(1)﻿(b): amended, on 27 March 2008, by section 5(2) of the Veterinarians Amendment Act 2008 (2008 No 19).

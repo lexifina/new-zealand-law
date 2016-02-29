@@ -36,5 +36,5 @@
 
 ## History
 
-- Section 55(2)(d): replaced, on 12 December 2012, by section 7(1) of the Veterinarians Amendment Act 2012 (2012 No 116).
+- Section 55(2)﻿(d): replaced, on 12 December 2012, by section 7(1) of the Veterinarians Amendment Act 2012 (2012 No 116).
 - Section 55(3A): inserted, on 12 December 2012, by section 7(2) of the Veterinarians Amendment Act 2012 (2012 No 116).

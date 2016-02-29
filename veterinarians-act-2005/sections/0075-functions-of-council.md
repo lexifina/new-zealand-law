@@ -12,13 +12,13 @@ The Council's functions are—
 
 - **(e)** to register persons, issue practising certificates, assess whether persons meet the requirements for continued registration or eligibility for a practising certificate, and perform the other functions relating to registration and practising requirements in accordance with Part 2, including—
 
-  - **(i)** to determine the institutions and the degrees and diplomas offered by those institutions that are recognised for the purposes of section 6(1)(a); and
+  - **(i)** to determine the institutions and the degrees and diplomas offered by those institutions that are recognised for the purposes of section 6(1)﻿(a); and
 
-  - **(ii)** to approve assessment programmes, post-graduate study, and post-graduate training for the purposes of section 6(1)(b)(ii) and (iii); and
+  - **(ii)** to approve assessment programmes, post-graduate study, and post-graduate training for the purposes of section 6(1)﻿(b)﻿(ii) and (iii); and
 
   - **(iii)** to designate branches of veterinary science as branches in which veterinarians may practise as specialists for the purposes of section 7(1); and
 
-  - **(iv)** to determine the form and content of applications for the purposes of sections 10(a) and (b) and 24(2)(a) and (b):
+  - **(iv)** to determine the form and content of applications for the purposes of sections 10(a) and (b) and 24(2)﻿(a) and (b):
 
 - **(f)** to keep and maintain the register and carry out the other functions relating to the register in accordance with Part 2:
 
@@ -34,7 +34,7 @@ The Council's functions are—
 
 - **(j)** to prescribe—
 
-  - **(i)** examinations for the purposes of section 6(1)(b)(i):
+  - **(i)** examinations for the purposes of section 6(1)﻿(b)﻿(i):
 
   - **(ii)**
 
@@ -46,8 +46,8 @@ The Council's functions are—
 
 ## History
 
-- Section 75(e)(ii): amended, on 27 March 2008, by section 12(1) of the Veterinarians Amendment Act 2008 (2008 No 19).
-- Section 75(e)(iii): added, on 27 March 2008, by section 12(2) of the Veterinarians Amendment Act 2008 (2008 No 19).
-- Section 75(e)(iv): added, on 27 March 2008, by section 12(2) of the Veterinarians Amendment Act 2008 (2008 No 19).
-- Section 75(j)(ii): repealed, on 27 March 2008, by section 12(3) of the Veterinarians Amendment Act 2008 (2008 No 19).
-- Section 75(j)(iv): repealed, on 27 March 2008, by section 12(4) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(e)﻿(ii): amended, on 27 March 2008, by section 12(1) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(e)﻿(iii): added, on 27 March 2008, by section 12(2) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(e)﻿(iv): added, on 27 March 2008, by section 12(2) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(j)﻿(ii): repealed, on 27 March 2008, by section 12(3) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(j)﻿(iv): repealed, on 27 March 2008, by section 12(4) of the Veterinarians Amendment Act 2008 (2008 No 19).

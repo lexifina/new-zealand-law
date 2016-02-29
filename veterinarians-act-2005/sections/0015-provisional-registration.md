@@ -16,6 +16,6 @@
 
     - **(ii)** a practising certificate for the period of the provisional registration (subject to the conditions of practice that the Council considers appropriate, if any).
 
-- **(4)** Despite subsection (3)(a), the Council may renew a person's certificate of provisional registration and practising certificate, once only, for a further period not exceeding 3 months.
+- **(4)** Despite subsection (3)﻿(a), the Council may renew a person's certificate of provisional registration and practising certificate, once only, for a further period not exceeding 3 months.
 
 - **(5)** The Council may, at any time, cancel the registration of a person under this section, but must give the person written notice of and reasons for the cancellation.

@@ -16,7 +16,7 @@
 
   - **(b)** refuse to suspend or impose conditions of practice on the specified person, and require the committee to continue its procedure under section 43.
 
-- **(5)** However, if the Council acts under subsection (4)(a), it must complete the disciplinary hearing or the competence assessment, or both, no later than 50 working days after the suspension or conditions take effect.
+- **(5)** However, if the Council acts under subsection (4)﻿(a), it must complete the disciplinary hearing or the competence assessment, or both, no later than 50 working days after the suspension or conditions take effect.
 
 - **(6)** The suspension or conditions of practice, as the case may be, cease to apply—
 

@@ -1,6 +1,6 @@
 # Section 52: Non-payment of fines or costs
 
-If money payable by a specified person under section 51(1)(i), (1)(j), or (3) remains unpaid for 60 days or more, the Council may—
+If money payable by a specified person under section 51(1)﻿(i), (1)﻿(j), or (3) remains unpaid for 60 days or more, the Council may—
 
 - **(a)** cancel the person's registration; or
 

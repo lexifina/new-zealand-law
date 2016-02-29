@@ -18,5 +18,5 @@ A person is not entitled to be registered—
 
 ## History
 
-- Section 9(a)(i): amended, on 27 March 2008, by section 6(1) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 9(a)﻿(i): amended, on 27 March 2008, by section 6(1) of the Veterinarians Amendment Act 2008 (2008 No 19).
 - Section 9(b): amended, on 27 March 2008, by section 6(2) of the Veterinarians Amendment Act 2008 (2008 No 19).
