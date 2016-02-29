@@ -6,6 +6,12 @@
 
   - **(b)** prescribing requirements, criteria, specifications, procedures, and related matters in relation to wine standards management plans and the amending and updating of wine standards management plans:
 
+  - **(ba)** for the purposes of section 15B, specifying criteria for determining whether all or any class or classes of registered food control plans are to be subject to the verification regime of this Act or the Food Act 2014:
+
+  - **(bb)** for the purposes of section 15B, if it is appropriate to allow exemptions in the interests of avoiding unnecessary or undesirable duplication of equivalent duties or matters under this Act and the Food Act 2014, exempting persons from compliance with specified requirements imposed under either Act, or providing for their exemption, whether wholly, partly, or conditionally:
+
+  - **(bc)** for the purposes of section 15B, prescribing any other matters relating to the registration of food control plans as wine standards management plans:
+
   - **(c)** prescribing wine standards, including criteria, specifications, and other related matters, in accordance with subpart 2 of Part 2:
 
   - **(d)** prescribing export eligibility requirements under section 38, and procedures and requirements in relation to them:
@@ -60,6 +66,9 @@
 
 ## History
 
+- Section 119(1)﻿(ba): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 119(1)﻿(bb): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 119(1)﻿(bc): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 119(1)﻿(h): replaced, on 31 August 2012, by section 14(1) of the Wine Amendment Act 2012 (2012 No 70).
 - Section 119(1)﻿(ha): inserted, on 31 August 2012, by section 14(1) of the Wine Amendment Act 2012 (2012 No 70).
 - Section 119(1)﻿(hb): inserted, on 31 August 2012, by section 14(1) of the Wine Amendment Act 2012 (2012 No 70).

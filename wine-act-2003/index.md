@@ -23,14 +23,22 @@
 
 #### Subpart 1: Wine standards management plans
 
+> Heading: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+
 - [Section 8: What is a wine standards management plan?](sections/0008-what-is-a-wine-standards-management-plan.md)
 - [Section 9: Who must have a wine standards management plan?](sections/0009-who-must-have-a-wine-standards-management-plan.md)
-- [Section 10: Winemakers with associated wine products or food business](sections/0010-winemakers-with-associated-wine-products-or-food-business.md)
+- [Section 10: Winemakers with associated wine products or food business](sections/0010-winemakers-with-associated-wine-products-or-food-business.md) *(repealed)*
 - [Section 11: Limited exemption from requirement to have wine standards management plan](sections/0011-limited-exemption-from-requirement-to-have-wine-standards-management-p.md)
 - [Section 12: Certain persons may be required to have wine standards management plan](sections/0012-certain-persons-may-be-required-to-have-wine-standards-management-plan.md)
 - [Section 13: Duties of operators of wine standards management plans](sections/0013-duties-of-operators-of-wine-standards-management-plans.md)
 - [Section 14: Contents of and requirements for wine standards management plans](sections/0014-contents-of-and-requirements-for-wine-standards-management-plans.md)
 - [Section 15: Multi-business wine standards management plans](sections/0015-multi-business-wine-standards-management-plans.md)
+
+*Relationship between Food Act regime and wine standards management plans*
+
+- [Section 15A: Persons involved with both food and wine](sections/0015a-persons-involved-with-both-food-and-wine.md)
+- [Section 15B: Application for intermittent use of food control plan as wine standards management plan](sections/0015b-application-for-intermittent-use-of-food-control-plan-as-wine-standard.md)
+- [Section 15C: Intermittent use of food control plan as wine standards management plan](sections/0015c-intermittent-use-of-food-control-plan-as-wine-standards-management-pla.md)
 
 *Registration of wine standards management plans*
 
@@ -56,7 +64,7 @@
 
 - [Section 30: Outline of subpart 2](sections/0030-outline-of-subpart-2.md)
 - [Section 31: Application of standards and specifications](sections/0031-application-of-standards-and-specifications.md)
-- [Section 32: Application to wine products](sections/0032-application-to-wine-products.md)
+- [Section 32: Application to extension products, partial process products, and wine products](sections/0032-application-to-extension-products-partial-process-products-and-wine-pr.md)
 - [Section 33: Regulations may prescribe standards](sections/0033-regulations-may-prescribe-standards.md)
 - [Section 34: Prerequisites for prescribing standards](sections/0034-prerequisites-for-prescribing-standards.md)
 - [Section 35: Director-General may issue specifications supplementary to wine standards](sections/0035-director-general-may-issue-specifications-supplementary-to-wine-standa.md)

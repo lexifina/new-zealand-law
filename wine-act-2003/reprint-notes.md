@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
+Food Act 2014 (2014 No 32): section 447
+
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): section 16
 
 Wine Amendment Act 2013

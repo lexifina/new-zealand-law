@@ -10,17 +10,25 @@
 
   **exporter** means a person who exports any wine from New Zealand for reward or for purposes of trade; and includes the New Zealand agent or representative of that exporter
 
+  **extension product** means a product to which all the following apply:
+
+  - **(a)** it is food, wine vinegar, or commodity-based spirits; and
+
+  - **(b)** it is made by a winemaker; and
+
+  - **(c)** it is made at the place or area covered by the winemaker’s wine standards management plan or subject to an exemption under section 6 or 11 from the requirement to have such a plan; and
+
+  - **(d)** it is produced from wine or partially fermented commodities; and
+
+  - **(e)** it has been processed in such a way that it is not wine or a wine product
+
   **financial year** means a period of 12 months beginning on 1 July in any year and ending on 30 June in the following year
 
   **fit for intended purpose**, used in relation to wine, is described in subsection (2)
 
-  **Food Act regime** means the alternative regimes under the Food Act 1981 that consist of, or relate to,—
+  **Food Act regime** means the regime under the Food Act 2014
 
-  - **(a)** Part 1A of that Act and food safety programmes:
-
-  - **(b)** the Food Hygiene Regulations 1974
-
-  **food safety programme** means an appropriate food safety programme within the meaning of the Food Act 1981, being a programme whose adoption gives rise to an exemption from the Food Hygiene Regulations 1974 under Part 1A of that Act
+  **food control plan** has the meaning given to it in the Food Act 2014
 
   **fruit wine or vegetable wine**, subject to subsection (3), means the product prepared from the complete or partial fermentation of any fruit, vegetables, grains, cereals, or preparations of fruit, vegetables, grains, or cereals, other than that produced solely from grapes
 
@@ -68,7 +76,9 @@
 
   **Ministry** means the Ministry that has, with the authority of the Prime Minister, for the time being assumed responsibility for the administration of this Act
 
-  **New Zealand food standard** means a food standard issued under Part 2A of the Food Act 1981
+  **national programme** has the meaning given to it in the Food Act 2014
+
+  **New Zealand food standard** means a food standard issued under the Food Act 2014
 
   **notice of recognition** means, as applicable,—
 
@@ -79,6 +89,16 @@
   **official assurance** has the meaning given by section 42
 
   **operator**, in relation to a wine business, means the owner or other person in control of the business
+
+  **partial process product** means a product to which all the following apply:
+
+  - **(a)** it is food, juice, or verjuice; and
+
+  - **(b)** it results from the processing of commodities without their undergoing fermentation; and
+
+  - **(c)** it is made by a winemaker; and
+
+  - **(d)** it is made at the place or area covered by the winemaker’s wine standards management plan or subject to an exemption under section 6 or 11 from the requirement to have such a plan
 
   **permissible functions and activities** means verification functions and activities and other specialist functions and activities that may be carried out by a recognised agency, recognised person, or recognised class of persons for the purposes of this Act, and includes—
 
@@ -178,7 +198,7 @@
 
   **wine officer**, or **officer**, means a person appointed as a wine officer under section 55; and includes the Director-General
 
-  **wine product**, subject to subsection (3), means a food (as defined in the Food Act 1981) containing no less than 700 ml/L of wine which has been formulated, processed, modified, or mixed with other foods such that it is not wine
+  **wine product**, subject to subsection (3), means a food (as defined in the Food Act 2014) containing no less than 700 ml/L of wine which has been formulated, processed, modified, or mixed with other foods such that it is not wine
 
   **wine standard**, or **standard**, means a standard prescribed under subpart 2 of Part 2 that specifies criteria that must be met to determine fitness for its intended purpose of any class or description of wine
 
@@ -190,11 +210,18 @@
 
 - **(3)** The Governor-General may, by Order in Council, amend or substitute the definitions of fruit wine or vegetable wine, grape wine, label, mead, and wine product to ensure consistency with New Zealand food standards.
 
-- **(4)** Nothing in the definitions of fruit wine or vegetable wine, grape wine, mead, or wine product prevents the addition of any foods, food additives, or processing aids to such products if that addition to the particular product is permitted under the Food Act 1981.
+- **(4)** Nothing in the definitions of fruit wine or vegetable wine, grape wine, mead, or wine product prevents the addition of any foods, food additives, or processing aids to such products if that addition to the particular product is permitted under the Food Act 2014.
 
 ## History
 
+- Section 4(1) *extension product*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(1) *Food Act regime*: replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(1) *food control plan*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(1) *food safety programme*: repealed, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(1) *national programme*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(1) *New Zealand food standard*: amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *notice of recognition*: inserted, on 31 August 2012, by section 4(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 4(1) *partial process product*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *permissible functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Wine Amendment Act 2012 (2012 No 70).
 - Section 4(1) *public register*: inserted, on 31 August 2012, by section 4(2) of the Wine Amendment Act 2012 (2012 No 70).
 - Section 4(1) *recognised agency*: replaced, on 31 August 2012, by section 4(1) of the Wine Amendment Act 2012 (2012 No 70).
@@ -203,3 +230,5 @@
 - Section 4(1) *recognised person*: replaced, on 31 August 2012, by section 4(1) of the Wine Amendment Act 2012 (2012 No 70).
 - Section 4(1) *recognised verifying agency*: replaced, on 31 August 2012, by section 4(1) of the Wine Amendment Act 2012 (2012 No 70).
 - Section 4(1) *specified functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 4(1) *wine product*: amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(4): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

@@ -12,12 +12,16 @@
 
 - **(2)** A person commits an offence who, with intent to deceive, personates or pretends to be a wine officer or recognised verifying agency, or a person referred to in subsection (1)﻿(c).
 
-- **(3)** A person who commits an offence against this section is liable on conviction to a fine not exceeding—
+- **(3)** A person who commits an offence against this section is liable,—
 
-  - **(a)** $250,000, in the case of a body corporate; or
+  - **(a)** for a body corporate, to a fine not exceeding $250,000:
 
-  - **(b)** $50,000, in the case of an individual.
+  - **(b)** for an individual, to—
+
+    - **(i)** imprisonment for a term not exceeding 3 months; and
+
+    - **(ii)** a fine not exceeding $50,000.
 
 ## History
 
-- Section 101(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 101(3): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
