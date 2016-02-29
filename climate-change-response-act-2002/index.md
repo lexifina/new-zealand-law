@@ -362,7 +362,7 @@
 - [Section 174: Public access to material incorporated by reference](sections/0174-public-access-to-material-incorporated-by-reference.md)
 - [Section 175: Application of Legislation Act 2012 to material incorporated by reference](sections/0175-application-of-legislation-act-2012-to-material-incorporated-by-refere.md)
 - [Section 176: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference](sections/0176-application-of-regulations-disallowance-act-1989-to-material-incorpora.md) *(repealed)*
-- [Section 177: Application of Standards Act 1988 not affected](sections/0177-application-of-standards-act-1988-not-affected.md)
+- [Section 177: Application of Standards and Accreditation Act 2015 not affected](sections/0177-application-of-standards-and-accreditation-act-2015-not-affected.md)
 - [Section 178: Recovery of fees or charges](sections/0178-recovery-of-fees-or-charges.md)
 - [Section 178A: Option to pay money instead of surrendering units to cover emissions](sections/0178a-option-to-pay-money-instead-of-surrendering-units-to-cover-emissions.md)
 - [Section 178B: Issuing New Zealand units to meet surrender obligations](sections/0178b-issuing-new-zealand-units-to-meet-surrender-obligations.md)

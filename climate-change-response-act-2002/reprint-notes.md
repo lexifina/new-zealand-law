@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
+Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
+
 Climate Change Response (Unit Restriction) Amendment Act 2014
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
