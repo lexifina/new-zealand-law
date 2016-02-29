@@ -1,6 +1,6 @@
 # Clause 34: Restrictions on issue of search warrant
 
-- **(1)** An issuing officer may issue a search warrant on application by a NAIT officer, if the issuing officer is satisfied that there are reasonable grounds—
+- **(1)** An issuing officer may issue a search warrant on application by a NAIT officer if the issuing officer is satisfied that there are reasonable grounds—
 
   - **(a)** to suspect that an offence against this Act has been, is being, or will be committed; and
 

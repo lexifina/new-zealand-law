@@ -18,4 +18,8 @@
 
 - **(2)** If material is incorporated by reference in regulations or standards made under this Act, Schedule 3 applies to that material.
 
-- **(3)** However, if the incorporated material is a New Zealand Standard (as defined in section 2 of the Standards Act 1988), that Act applies.
+- **(3)** However, if the incorporated material is a New Zealand Standard (as defined in section 4(1) of the Standards and Accreditation Act 2015), that Act applies.
+
+## History
+
+- Section 70(3): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
