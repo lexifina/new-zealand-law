@@ -19,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Standards and Accreditation Act 2015 (2015 No 91): section 45(2)
+Standards and Accreditation Act 2015 (2015 No 91): section 45
 
 Education Amendment Act 2015 (2015 No 1): section 42
 

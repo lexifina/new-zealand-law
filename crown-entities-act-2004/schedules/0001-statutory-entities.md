@@ -100,7 +100,6 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | New Zealand Symphony Orchestra |  |  |  |  |  |  |  |
 | Public Trust |  | ✓ | ✓ | ✓ | ✓ |  |  |
 | Retirement Commissioner |  |  |  |  |  |  |  |
-| Standards Council |  |  |  |  |  |  |  |
 | Te Reo Whakapuaki Irirangi (Māori Broadcasting Funding Agency) |  |  |  |  |  |  |  |
 | Te Taura Whiri I Te Reo Māori (Māori Language Commission) |  |  |  |  |  |  |  |
 
@@ -123,6 +122,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 > Schedule 1 Part 2 New Zealand Teachers Council: repealed, on 1 July 2015, by section 42(2) of the Education Amendment Act 2015 (2015 No 1).
+
+> Schedule 1 Part 2 Standards Council: repealed, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 > Schedule 1 Part 2 Testing Laboratory Registration Council: repealed, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).
 
