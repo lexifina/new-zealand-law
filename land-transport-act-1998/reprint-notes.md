@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
+Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
+
 Land Transport (Speed Limits Validation and Other Matters) Act 2015 (2015 No 64): sections 11, 12
 
 Land Transport Amendment Act 2015

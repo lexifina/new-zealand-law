@@ -4,7 +4,7 @@
 
   - **(a)** standards, requirements, or recommended practices of another State or an international organisation:
 
-  - **(b)** standards, requirements, or rules of the New Zealand Standards Association, or a body or organisation outside New Zealand that has functions corresponding to the functions of the New Zealand Standards Council:
+  - **(b)** standards, requirements, or rules of the NZ Standards Organisation, or a body or organisation outside New Zealand that has functions corresponding to the functions of the NZ Standards Organisation:
 
   - **(c)** material formulated by a specialist public sector organisation or a specialist private sector organisation:
 
@@ -44,10 +44,12 @@
 
 - **(8)**
 
-- **(9)** Subsections (1) to (8) do not affect the application of sections 22 to 25 of the Standards Act 1988.
+- **(9)** Subsections (1) to (8) do not affect the application of sections 29 to 32 of the Standards and Accreditation Act 2015.
 
 ## History
 
 - Section 165: substituted, on 10 May 2011, by section 86 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 165(1)﻿(b): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 165(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 165(8): repealed, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 165(9): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
