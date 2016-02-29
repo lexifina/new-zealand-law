@@ -28,11 +28,11 @@ Repeal subsection (1) and substitute the following subsection:
 
 Omit the words Medical Officer of Health and substitute the words designated officer.
 
-### Section 8ZS(2)(a)
+### Section 8ZS(2)﻿(a)
 
 Omit the words of Health.
 
-### Section 8ZZF(2)(a)
+### Section 8ZZF(2)﻿(a)
 
 Omit the words of Health.
 
@@ -46,9 +46,9 @@ Repeal subsection (3) and substitute:
 
   - **(b)** must give the Director all reports on the exercise in its district of the powers under this section of local authority inspectors that any designated officer asks for.
 
-### Section 14(4)(a)
+### Section 14(4)﻿(a)
 
-Omit from section 14(4)(a) the words of Health.
+Omit from section 14(4)﻿(a) the words of Health.
 
 ### Section 17(1)
 
@@ -58,8 +58,8 @@ Insert, after the words Medical Officer of Health, the words or the Director.
 
 Insert, after the words Medical Officer of Health, the words or the Director.
 
-### Section 42(1)(i)
+### Section 42(1)﻿(i)
 
-Repeal section 42(1)(i) and substitute:
+Repeal section 42(1)﻿(i) and substitute:
 
 - **(i)** prohibiting, restricting, or regulating the sale or supply for human consumption of any food that is infected or contaminated, or is reasonably expected by a designated officer to be infected or contaminated:.

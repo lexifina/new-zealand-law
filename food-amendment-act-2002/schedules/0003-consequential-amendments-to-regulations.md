@@ -76,9 +76,9 @@ Revoke regulation 84 and substitute:
 
   - **(b)** by the Director-General, or a designated officer authorised under subclause (1A).
 
-Omit from regulation 85(1)(a) the words by a Medical Officer of Health.
+Omit from regulation 85(1)﻿(a) the words by a Medical Officer of Health.
 
-Omit from regulation 85(1)(b) the words Medical Officer of Health or by a local authority and substitute the words designated officer.
+Omit from regulation 85(1)﻿(b) the words Medical Officer of Health or by a local authority and substitute the words designated officer.
 
 Omit from regulation 85(4) the words made by the Medical Officer of Health or local authority and substitute the word concerned.
 
@@ -110,7 +110,7 @@ Omit from regulation 258 the words the Medical Officer of Health and substitute 
 
 Insert in subclauses (1) and (2) of regulation 260 after the words Medical Officer of Health (in the case of subclause (2), in both places where they occur), the words or designated officer.
 
-Insert in subclauses (1), (1)(a), (2), (3), and (4) of regulation 262 after the words Medical Officer of Health, the words or designated officer.
+Insert in subclauses (1), (1)﻿(a), (2), (3), and (4) of regulation 262 after the words Medical Officer of Health, the words or designated officer.
 
 Omit from subclauses (1) and (3) of regulation 263 the words Medical Officer of Health and substitute in each case the words designated officer.
 
@@ -144,7 +144,7 @@ Revoke the definition in regulation 2(1) of Assistant-Director and substitute:
 
 ### Wine Makers Regulations 1990 (SR 1990/77)
 
-Revoke the definition of Medical Officer of Health in regulation 2(1)(c), and substitute the following definition:
+Revoke the definition of Medical Officer of Health in regulation 2(1)﻿(c), and substitute the following definition:
 
 **Director-General** means the chief executive of the department of State that, with the authority of the Prime Minister, is responsible for the administration of the Food Act 1981.
 
@@ -152,7 +152,7 @@ Omit from regulation 8(3) the words Medical Officer of Health for the district i
 
 Omit from regulation 8(4) the words Medical Officer of Health and substitute the word Director-General.
 
-Omit from regulation 10(3)(b) the words Medical Officer of Health and substitute the word Director-General.
+Omit from regulation 10(3)﻿(b) the words Medical Officer of Health and substitute the word Director-General.
 
 Omit from regulation 10(4) the words Medical Officer of Health and substitute the word Director-General.
 
