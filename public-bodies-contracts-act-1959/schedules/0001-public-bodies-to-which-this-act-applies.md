@@ -126,7 +126,6 @@
 | Rural Electrical Reticulation Council |  | Electricity Act 1992 (1992 No 122) |
 | South Canterbury Wallaby Board |  | Agricultural Pests Destruction Amendment Act 1971 (1971 No 74) |
 | Sport and Recreation New Zealand |  | Sport and Recreation New Zealand Act 2002 (2002 No 38) |
-| Standards Council |  | Standards Act 1988 (1988 No 5) |
 | University Grants Committee |  | Universities Act 1961 (1961 No 54) |
 | Veterinary Council of New Zealand |  | Veterinarians Act 2005 (2005 No 126) |
 | Wairarapa Cadet Training Farm Trust Board |  | Taratahi Agricultural Training Centre (Wairarapa) Act 1969 (1969 No 138) |
@@ -286,7 +285,7 @@
 
 > Schedule 1 Part 2 Sport and Recreation New Zealand: inserted, on 1 January 2003, by section 62 of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
 
-> Schedule 1 Part 2 Standards Council: replaced, on 1 July 1988, by section 30 of the Standards Act 1988 (1988 No 5).
+> Schedule 1 Part 2 Standards Council: repealed, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 > Schedule 1 Part 2 Testing Laboratory Registration Council: repealed, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).
 

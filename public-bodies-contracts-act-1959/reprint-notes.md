@@ -19,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Standards and Accreditation Act 2015 (2015 No 91): section 45(2)
+Standards and Accreditation Act 2015 (2015 No 91): section 45
 
 Veterans’ Support Act 2014 (2014 No 56): section 278
 
@@ -96,8 +96,6 @@ Consumer Council Act Repeal Act 1988 (1988 No 144): section 9
 Development Finance Corporation of New Zealand Amendment Act 1988 (1988 No 141): section 12
 
 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48): section 42(2)﻿(a)
-
-Standards Act 1988 (1988 No 5): section 30
 
 New Zealand Horticulture Export Authority Act 1987 (1987 No 93): section 64(2)
 
