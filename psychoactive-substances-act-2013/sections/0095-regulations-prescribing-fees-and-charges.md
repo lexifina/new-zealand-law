@@ -12,4 +12,4 @@
 
   - **(d)** provide for waivers or refunds of the whole or any part of fees or charges.
 
-- **(3)** If an exemption is provided under subsection (2)(c), the reasons for it must be set out in the explanatory note of the regulations.
+- **(3)** If an exemption is provided under subsection (2)﻿(c), the reasons for it must be set out in the explanatory note of the regulations.

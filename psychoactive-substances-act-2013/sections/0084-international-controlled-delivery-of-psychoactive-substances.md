@@ -1,6 +1,6 @@
 # Section 84: International controlled delivery of psychoactive substances
 
-- **(1)** An enforcement officer, a constable, a Customs officer, or an officer of a relevant law enforcement agency with which there is an agreement of the kind referred to in subsection (3)(a) who is involved in an international controlled delivery—
+- **(1)** An enforcement officer, a constable, a Customs officer, or an officer of a relevant law enforcement agency with which there is an agreement of the kind referred to in subsection (3)﻿(a) who is involved in an international controlled delivery—
 
   - **(a)** does not commit an offence under this Act by reason of taking part in the international controlled delivery; and
 

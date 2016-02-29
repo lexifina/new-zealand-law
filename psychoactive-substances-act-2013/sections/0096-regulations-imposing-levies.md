@@ -20,4 +20,4 @@
 
   - **(h)** provide for any other matters necessary or desirable to set, calculate, administer, collect, and enforce the levy.
 
-- **(3)** If an exemption is provided under subsection (2)(f), the reasons for it must be set out in the explanatory note of the regulations.
+- **(3)** If an exemption is provided under subsection (2)﻿(f), the reasons for it must be set out in the explanatory note of the regulations.

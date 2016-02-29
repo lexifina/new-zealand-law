@@ -10,7 +10,7 @@
 
   - **(d)** for an application made on behalf of a body corporate, the body corporate is of good repute.
 
-- **(2)** In determining under subsection (1)(c) or (d) whether an applicant is a fit and proper person to hold a licence or a body corporate of good repute, the Authority must take into account—
+- **(2)** In determining under subsection (1)﻿(c) or (d) whether an applicant is a fit and proper person to hold a licence or a body corporate of good repute, the Authority must take into account—
 
   - **(a)** whether the applicant has been convicted of a relevant offence; and
 
@@ -20,7 +20,7 @@
 
   - **(d)** any other matter that the Authority considers relevant.
 
-- **(3)** For the purposes of subsection (2)(a), **relevant offence** means—
+- **(3)** For the purposes of subsection (2)﻿(a), **relevant offence** means—
 
   - **(a)** an offence against this Act; or
 

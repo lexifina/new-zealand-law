@@ -44,4 +44,4 @@
 
     - **(iii)** all enforcement powers except certain specified powers; and
 
-  - **(c)** all limitations and restrictions (if any) that are imposed on the person's exercise of enforcement powers under subsection (5)(c).
+  - **(c)** all limitations and restrictions (if any) that are imposed on the person's exercise of enforcement powers under subsection (5)﻿(c).

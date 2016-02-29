@@ -20,10 +20,14 @@
 
   - **(e)** a dietary supplement (within the meaning of regulation 2A of the Dietary Supplements Regulations 1985):
 
-  - **(f)** any food (within the meaning of section 2 of the Food Act 1981):
+  - **(f)** anything that is ordinarily used or represented for use as food or drink for human beings:
 
   - **(g)** any alcohol, unless the alcohol contains a psychoactive substance as defined in subsection (1) or (2) that is not alcohol:
 
   - **(h)** any tobacco product (within the meaning of section 2(1) of the Smoke-free Environments Act 1990), unless the tobacco product contains a psychoactive substance as defined in subsection (1) or (2) that is not tobacco:
 
   - **(i)** a substance, mixture, preparation, article, device, or thing that is, or that is of a kind that is, or belongs to a class that is, declared by the Governor-General by Order in Council made under section 99 not to be a psychoactive substance for the purposes of this Act.
+
+## History
+
+- Section 9(3)﻿(f): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

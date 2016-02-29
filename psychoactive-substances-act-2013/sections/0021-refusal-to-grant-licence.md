@@ -6,7 +6,7 @@
 
   - **(b)** a reasonable opportunity to make written submissions.
 
-- **(2)** If, after considering any submissions provided by the applicant under subsection (1)(b), the Authority decides to refuse to grant the licence, the Authority must, as soon as practicable, give the applicant written notice of—
+- **(2)** If, after considering any submissions provided by the applicant under subsection (1)﻿(b), the Authority decides to refuse to grant the licence, the Authority must, as soon as practicable, give the applicant written notice of—
 
   - **(a)** the decision and the reasons for it; and
 

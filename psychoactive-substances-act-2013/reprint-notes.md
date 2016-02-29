@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Food Act 2014 (2014 No 32): section 447
+
 Psychoactive Substances Amendment Act 2014

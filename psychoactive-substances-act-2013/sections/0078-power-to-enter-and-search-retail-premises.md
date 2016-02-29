@@ -16,8 +16,8 @@
 
 - **(4)** The licence holder or any other person appearing to be in charge of the retail premises (or any part of the premises) must not, without reasonable excuse, refuse or fail—
 
-  - **(a)** to produce the licence or any records when required to do so under subsection (2)(a); or
+  - **(a)** to produce the licence or any records when required to do so under subsection (2)﻿(a); or
 
-  - **(b)** to provide any assistance or information when required to do so under subsection (2)(b).
+  - **(b)** to provide any assistance or information when required to do so under subsection (2)﻿(b).
 
 - **(5)** A person who contravenes subsection (3) or (4) commits an offence and is liable on conviction to a fine not exceeding $2,000.

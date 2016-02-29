@@ -46,4 +46,4 @@
 
 ## History
 
-- Section 6(1)(c)(ix): repealed, on 8 May 2014, by section 5 of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+- Section 6(1)﻿(c)﻿(ix): repealed, on 8 May 2014, by section 5 of the Psychoactive Substances Amendment Act 2014 (2014 No 24).

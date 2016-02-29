@@ -4,7 +4,7 @@ The Authority must not process any application for approval of a psychoactive pr
 
 - **(a)** regulations under section 95 prescribing the fees or charges for applications for approval of psychoactive products; and
 
-- **(b)** regulations under section 101(1)(a) prescribing the particulars, information, documents, samples, or other material that must accompany or be contained in applications for approval of psychoactive products.
+- **(b)** regulations under section 101(1)﻿(a) prescribing the particulars, information, documents, samples, or other material that must accompany or be contained in applications for approval of psychoactive products.
 
 ## History
 

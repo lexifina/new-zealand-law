@@ -10,7 +10,7 @@
 
   - **(c)** to increase public awareness of the advisory committee's work in relation to psychoactive substances, for example, by the timely release of papers, reports, and recommendations.
 
-- **(3)** For the purposes of subsection (2)(a), the matters that the advisory committee must have regard to in evaluating psychoactive products include—
+- **(3)** For the purposes of subsection (2)﻿(a), the matters that the advisory committee must have regard to in evaluating psychoactive products include—
 
   - **(a)** the specific effects of the product, including pharmacological, psychoactive, and toxicological effects; and
 

@@ -6,7 +6,7 @@
 
 ### Corrections Act 2004 (2004 No 50)
 
-Repeal section 23(3)(c).
+Repeal section 23(3)﻿(c).
 
 ### Misuse of Drugs Act 1975 (1975 No 116)
 
@@ -17,8 +17,6 @@ In section 2(1), definition of **controlled drug analogue**, paragraph (b), afte
 In section 2(1), definition of **controlled drug analogue**, after paragraph (b), insert:
 
 - **(c)** an approved product within the meaning of the Psychoactive Substances Act 2013
-
-.
 
 Repeal sections 4C to 4E.
 
@@ -46,8 +44,6 @@ In section 2(1), definition of **infringement notice**, after paragraph (j), ins
 
 - **(ja)** section 74 of the Psychoactive Substances Act 2013; or
 
-.
-
 ### Part 2: Amendments to regulations
 
 ### Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001 (SR 2001/112)
@@ -66,9 +62,9 @@ After regulation 6, insert:
 
   - **(b)** the substance—
 
-    - **(i)** meets the minimum degree of hazard specified in clause 2(1)(s) of Schedule 4; and
+    - **(i)** meets the minimum degree of hazard specified in clause 2(1)﻿(s) of Schedule 4; and
 
-    - **(ii)** only meets the minimum degree of hazard specified in clause 2(1)(s) of Schedule 4 because of its psychoactive properties; and
+    - **(ii)** only meets the minimum degree of hazard specified in clause 2(1)﻿(s) of Schedule 4 because of its psychoactive properties; and
 
     - **(iii)** does not meet any other minimum degree of hazard of the intrinsic hazardous substance properties specified in regulation 7.
 

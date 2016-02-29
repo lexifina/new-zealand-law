@@ -30,7 +30,7 @@
 
     - **(ii)** the appropriate fee payable for an application for an interim licence specified in clause 10.
 
-- **(3)** For the purposes of subclause (2)(c)(i), the information is—
+- **(3)** For the purposes of subclause (2)﻿(c)﻿(i), the information is—
 
   - **(a)** a statutory declaration made by the applicant stating that the applicant—
 
@@ -46,5 +46,5 @@
 
 ## History
 
-- Schedule 1 clause 7(1)(e): repealed, on 8 May 2014, by section 8 of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
-- Schedule 1 clause 7(1)(f): repealed, on 8 May 2014, by section 8 of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+- Schedule 1 clause 7(1)﻿(e): repealed, on 8 May 2014, by section 8 of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+- Schedule 1 clause 7(1)﻿(f): repealed, on 8 May 2014, by section 8 of the Psychoactive Substances Amendment Act 2014 (2014 No 24).

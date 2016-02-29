@@ -8,4 +8,4 @@
 
   - **(b)** to the extent that the Authority considers applicable, recognise an audit of the manufacturing facility conducted by another person under another enactment or for any other purpose.
 
-- **(3)** The Authority may conduct an audit under subsection (2)(a) in any manner that the Authority considers is appropriate and consistent with the principles of this Act.
+- **(3)** The Authority may conduct an audit under subsection (2)﻿(a) in any manner that the Authority considers is appropriate and consistent with the principles of this Act.

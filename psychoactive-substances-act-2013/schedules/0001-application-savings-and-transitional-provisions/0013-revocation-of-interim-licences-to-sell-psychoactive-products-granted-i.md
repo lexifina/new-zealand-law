@@ -1,6 +1,6 @@
 # Clause 13: Revocation of interim licences to sell psychoactive products granted interim approval
 
-- **(1)** Every interim licence granted under clause 7(1)(e) and (f) (before those paragraphs were repealed by section 8 of the Psychoactive Substances Amendment Act 2014) is revoked.
+- **(1)** Every interim licence granted under clause 7(1)﻿(e) and (f) (before those paragraphs were repealed by section 8 of the Psychoactive Substances Amendment Act 2014) is revoked.
 
 - **(2)** Despite the revocation of interim licences under subclause (1), a wholesaler or retailer who held an interim licence immediately before this clause came into force—
 

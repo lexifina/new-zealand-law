@@ -6,7 +6,7 @@
 
   - **(b)** assessing whether the manufacturing facility is complying with the code of manufacturing practice or any conditions of a licence to manufacture.
 
-- **(2)** For the purpose of subsection (1)(a) or (b), an authorised person may—
+- **(2)** For the purpose of subsection (1)﻿(a) or (b), an authorised person may—
 
   - **(a)** open containers and packages and inspect the contents:
 
