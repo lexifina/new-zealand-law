@@ -6,9 +6,9 @@
 
   - **(b)** the frequency band within which radio waves may be transmitted; and
 
-  - **(c)** except for licences granted or reserved under section 48(1)(b), the protection area; and
+  - **(c)** except for licences granted or reserved under section 48(1)﻿(b), the protection area; and
 
-  - **(d)** except for licences granted or reserved under section 48(1)(c), any unwanted emission limits applying to emissions from a radio transmitter or transmitters; and
+  - **(d)** except for licences granted or reserved under section 48(1)﻿(c), any unwanted emission limits applying to emissions from a radio transmitter or transmitters; and
 
   - **(e)** the commencement date of the spectrum licence, being a date not earlier than the commencement date of the record of management rights to which the spectrum licence relates; and
 

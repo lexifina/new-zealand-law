@@ -4,7 +4,7 @@ The Minister may, from time to time, by notice in the *Gazette*, revoke, vary, o
 
 - **(a)** any restrictions that, by virtue of section 171, are deemed to be incorporated into any radio licence:
 
-- **(b)** any conditions that, by virtue of section 170(3)(b), apply to any spectrum licence.
+- **(b)** any conditions that, by virtue of section 170(3)﻿(b), apply to any spectrum licence.
 
 ## History
 

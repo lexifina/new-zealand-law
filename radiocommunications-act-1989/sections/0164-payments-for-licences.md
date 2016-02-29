@@ -8,7 +8,7 @@
 
 - **(2)** The payment or payments required by subsection (1) are in addition to any fees payable in respect of the spectrum licence under any regulations made under section 135.
 
-- **(3)** The payment required by subsection (1)(b) shall be payable on 30 June 1992.
+- **(3)** The payment required by subsection (1)﻿(b) shall be payable on 30 June 1992.
 
 ## History
 

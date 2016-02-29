@@ -54,7 +54,7 @@
 
 - **(1C)** The Minister may only make a recommendation under subsection (1B) if the Minister is satisfied that the type of receiver concerned will or may compromise the optimal utilisation of the radio frequency spectrum.
 
-- **(1D)** The power to regulate in relation to interfering equipment, susceptible equipment, or other equipment under subsection (1)(g) includes the power to regulate in relation to such equipment that is, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement.
+- **(1D)** The power to regulate in relation to interfering equipment, susceptible equipment, or other equipment under subsection (1)﻿(g) includes the power to regulate in relation to such equipment that is, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement.
 
 - **(2)** Without limiting the Interpretation Act 1999, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person or because it authorises the Secretary or any other person to give any consent or approval or to set any standard on or subject to conditions to be approved by the Secretary.
 
@@ -66,20 +66,20 @@
 
 ## History
 
-- Section 134(1)(a): amended, on 7 July 2010, by section 6(1) of the Radiocommunications Amendment Act 2010 (2010 No 80).
-- Section 134(1)(b): amended, on 7 July 2010, by section 6(2) of the Radiocommunications Amendment Act 2010 (2010 No 80).
-- Section 134(1)(c): amended, on 7 July 2010, by section 6(3) of the Radiocommunications Amendment Act 2010 (2010 No 80).
-- Section 134(1)(d): repealed, on 12 October 2001, by section 47(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)(e): substituted, on 31 October 2006, by section 30(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 134(1)(g): substituted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)(g): amended, on 7 July 2010, by section 6(4) of the Radiocommunications Amendment Act 2010 (2010 No 80).
-- Section 134(1)(ga): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)(gb): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)(gc): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)(gd): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)(j): substituted, on 12 October 2001, by section 47(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)(ja): inserted, on 12 October 2001, by section 47(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 134(1)(jb): substituted, on 31 October 2006, by section 30(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1)﻿(a): amended, on 7 July 2010, by section 6(1) of the Radiocommunications Amendment Act 2010 (2010 No 80).
+- Section 134(1)﻿(b): amended, on 7 July 2010, by section 6(2) of the Radiocommunications Amendment Act 2010 (2010 No 80).
+- Section 134(1)﻿(c): amended, on 7 July 2010, by section 6(3) of the Radiocommunications Amendment Act 2010 (2010 No 80).
+- Section 134(1)﻿(d): repealed, on 12 October 2001, by section 47(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(e): substituted, on 31 October 2006, by section 30(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1)﻿(g): substituted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(g): amended, on 7 July 2010, by section 6(4) of the Radiocommunications Amendment Act 2010 (2010 No 80).
+- Section 134(1)﻿(ga): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(gb): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(gc): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(gd): inserted, on 12 October 2001, by section 47(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(j): substituted, on 12 October 2001, by section 47(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(ja): inserted, on 12 October 2001, by section 47(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 134(1)﻿(jb): substituted, on 31 October 2006, by section 30(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 134(1A): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 134(1B): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 134(1C): inserted, on 31 October 2006, by section 30(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).

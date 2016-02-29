@@ -10,7 +10,7 @@
 
   - **(c)** by sending it by post addressed to that person at that person's last known place of residence or business.
 
-- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person by post under subsection (2)(c) is deemed to have been served on the person when it would have been delivered in the ordinary course of post.
+- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person by post under subsection (2)﻿(c) is deemed to have been served on the person when it would have been delivered in the ordinary course of post.
 
 - **(4)** Every infringement notice must be in the prescribed form and must contain the following particulars:
 

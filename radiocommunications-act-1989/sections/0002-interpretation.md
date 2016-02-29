@@ -46,13 +46,13 @@
 
   **induction** means the process by which one electrical conductor having electrical or magnetic properties causes like properties in another electrical conductor, either with or without direct conduct with that other electrical conductor
 
-  **infringement fee**, in relation to an infringement offence, means the amount fixed by regulations made under section 134(1)(jb) as the infringement fee for the offence
+  **infringement fee**, in relation to an infringement offence, means the amount fixed by regulations made under section 134(1)﻿(jb) as the infringement fee for the offence
 
   **infringement offence** means—
 
   - **(a)** an offence under section 24A:
 
-  - **(b)** an offence prescribed as an infringement offence in regulations made under section 134(1)(ja)
+  - **(b)** an offence prescribed as an infringement offence in regulations made under section 134(1)﻿(ja)
 
   **instrument** means an instrument in any of the forms prescribed by regulations made under this Act for the purposes of any of the provisions of Parts 2 to 10
 

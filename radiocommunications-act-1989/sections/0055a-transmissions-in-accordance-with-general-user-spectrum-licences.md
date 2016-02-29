@@ -1,12 +1,12 @@
 # Section 55A: Transmissions in accordance with general user spectrum licences
 
-- **(1)** This section applies to every spectrum licence created under section 48(1)(b) that is specified as a general user spectrum licence in accordance with section 48(3).
+- **(1)** This section applies to every spectrum licence created under section 48(1)﻿(b) that is specified as a general user spectrum licence in accordance with section 48(3).
 
 - **(2)** A general user spectrum licence grants to every person permission to transmit radio waves on the frequency band specified in the general user spectrum licence if that person complies with—
 
   - **(a)** any conditions specified in the record of management rights in relation to which the general user spectrum licence is registered; and
 
-  - **(b)** any conditions specified in the spectrum licence under section 49(1)(j); and
+  - **(b)** any conditions specified in the spectrum licence under section 49(1)﻿(j); and
 
   - **(c)** Schedule 1.
 

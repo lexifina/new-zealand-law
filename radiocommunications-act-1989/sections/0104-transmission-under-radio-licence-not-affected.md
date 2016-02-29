@@ -4,7 +4,7 @@ Nothing in section 103 prevents any person from transmitting radio waves in acco
 
 - **(a)** a radio licence; or
 
-- **(b)** an exemption exempting that transmission of radio waves from any requirement to be licensed, being an exemption granted by or under any regulations made under section 116(1)(c).
+- **(b)** an exemption exempting that transmission of radio waves from any requirement to be licensed, being an exemption granted by or under any regulations made under section 116(1)﻿(c).
 
 ## History
 

@@ -20,10 +20,10 @@
 
   - **(b)** that no advertising programme shall be broadcast on the frequency to which the licence relates when that frequency is used for the purposes of any service referred to in paragraph (a) or paragraph (b) of section 174(1).
 
-- **(3)** Nothing in subsection (2)(b) prevents the inclusion in any programme of a credit in respect of a sponsorship or underwriting arrangement entered into in relation to that programme.
+- **(3)** Nothing in subsection (2)﻿(b) prevents the inclusion in any programme of a credit in respect of a sponsorship or underwriting arrangement entered into in relation to that programme.
 
 ## History
 
-- Section 175(1)(a): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 175(1)(b): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 175(1)(c): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 175(1)﻿(a): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 175(1)﻿(b): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 175(1)﻿(c): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

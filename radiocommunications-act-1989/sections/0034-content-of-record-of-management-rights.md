@@ -48,16 +48,16 @@ Every record of management rights shall specify—
 
 ## History
 
-- Section 34(a): substituted, on 12 October 2001, by section 16(1)(a) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 34(da): inserted, on 12 October 2001, by section 16(1)(b) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 34(e): amended, on 12 October 2001, by section 16(1)(c) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 34(e)(iii): substituted, on 31 October 2006, by section 12(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 34(e)(iv): added, on 31 October 2006, by section 12(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 34(a): substituted, on 12 October 2001, by section 16(1)﻿(a) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 34(da): inserted, on 12 October 2001, by section 16(1)﻿(b) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 34(e): amended, on 12 October 2001, by section 16(1)﻿(c) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 34(e)﻿(iii): substituted, on 31 October 2006, by section 12(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 34(e)﻿(iv): added, on 31 October 2006, by section 12(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 34(ea): inserted, on 19 December 2002, by section 4 of the Radiocommunications Amendment Act 2002 (2002 No 74).
 - Section 34(ea): amended, on 31 October 2006, by section 12(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 34(f)(iii): substituted, on 31 October 2006, by section 12(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 34(f)(iv): added, on 31 October 2006, by section 12(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 34(g)(i): amended, on 31 October 2006, by section 12(4) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 34(g)(iii): substituted, on 31 October 2006, by section 12(5) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 34(g)(iv): added, on 31 October 2006, by section 12(5) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 34(f)﻿(iii): substituted, on 31 October 2006, by section 12(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 34(f)﻿(iv): added, on 31 October 2006, by section 12(3) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 34(g)﻿(i): amended, on 31 October 2006, by section 12(4) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 34(g)﻿(iii): substituted, on 31 October 2006, by section 12(5) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 34(g)﻿(iv): added, on 31 October 2006, by section 12(5) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 34(h): substituted, on 12 October 2001, by section 16(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).

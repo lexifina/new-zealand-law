@@ -1,6 +1,6 @@
 # Section 158: Payment of annual levy
 
-- **(1)** The annual levy payable pursuant to section 157(1)(a) by the incumbent in respect of that person's registration, pursuant to section 155, as manager in respect of any frequency to which section 155 applies—
+- **(1)** The annual levy payable pursuant to section 157(1)﻿(a) by the incumbent in respect of that person's registration, pursuant to section 155, as manager in respect of any frequency to which section 155 applies—
 
   - **(a)** shall be payable in respect of each financial year during which that person is registered, pursuant to section 155, as manager in respect of any such frequency; and
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 158(1)(b): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 158(1)﻿(b): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

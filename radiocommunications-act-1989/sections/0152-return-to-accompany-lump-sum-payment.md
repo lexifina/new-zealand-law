@@ -1,6 +1,6 @@
 # Section 152: Return to accompany lump sum payment
 
-- **(1)** Every payment made pursuant to section 149(1)(b) by an incumbent shall be accompanied by a return of the gross income of the incumbent for the year ending on 31 December 1991.
+- **(1)** Every payment made pursuant to section 149(1)﻿(b) by an incumbent shall be accompanied by a return of the gross income of the incumbent for the year ending on 31 December 1991.
 
 - **(2)** The return—
 

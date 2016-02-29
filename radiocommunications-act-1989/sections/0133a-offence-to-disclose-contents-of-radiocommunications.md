@@ -45,10 +45,10 @@
 ## History
 
 - Section 133A: inserted, on 12 October 2001, by section 46 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 133A(2)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 133A(2)(c)(ii): amended, on 26 September 2013, by section 29 of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
-- Section 133A(2)(e)(i): amended, on 20 December 2001, pursuant to section 159(3) of the Telecommunications Act 2001 (2001 No 103).
-- Section 133A(2)(e)(iia): inserted, on 2 April 2003, by section 32(1) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+- Section 133A(2)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 133A(2)﻿(c)﻿(ii): amended, on 26 September 2013, by section 29 of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 133A(2)﻿(e)﻿(i): amended, on 20 December 2001, pursuant to section 159(3) of the Telecommunications Act 2001 (2001 No 103).
+- Section 133A(2)﻿(e)﻿(iia): inserted, on 2 April 2003, by section 32(1) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 - Section 133A(3): substituted, on 2 April 2003, by section 32(2) of the Government Communications Security Bureau Act 2003 (2003 No 9).
-- Section 133A(3)(a): repealed, on 26 September 2013, by section 29 of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 133A(3)﻿(a): repealed, on 26 September 2013, by section 29 of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 - Section 133A(4): amended, on 2 April 2003, by section 32(3) of the Government Communications Security Bureau Act 2003 (2003 No 9).

@@ -18,15 +18,15 @@
 
   - **(b)** the date from which the cancellation is to apply.
 
-- **(6)** As soon as practicable after receiving a notice under subsection (3)(b), the Registrar must ensure that the details specified in the notice are sent, by electronic or other means, to the rightholder.
+- **(6)** As soon as practicable after receiving a notice under subsection (3)﻿(b), the Registrar must ensure that the details specified in the notice are sent, by electronic or other means, to the rightholder.
 
 ## History
 
 - Section 136(1): amended, on 12 October 2001, by section 49(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 136(1): amended, on 12 October 2001, by section 49(2)(a) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 136(2): amended, on 12 October 2001, by section 49(2)(b) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 136(1): amended, on 12 October 2001, by section 49(2)﻿(a) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 136(2): amended, on 12 October 2001, by section 49(2)﻿(b) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 136(3): added, on 31 October 2006, by section 32 of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 136(3)(b): amended, on 31 August 2012, by section 6(1) of the Radiocommunications Amendment Act 2012 (2012 No 65).
+- Section 136(3)﻿(b): amended, on 31 August 2012, by section 6(1) of the Radiocommunications Amendment Act 2012 (2012 No 65).
 - Section 136(4): repealed, on 31 August 2012, by section 6(2) of the Radiocommunications Amendment Act 2012 (2012 No 65).
 - Section 136(5): added, on 31 October 2006, by section 32 of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 136(6): inserted, on 31 August 2012, by section 6(3) of the Radiocommunications Amendment Act 2012 (2012 No 65).

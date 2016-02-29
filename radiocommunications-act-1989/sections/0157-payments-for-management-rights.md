@@ -8,6 +8,6 @@
 
 - **(2)** The payment or payments required by subsection (1) are in addition to any fees payable in respect of that person's registration under any regulations made under section 135.
 
-- **(3)** The payment required by subsection (1)(b) shall be payable on 30 June 1992.
+- **(3)** The payment required by subsection (1)﻿(b) shall be payable on 30 June 1992.
 
 - **(4)** Where, pursuant to section 155, the incumbent is registered as manager in respect of 2 or more frequencies, the payment or payments required by subsection (1) shall be payable in respect of 1 registration only.

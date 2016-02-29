@@ -1,6 +1,6 @@
 # Section 146A: Transfer of rights of incumbents in relation to television services
 
-- **(1)** Subject to subsection (2), a person who is the incumbent in relation to a frequency to which section 145 applies, being a frequency used for the purposes of any television service to which section 146(1)(a) applies, may transfer that person's rights as the incumbent to any other person.
+- **(1)** Subject to subsection (2), a person who is the incumbent in relation to a frequency to which section 145 applies, being a frequency used for the purposes of any television service to which section 146(1)﻿(a) applies, may transfer that person's rights as the incumbent to any other person.
 
 - **(2)** A transfer to which subsection (1) applies shall not take effect unless the Secretary, at the written request of the incumbent, issues to the transferee the radio apparatus licences in relation to the frequency.
 

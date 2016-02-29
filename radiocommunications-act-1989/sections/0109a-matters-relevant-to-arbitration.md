@@ -1,6 +1,6 @@
 # Section 109A: Matters relevant to arbitration
 
-- **(1)** Article 28(4) of Schedule 1 of the Arbitration Act 1996 does not apply to matters referred to arbitration under section 108(5)(d) or section 109; instead, the arbitral tribunal's decision must seek to balance the reasonable expectations, rights, and duties of the claimant and the respondent or other persons, without compromising public safety, and having regard to—
+- **(1)** Article 28(4) of Schedule 1 of the Arbitration Act 1996 does not apply to matters referred to arbitration under section 108(5)﻿(d) or section 109; instead, the arbitral tribunal's decision must seek to balance the reasonable expectations, rights, and duties of the claimant and the respondent or other persons, without compromising public safety, and having regard to—
 
   - **(a)** the costs and effects of possible alternative solutions; and
 

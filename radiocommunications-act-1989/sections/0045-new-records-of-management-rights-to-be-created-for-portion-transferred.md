@@ -16,4 +16,4 @@
 
 - Section 45 heading: substituted, on 12 October 2001, by section 22(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 45(2): substituted, on 12 October 2001, by section 22(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 45(2)(b): amended, on 31 October 2006, by section 18 of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 45(2)﻿(b): amended, on 31 October 2006, by section 18 of the Radiocommunications Amendment Act 2006 (2006 No 54).

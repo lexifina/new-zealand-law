@@ -37,8 +37,8 @@
 - Section 162(1A): inserted, on 12 October 2001, by section 51 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 162(2): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 162(2): amended, on 12 October 2001, by section 62 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 162(2)(c): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 162(2)﻿(c): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 162(3): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 162(3)(a): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 162(4)(c): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 162(3)﻿(a): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 162(4)﻿(c): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 162(5): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

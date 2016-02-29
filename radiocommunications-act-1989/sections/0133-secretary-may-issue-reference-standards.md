@@ -10,4 +10,8 @@
 
 - **(2)** Any reference standard may be in like manner amended or revoked at any time.
 
-- **(3)** Any reference standard may adopt as a standard or specification any New Zealand Standard within the meaning of the Standards Act 1988, or any specified part of any such New Zealand Standard.
+- **(3)** Any reference standard may adopt as a standard or specification any New Zealand Standard or any part of a New Zealand Standard (as that term is defined in the Standards and Accreditation Act 2015).
+
+## History
+
+- Section 133(3): replaced, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).

@@ -1,6 +1,6 @@
 # Section 147: Broadcasting Tribunal to certify incumbents
 
-- **(1)** No person shall be entitled, by virtue of being an incumbent under section 146(1)(b), to be granted any spectrum licence under section 145 in relation to any frequency unless that person holds a certificate issued by the Broadcasting Tribunal certifying that the person—
+- **(1)** No person shall be entitled, by virtue of being an incumbent under section 146(1)﻿(b), to be granted any spectrum licence under section 145 in relation to any frequency unless that person holds a certificate issued by the Broadcasting Tribunal certifying that the person—
 
   - **(a)** at the close of 30 June 1989, held a sound-radio warrant under the Broadcasting Act 1976 in relation to that frequency; or
 
@@ -17,5 +17,5 @@
 ## History
 
 - Section 147(1): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 147(1)(b): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 147(2)(b): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 147(1)﻿(b): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 147(2)﻿(b): amended, on 12 October 2001, by section 54 of the Radiocommunications Amendment Act 2000 (2000 No 8).

@@ -21,8 +21,8 @@
 ## History
 
 - Section 116(1): substituted, on 12 October 2001, by section 41 of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 116(1)(a): substituted, on 31 October 2006, by section 28(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 116(1)(b): substituted, on 31 October 2006, by section 28(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 116(1)(e): substituted, on 31 October 2006, by section 28(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
-- Section 116(1)(f): substituted, on 31 October 2006, by section 28(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 116(1)﻿(a): substituted, on 31 October 2006, by section 28(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 116(1)﻿(b): substituted, on 31 October 2006, by section 28(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 116(1)﻿(e): substituted, on 31 October 2006, by section 28(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 116(1)﻿(f): substituted, on 31 October 2006, by section 28(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 116(2): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).

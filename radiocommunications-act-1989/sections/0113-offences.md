@@ -4,7 +4,7 @@ Every person commits an offence under this Act who transmits radio waves, otherw
 
 - **(a)** under, or in conformity with, the terms and conditions of a radio licence issued under section 111; or
 
-- **(b)** in accordance with regulations made under section 116(1)(c) exempting the transmission of radio waves from the need to obtain a radio licence.
+- **(b)** in accordance with regulations made under section 116(1)﻿(c) exempting the transmission of radio waves from the need to obtain a radio licence.
 
 ## History
 

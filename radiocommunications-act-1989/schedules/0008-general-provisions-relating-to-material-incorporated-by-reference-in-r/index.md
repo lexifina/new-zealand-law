@@ -11,7 +11,7 @@
 - [Clause 5: Access to material incorporated by reference](0005-access-to-material-incorporated-by-reference.md)
 - [Clause 6: Application of Legislation Act 2012 to material incorporated by reference](0006-application-of-legislation-act-2012-to-material-incorporated-by-refere.md)
 - [Clause 7: Application of Regulations (Disallowance) Act 1989 to material incorporated by reference](0007-application-of-regulations-disallowance-act-1989-to-material-incorpora.md) *(repealed)*
-- [Clause 8: Application of Standards Act 1988 not affected](0008-application-of-standards-act-1988-not-affected.md)
+- [Clause 8: Application of Standards and Accreditation Act 2015 not affected](0008-application-of-standards-and-accreditation-act-2015-not-affected.md)
 
 ## History
 

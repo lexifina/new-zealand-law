@@ -4,7 +4,7 @@
 
 - **(2)** Nothing in subsection (1) applies in respect of the acquisition, by the Crown, of the management rights in relation to any radio frequencies where those management rights are acquired by the Crown—
 
-  - **(a)** on the recording, under section 10(2), of a record of management rights in relation to the frequencies to which those rights relate; or
+  - **(a)** on the recording, under section 10(2), of a record of management rights in relation to the frequencies to which those rights relate.
 
   - **(b)**
 
@@ -14,5 +14,5 @@
 
 - Section 138(1): substituted, on 1 January 1991, by section 47 of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 138(1): amended, on 12 October 2001, by section 50(1) of the Radiocommunications Amendment Act 2000 (2000 No 8).
-- Section 138(2)(b): repealed, on 12 October 2001, by section 50(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
+- Section 138(2)﻿(b): repealed, on 12 October 2001, by section 50(2) of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 138(3): amended, on 12 October 2001, by section 50(3) of the Radiocommunications Amendment Act 2000 (2000 No 8).

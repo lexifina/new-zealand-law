@@ -18,7 +18,7 @@
 
   - **(c)** the claimant, the respondent, and the Secretary have not agreed on a method of reaching an agreement to deal with the harmful interference or to refer the matter to arbitration.
 
-- **(2B)** Despite subsection (2)(a), if a claimant has made a request under subsection (2A), sections 109 to 109C apply.
+- **(2B)** Despite subsection (2)﻿(a), if a claimant has made a request under subsection (2A), sections 109 to 109C apply.
 
 - **(3)** Where the harmful interference which is the subject of the notice under subsection (1) endangers the functioning of the claimant's radionavigation service or other safety service, the claimant may also serve a copy of the notice on the Secretary, and the Secretary may, in his or her discretion, direct the claimant or the respondent, or both, to take action forthwith, including ceasing transmissions, until the matter is resolved in accordance with sections 108 to 109A and section 109C.
 
@@ -52,12 +52,12 @@
 
   the claimant may, following the expiry of that 10-working-day period, by notice in the prescribed form to the Secretary, request the Secretary to refer the matter to arbitration under section 109.
 
-- **(7)** Where the claimant and the respondent agree on a method of reaching an agreement to deal with the harmful interference under subsection (5)(c), but no agreement is reached within 20 working days of a notice properly given under subsection (1), the claimant may, following the expiry of that 20-working day period, by notice in the prescribed form to the Secretary, request the Secretary to refer the matter to arbitration under section 109.
+- **(7)** Where the claimant and the respondent agree on a method of reaching an agreement to deal with the harmful interference under subsection (5)﻿(c), but no agreement is reached within 20 working days of a notice properly given under subsection (1), the claimant may, following the expiry of that 20-working day period, by notice in the prescribed form to the Secretary, request the Secretary to refer the matter to arbitration under section 109.
 
 ## History
 
 - Section 108: substituted, on 12 October 2001, by section 35 of the Radiocommunications Amendment Act 2000 (2000 No 8).
 - Section 108(2): substituted, on 17 May 2005, by section 3 of the Radiocommunications Amendment Act 2005 (2005 No 67).
-- Section 108(2)(a): amended, on 31 October 2006, by section 25(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 108(2)﻿(a): amended, on 31 October 2006, by section 25(1) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 108(2A): inserted, on 31 October 2006, by section 25(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).
 - Section 108(2B): inserted, on 31 October 2006, by section 25(2) of the Radiocommunications Amendment Act 2006 (2006 No 54).

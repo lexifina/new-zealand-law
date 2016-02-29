@@ -1,6 +1,6 @@
 # Section 159: Lump sum payment
 
-- **(1)** The amount payable pursuant to section 157(1)(b) by the incumbent in respect of the incumbent's registration, pursuant to section 155, in respect of any frequency to which section 155 applies shall be an amount ascertained in accordance with the following formula:
+- **(1)** The amount payable pursuant to section 157(1)﻿(b) by the incumbent in respect of the incumbent's registration, pursuant to section 155, in respect of any frequency to which section 155 applies shall be an amount ascertained in accordance with the following formula:
 
 > a × b
 
@@ -10,7 +10,7 @@
 
   - **(b)** is 4.87.
 
-- **(2)** Notwithstanding anything in subsection (1), where the management rights in relation to the frequencies of the AMPS A Band are disposed of by the Crown by way of competitive tender before 1 January 1992, the amount payable pursuant to section 157(1)(b) by an incumbent in respect of the incumbent's registration, pursuant to section 155, in respect of any frequency to which section 155 applies shall be—
+- **(2)** Notwithstanding anything in subsection (1), where the management rights in relation to the frequencies of the AMPS A Band are disposed of by the Crown by way of competitive tender before 1 January 1992, the amount payable pursuant to section 157(1)﻿(b) by an incumbent in respect of the incumbent's registration, pursuant to section 155, in respect of any frequency to which section 155 applies shall be—
 
   - **(a)** the amount calculated in accordance with subsection (1); or
 
@@ -18,7 +18,7 @@
 
   whichever is the smaller.
 
-- **(3)** The amount referred to in subsection (2)(b) is the amount that is 50% of the total amount payable to the Secretary by way of consideration for the management rights in relation to the frequencies of the AMPS A Band that are disposed of by the Crown by way of competitive tender before 1 January 1992.
+- **(3)** The amount referred to in subsection (2)﻿(b) is the amount that is 50% of the total amount payable to the Secretary by way of consideration for the management rights in relation to the frequencies of the AMPS A Band that are disposed of by the Crown by way of competitive tender before 1 January 1992.
 
 - **(4)** For the purposes of subsections (2) and (3), the frequencies of the AMPS A Band are as follows:
 

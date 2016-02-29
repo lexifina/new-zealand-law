@@ -12,7 +12,7 @@
 
 - **(2)** A spectrum licence is not valid until that licence is registered.
 
-- **(3)** Any spectrum licence created under subsection (1)(b) may be specified as a general user spectrum licence for the purposes of section 55A.
+- **(3)** Any spectrum licence created under subsection (1)﻿(b) may be specified as a general user spectrum licence for the purposes of section 55A.
 
 ## History
 
