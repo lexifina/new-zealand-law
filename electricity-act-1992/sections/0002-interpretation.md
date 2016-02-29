@@ -128,7 +128,7 @@
 
   **official standard** means—
 
-  - **(a)** a New Zealand Standard within the meaning of the Standards Act 1988:
+  - **(a)** a New Zealand Standard within the meaning of the Standards and Accreditation Act 2015:
 
   - **(b)** a standard specification prescribed by any standards organisation within the meaning of that Act
 
@@ -345,6 +345,7 @@
 - Section 2(1) *Minister*: replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) *Ministry*: replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) *national grid*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
+- Section 2(1) *official standard* paragraph (a): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 2(1) *performance standards*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *place*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *Plumbers, Gasfitters, and Drainlayers Board*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
