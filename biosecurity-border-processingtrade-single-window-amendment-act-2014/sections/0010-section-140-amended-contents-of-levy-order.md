@@ -1,6 +1,6 @@
 # Section 10: Section 140 amended (Contents of levy order)
 
-Replace section 140(1)(g) and (h) with:
+Replace section 140(1)﻿(g) and (h) with:
 
 - **(g)** on the rate of levy,—
 

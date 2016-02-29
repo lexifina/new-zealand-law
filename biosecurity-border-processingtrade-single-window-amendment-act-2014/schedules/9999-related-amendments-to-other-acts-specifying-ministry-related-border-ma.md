@@ -22,7 +22,7 @@ After section 4A, insert:
 
   - **(a)** must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
 
-  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)(j) of the Customs and Excise Act 1996.
+  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)﻿(j) of the Customs and Excise Act 1996.
 
 - **(4)** **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in section 41A(1) of the Biosecurity Act 1993.
 
@@ -44,7 +44,7 @@ After section 6, insert:
 
   - **(a)** must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
 
-  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)(j) of the Customs and Excise Act 1996.
+  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)﻿(j) of the Customs and Excise Act 1996.
 
 - **(4)** **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in section 41A(1) of the Biosecurity Act 1993.
 
@@ -66,7 +66,7 @@ After section 8, insert:
 
   - **(a)** must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
 
-  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)(j) of the Customs and Excise Act 1996.
+  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)﻿(j) of the Customs and Excise Act 1996.
 
 - **(4)** **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in section 41A(1) of the Biosecurity Act 1993.
 
@@ -88,7 +88,7 @@ After section 97A, insert:
 
   - **(a)** must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
 
-  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)(j) of the Customs and Excise Act 1996.
+  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)﻿(j) of the Customs and Excise Act 1996.
 
 - **(4)** **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in section 41A(1) of the Biosecurity Act 1993.
 
@@ -110,7 +110,7 @@ After section 113, insert:
 
   - **(a)** must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
 
-  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)(j) of the Customs and Excise Act 1996.
+  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)﻿(j) of the Customs and Excise Act 1996.
 
 - **(4)** **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in section 41A(1) of the Biosecurity Act 1993.
 
@@ -130,7 +130,15 @@ After section 4B (as inserted by Part 1 of this schedule), insert:
 
   - **(b)** by using another means for the time being generally or specifically approved in writing by the Director-General.
 
-- **(3)** **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in section 41A(1) of the Biosecurity Act 1993, and **Director-General** has, in this section, the meaning given by section 2(1) of this Act.
+- **(3)** In this section,—
+
+  **border information** and **JBMS** have the meanings given or referred to in section 41A(1) of the Biosecurity Act 1993
+
+  **Director-General** has the meaning given in section 2(1) of this Act
+
+  **Ministry** has the meaning given in section 41A(1) of the Biosecurity Act 1993 and also has the meaning given in section 2(1) of this Act.
+
+> Section 4C(3): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 
 ### Animal Products Act 1999 (1999 No 93)
 
@@ -146,7 +154,15 @@ After section 6A (as inserted by Part 1 of this schedule), insert:
 
   - **(b)** by using another means for the time being generally or specifically approved in writing by the Director-General.
 
-- **(3)** **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in section 41A(1) of the Biosecurity Act 1993, and **Director-General** has, in this section, the meaning given by section 4(1) of this Act.
+- **(3)** In this section,—
+
+  **border information** and **JBMS** have the meanings given or referred to in section 41A(1) of the Biosecurity Act 1993
+
+  **Director-General** has the meaning given in section 4(1) of this Act
+
+  **Ministry** has the meaning given in section 41A(1) of the Biosecurity Act 1993 and also has the meaning given in section 4(1) of this Act.
+
+> Section 6B(3): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 
 ### Food Act 1981 (1981 No 45)
 
@@ -194,4 +210,12 @@ After section 113A (as inserted by Part 1 of this schedule), insert:
 
   - **(b)** by using another means for the time being generally or specifically approved in writing by the Director-General.
 
-- **(3)** **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in section 41A(1) of the Biosecurity Act 1993, and **Director-General** has, in this section, the meaning given by section 4(1) of this Act.
+- **(3)** In this section,—
+
+  **border information** and **JBMS** have the meanings given or referred to in section 41A(1) of the Biosecurity Act 1993
+
+  **Director-General** has the meaning given in section 4(1) of this Act
+
+  **Ministry** has the meaning given in section 41A(1) of the Biosecurity Act 1993 and also has the meaning given in section 4(1) of this Act.
+
+> Section 113B(3): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
