@@ -16,7 +16,7 @@
 
     - **(iv)**
 
-    - **(v)** jobseeker support; or
+    - **(v)** jobseeker support, except where granted under section 88C(2) or (3); or
 
     - **(va)** a young parent payment; or
 
@@ -78,7 +78,7 @@
 - Section 70A(1)﻿(b)﻿(iii): replaced, on 15 July 2013, by section 90 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 70A(1)﻿(b)﻿(iiia): repealed, on 15 April 2005, by section 7(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(1)﻿(b)﻿(iv): repealed, on 15 July 2013, by section 104 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 70A(1)﻿(b)﻿(v): amended, on 15 July 2013, by section 128(1)﻿(k) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)﻿(b)﻿(v): replaced, on 1 March 2016, by section 70 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 70A(1)﻿(b)﻿(va): replaced, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 70A(1)﻿(c): replaced, on 15 April 2005, by section 7(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(2): amended, on 1 October 1993, by section 92(5) of the Income Tax Amendment Act (No 3) 1993 (1993 No 130).

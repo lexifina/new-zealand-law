@@ -19,11 +19,15 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): section 70
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
 Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2015
 
 Social Security (Commencement of Benefits) Amendment Act 2015
+
+Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
 Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61):
 Part 2 subpart 3

@@ -12,7 +12,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** a New Zealand standard, joint Australian/New Zealand standard, or other national or international standard; and
 
-- **(c)** prescribed (whether under sections 22 to 25 of the Standards Act 1988, or otherwise) in regulations made under section 132
+- **(c)** prescribed (whether under sections 29 to 32 of the Standards and Accreditation Act 2015, or otherwise) in regulations made under section 132
 
 **fail**, for a person and a drug test, means,—
 
@@ -53,6 +53,7 @@ In this Part, unless the context otherwise requires,—
 - Section 88A *controlled drug*: inserted, on 15 July 2013, by section 42 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 88A *drug test*: inserted, on 15 July 2013, by section 42 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 88A *evidential drug test*: inserted, on 15 July 2013, by section 42 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 88A *evidential drug test* paragraph (c): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 88A *fail*: inserted, on 15 July 2013, by section 42 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 88A *job seeker agreement*: repealed, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 88A *job seeker development activity*: repealed, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
