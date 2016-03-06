@@ -1,0 +1,3 @@
+# Section 95: Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in Schedule 1 have effect according to their terms.
