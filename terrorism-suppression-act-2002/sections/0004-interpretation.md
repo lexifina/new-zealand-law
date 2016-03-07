@@ -138,7 +138,7 @@
 
   - **(c)** a radiation-emitting device
 
-  **radioactive material** has the same meaning as in section 2(1) of the Radiation Protection Act 1965
+  **radioactive material** has the meaning given in Article 1 of the Nuclear Terrorism Convention
 
   **relevant date** has the meaning given to it in section 69(4)
 
@@ -242,7 +242,7 @@
 - Section 4(1) *plastic explosives*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) *Plastic Explosives Convention*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) *radioactive device*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) *radioactive material*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) *radioactive material*: replaced, on 8 March 2016, by section 98(2) of the Radiation Safety Act 2016 (2016 No 6).
 - Section 4(1) *Resolution 1267*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *Resolution 1333*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *Resolution 1390*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Radiation Safety Act 2016 (2016 No 6): section 98
+
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)

@@ -12,7 +12,7 @@
 
   - **(c)** threatens to commit an offence set out in paragraph (b); or
 
-  - **(d)** unlawfully and intentionally demands radioactive material by threat, in circumstances that indicate the credibility of the threat; or
+  - **(d)** unlawfully and intentionally demands by threat, in circumstances that indicate the credibility of the threat, or by use of force or by any other form of intimidation, any radioactive material, radioactive device, or nuclear facility; or
 
   - **(e)** by use of force,—
 
@@ -25,4 +25,5 @@
 ## History
 
 - Section 13E: inserted, on 20 November 2007, by section 13 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13E(1)﻿(d): replaced, on 8 March 2016, by section 98(4) of the Radiation Safety Act 2016 (2016 No 6).
 - Section 13E(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

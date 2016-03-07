@@ -10,6 +10,8 @@
 
     - **(iii)** that causes, or is likely to cause, substantial damage to the environment; or
 
+  - **(aa)** without lawful authority, carries, sends, transports, or otherwise moves nuclear material into or out of New Zealand; or
+
   - **(b)** commits theft, as defined in section 219 of the Crimes Act 1961, of nuclear material knowing that it was nuclear material; or
 
   - **(c)** fraudulently obtains nuclear material, knowing that it was nuclear material; or
@@ -32,6 +34,7 @@
 
 - Section 13C: inserted, on 18 January 2004, by section 5 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 13C(1)﻿(a)﻿(iii): added, on 20 November 2007, by section 12(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13C(1)﻿(aa): inserted, on 8 March 2016, by section 98(3) of the Radiation Safety Act 2016 (2016 No 6).
 - Section 13C(1)﻿(e)﻿(ii): amended, on 20 November 2007, by section 12(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13C(1)﻿(f): amended, on 20 November 2007, by section 12(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13C(1)﻿(g): added, on 20 November 2007, by section 12(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
