@@ -466,7 +466,7 @@ To enable the Fund to fulfil the functions with which it is entrusted, the statu
 
 ### Section 2: Status of the Fund
 
-The Fund shall possess full juridicial personality, and in particular, the capacity:
+The Fund shall possess full juridical personality, and in particular, the capacity:
 
 - **(i)** to contract;
 
@@ -580,28 +580,20 @@ The Fund shall have a Board of Governors, an Executive Board, a Managing Directo
 
 - **(a)** The Executive Board shall be responsible for conducting the business of the Fund, and for this purpose shall exercise all the powers delegated to it by the Board of Governors.
 
-- **(b)** The Executive Board shall consist of Executive Directors with the Managing Director as chairman.
-  Of the Executive Directors:
+- **(b)** Subject to (c) below, the Executive Board shall consist of twenty Executive Directors elected by the members, with the Managing Director as chairman.
 
-  - **(i)** five shall be appointed by the five members having the largest quotas; and
+- **(c)** For the purpose of each regular election of Executive Directors, the Board of Governors, by an eighty-five percent majority of the total voting power, may increase or decrease the number of Executive Directors specified in (b) above.
 
-  - **(ii)** fifteen shall be elected by the other members.
-
-  For the purpose of each regular election of Executive Directors, the Board of Governors, by an eighty-five percent majority of the total voting power, may increase or decrease the number of Executive Directors in (ii) above.
-  The number of Executive Directors in (ii) above shall be reduced by one or two, as the case may be, if Executive Directors are appointed under (c) below, unless the Board of Governors decides, by an eighty-five percent majority of the total voting power, that this reduction would hinder the effective discharge of the functions of the Executive Board or of Executive Directors or would threaten to upset a desirable balance in the Executive Board.
-
-- **(c)** If, at the second regular election of Executive Directors and thereafter, the members entitled to appoint Executive Directors under (b)﻿(i) above do not include the two members, the holdings of whose currencies by the Fund in the General Resources Account have been, on the average over the preceding two years, reduced below their quotas by the largest absolute amounts in terms of the special drawing right, either one or both of such members, as the case may be, may appoint an Executive Director.
-
-- **(d)** Elections of elective Executive Directors shall be conducted at intervals of two years in accordance with the provisions of Schedule E, supplemented by such regulations as the Fund deems appropriate.
-  For each regular election of Executive Directors, the Board of Governors may issue regulations making changes in the proportion of votes required to elect Executive Directors under the provisions of Schedule E.
+- **(d)** Elections of Executive Directors shall be conducted at intervals of two years in accordance with regulations which shall be adopted by the Board of Governors.
+  Such regulations shall include a limit on the total number of votes that more than one member may cast for the same candidate.
 
 - **(e)** Each Executive Director shall appoint an Alternate with full power to act for him when he is not present, provided that the Board of Governors may adopt rules enabling an Executive Director elected by more than a specified number of members to appoint two Alternates.
   Such rules, if adopted, may only be modified in the context of the regular election of Executive Directors and shall require an Executive Director appointing two Alternates to designate:
   (i) the Alternate who shall act for the Executive Director when he is not present and both Alternates are present and (ii) the Alternate who shall exercise the powers of the Executive Director under (f) below.
   When the Executive Directors appointing them are present, Alternates may participate in meetings but may not vote.
 
-- **(f)** Executive Directors shall continue in office until their successors are appointed or elected.
-  If the office of an elected Executive Director becomes vacant more than ninety days before the end of his term, another Executive Director shall be elected for the remainder of the term by the members that elected the former Executive Director.
+- **(f)** Executive Directors shall continue in office until their successors are elected.
+  If the office of an Executive Director becomes vacant more than ninety days before the end of his term, another Executive Director shall be elected for the remainder of the term by the members that elected the former Executive Director.
   A majority of the votes cast shall be required for election.
   While the office remains vacant, the Alternate of the former Executive Director shall exercise his powers, except that of appointing an Alternate.
 
@@ -609,14 +601,17 @@ The Fund shall have a Board of Governors, an Executive Board, a Managing Directo
 
 - **(h)** A quorum for any meeting of the Executive Board shall be a majority of the Executive Directors having not less than one-half of the total voting power.
 
-| (i) | (i) | Each appointed Executive Director shall be entitled to cast the number of votes allotted under Section 5 of this Article to the member appointing him. |
-| --- | --- | --- |
-|  | (ii) | If the votes allotted to a member that appoints an Executive Director under (c) above were cast by an Executive Director together with the votes allotted to other members as a result of the last regular election of Executive Directors, the member may agree with each of the other members that the number of votes allotted to it shall be cast by the appointed Executive Director. A member making such an agreement shall not participate in the election of Executive Directors. |
-|  | (iii) | Each elected Executive Director shall be entitled to cast the number of votes which counted towards his election. |
-|  | (iv) | When the provisions of Section 5(b) of this Article are applicable, the votes which an Executive Director would otherwise be entitled to cast shall be increased or decreased correspondingly. All the votes which an Executive Director is entitled to cast shall be cast as a unit. |
-|  | (v) | When the suspension of the voting rights of a member is terminated under Article XXVI, Section 2(b), and the member is not entitled to appoint an Executive Director, the member may agree with all the members that have elected an Executive Director that the number of votes allotted to that member shall be cast by such Executive Director, provided that, if no regular election of Executive Directors has been conducted during the period of the suspension, the Executive Director in whose election the member had participated prior to the suspension, or his successor elected in accordance with paragraph 3(c)﻿(i) of Schedule L or with (f) above, shall be entitled to cast the number of votes allotted to the member. The member shall be deemed to have participated in the election of the Executive Director entitled to cast the number of votes allotted to the member. |
+- **(i)** ______
 
-- **(j)** The Board of Governors shall adopt regulations under which a member not entitled to appoint an Executive Director under (b) above may send a representative to attend any meeting of the Executive Board when a request made by, or a matter particularly affecting, that member is under consideration.
+  - **(i)** Each Executive Director shall be entitled to cast the number of votes which counted towards his election.
+
+  - **(ii)** When the provisions of Section 5(b) of this Article are applicable, the votes which an Executive Director would otherwise be entitled to cast shall be increased or decreased correspondingly.
+    All the votes which an Executive Director is entitled to cast shall be cast as a unit.
+
+  - **(iii)** When the suspension of the voting rights of a member is terminated under Article XXVI, Section 2(b), the member may agree with all the members that have elected an Executive Director that the number of votes allotted to that member shall be cast by such Executive Director, provided that, if no regular election of Executive Directors has been conducted during the period of the suspension, the Executive Director in whose election the member had participated prior to the suspension, or his successor elected in accordance with paragraph 3(c)﻿(i) of Schedule L or with (f) above, shall be entitled to cast the number of votes allotted to the member.
+    The member shall be deemed to have participated in the election of the Executive Director entitled to cast the number of votes allotted to the member.
+
+- **(j)** The Board of Governors shall adopt regulations under which a member may send a representative to attend any meeting of the Executive Board when a request made by, or a matter particularly affecting, that member is under consideration.
 
 ### Section 4: Managing Director and staff
 
@@ -685,7 +680,7 @@ The Fund shall have a Board of Governors, an Executive Board, a Managing Directo
 
 The Fund shall at all times have the right to communicate its views informally to any member on any matter arising under this Agreement.
 The Fund may, by a seventy percent majority of the total voting power, decide to publish a report made to a member regarding its monetary or economic conditions and developments which directly tend to produce a serious disequilibrium in the international balance of payments of members.
-If the member is not entitled to appoint an Executive Director, it shall be entitled to representation in accordance with Section 3(j) of this Article.
+The relevant member shall be entitled to representation in accordance with Section 3(j) of this Article.
 The Fund shall not publish a report involving changes in the fundamental structure of the economic organization of members.
 
 ### Article XIII: Offices and depositories
@@ -948,10 +943,9 @@ Special drawing rights acquired by a participant after the date for payment shal
 
   - **(i)** For meetings of or decisions by the Board of Governors on matters pertaining exclusively to the Special Drawing Rights Department only requests by, or the presence and the votes of, Governors appointed by members that are participants shall be counted for the purpose of calling meetings and determining whether a quorum exists or whether a decision is made by the required majority.
 
-  - **(ii)** For decisions by the Executive Board on matters pertaining exclusively to the Special Drawing Rights Department only Executive Directors appointed or elected by at least one member that is a participant shall be entitled to vote.
-    Each of these Executive Directors shall be entitled to cast the number of votes allotted to the member which is a participant that appointed him or to the members that are participants whose votes counted towards his election.
-    Only the presence of Executive Directors appointed or elected by members that are participants and the votes allotted to members that are participants shall be counted for the purpose of determining whether a quorum exists or whether a decision is made by the required majority.
-    For the purposes of this provision, an agreement under Article XII, Section 3(i)﻿(ii) by a member that is a participant shall entitle an appointed Executive Director to vote and cast the number of votes allotted to the member.
+  - **(ii)** For decisions by the Executive Board on matters pertaining exclusively to the Special Drawing Rights Department only Executive Directors elected by at least one member that is a participant shall be entitled to vote.
+    Each of these Executive Directors shall be entitled to cast the number of votes allotted to the members that are participants whose votes counted towards his election.
+    Only the presence of Executive Directors elected by members that are participants and the votes allotted to members that are participants shall be counted for the purpose of determining whether a quorum exists or whether a decision is made by the required majority.
 
   - **(iii)** Questions of the general administration of the Fund, including reimbursement under Article XVI, Section 2, and any question whether a matter pertains to both Departments or exclusively to the Special Drawing Rights Department shall be decided as if they pertained exclusively to the General Department.
     Decisions with respect to the method of valuation of the special drawing right, the acceptance and holding of special drawing rights in the General Resources Account of the General Department and the use of them, and other decisions affecting the operations and transactions conducted through both the General Resources Account of the General Department and the Special Drawing Rights Department shall be made by the majorities required for decisions on matters pertaining exclusively to each Department.
@@ -1122,7 +1116,7 @@ If agreement is not reached promptly, the provisions of Schedule J shall apply t
 ### Article XXIX: Interpretation
 
 - **(a)** Any question of interpretation of the provisions of this Agreement arising between any member and the Fund or between any members of the Fund shall be submitted to the Executive Board for its decision.
-  If the question particularly affects any member not entitled to appoint an Executive Director, it shall be entitled to representation in accordance with Article XII, Section 3(j).
+  If the question particularly affects any member, it shall be entitled to representation in accordance with Article XII, Section 3(j).
 
 - **(b)** In any case where the Executive Board has given a decision under (a) above, any member may require, within three months from the date of the decision, that the question be referred to the Board of Governors, whose decision shall be final.
   Any question referred to the Board of Governors shall be considered by a Committee on Interpretation of the Board of Governors.
@@ -1208,9 +1202,19 @@ Done at Washington, in a single copy which shall remain deposited in the archive
 
 > Schedule 1 Article V section 12(k): inserted, on 27 February 2013, by section 5 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
+> Schedule 1 Article XII section 3(b): replaced, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+> Schedule 1 Article XII section 3(c): replaced, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+> Schedule 1 Article XII section 3(d): replaced, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
 > Schedule 1 Article XII section 3(e): replaced, on 27 February 2013, by section 5 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
-> Schedule 1 Article XII section 3(i)﻿(v): inserted, on 1 June 1993, by section 2(1) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
+> Schedule 1 Article XII section 3(f): amended, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+> Schedule 1 Article XII section 3(i): replaced, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+> Schedule 1 Article XII section 3(j): amended, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
 > Schedule 1 Article XII section 5(a): replaced, on 27 February 2013, by section 5 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
@@ -1218,13 +1222,19 @@ Done at Washington, in a single copy which shall remain deposited in the archive
 
 > Schedule 1 Article XII section 6(f)﻿(vi): replaced, on 27 February 2013, by section 5 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
+> Schedule 1 Article XII section 8: amended, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
 > Schedule 1 Article XV section 1: replaced, on 1 October 2010, by section 2(1) of the International Finance Agreements Amendment Act 1998 (1998 No 115).
+
+> Schedule 1 Article XXI paragraph (a)﻿(ii): amended, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
 > Schedule 1 Article XXVI section 2(b): replaced, on 1 June 1993, by section 2(2) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
 
 > Schedule 1 Article XXVI section 2(c): replaced, on 1 June 1993, by section 2(2) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
 
 > Schedule 1 Article XXVI section 2(d): inserted, on 1 June 1993, by section 2(2) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
+
+> Schedule 1 Article XXIX paragraph (a): amended, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
 ### Schedule A: Quotas
 
@@ -1324,7 +1334,7 @@ Done at Washington, in a single copy which shall remain deposited in the archive
 
 ### Schedule D: Council
 
-| 1. | (a) | Each member that appoints an Executive Director and each group of members that has the number of votes allotted to them cast by an elected Executive Director shall appoint to the Council one Councillor, who shall be a Governor, Minister in the government of a member, or person of comparable rank, and may appoint not more than seven Associates. The Board of Governors may change, by an eighty-five percent majority of the total voting power, the number of Associates who may be appointed. A Councillor or Associate shall serve until a new appointment is made or until the next regular election of Executive Directors, whichever shall occur sooner. |
+| 1. | (a) | Each member or group of members that has the number of votes allotted to it or them cast by an Executive Director shall appoint to the Council one Councillor, who shall be a Governor, Minister in the government of a member, or person of comparable rank, and may appoint not more than seven Associates. The Board of Governors may change, by an eighty-five percent majority of the total voting power, the number of Associates who may be appointed. A Councillor or Associate shall serve until a new appointment is made or until the next regular election of Executive Directors, whichever shall occur sooner. |
 | --- | --- | --- |
 |  | (b) | Executive Directors, or in their absence their Alternates, and Associates shall be entitled to attend meetings of the Council, unless the Council decides to hold a restricted session. Each member and each group of members that appoints a Councillor shall appoint an Alternate who shall be entitled to attend a meeting of the Council when the Councillor is not present, and shall have full power to act for the Councillor. |
 | 2. | (a) | The Council shall supervise the management and adaptation of the international monetary system, including the continuing operation of the adjustment process and developments in global liquidity, and in this connection shall review developments in the transfer of real resources to developing countries. |
@@ -1337,27 +1347,25 @@ Done at Washington, in a single copy which shall remain deposited in the archive
 |  | (b) | For decisions by the Council on matters pertaining exclusively to the Special Drawing Rights Department only Councillors appointed by a member that is a participant or a group of members at least one member of which is a participant shall be entitled to vote. Each of these Councillors shall be entitled to cast the number of votes allotted to the member which is a participant that appointed him or to the members that are participants in the group of members that appointed him, and may cast the votes allotted to a participant with which arrangements have been made pursuant to the last sentence of 3(b) above. |
 |  | (c) | The Council may by regulation establish a procedure whereby the Executive Board may obtain a vote of the Councillors on a specific question without a meeting of the Council when in the judgment of the Executive Board an action must be taken by the Council which should not be postponed until the next meeting of the Council and which does not warrant the calling of a special meeting. |
 |  | (d) | Article IX, Section 8 shall apply to Councillors, their Alternates, and Associates, and to any other person entitled to attend a meeting of the Council. |
-|  | (e) | For the purposes of (b) and 3(b) above, an agreement under Article XII, Section 3(i)﻿(ii) by a member, or by a member that is a participant, shall entitle a Councillor to vote and cast the number of votes allotted to the member. |
-|  | (f) | When an Executive Director is entitled to cast the number of votes allotted to a member pursuant to Article XII, Section 3(i)﻿(v), the Councillor appointed by the group whose members elected such Executive Director shall be entitled to vote and cast the number of votes allotted to such member. The member shall be deemed to have participated in the appointment of the Councillor entitled to vote and cast the number of votes allotted to the member. |
+|  | (e) | When an Executive Director is entitled to cast the number of votes allotted to a member pursuant to Article XII, Section 3(i)﻿(iii), the Councillor appointed by the group whose members elected such Executive Director shall be entitled to vote and cast the number of votes allotted to such member. The member shall be deemed to have participated in the appointment of the Councillor entitled to vote and cast the number of votes allotted to the member. |
+|  | (f) | *[Repealed]* |
 | 6. |  | The first sentence of Article XII, Section 2(a) shall be deemed to include a reference to the Council. |
 
-> Schedule 1 Schedule D paragraph 5(f): inserted, on 1 June 1993, by section 2(3) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
+> Schedule 1 Schedule D paragraph 1(a): amended, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
-### Schedule E: Election of Executive Directors
+> Schedule 1 Schedule D paragraph 5(e): replaced, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
-- **(1.)** The election of the elective Executive Directors shall be by ballot of the Governors eligible to vote.
+> Schedule 1 Schedule D paragraph 5(f): repealed, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
-- **(2.)** In balloting for the Executive Directors to be elected, each of the Governors eligible to vote shall cast for one person all of the votes to which he is entitled under Article XII, Section 5(a).
-  The fifteen persons receiving the greatest number of votes shall be Executive Directors, provided that no person who received less than four percent of the total number of votes that can be cast (eligible votes) shall be considered elected.
+### Schedule E: Transitional Provisions with Respect to Executive Directors
 
-- **(3.)** When fifteen persons are not elected in the first ballot, a second ballot shall be held in which there shall vote only (a) those Governors who voted in the first ballot for a person not elected, and (b) those Governors whose votes for a person elected are deemed under 4 below to have raised the votes cast for that person above nine percent of the eligible votes.
-  If in the second ballot there are more candidates than the number of Executive Directors to be elected, the person who received the lowest number of votes in the first ballot shall be ineligible for election.
+> Schedule 1 Schedule E: replaced, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
-- **(4.)** In determining whether the votes cast by a Governor are to be deemed to have raised the total of any person above nine percent of the eligible votes the nine percent shall be deemed to include, first, the votes of the Governor casting the largest number of votes for such person, then the votes of the Governor casting the next largest number, and so on until nine percent is reached.
+- **(1)** Upon the entry into force of this Schedule:
 
-- **(5.)** Any Governor part of whose votes must be counted in order to raise the total of any person above four percent shall be considered as casting all of his votes for such person even if the total votes for such person thereby exceed nine percent.
+  - **(a)** Each Executive Director who was appointed pursuant to former Article XII, Sections 3(b)﻿(i) or 3(c), and was in office immediately prior to the entry into force of this Schedule, shall be deemed to have been elected by the member who appointed him; and
 
-- **(6.)** If, after the second ballot, fifteen persons have not been elected, further ballots shall be held on the same principles until fifteen persons have been elected, provided that after fourteen persons are elected, the fifteenth may be elected by a simple majority of the remaining votes and shall be deemed to have been elected by all such votes.
+  - **(b)** Each Executive Director who cast the number of votes of a member pursuant to former Article XII, Section 3(i)﻿(ii) immediately prior to the entry into force of this Schedule, shall be deemed to have been elected by such a member.
 
 ### Schedule F: Designation
 
@@ -1497,16 +1505,20 @@ In the case of a suspension of voting rights of a member under Article XXVI, Sec
 | 1. | The member shall not: |  |  |
 | --- | --- | --- | --- |
 |  | (a) | participate in the adoption of a proposed amendment of this Agreement, or be counted in the total number of members for that purpose, except in the case of an amendment requiring acceptance by all members under Article XXVIII(b) or pertaining exclusively to the Special Drawing Rights Department; |  |
-|  | (b) | appoint a Governor or Alternate Governor, appoint or participate in the appointment of a Councillor or Alternate Councillor, or appoint, elect, or participate in the election of an Executive Director. |  |
+|  | (b) | appoint a Governor or Alternate Governor, appoint or participate in the appointment of a Councillor or Alternate Councillor, or elect, or participate in the election of an Executive Director. |  |
 | 2. | The number of votes allotted to the member shall not be cast in any organ of the Fund. They shall not be included in the calculation of the total voting power, except for purposes of: (a) the acceptance of a proposed amendment pertaining exclusively to the Special Drawing Rights Department and (b) the calculation of basic votes pursuant to Article XII, Section 5(a)﻿(i). |  |  |
 | 3. | (a) | The Governor and Alternate Governor appointed by the member shall cease to hold office. |  |
 |  | (b) | The Councillor and Alternate Councillor appointed by the member, or in whose appointment the member has participated, shall cease to hold office, provided that, if such Councillor was entitled to cast the number of votes allotted to other members whose voting rights have not been suspended, another Councillor and Alternate Councillor shall be appointed by such other members under Schedule D, and, pending such appointment, the Councillor and Alternate Councillor shall continue to hold office, but for a maximum of 30 days from the date of the suspension. |  |
-|  | (c) | The Executive Director appointed or elected by the member, or in whose election the member has participated, shall cease to hold office, unless such Executive Director was entitled to cast the number of votes allotted to other members whose voting rights have not been suspended. In the latter case: |  |
+|  | (c) | The Executive Director elected by the member, or in whose election the member has participated, shall cease to hold office, unless such Executive Director was entitled to cast the number of votes allotted to other members whose voting rights have not been suspended. In the latter case: |  |
 |  |  | (i) | if more than 90 days remain before the next regular election of Executive Directors, another Executive Director shall be elected for the remainder of the term by such other members by a majority of the votes cast; pending such election, the Executive Director shall continue to hold office, but for a maximum of 30 days from the date of suspension; |
 |  |  | (ii) | if not more than 90 days remain before the next regular election of Executive Directors, the Executive Director shall continue to hold office for the remainder of the term. |
 |  |  | The member shall be entitled to send a representative to attend any meeting of the Board of Governors, the Council, or the Executive Board, but not any meeting of their committees, when a request made by, or a matter particularly affecting, the member is under consideration. |  |
 
+> Schedule 1 Schedule L paragraph 1(b): amended, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
 > Schedule 1 Schedule L paragraph 2: replaced, on 27 February 2013, by section 5 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+> Schedule 1 Schedule L paragraph 3(c): amended, on 11 March 2016, by section 6 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
 ### Schedule M: Special one-time allocation of special drawing rights
 

@@ -71,8 +71,8 @@ For the purposes of this Convention:
 ### Article 6: Subscription of Shares
 
 Each original member of the Agency shall subscribe at par to the number of shares of capital stock set forth opposite its name in Schedule A hereto.
-Each other member shall subscribe to such number of shares of capital stock on such terms and conditions as may be determined by the Council, but in not event at an issue price of less than par.
-No member shall subscribe to less that fifty shares.
+Each other member shall subscribe to such number of shares of capital stock on such terms and conditions as may be determined by the Council, but in no event at an issue price of less than par.
+No member shall subscribe to less than fifty shares.
 The Council may prescribe rules by which members may subscribe to additional shares of the authorized capital stock.
 
 ### Article 7: Division and Calls of Subscribed Capital
@@ -101,7 +101,7 @@ Whenever it shall be necessary for the purposes of this Convention to determine 
 
 - **(a)** The Agency shall, as soon as practicable, return to members amounts paid on calls on subscribed capital if and to the extent that:
 
-  - **(i)** the call shall have been made to pay a claim resulting from a guarantee or reinsurance contract and thereafter the Agency shall have recovered its payment, in whole or in par, in a freely usable currency; or
+  - **(i)** the call shall have been made to pay a claim resulting from a guarantee or reinsurance contract and thereafter the Agency shall have recovered its payment, in whole or in part, in a freely usable currency; or
 
   - **(ii)** the call shall have been made because of a default in payment by a member and thereafter such member shall have made good such default in whole or in part; or
 
@@ -176,7 +176,7 @@ Whenever it shall be necessary for the purposes of this Convention to determine 
 
 - **(b)** In case the investor has more than one nationality, for the purposes of Section (a) above the nationality of a member shall prevail over the nationality of a non-member, and the nationality of the host country shall prevail over the nationality of any other member.
 
-- **(c)** Upon the join application of the investor and the host country, the Board, by special majority, may extend eligibility to a natural person who is a national of the host country or a juridical person which is incorporated in the host country or the majority of whose capital is owned by its nationals, provided that the assets invested are transferred from outside the host country.
+- **(c)** Upon the joint application of the investor and the host country, the Board, by special majority, may extend eligibility to a natural person who is a national of the host country or a juridical person which is incorporated in the host country or the majority of whose capital is owned by its nationals, provided that the assets invested are transferred from outside the host country.
 
 ### Article 14: Eligible Host Countries
 
@@ -282,7 +282,7 @@ In addition to the guarantee operations undertaken by the Agency under this Chap
 
 The Agency shall carry out its activities in accordance with sound business and prudent financial management practices with a view to maintaining under all circumstances its ability to meet its financial obligations.
 
-### Article 26: Premium and Fees
+### Article 26: Premiums and Fees
 
 The Agency shall establish and periodically review the rates of premiums, fees and other charges, if any applicable to each type of risk.
 
@@ -376,7 +376,7 @@ The Agency shall have a Council of Governors, a Board of Directors, a President 
 
 The Agency, its President and staff shall not interfere in the political affairs of any member.
 Without prejudice to the right of the Agency to take into account all the circumstances surrounding an investment, they shall not be influenced in their decisions by the political character of the member or members concerned.
-Considerations relevant to their decisions shall be weighed impartially in order to achieve the purposes states in Article 2.
+Considerations relevant to their decisions shall be weighed impartially in order to achieve the purposes stated in Article 2.
 
 ### Article 35: Relations with International Organizations
 
@@ -394,7 +394,7 @@ Each member shall designate its central bank as a depository in which the Agency
 
 ### Article 38: Channel of Communication
 
-- **(a)** Each member shall designate an appropriate authority with which the Agency may communicate in connections with any matter arising under this Convention.
+- **(a)** Each member shall designate an appropriate authority with which the Agency may communicate in connection with any matter arising under this Convention.
   The Agency may rely on statements of such authority as being statements of the member.
   The Agency, upon the request of a member, shall consult with that member with respect to matters dealt with in Articles 19 to 21 and related to entities or insurers of that member.
 
@@ -414,7 +414,7 @@ Each member shall designate its central bank as a depository in which the Agency
 
   - **(i)** the votes of members shall reflect actual subscriptions to the Agency's capital and the membership votes as set out in Section (a) of this Article;
 
-  - **(ii)** shares allocated to countries which shall not have signed the Convention shall be made available for reallocation to such members and in such manner as to make possible voting parity between the above mentioned Categories; and
+  - **(ii)** shares allocated to countries which shall not have signed the Convention shall be made available for reallocation to such members and in such manner as to make possible voting parity between the above-mentioned Categories; and
 
   - **(iii)** the council will take measures that will facilitate members' ability to subscribe to share allocated to them.
 
@@ -683,7 +683,7 @@ DONE at Seoul, in a single copy which shall remain deposited in the archives of 
 
 ### Article 4: Valuation of Currencies and Refunds
 
-The provisions on valuation of currencies and refunds contained in this Convention with respect to capital subscriptions shall be applied *mutatis mutandis* to funds paid by members on account of Sponsored investments.
+The provisions on valuation of currencies and refunds contained in this Convention with respect to capital subscriptions shall be applied *mutatis mutandis* to funds paid by members on account of sponsored investments.
 
 ### Article 5: Reinsurance
 
@@ -739,7 +739,7 @@ Negotiations shall be deemed to have been exhausted if the parties fail to reach
 
   - **(iv)** a party shall have failed to express its views on the report as prescribed in Section (f) above.
 
-- **(h)** Unless the parties agree otherwise, the fees of the conciliator shall be determined on the basis of the rates applicable to ICSID Conciliation.
+- **(h)** Unless the parties agree otherwise, the fees of the conciliator shall be determined on the basis of the rates applicable to ICSID conciliation.
   These fees and the other costs of the conciliation proceedings shall be borne equally by the parties.
   Each party shall defray its own expenses.
 
@@ -751,7 +751,7 @@ Negotiations shall be deemed to have been exhausted if the parties fail to reach
   The two parties shall, within a period of thirty days from the date of appointment of the second arbitrator, select a third arbitrator, who shall act as President of the Arbitral Tribunal (the Tribunal).
 
 - **(b)** If the Tribunal shall not have been constituted within sixty days from the date of the notice, the arbitrator not yet appointed or the President not yet selected shall be appointed, at the joint request of the parties, by the Secretary-General of ICSID.
-  If there is not such joint request, of if the Secretary-General shall fail to make the appointment within thirty days of the request, either party may request the President of the International Court of Justice to make the appointment.
+  If there is not such joint request, or if the Secretary-General shall fail to make the appointment within thirty days of the request, either party may request the President of the International Court of Justice to make the appointment.
 
 - **(c)** No party shall have the rights to change the arbitrator appointed by it once the hearing of the dispute has commenced.
   In case any arbitrator (including the President of the Tribunal) shall resign, die, or become incapacitated, a successor shall be appointed in the manner followed in the appointment of his predecessor and such successor shall have the same powers and duties of the arbitrator he succeeds.
@@ -774,10 +774,10 @@ Negotiations shall be deemed to have been exhausted if the parties fail to reach
 
 - **(i)** If any dispute shall arise between the Parties as to the meaning or scope of an award, either party may, within sixty days after the award was rendered, request interpretation of the award by an application in writing to the President of the Tribunal which rendered the award.
   The President shall, if possible, submit the request to the Tribunal which rendered the award and shall convene such Tribunal within sixty days after receipt of the application.
-  If this shall not be possible, a ne Tribunal shall be constituted in accordance with the provisions of Sections (a) to (d) above.
+  If this shall not be possible, a new Tribunal shall be constituted in accordance with the provisions of Sections (a) to (d) above.
   The Tribunal may stay enforcement of the award pending its decision on the requested interpretation.
 
-- **(j)** Each member shall recognize and award rendered pursuant to this Article as binding and enforceable within its territories as if it were a final judgment of a court in that member.
+- **(j)** Each member shall recognize an award rendered pursuant to this Article as binding and enforceable within its territories as if it were a final judgment of a court in that member.
   Execution of the award shall be governed by the laws concerning the execution of judgments in force in the State in whose territories such execution is sought and shall not derogate from the law in force relating to immunity from execution.
 
 - **(k)** Unless the parties shall agree otherwise, the fees and remuneration payable to the arbitrators shall be determined on the basis of the rates applicable to ICSID arbitration.
@@ -953,7 +953,7 @@ It shall be made by the Agency upon the authority designated by the member conce
 | Zimbabwe | 236 | 2.36 |
 | *Total* | *40,527* | *405.27* |
 | *Total: Categories One and Two* | *100,000* | *1,000.00* |
-| * Countries listed under Category Two are developing member countries for the purposes of this Convention. |  |  |
+| * Countries listed under Category Two are developing member countries for the purpose of this Convention. |  |  |
 
 ### Schedule B: Election of Directors
 

@@ -27,20 +27,20 @@ International Finance Agreements Amendment Act 2007
 
 International Finance Agreements Amendment Act 1998
 
-Treasurer (Statutory References) Act 1997 (1997 No 20): section 2
+Treasurer (Statutory References) Act 1997 (1997 No 20): section 2
 
-International Finance Agreements Amendment Act 1992 (1992 No 132)
+International Finance Agreements Amendment Act 1992 (1992 No 132)
 
-Reserve Bank of New Zealand Act 1989 (1989 No 157): section 185
+Reserve Bank of New Zealand Act 1989 (1989 No 157): section 185
 
-Public Finance Act 1989 (1989 No 44): sections 83(7), 86(1)
+Public Finance Act 1989 (1989 No 44): sections 83(7), 86(1)
 
-Public Finance Act 1977 (1977 No 65): section 160(1)
+Public Finance Act 1977 (1977 No 65): section 160(1)
 
-Tokelau Amendment Act 1976 (1976 No 122): section 3(8)
+Tokelau Amendment Act 1976 (1976 No 122): section 3(8)
 
 International Finance Agreements Amendment Act 1976
 
-Cook Islands Amendment Act 1964 (1964 No 70): section 58
+Cook Islands Amendment Act 1964 (1964 No 70): section 58
 
-Western Samoa Act 1961 (1961 No 68): sections 9, 10(1)
+Western Samoa Act 1961 (1961 No 68): sections 9, 10(1)

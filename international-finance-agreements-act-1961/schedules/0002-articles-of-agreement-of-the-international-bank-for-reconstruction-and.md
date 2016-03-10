@@ -200,7 +200,7 @@ Loan contracts under section 1(a)﻿(i) or (ii) of this article shall be made in
   At the option of the borrower, however, such payments may be made in gold, or subject to the agreement of the Bank, in the currency of a member other than that prescribed in the contract:
 
   - **(i)** In the case of loans made under section 1(a)﻿(i) of this article, the loan contracts shall provide that payments to the Bank of interest, other charges and amortisation shall be made in the currency loaned, unless the member whose currency is loaned agrees that such payments shall be made in some other specified currency or currencies.
-    These payments, subject to the provisions of Articles II, section 9(c), shall be equivalent to the value of such contractual payments at the time the loans were made, in terms of a currency specified for the purpose by the Bank by a three-fourths majority of the total voting power.
+    These payments, subject to the provisions of Article II, section 9(c), shall be equivalent to the value of such contractual payments at the time the loans were made, in terms of a currency specified for the purpose by the Bank by a three-fourths majority of the total voting power.
 
   - **(ii)** In the case of loans made under section 1(a)﻿(ii) of this article, the total amount outstanding and payable to the Bank in any one currency shall at no time exceed the total amount of the outstanding borrowings made by the Bank under section 1(a)﻿(ii) and payable in the same currency:
 
