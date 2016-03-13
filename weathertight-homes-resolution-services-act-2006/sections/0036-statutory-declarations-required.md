@@ -1,6 +1,6 @@
 # Section 36: Statutory declarations required
 
-Sections 34(1)(c) to (e) and 35(c) to (e) require the following statutory declarations:
+Sections 34(1)﻿(c) to (e) and 35(c) to (e) require the following statutory declarations:
 
 - **(a)** in the case of a claim that satisfies the criteria in section 15, a statutory declaration made by the owner (or, if the owner is a body corporate, an officer or member of the owner) of the dwellinghouse concerned that—
 

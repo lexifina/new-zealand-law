@@ -6,4 +6,4 @@
 
   - **(b)** withdraw from those proceedings unless those parties agree otherwise.
 
-- **(2)** A party who under subsection (1)(b) agrees to a member's continuing to act forfeits any right to object to the member's acting on the basis of any conflict of interest disclosed by the member under subsection (1)(a) before the party agreed.
+- **(2)** A party who under subsection (1)﻿(b) agrees to a member's continuing to act forfeits any right to object to the member's acting on the basis of any conflict of interest disclosed by the member under subsection (1)﻿(a) before the party agreed.

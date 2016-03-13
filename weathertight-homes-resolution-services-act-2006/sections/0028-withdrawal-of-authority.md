@@ -2,7 +2,7 @@
 
 - **(1)** The owner of a dwellinghouse in a multi-unit complex may at any time, by written notice to the representative concerned, withdraw the owner's authority under subparagraphs (i) and (ii) of section 19(a).
 
-- **(2)** The owner of a dwellinghouse in a stand-alone complex may at any time, by written notice to the representative concerned, withdraw the owner's authority under subparagraphs (i) and (ii) of section 21(1)(c) or, if applicable, the owner's authority as representative under section 21(1)(c)(ii) and (2).
+- **(2)** The owner of a dwellinghouse in a stand-alone complex may at any time, by written notice to the representative concerned, withdraw the owner's authority under subparagraphs (i) and (ii) of section 21(1)﻿(c) or, if applicable, the owner's authority as representative under section 21(1)﻿(c)﻿(ii) and (2).
 
 - **(3)** The withdrawal of the authority does not affect the ability of the representative to proceed with the claim concerned.
 

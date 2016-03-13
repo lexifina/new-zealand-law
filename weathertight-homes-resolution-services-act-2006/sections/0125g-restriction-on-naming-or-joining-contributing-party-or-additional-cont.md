@@ -22,7 +22,7 @@
 
   - **(c)** the supply of goods by the additional contributing party under the contribution agreement is completed, if the contribution from that additional contributing party under the agreement is in the form of the supply of goods to the claimant.
 
-- **(5)** If the contribution from an additional contributing party under a contribution agreement is a combination of the forms described in subsection (4), a restriction under subsection (1) or (2) takes effect in respect of the additional contributing party at the earliest time that any of subsection (4)(a) to (c) applies.
+- **(5)** If the contribution from an additional contributing party under a contribution agreement is a combination of the forms described in subsection (4), a restriction under subsection (1) or (2) takes effect in respect of the additional contributing party at the earliest time that any of subsection (4)﻿(a) to (c) applies.
 
 ## History
 

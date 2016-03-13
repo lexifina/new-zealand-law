@@ -6,7 +6,7 @@
 
   - **(b)** in the case of a claim under section 19 or 21, if the chief executive thinks it appropriate to do so, to abandon the assessment process in relation to the dwellinghouse or building, and complete it in relation to the other dwellinghouses or buildings (or both) to which the claim concerned relates.
 
-- **(2)** An authorisation under subsection (1)(b) has the effect that the claim concerned—
+- **(2)** An authorisation under subsection (1)﻿(b) has the effect that the claim concerned—
 
   - **(a)** ceases to relate to the dwellinghouse or building in relation to which the chief executive has authorised the assessor concerned to abandon the assessment process; but
 

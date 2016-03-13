@@ -32,6 +32,6 @@
 
 - **(2)** The parties to adjudication proceedings must comply with any request or direction of the tribunal made or given under this section.
 
-- **(3)** If the owner or occupier referred to in subsection (1)(h) is a party to the proceedings concerned, his or her consent must not be unreasonably withheld.
+- **(3)** If the owner or occupier referred to in subsection (1)﻿(h) is a party to the proceedings concerned, his or her consent must not be unreasonably withheld.
 
 - **(4)** The tribunal also has the powers specified in Part 2 of Schedule 3.

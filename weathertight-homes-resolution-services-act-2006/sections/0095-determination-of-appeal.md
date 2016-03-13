@@ -12,4 +12,4 @@
 
   - **(b)** is a final determination of the claim.
 
-- **(3)** Subsection (2)(b) does not prevent any proceedings between the claimant and respondent to the adjudication to which the appeal relates from being heard and determined at the same time as the appeal.
+- **(3)** Subsection (2)﻿(b) does not prevent any proceedings between the claimant and respondent to the adjudication to which the appeal relates from being heard and determined at the same time as the appeal.

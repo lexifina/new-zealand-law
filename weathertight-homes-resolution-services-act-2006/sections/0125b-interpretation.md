@@ -80,7 +80,7 @@
 
     - **(ii)** any loan advanced by the lender to a claimant as a result of the restructuring or refinancing of the loan described in subparagraph (i)
 
-  **lender** means a financial institution of a type specified under section 125J(1)(a) that satisfies the criteria specified for it under section 125J(1)(b)
+  **lender** means a financial institution of a type specified under section 125J(1)﻿(a) that satisfies the criteria specified for it under section 125J(1)﻿(b)
 
   **qualifying claimant** means a claimant who—
 

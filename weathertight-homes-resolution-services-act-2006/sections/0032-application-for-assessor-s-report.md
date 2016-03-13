@@ -6,7 +6,7 @@
 
   - **(b)** to have an assessor's report that was prepared in respect of it on the application of a former owner approved as suitable for the owner's claim.
 
-- **(2)** On receiving an application under subsection (1)(a) or (b) that complies with all applicable requirements in sections 34 to 36, the chief executive must make an initial assessment as to whether the information in the application indicates that the claim meets or is capable of meeting the eligibility criteria.
+- **(2)** On receiving an application under subsection (1)﻿(a) or (b) that complies with all applicable requirements in sections 34 to 36, the chief executive must make an initial assessment as to whether the information in the application indicates that the claim meets or is capable of meeting the eligibility criteria.
 
 - **(3)** If the chief executive considers that the information does indicate that the claim meets or is capable of meeting those criteria, the chief executive must arrange for an assessor's report to be prepared on the claim.
 

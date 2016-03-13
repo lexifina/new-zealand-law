@@ -124,9 +124,9 @@ Summary of procedure for bringing multi-unit claim (sections 16, 19, and 22)
 
 • Representative brings claim for all common areas and some or all dwellinghouses (section 19).
 
-◦ Representative provides consent to invasive testing on common areas (section 19(d)(i)).
+◦ Representative provides consent to invasive testing on common areas (section 19(d)﻿(i)).
 
-◦ Representative provides statutory declaration that above procedures complied with (section 19(3)(ii)).
+◦ Representative provides statutory declaration that above procedures complied with (section 19(3)﻿(ii)).
 
 Summary of procedure for bringing common areas only claim (sections 17, 20, 22, and 36(b))
 
@@ -144,9 +144,9 @@ Summary of procedure for bringing stand-alone complex claim (sections 18, 21, an
 
 • Owners appoint a representative (as defined in section 8) unless section 21(2) applies.
 
-• Owners authorise the representative to bring and resolve a stand-alone complex claim in respect of their dwellinghouses (section 21(1)(c)(i)).
+• Owners authorise the representative to bring and resolve a stand-alone complex claim in respect of their dwellinghouses (section 21(1)﻿(c)﻿(i)).
 
-• Owners consent to invasive testing on their dwellinghouses (section 21(1)(c)(ii))
+• Owners consent to invasive testing on their dwellinghouses (section 21(1)﻿(c)﻿(ii))
 
 • Representative brings stand-alone complex claim for dwellinghouses.
 

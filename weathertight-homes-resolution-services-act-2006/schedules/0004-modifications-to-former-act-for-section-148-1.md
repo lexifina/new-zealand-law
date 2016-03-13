@@ -20,7 +20,7 @@ Insert in their appropriate alphabetical order:
 
 - **(b)** distress or stress
 
-**relevant mental distress**, in relation to a claim, means mental distress suffered as a consequence of all or any of the damage, deficiencies, loss of value, and penetration of water specified in section 26A(1)(a) to (d).
+**relevant mental distress**, in relation to a claim, means mental distress suffered as a consequence of all or any of the damage, deficiencies, loss of value, and penetration of water specified in section 26A(1)﻿(a) to (d).
 
 ### New section 26A
 

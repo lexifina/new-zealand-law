@@ -26,7 +26,7 @@
 
 - **(7)** If a claim is a lower-value claim, a claimant who would otherwise have the right to apply to the tribunal to have it adjudicated must not apply to have it adjudicated unless the claimant has—
 
-  - **(a)** applied under section 80(2)(a) for lower-value claims dispute resolution assistance; and
+  - **(a)** applied under section 80(2)﻿(a) for lower-value claims dispute resolution assistance; and
 
   - **(b)** received from the chief executive a certificate that he or she is satisfied that the claimant has made reasonable attempts to resolve the claim under the lower-value claims dispute resolution assistance process.
 

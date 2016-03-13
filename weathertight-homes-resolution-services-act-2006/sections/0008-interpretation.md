@@ -164,7 +164,7 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed** means prescribed by regulations under this Act
 
-**relevant mental distress**, in relation to a claim, means mental distress suffered as a consequence of all or any of the damage, deficiencies, loss of value, and penetration of water specified in section 50(1)(a) to (e)
+**relevant mental distress**, in relation to a claim, means mental distress suffered as a consequence of all or any of the damage, deficiencies, loss of value, and penetration of water specified in section 50(1)﻿(a) to (e)
 
 **representative**,—
 

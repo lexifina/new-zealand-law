@@ -1,6 +1,6 @@
-# Section 34: Requirements for application under section 32(1)(a)
+# Section 34: Requirements for application under section 32(1)﻿(a)
 
-- **(1)** An application under section 32(1)(a) to have an assessor's report prepared must be accompanied by the prescribed fee (if any); and
+- **(1)** An application under section 32(1)﻿(a) to have an assessor's report prepared must be accompanied by the prescribed fee (if any); and
 
   - **(a)** must be in the approved form (if any); and
 

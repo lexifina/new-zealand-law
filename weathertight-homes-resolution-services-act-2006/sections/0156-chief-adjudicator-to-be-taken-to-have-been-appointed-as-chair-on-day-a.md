@@ -10,4 +10,4 @@
 
   - **(c)** subject to any determination made under clause 6(1) of Schedule 3, with any determination of that kind prevailing if, and to the extent that, it is more favourable to the person than any of the conditions of employment referred to in paragraph (b).
 
-- **(3)** The Remuneration Authority is not obliged to make a determination under clause 6(1) of Schedule 3 of the salary and allowances of the person to whom subsection (1) applies before the time when that person's salary and allowances would have been next reviewed under the conditions of employment referred to in subsection (2)(b).
+- **(3)** The Remuneration Authority is not obliged to make a determination under clause 6(1) of Schedule 3 of the salary and allowances of the person to whom subsection (1) applies before the time when that person's salary and allowances would have been next reviewed under the conditions of employment referred to in subsection (2)﻿(b).

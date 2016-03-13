@@ -12,7 +12,7 @@
 
   - **(b)** the new owner may be added to the claim under section 26.
 
-- **(3)** Subsection (2)(b) is subject to subsections (1) to (3) of section 26.
+- **(3)** Subsection (2)﻿(b) is subject to subsections (1) to (3) of section 26.
 
 - **(4)** For the purposes of this section, a change in the ownership of a dwellinghouse arising out of an agreement for its sale and purchase occurs on the day on which the sale and purchase is settled.
 

@@ -1,6 +1,6 @@
 # Section 155: How Part 1 applies to new claim in respect of same dwellinghouse, etc, in multi-unit complex
 
-- **(1)** If, under section 153(1)(b), the claimant is part of, or joins, a new claim brought, in respect of the same dwellinghouse, common areas, or both, under section 19, 20, or 21, Part 1 applies to the new claim.
+- **(1)** If, under section 153(1)﻿(b), the claimant is part of, or joins, a new claim brought, in respect of the same dwellinghouse, common areas, or both, under section 19, 20, or 21, Part 1 applies to the new claim.
 
 - **(2)** Subsection (1) is subject to subsections (3) to (6).
 

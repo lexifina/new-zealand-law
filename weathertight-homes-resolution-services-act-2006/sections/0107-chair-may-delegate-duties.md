@@ -2,7 +2,7 @@
 
 - **(1)** The chair may delegate to another member all or any of the chair's duties under the following sections:
 
-  - **(a)** section 27(2)(a) (approval of form of application for tribunal's consent under section 26(2)):
+  - **(a)** section 27(2)﻿(a) (approval of form of application for tribunal's consent under section 26(2)):
 
   - **(b)** section 49 (reconsideration of chief executive's decision on whether claim meets eligibility criteria):
 
@@ -14,7 +14,7 @@
 
   - **(f)** section 106 (manner of provision of adjudication services):
 
-  - **(g)** section 113(1)(a) (written approval of chair to referral of question of law to High Court):
+  - **(g)** section 113(1)﻿(a) (written approval of chair to referral of question of law to High Court):
 
   - **(h)** section 114 (practice directions):
 

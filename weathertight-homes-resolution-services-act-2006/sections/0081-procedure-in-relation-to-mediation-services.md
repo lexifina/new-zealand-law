@@ -12,8 +12,8 @@
 
 - **(4)** A mediation process—
 
-  - **(a)** may not continue beyond any maximum period set for it under section 73(1)(j); and
+  - **(a)** may not continue beyond any maximum period set for it under section 73(1)﻿(j); and
 
   - **(b)** may not in any case continue beyond the applicable maximum period stated in section 82.
 
-- **(5)** Subsection (4) is subject to sections 73(1)(k) and 83.
+- **(5)** Subsection (4) is subject to sections 73(1)﻿(k) and 83.

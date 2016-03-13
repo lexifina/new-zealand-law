@@ -1,6 +1,6 @@
 # Section 61: Effect on other dispute resolution procedures
 
-- **(1)** If a claimant who has applied to the tribunal to have a claim adjudicated under this Act initiates proceedings of a kind referred to in section 60(5)(a) or (b) during the course of the adjudication,—
+- **(1)** If a claimant who has applied to the tribunal to have a claim adjudicated under this Act initiates proceedings of a kind referred to in section 60(5)﻿(a) or (b) during the course of the adjudication,—
 
   - **(a)** the claimant must notify the tribunal; and
 

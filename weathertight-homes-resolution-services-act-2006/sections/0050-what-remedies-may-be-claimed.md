@@ -16,7 +16,7 @@
 
 - **(3)** Subsections (1) and (2)—
 
-  - **(a)** are not limited or affected by subsection (2)(d), (3)(d), or (4)(d) of section 42; but
+  - **(a)** are not limited or affected by subsection (2)﻿(d), (3)﻿(d), or (4)﻿(d) of section 42; but
 
   - **(b)** are subject to section 91 (which relates to costs of adjudication proceedings).
 

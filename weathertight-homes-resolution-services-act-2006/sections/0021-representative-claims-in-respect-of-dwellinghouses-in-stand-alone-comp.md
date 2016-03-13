@@ -20,7 +20,7 @@
 
     - **(ii)** authorising invasive testing by an assessor relating to the owner's dwellinghouse.
 
-- **(2)** A person is taken to be the representative of the owner of 1 or more dwellinghouses in a stand-alone complex for the purpose of a claim under this section (without any written authorisation under subsection (1)(c)(i) or section 27(1)(b)(i) or (2)(b)(i)) if—
+- **(2)** A person is taken to be the representative of the owner of 1 or more dwellinghouses in a stand-alone complex for the purpose of a claim under this section (without any written authorisation under subsection (1)﻿(c)﻿(i) or section 27(1)﻿(b)﻿(i) or (2)﻿(b)﻿(i)) if—
 
   - **(a)** each dwellinghouse in respect of which the claim is made is owned by that owner; and
 

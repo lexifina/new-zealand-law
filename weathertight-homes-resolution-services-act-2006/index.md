@@ -67,8 +67,8 @@
 - [Section 31: Assessors](sections/0031-assessors.md)
 - [Section 32: Application for assessor's report](sections/0032-application-for-assessor-s-report.md)
 - [Section 33: Restriction if assessor's report prepared for claim brought in respect of dwellinghouse by former owner](sections/0033-restriction-if-assessor-s-report-prepared-for-claim-brought-in-respect.md)
-- [Section 34: Requirements for application under section 32(1)(a)](sections/0034-requirements-for-application-under-section-32-1-a.md)
-- [Section 35: Requirements for application under section 32(1)(b)](sections/0035-requirements-for-application-under-section-32-1-b.md)
+- [Section 34: Requirements for application under section 32(1)﻿(a)](sections/0034-requirements-for-application-under-section-32-1-a.md)
+- [Section 35: Requirements for application under section 32(1)﻿(b)](sections/0035-requirements-for-application-under-section-32-1-b.md)
 - [Section 36: Statutory declarations required](sections/0036-statutory-declarations-required.md)
 - [Section 37: Application of Limitation Act 2010 to applications for assessor's report, etc](sections/0037-application-of-limitation-act-2010-to-applications-for-assessor-s-repo.md)
 - [Section 38: Assessor's reports are eligibility reports or full reports](sections/0038-assessor-s-reports-are-eligibility-reports-or-full-reports.md)
@@ -327,6 +327,15 @@
 - [Section 158: Chief adjudicator before and after transition](sections/0158-chief-adjudicator-before-and-after-transition.md)
 - [Section 159: Powers of appointment not limited or affected](sections/0159-powers-of-appointment-not-limited-or-affected.md)
 - [Section 160: Appointment of tribunal members and officers, etc, after enactment but before transition date](sections/0160-appointment-of-tribunal-members-and-officers-etc-after-enactment-but-b.md)
+
+#### Subpart 8: Validations connected to 2011 *Gazette* notice
+
+> Subpart 8: inserted (with effect on 23 February 2015), on 14 March 2016, by section 7 of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
+- [Section 161: Validation of clauses 1B and 1C of 2011 *Gazette* notice](sections/0161-validation-of-clauses-1b-and-1c-of-2011-gazette-notice.md)
+- [Section 162: Certain decisions not invalid because of lack of agreement by participating territorial authority](sections/0162-certain-decisions-not-invalid-because-of-lack-of-agreement-by-particip.md)
+- [Section 163: Certain applications continue on basis of law as amended](sections/0163-certain-applications-continue-on-basis-of-law-as-amended.md)
+- [Section 164: Amendments to 2011 *Gazette* notice](sections/0164-amendments-to-2011-gazette-notice.md)
 
 ### Schedules
 

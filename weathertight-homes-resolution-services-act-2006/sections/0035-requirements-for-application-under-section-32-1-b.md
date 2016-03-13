@@ -1,6 +1,6 @@
-# Section 35: Requirements for application under section 32(1)(b)
+# Section 35: Requirements for application under section 32(1)﻿(b)
 
-An application under section 32(1)(b) to have an assessor's report approved as suitable—
+An application under section 32(1)﻿(b) to have an assessor's report approved as suitable—
 
 - **(a)** must be in the approved form (if any); and
 

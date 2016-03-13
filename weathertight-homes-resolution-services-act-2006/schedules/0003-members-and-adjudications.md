@@ -20,7 +20,7 @@
 
   - **(b)** may be reappointed.
 
-- **(2)** A member's term of office referred to in subclause (1)(a) must be stated in the notice of appointment.
+- **(2)** A member's term of office referred to in subclause (1)﻿(a) must be stated in the notice of appointment.
 
 ## 3: Oath of office
 
