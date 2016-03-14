@@ -220,6 +220,8 @@
 
 > Heading: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
 
+> Heading: inserted, on 15 March 2016, by section 5 of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
 > Heading: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
 
 > Heading: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
@@ -235,6 +237,11 @@
 
 - [Section 125A: Purpose of this Part](sections/0125a-purpose-of-this-part.md)
 - [Section 125B: Interpretation](sections/0125b-interpretation.md)
+- [Section 125BA: Meaning of qualifying claimant](sections/0125ba-meaning-of-qualifying-claimant.md)
+
+*Eligibility for financial assistance measures*
+
+- [Section 125BB: Eligibility for financial assistance measures](sections/0125bb-eligibility-for-financial-assistance-measures.md)
 
 *Applications for financial assistance measures*
 
@@ -336,6 +343,13 @@
 - [Section 162: Certain decisions not invalid because of lack of agreement by participating territorial authority](sections/0162-certain-decisions-not-invalid-because-of-lack-of-agreement-by-particip.md)
 - [Section 163: Certain applications continue on basis of law as amended](sections/0163-certain-applications-continue-on-basis-of-law-as-amended.md)
 - [Section 164: Amendments to 2011 *Gazette* notice](sections/0164-amendments-to-2011-gazette-notice.md)
+
+#### Subpart 9: Certain claimants deemed to have eligible claims
+
+> Subpart 9: inserted, on 15 March 2016, by section 8 of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
+- [Section 165: Meaning of affected claimant](sections/0165-meaning-of-affected-claimant.md)
+- [Section 166: Affected claimants deemed to have eligible claims](sections/0166-affected-claimants-deemed-to-have-eligible-claims.md)
 
 ### Schedules
 

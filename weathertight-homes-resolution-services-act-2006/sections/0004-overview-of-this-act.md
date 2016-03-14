@@ -45,9 +45,20 @@ In general terms, this Act provides for the following matters:
 
 ### Repeals, transitional provisions, etc
 
-- **(i)** subparts 1 to 7 of Part 2 repeal the Weathertight Homes Resolution Services Act 2002, make consequential amendments, and specify how Part 1 applies to, and who is to deal with, claims under that former Act that have not been disposed of before the transition date.
+- **(i)** Part 2—
+
+  - **(i)** repeals the Weathertight Homes Resolution Services Act 2002; and
+
+  - **(ii)** makes consequential amendments; and
+
+  - **(iii)** specifies how Part 1 of this Act applies to, and who is to deal with, claims under the Weathertight Homes Resolution Services Act 2002 that have not been disposed of before the transition date (1 April 2007); and
+
+  - **(iv)** validates certain matters in relation to the 2011 *Gazette* notice; and
+
+  - **(v)** deems certain claims to be eligible claims under the Act.
 
 ## History
 
 - Section 4(ha) heading: inserted, on 23 July 2011, by section 5 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
 - Section 4(ha): inserted, on 23 July 2011, by section 5 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 4(i): replaced, on 15 March 2016, by section 6 of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).

@@ -1,6 +1,9 @@
 # Section 125B: Interpretation
 
-- **(1)** In this Part, unless the context otherwise requires,—
+- **(1)** In this Part and subpart 8 of Part 2, unless the context otherwise requires,—
+
+  **2011 *Gazette* notice** means the notice published in the *Gazette* on 28 July 2011, at pp 3198 and 3199, issued under this Act and entitled Contribution Criteria:
+  Financial Assistance Package
 
   **additional contributing party**—
 
@@ -82,11 +85,9 @@
 
   **lender** means a financial institution of a type specified under section 125J(1)﻿(a) that satisfies the criteria specified for it under section 125J(1)﻿(b)
 
-  **qualifying claimant** means a claimant who—
+  **participating territorial authority** means the relevant territorial authority if it has agreed to participate in the package of financial assistance measures
 
-  - **(a)** has an eligible claim in respect of a dwellinghouse; and
-
-  - **(b)** meets the contribution criteria that are specified by the chief executive by notice in the *Gazette* in respect of the package of financial assistance measures
+  **qualifying claimant** has the meaning given in section 125BA
 
   **relevant territorial authority**, in relation to a dwellinghouse, means the territorial authority for the district in which the dwellinghouse is situated
 
@@ -102,8 +103,13 @@
 
   **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002.
 
-- **(2)** In this Part, unless the context otherwise requires, **approved**, **chief executive**, **civil proceedings**, **claim**, **claimant**, **court of competent jurisdiction**, **damages**, **department**, **dwellinghouse**, **eligible claim**, **leaky building**, and **Minister** have the meanings given to them by section 8.
+- **(2)** In this Part and subpart 8 of Part 2, unless the context otherwise requires, **approved**, **chief executive**, **civil proceedings**, **claim**, **claimant**, **court of competent jurisdiction**, **damages**, **department**, **dwellinghouse**, **eligible claim**, **leaky building**, and **Minister** have the meanings given to them by section 8.
 
 ## History
 
 - Section 125B: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 125B(1): amended, on 15 March 2016, by section 4(1) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+- Section 125B(1) *2011 *Gazette* notice*: inserted, on 15 March 2016, by section 4(3) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+- Section 125B(1) *participating territorial authority*: inserted, on 15 March 2016, by section 4(3) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+- Section 125B(1) *qualifying claimant*: replaced, on 15 March 2016, by section 4(2) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+- Section 125B(2): amended, on 15 March 2016, by section 4(1) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
