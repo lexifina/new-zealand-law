@@ -1,0 +1,21 @@
+# Section 67: Section 71L replaced (End of parental leave payment for employees)
+
+Replace section 71L with:
+
+## 71L: End of parental leave payment
+
+- **(1)** A parental leave payment is payable to a person in respect of a child for a period that ends on the earlier of—
+
+  - **(a)** 18 weeks after the date on which parental leave payments began in accordance with section 71K; or
+
+  - **(b)** the date on which the person returns to work as an employee or a self-employed person; or
+
+  - **(c)** the date on which the person ceases to be the primary carer in respect of the child.
+
+- **(2)** Subsections (1)﻿(b) and (c) do not apply, and parental leave payments continue to be payable until the date specified in subsection (1)﻿(a), if the person receiving the parental leave payments is the biological mother of the child to whom the payments relate and—
+
+  - **(a)** she has a miscarriage or ceases to be the primary carer in respect of the child; or
+
+  - **(b)** the child dies.
+
+- **(3)** This section is subject to section 71EA (effect of transfer of entitlement to spouse or partner) and section 71DA(5)﻿(c) (entitlement to preterm baby payment).
