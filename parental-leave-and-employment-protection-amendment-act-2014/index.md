@@ -33,16 +33,16 @@
 
 - [Section 19: Section 1A amended (Purpose)](sections/0019-section-1a-amended-purpose.md)
 - [Section 20: Section 9 amended (Duration of maternity leave)](sections/0020-section-9-amended-duration-of-maternity-leave.md)
-- [Section 21: Section 19A amended (Extension of partner's/paternity leave entitlements for spouses or partners of employees in certain circumstances)](sections/0021-section-19a-amended-extension-of-partner-s-paternity-leave-entitlement.md)
-- [Section 22: Section 19B amended (Extension of partner's/paternity leave of adoptive parent)](sections/0022-section-19b-amended-extension-of-partner-s-paternity-leave-of-adoptive.md)
-- [Section 23: Section 26 amended (Duration of extended leave)](sections/0023-section-26-amended-duration-of-extended-leave.md)
-- [Section 24: Section 27 amended (Extended leave to be shared between parents)](sections/0024-section-27-amended-extended-leave-to-be-shared-between-parents.md)
-- [Section 25: Section 32 amended (Requirements where extended leave sought)](sections/0025-section-32-amended-requirements-where-extended-leave-sought.md)
+- [Section 21: Section 19A amended (Extension of partner's/paternity leave entitlements for spouses or partners of employees in certain circumstances)](sections/0021-section-19a-amended-extension-of-partner-s-paternity-leave-entitlement.md) *(repealed)*
+- [Section 22: Section 19B amended (Extension of partner's/paternity leave of adoptive parent)](sections/0022-section-19b-amended-extension-of-partner-s-paternity-leave-of-adoptive.md) *(repealed)*
+- [Section 23: Section 26 amended (Duration of extended leave)](sections/0023-section-26-amended-duration-of-extended-leave.md) *(repealed)*
+- [Section 24: Section 27 amended (Extended leave to be shared between parents)](sections/0024-section-27-amended-extended-leave-to-be-shared-between-parents.md) *(repealed)*
+- [Section 25: Section 32 amended (Requirements where extended leave sought)](sections/0025-section-32-amended-requirements-where-extended-leave-sought.md) *(repealed)*
 - [Section 26: Section 45 amended (Early ending and extension of parental leave)](sections/0026-section-45-amended-early-ending-and-extension-of-parental-leave.md)
-- [Section 27: Section 71A amended (Purpose)](sections/0027-section-71a-amended-purpose.md)
+- [Section 27: Section 71A amended (Purpose)](sections/0027-section-71a-amended-purpose.md) *(repealed)*
 - [Section 28: Section 71J amended (Duration of parental leave payment)](sections/0028-section-71j-amended-duration-of-parental-leave-payment.md)
-- [Section 29: Section 71L amended (End of parental leave payment for employees)](sections/0029-section-71l-amended-end-of-parental-leave-payment-for-employees.md)
-- [Section 30: Section 71LA amended (End of parental leave payment for self-employed persons)](sections/0030-section-71la-amended-end-of-parental-leave-payment-for-self-employed-p.md)
+- [Section 29: Section 71L amended (End of parental leave payment for employees)](sections/0029-section-71l-amended-end-of-parental-leave-payment-for-employees.md) *(repealed)*
+- [Section 30: Section 71LA amended (End of parental leave payment for self-employed persons)](sections/0030-section-71la-amended-end-of-parental-leave-payment-for-self-employed-p.md) *(repealed)*
 - [Section 31: Regulations amended](sections/0031-regulations-amended.md)
 
 ### Schedules

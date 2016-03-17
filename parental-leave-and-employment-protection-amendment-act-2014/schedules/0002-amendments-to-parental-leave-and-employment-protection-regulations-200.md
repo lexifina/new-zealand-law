@@ -4,19 +4,19 @@
 
 ### Regulation 8
 
-In regulation 8(1)(d)(iii) and (1A)(b), replace 14 weeks with 16 weeks.
+In regulation 8(1)﻿(d)﻿(iii) and (1A)﻿(b), replace 14 weeks with 16 weeks.
 
 ### Regulation 9
 
-In regulation 9(2)(b), replace 14 weeks with 16 weeks.
+In regulation 9(2)﻿(b), replace 14 weeks with 16 weeks.
 
 ### Regulation 11
 
-In regulation 11(3)(b), replace 14 weeks with 16 weeks.
+In regulation 11(3)﻿(b), replace 14 weeks with 16 weeks.
 
 ### Regulation 12
 
-In regulation 12(2)(b), replace 14 weeks with 16 weeks.
+In regulation 12(2)﻿(b), replace 14 weeks with 16 weeks.
 
 ### Schedule
 
