@@ -6,15 +6,19 @@
 
   - **(aa)** prescribing the manner in which an application for, or other notices relating to, a parental leave payment must be made:
 
-  - **(ab)** prescribing the information that employees and employers must give in, or the documents that employees or employers must attach to, an application for, or other notice relating to, a parental leave payment:
+  - **(ab)** prescribing the information that must be given in, or the documents that must be attached to, an application for, or other notice relating to, a parental leave payment:
 
   - **(aba)** prescribing the information that self-employed persons must give in, or the documents that self-employed persons must attach to, an application for, or other notices relating to, a parental leave payment:
 
-  - **(ac)** prescribing the way in which adjustments must be made under section 71N and making the adjustments required under that section:
+  - **(abb)** prescribing the evidence that must be provided to an employer by an employee who requests parental leave in respect of a child to whom the employee, or the employee’s spouse or partner, does not give birth:
+
+  - **(abc)** prescribing the information that must be given in, or the documents that must be attached to, an application for, or other notice relating to, a preterm baby payment:
+
+  - **(ac)**
 
   - **(ad)** increasing the amount under section 71O:
 
-  - **(ada)** setting the amount under section 71OA, including the amount that applies on 1 July 2006:
+  - **(ada)**
 
   - **(ae)** extending the class or classes of person entitled to a parental leave payment under Part 7A:
 
@@ -35,11 +39,13 @@
 ## History
 
 - Section 73(1)﻿(aa): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(1)﻿(ab): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)﻿(ab): replaced, on 18 March 2016, by section 80(1) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 73(1)﻿(aba): inserted, on 17 May 2006, by section 45(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 73(1)﻿(ac): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)﻿(abb): inserted, on 18 March 2016, by section 80(2) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 73(1)﻿(abc): inserted, on 18 March 2016, by section 80(2) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 73(1)﻿(ac): repealed, on 18 March 2016, by section 80(3) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 73(1)﻿(ad): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(1)﻿(ada): inserted, on 17 May 2006, by section 45(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 73(1)﻿(ada): repealed, on 18 March 2016, by section 80(3) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 73(1)﻿(ae): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 73(2): added, on 31 March 2002, by section 5(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 73(3): added, on 31 March 2002, by section 5(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

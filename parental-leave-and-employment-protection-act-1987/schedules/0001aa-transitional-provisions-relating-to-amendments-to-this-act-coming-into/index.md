@@ -13,6 +13,12 @@
 
 - [Clause 2: Application of sections 19 to 31 of Parental Leave and Employment Protection Amendment Act 2014](0002-application-of-sections-19-to-31-of-parental-leave-and-employment-prot.md)
 
+### Part 3: Transitional provisions relating to amendments to this Act made by Parental Leave and Employment Protection Amendment Act 2016
+
+> Schedule 1AA Part 3: inserted, on 18 March 2016, by section 81 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+- [Clause 3: Application of Parental Leave and Employment Protection Amendment Act 2016](0003-application-of-parental-leave-and-employment-protection-amendment-act.md)
+
 ## History
 
 - Schedule 1AA: inserted, on 20 May 2014, by section 5 of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
