@@ -1,4 +1,6 @@
-# Clause *1*: *Commonwealth Games*
+# Clause *1*: *Comité International Olympique*
+
+Commonwealth Games
 
 Five Ring Olympic symbol
 
