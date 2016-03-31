@@ -1,6 +1,6 @@
 # Section 139B: Late payment penalty
 
-- **(1)** This section applies to a taxpayer if and to the extent that the taxpayer does not pay by the due date (the **default date**) an amount of tax (the **unpaid tax**), calculated by the taxpayer as payable or for which the taxpayer is assessed, and—
+- **(1)** This section applies to a taxpayer if and to the extent to which the taxpayer does not pay by the due date (the *default date*) an amount of tax (the *unpaid tax*), calculated by the taxpayer as payable or for which the taxpayer is assessed, and—
 
   - **(a)** the unpaid tax is provisional tax or a penalty relating to a failure to pay provisional tax:
 
@@ -76,6 +76,8 @@
 
 - Section 139B: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 139B(1): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139B(1): amended, on 1 April 2016, by section 266 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 139B(1): amended, on 1 April 2016, by section 201 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 139B(1)﻿(b): amended (with effect on 1 October 2010), on 21 December 2010, by section 157(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139B(1)﻿(b): amended, on 1 October 2010, by section 55(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 139B(1)﻿(c): amended (with effect on 1 October 2010), on 21 December 2010, by section 157(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

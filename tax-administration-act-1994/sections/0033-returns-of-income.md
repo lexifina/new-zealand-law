@@ -1,6 +1,6 @@
 # Section 33: Returns of income
 
-- **(1)** In each tax year, a taxpayer, other than a taxpayer to whom section 33A applies or a multi-rate PIE that calculates income tax using the exit calculation or quarterly calculation option under sections HM 42 and HM 43 of the Income Tax Act 2007, must furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed.
+- **(1)** In each tax year, a taxpayer, other than a person who meets the requirements of section 33AA(1), or is issued an income statement or required to request or be issued an income statement, or a multi-rate PIE that calculates income tax using the exit calculation or quarterly calculation option under sections HM 42 and HM 43 of the Income Tax Act 2007, must furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed.
 
 - **(1B)** In an income year, a trust, society or institution to which section CW 41 or CW 42 of the Income Tax Act 2007 applies, may furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed if the trust, society or institution receives a taxable Maori authority distribution.
 
@@ -19,6 +19,7 @@
 - Section 33 heading: amended (with effect on 1 October 2007), on 19 December 2007, by section 196(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33 heading: amended, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 89(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33(1): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by section 618(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33(1): amended, on 1 April 2016, by section 176 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 33(1B): inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 89(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 33(1B): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

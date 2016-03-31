@@ -20,7 +20,7 @@
 
   - **(a)** the taxpayer receives an income statement due to incorrect information held by the Commissioner; and
 
-  - **(b)** section 33A(1) applies to the taxpayer; and
+  - **(b)** the taxpayer meets the requirements of section 33AA(1); and
 
   - **(c)** the taxpayer has not requested an income statement.
 
@@ -37,3 +37,4 @@
 - Section 80F(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 80F(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 80F(6A): inserted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by section 68(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 80F(6A)﻿(b): replaced, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by section 193(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

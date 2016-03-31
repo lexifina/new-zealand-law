@@ -148,7 +148,7 @@
 
 - [Section 24B: PAYE tax codes](sections/0024b-paye-tax-codes.md)
 - [Section 24C: Tax code for payment that includes income-tested benefits](sections/0024c-tax-code-for-payment-that-includes-income-tested-benefits.md)
-- [Section 24D: Tax code for parental leave payment](sections/0024d-tax-code-for-parental-leave-payment.md)
+- [Section 24D: Tax code for parental leave payment](sections/0024d-tax-code-for-parental-leave-payment.md) *(repealed)*
 - [Section 24E: Tax code for employment as private domestic worker](sections/0024e-tax-code-for-employment-as-private-domestic-worker.md)
 - [Section 24F: Special tax code certificates](sections/0024f-special-tax-code-certificates.md)
 - [Section 24G: Use of incorrect tax codes](sections/0024g-use-of-incorrect-tax-codes.md)
@@ -216,9 +216,11 @@
 *Returns, etc*
 
 - [Section 33: Returns of income](sections/0033-returns-of-income.md)
-- [Section 33A: Annual returns of income not required](sections/0033a-annual-returns-of-income-not-required.md)
+- [Section 33AA: Exceptions to requirement for return of income](sections/0033aa-exceptions-to-requirement-for-return-of-income.md)
+- [Section 33A: Annual returns of income not required](sections/0033a-annual-returns-of-income-not-required.md) *(repealed)*
 - [Section 33B: Return not required for certain scheduler gross income](sections/0033b-return-not-required-for-certain-scheduler-gross-income.md) *(repealed)*
 - [Section 33C: Return not required for certain providers of personal services](sections/0033c-return-not-required-for-certain-providers-of-personal-services.md)
+- [Section 33D: Return not required for non-resident seasonal worker](sections/0033d-return-not-required-for-non-resident-seasonal-worker.md)
 - [Section 34: Presumption as to authority of person making return](sections/0034-presumption-as-to-authority-of-person-making-return.md)
 - [Section 34B: Commissioner to list tax agents](sections/0034b-commissioner-to-list-tax-agents.md)
 - [Section 35: Power of Commissioner to prescribe forms](sections/0035-power-of-commissioner-to-prescribe-forms.md)
@@ -601,7 +603,7 @@
 
 - [Section 92: Taxpayer assessment of income tax](sections/0092-taxpayer-assessment-of-income-tax.md)
 - [Section 92AAA: Determination on cost of timber](sections/0092aaa-determination-on-cost-of-timber.md) *(repealed)*
-- [Section 92AA: Assessment for tax credits under Part M of Income Tax Act 2007](sections/0092aa-assessment-for-tax-credits-under-part-m-of-income-tax-act-2007.md)
+- [Section 92AA: Assessment for tax credits under Part M of Income Tax Act 2007](sections/0092aa-assessment-for-tax-credits-under-part-m-of-income-tax-act-2007.md) *(repealed)*
 - [Section 92AB: Assessments of liabilities of shareholders of qualifying companies](sections/0092ab-assessments-of-liabilities-of-shareholders-of-qualifying-companies.md)
 - [Section 92A: Basic rates of income tax](sections/0092a-basic-rates-of-income-tax.md)
 - [Section 92B: Taxpayer assessment of GST](sections/0092b-taxpayer-assessment-of-gst.md)

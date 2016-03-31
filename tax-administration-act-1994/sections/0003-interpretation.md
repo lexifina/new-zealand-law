@@ -848,7 +848,7 @@
 
   - **(l)** whether the taxpayer must request an income statement or respond to an income statement issued by the Commissioner:
 
-  - **(m)** the application of section 33A(1):
+  - **(m)** the application of section 33AA:
 
   - **(n)** a right to a tax credit:
 
@@ -1242,6 +1242,7 @@
 - Section 3(1) *tax position* paragraph (k): inserted, on 23 September 1997 (applying to 1998–99 and subsequent income years), by section 68(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) *tax position* paragraph (l): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(d) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *tax position* paragraph (m): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(d) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 3(1) *tax position* paragraph (m): amended, on 1 April 2016, by section 170(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 3(1) *tax position* paragraph (n): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(d) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *tax position* paragraph (n): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax position* paragraph (o): inserted, on 3 April 2006, by section 210(16) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

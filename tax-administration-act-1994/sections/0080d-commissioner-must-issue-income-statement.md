@@ -16,9 +16,9 @@
 
     - **(i)**
 
-    - **(ii)** to whom section 33A(1) does apply and who requests the Commissioner to issue an income statement:
+    - **(ii)** who meets the requirements of section 33AA(1) and who requests the Commissioner to issue an income statement:
 
-    - **(iii)** to whom section 33A(1) does apply and who, because the person’s employer is not required to withhold an amount of tax for a PAYE income payment to the person, is required by section RD 4(2) of the Income Tax Act 2007 to provide to the Commissioner an employer monthly schedule relating to a PAYE income payment that the person derived in the tax year.
+    - **(iii)** who meets the requirements of section 33AA(1) and who, because the person’s employer is not required to withhold an amount of tax for a PAYE income payment to the person, is required by section RD 4(2) of the Income Tax Act 2007 to provide to the Commissioner an employer monthly schedule relating to a PAYE income payment that the person derived in the tax year.
 
 - **(2)** Despite subsection (1), the Commissioner may issue an income statement to a person, or require a person to apply for an income statement, at any time if the Commissioner considers the person has received income in a tax year.
 
@@ -32,6 +32,8 @@
 - Section 80D(1)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 80D(1)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 80D(1)﻿(c)﻿(i): repealed, on 8 December 2009 (applying for 2009–10 and later income years), by section 137(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 80D(1)﻿(c)﻿(ii): amended, on 1 April 2016, by section 192(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 80D(1)﻿(c)﻿(iii): amended, on 1 April 2016, by section 192(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 80D(1)﻿(c)﻿(iii): amended (with effect on 1 April 2014), on 24 February 2016, by section 253 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 80D(1)﻿(c)﻿(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 80D(1)﻿(c)﻿(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

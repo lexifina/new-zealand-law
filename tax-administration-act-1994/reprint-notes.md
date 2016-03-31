@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): section 83
+
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): sections 245–271
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
@@ -189,8 +191,6 @@ Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34):
 Part 2
 
 Accident Insurance Amendment Act 2000 (2000 No 6): section 9(1)
-
-Taxation (Tax Rate Increase) Act 1999 (1999 No 143): section 16
 
 Personal Property Securities Act 1999 (1999 No 126): section 191(1)
 
