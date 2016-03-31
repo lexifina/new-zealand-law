@@ -86,6 +86,8 @@
 
   - **(j)** section 357 of the Gambling Act 2003; or
 
+  - **(ja)** section 235A of the Employment Relations Act 2000; or
+
   - **(ja)** section 74 of the Psychoactive Substances Act 2013; or
 
   - **(k)** any provision of any other Act providing for the use of the infringement notice procedure under section 21
@@ -128,6 +130,7 @@
 - Section 2(1) *infringement notice* paragraph (ha): inserted, on 6 June 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 2(1) *infringement notice* paragraph (i): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement notice* paragraph (j): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) *infringement notice* paragraph (ja): inserted, on 1 April 2016, by section 39 of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 2(1) *infringement notice* paragraph (ja): inserted, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) *infringement notice* paragraph (k): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement offence*: inserted, on 1 November 1987, by section 2(3) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
