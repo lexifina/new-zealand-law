@@ -40,6 +40,12 @@
 - [Clause 19: Amendments generally apply in respect of excess amounts obtained or received before or after commencement](0019-amendments-generally-apply-in-respect-of-excess-amounts-obtained-or-re.md)
 - [Clause 20: Amendment, review, or replacement of existing debt-recovery decisions or determinations](0020-amendment-review-or-replacement-of-existing-debt-recovery-decisions-or.md)
 
+### Part 4: Social Security Amendment Act (No 2) 2015
+
+> Schedule 32 Part 4: inserted, on 1 April 2016, by section 11 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
+
+- [Clause 21: Regulations for provision of financial assistance to financially disadvantaged persons](0021-regulations-for-provision-of-financial-assistance-to-financially-disad.md)
+
 ## History
 
 - Schedule 32: inserted, on 15 July 2013, by section 140 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

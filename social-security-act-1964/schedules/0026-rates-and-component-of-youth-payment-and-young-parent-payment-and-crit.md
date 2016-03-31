@@ -7,10 +7,10 @@
 |  |  | *$* |
 | --- | --- | --- |
 | 1For a single young person without dependent children. |  | 175.10 a week subject to clause 10 |
-| 2For a single young person who—is aged 16 to 17 years; andis living with or being financially supported by a parent or guardian; andhas a dependent child or children. |  | 140.08 a week subject to clause 10 |
-| 3For any other single young person with a dependent child or children. |  | 300.98 a week subject to clause 10 |
+| 2For a single young person who—is aged 16 to 17 years; andis living with or being financially supported by a parent or guardian; andhas a dependent child or children. |  | 165.08 a week subject to clause 10 |
+| 3For any other single young person with a dependent child or children. |  | 325.98 a week subject to clause 10 |
 | 4For a young person who is married, in a civil union, or in a de facto relationship and is without dependent children. |  | 175.10 a week subject to clause 11 |
-| 5For a young person who is married, in a civil union, or in a de facto relationship and has a dependent child or children. |  | 175.10 a week subject to clause 11 |
+| 5For a young person who is married, in a civil union, or in a de facto relationship and has a dependent child or dependent children |  | 175.10 a week, increased by—i25 a week if the young person’s spouse or partner is not receiving a young parent payment, the total rate to be subject to clause 11; orii12.50 a week if the young person’s spouse or partner is receiving a young parent payment, the total rate to be subject to clause 11 |
 
 ### Component
 
@@ -35,13 +35,13 @@
 
 > Schedule 26 clause 1: amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
-> Schedule 26 clause 2: amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+> Schedule 26 clause 2: amended, on 1 April 2016, by section 11 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 
-> Schedule 26 clause 3: amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+> Schedule 26 clause 3: amended, on 1 April 2016, by section 11 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 
 > Schedule 26 clause 4: amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
-> Schedule 26 clause 5: amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+> Schedule 26 clause 5: replaced, on 1 April 2016, by section 11 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 
 > Schedule 26 clause 10: amended, on 1 April 2015, by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 

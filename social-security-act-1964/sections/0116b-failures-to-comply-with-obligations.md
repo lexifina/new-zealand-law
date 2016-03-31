@@ -22,9 +22,9 @@
 
   - **(f)** the person is required by this paragraph to be treated as a person to whom paragraph (e) applies because the person fails, without good and sufficient reason, to apply for suitable employment that requires candidates to undertake drug tests; or
 
-  - **(g)** the person is required by this paragraph to be treated as a person to whom paragraph (e) applies because the person is a full-time work-tested beneficiary who leaves, without good and sufficient reason, or is dismissed for misconduct from, part-time work or employment averaging less than 15 hours a week; or
+  - **(g)** the person is required by this paragraph to be treated as a person to whom paragraph (e) applies because the person is a full-time work-tested beneficiary who leaves, without good and sufficient reason, or is dismissed for misconduct from, part-time work or employment averaging less than part-time work; or
 
-  - **(h)** the person is required by this paragraph to be treated as a person to whom paragraph (e) applies because the person is a part-time work-tested beneficiary who leaves, without good and sufficient reason, or is dismissed for misconduct from, employment averaging less than 15 hours a week; or
+  - **(h)** the person is required by this paragraph to be treated as a person to whom paragraph (e) applies because the person is a part-time work-tested beneficiary who leaves, without good and sufficient reason, or is dismissed for misconduct from, employment averaging less than part-time work; or
 
 ### Interview obligation of beneficiary exempted from work test
 
@@ -39,3 +39,5 @@
 ## History
 
 - Section 116B: inserted, on 15 July 2013, by section 48 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 116B(1)﻿(g): amended, on 1 April 2016, by section 10(1) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
+- Section 116B(1)﻿(h): amended, on 1 April 2016, by section 10(2) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).

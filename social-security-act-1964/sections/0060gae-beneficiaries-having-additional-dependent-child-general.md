@@ -16,7 +16,7 @@
 
   - **(a)** the age of the youngest dependent child of the beneficiary parent concerned; and
 
-  - **(b)** whether the beneficiary parent concerned has a dependent child or children under 5 or 14 (and if so, how many).
+  - **(b)** whether the beneficiary parent concerned has a dependent child or children under 3 or 14 (and if so, how many).
 
 - **(3)** Subsection (2) may apply to 2 or more additional dependent children of the same beneficiary parent.
 
@@ -49,4 +49,5 @@
 - Section 60GAE(2): amended, on 15 July 2013, by section 22(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 60GAE(2): amended, on 15 July 2013, by section 71(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 60GAE(2): amended, on 15 July 2013, by section 71(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60GAE(2)﻿(b): amended, on 1 April 2016, by section 6 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 - Section 60GAE(3A): inserted, on 15 July 2013, by section 22(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

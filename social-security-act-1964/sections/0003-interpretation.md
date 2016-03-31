@@ -430,15 +430,27 @@
 
   **parent**, for the purposes of the definition of the term living with a parent, means a parent, or a guardian, or a person acting as a parent
 
-  **part-time work** means work that averages not less than 15 hours a week when calculated over a period of the preceding 3 months—
+  **part-time work** means employment that is not full-time employment, but is employment—
 
-  - **(a)** under a contract of service, whether on time or piece rates; or
+  - **(a)** that is—
 
-  - **(b)** as a self-employed person in any business, profession, trade, manufacture, or undertaking
+    - **(i)** under a contract of service, whether on time or piece rates; or
+
+    - **(ii)** as a self-employed person in any business, profession, trade, manufacture, or undertaking; and
+
+  - **(b)** that—
+
+    - **(i)** averages not less than 15 hours each week over a 3-month period of employment or over the period of employment if that period is shorter than 3 months,—
+
+      - **(A)** in relation to a person granted jobseeker support on the ground of sickness, injury, or disability; or
+
+      - **(B)** for the purposes of sections 11E(2), 88F, 88H(2)﻿(b), and 88I(2)﻿(b); or
+
+    - **(ii)** averages not less than 20 hours each week over a 3-month period of employment or over the period of employment if that period is shorter than 3 months, in any other case
 
   **part-time work-tested beneficiary** means—
 
-  - **(a)** a person with a youngest dependent child aged 5 or older, but under 14 years, who is—
+  - **(a)** a person with a youngest dependent child aged 3 or older, but under 14 years, who is—
 
     - **(i)** a work-tested spouse or partner; or
 
@@ -578,13 +590,13 @@
 
   - **(a)** who has been granted sole parent support under section 20D; and
 
-  - **(b)** whose youngest dependent child is aged 5 years or older
+  - **(b)** whose youngest dependent child is aged 3 years or older
 
   **work-tested spouse or partner** means a person—
 
   - **(a)** who—
 
-    - **(i)** has no dependent child under 5 years (or has no dependent child at all); and
+    - **(i)** has no dependent child under 3 years (or has no dependent child at all); and
 
     - **(ii)** is not subject to obligations under section 171; and
 
@@ -844,10 +856,10 @@
 - Section 3(1) *participation allowance*: inserted, on 1 October 1998, by section 18(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *partner*: inserted, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *partner*: amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *part-time work*: inserted, on 1 April 1997, by section 2(5) of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 3(1) *part-time work*: amended, on 1 October 1998, by section 18(8) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 3(1) *part-time work*: replaced, on 1 April 2016, by section 4(1) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 - Section 3(1) *part-time work-tested beneficiary*: replaced, on 2 May 2011, by section 4(15) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *part-time work-tested beneficiary* paragraph (a): replaced, on 15 October 2012, by section 33(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *part-time work-tested beneficiary* paragraph (a): amended, on 1 April 2016, by section 4(2) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 - Section 3(1) *part-time work-tested beneficiary* paragraph (a)﻿(ii): amended, on 15 July 2013, by section 85(2)﻿(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *part-time work-tested beneficiary* paragraph (a)﻿(iii): repealed, on 15 July 2013, by section 70(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *part-time work-tested beneficiary* paragraph (b): replaced, on 15 July 2013, by section 99(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -916,9 +928,10 @@
 - Section 3(1) *work-tested domestic purposes beneficiary*: repealed, on 15 July 2013, by section 70(7) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *work-tested sickness beneficiary*: repealed, on 15 July 2013, by section 99(8) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *work-tested sole parent support beneficiary*: inserted, on 15 July 2013, by section 70(8) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 3(1) *work-tested sole parent support beneficiary* paragraph (b): amended, on 1 April 2016, by section 4(3) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 - Section 3(1) *work-tested spouse*: repealed, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *work-tested spouse or partner*: replaced, on 20 August 2012, by section 5(5) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 3(1) *work-tested spouse or partner* paragraph (a)﻿(i): amended, on 15 October 2012, by section 33(4) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *work-tested spouse or partner* paragraph (a)﻿(i): amended, on 1 April 2016, by section 4(4) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 - Section 3(1) *work-tested spouse or partner* paragraph (b)﻿(i): amended, on 15 July 2013, by section 64(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *work-tested spouse or partner* paragraph (b)﻿(i): amended, on 15 July 2013, by section 96(1)﻿(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *work-tested spouse or partner* paragraph (b)﻿(i): amended, on 15 July 2013, by section 99(9) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

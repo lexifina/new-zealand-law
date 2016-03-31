@@ -8,7 +8,7 @@
 
 - **(1A)** The chief executive may, by notice in writing, require the spouse or partner of a person granted an emergency benefit at a work-test couple rate to comply with the work test if the chief executive is satisfied that it is appropriate and reasonable to require that spouse or partner to seek, undertake, and be available for—
 
-  - **(a)** part-time work, in the case of a spouse or partner whose youngest dependent child is aged 5 or older but under 18 years; or
+  - **(a)** part-time work, in the case of a spouse or partner whose youngest dependent child is aged 3 or older but under 14 years; or
 
   - **(b)** full-time employment, in any other case.
 
@@ -39,6 +39,6 @@
 - Section 61A(1)﻿(b): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 61A(1A): inserted, on 27 September 2010, by section 13 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 61A(1A): amended, on 15 July 2013, by section 64(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61A(1A)﻿(a): amended, on 15 July 2013, by section 29(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61A(1A)﻿(a): amended, on 1 April 2016, by section 8 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 - Section 61A(2): replaced, on 24 September 2007, by section 34 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 61A(3): inserted, on 15 July 2013, by section 29(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

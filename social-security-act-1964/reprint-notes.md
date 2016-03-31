@@ -19,9 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Rates of Benefits and Allowances) Order 2016 (LI 2016/53): clause 4
+
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): section 70
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
+Social Security Amendment Act (No 2) 2015
 
 Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2015
 

@@ -5,17 +5,17 @@
 | 1 | (a) | To a single beneficiary under the age of 18 years without dependent children |  | $212.54 a week, subject to Income Test 1 |
 | --- | --- | --- | --- | --- |
 |  | (b) | To any other single beneficiary without dependent children |  | $262.64 a week, subject to Income Test 1 |
-|  | (c) | To a single beneficiary with 1 or more dependent children |  | $345.02 a week, subject to Income Test 1 |
-|  | (d) | *[Repealed]* |  |  |
-|  | (e) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) |  | $218.86 a week, subject to Income Test 2 |
-|  | (f) | To a beneficiary (with or without dependent children) receiving a supported living payment under section 40B on the ground of sickness, injury, disability, or total blindness who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right |  | $218.86 a week, increased by $218.86 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1 |
-|  | (g) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran's pension |  | $218.86 a week, subject to Income Test 1 |
-|  | (h) | To a beneficiary (with or without dependent children) receiving a supported living payment under section 40D on the ground of caring for a patient requiring care, if the beneficiary is married or in a civil union, or in a de facto relationship, and the beneficiary's spouse or partner is not granted a benefit in his or her own right |  | $218.86 a week, subject to Income Test 1 |
+|  | (c) | To a single beneficiary with 1 or more dependent children |  | $370.02 a week, subject to Income Test 1 |
+|  | (d) | To a beneficiary who is married, in a civil union, or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit other than a veteran’s pension |  | $218.86 a week, increased by—i$25 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children and the beneficiary’s spouse or partner has not been granted a main benefit under this Act, the total rate to be subject to Income Test 2; orii$12.50 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children and the beneficiary’s spouse or partner has been granted a main benefit under this Act, the total rate to be subject to Income Test 2 |
+|  | (e) | To a beneficiary who is married, in a civil union, or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran’s pension |  | $218.86 a week, increased by $25 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children, the total rate to be subject to Income Test 1 |
+|  | (f) | To a beneficiary receiving a supported living payment under section 40B on the ground of sickness, injury, disability, or total blindness who is married, in a civil union, or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right |  | $218.86 a week, increased by $218.86 a week in respect of his or her spouse or partner and a further $25 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children, the total rate to be subject to Income Test 1 |
+|  | (g) | To a beneficiary receiving a supported living payment under section 40D on the ground of caring for a patient requiring care, if the beneficiary is married, in a civil union, or in a de facto relationship and the beneficiary’s spouse or partner is not granted a benefit in his or her own right |  | $218.86 a week, increased by $25 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children, the total rate to be subject to Income Test 1 |
+|  | (h) | *[Repealed]* |  |  |
 | provided that, in computing the income of any beneficiary receiving a supported living payment under section 40B for the purpose of this schedule, the chief executive shall— |  |  |  |  |
 |  | (a) | disregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; and |  |  |
 |  | (b) | disregard all of the income of a totally blind beneficiary earned by the beneficiary's own efforts. |  |  |
 | 2 |  | Maximum amount from all sources where subsidy paid on earnings of blind beneficiary, in every case |  | $348.86 a week, increased by $43.78 a week if the beneficiary is a single person |
-| 3 |  | Despite paragraphs (e), (g), and (h) of clause 1, the rate of a supported living payment on the ground of caring for a patient requiring care under any of those paragraphs must not be less than the rates that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive the benefit on those grounds; but the rate of benefit payable by virtue of this clause must not exceed $218.86 a week. |  |  |
+| 3 |  | Despite clause 1(d), (e), and (g), the rate of a supported living payment on the ground of caring for a patient requiring care under any of those paragraphs must not be less than the rates that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive the benefit on those grounds; but the rate of benefit payable under this clause must not exceed—a$218.86 a week if the beneficiary and his or her spouse or partner have no dependent children; orb$243.86 a week if the beneficiary and his or her spouse have 1 or more dependent children. |  |  |
 
 > Schedule 6 clause 1(a): amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
@@ -25,37 +25,17 @@
 
 > Schedule 6 clause 1(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 6 clause 1(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
+> Schedule 6 clause 1(c): replaced, on 1 April 2016, by section 11 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 
-> Schedule 6 clause 1(c): amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+> Schedule 6 clause 1(d): replaced, on 1 April 2016, by section 11 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 
-> Schedule 6 clause 1(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+> Schedule 6 clause 1(e): replaced, on 1 April 2016, by section 11 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 
-> Schedule 6 clause 1(d): repealed, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2005 No 51).
+> Schedule 6 clause 1(f): replaced, on 1 April 2016, by section 11 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 
-> Schedule 6 clause 1(e): amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+> Schedule 6 clause 1(g): replaced, on 1 April 2016, by section 11 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 
-> Schedule 6 clause 1(e): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-
-> Schedule 6 clause 1(e): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-
-> Schedule 6 clause 1(f): amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
-
-> Schedule 6 clause 1(f): amended, on 15 July 2013, by section 94(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-
-> Schedule 6 clause 1(f): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-
-> Schedule 6 clause 1(f): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-
-> Schedule 6 clause 1(g): amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
-
-> Schedule 6 clause 1(g): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-
-> Schedule 6 clause 1(g): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-
-> Schedule 6 clause 1(h): inserted, on 15 July 2013, by section 94(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-
-> Schedule 6 clause 1(h): amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+> Schedule 6 clause 1(h): repealed, on 1 April 2016, by section 11 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 
 > Schedule 6 clause 1 proviso: amended, on 10 April 2015, by section 8 of the Social Security Amendment Act 2015 (2015 No 41).
 
@@ -67,9 +47,7 @@
 
 > Schedule 6 clause 2: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Schedule 6 clause 3: inserted, on 15 July 2013, by section 94(6) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-
-> Schedule 6 clause 3: amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+> Schedule 6 clause 3: replaced, on 1 April 2016, by section 11 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 
 ## History
 
