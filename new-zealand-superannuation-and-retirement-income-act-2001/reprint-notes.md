@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Rates of Benefits and Allowances) Order 2016 (LI 2016/53): clause 3
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
 New Zealand Superannuation and Retirement Income Amendment Act 2015
@@ -28,7 +30,7 @@ Part 2 subpart 1
 
 Social Security Amendment Act 2015 (2015 No 41): section 12
 
-Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): clauses 5, 6(2)
+Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): clause 6(2)
 
 Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): clause 6(3)
 
