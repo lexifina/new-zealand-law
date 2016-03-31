@@ -10,7 +10,7 @@
 
     - **(i)** a social assistance payment or has a suspended entitlement to an income-tested benefit at any time during the first 70 days after the date of the dependent child’s birth (the **parental entitlement period**); or
 
-    - **(ii)** a parental leave payment under Part 7A of the Parental Leave and Employment Protection Act 1987 at any time for the child.
+    - **(ii)** a parental leave payment or preterm baby payment under Part 7A of the Parental Leave and Employment Protection Act 1987 at any time for the child.
 
 ### Entitlement
 
@@ -34,7 +34,7 @@
 
   - **(a)** gives birth to 2 or more children as a result of 1 pregnancy; or
 
-  - **(b)** assumes the care of 2 or more children with a view to adoption.
+  - **(b)** becomes the primary carer (as defined in the Parental Leave and Employment Protection Act 1987) in respect of 2 or more children within a 4-week period.
 
 ### Payment of parental tax credit
 
@@ -53,5 +53,7 @@
 ## History
 
 - Section MD 11(1)﻿(b)﻿(i): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 11(1)﻿(b)﻿(ii): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section MD 11(5)﻿(b): replaced, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MD 11(6)﻿(b): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(2) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 11(6)﻿(b)﻿(ii): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(3) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).

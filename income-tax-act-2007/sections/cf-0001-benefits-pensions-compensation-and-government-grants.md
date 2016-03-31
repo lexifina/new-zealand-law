@@ -14,7 +14,7 @@
 
   - **(e)** a New Zealand superannuation payment:
 
-  - **(f)** a parental leave payment paid under Part 7A of the Parental Leave and Employment Protection Act 1987:
+  - **(f)** a parental leave payment or preterm baby payment paid under Part 7A of the Parental Leave and Employment Protection Act 1987:
 
   - **(g)** a pension:
 
@@ -75,6 +75,7 @@
 ## History
 
 - Section CF 1(1)﻿(d): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section CF 1(1)﻿(f): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section CF 1(1)﻿(h): replaced (with effect on 7 December 2014), on 31 March 2015, by section 11(1) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1(1)﻿(i): replaced, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1(1)﻿(j): inserted, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).

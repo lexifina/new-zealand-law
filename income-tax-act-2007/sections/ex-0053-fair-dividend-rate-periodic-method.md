@@ -1,32 +1,20 @@
-# Section EX 53: Fair dividend rate method for unit-valuing funds and others by choice
+# Section EX 53: Fair dividend rate periodic method
 
-### When this section applies: first case
+### When this section applies
 
-- **(1)** This section applies when a person—
+- **(1)** This section applies when a person (the *interest holder*), who calculates under the fair dividend rate method the FIF income from an attributing interest in a FIF for an income year,—
 
-  - **(a)** calculates FIF income from an attributing interest in a FIF for an income year under the fair dividend rate method; and
+  - **(a)** is required under section EX 52A to use the fair dividend rate periodic method:
 
-  - **(b)** is a unit trust or other entity (the **fund**) that—
+  - **(b)** determines the market value of the attributing interest for each period of a day (the *unit valuation period*) in the income year and—
 
-    - **(i)** makes investments for the benefits of other persons (the **investors**); and
+    - **(i)** is not required to use the fair dividend rate periodic method; and
 
-    - **(ii)** assigns each investor an interest (the **unit**) in a proportion of the net returns from the investments; and
-
-    - **(iii)** determines the value of the investor’s units for each of a number of periods (the **unit valuation periods**) making up the income year.
+    - **(ii)** chooses to use the fair dividend rate periodic method.
 
 ### When this section applies: second case
 
-- **(1B)** This section applies also when a person—
-
-  - **(a)** calculates FIF income from an attributing interest in a FIF for an income year under the fair dividend rate method; and
-
-  - **(b)** the person is not subject to subsection (1); and
-
-  - **(c)** the person—
-
-    - **(i)** determines the market value of the attributing interest for each period of a day (the **unit valuation period**) in the income year; and
-
-    - **(ii)** chooses that this section applies.
+- **(1B)**
 
 ### FIF income
 
@@ -148,16 +136,15 @@
 
 - **(17)** In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-*Defined in this Act: amount, attributing interest, direct income interest, fair dividend rate method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, New Zealand, original share, portfolio investment entity, returning share transfer, share, share reorganisation, share supplier, shareholding*
+*Defined in this Act: amount, attributing interest, direct income interest, fair dividend rate method, fair dividend rate periodic method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, New Zealand, original share, portfolio investment entity, returning share transfer, share, share reorganisation, share supplier, shareholding*
 
 ## History
 
-- Section EX 53 heading: amended, on 1 April 2008, by section 395(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 53(1) heading: amended, on 1 April 2008, by section 395(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 53(1)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 178(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 53(1B) heading: inserted, on 1 April 2008, by section 395(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 53(1B): inserted, on 1 April 2008, by section 395(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 53(1B)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 178(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 53 heading: replaced, on 1 April 2016, by section 151(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 53(1) heading: replaced, on 1 April 2016 (applying for the 2016–17 and later income years), by section 151(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 53(1): replaced, on 1 April 2016 (applying for the 2016–17 and later income years), by section 151(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 53(1B) heading: repealed, on 1 April 2016 (applying for the 2016–17 and later income years), pursuant to section 151(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 53(1B): repealed, on 1 April 2016 (applying for the 2016–17 and later income years), by section 151(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 53(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 178(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 178(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(5): amended, on 1 April 2008, by section 395(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -180,6 +167,7 @@
 - Section EX 53(16C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(16C): inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms *direct income interest*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 38(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 53 list of defined terms *fair dividend rate periodic method*: inserted, on 1 April 2016, by section 151(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 53 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 178(12)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 178(12)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms *life insurance*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

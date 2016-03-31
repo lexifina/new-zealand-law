@@ -8,6 +8,8 @@
 
   - **(b)** they no longer qualify under section RC 16(2) as a result of an amended assessment of their income tax liability or their GST liability for the preceding tax year; or
 
+  - **(bb)** their residual income tax, as disclosed in a return of income filed in the tax year, means they no longer meet the requirements of section RC 16(2); or
+
   - **(c)** they no longer qualify under section RC 16(3) as a result of a change in their taxable period.
 
 ### No GST return
@@ -50,8 +52,11 @@
 
   - **(b)** the instalment period begins on or after the due date of the return described in paragraph (a).
 
-*Defined in this Act: assessment, Commissioner, corresponding income year, GST ratio, income tax liability, notify, pay, provisional tax, tax year, taxable period*
+*Defined in this Act: assessment, Commissioner, corresponding income year, GST ratio, income tax liability, notify, pay, provisional tax, residual income tax, return of income, tax year, taxable period*
 
 ## History
 
+- Section RC 17(1)﻿(bb): inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by section 222(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RC 17(4)﻿(a): amended, on 1 April 2008, by section 532 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 17 list of defined terms *residual income tax*: inserted, on 1 April 2016, by section 222(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RC 17 list of defined terms *return of income*: inserted, on 1 April 2016, by section 222(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

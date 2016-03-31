@@ -84,9 +84,9 @@
 
   - **(c)** a basic grant and independent circumstances grant made under regulations made under section 193 of the Education Act 1964, section 303 of the Education Act 1989, or an enactment substituted for those sections.
 
-### Parental leave payments
+### Parental leave and preterm baby payments
 
-- **(7)** A parental leave payment made under Part 7A of the Parental Leave and Employment Protection Act 1987 is included in salary or wages.
+- **(7)** A parental leave payment or preterm baby payment made under Part 7A of the Parental Leave and Employment Protection Act 1987 is included in salary or wages.
 
 ### Accommodation benefits
 
@@ -123,6 +123,8 @@
 - Section RD 5(6)﻿(bf): inserted, on 31 March 2015, by section 14(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)﻿(bg): inserted, on 31 March 2015, by section 14(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)﻿(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 122(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RD 5(7) heading: replaced, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section RD 5(7): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section RD 5(8) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 504(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(8): added (with effect on 1 April 2008), on 6 October 2009, by section 504(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(8): amended, on 1 April 2015, by section 138 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

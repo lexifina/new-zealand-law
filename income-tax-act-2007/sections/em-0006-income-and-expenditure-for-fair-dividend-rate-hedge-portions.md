@@ -22,7 +22,7 @@
 
     - **(i)** the period described in section EM 1(1)﻿(a)﻿(ii):
 
-    - **(ii)** the unit valuation period described in section EX 53 (Fair dividend rate method for unit-valuing funds and others by choice):
+    - **(ii)** the unit valuation period described in section EX 53 (Fair dividend rate periodic method):
 
   - **(c)** **days in the year** is the number of days in the income year in which the relevant period falls.
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section EM 6: inserted, on 17 July 2013, by section 49 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EM 6(3)﻿(b)﻿(ii): replaced, on 1 April 2016, by section 130 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

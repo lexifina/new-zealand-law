@@ -35,7 +35,7 @@
 
   - **(a)** a payment referred to in paragraphs (a) to (c) of the definition of **accident compensation earnings-related payment**:
 
-  - **(b)** a PAYE income payment referred to in section RD 5(6)﻿(a) (Salary or wages), other than a parental leave payment referred to in section CF 1 (Benefits, pensions, compensation, and government grants):
+  - **(b)** a PAYE income payment referred to in section RD 5(6)﻿(a) (Salary or wages), other than a parental leave payment or preterm baby payment referred to in section CF 1 (Benefits, pensions, compensation, and government grants):
 
   - **(c)** a PAYE income payment referred to in section RD 5(6)﻿(bb), (bc), or (bd):
 
@@ -71,6 +71,7 @@
 - Section MD 9(2)﻿(c): amended (with effect on 1 July 2008), on 6 October 2009, by section 360(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)﻿(d): added (with effect on 1 July 2008), on 6 October 2009, by section 360(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 360(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MD 9(3)﻿(b): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MD 9(3)﻿(c): amended (with effect on 5 January 2010), on 29 August 2011, by section 109 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section MD 9(3)﻿(e): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MD 9(4)﻿(b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

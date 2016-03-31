@@ -14,7 +14,7 @@
 
     - **(i)** calculates FIF income using the fair dividend rate method; and
 
-    - **(ii)** uses section EX 53 (Fair dividend rate method for unit-valuing funds and others by choice).
+    - **(ii)** uses section EX 53 (Fair dividend rate periodic method).
 
 ### Specific rules
 
@@ -43,3 +43,4 @@
 ## History
 
 - Section EM 1: inserted, on 17 July 2013, by section 49 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EM 1(1)﻿(b)﻿(ii): replaced, on 1 April 2016, by section 129 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

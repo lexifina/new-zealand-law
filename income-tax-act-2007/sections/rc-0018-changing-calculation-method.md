@@ -21,23 +21,25 @@
 
   - **(b)** the date of the amended assessment of their income tax liability or GST liability for the preceding tax year; or
 
+  - **(bb)** the date the person’s return of income referred to in section RC 17(1)﻿(bb) is received by the Commissioner; or
+
   - **(c)** the effective date of a change in taxable period; or
 
   - **(d)** the last day of the period in which a return is liable to be provided under the Goods and Services Tax Act 1985.
 
 ### Changing method before date of instalment A
 
-- **(4)** If the person is unable or decides not to use a GST ratio before the date of instalment A, they may choose to determine the amount of provisional tax payable under section RC 5(2), (3) or (5).
+- **(4)** If the person is unable or decides not to use a GST ratio before the date of instalment A, and section RC 3(3) does not apply, they may choose to determine the amount of provisional tax payable under section RC 5(2), (3) or (5).
   The person is treated as never having chosen to use the GST ratio method and, for the purposes of section 120KE(5) of the Tax Administration Act 1994, as never having changed the way they determine an amount of provisional tax under this section.
 
 ### Changing method after instalment date
 
-- **(5)** If the person is unable or decides not to use the GST ratio after an instalment date, they must determine the amount of provisional tax payable on instalment for the remainder of the income year under section RC 5(5) using the estimation method.
+- **(5)** If the person is unable or decides not to use the GST ratio after an instalment date, and section RC 3(3) does not apply, they must determine the amount of provisional tax payable on instalment for the remainder of the income year under section RC 5(5) using the estimation method.
   For this purpose, the person may provide the estimate in writing or by telephone.
 
 ### Date of application when method changed
 
-- **(6)** If the person changes their calculation method under subsection (4) or (5), the date on which the change applies may be a future date agreed between the person and the Commissioner.
+- **(6)** If the person changes their calculation method under subsection (4) or (5), and the change is not required by section RC 17(1)﻿(bb), the date on which the change applies may be a future date agreed between the person and the Commissioner.
 
 ### Other consequences of changing method
 
@@ -57,9 +59,14 @@
 
   - **(c)** section 120KE(5) to (7) of the Tax Administration Act 1994 applies in deciding whether use of money interest is payable in relation to instalments under the new method.
 
-*Defined in this Act: amount, assessment, balance date, Commissioner, corresponding income year, GST ratio, income tax liability, income year, instalment date, pay, provisional tax, tax year, taxable period*
+*Defined in this Act: amount, assessment, balance date, Commissioner, corresponding income year, GST ratio, income tax liability, income year, instalment date, pay, provisional tax, return of income, tax year, taxable period*
 
 ## History
 
 - Section RC 18(2): amended, on 1 April 2008, by section 533(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 18(3)﻿(bb): inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by section 223(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RC 18(4): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by section 223(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RC 18(4): amended, on 1 April 2008, by section 533(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 18(5): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by section 223(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RC 18(6): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by section 223(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RC 18 list of defined terms *return of income*: inserted, on 1 April 2016, by section 223(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

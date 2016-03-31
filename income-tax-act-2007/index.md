@@ -1421,7 +1421,7 @@
 - [Section DZ 17: Expenditure on improvements to aquacultural business before 1995–96 income year](sections/dz-0017-expenditure-on-improvements-to-aquacultural-business-before-199596-inc.md)
 - [Section DZ 18: Expenditure on improvements to forestry land before 1995–96 income year](sections/dz-0018-expenditure-on-improvements-to-forestry-land-before-199596-income-year.md)
 - [Section DZ 19: Attributed CFC loss carried back under section EZ 32C](sections/dz-0019-attributed-cfc-loss-carried-back-under-section-ez-32c.md) *(repealed)*
-- [Section DZ 20: Expenditure incurred while income-earning activity interrupted by Canterbury earthquake](sections/dz-0020-expenditure-incurred-while-income-earning-activity-interrupted-by-cant.md)
+- [Section DZ 20: Expenditure incurred while income-earning activity interrupted by Canterbury earthquake)](sections/dz-0020-expenditure-incurred-while-income-earning-activity-interrupted-by-cant.md)
 - [Section DZ 21: Transfer in 2013–14 income year of assets to which subpart DG applies](sections/dz-0021-transfer-in-201314-income-year-of-assets-to-which-subpart-dg-applies.md)
 
 ### Part E: Timing and quantifying rules
@@ -2253,8 +2253,9 @@
 - [Section EX 49: Accounting profits method](sections/ex-0049-accounting-profits-method.md) *(repealed)*
 - [Section EX 50: Attributable FIF income method](sections/ex-0050-attributable-fif-income-method.md)
 - [Section EX 51: Comparative value method](sections/ex-0051-comparative-value-method.md)
-- [Section EX 52: Fair dividend rate method: usual method](sections/ex-0052-fair-dividend-rate-method-usual-method.md)
-- [Section EX 53: Fair dividend rate method for unit-valuing funds and others by choice](sections/ex-0053-fair-dividend-rate-method-for-unit-valuing-funds-and-others-by-choice.md)
+- [Section EX 52A: Fair dividend rate method: use of different forms](sections/ex-0052a-fair-dividend-rate-method-use-of-different-forms.md)
+- [Section EX 52: Fair dividend rate annual method](sections/ex-0052-fair-dividend-rate-annual-method.md)
+- [Section EX 53: Fair dividend rate periodic method](sections/ex-0053-fair-dividend-rate-periodic-method.md)
 - [Section EX 54: Fair dividend rate method and cost method: when periods affected by share reorganisations](sections/ex-0054-fair-dividend-rate-method-and-cost-method-when-periods-affected-by-sha.md)
 - [Section EX 55: Deemed rate of return method](sections/ex-0055-deemed-rate-of-return-method.md)
 - [Section EX 56: Cost method](sections/ex-0056-cost-method.md)
@@ -2421,6 +2422,8 @@
 
 > Heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 67 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
+> Heading: inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by section 68(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
 
 *Life insurance*
 
@@ -2464,11 +2467,11 @@
 - [Section EZ 23: Economic rate for plant or equipment acquired before 1 April 2005 and buildings acquired before 19 May 2005](sections/ez-0023-economic-rate-for-plant-or-equipment-acquired-before-1-april-2005-and.md)
 - [Section EZ 23B: Property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023b-property-acquired-after-depreciable-property-affected-by-canterbury-ea.md)
 - [Section EZ 23BB: Interest in property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023bb-interest-in-property-acquired-after-depreciable-property-affected-by-c.md)
-- [Section EZ 23C: Insurance for Canterbury earthquake damage of property: treatment as disposal and reacquisition](sections/ez-0023c-insurance-for-canterbury-earthquake-damage-of-property-treatment-as-di.md)
-- [Section EZ 23D: Insurance for Canterbury earthquake damage of property: limit on depreciation recovery income](sections/ez-0023d-insurance-for-canterbury-earthquake-damage-of-property-limit-on-deprec.md)
-- [Section EZ 23E: Item treated as available for use if access restricted due to Canterbury earthquake](sections/ez-0023e-item-treated-as-available-for-use-if-access-restricted-due-to-canterbu.md)
-- [Section EZ 23F: Insurance for Canterbury earthquake damage causing disposal: optional timing rule for income, deductions](sections/ez-0023f-insurance-for-canterbury-earthquake-damage-causing-disposal-optional-t.md)
-- [Section EZ 23G: Insurance for repairs of Canterbury earthquake damage: optional timing rule for income, deductions](sections/ez-0023g-insurance-for-repairs-of-canterbury-earthquake-damage-optional-timing.md)
+- [Section EZ 23C: Insurance for Canterbury earthquake damage of property: treatment as disposal and reacquisition](sections/ez-0023c-insurance-for-canterbury-earthquake-damage-of-property-treatment-as-di.md) *(repealed)*
+- [Section EZ 23D: Insurance for Canterbury earthquake damage of property: limit on depreciation recovery income](sections/ez-0023d-insurance-for-canterbury-earthquake-damage-of-property-limit-on-deprec.md) *(repealed)*
+- [Section EZ 23E: Item treated as available for use if access restricted due to Canterbury earthquake](sections/ez-0023e-item-treated-as-available-for-use-if-access-restricted-due-to-canterbu.md) *(repealed)*
+- [Section EZ 23F: Insurance for Canterbury earthquake damage causing disposal: optional timing rule for income, deductions](sections/ez-0023f-insurance-for-canterbury-earthquake-damage-causing-disposal-optional-t.md) *(repealed)*
+- [Section EZ 23G: Insurance for repairs of Canterbury earthquake damage: optional timing rule for income, deductions](sections/ez-0023g-insurance-for-repairs-of-canterbury-earthquake-damage-optional-timing.md) *(repealed)*
 
 *Definitions*
 
@@ -2555,6 +2558,14 @@
 
 - [Section EZ 69: IFRS financial reporting method: interest-free and low-interest loans](sections/ez-0069-ifrs-financial-reporting-method-interest-free-and-low-interest-loans.md)
 - [Section EZ 69B: IFRS financial reporting method: equity or other comprehensive income](sections/ez-0069b-ifrs-financial-reporting-method-equity-or-other-comprehensive-income.md)
+
+*Damage from Canterbury earthquakes*
+
+- [Section EZ 70: Insurance for Canterbury earthquake damage of property: treatment as disposal and reacquisition](sections/ez-0070-insurance-for-canterbury-earthquake-damage-of-property-treatment-as-di.md)
+- [Section EZ 71: Insurance for Canterbury earthquake damage of property: limit on depreciation recovery income](sections/ez-0071-insurance-for-canterbury-earthquake-damage-of-property-limit-on-deprec.md)
+- [Section EZ 72: Item treated as available for use if access restricted due to Canterbury earthquake](sections/ez-0072-item-treated-as-available-for-use-if-access-restricted-due-to-canterbu.md)
+- [Section EZ 73: Insurance for Canterbury earthquake damage causing disposal: optional timing rule for income, deductions](sections/ez-0073-insurance-for-canterbury-earthquake-damage-causing-disposal-optional-t.md)
+- [Section EZ 74: Insurance for repairs of Canterbury earthquake damage: optional timing rule for income, deductions](sections/ez-0074-insurance-for-repairs-of-canterbury-earthquake-damage-optional-timing.md)
 - [Section EZ 75: Consideration for property or services: IFRS foreign ASAPs before 2014–15 income year](sections/ez-0075-consideration-for-property-or-services-ifrs-foreign-asaps-before-20141.md)
 - [Section EZ 76: Consideration for property or services: non-IFRS foreign ASAPs before 2014–15 income year](sections/ez-0076-consideration-for-property-or-services-non-ifrs-foreign-asaps-before-2.md)
 - [Section EZ 77: Substituting debentures repeal: transitional rules](sections/ez-0077-substituting-debentures-repeal-transitional-rules.md)
@@ -2974,6 +2985,7 @@
 - [Section GB 13: When combination of changes reduces income](sections/gb-0013-when-combination-of-changes-reduces-income.md)
 - [Section GB 14: When combination of changes increases loss](sections/gb-0014-when-combination-of-changes-increases-loss.md)
 - [Section GB 15: CFC income or loss: arrangements related to quarterly measurement](sections/gb-0015-cfc-income-or-loss-arrangements-related-to-quarterly-measurement.md)
+- [Section GB 15BA: CFC income or loss: arrangements for inclusion of CFC in test group](sections/gb-0015ba-cfc-income-or-loss-arrangements-for-inclusion-of-cfc-in-test-group.md)
 - [Section GB 15B: Supplies affecting default test for non-attributing active CFC](sections/gb-0015b-supplies-affecting-default-test-for-non-attributing-active-cfc.md)
 - [Section GB 15C: Arrangements related to accounting test for non-attributing active CFC](sections/gb-0015c-arrangements-related-to-accounting-test-for-non-attributing-active-cfc.md)
 

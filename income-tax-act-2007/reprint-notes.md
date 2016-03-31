@@ -19,8 +19,14 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): section 83
+
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1):
 Part 3
+
+Taxation (Support for Children in Hardship) Act 2015 (2015 No 118): sections 4, 5
+
+Income Tax (Minimum Family Tax Credit) Order 2015 (LI 2015/294): clause 3
 
 Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111):
 Part 1
@@ -32,8 +38,6 @@ Taxation (New Zealand Superannuation and Retirement Income) Act 2015
 Income Tax (Maximum Pooling Value) Order 2015
 
 Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): sections 11–14
-
-Income Tax (Minimum Family Tax Credit) Order 2014 (LI 2014/350): clause 3
 
 Veterans' Support Act 2014 (2014 No 56): section 278
 

@@ -14,7 +14,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** **amount A** is $3,120:
+  - **(a)** **amount A** is $3,770:
 
   - **(b)** **amount B** is $780:
 
@@ -40,6 +40,7 @@
 
 - Section MD 10 heading: amended, on 1 April 2008, by section 475(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 10(1): amended, on 1 April 2008, by section 475(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 10(3)﻿(a): amended, on 1 April 2016, by section 4 of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
 - Section MD 10(3)﻿(c)﻿(ii): amended, on 1 April 2008, by section 475(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 10(3)﻿(d)﻿(i): amended (with effect on 1 April 2011), on 2 November 2012, by section 127(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 10(3)﻿(d)﻿(ii): amended (with effect on 1 April 2008), on 2 November 2012, by section 127(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

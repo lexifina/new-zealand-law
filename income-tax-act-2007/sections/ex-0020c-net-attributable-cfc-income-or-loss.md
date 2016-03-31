@@ -126,7 +126,7 @@
 
     - **(ii)** are not incurred for the purpose of deriving an amount that is not an attributable CFC amount; and
 
-    - **(iii)** are deductions of the CFC:
+    - **(iii)** correspond to amounts that would be deductions of the CFC after the adjustments that would be made under sections CH 2 and DB 50 (which relate to adjustments for prepayments) if the CFC were a resident:
 
   - **(b)** the amounts relate to financial arrangements or shares referred to in the definition of the item *funding* in subsection (7)﻿(a) and exceed in total the amount given by multiplying the items *funding costs* and *funding fraction*, used in calculating the item *apportioned funding costs* under subsection (3)﻿(c):
 
@@ -169,3 +169,4 @@
 - Section EX 20C(12): amended (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(6) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(13) heading: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(7) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(13): inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(7) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20C(13)﻿(a)﻿(iii): replaced, on 1 April 2016 (applying for the 2016–17 and later income years), by section 138(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
