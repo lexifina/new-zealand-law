@@ -418,6 +418,7 @@
 - [Section 105: Matters as to which court must be satisfied before making order](sections/0105-matters-as-to-which-court-must-be-satisfied-before-making-order.md)
 - [Section 106: Orders that may be made](sections/0106-orders-that-may-be-made.md)
 - [Section 106A: Further provision on orders for re-establishment costs situations if income increases](sections/0106a-further-provision-on-orders-for-re-establishment-costs-situations-if-i.md)
+- [Section 106B: Further provision on orders for offsetting of liabilities situations](sections/0106b-further-provision-on-orders-for-offsetting-of-liabilities-situations.md)
 - [Section 107: Implementation of orders](sections/0107-implementation-of-orders.md)
 
 *Orders for provision of child support in form of lump sum*
@@ -490,7 +491,9 @@
 
 - [Section 132: Due date for payment of financial support](sections/0132-due-date-for-payment-of-financial-support.md)
 - [Section 133: Alteration to first due date where notice of assessment issued](sections/0133-alteration-to-first-due-date-where-notice-of-assessment-issued.md)
-- [Section 134: Penalty for late payment of financial support debts](sections/0134-penalty-for-late-payment-of-financial-support-debts.md)
+- [Section 134: Penalties for late payment of financial support debts](sections/0134-penalties-for-late-payment-of-financial-support-debts.md)
+- [Section 134A: Status of penalties under section 134](sections/0134a-status-of-penalties-under-section-134.md)
+- [Section 134B: Act's provisions on liable person's financial support debt also apply to payees' debts arising from overpayments](sections/0134b-act-s-provisions-on-liable-person-s-financial-support-debt-also-apply.md)
 
 *Interpretation provision relating to relief from penalties*
 
@@ -508,18 +511,21 @@
 - [Section 135D: Discretionary relief if honest oversight by liable person with no history of default](sections/0135d-discretionary-relief-if-honest-oversight-by-liable-person-with-no-hist.md)
 - [Section 135E: Discretionary relief if error made by Department](sections/0135e-discretionary-relief-if-error-made-by-department.md)
 - [Section 135F: Discretionary relief if debt waived or uplifted](sections/0135f-discretionary-relief-if-debt-waived-or-uplifted.md)
+- [Section 135FA: Discretionary relief from incremental penalties unpaid before agreement entered into on or after 1 April 2016](sections/0135fa-discretionary-relief-from-incremental-penalties-unpaid-before-agreemen.md)
 - [Section 135G: Discretionary relief from payment of incremental penalties](sections/0135g-discretionary-relief-from-payment-of-incremental-penalties.md)
 - [Section 135GA: Discretionary relief for residual penalty-only debt](sections/0135ga-discretionary-relief-for-residual-penalty-only-debt.md)
 
 *Mandatory relief in respect of initial late payment penalty*
 
-- [Section 135H: Relief from initial late payment penalty if payment arrangement](sections/0135h-relief-from-initial-late-payment-penalty-if-payment-arrangement.md)
+- [Section 135GB: Relief from initial late payment penalty if full or substantial compliance with payment arrangement entered into or made on or after 1 April 2016 and within 3-month period](sections/0135gb-relief-from-initial-late-payment-penalty-if-full-or-substantial-compli.md)
+- [Section 135H: Relief from initial late payment penalty if full compliance with payment arrangement entered into or made before 1 April 2016 and within 3-month period](sections/0135h-relief-from-initial-late-payment-penalty-if-full-compliance-with-payme.md)
 - [Section 135I: Relief from initial late payment penalty if minimum amount](sections/0135i-relief-from-initial-late-payment-penalty-if-minimum-amount.md)
 
 *Mandatory relief in respect of incremental penalties*
 
-- [Section 135J: Relief from incremental penalties unpaid before agreement entered into](sections/0135j-relief-from-incremental-penalties-unpaid-before-agreement-entered-into.md)
-- [Section 135K: Relief from incremental penalties in relation to arrangements entered into or made before commencement](sections/0135k-relief-from-incremental-penalties-in-relation-to-arrangements-entered.md)
+- [Section 135J: Relief from incremental penalties unpaid before agreement entered into on or after 26 September 2006](sections/0135j-relief-from-incremental-penalties-unpaid-before-agreement-entered-into.md)
+- [Section 135JA: Relief from incremental penalties unpaid before deduction plan made on or after 1 April 2016](sections/0135ja-relief-from-incremental-penalties-unpaid-before-deduction-plan-made-on.md)
+- [Section 135K: Relief from incremental penalties in relation to arrangements entered into or made before 26 September 2006](sections/0135k-relief-from-incremental-penalties-in-relation-to-arrangements-entered.md)
 - [Section 135L: Writing-off of incremental penalties if non-compliance with arrangement](sections/0135l-writing-off-of-incremental-penalties-if-non-compliance-with-arrangemen.md)
 - [Section 135M: Relief from ongoing incremental penalties if payment agreement in force](sections/0135m-relief-from-ongoing-incremental-penalties-if-payment-agreement-in-forc.md)
 - [Section 135N: Relief from ongoing incremental penalties if deduction notice in force](sections/0135n-relief-from-ongoing-incremental-penalties-if-deduction-notice-in-force.md)
@@ -551,11 +557,12 @@
 - [Section 145: Payment to spouses or other partners](sections/0145-payment-to-spouses-or-other-partners.md)
 - [Section 146: Time at which payments are to be made](sections/0146-time-at-which-payments-are-to-be-made.md)
 - [Section 147: Unremitted deductions made by employers or PAYE intermediaries](sections/0147-unremitted-deductions-made-by-employers-or-paye-intermediaries.md)
-- [Section 148: Method in which payments to be made](sections/0148-method-in-which-payments-to-be-made.md)
+- [Section 148: Method by which payments to be made](sections/0148-method-by-which-payments-to-be-made.md)
 - [Section 149: Unexplained remittances](sections/0149-unexplained-remittances.md)
 - [Section 150: Time at which unexplained remittances deemed to be received](sections/0150-time-at-which-unexplained-remittances-deemed-to-be-received.md)
-- [Section 151: Overpayments to payees](sections/0151-overpayments-to-payees.md)
-- [Section 151A: Relief where child support overpaid before estimation](sections/0151a-relief-where-child-support-overpaid-before-estimation.md)
+- [Section 151: Overpayments to payees before 1 April 2016](sections/0151-overpayments-to-payees-before-1-april-2016.md)
+- [Section 151AA: Overpayments to payees on or after 1 April 2016](sections/0151aa-overpayments-to-payees-on-or-after-1-april-2016.md)
+- [Section 151A: Relief where child support overpaid before estimation](sections/0151a-relief-where-child-support-overpaid-before-estimation.md) *(repealed)*
 - [Section 152: Relief in cases of serious hardship](sections/0152-relief-in-cases-of-serious-hardship.md)
 - [Section 152A: Relief in case of exemption granted to liable person](sections/0152a-relief-in-case-of-exemption-granted-to-liable-person.md)
 - [Section 152B: Offsetting child support payments](sections/0152b-offsetting-child-support-payments.md)
@@ -603,6 +610,10 @@
 - [Section 179: Payee has no right to take action to recover financial support payments](sections/0179-payee-has-no-right-to-take-action-to-recover-financial-support-payment.md)
 - [Section 179A: Waiver of right to payment](sections/0179a-waiver-of-right-to-payment.md)
 - [Section 180: Payee may uplift financial support debt](sections/0180-payee-may-uplift-financial-support-debt.md)
+- [Section 180A: Commissioner may write off benefit component of child support debt if receiving carer was social security beneficiary and recovery would cause serious hardship or be inefficient use of Commissioner's resources](sections/0180a-commissioner-may-write-off-benefit-component-of-child-support-debt-if.md)
+- [Section 180B: Commissioner may write off child support debt if liable person has died and his or her estate is insufficient](sections/0180b-commissioner-may-write-off-child-support-debt-if-liable-person-has-die.md)
+- [Section 180C: Commissioner may write off child support debt if receiving carer has died and debt is likely to be unable to be recovered](sections/0180c-commissioner-may-write-off-child-support-debt-if-receiving-carer-has-d.md)
+- [Section 180D: Sections 180B and 180C to cover child support penalties](sections/0180d-sections-180b-and-180c-to-cover-child-support-penalties.md)
 - [Section 181: Application of tax overpayments](sections/0181-application-of-tax-overpayments.md)
 - [Section 182: Bankruptcy](sections/0182-bankruptcy.md)
 - [Section 183: Warrant to seize property](sections/0183-warrant-to-seize-property.md)

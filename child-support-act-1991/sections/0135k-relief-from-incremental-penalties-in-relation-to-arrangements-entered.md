@@ -1,10 +1,10 @@
-# Section 135K: Relief from incremental penalties in relation to arrangements entered into or made before commencement
+# Section 135K: Relief from incremental penalties in relation to arrangements entered into or made before 26 September 2006
 
 - **(1)** For the purposes of this section,—
 
   **initial debt** means the amount the liable person owes at the commencement of this section in respect of financial support and related initial late payment penalties
 
-  **payment agreement** means an agreement entered into before the commencement of this section between a liable person and the Commissioner that—
+  **payment agreement** means an agreement entered into before 26 September 2006 between a liable person and the Commissioner that—
 
   - **(a)** requires the liable person to pay, in 1 sum or 2 or more instalments of specified amounts,—
 
@@ -26,7 +26,7 @@
 
     - **(ii)** a specified deduction notice, the day on which the deduction notice is revoked
 
-  **specified deduction notice** means a deduction notice given by the Commissioner under section 154 in relation to a liable person before the commencement of this section—
+  **specified deduction notice** means a deduction notice given by the Commissioner under section 154 in relation to a liable person before 26 September 2006—
 
   - **(a)** for the purpose of collecting, in 1 sum or 2 or more deductions and payments,—
 
@@ -34,7 +34,7 @@
 
     - **(ii)** the amount of financial support (if any) that the liable person will become liable to pay during the period in which the deduction notice is in force; and
 
-  - **(b)** that is still in force immediately before this section comes into force.
+  - **(b)** that is still in force immediately before 26 September 2006.
 
 - **(2)** If a liable person has entered into a payment agreement, and the person has complied with the payment agreement up until a particular review date in accordance with subsection (3), the Commissioner must, on that review date,—
 
@@ -77,3 +77,7 @@
 ## History
 
 - Section 135K: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 135K heading: amended, on 1 April 2016, by section 48(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135K(1) *payment agreement*: amended, on 1 April 2016, by section 48(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135K(1) *specified deduction notice*: amended, on 1 April 2016, by section 48(3)﻿(a) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135K(1) *specified deduction notice* paragraph (b): amended, on 1 April 2016, by section 48(3)﻿(b) of the Child Support Amendment Act 2013 (2013 No 12).

@@ -4,13 +4,13 @@
 
   - **(a)** the liable person has paid some or all of the financial support debt and initial late payment penalties to which the incremental penalties relate; and
 
-  - **(b)** the Commissioner is satisfied that recovery of the incremental penalties—
+  - **(b)** the Commissioner is satisfied—
 
-    - **(i)** would involve an inefficient use of the Commissioner's resources; or
+    - **(i)** that recovery of the incremental penalties would place the liable person in serious hardship; or
 
-    - **(ii)** would place the liable person in serious hardship.
+    - **(ii)** that it would be fair and reasonable to grant relief.
 
-- **(2)** Before making a decision under subsection (1)﻿(b), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
+- **(2)** Before making a decision under subsection (1)﻿(b)﻿(i), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
 
 - **(3)** In this section and sections 135GA and 180A(1)﻿(b)﻿(i),—
 
@@ -41,4 +41,6 @@
 - Section 135G: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 135G heading: amended, on 25 February 2016, by section 44(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 135G(1)﻿(a): amended, on 25 February 2016, by section 44(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135G(1)﻿(b): replaced, on 1 April 2016, by section 45(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 135G(2): amended, on 1 April 2016, by section 45(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 135G(3): amended, on 25 February 2016, by section 44(3) of the Child Support Amendment Act 2013 (2013 No 12).

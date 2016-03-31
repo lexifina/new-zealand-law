@@ -2,11 +2,11 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** a person becomes liable for the payment of any incremental penalty; and
+  - **(a)** an incremental penalty is by operation of law imposed on a person at the expiry of a 1-month period; and
 
-  - **(b)** at the time liability for the incremental penalty arises, the financial support or the initial late payment penalty or the incremental penalty in relation to which the person becomes so liable is financial support or initial late payment penalty or incremental penalty that is payable in 1 sum, or in 2 or more instalments, in accordance with a payment agreement entered into between the person and the Commissioner; and
+  - **(b)** during that 1-month period, the person is liable to pay financial support, initial late payment penalties, or incremental penalties that are payable in 1 sum, or in 2 or more instalments, under a payment agreement entered into between the person and the Commissioner; and
 
-  - **(c)** that sum or, as the case may be, every one of those instalments is paid in full in accordance with that payment agreement.
+  - **(c)** every sum or instalment payable under the payment agreement during that 1-month period has during that 1-month period been paid in full in accordance with the payment agreement.
 
 - **(2)** The Commissioner must grant relief to the liable person—
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 135M: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 135M(1): replaced, on 1 April 2016, by section 49 of the Child Support Amendment Act 2013 (2013 No 12).

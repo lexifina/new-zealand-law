@@ -2,11 +2,11 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** a person becomes liable for the payment of an incremental penalty; and
+  - **(a)** an incremental penalty is by operation of law imposed on a person at the expiry of a 1-month period; and
 
-  - **(b)** at the time liability for the incremental penalty arises, the financial support or initial late payment penalty or the incremental penalty in relation to which the person becomes so liable is child support or initial late payment penalty or incremental penalty in respect of which deductions are required to be made, and paid to the Commissioner, under a notice issued under section 154; and
+  - **(b)** during that 1-month period, the person is liable to pay financial support, initial late payment penalties, or incremental penalties by way of deductions required to be made, and paid to the Commissioner, under a deduction notice given under section 154; and
 
-  - **(c)** every one of those deductions and payments is made in accordance with that notice.
+  - **(c)** each deduction required during that 1-month period to be made, and paid to the Commissioner, under the deduction notice has during that 1-month period been made (even if it has not also been paid to the Commissioner) in accordance with the deduction notice.
 
 - **(2)** The Commissioner must grant relief to the liable person—
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 135N: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 135N(1): replaced, on 1 April 2016, by section 50 of the Child Support Amendment Act 2013 (2013 No 12).

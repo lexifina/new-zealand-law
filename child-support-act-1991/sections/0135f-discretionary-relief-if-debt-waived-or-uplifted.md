@@ -4,9 +4,9 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 
 - **(a)** the payee has—
 
-  - **(i)** waived under section 179A the right to the payment to which the penalty relates; or
+  - **(i)** waived under section 179A the right to the payment to which the penalty relates; or
 
-  - **(ii)** uplifted under section 180 the debt to which the penalty relates; and
+  - **(ii)** uplifted under section 180 the debt to which the penalty relates; and
 
 - **(b)** it would be fair and reasonable to grant relief.
 

@@ -2,7 +2,7 @@
 
 - **(1)** The Commissioner must write off the whole of a debt, and may make alterations in the assessment that are necessary for that purpose, if the debt—
 
-  - **(a)** is an amount that is repayable by the payee to the Commissioner under section 151; and
+  - **(a)** is an amount that is repayable by the payee to the Commissioner under section 151 or 151AA; and
 
   - **(b)** arises solely as a result of the liable person being granted an exemption under subpart 2 of Part 5A.
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 152A: inserted, on 26 September 2006, by section 35 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 152A(1)﻿(a): amended, on 1 April 2016, by section 56 of the Child Support Amendment Act 2013 (2013 No 12).

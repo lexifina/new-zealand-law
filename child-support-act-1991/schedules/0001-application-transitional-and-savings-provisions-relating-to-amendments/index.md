@@ -5,9 +5,9 @@
 ## Contents
 
 
-### Part 1: Child Support Amendment Act 2013, etc: provisions relating to amendments effective on 1 April 2015
+### Part 1: Child Support Amendment Act 2013, etc: provisions relating to amendments effective on 1 April 2015
 
-> Part 1 heading: inserted, on 25 February 2016, by section 55(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+> Part 1 heading: inserted, on 25 February 2016, by section 55(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1) (as amended by section 163(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4)).
 
 - [Clause 1: Definitions](0001-definitions.md)
 - [Clause 1A: Application of Act to financial support for child support years ending before 1 April 2015](0001a-application-of-act-to-financial-support-for-child-support-years-ending.md)
@@ -35,6 +35,14 @@
 - [Clause 8H: Amendment of section 102 (appeals against Commissioner’s disallowance of objections)](0008h-amendment-of-section-102-appeals-against-commissioners-disallowance-of.md)
 - [Clause 8I: Amendment of section 107 (implementation of orders)](0008i-amendment-of-section-107-implementation-of-orders.md)
 - [Clause 8J: Amendment of sections 130, 154, and 158 and replacement of section 129 (payment of financial support)](0008j-amendment-of-sections-130-154-and-158-and-replacement-of-section-129-p.md)
+
+### Part 2: Child Support Amendment Act 2013: Provisions relating to amendments effective on 1 April 2016
+
+> Schedule 1 Part 2: inserted, on 1 April 2016, by section 63(2) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 163(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4)).
+
+- [Clause 9: Amendments to Part 7 (grounds for departure from formula assessment)](0009-amendments-to-part-7-grounds-for-departure-from-formula-assessment.md) *(repealed)*
+- [Clause 10: Amendments to Part 8 (penalties imposed under section 134 before 1 April 2016)](0010-amendments-to-part-8-penalties-imposed-under-section-134-before-1-apri.md)
+- [Clause 11: Insertion of sections 180A and 180C (Writing off of child support debt)](0011-insertion-of-sections-180a-and-180c-writing-off-of-child-support-debt.md)
 
 ## History
 

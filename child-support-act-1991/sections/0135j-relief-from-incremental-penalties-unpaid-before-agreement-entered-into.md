@@ -1,10 +1,10 @@
-# Section 135J: Relief from incremental penalties unpaid before agreement entered into
+# Section 135J: Relief from incremental penalties unpaid before agreement entered into on or after 26 September 2006
 
 - **(1)** For the purposes of this section,—
 
   **initial debt**, in relation to a payment agreement, means the amount the liable person owes at the time that the agreement is entered into in respect of financial support and related initial late payment penalties
 
-  **payment agreement** means an agreement entered into after the commencement of this section between a liable person and the Commissioner that requires the liable person to pay, in 1 sum or 2 or more instalments of specified amounts,—
+  **payment agreement** means an agreement entered into on or after 26 September 2006 between a liable person and the Commissioner that requires the liable person to pay, in 1 sum or 2 or more instalments of specified amounts,—
 
   - **(a)** the amount of the initial debt; and
 
@@ -51,3 +51,5 @@
 ## History
 
 - Section 135J: inserted, on 26 September 2006, by section 32(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 135J heading: amended, on 1 April 2016, by section 47(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135J(1) *payment agreement*: amended, on 1 April 2016, by section 47(2) of the Child Support Amendment Act 2013 (2013 No 12).
