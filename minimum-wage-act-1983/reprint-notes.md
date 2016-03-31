@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Minimum Wage Amendment Act 2016
+
 Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2): section 30
 
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): section 23
