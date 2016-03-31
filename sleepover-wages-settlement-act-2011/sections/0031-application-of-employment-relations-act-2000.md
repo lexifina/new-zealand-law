@@ -1,6 +1,6 @@
 # Section 31: Application of Employment Relations Act 2000
 
-- **(1)** If proceedings are commenced before the Employment Relations Authority in accordance with section 30(2)(b),—
+- **(1)** If proceedings are commenced before the Employment Relations Authority in accordance with section 30(2)﻿(b),—
 
   - **(a)** the Authority has all the powers and functions it has under the Employment Relations Act 2000; and
 

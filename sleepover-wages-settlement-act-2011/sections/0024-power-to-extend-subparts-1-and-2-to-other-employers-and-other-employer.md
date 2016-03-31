@@ -14,7 +14,7 @@
 
     - **(ii)** that other employer's employees.
 
-- **(2)** An Order in Council made under subsection (1) may, subject to subsection (3) and section 25, 26, 27, or 28 (as the case may be), modify or extend any provisions of subparts 1 and 2 for either or both of the purposes stated in section 3(1)(a) and (b) as if they related to the other employer and that other employer's employees.
+- **(2)** An Order in Council made under subsection (1) may, subject to subsection (3) and section 25, 26, 27, or 28 (as the case may be), modify or extend any provisions of subparts 1 and 2 for either or both of the purposes stated in section 3(1)﻿(a) and (b) as if they related to the other employer and that other employer's employees.
 
 - **(3)** An Order in Council made under subsection (1) must not provide for a process for achieving a staged progression to the minimum hourly rate of wage that applies under the Minimum Wage Act 1983 if that process will result in the other employer's employees receiving payment for a sleepover at less than the rate they were receiving from the other employer immediately before the Order in Council is made.
 

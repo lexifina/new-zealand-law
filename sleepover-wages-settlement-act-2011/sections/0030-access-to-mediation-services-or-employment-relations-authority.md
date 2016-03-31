@@ -12,6 +12,10 @@
 
   - **(b)** proceedings to resolve the dispute may be commenced before the Employment Relations Authority in accordance with section 158 of the Employment Relations Act 2000.
 
-- **(3)** Despite subsection (2)(a), section 148A(2) of the Employment Relations Act 2000 does not apply in relation to any agreed terms of settlement in which a party agrees to forgo all, or part, of that party's minimum entitlements to the extent permitted by this Act.
+- **(3)** Despite subsection (2)﻿(a), section 148A(2) of the Employment Relations Act 2000 does not apply in relation to any agreed terms of settlement in which a party agrees to forgo all, or part, of that party's minimum entitlements to the extent permitted by this Act.
 
-- **(4)** In subsection (3), **minimum entitlements** has the same meaning as in section 5 of the Employment Relations Act 2000.
+- **(4)** In subsection (3), **minimum entitlements** means wages or holiday pay or other money payable by the employer to the employee under the Holidays Act 2003 or the Minimum Wage Act 1983.
+
+## History
+
+- Section 30(4): amended, on 1 April 2016, by section 39 of the Employment Relations Amendment Act 2016 (2016 No 9).

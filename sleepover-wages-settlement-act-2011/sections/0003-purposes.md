@@ -10,7 +10,7 @@
 
 - **(2)** To those ends, this Act—
 
-  - **(a)** gives legal effect to certain aspects of the terms of the settlement of the parties referred to in subsection (1)(a); and
+  - **(a)** gives legal effect to certain aspects of the terms of the settlement of the parties referred to in subsection (1)﻿(a); and
 
   - **(b)** extinguishes certain claims for sleepover wages in respect of sleepovers performed before the commencement of this Act; and
 
