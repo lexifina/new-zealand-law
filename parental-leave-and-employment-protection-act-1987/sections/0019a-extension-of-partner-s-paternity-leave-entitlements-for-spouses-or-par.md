@@ -1,26 +1,7 @@
 # Section 19A: Extension of partner's/paternity leave entitlements for spouses or partners of employees in certain circumstances
 
-- **(1)** This section applies if—
-
-  - **(a)** an employee (**employee A**) is entitled to—
-
-    - **(i)** maternity leave under section 7(b) or section 8(1)﻿(b); or
-
-    - **(ii)** partner's/paternity leave under section 18(1)﻿(b); and
-
-  - **(b)** employee A's spouse or partner (**employee B**) is entitled to partner's/paternity leave under section 17(c)﻿(ii) or 18(1)﻿(b)﻿(ii); and
-
-  - **(c)** employee A transfers all or part of his or her entitlement to parental leave payments to employee B under section 71E.
-
-- **(2)** Employee B's entitlement to partner's/paternity leave is extended so that it is the same as the period of parental leave payments transferred to him or her.
-
-- **(3)** However, if section 7(b)﻿(ii) or section 8(1)﻿(b)﻿(ii) or section 18(1)﻿(b)﻿(ii) applies to employee A, the total period formed by adding together maternity leave or partner's/paternity leave taken by employee A and extended partner's/paternity leave taken by employee B may not exceed 16 weeks.
-
-- **(4)** The taking by employee B of partner's/paternity leave under section 19 does not reduce the leave entitlements of either employee under subsection (3).
+*[repealed]*
 
 ## History
 
-- Section 19A: inserted, on 1 December 2004, by section 14 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 19A heading: amended, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 19A(1)﻿(b): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 19A(3): amended, on 1 April 2015, by section 8 of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
+- Section 19A: repealed, on 1 April 2016, by section 28 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).

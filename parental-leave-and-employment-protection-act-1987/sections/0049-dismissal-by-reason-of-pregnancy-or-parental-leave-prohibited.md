@@ -12,7 +12,7 @@
 
     - **(i)** the employee indicating that the employee wishes to take parental leave under this Act or rights and benefits in the nature of parental leave under any provision other than this Act; or
 
-    - **(ii)** the employee assuming, with a view to adoption by the employee or by the employee and the employee's spouse or partner jointly, the care of a child; or
+    - **(ii)** the employee, or the employee’s spouse or partner, becoming the primary carer in respect of a child; or
 
   - **(c)** during the employee's absence on parental leave or during the period of 26 weeks beginning with the day after the date on which any period of parental leave ends.
 
@@ -24,11 +24,12 @@
 
     - **(i)** the pregnancy of a female employee or the employee's spouse or partner; or
 
-    - **(ii)** the employee assuming, with a view to adoption, the care of a child,—
+    - **(ii)** the employee becoming the primary carer in respect of a child,—
 
   the employee absents himself or herself from work (other than with the agreement of the employee's employer or in accordance with section 13 or section 14) for any period which the employee is not entitled to take as leave by reason of any provision of this Act or any entitlement to parental leave contained in any provision other than this Act.
 
 ## History
 
-- Section 49(1)﻿(b)﻿(ii): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 49(1)﻿(b)﻿(ii): replaced, on 1 April 2016, by section 42(1) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 49(2)﻿(b)﻿(i): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 49(2)﻿(b)﻿(ii): replaced, on 1 April 2016, by section 42(2) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).

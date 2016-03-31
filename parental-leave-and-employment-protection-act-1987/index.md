@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 1A: Purpose](sections/0001a-purpose.md)
+- [Section 1B: Outline](sections/0001b-outline.md)
 
 *Interpretation*
 
@@ -14,7 +15,8 @@
 - [Section 2AB: Multiple employments of certain medical practitioners](sections/0002ab-multiple-employments-of-certain-medical-practitioners.md)
 - [Section 2AC: Multiple employments of teachers](sections/0002ac-multiple-employments-of-teachers.md)
 - [Section 2AD: Concurrent employment and self-employment](sections/0002ad-concurrent-employment-and-self-employment.md)
-- [Section 2B: Multiple births or adoptions](sections/0002b-multiple-births-or-adoptions.md)
+- [Section 2B: Multiple children](sections/0002b-multiple-children.md)
+- [Section 2BA: Thresholds for entitlements](sections/0002ba-thresholds-for-entitlements.md)
 
 *Application of Act*
 
@@ -28,53 +30,92 @@
 - [Section 6: Restriction on taking of parental leave within 6 months of end of previous period of parental leave in respect of another child](sections/0006-restriction-on-taking-of-parental-leave-within-6-months-of-end-of-prev.md)
 - [Section 6A: Treatment of employment with same employer for purposes of determining subsequent parental leave entitlements](sections/0006a-treatment-of-employment-with-same-employer-for-purposes-of-determining.md)
 
-### Part 1: Maternity leave
+### Part 1: Primary carer leave
 
-- [Section 7: Entitlement of female employee to maternity leave](sections/0007-entitlement-of-female-employee-to-maternity-leave.md)
-- [Section 8: Entitlement of adoptive mother to maternity leave](sections/0008-entitlement-of-adoptive-mother-to-maternity-leave.md)
-- [Section 9: Duration of maternity leave](sections/0009-duration-of-maternity-leave.md)
-- [Section 10: Date of commencement of maternity leave](sections/0010-date-of-commencement-of-maternity-leave.md)
-- [Section 11: Right of employee to determine date of commencement of maternity leave](sections/0011-right-of-employee-to-determine-date-of-commencement-of-maternity-leave.md)
-- [Section 12: Right of employer and employee to determine date of commencement of maternity leave by agreement](sections/0012-right-of-employer-and-employee-to-determine-date-of-commencement-of-ma.md)
-- [Section 13: Right of medical practitioner or midwife to determine date of commencement of maternity leave](sections/0013-right-of-medical-practitioner-or-midwife-to-determine-date-of-commence.md)
-- [Section 14: Right of employer to appoint date of commencement of maternity leave](sections/0014-right-of-employer-to-appoint-date-of-commencement-of-maternity-leave.md)
+> Part 1 heading: amended, on 1 April 2016, by section 15 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+> Heading: inserted, on 1 April 2016, by section 21 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+- [Section 7: Meaning of primary carer](sections/0007-meaning-of-primary-carer.md)
+- [Section 8: Entitlement to primary carer leave](sections/0008-entitlement-to-primary-carer-leave.md)
+- [Section 9: Duration of primary carer leave](sections/0009-duration-of-primary-carer-leave.md)
+- [Section 10: Date of commencement of primary carer leave](sections/0010-date-of-commencement-of-primary-carer-leave.md)
+- [Section 11: Right of employee to determine date of commencement of primary carer leave](sections/0011-right-of-employee-to-determine-date-of-commencement-of-primary-carer-l.md)
+- [Section 12: Right of employer and employee to determine date of commencement of primary carer leave by agreement](sections/0012-right-of-employer-and-employee-to-determine-date-of-commencement-of-pr.md)
+
+*Provisions applicable to pregnant employees only*
+
+- [Section 13: Right of medical practitioner or midwife to determine date of commencement of primary carer leave](sections/0013-right-of-medical-practitioner-or-midwife-to-determine-date-of-commence.md)
+- [Section 14: Right of employer to appoint date of commencement of primary carer leave](sections/0014-right-of-employer-to-appoint-date-of-commencement-of-primary-carer-lea.md)
 - [Section 15: Special leave](sections/0015-special-leave.md)
 - [Section 16: Ability to perform work](sections/0016-ability-to-perform-work.md)
 
-### Part 2: Partner's/paternity leave
+### Part 2: Partner’s leave
 
 > Part 2 heading: substituted, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
-- [Section 17: Entitlement of employee to partner's/paternity leave](sections/0017-entitlement-of-employee-to-partner-s-paternity-leave.md)
-- [Section 18: Entitlement of other adoptive parent to partner's/paternity leave](sections/0018-entitlement-of-other-adoptive-parent-to-partner-s-paternity-leave.md)
-- [Section 19: Duration of partner's/paternity leave](sections/0019-duration-of-partner-s-paternity-leave.md)
-- [Section 19A: Extension of partner's/paternity leave entitlements for spouses or partners of employees in certain circumstances](sections/0019a-extension-of-partner-s-paternity-leave-entitlements-for-spouses-or-par.md)
-- [Section 19AB: Extension of partner's/paternity leave entitlements for spouses or partners of self-employed persons in certain circumstances](sections/0019ab-extension-of-partner-s-paternity-leave-entitlements-for-spouses-or-par.md)
-- [Section 19B: Extension of partner's/paternity leave of adoptive parent](sections/0019b-extension-of-partner-s-paternity-leave-of-adoptive-parent.md)
-- [Section 20: Date of commencement of partner's/paternity leave](sections/0020-date-of-commencement-of-partner-s-paternity-leave.md)
-- [Section 21: Right of employee to determine date of commencement of partner's/paternity leave](sections/0021-right-of-employee-to-determine-date-of-commencement-of-partner-s-pater.md)
-- [Section 22: Right of employer and employee to determine date of commencement of partner's/paternity leave by agreement](sections/0022-right-of-employer-and-employee-to-determine-date-of-commencement-of-pa.md)
+> Part 2 heading: amended, on 1 April 2016, by section 25 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+- [Section 17: Entitlement of spouse or partner of primary carer to partner’s leave](sections/0017-entitlement-of-spouse-or-partner-of-primary-carer-to-partners-leave.md)
+- [Section 18: Entitlement of other adoptive parent to partner's/paternity leave](sections/0018-entitlement-of-other-adoptive-parent-to-partner-s-paternity-leave.md) *(repealed)*
+- [Section 19: Duration of Partner’s leave](sections/0019-duration-of-partners-leave.md)
+- [Section 19A: Extension of partner's/paternity leave entitlements for spouses or partners of employees in certain circumstances](sections/0019a-extension-of-partner-s-paternity-leave-entitlements-for-spouses-or-par.md) *(repealed)*
+- [Section 19AB: Extension of partner's/paternity leave entitlements for spouses or partners of self-employed persons in certain circumstances](sections/0019ab-extension-of-partner-s-paternity-leave-entitlements-for-spouses-or-par.md) *(repealed)*
+- [Section 19B: Extension of partner's/paternity leave of adoptive parent](sections/0019b-extension-of-partner-s-paternity-leave-of-adoptive-parent.md) *(repealed)*
+- [Section 20: Date of commencement of partner’s leave](sections/0020-date-of-commencement-of-partners-leave.md)
+- [Section 21: Right of employee to determine date of commencement of partner’s leave](sections/0021-right-of-employee-to-determine-date-of-commencement-of-partners-leave.md)
+- [Section 22: Right of employer and employee to determine date of commencement of partner’s leave by agreement](sections/0022-right-of-employer-and-employee-to-determine-date-of-commencement-of-pa.md)
 
 ### Part 3: Extended leave
 
 - [Section 23: Entitlement of employee to extended leave](sections/0023-entitlement-of-employee-to-extended-leave.md)
-- [Section 24: Entitlement of adoptive parent to extended leave](sections/0024-entitlement-of-adoptive-parent-to-extended-leave.md)
+- [Section 24: Entitlement of adoptive parent to extended leave](sections/0024-entitlement-of-adoptive-parent-to-extended-leave.md) *(repealed)*
 - [Section 25: Restriction where 2 or more children born or adopted at one time](sections/0025-restriction-where-2-or-more-children-born-or-adopted-at-one-time.md) *(repealed)*
 - [Section 26: Duration of extended leave](sections/0026-duration-of-extended-leave.md)
-- [Section 27: Extended leave to be shared between parents](sections/0027-extended-leave-to-be-shared-between-parents.md)
-- [Section 28: Extended leave may be taken consecutively or concurrently with other parent's leave or parental leave payments](sections/0028-extended-leave-may-be-taken-consecutively-or-concurrently-with-other-p.md)
-- [Section 29: Date of commencement of extended leave](sections/0029-date-of-commencement-of-extended-leave.md)
-- [Section 30: Termination of extended leave](sections/0030-termination-of-extended-leave.md)
+- [Section 27: Period during which extended leave may be taken](sections/0027-period-during-which-extended-leave-may-be-taken.md)
+- [Section 28: Sharing of extended leave](sections/0028-sharing-of-extended-leave.md)
+- [Section 29: Extended leave may be taken consecutively or concurrently with leave taken by partner](sections/0029-extended-leave-may-be-taken-consecutively-or-concurrently-with-leave-t.md)
+- [Section 30: Termination of extended leave](sections/0030-termination-of-extended-leave.md) *(repealed)*
+
+### Part 3A: Primary carers not eligible for primary carer leave may request negotiated carer leave
+
+> Part 3A: inserted, on 1 April 2016, by section 34 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+> Heading: inserted, on 1 April 2016, by section 34 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+> Heading: inserted, on 1 April 2016, by section 34 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+> Heading: inserted, on 1 April 2016, by section 34 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+- [Section 30A: Object of this Part](sections/0030a-object-of-this-part.md)
+
+*Employee's right to make request*
+
+- [Section 30B: Employee may make request](sections/0030b-employee-may-make-request.md)
+- [Section 30C: Requirements relating to request](sections/0030c-requirements-relating-to-request.md)
+
+*Duties of employer*
+
+- [Section 30D: Employer must notify decision as soon as possible](sections/0030d-employer-must-notify-decision-as-soon-as-possible.md)
+- [Section 30E: Grounds for refusal of request by employer](sections/0030e-grounds-for-refusal-of-request-by-employer.md)
+
+*Resolving disputes*
+
+- [Section 30F: Limitation on challenging employer](sections/0030f-limitation-on-challenging-employer.md)
+- [Section 30G: Role of Labour Inspector](sections/0030g-role-of-labour-inspector.md)
+- [Section 30H: Labour Inspectors and mediation](sections/0030h-labour-inspectors-and-mediation.md)
+- [Section 30I: Application to Employment Relations Authority](sections/0030i-application-to-employment-relations-authority.md)
+- [Section 30J: Penalty](sections/0030j-penalty.md)
 
 ### Part 4: Requirements concerning notice
 
 - [Section 31: Obligation to notify employer](sections/0031-obligation-to-notify-employer.md)
 - [Section 32: Requirements where extended leave sought](sections/0032-requirements-where-extended-leave-sought.md)
-- [Section 33: Requirements where child to be adopted](sections/0033-requirements-where-child-to-be-adopted.md)
+- [Section 33: Requirements where primary carer is not biological mother or her spouse or partner](sections/0033-requirements-where-primary-carer-is-not-biological-mother-or-her-spous.md)
 - [Section 34: Incomplete notification](sections/0034-incomplete-notification.md)
 - [Section 35: Failure to notify employer](sections/0035-failure-to-notify-employer.md)
 - [Section 36: Obligation to notify employee](sections/0036-obligation-to-notify-employee.md)
-- [Section 37: Requirement where female employee wishes to commence maternity leave early](sections/0037-requirement-where-female-employee-wishes-to-commence-maternity-leave-e.md)
+- [Section 37: Requirement where employee wishes to begin primary carer leave early](sections/0037-requirement-where-employee-wishes-to-begin-primary-carer-leave-early.md)
 - [Section 38: Employer's notice in relation to return to work and preference for appointment](sections/0038-employer-s-notice-in-relation-to-return-to-work-and-preference-for-app.md)
 - [Section 39: Employee's notice in relation to return to work](sections/0039-employee-s-notice-in-relation-to-return-to-work.md)
 - [Section 39A: Succession to employee's entitlements](sections/0039a-succession-to-employee-s-entitlements.md) *(repealed)*
@@ -152,7 +193,11 @@
 
 > Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
+> Heading: inserted, on 1 April 2016, by section 57 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
 > Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+
+> Heading: inserted, on 1 April 2016, by section 58 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 
 > Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
@@ -172,20 +217,31 @@
 *Preliminary provisions*
 
 - [Section 71A: Purpose](sections/0071a-purpose.md)
+- [Section 71AB: Application to members of Armed Forces](sections/0071ab-application-to-members-of-armed-forces.md)
 - [Section 71B: Overview](sections/0071b-overview.md)
 
 *Interpretation*
 
 - [Section 71C: Interpretation of this Part](sections/0071c-interpretation-of-this-part.md)
 - [Section 71CA: Definition of eligible employee](sections/0071ca-definition-of-eligible-employee.md)
+- [Section 71CAA: Calculation of employee’s average weekly income from work](sections/0071caa-calculation-of-employees-average-weekly-income-from-work.md)
 - [Section 71CB: Definition of eligible self-employed person](sections/0071cb-definition-of-eligible-self-employed-person.md)
-- [Section 71CC: Multiple self-employment](sections/0071cc-multiple-self-employment.md)
+- [Section 71CBA: Calculation of self-employed person’s average weekly income from work](sections/0071cba-calculation-of-self-employed-persons-average-weekly-income-from-work.md)
+- [Section 71CC: Multiple self-employment](sections/0071cc-multiple-self-employment.md) *(repealed)*
 - [Section 71CD: Return to work by self-employed person](sections/0071cd-return-to-work-by-self-employed-person.md)
+
+*Keeping-in-touch days*
+
+- [Section 71CE: Keeping-in-touch days](sections/0071ce-keeping-in-touch-days.md)
 
 *Entitlement to parental leave payment*
 
-- [Section 71D: Entitlement to parental leave payment for employees](sections/0071d-entitlement-to-parental-leave-payment-for-employees.md)
-- [Section 71DA: Entitlement to parental leave payment for self-employed persons](sections/0071da-entitlement-to-parental-leave-payment-for-self-employed-persons.md)
+- [Section 71D: Entitlement to parental leave payments](sections/0071d-entitlement-to-parental-leave-payments.md)
+
+*Entitlement to preterm baby payments*
+
+- [Section 71DA: Entitlement to preterm baby payment](sections/0071da-entitlement-to-preterm-baby-payment.md)
+- [Section 71DB: Additional keeping-in-touch hours for primary carers who receive preterm baby payments](sections/0071db-additional-keeping-in-touch-hours-for-primary-carers-who-receive-prete.md)
 
 *Transfer of entitlement to spouse or partner*
 
@@ -196,7 +252,7 @@
 
 - [Section 71F: Subsequent parental leave payments](sections/0071f-subsequent-parental-leave-payments.md)
 - [Section 71G: Parental tax credit](sections/0071g-parental-tax-credit.md)
-- [Section 71H: Joint adoptions](sections/0071h-joint-adoptions.md)
+- [Section 71H: Joint adoptions](sections/0071h-joint-adoptions.md) *(repealed)*
 
 *Applications for parental leave payment*
 
@@ -207,15 +263,15 @@
 
 - [Section 71J: Duration of parental leave payment](sections/0071j-duration-of-parental-leave-payment.md)
 - [Section 71K: Start of parental leave payment](sections/0071k-start-of-parental-leave-payment.md)
-- [Section 71L: End of parental leave payment for employees](sections/0071l-end-of-parental-leave-payment-for-employees.md)
-- [Section 71LA: End of parental leave payment for self-employed persons](sections/0071la-end-of-parental-leave-payment-for-self-employed-persons.md)
+- [Section 71L: End of parental leave payment](sections/0071l-end-of-parental-leave-payment.md)
+- [Section 71LA: End of parental leave payment for self-employed persons](sections/0071la-end-of-parental-leave-payment-for-self-employed-persons.md) *(repealed)*
 
 *Amount of parental leave payment*
 
 - [Section 71M: Amount of parental leave payment](sections/0071m-amount-of-parental-leave-payment.md)
-- [Section 71N: Annual adjustment of maximum rates of parental leave payment](sections/0071n-annual-adjustment-of-maximum-rates-of-parental-leave-payment.md)
+- [Section 71N: Annual adjustment of parental leave payment rates](sections/0071n-annual-adjustment-of-parental-leave-payment-rates.md)
 - [Section 71O: Discretionary increases in payment amount by Order in Council](sections/0071o-discretionary-increases-in-payment-amount-by-order-in-council.md)
-- [Section 71OA: Annual adjustment of minimum rates of parental leave payment for self-employed persons](sections/0071oa-annual-adjustment-of-minimum-rates-of-parental-leave-payment-for-self.md)
+- [Section 71OA: Annual adjustment of minimum rates of parental leave payment for self-employed persons](sections/0071oa-annual-adjustment-of-minimum-rates-of-parental-leave-payment-for-self.md) *(repealed)*
 - [Section 71P: Amount of payment not affected by other non-statutory entitlements](sections/0071p-amount-of-payment-not-affected-by-other-non-statutory-entitlements.md)
 
 *Administration*
@@ -225,7 +281,7 @@
 - [Section 71S: Backdating of payments](sections/0071s-backdating-of-payments.md)
 - [Section 71T: Obligation of employer to notify employee of payment entitlements](sections/0071t-obligation-of-employer-to-notify-employee-of-payment-entitlements.md)
 - [Section 71U: Obligation to notify early return to work, etc](sections/0071u-obligation-to-notify-early-return-to-work-etc.md)
-- [Section 71V: Non-return to work does not affect payment](sections/0071v-non-return-to-work-does-not-affect-payment.md)
+- [Section 71V: Non-return to work does not affect payment](sections/0071v-non-return-to-work-does-not-affect-payment.md) *(repealed)*
 - [Section 71W: Obligation to supply information](sections/0071w-obligation-to-supply-information.md)
 - [Section 71X: Recovery of debts by department](sections/0071x-recovery-of-debts-by-department.md)
 - [Section 71Y: Recovery of payments](sections/0071y-recovery-of-payments.md)

@@ -18,9 +18,9 @@
 
   - **(b)** after the expiration of 26 weeks from—
 
-    - **(i)** the expected date of delivery; or
+    - **(i)** the expected date of delivery of the child (in the case of a child to be born to the employee or to the employee’s spouse or partner); or
 
-    - **(ii)** in the case of adoption, the date on which the employee, with a view to adoption, first assumed the care of the child; or
+    - **(ii)** the first date on which either the employee or the employee’s spouse or partner became the primary carer in respect of the child (in any other case); or
 
   - **(c)** after the expiration of 8 weeks from the expiry of any period of parental leave taken by the employee,—
 
@@ -34,4 +34,5 @@
 
 - Section 56(1): amended, on 1 July 2002, by section 14(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 56(1)﻿(c): substituted, on 1 July 2002, by section 15 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 56(2)﻿(b): replaced, on 1 April 2016, by section 45 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 56(4): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

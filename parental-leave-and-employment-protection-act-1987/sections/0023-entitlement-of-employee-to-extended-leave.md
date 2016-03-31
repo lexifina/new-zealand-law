@@ -1,18 +1,25 @@
 # Section 23: Entitlement of employee to extended leave
 
-Except as otherwise provided in this Act, and subject to sections 25 to 30, every employee—
+- **(1)** Except as otherwise provided in this Act, an employee is entitled to extended leave if—
 
-- **(a)** who—
+  - **(a)** the employee—
 
-  - **(i)** gives birth to a child and assumes or intends to assume the care of that child; or
+    - **(i)** is the primary carer in respect of a child; or
 
-  - **(ii)** assumes or intends to assume the care of a child to whom his spouse or partner gives birth; and
+    - **(ii)** is the spouse or partner of the primary carer in respect of a child and assumes or intends to assume responsibility for the care of that child; and
 
-- **(b)** who, at the expected date of delivery of that child, will have been for the immediately preceding 12 months in the employment of the same employer for at least an average of 10 hours a week during that period,—
+  - **(b)** the employee meets—
 
-shall be entitled to extended leave in accordance with this Act.
+    - **(i)** the 6-month employment test (in which case the maximum duration of extended leave is 26 weeks, as set out in section 26(1)﻿(a)); or
+
+    - **(ii)** the 12-month employment test (in which case the maximum duration of extended leave is 52 weeks, as set out in section 26(1)﻿(b)).
+
+- **(2)** An employee is not entitled to extended leave in respect of a child under subsection (1) if that employee has previously taken, in respect of that child, 1 or more periods of leave that in total amount to the employee’s maximum entitlement under section 26(1)﻿(a) or (b), whether that leave is—
+
+  - **(a)** extended leave under this Act; or
+
+  - **(b)** a period of leave in the nature of extended leave under any Act other than this Act, or any employment agreement.
 
 ## History
 
-- Section 23(a)﻿(ii): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 23(b): amended, on 1 July 2002, by section 11 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 23: replaced, on 1 April 2016, by section 32 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).

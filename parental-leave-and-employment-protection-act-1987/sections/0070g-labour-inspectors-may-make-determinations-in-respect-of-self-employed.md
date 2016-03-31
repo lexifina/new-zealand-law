@@ -2,7 +2,7 @@
 
 - **(1)** A Labour Inspector may, if requested by the department,—
 
-  - **(a)** determine whether a self-employed person will have been self-employed for at least an average of 10 hours a week during a 6-month or 12-month period for the purpose of eligibility for a parental leave payment; and
+  - **(a)** determine whether a self-employed person meets the parental leave payment threshold test; and
 
   - **(b)** determine a self-employed person's average weekly earnings for the purpose of section 71M(lA).
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 70G: inserted, on 1 July 2006, by section 20 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 70G(1)﻿(a): replaced, on 1 April 2016, by section 47 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).

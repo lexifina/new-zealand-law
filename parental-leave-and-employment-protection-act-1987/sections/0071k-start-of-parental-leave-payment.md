@@ -1,16 +1,17 @@
 # Section 71K: Start of parental leave payment
 
-- **(1)** A parental leave payment is payable to an employee for a period that begins on the date of commencement of his or her parental leave.
+- **(1)** A parental leave payment in respect of a child is payable for a period that begins—
 
-- **(2)** A parental leave payment is payable to a self-employed person for a period that begins on the earliest of—
+  - **(a)** in the case of a child born to the person or to the person’s spouse or partner, on the earlier of—
 
-  - **(a)** the date the person commences parental leave; or
+    - **(i)** the date the person commences parental leave; and
 
-  - **(b)** the date of confinement; or
+    - **(ii)** the date of confinement; and
 
-  - **(c)** in the case of adoption, the date on which the person assumes (with a view to adoption by that person or by that person and that person's spouse or partner jointly) the care of the child.
+  - **(b)** in any other case, on the date on which the person becomes the primary carer in respect of the child.
+
+- **(2)** Despite subsection (1), if a preterm baby payment is payable in respect of a child, and if no parental leave payment has been made in respect of that child, the period in relation to which a parental leave payment is payable does not begin until the day after the date on which the preterm baby payment period ends.
 
 ## History
 
-- Section 71K: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 71K(2): added, on 1 July 2006, by section 33 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71K: replaced, on 1 April 2016, by section 66 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
