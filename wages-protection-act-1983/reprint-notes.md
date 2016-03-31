@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Wages Protection Amendment Act 2016
+
 Employment Relations Amendment Act 2014 (2014 No 61): section 78
 
 Local Government Act 2002 (2002 No 84): section 262

@@ -6,7 +6,7 @@
 
   - **(b)** on the written request of a worker,—
 
-  pay to that worker by postal order, money order, specified cheque, or lodgment at a financial institution to the credit of an account standing in the name of that worker or in the name of that worker and some other person or persons jointly, any wages that have become payable to that worker.
+  pay to that worker by postal order, money order, specified cheque, or lodgement at a financial institution to the credit of an account standing in the name of that worker or in the name of that worker and some other person or persons jointly, any wages that have become payable to that worker.
 
 - **(2)** A worker may vary or withdraw a consent given or request made by that worker under subsection (1) by giving the employer written notice to that effect; and in that case, that employer shall—
 

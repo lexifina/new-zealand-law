@@ -44,13 +44,13 @@
 
   - **(d)** that overpayment is recovered not later than 2 months after that notice is given.
 
-- **(4)** The validity of a notice purportedly given under subsection (3)(b) shall not be affected by the fact that—
+- **(4)** The validity of a notice purportedly given under subsection (3)﻿(b) shall not be affected by the fact that—
 
   - **(a)** it does not specify the amount of the overpayment concerned but specifies only the day on which that overpayment was made and the actions that led to its being an overpayment:
 
   - **(b)** it is one of a number of identical notices given to a group of workers to only some of whom an overpayment has been made, and provides that it applies to the worker to whom it has been given only if an overpayment has been made to that worker.
 
-- **(5)** To avoid doubt, subsection (4) does not apply to a notice referred to in subsection (3)(ba).
+- **(5)** To avoid doubt, subsection (4) does not apply to a notice referred to in subsection (3)﻿(ba).
 
 ## History
 
@@ -58,6 +58,6 @@
 - Section 6(1) *recoverable period* paragraph (b): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 6(2): substituted, on 15 May 1991, by section 2(2) of the Wages Protection Amendment Act 1991 (1991 No 33).
 - Section 6(2): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 6(3)(ba): inserted, on 6 March 2015, by section 78 of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 6(3)(c): amended, on 6 March 2015, by section 78 of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 6(3)﻿(ba): inserted, on 6 March 2015, by section 78 of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 6(3)﻿(c): amended, on 6 March 2015, by section 78 of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 6(5): inserted, on 6 March 2015, by section 78 of the Employment Relations Amendment Act 2014 (2014 No 61).

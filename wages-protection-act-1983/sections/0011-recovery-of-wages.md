@@ -1,6 +1,6 @@
-# Section 11: Worker may recover wages
+# Section 11: Recovery of wages
 
-- **(1)** Subject to subsections (2) and (3), a worker may recover from that worker's employer, by action in the Employment Relations Authority, established by the Employment Relations Act 2000, in the prescribed manner,—
+- **(1)** Subject to subsections (2) and (3), a worker, or a Labour Inspector on behalf of a worker, may recover from that worker's employer, by action in the Employment Relations Authority, established by the Employment Relations Act 2000, in the prescribed manner,—
 
   - **(a)** any deduction made (otherwise than pursuant to section 6) by that employer from wages that have been paid, or but for that deduction would have been paid, by that employer to that worker, if—
 
@@ -16,4 +16,6 @@
 
 ## History
 
+- Section 11 heading: replaced, on 1 April 2016, by section 8(1) of the Wages Protection Amendment Act 2016 (2016 No 12).
+- Section 11(1): amended, on 1 April 2016, by section 8(2) of the Wages Protection Amendment Act 2016 (2016 No 12).
 - Section 11(1): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
