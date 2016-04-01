@@ -16,8 +16,12 @@
 
 *Charter and principles of public radio company*
 
-- [Section 7: Charter](sections/0007-charter.md)
-- [Section 8: Principles of operation](sections/0008-principles-of-operation.md)
+- [Section 7: Public radio company to give effect to Charter](sections/0007-public-radio-company-to-give-effect-to-charter.md)
+- [Section 8: Charter](sections/0008-charter.md)
+- [Section 8A: Principles of operation](sections/0008a-principles-of-operation.md)
+- [Section 8B: Commercial-free broadcasting](sections/0008b-commercial-free-broadcasting.md)
+- [Section 8C: Review of Charter](sections/0008c-review-of-charter.md)
+- [Section 8D: Reporting](sections/0008d-reporting.md)
 - [Section 9: Personnel policy](sections/0009-personnel-policy.md) *(repealed)*
 - [Section 10: Equal employment opportunities](sections/0010-equal-employment-opportunities.md) *(repealed)*
 

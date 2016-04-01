@@ -2,11 +2,11 @@
 
 In this Act, unless the context otherwise requires,—
 
-**Charter** means the Charter of the public radio company as expressed in section 7
+**Charter** means the Charter of the public radio company as expressed in section 8
 
 **constitution** means the constitution (within the meaning of the Companies Act 1993) of the public radio company
 
-**Crown entity subsidiary** has the same meaning as in the second column of section 7(1)(c) of the Crown Entities Act 2004
+**Crown entity subsidiary** has the same meaning as in the second column of section 7(1)﻿(c) of the Crown Entities Act 2004
 
 **existing company** means the company that, at the commencement of this Act, is the State enterprise known as Radio New Zealand Limited
 
@@ -22,6 +22,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 2 *Charter*: amended, on 2 April 2016, by section 5(1) of the Radio New Zealand Amendment Act 2016 (2016 No 13).
 - Section 2 *constitution*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 *Crown entity subsidiary*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 *Crown entity subsidiary*: amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
