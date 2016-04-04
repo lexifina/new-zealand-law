@@ -10,8 +10,6 @@ In section 6(1), insert in its appropriate alphabetical order:
 
 **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
 
-.
-
 In section 280(2), replace Department of Labour with Ministry of Business, Innovation, and Employment, WorkSafe.
 
 In the heading to section 286(1), replace *Department of Labour* with *Ministry of Business, Innovation, and Employment and to WorkSafe*.
@@ -42,9 +40,9 @@ Replace section 286(1) to (4) with:
 
 - **(3)** The power conferred on the chief executive of the Ministry of Business, Innovation, and Employment and on WorkSafe by subsection (2) includes (without limitation) power to provide information received under this section to any agency designated under section 28B of the Health and Safety in Employment Act 1992, but only for the purpose of supporting the agency’s functions under that Act.
 
-- **(4)** The Corporation must provide the information in accordance with the agreement referred to in subsection (1)(b).
+- **(4)** The Corporation must provide the information in accordance with the agreement referred to in subsection (1)﻿(b).
 
-After section 286(5)(l), insert:
+After section 286(5)﻿(l), insert:
 
 - **(m)** the WorkSafe New Zealand Act 2013.
 
@@ -65,21 +63,17 @@ In section 2(1), definition of **regulatory agency**, replace paragraph (d) with
 
 - **(d)** WorkSafe New Zealand:
 
-.
-
 In section 2(1), insert in its appropriate alphabetical order:
 
 **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
 
-.
-
-In section 29A(3)(b), replace the Health and Safety Regulator with WorkSafe.
+In section 29A(3)﻿(b), replace the Health and Safety Regulator with WorkSafe.
 
 In the heading to section 33A, replace *Health and Safety Regulator* with *WorkSafe*.
 
-In section 33A(1) and (2)(a) and (b), replace the Health and Safety Regulator with WorkSafe.
+In section 33A(1) and (2)﻿(a) and (b), replace the Health and Safety Regulator with WorkSafe.
 
-In section 33A(2)(c), replace the Health and Safety Regulator's with WorkSafe's.
+In section 33A(2)﻿(c), replace the Health and Safety Regulator's with WorkSafe's.
 
 In the heading to section 33B, replace *Health and Safety Regulator* with *WorkSafe*.
 
@@ -87,11 +81,11 @@ In section 33B(1), replace The Health and Safety Regulator with WorkSafe.
 
 In section 33B(2), replace the Health and Safety Regulator's with WorkSafe's.
 
-In section 41C(3)(b), replace the Health and Safety Regulator with WorkSafe.
+In section 41C(3)﻿(b), replace the Health and Safety Regulator with WorkSafe.
 
 In section 90E(1), replace the Health and Safety Regulator with WorkSafe.
 
-In section 90E(1)(b), replace the Health and Safety Regulator's with WorkSafe's.
+In section 90E(1)﻿(b), replace the Health and Safety Regulator's with WorkSafe's.
 
 ### Electricity Act 1992 (1992 No 122)
 
@@ -99,25 +93,17 @@ In section 2(1), replace the definition of **Minister** with:
 
 **Minister** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-.
-
 In section 2(1), replace the definition of **Ministry** with:
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
-
-.
 
 In section 2(1), replace the definition of **Secretary** with:
 
 **Secretary** means the chief executive of the Ministry
 
-.
-
 In section 2(1), insert in its appropriate alphabetical order:
 
 **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
-
-.
 
 In the cross-heading above section 5, after *powers of*, insert *WorkSafe and*.
 
@@ -157,9 +143,9 @@ Replace section 5 with:
 
 - **(6)** In this section,—
 
-  **specified matter** means a matter that is specified in a *Gazette* notice under subsection (2)(a)
+  **specified matter** means a matter that is specified in a *Gazette* notice under subsection (2)﻿(a)
 
-  **specified provision** means a provision that is specified in a *Gazette* notice under subsection (2)(b).
+  **specified provision** means a provision that is specified in a *Gazette* notice under subsection (2)﻿(b).
 
 ## 5B: WorkSafe and Secretary must share information
 
@@ -171,7 +157,7 @@ In section 6(1) and (3), replace the Secretary's with WorkSafe's.
 
 In section 6(4), replace he or she with WorkSafe.
 
-In sections 6, 8, 9, 11, 13, 15 to 20, 38, 40 to 42, 57, 59, 165A, 165B, 169(1)(2)(d), 169(1)(8), and 169(1)(9), replace the Secretary with WorkSafe in each place.
+In sections 6, 8, 9, 11, 13, 15 to 20, 38, 40 to 42, 57, 59, 165A, 165B, 169(1)﻿(2)﻿(d), 169(1)﻿(8), and 169(1)﻿(9), replace the Secretary with WorkSafe in each place.
 
 In section 8(2A), replace The Secretary's with WorkSafe's.
 
@@ -203,11 +189,11 @@ Repeal section 43A.
 
 In section 149(n), delete by the Secretary.
 
-In section 169(1)(26B), replace the Board or with the Board, WorkSafe, or.
+In section 169(1)﻿(26B), replace the Board or with the Board, WorkSafe, or.
 
-In section 169(1)(30), replace the Board or with the Board, WorkSafe, or.
+In section 169(1)﻿(30), replace the Board or with the Board, WorkSafe, or.
 
-In section 169(2)(b)(ii), replace section 20 with section 20A.
+In section 169(2)﻿(b)﻿(ii), replace section 20 with section 20A.
 
 In section 169(3), replace Acts Interpretation Act 1924 with Interpretation Act 1999.
 
@@ -219,9 +205,7 @@ In section 1B, insert in its appropriate alphabetical order:
 
 **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
 
-.
-
-Repeal section 14(1)(a)(ii).
+Repeal section 14(1)﻿(a)﻿(ii).
 
 In section 14(1), replace the Department of Labour with WorkSafe in each place.
 
@@ -241,13 +225,9 @@ In section 2(1), replace the definition of **Secretary** with:
 
 **Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-.
-
 In section 2(1), insert in its appropriate alphabetical order:
 
 **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
-
-.
 
 In the cross-heading above section 6, after *powers of*, insert *WorkSafe and*.
 
@@ -287,9 +267,9 @@ Replace section 6 with:
 
 - **(6)** In this section,—
 
-  **specified matter** means a matter that is specified in a *Gazette* notice under subsection (2)(a)
+  **specified matter** means a matter that is specified in a *Gazette* notice under subsection (2)﻿(a)
 
-  **specified provision** means a provision that is specified in a *Gazette* notice under subsection (2)(b).
+  **specified provision** means a provision that is specified in a *Gazette* notice under subsection (2)﻿(b).
 
 ## 6B: WorkSafe and Secretary must share information
 
@@ -301,7 +281,7 @@ In section 7(1) and (3), replace the Secretary's with WorkSafe's.
 
 In section 7(4), replace he or she with WorkSafe in each place.
 
-In sections 7, 9, 10, 12, 14, 16 to 21, 39, 41 to 43, 51, 54(1)(b)(iv), (1)(d), (1)(n), (1)(o), and (3), and 57B to 57D, replace the Secretary with WorkSafe in each place.
+In sections 7, 9, 10, 12, 14, 16 to 21, 39, 41 to 43, 51, 54(1)﻿(b)﻿(iv), (1)﻿(d), (1)﻿(n), (1)﻿(o), and (3), and 57B to 57D, replace the Secretary with WorkSafe in each place.
 
 In section 9(3A), replace The Secretary's with WorkSafe's.
 
@@ -329,9 +309,9 @@ Replace section 41(6) and (7) with:
 
 - **(8)** Despite section 41 of the State Sector Act 1988, the Secretary must not delegate to any person the power conferred by this section.
 
-In section 54(1)(r), after authorising, insert WorkSafe or.
+In section 54(1)﻿(r), after authorising, insert WorkSafe or.
 
-In section 54(2)(b)(ii), replace section 20 with section 20A.
+In section 54(2)﻿(b)﻿(ii), replace section 20 with section 20A.
 
 In section 54(4), replace the Secretary with WorkSafe, the Secretary, in each place.
 
@@ -341,25 +321,17 @@ In section 2(1), insert in its appropriate alphabetical order:
 
 **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
 
-.
-
-Replace section 97(1)(a) with:
+Replace section 97(1)﻿(a) with:
 
 - **(a)** WorkSafe must ensure that the provisions of this Act are enforced in any place of work:
 
-.
-
-Replace section 97(1)(b) with:
+Replace section 97(1)﻿(b) with:
 
 - **(b)** WorkSafe must ensure that the provisions of this Act are enforced in, on, at, or around any distribution system, gas installation, or gas appliance:
-
-.
 
 In section 97B(3), definition of **enforcement agency**, replace paragraph (a) with:
 
 - **(a)** means WorkSafe:
-
-.
 
 ### Health and Safety in Employment Act 1992 (1992 No 96)
 
@@ -369,11 +341,9 @@ In section 2(1), insert in its appropriate alphabetical order:
 
 **health and safety medical practitioner** means a person for the time being appointed under section 34(1)
 
-.
-
 In section 19H(4), replace the Secretary with WorkSafe.
 
-In section 25(2)(b) and (3)(a) and (b), replace the Secretary with WorkSafe.
+In section 25(2)﻿(b) and (3)﻿(a) and (b), replace the Secretary with WorkSafe.
 
 Replace section 25A with:
 
@@ -415,7 +385,7 @@ In the heading to section 37, replace *Departmental medical practitioners* with 
 
 In section 37(1), replace departmental medical practitioner with health and safety medical practitioner in each place.
 
-In section 37(1)(c), replace departmental medical practitioner's with health and safety medical practitioner's.
+In section 37(1)﻿(c), replace departmental medical practitioner's with health and safety medical practitioner's.
 
 In section 38, replace departmental medical practitioners with health and safety medical practitioners.
 
@@ -423,13 +393,13 @@ In section 38, replace departmental medical practitioner with health and safety 
 
 In the heading to section 54, replace *Secretary* with *WorkSafe*.
 
-In section 54(1) and (2)(b), replace the Secretary with WorkSafe.
+In section 54(1) and (2)﻿(b), replace the Secretary with WorkSafe.
 
 In section 54(2), replace The Secretary with WorkSafe.
 
-In section 54A(2)(c), replace the Secretary with WorkSafe.
+In section 54A(2)﻿(c), replace the Secretary with WorkSafe.
 
-In section 54C(1)(b) and (3), replace the Secretary with WorkSafe.
+In section 54C(1)﻿(b) and (3), replace the Secretary with WorkSafe.
 
 In section 56G, replace The Secretary with WorkSafe.
 
@@ -447,7 +417,7 @@ Replace section 5(1) with:
 
 In section 26A(2), replace The Secretary with WorkSafe.
 
-In section 26B(2)(a), replace the Secretary with WorkSafe.
+In section 26B(2)﻿(a), replace the Secretary with WorkSafe.
 
 Replace section 26C with:
 
@@ -471,21 +441,15 @@ In Schedule 1, Part 2, insert in its appropriate alphabetical order:
 
 WorkSafe New Zealand
 
-.
-
 ### Privacy Act 1993 (1993 No 28)
 
 In section 97, definition of **specified agency**, insert after paragraph (i):
 
 - **(ia)** WorkSafe New Zealand:
 
-.
-
 In section 97, definition of **specified agency**, replace paragraph (e) with:
 
 - **(e)** the Ministry of Business, Innovation, and Employment:
-
-.
 
 In Schedule 5, the third column of the item relating to Motor Vehicles Register, replace the item relating to Department of Labour with:
 
@@ -493,15 +457,11 @@ In Schedule 5, the third column of the item relating to Motor Vehicles Register,
 | --- |
 | Ministry of Business, Innovation, and Employment (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing immigration legislation) |
 
-.
-
 ### Railways Act 2005 (2005 No 37)
 
 In section 4(1), insert in its appropriate alphabetical order:
 
 **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
-
-.
 
 In section 8(2), replace the department with WorkSafe.
 
@@ -550,8 +510,6 @@ In regulation 2(1), revoke the definition of **Secretary**.
 In regulation 2(1), insert in its appropriate alphabetical order:
 
 **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
-
-.
 
 In regulations 2, 3, 4, 11, and 35, replace the Secretary with WorkSafe in each place.
 

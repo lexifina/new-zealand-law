@@ -10,26 +10,28 @@ In this Act, unless the context otherwise requires,—
 
 **employment agreement** has the same meaning as in section 5 of the Employment Relations Act 2000
 
+**EPA** means the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011
+
 **MBIE** means the Ministry of Business, Innovation, and Employment
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**relevant health and safety legislation** means—
+**PCBU** has the same meaning as in section 17 of the Health and Safety at Work Act 2015
 
-- **(a)** the Health and Safety in Employment Act 1992 and any regulations made under that Act:
-
-- **(b)** the Machinery Act 1950 and any regulations made under that Act:
-
-- **(c)** any provisions of the following Acts (or any regulations made under those Acts) under which WorkSafe New Zealand has functions:
-
-  - **(i)** Electricity Act 1992:
-
-  - **(ii)** Gas Act 1992:
-
-  - **(iii)** Hazardous Substances and New Organisms Act 1996
+**relevant health and safety legislation** has the same meaning as in section 16 of the Health and Safety at Work Act 2015
 
 **transferred employee** means a person referred to in section 11 who has been offered and has accepted employment in WorkSafe New Zealand
 
-**workplace** has the meaning given to place of work in section 2(1) of the Health and Safety in Employment Act 1992
+**worker** has the same meaning as in section 19 of the Health and Safety at Work Act 2015
+
+**workplace** has the same meaning as in section 20 of the Health and Safety at Work Act 2015
 
 **WorkSafe New Zealand** means the entity established by section 5.
+
+## History
+
+- Section 3 *EPA*: inserted, on 4 April 2016, by section 4(4) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 3 *PCBU*: inserted, on 4 April 2016, by section 4(4) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 3 *relevant health and safety legislation*: replaced, on 4 April 2016, by section 4(1) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 3 *worker*: inserted, on 4 April 2016, by section 4(4) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 3 *workplace*: replaced, on 4 April 2016, by section 4(3) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).

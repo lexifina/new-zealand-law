@@ -20,4 +20,4 @@
 
 - **(3)** On and after the commencement of this Act, property identified by MBIE as being owned by the chief executive or MBIE solely or principally for the purposes of the function and that should be transferred to WorkSafe New Zealand is vested in WorkSafe New Zealand.
 
-- **(4)** The transfer of information from the chief executive or MBIE to WorkSafe New Zealand under subsection (2)(a) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(4)** The transfer of information from the chief executive or MBIE to WorkSafe New Zealand under subsection (2)﻿(a) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
