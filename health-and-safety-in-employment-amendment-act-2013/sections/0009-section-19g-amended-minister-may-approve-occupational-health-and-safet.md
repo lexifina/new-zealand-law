@@ -2,4 +2,4 @@
 
 After section 19G(4), insert:
 
-- **(5)** For the purposes of Part 2B, the reference to a health and safety representative in section 19G(2)(b) means a site health and safety representative.
+- **(5)** For the purposes of Part 2B, the reference to a health and safety representative in section 19G(2)﻿(b) means a site health and safety representative.

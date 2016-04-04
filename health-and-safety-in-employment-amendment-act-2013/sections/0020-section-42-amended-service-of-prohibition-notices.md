@@ -12,4 +12,4 @@
 
     - **(b)** give the notice to the site senior executive, or another representative of the mine operator, on behalf of the mine operator.
 
-  - **(4)** No person may remove a notice under section 41A served in accordance with subsection (3)(a) unless authorised by an inspector.
+  - **(4)** No person may remove a notice under section 41A served in accordance with subsection (3)﻿(a) unless authorised by an inspector.

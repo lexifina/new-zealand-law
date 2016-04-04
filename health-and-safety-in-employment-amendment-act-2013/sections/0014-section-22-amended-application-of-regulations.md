@@ -2,7 +2,7 @@
 
 In section 22, insert as subsection (2):
 
-- **(2)** Regulations under section 21(1)(b) may impose duties—
+- **(2)** Regulations under section 21(1)﻿(b) may impose duties—
 
   - **(a)** on all mine operators:
 

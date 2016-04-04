@@ -6,7 +6,7 @@
 
 Replace section 107(2) with:
 
-- **(2)** An employee who is representing employees under the Health and Safety in Employment Act 1992, whether as a health and safety representative or a site health and safety representative (as those terms are defined in that Act) or otherwise, is to be treated as if he or she were a delegate of other employees for the purposes of subsection (1)(g).
+- **(2)** An employee who is representing employees under the Health and Safety in Employment Act 1992, whether as a health and safety representative or a site health and safety representative (as those terms are defined in that Act) or otherwise, is to be treated as if he or she were a delegate of other employees for the purposes of subsection (1)﻿(g).
 
 ### Privacy Act 1993 (1993 No 28)
 

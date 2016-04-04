@@ -1,6 +1,6 @@
 # Section 13: Section 21 amended (Regulations)
 
-Replace section 21(1)(b) with:
+Replace section 21(1)﻿(b) with:
 
 - **(b)** without limiting paragraph (a), imposing duties relating to the health or safety of mine workers on—
 
