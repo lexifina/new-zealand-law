@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Health and Safety at Work Act 2015 (2015 No 70): section 232
+
 Sharemilking Agreements Order 2011 (2011 No 295): clause 4
 
 Limitation Act 2010 (2010 No 110): section 58

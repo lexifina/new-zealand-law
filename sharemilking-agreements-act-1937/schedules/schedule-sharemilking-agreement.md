@@ -56,7 +56,7 @@ Fax number:
 
 Email address:
 
-### *Descriptions*Warranty
+### *Descriptions* Warranty
 
 ## 1
 
@@ -419,7 +419,7 @@ The farm owner and the sharemilker must complete a dairy company order that auth
 | *Select whichever applies. |
 | --- |
 
-### *Obligations*Labour
+### *Obligations* Labour
 
 ## 31
 
@@ -1140,7 +1140,7 @@ If the sharemilker or the sharemilker’s employees are given notice of early te
 The farm owner (or the farm owner's agent) has the right to inspect the sharemilker's accommodation.
 The farm owner (or the farm owner's agent) must give the sharemilker 24 hours' notice of the inspection.
 
-### *Administration***Accident compensation levies**
+### *Administration* **Accident compensation levies**
 
 ## 123
 
@@ -1150,9 +1150,11 @@ The sharemilker is responsible during the term of this Agreement for paying the 
 
 ## 124
 
-The farm owner and the sharemilker acknowledge that safety in the workplace is a priority to both parties and that both parties will take all practicable measures to ensure safe working conditions and to comply with the Health and Safety in Employment Act 1992.
+The farm owner and the sharemilker acknowledge that safety in the workplace is a priority to both parties and that both parties will take all practicable measures to ensure safe working conditions and to comply with the Health and Safety at Work Act 2015.
 To this end, the parties agree to take all practicable steps to provide a safe working environment, and act in accordance with good practice and relevant standards set by the Department of Labour.
 If either of the parties brings people onto the farm, that party will be responsible for those person's safety.
+
+> Schedule clause 124: amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 
 ### Federated Farmers
 
