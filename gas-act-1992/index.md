@@ -266,6 +266,8 @@
 
 ### Part 5: Miscellaneous provisions
 
+> Heading: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+
 
 *General*
 
@@ -293,6 +295,10 @@
 - [Section 55: Regulations relating to information disclosure](sections/0055-regulations-relating-to-information-disclosure.md)
 - [Section 56: Information to be supplied to Secretary](sections/0056-information-to-be-supplied-to-secretary.md)
 - [Section 56A: Reasonable charge may be imposed for providing copies of statements](sections/0056a-reasonable-charge-may-be-imposed-for-providing-copies-of-statements.md)
+
+*Safe work instruments—Legal effect*
+
+- [Section 56AB: Legal effect of safe work instruments](sections/0056ab-legal-effect-of-safe-work-instruments.md)
 
 *Miscellaneous provisions*
 

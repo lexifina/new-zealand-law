@@ -96,7 +96,7 @@
 
     - **(ia)** any official standard, or any part of an official standard; or
 
-    - **(ii)** any approved code of practice for the time being in force pursuant to section 20A of the Health and Safety in Employment Act 1992, or any part of any such approved code of practice,—
+    - **(ii)** any approved code of practice for the time being in force pursuant to section 222 of the Health and Safety at Work Act 2015, or any part of any such approved code of practice,—
 
     shall be proof of compliance with such provisions of the regulations as are specified in the regulations.
 
@@ -135,7 +135,7 @@
 - Section 54(1)﻿(se): inserted, on 5 December 2006, by section 13(3) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 54(2)﻿(a): amended, on 27 September 2001, by section 4(1) of the Gas Amendment Act 2001 (2001 No 67).
 - Section 54(2)﻿(b)﻿(ia): inserted, on 27 September 2001, by section 4(2) of the Gas Amendment Act 2001 (2001 No 67).
-- Section 54(2)﻿(b)﻿(ii): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 54(2)﻿(b)﻿(ii): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 54(2A): inserted, on 27 September 2001, by section 4(3) of the Gas Amendment Act 2001 (2001 No 67).
 - Section 54(2B): inserted, on 27 September 2001, by section 4(3) of the Gas Amendment Act 2001 (2001 No 67).
 - Section 54(3): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

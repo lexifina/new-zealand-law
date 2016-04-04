@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
+Health and Safety at Work Act 2015 (2015 No 70): section 232
+
 Consumer Guarantees Amendment Act 2013 (2013 No 144): section 16
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126

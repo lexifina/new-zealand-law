@@ -28,7 +28,7 @@
 
   - **(a)** section 16(3) of the Electricity Act 1992:
 
-  - **(b)** section 25(3) of the Health and Safety in Employment Act 1992.
+  - **(b)** section 56 of the Health and Safety at Work Act 2015.
 
 ## History
 
@@ -38,3 +38,4 @@
 - Section 17(3): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 17(4)﻿(b): substituted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 17(6): added, on 5 December 2006, by section 8(3) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 17(6)﻿(b): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

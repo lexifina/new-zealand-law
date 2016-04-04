@@ -10,13 +10,14 @@
 
 - **(3)** In any proceedings for an offence against this Act or against any regulations made under section 54,—
 
-  - **(a)** any requirement or standard prescribed in any gas code of practice by reference to any official standard (not being a New Zealand Standard) may be proved by the production of a copy of such official standard certified to be correct by WorkSafe:
+  - **(a)** any requirement or standard prescribed in any gas code of practice by reference to any official standard (not being a New Zealand Standard) may be proved by the production of a copy of such official standard certified to be correct by the chairperson of WorkSafe:
 
-  - **(b)** judicial notice shall be taken of the signature of WorkSafe.
+  - **(b)** judicial notice shall be taken of a signature purporting to be the signature of the chairperson of WorkSafe.
 
 ## History
 
 - Section 43(1): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 43(2)﻿(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 43(3)﻿(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 43(3)﻿(a): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 43(3)﻿(b): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 43(3)﻿(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

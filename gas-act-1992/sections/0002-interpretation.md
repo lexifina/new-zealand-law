@@ -2,18 +2,6 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **all practicable steps**, in relation to achieving any result in any circumstances, means all steps to achieve the result that it is reasonably practicable to take in the circumstances, having regard to—
-
-  - **(a)** the nature and severity of the serious harm or significant property damage that may be suffered if the result is not achieved; and
-
-  - **(b)** the current state of knowledge about the likelihood that harm or damage of that nature and severity will be suffered if the result is not achieved; and
-
-  - **(c)** the current state of knowledge about harm or damage of that nature; and
-
-  - **(d)** the current state of knowledge about the means available to achieve the result, and about the likely efficacy of each of those means; and
-
-  - **(e)** the availability and cost of each of those means
-
   **authorised** means authorised by the Secretary
 
   **biogas** means the mixture of gases that is produced by anaerobic microbial decomposition of organic matter and that principally comprises methane and carbon dioxide together with lesser amounts of hydrogen sulphide, water vapour, or other gases
@@ -148,6 +136,22 @@
 
   **price** includes valuable consideration in any form, whether direct or indirect; and also includes any consideration that in effect relates to the acquisition of goods or services or the acquisition or disposition of any interest in land, although ostensibly relating to any other matter or thing
 
+  **reasonably practicable**, in relation to a duty to ensure health and safety or to protect property, means that which is, or was, at a particular time, reasonably able to be done in relation to ensuring health and safety or protecting property, taking into account and weighing up all relevant matters, including—
+
+  - **(a)** the likelihood of the hazard or the risk concerned occurring; and
+
+  - **(b)** the degree of harm or damage that might result from the hazard or risk; and
+
+  - **(c)** what the person concerned knows, or ought reasonably to know, about—
+
+    - **(i)** the hazard or risk; and
+
+    - **(ii)** ways of eliminating or minimising the risk; and
+
+  - **(d)** the availability and suitability of ways to eliminate or minimise the risk; and
+
+  - **(e)** after assessing the extent of the risk and the available ways of eliminating or minimising the risk, the cost associated with available ways of eliminating or minimising the risk, including whether the cost is grossly disproportionate to the risk
+
   **relocatable building** means any structure designed or adapted for human occupation that is designed to be relocatable; but does not include any tent
 
   **road** has the same meaning as in section 315 of the Local Government Act 1974; and includes a road under the jurisdiction of any local authority; and also includes a public footpath; and also includes a State highway within the meaning of section 2(1) of the Government Roading Powers Act 1989; but does not include—
@@ -172,7 +176,7 @@
 
   - **(c)** harm that incapacitates, or is likely to incapacitate, the person suffering harm due to the inhalation of carbon monoxide; or
 
-  - **(d)** harm of the kinds and descriptions that are serious harm under the Health and Safety in Employment Act 1992
+  - **(d)** a notifiable injury or illness as defined in section 23 of the Health and Safety at Work Act 2015
 
   **telecommunications line** means any line within the meaning of the Telecommunications Act 2001
 
@@ -195,7 +199,7 @@
 
 ## History
 
-- Section 2(1) *all practicable steps*: inserted, on 5 December 2006, by section 6(1) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *all practicable steps*: repealed, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *Board*: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)﻿(a) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)﻿(b) of the Commerce Amendment Act 2008 (2008 No 70).
@@ -214,6 +218,7 @@
 - Section 2(1) *official standard* paragraph (a): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 2(1) *place* paragraph (a): substituted, on 4 May 2010, by section 6(4) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *point of supply*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *reasonably practicable*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *road*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *road*: amended, on 28 July 1997, by section 2(1) of the Gas Amendment Act 1997 (1997 No 46).
 - Section 2(1) *road* paragraph (a): substituted, on 28 July 1997, by section 2(2) of the Gas Amendment Act 1997 (1997 No 46).
@@ -221,6 +226,7 @@
 - Section 2(1) *road* paragraph (c): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2(1) *Secretary*: replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) *serious harm*: inserted, on 5 December 2006, by section 6(1) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *serious harm* paragraph (d): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *subsidiary*: repealed, on 28 September 1993, by section 2(1) of the Gas Amendment Act 1993 (1993 No 144).
 - Section 2(1) *telecommunications line*: amended, on 20 December 2001, by section 158 of the Telecommunications Act 2001 (2001 No 103).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
