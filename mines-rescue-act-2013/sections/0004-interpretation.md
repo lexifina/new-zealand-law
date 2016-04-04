@@ -8,7 +8,7 @@
 
   **chief executive** means the chief executive of the department
 
-  **coal** has the same meaning as in section 19L of the Health and Safety in Employment Act 1992
+  **coal** has the same meaning as in clause 1 of Schedule 3 of the Health and Safety at Work Act 2015
 
   **department** means the department of State that, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -44,7 +44,7 @@
 
   **mine worker** means a person who works in a mining operation, either as an employee or as a self-employed person
 
-  **mineral** has the same meaning as in section 19L of the Health and Safety in Employment Act 1992
+  **mineral** has the same meaning as in clause 1 of Schedule 3 of the Health and Safety at Work Act 2015
 
   **mines rescue brigade** means a group of persons organised by the board to provide rescue services during emergencies at mining operations
 
@@ -56,7 +56,7 @@
 
   - **(b)** includes a site for the management and administration of the board
 
-  **tourist mining operation** has the same meaning as in section 19L of the Health and Safety in Employment Act 1992
+  **tourist mining operation** has the same meaning as in clause 1 of Schedule 3 of the Health and Safety at Work Act 2015
 
   **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013.
 
@@ -64,13 +64,13 @@
 
   **mining operation**—
 
-  - **(a)** means a mining operation (within the meaning of section 19M of the Health and Safety in Employment Act 1992) but only to the extent that the mining operation is—
+  - **(a)** means a mining operation (within the meaning of clause 2 of Schedule 3 of the Health and Safety at Work Act 2015) but only to the extent that the mining operation is—
 
     - **(i)** associated with the extraction of coal; or
 
     - **(ii)** associated with the extraction of minerals and where any person works below ground; but
 
-  - **(b)** only includes a tunnelling operation (within the meaning of section 19O of that Act) to the extent that the tunnelling operation relates to a tunnel or shaft that is, or is intended to be, at least 150 metres long; and
+  - **(b)** only includes a tunnelling operation (within the meaning of clause 4 of Schedule 3 of that Act) to the extent that the tunnelling operation relates to a tunnel or shaft that is, or is intended to be, at least 150 metres long; and
 
   - **(c)** does not include a tourist mining operation.
 
@@ -80,8 +80,18 @@
 
   **mining operation**—
 
-  - **(a)** means a mining operation (within the meaning of section 19M of the Health and Safety in Employment Act 1992) where any person works below ground; but
+  - **(a)** means a mining operation (within the meaning of clause 2 of Schedule 3 of the Health and Safety at Work Act 2015) where any person works below ground; but
 
-  - **(b)** only includes a tunnelling operation (within the meaning of section 19O of that Act) to the extent that the tunnelling operation relates to a tunnel or shaft that is, or is intended to be, at least 150 metres long; and
+  - **(b)** only includes a tunnelling operation (within the meaning of clause 4 of Schedule 3 of that Act) to the extent that the tunnelling operation relates to a tunnel or shaft that is, or is intended to be, at least 150 metres long; and
 
   - **(c)** does not include a tourist mining operation.
+
+## History
+
+- Section 4(1) *coal*: amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(1) *mineral*: amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(1) *tourist mining operation*: amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(2) *mining operation* paragraph (a): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(2) *mining operation* paragraph (b): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(3) *mining operation* paragraph (a): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(3) *mining operation* paragraph (b): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

@@ -56,6 +56,6 @@
 
 - **(8)** Before making a recommendation under subsection (1), the Minister must consult the board and the persons responsible for paying the levy.
 
-- **(9)** Before determining the expected costs under subsection (5)(a), the board must consult the persons responsible for paying the levy.
+- **(9)** Before determining the expected costs under subsection (5)﻿(a), the board must consult the persons responsible for paying the levy.
 
-- **(10)** A notice under subsection (5)(b) is not a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(10)** A notice under subsection (5)﻿(b) is not a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.

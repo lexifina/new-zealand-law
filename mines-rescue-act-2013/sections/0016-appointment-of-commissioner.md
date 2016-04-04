@@ -14,7 +14,7 @@
 
   - **(b)** it is necessary to appoint a new commissioner.
 
-- **(4)** While an order is in force under subsection (1)(a),—
+- **(4)** While an order is in force under subsection (1)﻿(a),—
 
   - **(a)** the commissioner has the functions specified in section 8, and, in relation to the performance of those functions, has and may exercise the board's powers; and
 

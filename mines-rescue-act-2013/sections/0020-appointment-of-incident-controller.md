@@ -22,4 +22,4 @@
 
     - **(ii)** other agencies providing emergency services, including, if relevant, fire and ambulance services, the New Zealand Police, and the board.
 
-- **(4)** In performing his or her functions, the incident controller must consult other relevant persons or agencies, including the persons and agencies described in subsection (3)(c).
+- **(4)** In performing his or her functions, the incident controller must consult other relevant persons or agencies, including the persons and agencies described in subsection (3)﻿(c).

@@ -14,7 +14,7 @@
 
     - **(ii)** the financial results of all of the board's activities involving the use of the money paid as levy in the year or the use of assets the board has at the end of the year as a result of money paid as levy in the year.
 
-- **(2)** If, under section 10(5)(a), the board is required to determine the expected costs for the financial year following the financial year to which the statements relate, the board must include, with the statements, all information necessary to show how the expected costs have been calculated.
+- **(2)** If, under section 10(5)﻿(a), the board is required to determine the expected costs for the financial year following the financial year to which the statements relate, the board must include, with the statements, all information necessary to show how the expected costs have been calculated.
 
 - **(3)** On or before 1 July after the end of a financial year, the board must—
 
