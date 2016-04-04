@@ -1,4 +1,4 @@
-# Section ED 4: Valuation of certain excepted financial arrangements denominated in foreign currency
+# Section ED 4: Valuation of certain excepted financial arrangements denominated in foreign currency
 
 ### Who this section applies to
 

@@ -1,4 +1,4 @@
-# Section DZ 19: Attributed CFC loss carried back under section EZ 32C
+# Section DZ 19: Attributed CFC loss carried back under section EZ 32C
 
 *[repealed]*
 

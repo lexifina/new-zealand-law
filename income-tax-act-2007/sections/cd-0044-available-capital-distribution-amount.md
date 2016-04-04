@@ -90,7 +90,7 @@
 
 ### Capital losses amount: company existing before 1 April 1988
 
-- **(10)** In the case of a company that existed before 1 April 1988, the capital losses amount cannot be more than the total of —
+- **(10)** In the case of a company that existed before 1 April 1988, the capital losses amount cannot be more than the total of—
 
   - **(a)** the amount of the **capital gains** item in the formula in subsection (1) to the extent derived after 31 March 1988; and
 

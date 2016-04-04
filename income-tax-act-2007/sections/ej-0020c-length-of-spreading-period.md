@@ -1,4 +1,4 @@
-# Section EJ 20C: Length of spreading period
+# Section EJ 20C: Length of spreading period
 
 ### When this section applies
 

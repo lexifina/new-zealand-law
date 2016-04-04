@@ -1,4 +1,4 @@
-# Section EZ 32E: Change in section EX 20B for income of CFC insurer: interest on terminal tax
+# Section EZ 32E: Change in section EX 20B for income of CFC insurer: interest on terminal tax
 
 ### When section applies
 

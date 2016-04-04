@@ -1,4 +1,4 @@
-# Section OP 104B: Consolidated BETA group with debit balance, including debits from conduit relief, in certain income years
+# Section OP 104B: Consolidated BETA group with debit balance, including debits from conduit relief, in certain income years
 
 *[repealed]*
 

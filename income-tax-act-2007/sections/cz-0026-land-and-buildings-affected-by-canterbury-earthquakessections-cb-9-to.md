@@ -1,4 +1,4 @@
-# Section CZ 26: Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 11 and CB 14 overridden for Crown purchases
+# Section CZ 26: Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 11 and CB 14 overridden for Crown purchases
 
 Sections CB 9 to CB 11 and CB 14 (which relate to disposals within 10 years of acquisition) do not apply to a person and land or buildings purchased by the Crown from the person under section 53(1), 54, or 55 of the Canterbury Earthquake Recovery Act 2011.
 

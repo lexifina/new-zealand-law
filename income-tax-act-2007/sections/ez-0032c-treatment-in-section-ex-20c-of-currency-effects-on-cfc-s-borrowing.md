@@ -1,4 +1,4 @@
-# Section EZ 32C: Treatment in section EX 20C of currency effects on CFC's borrowing
+# Section EZ 32C: Treatment in section EX 20C of currency effects on CFC's borrowing
 
 *[repealed]*
 

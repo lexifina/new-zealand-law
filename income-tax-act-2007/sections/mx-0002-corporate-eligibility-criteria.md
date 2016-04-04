@@ -1,4 +1,4 @@
-# Section MX 2: Corporate eligibility criteria
+# Section MX 2: Corporate eligibility criteria
 
 For the purposes of section MX 1(1)﻿(b), a person meets the corporate eligibility criteria for an income year if, for the income year or for the part of the income year for which the person exists if that is not the whole income year,—
 

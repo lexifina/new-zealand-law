@@ -94,7 +94,7 @@
 
 *Land*
 
-- [Section CB 6A: Disposal within 2 years: bright-line test for residential land](sections/cb-0006a-disposal-within-2-years-bright-line-test-for-residential-land.md)
+- [Section CB 6A: Disposal within 2 years: bright-line test for residential land](sections/cb-0006a-disposal-within-2-years-bright-line-test-for-residential-land.md)
 - [Section CB 6: Disposal: land acquired for purpose or with intention of disposal](sections/cb-0006-disposal-land-acquired-for-purpose-or-with-intention-of-disposal.md)
 - [Section CB 7: Disposal: land acquired for purposes of business relating to land](sections/cb-0007-disposal-land-acquired-for-purposes-of-business-relating-to-land.md)
 - [Section CB 8: Disposal: land used for landfill, if notice of election](sections/cb-0008-disposal-land-used-for-landfill-if-notice-of-election.md)
@@ -105,11 +105,11 @@
 - [Section CB 13: Disposal: amount from major development or division and not already in income](sections/cb-0013-disposal-amount-from-major-development-or-division-and-not-already-in.md)
 - [Section CB 14: Disposal: amount from land affected by change and not already in income](sections/cb-0014-disposal-amount-from-land-affected-by-change-and-not-already-in-income.md)
 - [Section CB 15: Transactions between associated persons](sections/cb-0015-transactions-between-associated-persons.md)
-- [Section CB 15B: When land acquired](sections/cb-0015b-when-land-acquired.md)
+- [Section CB 15B: When land acquired](sections/cb-0015b-when-land-acquired.md)
 
 *Exclusions for residential land*
 
-- [Section CB 16A: Main home exclusion for disposal within 2 years](sections/cb-0016a-main-home-exclusion-for-disposal-within-2-years.md)
+- [Section CB 16A: Main home exclusion for disposal within 2 years](sections/cb-0016a-main-home-exclusion-for-disposal-within-2-years.md)
 - [Section CB 16: Residential exclusion from sections CB 6 to CB 11](sections/cb-0016-residential-exclusion-from-sections-cb-6-to-cb-11.md)
 - [Section CB 17: Residential exclusion from sections CB 12 and CB 13](sections/cb-0017-residential-exclusion-from-sections-cb-12-and-cb-13.md)
 - [Section CB 18: Residential exclusion from section CB 14](sections/cb-0018-residential-exclusion-from-section-cb-14.md)
@@ -187,8 +187,8 @@
 *Land use*
 
 - [Section CC 1: Land](sections/cc-0001-land.md)
-- [Section CC 1B: Consideration relating to grant, renewal, extension, or transfer of leasehold estate or licence](sections/cc-0001b-consideration-relating-to-grant-renewal-extension-or-transfer-of-lease.md)
-- [Section CC 1C: Consideration for agreement to surrender leasehold estate or terminate licence](sections/cc-0001c-consideration-for-agreement-to-surrender-leasehold-estate-or-terminate.md)
+- [Section CC 1B: Consideration relating to grant, renewal, extension, or transfer of leasehold estate or licence](sections/cc-0001b-consideration-relating-to-grant-renewal-extension-or-transfer-of-lease.md)
+- [Section CC 1C: Consideration for agreement to surrender leasehold estate or terminate licence](sections/cc-0001c-consideration-for-agreement-to-surrender-leasehold-estate-or-terminate.md)
 - [Section CC 2: Non-compliance with covenant for repair](sections/cc-0002-non-compliance-with-covenant-for-repair.md)
 
 *Financial instruments*
@@ -232,7 +232,7 @@
 - [Section CD 5: What is a transfer of value?](sections/cd-0005-what-is-a-transfer-of-value.md)
 - [Section CD 6: When is a transfer caused by a shareholding relationship?](sections/cd-0006-when-is-a-transfer-caused-by-a-shareholding-relationship.md)
 - [Section CD 7: Bonus issues in lieu of dividend](sections/cd-0007-bonus-issues-in-lieu-of-dividend.md)
-- [Section CD 7B: Shares issued under profit distribution plans](sections/cd-0007b-shares-issued-under-profit-distribution-plans.md)
+- [Section CD 7B: Shares issued under profit distribution plans](sections/cd-0007b-shares-issued-under-profit-distribution-plans.md)
 - [Section CD 8: Elections to make bonus issue into dividend](sections/cd-0008-elections-to-make-bonus-issue-into-dividend.md)
 - [Section CD 9: Interests in money or property of foreign unit trust](sections/cd-0009-interests-in-money-or-property-of-foreign-unit-trust.md)
 - [Section CD 10: Bonus issue by foreign unit trust instead of money or property](sections/cd-0010-bonus-issue-by-foreign-unit-trust-instead-of-money-or-property.md)
@@ -252,23 +252,23 @@
 
 - [Section CD 22: Returns of capital: off-market share cancellations](sections/cd-0022-returns-of-capital-off-market-share-cancellations.md)
 - [Section CD 23: Ordering rule and slice rule](sections/cd-0023-ordering-rule-and-slice-rule.md)
-- [Section CD 23B: Returns of capital: shares repurchased under profit distribution plans](sections/cd-0023b-returns-of-capital-shares-repurchased-under-profit-distribution-plans.md)
+- [Section CD 23B: Returns of capital: shares repurchased under profit distribution plans](sections/cd-0023b-returns-of-capital-shares-repurchased-under-profit-distribution-plans.md)
 - [Section CD 24: Returns of capital: on-market share cancellations](sections/cd-0024-returns-of-capital-on-market-share-cancellations.md)
 - [Section CD 25: Treasury stock acquisitions](sections/cd-0025-treasury-stock-acquisitions.md)
 - [Section CD 26: Capital distributions on liquidation or emigration](sections/cd-0026-capital-distributions-on-liquidation-or-emigration.md)
 - [Section CD 27: Property made available intra-group](sections/cd-0027-property-made-available-intra-group.md)
 - [Section CD 28: Transfers of certain excepted financial arrangements within wholly-owned groups](sections/cd-0028-transfers-of-certain-excepted-financial-arrangements-within-wholly-own.md)
 - [Section CD 29: Non-taxable bonus issues](sections/cd-0029-non-taxable-bonus-issues.md)
-- [Section CD 29B: Issues to shareholders of rights to subscribe for or sell back shares](sections/cd-0029b-issues-to-shareholders-of-rights-to-subscribe-for-or-sell-back-shares.md)
+- [Section CD 29B: Issues to shareholders of rights to subscribe for or sell back shares](sections/cd-0029b-issues-to-shareholders-of-rights-to-subscribe-for-or-sell-back-shares.md)
 - [Section CD 30: Transfer by unit trust of legal interest after beneficial interest vests](sections/cd-0030-transfer-by-unit-trust-of-legal-interest-after-beneficial-interest-ves.md)
 - [Section CD 31: Flat-owning companies](sections/cd-0031-flat-owning-companies.md)
 - [Section CD 32: Employee benefits](sections/cd-0032-employee-benefits.md)
 - [Section CD 33: Payments corresponding to notional distributions of producer boards and co-operative companies](sections/cd-0033-payments-corresponding-to-notional-distributions-of-producer-boards-an.md)
 - [Section CD 34: Distribution to member of co-operative company based on member’s transactions](sections/cd-0034-distribution-to-member-of-co-operative-company-based-on-members-transa.md) *(repealed)*
-- [Section CD 34B: Distributions to members of co-operative companies](sections/cd-0034b-distributions-to-members-of-co-operative-companies.md)
+- [Section CD 34B: Distributions to members of co-operative companies](sections/cd-0034b-distributions-to-members-of-co-operative-companies.md)
 - [Section CD 35: Resident’s restricted amalgamations](sections/cd-0035-residents-restricted-amalgamations.md)
 - [Section CD 36: Foreign investment fund income](sections/cd-0036-foreign-investment-fund-income.md)
-- [Section CD 36B: Foreign superannuation withdrawals and pensions from foreign superannuation scheme](sections/cd-0036b-foreign-superannuation-withdrawals-and-pensions-from-foreign-superannu.md)
+- [Section CD 36B: Foreign superannuation withdrawals and pensions from foreign superannuation scheme](sections/cd-0036b-foreign-superannuation-withdrawals-and-pensions-from-foreign-superannu.md)
 - [Section CD 37: Maori authority distributions](sections/cd-0037-maori-authority-distributions.md)
 
 *Calculation rules*
@@ -343,7 +343,7 @@
 
 - [Section CF 1: Benefits, pensions, compensation, and government grants](sections/cf-0001-benefits-pensions-compensation-and-government-grants.md)
 - [Section CF 2: Remission of specified suspensory loans](sections/cf-0002-remission-of-specified-suspensory-loans.md)
-- [Section CF 3: Withdrawals from foreign superannuation scheme](sections/cf-0003-withdrawals-from-foreign-superannuation-scheme.md)
+- [Section CF 3: Withdrawals from foreign superannuation scheme](sections/cf-0003-withdrawals-from-foreign-superannuation-scheme.md)
 
 #### Subpart CG: Recoveries
 
@@ -359,8 +359,8 @@
 - [Section CG 5B: Receipts from insurance, indemnity, or compensation for interruption or impairment of business activities](sections/cg-0005b-receipts-from-insurance-indemnity-or-compensation-for-interruption-or.md)
 - [Section CG 6: Receipts from insurance, indemnity, or compensation for trading stock](sections/cg-0006-receipts-from-insurance-indemnity-or-compensation-for-trading-stock.md)
 - [Section CG 7: Recoveries after deduction of payments under lease](sections/cg-0007-recoveries-after-deduction-of-payments-under-lease.md)
-- [Section CG 7B: Disposals or applications after earlier deductions](sections/cg-0007b-disposals-or-applications-after-earlier-deductions.md)
-- [Section CG 7C: Disposal or rerecognition of derecognised non-depreciable assets](sections/cg-0007c-disposal-or-rerecognition-of-derecognised-non-depreciable-assets.md)
+- [Section CG 7B: Disposals or applications after earlier deductions](sections/cg-0007b-disposals-or-applications-after-earlier-deductions.md)
+- [Section CG 7C: Disposal or rerecognition of derecognised non-depreciable assets](sections/cg-0007c-disposal-or-rerecognition-of-derecognised-non-depreciable-assets.md)
 - [Section CG 8: Capital contributions](sections/cg-0008-capital-contributions.md)
 
 #### Subpart CH: Adjustments
@@ -561,7 +561,7 @@
 - [Section CV 16: Non-resident shippers](sections/cv-0016-non-resident-shippers.md)
 - [Section CV 17: Non-exempt charities: taxation of tax-exempt accumulation](sections/cv-0017-non-exempt-charities-taxation-of-tax-exempt-accumulation.md)
 - [Section CV 18: Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests](sections/cv-0018-hedging-of-currency-movements-in-australian-non-attributing-shares-and.md)
-- [Section CV 19: Additional income for certain imputation credits](sections/cv-0019-additional-income-for-certain-imputation-credits.md)
+- [Section CV 19: Additional income for certain imputation credits](sections/cv-0019-additional-income-for-certain-imputation-credits.md)
 
 #### Subpart CW: Exempt income
 
@@ -629,8 +629,8 @@
 *Income from living allowances, foreign superannuation, compensation, and government grants*
 
 - [Section CW 28: Pensions](sections/cw-0028-pensions.md)
-- [Section CW 28B: Foreign superannuation withdrawal in initial period of residency](sections/cw-0028b-foreign-superannuation-withdrawal-in-initial-period-of-residency.md)
-- [Section CW 28C: Foreign superannuation withdrawal exceeding given amount](sections/cw-0028c-foreign-superannuation-withdrawal-exceeding-given-amount.md)
+- [Section CW 28B: Foreign superannuation withdrawal in initial period of residency](sections/cw-0028b-foreign-superannuation-withdrawal-in-initial-period-of-residency.md)
+- [Section CW 28C: Foreign superannuation withdrawal exceeding given amount](sections/cw-0028c-foreign-superannuation-withdrawal-exceeding-given-amount.md)
 - [Section CW 29: Reinvested amounts from foreign superannuation schemes in Australia](sections/cw-0029-reinvested-amounts-from-foreign-superannuation-schemes-in-australia.md)
 - [Section CW 29B: Amounts from Australian complying superannuation schemes reinvested in KiwiSaver schemes](sections/cw-0029b-amounts-from-australian-complying-superannuation-schemes-reinvested-in.md)
 - [Section CW 30: Annuities from Crown Bank Accounts](sections/cw-0030-annuities-from-crown-bank-accounts.md)
@@ -665,8 +665,8 @@
 - [Section CW 54: Foreign-sourced amounts derived by trustees](sections/cw-0054-foreign-sourced-amounts-derived-by-trustees.md)
 - [Section CW 55: Maori authority distributions](sections/cw-0055-maori-authority-distributions.md)
 - [Section CW 55BA: Tertiary education institutions and subsidiaries](sections/cw-0055ba-tertiary-education-institutions-and-subsidiaries.md)
-- [Section CW 55BAB: Rebate of fees paid by FIF](sections/cw-0055bab-rebate-of-fees-paid-by-fif.md)
-- [Section CW 55BB: Minors' income, to limited extent](sections/cw-0055bb-minors-income-to-limited-extent.md)
+- [Section CW 55BAB: Rebate of fees paid by FIF](sections/cw-0055bab-rebate-of-fees-paid-by-fif.md)
+- [Section CW 55BB: Minors' income, to limited extent](sections/cw-0055bb-minors-income-to-limited-extent.md)
 
 *Partners and partnerships*
 
@@ -874,20 +874,20 @@
 - [Section CZ 19: Community trust receipts in 2004–05 or 2005–06 tax year](sections/cz-0019-community-trust-receipts-in-200405-or-200506-tax-year.md)
 - [Section CZ 20: Disposal of personal property lease asset under specified lease](sections/cz-0020-disposal-of-personal-property-lease-asset-under-specified-lease.md)
 - [Section CZ 21: Superannuation fund loans made to members before 1 April 1989](sections/cz-0021-superannuation-fund-loans-made-to-members-before-1-april-1989.md)
-- [Section CZ 21B: Optional treatment of withdrawals from foreign superannuation schemes not included in return or assessed before 1 April 2014](sections/cz-0021b-optional-treatment-of-withdrawals-from-foreign-superannuation-schemes.md)
+- [Section CZ 21B: Optional treatment of withdrawals from foreign superannuation schemes not included in return or assessed before 1 April 2014](sections/cz-0021b-optional-treatment-of-withdrawals-from-foreign-superannuation-schemes.md)
 - [Section CZ 22: Geothermal wells between 31 March 2003 and 17 May 2006](sections/cz-0022-geothermal-wells-between-31-march-2003-and-17-may-2006.md)
 - [Section CZ 23: Insurance or compensation for buildings replaced as revenue account property affected by Canterbury earthquakes](sections/cz-0023-insurance-or-compensation-for-buildings-replaced-as-revenue-account-pr.md) *(repealed)*
 - [Section CZ 23: Employee benefits for Canterbury earthquake relief: exempt income](sections/cz-0023-employee-benefits-for-canterbury-earthquake-relief-exempt-income.md)
 - [Section CZ 24: Employee benefits for Canterbury earthquake relief: not fringe benefits](sections/cz-0024-employee-benefits-for-canterbury-earthquake-relief-not-fringe-benefits.md)
-- [Section CZ 25: Land and buildings as revenue account property affected by Canterbury earthquakes and replaced—insurance or compensation, Government purchase](sections/cz-0025-land-and-buildings-as-revenue-account-property-affected-by-canterbury.md)
-- [Section CZ 26: Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 11 and CB 14 overridden for Crown purchases](sections/cz-0026-land-and-buildings-affected-by-canterbury-earthquakessections-cb-9-to.md)
+- [Section CZ 25: Land and buildings as revenue account property affected by Canterbury earthquakes and replaced—insurance or compensation, Government purchase](sections/cz-0025-land-and-buildings-as-revenue-account-property-affected-by-canterbury.md)
+- [Section CZ 26: Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 11 and CB 14 overridden for Crown purchases](sections/cz-0026-land-and-buildings-affected-by-canterbury-earthquakessections-cb-9-to.md)
 - [Section CZ 27: Prior bad debt deductions clawback](sections/cz-0027-prior-bad-debt-deductions-clawback.md)
 - [Section CZ 28: Transitional provision for mineral mining: previously appropriated mining expenditure](sections/cz-0028-transitional-provision-for-mineral-mining-previously-appropriated-mini.md)
 - [Section CZ 29: Accommodation expenditure: Canterbury earthquake relief](sections/cz-0029-accommodation-expenditure-canterbury-earthquake-relief.md)
 - [Section CZ 30: Transitional provision: application of certain accommodation provisions](sections/cz-0030-transitional-provision-application-of-certain-accommodation-provisions.md)
 - [Section CZ 31: Accommodation expenditure: New Zealand Defence Force](sections/cz-0031-accommodation-expenditure-new-zealand-defence-force.md)
 - [Section CZ 32: Treatment of certain petroleum storage facilities](sections/cz-0032-treatment-of-certain-petroleum-storage-facilities.md)
-- [Section CZ 33: Transitional exception for accommodation provided to ministers of religion](sections/cz-0033-transitional-exception-for-accommodation-provided-to-ministers-of-reli.md)
+- [Section CZ 33: Transitional exception for accommodation provided to ministers of religion](sections/cz-0033-transitional-exception-for-accommodation-provided-to-ministers-of-reli.md)
 
 ### Part D: Deductions
 
@@ -958,8 +958,8 @@
 - [Section DB 18: Transaction costs: leases](sections/db-0018-transaction-costs-leases.md)
 - [Section DB 19: Expenses in application for resource consent](sections/db-0019-expenses-in-application-for-resource-consent.md)
 - [Section DB 20: Destruction of temporary building](sections/db-0020-destruction-of-temporary-building.md)
-- [Section DB 20B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence](sections/db-0020b-consideration-for-agreement-to-grant-renew-extend-or-transfer-leasehol.md)
-- [Section DB 20C: Consideration for agreement to surrender leasehold estate or terminate licence](sections/db-0020c-consideration-for-agreement-to-surrender-leasehold-estate-or-terminate.md)
+- [Section DB 20B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence](sections/db-0020b-consideration-for-agreement-to-grant-renew-extend-or-transfer-leasehol.md)
+- [Section DB 20C: Consideration for agreement to surrender leasehold estate or terminate licence](sections/db-0020c-consideration-for-agreement-to-surrender-leasehold-estate-or-terminate.md)
 - [Section DB 21: Amounts paid for non-compliance with covenant for repair](sections/db-0021-amounts-paid-for-non-compliance-with-covenant-for-repair.md)
 - [Section DB 22: Amounts paid for non-compliance and change in use](sections/db-0022-amounts-paid-for-non-compliance-and-change-in-use.md)
 - [Section DB 22B: Amounts paid for commercial fit-out for building](sections/db-0022b-amounts-paid-for-commercial-fit-out-for-building.md)
@@ -990,7 +990,7 @@
 - [Section DB 38: Patent rights: devising patented inventions](sections/db-0038-patent-rights-devising-patented-inventions.md)
 - [Section DB 39: Patent rights acquired before 1 April 1993](sections/db-0039-patent-rights-acquired-before-1-april-1993.md)
 - [Section DB 40: Patent applications or patent rights acquired on or after 1 April 1993](sections/db-0040-patent-applications-or-patent-rights-acquired-on-or-after-1-april-1993.md)
-- [Section DB 40BA: Expenses in application for plant variety rights](sections/db-0040ba-expenses-in-application-for-plant-variety-rights.md)
+- [Section DB 40BA: Expenses in application for plant variety rights](sections/db-0040ba-expenses-in-application-for-plant-variety-rights.md)
 
 *Unsuccessful software development*
 
@@ -1065,9 +1065,9 @@
 
 *Miscellaneous company administration costs*
 
-- [Section DB 63: Expenses in paying dividends](sections/db-0063-expenses-in-paying-dividends.md)
-- [Section DB 63B: Periodic company registration fees](sections/db-0063b-periodic-company-registration-fees.md)
-- [Section DB 63C: Meetings of shareholders](sections/db-0063c-meetings-of-shareholders.md)
+- [Section DB 63: Expenses in paying dividends](sections/db-0063-expenses-in-paying-dividends.md)
+- [Section DB 63B: Periodic company registration fees](sections/db-0063b-periodic-company-registration-fees.md)
+- [Section DB 63C: Meetings of shareholders](sections/db-0063c-meetings-of-shareholders.md)
 
 *Capital contributions*
 
@@ -1420,8 +1420,8 @@
 - [Section DZ 16: Geothermal wells between 31 March 2003 and 17 May 2006](sections/dz-0016-geothermal-wells-between-31-march-2003-and-17-may-2006.md)
 - [Section DZ 17: Expenditure on improvements to aquacultural business before 1995–96 income year](sections/dz-0017-expenditure-on-improvements-to-aquacultural-business-before-199596-inc.md)
 - [Section DZ 18: Expenditure on improvements to forestry land before 1995–96 income year](sections/dz-0018-expenditure-on-improvements-to-forestry-land-before-199596-income-year.md)
-- [Section DZ 19: Attributed CFC loss carried back under section EZ 32C](sections/dz-0019-attributed-cfc-loss-carried-back-under-section-ez-32c.md) *(repealed)*
-- [Section DZ 20: Expenditure incurred while income-earning activity interrupted by Canterbury earthquake)](sections/dz-0020-expenditure-incurred-while-income-earning-activity-interrupted-by-cant.md)
+- [Section DZ 19: Attributed CFC loss carried back under section EZ 32C](sections/dz-0019-attributed-cfc-loss-carried-back-under-section-ez-32c.md) *(repealed)*
+- [Section DZ 20: Expenditure incurred while income-earning activity interrupted by Canterbury earthquake](sections/dz-0020-expenditure-incurred-while-income-earning-activity-interrupted-by-cant.md)
 - [Section DZ 21: Transfer in 2013–14 income year of assets to which subpart DG applies](sections/dz-0021-transfer-in-201314-income-year-of-assets-to-which-subpart-dg-applies.md)
 
 ### Part E: Timing and quantifying rules
@@ -1568,7 +1568,7 @@
 - [Section ED 1B: Valuation of emissions units issued for zero price](sections/ed-0001b-valuation-of-emissions-units-issued-for-zero-price.md)
 - [Section ED 2: Transfers of certain excepted financial arrangements within wholly-owned groups](sections/ed-0002-transfers-of-certain-excepted-financial-arrangements-within-wholly-own.md)
 - [Section ED 3: Part-year tax calculations for transfers: general insurance OCR](sections/ed-0003-part-year-tax-calculations-for-transfers-general-insurance-ocr.md)
-- [Section ED 4: Valuation of certain excepted financial arrangements denominated in foreign currency](sections/ed-0004-valuation-of-certain-excepted-financial-arrangements-denominated-in-fo.md)
+- [Section ED 4: Valuation of certain excepted financial arrangements denominated in foreign currency](sections/ed-0004-valuation-of-certain-excepted-financial-arrangements-denominated-in-fo.md)
 
 #### Subpart EE: Depreciation
 
@@ -1608,7 +1608,7 @@
 - [Section EE 16: Amount resulting from standard calculation](sections/ee-0016-amount-resulting-from-standard-calculation.md)
 - [Section EE 17: Amount resulting from petroleum-related depreciable property calculation](sections/ee-0017-amount-resulting-from-petroleum-related-depreciable-property-calculati.md)
 - [Section EE 18: Cost: change from diminishing value to straight-line method](sections/ee-0018-cost-change-from-diminishing-value-to-straight-line-method.md)
-- [Section EE 18B: Cost: some depreciable intangible property](sections/ee-0018b-cost-some-depreciable-intangible-property.md)
+- [Section EE 18B: Cost: some depreciable intangible property](sections/ee-0018b-cost-some-depreciable-intangible-property.md)
 - [Section EE 19: Cost: fixed life intangible property](sections/ee-0019-cost-fixed-life-intangible-property.md)
 
 *Amount of depreciation loss under pool method*
@@ -1631,7 +1631,7 @@
 - [Section EE 32: Election in relation to certain depreciable property acquired on or after 1 April 2005](sections/ee-0032-election-in-relation-to-certain-depreciable-property-acquired-on-or-af.md)
 - [Section EE 33: Annual rate for fixed life intangible property](sections/ee-0033-annual-rate-for-fixed-life-intangible-property.md)
 - [Section EE 34: Annual rate for patent granted in 2005–06 or later income year](sections/ee-0034-annual-rate-for-patent-granted-in-200506-or-later-income-year.md)
-- [Section EE 34B: Annual rate for design registrations](sections/ee-0034b-annual-rate-for-design-registrations.md)
+- [Section EE 34B: Annual rate for design registrations](sections/ee-0034b-annual-rate-for-design-registrations.md)
 - [Section EE 35: Special rate or provisional rate](sections/ee-0035-special-rate-or-provisional-rate.md)
 - [Section EE 36: Using economic rate or provisional rate instead of special rate](sections/ee-0036-using-economic-rate-or-provisional-rate-instead-of-special-rate.md)
 
@@ -1889,7 +1889,7 @@
 
 *Land*
 
-- [Section EI 4B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence](sections/ei-0004b-consideration-for-agreement-to-grant-renew-extend-or-transfer-leasehol.md)
+- [Section EI 4B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence](sections/ei-0004b-consideration-for-agreement-to-grant-renew-extend-or-transfer-leasehol.md)
 - [Section EI 5: Amount paid to lessor for non-compliance with covenant for repair](sections/ei-0005-amount-paid-to-lessor-for-non-compliance-with-covenant-for-repair.md)
 - [Section EI 6: Amount paid for non-compliance: when lessor ceases to own land](sections/ei-0006-amount-paid-for-non-compliance-when-lessor-ceases-to-own-land.md)
 - [Section EI 7: Leases: income derived in anticipation](sections/ei-0007-leases-income-derived-in-anticipation.md)
@@ -1944,10 +1944,10 @@
 
 *Mineral mining*
 
-- [Section EJ 20B: Certain mining expenditure spread over assumed life of mine](sections/ej-0020b-certain-mining-expenditure-spread-over-assumed-life-of-mine.md)
-- [Section EJ 20C: Length of spreading period](sections/ej-0020c-length-of-spreading-period.md)
-- [Section EJ 20D: Measurement of assumed life of mine and application to rate](sections/ej-0020d-measurement-of-assumed-life-of-mine-and-application-to-rate.md)
-- [Section EJ 20E: Certain mining expenditure spread on basis of units of production](sections/ej-0020e-certain-mining-expenditure-spread-on-basis-of-units-of-production.md)
+- [Section EJ 20B: Certain mining expenditure spread over assumed life of mine](sections/ej-0020b-certain-mining-expenditure-spread-over-assumed-life-of-mine.md)
+- [Section EJ 20C: Length of spreading period](sections/ej-0020c-length-of-spreading-period.md)
+- [Section EJ 20D: Measurement of assumed life of mine and application to rate](sections/ej-0020d-measurement-of-assumed-life-of-mine-and-application-to-rate.md)
+- [Section EJ 20E: Certain mining expenditure spread on basis of units of production](sections/ej-0020e-certain-mining-expenditure-spread-on-basis-of-units-of-production.md)
 
 *Superannuation contributions*
 
@@ -2240,7 +2240,7 @@
 - [Section EX 40: Foreign exchange control exemption](sections/ex-0040-foreign-exchange-control-exemption.md)
 - [Section EX 41: Income interest of non-resident or transitional resident](sections/ex-0041-income-interest-of-non-resident-or-transitional-resident.md)
 - [Section EX 42: New resident’s accrued superannuation entitlement exemption](sections/ex-0042-new-residents-accrued-superannuation-entitlement-exemption.md) *(repealed)*
-- [Section EX 42B: Interests in foreign superannuation scheme other than FIF superannuation interests](sections/ex-0042b-interests-in-foreign-superannuation-scheme-other-than-fif-superannuati.md)
+- [Section EX 42B: Interests in foreign superannuation scheme other than FIF superannuation interests](sections/ex-0042b-interests-in-foreign-superannuation-scheme-other-than-fif-superannuati.md)
 - [Section EX 43: Non-resident’s pension or annuity exemption](sections/ex-0043-non-residents-pension-or-annuity-exemption.md)
 
 *Calculation of FIF income or loss*
@@ -2253,7 +2253,7 @@
 - [Section EX 49: Accounting profits method](sections/ex-0049-accounting-profits-method.md) *(repealed)*
 - [Section EX 50: Attributable FIF income method](sections/ex-0050-attributable-fif-income-method.md)
 - [Section EX 51: Comparative value method](sections/ex-0051-comparative-value-method.md)
-- [Section EX 52A: Fair dividend rate method: use of different forms](sections/ex-0052a-fair-dividend-rate-method-use-of-different-forms.md)
+- [Section EX 52A: Fair dividend rate method: use of different forms](sections/ex-0052a-fair-dividend-rate-method-use-of-different-forms.md)
 - [Section EX 52: Fair dividend rate annual method](sections/ex-0052-fair-dividend-rate-annual-method.md)
 - [Section EX 53: Fair dividend rate periodic method](sections/ex-0053-fair-dividend-rate-periodic-method.md)
 - [Section EX 54: Fair dividend rate method and cost method: when periods affected by share reorganisations](sections/ex-0054-fair-dividend-rate-method-and-cost-method-when-periods-affected-by-sha.md)
@@ -2301,7 +2301,7 @@
 
 *Election relating to CFC or FIF*
 
-- [Section EX 73: Election that CFC not non-attributing active CFC or FIF not non-attributing active FIF](sections/ex-0073-election-that-cfc-not-non-attributing-active-cfc-or-fif-not-non-attrib.md)
+- [Section EX 73: Election that CFC not non-attributing active CFC or FIF not non-attributing active FIF](sections/ex-0073-election-that-cfc-not-non-attributing-active-cfc-or-fif-not-non-attrib.md)
 
 #### Subpart EY: Life insurance rules
 
@@ -2465,13 +2465,13 @@
 - [Section EZ 21: Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995](sections/ez-0021-sections-ee-45-and-ee-47-permanent-removal-allowance-before-1-april-19.md)
 - [Section EZ 22: Base value and total deductions in section EE 56: before 1 April 1995](sections/ez-0022-base-value-and-total-deductions-in-section-ee-56-before-1-april-1995.md)
 - [Section EZ 23: Economic rate for plant or equipment acquired before 1 April 2005 and buildings acquired before 19 May 2005](sections/ez-0023-economic-rate-for-plant-or-equipment-acquired-before-1-april-2005-and.md)
-- [Section EZ 23B: Property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023b-property-acquired-after-depreciable-property-affected-by-canterbury-ea.md)
-- [Section EZ 23BB: Interest in property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023bb-interest-in-property-acquired-after-depreciable-property-affected-by-c.md)
-- [Section EZ 23C: Insurance for Canterbury earthquake damage of property: treatment as disposal and reacquisition](sections/ez-0023c-insurance-for-canterbury-earthquake-damage-of-property-treatment-as-di.md) *(repealed)*
-- [Section EZ 23D: Insurance for Canterbury earthquake damage of property: limit on depreciation recovery income](sections/ez-0023d-insurance-for-canterbury-earthquake-damage-of-property-limit-on-deprec.md) *(repealed)*
-- [Section EZ 23E: Item treated as available for use if access restricted due to Canterbury earthquake](sections/ez-0023e-item-treated-as-available-for-use-if-access-restricted-due-to-canterbu.md) *(repealed)*
-- [Section EZ 23F: Insurance for Canterbury earthquake damage causing disposal: optional timing rule for income, deductions](sections/ez-0023f-insurance-for-canterbury-earthquake-damage-causing-disposal-optional-t.md) *(repealed)*
-- [Section EZ 23G: Insurance for repairs of Canterbury earthquake damage: optional timing rule for income, deductions](sections/ez-0023g-insurance-for-repairs-of-canterbury-earthquake-damage-optional-timing.md) *(repealed)*
+- [Section EZ 23B: Property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023b-property-acquired-after-depreciable-property-affected-by-canterbury-ea.md)
+- [Section EZ 23BB: Interest in property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023bb-interest-in-property-acquired-after-depreciable-property-affected-by-c.md)
+- [Section EZ 23C: Insurance for Canterbury earthquake damage of property: treatment as disposal and reacquisition](sections/ez-0023c-insurance-for-canterbury-earthquake-damage-of-property-treatment-as-di.md) *(repealed)*
+- [Section EZ 23D: Insurance for Canterbury earthquake damage of property: limit on depreciation recovery income](sections/ez-0023d-insurance-for-canterbury-earthquake-damage-of-property-limit-on-deprec.md) *(repealed)*
+- [Section EZ 23E: Item treated as available for use if access restricted due to Canterbury earthquake](sections/ez-0023e-item-treated-as-available-for-use-if-access-restricted-due-to-canterbu.md) *(repealed)*
+- [Section EZ 23F: Insurance for Canterbury earthquake damage causing disposal: optional timing rule for income, deductions](sections/ez-0023f-insurance-for-canterbury-earthquake-damage-causing-disposal-optional-t.md) *(repealed)*
+- [Section EZ 23G: Insurance for repairs of Canterbury earthquake damage: optional timing rule for income, deductions](sections/ez-0023g-insurance-for-repairs-of-canterbury-earthquake-damage-optional-timing.md) *(repealed)*
 
 *Definitions*
 
@@ -2491,11 +2491,11 @@
 - [Section EZ 31: Disclosure restrictions on grey list CFCs before 2011–12](sections/ez-0031-disclosure-restrictions-on-grey-list-cfcs-before-201112.md) *(repealed)*
 - [Section EZ 32: Terminating exemption for grey list FIF investing in Australasian listed equities](sections/ez-0032-terminating-exemption-for-grey-list-fif-investing-in-australasian-list.md) *(repealed)*
 - [Section EZ 32B: Transitional rule for IFRS reporting](sections/ez-0032b-transitional-rule-for-ifrs-reporting.md) *(repealed)*
-- [Section EZ 32C: Treatment in section EX 20C of currency effects on CFC's borrowing](sections/ez-0032c-treatment-in-section-ex-20c-of-currency-effects-on-cfc-s-borrowing.md) *(repealed)*
-- [Section EZ 32D: Value of asset fraction: CFC with excessive debt funding and loan entered before 21 June 2012](sections/ez-0032d-value-of-asset-fraction-cfc-with-excessive-debt-funding-and-loan-enter.md)
-- [Section EZ 32E: Change in section EX 20B for income of CFC insurer: interest on terminal tax](sections/ez-0032e-change-in-section-ex-20b-for-income-of-cfc-insurer-interest-on-termina.md)
-- [Section EZ 32F: Applicable accounting standard for section EX 21E: former generally accepted accounting practice without IFRS](sections/ez-0032f-applicable-accounting-standard-for-section-ex-21e-former-generally-acc.md)
-- [Section EZ 32G: Person deriving pension from foreign superannuation scheme and returning as income before 1 April 2014](sections/ez-0032g-person-deriving-pension-from-foreign-superannuation-scheme-and-returni.md)
+- [Section EZ 32C: Treatment in section EX 20C of currency effects on CFC's borrowing](sections/ez-0032c-treatment-in-section-ex-20c-of-currency-effects-on-cfc-s-borrowing.md) *(repealed)*
+- [Section EZ 32D: Value of asset fraction: CFC with excessive debt funding and loan entered before 21 June 2012](sections/ez-0032d-value-of-asset-fraction-cfc-with-excessive-debt-funding-and-loan-enter.md)
+- [Section EZ 32E: Change in section EX 20B for income of CFC insurer: interest on terminal tax](sections/ez-0032e-change-in-section-ex-20b-for-income-of-cfc-insurer-interest-on-termina.md)
+- [Section EZ 32F: Applicable accounting standard for section EX 21E: former generally accepted accounting practice without IFRS](sections/ez-0032f-applicable-accounting-standard-for-section-ex-21e-former-generally-acc.md)
+- [Section EZ 32G: Person deriving pension from foreign superannuation scheme and returning as income before 1 April 2014](sections/ez-0032g-person-deriving-pension-from-foreign-superannuation-scheme-and-returni.md)
 
 *Old financial arrangements rules*
 
@@ -2655,7 +2655,7 @@
 - [Section FC 6: Forestry assets transferred to close relatives](sections/fc-0006-forestry-assets-transferred-to-close-relatives.md)
 - [Section FC 7: Transfer of prepaid property](sections/fc-0007-transfer-of-prepaid-property.md)
 - [Section FC 8: Transfer of certain financial arrangements](sections/fc-0008-transfer-of-certain-financial-arrangements.md)
-- [Section FC 9: Residential land transferred to executor, administrator, or beneficiary on death of person](sections/fc-0009-residential-land-transferred-to-executor-administrator-or-beneficiary.md)
+- [Section FC 9: Residential land transferred to executor, administrator, or beneficiary on death of person](sections/fc-0009-residential-land-transferred-to-executor-administrator-or-beneficiary.md)
 
 #### Subpart FE: Interest apportionment on thin capitalisation
 
@@ -2721,7 +2721,7 @@
 - [Section FE 31: Worldwide group for corporate excess debt entity if not excess debt outbound company](sections/fe-0031-worldwide-group-for-corporate-excess-debt-entity-if-not-excess-debt-ou.md)
 - [Section FE 31B: Worldwide group for excess debt outbound companies](sections/fe-0031b-worldwide-group-for-excess-debt-outbound-companies.md)
 - [Section FE 31C: CFCs in worldwide group for natural persons or trustees described in section FE 2(1)﻿(g)](sections/fe-0031c-cfcs-in-worldwide-group-for-natural-persons-or-trustees-described-in-s.md)
-- [Section FE 31D: Worldwide group for entity controlled by non-resident owning body or trustee](sections/fe-0031d-worldwide-group-for-entity-controlled-by-non-resident-owning-body-or-t.md)
+- [Section FE 31D: Worldwide group for entity controlled by non-resident owning body or trustee](sections/fe-0031d-worldwide-group-for-entity-controlled-by-non-resident-owning-body-or-t.md)
 - [Section FE 32: Joint venture parties](sections/fe-0032-joint-venture-parties.md)
 
 *New Zealand banking group*
@@ -3081,7 +3081,7 @@
 
 *Arrangements involving interest apportionment rules*
 
-- [Section GB 51: Proportionality between amount of debt and ownership interests](sections/gb-0051-proportionality-between-amount-of-debt-and-ownership-interests.md)
+- [Section GB 51: Proportionality between amount of debt and ownership interests](sections/gb-0051-proportionality-between-amount-of-debt-and-ownership-interests.md)
 
 **Arrangements involving residential land**
 
@@ -3543,7 +3543,7 @@
 - [Section HM 4: Who is an investor?](sections/hm-0004-who-is-an-investor.md)
 - [Section HM 5: What is an investor class?](sections/hm-0005-what-is-an-investor-class.md)
 - [Section HM 6: Intended effects for multi-rate PIEs and investors](sections/hm-0006-intended-effects-for-multi-rate-pies-and-investors.md)
-- [Section HM 6B: Optional look-through rules for certain PIEs](sections/hm-0006b-optional-look-through-rules-for-certain-pies.md)
+- [Section HM 6B: Optional look-through rules for certain PIEs](sections/hm-0006b-optional-look-through-rules-for-certain-pies.md)
 
 **Entry rules**
 
@@ -3636,14 +3636,14 @@
 - [Section HM 55D: Requirements for investors in foreign investment PIEs](sections/hm-0055d-requirements-for-investors-in-foreign-investment-pies.md)
 - [Section HM 55E: Changes in status of investors in foreign investment PIEs](sections/hm-0055e-changes-in-status-of-investors-in-foreign-investment-pies.md)
 - [Section HM 55F: Treatment of income attributed to notified foreign investors](sections/hm-0055f-treatment-of-income-attributed-to-notified-foreign-investors.md)
-- [Section HM 55FB: Notified foreign investors and tax credits for supplementary dividends](sections/hm-0055fb-notified-foreign-investors-and-tax-credits-for-supplementary-dividends.md)
+- [Section HM 55FB: Notified foreign investors and tax credits for supplementary dividends](sections/hm-0055fb-notified-foreign-investors-and-tax-credits-for-supplementary-dividends.md)
 - [Section HM 55G: Allowable amounts and thresholds for income with New Zealand source](sections/hm-0055g-allowable-amounts-and-thresholds-for-income-with-new-zealand-source.md)
 - [Section HM 55H: Treatment when certain requirements for foreign investment PIEs not met](sections/hm-0055h-treatment-when-certain-requirements-for-foreign-investment-pies-not-me.md)
 
 **Prescribed and notified rates for investors in multi-rate PIEs**
 
-- [Section HM 56: Prescribed investor rates: schedular rates](sections/hm-0056-prescribed-investor-rates-schedular-rates.md)
-- [Section HM 57: Prescribed investor rates for certain investors: 0%](sections/hm-0057-prescribed-investor-rates-for-certain-investors-0.md)
+- [Section HM 56: Prescribed investor rates: schedular rates](sections/hm-0056-prescribed-investor-rates-schedular-rates.md)
+- [Section HM 57: Prescribed investor rates for certain investors: 0%](sections/hm-0057-prescribed-investor-rates-for-certain-investors-0.md)
 - [Section HM 57B: Prescribed investor rates for new residents](sections/hm-0057b-prescribed-investor-rates-for-new-residents.md)
 - [Section HM 58: Transition of rate for certain investors](sections/hm-0058-transition-of-rate-for-certain-investors.md)
 - [Section HM 59: Prescribed investor rates for certain investors: 0%](sections/hm-0059-prescribed-investor-rates-for-certain-investors-0.md) *(repealed)*
@@ -3815,12 +3815,12 @@
 
 #### Subpart IQ: Attributed controlled foreign company net losses and foreign investment fund net losses
 
-- [Section IQ 1A: When this subpart applies](sections/iq-0001a-when-this-subpart-applies.md)
+- [Section IQ 1A: When this subpart applies](sections/iq-0001a-when-this-subpart-applies.md)
 - [Section IQ 1: General treatment](sections/iq-0001-general-treatment.md)
 - [Section IQ 1B: Losses carried forward to tax year](sections/iq-0001b-losses-carried-forward-to-tax-year.md)
 - [Section IQ 2: Ring-fencing cap on attributed CFC net losses](sections/iq-0002-ring-fencing-cap-on-attributed-cfc-net-losses.md)
 - [Section IQ 2B: Effect of attributed CFC net loss and FIF net loss from before first affected year](sections/iq-0002b-effect-of-attributed-cfc-net-loss-and-fif-net-loss-from-before-first-a.md)
-- [Section IQ 2C: Effect of FIF net loss if attributed FIF income method not available](sections/iq-0002c-effect-of-fif-net-loss-if-attributed-fif-income-method-not-available.md)
+- [Section IQ 2C: Effect of FIF net loss if attributed FIF income method not available](sections/iq-0002c-effect-of-fif-net-loss-if-attributed-fif-income-method-not-available.md)
 - [Section IQ 3: Ring-fencing cap on FIF net losses](sections/iq-0003-ring-fencing-cap-on-fif-net-losses.md)
 - [Section IQ 4: Group companies using attributed CFC net losses](sections/iq-0004-group-companies-using-attributed-cfc-net-losses.md)
 - [Section IQ 5: Group companies using FIF net losses](sections/iq-0005-group-companies-using-fif-net-losses.md) *(repealed)*
@@ -3984,7 +3984,7 @@
 - [Section LE 7: Credit transfer notices](sections/le-0007-credit-transfer-notices.md)
 - [Section LE 7B: Credit of RSCT for imputation credit](sections/le-0007b-credit-of-rsct-for-imputation-credit.md)
 - [Section LE 8: Application of imputation ratio](sections/le-0008-application-of-imputation-ratio.md)
-- [Section LE 8B: Dividends from certain FIF interests](sections/le-0008b-dividends-from-certain-fif-interests.md)
+- [Section LE 8B: Dividends from certain FIF interests](sections/le-0008b-dividends-from-certain-fif-interests.md)
 - [Section LE 9: Application of combined imputation and FDP ratio](sections/le-0009-application-of-combined-imputation-and-fdp-ratio.md)
 - [Section LE 10: When income tax unpaid](sections/le-0010-when-income-tax-unpaid.md)
 - [Section LE 11: Evidential requirements](sections/le-0011-evidential-requirements.md)
@@ -4146,7 +4146,7 @@
 
 > Subpart LU: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 106(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-- [Section LU 1: Tax credits for mineral miners](sections/lu-0001-tax-credits-for-mineral-miners.md)
+- [Section LU 1: Tax credits for mineral miners](sections/lu-0001-tax-credits-for-mineral-miners.md)
 
 #### Subpart LZ: Terminating provisions
 
@@ -4330,12 +4330,12 @@
 > Subpart MX: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by section 213(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 - [Section MX 1: When subpart applies](sections/mx-0001-when-subpart-applies.md)
-- [Section MX 2: Corporate eligibility criteria](sections/mx-0002-corporate-eligibility-criteria.md)
-- [Section MX 3: Wage intensity criteria](sections/mx-0003-wage-intensity-criteria.md)
-- [Section MX 4: R&D loss tax credits](sections/mx-0004-r-d-loss-tax-credits.md)
-- [Section MX 5: Cancellation of R&D tax losses](sections/mx-0005-cancellation-of-r-d-tax-losses.md)
-- [Section MX 6: Deduction if increase in basic tax rate for company](sections/mx-0006-deduction-if-increase-in-basic-tax-rate-for-company.md)
-- [Section MX 7: Reinstatement of R&D tax losses and R&D repayment tax](sections/mx-0007-reinstatement-of-r-d-tax-losses-and-r-d-repayment-tax.md)
+- [Section MX 2: Corporate eligibility criteria](sections/mx-0002-corporate-eligibility-criteria.md)
+- [Section MX 3: Wage intensity criteria](sections/mx-0003-wage-intensity-criteria.md)
+- [Section MX 4: R&D loss tax credits](sections/mx-0004-r-d-loss-tax-credits.md)
+- [Section MX 5: Cancellation of R&D tax losses](sections/mx-0005-cancellation-of-r-d-tax-losses.md)
+- [Section MX 6: Deduction if increase in basic tax rate for company](sections/mx-0006-deduction-if-increase-in-basic-tax-rate-for-company.md)
+- [Section MX 7: Reinstatement of R&D tax losses and R&D repayment tax](sections/mx-0007-reinstatement-of-r-d-tax-losses-and-r-d-repayment-tax.md)
 
 #### Subpart MZ: Terminating provisions
 
@@ -4457,7 +4457,7 @@
 - [Section OB 45: ICA redemption debit](sections/ob-0045-ica-redemption-debit.md)
 - [Section OB 46: ICA transfer from member fund](sections/ob-0046-ica-transfer-from-member-fund.md)
 - [Section OB 47: Debit for policyholder base imputation credits](sections/ob-0047-debit-for-policyholder-base-imputation-credits.md)
-- [Section OB 47B: Tax paid by recipients of R&D loss tax credits](sections/ob-0047b-tax-paid-by-recipients-of-r-d-loss-tax-credits.md)
+- [Section OB 47B: Tax paid by recipients of R&D loss tax credits](sections/ob-0047b-tax-paid-by-recipients-of-r-d-loss-tax-credits.md)
 - [Section OB 48: ICA credit balance when Maori authority credit account starts](sections/ob-0048-ica-credit-balance-when-maori-authority-credit-account-starts.md)
 - [Section OB 49: ICA replacement payment by company under share-lending arrangement](sections/ob-0049-ica-replacement-payment-by-company-under-share-lending-arrangement.md)
 - [Section OB 50: ICA returning share transfer](sections/ob-0050-ica-returning-share-transfer.md)
@@ -4716,7 +4716,7 @@
 
 *Treatment of debits from conduit relief*
 
-- [Section OE 11B: Company with debit balance, including debits from conduit relief, in some income years](sections/oe-0011b-company-with-debit-balance-including-debits-from-conduit-relief-in-som.md) *(repealed)*
+- [Section OE 11B: Company with debit balance, including debits from conduit relief, in some income years](sections/oe-0011b-company-with-debit-balance-including-debits-from-conduit-relief-in-som.md) *(repealed)*
 
 *Branch equivalent tax debits*
 
@@ -5174,7 +5174,7 @@
 
 *Treatment by consolidated BETA groups of BETA debits from conduit relief*
 
-- [Section OP 104B: Consolidated BETA group with debit balance, including debits from conduit relief, in certain income years](sections/op-0104b-consolidated-beta-group-with-debit-balance-including-debits-from-condu.md) *(repealed)*
+- [Section OP 104B: Consolidated BETA group with debit balance, including debits from conduit relief, in certain income years](sections/op-0104b-consolidated-beta-group-with-debit-balance-including-debits-from-condu.md) *(repealed)*
 
 *Branch equivalent tax debits of consolidated BETA groups*
 
@@ -5787,7 +5787,7 @@
 
 *Tax pooling intermediaries*
 
-- [Section RZ 12: Adjustments to interest in requests made after commencement](sections/rz-0012-adjustments-to-interest-in-requests-made-after-commencement.md)
+- [Section RZ 12: Adjustments to interest in requests made after commencement](sections/rz-0012-adjustments-to-interest-in-requests-made-after-commencement.md)
 
 ### Part Y: Definitions and related matters
 
@@ -5872,7 +5872,7 @@
 - [Section YC 18B: Corporate reorganisations not affecting economic ownership](sections/yc-0018b-corporate-reorganisations-not-affecting-economic-ownership.md)
 - [Section YC 18C: Railways restructure not affecting Crown economic ownership](sections/yc-0018c-railways-restructure-not-affecting-crown-economic-ownership.md)
 - [Section YC 19: Legislative conversion of foreign company of proprietors](sections/yc-0019-legislative-conversion-of-foreign-company-of-proprietors.md)
-- [Section YC 19B: Treatment when certain trusts terminated](sections/yc-0019b-treatment-when-certain-trusts-terminated.md)
+- [Section YC 19B: Treatment when certain trusts terminated](sections/yc-0019b-treatment-when-certain-trusts-terminated.md)
 - [Section YC 20: Credit account continuity provisions: excluded fixed rate securities](sections/yc-0020-credit-account-continuity-provisions-excluded-fixed-rate-securities.md)
 
 #### Subpart YD: Residence and source in New Zealand

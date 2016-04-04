@@ -1,4 +1,4 @@
-# Section DB 63: Expenses in paying dividends
+# Section DB 63: Expenses in paying dividends
 
 ### Deduction
 

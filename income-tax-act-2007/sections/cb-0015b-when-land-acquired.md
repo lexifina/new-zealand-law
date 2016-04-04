@@ -1,4 +1,4 @@
-# Section CB 15B: When land acquired
+# Section CB 15B: When land acquired
 
 ### General rule
 

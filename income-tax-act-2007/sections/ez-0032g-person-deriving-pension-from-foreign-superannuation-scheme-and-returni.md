@@ -1,4 +1,4 @@
-# Section EZ 32G: Person deriving pension from foreign superannuation scheme and returning as income before 1 April 2014
+# Section EZ 32G: Person deriving pension from foreign superannuation scheme and returning as income before 1 April 2014
 
 ### When this section applies
 

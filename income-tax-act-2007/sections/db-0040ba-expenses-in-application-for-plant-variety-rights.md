@@ -1,4 +1,4 @@
-# Section DB 40BA: Expenses in application for plant variety rights
+# Section DB 40BA: Expenses in application for plant variety rights
 
 ### Deduction
 

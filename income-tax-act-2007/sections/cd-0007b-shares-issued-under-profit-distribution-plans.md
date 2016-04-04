@@ -1,4 +1,4 @@
-# Section CD 7B: Shares issued under profit distribution plans
+# Section CD 7B: Shares issued under profit distribution plans
 
 ### Profit distribution plan shares
 

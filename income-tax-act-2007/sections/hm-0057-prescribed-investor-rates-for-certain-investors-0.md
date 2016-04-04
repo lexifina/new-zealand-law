@@ -1,4 +1,4 @@
-# Section HM 57: Prescribed investor rates for certain investors: 0%
+# Section HM 57: Prescribed investor rates for certain investors: 0%
 
 An investor (a *zero-rated investor*) in a multi-rate PIE has a prescribed investor rate of 0% if they are resident in New Zealand and are—
 

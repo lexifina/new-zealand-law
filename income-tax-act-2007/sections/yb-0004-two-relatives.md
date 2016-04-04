@@ -2,7 +2,7 @@
 
 ### Degree of relationship
 
-- **(1)** Two persons are associated persons if —
+- **(1)** Two persons are associated persons if—
 
   - **(a)** they are within 2 degrees of blood relationship:
 

@@ -1,4 +1,4 @@
-# Section FE 31D: Worldwide group for entity controlled by non-resident owning body or trustee
+# Section FE 31D: Worldwide group for entity controlled by non-resident owning body or trustee
 
 A worldwide group for an excess debt entity is made up of the entity itself and the entity’s New Zealand group if—
 

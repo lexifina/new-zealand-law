@@ -1,4 +1,4 @@
-# Section CD 29B: Issues to shareholders of rights to subscribe for or sell back shares
+# Section CD 29B: Issues to shareholders of rights to subscribe for or sell back shares
 
 ### Issue of rights to subscribe for shares
 

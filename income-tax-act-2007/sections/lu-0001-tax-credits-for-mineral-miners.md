@@ -1,4 +1,4 @@
-# Section LU 1: Tax credits for mineral miners
+# Section LU 1: Tax credits for mineral miners
 
 ### When this section applies
 

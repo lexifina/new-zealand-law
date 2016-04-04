@@ -1,4 +1,4 @@
-# Section MX 3: Wage intensity criteria
+# Section MX 3: Wage intensity criteria
 
 ### Wage intensity criteria
 

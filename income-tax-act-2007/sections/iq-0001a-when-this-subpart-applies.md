@@ -1,4 +1,4 @@
-# Section IQ 1A: When this subpart applies
+# Section IQ 1A: When this subpart applies
 
 This subpart applies when, for a country or territory and a tax year, a person has—
 

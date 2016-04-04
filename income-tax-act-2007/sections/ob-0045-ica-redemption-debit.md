@@ -62,7 +62,7 @@
 
   - **(c)** **tax liability** is the company’s income tax liability for the income year:
 
-  - **(d)** **debits** is the imputation credits attached to the dividends that have been cancelled by an imputation debit arising during the income year under —
+  - **(d)** **debits** is the imputation credits attached to the dividends that have been cancelled by an imputation debit arising during the income year under—
 
     - **(i)** section OB 41 in the company’s imputation credit account; or
 

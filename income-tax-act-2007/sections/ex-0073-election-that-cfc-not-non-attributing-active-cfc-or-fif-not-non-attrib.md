@@ -1,4 +1,4 @@
-# Section EX 73: Election that CFC not non-attributing active CFC or FIF not non-attributing active FIF
+# Section EX 73: Election that CFC not non-attributing active CFC or FIF not non-attributing active FIF
 
 ### Election to have elective attributing CFC
 

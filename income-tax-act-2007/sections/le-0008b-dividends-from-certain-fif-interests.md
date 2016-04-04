@@ -1,4 +1,4 @@
-# Section LE 8B: Dividends from certain FIF interests
+# Section LE 8B: Dividends from certain FIF interests
 
 ### When this section applies
 

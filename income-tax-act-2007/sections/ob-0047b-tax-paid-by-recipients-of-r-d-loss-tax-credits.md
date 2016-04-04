@@ -1,4 +1,4 @@
-# Section OB 47B: Tax paid by recipients of R&D loss tax credits
+# Section OB 47B: Tax paid by recipients of R&D loss tax credits
 
 ### When this section applies
 

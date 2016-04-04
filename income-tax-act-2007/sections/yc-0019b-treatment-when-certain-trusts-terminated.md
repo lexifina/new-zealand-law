@@ -1,4 +1,4 @@
-# Section YC 19B: Treatment when certain trusts terminated
+# Section YC 19B: Treatment when certain trusts terminated
 
 ### When this section applies
 

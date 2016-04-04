@@ -1,4 +1,4 @@
-# Section EZ 23G: Insurance for repairs of Canterbury earthquake damage: optional timing rule for income, deductions
+# Section EZ 23G: Insurance for repairs of Canterbury earthquake damage: optional timing rule for income, deductions
 
 *[repealed]*
 

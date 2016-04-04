@@ -1,4 +1,4 @@
-# Section EZ 23C: Insurance for Canterbury earthquake damage of property: treatment as disposal and reacquisition
+# Section EZ 23C: Insurance for Canterbury earthquake damage of property: treatment as disposal and reacquisition
 
 *[repealed]*
 

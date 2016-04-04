@@ -1,4 +1,4 @@
-# Section HM 55FB: Notified foreign investors and tax credits for supplementary dividends
+# Section HM 55FB: Notified foreign investors and tax credits for supplementary dividends
 
 ### When this section applies
 

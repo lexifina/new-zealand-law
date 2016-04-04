@@ -1,4 +1,4 @@
-# Section CD 36B: Foreign superannuation withdrawals and pensions from foreign superannuation scheme
+# Section CD 36B: Foreign superannuation withdrawals and pensions from foreign superannuation scheme
 
 An amount paid to a person by a company that is a foreign superannuation scheme is not a dividend if the person derives the amount as a—
 

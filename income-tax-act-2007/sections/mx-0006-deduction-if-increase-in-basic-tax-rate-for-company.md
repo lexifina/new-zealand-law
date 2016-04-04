@@ -1,4 +1,4 @@
-# Section MX 6: Deduction if increase in basic tax rate for company
+# Section MX 6: Deduction if increase in basic tax rate for company
 
 ### When this section applies
 

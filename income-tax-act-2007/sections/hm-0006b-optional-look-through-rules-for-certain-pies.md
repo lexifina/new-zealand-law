@@ -1,4 +1,4 @@
-# Section HM 6B: Optional look-through rules for certain PIEs
+# Section HM 6B: Optional look-through rules for certain PIEs
 
 ### When this section applies
 

@@ -1,4 +1,4 @@
-# Section CB 6A: Disposal within 2 years: bright-line test for residential land
+# Section CB 6A: Disposal within 2 years: bright-line test for residential land
 
 ### Disposal within 2 years
 

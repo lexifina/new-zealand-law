@@ -1,4 +1,4 @@
-# Section EJ 20D: Measurement of assumed life of mine and application to rate
+# Section EJ 20D: Measurement of assumed life of mine and application to rate
 
 ### When this section applies
 

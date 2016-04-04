@@ -1,4 +1,4 @@
-# Section CG 7B: Disposals or applications after earlier deductions
+# Section CG 7B: Disposals or applications after earlier deductions
 
 ### When this section applies
 

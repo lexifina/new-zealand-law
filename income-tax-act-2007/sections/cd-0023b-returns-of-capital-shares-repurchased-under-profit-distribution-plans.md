@@ -1,4 +1,4 @@
-# Section CD 23B: Returns of capital: shares repurchased under profit distribution plans
+# Section CD 23B: Returns of capital: shares repurchased under profit distribution plans
 
 ### When this section applies
 

@@ -1,4 +1,4 @@
-# Section CF 3: Withdrawals from foreign superannuation scheme
+# Section CF 3: Withdrawals from foreign superannuation scheme
 
 ### When this section applies
 

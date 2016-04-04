@@ -1,4 +1,4 @@
-# Section CB 16A: Main home exclusion for disposal within 2 years
+# Section CB 16A: Main home exclusion for disposal within 2 years
 
 ### Main home exclusion
 

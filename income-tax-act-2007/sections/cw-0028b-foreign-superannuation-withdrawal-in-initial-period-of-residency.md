@@ -1,4 +1,4 @@
-# Section CW 28B: Foreign superannuation withdrawal in initial period of residency
+# Section CW 28B: Foreign superannuation withdrawal in initial period of residency
 
 A foreign superannuation withdrawal is exempt income of a person if the person—
 

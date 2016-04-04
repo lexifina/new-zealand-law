@@ -1,4 +1,4 @@
-# Section EZ 32D: Value of asset fraction: CFC with excessive debt funding and loan entered before 21 June 2012
+# Section EZ 32D: Value of asset fraction: CFC with excessive debt funding and loan entered before 21 June 2012
 
 ### When this section applies
 

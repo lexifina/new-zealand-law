@@ -1,4 +1,4 @@
-# Section EJ 20B: Certain mining expenditure spread over assumed life of mine
+# Section EJ 20B: Certain mining expenditure spread over assumed life of mine
 
 ### When this section applies
 

@@ -1,4 +1,4 @@
-# Section RZ 12: Adjustments to interest in requests made after commencement
+# Section RZ 12: Adjustments to interest in requests made after commencement
 
 ### When this section applies
 

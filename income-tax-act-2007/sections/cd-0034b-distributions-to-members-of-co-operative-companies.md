@@ -1,4 +1,4 @@
-# Section CD 34B: Distributions to members of co-operative companies
+# Section CD 34B: Distributions to members of co-operative companies
 
 ### What this section applies to
 

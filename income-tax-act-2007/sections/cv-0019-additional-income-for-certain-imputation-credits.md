@@ -1,4 +1,4 @@
-# Section CV 19: Additional income for certain imputation credits
+# Section CV 19: Additional income for certain imputation credits
 
 ### When this section applies
 

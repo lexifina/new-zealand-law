@@ -1,4 +1,4 @@
-# Section FC 9: Residential land transferred to executor, administrator, or beneficiary on death of person
+# Section FC 9: Residential land transferred to executor, administrator, or beneficiary on death of person
 
 ### What this section applies to
 

@@ -1,4 +1,4 @@
-# Section CW 55BB: Minors' income, to limited extent
+# Section CW 55BB: Minors' income, to limited extent
 
 ### When this section applies
 

@@ -1,4 +1,4 @@
-# Section EX 52A: Fair dividend rate method: use of different forms
+# Section EX 52A: Fair dividend rate method: use of different forms
 
 ### When this section applies
 

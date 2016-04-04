@@ -1,4 +1,4 @@
-# Section EI 4B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence
+# Section EI 4B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence
 
 ### When this section applies
 

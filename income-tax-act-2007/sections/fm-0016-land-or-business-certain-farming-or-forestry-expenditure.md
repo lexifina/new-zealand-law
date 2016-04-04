@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies in an income year when 2 companies (**company A** and **company B**) are in the same consolidated group for the whole of the income year, and —
+- **(1)** This section applies in an income year when 2 companies (**company A** and **company B**) are in the same consolidated group for the whole of the income year, and—
 
   - **(a)** company A transfers land to company B, and company B holds the land for the remainder of the income year; or
 

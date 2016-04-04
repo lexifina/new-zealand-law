@@ -1637,7 +1637,7 @@ After section 78: insert the following:
 
 ## 78C: Disclosure when changes occur
 
-A taxpayer must provide to the Commissioner, as soon as possible, all relevant information if —
+A taxpayer must provide to the Commissioner, as soon as possible, all relevant information if—
 
 - **(a)** an amount referred to in section LJ 6 of the Income Tax Act 2007 is changed; and
 

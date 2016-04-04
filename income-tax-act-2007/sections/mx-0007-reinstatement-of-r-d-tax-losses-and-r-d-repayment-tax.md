@@ -1,4 +1,4 @@
-# Section MX 7: Reinstatement of R&D tax losses and R&D repayment tax
+# Section MX 7: Reinstatement of R&D tax losses and R&D repayment tax
 
 ### When this section applies
 

@@ -1,4 +1,4 @@
-# Section EZ 23D: Insurance for Canterbury earthquake damage of property: limit on depreciation recovery income
+# Section EZ 23D: Insurance for Canterbury earthquake damage of property: limit on depreciation recovery income
 
 *[repealed]*
 

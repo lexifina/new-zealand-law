@@ -1,4 +1,4 @@
-# Section EE 34B: Annual rate for design registrations
+# Section EE 34B: Annual rate for design registrations
 
 ### When this section applies
 

@@ -1,4 +1,4 @@
-# Section EZ 23E: Item treated as available for use if access restricted due to Canterbury earthquake
+# Section EZ 23E: Item treated as available for use if access restricted due to Canterbury earthquake
 
 *[repealed]*
 

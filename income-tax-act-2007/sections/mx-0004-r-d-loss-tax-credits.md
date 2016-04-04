@@ -1,4 +1,4 @@
-# Section MX 4: R&D loss tax credits
+# Section MX 4: R&D loss tax credits
 
 - **(1)** For a tax year, the person has a tax credit equal to the least of the following:
 

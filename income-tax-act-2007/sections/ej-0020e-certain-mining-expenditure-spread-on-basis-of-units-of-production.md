@@ -1,4 +1,4 @@
-# Section EJ 20E: Certain mining expenditure spread on basis of units of production
+# Section EJ 20E: Certain mining expenditure spread on basis of units of production
 
 ### When this section applies
 

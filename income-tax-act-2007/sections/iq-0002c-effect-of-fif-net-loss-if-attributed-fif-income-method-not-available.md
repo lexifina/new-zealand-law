@@ -1,4 +1,4 @@
-# Section IQ 2C: Effect of FIF net loss if attributed FIF income method not available
+# Section IQ 2C: Effect of FIF net loss if attributed FIF income method not available
 
 ### When this section applies
 

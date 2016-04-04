@@ -1,4 +1,4 @@
-# Section DB 63C: Meetings of shareholders
+# Section DB 63C: Meetings of shareholders
 
 ### Deduction
 

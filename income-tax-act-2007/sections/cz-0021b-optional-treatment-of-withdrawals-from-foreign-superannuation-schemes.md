@@ -1,4 +1,4 @@
-# Section CZ 21B: Optional treatment of withdrawals from foreign superannuation schemes not included in return or assessed before 1 April 2014
+# Section CZ 21B: Optional treatment of withdrawals from foreign superannuation schemes not included in return or assessed before 1 April 2014
 
 ### When this section applies
 

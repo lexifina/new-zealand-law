@@ -1,4 +1,4 @@
-# Section EZ 23BB: Interest in property acquired after depreciable property affected by Canterbury earthquakes
+# Section EZ 23BB: Interest in property acquired after depreciable property affected by Canterbury earthquakes
 
 ### When this section applies
 

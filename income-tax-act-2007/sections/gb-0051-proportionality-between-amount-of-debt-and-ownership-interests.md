@@ -1,4 +1,4 @@
-# Section GB 51: Proportionality between amount of debt and ownership interests
+# Section GB 51: Proportionality between amount of debt and ownership interests
 
 ### When this section applies
 

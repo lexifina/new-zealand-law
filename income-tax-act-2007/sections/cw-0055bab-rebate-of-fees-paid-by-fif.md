@@ -1,4 +1,4 @@
-# Section CW 55BAB: Rebate of fees paid by FIF
+# Section CW 55BAB: Rebate of fees paid by FIF
 
 ### When this section applies
 

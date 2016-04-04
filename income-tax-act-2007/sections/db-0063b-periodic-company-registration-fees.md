@@ -1,4 +1,4 @@
-# Section DB 63B: Periodic company registration fees
+# Section DB 63B: Periodic company registration fees
 
 ### Deduction
 

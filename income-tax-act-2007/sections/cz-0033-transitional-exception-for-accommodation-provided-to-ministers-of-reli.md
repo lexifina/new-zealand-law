@@ -1,4 +1,4 @@
-# Section CZ 33: Transitional exception for accommodation provided to ministers of religion
+# Section CZ 33: Transitional exception for accommodation provided to ministers of religion
 
 ### When this section applies
 

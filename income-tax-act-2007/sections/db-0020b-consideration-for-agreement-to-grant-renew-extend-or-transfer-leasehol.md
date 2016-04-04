@@ -1,4 +1,4 @@
-# Section DB 20B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence
+# Section DB 20B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence
 
 ### When this section applies
 

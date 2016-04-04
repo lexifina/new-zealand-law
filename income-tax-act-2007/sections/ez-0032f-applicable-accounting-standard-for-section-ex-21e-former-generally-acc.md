@@ -1,4 +1,4 @@
-# Section EZ 32F: Applicable accounting standard for section EX 21E: former generally accepted accounting practice without IFRS
+# Section EZ 32F: Applicable accounting standard for section EX 21E: former generally accepted accounting practice without IFRS
 
 ### When this section applies
 

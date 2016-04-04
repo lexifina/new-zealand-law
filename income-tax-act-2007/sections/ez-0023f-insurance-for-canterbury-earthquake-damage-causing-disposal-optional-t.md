@@ -1,4 +1,4 @@
-# Section EZ 23F: Insurance for Canterbury earthquake damage causing disposal: optional timing rule for income, deductions
+# Section EZ 23F: Insurance for Canterbury earthquake damage causing disposal: optional timing rule for income, deductions
 
 *[repealed]*
 

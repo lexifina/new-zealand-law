@@ -1,4 +1,4 @@
-# Section DZ 20: Expenditure incurred while income-earning activity interrupted by Canterbury earthquake)
+# Section DZ 20: Expenditure incurred while income-earning activity interrupted by Canterbury earthquake
 
 ### When this section applies
 

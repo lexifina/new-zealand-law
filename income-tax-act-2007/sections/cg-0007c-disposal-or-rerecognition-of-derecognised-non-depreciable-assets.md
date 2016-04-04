@@ -1,4 +1,4 @@
-# Section CG 7C: Disposal or rerecognition of derecognised non-depreciable assets
+# Section CG 7C: Disposal or rerecognition of derecognised non-depreciable assets
 
 ### When this section applies
 

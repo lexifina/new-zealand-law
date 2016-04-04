@@ -1,4 +1,4 @@
-# Section DB 20C: Consideration for agreement to surrender leasehold estate or terminate licence
+# Section DB 20C: Consideration for agreement to surrender leasehold estate or terminate licence
 
 ### When this section applies
 

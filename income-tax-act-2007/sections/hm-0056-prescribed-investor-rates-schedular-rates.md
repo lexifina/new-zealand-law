@@ -1,4 +1,4 @@
-# Section HM 56: Prescribed investor rates: schedular rates
+# Section HM 56: Prescribed investor rates: schedular rates
 
 ### Rates set out in schedule
 

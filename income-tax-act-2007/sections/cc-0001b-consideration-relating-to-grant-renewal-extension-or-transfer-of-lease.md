@@ -1,4 +1,4 @@
-# Section CC 1B: Consideration relating to grant, renewal, extension, or transfer of leasehold estate or licence
+# Section CC 1B: Consideration relating to grant, renewal, extension, or transfer of leasehold estate or licence
 
 ### When this section applies
 
