@@ -1,6 +1,6 @@
 # Section 3: Codes of practice
 
-- **(1)** This subsection inserted s 20(1)(aa) and (ab) of the principal Act.
+- **(1)** This subsection inserted s 20(1)﻿(aa) and (ab) of the principal Act.
 
 - **(2)**
 
