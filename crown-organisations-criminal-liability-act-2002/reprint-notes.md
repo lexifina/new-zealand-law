@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Health and Safety at Work Act 2015 (2015 No 70): section 232
+
 Vulnerable Children Act 2014 (2014 No 40): section 42
 
 Public Finance Amendment Act 2013 (2013 No 50): section 57

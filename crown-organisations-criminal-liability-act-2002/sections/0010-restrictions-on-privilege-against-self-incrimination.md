@@ -6,7 +6,7 @@
 
   - **(b)** to supply information or make a statement in response to any request or requirement to supply information or make a statement made under—
 
-    - **(i)** section 31 of the Health and Safety in Employment Act 1992; or
+    - **(i)** section 168 of the Health and Safety at Work Act 2015; or
 
     - **(ii)** section 19 of the Ombudsmen Act 1975; or
 
@@ -32,5 +32,6 @@
 
 ## History
 
+- Section 10(1)﻿(b)﻿(i): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 10(1)﻿(b)﻿(v): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 10(1)﻿(b)﻿(vii): added, on 1 October 2009, by section 163(6) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
