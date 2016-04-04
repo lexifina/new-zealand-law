@@ -6,6 +6,6 @@ In conducting any inquiry under section 11(1), the Inspector-General may hear se
 
 - **(b)** to do otherwise—
 
-  - **(i)** would be likely to prejudice 1 or more of the interests referred to in section 26(3)(a); or
+  - **(i)** would be likely to prejudice 1 or more of the interests referred to in section 26(3)﻿(a); or
 
   - **(ii)** would be likely to prejudice the privacy of any individual.

@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 27(2)(ba): inserted, on 26 September 2013, by section 15(1) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 27(2)﻿(ba): inserted, on 26 September 2013, by section 15(1) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 27(3): amended, on 26 September 2013, by section 15(2) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 27(4): amended, on 26 September 2013, by section 15(3) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 27(6): amended, on 26 September 2013, by section 15(3) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).

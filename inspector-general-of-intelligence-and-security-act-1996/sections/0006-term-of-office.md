@@ -20,5 +20,5 @@
 
 - Section 6(1): replaced, on 26 September 2013, by section 6(1) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 6(2): amended, on 26 September 2013, by section 6(2) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
-- Section 6(2)(a): amended, on 26 September 2013, by section 6(2) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 6(2)﻿(a): amended, on 26 September 2013, by section 6(2) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 6(3): amended, on 26 September 2013, by section 6(2) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).

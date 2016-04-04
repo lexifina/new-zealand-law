@@ -14,6 +14,8 @@
 
   - **(ba)** to inquire into any complaint made by the Speaker of the House of Representatives on behalf of 1 or more members of Parliament:
 
+  - **(bb)** to inquire into a request by a worker who is an employee of the New Zealand Security Intelligence Service or the Government Communications Security Bureau for a determination under section 8(7) of the Health and Safety at Work Act 2015:
+
   - **(c)** to inquire at the request of the Minister or the Prime Minister or of the Inspector-General's own motion into any matter where it appears that a New Zealand person has been or may be adversely affected by any act, omission, practice, policy, or procedure of an intelligence and security agency:
 
   - **(ca)** to inquire at the request of the Minister or the Prime Minister or of the Inspector-General's own motion into the propriety of particular activities of an intelligence and security agency:
@@ -40,7 +42,7 @@
 
 - **(2)**
 
-- **(3)** In carrying out any inquiry in accordance with the provisions of subsection (1)(ca), it shall not be a function of the Inspector-General to inquire into any action taken by the Minister.
+- **(3)** In carrying out any inquiry in accordance with the provisions of subsection (1)﻿(ca), it shall not be a function of the Inspector-General to inquire into any action taken by the Minister.
 
 - **(4)** Except to the extent strictly necessary for the performance of his or her functions under subsection (1), the Inspector-General shall not inquire into any matter that is operationally sensitive, including any matter that relates to intelligence collection and production methods or sources of information.
 
@@ -54,10 +56,11 @@
 
 ## History
 
-- Section 11(1)(ba): inserted, on 26 September 2013, by section 7(1) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
-- Section 11(1)(c): replaced, on 26 September 2013, by section 7(2) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
-- Section 11(1)(ca): inserted, on 26 September 2013, by section 7(2) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
-- Section 11(1)(d): replaced, on 26 September 2013, by section 7(2) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
-- Section 11(1)(da): replaced, on 26 September 2013, by section 7(2) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 11(1)﻿(ba): inserted, on 26 September 2013, by section 7(1) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 11(1)﻿(bb): inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 11(1)﻿(c): replaced, on 26 September 2013, by section 7(2) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 11(1)﻿(ca): inserted, on 26 September 2013, by section 7(2) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 11(1)﻿(d): replaced, on 26 September 2013, by section 7(2) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 11(1)﻿(da): replaced, on 26 September 2013, by section 7(2) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 11(2): repealed, on 26 September 2013, by section 7(3) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 11(3): amended, on 26 September 2013, by section 7(4) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).

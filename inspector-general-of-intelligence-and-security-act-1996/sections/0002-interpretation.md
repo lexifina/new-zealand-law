@@ -85,7 +85,7 @@
 - Section 2(1) *advisory panel*: inserted, on 26 September 2013, by section 4 of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 2(1) *Deputy Inspector-General*: inserted, on 26 September 2013, by section 4 of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 2(1) *Intelligence and Security Committee*: inserted, on 26 September 2013, by section 4 of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
-- Section 2(1) *New Zealand person* paragraph (b)(i): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 2(1) *New Zealand person* paragraph (b)(ii): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) *New Zealand person* paragraph (b)﻿(i): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) *New Zealand person* paragraph (b)﻿(ii): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *overseas person*: amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

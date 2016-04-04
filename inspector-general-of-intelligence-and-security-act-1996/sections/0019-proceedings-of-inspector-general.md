@@ -6,7 +6,7 @@
 
   - **(b)** if the inquiry relates to a complaint, shall provide the chief executive with a copy of the complaint.
 
-- **(2)** Where an inquiry is initiated by the Inspector-General of his or her own motion in accordance with the provisions of section 11(1)(a), the Inspector-General shall advise the Minister of both the commencement of the inquiry and the nature of the inquiry.
+- **(2)** Where an inquiry is initiated by the Inspector-General of his or her own motion in accordance with the provisions of section 11(1)﻿(a), the Inspector-General shall advise the Minister of both the commencement of the inquiry and the nature of the inquiry.
 
 - **(3)** If the inquiry relates to a complaint, the Inspector-General may require the complainant to give on oath any information relating to the complaint, and may for that purpose administer an oath to the complainant.
 

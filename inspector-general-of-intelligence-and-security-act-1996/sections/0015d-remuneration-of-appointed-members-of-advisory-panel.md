@@ -1,6 +1,6 @@
 # Section 15D: Remuneration of appointed members of advisory panel
 
-- **(1)** A member of the advisory panel appointed under section 15C(1)(a) is entitled—
+- **(1)** A member of the advisory panel appointed under section 15C(1)﻿(a) is entitled—
 
   - **(a)** to receive remuneration not within paragraph (b) for services as a member at a rate and of a kind determined by the Minister in accordance with the fees framework; and
 
