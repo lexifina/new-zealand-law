@@ -33,6 +33,8 @@ Social Security (Commencement of Benefits) Amendment Act 2015
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
+Health and Safety at Work Act 2015 (2015 No 70): section 232
+
 Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61):
 Part 2 subpart 3
 

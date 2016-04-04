@@ -671,7 +671,7 @@
 - [Section 123: Effect of ceasing to be subject to obligation to comply with work test or section 170 or 171, social obligation, or work preparation obligation](sections/0123-effect-of-ceasing-to-be-subject-to-obligation-to-comply-with-work-test.md)
 - [Section 123A: Effect of employment on non-entitlement period](sections/0123a-effect-of-employment-on-non-entitlement-period.md)
 - [Section 123B: Effect of participation in certain activities on non-entitlement period](sections/0123b-effect-of-participation-in-certain-activities-on-non-entitlement-perio.md)
-- [Section 123C: Application of Health and Safety in Employment Act 1992 and Human Rights Act 1993](sections/0123c-application-of-health-and-safety-in-employment-act-1992-and-human-righ.md)
+- [Section 123C: Application of Health and Safety at Work Act 2015 and Human Rights Act 1993](sections/0123c-application-of-health-and-safety-at-work-act-2015-and-human-rights-act.md)
 - [Section 123D: Regulations](sections/0123d-regulations.md)
 
 ### Part 3: Administration: young persons services, welfare programmes and other money payable, preferred suppliers, contracts with administration service providers, artificial limbs, information disclosure, application of Human Rights Act 1993, and offences and general penalty
