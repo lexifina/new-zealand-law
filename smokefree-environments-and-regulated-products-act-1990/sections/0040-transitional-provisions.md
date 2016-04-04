@@ -12,7 +12,7 @@
 
   - **(b)** that acknowledges financial or other contributions made by the manufacturer or importer of the tobacco product toward any such activity.
 
-- **(3)** The first reports required by section 35(1)(b) shall be submitted to the Director-General—
+- **(3)** The first reports required by section 35(1)﻿(b) shall be submitted to the Director-General—
 
   - **(a)** by 31 January 1991, in the case of cigarettes; or
 

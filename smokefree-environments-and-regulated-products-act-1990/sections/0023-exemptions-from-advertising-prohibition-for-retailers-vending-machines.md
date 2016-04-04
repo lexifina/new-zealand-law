@@ -6,13 +6,13 @@
 
     - **(i)** does no more than identify the tobacco products that are available for purchase in that place and indicate their price; and
 
-    - **(ii)** complies with any regulations for the time being in force under section 39(1)(ia):
+    - **(ii)** complies with any regulations for the time being in force under section 39(1)﻿(ia):
 
   - **(b)** display inside that retailer's place of business any notice for the public that—
 
     - **(i)** does no more than indicate, using only printed or written words, the fact that, and the location or locations where, tobacco products in general are available for purchase in that place; and
 
-    - **(ii)** complies with any regulations for the time being in force under section 39(1)(ib):
+    - **(ii)** complies with any regulations for the time being in force under section 39(1)﻿(ib):
 
   - **(c)** display the retailer's name or trade name at the outside of the retailer's place of business so long as the name is not and does not include either or both of the following:
 
@@ -24,13 +24,13 @@
 
   - **(a)** does no more than identify (using only printed or written words) the tobacco products and indicate (using only printed or written words) their prices; and
 
-  - **(b)** complies with any regulations for the time being in force under section 39(1)(ic).
+  - **(b)** complies with any regulations for the time being in force under section 39(1)﻿(ic).
 
 - **(3)** Any person who offers any tobacco product for Internet sale (whether by retail or wholesale) may, on a request (however expressed) made for the purpose by another person who has asked to purchase a specified, or any available, tobacco product, allow to be visible on the person's Internet site when people browse, enter, or otherwise access it information that is only in the form of printed or written words, and that—
 
   - **(a)** does no more than identify the tobacco product and indicate its price; and
 
-  - **(b)** complies with any regulations for the time being in force under section 39(1)(id).
+  - **(b)** complies with any regulations for the time being in force under section 39(1)﻿(id).
 
 ## History
 

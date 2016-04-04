@@ -154,8 +154,6 @@
 
   - **(b)** includes a till or cashbox, where tobacco products may be bought, even if it is not at or part of a checkout
 
-  **prescribed petroleum operations** means petroleum operations prescribed for the purposes of the Health and Safety in Employment Act 1992 by regulations made under that Act
-
   **publish** means—
 
   - **(a)** insert in any newspaper or other periodical publication printed, published, or distributed in New Zealand; or
@@ -312,7 +310,7 @@
 
   - **(c)** tobacco cartons differ if they are sold under the same brand name, but they contain different numbers of tobacco packages.
 
-- **(3)** For the purposes of paragraph (e)(vii) of the definition of workplace in subsection (1), no part of a ship is capable of being a dwellinghouse occupied by an employer.
+- **(3)** For the purposes of paragraph (e)﻿(vii) of the definition of workplace in subsection (1), no part of a ship is capable of being a dwellinghouse occupied by an employer.
 
 ## History
 
@@ -326,7 +324,7 @@
 - Section 2(1) *children's product*: repealed, on 23 July 2012, by section 7(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 2(1) *class 4 gambling venue licence*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *coastal cargo*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) *code of practice* or *code*: repealed, on 11 December 1998, by section 7(3)(a) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
+- Section 2(1) *code of practice* or *code*: repealed, on 11 December 1998, by section 7(3)﻿(a) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 2(1) *company name*: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *company name*: amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) *Council*: repealed, on 1 July 2012, by section 14(2) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
@@ -364,7 +362,7 @@
 - Section 2(1) *permitted smoking area*: repealed, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *point of sale*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *pouch pack*: repealed, on 23 July 2012, by section 7(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
-- Section 2(1) *prescribed petroleum operations*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) *prescribed petroleum operations*: repealed, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *prison*: repealed, on 5 March 2013, by section 48(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 2(1) *publish* paragraph (ha): inserted, on 29 July 1997, by section 2(2) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 2(1) *registered school*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
@@ -385,6 +383,6 @@
 - Section 2(1) *variant*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *volunteer*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *workplace*: substituted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) *workplace* paragraph (e)(vi): repealed, on 5 March 2013, by section 48(3) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 2(1) *workplace* paragraph (e)﻿(vi): repealed, on 5 March 2013, by section 48(3) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 2(2): added, on 11 December 2003, by section 3(3) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(3): added, on 11 December 2003, by section 3(3) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

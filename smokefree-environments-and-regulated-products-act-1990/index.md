@@ -36,7 +36,7 @@
 - [Section 18: Prosecution of offences](sections/0018-prosecution-of-offences.md)
 - [Section 19: Protection of persons acting under authority of Act](sections/0019-protection-of-persons-acting-under-authority-of-act.md)
 - [Section 20: Saving of powers to make bylaws](sections/0020-saving-of-powers-to-make-bylaws.md)
-- [Section 20A: Health and Safety in Employment Act 1992 not affected](sections/0020a-health-and-safety-in-employment-act-1992-not-affected.md)
+- [Section 20A: Health and Safety at Work Act 2015 not affected](sections/0020a-health-and-safety-at-work-act-2015-not-affected.md)
 
 ### Part 2: Control of smoking products
 

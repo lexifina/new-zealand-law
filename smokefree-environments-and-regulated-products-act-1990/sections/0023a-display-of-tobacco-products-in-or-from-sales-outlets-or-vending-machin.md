@@ -16,13 +16,13 @@
 
   - **(b)** to its purchaser at or from the place or, as the case requires, from the machine.
 
-- **(5)** A tobacco product, tobacco package, or tobacco carton must be treated as being visible only to the extent that is authorised by subsection (4)(a) or (b) if it is delivered—
+- **(5)** A tobacco product, tobacco package, or tobacco carton must be treated as being visible only to the extent that is authorised by subsection (4)﻿(a) or (b) if it is delivered—
 
   - **(a)** to a person and at or from a place or machine specified in that paragraph; and
 
-  - **(b)** using a form of visible delivery prescribed by any relevant acceptable forms of visible delivery regulations for the time being in force under section 39(1)(ie).
+  - **(b)** using a form of visible delivery prescribed by any relevant acceptable forms of visible delivery regulations for the time being in force under section 39(1)﻿(ie).
 
-- **(6)** Subsections (1) and (2) do not, however, apply to a tobacco product, tobacco package, or tobacco carton that is visible in a way that complies with any relevant temporary transitional exemption regulations for the time being in force under section 39(1)(if).
+- **(6)** Subsections (1) and (2) do not, however, apply to a tobacco product, tobacco package, or tobacco carton that is visible in a way that complies with any relevant temporary transitional exemption regulations for the time being in force under section 39(1)﻿(if).
 
 ## History
 

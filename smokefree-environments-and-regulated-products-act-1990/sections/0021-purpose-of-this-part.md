@@ -17,4 +17,4 @@ The purpose of this Part is—
 ## History
 
 - Section 21: substituted, on 29 July 1997, by section 6 of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
-- Section 21(a)(iii): added, on 11 December 2003, by section 15 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 21(a)﻿(iii): added, on 11 December 2003, by section 15 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

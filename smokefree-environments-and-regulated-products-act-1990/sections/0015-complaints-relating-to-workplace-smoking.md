@@ -2,7 +2,7 @@
 
 - **(1)** Where any person believes on reasonable grounds that any person has contravened any provision of this Part in so far as it relates to any workplace, the person may complain to the employer of that workplace, or to the Director-General, specifying the particulars of the complaint.
 
-- **(2)** Where an employer receives a complaint under subsection (1), or a complaint is referred to an employer under section 16(2)(a), the employer shall, within 20 working days after receipt of the complaint, investigate the complaint, and, if it appears that a contravention has occurred, shall try to resolve the complaint.
+- **(2)** Where an employer receives a complaint under subsection (1), or a complaint is referred to an employer under section 16(2)﻿(a), the employer shall, within 20 working days after receipt of the complaint, investigate the complaint, and, if it appears that a contravention has occurred, shall try to resolve the complaint.
 
 - **(3)** Where the contravention is on the part of the employer, the employer shall settle the cause of the complaint, or give an assurance that satisfies the complainant that there will be no repetition of the cause of the complaint.
 

@@ -39,4 +39,4 @@
 ## History
 
 - Section 41A: inserted, on 10 March 2004, by section 29 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 41A(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 41A(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

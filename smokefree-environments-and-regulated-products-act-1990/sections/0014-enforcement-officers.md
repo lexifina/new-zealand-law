@@ -8,11 +8,11 @@
 
   - **(c)** officers designated under section 7A of the Health Act 1956; or
 
-  - **(d)** inspectors appointed under the Health and Safety in Employment Act 1992.
+  - **(d)** inspectors appointed under section 163 of the Health and Safety at Work Act 2015.
 
 - **(2)** A person may be appointed by name, or as the holder for the time being of a particular position.
 
-- **(3)** The Director-General must not appoint a person under subsection (1)(b) unless satisfied,—
+- **(3)** The Director-General must not appoint a person under subsection (1)﻿(b) unless satisfied,—
 
   - **(a)** in the case of a named person, that he or she is suitably qualified and trained:
 
@@ -46,8 +46,9 @@
 
     - **(iii)** all enforcement powers other than certain stated powers; and
 
-  - **(c)** all limitations and restrictions on his or her exercise of enforcement powers imposed under subsection (5)(c).
+  - **(c)** all limitations and restrictions on his or her exercise of enforcement powers imposed under subsection (5)﻿(c).
 
 ## History
 
 - Section 14: substituted, on 10 March 2004, by section 9 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 14(1)﻿(d): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

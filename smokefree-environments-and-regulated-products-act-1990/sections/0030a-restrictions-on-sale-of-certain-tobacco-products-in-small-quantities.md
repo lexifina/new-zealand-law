@@ -26,7 +26,7 @@
 
   - **(b)** loose tobacco in a package that contains less than 30 grams of loose tobacco.
 
-- **(4)** Nothing in subsection (2) or subsection (3)(a) applies in respect of cigars (other than cigarillos).
+- **(4)** Nothing in subsection (2) or subsection (3)﻿(a) applies in respect of cigars (other than cigarillos).
 
 ## History
 

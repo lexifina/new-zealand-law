@@ -10,7 +10,7 @@
 
     - **(ii)** every outer entrance to every building or enclosed area forming part of the premises.
 
-- **(2)** Subsection (1)(b)(ii) does not apply to—
+- **(2)** Subsection (1)﻿(b)﻿(ii) does not apply to—
 
   - **(a)** a building or enclosed area not usually or from time to time used by young people attending the school or centre concerned or members of the public; or
 
@@ -36,7 +36,7 @@
 
 - Section 7A: inserted, on 1 January 2004, by section 6(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 7A heading: amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 7A(3)(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 7A(3)(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 7A(4)(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 7A(4)(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(3)﻿(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(3)﻿(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(4)﻿(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(4)﻿(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).

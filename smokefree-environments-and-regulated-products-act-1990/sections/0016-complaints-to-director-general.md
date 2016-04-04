@@ -29,8 +29,8 @@
 - Section 16 heading: substituted, on 29 July 1997, by section 4 of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 16(1): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 16(2): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 16(2)(a): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 16(2)(a)(ii): amended, on 11 December 2003, by section 11 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 16(2)(a)(iii): amended, on 29 July 1997, by section 4 of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
+- Section 16(2)﻿(a): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 16(2)﻿(a)﻿(ii): amended, on 11 December 2003, by section 11 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 16(2)﻿(a)﻿(iii): amended, on 29 July 1997, by section 4 of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 16(3): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 16(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

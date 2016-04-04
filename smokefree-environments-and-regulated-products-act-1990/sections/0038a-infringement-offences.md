@@ -4,7 +4,7 @@ In this section and sections 38B to 39,—
 
 **infringement fee**, in relation to an infringement offence, means an amount—
 
-- **(a)** prescribed for the purposes of this section in regulations made under section 39(1)(ik); and
+- **(a)** prescribed for the purposes of this section in regulations made under section 39(1)﻿(ik); and
 
 - **(b)** not exceeding the maximum infringement fee amount specified for that offence (in the relevant paragraph of the definition in this section of infringement offence)
 

@@ -104,9 +104,9 @@
 
   - **(b)** to conduct any further test required under section 34; or
 
-  - **(c)** to submit any return required by section 35(1)(a); or
+  - **(c)** to submit any return required by section 35(1)﻿(a); or
 
-  - **(d)** to submit any report required by section 35(1)(b),—
+  - **(d)** to submit any report required by section 35(1)﻿(b),—
 
   commits an offence and is liable to a fine not exceeding $10,000.
 
