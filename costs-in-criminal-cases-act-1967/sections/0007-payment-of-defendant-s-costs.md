@@ -14,14 +14,15 @@
 
   and in any such case costs shall not be paid under subsection (1) but shall be paid by, and may be recovered as a debt from, the government department, officer of the Crown, local authority, public body, or person specified in the order.
 
-- **(3)** If an order under section 5 or section 6 relating to the payment of costs is made in favour of a Crown organisation that was prosecuted for an offence against the Building Act 1991, the Building Act 2004, the Health and Safety in Employment Act 1992, or the Resource Management Act 1991, those costs must be paid to that Crown organisation.
+- **(3)** If an order under section 5 or section 6 relating to the payment of costs is made in favour of a Crown organisation that was prosecuted for an offence against the Building Act 1991, the Building Act 2004, the Health and Safety at Work Act 2015, or the Resource Management Act 1991, those costs must be paid to that Crown organisation.
 
 ## History
 
-- Section 7(1)(a): amended, on 1 October 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 7(1)(a): amended, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 7(1)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 7(1)(b): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 7(1)﻿(a): amended, on 1 October 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 7(1)﻿(a): amended, on 1 July 1995, by section 10(1) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 7(1)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 7(1)﻿(b): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(3): inserted, on 18 October 2002, by section 21 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 7(3): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 7(3): amended, on 1 October 2009, by section 162(3) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 7(3): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
