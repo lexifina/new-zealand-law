@@ -1,6 +1,8 @@
 # Section 61A: Electricity generators and electricity distributors must have safety management systems
 
-- **(1)** Every electricity generator and every electricity distributor that owns or operates an electricity supply system must implement and maintain, in accordance with regulations made under section 169, a safety management system that requires all practicable steps to be taken to prevent the electricity supply system from presenting a significant risk of—
+- **(1)** Every electricity generator and every electricity distributor that owns or operates an electricity supply system must implement and maintain, in accordance with regulations made under section 169, a safety management system.
+
+- **(1A)** The safety management system must prevent, so far as is reasonably practicable, the electricity supply system from presenting a significant risk of—
 
   - **(a)** serious harm to any member of the public; or
 
@@ -21,3 +23,5 @@
 ## History
 
 - Section 61A: inserted, on 1 April 2010, by section 12 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 61A(1): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 61A(1A): inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

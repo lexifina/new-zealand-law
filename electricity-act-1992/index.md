@@ -454,6 +454,8 @@
 
 > Heading: inserted, on 1 April 2010, by section 24 of the Electricity Amendment Act 2006 (2006 No 70).
 
+> Heading: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+
 > Heading: repealed, on 8 August 2001, by section 14(1) of the Electricity Amendment Act 2001 (2001 No 40).
 
 > Heading: repealed, on 8 August 2001, pursuant to section 15 of the Electricity Amendment Act 2001 (2001 No 40).
@@ -508,6 +510,10 @@
 - [Section 169: Regulations](sections/0169-regulations.md)
 - [Section 169A: Regulations that prescribe requirements for safety management systems](sections/0169a-regulations-that-prescribe-requirements-for-safety-management-systems.md)
 - [Section 169B: Miscellaneous provisions relating to regulations that prescribe requirements for safety management systems](sections/0169b-miscellaneous-provisions-relating-to-regulations-that-prescribe-requir.md)
+
+*Safe work instruments—Legal effect*
+
+- [Section 169C: Legal effect of safe work instruments](sections/0169c-legal-effect-of-safe-work-instruments.md)
 
 *Regulations—Information disclosure*
 

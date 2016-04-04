@@ -2,18 +2,6 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **all practicable steps**, in relation to achieving any result in any circumstances, means all steps to achieve the result that it is reasonably practicable to take in the circumstances, having regard to—
-
-  - **(a)** the nature and severity of the serious harm or significant property damage that may be suffered if the result is not achieved; and
-
-  - **(b)** the current state of knowledge about the likelihood that harm or damage of that nature and severity will be suffered if the result is not achieved; and
-
-  - **(c)** the current state of knowledge about harm or damage of that nature; and
-
-  - **(d)** the current state of knowledge about the means available to achieve the result, and about the likely efficacy of each of those means; and
-
-  - **(e)** the availability and cost of each of those means
-
   **applicable minimum standards for registration** means the minimum standards for registration that—
 
   - **(a)** apply in relation to the relevant class of registration; and
@@ -122,7 +110,7 @@
 
   **maintain** includes to repair; and **maintenance** has a corresponding meaning
 
-  **Minister** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+  **Minister**, in any provision of this Act, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of that provision
 
   **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -174,6 +162,22 @@
 
   **provisional licence** means a provisional licence issued under section 93
 
+  **reasonably practicable**, in relation to a duty to ensure health and safety or to protect property, means that which is, or was, at a particular time, reasonably able to be done in relation to ensuring health and safety or protecting property, taking into account and weighing up all relevant matters, including—
+
+  - **(a)** the likelihood of the hazard or the risk concerned occurring; and
+
+  - **(b)** the degree of harm or damage that might result from the hazard or risk; and
+
+  - **(c)** what the person concerned knows, or ought reasonably to know, about—
+
+    - **(i)** the hazard or risk; and
+
+    - **(ii)** ways of eliminating or minimising the risk; and
+
+  - **(d)** the availability and suitability of ways to eliminate or minimise the risk; and
+
+  - **(e)** after assessing the extent of the risk and the available ways of eliminating or minimising the risk, the cost associated with available ways of eliminating or minimising the risk, including whether the cost is grossly disproportionate to the risk
+
   **register** means the register kept under Part 10
 
   **registered person** means a person who, for the time being,—
@@ -206,11 +210,7 @@
 
   - **(b)** injury that consists of or includes loss of consciousness; or
 
-  - **(c)** injury that necessitates the person suffering the injury—
-
-    - **(i)** being admitted to hospital; or
-
-    - **(ii)** receiving medical treatment from a health practitioner who is, or is deemed to be, registered with an authority established or continued by section 114 of the Health Practitioners Competence Assurance Act 2003 as a practitioner of a particular health profession
+  - **(c)** a notifiable injury or illness as defined in section 23 of the Health and Safety at Work Act 2015
 
   **supervision**, in relation to any work, means that the work is undertaken under such control and direction of a person authorised under this Act to do the work or, in the case of section 76, a person authorised to supervise work under that section as is sufficient to ensure—
 
@@ -310,7 +310,7 @@
 
 ## History
 
-- Section 2(1) *all practicable steps*: inserted, on 5 December 2006, by section 6(1) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *all practicable steps*: repealed, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *applicable minimum standards for registration*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *Commission*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *Commission's board* or *board*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
@@ -342,7 +342,7 @@
 - Section 2(1) *level crossing*: substituted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *lines*: inserted, on 18 October 2004, by section 4(2) of the Electricity Amendment Act 2004 (2004 No 80).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *Minister*: replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 2(1) *Minister*: replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *Ministry*: replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) *national grid*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *official standard* paragraph (a): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
@@ -358,6 +358,7 @@
 - Section 2(1) *publicise*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *qualified engineer*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *qualifying experience*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *reasonably practicable*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *recognised certificate*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *register*: substituted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *registered*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -374,6 +375,7 @@
 - Section 2(1) *Rulings Panel*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *Secretary*: replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) *serious harm*: inserted, on 5 December 2006, by section 6(1) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *serious harm* paragraph (c): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *subsidiary*: repealed, on 28 September 1993, by section 2(1) of the Electricity Amendment Act 1993 (1993 No 143).
 - Section 2(1) *supervision*: amended, on 1 April 2010, by section 6(8) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *supervisor of electrical work*: repealed, on 1 April 2010, by section 6(4) of the Electricity Amendment Act 2006 (2006 No 70).

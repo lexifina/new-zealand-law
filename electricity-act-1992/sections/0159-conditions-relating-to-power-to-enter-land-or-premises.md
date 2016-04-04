@@ -8,7 +8,7 @@
 
   - **(c)** entry shall be made at reasonable times:
 
-  - **(d)** the person entering shall carry a warrant of authority or be working under the immediate control of a person holding such authority, which shall be produced on intitial entry and, if requested, at any subsequent time:
+  - **(d)** the person entering shall carry a warrant of authority or be working under the immediate control of a person holding such authority, which shall be produced on initial entry and, if requested, at any subsequent time:
 
   - **(e)** entry into a dwellinghouse must be authorised by a warrant issued by an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) on an application made in the manner provided for an application for a search warrant in subpart 3 of Part 4 of the Search and Surveillance Act 2012.
 

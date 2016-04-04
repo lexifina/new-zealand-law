@@ -8,7 +8,7 @@
 
     - **(ii)** new hazards (if possible before, and otherwise as, they arise); and
 
-  - **(b)** the taking of all practicable steps to eliminate, isolate, or minimise those hazards; and
+  - **(b)** the elimination, isolation, or minimisation of those hazards, so far as is reasonably practicable; and
 
   - **(c)** the regular assessment of each hazard identified; and
 
@@ -57,3 +57,4 @@
 ## History
 
 - Section 169A: inserted, on 5 December 2006, by section 27 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 169A(1)﻿(b): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

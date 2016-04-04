@@ -184,7 +184,7 @@
 
     - **(ia)** any official standard, or any part of an official standard; or
 
-    - **(ii)** any approved code of practice for the time being in force pursuant to section 20A of the Health and Safety in Employment Act 1992, or any part of any such approved code of practice,—
+    - **(ii)** any approved code of practice for the time being in force pursuant to section 222 of the Health and Safety at Work Act 2015, or any part of any such approved code of practice,—
 
     shall be proof of compliance with such provisions of the regulations as are specified in the regulations.
 
@@ -250,7 +250,7 @@
 - Section 169(1)﻿(31): amended, on 1 April 2010, by section 26(8) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(2)﻿(a): amended, on 27 September 2001, by section 4(1) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2)﻿(b)﻿(ia): inserted, on 27 September 2001, by section 4(2) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
-- Section 169(2)﻿(b)﻿(ii): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 169(2)﻿(b)﻿(ii): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 169(2A): inserted, on 27 September 2001, by section 4(3) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2B): inserted, on 27 September 2001, by section 4(3) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2C): inserted, on 29 July 2008, by section 7(6) of the Electricity Amendment Act 2008 (2008 No 53).

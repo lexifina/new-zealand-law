@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
+Health and Safety at Work Act 2015 (2015 No 70): section 232
+
 WorkSafe New Zealand Act 2013 (2013 No 94): section 22
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
