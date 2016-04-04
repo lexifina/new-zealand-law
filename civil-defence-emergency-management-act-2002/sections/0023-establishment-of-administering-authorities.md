@@ -12,6 +12,6 @@
 
   - **(b)** direct 1, some, or all of the unitary authorities to establish their own Groups.
 
-- **(5)** A unitary authority that is subject to a ministerial direction under subsection (4)(b) must comply with that direction.
+- **(5)** A unitary authority that is subject to a ministerial direction under subsection (4)﻿(b) must comply with that direction.
 
 - **(6)** If a Group has 2 or more unitary authorities as members, the unitary authorities may change the administering authority for their Group only if the Minister approves, in writing, an application from the respective unitary authorities to change the administering authority for their Group.

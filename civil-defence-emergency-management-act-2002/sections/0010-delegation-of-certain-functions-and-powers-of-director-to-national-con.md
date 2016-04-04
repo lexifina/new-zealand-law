@@ -1,6 +1,6 @@
 # Section 10: Delegation of certain functions and powers of Director to National Controller
 
-- **(1)** The Director may, in writing, either generally or particularly, delegate to any person the functions and powers of the Director referred to in sections 8(2)(h) and 9(2)(a) for the purposes of dealing with any state of national emergency.
+- **(1)** The Director may, in writing, either generally or particularly, delegate to any person the functions and powers of the Director referred to in sections 8(2)﻿(h) and 9(2)﻿(a) for the purposes of dealing with any state of national emergency.
 
 - **(2)** The Director may exercise the power of delegation at any time, whether or not a state of national emergency is in force or is imminent.
 

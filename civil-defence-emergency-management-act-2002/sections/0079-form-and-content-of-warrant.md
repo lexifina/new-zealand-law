@@ -10,4 +10,4 @@ A warrant issued under section 78 must—
 
 - **(d)** be subject to any special conditions that the District Court Judge may state in the warrant.
 
-> Section 79(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+> Section 79(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

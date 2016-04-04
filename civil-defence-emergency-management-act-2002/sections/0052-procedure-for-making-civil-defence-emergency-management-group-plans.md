@@ -16,7 +16,7 @@
 
   - **(e)** ensure that the final decision in relation to the proposal is made at a meeting of the Group.
 
-- **(2)** The period specified under subsection (1)(b)—
+- **(2)** The period specified under subsection (1)﻿(b)—
 
   - **(a)** must not be less than 1 month; and
 

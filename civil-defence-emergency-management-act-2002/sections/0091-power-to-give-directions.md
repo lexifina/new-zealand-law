@@ -8,4 +8,4 @@ While a state of emergency is in force, a Controller or a constable, or any pers
 
 ## History
 
-- Section 91: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 91: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

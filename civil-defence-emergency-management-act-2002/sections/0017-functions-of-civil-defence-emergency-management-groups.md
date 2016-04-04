@@ -32,7 +32,7 @@
 
 - **(2)** A Group also has any other functions that are conferred or imposed by or under this Act or any other enactment.
 
-- **(3)** For the purposes of subsection (1)(g) and (h), legislative provisions relevant to the purpose of this Act include, but are not limited to, the provisions in the following Acts that may be relevant to civil defence emergency management:
+- **(3)** For the purposes of subsection (1)﻿(g) and (h), legislative provisions relevant to the purpose of this Act include, but are not limited to, the provisions in the following Acts that may be relevant to civil defence emergency management:
 
   - **(a)** Biosecurity Act 1993:
 
@@ -46,7 +46,7 @@
 
   - **(f)** Health Act 1956:
 
-  - **(g)** Health and Safety in Employment Act 1992:
+  - **(g)** Health and Safety at Work Act 2015:
 
   - **(h)** Local Government Act 1974:
 
@@ -60,5 +60,6 @@
 
 ## History
 
-- Section 17(3)(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 17(3)(ha): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 17(3)﻿(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 17(3)﻿(g): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 17(3)﻿(ha): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

@@ -14,4 +14,4 @@
 
   - **(b)** whether or not appeal proceedings or the prosecution of an offence in respect of that requirement have been completed.
 
-> Section 78(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+> Section 78(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

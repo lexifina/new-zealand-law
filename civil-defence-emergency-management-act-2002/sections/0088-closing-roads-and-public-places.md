@@ -4,4 +4,4 @@ If a state of emergency is in force, a Controller or a constable, or any person 
 
 ## History
 
-- Section 88: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 88: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

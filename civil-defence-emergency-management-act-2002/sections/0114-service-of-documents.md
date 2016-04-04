@@ -14,4 +14,4 @@
 
 - **(4)** If a notice or other document is to be served on a partnership for the purposes of this Act, service on any one of the partners in accordance with subsection (1) must be treated as service on the partnership.
 
-- **(5)** If a notice or other document is sent by post to a person in accordance with subsection (1)(c), it must be treated, in the absence of proof to the contrary, as having been received by the person at the time at which the letter would have been delivered in the ordinary course of the post.
+- **(5)** If a notice or other document is sent by post to a person in accordance with subsection (1)﻿(c), it must be treated, in the absence of proof to the contrary, as having been received by the person at the time at which the letter would have been delivered in the ordinary course of the post.
