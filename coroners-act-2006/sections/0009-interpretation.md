@@ -106,7 +106,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(g)** a food safety officer as defined in section 8(1) of the Food Act 2014:
 
-- **(h)** an inspector appointed under section 29(1) of the Health and Safety in Employment Act 1992:
+- **(h)** a regulator as defined in section 16 of the Health and Safety at Work Act 2015 or an inspector appointed under section 163 of that Act:
 
 - **(i)** the New Zealand Transport Agency established by section 93 of the Land Transport Management Act 2003:
 
@@ -150,6 +150,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 9 *body* paragraph (b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 9 *other investigating authority* paragraph (g): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 9 *other investigating authority* paragraph (h): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 9 *other investigating authority* paragraph (i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9 *other investigating authority* paragraph (l): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 9 *other investigating authority* paragraph (o): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).

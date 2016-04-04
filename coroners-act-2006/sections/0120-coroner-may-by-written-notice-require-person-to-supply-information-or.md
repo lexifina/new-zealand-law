@@ -14,4 +14,8 @@
 
   - **(b)** if given by a body corporate, must be signed by an officer authorised to sign on behalf of the body corporate.
 
-- **(4)** This section does not limit or affect a coroner's powers under any other enactment, for example, under section 28 (coroner may call for report on fatal accident) of the Health and Safety in Employment Act 1992.
+- **(4)** This section does not limit or affect a coroner's powers under any other enactment, for example, under section 200 (coroner may call for report on fatal accident) of the Health and Safety at Work Act 2015.
+
+## History
+
+- Section 120(4): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

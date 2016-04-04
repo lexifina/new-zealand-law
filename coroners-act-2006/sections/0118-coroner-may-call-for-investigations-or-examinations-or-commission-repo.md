@@ -8,4 +8,8 @@
 
 - **(2)** Before acting under this section, a coroner must have regard to any relevant practice notes issued under section 132 by the chief coroner.
 
-- **(3)** This section does not limit or affect a coroner's powers under any other enactment, for example, under section 28 (coroner may call for report on fatal accident) of the Health and Safety in Employment Act 1992.
+- **(3)** This section does not limit or affect a coroner's powers under any other enactment, for example, under section 200 (coroner may call for report on fatal accident) of the Health and Safety at Work Act 2015.
+
+## History
+
+- Section 118(3): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
