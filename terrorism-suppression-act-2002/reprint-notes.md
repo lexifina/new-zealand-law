@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Radiation Safety Act 2016 (2016 No 6): section 98
 
+Health and Safety at Work Act 2015 (2015 No 70): section 232
+
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
