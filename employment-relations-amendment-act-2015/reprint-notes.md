@@ -20,3 +20,5 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 ### 4: Amendments incorporated in this reprint
 
 Employment Relations Amendment Act 2016 (2016 No 9): section 39
+
+Employment Relations Amendment Act 2015 Commencement Order 2016
