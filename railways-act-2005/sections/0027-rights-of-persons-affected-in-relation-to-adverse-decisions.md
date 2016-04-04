@@ -28,19 +28,19 @@
 
 - **(4)** If a notice, or copy of a notice, is given to a person under this section,—
 
-  - **(a)** that person has the responsibility to ensure that all information that the person wishes to have considered by the Agency in relation to the proposed adverse decision is received by the Agency within the period specified in the notice, or copy, under subsection (1)(c), or within any further period that the Agency may allow; and
+  - **(a)** that person has the responsibility to ensure that all information that the person wishes to have considered by the Agency in relation to the proposed adverse decision is received by the Agency within the period specified in the notice, or copy, under subsection (1)﻿(c), or within any further period that the Agency may allow; and
 
   - **(b)** the Agency may, but is not obliged to, consider information (other than information requested by the Agency) supplied by the person after the expiry of the period referred to in paragraph (a); and
 
   - **(c)** the Agency must consider submissions made in accordance with paragraph (a) and information supplied to the Agency by request of the Agency, but is not obliged to hear any person on the matter.
 
-- **(5)** After considering the matters referred to in subsection (4)(c), the Agency must—
+- **(5)** After considering the matters referred to in subsection (4)﻿(c), the Agency must—
 
   - **(a)** decide whether or not to make the proposed adverse decision; and
 
-  - **(b)** as soon as practicable after making the decision, give written notice to the person directly affected, and any other person of a kind referred to in subsection (2)(a), of—
+  - **(b)** as soon as practicable after making the decision, give written notice to the person directly affected, and any other person of a kind referred to in subsection (2)﻿(a), of—
 
-    - **(i)** the reasons for the decision if those reasons differ from those notified under subsection (1)(b); and
+    - **(i)** the reasons for the decision if those reasons differ from those notified under subsection (1)﻿(b); and
 
     - **(ii)** if appropriate, the date on which the decision takes effect; and
 
@@ -56,9 +56,9 @@
 
   - **(c)** to revoke a licence or to impose permanent conditions on a licence under section 24; or
 
-  - **(d)** to amend a licence under section 26(2)(a); or
+  - **(d)** to amend a licence under section 26(2)﻿(a); or
 
-  - **(e)** to revoke a licence under section 26(2)(b); or
+  - **(e)** to revoke a licence under section 26(2)﻿(b); or
 
   - **(f)** to give notice of the requirement for remedial action under section 42(1)
 
@@ -69,12 +69,12 @@
 ## History
 
 - Section 27(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 27(1)(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 27(1)(e): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(1)﻿(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(1)﻿(e): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 27(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 27(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 27(4)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 27(4)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 27(4)(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(2)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(4)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(4)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(4)﻿(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 27(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 27(6) *adverse decision*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

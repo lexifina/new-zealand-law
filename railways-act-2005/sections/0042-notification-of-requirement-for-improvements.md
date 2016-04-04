@@ -16,7 +16,7 @@
 
   - **(d)** the right of appeal under section 68.
 
-- **(3)** If a notice under subsection (2) refers to any non-compliance of the kind referred to in section 40(1)(b), the Agency may specify, in that notice, interim requirements that the rail participant must comply with until the non-compliance ceases.
+- **(3)** If a notice under subsection (2) refers to any non-compliance of the kind referred to in section 40(1)﻿(b), the Agency may specify, in that notice, interim requirements that the rail participant must comply with until the non-compliance ceases.
 
 - **(4)** If a variation to the rail participant's approved safety case is required by the Agency, the Agency must proceed under section 34.
 

@@ -10,7 +10,7 @@
 
   - **(c)** if that person is a holder of a rail document, by serving it, or a copy of it, by post on that person at that person's last address for service provided with respect to that rail document.
 
-- **(3)** An infringement notice sent to a person by post under subsection (2)(b) or (c) is to be treated as having been served on the person 7 days after the date on which it was posted.
+- **(3)** An infringement notice sent to a person by post under subsection (2)﻿(b) or (c) is to be treated as having been served on the person 7 days after the date on which it was posted.
 
 - **(4)**
 

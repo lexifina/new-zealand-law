@@ -10,7 +10,7 @@
 
   - **(c)** amend a licence to correct any clerical error or obvious mistake on the face of the licence.
 
-- **(3)** Section 27 applies in respect of a decision under subsection (2)(a) or (b).
+- **(3)** Section 27 applies in respect of a decision under subsection (2)﻿(a) or (b).
 
 ## History
 

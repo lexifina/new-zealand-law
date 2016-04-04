@@ -1,6 +1,6 @@
 # Section 32: Approval of safety case
 
-- **(1)** The Agency must consider each proposed safety case and, after consulting with the chief executive of the Department of Labour, either—
+- **(1)** The Agency must consider each proposed safety case and, after consulting with WorkSafe, either—
 
   - **(a)** approve the form and content of the proposed safety case; or
 
@@ -20,8 +20,9 @@
 
 ## History
 
+- Section 32(1): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 32(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 32(1)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 32(1)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 32(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 32(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 32(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

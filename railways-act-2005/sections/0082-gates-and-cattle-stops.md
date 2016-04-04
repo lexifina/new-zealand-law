@@ -18,4 +18,4 @@
 
     - **(ii)** may, by giving notice in accordance with section 78, recover the cost of removing the gate from the person who erected it.
 
-- **(2)** Despite section 4(1), for the purposes of subsection (1)(c), **level crossing** includes private roads.
+- **(2)** Despite section 4(1), for the purposes of subsection (1)﻿(c), **level crossing** includes private roads.

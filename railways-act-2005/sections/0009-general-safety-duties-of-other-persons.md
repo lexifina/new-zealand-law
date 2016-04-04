@@ -1,6 +1,6 @@
 # Section 9: General safety duties of other persons
 
-- **(1)** Every person on or near a rail vehicle, railway infrastructure, or railway premises commits an offence who fails to take all practicable steps to ensure that no individual dies or is seriously injured, and that no property is significantly damaged, as a result of any act or omission of that person.
+- **(1)** Every person on or near a rail vehicle, railway infrastructure, or railway premises commits an offence who fails to ensure, so far as is reasonably practicable, that no individual dies or is seriously injured, and that no property is significantly damaged, as a result of any act or omission of that person.
 
 - **(2)** Every person commits an offence who, not having lawful authority to do so, knowingly—
 
@@ -23,3 +23,7 @@
   - **(a)** rail participants; or
 
   - **(b)** any person to whom section 7(2) applies.
+
+## History
+
+- Section 9(1): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

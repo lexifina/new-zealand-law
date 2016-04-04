@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 54(4)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 54(4)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 54(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

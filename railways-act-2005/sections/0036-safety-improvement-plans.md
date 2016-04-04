@@ -8,7 +8,7 @@
 
   - **(b)** if the Agency has not approved the plan, of the changes that the Agency requires to be made to the plan.
 
-- **(3)** A rail participant who is advised under subsection (2)(b) of changes to be made to a plan must make those changes as soon as practicable but not later than 20 working days after being advised and must submit the amended plan to the Agency for the Agency’s approval, and subsection (2) applies in respect of the amended plan with all necessary modifications.
+- **(3)** A rail participant who is advised under subsection (2)﻿(b) of changes to be made to a plan must make those changes as soon as practicable but not later than 20 working days after being advised and must submit the amended plan to the Agency for the Agency’s approval, and subsection (2) applies in respect of the amended plan with all necessary modifications.
 
 - **(4)** If a plan has been approved by the Agency, the rail participant must—
 
@@ -22,9 +22,9 @@
 
 - Section 36(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 36(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 36(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 36(2)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(2)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(2)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 36(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 36(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 36(4)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 36(4)(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(4)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(4)﻿(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

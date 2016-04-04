@@ -10,7 +10,7 @@
 
 - **(3)** The Agency may approve an application, or confirm a requirement, in whole or in part and subject to any conditions that the Agency considers appropriate.
 
-- **(4)** If the Agency has refused to approve an application, or has confirmed a requirement, the Agency must, in the written notice given under subsection (2)(b), inform the licence holder of—
+- **(4)** If the Agency has refused to approve an application, or has confirmed a requirement, the Agency must, in the written notice given under subsection (2)﻿(b), inform the licence holder of—
 
   - **(a)** the reasons for the refusal or confirmation; and
 
@@ -22,6 +22,6 @@
 
 - Section 35(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 35(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 35(2)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 35(2)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 35(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 35(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

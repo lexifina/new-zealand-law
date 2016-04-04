@@ -11,7 +11,7 @@
 
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
-- [Section 5: All practicable steps](sections/0005-all-practicable-steps.md)
+- [Section 5: Meaning of reasonably practicable](sections/0005-meaning-of-reasonably-practicable.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
 ### Part 2: Safety
@@ -20,7 +20,7 @@
 #### Subpart 1: Duties of rail participants and other persons
 
 - [Section 7: General safety duties of rail participants and persons working for rail participants](sections/0007-general-safety-duties-of-rail-participants-and-persons-working-for-rai.md)
-- [Section 8: Relationship of Act with Health and Safety in Employment Act 1992](sections/0008-relationship-of-act-with-health-and-safety-in-employment-act-1992.md)
+- [Section 8: Relationship of Act with Health and Safety at Work Act 2015](sections/0008-relationship-of-act-with-health-and-safety-at-work-act-2015.md)
 - [Section 9: General safety duties of other persons](sections/0009-general-safety-duties-of-other-persons.md)
 - [Section 10: Rail operators and access providers must hold licences](sections/0010-rail-operators-and-access-providers-must-hold-licences.md)
 - [Section 11: Duty to comply with licences, safety cases, and safety systems](sections/0011-duty-to-comply-with-licences-safety-cases-and-safety-systems.md)

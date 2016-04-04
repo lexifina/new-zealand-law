@@ -12,6 +12,16 @@
 
   **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
+  **amusement device**—
+
+  - **(a)** means an appliance—
+
+    - **(i)** to which the motion of a prime mover is transmitted; and
+
+    - **(ii)** that is used, or designed or intended to be used, for the amusement, recreation, or entertainment of persons being carried, raised, lowered, or moved by the appliance or any part of the appliance while it is in motion; and
+
+  - **(b)** includes the prime mover, transmission machinery, supporting structure, and any equipment used or intended to be used in connection with the appliance
+
   **approved safety case** means a safety case that the Agency has approved under section 32; and includes any variation approved or confirmed under section 35
 
   **Commission** means the Transport Accident Investigation Commission established under section 3 of the Transport Accident Investigation Commission Act 1990
@@ -20,7 +30,7 @@
 
   - **(a)** in relation to a company, has the same meaning as in section 126 of the Companies Act 1993 as if—
 
-    - **(i)** this Act were referred to in subsections (1)(b) to (d), (2), and (3) of that section; and
+    - **(i)** this Act were referred to in subsections (1)﻿(b) to (d), (2), and (3) of that section; and
 
     - **(ii)** subsection (1A) of that section were omitted:
 
@@ -41,6 +51,8 @@
   - **(b)** does not include a safety assessor
 
   **equipment** includes software
+
+  **health and safety regulator** has the same meaning as regulator in section 16 of the Health and Safety at Work Act 2015
 
   **incident** means an occurrence, other than an accident, that is associated with the operation of a rail vehicle or the use of railway infrastructure or railway premises that placed, or could have placed,—
 
@@ -94,6 +106,8 @@
 
   - **(b)** to determine the action that must be taken by the rail participant so that those assurances may be gained
 
+  **prime mover** means an engine, motor, or other appliance that provides mechanical energy derived from steam, water, wind, electricity, gas, gaseous products, compressed air, the combustion of fuel, or any other source
+
   **rail activities** has the meaning specified in subsection (2)
 
   **rail document** means a document that a rail participant or any rail personnel is required to hold under this Act; and includes a licence
@@ -138,7 +152,7 @@
 
   **railway** means the railway infrastructure, rail vehicles, and other property (other than railway premises), including property specified by regulations made under section 59(j) and vehicles prescribed under section 59(k), that together are being used for the purpose of transporting people or goods by rail; but excludes—
 
-  - **(a)** a railway used as an amusement device as defined in section 21A(1) of the Machinery Act 1950:
+  - **(a)** a railway used as an amusement device:
 
   - **(b)** a railway that operates on a set of rails with a gauge of less than 550 mm between them, unless that set of rails is designated as a railway line under section 59(l):
 
@@ -178,7 +192,7 @@
 
   - **(c)** excludes—
 
-    - **(i)** a railway line that is part of a railway used as an amusement device as defined in section 21A(1) of the Machinery Act 1950:
+    - **(i)** a railway line that is part of a railway used as an amusement device:
 
     - **(ii)** a railway line excluded by regulations made under section 59(m):
 
@@ -242,7 +256,7 @@
 
   - **(b)** there is a need for an early determination of the nature and extent of the action that the Agency would require the rail participant to take to mitigate that risk
 
-  **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013.
+  **transmission machinery** means any shaft, wheel, drum, pulley, system of fast and loose pulleys, gearing, coupling, clutch, driving belt, chain, rope, band, or other device by which the motion of a prime mover is transmitted to or received by any machine or appliance.
 
 - **(2)** In this Act, the **rail activities** of a rail participant, or for which a rail participant is responsible, are as follows:
 
@@ -267,14 +281,20 @@
 ## History
 
 - Section 4(1) *Agency*: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *amusement device*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) *approved safety case*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *enforcement officer* paragraph (a)(i): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
-- Section 4(1) *enforcement officer* paragraph (a)(ii): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
+- Section 4(1) *enforcement officer* paragraph (a)﻿(i): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
+- Section 4(1) *enforcement officer* paragraph (a)﻿(ii): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
+- Section 4(1) *health and safety regulator*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) *ordinary safety assessment*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *road* paragraph (a)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *road* paragraph (b)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *prime mover*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(1) *railway* paragraph (a): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(1) *railway line* paragraph (c)﻿(i): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(1) *road* paragraph (a)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *road* paragraph (b)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) *special safety assessment*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) *special safety assessment* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *WorkSafe*: inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 4(1) *transmission machinery*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(1) *WorkSafe*: repealed, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
