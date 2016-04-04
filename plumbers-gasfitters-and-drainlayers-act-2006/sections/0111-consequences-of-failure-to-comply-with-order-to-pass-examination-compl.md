@@ -1,6 +1,6 @@
 # Section 111: Consequences of failure to comply with order to pass examination, complete competence programme, or attend course of instruction
 
-- **(1)** If the Board makes an order under section 106(1)(e) and the person concerned fails to comply with the order, the Board may make either or both of the following orders:
+- **(1)** If the Board makes an order under section 106(1)﻿(e) and the person concerned fails to comply with the order, the Board may make either or both of the following orders:
 
   - **(a)** that the person’s registration, practising licence, or provisional licence be subject to any condition that the Board considers appropriate:
 
@@ -16,4 +16,4 @@
 
 - **(4)** An order made under subsection (1) takes effect from the day on which a copy of the order is given to the person concerned or from any date that is specified in the order, whichever is the later.
 
-- **(5)** Any order made under subsection (1) remains in effect until the time that the person concerned has complied with the order under section 106(1)(e), and for that purpose the Board may extend the period within which the person is required to comply with the order.
+- **(5)** Any order made under subsection (1) remains in effect until the time that the person concerned has complied with the order under section 106(1)﻿(e), and for that purpose the Board may extend the period within which the person is required to comply with the order.

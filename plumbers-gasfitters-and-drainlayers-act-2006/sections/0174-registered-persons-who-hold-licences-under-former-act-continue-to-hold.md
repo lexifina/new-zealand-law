@@ -14,7 +14,7 @@
 
   - **(d)** be subject to any conditions, limitations, or restrictions that, immediately before the commencement of this section, were imposed by or under the former Act on the person’s registration or licence.
 
-- **(4)** If, as a result of a condition, limitation, or restriction of a kind referred to in subsection (3)(d) or section 175(2)(c), a person is required to do—
+- **(4)** If, as a result of a condition, limitation, or restriction of a kind referred to in subsection (3)﻿(d) or section 175(2)﻿(c), a person is required to do—
 
   - **(a)** sanitary plumbing under the direction of a craftsman plumber, that work may be done under the direction of—
 
@@ -36,9 +36,9 @@
 
   - **(a)** the person meets the standard of competence reasonably to be expected of a registered person who does work of the kind that the person is authorised to do under the practising licence; and
 
-  - **(b)** the person is otherwise entitled to a renewal of his or her practising licence under section 51(1)(a), (c) to (e), and (4) to (6).
+  - **(b)** the person is otherwise entitled to a renewal of his or her practising licence under section 51(1)﻿(a), (c) to (e), and (4) to (6).
 
-- **(6)** In considering the matter under subsection (5)(a), the Board must have regard to any current applicable minimum standards for registration for a class of registration designated by the Board that, with or without modification, replaces, or corresponds to, the type of registration under the former Act in relation to which the person was registered (if any).
+- **(6)** In considering the matter under subsection (5)﻿(a), the Board must have regard to any current applicable minimum standards for registration for a class of registration designated by the Board that, with or without modification, replaces, or corresponds to, the type of registration under the former Act in relation to which the person was registered (if any).
 
 - **(7)** Subsection (2) is subject to section 50(3).
 

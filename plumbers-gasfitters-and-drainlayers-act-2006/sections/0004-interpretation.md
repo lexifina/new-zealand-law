@@ -122,7 +122,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** harm that incapacitates, or is likely to incapacitate, the person suffering harm due to the inhalation of carbon monoxide; or
 
-- **(d)** harm of the kinds and descriptions that are serious harm under the Health and Safety in Employment Act 1992
+- **(d)** a notifiable injury or illness as defined in section 23 of the Health and Safety at Work Act 2015
 
 **supervision**, in relation to any work, means that the work is undertaken under the control and direction of a person authorised under this Act to do the work or, in the case of sections 19, 21, 22, and 25, a person authorised to supervise work under those sections as is sufficient to ensure—
 
@@ -137,3 +137,7 @@ In this Act, unless the context otherwise requires,—
   - **(ii)** in the case of sanitary plumbing or drainlaying, regulations under the Building Act 2004; and
 
   - **(iii)** in the case of gasfitting, regulations under the Gas Act 1992.
+
+## History
+
+- Section 4 *serious harm* paragraph (d): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

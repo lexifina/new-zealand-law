@@ -46,6 +46,6 @@
 
 - **(2)** Any regulation made under subsection (1) may make different provisions in respect of different classes of persons.
 
-- **(3)** Any transitional or savings provisions prescribed in regulations made under subsection (1)(l) are in addition to the provisions of sections 173 to 184.
+- **(3)** Any transitional or savings provisions prescribed in regulations made under subsection (1)﻿(l) are in addition to the provisions of sections 173 to 184.
 
-- **(4)** All regulations made under subsection (1)(l) that are still in force on the day that is 3 years after the commencement of this section expire at the close of that day.
+- **(4)** All regulations made under subsection (1)﻿(l) that are still in force on the day that is 3 years after the commencement of this section expire at the close of that day.

@@ -10,7 +10,7 @@
 
   - **(d)** in any other manner a District Court Judge directs.
 
-- **(2)** In the absence of proof to the contrary, a notice, document, or notification sent by post to a person in accordance with subsection (1)(c) must be treated as having been given to, or served on, the person when it would have been delivered in the ordinary course of the post; and, in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted.
+- **(2)** In the absence of proof to the contrary, a notice, document, or notification sent by post to a person in accordance with subsection (1)﻿(c) must be treated as having been given to, or served on, the person when it would have been delivered in the ordinary course of the post; and, in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted.
 
 - **(3)** If a person is absent from New Zealand, a notice, document, or notification given to, or served on, the person’s agent in New Zealand in accordance with subsection (1) must be treated as having been given to, or served on, him or her.
 

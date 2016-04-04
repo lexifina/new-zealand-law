@@ -12,9 +12,9 @@
 
 - **(2)** If the employer licence holder breaches a condition expressed in subsection (1), the Board may act under section 66.
 
-- **(3)** A person must give reasonable notice of that person’s intention to enter any premises under subsection (1)(a) to the employer licence holder, unless the giving of the notice would defeat the purpose of the entry.
+- **(3)** A person must give reasonable notice of that person’s intention to enter any premises under subsection (1)﻿(a) to the employer licence holder, unless the giving of the notice would defeat the purpose of the entry.
 
-- **(4)** Every person must, on entering any premises under subsection (1)(a), and when requested at any subsequent time, produce—
+- **(4)** Every person must, on entering any premises under subsection (1)﻿(a), and when requested at any subsequent time, produce—
 
   - **(a)** evidence of that person’s authority to enter the premises; and
 

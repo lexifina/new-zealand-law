@@ -20,11 +20,11 @@
 
   - **(f)** recognise any overseas qualification, certificate, registration, or licence as satisfying a particular minimum standard for registration (in whole or in part) if, in the opinion of the Board, that overseas qualification, certificate, registration, or licence is equivalent to, or as satisfactory as, the standard, or part of the standard, that is treated as being satisfied.
 
-- **(2)** The terms and conditions referred to in subsection (1)(c) may include, for example,—
+- **(2)** The terms and conditions referred to in subsection (1)﻿(c) may include, for example,—
 
   - **(a)** a term that authorises the person to test or certify work or to supervise work:
 
-  - **(b)** a condition that requires compliance with the requirements referred to in subsection (1)(d):
+  - **(b)** a condition that requires compliance with the requirements referred to in subsection (1)﻿(d):
 
   - **(c)** a condition that requires the person to complete a competence programme:
 

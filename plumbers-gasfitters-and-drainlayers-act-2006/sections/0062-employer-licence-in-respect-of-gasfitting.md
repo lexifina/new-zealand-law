@@ -14,7 +14,7 @@
 
       - **(B)** complies with the requirements of the Gas Act 1992 and any regulations made under section 54 of that Act.
 
-- **(2)** A person must be treated as maintaining a system of operation described in subsection (1)(a) and (b) if an approved person, in the prescribed manner, certifies that the system of operation complies with those provisions, and issues a certificate to that effect in the prescribed form.
+- **(2)** A person must be treated as maintaining a system of operation described in subsection (1)﻿(a) and (b) if an approved person, in the prescribed manner, certifies that the system of operation complies with those provisions, and issues a certificate to that effect in the prescribed form.
 
 - **(3)** A certification under subsection (2) ceases to have effect if—
 

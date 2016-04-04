@@ -18,4 +18,4 @@
 
 - **(4)** An order made under subsection (1) takes effect from the day on which a copy of the order is given to the person concerned or from any date that is specified in the order, whichever is the later.
 
-- **(5)** Any order made under subsection (1)(a) or (b) remains in effect until the time that the person concerned has satisfied all the requirements of the competence programme, and for that purpose the Board may extend the period within which the person is required to satisfy those requirements.
+- **(5)** Any order made under subsection (1)﻿(a) or (b) remains in effect until the time that the person concerned has satisfied all the requirements of the competence programme, and for that purpose the Board may extend the period within which the person is required to satisfy those requirements.

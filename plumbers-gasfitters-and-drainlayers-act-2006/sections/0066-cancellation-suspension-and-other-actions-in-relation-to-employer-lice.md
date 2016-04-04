@@ -38,9 +38,9 @@
 
   - **(f)** make no order under this subsection.
 
-- **(3)** The Board may take only one type of action in subsection (2) in relation to a case, except that it may impose a fine under subsection (2)(d) in addition to taking the action under subsection (2)(b), (c), or (e).
+- **(3)** The Board may take only one type of action in subsection (2) in relation to a case, except that it may impose a fine under subsection (2)﻿(d) in addition to taking the action under subsection (2)﻿(b), (c), or (e).
 
-- **(4)** No fine may be imposed under subsection (2)(d) in relation to an act or omission that constitutes an—
+- **(4)** No fine may be imposed under subsection (2)﻿(d) in relation to an act or omission that constitutes an—
 
   - **(a)** offence for which the person has been convicted by a court; or
 

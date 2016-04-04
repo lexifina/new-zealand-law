@@ -36,7 +36,7 @@
 
   - **(h)** make no order under this subsection.
 
-- **(2)** The things that the person can be required to do for the purposes of subsection (1)(b), (d), and (e) are to—
+- **(2)** The things that the person can be required to do for the purposes of subsection (1)﻿(b), (d), and (e) are to—
 
   - **(a)** pass any specified examination:
 
@@ -44,9 +44,9 @@
 
   - **(c)** attend any specified course of instruction.
 
-- **(3)** The Board may take only one type of action in subsection (1) in relation to a case, except that it may impose a fine under subsection (1)(f) in addition to taking the action under subsection (1)(b), (c), (e), or (g).
+- **(3)** The Board may take only one type of action in subsection (1) in relation to a case, except that it may impose a fine under subsection (1)﻿(f) in addition to taking the action under subsection (1)﻿(b), (c), (e), or (g).
 
-- **(4)** No fine may be imposed under subsection (1)(f) in relation to an act or omission that constitutes—
+- **(4)** No fine may be imposed under subsection (1)﻿(f) in relation to an act or omission that constitutes—
 
   - **(a)** an offence for which the person has been convicted by a court; or
 
@@ -54,4 +54,4 @@
 
 - **(5)** The Board must not exercise any authority conferred by this section in respect of any offence committed by any person before the date of that person’s registration or, as the case may be, the date on which that person’s provisional licence was issued if at that date the Board was aware of that person’s conviction in respect of that offence.
 
-- **(6)** If a person is registered under Part 2 in respect of more than 1 class of registration, the Board may exercise its powers under subsection (1)(a) to (e) in respect of each of those classes or 1 or more of those classes as the Board thinks fit.
+- **(6)** If a person is registered under Part 2 in respect of more than 1 class of registration, the Board may exercise its powers under subsection (1)﻿(a) to (e) in respect of each of those classes or 1 or more of those classes as the Board thinks fit.

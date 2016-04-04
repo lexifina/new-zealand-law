@@ -1,6 +1,6 @@
 # Section 98: Notices to supply information or documents
 
-Any notice given by an investigator under section 93(1)(b) is sufficiently given if—
+Any notice given by an investigator under section 93(1)﻿(b) is sufficiently given if—
 
 - **(a)** it is in writing; and
 

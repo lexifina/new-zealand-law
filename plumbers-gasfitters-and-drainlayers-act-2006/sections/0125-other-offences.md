@@ -22,7 +22,7 @@
 
 - **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, being in possession of any limited certificate issued under Part 1 or any certificate of registration or licence issued under Part 2, fails or refuses to surrender it to the Board within 10 working days of a written demand to do so by the Registrar.
 
-- **(4)** A charging document must not be filed under subsection (1)(b) or (2)(b) by any person other than the Registrar or a person authorised in writing in that behalf by the Board.
+- **(4)** A charging document must not be filed under subsection (1)﻿(b) or (2)﻿(b) by any person other than the Registrar or a person authorised in writing in that behalf by the Board.
 
 ## History
 

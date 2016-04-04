@@ -14,7 +14,7 @@
 
     - **(v)** the work of setting safety devices, combustion conditions, and controls in connection with any gas installation that are not designed to be adjusted by a consumer or gas refueller:
 
-    - **(vi)** the work of re-commissioning any gas installation if alteration or repair work has been done on the gas installation or its associated fittings to ensure its safe operation (including, for example, the testing, setting, checking, and adjusting of safety devices, combustion conditions, and controls associated with the gas installation):
+    - **(vi)** the work of recommissioning any gas installation if alteration or repair work has been done on the gas installation or its associated fittings to ensure its safe operation (including, for example, the testing, setting, checking, and adjusting of safety devices, combustion conditions, and controls associated with the gas installation):
 
   - **(b)** the work of fixing or unfixing any gas installation that is attached to, and forms part of, any ship, boat, caravan, vehicle, or train.
 

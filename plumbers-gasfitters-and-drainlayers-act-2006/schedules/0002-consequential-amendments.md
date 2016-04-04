@@ -20,15 +20,11 @@ Definition of *gasfitting* in section 2(1): repeal and substitute:
 
 **gasfitting** has the same meaning as in section 4 of the Plumbers, Gasfitters, and Drainlayers Act 2006
 
-.
-
-Section 17(4)(b): repeal and substitute:
+Section 17(4)﻿(b): repeal and substitute:
 
 - **(b)** if the accident is discovered by any person who is authorised to do gasfitting under Part 2 of the Plumbers, Gasfitters, and Drainlayers Act 2006, that person:
 
-.
-
-Section 54(1)(e): omit provided that nothing in this paragraph shall authorise the making of any regulation in contradiction to the provisions of the Plumbers, Gasfitters, and Drainlayers Act 1976 or any regulations made under that Act:.
+Section 54(1)﻿(e): omit provided that nothing in this paragraph shall authorise the making of any regulation in contradiction to the provisions of the Plumbers, Gasfitters, and Drainlayers Act 1976 or any regulations made under that Act:.
 
 ### Local Authorities (Members’ Interests) Act 1968 (1968 No 147)
 
@@ -57,5 +53,3 @@ Part 2 of Schedule 1: omit 1976 No 69—The Plumbers, Gasfitters, and Drainlaye
 Definition of *infringement notice* in section 2(1): insert after paragraph (d):
 
 - **(da)** section 129 of the Plumbers, Gasfitters, and Drainlayers Act 2006; or
-
-.

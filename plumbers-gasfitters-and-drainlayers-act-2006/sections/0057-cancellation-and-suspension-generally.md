@@ -22,7 +22,7 @@
 
     - **(i)** in accordance with section 60 (which concerns the cancellation or suspension of an overseas qualification, certificate, registration, or licence); or
 
-    - **(ii)** in accordance with Part 3 which concerns disciplinary proceedings):
+    - **(ii)** in accordance with Part 3 (which concerns disciplinary proceedings):
 
   - **(b)** a person’s practising licence or provisional licence—
 

@@ -14,4 +14,4 @@
 
   - **(f)** by requiring a certain level of competence.
 
-- **(2)** However, the minimum standards for registration prescribed under section 30 may require a person to pass a specified examination or other assessment set by the Board only if the Board is satisfied that the person does not have a degree, diploma, or certificate of a stated kind recognised by the Board under subsection (1)(a).
+- **(2)** However, the minimum standards for registration prescribed under section 30 may require a person to pass a specified examination or other assessment set by the Board only if the Board is satisfied that the person does not have a degree, diploma, or certificate of a stated kind recognised by the Board under subsection (1)﻿(a).

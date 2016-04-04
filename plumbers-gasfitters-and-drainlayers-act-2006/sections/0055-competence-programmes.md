@@ -16,7 +16,7 @@
 
   - **(b)** the person is required to complete a competence programme in accordance with an applicable minimum standard for registration; or
 
-  - **(c)** the person is required to complete a competence programme in accordance with a requirement imposed by a notice published under section 30(1)(e); or
+  - **(c)** the person is required to complete a competence programme in accordance with a requirement imposed by a notice published under section 30(1)﻿(e); or
 
   - **(d)** the person is required to complete a competence programme under section 54 (which relates to a review of a person’s competence) or Part 3 (which relates to discipline).
 

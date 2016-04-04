@@ -1,6 +1,6 @@
 # Section 94: Registrar must supply warrant of authority
 
-- **(1)** The Registrar must supply to an investigator who intends to act under section 93(1)(a) a written warrant of authority that contains—
+- **(1)** The Registrar must supply to an investigator who intends to act under section 93(1)﻿(a) a written warrant of authority that contains—
 
   - **(a)** a reference to that provision; and
 

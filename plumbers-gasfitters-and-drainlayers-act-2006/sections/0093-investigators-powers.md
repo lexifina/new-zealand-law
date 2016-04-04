@@ -18,6 +18,6 @@
 
   - **(c)** may take copies of, or extracts from, any of the documents referred to in paragraph (b).
 
-- **(2)** Subsection (1)(a) applies in respect of dwellinghouses subject to section 96.
+- **(2)** Subsection (1)﻿(a) applies in respect of dwellinghouses subject to section 96.
 
 - **(3)** Every person who is required to supply information or documents to an investigator has the same privileges in relation to the supply of the information or documents as witnesses have in any court.

@@ -8,4 +8,4 @@
 
   - **(b)** a certified copy of any entry in the register to any person requesting it.
 
-- **(3)** The fee charged under subsection (2)(a) must be not more than the fee that may be charged by a department of State for providing information under the Official Information Act 1982.
+- **(3)** The fee charged under subsection (2)﻿(a) must be not more than the fee that may be charged by a department of State for providing information under the Official Information Act 1982.

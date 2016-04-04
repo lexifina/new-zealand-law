@@ -12,4 +12,4 @@
 
 - **(3)** If the person fails to notify that person’s intention under subsection (2), that person is entitled to appear and be heard at the hearing of the matter only on the conditions as to payment of costs and expenses or otherwise that the Board thinks fit.
 
-- **(4)** Despite subsection (1)(c), the Board may hear the matter earlier than 20 working days after the date of service of the notice if the person concerned agrees.
+- **(4)** Despite subsection (1)﻿(c), the Board may hear the matter earlier than 20 working days after the date of service of the notice if the person concerned agrees.

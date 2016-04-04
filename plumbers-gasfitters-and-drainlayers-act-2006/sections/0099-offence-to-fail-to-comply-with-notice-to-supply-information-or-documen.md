@@ -2,7 +2,7 @@
 
 - **(1)** No person may,—
 
-  - **(a)** without reasonable excuse, refuse or fail to comply with a notice under section 93(1)(b); or
+  - **(a)** without reasonable excuse, refuse or fail to comply with a notice under section 93(1)﻿(b); or
 
   - **(b)** in purported compliance with the notice, supply information, or supply a document, knowing it to be false or misleading.
 

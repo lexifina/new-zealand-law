@@ -14,7 +14,7 @@
 
   - **(b)** the person is otherwise entitled to be issued with a practising licence under section 44(a) and (c) to (e).
 
-- **(4)** In considering the matter under subsection (3)(a), the Board must have regard to any current applicable minimum standards for registration for a class of registration designated by the Board that, with or without modification, replaces, or corresponds to, the type of registration under the former Act in relation to which, immediately before the commencement of this section, the person was registered (if any).
+- **(4)** In considering the matter under subsection (3)﻿(a), the Board must have regard to any current applicable minimum standards for registration for a class of registration designated by the Board that, with or without modification, replaces, or corresponds to, the type of registration under the former Act in relation to which, immediately before the commencement of this section, the person was registered (if any).
 
 - **(5)** Nothing in this section prevents the Board from—
 
