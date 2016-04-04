@@ -15,7 +15,7 @@
 
   - **(b)** for the period beginning on 5 May 2003 and ending on the close of 31 March 2004, includes 5 May 2003.
 
-- **(3)** This section is subject to section 19C(4)(b).
+- **(3)** This section is subject to section 19C(4)﻿(b).
 
 ## History
 

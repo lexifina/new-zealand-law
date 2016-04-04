@@ -10,11 +10,11 @@
 
   - **(c)** any person has received notification from WorkSafe under section 54(2) that an inspector has not and will not take enforcement action against any possible defendant in respect of the same matter.
 
-- **(3)** Despite subsection (2)(b), a person may file a charging document even though an enforcement authority has taken prosecution action if—
+- **(3)** Despite subsection (2)﻿(b), a person may file a charging document even though an enforcement authority has taken prosecution action if—
 
   - **(a)** the person has leave of the court to file the charging document; and
 
-  - **(b)** subsection (2)(a) and (c) is complied with.
+  - **(b)** subsection (2)﻿(a) and (c) is complied with.
 
 ## History
 
@@ -22,6 +22,6 @@
 - Section 54A heading: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 54A(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 54A(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 54A(2)(c): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 54A(2)﻿(c): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 54A(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 54A(3)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54A(3)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

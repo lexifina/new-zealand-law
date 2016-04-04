@@ -21,7 +21,7 @@
 ## History
 
 - Section 55(1): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 55(2)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 55(2)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 55(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 55(3A): inserted, on 18 October 2002, by section 26 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 55(5): added, on 5 May 2003, by section 28(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

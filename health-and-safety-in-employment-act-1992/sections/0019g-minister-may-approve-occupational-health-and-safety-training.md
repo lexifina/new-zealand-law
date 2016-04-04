@@ -12,7 +12,7 @@
 
 - **(4)** To avoid doubt, a course approved under this section may be a course that is also approved under section 72 of the Employment Relations Act 2000.
 
-- **(5)** For the purposes of Part 2B, the reference to a health and safety representative in section 19G(2)(b) means a site health and safety representative.
+- **(5)** For the purposes of Part 2B, the reference to a health and safety representative in section 19G(2)﻿(b) means a site health and safety representative.
 
 ## History
 

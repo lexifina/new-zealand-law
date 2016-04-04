@@ -18,7 +18,7 @@
 
 - **(3)** If an insurance policy or contract of insurance described in subsection (1) exists at the date of commencement of this section,—
 
-  - **(a)** subsections (1) and (2)(c) and (d) apply to it from that date; and
+  - **(a)** subsections (1) and (2)﻿(c) and (d) apply to it from that date; and
 
   - **(b)** this section does not prevent the parties to it agreeing to the refund of an amount of the premium.
 

@@ -116,7 +116,7 @@
 
   - **(b)** a series of such associated failures arising out of, or relating to, the same incident, situation, or set of circumstances
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
   **mine operator** has the meaning given to it in section 19L
 
@@ -261,8 +261,8 @@
 - Section 2(1) *employer*: substituted, on 18 October 2002, by section 23(2) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 2(1) *employer*: amended, on 5 May 2003, by section 4(6) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *enforcement action*: inserted, on 5 May 2003, by section 4(7) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2(1) *enforcement action* paragraph (a)(i): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 2(1) *enforcement action* paragraph (b)(i): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) *enforcement action* paragraph (a)﻿(i): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) *enforcement action* paragraph (b)﻿(i): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *harm*: substituted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *hazard*: substituted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *hazard notice*: replaced, on 16 December 2013, by section 4(3) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).

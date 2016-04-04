@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 49(3)(a): substituted, on 5 May 2003, by section 23 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 49(3)(b): substituted, on 5 May 2003, by section 23 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 49(3)﻿(a): substituted, on 5 May 2003, by section 23 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 49(3)﻿(b): substituted, on 5 May 2003, by section 23 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

@@ -1,6 +1,6 @@
 # Section 23: Other provisions relating to regulations
 
-- **(1)** Regulations made under section 21(1)(a) or (b) may provide for all or any of the following matters:
+- **(1)** Regulations made under section 21(1)﻿(a) or (b) may provide for all or any of the following matters:
 
   - **(a)** the registration, licensing, or certification of plant, and places of work:
 
@@ -42,7 +42,7 @@
 
   - **(n)** the provision of accommodation for employees, contractors, subcontractors, or employees of contractors or subcontractors.
 
-- **(2)** Regulations made under section 21(1)(a) or (b) may incorporate by reference all or any part of any—
+- **(2)** Regulations made under section 21(1)﻿(a) or (b) may incorporate by reference all or any part of any—
 
   - **(a)** New Zealand Standard:
 
@@ -54,17 +54,17 @@
 
 - **(4)** A copy of all material incorporated in regulations by reference shall be made available at the Head Office of the department for inspection by the public free of charge.
 
-- **(5)** Regulations made under section 21(1)(a) or (b) may impose prohibitions.
+- **(5)** Regulations made under section 21(1)﻿(a) or (b) may impose prohibitions.
 
-- **(6)** Regulations made under section 21(1)(a) or (b) may apply differently to people of a differing age or health status, and may apply only to people of a particular age or health status.
+- **(6)** Regulations made under section 21(1)﻿(a) or (b) may apply differently to people of a differing age or health status, and may apply only to people of a particular age or health status.
 
 - **(7)** The fact that any provision of any regulations made under this Act contains an example does not limit or affect the generality of any other provision of those regulations.
 
 ## History
 
 - Section 23(1): amended, on 16 December 2013, by section 15(1) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
-- Section 23(1)(ea): inserted, on 16 December 2013, by section 15(2) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
-- Section 23(1)(fa): inserted, on 16 December 2013, by section 15(3) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
+- Section 23(1)﻿(ea): inserted, on 16 December 2013, by section 15(2) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
+- Section 23(1)﻿(fa): inserted, on 16 December 2013, by section 15(3) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
 - Section 23(2): amended, on 16 December 2013, by section 15(1) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
 - Section 23(5): amended, on 16 December 2013, by section 15(1) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
 - Section 23(6): amended, on 16 December 2013, by section 15(1) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).

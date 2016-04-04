@@ -10,7 +10,7 @@
 
   - **(c)** the Minister has considered any comments made to the Minister concerning the effects.
 
-- **(3)** However, the Minister may approve a code, amendment, or revocation without complying with the requirements of subsection (2)(a) or (b) if the Minister is satisfied that sufficient consultation has already taken place in respect of the matters in the code, amendment, or revocation.
+- **(3)** However, the Minister may approve a code, amendment, or revocation without complying with the requirements of subsection (2)﻿(a) or (b) if the Minister is satisfied that sufficient consultation has already taken place in respect of the matters in the code, amendment, or revocation.
 
 - **(4)** When the Minister approves a code, amendment, or revocation, the Minister must—
 
@@ -18,7 +18,7 @@
 
   - **(b)** show the date of the approval on the code, amendment, or revocation and publish it in any manner the Minister thinks fit.
 
-- **(5)** The fact that the Minister has published a notice of approval in the *Gazette* under subsection (4)(a) is conclusive proof that the requirements of this section have been complied with in respect of the approval.
+- **(5)** The fact that the Minister has published a notice of approval in the *Gazette* under subsection (4)﻿(a) is conclusive proof that the requirements of this section have been complied with in respect of the approval.
 
 ## History
 

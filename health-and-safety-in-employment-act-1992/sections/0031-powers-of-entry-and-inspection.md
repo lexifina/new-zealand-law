@@ -52,7 +52,7 @@
 
 - **(4)** Notwithstanding subsection (1), an inspector shall not enter a defence area (within the meaning of section 2(1) of the Defence Act 1990) except in accordance with a written agreement between WorkSafe and the Chief of Defence Force entered into for the purposes of this section and for the time being in force.
 
-- **(5)** Notwithstanding subsection (1)(e), if all or any part of a document, or of any information, relates to any person's health status and identifies the person, no inspector shall, without the person's consent,—
+- **(5)** Notwithstanding subsection (1)﻿(e), if all or any part of a document, or of any information, relates to any person's health status and identifies the person, no inspector shall, without the person's consent,—
 
   - **(a)** require any person to produce; or
 

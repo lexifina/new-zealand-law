@@ -46,15 +46,15 @@
 
   must take all practicable steps to warn that other person of the significant hazard.
 
-- **(4)** Except in the case of the practicable steps required by this section to be taken in relation to any person described in subsection (2) or subsection (3)(c)(i), this section does not impose on any person who controls a place of work any duty in respect of any person who is in the place of work solely for the purpose of recreation or leisure.
+- **(4)** Except in the case of the practicable steps required by this section to be taken in relation to any person described in subsection (2) or subsection (3)﻿(c)﻿(i), this section does not impose on any person who controls a place of work any duty in respect of any person who is in the place of work solely for the purpose of recreation or leisure.
 
-- **(5)** The warning required to be given to a person to whom subsection (3)(c)(i) applies—
+- **(5)** The warning required to be given to a person to whom subsection (3)﻿(c)﻿(i) applies—
 
   - **(a)** must be given to that person at the time at which the express authority to be in the place of work is given to that person; but
 
   - **(b)** if the express authority is given in respect of a group of persons or a body of persons, whether corporate or unincorporate, it is sufficient if the warning is given at that time to a representative or member of that group or body of persons.
 
-- **(6)** The oral advice required by subsection (3)(c)(ii) must be given by the person who will be working in the place of work or by that person's employer.
+- **(6)** The oral advice required by subsection (3)﻿(c)﻿(ii) must be given by the person who will be working in the place of work or by that person's employer.
 
 ## History
 

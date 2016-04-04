@@ -9,14 +9,17 @@ This is a reprint of the Health and Safety in Employment Act 1992 that incorpora
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under sections 24 to 26 of the Legislation Act 2012.
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 5: Amendments incorporated in this reprint(most recent first)
+### 4: Amendments incorporated in this reprint
+
+Health and Safety at Work Act 2015 (2015 No 70): section 231(1)
 
 Health and Safety in Employment Amendment Act 2013
 
@@ -28,9 +31,9 @@ Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Health and Safety in Employment Amendment Act 2010
 
-Accident Compensation Amendment Act 2010 (2010 No 1): sections 5(1)(b), 49
+Accident Compensation Amendment Act 2010 (2010 No 1): sections 5(1)﻿(b), 49
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 

@@ -1,6 +1,6 @@
 # Section 22: Application of regulations
 
-- **(1)** Regulations under section 21(1)(a) may impose duties—
+- **(1)** Regulations under section 21(1)﻿(a) may impose duties—
 
   - **(a)** on all employers or other persons who or that control places of work:
 
@@ -20,7 +20,7 @@
 
   - **(i)** in respect of places of work, plant, processes, activities, or substances, of a particular kind or description.
 
-- **(2)** Regulations under section 21(1)(b) may impose duties—
+- **(2)** Regulations under section 21(1)﻿(b) may impose duties—
 
   - **(a)** on all mine operators:
 

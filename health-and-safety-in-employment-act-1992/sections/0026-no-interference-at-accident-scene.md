@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 26(2)(b): amended, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
-- Section 26(2)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 26(2)﻿(b): amended, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+- Section 26(2)﻿(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

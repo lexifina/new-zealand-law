@@ -10,7 +10,7 @@
 
   - **(c)** the employee believes on reasonable grounds that the work is likely to cause serious harm to him or her.
 
-- **(3)** Without limiting subsection (2)(c), reasonable grounds exist for the purpose of that paragraph if a health and safety representative has advised the employee that the work that the employee is required to perform is likely to cause serious harm to the employee.
+- **(3)** Without limiting subsection (2)﻿(c), reasonable grounds exist for the purpose of that paragraph if a health and safety representative has advised the employee that the work that the employee is required to perform is likely to cause serious harm to the employee.
 
 - **(4)** A health and safety representative must not give advice under subsection (3) unless he or she has reasonable grounds for believing that the work that the employee is required to perform is likely to cause serious harm to the employee.
 
@@ -26,7 +26,7 @@
 
   - **(b)** a question about the application of this section to a particular situation is an employment relationship problem for the purposes of the Employment Relations Act 2000.
 
-- **(9)** Subsection (8)(b) does not apply to members of the Armed Forces.
+- **(9)** Subsection (8)﻿(b) does not apply to members of the Armed Forces.
 
 ## History
 

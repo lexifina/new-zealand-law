@@ -8,4 +8,4 @@
 
   - **(c)** posted to any such person by registered letter.
 
-- **(2)** An improvement notice posted under subsection (1)(c) shall be deemed to have been received on the seventh day after it was posted.
+- **(2)** An improvement notice posted under subsection (1)﻿(c) shall be deemed to have been received on the seventh day after it was posted.
