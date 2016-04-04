@@ -16,11 +16,11 @@
 
   - **(b)** cause that code of practice or amendment or revocation to be promulgated in such manner as he thinks fit.
 
-- **(4)** Publication in the *Gazette* of a notice under subsection (3)(a) shall be conclusive evidence that the requirements of this section have been complied with in respect of the approval specified in the notice.
+- **(4)** Publication in the *Gazette* of a notice under subsection (3)﻿(a) shall be conclusive evidence that the requirements of this section have been complied with in respect of the approval specified in the notice.
 
 - **(5)** Where any person is charged with an offence in respect of a failure to comply with any provision of this Act, the court may, in determining whether that person has failed to comply with the provision, have regard to any code of practice in force pursuant to subsection (1) at the time of the alleged failure relating to matters of the kind to which the provision relates.
 
 ## History
 
 - Section 26B: inserted, on 6 June 1986, by section 7 of the Machinery Amendment Act 1986 (1986 No 15).
-- Section 26B(2)(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 26B(2)﻿(a): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

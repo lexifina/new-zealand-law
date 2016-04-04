@@ -70,14 +70,14 @@
 
 - Section 21A: inserted, on 7 March 1968, by section 4(1) of the Machinery Amendment Act 1963 (1963 No 14).
 - Section 21A(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 21A(2)(b): amended, on 8 November 1974, by section 2(1)(a) of the Machinery Amendment Act 1974 (1974 No 100).
-- Section 21A(2)(c): repealed, on 8 November 1974 by section 2(1)(b) of the Machinery Amendment Act 1974 (1974 No 100).
+- Section 21A(2)﻿(b): amended, on 8 November 1974, by section 2(1)﻿(a) of the Machinery Amendment Act 1974 (1974 No 100).
+- Section 21A(2)﻿(c): repealed, on 8 November 1974 by section 2(1)﻿(b) of the Machinery Amendment Act 1974 (1974 No 100).
 - Section 21A(4): replaced, on 23 December 1977, by section 2(1) of the Machinery Amendment Act 1977 (1977 No 185).
 - Section 21A(5): replaced, on 23 December 1977, by section 2(1) of the Machinery Amendment Act 1977 (1977 No 185).
-- Section 21A(7)(b): amended, on 8 November 1974 by section 2(2)(a) of the Machinery Amendment Act 1974 (1974 No 100).
-- Section 21A(7)(c): repealed, on 8 November 1974, by section 2(2)(b) of the Machinery Amendment Act 1974 (1974 No 100).
-- Section 21A(11)(ea): inserted, on 23 December 1977, by section 2(2) of the Machinery Amendment Act 1977 (1977 No 185).
-- Section 21A(11)(eb): inserted, on 23 December 1977, by section 2(2) of the Machinery Amendment Act 1977 (1977 No 185).
-- Section 21A(11)(ec): inserted, on 23 December 1977, by section 2(2) of the Machinery Amendment Act 1977 (1977 No 185).
-- Section 21A(11)(ed): inserted, on 23 December 1977, by section 2(2) of the Machinery Amendment Act 1977 (1977 No 185).
-- Section 21A(11)(ee): inserted, on 23 December 1977, by section 2(2) of the Machinery Amendment Act 1977 (1977 No 185).
+- Section 21A(7)﻿(b): amended, on 8 November 1974 by section 2(2)﻿(a) of the Machinery Amendment Act 1974 (1974 No 100).
+- Section 21A(7)﻿(c): repealed, on 8 November 1974, by section 2(2)﻿(b) of the Machinery Amendment Act 1974 (1974 No 100).
+- Section 21A(11)﻿(ea): inserted, on 23 December 1977, by section 2(2) of the Machinery Amendment Act 1977 (1977 No 185).
+- Section 21A(11)﻿(eb): inserted, on 23 December 1977, by section 2(2) of the Machinery Amendment Act 1977 (1977 No 185).
+- Section 21A(11)﻿(ec): inserted, on 23 December 1977, by section 2(2) of the Machinery Amendment Act 1977 (1977 No 185).
+- Section 21A(11)﻿(ed): inserted, on 23 December 1977, by section 2(2) of the Machinery Amendment Act 1977 (1977 No 185).
+- Section 21A(11)﻿(ee): inserted, on 23 December 1977, by section 2(2) of the Machinery Amendment Act 1977 (1977 No 185).
