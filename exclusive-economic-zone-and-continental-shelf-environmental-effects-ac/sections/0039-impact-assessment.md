@@ -26,4 +26,8 @@
 
 - **(3)** The impact assessment complies with subsection (1)﻿(c) and (d) if the Environmental Protection Authority is satisfied that the applicant has made a reasonable effort to identify the matters described in those paragraphs.
 
-- **(4)** The measures that must be specified under subsection (1)﻿(h) include any measures required by another marine management regime and any measures required by or under the Health and Safety in Employment Act 1992 that may have the effect of avoiding, remedying, or mitigating the adverse effects of the activity on the environment or existing interests.
+- **(4)** The measures that must be specified under subsection (1)﻿(h) include any measures required by another marine management regime and any measures required by or under the Health and Safety at Work Act 2015 that may have the effect of avoiding, remedying, or mitigating the adverse effects of the activity on the environment or existing interests.
+
+## History
+
+- Section 39(4): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

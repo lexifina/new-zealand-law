@@ -20,4 +20,8 @@
 
 - **(3)** However, the EPA must not impose a condition on a consent if the condition would be inconsistent with this Act or any regulations.
 
-- **(4)** To avoid doubt, the EPA may not impose a condition to deal with an effect if the condition would conflict with a measure required in relation to the activity by another marine management regime or the Health and Safety in Employment Act 1992.
+- **(4)** To avoid doubt, the EPA may not impose a condition to deal with an effect if the condition would conflict with a measure required in relation to the activity by another marine management regime or the Health and Safety at Work Act 2015.
+
+## History
+
+- Section 63(4): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
