@@ -16,4 +16,4 @@
 
 - **(2)** Section 198(2) of the Maritime Transport Act 1994 is amended by inserting, after the word appropriate, the words (including any conditions relating to occupational safety and health).
 
-- **(3)** Section 431(1)(h) of the Maritime Transport Act 1994 is repealed.
+- **(3)** Section 431(1)﻿(h) of the Maritime Transport Act 1994 is repealed.

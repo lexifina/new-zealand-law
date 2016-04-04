@@ -42,7 +42,7 @@ The following functions of health and safety representatives are examples of fun
 
 - **(1)** This clause applies if—
 
-  - **(a)** 1 or more employees, or a union representing them, requires the development of a system for employee participation under section 19C(1)(a); and
+  - **(a)** 1 or more employees, or a union representing them, requires the development of a system for employee participation under section 19C(1)﻿(a); and
 
   - **(b)** a system is not agreed and implemented within 6 months after the employees request it to be developed.
 
@@ -54,7 +54,7 @@ The following functions of health and safety representatives are examples of fun
 
 - **(1)** This clause applies if—
 
-  - **(a)** the development of a system for employee participation is required under section 19C(1)(b); and
+  - **(a)** the development of a system for employee participation is required under section 19C(1)﻿(b); and
 
   - **(b)** a system is not agreed and implemented within 6 months after the later of—
 

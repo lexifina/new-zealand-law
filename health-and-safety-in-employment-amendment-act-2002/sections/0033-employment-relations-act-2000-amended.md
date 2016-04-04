@@ -4,9 +4,9 @@
 
 - **(2)** Section 107 of the Employment Relations Act 2000 is amended by adding, as subsection (2), the following subsection:
 
-  - **(2)** An employee who is representing employees under the Health and Safety in Employment Act 1992, whether as a health and safety representative (as the term is defined in that Act) or otherwise, is to be treated as if he or she were a delegate of other employees for the purposes of subsection (1)(g).
+  - **(2)** An employee who is representing employees under the Health and Safety in Employment Act 1992, whether as a health and safety representative (as the term is defined in that Act) or otherwise, is to be treated as if he or she were a delegate of other employees for the purposes of subsection (1)﻿(g).
 
-- **(3)** Section 137(1)(a) of the Employment Relations Act 2000 is amended by adding the following subparagraph:
+- **(3)** Section 137(1)﻿(a) of the Employment Relations Act 2000 is amended by adding the following subparagraph:
 
   - **(xi)** Part 2A (other than section 19K) and Schedule 1A of the Health and Safety in Employment Act 1992; or.
 
@@ -16,7 +16,7 @@
 
     - **(a)** any person (being an employee, employer, union, or employer organisation) who alleges that that person has been affected by non-observance or non-compliance of the kind described in subsection (1):
 
-    - **(b)** a health and safety inspector appointed under section 29 of the Health and Safety in Employment Act 1992 who alleges that there has been non-observance or non-compliance of the kind described in subsection (1)(a)(xi).
+    - **(b)** a health and safety inspector appointed under section 29 of the Health and Safety in Employment Act 1992 who alleges that there has been non-observance or non-compliance of the kind described in subsection (1)﻿(a)﻿(xi).
 
 - **(5)** Section 138(1) of the Employment Relations Act 2000 is amended by repealing paragraph (b), and substituting the following paragraph:
 
@@ -24,4 +24,4 @@
 
     - **(i)** any party to the matter; or
 
-    - **(ii)** in the case of section 137(4)(b), a health and safety inspector.
+    - **(ii)** in the case of section 137(4)﻿(b), a health and safety inspector.

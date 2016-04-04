@@ -18,7 +18,7 @@ In a matter involving an infringement notice or in a prosecution for an offence 
 
   - **(a)** any decision already made, or subsequently made, by an inspector as to whether or not to take enforcement action in respect of the matter, but not the reasons for the decision; and
 
-  - **(b)** any information that the Secretary is aware of relating to whether an enforcement authority has taken prosecution action as described in section 54A(2)(b).
+  - **(b)** any information that the Secretary is aware of relating to whether an enforcement authority has taken prosecution action as described in section 54A(2)﻿(b).
 
 - **(3)** In this section and section 54A, **enforcement authority** includes the New Zealand Police, the Civil Aviation Authority, the Land Transport Safety Authority, and the Maritime Safety Authority.
 
@@ -34,11 +34,11 @@ In a matter involving an infringement notice or in a prosecution for an offence 
 
   - **(c)** any person has received notification from the Secretary under section 54(2) that an inspector has not and will not take enforcement action against any possible defendant in respect of the same matter.
 
-- **(3)** Despite subsection (2)(b), a person may lay an information even though an enforcement authority has taken prosecution action if—
+- **(3)** Despite subsection (2)﻿(b), a person may lay an information even though an enforcement authority has taken prosecution action if—
 
   - **(a)** the person has leave of the Court to lay the information; and
 
-  - **(b)** subsection (2)(a) and (c) is complied with.
+  - **(b)** subsection (2)﻿(a) and (c) is complied with.
 
 ## 54B: Time limit for laying information
 
@@ -56,11 +56,11 @@ In a matter involving an infringement notice or in a prosecution for an offence 
 
   - **(a)** an inspector or another person has not taken enforcement action in respect of a matter; and
 
-  - **(b)** the Secretary has notified relevant persons under section 54(2)(a) that an inspector has not and will not take enforcement action against any possible defendant in respect of the matter.
+  - **(b)** the Secretary has notified relevant persons under section 54(2)﻿(a) that an inspector has not and will not take enforcement action against any possible defendant in respect of the matter.
 
 - **(2)** On application, the District Court may extend the time for a person other than an inspector to lay an information.
 
-- **(3)** An application under subsection (2) must be made within 1 month after receiving notice from the Secretary under subsection (1)(b).
+- **(3)** An application under subsection (2) must be made within 1 month after receiving notice from the Secretary under subsection (1)﻿(b).
 
 - **(4)** The Court must not grant an extension of time unless it is satisfied—
 

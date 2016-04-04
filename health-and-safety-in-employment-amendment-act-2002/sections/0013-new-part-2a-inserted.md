@@ -109,15 +109,13 @@ Part 3 of Schedule 1A applies if an employer is required to seek to develop a sy
 | 51–280 | 1 day for every 8 employees or part of that number |
 | 281 or more | 35 days plus 5 days for every 100 employees or part of that number |
 
-- **(2)**
-
-  In this section, **specified date** —
+- **(2)** In this section, **specified date** —
 
   - **(a)** means 1 April; and
 
   - **(b)** for the period beginning on 5 May 2003 and ending on the close of 31 March 2004, includes 5 May 2003.
 
-- **(3)** This section is subject to section 19C(4)(b).
+- **(3)** This section is subject to section 19C(4)﻿(b).
 
 ## 19G: Minister may approve occupational health and safety training
 

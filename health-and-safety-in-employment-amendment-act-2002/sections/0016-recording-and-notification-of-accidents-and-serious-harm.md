@@ -32,7 +32,7 @@
 
   - **(1C)** Subsection (1B) does not require the occupier of a home to maintain a register or record accidents or serious harm that occur to self-employed persons at work in the home.
 
-- **(2)** Section 25(2)(a) of the principal Act is amended by omitting the words is required by subsection (1)(b) of this section, and substituting the words , self-employed person, or principal is required by this section.
+- **(2)** Section 25(2)﻿(a) of the principal Act is amended by omitting the words is required by subsection (1)﻿(b) of this section, and substituting the words , self-employed person, or principal is required by this section.
 
 - **(3)** Section 25 of the principal Act is amended by repealing subsection (3), and substituting the following subsection:
 
