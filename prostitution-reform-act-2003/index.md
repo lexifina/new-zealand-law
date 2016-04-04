@@ -25,7 +25,7 @@
 
 - [Section 8: Operators of businesses of prostitution must adopt and promote safer sex practices](sections/0008-operators-of-businesses-of-prostitution-must-adopt-and-promote-safer-s.md)
 - [Section 9: Sex workers and clients must adopt safer sex practices](sections/0009-sex-workers-and-clients-must-adopt-safer-sex-practices.md)
-- [Section 10: Application of Health and Safety in Employment Act 1992](sections/0010-application-of-health-and-safety-in-employment-act-1992.md)
+- [Section 10: Application of Health and Safety at Work Act 2015](sections/0010-application-of-health-and-safety-at-work-act-2015.md)
 
 *Advertising restrictions*
 
@@ -50,7 +50,7 @@
 
 - [Section 18: Refusal to work as sex worker does not affect entitlements](sections/0018-refusal-to-work-as-sex-worker-does-not-affect-entitlements.md)
 
-*Application of Immigration Act 1987*
+*Application of Immigration Act 2009*
 
 - [Section 19: Application of Immigration Act 2009](sections/0019-application-of-immigration-act-2009.md)
 

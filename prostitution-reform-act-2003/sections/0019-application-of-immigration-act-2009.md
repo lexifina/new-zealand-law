@@ -16,7 +16,7 @@
 
   - **(c)** invest in a New Zealand business of prostitution.
 
-- **(3)** It is sufficient reason for the Minister of Immigration or an immigration officer to determine that a temporary entry class visa holder is liable for deportation under section 157 of the Immigration Act 2009 if the Minister or the officer believes, on reasonable grounds, that the holder is engaged in any of the things listed in subsection (2)(a) to (c) of this section.
+- **(3)** It is sufficient reason for the Minister of Immigration or an immigration officer to determine that a temporary entry class visa holder is liable for deportation under section 157 of the Immigration Act 2009 if the Minister or the officer believes, on reasonable grounds, that the holder is engaged in any of the things listed in subsection (2)﻿(a) to (c) of this section.
 
 - **(4)** Any conditions of a resident visa are deemed not to have been met and the resident is liable for deportation under section 159 of the Immigration Act 2009 if the Minister of Immigration or an immigration officer determines that the holder of a resident visa acts as an operator of, or invests in, a New Zealand business of prostitution.
 

@@ -22,4 +22,4 @@
 
 - **(4)** The member is not entitled to compensation or other payment relating to removal from office.
 
-- **(5)** The Prostitution Law Review Committee ceases to exist on a date appointed by the Minister of Justice, by notice in the *Gazette*, that is after the date of its report to the Minister under section 42(1)(b)(vii).
+- **(5)** The Prostitution Law Review Committee ceases to exist on a date appointed by the Minister of Justice, by notice in the *Gazette*, that is after the date of its report to the Minister under section 42(1)﻿(b)﻿(vii).

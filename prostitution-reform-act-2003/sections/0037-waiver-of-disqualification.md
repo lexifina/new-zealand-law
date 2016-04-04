@@ -6,7 +6,7 @@
 
   - **(a)** refer the application to a District Court Judge for determination; and
 
-  - **(b)** send a copy of the application to the Commissioner of Police for a report on the matters referred to in subsection (4)(b).
+  - **(b)** send a copy of the application to the Commissioner of Police for a report on the matters referred to in subsection (4)﻿(b).
 
 - **(3)** The Commissioner of Police must provide a report to the Registrar within 3 weeks of receipt of the request, and the Registrar must immediately forward a copy of the report to the applicant.
 
