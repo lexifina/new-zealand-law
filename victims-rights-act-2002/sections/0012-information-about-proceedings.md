@@ -24,7 +24,7 @@
 
     - **(v)** any grant of free pardon.
 
-- **(2)** The events referred to in subsection (1)(d) are—
+- **(2)** The events referred to in subsection (1)﻿(d) are—
 
   - **(a)** the first appearance in court, in connection with the offence, of the person accused of the offence:
 
@@ -44,8 +44,8 @@
 
 ## History
 
-- Section 12(1)(ca): inserted, on 6 December 2014, by section 8(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 12(1)(e): replaced, on 6 December 2014, by section 8(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 12(2)(c): amended, on 1 July 2013, by section 8 of the Victims' Rights Amendment Act 2011 (2011 No 95).
-- Section 12(2)(f): inserted, on 6 December 2014, by section 8(3) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 12(1)﻿(ca): inserted, on 6 December 2014, by section 8(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 12(1)﻿(e): replaced, on 6 December 2014, by section 8(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 12(2)﻿(c): amended, on 1 July 2013, by section 8 of the Victims' Rights Amendment Act 2011 (2011 No 95).
+- Section 12(2)﻿(f): inserted, on 6 December 2014, by section 8(3) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 12(4): amended, on 1 July 2013, by section 8 of the Victims' Rights Amendment Act 2011 (2011 No 95).

@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 52(1)(b): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 52(1)(c): added, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 52(1)﻿(b): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 52(1)﻿(c): added, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

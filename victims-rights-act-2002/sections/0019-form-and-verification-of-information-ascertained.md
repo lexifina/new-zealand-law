@@ -25,6 +25,6 @@
 ## History
 
 - Section 19(1): amended, on 6 December 2014, by section 14(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 19(3)(a): replaced, on 6 December 2014, by section 14(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 19(4)(a): replaced, on 6 December 2014, by section 14(3) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 19(4)(ab): inserted, on 5 March 2012, by section 5(2) of the Victims' Rights Amendment Act 2011 (2011 No 95).
+- Section 19(3)﻿(a): replaced, on 6 December 2014, by section 14(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 19(4)﻿(a): replaced, on 6 December 2014, by section 14(3) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 19(4)﻿(ab): inserted, on 5 March 2012, by section 5(2) of the Victims' Rights Amendment Act 2011 (2011 No 95).

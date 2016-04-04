@@ -8,7 +8,7 @@
 
   - **(b)** inform a support person of the victim of the matters required by subsection (6).
 
-- **(3)** The Commissioner of Police must inform the victim that the victim has the right to ask to be given any notice under sections 34 to 38 and that, if he or she asks to be given such notices, then the victim must at the same time give to the New Zealand Police his or her address in accordance with section 32B(1)(c)(i).
+- **(3)** The Commissioner of Police must inform the victim that the victim has the right to ask to be given any notice under sections 34 to 38 and that, if he or she asks to be given such notices, then the victim must at the same time give to the New Zealand Police his or her address in accordance with section 32B(1)﻿(c)﻿(i).
 
 - **(4)** The Commissioner of Police must inform the victim that if the victim asks to be given any notice under sections 34 to 38 and gives the New Zealand Police his or her address, then the victim may also be given notice under the following provisions:
 
@@ -20,7 +20,7 @@
 
   - **(a)** the victim may appoint a representative under section 40 to request and receive on his or her behalf any notice given under sections 34 to 39; and
 
-  - **(b)** if the victim appoints a representative, the victim or his or her representative must give to the New Zealand Police the name and address of the representative in accordance with section 32B(1)(c)(ii).
+  - **(b)** if the victim appoints a representative, the victim or his or her representative must give to the New Zealand Police the name and address of the representative in accordance with section 32B(1)﻿(c)﻿(ii).
 
 - **(6)** If the Commissioner of Police knows, or ought reasonably to know, that the victim is not, or may not be, capable alone of doing any of the following, the Commissioner must inform a support person of the victim that a representative of the victim may be appointed under section 42:
 

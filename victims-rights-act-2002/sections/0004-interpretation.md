@@ -54,7 +54,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** that resulted in the death of a member of the victim's immediate family, or in a member of the victim's immediate family being incapable; and
 
-- **(b)** includes an alleged offence (whether or not a person is convicted of the offence) committed against the victim (or committed against a child or young person of whom the victim is a parent or legal guardian), or that has affected the victim (or a child or young person of whom the victim is a parent or legal guardian) in any of the ways referred to in paragraph (a)(ii) or (iii)
+- **(b)** includes an alleged offence (whether or not a person is convicted of the offence) committed against the victim (or committed against a child or young person of whom the victim is a parent or legal guardian), or that has affected the victim (or a child or young person of whom the victim is a parent or legal guardian) in any of the ways referred to in paragraph (a)﻿(ii) or (iii)
 
 **offender**, in relation to a victim,—
 
@@ -80,7 +80,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** the victim is a child or young person who is in the custody or under the guardianship or in the care of the chief executive or another person under that Act; or
 
-  - **(ii)** the victim is a child who is not married or in a civil union and who is placed under the guardianship of the court by an order under section 31(1)(a) of the Care of Children Act 2004, and the Social Worker is appointed the agent of the court by an order under section 31(1)(b) or section 33(1)(c)(ii) of that Act:
+  - **(ii)** the victim is a child who is not married or in a civil union and who is placed under the guardianship of the court by an order under section 31(1)﻿(a) of the Care of Children Act 2004, and the Social Worker is appointed the agent of the court by an order under section 31(1)﻿(b) or section 33(1)﻿(c)﻿(ii) of that Act:
 
 - **(d)** a welfare guardian of the victim, or manager of the property of the victim, appointed under the Protection of Personal and Property Rights Act 1988:
 
@@ -135,9 +135,9 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *specified offence*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *support person* paragraph (a): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 *support person* paragraph (ba): inserted, on 6 December 2014, by section 4(3) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 4 *support person* paragraph (c)(ii): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
-- Section 4 *support person* paragraph (c)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 4 *victim* paragraph (b)(iii): inserted, on 6 December 2014, by section 4(4) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 4 *victim* paragraph (b)(iv): inserted, on 6 December 2014, by section 4(4) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 *support person* paragraph (c)﻿(ii): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 4 *support person* paragraph (c)﻿(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4 *victim* paragraph (b)﻿(iii): inserted, on 6 December 2014, by section 4(4) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 *victim* paragraph (b)﻿(iv): inserted, on 6 December 2014, by section 4(4) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *victim of a specified offence*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *young person*: amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

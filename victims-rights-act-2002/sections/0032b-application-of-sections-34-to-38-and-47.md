@@ -16,7 +16,7 @@
 
     - **(ii)** the name and address of the victim's representative.
 
-- **(2)** Section 34 also applies to a victim (to whom subsection (1)(a) applies but not subsection (1)(b) and (c)) if—
+- **(2)** Section 34 also applies to a victim (to whom subsection (1)﻿(a) applies but not subsection (1)﻿(b) and (c)) if—
 
   - **(a)** the victim's views have been ascertained under section 30 about the release on bail of the person accused of the offence or the offender; and
 

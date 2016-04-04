@@ -8,7 +8,7 @@
 
     - **(ii)** following an application under section 29(1) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; or
 
-    - **(iii)** under an order under section 34(1)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; and
+    - **(iii)** under an order under section 34(1)﻿(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; and
 
   - **(b)** ceases, under section 48 of the Mental Health (Compulsory Assessment and Treatment) Act 1992, to be a special patient within the meaning of that Act or ceases, under section 69 of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, to be a special care recipient within the meaning of that Act.
 

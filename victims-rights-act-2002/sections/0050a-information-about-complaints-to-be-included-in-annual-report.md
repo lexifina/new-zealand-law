@@ -16,7 +16,7 @@
 
   - **(b)** the Department of Corrections:
 
-  - **(c)** the Department of Labour:
+  - **(c)** the Ministry of Business, Innovation, and Employment:
 
   - **(d)** the Ministry of Justice:
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 50A: inserted, on 6 December 2014, by section 28 of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 50A(2)﻿(c): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

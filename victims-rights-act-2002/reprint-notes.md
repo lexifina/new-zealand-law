@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Health and Safety at Work Act 2015 (2015 No 70): section 232
+
 Victims’ Rights Amendment Act 2014
 
 Victims' Rights Amendment Act 2011
@@ -27,7 +29,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 393
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
-Policing Act 2008 (2008 No 72): sections 116(a)(ii), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), 130(1)
 
 Victims' Rights Amendment Act 2008
 

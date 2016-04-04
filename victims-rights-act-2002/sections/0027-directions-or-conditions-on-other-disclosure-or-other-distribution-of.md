@@ -6,7 +6,7 @@
 
   - **(b)** may be necessary to protect the victim's physical safety or security, emotional welfare, and privacy; and
 
-  - **(c)** are not inconsistent with section 23(1) or (2) or with any order made under section 24(3)(b) or section 25.
+  - **(c)** are not inconsistent with section 23(1) or (2) or with any order made under section 24(3)﻿(b) or section 25.
 
 - **(2)** Under subsection (1), the judicial officer may—
 
@@ -24,4 +24,4 @@
 
   - **(g)** give directions, and impose conditions, about any other matters to do with the disclosure and distribution of the statement that the judicial officer considers necessary or appropriate in the circumstances.
 
-- **(3)** No direction given, or condition imposed, under subsection (1) may be in the same terms or have the same effect as an order made under section 24(3)(b) or section 25.
+- **(3)** No direction given, or condition imposed, under subsection (1) may be in the same terms or have the same effect as an order made under section 24(3)﻿(b) or section 25.

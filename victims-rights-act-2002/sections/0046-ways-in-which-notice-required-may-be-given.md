@@ -10,15 +10,15 @@
 
   - **(d)** by sending it by email to the victim at the email address he or she gave as part of his or her address.
 
-- **(2)** If, as required by section 41(b), information is to be given to the representative of a victim, it is sufficient compliance with that requirement to give the information by any of the means set out in subsection (1)(a) to (d) and all references in those paragraphs to the victim are to be read as references to the representative.
+- **(2)** If, as required by section 41(b), information is to be given to the representative of a victim, it is sufficient compliance with that requirement to give the information by any of the means set out in subsection (1)﻿(a) to (d) and all references in those paragraphs to the victim are to be read as references to the representative.
 
 - **(3)** Nothing in subsection (1) or (2) prevents notice from being given by any other means.
 
 ## History
 
-- Section 46(1)(a): amended, on 6 December 2014, by section 25(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 46(1)(b): amended, on 6 December 2014, by section 25(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 46(1)(c): amended, on 6 December 2014, by section 25(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 46(1)(d): amended, on 6 December 2014, by section 25(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 46(1)﻿(a): amended, on 6 December 2014, by section 25(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 46(1)﻿(b): amended, on 6 December 2014, by section 25(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 46(1)﻿(c): amended, on 6 December 2014, by section 25(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 46(1)﻿(d): amended, on 6 December 2014, by section 25(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 46(2): replaced, on 6 December 2014, by section 25(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 46(3): inserted, on 6 December 2014, by section 25(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).

@@ -4,7 +4,7 @@
 
   - **(a)** as a special patient as defined in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 or as a special care recipient as defined in section 6(2) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; or
 
-  - **(b)** under an order made under section 25(1)(a) or (b) or section 34(1)(b) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
+  - **(b)** under an order made under section 25(1)﻿(a) or (b) or section 34(1)﻿(b) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
 - **(2)** The Director-General of Health must give a victim to whom this section applies—
 
@@ -18,7 +18,7 @@
 
   - **(d)** notice, as soon as practicable, of the death (whether within or outside a hospital or facility) of the person or offender.
 
-- **(3)** To avoid doubt, in subsection (2)(b),—
+- **(3)** To avoid doubt, in subsection (2)﻿(b),—
 
   **facility** includes the land on which the facility is situated
 
@@ -35,10 +35,10 @@
 - Section 37 heading: amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 37(1): amended, on 6 December 2014, by section 21(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 37(1): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 37(1)(a): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 37(1)(b): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 37(2)(b): replaced, on 6 December 2014, by section 21(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 37(2)(ba): inserted, on 6 December 2014, by section 21(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 37(2)(d): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 37(1)﻿(a): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 37(1)﻿(b): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 37(2)﻿(b): replaced, on 6 December 2014, by section 21(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 37(2)﻿(ba): inserted, on 6 December 2014, by section 21(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 37(2)﻿(d): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 37(3): inserted, on 6 December 2014, by section 21(3) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 37(4): inserted, on 6 December 2014, by section 21(3) of the Victims’ Rights Amendment Act 2014 (2014 No 35).

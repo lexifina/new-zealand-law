@@ -6,7 +6,7 @@ As soon as practicable after receiving a notice under section 32 in respect of a
 
 - **(b)** the victim, or his or her representative, has the right to request to be given any notice under sections 34 to 38; and
 
-- **(c)** the victim, or his or her representative, at the same time as exercising the right in paragraph (b), must give to the New Zealand Police an address under section 32B(1)(c)(i) or (ii).
+- **(c)** the victim, or his or her representative, at the same time as exercising the right in paragraph (b), must give to the New Zealand Police an address under section 32B(1)﻿(c)﻿(i) or (ii).
 
 ## History
 

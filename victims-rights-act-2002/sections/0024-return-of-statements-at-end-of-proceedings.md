@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 24(3)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 24(3)﻿(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

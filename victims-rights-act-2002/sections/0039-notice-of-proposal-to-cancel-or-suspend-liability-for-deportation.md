@@ -16,7 +16,7 @@
 
   - **(b)** request the specified person to provide to the chief executive the address of the victim of the offence, or of the victim's representative.
 
-- **(3)** A specified person must, as soon as practicable after receiving a request under subsection (2)(b), comply with that request if—
+- **(3)** A specified person must, as soon as practicable after receiving a request under subsection (2)﻿(b), comply with that request if—
 
   - **(a)** that address has been given or forwarded to the specified person under sections 32B to 33A; and
 
@@ -36,10 +36,10 @@
 
   - **(b)** if a deportation liability notice has been served and the offender concerned appeals against that liability for deportation on humanitarian grounds under section 206 of that Act, the chief executive must give the victim’s address to the Immigration and Protection Tribunal, and that Tribunal must give the victim prior notice of the hearing of the appeal.
 
-- **(6)** Failure to comply with subsection (2) or (5) does not invalidate any decision of the kind referred to in subsection (5)(a) or a decision on an appeal of the kind referred to in subsection (5)(b).
+- **(6)** Failure to comply with subsection (2) or (5) does not invalidate any decision of the kind referred to in subsection (5)﻿(a) or a decision on an appeal of the kind referred to in subsection (5)﻿(b).
 
 ## History
 
 - Section 39: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 39(2)(b): replaced, on 6 December 2014, by section 22(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 39(2)﻿(b): replaced, on 6 December 2014, by section 22(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 39(3): replaced, on 6 December 2014, by section 22(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).

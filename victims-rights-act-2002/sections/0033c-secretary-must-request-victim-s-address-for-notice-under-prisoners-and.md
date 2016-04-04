@@ -12,7 +12,7 @@
 
   - **(b)** request each of those persons to supply the full name and address of any victim of the offence, or the victim's representative, in respect of whom the person has received an address under any of sections 32B to 33A.
 
-- **(2)** As soon as practicable after receiving a request under subsection (1)(b), a person must—
+- **(2)** As soon as practicable after receiving a request under subsection (1)﻿(b), a person must—
 
   - **(a)** respond to that request; and
 

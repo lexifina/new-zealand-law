@@ -12,9 +12,9 @@
 
   - **(d)** any other matter consistent with the purpose of victim impact statements set out in section 17AB.
 
-- **(3)** If a person is a victim in terms of paragraph (a)(iii) of the definition of **victim** in section 4, then a reference in subsection (2)(a) to (c) of this section to the victim includes a reference to the child or young person concerned.
+- **(3)** If a person is a victim in terms of paragraph (a)﻿(iii) of the definition of **victim** in section 4, then a reference in subsection (2)﻿(a) to (c) of this section to the victim includes a reference to the child or young person concerned.
 
-- **(4)** If a person is a victim in terms of paragraph (a)(iv) of the definition of **victim** in section 4 because a member of that person's immediate family is incapable, then a reference in subsection (2)(a) to (c) of this section to the victim includes a reference to the incapable person concerned.
+- **(4)** If a person is a victim in terms of paragraph (a)﻿(iv) of the definition of **victim** in section 4 because a member of that person's immediate family is incapable, then a reference in subsection (2)﻿(a) to (c) of this section to the victim includes a reference to the incapable person concerned.
 
 ## History
 

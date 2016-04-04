@@ -38,9 +38,9 @@
 
   - **(c)** does not include—
 
-    - **(i)** detention of a child or young person in Police custody, or in the custody of the chief executive, an Iwi Social Service, or a Cultural Social Service, and pending hearing, under section 238(1)(d) or (e) of the Children, Young Persons, and Their Families Act 1989; and
+    - **(i)** detention of a child or young person in Police custody, or in the custody of the chief executive, an Iwi Social Service, or a Cultural Social Service, and pending hearing, under section 238(1)﻿(d) or (e) of the Children, Young Persons, and Their Families Act 1989; and
 
-    - **(ii)** detention of a kind referred to in section 37(1)(a) or (b) of this Act.
+    - **(ii)** detention of a kind referred to in section 37(1)﻿(a) or (b) of this Act.
 
 ## History
 

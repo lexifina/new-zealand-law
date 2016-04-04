@@ -22,7 +22,7 @@
 
     - **(ii)** require the accused or offender not to associate with, or not to contact, the victim, or 1 or more members of the victim's immediate family, or both; and
 
-  - **(c)** if any term or condition of release referred to in paragraph (b)(i) or (ii) is by order of the court or Registrar varied, revoked, or substituted with any other term or condition, the detail of that order; and
+  - **(c)** if any term or condition of release referred to in paragraph (b)﻿(i) or (ii) is by order of the court or Registrar varied, revoked, or substituted with any other term or condition, the detail of that order; and
 
   - **(d)** if an application for release on bail has been made and the hearing of that application has been adjourned, the date to which the hearing has been adjourned.
 
