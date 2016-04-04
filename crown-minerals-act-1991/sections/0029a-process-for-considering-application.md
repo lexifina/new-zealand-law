@@ -36,7 +36,7 @@
 
   - **(a)** is only required to undertake a high-level preliminary assessment; and
 
-  - **(b)** must seek the views of WorkSafe and may, but is not required to, obtain the views of any other regulatory agency; and
+  - **(b)** must seek the views of the health and safety regulator and may, but is not required to, obtain the views of any other regulatory agency; and
 
   - **(c)** may, but is not required to, rely on the views of the regulatory agencies; and
 
@@ -53,4 +53,4 @@
 ## History
 
 - Section 29A: inserted, on 24 May 2013, by section 24 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 29A(3)﻿(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 29A(3)﻿(b): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

@@ -16,13 +16,13 @@
 
     - **(ii)** comply with the relevant obligations under this Act or the regulations in respect of reporting and the payment of fees and royalties; and
 
-  - **(b)** if the change of operator relates to a Tier 1 permit for exploration or mining, if WorkSafe—
+  - **(b)** if the change of operator relates to a Tier 1 permit for exploration or mining, if the health and safety regulator—
 
-    - **(i)** is satisfied that any requirements of the Health and Safety in Employment Act 1992, or regulations made under that Act, that the proposed operator must meet before carrying out day-to-day management of activities under the permit have been, or are likely to be, met; and
+    - **(i)** is satisfied that any requirements of the Health and Safety at Work Act 2015, or regulations made under that Act, that the proposed operator must meet before carrying out day-to-day management of activities under the permit have been, or are likely to be, met; and
 
     - **(ii)** has advised the chief executive that it is so satisfied.
 
 ## History
 
 - Section 41C: inserted, on 24 May 2013, by section 33 of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 41C(3)﻿(b): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 41C(3)﻿(b): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

@@ -8,7 +8,7 @@
 
     - **(ii)** this Act and the regulations; and
 
-    - **(iii)** the Health and Safety in Employment Act 1992 and regulations made under that Act; and
+    - **(iii)** the Health and Safety at Work Act 2015 and regulations made under that Act; and
 
   - **(b)** perform activities under the permit in accordance with good industry practice; and
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 33: replaced, on 24 May 2013, by section 26 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 33(1)﻿(a)﻿(iii): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

@@ -108,6 +108,8 @@
 
   **good industry practice**, in relation to an activity, means acting in a manner that is technically competent and at a level of diligence and prudence reasonably and ordinarily exercised by experienced operators engaged in a similar activity and under similar circumstances, but (for the purposes of this Act) does not include any aspect of the activity regulated under environmental legislation
 
+  **health and safety regulator** has the same meaning as regulator in section 16 of the Health and Safety at Work Act 2015
+
   **in**, in relation to land, means on or under the surface of land
 
   **industrial rocks and building stones** includes aggregate, basalt, diatomite, dunite, granite, limestone, marble, perlite, pumice, sandstone, serpentine, slate, sand, and gravel
@@ -324,7 +326,7 @@
 
   **specified Act** means the—
 
-  - **(a)** Health and Safety in Employment Act 1992:
+  - **(a)** Health and Safety at Work Act 2015:
 
   - **(b)** Maritime Transport Act 1994:
 
@@ -358,9 +360,7 @@
 
   - **(ab)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
-  - **(b)** a day in the period commencing with 20 December in any year and ending with 15 January in the following year
-
-  **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013.
+  - **(b)** a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
 
 - **(2)**
 
@@ -395,7 +395,7 @@
 - Section 2(1) *exploration permit*: amended, on 28 September 1993, by section 2(2)﻿(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *gold fossicking area*: amended, on 24 May 2013, by section 9(4) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *good industry practice* inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) *Health and Safety Regulator*: repealed, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 2(1) *health and safety regulator*: replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *industrial rocks and building stones*: amended, on 28 September 1993, by section 2(2)﻿(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *internal waters*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *local authority*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -427,6 +427,7 @@
 - Section 2(1) *Secretary*: repealed, on 24 May 2013, by section 9(15) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *special purpose mining activity*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *specified Act*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) *specified Act* paragraph (a): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *speculative prospector*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) *Tier 1 permit*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -434,6 +435,6 @@
 - Section 2(1) *underground gas storage facility*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *work programme*: inserted, on 24 May 2013, by section 9(1) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
-- Section 2(1) *WorkSafe*: inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 2(1) *WorkSafe*: repealed, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(2): repealed, on 24 May 2013, by section 9(16) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(3): repealed, on 24 May 2013, by section 9(16) of the Crown Minerals Amendment Act 2013 (2013 No 14).
