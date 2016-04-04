@@ -6,7 +6,7 @@
 
   - **(b)** take any measure with respect to the structure.
 
-- **(2)** Subsection (1), includes power to take or require to be taken either or both of the following measures:
+- **(2)** Subsection (1) includes power to take or require to be taken either or both of the following measures:
 
   - **(a)** the removal to another place of the structure:
 

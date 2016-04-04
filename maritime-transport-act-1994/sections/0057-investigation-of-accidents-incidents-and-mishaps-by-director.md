@@ -28,8 +28,12 @@
 
     - **(iii)** a visiting force:
 
-    - **(iv)** an inspector or other person under the Health and Safety in Employment Act 1992,—
+    - **(iv)** the regulator, an inspector, or any other person under the Health and Safety at Work Act 2015,—
 
   the Director and the other persons investigating the accident, incident, or mishap shall take all reasonable measures to ensure that the investigations are co-ordinated.
 
 - **(7)** This section is subject to section 14 of the Transport Accident Investigation Commission Act 1990.
+
+## History
+
+- Section 57(6)﻿(b)﻿(iv): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

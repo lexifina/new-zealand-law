@@ -368,7 +368,7 @@
 - [Section 108: Wreck may be sold immediately in certain cases](sections/0108-wreck-may-be-sold-immediately-in-certain-cases.md) *(repealed)*
 - [Section 109: Provisions where wreck claimed by 2 or more persons and as to unclaimed wreck](sections/0109-provisions-where-wreck-claimed-by-2-or-more-persons-and-as-to-unclaime.md) *(repealed)*
 
-*Removal of wrecked ships and aircraft*
+*Removal of hazards to navigation*
 
 - [Section 110: Removal of hazards to navigation](sections/0110-removal-of-hazards-to-navigation.md)
 

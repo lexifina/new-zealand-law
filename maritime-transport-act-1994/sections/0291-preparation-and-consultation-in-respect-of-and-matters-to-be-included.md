@@ -6,7 +6,7 @@
 
   - **(b)** the draft plan complies with any relevant requirements of the marine protection rules.
 
-- **(2)** In preparing under section 289 or reviewing under section 290, its draft regional marine oil spill contingency plan, a regional council shall consider the following matters:
+- **(2)** In preparing, under section 289, or reviewing, under section 290, its draft regional marine oil spill contingency plan, a regional council shall consider the following matters:
 
   - **(a)** the regional marine oil spill contingency plans of regional councils with adjacent regions:
 
@@ -22,7 +22,7 @@
 
   - **(g)** such other matters as it considers appropriate.
 
-- **(3)** In preparing under section 289 or reviewing under section 290, its draft regional marine oil spill contingency plan, a regional council shall consult—
+- **(3)** In preparing, under section 289, or reviewing, under section 290, its draft regional marine oil spill contingency plan, a regional council shall consult—
 
   - **(a)** the Department of Conservation; and
 

@@ -284,11 +284,7 @@
 
   - **(a)** death; or
 
-  - **(b)** harm of a kind or description referred to in Schedule 1 of the Health and Safety in Employment Act 1992; or
-
-  - **(c)** harm of a kind or description declared by the Governor-General by Order in Council to be serious for the purposes of the Health and Safety in Employment Act 1992;—
-
-  and **seriously harmed** has a corresponding meaning
+  - **(b)** a notifiable injury or illness as defined in section 23 of the Health and Safety at Work Act 2015
 
   **ship** means every description of boat or craft used in navigation, whether or not it has any means of propulsion; and includes—
 
@@ -349,5 +345,6 @@
 - Section 2(1) *port*: replaced, on 23 October 2013, by section 5(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *reward* paragraph (b): replaced, on 23 October 2013, by section 5(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *Secretary*: inserted, on 1 December 2004, by section 3(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) *serious harm*: replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *significant hazard*: repealed, on 5 May 2003, by section 35(1)﻿(b) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *territorial sea of New Zealand* or *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).

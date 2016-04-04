@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
+Health and Safety at Work Act 2015 (2015 No 70): section 232
+
 Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015
 
 Companies Amendment Act 2013 (2013 No 111): section 14

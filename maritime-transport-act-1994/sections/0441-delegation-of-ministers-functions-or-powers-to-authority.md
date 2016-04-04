@@ -14,6 +14,6 @@
 
 - **(5)** Subject to any general or special directions given or conditions imposed by the Minister, the Authority may exercise any functions or powers so delegated to the Authority in the same manner and with the same effect as if they had been conferred on the Authority directly by this section and not by delegation.
 
-- **(6)** Where the Authority purports to act pursuant to any delegation under this section, the Authority, shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
+- **(6)** Where the Authority purports to act pursuant to any delegation under this section, the Authority shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
 - **(7)** No such delegation shall affect or prevent the performance of any function or the exercise of any power by the Minister, nor shall any such delegation affect the responsibility of the appropriate Minister for the actions of any person acting under the delegation.

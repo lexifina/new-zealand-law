@@ -48,7 +48,7 @@
 
 ### Shipping and Seamen Amendment Act (No 2) 1969 (1969 No 25) (RS Vol 4, p 823)
 
-### Shipping and Seamen Amendment Act 1970 (1970 No 141) (RS Vol 4, p 828)
+### Shipping and Seamen Amendment Act 1970 (1970 No 4) (RS Vol 4, p 828)
 
 ### Shipping and Seamen Amendment Act 1971 (1971 No 79) (RS Vol 4, p 831)
 

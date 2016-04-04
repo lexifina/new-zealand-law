@@ -1,6 +1,6 @@
 # Section 383: Rights of subrogation of International Oil Pollution Fund
 
-Where any person has received compensation from the International Oil Pollution Fund under section 372, then the International Oil Pollution Fund shall (up to the amount of compensation paid) be subrogated to the rights and remedies of that person against,—
+Where any person has received compensation from the International Oil Pollution Fund under section 372, then the International Oil Pollution Fund shall (up to the amount of compensation paid) be subrogated to the rights and remedies of that person against—
 
 - **(a)** the owner of any CLC ship, or the owner’s insurer, in respect of the liability incurred by that owner or that owner’s insurer under section 345 or section 366:
 

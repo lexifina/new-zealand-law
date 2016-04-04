@@ -72,7 +72,7 @@ The applicant shall be entitled to appear before the Maritime Appeal Authority i
 
 ## 13
 
-Except as otherwise provided by this section, the Maritime Appeal Authority may determine the Authority’s own procedure, but shall follow the rules of natural justice.
+Except as otherwise provided by this clause, the Maritime Appeal Authority may determine the Authority’s own procedure, but shall follow the rules of natural justice.
 
 ## 14
 

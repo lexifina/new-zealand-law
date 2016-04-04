@@ -2,7 +2,7 @@
 
 - **(1)** Notwithstanding section 212(1), the Sea Carriage of Goods Act 1940, as in force immediately before the commencement of that section, shall be deemed to continue to apply to a contract of carriage of goods by sea after that commencement if—
 
-  - **(a)** the contract was made before that commencement, and
+  - **(a)** the contract was made before that commencement; and
 
   - **(b)** that Act would have applied but for the operation of section 212(1).
 
