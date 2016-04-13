@@ -1,0 +1,21 @@
+# Section 7: New section 47A inserted (Anzac Day Trading Hours for Licensed RNZRSA clubs)
+
+After section 47, insert:
+
+## 47A: Anzac Day trading hours for licensed RNZRSA clubs
+
+- **(1)** This section applies to licensed premises if—
+
+  - **(a)** the premises houses an RNZRSA club; and
+
+  - **(b)** the club holds a club licence for the premises.
+
+- **(2)** Despite anything in section 44 or 45, the permitted trading hours for any licensed premises to which this section applies include the hours from 4 am to 1 pm on Anzac Day.
+
+- **(3)** Any one-way door restriction applicable to the premises does not operate during the hours specified in subsection (2).
+
+- **(4)** An RNZRSA club’s use of land at its licensed premises during the hours specified in subsection (2) must be treated as not contravening section 9 of the Resource Management Act 1991 if—
+
+  - **(a)** this section applies to the premises; and
+
+  - **(b)** the use would comply with section 9 of the Resource Management Act 1991 if it occurred during any other permitted trading hours.
