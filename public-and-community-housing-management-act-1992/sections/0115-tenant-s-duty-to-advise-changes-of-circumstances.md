@@ -25,4 +25,4 @@
 ## History
 
 - Section 115: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Section 115(2): not yet in force.
+- Section 115(2): brought into force, on 14 April 2016, by section 2(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
