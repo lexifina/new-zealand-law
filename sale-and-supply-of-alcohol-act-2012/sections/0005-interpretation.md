@@ -270,7 +270,9 @@
 
   - **(a)** while a special licence applies to the premises, means the hours stated in the licence; and
 
-  - **(b)** in any other case, means the trading hours permitted for the premises that are stated in section 44 or 45
+  - **(b)** in any other case, means the trading hours permitted for the premises that are stated in section 44 or 45; and
+
+  - **(c)** in the case of an RNZRSA club to which section 47A applies, includes the hours specified in section 47A(2)
 
   **Police** means the New Zealand Police
 
@@ -319,6 +321,10 @@
   - **(a)** means an area that is designated (under section 119 or a corresponding provision of a former licensing Act) as an area to which minors must not be admitted; and
 
   - **(b)** in relation to any licensed premises or the licensee or a manager of any licensed premises, means an area of those premises that is designated (under this Act or a former licensing Act) as an area to which minors must not be admitted
+
+  **RNZRSA** means the Royal New Zealand Returned and Services’ Association that is incorporated under the Incorporated Societies Act 1908 and is registered as a charity under the Charities Act 2005
+
+  **RNZRSA club** means a club that is a member or an affiliate of RNZRSA
 
   **secretary**, in relation to a licensing trust or a community trust, means the secretary of the trust
 
@@ -370,3 +376,7 @@
 
 - Section 5(1) ***approved financial reporting standard***: repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5(1) ***generally accepted accounting practice***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 5(1) *permitted trading hours* paragraph (b): amended, on 14 April 2016, by section 4(2) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 5(1) *permitted trading hours* paragraph (c): inserted, on 14 April 2016, by section 4(2) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 5(1) *RNZRSA*: inserted, on 14 April 2016, by section 4(1) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 5(1) *RNZRSA club*: inserted, on 14 April 2016, by section 4(1) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).

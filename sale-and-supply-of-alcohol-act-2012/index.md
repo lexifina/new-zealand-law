@@ -97,6 +97,7 @@
 
 - [Section 46: No sale or supply outside permitted trading hours: all licences](sections/0046-no-sale-or-supply-outside-permitted-trading-hours-all-licences.md)
 - [Section 47: Sale and supply on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day restricted: on-licences](sections/0047-sale-and-supply-on-anzac-day-morning-good-friday-easter-sunday-and-chr.md)
+- [Section 47A: Anzac Day trading hours for licensed RNZRSA clubs](sections/0047a-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md)
 - [Section 48: Sale on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day restricted: off-licences](sections/0048-sale-on-anzac-day-morning-good-friday-easter-sunday-and-christmas-day.md)
 - [Section 49: Remote sales exempted from trading hours restrictions](sections/0049-remote-sales-exempted-from-trading-hours-restrictions.md)
 
