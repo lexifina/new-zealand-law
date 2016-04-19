@@ -8,9 +8,9 @@
 
   - **(c)** to change or vary any objectives, policies, or methods in the document to give effect to provisions of the Recovery Plan.
 
-- **(2)** A council must make the amendments referred to in subsection (1)(a) or (b) as soon as practicable without using the process in Schedule 1 of the Resource Management Act 1991 or any other formal public process.
+- **(2)** A council must make the amendments referred to in subsection (1)﻿(a) or (b) as soon as practicable without using the process in Schedule 1 of the Resource Management Act 1991 or any other formal public process.
 
-- **(3)** A council must make the amendments referred to in subsection (1)(c) within the time specified in the Recovery Plan or (if not specified) as soon as practicable, in accordance with a public process determined by the Minister.
+- **(3)** A council must make the amendments referred to in subsection (1)﻿(c) within the time specified in the Recovery Plan or (if not specified) as soon as practicable, in accordance with a public process determined by the Minister.
 
 - **(4)** To avoid doubt, nothing in section 32 or Schedule 1 of the Resource Management Act 1991 applies to action taken under this section.
 

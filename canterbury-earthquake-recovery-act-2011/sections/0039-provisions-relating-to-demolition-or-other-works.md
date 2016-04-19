@@ -12,7 +12,7 @@
 
   - **(d)** give written notice of the work to be carried out.
 
-- **(3)** If practicable, a copy of a notice under subsection (2)(d) must be given to—
+- **(3)** If practicable, a copy of a notice under subsection (2)﻿(d) must be given to—
 
   - **(a)** the owner of the building or land; and
 
@@ -22,7 +22,7 @@
 
   - **(d)** every person claiming an interest in the land that is protected by a caveat lodged and in force under section 137 of the Land Transfer Act 1952.
 
-- **(4)** If it is necessary to enter any land to carry out any work, any notice under subsection (2)(d) to the occupier must be given not less than 24 hours in advance.
+- **(4)** If it is necessary to enter any land to carry out any work, any notice under subsection (2)﻿(d) to the occupier must be given not less than 24 hours in advance.
 
 - **(5)** No notice needs to be given under subsection (4) if the work is necessary because of—
 
@@ -38,4 +38,4 @@
 
 - **(6)** The chief executive must ensure that, if the power in subsection (5) is exercised, the occupier and, if the occupier is not the owner, the owner of the land or building are informed of the exercise of that power as soon as practicable.
 
-- **(7)** Any notice under subsection (2)(c) must be given at least 1 month in advance, but there is no right of appeal or objection against the notice.
+- **(7)** Any notice under subsection (2)﻿(c) must be given at least 1 month in advance, but there is no right of appeal or objection against the notice.

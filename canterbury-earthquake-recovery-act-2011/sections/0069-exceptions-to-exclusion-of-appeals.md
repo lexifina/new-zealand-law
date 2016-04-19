@@ -16,15 +16,15 @@
 
 - **(2)** The persons who may appeal under subsection (1) are,—
 
-  - **(a)** in the case of an appeal under subsection (1)(a), the claimant:
+  - **(a)** in the case of an appeal under subsection (1)﻿(a), the claimant:
 
-  - **(b)** in the case of an appeal under subsection (1)(b), the council, requiring authority, or heritage protection authority concerned:
+  - **(b)** in the case of an appeal under subsection (1)﻿(b), the council, requiring authority, or heritage protection authority concerned:
 
-  - **(c)** in the case of an appeal under subsection (1)(c) or (d), the person who would otherwise have had a right of appeal or objection under the Resource Management Act 1991:
+  - **(c)** in the case of an appeal under subsection (1)﻿(c) or (d), the person who would otherwise have had a right of appeal or objection under the Resource Management Act 1991:
 
-  - **(d)** in the case of an appeal under subsection (1)(e), the council or council organisation concerned and the person who is the subject of the decision that was called in:
+  - **(d)** in the case of an appeal under subsection (1)﻿(e), the council or council organisation concerned and the person who is the subject of the decision that was called in:
 
-  - **(e)** in the case of an appeal under subsection (1)(f), any adjoining owner who disputes the survey concerned.
+  - **(e)** in the case of an appeal under subsection (1)﻿(f), any adjoining owner who disputes the survey concerned.
 
 - **(3)** For the purposes of hearing an appeal under subsection (1), the court may appoint 1 or more suitably qualified persons (including an Environment Commissioner or other expert) to assist it by giving advice if the court considers that it is desirable to have expert assistance.
 

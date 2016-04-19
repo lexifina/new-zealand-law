@@ -8,4 +8,4 @@
 
   - **(b)** prevails where there is any inconsistency between it and the document or instrument.
 
-- **(3)** No provision of the Recovery Strategy, as incorporated in an RMA document under subsection (2)(a), may be reviewed, changed, or varied under Schedule 1 of the Resource Management Act 1991.
+- **(3)** No provision of the Recovery Strategy, as incorporated in an RMA document under subsection (2)﻿(a), may be reviewed, changed, or varied under Schedule 1 of the Resource Management Act 1991.

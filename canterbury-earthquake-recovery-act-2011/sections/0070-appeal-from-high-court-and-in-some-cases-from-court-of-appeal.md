@@ -8,6 +8,6 @@
 
 - **(2)** An appeal under this section must be brought in accordance with the rules of court, except that the appeal must be brought within 10 working days after the decision appealed against is given.
 
-- **(3)** The decision of the Court of Appeal is final in the case of any appeal referred to in section 69(1)(b) to (f).
+- **(3)** The decision of the Court of Appeal is final in the case of any appeal referred to in section 69(1)﻿(b) to (f).
 
-- **(4)** In the case of an appeal referred to in section 69(1)(a), an appeal from the Court of Appeal to the Supreme Court may be brought against a decision of the Court of Appeal on a question of law with the leave of the Supreme Court given under the Supreme Court Act 2003.
+- **(4)** In the case of an appeal referred to in section 69(1)﻿(a), an appeal from the Court of Appeal to the Supreme Court may be brought against a decision of the Court of Appeal on a question of law with the leave of the Supreme Court given under the Supreme Court Act 2003.

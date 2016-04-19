@@ -90,6 +90,6 @@
 
 ## History
 
-- Section 71(3)(h): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
-- Section 71(3)(s): replaced, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
-- Section 71(6)(c): amended, on 8 August 2014, by section 33 of the Parliamentary Privilege Act 2014 (2014 No 58).
+- Section 71(3)﻿(h): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 71(3)﻿(s): replaced, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
+- Section 71(6)﻿(c): amended, on 8 August 2014, by section 33 of the Parliamentary Privilege Act 2014 (2014 No 58).
