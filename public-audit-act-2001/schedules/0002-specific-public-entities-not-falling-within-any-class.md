@@ -76,6 +76,8 @@ Poutama Trust
 
 Queen Elizabeth the Second National Trust
 
+Regenerate Christchurch
+
 Reserve Bank of New Zealand
 
 Riccarton Bush Trustees
@@ -86,13 +88,13 @@ Taranaki Scholarships Trust Board
 
 Taratahi Training Centre (Wairarapa) Trust Board
 
+Te Urewera Board as defined in section 7 of the Te Urewera Act 2014
+
 The board established under Part 7 of the Local Government (Auckland Council) Act 2009
 
 The New Zealand Police
 
 Tokelau Administration
-
-Te Urewera Board as defined in section 7 of the Te Urewera Act 2014
 
 Valuers Registration Board
 
@@ -103,10 +105,6 @@ Waitangi National Trust Board
 West Coast Development Trust
 
 Winston Churchill Memorial Trust
-
-> Schedule 2: amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
-
-> Schedule 2: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 > Schedule 2 Architects Education and Registration Board: repealed, on 1 July 2006, by section 85(c) of the Registered Architects Act 2005 (2005 No 38).
 
@@ -142,12 +140,20 @@ Winston Churchill Memorial Trust
 
 > Schedule 2 Patriotic and Canteen Funds Board: repealed, on 17 May 2005, by section 22 of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
+> Schedule 2 Regenerate Christchurch: inserted, on 19 April 2016, by section 152(1) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
 > Schedule 2 Royal New Zealand Foundation for the Blind: repealed, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 
 > Schedule 2 Survey Board of New Zealand: repealed, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
 
+> Schedule 2 Te Urewera Board: inserted, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
+
+> Schedule 2 The board established under Part 7 of the Local Government (Auckland Council) Act 2009: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
 > Schedule 2 Treaty of Waitangi Fisheries Commission: repealed, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 
-> Schedule 2 Te Urewera Board: inserted, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
+> Schedule 2 Veterans’ Medical Research Trust Fund: inserted, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+
+> Schedule 2 War Pensions Advisory Board: repealed, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 
 > Schedule 2 West Coast Development Trust: inserted, on 21 March 2002, by clause 3 of the Public Audit (West Coast Development Trust) Order 2002 (SR 2002/17).

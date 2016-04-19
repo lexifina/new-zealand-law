@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Greater Christchurch Regeneration Act 2016 (2016 No 14): section 152(1)
+
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
 
 Veterans’ Support Act 2014 (2014 No 56): section 278
