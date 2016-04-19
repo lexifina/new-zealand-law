@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Greater Christchurch Regeneration Act 2016 (2016 No 14): section 152(1)
+
 Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015
 
 Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015

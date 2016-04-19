@@ -484,6 +484,8 @@ Quotable Value Limited
 
 Radio New Zealand Limited
 
+Regenerate Christchurch
+
 Related companies of Crown Research Institutes (within the meaning of section 2(2)﻿(a))
 
 Related companies of district health boards (within the meaning of section 2(2)﻿(b))
@@ -989,6 +991,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Radio Company Limited: repealed, on 5 July 1996, by section 2 of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
 
 > Schedule 1 Part 2 Radio New Zealand Limited: replaced, on 1 December 1995, by section 20 of the Radio New Zealand Act 1995 (1995 No 52).
+
+> Schedule 1 Part 2 Regenerate Christchurch: inserted, on 19 April 2016, by section 152(1) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
 
 > Schedule 1 Part 2 Regional Employment and Access Councils: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
