@@ -1,6 +1,6 @@
 # Section 2: Te tīmatanga
 
-- **(1)** Ka mana te wehenga 39 (e whakatau ana i te whakakorenga o Te Pūtahi Paoho) hei te rā tōmua ake o ngā rā e whai ake nei:
+- **(1)** Ka mana ngā wehenga 18(d), te 19(1)﻿(g) ki te (j), te 39, te 43, te 49, me te Āpitihanga 7 hei te rā tōmua ake o ēnei rā e whai ake nei:
 
   - **(a)** ko tētahi rā ka whakaritea e te Kāwana-Tianara mā te Ōta Kaunihera;
 

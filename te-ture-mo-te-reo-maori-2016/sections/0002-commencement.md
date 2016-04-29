@@ -1,6 +1,6 @@
 # Section 2: Commencement
 
-- **(1)** Section 39 (which provides for the disestablishment of Te Pūtahi Paoho) comes into force on the earlier of the following dates:
+- **(1)** Sections 18(d), 19(1)﻿(g) to (j), 39, 43, 49, and Schedule 7 come into force on the earlier of the following dates:
 
   - **(a)** a date set by the Governor-General by Order in Council; and
 
