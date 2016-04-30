@@ -88,6 +88,8 @@ Taranaki Scholarships Trust Board
 
 Taratahi Training Centre (Wairarapa) Trust Board
 
+Te Mātāwai
+
 Te Urewera Board as defined in section 7 of the Te Urewera Act 2014
 
 The board established under Part 7 of the Local Government (Auckland Council) Act 2009
@@ -145,6 +147,8 @@ Winston Churchill Memorial Trust
 > Schedule 2 Royal New Zealand Foundation for the Blind: repealed, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 
 > Schedule 2 Survey Board of New Zealand: repealed, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
+
+> Schedule 2 Te Mātāwai: inserted, on 30 April 2016, by section 50 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 
 > Schedule 2 Te Urewera Board: inserted, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
 
