@@ -8,13 +8,13 @@
 
 - **(2)** Except where the Commission is satisfied that the complaint is frivolous or vexatious, the Commission shall cause a copy of the complaint to be given or sent to the person to whom it relates, and shall give that person a reasonable opportunity to appear before the Commission, or (at that person's option) to make written submissions to the Commission, in answer to the complaint.
 
-- **(3)** If, after investigating any complaint under subsection (1)(a), the Commission is satisfied that the person to whom the complaint relates is not qualified to hold the certificate of competency in the Māori language that the person is then holding, it may—
+- **(3)** If, after investigating any complaint under subsection (1)﻿(a), the Commission is satisfied that the person to whom the complaint relates is not qualified to hold the certificate of competency in the Māori language that the person is then holding, it may—
 
   - **(a)** cancel the certificate of competency; or
 
   - **(b)** suspend the certificate of competency until such time as the Commission is satisfied that the person is qualified to hold the certificate.
 
-- **(4)** If, after investigating any complaint under subsection (1)(b), the Commission is satisfied that the person to whom the complaint relates has, while acting as an interpreter or a translator of the Māori language in any legal proceedings, acted in a manner that is inconsistent with the duties of an interpreter or a translator in legal proceedings, it may—
+- **(4)** If, after investigating any complaint under subsection (1)﻿(b), the Commission is satisfied that the person to whom the complaint relates has, while acting as an interpreter or a translator of the Māori language in any legal proceedings, acted in a manner that is inconsistent with the duties of an interpreter or a translator in legal proceedings, it may—
 
   - **(a)** cancel any endorsement of the certificate of competency made under section 18; or
 
