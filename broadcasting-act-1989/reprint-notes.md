@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
@@ -33,7 +35,7 @@ Electoral (Administration) Amendment Act 2011 (2011 No 57): section 53
 
 Financial Reporting Amendment Act 2011 (2011 No 22): section 12
 
-Electoral (Administration) Amendment Act 2010 (2010 No 26): section 32(2)(b)
+Electoral (Administration) Amendment Act 2010 (2010 No 26): section 32(2)﻿(b)
 
 Broadcasting Amendment Act 2008
 

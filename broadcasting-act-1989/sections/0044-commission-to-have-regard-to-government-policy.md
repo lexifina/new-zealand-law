@@ -18,6 +18,6 @@
 - Section 44(1A): inserted, on 1 December 1995, by section 20 of the Radio New Zealand Act 1995 (1995 No 52).
 - Section 44(1A): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 44(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 44(2)(a): substituted, on 14 March 2008, by section 9(1) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 44(2)(b): amended, on 14 March 2008, by section 9(2) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 44(2)﻿(a): substituted, on 14 March 2008, by section 9(1) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 44(2)﻿(b): amended, on 14 March 2008, by section 9(2) of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 44(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

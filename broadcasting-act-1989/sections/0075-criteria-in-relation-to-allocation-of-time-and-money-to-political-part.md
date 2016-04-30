@@ -26,6 +26,6 @@
 
 - Section 75: substituted, on 1 July 1996, by section 19 of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 75(1): substituted, on 7 December 2004, by section 12(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 75(2)(c): substituted, on 7 December 2004, by section 12(2) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 75(2)(f): amended, on 7 December 2004, by section 12(3) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 75(2)﻿(c): substituted, on 7 December 2004, by section 12(2) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 75(2)﻿(f): amended, on 7 December 2004, by section 12(3) of the Broadcasting Amendment Act 2004 (2004 No 100).
 - Section 75(3): substituted, on 7 December 2004, by section 12(4) of the Broadcasting Amendment Act 2004 (2004 No 100).

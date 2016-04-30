@@ -14,8 +14,12 @@
 
   - **(b)** producing content for transmitting on demand; and
 
-  - **(c)** archiving content.
+  - **(c)** archiving content; and
+
+  - **(d)** other activities to promote the Māori language and Māori culture.
 
 ## History
 
 - Section 53B: substituted, on 14 March 2008, by section 10 of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 53B(2)﻿(c): amended, on 30 April 2016, by section 50 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+- Section 53B(2)﻿(d): inserted, on 30 April 2016, by section 50 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).

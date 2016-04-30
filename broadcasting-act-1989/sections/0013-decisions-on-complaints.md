@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 13(1)(a): amended, on 14 March 2008, by section 14 of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 13(1)﻿(a): amended, on 14 March 2008, by section 14 of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 13(4): substituted, on 1 February 1993, by section 56(1) of the Defamation Act 1992 (1992 No 105).

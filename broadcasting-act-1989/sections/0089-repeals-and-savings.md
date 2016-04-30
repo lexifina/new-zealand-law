@@ -17,4 +17,4 @@
 ## History
 
 - Section 89(2): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
-- Section 89(2)(a): repealed, on 1 January 1995, by section 236(2) of the Copyright Act 1994 (1994 No 143).
+- Section 89(2)﻿(a): repealed, on 1 January 1995, by section 236(2) of the Copyright Act 1994 (1994 No 143).

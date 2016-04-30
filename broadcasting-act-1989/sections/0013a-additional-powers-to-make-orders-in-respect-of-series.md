@@ -56,11 +56,11 @@
 
   - **(c)** an order (which may be made in conjunction with an order made under paragraph (b)) specifying the conditions that must be complied with by any broadcaster who broadcasts the series that is the subject of the complaint or any programme in that series.
 
-- **(5)** Where the Authority makes, under subsection (3)(a) or subsection (4)(b), an order in relation to any programme, no broadcaster shall broadcast that programme.
+- **(5)** Where the Authority makes, under subsection (3)﻿(a) or subsection (4)﻿(b), an order in relation to any programme, no broadcaster shall broadcast that programme.
 
-- **(6)** Where the Authority makes, under subsection (3)(b) or subsection (4)(c), an order in relation to any series or programmes in a series, no broadcaster shall broadcast, otherwise than in accordance with the conditions specified in the order, that series or any programme in that series.
+- **(6)** Where the Authority makes, under subsection (3)﻿(b) or subsection (4)﻿(c), an order in relation to any series or programmes in a series, no broadcaster shall broadcast, otherwise than in accordance with the conditions specified in the order, that series or any programme in that series.
 
-- **(7)** Where the Authority makes, under subsection (4)(a), an order in relation to any series, no broadcaster shall broadcast that series or any programme in that series.
+- **(7)** Where the Authority makes, under subsection (4)﻿(a), an order in relation to any series, no broadcaster shall broadcast that series or any programme in that series.
 
 ## History
 

@@ -1,6 +1,6 @@
 # Section 79: Programme standards in relation to election programmes
 
-Nothing in section 4(1)(d) applies in relation to an election programme broadcast pursuant to this Part.
+Nothing in section 4(1)﻿(d) applies in relation to an election programme broadcast pursuant to this Part.
 
 ## History
 

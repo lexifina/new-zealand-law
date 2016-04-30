@@ -28,7 +28,7 @@
 
   - **(b)** pay that amount to the person who issued the account for the production costs of the opening address or closing address.
 
-- **(6)** Each amount paid under subsection (5)(b) must be paid out of public money appropriated by Parliament (or deemed by section 74(2) to have been appropriated by Parliament) for the purpose specified in section 74(1).
+- **(6)** Each amount paid under subsection (5)﻿(b) must be paid out of public money appropriated by Parliament (or deemed by section 74(2) to have been appropriated by Parliament) for the purpose specified in section 74(1).
 
 ## History
 

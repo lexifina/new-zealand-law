@@ -11,7 +11,7 @@
 
   - **(b)** must state any conditions proposed in relation to the scheduling and duration of opening addresses and closing addresses within the time that the broadcaster will provide.
 
-- **(4)** In making proposals under subsection (3)(a), TVNZ or RNZ, as the case requires, must have regard to the provisions of section 75.
+- **(4)** In making proposals under subsection (3)﻿(a), TVNZ or RNZ, as the case requires, must have regard to the provisions of section 75.
 
 ## History
 

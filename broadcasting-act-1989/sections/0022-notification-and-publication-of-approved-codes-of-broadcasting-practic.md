@@ -1,6 +1,6 @@
 # Section 22: Notification and publication of approved codes of broadcasting practice
 
-- **(1)** Where a code of broadcasting practice is issued under section 21(1)(f) or approved under section 21(1)(g), the Authority shall publish in the *Gazette* as soon as practicable a notice—
+- **(1)** Where a code of broadcasting practice is issued under section 21(1)﻿(f) or approved under section 21(1)﻿(g), the Authority shall publish in the *Gazette* as soon as practicable a notice—
 
   - **(a)** stating that the code of broadcasting practice has been so issued or approved; and
 

@@ -10,7 +10,7 @@
 
   - **(d)** the party fails to submit a list of candidates for election to the seats reserved for those members of Parliament elected from lists pursuant to section 127 of the Electoral Act 1993; or
 
-  - **(da)** the party fails to comply with any conditions imposed by the Electoral Commission under section 74A(2)(b) requiring the political party or group of related political parties to advise the Electoral Commission of the value of election programme bookings made by the political party or group of related parties; or
+  - **(da)** the party fails to comply with any conditions imposed by the Electoral Commission under section 74A(2)﻿(b) requiring the political party or group of related political parties to advise the Electoral Commission of the value of election programme bookings made by the political party or group of related parties; or
 
   - **(e)** the relationship of the party with any other political party has changed to a significant extent; or
 
@@ -37,7 +37,7 @@
 ## History
 
 - Section 76A: substituted, on 1 July 1996, by section 19 of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 76A(1)(da): inserted, on 7 December 2004, by section 14(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 76A(1)(f): repealed, on 7 December 2004, by section 14(2) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 76A(4)(b): substituted, on 7 December 2004, by section 14(3) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 76A(4)(c): repealed, on 7 December 2004, by section 14(3) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76A(1)﻿(da): inserted, on 7 December 2004, by section 14(1) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76A(1)﻿(f): repealed, on 7 December 2004, by section 14(2) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76A(4)﻿(b): substituted, on 7 December 2004, by section 14(3) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76A(4)﻿(c): repealed, on 7 December 2004, by section 14(3) of the Broadcasting Amendment Act 2004 (2004 No 100).

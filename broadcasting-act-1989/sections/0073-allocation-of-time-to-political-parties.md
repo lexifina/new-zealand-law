@@ -4,9 +4,9 @@
 
 - **(2)** In allocating time to political parties under subsection (1), the Electoral Commission—
 
-  - **(a)** must consider whether any proposals made under section 71A(3)(a) for the allocation of broadcasting time can be adopted either in full or with modifications specified by the Electoral Commission; and
+  - **(a)** must consider whether any proposals made under section 71A(3)﻿(a) for the allocation of broadcasting time can be adopted either in full or with modifications specified by the Electoral Commission; and
 
-  - **(b)** must modify proposals made under section 71A(3)(a) if, in the opinion of the Electoral Commission, the proposals are not consistent with the provisions of section 75.
+  - **(b)** must modify proposals made under section 71A(3)﻿(a) if, in the opinion of the Electoral Commission, the proposals are not consistent with the provisions of section 75.
 
 - **(3)** The Electoral Commission must not allocate any time to an individual political party under this section if that political party has received an allocation of time under this section as part of a group of related political parties.
 

@@ -1,16 +1,16 @@
 # Section 8: Right of complainant to refer formal complaint to Authority
 
-- **(1)** A complainant must refer the complaint directly to the Authority if the complaint is that an election programme did not meet 1 or more of the standards in section 4(1)(a) to (c) and (e).
+- **(1)** A complainant must refer the complaint directly to the Authority if the complaint is that an election programme did not meet 1 or more of the standards in section 4(1)﻿(a) to (c) and (e).
 
 - **(1A)** A complainant may refer the complaint directly to the Authority if—
 
-  - **(a)** the complaint is that a broadcaster failed to comply with section 4(1)(c); and
+  - **(a)** the complaint is that a broadcaster failed to comply with section 4(1)﻿(c); and
 
   - **(b)** the complainant chooses to refer the complaint directly to the Authority.
 
 - **(1B)** A complainant may refer the complaint to the Authority if the complainant—
 
-  - **(a)** made the complaint under section 6(1)(a); and
+  - **(a)** made the complaint under section 6(1)﻿(a); and
 
   - **(b)** is dissatisfied with—
 
@@ -34,7 +34,7 @@
 
     - **(i)** has not given the complainant a notice under subsection (1D); or
 
-    - **(ii)** has given the complainant a notice under subsection (1D) but has not complied with the statement under subsection (1D)(c).
+    - **(ii)** has given the complainant a notice under subsection (1D) but has not complied with the statement under subsection (1D)﻿(c).
 
 - **(1D)** A broadcaster that receives a complaint under section 6 may give the complainant a notice in writing or electronically within 20 working days after receiving the complaint—
 

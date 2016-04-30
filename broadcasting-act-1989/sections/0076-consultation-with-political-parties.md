@@ -6,7 +6,7 @@
 
   - **(b)** before allocating any money under section 74A; and
 
-  - **(c)** before making any determination under section 77A(5)(a).
+  - **(c)** before making any determination under section 77A(5)﻿(a).
 
 - **(2)** Before doing any of the things referred to in subsection (1), the Electoral Commission must grant to every political party that has given a notice to the Electoral Commission under section 70A(3) the opportunity to meet with and be heard by the Electoral Commission.
 
@@ -20,7 +20,7 @@
 
     - **(ii)** an allocation of money under section 74A; or
 
-    - **(iii)** a determination under section 77A(5)(a); and
+    - **(iii)** a determination under section 77A(5)﻿(a); and
 
   - **(b)** does not affect the validity of any allocation or determination made under any of those sections.
 

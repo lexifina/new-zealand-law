@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 18(1)(b): amended, on 1 July 1996, by section 9 of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 18(1)﻿(b): amended, on 1 July 1996, by section 9 of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 18(2): repealed, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60).
 - Section 18(3): amended, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60).
 - Section 18(6): repealed, on 27 September 2001, by section 3 of the Broadcasting Amendment Act 2001 (2001 No 57).

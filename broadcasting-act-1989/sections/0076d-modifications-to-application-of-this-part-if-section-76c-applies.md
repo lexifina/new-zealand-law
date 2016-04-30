@@ -10,13 +10,13 @@
 
   - **(b)** no later than the date specified under subsection (1), that party gives to the Electoral Commission, in relation to the election, a notice that complies with the requirements of subsection (4).
 
-- **(4)** The requirements referred to in subsection (3)(b) are—
+- **(4)** The requirements referred to in subsection (3)﻿(b) are—
 
   - **(a)** the notice must comply with the requirements of subsection (2):
 
   - **(b)** the notice must comply with the requirements of paragraphs (a), (b), (c), (e), and (g) of section 70C.
 
-- **(5)** The Electoral Commission may set, for the consultation required under section 75A(1)(a), any time period that is reasonable in the circumstances.
+- **(5)** The Electoral Commission may set, for the consultation required under section 75A(1)﻿(a), any time period that is reasonable in the circumstances.
 
 - **(6)** The Electoral Commission may require any political party that wishes to make use of the opportunity to meet with and be heard by the Electoral Commission under section 76(2) to make use of that opportunity within any reasonable period of time that the Electoral Commission specifies.
 

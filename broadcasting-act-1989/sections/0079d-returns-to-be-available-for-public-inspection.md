@@ -5,4 +5,4 @@ The Electoral Commission must, not later than 3 working days after it receives a
 ## History
 
 - Section 79D: inserted, on 7 December 2004, by section 17 of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 79D: amended, on 1 October 2010, by section 32(2)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 79D: amended, on 1 October 2010, by section 32(2)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).

@@ -16,7 +16,7 @@
 
   - **(b)** includes a credit in respect of a sponsorship or underwriting arrangement, being a credit that—
 
-    - **(i)** is intended to promote any of the matters specified in paragraph (a)(i); and
+    - **(i)** is intended to promote any of the matters specified in paragraph (a)﻿(i); and
 
     - **(ii)** is a credit for which payment is made, whether in money or otherwise; but
 
@@ -34,9 +34,9 @@
 
   **approved code of broadcasting practice** means a code of broadcasting practice—
 
-  - **(a)** developed and issued under section 21(1)(f); or
+  - **(a)** developed and issued under section 21(1)﻿(f); or
 
-  - **(b)** approved for the purposes of this Act under section 21(1)(g)
+  - **(b)** approved for the purposes of this Act under section 21(1)﻿(g)
 
   **Authority** means the Broadcasting Standards Authority established by section 20
 

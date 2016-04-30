@@ -8,7 +8,7 @@ where—
 
 - **(a)** is the broadcaster's total revenue for the financial year of the broadcaster to which the return under section 30A relates; and
 
-- **(b)** is .00051.
+- **(b)** is ﻿.﻿00051.
 
 ## History
 

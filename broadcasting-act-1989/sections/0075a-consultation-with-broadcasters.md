@@ -1,6 +1,6 @@
 # Section 75A: Consultation with broadcasters
 
-- **(1)** The Electoral Commission must not allocate time under section 73 or make an allocation of money under section 74A, or make a determination under section 77A(5)(a), unless—
+- **(1)** The Electoral Commission must not allocate time under section 73 or make an allocation of money under section 74A, or make a determination under section 77A(5)﻿(a), unless—
 
   - **(a)** the Electoral Commission has—
 
@@ -10,7 +10,7 @@
 
   - **(b)** the Electoral Commission has considered those comments (if any).
 
-- **(2)** If the Electoral Commission adopts in full, under section 73, a proposal made by TVNZ or RNZ under section 71A(3)(a), the Electoral Commission is not required by subsection (1) to consult with that broadcaster.
+- **(2)** If the Electoral Commission adopts in full, under section 73, a proposal made by TVNZ or RNZ under section 71A(3)﻿(a), the Electoral Commission is not required by subsection (1) to consult with that broadcaster.
 
 - **(3)** If, after complying with subsection (1), the Electoral Commission later modifies an allocation or a determination, the Electoral Commission does not have to provide any broadcaster with a further opportunity to comment on the modified allocation or determination.
 
@@ -22,7 +22,7 @@
 
     - **(ii)** an allocation of money under section 74A; or
 
-    - **(iii)** a determination under section 77A(5)(a); and
+    - **(iii)** a determination under section 77A(5)﻿(a); and
 
   - **(b)** does not affect the validity of any allocation or determination made under any of those sections.
 
