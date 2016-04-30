@@ -8,6 +8,6 @@
 
 - **(2)** For the purposes of subsection (1), the Council may deliver separate rates assessments and separate rates invoices in respect of the rates set by each existing local authority.
 
-- **(3)** Any money collected by the Council under subsection (1) in respect of a rate set for water supply or wastewater services provided  by  Watercare  Services  Limited  must  be  paid  to Watercare Services Limited as soon as practicable.
+- **(3)** Any money collected by the Council under subsection (1) in respect of a rate set for water supply or wastewater services provided by Watercare Services Limited must be paid to Watercare Services Limited as soon as practicable.
 
 - **(4)** Except as provided in subsection (3), nothing in this Act or any other enactment requires the Council to apply any money collected under this section in any particular way or in any particular part of Auckland.

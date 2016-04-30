@@ -10,7 +10,7 @@
 
   - **(b)** may permit cross-examination; and
 
-  - **(c)** must receive evidence written or spoken in Māori, in which case the Māori Language Act 1987 applies as if the hearing session were legal proceedings before a tribunal named in Schedule 1 of that Act.
+  - **(c)** must receive evidence written or spoken in Māori, in which case Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 applies as if the hearing session were legal proceedings before a tribunal named in Schedule 2 of that Act.
 
 - **(4)** Otherwise, the Hearings Panel must establish a procedure for hearing sessions that—
 
@@ -26,3 +26,4 @@
 
 - Section 136: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 - Section 136(1): amended, on 24 November 2015, by section 4 of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+- Section 136(3)﻿(c): amended, on 30 April 2016, by section 50 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).

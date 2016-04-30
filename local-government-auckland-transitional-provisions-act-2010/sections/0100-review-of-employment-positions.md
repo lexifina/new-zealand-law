@@ -34,6 +34,6 @@
 
     - **(ii)** whether the employee is being offered the same or a substantially similar position with the new employer; and
 
-    - **(iii)** if the employee is being offered a position that is not the same or a substantially similar position, the terms and conditions of employment of the position being offered; and
+    - **(iii)** if the employee is being offered a position that is not the same or a substantially similar position, of the terms and conditions of employment of the position being offered; and
 
     - **(iv)** of the date by which the employee is to notify the chief executive as to whether the employee accepts or declines the offer.

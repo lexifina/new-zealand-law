@@ -10,7 +10,7 @@
 
   - **(b)** employees who have been notified in accordance with section 100(4) and accepted an offer of a position that is not the same or a substantially similar position with a new employer on and from 1 November 2010; and
 
-  - **(c)** employees whose employment position is subject to review  under  section  100,  but  who  have  received  no notification in accordance with section 100(4).
+  - **(c)** employees whose employment position is subject to review under section 100, but who have received no notification in accordance with section 100(4).
 
 - **(2)** Every employee referred to in subsection (1)﻿(a) or (c) becomes an employee of his or her new employer, on and from 1 November 2010, on the same terms and conditions as applied immediately before he or she became an employee of his or her new employer.
 
