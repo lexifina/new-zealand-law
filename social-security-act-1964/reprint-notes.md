@@ -323,3 +323,5 @@ Social Security Amendment Act 1969 (1969 No 46)
 Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49): section 3(3)
 
 Social Security Amendment Act 1967 (1967 No 4)
+
+Social Security Act 1964 (1964 No 136): section 61HA(7)
