@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 81(2): amended, on 16 September 2011, by section 6 of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 81(2): amended, on 16 September 2011, by section 6 of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).

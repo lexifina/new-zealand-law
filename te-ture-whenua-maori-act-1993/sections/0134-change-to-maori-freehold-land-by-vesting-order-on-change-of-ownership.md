@@ -16,11 +16,11 @@
 
 - **(3)** An application to the court for the exercise of its jurisdiction under this section shall be made,—
 
-  - **(a)** in any case to which subsection (1)(a) applies, by or on behalf of the beneficial owner of the land; or
+  - **(a)** in any case to which subsection (1)﻿(a) applies, by or on behalf of the beneficial owner of the land; or
 
-  - **(b)** in any case to which subsection (1)(b) applies, by or on behalf of the person who has acquired the land; or
+  - **(b)** in any case to which subsection (1)﻿(b) applies, by or on behalf of the person who has acquired the land; or
 
-  - **(c)** in any case to which subsection (1)(c) applies, by or on behalf of—
+  - **(c)** in any case to which subsection (1)﻿(c) applies, by or on behalf of—
 
     - **(i)** the Minister of the Crown under whose control the land is held or administered; or
 
@@ -28,9 +28,9 @@
 
     - **(iii)** the local authority or public body by which the land was acquired; or
 
-  - **(d)** in any case to which subsection (1)(d) applies, the Minister of Maori Affairs; or
+  - **(d)** in any case to which subsection (1)﻿(d) applies, the Minister of Maori Affairs; or
 
-  - **(e)** in any case to which subsection (1)(e) applies, any Minister of the Crown.
+  - **(e)** in any case to which subsection (1)﻿(e) applies, any Minister of the Crown.
 
 - **(4)** Notwithstanding anything in subsections (1) to (3), any Minister of the Crown having responsibility in regard to the matter may apply to the court for the exercise of its jurisdiction, and on such an application the court may exercise its jurisdiction, under this section in respect of any Crown land that has not been formally set aside for the benefit of Maori.
 
@@ -52,4 +52,4 @@
 
 ## History
 
-- Section 134(3)(c)(ii): substituted, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 134(3)﻿(c)﻿(ii): substituted, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).

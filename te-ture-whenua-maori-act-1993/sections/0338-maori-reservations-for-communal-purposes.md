@@ -53,7 +53,7 @@
 ## History
 
 - Section 338(1): substituted, on 1 July 2002, by section 55 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 338(4): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 338(4): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 338(8): amended, on 11 April 2001, by section 17(1) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 338(12): amended, on 11 April 2001, by section 16(1) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 338(14): amended, on 11 April 2001, by section 16(2) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).

@@ -34,9 +34,9 @@
 
 - Section 159 heading: amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 159(1): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 159(2)(b): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 159(2)(ea): inserted, on 1 July 1994, by section 7 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
-- Section 159(2)(eb): inserted, on 1 July 1994, by section 7 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 159(2)﻿(b): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 159(2)﻿(ea): inserted, on 1 July 1994, by section 7 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 159(2)﻿(eb): inserted, on 1 July 1994, by section 7 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
 - Section 159(3): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 159(4): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 159(5): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).

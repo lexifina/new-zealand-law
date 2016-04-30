@@ -14,7 +14,7 @@
 
   - **(b)** refer the unresolved issues to the Maori Land Court for hearing and determination or for the provision of advice, as the case may be.
 
-- **(4)** A Judge referring unresolved issues to the Maori Land Court under subsection (3)(b) may be the Judge of the Maori Land Court that hears the matter or provides advice.
+- **(4)** A Judge referring unresolved issues to the Maori Land Court under subsection (3)﻿(b) may be the Judge of the Maori Land Court that hears the matter or provides advice.
 
 ## History
 

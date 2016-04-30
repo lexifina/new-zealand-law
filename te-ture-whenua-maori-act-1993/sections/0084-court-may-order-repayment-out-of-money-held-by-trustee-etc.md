@@ -4,4 +4,4 @@ If, in any case to which paragraph (a) or paragraph (b) of subsection (1) of sec
 
 ## History
 
-- Section 84: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 84: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

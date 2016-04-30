@@ -19,5 +19,5 @@
 ## History
 
 - Section 100(2): amended, on 1 July 1994, by section 3 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
-- Section 100(2)(d): added, on 1 July 1994, by section 3 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
-- Section 100(2)(e): added, on 1 July 1994, by section 3 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 100(2)﻿(d): added, on 1 July 1994, by section 3 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 100(2)﻿(e): added, on 1 July 1994, by section 3 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).

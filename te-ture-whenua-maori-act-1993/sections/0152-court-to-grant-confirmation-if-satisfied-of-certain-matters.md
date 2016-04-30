@@ -25,5 +25,5 @@
 ## History
 
 - Section 152: substituted, on 1 July 2002, by section 25 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 152(1)(e): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 152(1)﻿(e): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 152(3): substituted, on 25 August 2005, by section 74 of the Overseas Investment Act 2005 (2005 No 82).

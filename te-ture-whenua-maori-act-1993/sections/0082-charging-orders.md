@@ -29,4 +29,4 @@
 ## History
 
 - Section 82(5): substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 82(5): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 82(5): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).

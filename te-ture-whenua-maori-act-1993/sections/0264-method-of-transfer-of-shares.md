@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 264(2)(b): substituted, on 1 July 1994, by section 16 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
-- Section 264(2)(c): added, on 1 July 1994, by section 16 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 264(2)﻿(b): substituted, on 1 July 1994, by section 16 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 264(2)﻿(c): added, on 1 July 1994, by section 16 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).

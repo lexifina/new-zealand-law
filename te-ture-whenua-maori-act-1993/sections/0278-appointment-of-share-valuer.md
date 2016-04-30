@@ -10,7 +10,7 @@
 
   - **(a)** any material change in the current market value of the livestock or other assets of the incorporation since the date of the last published statement of financial position; and
 
-  - **(b)** any appropriations of money to be paid to the shareholders or otherwise under section 259(1)(c), since the date of the last published statement of financial position; and
+  - **(b)** any appropriations of money to be paid to the shareholders or otherwise under section 259(1)﻿(c), since the date of the last published statement of financial position; and
 
   - **(c)** the estimated financial results of the operations of the incorporation for the current financial year; and
 
@@ -19,5 +19,5 @@
 ## History
 
 - Section 278(4): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 278(4)(a): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 278(4)(b): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 278(4)﻿(a): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 278(4)﻿(b): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).

@@ -4,6 +4,6 @@
 
 - **(2)** No payment made in good faith pursuant to or for the purposes of the original order shall be deemed to have been made without lawful authority merely because that order has been cancelled or amended by an order made under section 44.
 
-- **(3)** Notwithstanding that an application has been made under section 45, any trustee or agent holding any money for distribution may, unless an injunction under section 19(1)(d) has been obtained and served on the trustee, distribute the money to the person entitled to it in accordance with the terms of the order to which the application relates.
+- **(3)** Notwithstanding that an application has been made under section 45, any trustee or agent holding any money for distribution may, unless an injunction under section 19(1)﻿(d) has been obtained and served on the trustee, distribute the money to the person entitled to it in accordance with the terms of the order to which the application relates.
 
 - **(4)** Where such an injunction is obtained, the Chief Judge may, in the order made pursuant to the application or by a separate order, determine the persons to whom any money to which the injunction relates shall be paid and their relative shares or interests in the money.

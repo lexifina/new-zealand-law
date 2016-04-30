@@ -36,7 +36,7 @@
 
   - **(h)** make other orders not inconsistent with the Maori Fisheries Act 2004, as the Judge or court considers appropriate.
 
-- **(2)** The Judge or the court, at the request of any party, may also order, as considered appropriate, that an action referred to in subsection (1)(f)(iii) be subject to an interim injunction until—
+- **(2)** The Judge or the court, at the request of any party, may also order, as considered appropriate, that an action referred to in subsection (1)﻿(f)﻿(iii) be subject to an interim injunction until—
 
   - **(a)** the date specified in the order; or
 
@@ -46,7 +46,7 @@
 
   - **(d)** the order ceases to have effect.
 
-- **(3)** If the court makes an order under subsection (1)(f)(iii) or subsection (2) that an action be prevented or be subject to an interim injunction, as the case may be, the affected assets must be held in trust by Te Ohu Kai Moana Trustee Limited in accordance with section 118A.
+- **(3)** If the court makes an order under subsection (1)﻿(f)﻿(iii) or subsection (2) that an action be prevented or be subject to an interim injunction, as the case may be, the affected assets must be held in trust by Te Ohu Kai Moana Trustee Limited in accordance with section 118A.
 
 ## History
 

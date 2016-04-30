@@ -4,4 +4,4 @@ The court may, on application made to it, make an order in relation to the costs
 
 ## History
 
-- Section 190: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 190: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

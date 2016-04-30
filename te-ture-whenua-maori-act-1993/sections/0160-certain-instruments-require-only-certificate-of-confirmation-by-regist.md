@@ -1,6 +1,6 @@
 # Section 160: Certain instruments require only certificate of confirmation by Registrar
 
-- **(1)** This section applies to the instruments of alienation specified in section 150C(3)(b).
+- **(1)** This section applies to the instruments of alienation specified in section 150C(3)﻿(b).
 
 - **(2)** An instrument of alienation to which this section applies has no force or effect (unless confirmed by the court under subsection (6)) until a certificate of confirmation—
 
@@ -44,5 +44,5 @@
 
 - Section 160(1): substituted, on 1 July 2002, by section 27(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 160(2): substituted, on 1 July 2002, by section 27(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 160(3)(d): amended, on 1 July 2002, by section 27(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 160(3)﻿(d): amended, on 1 July 2002, by section 27(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 160(10): added, on 1 July 2002, by section 27(3) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

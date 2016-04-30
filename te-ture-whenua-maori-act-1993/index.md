@@ -16,7 +16,7 @@
 
 > Heading: inserted, on 1 January 2005, by section 3 of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
 
-> Heading: inserted, on 16 September 2011, by section 5 of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+> Heading: inserted, on 16 September 2011, by section 5 of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 > Heading: inserted, on 13 December 2006, by section 10 of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
 
@@ -64,7 +64,7 @@
 - [Section 26D: Principles applying to exercise of jurisdiction in relation to Maori Fisheries Act 2004](sections/0026d-principles-applying-to-exercise-of-jurisdiction-in-relation-to-maori-f.md)
 - [Section 26E: Procedure of court in its advisory jurisdiction](sections/0026e-procedure-of-court-in-its-advisory-jurisdiction.md)
 - [Section 26F: Procedure of court in making determinations](sections/0026f-procedure-of-court-in-making-determinations.md)
-- [Section 26G: Powers of court if application referred under section 26F(3)(b)](sections/0026g-powers-of-court-if-application-referred-under-section-26f-3-b.md)
+- [Section 26G: Powers of court if application referred under section 26F(3)﻿(b)](sections/0026g-powers-of-court-if-application-referred-under-section-26f-3-b.md)
 - [Section 26H: Appointment of mediator](sections/0026h-appointment-of-mediator.md)
 - [Section 26I: Judge appointed as mediator](sections/0026i-judge-appointed-as-mediator.md)
 - [Section 26J: Conduct of mediation](sections/0026j-conduct-of-mediation.md)
@@ -81,7 +81,7 @@
 - [Section 26R: Principles applying to exercise of jurisdiction in relation to Maori Commercial Aquaculture Claims Settlement Act 2004](sections/0026r-principles-applying-to-exercise-of-jurisdiction-in-relation-to-maori-c.md)
 - [Section 26S: Procedure of court in its advisory jurisdiction](sections/0026s-procedure-of-court-in-its-advisory-jurisdiction.md)
 - [Section 26T: Procedure of court in making determinations](sections/0026t-procedure-of-court-in-making-determinations.md)
-- [Section 26U: Powers of court if application referred under section 26T(3)(b)](sections/0026u-powers-of-court-if-application-referred-under-section-26t-3-b.md)
+- [Section 26U: Powers of court if application referred under section 26T(3)﻿(b)](sections/0026u-powers-of-court-if-application-referred-under-section-26t-3-b.md)
 - [Section 26V: Appointment of mediator](sections/0026v-appointment-of-mediator.md)
 - [Section 26W: Judge appointed as mediator](sections/0026w-judge-appointed-as-mediator.md)
 - [Section 26X: Conduct of mediation](sections/0026x-conduct-of-mediation.md)

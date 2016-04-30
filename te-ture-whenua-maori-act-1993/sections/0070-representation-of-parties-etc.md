@@ -8,7 +8,7 @@
 
   - **(c)** with the leave of the court, by any other agent or representative.
 
-- **(2)** Any leave under subsection (1)(c) may be given on such terms as the court thinks fit, and may at any time be withdrawn.
+- **(2)** Any leave under subsection (1)﻿(c) may be given on such terms as the court thinks fit, and may at any time be withdrawn.
 
 - **(3)** In any proceedings under this Act, the court may appoint a barrister or solicitor—
 

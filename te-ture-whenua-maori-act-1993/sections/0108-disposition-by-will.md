@@ -26,7 +26,7 @@
 
 - **(2C)** An occupation order that passes by will is cancelled automatically on the date of expiry or termination of the occupation order.
 
-- **(3)** Subsection (2)(e) shall have effect notwithstanding anything in section 19 of the Adoption Act 1955.
+- **(3)** Subsection (2)﻿(e) shall have effect notwithstanding anything in section 19 of the Adoption Act 1955.
 
 - **(4)** Any owner of a beneficial interest in Maori freehold land may by will leave that interest to the owner’s spouse, civil union partner, or de facto partner for life or for any shorter period.
 

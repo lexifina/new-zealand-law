@@ -1,6 +1,6 @@
 # Section 283: Disposal of land on winding up of incorporation
 
-- **(1)** Subject to any directions of the court, the liquidator may sell any land retained by the incorporation under section 256(1)(a) as an investment, and shall hold the proceeds of any such sale to be dealt with in accordance with orders of the court.
+- **(1)** Subject to any directions of the court, the liquidator may sell any land retained by the incorporation under section 256(1)﻿(a) as an investment, and shall hold the proceeds of any such sale to be dealt with in accordance with orders of the court.
 
 - **(2)** Notwithstanding any restrictions imposed by this Act on the alienation of Maori land, the liquidator may, with the leave of the court, grant a lease of any Maori freehold land vested in the incorporation, for a term not exceeding 7 years (including any term or terms of renewal), on such conditions and for such rent or other consideration as the liquidator thinks fit.
 

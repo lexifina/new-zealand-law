@@ -12,7 +12,7 @@
 
     - **(ii)** give to the agent or agents such directions or advice in relation to the duties of the agent or agents and the manner in which the agent or agents is or are to exercise the agent’s or agents’ powers, as the owners think fit.
 
-- **(3)** Where, in pursuance of subsection (2)(b)(i), an application is made to the court for the appointment of any individual or body to be the agent or one of the agents of the owners, the court shall make the order sought unless it is satisfied that the individual or body to whom the application relates does not have sufficient ability, experience, and knowledge to carry out the duties involved satisfactorily, or that it would not be practicable for that person to act as the agent of the owners in the particular case.
+- **(3)** Where, in pursuance of subsection (2)﻿(b)﻿(i), an application is made to the court for the appointment of any individual or body to be the agent or one of the agents of the owners, the court shall make the order sought unless it is satisfied that the individual or body to whom the application relates does not have sufficient ability, experience, and knowledge to carry out the duties involved satisfactorily, or that it would not be practicable for that person to act as the agent of the owners in the particular case.
 
 ## History
 

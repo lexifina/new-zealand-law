@@ -8,7 +8,7 @@
 
   - **(a)** any person or class of person heard or represented in any proceedings before the court:
 
-  - **(b)** any barrister or solicitor appointed to assist the court under section 70(3)(a).
+  - **(b)** any barrister or solicitor appointed to assist the court under section 70(3)﻿(a).
 
   - **(c)**
 
@@ -30,7 +30,7 @@
 
   - **(aa)** the reasonable fees and reasonable expenses of any person the Registrar is directed, by the Judge, to engage to assist with an inquiry and report under section 40; and
 
-  - **(ab)** the reasonable fees and reasonable expenses of a mediator to whom a Judge refers matters under section 30B(3)(c), section 30C(3)(d), section 30G(3)(a), or section 30I(2); and
+  - **(ab)** the reasonable fees and reasonable expenses of a mediator to whom a Judge refers matters under section 30B(3)﻿(c), section 30C(3)﻿(d), section 30G(3)﻿(a), or section 30I(2); and
 
   - **(b)** all reasonable costs and reasonable out-of-pocket expenses of any person called by the court as a witness under section 69(2); and
 
@@ -42,10 +42,10 @@
 
 ## History
 
-- Section 98(3)(c): repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 98(3)﻿(c): repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 98(3A): repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 98(4): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 98(5): amended, on 1 February 2001, by section 128 of the Legal Services Act 2000 (2000 No 42).
-- Section 98(7): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 98(9)(aa): inserted, on 1 July 2002, by section 13 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 98(9)(ab): inserted, on 1 July 2002, by section 13 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 98(7): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 98(9)﻿(aa): inserted, on 1 July 2002, by section 13 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 98(9)﻿(ab): inserted, on 1 July 2002, by section 13 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

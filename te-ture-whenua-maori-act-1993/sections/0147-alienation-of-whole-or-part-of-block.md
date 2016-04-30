@@ -18,8 +18,8 @@
 
 ## History
 
-- Section 147(1)(c): substituted, on 1 July 2002, by section 21 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 147(1)(d): added, on 1 July 2002, by section 21 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 147(1)(e): added, on 1 July 2002, by section 21 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 147(1)﻿(c): substituted, on 1 July 2002, by section 21 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 147(1)﻿(d): added, on 1 July 2002, by section 21 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 147(1)﻿(e): added, on 1 July 2002, by section 21 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 147(2): repealed, on 1 July 2002, by section 58(b) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 147(3): repealed, on 1 July 2002, by section 58(b) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

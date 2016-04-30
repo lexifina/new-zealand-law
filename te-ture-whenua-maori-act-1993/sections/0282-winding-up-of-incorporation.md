@@ -2,7 +2,7 @@
 
 - **(1)** The court may order the winding up of a Maori incorporation—
 
-  - **(a)** pursuant to section 280(7)(g); or
+  - **(a)** pursuant to section 280(7)﻿(g); or
 
   - **(b)** if a general meeting of shareholders has by special resolution resolved that the incorporation be wound up; or
 
@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 282(1)(c): replaced, on 1 April 2014, by section 123 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 282(1)﻿(c): replaced, on 1 April 2014, by section 123 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

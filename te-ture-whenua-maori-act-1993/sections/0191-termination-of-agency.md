@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 191(1)(d): substituted, on 1 July 1994, by section 11 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 191(1)﻿(d): substituted, on 1 July 1994, by section 11 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
 - Section 191(1A): inserted, on 1 July 1994, by section 11 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).

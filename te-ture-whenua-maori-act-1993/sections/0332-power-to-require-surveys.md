@@ -8,7 +8,7 @@
 
   the court or the Registrar may transmit to the Chief Surveyor of the district in which the land is situated a requisition for such a survey, together with such particulars as to the nature or purpose of the survey as may be necessary.
 
-- **(2)** The court shall not make an order under subsection (1)(b) unless it is satisfied that—
+- **(2)** The court shall not make an order under subsection (1)﻿(b) unless it is satisfied that—
 
   - **(a)** the owners of the land have had sufficient opportunity to discuss and consider the proposal that the survey be made; and
 

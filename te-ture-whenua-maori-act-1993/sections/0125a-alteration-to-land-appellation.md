@@ -4,9 +4,9 @@
 
   - **(a)** the title to that land; and
 
-  - **(b)** if necessary, the cadastral record map, produced under section 11(1)(c) of the Survey Act 1986, of the relevant land district.
+  - **(b)** if necessary, the cadastral record map, produced under section 11(1)﻿(c) of the Survey Act 1986, of the relevant land district.
 
-- **(2)** A legal or beneficial owner of Maori freehold land may apply to the court for an order under subsection (1) for Maori freehold land in which the legal or beneficial owner has an interest and must pay, with the application, the amount necessary (if any) to enable the Registrar to make the payment (if any) required by subsection (7)(c).
+- **(2)** A legal or beneficial owner of Maori freehold land may apply to the court for an order under subsection (1) for Maori freehold land in which the legal or beneficial owner has an interest and must pay, with the application, the amount necessary (if any) to enable the Registrar to make the payment (if any) required by subsection (7)﻿(c).
 
 - **(3)** On receiving an application under subsection (1), the Registrar must, as soon as practicable,—
 
@@ -24,7 +24,7 @@
 
   - **(b)** that there is a sufficient degree of support for the application among the owners; and
 
-  - **(c)** that the format of the appellation, as amended, conforms with the requirements specified by the Surveyor-General under section 11(1)(g) of the Survey Act 1986.
+  - **(c)** that the format of the appellation, as amended, conforms with the requirements specified by the Surveyor-General under section 11(1)﻿(g) of the Survey Act 1986.
 
 - **(6)** The court must not make an order under this section affecting the whole or part of a block of Maori freehold land vested in a Maori incorporation unless it is satisfied—
 

@@ -12,7 +12,7 @@
 
   - **(b)** in the case of a resolution of assembled owners, earlier than 14 days or later than 12 months after the date on which the resolution was passed.
 
-- **(3)** Notwithstanding subsection (2)(a), where an instrument of alienation is executed at different times by different parties alienating, successive applications for confirmation may be made in respect of the successive executions of the instrument, and the alienation may be confirmed from time to time accordingly.
+- **(3)** Notwithstanding subsection (2)﻿(a), where an instrument of alienation is executed at different times by different parties alienating, successive applications for confirmation may be made in respect of the successive executions of the instrument, and the alienation may be confirmed from time to time accordingly.
 
 ## History
 

@@ -25,5 +25,5 @@
 ## History
 
 - Section 268: substituted, on 1 July 1994, by section 17 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
-- Section 268(3): amended, on 16 September 2011, by section 11 of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
-- Section 268(5): amended, on 16 September 2011, by section 12 of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 268(3): amended, on 16 September 2011, by section 11 of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 268(5): amended, on 16 September 2011, by section 12 of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).

@@ -1,6 +1,6 @@
 # Section 118A: Circumstances when certain assets and payments must be held in trust
 
-- **(1)** If the court makes an order under section 26M(1)(f)(iii) or (2) that an action be prevented or be subject to an interim injunction, as the case may be,—
+- **(1)** If the court makes an order under section 26M(1)﻿(f)﻿(iii) or (2) that an action be prevented or be subject to an interim injunction, as the case may be,—
 
   - **(a)** Te Ohu Kai Moana Trustee Limited must hold the assets that are subject to the order in trust for that mandated iwi organisation until—
 

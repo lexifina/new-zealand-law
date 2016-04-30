@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 272(2)(a): substituted, on 10 September 2008, by section 21(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 272(2)(b): amended, on 1 July 2002, by section 37 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 272(2)﻿(a): substituted, on 10 September 2008, by section 21(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 272(2)﻿(b): amended, on 1 July 2002, by section 37 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 272(3): added, on 10 September 2008, by section 21(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 272(4): added, on 10 September 2008, by section 21(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

@@ -28,4 +28,4 @@ The assembled owners of any land may consider, and, where appropriate, pass reso
 
 ## History
 
-- Section 172(c): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 172(c): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

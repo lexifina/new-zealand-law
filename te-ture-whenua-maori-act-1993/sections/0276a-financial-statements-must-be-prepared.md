@@ -12,11 +12,11 @@
 
   - **(a)** the auditor's report made under section 277 (if any); and
 
-  - **(b)** a report by the committee of management in respect of the state of the incorporation's affairs and the amount, if any, that the committee has determined is available for the purposes of section 259(1)(c); and
+  - **(b)** a report by the committee of management in respect of the state of the incorporation's affairs and the amount, if any, that the committee has determined is available for the purposes of section 259(1)﻿(c); and
 
   - **(c)** in respect of the assets of the incorporation, a statement setting out the estimated current market value of the assets, together with a statement of the liabilities, if any, of the body corporate charged on or relating particularly to those assets (unless this information is already included in the financial statements).
 
-- **(4)** If the assets of the incorporation include any interest in land, the current market value of that interest for the purposes of subsection (3)(c) must, if it is separately valued in the district valuation roll, be treated as the capital value of the interest as appearing on that roll.
+- **(4)** If the assets of the incorporation include any interest in land, the current market value of that interest for the purposes of subsection (3)﻿(c) must, if it is separately valued in the district valuation roll, be treated as the capital value of the interest as appearing on that roll.
 
 ## History
 

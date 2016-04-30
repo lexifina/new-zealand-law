@@ -1,6 +1,6 @@
 # Section 26V: Appointment of mediator
 
-- **(1)** A Judge who decides to refer issues to a mediator under section 26S(3)(c) or section 26T(3)(d) or section 26Z(3)(a) must consult the parties affected by the application about who to appoint as mediator.
+- **(1)** A Judge who decides to refer issues to a mediator under section 26S(3)﻿(c) or section 26T(3)﻿(d) or section 26Z(3)﻿(a) must consult the parties affected by the application about who to appoint as mediator.
 
 - **(2)** The parties affected by the application may, by agreement among them, appoint as the mediator 1 or more persons with the skills and experience to undertake mediation on issues arising under the Maori Commercial Aquaculture Claims Settlement Act 2004.
 

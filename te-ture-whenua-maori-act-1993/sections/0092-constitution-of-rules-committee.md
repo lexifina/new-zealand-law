@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 92(1)(d): substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 92(1)(d): amended, on 1 October 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 92(1)(f): substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 92(1)(f): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 92(1)﻿(d): substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 92(1)﻿(d): amended, on 1 October 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 92(1)﻿(f): substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 92(1)﻿(f): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).

@@ -18,13 +18,13 @@
 
 - **(4)** The Chief Judge may appoint 1 or more additional members (not being Judges of the Maori Land Court) who have knowledge of relevant tikanga Maori or other expertise for the purpose of providing advice on the application.
 
-- **(5)** The Judge may make a determination under subsection (3)(a) if the Judge is satisfied that—
+- **(5)** The Judge may make a determination under subsection (3)﻿(a) if the Judge is satisfied that—
 
   - **(a)** the applicant has taken reasonable steps to notify affected parties of the application, and those parties do not oppose the application; or
 
   - **(b)** the parties have taken reasonable steps to resolve their dispute, as provided for in section 54(3) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
 
-- **(6)** The Judge may dismiss or defer consideration of an application under subsection (3)(e) if—
+- **(6)** The Judge may dismiss or defer consideration of an application under subsection (3)﻿(e) if—
 
   - **(a)** it is vexatious, frivolous, or an abuse of the court, or fails to satisfy rules of court; or
 
@@ -37,4 +37,4 @@
 ## History
 
 - Section 26T: inserted, on 1 January 2005, by section 3 of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
-- Section 26T(3)(a): amended, on 13 December 2006, by section 8 of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
+- Section 26T(3)﻿(a): amended, on 13 December 2006, by section 8 of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).

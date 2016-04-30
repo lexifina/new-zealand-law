@@ -1,6 +1,6 @@
-# Section 26U: Powers of court if application referred under section 26T(3)(b)
+# Section 26U: Powers of court if application referred under section 26T(3)﻿(b)
 
-- **(1)** If a matter is referred to the court for hearing and determination under section 26T(3)(b), the court must proceed to hear and determine the application.
+- **(1)** If a matter is referred to the court for hearing and determination under section 26T(3)﻿(b), the court must proceed to hear and determine the application.
 
 - **(1A)** However, despite subsection (1), the court may (but is not obliged to) do 1 or more of the following:
 
@@ -12,13 +12,13 @@
 
   - **(d)** request a report from Te Ohu Kai Moana Trustee Limited on any matter the court considers appropriate.
 
-- **(2)** The court may make a determination under subsection (1)(a) if it is satisfied that—
+- **(2)** The court may make a determination under subsection (1)﻿(a) if it is satisfied that—
 
   - **(a)** the applicant has taken reasonable steps to notify affected parties of the application; and
 
   - **(b)** those parties do not oppose the application.
 
-- **(3)** The court may dismiss or defer consideration of an application under subsection (1)(c) if—
+- **(3)** The court may dismiss or defer consideration of an application under subsection (1)﻿(c) if—
 
   - **(a)** it is vexatious, frivolous, or an abuse of the court, or fails to satisfy rules of court; or
 

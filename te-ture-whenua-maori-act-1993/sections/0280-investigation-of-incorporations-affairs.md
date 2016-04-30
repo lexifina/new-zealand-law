@@ -42,7 +42,7 @@
 
 - **(8)** The court may, before appointing an examining officer in respect of a Maori incorporation, require security for the cost of the examination, to be given by the applicant; and may, on completion of the investigation or at any stage of it, make such order as it thinks fit for the payment, by the incorporation or by a shareholder or any other person, of a reasonable sum to defray the costs of the examination and of any inquiry before the court.
 
-- **(9)** The court may, in respect of any vacancies in the membership of a committee of management of a Maori incorporation created by the exercise of its powers under subsection (7)(a),—
+- **(9)** The court may, in respect of any vacancies in the membership of a committee of management of a Maori incorporation created by the exercise of its powers under subsection (7)﻿(a),—
 
   - **(a)** order an election to fill the vacancies; or
 
@@ -50,12 +50,12 @@
 
   - **(c)** order that the vacancies remain unfilled pending a further order of the court.
 
-- **(10)** Any additional member appointed to a committee of management pursuant to subsection (7)(b) shall hold office in accordance with the terms of the order notwithstanding anything in the constitution of the incorporation, but for all other purposes shall have all the powers and be subject to all the provisions relating to the members of the committee.
+- **(10)** Any additional member appointed to a committee of management pursuant to subsection (7)﻿(b) shall hold office in accordance with the terms of the order notwithstanding anything in the constitution of the incorporation, but for all other purposes shall have all the powers and be subject to all the provisions relating to the members of the committee.
 
 - **(11)** The appointment of any such member may at any time be terminated by the court, notwithstanding that the period for which the member was appointed has not yet expired.
 
 ## History
 
-- Section 280(3)(b): amended, on 1 July 2002, by section 41(a) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 280(3)(c): repealed, on 1 July 2002, by section 41(b) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 280(7)(h): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 280(3)﻿(b): amended, on 1 July 2002, by section 41(a) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 280(3)﻿(c): repealed, on 1 July 2002, by section 41(b) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 280(7)﻿(h): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

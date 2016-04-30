@@ -14,7 +14,7 @@
 
   - **(b)** that the land is vested in any other person whom the court considers to be justly entitled to it.
 
-- **(6)** If an order under subsection (5)(a) is made, all orders of the court and all alienations affecting interests in the land made or effected since the date of the order cancelled are to be treated as relating to the former title and the interests under it.
+- **(6)** If an order under subsection (5)﻿(a) is made, all orders of the court and all alienations affecting interests in the land made or effected since the date of the order cancelled are to be treated as relating to the former title and the interests under it.
 
 - **(7)** On cancelling a vesting order under subsection (4), the court may, if it considers it necessary, make an order under section 128.
 

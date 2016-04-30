@@ -8,7 +8,7 @@
 
   - **(b)** an order omitting from the order of incorporation the object or several objects specified in the order of incorporation as the object or the several objects for which the incorporation is established.
 
-- **(3)** Subject to any order made under subsection (2)(a), and to any order made, before the commencement of this Act, under section 28 of the Maori Affairs Amendment Act 1967, where an order has not been made under subsection (2)(b) of this section in relation to a Maori incorporation to which this section applies, the object or the several objects of that incorporation shall, until the making of such an order, continue to be the object or the several objects specified in its order of incorporation.
+- **(3)** Subject to any order made under subsection (2)﻿(a), and to any order made, before the commencement of this Act, under section 28 of the Maori Affairs Amendment Act 1967, where an order has not been made under subsection (2)﻿(b) of this section in relation to a Maori incorporation to which this section applies, the object or the several objects of that incorporation shall, until the making of such an order, continue to be the object or the several objects specified in its order of incorporation.
 
 - **(4)** An application under this section may be made only pursuant to a resolution passed at a general meeting of the shareholders of the incorporation by or on behalf of which the application is made.
 

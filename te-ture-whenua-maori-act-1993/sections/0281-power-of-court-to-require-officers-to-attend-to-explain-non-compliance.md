@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 281(1)(aa): inserted, on 1 July 2002, by section 42 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 281(1)(b): replaced, on 1 April 2014, by section 122 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 281(1)(c): replaced, on 1 April 2014, by section 122 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 281(1)(d): replaced, on 1 April 2014, by section 122 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 281(1)﻿(aa): inserted, on 1 July 2002, by section 42 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 281(1)﻿(b): replaced, on 1 April 2014, by section 122 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 281(1)﻿(c): replaced, on 1 April 2014, by section 122 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 281(1)﻿(d): replaced, on 1 April 2014, by section 122 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

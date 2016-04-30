@@ -1,6 +1,6 @@
 # Section 118B: Circumstances when certain transfers and payments must be held in trust
 
-- **(1)** If the court makes an order under section 26ZA(1)(f)(iii) or (2) that an action be prevented or be subject to an interim injunction, as the case may be,—
+- **(1)** If the court makes an order under section 26ZA(1)﻿(f)﻿(iii) or (2) that an action be prevented or be subject to an interim injunction, as the case may be,—
 
   - **(a)** the trustee must hold the assets that are subject to the order in trust for that iwi aquaculture organisation until—
 

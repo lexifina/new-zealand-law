@@ -30,7 +30,7 @@
 
   - **(a)** comply with the requirements of all applicable auditing and assurance standards; and
 
-  - **(b)** state whether or not, in the auditor's opinion, according to the best of the auditor's information and the explanations given to the auditor, and as shown by the accounting records of the incorporation, any statement required by section 276A(3)(c) is properly drawn up so as to give a true and fair view of the state of the incorporation's affairs as at the end of its financial year; and
+  - **(b)** state whether or not, in the auditor's opinion, according to the best of the auditor's information and the explanations given to the auditor, and as shown by the accounting records of the incorporation, any statement required by section 276A(3)﻿(c) is properly drawn up so as to give a true and fair view of the state of the incorporation's affairs as at the end of its financial year; and
 
   - **(c)** state whether or not the share register and index of shareholders required by section 263 to be kept by the incorporation have been duly and correctly kept.
 

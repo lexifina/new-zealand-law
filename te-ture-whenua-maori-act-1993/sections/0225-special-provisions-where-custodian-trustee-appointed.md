@@ -38,6 +38,6 @@ Where any individual or body is appointed as a custodian trustee of a trust cons
 
 ## History
 
-- Section 225(k)(i): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 225(k)(i): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 225(k)(ia): inserted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 225(k)﻿(i): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 225(k)﻿(i): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 225(k)﻿(ia): inserted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

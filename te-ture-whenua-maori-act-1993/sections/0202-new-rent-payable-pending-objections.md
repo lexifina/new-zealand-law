@@ -12,4 +12,4 @@ In any case to which section 201 applies, the following provisions shall also ap
 
 ## History
 
-- Section 202(b)(ii): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 202(b)﻿(ii): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

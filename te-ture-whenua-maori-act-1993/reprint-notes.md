@@ -4,7 +4,7 @@
 
 ### 1: General
 
-This is a reprint of the Te Ture Whenua Maori Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of Te Ture Whenua Maori Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -18,6 +18,8 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
@@ -39,11 +41,11 @@ Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): section 128
 
 Limitation Act 2010 (2010 No 110): section 58
 
-Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)(b)
+Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): section 30
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 21(2)–(4)
 

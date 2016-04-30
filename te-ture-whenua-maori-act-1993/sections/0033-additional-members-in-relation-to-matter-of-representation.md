@@ -1,6 +1,6 @@
 # Section 33: Additional members in relation to matter of representation
 
-- **(1)** If the Maori Land Court exercises its jurisdiction under section 30(1) or section 30I(1), and unless the Judge determines an application under section 30C(3)(a), the Chief Judge must appoint 2 or more additional members (not being Judges of the Maori Land Court) to the Maori Land Court.
+- **(1)** If the Maori Land Court exercises its jurisdiction under section 30(1) or section 30I(1), and unless the Judge determines an application under section 30C(3)﻿(a), the Chief Judge must appoint 2 or more additional members (not being Judges of the Maori Land Court) to the Maori Land Court.
 
 - **(2)** Each person appointed under subsection (1) shall possess knowledge and experience relevant to the subject matter of the request.
 

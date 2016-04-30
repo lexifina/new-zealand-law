@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 302(2)(a): substituted, on 1 July 2002, by section 46(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 302(2)(b): substituted, on 1 July 2002, by section 46(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 302(2)﻿(a): substituted, on 1 July 2002, by section 46(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 302(2)﻿(b): substituted, on 1 July 2002, by section 46(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 302(3): repealed, on 1 July 2002, by section 46(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

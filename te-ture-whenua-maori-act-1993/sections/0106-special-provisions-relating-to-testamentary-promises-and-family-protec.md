@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 106(1): amended, on 16 September 2011, by section 7 of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
-- Section 106(2): amended, on 16 September 2011, by section 7 of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 106(1): amended, on 16 September 2011, by section 7 of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 106(2): amended, on 16 September 2011, by section 7 of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).

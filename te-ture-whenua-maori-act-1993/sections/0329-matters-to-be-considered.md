@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 329(2)(aa): inserted, on 1 July 2002, by section 53(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 329(2)(c): added, on 1 July 2002, by section 53(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 329(2)﻿(aa): inserted, on 1 July 2002, by section 53(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 329(2)﻿(c): added, on 1 July 2002, by section 53(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

@@ -128,7 +128,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** an order or decision made by a Judge, the Chief Judge, or the court under sections 26B to 26ZB; and
 
-- **(b)** includes a refusal to make an order, judgment, decision, or determination of a kind referred to in paragraph (a)(i) or paragraph (a)(ii) or paragraph (a)(iii)
+- **(b)** includes a refusal to make an order, judgment, decision, or determination of a kind referred to in paragraph (a)﻿(i) or paragraph (a)﻿(ii) or paragraph (a)﻿(iii)
 
 **person under disability** means a person under disability within the meaning of Part 12
 
@@ -184,7 +184,7 @@ In this Act, unless the context otherwise requires,—
 
 **tipuna** means ancestor
 
-**wahi tapu** means land set apart under section 338(1)(b)
+**wahi tapu** means land set apart under section 338(1)﻿(b)
 
 **whanaunga** means a person related by blood
 
@@ -196,9 +196,9 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 heading: amended, on 1 July 2002, by section 5(4) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *ahi ka*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 4 *alienation* paragraph (a)(vii): added, on 1 July 2002, by section 5(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 4 *alienation* paragraph (b): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 4 *alienation* paragraph (c)(iv): amended, on 11 April 2001, by section 3(1) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+- Section 4 *alienation* paragraph (a)﻿(vii): added, on 1 July 2002, by section 5(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 *alienation* paragraph (b): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 *alienation* paragraph (c)﻿(iv): amended, on 11 April 2001, by section 3(1) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 4 *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *applicable financial reporting standard*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -210,17 +210,17 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *land*: substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 4 *land* paragraph (b): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 4 *long-term lease*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 4 *Maori reserve*: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 *Maori reserve*: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 *Māori Trustee*: substituted, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 *non-GAAP standard*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *order*: substituted, on 11 April 2001, by section 3(2) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
-- Section 4 *order* paragraph (a)(iv): added, on 26 September 2004, by section 5(1) of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).
-- Section 4 *order* paragraph (a)(iv): amended, on 1 January 2005, by section 5(1) of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
+- Section 4 *order* paragraph (a)﻿(iv): added, on 26 September 2004, by section 5(1) of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).
+- Section 4 *order* paragraph (a)﻿(iv): amended, on 1 January 2005, by section 5(1) of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
 - Section 4 *Registrar*: amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 4 *specified not-for-profit entity*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *State Loan Department* paragraph (a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 4 *State Loan Department* paragraph (b): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 4 *State Loan Department* paragraph (c): amended, on 1 July 2009, pursuant to section 30(2)(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 *State Loan Department* paragraph (c): amended, on 1 July 2009, pursuant to section 30(2)﻿(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *tikanga Maori*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *tipuna*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

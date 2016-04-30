@@ -8,7 +8,7 @@
 
 ## History
 
-- Section 340(1): amended, on 1 July 2002, by section 56(1)(a) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 340(1): amended, on 1 July 2002, by section 56(1)(b) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 340(1): amended, on 1 July 2002, by section 56(1)﻿(a) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 340(1): amended, on 1 July 2002, by section 56(1)﻿(b) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 340(2): amended, on 1 July 2002, by section 56(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 340(3): amended, on 1 July 2002, by section 56(3) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

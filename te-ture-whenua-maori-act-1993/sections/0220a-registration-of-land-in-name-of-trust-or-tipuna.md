@@ -42,7 +42,7 @@
 
 - **(8)** The Registrar-General of Land—
 
-  - **(a)** is entitled to rely on the Registrar’s certificate issued under subsection (6)(a) as sufficient evidence that the direction has been given properly, unless there is evidence to the contrary; and
+  - **(a)** is entitled to rely on the Registrar’s certificate issued under subsection (6)﻿(a) as sufficient evidence that the direction has been given properly, unless there is evidence to the contrary; and
 
   - **(b)** must have regard to subsection (7).
 

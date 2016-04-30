@@ -20,8 +20,8 @@
 
 ## History
 
-- Section 13(1)(a): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 13(1)(b): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 13(1)﻿(a): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 13(1)﻿(b): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 13(2A): inserted, on 20 May 2004, by section 6 of Te Ture Whenua Maori Amendment Act 2004 (2004 No 48).
 - Section 13(2B): inserted, on 20 May 2004, by section 6 of Te Ture Whenua Maori Amendment Act 2004 (2004 No 48).
 - Section 13(3): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

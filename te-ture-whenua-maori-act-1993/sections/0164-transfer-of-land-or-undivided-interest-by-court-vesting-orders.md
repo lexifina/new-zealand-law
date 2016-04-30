@@ -27,4 +27,4 @@
 ## History
 
 - Section 164(3): amended, on 1 July 2002, by section 28 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 164(5): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 164(5): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

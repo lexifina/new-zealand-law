@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 301(3)(b): amended, on 1 July 2002, by section 45 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 301(3)﻿(b): amended, on 1 July 2002, by section 45 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

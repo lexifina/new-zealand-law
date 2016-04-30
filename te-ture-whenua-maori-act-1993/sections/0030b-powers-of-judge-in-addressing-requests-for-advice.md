@@ -1,6 +1,6 @@
 # Section 30B: Powers of Judge in addressing requests for advice
 
-- **(1)** The jurisdiction in section 30(1)(a) (to advise other courts, commissions, or tribunals) is exercised by written request to the Chief Judge by the court, commission, or tribunal seeking the advice.
+- **(1)** The jurisdiction in section 30(1)﻿(a) (to advise other courts, commissions, or tribunals) is exercised by written request to the Chief Judge by the court, commission, or tribunal seeking the advice.
 
 - **(2)** Within 20 working days of receiving a request under subsection (1), the Chief Judge must allocate the request either to him or herself or to another Judge to address.
 

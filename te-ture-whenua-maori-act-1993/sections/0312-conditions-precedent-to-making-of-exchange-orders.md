@@ -8,4 +8,4 @@
 
   - **(c)** that the Maori owners of the land affected by the exchange have had sufficient notice of the application for an exchange order and sufficient opportunity to discuss and consider it, and that there is a sufficient degree of support for the application among the owners, having regard to the nature and importance of the matter.
 
-- **(2)** Notwithstanding anything in subsection (1)(b), in any case to which that provision applies the court may waive the requirement to pay a sum of money by way of equality of exchange if it is satisfied that the exchange is in the nature of a family arrangement and that, apart from the inequality of the exchange, no party to it is adversely affected.
+- **(2)** Notwithstanding anything in subsection (1)﻿(b), in any case to which that provision applies the court may waive the requirement to pay a sum of money by way of equality of exchange if it is satisfied that the exchange is in the nature of a family arrangement and that, apart from the inequality of the exchange, no party to it is adversely affected.

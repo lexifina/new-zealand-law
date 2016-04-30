@@ -1,6 +1,6 @@
 # Section 30C: Powers of Judge in addressing applications for determination
 
-- **(1)** The jurisdiction in section 30(1)(b) is exercised on written application to the Chief Judge.
+- **(1)** The jurisdiction in section 30(1)﻿(b) is exercised on written application to the Chief Judge.
 
 - **(2)** Within 20 working days of receiving an application under subsection (1), the Chief Judge must allocate the application either to him or herself or to another Judge to address.
 
@@ -18,13 +18,13 @@
 
 - **(4)** The Judge may choose not to address an application if the Judge is satisfied that the issues it presents are governed by another enactment, or another part of this Act, or are more appropriately addressed in another forum.
 
-- **(5)** The Judge may make a determination under subsection (3)(a) if the Judge is satisfied that—
+- **(5)** The Judge may make a determination under subsection (3)﻿(a) if the Judge is satisfied that—
 
   - **(a)** the applicant has taken reasonable steps to notify those persons affected by the application of the application; and
 
   - **(b)** those persons do not oppose the application.
 
-- **(6)** The Judge may dismiss or defer consideration of an application under subsection (3)(e) if—
+- **(6)** The Judge may dismiss or defer consideration of an application under subsection (3)﻿(e) if—
 
   - **(a)** it is vexatious, frivolous or an abuse of the Maori Land Court, or fails to satisfy rules of court; or
 

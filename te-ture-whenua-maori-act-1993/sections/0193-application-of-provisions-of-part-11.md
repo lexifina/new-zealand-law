@@ -18,8 +18,8 @@
 
 - Section 193: substituted, on 24 June 1996, by section 6(1) of Te Ture Whenua Maori Amendment Act 1996 (1996 No 35).
 - Section 193(2): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 193(2)(a): amended, on 16 September 2011, by section 12 of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
-- Section 193(2)(a): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 193(2)(b): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 193(2)(c): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 193(2)﻿(a): amended, on 16 September 2011, by section 12 of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 193(2)﻿(a): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 193(2)﻿(b): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 193(2)﻿(c): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 193(3): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).

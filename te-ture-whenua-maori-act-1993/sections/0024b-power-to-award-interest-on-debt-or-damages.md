@@ -4,4 +4,4 @@ The court, in its proceedings, has the same powers to award interest on any debt
 
 ## History
 
-- Section 24B: inserted, on 16 September 2011, by section 4 of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 24B: inserted, on 16 September 2011, by section 4 of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).

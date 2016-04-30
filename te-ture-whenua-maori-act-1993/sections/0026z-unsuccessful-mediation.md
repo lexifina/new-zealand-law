@@ -14,7 +14,7 @@
 
   - **(b)** refer the unresolved issues to the court for hearing and determination or for the provision of advice, as the case may be.
 
-- **(4)** A Judge who refers unresolved issues to the court under subsection (3)(b) may be the Judge who hears the matter or provides advice.
+- **(4)** A Judge who refers unresolved issues to the court under subsection (3)﻿(b) may be the Judge who hears the matter or provides advice.
 
 ## History
 

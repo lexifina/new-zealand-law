@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 25(1)(b): amended, on 1 July 2002, by section 9(a) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 25(1)(c): repealed, on 1 July 2002, by section 9(b) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 25(1)﻿(b): amended, on 1 July 2002, by section 9(a) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 25(1)﻿(c): repealed, on 1 July 2002, by section 9(b) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 25(3): substituted, on 11 April 2001, by section 5 of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).

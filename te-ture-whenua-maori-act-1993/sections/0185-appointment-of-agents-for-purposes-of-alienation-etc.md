@@ -32,8 +32,8 @@
 
 - **(4)** No person other than the Māori Trustee may be appointed under this section in respect of any alienation by way of a lease if the lease contains provision for the payment of compensation for lessee’s improvements.
 
-- **(5)** An agent appointed for any of the purposes specified in subsection (2)(c) shall not be responsible to any alienee in respect of the default of the owners to perform or observe a covenant in the lease.
+- **(5)** An agent appointed for any of the purposes specified in subsection (2)﻿(c) shall not be responsible to any alienee in respect of the default of the owners to perform or observe a covenant in the lease.
 
 ## History
 
-- Section 185(4): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 185(4): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

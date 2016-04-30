@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 299(1)(a): substituted, on 28 September 1993, by section 14(1) of Te Ture Whenua Maori Amendment Act (No 2) 1993 (1993 No 104).
+- Section 299(1)﻿(a): substituted, on 28 September 1993, by section 14(1) of Te Ture Whenua Maori Amendment Act (No 2) 1993 (1993 No 104).
 - Section 299(4): repealed, on 28 September 1993, by section 14(2) of Te Ture Whenua Maori Amendment Act (No 2) 1993 (1993 No 104).
