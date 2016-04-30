@@ -8,6 +8,10 @@
 
   - **(a)** avoid unnecessary formality; and
 
-  - **(b)** recognise tikanga Māori where appropriate, and receive evidence written or spoken in Māori, and the Maori Language Act 1987 applies accordingly.
+  - **(b)** recognise tikanga Māori where appropriate, and receive evidence written or spoken in Māori, and Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 applies accordingly.
 
 - **(4)** No person may question a party or witness unless the EPA gives permission.
+
+## History
+
+- Section 53(3)﻿(b): amended, on 30 April 2016, by section 50 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
