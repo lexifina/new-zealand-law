@@ -510,6 +510,8 @@ Takeovers Panel
 
 Tāmaki Redevelopment Company Limited
 
+Te Mātāwai
+
 Te Reo Whakapuaki Irirangi (Māori Broadcasting Funding Agency)
 
 Te Taura Whiri I Te Reo Māori (Māori Language Commission)
@@ -1061,6 +1063,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Tāmaki Redevelopment Company Limited: inserted, on 31 August 2012, by clause 3 of the Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/251).
 
 > Schedule 1 Part 2 Te Komihana Mo Te Reo Maori: repealed, on 20 June 1991, by section 2(6)﻿(b) of the Maori Language Amendment Act 1991 (1991 No 40).
+
+> Schedule 1 Part 2 Te Mātāwai: inserted, on 30 April 2016, by section 50 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 
 > Schedule 1 Part 2 Te Reo Whakapuaki Irirangi: inserted, on 1 July 1993, by section 23 of the Broadcasting Amendment Act 1993 (1993 No 69).
 

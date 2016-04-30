@@ -22,7 +22,7 @@
 
 - **(4)**
 
-- **(5)** For the purposes of Part 2 of Schedule 1, a sponsor performs a standing-down, suspension, exclusion, or expulsion function if the sponsor performs a function under any of sections 14, 15, 16(1)﻿(ba), and (5), 17 to 17C, 17D(3A), and (5), 18, 158R(1)﻿(c), (4), and (6), and 158S(1) to (3) of the Education Act 1989 or under rules made under section 18AA of that Act.
+- **(5)** For the purposes of Part 2 of Schedule 1, a sponsor performs a standing-down, suspension, exclusion, or expulsion function if the sponsor performs a function under any of sections 14, 15, 16(1)﻿(ba) and (5), 17 to 17C, 17D(3A) and (5), 18, 158R(1)﻿(c), (4), and (6), and 158S(1) to (3) of the Education Act 1989 or under rules made under section 18AA of that Act.
 
 ## History
 
