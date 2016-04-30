@@ -21,8 +21,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
-Education Amendment Act (No 2) 2015
-
 Education (Extension of Application Period) Order 2015 (LI 2015/191): clause 3
 
 Education (Specified Institutions) Order 2015
@@ -181,6 +179,6 @@ Education Amendment Act 1990
 
 Education Amendment Act 1989
 
-Education Act 1989 (1989 No 80): section 9(8)
+Education Act 1989 (1989 No 80): sections 9(8), 303(6)
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)
