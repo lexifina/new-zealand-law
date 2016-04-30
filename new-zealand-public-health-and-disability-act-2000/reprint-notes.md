@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
+
 Health and Disability (Geographical Areas of DHBs) Order 2015
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150

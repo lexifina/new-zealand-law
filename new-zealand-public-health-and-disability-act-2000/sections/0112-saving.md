@@ -14,4 +14,4 @@
 
   - **(b)** be the trustee of a trust if the office as trustee was vested in the organisation by this Act.
 
-- **(6)** On the expiry of the period referred to subsection (5), no organisation may continue to hold such shares or interests or be such a trustee without the consent of the Minister, given in accordance with section 28 or section 63, as the case may require.
+- **(6)** On the expiry of the period referred to in subsection (5), no organisation may continue to hold such shares or interests or be such a trustee without the consent of the Minister, given in accordance with section 28 or section 63, as the case may require.

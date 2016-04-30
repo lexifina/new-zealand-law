@@ -12,7 +12,7 @@ The instructions referred to in section 75(3)﻿(b) are—
 
 - **(e)** that the inquiry board recognise tikanga Maori where appropriate:
 
-- **(f)** that the inquiry board receive any evidence written or spoken in Maori (but the fact that this instruction has, or has not, been given to the inquiry board is not to affect the application (if any) of the Maori Language Act 1987 in proceedings before the inquiry board):
+- **(f)** that the inquiry board receive any evidence written or spoken in Maori (but the fact that this instruction has, or has not, been given to the inquiry board is not to affect the application (if any) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 in proceedings before the inquiry board):
 
 - **(g)** that the questioning of witnesses (other than by the inquiry board or its support personnel) be available only if—
 
@@ -25,3 +25,7 @@ The instructions referred to in section 75(3)﻿(b) are—
 - **(i)** that witnesses who give information in a hearing be given a transcript of the hearing relating to the information and a reasonable chance to clarify the information or to provide any relevant further information:
 
 - **(j)** that the inquiry board have the powers under section 82 to investigate and the power under section 83 to summon witnesses.
+
+## History
+
+- Section 77(f): amended, on 30 April 2016, by section 50 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
