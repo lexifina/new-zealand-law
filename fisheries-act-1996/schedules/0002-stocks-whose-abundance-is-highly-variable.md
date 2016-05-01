@@ -5,7 +5,7 @@
 | Flatfishes (*Rhombosolea plebeia*; *Pelotretis flavilatus*; *Peltorhamphus novaezeelandiae*; *Rhombosolea leporina*; *Colistium guntheri*; *Colistium nudipinnis*; *Rhombosolea retiaria*; *Rhombosolea tapirina*) | All quota management areas |
 | --- | --- |
 | Freshwater eel | ANG13 |
-| Red cod (*Pseudphycis bachus*) | All quota management areas |
+| Red cod (*Pseudophycis bachus*) | All quota management areas |
 | Scallop (*Pecten novaezelandiae*) | All quota management areas other than SCA7 |
 
 > Schedule 2: amended, on 1 April 2007, by clause 3 of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).

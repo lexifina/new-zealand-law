@@ -2,7 +2,7 @@
 
 - **(1)** The purpose of this Act is to provide for the utilisation of fisheries resources while ensuring sustainability.
 
-- **(2)** In this Act—
+- **(2)** In this Act,—
 
   **ensuring sustainability** means—
 

@@ -6,7 +6,7 @@
 
   - **(a)** all quota owned by any person that is a subsidiary of the offender within the meaning of section 5 of the Companies Act 1993:
 
-  - **(b)** if the offender has, in the fishing year in which the offence was committed or the immediately preceeding fishing year,—
+  - **(b)** if the offender has, in the fishing year in which the offence was committed or the immediately preceding fishing year,—
 
     - **(i)** gained any benefit from any quota of a stock (**stock A**), including annual catch entitlement generated from that quota; and
 

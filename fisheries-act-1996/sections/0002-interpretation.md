@@ -236,7 +236,7 @@
 
   **foreign fishing vessel** means any fishing vessel that is neither a New Zealand fishing vessel nor a New Zealand ship
 
-  **foreign-owned New Zealand fishing vessel** means a fishing vessel registered with consent under section 103(4)
+  **foreign-owned New Zealand fishing vessel** means a fishing vessel registered with consent under section 103A(4)
 
   **foreign vessel** means any vessel that is neither a vessel registered under this Act nor a New Zealand ship
 
@@ -649,6 +649,7 @@
 - Section 2(1) *fisheries services* paragraph (d): amended, on 8 August 2014, by section 10 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 2(1) *fishing year* paragraph (a): amended, on 23 June 1998, by section 2(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 2(1) *fishing year* paragraph(aa): inserted, on 1 July 2000, by section 5 of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 2(1) *foreign-owned New Zealand fishing vessel*: amended, on 1 May 2016, by section 7 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 2(1) *Foveaux Strait dredge oyster*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *Foveaux Strait dredge oyster fishery*: inserted, on 1 April 1998, by section 3(1) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *fresh water eel*: inserted, on 1 October 2000, by section 2 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

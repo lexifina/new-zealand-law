@@ -1,6 +1,6 @@
 # Schedule 12: Enactments amended
 
-*Made under s 304*
+*Made under s 316*
 
 ### Part 1: Amendments deemed to have come into force on 1 July 1995
 
@@ -50,7 +50,7 @@
 
 ### Part 6: Amendments to Summary Proceedings Act 1957
 
-### Summary Proceedings Act 1957 (1957 No 9) (RS Vol 9, p 583)
+### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
 
 *Amendment(s) incorporated in the Act(s).*
 

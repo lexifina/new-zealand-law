@@ -14,7 +14,7 @@
 
 - **(6)** Any commercial fisher who is dissatisfied with any new notification issued by the chief executive under subsection (5) may, within 20 working days after the date specified for the purpose in the notification of the decision, appeal to a District Court against the decision (which appeal may relate to any matters that were the subject of the commercial fisher's request for review) and the following provisions apply in relation to every such appeal:
 
-  - **(a)** the appeal shall be commenced by way of an originating application under Part 6 of the District Court Rules 1992:
+  - **(a)** the appeal shall be commenced by way of an originating application under Part 6 of the District Courts Rules 1992:
 
   - **(b)** the court—
 

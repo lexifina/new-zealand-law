@@ -28,7 +28,7 @@
 | limpets (*Cellana ornata*, *Cellana radians*, *Notoacmea scopulina*) |  | 1 to 10 |  |
 | mudsnail (*Amphibola crenata*) |  | 1 to 10 |  |
 | sea anemone (*Actinia* spp.) |  | 8 |  |
-| sponges (*Phylum Porifera*) |  | 1 to 10 |  |
+| sponges (Phylum Porifera) |  | 1 to 10 |  |
 | topshells—members of the Family Trochidae, namely: |  | 1 to 10 |  |
 |  | *Melagraphia aethiops* |  |  |
 |  | *Diloma zelandica* |  |  |

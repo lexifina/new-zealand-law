@@ -10,7 +10,7 @@
 
     - **(iii)** management or eradication of unwanted aquatic life; or
 
-    - **(iv)** the carrying out of trials and experiments with fishing vessels or fishing gear or any other apparatus or technique which is capable of being used in connection with the taking of fish, aquatic life, or seaweed:
+    - **(iv)** the carrying out of trials and experiments with fishing vessels or fishing gear or any other apparatus or technique that is capable of being used in connection with the taking of fish, aquatic life, or seaweed:
 
   - **(b)** for the purposes of sport or recreation in the case of any disabled person within the meaning of the Disabled Persons Employment Promotion Act 1960 who, in the opinion of the chief executive, would otherwise be unable, because of the person's disability, to fish by the methods permitted by this Act:
 

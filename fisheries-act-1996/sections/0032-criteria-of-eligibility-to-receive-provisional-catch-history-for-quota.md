@@ -1,6 +1,6 @@
 # Section 32: Criteria of eligibility to receive provisional catch history for quota management stock
 
-- **(1)** If a stock is declared by notice under section 18 to be subject to the quota management system a person is eligible to receive provisional catch history for the stock if the person—
+- **(1)** If a stock is declared by notice under section 18 to be subject to the quota management system, a person is eligible to receive provisional catch history for the stock if the person—
 
   - **(a)** either,—
 

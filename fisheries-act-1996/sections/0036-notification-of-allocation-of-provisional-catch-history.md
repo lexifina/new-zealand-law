@@ -20,7 +20,7 @@
 
     - **(ii)** that the appeal must be lodged not later than the date specified for the purpose in the notice; and
 
-  - **(b)** if the chief executive considers under section 35(1)﻿(b) that the person is not eligible to receive quota, that unless the person lodges an appeal not later than the date specified under paragraph (a)﻿(ii) the person may transfer the person's provisional catch history within the period of 20 working days commencing on the day after that specified date, and that, if the provisional catch history is not transferred within that period, it shall be deemed to be cancelled on the expiration of that period; and
+  - **(b)** if the chief executive considers under section 35(1)﻿(b) that the person is not eligible to receive quota, that, unless the person lodges an appeal not later than the date specified under paragraph (a)﻿(ii), the person may transfer the person's provisional catch history within the period of 20 working days commencing on the day after that specified date, and that, if the provisional catch history is not transferred within that period, it shall be deemed to be cancelled on the expiration of that period; and
 
   - **(c)** if the chief executive considers, under section 35(1)﻿(b)﻿(ii)﻿(B), that the person is not eligible to receive quota,—
 

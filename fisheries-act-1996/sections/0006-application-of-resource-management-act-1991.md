@@ -12,7 +12,7 @@
 
   - **(b)** prevent any coastal permit authorising aquaculture activities from being granted.
 
-- **(3)** In this section—
+- **(3)** In this section,—
 
   **fishing sector** means—
 

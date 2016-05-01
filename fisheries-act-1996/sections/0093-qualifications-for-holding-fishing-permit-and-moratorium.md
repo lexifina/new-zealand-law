@@ -12,7 +12,7 @@
 
       - **(A)** 1 or more of the stocks named in the fishing permit held by that person; and
 
-      - **(B)** were caught as a target stock (other than bycatch); or
+      - **(B)** caught as a target stock (other than bycatch); or
 
   - **(b)** a fishing permit was issued to that person under section 2(2) of the Fisheries Amendment Act 1994.
 

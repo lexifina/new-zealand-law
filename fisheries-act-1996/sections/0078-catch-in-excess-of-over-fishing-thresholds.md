@@ -52,7 +52,7 @@
 
   - **(c)** a partnership or unincorporated joint venture that would be a subsidiary of the commercial fisher, or of which the commercial fisher would be a subsidiary, if the partnership or joint venture were incorporated as a company with shareholdings corresponding to the interests, including returns, of the partners in the partnership or participants in the joint venture.
 
-- **(12)** Despite subsection (11)—
+- **(12)** Despite subsection (11),—
 
   - **(a)** Te Ohu Kai Moana Trustee Limited, a mandated iwi organisation, or members of an iwi, are not to be regarded as being included with any other person, whether or not that person is a mandated iwi organisation, merely because any of them has the status of being—
 

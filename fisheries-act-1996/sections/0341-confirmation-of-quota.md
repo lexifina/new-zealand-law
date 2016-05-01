@@ -22,7 +22,7 @@
 
   - **(c)** shall not be reviewed under that subsection to the extent that the details relate to any period before the date specified in the notice under subsection (1)﻿(a); and
 
-  - **(b)** shall not be the subject of any review under the Fisheries (Catch Against Quota) Regulations 1993.
+  - **(d)** shall not be the subject of any review under the Fisheries (Catch Against Quota) Regulations 1993.
 
 - **(5)** On and from a date to be notified by the chief executive by notice in the *Gazette*, the chief executive shall refuse to receive for registration—
 

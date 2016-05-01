@@ -14,7 +14,7 @@
 
   - **(a)** has the meaning provided for in Article 2 of the Convention establishing the World Intellectual Property Organisation done at Stockholm on 14 July 1967 and in the World Trade Organisation Agreement on the Trade Related Aspects of Intellectual Property Rights done at Marrakesh on 15 April 1994; and
 
-  - **(b)** includes all intellectual property rights, including (without limitation) rights relating to circuit layouts and semi-conductor chip products, confidential information, copyright, geographical indications, patents, plant varieties, registered designs, registered and unregistered trade marks, and service marks
+  - **(b)** includes all intellectual property rights, including (without limitation) rights relating to circuit layouts and semiconductor chip products, confidential information, copyright, geographical indications, patents, plant varieties, registered designs, registered and unregistered trade marks, and service marks
 
   **specified person** means a person to whom a notice is given under subsection (1)﻿(a) or (b) or subsection (2).
 

@@ -232,7 +232,7 @@
 | Wells, Bernard William and Barry Alexander | 8462589 | 9.707 |
 | Whalan, Patrick Albert | 8462608 | 7.496 |
 | Whiting, George Albert | 8462625 | 3.000 |
-| Wratt, Margaret as excutrix of the Estate of Gerald Bruce Wratt | 9160096 | 3.000 |
+| Wratt, Margaret as executrix of the Estate of Gerald Bruce Wratt | 9160096 | 3.000 |
 |  | *Total* | 505.000 |
 
 ### Part 4: Northland scallops quota allocations

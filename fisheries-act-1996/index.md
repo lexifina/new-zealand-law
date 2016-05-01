@@ -258,6 +258,7 @@
 *Fishing vessel registration*
 
 - [Section 103: Fishing vessels must be registered](sections/0103-fishing-vessels-must-be-registered.md)
+- [Section 103A: Process for granting exemption from requirement to be New Zealand ship and granting consent to registration](sections/0103a-process-for-granting-exemption-from-requirement-to-be-new-zealand-ship.md)
 - [Section 104: Provisions relating to notified users of fishing vessels](sections/0104-provisions-relating-to-notified-users-of-fishing-vessels.md)
 - [Section 105: Fish carriers must be registered](sections/0105-fish-carriers-must-be-registered.md)
 - [Section 106: Further provisions relating to registration of vessels](sections/0106-further-provisions-relating-to-registration-of-vessels.md)
