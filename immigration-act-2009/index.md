@@ -467,6 +467,9 @@
 
 - [Section 276: Powers of entry and inspection relating to records of accommodation providers](sections/0276-powers-of-entry-and-inspection-relating-to-records-of-accommodation-pr.md)
 - [Section 277: Powers of entry and inspection relating to records of employers](sections/0277-powers-of-entry-and-inspection-relating-to-records-of-employers.md)
+- [Section 277A: Powers of entry and search for employees on employers’ premises](sections/0277a-powers-of-entry-and-search-for-employees-on-employers-premises.md)
+- [Section 277B: Department must review and report on entry and search powers under section 277A](sections/0277b-department-must-review-and-report-on-entry-and-search-powers-under-sec.md)
+- [Section 277C: Departmental annual report to record exercise of entry and search powers under section 277A](sections/0277c-departmental-annual-report-to-record-exercise-of-entry-and-search-powe.md)
 - [Section 278: Powers of entry and inspection relating to records of education providers](sections/0278-powers-of-entry-and-inspection-relating-to-records-of-education-provid.md)
 
 *Power to require production of documents, etc*
@@ -484,6 +487,7 @@
 - [Section 283: Powers at border](sections/0283-powers-at-border.md)
 - [Section 284: Power of entry and search of craft](sections/0284-power-of-entry-and-search-of-craft.md)
 - [Section 285: Power of entry and search at border place](sections/0285-power-of-entry-and-search-at-border-place.md)
+- [Section 285A: Search of persons](sections/0285a-search-of-persons.md)
 
 *Powers relating to deportation and turnaround*
 
