@@ -1,6 +1,6 @@
 # Schedule 1: Matters to be addressed by Local Government Commission when making determination in relation to southern boundary of Auckland
 
-*Made under s 33(2)(c)*
+*Made under s 33(2)﻿(c)*
 
 ## Contents
 

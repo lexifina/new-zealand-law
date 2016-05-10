@@ -18,7 +18,7 @@
 
   - **(d)** comply with any specified requirements for the management of the assets of the organisation identified by the Council as strategic assets and processes for the approval of major transactions in relation to them.
 
-- **(2)** The Council may not require Auckland Transport to prepare and adopt a plan under subsection (1)(c).
+- **(2)** The Council may not require Auckland Transport to prepare and adopt a plan under subsection (1)﻿(c).
 
 - **(3)** This section does not limit or affect the application of Part 5 of the Local Government Act 2002 to a substantive council-controlled organisation.
 

@@ -18,4 +18,4 @@
 
   - **(b)** the Auckland Council.
 
-- **(4)** The selection body must complete the process in this section at least 2 months before the ending of the terms of office of the members of the board.
+- **(4)** The selection body must complete the process in this clause at least 2 months before the ending of the terms of office of the members of the board.

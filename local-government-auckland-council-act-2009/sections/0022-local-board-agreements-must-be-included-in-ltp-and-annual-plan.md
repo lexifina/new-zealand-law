@@ -1,6 +1,6 @@
 # Section 22: Local board agreements must be included in LTP and annual plan
 
-- **(1)** For the purposes of consulting on each local board agreement to be included in the LTP, the consultation document adopted under section 93A(1)(a) of the Local Government Act 2002 must include content relating to each agreement.
+- **(1)** For the purposes of consulting on each local board agreement to be included in the LTP, the consultation document adopted under section 93A(1)﻿(a) of the Local Government Act 2002 must include content relating to each agreement.
 
 - **(2)** For the purposes of consulting on each local board agreement to be included in an annual plan, the consultation document adopted under section 82A(3) of the Local Government Act 2002 must include content relating to each agreement.
 

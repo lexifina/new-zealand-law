@@ -20,7 +20,7 @@
 
   - **(e)** the agreement reached with each local board (as set out in each local board agreement) in respect of local activities for the local board areas.
 
-- **(2)** Before making a decision described in subsection (1)(a) to (d), the governing body must—
+- **(2)** Before making a decision described in subsection (1)﻿(a) to (d), the governing body must—
 
   - **(a)** comply with any requirements of this Act; and
 
@@ -30,6 +30,6 @@
 
 ## History
 
-- Section 15(1)(b): replaced, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 15(1)(ca): inserted, on 1 November 2010, by section 16 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 15(1)(cb): repealed, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 15(1)﻿(b): replaced, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 15(1)﻿(ca): inserted, on 1 November 2010, by section 16 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 15(1)﻿(cb): repealed, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).

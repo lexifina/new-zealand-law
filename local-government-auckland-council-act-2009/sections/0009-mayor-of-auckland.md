@@ -28,7 +28,7 @@
 
   - **(e)** to establish and maintain an appropriately staffed office of the mayor.
 
-- **(4)** The mayor must exercise the power in subsection (3)(e)—
+- **(4)** The mayor must exercise the power in subsection (3)﻿(e)—
 
   - **(a)** in consultation with, and acting through, the Council's chief executive; and
 
@@ -40,14 +40,14 @@
 
 - **(7)** To avoid doubt,—
 
-  - **(a)** clause 17(1) of Schedule 7 of the Local Government Act 2002 does not apply to the election of the deputy mayor of the Auckland Council (unless the mayor declines to exercise the power under subsection (3)(b) of this section); and
+  - **(a)** clause 17(1) of Schedule 7 of the Local Government Act 2002 does not apply to the election of the deputy mayor of the Auckland Council (unless the mayor declines to exercise the power under subsection (3)﻿(b) of this section); and
 
-  - **(b)** clause 25 of Schedule 7 of the Local Government Act 2002 does not apply to the election of the chairperson of a committee of a governing body, if the mayor exercises the power in subsection (3)(d) of this section in respect of that committee; and
+  - **(b)** clause 25 of Schedule 7 of the Local Government Act 2002 does not apply to the election of the chairperson of a committee of a governing body, if the mayor exercises the power in subsection (3)﻿(d) of this section in respect of that committee; and
 
-  - **(c)** clause 30 of Schedule 7 of the Local Government Act 2002 applies to the Auckland Council, except to the extent that the mayor exercises the power in subsection (3)(c) of this section.
+  - **(c)** clause 30 of Schedule 7 of the Local Government Act 2002 applies to the Auckland Council, except to the extent that the mayor exercises the power in subsection (3)﻿(c) of this section.
 
 ## History
 
-- Section 9(2)(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 9(2)(b): amended, on 1 November 2010, by section 11(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 9(7)(a): amended, on 1 November 2010, by section 11(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 9(2)﻿(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 9(2)﻿(b): amended, on 1 November 2010, by section 11(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 9(7)﻿(a): amended, on 1 November 2010, by section 11(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).

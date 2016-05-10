@@ -11,6 +11,7 @@
 
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 - [Section 5: Relationship between this Act and Local Government Act 2002, Local Government Act 1974, Local Electoral Act 2001, and Land Transport Management Act 2003](sections/0005-relationship-between-this-act-and-local-government-act-2002-local-gove.md)
 
 ### Part 2: Auckland Council
@@ -36,6 +37,10 @@
 
 - [Section 10: Local boards](sections/0010-local-boards.md)
 - [Section 11: Membership of local boards](sections/0011-membership-of-local-boards.md)
+- [Section 11AA: Prohibition on membership of more than 1 local board](sections/0011aa-prohibition-on-membership-of-more-than-1-local-board.md)
+- [Section 11AAB: Nominations for more than 1 local board](sections/0011aab-nominations-for-more-than-1-local-board.md)
+- [Section 11AAC: What happens if a person is elected to more than 1 local board](sections/0011aac-what-happens-if-a-person-is-elected-to-more-than-1-local-board.md)
+- [Section 11AAD: Prohibition on candidacy for local board](sections/0011aad-prohibition-on-candidacy-for-local-board.md)
 - [Section 11A: Indemnification and liability of local board members](sections/0011a-indemnification-and-liability-of-local-board-members.md)
 - [Section 12: Status of local boards](sections/0012-status-of-local-boards.md)
 - [Section 13: Functions, duties, and powers of local boards](sections/0013-functions-duties-and-powers-of-local-boards.md)
@@ -133,7 +138,7 @@
 - [Section 45: Functions of Auckland Transport](sections/0045-functions-of-auckland-transport.md)
 - [Section 46: Functions and powers of Auckland Transport acting as local authority or other statutory body](sections/0046-functions-and-powers-of-auckland-transport-acting-as-local-authority-o.md)
 - [Section 47: Auckland Transport is requiring authority](sections/0047-auckland-transport-is-requiring-authority.md)
-- [Section 48: Limitations on Auckland Transport acting under section 46(1)(c) or 47](sections/0048-limitations-on-auckland-transport-acting-under-section-46-1-c-or-47.md)
+- [Section 48: Limitations on Auckland Transport acting under section 46(1)﻿(c) or 47](sections/0048-limitations-on-auckland-transport-acting-under-section-46-1-c-or-47.md)
 
 *Auckland Council's role in transport matters*
 
@@ -302,5 +307,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions.md)
 - [Schedule 1: Matters to be addressed by Local Government Commission when making determination in relation to southern boundary of Auckland](schedules/0001-matters-to-be-addressed-by-local-government-commission-when-making-det/index.md)
 - [Schedule 2: Provisions relating to board promoting issues of significance for mana whenua groups and mataawaka of Tamaki Makaurau](schedules/0002-provisions-relating-to-board-promoting-issues-of-significance-for-mana/index.md)

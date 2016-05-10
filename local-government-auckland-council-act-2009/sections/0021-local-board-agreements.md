@@ -20,7 +20,7 @@
 
 - **(4)** A local board agreement must not be inconsistent with the adopted strategies, plans, policies, and objectives of the governing body.
 
-- **(5)** For the purposes of subsection (2)(a), a local board agreement must, in respect of the local activities to be provided in the local board area in the year to which the agreement relates, include—
+- **(5)** For the purposes of subsection (2)﻿(a), a local board agreement must, in respect of the local activities to be provided in the local board area in the year to which the agreement relates, include—
 
   - **(a)** a statement of the intended levels of service provision that specifies—
 
@@ -39,6 +39,6 @@
 ## History
 
 - Section 21: substituted, on 1 November 2010, by section 22 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 21(2)(b): amended, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 21(2)﻿(b): amended, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 21(5): substituted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 21(5)(a)(ii): amended, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 21(5)﻿(a)﻿(ii): amended, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

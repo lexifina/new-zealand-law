@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government (Auckland Council) Amendment Act 2016
+
 Local Government (Auckland Council) Amendment Act 2015
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 77

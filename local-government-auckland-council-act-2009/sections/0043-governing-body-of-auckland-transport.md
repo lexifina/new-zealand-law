@@ -11,7 +11,7 @@
 - **(3)** The board, including its chairperson and deputy chairperson, must be appointed by the Auckland Council.
   However, the Council must not appoint a member of its own governing body as the chairperson or deputy chairperson of the board.
 
-- **(4)** If the director referred to in subsection (2)(b) is the holder of an identified office or position within the New Zealand Transport Agency and ceases to hold that office or position, or is absent, a person authorised by that Agency may perform the director's role for the purposes of this Act until the director's successor is appointed or while the director is absent.
+- **(4)** If the director referred to in subsection (2)﻿(b) is the holder of an identified office or position within the New Zealand Transport Agency and ceases to hold that office or position, or is absent, a person authorised by that Agency may perform the director's role for the purposes of this Act until the director's successor is appointed or while the director is absent.
 
 - **(5)** The powers and functions of Auckland Transport are not affected by any vacancy in the membership of the board of directors.
 

@@ -6,9 +6,9 @@
 
   - **(b)** is information that the Auckland Council would consider withholding under the Local Government Official Information and Meetings Act 1987 or the Privacy Act 1993 if the Council received a request for it.
 
-- **(2)** When the board is deciding whether subsection (1)(b) applies to information that the Council provided to the board, it must make its decision on reasonable grounds.
+- **(2)** When the board is deciding whether subsection (1)﻿(b) applies to information that the Council provided to the board, it must make its decision on reasonable grounds.
 
-- **(3)** When the Auckland Council decides that subsection (1)(b) applies to information that the Council provided to the board, it must tell the board of its decision and the reasons for its decision.
+- **(3)** When the Auckland Council decides that subsection (1)﻿(b) applies to information that the Council provided to the board, it must tell the board of its decision and the reasons for its decision.
 
 ## History
 

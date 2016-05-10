@@ -10,7 +10,7 @@
 
   - **(d)** must have regard for public safety (for example, the safety of children in urban areas) in relation to its structures.
 
-- **(2)** However, subsection (1)(b) does not prevent an Auckland water organisation from making a taxable bonus issue (as defined in section YA 1 of the Income Tax Act 2007).
+- **(2)** However, subsection (1)﻿(b) does not prevent an Auckland water organisation from making a taxable bonus issue (as defined in section YA 1 of the Income Tax Act 2007).
 
 ## History
 

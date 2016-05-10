@@ -31,5 +31,5 @@
 ## History
 
 - Section 54: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 54(1)(a): replaced, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 54(1)(ab): inserted, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 54(1)﻿(a): replaced, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 54(1)﻿(ab): inserted, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).

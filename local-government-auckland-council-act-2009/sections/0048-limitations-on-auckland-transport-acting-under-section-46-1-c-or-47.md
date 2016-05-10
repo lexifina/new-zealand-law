@@ -1,6 +1,6 @@
-# Section 48: Limitations on Auckland Transport acting under section 46(1)(c) or 47
+# Section 48: Limitations on Auckland Transport acting under section 46(1)﻿(c) or 47
 
-- **(1)** Subsection (2) applies if Auckland Transport, acting under section 46(1)(c) of this Act, decides to dispose of land not required for a road under section 345 of the Local Government Act 1974.
+- **(1)** Subsection (2) applies if Auckland Transport, acting under section 46(1)﻿(c) of this Act, decides to dispose of land not required for a road under section 345 of the Local Government Act 1974.
 
 - **(2)** Auckland Transport must inform the Auckland Council, in writing, of its decision, and the Council must dispose of the land in accordance with the requirements of the Local Government Act 1974.
 

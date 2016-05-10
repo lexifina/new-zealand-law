@@ -8,11 +8,11 @@
 
 - **(2)** For the purposes of subsection (1), Part 8 of the Resource Management Act 1991 applies—
 
-  - **(a)** with any necessary modifications (and despite the fact that an activity described in subsection (1)(b) is not a network utility operation within the meaning of section 166 of that Act); but
+  - **(a)** with any necessary modifications (and despite the fact that an activity described in subsection (1)﻿(b) is not a network utility operation within the meaning of section 166 of that Act); but
 
   - **(b)** subject to subsection (3) and section 48(3).
 
-- **(3)** If section 180(1) of the Resource Management Act 1991 applies to a project or work that is an activity described in subsection (1)(b), Auckland Transport may exercise the power under that section only by transferring the relevant designation to—
+- **(3)** If section 180(1) of the Resource Management Act 1991 applies to a project or work that is an activity described in subsection (1)﻿(b), Auckland Transport may exercise the power under that section only by transferring the relevant designation to—
 
   - **(a)** a Minister of the Crown; or
 

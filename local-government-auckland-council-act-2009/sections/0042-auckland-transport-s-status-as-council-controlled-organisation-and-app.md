@@ -1,6 +1,6 @@
 # Section 42: Auckland Transport's status as council-controlled organisation and application of Part 5 of Local Government Act 2002
 
-- **(1)** For the purposes of section 38(2)(b) of this Act, Part 5 of the Local Government Act 2002 applies to Auckland Transport with the modifications set out in subsections (2) and (3).
+- **(1)** For the purposes of section 38(2)﻿(b) of this Act, Part 5 of the Local Government Act 2002 applies to Auckland Transport with the modifications set out in subsections (2) and (3).
 
 - **(2)** Section 60 of the Local Government Act 2002 must be read as if the following paragraphs were added:
 

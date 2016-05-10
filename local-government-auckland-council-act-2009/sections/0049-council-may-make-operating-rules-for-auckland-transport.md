@@ -10,7 +10,7 @@
 
 - **(2)** A rule made under this section must not be inconsistent with the rest of this Act or Part 5 of the Local Government Act 2002.
 
-- **(3)** Section 6(3)(d) of the Local Government Act 2002 applies to a rule made under this section.
+- **(3)** Section 6(3)﻿(d) of the Local Government Act 2002 applies to a rule made under this section.
 
 - **(4)** Subsections (2) and (3) are for the avoidance of doubt.
 

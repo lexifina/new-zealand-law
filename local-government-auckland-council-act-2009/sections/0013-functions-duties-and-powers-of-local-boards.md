@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 13(2)(d): amended, on 1 November 2010, by section 14(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 13(2)(f): amended, on 1 November 2010, by section 14(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 13(2)﻿(d): amended, on 1 November 2010, by section 14(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 13(2)﻿(f): amended, on 1 November 2010, by section 14(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).

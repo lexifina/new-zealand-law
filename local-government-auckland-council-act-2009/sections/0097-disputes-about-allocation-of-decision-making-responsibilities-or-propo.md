@@ -4,7 +4,7 @@
 
   - **(a)** 1 or more local boards are dissatisfied with a decision of the governing body under section 17(1); or
 
-  - **(b)** a local board is dissatisfied with a decision of the governing body under section 24(3)(b) or 27(3)(b).
+  - **(b)** a local board is dissatisfied with a decision of the governing body under section 24(3)﻿(b) or 27(3)﻿(b).
 
 - **(2)** The local board or boards concerned and the governing body must make reasonable efforts to reach a mutually acceptable and timely resolution of the dispute, having regard to—
 

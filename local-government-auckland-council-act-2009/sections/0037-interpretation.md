@@ -35,5 +35,5 @@
 ## History
 
 - Section 37: substituted, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 37(1) *Auckland transport system* paragraph (a)(ii): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 37(1) *Auckland transport system* paragraph (a)﻿(ii): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 37(2): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).

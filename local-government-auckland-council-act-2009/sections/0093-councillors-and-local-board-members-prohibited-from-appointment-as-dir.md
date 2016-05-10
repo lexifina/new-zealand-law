@@ -6,7 +6,7 @@
 
   - **(b)** a member of a local board.
 
-- **(2)** Section 43(2)(a) prevails over this section.
+- **(2)** Section 43(2)﻿(a) prevails over this section.
 
 ## History
 
