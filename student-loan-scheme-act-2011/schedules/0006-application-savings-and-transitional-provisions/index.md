@@ -39,6 +39,12 @@
 - [Clause 16: Interpretation](0016-interpretation.md)
 - [Clause 17: Regulations for transitional purposes](0017-regulations-for-transitional-purposes.md)
 
+### Part 3: Transitional provision relating to Student Loan Scheme Amendment Act 2014
+
+> Schedule 6 Part 3: inserted (with effect on 1 April 2014), on 13 May 2016, by section 35(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+- [Clause 18: Savings provision for section 110](0018-savings-provision-for-section-110.md)
+
 ## History
 
 - Schedule 6 heading: replaced, on 30 March 2013, by section 43(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
