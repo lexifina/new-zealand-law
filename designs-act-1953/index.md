@@ -51,6 +51,7 @@
 - [Section 27A: Application of Personal Property Securities Act 1999](sections/0027a-application-of-personal-property-securities-act-1999.md)
 - [Section 28: Rectification of register by the court](sections/0028-rectification-of-register-by-the-court.md)
 - [Section 29: Power of Commissioner to correct errors](sections/0029-power-of-commissioner-to-correct-errors.md)
+- [Section 29A: Power of Commissioner to alter certain inconsistent information](sections/0029a-power-of-commissioner-to-alter-certain-inconsistent-information.md)
 - [Section 30: Inspection of registered designs](sections/0030-inspection-of-registered-designs.md)
 - [Section 31: Information as to existence of copyright](sections/0031-information-as-to-existence-of-copyright.md)
 - [Section 32: Evidence of entries, documents, etc](sections/0032-evidence-of-entries-documents-etc.md)

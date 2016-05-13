@@ -20,6 +20,8 @@
 
   - **(e)** for regulating the keeping of the register of designs:
 
+  - **(ea)** for regulating the manner in which the Commissioner may alter information in the register of designs under section 29A, including prescribing procedures, requirements, and other matters in respect of an alteration:
+
   - **(f)** for authorizing the publication and sale of copies of representations of designs and other documents in the Intellectual Property Office of New Zealand:
 
   - **(g)** for prescribing classes of persons whom the Commissioner may refuse to recognize as agents in respect of proceedings under this Act:
@@ -41,6 +43,7 @@
 - Section 46(2)﻿(ca): inserted, on 20 April 2010, by section 7 of the Designs Amendment Act 2010 (2010 No 15).
 - Section 46(2)﻿(cb): inserted, on 20 April 2010, by section 7 of the Designs Amendment Act 2010 (2010 No 15).
 - Section 46(2)﻿(cc): inserted, on 20 April 2010, by section 7 of the Designs Amendment Act 2010 (2010 No 15).
+- Section 46(2)﻿(ea): inserted, on 13 May 2016, by section 41 of the New Zealand Business Number Act 2016 (2016 No 16).
 - Section 46(2)﻿(f): amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 - Section 46(2)﻿(h): amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 - Section 46(3): replaced, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
