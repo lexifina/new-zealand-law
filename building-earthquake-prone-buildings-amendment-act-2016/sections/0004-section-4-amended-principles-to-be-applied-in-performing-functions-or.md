@@ -1,0 +1,3 @@
+# Section 4: Section 4 amended (Principles to be applied in performing functions or duties, or exercising powers, under this Act)
+
+In section 4(1)﻿(c), replace in relation to the grant of waivers or modifications of the building code and the adoption and review of policy on dangerous, earthquake-prone, and insanitary buildings or, as the case may be, dangerous dams with under subpart 6A of Part 2 (which relates to earthquake-prone buildings) or in relation to the grant of waivers or modifications of the building code or the adoption and review of policy on dangerous and insanitary buildings or dangerous dams.
