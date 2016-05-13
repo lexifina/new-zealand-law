@@ -10,10 +10,11 @@
 
 ### Date of acquisition
 
-- **(3)** The transferee is treated as having acquired property in the residential land on the relevant date, for the transferor’s acquisition, in section CB 6A(1)﻿(a) or (b).
+- **(3)** The transferee is treated as having acquired property in the residential land on the relevant date, for the transferor’s acquisition, in section CB 6A(1) to (4).
 
 *Defined in this Act: date of transfer, dispose, residential land, settlement of relationship property*
 
 ## History
 
 - Section FB 3A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 12(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FB 3A(3): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 13 May 2016, by section 42(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

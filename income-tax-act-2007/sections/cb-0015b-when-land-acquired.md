@@ -8,9 +8,9 @@
 
 - **(2)** If a person, on behalf of a company to be formed, enters an agreement under which the company will have land, the company is treated, for the purposes of this subpart in relation to the land, as existing from when the person enters the agreement.
 
-### Second exception: further land from exercise of option
+### Second exception: land from exercise of option
 
-- **(3)** If a person who has an estate or interest in land has subsequently, as a consequence of the person's exercise of an option, another estate or interest (the *other land interest*) in the same land, the person is treated for the purposes of this subpart as having the other land interest from the time of the exercise of the option.
+- **(3)** A person that exercises an option to acquire land and acquires the land, is treated as acquiring the land at the time when they exercise the option.
 
 ### Relationship with subparts FB and FC
 
@@ -22,3 +22,5 @@
 
 - Section CB 15B: inserted (with effect on 22 November 2013 and applying for disposals of land occurring on or after that date), on 30 June 2014, by section 7(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CB 15B(1): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 7(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section CB 15B(3) heading: replaced (with effect on 22 November 2013), on 13 May 2016, by section 41 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section CB 15B(3): replaced (with effect on 22 November 2013), on 13 May 2016, by section 41 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
