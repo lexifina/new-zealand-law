@@ -395,6 +395,7 @@
 - [Section 81BA: Government agency communication](sections/0081ba-government-agency-communication.md)
 - [Section 81B: Disclosure of information concerning tax advisor or person acting as tax agent](sections/0081b-disclosure-of-information-concerning-tax-advisor-or-person-acting-as-t.md)
 - [Section 82: Disclosure of information for matching purposes](sections/0082-disclosure-of-information-for-matching-purposes.md)
+- [Section 82AA: Disclosure to ensure correct information included in New Zealand Business Number Register](sections/0082aa-disclosure-to-ensure-correct-information-included-in-new-zealand-busin.md)
 - [Section 82A: Disclosure of information to prevent cessation of benefit payments](sections/0082a-disclosure-of-information-to-prevent-cessation-of-benefit-payments.md)
 - [Section 83: Disclosure of information for purposes of entitlement card](sections/0083-disclosure-of-information-for-purposes-of-entitlement-card.md)
 - [Section 84: Disclosure of information for WFF tax credit double payment identification](sections/0084-disclosure-of-information-for-wff-tax-credit-double-payment-identifica.md)

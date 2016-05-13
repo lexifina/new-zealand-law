@@ -182,7 +182,13 @@
 
   - **(w)** communicating to an officer, employee, or agent of Callaghan Innovation, information for the purpose of administering subpart MX of the Income Tax Act 2007:
 
-  - **(x)** communicating to an officer, employee, or agent of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Research, Science, and Technology Act 2010, information for the purpose of administering subpart MX of the Income Tax Act 2007.
+  - **(x)** communicating to an officer, employee, or agent of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Research, Science, and Technology Act 2010, information for the purpose of administering subpart MX of the Income Tax Act 2007:
+
+  - **(y)** communicating to a person who is an authorised officer of the department for the time being responsible for the New Zealand Business Number Act 2016 any information that is—
+
+    - **(i)** primary business data (as defined in section 20(2) of the New Zealand Business Number Act 2016) for inclusion in the New Zealand Business Number Register; or
+
+    - **(ii)** communicated for the purposes of section 82AA.
 
 - **(5)** For the purposes of this section, unless the context otherwise requires, every reference to the New Zealand Superannuation Act 1974 shall be deemed to include a reference to Part 1 of the Superannuation Schemes Act 1976, and every reference to the New Zealand Superannuation Corporation shall be deemed to include a reference to the National Provident Fund Board in relation to its functions under Part 1 of the Superannuation Schemes Act 1976.
 
@@ -197,6 +203,8 @@
 - **(7)** In this section **tax or duty**, **taxes or duties**, and **tax and duty** include any financial support within the meaning of the Child Support Act 1991 and any amount payable under the Student Loan Scheme Act 2011.
 
 - **(8)** In this section,—
+
+  - **(aa)** in subsection (4)﻿(y), **authorised officer**, in relation to the responsible department, means any officer, employee, or agent of that department who is authorised by the chief executive of that department to receive information supplied by the Commissioner under this section:
 
   - **(a)** **Inland Revenue officer**,—
 
@@ -272,6 +280,8 @@
 - Section 81(4)﻿(v): inserted, on 1 October 2015, by section 6 of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 81(4)﻿(w): inserted, on 1 April 2016, by section 255(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 81(4)﻿(x): inserted, on 1 April 2016, by section 255(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 81(4)﻿(y): inserted, on 13 May 2016, by section 41 of the New Zealand Business Number Act 2016 (2016 No 16).
 - Section 81(7): inserted (with effect on 1 April 1997), on 23 September 1997, by section 71 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 81(7): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(8): inserted, on 29 August 2011, by section 162(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(8)﻿(aa): inserted, on 13 May 2016, by section 41 of the New Zealand Business Number Act 2016 (2016 No 16).

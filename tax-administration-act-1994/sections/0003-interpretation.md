@@ -56,7 +56,11 @@
 
   - **(c)** is defined in section 84(6) for the purposes of that section:
 
-  - **(d)** is defined in section 85(6) for the purposes of that section
+  - **(d)** is defined in section 85(6) for the purposes of that section:
+
+  - **(e)** is defined in section 81(8)﻿(aa) for the purposes of section 81(4)﻿(y):
+
+  - **(f)** is defined in section 82AA(3) for the purposes of that section
 
   **authorised savings institution**, in section 56, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -937,6 +941,8 @@
 - Section 3(1) *assessment*: inserted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by section 82(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *assessment* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *assessment* paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *authorised officer* paragraph (e): inserted, on 13 May 2016, by section 41 of the New Zealand Business Number Act 2016 (2016 No 16).
+- Section 3(1) *authorised officer* paragraph (f): inserted, on 13 May 2016, by section 41 of the New Zealand Business Number Act 2016 (2016 No 16).
 - Section 3(1) *authorised savings institution*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *bank account*: inserted, on 1 October 2015, by section 4(2) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) *base amount*: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
