@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 80KD: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 80KD: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 80KD(2)﻿(c)﻿(ii): amended, on 1 April 2008, by section 211(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KD(2)﻿(c)﻿(iii): amended, on 1 April 2008, by section 211(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KD(2)﻿(c)﻿(vi): amended, on 1 April 2008, by section 211(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

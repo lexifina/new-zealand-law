@@ -28,7 +28,7 @@
 
   - **(f)** requirements for the application of a determination under paragraphs (a) to (e).
 
-- **(3)** A taxpayer who in a tax year derives an amount from providing a standard-cost household service may, in calculating the taxpayer's income tax liability for the tax year, elect to use a figure for a cost or costs or a method of calculating such a figure that the Commissioner has determined under subsection (2) to be appropriate for the taxpayer.
+- **(3)** A taxpayer who in a tax year derives an amount from providing a standard-cost household service may, in calculating the taxpayer's income tax liability for the tax year, elect to use a figure for a cost or costs or a method of calculating such a figure that the Commissioner has determined under subsection (2) to be appropriate for the taxpayer.
 
 - **(4)** A taxpayer who makes an election under subsection (3) to use a figure or method must not use, in calculating the taxpayer's income tax liability for the tax year, any figure for an additional cost of providing the standard-cost household service if the figure or method in the Commissioner's determination relates to a type of cost that includes the additional cost.
 
@@ -41,14 +41,14 @@
 ## History
 
 - Section 91AA: inserted, on 25 November 2003, by section 120 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 91AA(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91AA(2): amended (with effect on 25 November 2003), on 21 December 2004 (applying for 2003–04 and subsequent income years), by section 109(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 91AA(2)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 91AA(2)﻿(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91AA(2)﻿(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91AA(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91AA(3): amended (with effect on 25 November 2003), on 21 December 2004 (applying for 2003–04 and subsequent income years), by section 109(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 91AA(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(2): amended (with effect on 25 November 2003), on 21 December 2004 (applying for 2003–04 and subsequent income years), by section 109(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 91AA(2)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 91AA(2)﻿(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(2)﻿(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(3): amended (with effect on 25 November 2003), on 21 December 2004 (applying for 2003–04 and subsequent income years), by section 109(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 91AA(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91AA(6): amended, on 7 September 2010, by section 142(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AA(6): amended, on 7 September 2010, by section 142(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AA(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

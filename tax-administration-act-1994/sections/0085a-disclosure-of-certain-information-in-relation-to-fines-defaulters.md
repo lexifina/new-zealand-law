@@ -30,7 +30,7 @@
 
   **fines defaulter** means any person who is in default in the payment of—
 
-  - **(a)** a fine within the meaning of section 79 of the Summary Proceedings Act 1957:
+  - **(a)** a fine within the meaning of section 79 of the Summary Proceedings Act 1957:
 
   - **(b)** a fine to which section 19 of the Crimes Act 1961 applies:
 
@@ -62,6 +62,6 @@
 - Section 85A(6) *authorised officer*: amended, on 23 July 2011, by section 4(5)﻿(a) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) *authorised officer*: amended, on 23 July 2011, by section 4(5)﻿(b) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) *chief executive*: amended, on 23 July 2011, by section 4(6) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(6) *fines defaulter*: replaced, on 13 February 2012, by section 4(7) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(6) *fines defaulter*: replaced, on 13 February 2012, by section 4(7) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) *fines defaulter* paragraph (d): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 85A(6) *fines defaulter information*: replaced, on 10 April 2006, by section 4(2) of the Tax Administration Amendment Act 2006 (2006 No 14).

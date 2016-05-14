@@ -15,7 +15,7 @@
 
   - **(a)** a 2-month period starting on the date of issue of the initiating notice, unless paragraph (b) or (c) applies; or
 
-  - **(b)** for a notice of proposed adjustment to which paragraph (c) does not apply, a 4-month period starting on the date of issue of the initiating notice; or
+  - **(b)** for a notice of proposed adjustment to which paragraph (c) does not apply, a 4-month period starting on the date of issue of the initiating notice; or
 
   - **(c)** for a notice of proposed adjustment relating solely to the amount of a tax credit under section LH 2 of that Act, a period starting on the date the notice of proposed adjustment is received in an office of the department and ending on the later of—
 

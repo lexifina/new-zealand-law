@@ -77,6 +77,6 @@
 ## History
 
 - Section 141ED: inserted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by section 255(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141ED(3)﻿(ab): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section 683(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141ED(3)﻿(ab): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section 683(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141ED(5B): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section 683(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141ED(5C): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section 683(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -22,7 +22,7 @@
 
   - **(a)** a determination of a hearing authority made under subsection (1)﻿(a) or subsection (1B) of this section or an amendment made by the Commissioner to an assessment for the purpose of conforming to such a determination; or
 
-  - **(b)** an assessment made by a hearing authority under subsection (1)﻿(b) or the Commissioner under subsection (3).
+  - **(b)** an assessment made by a hearing authority under subsection (1)﻿(b) or the Commissioner under subsection (3).
 
 ## History
 

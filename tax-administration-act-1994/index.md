@@ -90,17 +90,17 @@
 
 > Heading: inserted, on 1 October 2015, by section 5 of the Tax Administration Amendment Act 2015 (2015 No 83).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
 > Heading: inserted (with effect on 6 January 2010), on 6 October 2009, by section 610 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 132(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+> Heading: inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 132(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
 > Heading: repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 617(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -336,17 +336,17 @@
 
 ### Part 3B: Credits of tax
 
-> Part 3B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Part 3B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
 
 *Applying for payment by instalment*
@@ -534,13 +534,13 @@
 
 > Part 5A: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
 - [Section 91A: Purpose of this Part](sections/0091a-purpose-of-this-part.md)
 - [Section 91B: Interpretation](sections/0091b-interpretation.md)

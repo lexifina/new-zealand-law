@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21):
+Part 4
+
 New Zealand Business Number Act 2016 (2016 No 16): section 41
 
 Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): section 83
@@ -78,7 +81,7 @@ Student Loan Scheme Act 2011 (2011 No 62): section 223
 
 Tax Administration Amendment Act 2011
 
-Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): section 12
+Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): section 12
 
 Financial Markets Authority Act 2011 (2011 No 5): sections 82, 85(1)
 
@@ -92,7 +95,7 @@ Limitation Act 2010 (2010 No 110): section 58
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109):
 Part 3
 
-Taxation (Budget Measures) Act 2010 (2010 No 27): sections 42, 43, 55, 56, 73, 100
+Taxation (Budget Measures) Act 2010 (2010 No 27): sections 42, 43, 55, 56, 73, 100
 
 Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3): sections 28, 29
 

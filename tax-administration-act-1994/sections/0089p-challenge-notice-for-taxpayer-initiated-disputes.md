@@ -8,7 +8,7 @@
 
 - **(2)** Despite subsection (1), the Commissioner does not have to issue a challenge notice to the extent to which the dispute has ended.
 
-- **(3)** A challenge notice may not be issued before the Commissioner issues a statement of position, unless 1 or more of section 89N(1)﻿(c)﻿(i) to (ix) apply.
+- **(3)** A challenge notice may not be issued before the Commissioner issues a statement of position, unless 1 or more of section 89N(1)﻿(c)﻿(i) to (ix) apply.
 
 - **(4)** A challenge notice must state that—
 

@@ -66,9 +66,9 @@
 
 - **(5B)** In a determination, the Commissioner may stipulate conditions that must be satisfied,—
 
-  - **(a)** in addition to the requirements of subsection (2), for a CFC to be a non-attributing active CFC:
+  - **(a)** in addition to the requirements of subsection (2), for a CFC to be a non-attributing active CFC:
 
-  - **(b)** in addition to the requirements of subsection (3), for the members of a group of CFCs to be non-attributing active CFCs.
+  - **(b)** in addition to the requirements of subsection (3), for the members of a group of CFCs to be non-attributing active CFCs.
 
 - **(6)** A determination may be made for income years specified in the determination.
 

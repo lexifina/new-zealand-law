@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a person's fund provider.
 
-- **(2)** The fund provider must claim a tax credit under section MK 1(1) of the Income Tax Act 2007 for the person for a member credit year, if the fund provider—
+- **(2)** The fund provider must claim a tax credit under section MK 1(1) of the Income Tax Act 2007 for the person for a member credit year, if the fund provider—
 
   - **(a)** is the person's fund provider on—
 

@@ -2,7 +2,7 @@
 
 - **(1)** Information supplied to the Commissioner by the applicant for a product ruling is the basis on which the Commissioner makes a product ruling.
 
-- **(2)** Despite subsection (1), the Commissioner,—
+- **(2)** Despite subsection (1), the Commissioner,—
 
   - **(a)** as part of the process of making a product ruling, may, but does not have to, inquire into the existence or correctness of facts contained in the information supplied before making the product ruling:
 

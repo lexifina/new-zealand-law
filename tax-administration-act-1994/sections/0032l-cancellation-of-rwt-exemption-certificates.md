@@ -39,7 +39,7 @@
 
     - **(ii)** a list of all certificates provided during the 3-month period immediately before the month of publication to a person who had previously held a certificate, other than a certificate provided to a person who previously in the 3-month period held a certificate that was cancelled.
 
-- **(6)** The Commissioner may publish a list referred to in subsection (5) by electronic means at any time after the publication referred to in that subsection.
+- **(6)** The Commissioner may publish a list referred to in subsection (5) by electronic means at any time after the publication referred to in that subsection.
 
 - **(7)** A person who is required to deliver an RWT exemption certificate to the Commissioner must deliver all original certificates provided to them by the Commissioner.
 
@@ -48,4 +48,4 @@
 
 ## History
 
-- Section 32L: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 32L: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

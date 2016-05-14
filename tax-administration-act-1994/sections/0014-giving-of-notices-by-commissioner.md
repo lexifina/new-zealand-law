@@ -10,7 +10,7 @@
 
   - **(b)** a representative authorised to act on behalf of the person.
 
-- **(4)** The Commissioner may use the methods set out in subsections (5) to (8) to give the notice, subject to any conditions described in the subsection.
+- **(4)** The Commissioner may use the methods set out in subsections (5) to (8) to give the notice, subject to any conditions described in the subsection.
 
 - **(5)** The Commissioner may give the notice by personal delivery to an addressee that is not a corporate body.
 

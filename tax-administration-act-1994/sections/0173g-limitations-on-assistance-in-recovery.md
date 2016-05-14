@@ -18,7 +18,7 @@
 
   - **(e)** the person is otherwise unable, under the laws of the state of the applicant, to prevent collection of the amount.
 
-- **(1C)** For the purposes of this section and section 173E(2)﻿(a), the amount referred to in subsection (1) is an uncontested amount.
+- **(1C)** For the purposes of this section and section 173E(2)﻿(a), the amount referred to in subsection (1) is an uncontested amount.
 
 - **(2)** Subsection (1) does not apply if, after consultation, the competent authorities determine that the taxpayer to whom the request for assistance relates—
 

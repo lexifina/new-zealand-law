@@ -46,7 +46,9 @@
 
   - **(f)** is a company that is an ICA company, a FDPA company, a BETA person, a PCA company, or a PCA person:
 
-  - **(fb)** is a resident foreign trustee of a foreign trust in any income year,—
+  - **(fb)** is a resident foreign trustee of a foreign trust in any income year:
+
+  - **(fc)** is a borrower under section 4(1) of the Student Loan Scheme Act 2011 who has adjusted net income as defined in section 73 of that Act,—
 
   shall keep sufficient records to enable the ascertainment readily by the Commissioner, or any officer authorised by the Commissioner in that behalf, of—
 
@@ -62,7 +64,7 @@
 
   - **(kb)**
 
-  - **(kc)** the amount of the person's tax credit under section LH 2 of the Income Tax Act 2007; and
+  - **(kc)** the amount of the person's tax credit under section LH 2 of the Income Tax Act 2007; and
 
   - **(kd)** the person's compliance with section LH 15(1) of that Act, if the person is a listed research provider under section LH 15 of that Act, to show—
 
@@ -72,13 +74,15 @@
 
   - **(ke)** the transfer under section 24Q of an amount of an employee's payroll donation to the recipient of the donation; and
 
-  - **(l)** every employer's superannuation cash contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the employer's superannuation cash contribution, the occasion of making it, and any related tax credit under section MK 1(2) of the Income Tax Act 2007; and
+  - **(l)** every employer's superannuation cash contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the employer's superannuation cash contribution, the occasion of making it, and any related tax credit under section MK 1(2) of the Income Tax Act 2007; and
 
   - **(lb)** every retirement scheme contribution, and the taxable value of that contribution, made by the person to any retirement savings scheme, those records to include, without limiting the generality of the preceding provisions of this paragraph, details of the recipient of the retirement scheme contribution and the occasion of making it; and
 
   - **(lc)** the person’s compliance with Part 11B; and
 
-  - **(m)** the financial position of the foreign trust,—
+  - **(m)** the financial position of the foreign trust; and
+
+  - **(n)** adjusted net income under the Student Loan Scheme Act 2011,—
 
   and shall retain all such records for a period of at least 7 years after the end of the income year, or (for paragraph (k)) the tax or income year (as applicable), to which they relate.
 
@@ -173,14 +177,14 @@
 - Section 22 heading: amended, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(1): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(1)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(1)﻿(aa): inserted, on 27 February 2014, by section 135 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 22(1)﻿(c)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(1)﻿(c)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(1)﻿(c)﻿(iii): inserted, on 26 November 1998, by section 26 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 22(1)﻿(c)﻿(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1)﻿(c)﻿(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(1)﻿(c)﻿(iv): inserted, on 26 November 1998, by section 26 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 22(1)﻿(c)﻿(iv): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 22(1)﻿(c)﻿(iv): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1)﻿(c)﻿(iv): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(1)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(1)﻿(c)﻿(iv): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(1)﻿(c)﻿(iv): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(1)﻿(c)﻿(v): inserted, on 26 November 1998, by section 26 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 22(1)﻿(c)﻿(v): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1)﻿(c)﻿(v): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -202,17 +206,19 @@
 - Section 22(2)﻿(eb): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(ec): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(ed): inserted (with effect on 6 January 2010), on 6 October 2009, by section 605(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 22(2)﻿(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)﻿(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)﻿(f): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by section 140(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(2)﻿(fb): inserted (with effect on 1 April 2005), on 1 October 2006, by section 211(2)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2)﻿(fb): amended, on 14 May 2016, by section 77(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 22(2)﻿(fc): inserted, on 14 May 2016, by section 77(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)﻿(g): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)﻿(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)﻿(h): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)﻿(h): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(2)﻿(j): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 605(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 22(2)﻿(k): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)﻿(j): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 605(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 22(2)﻿(k): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)﻿(k): amended (with effect on 1 July 2011 and applying for records relating to income years beginning on or after that date), on 7 May 2012, by section 140(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section 22(2)﻿(kb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)﻿(kb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)﻿(kc): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(kd): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(ke): inserted (with effect on 6 January 2010), on 6 October 2009, by section 605(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -222,25 +228,27 @@
 - Section 22(2)﻿(lb): inserted (with effect on 1 April 2007), on 19 December 2007 (applying for 2008–09 and later income years), by section 189(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(lc): inserted, on 1 July 2014, by section 152 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 22(2)﻿(m): inserted (with effect on 1 April 2005), on 1 October 2006, by section 211(2)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2)﻿(m): amended, on 14 May 2016, by section 77(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 22(2)﻿(n): inserted, on 14 May 2016, by section 77(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2) proviso: repealed, on 2 November 2012, by section 171(1)﻿(e) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2BA): inserted, on 2 November 2012, by section 171(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2B): inserted (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2C): inserted, on 1 October 2006, by section 211(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(3): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(3): amended, on 1 April 2016, by section 171(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 22(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 22(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(3): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(4)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(4)﻿(b): amended, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by section 28(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section 22(4)﻿(b): amended, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by section 28(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section 22(4)﻿(c): inserted, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by section 28(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section 22(5): amended (with effect on 1 April 2005), on 1 October 2006, by section 211(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(6): amended (with effect on 1 April 2005), on 1 October 2006, by section 211(8)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(6): amended (with effect on 1 April 2005), on 1 October 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(8)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(6)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 22(7)﻿(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 22(6)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 22(7)﻿(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(7)﻿(c): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by section 140(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(7)﻿(d): inserted, on 1 October 2006, by section 211(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(7)﻿(d)﻿(iii)﻿(C): amended, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

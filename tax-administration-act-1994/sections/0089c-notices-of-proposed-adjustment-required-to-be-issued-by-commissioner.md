@@ -32,7 +32,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 
 - **(k)** the assessment corrects a tax position taken by the taxpayer or an associated person as a consequence or result of an incorrect tax position taken by another taxpayer, and, at the time the Commissioner makes the assessment, the Commissioner has made, or is able to make, an assessment for that other taxpayer for the correct amount of tax payable by that other taxpayer; or
 
-- **(ka)** the assessment corrects a tax position taken by the taxpayer in relation to a tax position taken by a look-through company in a return of income under section 42B, and the Commissioner and the company have completed the disputes process for that return of income and that tax position; or
+- **(ka)** the assessment corrects a tax position taken by the taxpayer in relation to a tax position taken by a look-through company in a return of income under section 42B, and the Commissioner and the company have completed the disputes process for that return of income and that tax position; or
 
 - **(l)** the assessment results from an income statement under Part 3A; or
 
@@ -58,4 +58,4 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(l): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 202(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(lb): inserted, on 29 August 2011, by section 166 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89C(m): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 202(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 89C(m): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 89C(m): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

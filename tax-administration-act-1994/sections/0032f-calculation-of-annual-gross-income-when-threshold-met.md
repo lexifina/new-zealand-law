@@ -8,4 +8,4 @@ For the purposes of section 32E(2)﻿(i), when the person is part of a group of 
 
 ## History
 
-- Section 32F: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 32F: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

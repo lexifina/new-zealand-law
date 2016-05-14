@@ -16,7 +16,7 @@
 
   - **(a)** for the purposes of section MF 6 of the Income Tax Act 2007; and
 
-  - **(b)** when the person has received payments for the whole of a tax year in 27 instalments as described in subsection (1)﻿(c)﻿(i).
+  - **(b)** when the person has received payments for the whole of a tax year in 27 instalments as described in subsection (1)﻿(c)﻿(i).
 
 - **(3)** The person is entitled to a tax credit for the tax year of an amount calculated using the formula—
 
@@ -38,7 +38,7 @@
 
   - **(a)** for the purposes of section MF 6 of the Income Tax Act 2007; and
 
-  - **(b)** when the person has received payments for the whole of a tax year in 53 instalments as described in subsection (1)﻿(c)﻿(ii).
+  - **(b)** when the person has received payments for the whole of a tax year in 53 instalments as described in subsection (1)﻿(c)﻿(ii).
 
 - **(6)** The person is entitled to a tax credit for the tax year equal to an amount calculated using the formula—
 
@@ -56,7 +56,7 @@
 
 ## History
 
-- Section 80KW: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 80KW: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 80KW(1)﻿(a): amended, on 1 April 2008, by section 219(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KW(1)﻿(b): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 80KW(2)﻿(b): replaced, on 1 April 2008, by section 219(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

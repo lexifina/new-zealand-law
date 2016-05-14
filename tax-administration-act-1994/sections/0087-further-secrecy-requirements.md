@@ -12,17 +12,17 @@
 
 - **(4)** The certificate shall—
 
-  - **(a)** where it is given by any person referred to in section 81(4)﻿(d), be kept by Statistics New Zealand as a permanent record:
+  - **(a)** where it is given by any person referred to in section 81(4)﻿(d), be kept by Statistics New Zealand as a permanent record:
 
-  - **(b)** where it is given by any person referred to in section 81(4)﻿(f) who is an officer or employee or agent of the department for the time being responsible for the administration of the Social Security Act 1964, be kept by that department as a permanent record:
+  - **(b)** where it is given by any person referred to in section 81(4)﻿(f) who is an officer or employee or agent of the department for the time being responsible for the administration of the Social Security Act 1964, be kept by that department as a permanent record:
 
-  - **(c)** where it is given by any person referred to in section 81(4)﻿(f) who is an officer or employee or agent of the Accident Rehabilitation and Compensation Insurance Corporation or the Accident Compensation Corporation, be kept by that Corporation as a permanent record:
+  - **(c)** where it is given by any person referred to in section 81(4)﻿(f) who is an officer or employee or agent of the Accident Rehabilitation and Compensation Insurance Corporation or the Accident Compensation Corporation, be kept by that Corporation as a permanent record:
 
-  - **(d)** where it is given by any person referred to in section 81(4)﻿(g) (being an employee of the loan manager under the Student Loan Scheme or an employee of any tertiary institution or the Secretary of Education or any employee of the Ministry of Education), be kept by the Secretary of Education as a permanent record:
+  - **(d)** where it is given by any person referred to in section 81(4)﻿(g) (being an employee of the loan manager under the Student Loan Scheme or an employee of any tertiary institution or the Secretary of Education or any employee of the Ministry of Education), be kept by the Secretary of Education as a permanent record:
 
-  - **(db)** where it is given by any person referred to in section 81(4)﻿(gb), be kept by the New Zealand Customs Service as a permanent record:
+  - **(db)** where it is given by any person referred to in section 81(4)﻿(gb), be kept by the New Zealand Customs Service as a permanent record:
 
-  - **(dc)** where it is given to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009), be kept by the Commissioner as a permanent record:
+  - **(dc)** where it is given to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009), be kept by the Commissioner as a permanent record:
 
   - **(e)** in any other case be kept by the Inland Revenue Department as a permanent record.
 
@@ -38,7 +38,7 @@
 
   - **(c)** accompanies the Commissioner or an authorised officer, as permitted by section 16(2A), to a place where the person may or is likely to have access to restricted information; or
 
-  - **(d)** being a person who is an officer, employee, or agent of the New Zealand Film Commission responsible for the administration of a scheme under which government screen production payments are made and who is authorised to receive information provided under section 85F; or
+  - **(d)** being a person who is an officer, employee, or agent of the New Zealand Film Commission responsible for the administration of a scheme under which government screen production payments are made and who is authorised to receive information provided under section 85F; or
 
   - **(e)** being a person employed in the department responsible for the administration of the Public Records Act 2005 or a person employed by or in a repository approved under section 26 of the Public Records Act 2005, has access to public records in respect of which the department is subject to an obligation of secrecy under section 81.
 

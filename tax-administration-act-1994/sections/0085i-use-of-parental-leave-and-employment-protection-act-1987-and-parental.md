@@ -6,7 +6,7 @@
 
   - **(b)** refuse the application for payment of parental leave or for preterm baby payments if a comparison under paragraph (a) indicates that the employee or his or her spouse has received a payment of parental tax credit in respect of the child.
 
-- **(2)** The Commissioner may treat information obtained while acting as a delegate of the responsible department under section 71ZA of the Parental Leave and Employment Protection Act 1987 as information obtained for the purposes of administering the Inland Revenue Acts.
+- **(2)** The Commissioner may treat information obtained while acting as a delegate of the responsible department under section 71ZA of the Parental Leave and Employment Protection Act 1987 as information obtained for the purposes of administering the Inland Revenue Acts.
 
 - **(3)** The Commissioner may refuse or recover a parental tax credit under section MD 11 of the Income Tax Act 2007 in respect of a child if a parental leave payment or preterm baby payment under Part 7A of the Parental Leave and Employment Protection Act 1987 is to be paid or has been paid to the applicant in respect of the child.
 
@@ -16,4 +16,4 @@
 - Section 85I(1): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 85I(1)﻿(b): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 85I(3): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 85I(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 85I(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

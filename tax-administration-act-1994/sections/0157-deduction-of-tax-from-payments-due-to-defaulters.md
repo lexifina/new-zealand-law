@@ -102,11 +102,11 @@
 
   - **(bb)** amounts paid to an intermediary in accordance with sections RP 17 to RP 21 of the Income Tax Act 2007 or subpart MBA of the Income Tax Act 2004:
 
-  - **(c)** an amount to which section RD 4(2)﻿(a) of the Income Tax Act 2007 or section NC 16(b) of the Income Tax Act 2004 or of the Income Tax Act 1994 applies or section 355(b) of the Income Tax Act 1976 applied:
+  - **(c)** an amount to which section RD 4(2)﻿(a) of the Income Tax Act 2007 or section NC 16(b) of the Income Tax Act 2004 or of the Income Tax Act 1994 applies or section 355(b) of the Income Tax Act 1976 applied:
 
   - **(d)** an amount which, under section 168 of this Act or section 366 of the Income Tax Act 1976, constitutes a debt payable to the Commissioner:
 
-  - **(e)** an amount that under sections RA 10 and RD 70 of the Income Tax Act 2007 or section NE 5 of the Income Tax Act 2004 or of the Income Tax Act 1994 or section 336ZF of the Income Tax Act 1976 constitutes a debt payable to the Commissioner:
+  - **(e)** an amount that under sections RA 10 and RD 70 of the Income Tax Act 2007 or section NE 5 of the Income Tax Act 2004 or of the Income Tax Act 1994 or section 336ZF of the Income Tax Act 1976 constitutes a debt payable to the Commissioner:
 
   - **(f)** an amount of unpaid tax subject to Part 10A:
 
@@ -134,7 +134,7 @@
 
 - Section 157(1): replaced (with effect on 1 April 1997), on 23 September 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157(1)﻿(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 157(1)﻿(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 157(1A): inserted (with effect on 1 April 1997), on 23 September 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(1B): inserted (with effect on 1 April 1997), on 23 September 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -155,12 +155,12 @@
 - Section 157(10) *income tax* paragraph (bb): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) *income tax* paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) *income tax* paragraph (c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157(10) *income tax* paragraph (e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 157(10) *income tax* paragraph (e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) *income tax* paragraph (e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) *income tax* paragraph (f): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 111(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 157(10) *income tax* paragraph (g): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
-- Section 157(10) *income tax* paragraph (h): inserted, on 1 April 2008, by section 22 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 157(10) *income tax* paragraph (i): inserted, on 1 April 2008, by section 22 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 157(10) *income tax* paragraph (h): inserted, on 1 April 2008, by section 22 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 157(10) *income tax* paragraph (i): inserted, on 1 April 2008, by section 22 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 157(10) *penalty*: repealed, on 26 July 1996, by section 45(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 157(10) *taxpayer*: replaced, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 140(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 157(11): inserted, on 21 December 2010, by section 161 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

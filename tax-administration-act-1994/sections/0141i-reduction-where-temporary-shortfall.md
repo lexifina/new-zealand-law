@@ -1,6 +1,6 @@
 # Section 141I: Reduction where temporary shortfall
 
-- **(1)** A shortfall penalty payable by a taxpayer under any of sections 141A to 141EB must be reduced if and to the extent that the tax shortfall is temporary.
+- **(1)** A shortfall penalty payable by a taxpayer under any of sections 141A to 141EB must be reduced if and to the extent that the tax shortfall is temporary.
 
 - **(2)** The level by which a shortfall penalty is to be reduced for a temporary tax shortfall is 75% of the penalty that applies to all or that part of the tax shortfall that is a temporary tax shortfall.
 

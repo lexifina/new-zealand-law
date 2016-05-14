@@ -26,9 +26,9 @@
 
 - **(5)** Within 3 months after—
 
-  - **(a)** the date of the objector's giving notice under subsection (2)﻿(a) or subsection (3)﻿(a), where it is the objector who requires or desires the Commissioner to state a case for the opinion of the High Court; or
+  - **(a)** the date of the objector's giving notice under subsection (2)﻿(a) or subsection (3)﻿(a), where it is the objector who requires or desires the Commissioner to state a case for the opinion of the High Court; or
 
-  - **(b)** the date of the objector's giving notice in relation to the objection under section 134, where it is the Commissioner who determines or desires under subsection (2)﻿(b) or subsection (3)﻿(b) of this section to state a case for the opinion of the High Court,—
+  - **(b)** the date of the objector's giving notice in relation to the objection under section 134, where it is the Commissioner who determines or desires under subsection (2)﻿(b) or subsection (3)﻿(b) of this section to state a case for the opinion of the High Court,—
 
   the objector shall serve on the Commissioner, by delivery to the National Office of the Inland Revenue Department at Wellington or to such other address as the Commissioner has given notice of to the objector for the purpose, a notice in the prescribed form of the objector's points of objection.
 
@@ -105,7 +105,7 @@
 
   - **(b)** make any assessment which the Commissioner was empowered to make at the time the Commissioner made the assessment to which the objection relates, or direct the Commissioner to make such an assessment, in which case an assessment shall be made by the Commissioner so as to conform to that direction.
 
-- **(18)** Notwithstanding subsection (17), where the objection relates to a determination made under section 90(1) of this Act, or under section 64E of the Income Tax Act 1976, or under section 245S of that Act as in force before its repeal by section 49 of the Income Tax Amendment Act (No 2) 1993, the High Court shall not make a determination or alter the determination under subsection (17)﻿(a) or subsection (17)﻿(b), but may direct the Commissioner to alter the determination to such extent as may be necessary to conform to the decision of the High Court and with such effect as provided in section 90(6) of this Act or, where appropriate, section 245S of the Income Tax Act 1976 as so previously in force:
+- **(18)** Notwithstanding subsection (17), where the objection relates to a determination made under section 90(1) of this Act, or under section 64E of the Income Tax Act 1976, or under section 245S of that Act as in force before its repeal by section 49 of the Income Tax Amendment Act (No 2) 1993, the High Court shall not make a determination or alter the determination under subsection (17)﻿(a) or subsection (17)﻿(b), but may direct the Commissioner to alter the determination to such extent as may be necessary to conform to the decision of the High Court and with such effect as provided in section 90(6) of this Act or, where appropriate, section 245S of the Income Tax Act 1976 as so previously in force:
 
   provided that no such fresh determination shall be made by the Commissioner before the resolution of the appeal procedures.
 
@@ -125,9 +125,9 @@
 
 ## History
 
-- Section 136(2)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 136(3)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 136(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(2)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(3)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 136(5): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 471 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 136(11): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 136(17)﻿(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

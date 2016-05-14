@@ -114,6 +114,8 @@
 
   - **(gba)** communicating to a contact person (within the meaning of section 193A of the Student Loan Scheme Act 2011), for the purposes of a request under that section, any information required to be communicated by that section:
 
+  - **(gbb)** communicating to a person referred to in section 209A(2) of the Student Loan Scheme Act 2011 any information specified in subsection (3) of that section for the purposes set out in subsection (1) of that section:
+
   - **(gc)** communicating to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009) any information required for the purpose specified in subsection (2)﻿(b) of that section:
 
   - **(h)** communicating to any officer or employee or agent of any of the State Services any information in relation to the processing of information, data, documents, or any other matter necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner:
@@ -138,7 +140,7 @@
 
     - **(ii)** considers it reasonable and practicable to give that information:
 
-  - **(lb)** communicating, to a person who is named under section RP 18 of the Income Tax Act 2007 by an intermediary as being connected with a deposit to a tax pooling account, the details of the deposit that are connected with the person in the Commissioner's records:
+  - **(lb)** communicating, to a person who is named under section RP 18 of the Income Tax Act 2007 by an intermediary as being connected with a deposit to a tax pooling account, the details of the deposit that are connected with the person in the Commissioner's records:
 
   - **(lc)** communicating to a taxpayer whose return of income is being or has been prepared by another person as an agent of the taxpayer—
 
@@ -255,12 +257,13 @@
 - Section 81(4)﻿(g): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(4)﻿(gb): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(4)﻿(gba): inserted (with effect on 1 April 2012), on 12 April 2012, pursuant to section 58 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 81(4)﻿(gbb): inserted, on 14 May 2016, by section 81(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 81(4)﻿(gc): inserted, on 1 December 2009, by section 216 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 81(4)﻿(l): amended, on 29 August 2011, by section 162(4)﻿(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(4)﻿(l): amended, on 7 October 1998 (applying on and after 1 April 1999), by section 23(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 81(4)﻿(lb): inserted, on 26 March 2003, by section 106 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 81(4)﻿(lb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 81(4)﻿(lc): inserted, on 19 December 2007, by section 220(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 81(4)﻿(lb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 81(4)﻿(lc): inserted, on 19 December 2007, by section 220(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 81(4)﻿(m): inserted, on 10 April 1995, by section 9(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 81(4)﻿(mb): inserted, on 1 October 2006, by section 230(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 81(4)﻿(mc): inserted, on 1 April 2007, by section 189 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

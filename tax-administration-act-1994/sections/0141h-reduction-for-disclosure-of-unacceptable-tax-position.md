@@ -1,6 +1,6 @@
 # Section 141H: Reduction for disclosure of unacceptable tax position
 
-- **(1)** A shortfall penalty payable by a taxpayer under section 141B or section 141D may be reduced if, in the Commissioner's opinion, the taxpayer makes adequate disclosure of the taxpayer's tax position at the time, determined under section 141B(6), the taxpayer takes the taxpayer's tax position.
+- **(1)** A shortfall penalty payable by a taxpayer under section 141B or section 141D may be reduced if, in the Commissioner's opinion, the taxpayer makes adequate disclosure of the taxpayer's tax position at the time, determined under section 141B(6), the taxpayer takes the taxpayer's tax position.
 
 - **(2)** The level by which a shortfall penalty is to be reduced for adequate disclosure is 75%.
 

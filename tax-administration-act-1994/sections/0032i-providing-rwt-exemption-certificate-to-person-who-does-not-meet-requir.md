@@ -4,7 +4,7 @@
 
   - **(a)** will, or is likely to, have for the period, total deductions under the Income Tax Act 2007 that are not less than the total amount of assessable income of the person for the period; or
 
-  - **(b)** would have, or would likely have, in a part of a tax year that falls in the period, total tax credits under section LB 3 of the Income Tax Act 2007 for resident passive income that are more than the income tax liability of the person for the tax year by an amount not less than $500.
+  - **(b)** would have, or would likely have, in a part of a tax year that falls in the period, total tax credits under section LB 3 of the Income Tax Act 2007 for resident passive income that are more than the income tax liability of the person for the tax year by an amount not less than $500.
 
 - **(2)** Despite subsection (1), the Commissioner may not provide an RWT exemption certificate to a person unless they have applied in writing as described in section 32E(3), and include in the application a set of budgeted accounts with details, for the period, of the person’s projected—
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 32I: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 32I: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

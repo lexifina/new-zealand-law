@@ -20,7 +20,7 @@
 
     - **(i)** has not issued a notice of proposed adjustment to the Commissioner for an amount of a tax credit for research and development expenditure for the relevant tax year within the relevant response period; and
 
-    - **(ii)** has not asked for an assessment to be amended under section 113, having provided a detailed research and development statement under section 68D or 68E, as applicable, within the time limit referred to in paragraph (b).
+    - **(ii)** has not asked for an assessment to be amended under section 113, having provided a detailed research and development statement under section 68D or 68E, as applicable, within the time limit referred to in paragraph (b).
 
 - **(2)** If the Commissioner is of the opinion that a tax return provided by a taxpayer—
 
@@ -50,7 +50,7 @@
 - Section 108(1): amended (with effect on 24 October 2001 and applying for the 2002–03 and later income years), on 27 February 2014, by section 139(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 108(1): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(1)﻿(a): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 213(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 108(1)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 108(1)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 108(1A): inserted, on 7 October 1998 (applying to income statements issued in 1999–2000 and subsequent income years), by section 28(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 108(1A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 108(1B): replaced, on 19 December 2007 (applying for 2008–09 and 2009–10 income years), by section 232(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -60,4 +60,4 @@
 - Section 108(2)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 108(2)﻿(b): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 108(2B): inserted, on 29 August 2011, by section 175 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 108(3B): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 108(3B): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

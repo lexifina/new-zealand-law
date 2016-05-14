@@ -1,6 +1,6 @@
 # Section 169: Unpaid tax payments, etc, to constitute charge on employer's or PAYE intermediary's property
 
-- **(1)** Where an employer fails wholly or in part to withhold or deduct an amount of tax or combined tax and earner-related payment in accordance with the employer's obligations under the PAYE rules and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or section 221 of the Accident Compensation Act 2001, or is liable to pay any sum to the Commissioner under the PAYE rules and, where applicable, that section 115 or that section 285 or that section 221, an amount equal to the total for the time being unpaid to the Commissioner in respect of that tax, payment, or sum, (including any late payment penalty or shortfall penalty), and in respect of any judgment obtained for that tax, payment, or sum, (including any costs, fees, or expenses included in the judgment or otherwise payable by the employer to the Commissioner in respect of the judgment) shall be a charge on all the real and personal property of the employer.
+- **(1)** Where an employer fails wholly or in part to withhold or deduct an amount of tax or combined tax and earner-related payment in accordance with the employer's obligations under the PAYE rules and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or section 221 of the Accident Compensation Act 2001, or is liable to pay any sum to the Commissioner under the PAYE rules and, where applicable, that section 115 or that section 285 or that section 221, an amount equal to the total for the time being unpaid to the Commissioner in respect of that tax, payment, or sum, (including any late payment penalty or shortfall penalty), and in respect of any judgment obtained for that tax, payment, or sum, (including any costs, fees, or expenses included in the judgment or otherwise payable by the employer to the Commissioner in respect of the judgment) shall be a charge on all the real and personal property of the employer.
 
 - **(1B)** This section applies to a person instead of an employer if the person is acting as a PAYE intermediary for the employer in relation to an employee and a pay period, and the employer, for the pay period, has—
 
@@ -39,7 +39,7 @@
 
 ## History
 
-- Section 169 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 169 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 169 heading: amended, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 144(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 169(1): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 169(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -47,8 +47,8 @@
 - Section 169(1): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 169(1): amended, on 26 July 1996, by section 50 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 169(1B): inserted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 144(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 169(1B)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 169(1B)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 169(1B)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 169(1B)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 169(1C): inserted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 144(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 169(3): replaced, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 169(4): replaced, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

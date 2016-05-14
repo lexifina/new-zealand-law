@@ -48,7 +48,7 @@
 
 - Section 183A: replaced (with effect on 1 April 1997), on 23 September 1997, by section 104(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 183A(1): replaced, on 1 April 2005, by section 138 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 183A(1)﻿(e): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 697(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 183A(1)﻿(e): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 697(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 183A(1)﻿(h): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 183A(1)﻿(h): amended, on 1 April 2009, by section 23 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 183A(1)﻿(h): amended, on 1 April 2008, by section 264 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

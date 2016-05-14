@@ -11,7 +11,7 @@
 
   - **(c)** a payment of an income-tested benefit.
 
-- **(3)** An employee must notify their employer that their tax code is 1 of the following:
+- **(3)** Except as provided by section 24BA(1D), an employee must notify their employer that their tax code is 1 of the following:
 
   - **(a)** **M** for primary employment earnings when the employee is not entitled to a tax credit under section LC 13 of the Income Tax Act 2007:
 
@@ -39,12 +39,13 @@
 
 ## History
 
-- Section 24B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 24B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 24B(3): amended, on 14 May 2016, by section 78 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24B(3)﻿(a): amended, on 1 April 2013 (applying for the 2013–14 and later tax years), by section 10(1) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 24B(3)﻿(a): amended, on 1 April 2009, by section 39(a) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)﻿(ab): inserted, on 1 April 2009, by section 39(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)﻿(b): repealed, on 1 April 2013 (applying for the 2013–14 and later tax years), by section 10(2) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section 24B(3)﻿(bb): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 130(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 24B(3)﻿(bb): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 130(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 24B(3)﻿(c): replaced, on 1 April 2009, by section 16(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)﻿(d): replaced, on 1 April 2009, by section 16(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)﻿(e): replaced, on 1 October 2008, by section 18(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

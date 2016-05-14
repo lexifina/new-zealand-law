@@ -22,7 +22,7 @@
 
   - **(db)** payments of compensation for loss of earnings or loss of potential earning capacity in so far as the payments relate to a work-related personal injury and are made by the Accident Compensation Corporation under a policy of personal accident or sickness insurance to which section 188(1)﻿(a) of the Accident Insurance Act 1998 applies; or
 
-  - **(e)** an allowance paid under regulations made under section 303 of the Education Act 1989; or
+  - **(e)** an allowance paid under regulations made under section 303 of the Education Act 1989; or
 
   - **(f)** a credit of tax paid under subparts MA to MF and MZ of the Income Tax Act 2007.
 
@@ -46,7 +46,7 @@
 
   - **(c)**
 
-- **(7)** In this section, **employee** includes any person who receives or is entitled to receive a payment that would, but for section RD 3(2) to (4) of the Income Tax Act 2007, be a PAYE income payment.
+- **(7)** In this section, **employee** includes any person who receives or is entitled to receive a payment that would, but for section RD 3(2) to (4) of the Income Tax Act 2007, be a PAYE income payment.
 
 ## History
 

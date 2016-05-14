@@ -8,7 +8,7 @@
 
 - **(1B)** For the purposes of this section, the Commissioner must consider the taxpayer's financial position at the date on which the application for financial relief is made.
 
-- **(2)** The Commissioner may require a taxpayer, or a person on a taxpayer's behalf, to apply for financial relief under subsection (1)﻿(a) by notice.
+- **(2)** The Commissioner may require a taxpayer, or a person on a taxpayer's behalf, to apply for financial relief under subsection (1)﻿(a) by notice.
 
 - **(3)** Upon receiving a request, the Commissioner may—
 

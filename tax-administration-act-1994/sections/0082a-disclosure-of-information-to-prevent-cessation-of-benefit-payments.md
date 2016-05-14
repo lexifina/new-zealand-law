@@ -8,7 +8,7 @@
 
 - **(4)** The Commissioner may compare the information referred to in subsection (2) with other information held by the Inland Revenue Department.
 
-- **(5)** If, as a result of a comparison under this section, the beneficiary is identified, the Commissioner may supply the tax file number of the beneficiary to a person authorised under section 81(4)﻿(o) to receive that information.
+- **(5)** If, as a result of a comparison under this section, the beneficiary is identified, the Commissioner may supply the tax file number of the beneficiary to a person authorised under section 81(4)﻿(o) to receive that information.
 
 - **(6)** A tax file number provided by the Commissioner under subsection (5) may be used by the department for the time being responsible for the administration of the Social Security Act 1964 as if it were supplied by the beneficiary.
 

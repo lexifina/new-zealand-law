@@ -36,6 +36,6 @@
 - Section 108B(2): amended, on 18 December 2006, by section 194(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 108B(2B): inserted, on 18 December 2006, by section 194(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 108B(3)﻿(d): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 660(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 108B(3)﻿(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 108B(3)﻿(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 108B(3)﻿(f): amended, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 116(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108B(3)﻿(g): repealed, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 116(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

@@ -5,7 +5,7 @@
 - **(2)** The person must provide evidence to satisfy the Commissioner of their annual gross income for the accounting year.
   They must provide the evidence within the 3-month period after the end of the accounting year.
 
-- **(3)** For the purposes of subsection (2), the Commissioner may require further evidence, and also for the purposes of section 32L.
+- **(3)** For the purposes of subsection (2), the Commissioner may require further evidence, and also for the purposes of section 32L.
 
 - **(4)** If the person’s annual gross income for the tax year referred to in section 32E(2)﻿(j) is less than $2,000,000, they are liable for late payment penalties in relation to an amount received or derived by them that would have been withheld under the RWT rules, had they not held an RWT exemption certificate.
   Section 139B applies to the person as if—
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 32G: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 32G: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

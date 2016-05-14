@@ -12,7 +12,7 @@
 
 - **(3)** In this section—
 
-  **chief executive** means the person appointed under section 13(1) of the New Zealand Film Commission Act 1978
+  **chief executive** means the person appointed under section 13(1) of the New Zealand Film Commission Act 1978
 
   **Commission** means the New Zealand Film Commission established by section 3 of the New Zealand Film Commission Act 1978
 

@@ -1,6 +1,6 @@
 # Section 20B: No requirement to disclose tax advice document
 
-- **(1)** Despite anything in the Search and Surveillance Act 2012, a person (called in this section and sections 20C to 20G an **information holder**) who is required under 1 or more of sections 16 to 19 or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a document that is a tax advice document for the person to whom the information relates.
+- **(1)** Despite anything in the Search and Surveillance Act 2012, a person (called in this section and sections 20C to 20G an **information holder**) who is required under 1 or more of sections 16 to 19 or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a document that is a tax advice document for the person to whom the information relates.
 
 - **(2)** A document is eligible to be a tax advice document for a person if the document—
 
@@ -24,7 +24,7 @@
 
   - **(c)** the person satisfies the requirements of sections 20E and 20F for the document.
 
-- **(4)** A **tax advisor** is a natural person who is subject to the code of conduct and disciplinary process, referred to in subsection (5)﻿(a)﻿(ii) and (iii), of an approved advisor group.
+- **(4)** A **tax advisor** is a natural person who is subject to the code of conduct and disciplinary process, referred to in subsection (5)﻿(a)﻿(ii) and (iii), of an approved advisor group.
 
 - **(5)** An **approved advisor group** is a group that—
 

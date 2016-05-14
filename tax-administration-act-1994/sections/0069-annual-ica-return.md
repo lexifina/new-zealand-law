@@ -4,7 +4,7 @@
 
   - **(a)** the opening balance and closing balance of the imputation credit account for the tax year:
 
-  - **(b)** the amount and source of all credits and debits that have arisen during the tax year as described in sections OA 5(2) and OA 6(2) of the Income Tax Act 2007:
+  - **(b)** the amount and source of all credits and debits that have arisen during the tax year as described in sections OA 5(2) and OA 6(2) of the Income Tax Act 2007:
 
   - **(c)** the amount of any further income tax payable for the tax year under sections OB 65 to OB 67 of that Act:
 
@@ -28,7 +28,7 @@
 
   - **(i)** further information as may be prescribed or required by the Commissioner.
 
-- **(2)** The annual ICA return required for the tax year by subsection (1) must be provided to the Commissioner no later than—
+- **(2)** The annual ICA return required for the tax year by subsection (1) must be provided to the Commissioner no later than—
 
   - **(a)** the last day of the July that follows the end of the tax year, if the ICA company is an Australian ICA company that is not required to file a return of income for the tax year:
 

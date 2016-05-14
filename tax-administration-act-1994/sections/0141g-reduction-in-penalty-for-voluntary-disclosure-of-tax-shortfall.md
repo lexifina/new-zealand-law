@@ -1,6 +1,6 @@
 # Section 141G: Reduction in penalty for voluntary disclosure of tax shortfall
 
-- **(1)** A shortfall penalty payable by a taxpayer under any of sections 141A to 141EB may be reduced if, in the Commissioner's opinion, the taxpayer makes a full voluntary disclosure to the Commissioner of all the details of the tax shortfall, either—
+- **(1)** A shortfall penalty payable by a taxpayer under any of sections 141A to 141EB may be reduced if, in the Commissioner's opinion, the taxpayer makes a full voluntary disclosure to the Commissioner of all the details of the tax shortfall, either—
 
   - **(a)** before the taxpayer is first notified of a pending tax audit or investigation (referred to in this section as **pre-notification disclosure**); or
 

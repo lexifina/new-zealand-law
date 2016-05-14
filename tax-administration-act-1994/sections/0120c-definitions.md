@@ -16,7 +16,7 @@
 
     - **(ii)** if the Commissioner refunds or applies tax which should be kept and taken into account in respect of satisfying a taxpayer's tax liability at a due date, the day after the day the Commissioner refunds or applies the tax; and
 
-    - **(iii)** for a provisional taxpayer to whom section 120KE(7) applies, the day after whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date; and
+    - **(iii)** for a provisional taxpayer to whom section 120KE(7) applies, the day after whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date; and
 
   - **(b)** for overpaid tax, other than GST or FBT for the final quarter of a tax year, means the later of the following days—
 
@@ -32,9 +32,9 @@
 
     - **(iv)** for a provisional taxpayer other than one to whom section 120KE(1) or (3) applies, the first day of the income year; and
 
-    - **(v)** for a provisional taxpayer to whom section 120KE(6) applies, the later of—
+    - **(v)** for a provisional taxpayer to whom section 120KE(6) applies, the later of—
 
-      - **(A)** the day after the date set out in section RC 18(3) of the Income Tax Act 2007:
+      - **(A)** the day after the date set out in section RC 18(3) of the Income Tax Act 2007:
 
       - **(B)** the day after their last ratio instalment date; and
 
@@ -96,35 +96,35 @@
 
   - **(b)** the tax payable by a taxpayer exceeds the tax paid, the excess is **unpaid tax**.
 
-- **(3)** In the definition of **tax paid**, paragraph (a)﻿(i) includes tax paid in excess that is applied under either section MZ 5 or section MZ 6 of the Income Tax Act 2004.
+- **(3)** In the definition of **tax paid**, paragraph (a)﻿(i) includes tax paid in excess that is applied under either section MZ 5 or section MZ 6 of the Income Tax Act 2004.
 
 ## History
 
 - Section 120C: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 120C(1) *date interest starts* paragraph (a)﻿(iii): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 120C(1) *date interest starts* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) *date interest starts* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) *date interest starts* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 120C(1) *date interest starts* paragraph (b): amended, on 25 September 2000 (applying on and after 1 April 2000), by section 37(1) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 120C(1) *date interest starts* paragraph (b)﻿(i): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) *date interest starts* paragraph (b)﻿(iii): inserted, on 7 October 1998, by section 31(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 120C(1) *date interest starts* paragraph (b)﻿(iv): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) *date interest starts* paragraph (b)﻿(v): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 120C(1) *date interest starts* paragraph (b)﻿(v)﻿(A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) *date interest starts* paragraph (b)﻿(v)﻿(A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) *date interest starts* paragraph (c): amended, on 1 April 2014, by section 114 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 120C(1) *date interest starts* paragraph (c)﻿(iii): amended, on 25 September 2000 (applying on and after 1 April 2000), by section 37(2) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 120C(1) *date interest starts* paragraph (d): inserted, on 25 September 2000 (applying on and after 1 April 2000), by section 37(2) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
-- Section 120C(1) *date interest starts* paragraph (d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) *date interest starts* paragraph (d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) *date interest starts* paragraph (d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 120C(1) *date interest starts* paragraph (d): amended, on 1 April 2003, by section 109(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 120C(1) *date interest starts* paragraph (e): inserted, on 1 April 2003, by section 109(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 120C(1) *date interest starts* paragraph (e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) *date interest starts* paragraph (e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) *date interest starts* paragraph (f): replaced (with effect on 21 June 2005), on 18 December 2006, by section 195 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 120C(1) *date interest starts* paragraph (f)﻿(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 120C(1) *date interest starts* paragraph (f)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) *date interest starts* paragraph (f)﻿(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) *date interest starts* paragraph (f)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) *interest period* paragraph (b)﻿(ii): amended, on 7 October 1998, by section 31(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 120C(1) *interest period* paragraph (b)﻿(iii): repealed, on 21 June 2005 (applying for 2004–05 and later tax years), by section 145(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 120C(1) *tax paid*: replaced, on 6 October 2009, by section 662 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 120C(1) *tax payable*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) *tax payable*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(3): inserted, on 24 October 2001 (applying to income years from 1997–98 to 2001–02 (both income years inclusive)), by section 220(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 120C(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 120C(3): amended, on 26 March 2003 (applying for income years beginning with 1997–98 income year and ending with 2001–02 income year), by section 109(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

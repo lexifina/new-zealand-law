@@ -16,7 +16,7 @@
 
   - **(c)** the person is not in breach in any material respect of any of the taxpayer's other tax obligations; and
 
-  - **(d)** after the refund is made, the person will have paid or be credited as having paid GST for the GST return period or periods in an amount at least equal to the GST that remains the subject of the notice of proposed adjustment or assessment or assessments referred to in subsection (1).
+  - **(d)** after the refund is made, the person will have paid or be credited as having paid GST for the GST return period or periods in an amount at least equal to the GST that remains the subject of the notice of proposed adjustment or assessment or assessments referred to in subsection (1).
 
 ## History
 

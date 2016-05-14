@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to—
 
-  - **(a)** a person who applied for a determination under section 91AAG; or
+  - **(a)** a person who applied for a determination under section 91AAG; or
 
-  - **(b)** a person to whom a determination made under section 91AAG applies through the operation of section 91AAG(5)﻿(b).
+  - **(b)** a person to whom a determination made under section 91AAG applies through the operation of section 91AAG(5)﻿(b).
 
 - **(2)** The person may dispute or challenge the determination under Part 4A and 8A.
 

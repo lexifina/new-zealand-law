@@ -32,7 +32,7 @@
 
   - **(a)** where the return required to be furnished by any taxpayer is a return for a year ending on 31 March, the time for furnishing that return shall not be extended or further extended to a time later than the 31 March that immediately succeeds that 31 March:
 
-  - **(b)** where the return required to be furnished by any taxpayer is, by consent of the Commissioner under section 38, a return for a year ending with the date of the annual balance of the accounts of the taxpayer, the time for furnishing that return shall,—
+  - **(b)** where the return required to be furnished by any taxpayer is, by consent of the Commissioner under section 38, a return for a year ending with the date of the annual balance of the accounts of the taxpayer, the time for furnishing that return shall,—
 
     - **(i)** where that date is between 30 September and the next succeeding 31 March, not be extended or further extended to a time later than the 31 March next succeeding the 31 March that immediately succeeds that date:
 

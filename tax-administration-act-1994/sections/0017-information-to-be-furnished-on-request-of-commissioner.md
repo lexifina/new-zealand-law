@@ -34,7 +34,7 @@
 - Section 17(1B)﻿(b): amended, on 29 August 2011, by section 146(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(1C): inserted, on 26 March 2003, by section 85 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 17(1C): amended, on 25 November 2003, by section 105(2)﻿(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 17(1C)﻿(a): replaced, on 1 April 2010, by section 599(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 17(1C)﻿(a): replaced, on 1 April 2010, by section 599(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 17(1D): inserted, on 26 March 2003, by section 85 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 17(1D): amended, on 29 August 2011, by section 146(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(2): repealed (applying for the income year after the income year in which the Financial Reporting Act 1993 is repealed, and later income years), on 27 February 2014, by section 133(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

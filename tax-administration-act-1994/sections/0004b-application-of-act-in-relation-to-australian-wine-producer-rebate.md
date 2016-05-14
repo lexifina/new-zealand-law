@@ -15,4 +15,4 @@
 ## History
 
 - Section 4B: inserted, on 21 December 2005, by section 10 of the Taxation (Urgent Measures) Act 2005 (2005 No 121).
-- Section 4B(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 4B(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

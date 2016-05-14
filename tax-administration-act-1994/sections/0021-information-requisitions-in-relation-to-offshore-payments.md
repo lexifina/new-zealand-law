@@ -36,7 +36,7 @@
 
   - **(a)** any requisition; and
 
-  - **(b)** any notice given by the Commissioner under subsection (6)—
+  - **(b)** any notice given by the Commissioner under subsection (6)—
 
   that is given by the Commissioner to a person that is—
 
@@ -46,7 +46,7 @@
 
   shall be deemed to be given by the Commissioner to every partner in the partnership.
 
-- **(6)** A copy of every notice given under subsection (1) or subsection (2), if given to a person other than the taxpayer who has claimed a deduction in respect of an offshore payment, shall be given to the taxpayer who has claimed a deduction in respect of the offshore payment; and, for the purposes of section 14, every such copy shall be deemed to be a notice required by this Act to be given by the Commissioner to the taxpayer.
+- **(6)** A copy of every notice given under subsection (1) or subsection (2), if given to a person other than the taxpayer who has claimed a deduction in respect of an offshore payment, shall be given to the taxpayer who has claimed a deduction in respect of the offshore payment; and, for the purposes of section 14, every such copy shall be deemed to be a notice required by this Act to be given by the Commissioner to the taxpayer.
 
 - **(7)** For the purposes of this section, a response to a requisition or a copy of that response shall be deemed not to include an actual response which does not fulfil the requirements of the Commissioner under section 17 set out in the requisition.
 

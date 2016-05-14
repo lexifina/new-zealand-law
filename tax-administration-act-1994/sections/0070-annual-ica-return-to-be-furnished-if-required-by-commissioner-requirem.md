@@ -8,7 +8,7 @@
 
   - **(a)** a debit balance:
 
-  - **(b)** a balance that is less than the amount of a refund that the company would anticipate receiving but for sections RM 13 to RM 17, RM 32, and RZ 6 of the Income Tax Act 2007.
+  - **(b)** a balance that is less than the amount of a refund that the company would anticipate receiving but for sections RM 13 to RM 17, RM 32, and RZ 6 of the Income Tax Act 2007.
 
 - **(3)** An ICA company may furnish to the Commissioner, at any time, an annual ICA return in respect of the period commencing on the first day of any tax year and ending with any day specified by the company within that tax year, being a day that is not more than 7 days earlier than the date on which the annual ICA return is furnished to the Commissioner.
 
@@ -23,11 +23,11 @@
 ## History
 
 - Section 70 heading: replaced, on 25 November 2003, by section 113(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 70 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 70 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 70(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 70(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 70(2B): inserted, on 25 November 2003, by section 113(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 70(2B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 70(2B)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 70(2B)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 70(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 70(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

@@ -16,7 +16,7 @@
 
 - **(3)** The Commissioner must, after the day of determination of final liability, refund or pay to, or apply on behalf of, a disputant whose challenge is successful—
 
-  - **(a)** the tax in dispute paid in accordance with subsection (2B); and
+  - **(a)** the tax in dispute paid in accordance with subsection (2B); and
 
   - **(b)** interest accrued on the tax in dispute under Part 7.
 

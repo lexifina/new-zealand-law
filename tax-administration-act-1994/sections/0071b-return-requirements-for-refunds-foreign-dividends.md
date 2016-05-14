@@ -10,7 +10,7 @@
 
   - **(c)** apply to the Commissioner for the refund of the FDP.
 
-- **(3)** The company described as group company B in section RM 21(2) of that Act must—
+- **(3)** The company described as group company B in section RM 21(2) of that Act must—
 
   - **(a)** file a return of income under section 33 for the income year in which the tax loss arose; and
 

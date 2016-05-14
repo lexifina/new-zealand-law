@@ -1,6 +1,6 @@
 # Section 141K: Increased penalty for obstruction
 
-- **(1)** A shortfall penalty payable by a taxpayer under any of sections 141AA to 141EB may be increased by the Commissioner if the taxpayer obstructs the Commissioner in determining the correct tax position in respect of the taxpayer's tax liabilities.
+- **(1)** A shortfall penalty payable by a taxpayer under any of sections 141AA to 141EB may be increased by the Commissioner if the taxpayer obstructs the Commissioner in determining the correct tax position in respect of the taxpayer's tax liabilities.
 
 - **(2)** The level by which a shortfall penalty may be increased for obstruction is 25%.
 

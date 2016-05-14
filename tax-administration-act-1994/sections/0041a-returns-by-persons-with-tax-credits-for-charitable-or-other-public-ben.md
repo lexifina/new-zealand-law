@@ -28,7 +28,7 @@
 
   - **(b)** a trustee of a deceased person’s estate wishing to wind up the estate.
 
-- **(9)** Despite subsection (1), the Commissioner must not refund the amount of a tax credit unless the requirements of subsections (2) and (3) are met.
+- **(9)** Despite subsection (1), the Commissioner must not refund the amount of a tax credit unless the requirements of subsections (2) and (3) are met.
 
 - **(10)** When the Commissioner has considered an application, the Commissioner must notify the person of the amount of the tax credit under sections LD 1 to LD 3 of that Act and of the amount of refund allowed.
 
@@ -45,7 +45,7 @@
 ## History
 
 - Section 41A heading: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(1) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section 41A: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 41A: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 41A(1): replaced (with effect on 1 April 2009), on 6 October 2009, by section 623(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(1): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(2) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(3): replaced (with effect on 1 April 2009), on 6 October 2009, by section 623(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -14,9 +14,9 @@
 
 - **(2)** When subsection (1) applies, in relation to the payment of provisional tax under section RC 9(3) or (5), or RC 21 of the Income Tax Act 2007, the provisional taxpayer—
 
-  - **(a)** is not liable for use of money interest under section 120D for unpaid tax until their terminal tax date:
+  - **(a)** is not liable for use of money interest under section 120D for unpaid tax until their terminal tax date:
 
-  - **(b)** is not entitled to use of money interest under section 120D for overpaid tax until their terminal tax date.
+  - **(b)** is not entitled to use of money interest under section 120D for overpaid tax until their terminal tax date.
 
 - **(3)** A provisional taxpayer's residual income tax for a tax year is due and payable in 1 instalment on their terminal tax date if—
 
@@ -26,9 +26,9 @@
 
 - **(4)** When subsection (3) applies, in relation to the amount of provisional tax paid or payable for the period in the corresponding income year in which the GST ratio is used, the provisional taxpayer—
 
-  - **(a)** is not liable for use of money interest under section 120D for unpaid tax until their terminal tax date:
+  - **(a)** is not liable for use of money interest under section 120D for unpaid tax until their terminal tax date:
 
-  - **(b)** is not entitled to use of money interest under section 120D for overpaid tax until their terminal tax date.
+  - **(b)** is not entitled to use of money interest under section 120D for overpaid tax until their terminal tax date.
 
 - **(5)** Subsections (6) and (7) apply if, under section RC 18 of the Income Tax Act 2007, a provisional taxpayer changes the way they determine the amount of provisional tax.
 
@@ -44,7 +44,7 @@
 
 - **(7)** For debit interest, the taxpayer is liable for use of money interest—
 
-  - **(a)** for the period of the tax year in which they use the GST ratio, from the later of the dates set out in subsection (6):
+  - **(a)** for the period of the tax year in which they use the GST ratio, from the later of the dates set out in subsection (6):
 
   - **(b)** for the period of the tax year in which they estimate their provisional tax, from whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date.
 
@@ -54,10 +54,10 @@
 
 - Section 120KE: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120KE(1)﻿(b): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 23(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section 120KE(1)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 120KE(1)﻿(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 120KE(1)﻿(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 120KE(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 120KE(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120KE(1)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120KE(1)﻿(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120KE(1)﻿(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120KE(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120KE(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(6): replaced (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by section 240(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 120KE(8): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120KE(8): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

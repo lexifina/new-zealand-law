@@ -64,5 +64,5 @@
 - Section 84(6) *family assistance credit*: repealed (without coming into force), on 1 April 2008, by section 223(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 84(6) *Part KD credit*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 84(6) *qualifying person*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 84(6) *subpart KD credit*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 84(6) *subpart KD credit*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 84(6) *WFF tax credit*: inserted, on 1 April 2008, by section 223(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

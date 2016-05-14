@@ -62,7 +62,7 @@
 
 - **(11)** The Commissioner must report in writing to the Minister on the results of a business group amnesty in a report accompanying a report under section 141L.
 
-- **(12)** The Minister must lay a copy of the report before the House of Representatives at the same time as the report under section 141L.
+- **(12)** The Minister must lay a copy of the report before the House of Representatives at the same time as the report under section 141L.
 
 ## History
 

@@ -46,6 +46,6 @@ Taxation Review Authorities Act 1994
 
 > Schedule: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 
-> Schedule: amended, on 24 May 1999 (applying on and after 24 May 1999), by section 17 of the Estate Duty Repeal Act 1999 (1999 No 64).
+> Schedule: amended, on 24 May 1999 (applying on and after 24 May 1999), by section 17 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
-> Schedule: amended, on 20 May 1999 (applying on and after 20 May 1999), by section 10(1) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+> Schedule: amended, on 20 May 1999 (applying on and after 20 May 1999), by section 10(1) of the Stamp Duty Abolition Act 1999 (1999 No 61).
