@@ -14,7 +14,7 @@
 
     - **(i)** be an employee of the State services under the State Sector Act 1988 serving outside New Zealand; or
 
-    - **(ii)** work overseas as a volunteer or for token payment for a charitable organisation named in regulations made under the Student Loan Scheme Act 2011 and the work meets 1 or more of the requirements in clause 2(1) of Schedule 1 of that Act.
+    - **(ii)** work overseas as a volunteer or for token payment for a charity (within the meaning of section 4(1) of the Student Loan Scheme Act 2011) and the work meets 1 or more of the requirements in schedule 1, clause 2(1) of that Act.
 
 ### Evidence
 
@@ -28,5 +28,5 @@
 - Section MK 2(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 367 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MK 2(1): amended, on 1 April 2008, by section 127(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 2(1)﻿(b): substituted, on 1 April 2008, by section 127(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section MK 2(1)﻿(d)﻿(ii): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section MK 2(1)﻿(d)﻿(ii): replaced, on 14 May 2016, by section 45 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section MK 2 list of defined terms *creditable membership*: inserted, on 1 April 2008, by section 127(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

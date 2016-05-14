@@ -10,7 +10,7 @@
 
     - **(ii)** is abandoned; and
 
-  - **(b)** part of a deduction under section DT 5(Petroleum development expenditure) for the petroleum development expenditure described in paragraph (a) has not been allocated under section EJ 12 or EJ 12B.
+  - **(b)** part of a deduction under section DT 5 (Petroleum development expenditure) for the petroleum development expenditure described in paragraph (a) has not been allocated under section EJ 12 or EJ 12B.
 
 ### Allocation
 

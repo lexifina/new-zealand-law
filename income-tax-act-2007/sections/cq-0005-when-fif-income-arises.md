@@ -62,7 +62,7 @@
 
   - **(f)** at any time in the year, the person is a New Zealand resident who is not a transitional resident and holds the attributing interest; and
 
-  - **(g)** under the relevant calculation method chosen by the person, an income amount is calculated for the year under sections EX 44 to EX 56(which relate to the calculation of FIF income or loss), EX 60 or EX 61 (which relate to top-up FIF income).
+  - **(g)** under the relevant calculation method chosen by the person, an income amount is calculated for the year under sections EX 44 to EX 56 (which relate to the calculation of FIF income or loss), EX 60 or EX 61 (which relate to top-up FIF income).
 
 ### Treatment of transaction under section EX 63, EX 65, or EX 67
 
