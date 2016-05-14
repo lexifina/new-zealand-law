@@ -8,6 +8,14 @@
 
   - **(c)** work to raise the educational standards of a country that is on the Organisation for Economic Co-operation and Development’s list of countries receiving development assistance.
 
-- **(2)** The charity must be specified in regulations at the time the work described in clause 1 is carried out.
+- **(2)** The charity must be listed as a charity under section 27A either—
+
+  - **(a)** at the time the Commissioner grants the application; or
+
+  - **(b)** if the work is completed before an application is made, for the period of work to which the application relates.
 
 - **(3)** The Commissioner may treat a borrower as being physically in New Zealand under section 25(1)﻿(b) for a maximum aggregate period of up to 24 months.
+
+## History
+
+- Schedule 1 clause 2(2): replaced, on 14 May 2016, by section 32 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

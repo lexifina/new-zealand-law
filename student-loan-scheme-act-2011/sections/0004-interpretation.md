@@ -30,7 +30,11 @@
 
   **challenge**, for the purposes of subpart 5 of Part 4, has the same meaning as in section 3(1) of the Tax Administration Act 1994
 
-  **charity** means a charitable organisation that is specified in regulations
+  **charity**—
+
+  - **(a)** means, for the purposes of section 25(1)﻿(b), an entity that is listed as a charity at the relevant time; and
+
+  - **(b)** includes that entity’s international, national, and regional branches, offices, sections, organisations, affiliates, members, associations, and programmes at that relevant time
 
   **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964
 
@@ -46,13 +50,13 @@
 
   - **(c)** any interest calculated and accrued under section 135(1)
 
-  **declaration of adjusted net income** means a declaration in accordance with section 74
-
   **employer** has the same meaning as in paragraphs (a) and (b) of the definition of *employer* in section YA 1 of the Income Tax Act 2007
 
   **employer or PAYE intermediary** means an employer or a person acting as a PAYE intermediary for the employer
 
   **end-of-year repayment obligation** means the repayment obligation of a New Zealand-based borrower for the adjusted net income the borrower derives for a tax year, assessed in accordance with sections 76 and 76A and calculated in accordance with section 77 or 78
+
+  **entity** means the trustees of a trust, a society, or an institution
 
   **excess repayment** has the meaning given to it in section 119
 
@@ -66,11 +70,13 @@
 
   **interim payment** means the amount that a borrower is obliged to pay towards the next tax year's end-of-year repayment obligation in accordance with section 82 or 83 and section 84 or 85
 
-  **late filing penalty** means a penalty imposed under section 155
+  **late notification penalty** means a penalty imposed under section 155
 
   **late payment interest** means interest that a borrower is liable to pay under section 139(1)
 
   **lender** means the Crown acting by and through the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964
+
+  **list** means, in relation to an entity, to include the entity as a charity in the list kept under section 27A
 
   **loan advance** means all—
 
@@ -107,6 +113,16 @@
   **loan interest** means interest that a borrower is liable to pay under section 134(1)
 
   **loan manager** means any person who is appointed by the lender to make, charge, and administer loan advances under the student loan scheme
+
+  **main income equalisation account** has the same meaning as in section EH 36 of the Income Tax Act 2007
+
+  **main income equalisation deposit** means a payment made to the Commissioner on or after 1 April 2014 under section EH 4 of the Income Tax Act 2007, for which a deduction is allowed under section DQ 1 of that Act
+
+  **main income equalisation refund** means a refund under sections EH 8 to EH 26 of the Income Tax Act 2007, to the extent to which the refund—
+
+  - **(a)** relates to a deposit made on or after 1 April 2014; and
+
+  - **(b)** is not interest payable under section EH 6 of the Income Tax Act 2007
 
   **new borrower**, in relation to a tax year, means—
 
@@ -190,6 +206,8 @@
 
     - **(ii)** an election day worker, as defined in section YA 1 of the Income Tax Act 2007
 
+  **Schedule 3 adjustments** has the meaning given to it in section 73
+
   **secondary employment earnings** has the same meaning as in section 3(1) of the Tax Administration Act 1994, except that it—
 
   - **(a)** includes an extra pay; but
@@ -226,6 +244,8 @@
 
   **standard deduction** means a deduction from a borrower's salary or wages in accordance with section 36(2)
 
+  **statement of adjusted net income** and **provides a statement of adjusted net income** have the meaning given to them in section 73
+
   **student loan** means any loan assistance provided to a borrower by means of a loan contract
 
   **student loan scheme** means the scheme established by the Crown on 1 January 1992 to provide loan assistance to tertiary students, as amended from time to time
@@ -251,12 +271,20 @@
 - Section 4(1) *annual gross income*: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 71 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *annual total deduction*: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 71 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *borrower deduction*: replaced (with effect on 1 April 2012), on 8 March 2014, by section 4 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+- Section 4(1) *charity*: replaced, on 14 May 2016, by section 4(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *consolidated loan balance* paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by section 5(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *consolidated loan balance* paragraph (c): inserted (with effect on 1 April 2012), on 12 April 2012, by section 5(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 4(1) *declaration of adjusted net income*: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *declaration of adjusted net income*: repealed, on 14 May 2016, by section 4(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *end-of-year repayment obligation*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *entity*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *interim payment*: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(4) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *late filing penalty*: repealed, on 14 May 2016, by section 4(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) *late notification penalty*: inserted, on 14 May 2016, by section 4(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) *list*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *loan balance* paragraph (a)﻿(iva): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *main income equalisation account*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) *main income equalisation deposit*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) *main income equalisation refund*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *net income*: repealed (with effect on 1 April 2012), on 12 April 2012, by section 5(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *net pre-taxed income*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *new borrower*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(7) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
@@ -268,8 +296,10 @@
 - Section 4(1) *repayment obligation* paragraph (c): replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *repayment obligation* paragraph (d): replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *repayment percentage*: 12% prescribed as the rate for the purposes of this Act, on 1 April 2013, by regulation 3 of the Student Loan Scheme (Repayment Percentage) Regulations 2012 (SR 2012/192).
+- Section 4(1) *Schedule 3 adjustments*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *significant over-deduction*: amended (with effect on 1 April 2012), on 12 April 2012, by section 5(5) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *special deduction rate* paragraph (b): repealed (with effect on 1 April 2012), on 12 April 2012, by section 5(6) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *statement of adjusted net income* and *provides a statement of adjusted net income*: inserted, on 14 May 2016, by section 4(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) *terminal payment*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(7) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *underestimation penalty*: inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(2): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(8) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

@@ -4,7 +4,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - **(a)** prescribing the amount of the annual repayment threshold, or a means by which it may be calculated or ascertained:
 
-- **(b)** specifying charitable organisations for the purposes of the definition of charity in section 4(1):
+- **(b)**
 
 - **(c)** prescribing the repayment percentage, or a means by which it may be calculated or ascertained:
 
@@ -22,4 +22,5 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 ## History
 
+- Section 215(b): repealed, on 14 May 2016, by section 30 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 215(d): replaced, on 30 March 2013, by section 38 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

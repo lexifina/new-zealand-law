@@ -48,6 +48,11 @@
 - [Section 25: Commissioner may treat certain borrowers as being physically in New Zealand](sections/0025-commissioner-may-treat-certain-borrowers-as-being-physically-in-new-ze.md)
 - [Section 26: Method of making application and provision of evidence and information](sections/0026-method-of-making-application-and-provision-of-evidence-and-information.md)
 - [Section 27: Commissioner must notify borrower and specify period or conditions when granting application](sections/0027-commissioner-must-notify-borrower-and-specify-period-or-conditions-whe.md)
+- [Section 27A: Commissioner must keep and publish list of charities](sections/0027a-commissioner-must-keep-and-publish-list-of-charities.md)
+- [Section 27B: When entity qualifies to be listed as charity](sections/0027b-when-entity-qualifies-to-be-listed-as-charity.md)
+- [Section 27C: Application by entity to be listed as charity](sections/0027c-application-by-entity-to-be-listed-as-charity.md)
+- [Section 27D: Commissioner may list tax charities even if no application made](sections/0027d-commissioner-may-list-tax-charities-even-if-no-application-made.md)
+- [Section 27E: Commissioner may remove entity’s listing as charity](sections/0027e-commissioner-may-remove-entitys-listing-as-charity.md)
 
 *Borrowers must notify Commissioner of absence from and return to New Zealand*
 
@@ -61,6 +66,10 @@
 - [Section 32: Interrelationship between subparts 1 and 2](sections/0032-interrelationship-between-subparts-1-and-2.md)
 
 #### Subpart 1: New Zealand-based borrowers' repayment obligations for salary or wages
+
+> Heading: replaced, on 14 May 2016, by section 8 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+> Heading: inserted, on 14 May 2016, by section 9 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 - [Section 33: Application of this subpart](sections/0033-application-of-this-subpart.md)
 
@@ -114,7 +123,7 @@
 - [Section 61: Information to show salary or wage deductions made](sections/0061-information-to-show-salary-or-wage-deductions-made.md)
 - [Section 62: Commissioner must determine question about amount of salary or wage deductions](sections/0062-commissioner-must-determine-question-about-amount-of-salary-or-wage-de.md)
 
-*Significant under-deductions and over-deductions*
+*Standard deductions resulting in significant under-deductions or over-deductions*
 
 - [Section 63: Commissioner determines what is significant under-deduction or significant over-deduction](sections/0063-commissioner-determines-what-is-significant-under-deduction-or-signifi.md)
 - [Section 64: Standard deductions are full and final unless significant error](sections/0064-standard-deductions-are-full-and-final-unless-significant-error.md)
@@ -122,6 +131,12 @@
 - [Section 66: Commissioner must determine whether significant over-deduction made](sections/0066-commissioner-must-determine-whether-significant-over-deduction-made.md)
 - [Section 67: Procedure if significant over-deduction made](sections/0067-procedure-if-significant-over-deduction-made.md)
 - [Section 68: Applicable procedures if significant under-deduction](sections/0068-applicable-procedures-if-significant-under-deduction.md)
+
+*Commissioner deductions resulting in over-deductions*
+
+- [Section 68A: Commissioner over-deduction identified by borrower](sections/0068a-commissioner-over-deduction-identified-by-borrower.md)
+- [Section 68B: Commissioner must determine whether Commissioner over-deduction made](sections/0068b-commissioner-must-determine-whether-commissioner-over-deduction-made.md)
+- [Section 68C: Procedure if Commissioner over-deduction made](sections/0068c-procedure-if-commissioner-over-deduction-made.md)
 
 *Matters of general application to salary or wage deductions*
 
@@ -134,9 +149,9 @@
 > Subpart 2: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 14 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 - [Section 72: Application of this subpart](sections/0072-application-of-this-subpart.md)
-- [Section 73: Meaning of adjusted net income](sections/0073-meaning-of-adjusted-net-income.md)
-- [Section 74: Declaration of adjusted net income](sections/0074-declaration-of-adjusted-net-income.md)
-- [Section 75: Extension of time for making declaration of adjusted net income](sections/0075-extension-of-time-for-making-declaration-of-adjusted-net-income.md)
+- [Section 73: Meaning of adjusted net income, Schedule 3 adjustments, and related terms](sections/0073-meaning-of-adjusted-net-income-schedule-3-adjustments-and-related-term.md)
+- [Section 74: Notification of Schedule 3 adjustments](sections/0074-notification-of-schedule-3-adjustments.md)
+- [Section 75: Extension of time for notification of Schedule 3 adjustments](sections/0075-extension-of-time-for-notification-of-schedule-3-adjustments.md)
 - [Section 76: Commissioner to assess borrower's end-of-year repayment obligation](sections/0076-commissioner-to-assess-borrower-s-end-of-year-repayment-obligation.md)
 - [Section 76A: Commissioner must assess borrowers to whom section 72(b) applies as having zero repayment obligation](sections/0076a-commissioner-must-assess-borrowers-to-whom-section-72-b-applies-as-hav.md)
 - [Section 77: Calculation of borrower's end-of-year repayment obligation if salary or wages less than annual repayment threshold](sections/0077-calculation-of-borrower-s-end-of-year-repayment-obligation-if-salary-o.md)
@@ -222,8 +237,8 @@
 
 #### Subpart 5: New Zealand-based non-resident borrowers and borrowers with New Zealand-based and overseas-based repayment obligations
 
-- [Section 114: Notification of worldwide income by New Zealand-based non-resident borrowers](sections/0114-notification-of-worldwide-income-by-new-zealand-based-non-resident-bor.md)
-- [Section 114A: Extension of time for making notification of worldwide income](sections/0114a-extension-of-time-for-making-notification-of-worldwide-income.md)
+- [Section 114: Notification of Schedule 3 adjustments by New Zealand-based non-resident borrowers](sections/0114-notification-of-schedule-3-adjustments-by-new-zealand-based-non-reside.md)
+- [Section 114A: Extension of time for notification of Schedule 3 adjustments](sections/0114a-extension-of-time-for-notification-of-schedule-3-adjustments.md)
 - [Section 115: Repayment obligations of borrowers who are overseas-based for part of tax year](sections/0115-repayment-obligations-of-borrowers-who-are-overseas-based-for-part-of.md)
 - [Section 115A: Reassessment of borrower's overseas-based repayment obligations in year of return to New Zealand](sections/0115a-reassessment-of-borrower-s-overseas-based-repayment-obligations-in-yea.md)
 - [Section 116: Overseas-based borrowers who derive salary or wages from New Zealand](sections/0116-overseas-based-borrowers-who-derive-salary-or-wages-from-new-zealand.md)
@@ -321,8 +336,8 @@
 
 *Late filing penalties*
 
-- [Section 155: Late filing penalty for certain declarations](sections/0155-late-filing-penalty-for-certain-declarations.md)
-- [Section 156: Due dates for payment of late filing penalty](sections/0156-due-dates-for-payment-of-late-filing-penalty.md)
+- [Section 155: Late notification penalty for Schedule 3 adjustments under section 74](sections/0155-late-notification-penalty-for-schedule-3-adjustments-under-section-74.md)
+- [Section 156: Due dates for payment of late notification penalty](sections/0156-due-dates-for-payment-of-late-notification-penalty.md)
 
 *Student loan shortfall penalties*
 
@@ -370,6 +385,7 @@
 - [Section 174A: Part 8A of Tax Administration Act 1994 applies to challenges under this Act](sections/0174a-part-8a-of-tax-administration-act-1994-applies-to-challenges-under-thi.md)
 - [Section 175: Challenge to details of consolidated loan balance](sections/0175-challenge-to-details-of-consolidated-loan-balance.md)
 - [Section 176: Challenge to decision concerning treating borrowers as being physically in New Zealand](sections/0176-challenge-to-decision-concerning-treating-borrowers-as-being-physicall.md)
+- [Section 176A: Challenge to decision relating to listing of entity as charity](sections/0176a-challenge-to-decision-relating-to-listing-of-entity-as-charity.md)
 - [Section 177: Challenge to special deduction rate certificate for unused repayment threshold](sections/0177-challenge-to-special-deduction-rate-certificate-for-unused-repayment-t.md)
 - [Section 178: Challenge to additional deduction rate notice](sections/0178-challenge-to-additional-deduction-rate-notice.md)
 - [Section 179: Challenge to determination of salary or wage deduction](sections/0179-challenge-to-determination-of-salary-or-wage-deduction.md)
@@ -379,7 +395,7 @@
 - [Section 182A: Challenge to decision concerning repayment holiday](sections/0182a-challenge-to-decision-concerning-repayment-holiday.md)
 - [Section 183: Challenge to interest charged](sections/0183-challenge-to-interest-charged.md)
 - [Section 184: Challenge to decision concerning relief](sections/0184-challenge-to-decision-concerning-relief.md)
-- [Section 185: Challenge to late filing penalty](sections/0185-challenge-to-late-filing-penalty.md)
+- [Section 185: Challenge to late notification penalty](sections/0185-challenge-to-late-notification-penalty.md)
 - [Section 186: Challenge to student loan shortfall penalty](sections/0186-challenge-to-student-loan-shortfall-penalty.md)
 - [Section 187: Person who may make challenge](sections/0187-person-who-may-make-challenge.md)
 - [Section 188: Commissioner's decision on challenges](sections/0188-commissioner-s-decision-on-challenges.md) *(repealed)*
@@ -422,13 +438,14 @@
 - [Section 207: Disclosure of information between authorised persons](sections/0207-disclosure-of-information-between-authorised-persons.md)
 - [Section 208: Disclosure of information between Inland Revenue Department and New Zealand Customs Service for information-matching purposes](sections/0208-disclosure-of-information-between-inland-revenue-department-and-new-ze.md)
 - [Section 209: Power of Commissioner to access arrival or departure information](sections/0209-power-of-commissioner-to-access-arrival-or-departure-information.md)
+- [Section 209A: Disclosure of information to Australian Taxation Office in relation to borrowers who are, or may be, overseas-based](sections/0209a-disclosure-of-information-to-australian-taxation-office-in-relation-to.md)
 
 *Informing and notifying under this Act*
 
 - [Section 210: Meaning of inform](sections/0210-meaning-of-inform.md)
 - [Section 211: Meaning of notify](sections/0211-meaning-of-notify.md)
 - [Section 212: Meaning of notify a person in writing](sections/0212-meaning-of-notify-a-person-in-writing.md)
-- [Section 213: Meaning of formally notify](sections/0213-meaning-of-formally-notify.md)
+- [Section 213: Meaning of formally notify](sections/0213-meaning-of-formally-notify.md) *(repealed)*
 - [Section 214: Notice requirements of Tax Administration Act 1994 do not apply](sections/0214-notice-requirements-of-tax-administration-act-1994-do-not-apply.md)
 
 *Regulations*

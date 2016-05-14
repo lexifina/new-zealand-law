@@ -14,7 +14,7 @@
 
   - **(a)** means—
 
-    - **(i)** a late filing penalty:
+    - **(i)** a late notification penalty:
 
     - **(ii)** an underestimation penalty:
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 146A: inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 62 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 146A(3)﻿(a)﻿(i): replaced, on 14 May 2016, by section 19 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

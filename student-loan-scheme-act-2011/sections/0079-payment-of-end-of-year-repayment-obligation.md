@@ -10,7 +10,7 @@
 
   - **(a)** the borrower's end-of-year repayment obligation for a tax year is $1,000 or more; or
 
-  - **(b)** the borrower has not made a declaration of adjusted net income for a tax year, provided a return of income, or provided details of his or her adjusted net income under section 114 for a tax year, and the amount of the borrower's end-of-year repayment obligation for the immediately preceding tax year was $1,000 or more.
+  - **(b)** the borrower has not provided a statement of adjusted net income for a tax year, and the borrower’s end-of-year repayment obligation for the immediately preceding tax year was $1,000 or more.
 
 - **(3)** A borrower must also pay interim payments for the next tax year—
 
@@ -23,4 +23,4 @@
 ## History
 
 - Section 79: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 14 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 79(2)﻿(b): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 73 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 79(2)﻿(b): replaced, on 14 May 2016, by section 14 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

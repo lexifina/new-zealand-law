@@ -28,7 +28,7 @@
 
     - **(i)** the amount of the borrower's end-of-year repayment obligation for the immediately preceding tax year multiplied by 105%; or
 
-    - **(ii)** if the borrower did not make a declaration of adjusted net income for the immediately preceding tax year, the amount of the borrower's end-of-year repayment obligation for the year before the immediately preceding tax year multiplied by 110%; but
+    - **(ii)** if the borrower did not provide a statement of adjusted net income for the immediately preceding tax year, the amount of the borrower’s end-of-year repayment obligation for the year before the immediately preceding tax year multiplied by 110%; but
 
   - **(b)** the amount calculated in accordance with paragraph (a) must not exceed the sum of the borrower's loan balance on 1 April of the relevant tax year plus any loan advances made or charged to the borrower for that tax year after that date.
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 82: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 14 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 82(3)﻿(a)﻿(ii): replaced, on 14 May 2016, by section 15 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

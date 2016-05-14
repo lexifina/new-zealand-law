@@ -45,6 +45,13 @@
 
 - [Clause 18: Savings provision for section 110](0018-savings-provision-for-section-110.md)
 
+### Part 4: Transitional provisions relating to Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016
+
+> Schedule 6 Part 4: inserted, on 14 May 2016, by section 35(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+- [Clause 19: Application of specified amendments](0019-application-of-specified-amendments.md)
+- [Clause 20: Existing charities to be listed as charities on commencement](0020-existing-charities-to-be-listed-as-charities-on-commencement.md)
+
 ## History
 
 - Schedule 6 heading: replaced, on 30 March 2013, by section 43(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

@@ -10,7 +10,10 @@
 | Principal Act as enacted | Part 1 |
 | *Amendment Acts* |  |
 | Provisions relating to Student Loan Scheme Amendment Act 2013 | Part 2 |
+| Provisions relating to Student Loan Scheme Amendment Act 2014 | Part 3 |
+| Provisions relating to Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 | Part 4 |
 
 ## History
 
 - Section 220: replaced, on 30 March 2013, by section 39 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 220(2) table: amended, on 14 May 2016, by section 31 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
