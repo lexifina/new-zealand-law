@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Harmful Digital Communications Act Commencement Order 2016
+
 Harmful Digital Communications Act Commencement Order 2015
