@@ -26,7 +26,7 @@
 
 - **(3BA)**
 
-- **(3C)** The adjustments (by any percentage movement upwards in the CPI) required under subsection (3B) as at 1 April in any year from 2011 to 2017 (inclusive) must, despite subsections (3B) and (3F), be calculated,—
+- **(3C)** The adjustments (by any percentage movement upwards in the CPI) required under subsection (3B) as at 1 April in any year from 2011 to 2021 (inclusive) must, despite subsections (3B) and (3F), be calculated,—
 
   - **(a)** if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the consumers price index-all groups published by Statistics New Zealand; and
 
@@ -62,6 +62,7 @@
 - Section 303(3B): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(3BA): repealed, on 30 April 2016, by section 303(6).
 - Section 303(3C): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
+- Section 303(3C): amended, on 31 May 2016, by section 7 of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
 - Section 303(3C): amended, on 24 October 2012, by section 3 of the Education (Student Allowances Indexation—Budget Measures) Amendment Act 2012 (2012 No 79).
 - Section 303(3D): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(3E): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
