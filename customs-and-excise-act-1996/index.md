@@ -270,6 +270,7 @@
 - [Section 79AA: Increases of 10% on 1 January 2011 and 2012 must be made in or by Excise and Excise-equivalent Duties Table (Tobacco Products Indexation or Other) Amendment Orders 2010 and 2011](sections/0079aa-increases-of-10-on-1-january-2011-and-2012-must-be-made-in-or-by-excis.md) *(repealed)*
 - [Section 79AB: Rates of duties for tobacco products increased by 10% if not indexed on 1 January in 2013 to 2016](sections/0079ab-rates-of-duties-for-tobacco-products-increased-by-10-if-not-indexed-on.md) *(repealed)*
 - [Section 79AC: Rates of duties on motor spirits increased by 3 cents on 1 July in 2013, 2014, and 2015](sections/0079ac-rates-of-duties-on-motor-spirits-increased-by-3-cents-on-1-july-in-201.md) *(repealed)*
+- [Section 79AD: Rates of duties for tobacco products increased by 10% if not indexed on 1 January in 2017 to 2020](sections/0079ad-rates-of-duties-for-tobacco-products-increased-by-10-if-not-indexed-on.md)
 - [Section 79A: Power to alter rates of excise duty and excise-equivalent duty on motor spirits by Order in Council](sections/0079a-power-to-alter-rates-of-excise-duty-and-excise-equivalent-duty-on-moto.md)
 - [Section 80: Orders are confirmable instruments](sections/0080-orders-are-confirmable-instruments.md)
 - [Section 80A: Orders may be revoked or varied by resolution of House of Representatives](sections/0080a-orders-may-be-revoked-or-varied-by-resolution-of-house-of-representati.md)

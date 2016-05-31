@@ -32,6 +32,12 @@
 
 - **(3A)**
 
+- **(3B)** If an Order in Council is made under subsection (1), changes the rates of excise duty and excise-equivalent duty for tobacco products, and comes into force on 1 January in 2017, 2018, 2019, or 2020, then despite subsections (1) to (3),—
+
+  - **(a)** every new rate of excise duty or excise-equivalent duty that the Order in Council imposes on a tobacco product is calculated by adding 10% of the existing rate of duty on the product to the result achieved by applying the formula in subsection (3); and
+
+  - **(b)** the Order in Council must be called (as the case requires) an Excise and Excise-equivalent Duties Table (Tobacco Products Indexation and Separate 10% Increase) Amendment Order 2016, 2017, 2018, or 2019.
+
 - **(4)** In this section,—
 
   **alcoholic beverages** means goods that are—
@@ -50,4 +56,5 @@
 - Section 79(2)﻿(c): amended, on 6 March 2007, by section 10(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 79(3): amended, on 6 March 2007, by section 10(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 79(3A): repealed, on 1 January 2016, by section 5(2) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012 (2012 No 77).
+- Section 79(3B): inserted, on 31 May 2016, by section 4(1) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
 - Section 79(4): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
