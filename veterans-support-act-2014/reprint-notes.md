@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): section 12
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
 Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): subpart 2

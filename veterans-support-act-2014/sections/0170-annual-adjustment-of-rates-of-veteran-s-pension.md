@@ -18,7 +18,7 @@
 
   - **(b)** the CPI for the quarter that ends on the immediately preceding 31 December.
 
-- **(4)** The adjustments (by any percentage movements upwards in the CPI) required under subsection (3) as at 1 April in 2015, 2016, and 2017 must, despite subsections (2) and (3), be calculated using index numbers of the CPI, excluding cigarettes and other tobacco products, published by Statistics New Zealand.
+- **(4)** The adjustments (by any percentage movements upwards in the CPI) required under subsection (3) as at 1 April in any year from 2015 to 2021 (inclusive) must, despite subsections (2) and (3), be calculated using index numbers of the CPI, excluding cigarettes and other tobacco products, published by Statistics New Zealand.
 
 - **(5)** If the relationship rate, the single living alone rate, or the single sharing accommodation rate does not meet the relevant criteria described in subsection (6), the rate must be adjusted to meet the criteria.
 
@@ -37,3 +37,7 @@
   - **(b)** must not reduce any of the rates of veteran's pension:
 
   - **(c)** come into force, or are to be treated as having come into force, on 1 April of the calendar year in which they are made, and apply to veterans' pensions payable on and after that date.
+
+## History
+
+- Section 170(4): amended, on 31 May 2016, by section 12 of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
