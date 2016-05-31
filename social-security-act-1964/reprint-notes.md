@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): sections 10, 11
+
 Social Security (Rates of Benefits and Allowances) Order 2016 (LI 2016/53): clause 4
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): section 70

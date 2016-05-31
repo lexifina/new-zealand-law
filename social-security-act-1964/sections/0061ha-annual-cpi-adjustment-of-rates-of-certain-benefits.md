@@ -6,7 +6,7 @@
 
 - **(2A)**
 
-- **(3)** The adjustments (by any percentage movement upwards in the CPI) required under subsection (2) as at 1 April in any year from 2011 to 2017 (inclusive) must, despite subsections (1) and (2), be calculated,—
+- **(3)** The adjustments (by any percentage movement upwards in the CPI) required under subsection (2) as at 1 April in any year from 2011 to 2021 (inclusive) must, despite subsections (1) and (2), be calculated,—
 
   - **(a)** if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the consumers price index-all groups published by Statistics New Zealand; and
 
@@ -27,6 +27,7 @@
 - Section 61HA(2): amended, on 15 July 2013, by section 95(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61HA(2): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 61HA(2A): repealed, on 30 April 2016, by section 61HA(7).
+- Section 61HA(3): amended, on 31 May 2016, by section 10 of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
 - Section 61HA(3): amended, on 24 October 2012, by section 3 of the Social Security (Indexation—Budget Measures) Amendment Act 2012 (2012 No 82).
 - Section 61HA(6): amended, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 61HA(7): repealed, on 30 April 2016, by section 61HA(7).
