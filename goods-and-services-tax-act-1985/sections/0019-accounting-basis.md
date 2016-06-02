@@ -4,13 +4,13 @@
 
 - **(1B)** Despite subsection (1), if the Commissioner registers a non-resident person under section 54B, the person must account for tax payable on a payments basis for the purpose of section 20.
 
-- **(2)** The Commissioner may, on application in writing in that behalf by a registered person, direct that for the purposes of section 20 the registered person account for tax payable—
+- **(2)** The Commissioner may, on application in that behalf by a registered person, direct that for the purposes of section 20 the registered person account for tax payable—
 
   - **(a)** on a payments basis, if the registered person satisfies the requirements of section 19A(1); or
 
   - **(b)** on a hybrid basis.
 
-- **(3)** The Commissioner may, on application in writing in that behalf by a registered person who pursuant to a direction of the Commissioner accounts for tax payable on a hybrid basis or a payments basis, direct that the registered person account for tax payable—
+- **(3)** The Commissioner may, on application in that behalf by a registered person who pursuant to a direction of the Commissioner accounts for tax payable on a hybrid basis or a payments basis, direct that the registered person account for tax payable—
 
   - **(a)** on an invoice basis; or
 
@@ -33,4 +33,6 @@
 - Section 19: substituted, on 1 April 1991 (applying to allow changes in a registered person's accounting basis in respect of taxable periods commencing on and after 1 April 1991), by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 19(1): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 95(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 19(1B): inserted, on 1 April 2014, by section 126 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 19(2): amended, on 2 June 2016, by section 187(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 19(3): amended, on 2 June 2016, by section 187(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 19(3B): inserted, on 2 November 2012 (applying in relation to an application for a change to a registered person's accounting basis received on or after that date), by section 213 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

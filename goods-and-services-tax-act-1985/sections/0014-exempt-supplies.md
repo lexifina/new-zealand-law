@@ -40,7 +40,7 @@
 
   - **(c)** a supply of goods and services which (although being part of a supply of goods and services which, but for this paragraph, would be an exempt supply under subsection (1)﻿(a)) is not in itself, as between the supplier of that first-mentioned supply and the recipient, a supply of financial services in respect of which subsection (1)﻿(a) applies.
 
-- **(2)** A supplier and a recipient may agree, in writing, that a supply under subsection (1)﻿(cb) is not an exempt supply if—
+- **(2)** A supplier and a recipient may agree, recording their agreement in a document, that a supply under subsection (1)﻿(cb) is not an exempt supply if—
 
   - **(a)** the lease was entered into before 16 May 2000; and
 
@@ -72,4 +72,5 @@
 - Section 14(1)﻿(e): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 92(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 14(1B): inserted, on 3 April 2006 (applying in relation to the insertion of section 14(1B)﻿(b) for supplies of financial services that are made on or after 3 April 2006), by section 289(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 14(2): added, on 10 October 2000 (applying on and after 10 October 2000), by section 92(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 14(2): amended, on 2 June 2016, by section 186 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 14(3): substituted, on 25 November 2003 (applying to an amount of penalty, interest, charge or fee that is imposed on or after 1 July 2003), by section 152(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

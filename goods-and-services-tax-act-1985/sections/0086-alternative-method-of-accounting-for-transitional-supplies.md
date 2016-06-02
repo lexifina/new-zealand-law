@@ -1,6 +1,6 @@
 # Section 86: Alternative method of accounting for transitional supplies
 
-- **(1)** For the purposes of this Act, where any registered person who is required to account for tax payable on a payments basis pursuant to section 19 makes application in writing, the Commissioner shall direct that the provisions of this section shall apply to that registered person in respect of any supply or class of supply determined at the discretion of the Commissioner (hereafter in this section referred to as a specified supply).
+- **(1)** For the purposes of this Act, where any registered person who is required to account for tax payable on a payments basis pursuant to section 19 makes application, the Commissioner shall direct that the provisions of this section shall apply to that registered person in respect of any supply or class of supply determined at the discretion of the Commissioner (hereafter in this section referred to as a specified supply).
 
 - **(2)** For the purposes of this Act, in respect of any specified supply, where the Commissioner has made a determination in accordance with subsection (1),—
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 86: added (with effect on 3 December 1985), on 8 August 1986, by section 38 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 86(1): amended, on 2 June 2016, by section 207 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

@@ -50,7 +50,7 @@
 
   - **(b)** the Commissioner is otherwise satisfied that any member of a group of companies has ceased to be so eligible,—
 
-  the Commissioner shall, by notice in writing given to that member or that representative member, terminate that membership from such date as may be specified in the notice.
+  the Commissioner shall, by notice given to that member or that representative member, terminate that membership from such date as may be specified in the notice.
 
 - **(6)** For the purposes of this Act, any notice served in accordance with this Act, which is addressed to the representative member of any group of companies shall be deemed to be served on that representative member and on all members of that group of companies.
 
@@ -110,6 +110,7 @@
 - Section 55(4)﻿(d): amended, on 18 December 2006, by section 218(6)﻿(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 55(4AA): repealed, on 18 December 2006, by section 218(7) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 55(4A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 110(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 55(5): amended, on 2 June 2016, by section 195 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 55(5)﻿(a): substituted, on 23 September 1997, by section 115 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 55(7): amended, on 1 January 2005, by section 164(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 55(7)﻿(b): amended, on 1 October 2007, by section 295 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

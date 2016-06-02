@@ -8,7 +8,7 @@
 
     - **(i)** the person selling the goods, if subparagraph (ii) does not apply; or
 
-    - **(ii)** the person whose goods are sold, if the person supplies a written statement under section 5(2)﻿(a) to the person selling the goods and the Commissioner considers that the written statement is incorrect:
+    - **(ii)** the person whose goods are sold, if the person provides a notice under section 5(2)﻿(a) to the person selling the goods and the Commissioner considers that the notice is incorrect:
 
   - **(c)** a person whose registration has been cancelled under section 52(5) with effect from the original date of registration:
 
@@ -35,6 +35,7 @@
 ## History
 
 - Section 51B: inserted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by section 158(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 51B(1)﻿(b)﻿(ii): replaced, on 2 June 2016, by section 192 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 51B(1)﻿(d): inserted, on 1 April 2014, by section 138 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 51B(4): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51B(5): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

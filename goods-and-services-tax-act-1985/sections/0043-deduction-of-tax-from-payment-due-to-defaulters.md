@@ -48,7 +48,7 @@
 
 - **(1C)** Subsection (1B) does not apply when the joint bank account is an account of a partnership that files a return of income under section 33(1) of the Tax Administration Act 1994.
 
-- **(2)** Where any registered person has made default in the payment to the Commissioner of any tax or interest or late payment penalty or shortfall penalty payable by the registered person under this Act or the Tax Administration Act 1994, or any part of any such interest or tax or penalty, (collectively referred to in this section as *unpaid tax*), the Commissioner may from time to time by notice in writing require any person to—
+- **(2)** Where any registered person has made default in the payment to the Commissioner of any tax or interest or late payment penalty or shortfall penalty payable by the registered person under this Act or the Tax Administration Act 1994, or any part of any such interest or tax or penalty, (collectively referred to in this section as *unpaid tax*), the Commissioner may from time to time by notice require any person to—
 
   - **(a)** deduct or extract, in one sum, from any amount that is, or becomes, an amount payable in relation to that registered person such sum as is equal to the lesser of—
 
@@ -78,11 +78,13 @@
 
   - **(b)** the amount of $10 per week.
 
-- **(4)** Any notice under this section may be at any time revoked by the Commissioner by a subsequent notice to the person to whom the original notice was given (in this section referred to as *the debtor*), and shall be so revoked at the request of the registered person at any time when the Commissioner is satisfied that all unpaid tax then due and payable by the registered person has been paid.
+- **(4)** Any notice under this section may be at any time revoked by the Commissioner by a subsequent notice to the person to whom the original notice was given (in this section referred to as *the debtor*), and must be revoked by the Commissioner on application for revocation by the registered person at any time when the Commissioner is satisfied that all unpaid tax then due and payable by the registered person has been paid.
 
-- **(5)** A copy of every notice given, under subsection (2) or subsection (4), to any person in respect of any unpaid tax shall be given forthwith by the Commissioner to the registered person; and, for the purposes of section 17 of the Tax Administration Act 1994, every such copy shall be deemed to be a notice required by this Act to be given by the Commissioner to the registered person.
+- **(5)** The Commissioner must provide a copy of a notice that is given in relation to any unpaid tax to a person under subsection (2) or (4) to the registered person, and the copy must be provided at the time the notice is given.
 
-- **(6)** Whenever, pursuant to a notice under this section, any deduction or extraction is made from any amount payable to any registered person, that registered person shall be entitled to receive from the debtor a statement in writing of the fact of the deduction or extraction and of the purpose for which it was made.
+- **(5B)** Despite subsection (5), for a notice relating to an amount of wages or salary described in subsection (3), the Commissioner may dispense with the requirement to send a copy of the notice to the registered person if, after making reasonable inquiries, the Commissioner has, or can find, no valid address for the registered person.
+
+- **(6)** Whenever, pursuant to a notice under this section, any deduction or extraction is made from any amount payable to any registered person, that registered person shall be entitled to receive from the debtor notification of the fact of the deduction or extraction and of the purpose for which it was made.
 
 - **(7)** Any person making any deduction, extraction, or payment pursuant to a notice under this section shall be deemed to have been acting under the authority of the registered person to whom the notice relates and of all other persons concerned and is hereby indemnified in respect of such deduction, extraction, or payment.
 
@@ -107,7 +109,11 @@
 - Section 43(1) *bank* paragraph (c): repealed (with effect on 1 July 1994), on 14 September 1994, by section 6 of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 43(1B): inserted, on 21 December 2010, by section 18 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 43(1C): inserted, on 21 December 2010, by section 18 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 43(2): amended, on 2 June 2016, by section 190(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 43(2): amended, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 10 of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 43(2A): inserted (with effect on 1 April 1997), on 23 September 1997, by section 114(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 43(2B): inserted (with effect on 1 April 1997), on 23 September 1997, by section 114(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 43(5): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 43(4): amended, on 2 June 2016, by section 190(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 43(5): replaced, on 2 June 2016, by section 190(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 43(5B): inserted, on 2 June 2016, by section 190(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 43(6): amended, on 2 June 2016, by section 190(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

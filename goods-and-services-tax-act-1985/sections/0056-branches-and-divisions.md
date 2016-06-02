@@ -1,10 +1,10 @@
 # Section 56: Branches and divisions
 
-- **(1)** Where a taxable activity is carried on by any registered person in branches or divisions, that registered person may apply in writing to the Commissioner for any such branch or division to be registered as a separate registered person for the purposes of this Act.
+- **(1)** Where a taxable activity is carried on by any registered person in branches or divisions, that registered person may apply to the Commissioner for any such branch or division to be registered as a separate registered person for the purposes of this Act.
 
 - **(2)** The Commissioner shall, upon application made pursuant to subsection (1), register any branch or division as a separate registered person if each such branch or division maintains an independent system of accounting and can be separately identified by reference to the nature of the activities carried on or the location of the branch or division, and where any such branch or division is so separately registered, any taxable activity carried on by that branch or division shall, to that extent, be deemed not to be carried on by the registered person first mentioned in subsection (1).
 
-- **(3)** The registered person first mentioned in subsection (1) may, at any time, apply in writing to the Commissioner for any branch or division separately registered under subsection (2) to cease to be so registered, and the Commissioner shall cancel that separate registration with effect from the last day of the taxable period of the branch or division during which that application was made, and any taxable activity carried on by that branch or division shall thereafter, to that extent, be deemed to be carried on by the registered person first mentioned in subsection (1).
+- **(3)** The registered person first mentioned in subsection (1) may, at any time, apply to the Commissioner for any branch or division separately registered under subsection (2) to cease to be so registered, and the Commissioner shall cancel that separate registration with effect from the last day of the taxable period of the branch or division during which that application was made, and any taxable activity carried on by that branch or division shall thereafter, to that extent, be deemed to be carried on by the registered person first mentioned in subsection (1).
 
 - **(4)** The Commissioner shall cancel the separate registration of any branch or division on the cancellation of the registration of the registered person first mentioned in subsection (1).
 
@@ -14,6 +14,8 @@
 
 ## History
 
+- Section 56(1): amended, on 2 June 2016, by section 196(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 56(3): amended, on 2 June 2016, by section 196(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 56(6): amended, on 1 October 2007, by section 296(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 56(6): amended, on 1 April 1991, by section 5(8) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 56(6): amended (with effect on 17 March 1988), on 24 March 1988, by section 2(7)﻿(b) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).

@@ -22,7 +22,7 @@
 
 - **(2)** Where a mortgagee is in possession of any land or other property previously mortgaged by the mortgagor, being a registered person, the Commissioner may, from the date on which the mortgagee took possession of that land or other property, until such time as the mortgagee ceases to be in possession of that land or other property, deem the mortgagee, in any case where and to the extent that the mortgagee carries on any taxable activity of the mortgagor, to be a registered person.
 
-- **(3)** Any person who becomes a specified agent, or who as a mortgagee in possession carries on any taxable activity of the mortgagor, shall, within 21 days of becoming a specified agent or commencing that taxable activity of the mortgagor, inform the Commissioner in writing of that fact and of the date of the death or of the liquidation or receivership or bankruptcy or mortgagee taking possession of any land or other property previously mortgaged by the mortgagor, or of the nature of the incapacity and the date on which it began.
+- **(3)** Any person who becomes a specified agent, or who as a mortgagee in possession carries on any taxable activity of the mortgagor, shall, within 21 days of becoming a specified agent or commencing that taxable activity of the mortgagor, notify the Commissioner of that fact and of the date of the death or of the liquidation or receivership or bankruptcy or mortgagee taking possession of any land or other property previously mortgaged by the mortgagor, or of the nature of the incapacity and the date on which it began.
 
 ## History
 
@@ -34,4 +34,5 @@
 - Section 58(1C): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 112(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 58(1C): amended, on 25 November 2003 (applying to deductions relating to supplies made in taxable periods beginning on or after 1 April 2002), by section 166(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 58(1D): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 112(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(3): amended, on 2 June 2016, by section 198 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 58(3): amended, on 14 December 1992, by section 11(2) of the Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).

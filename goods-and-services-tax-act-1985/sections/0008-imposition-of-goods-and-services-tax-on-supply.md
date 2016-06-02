@@ -23,7 +23,7 @@
   - **(b)** for any days in the person's taxable period that fall outside the transitional period, apportioned on a pro rata basis.
 
 - **(2E)** If a registered person has supplied services in the transitional period by way of the facilitation of inbound tour operations and tax was paid under this section in relation to the services, the person is entitled to a refund of the amount of tax paid.
-  They must apply for the refund in writing within the period that starts on the date of Royal assent of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 and ends 6 months after that date.
+  They must apply for the refund within the period that starts on the date of Royal assent of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 and ends 6 months after that date.
 
 - **(2F)** For the purposes of subsections (2B) and (2C), services that consist of the facilitation of inbound tour operations means the services that a registered person provides in packaging 1 or more domestic tourism products and services in New Zealand and selling them outside New Zealand to a non-resident person.
   The tourism products and services may include accommodation, meals, transport, and other activities.
@@ -80,6 +80,7 @@
 - Section 8(2C): inserted (with effect on 1 July 2007), on 8 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 8(2D): inserted (with effect on 1 July 2007), on 8 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 8(2E): inserted (with effect on 1 July 2007), on 8 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2E): amended, on 2 June 2016, by section 184 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 8(2F): inserted (with effect on 1 July 2007), on 8 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 8(3): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(3): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

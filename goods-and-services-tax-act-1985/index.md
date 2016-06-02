@@ -172,6 +172,7 @@
 ### Part 11: General provisions
 
 - [Section 75: Keeping of records](sections/0075-keeping-of-records.md)
+- [Section 75B: General rules for giving information or communicating matters](sections/0075b-general-rules-for-giving-information-or-communicating-matters.md)
 - [Section 76: Avoidance](sections/0076-avoidance.md)
 - [Section 77: New Zealand currency](sections/0077-new-zealand-currency.md)
 - [Section 78: Effect of imposition or alteration of tax](sections/0078-effect-of-imposition-or-alteration-of-tax.md)

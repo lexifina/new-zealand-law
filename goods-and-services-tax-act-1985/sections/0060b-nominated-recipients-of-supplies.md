@@ -6,7 +6,7 @@
 
 - **(3)** If person C pays the full consideration for the supply, the supply is treated as a supply from person A to person C and the existence of person B is ignored.
 
-- **(4)** If person B and person C each pay part of the consideration for the supply, the supply is treated as a supply from person A to person B. However, person B and person C may agree in writing that the supply is to be treated as a supply made to person C, but no such agreement can be made if person B has claimed input tax in relation to the supply.
+- **(4)** If person B and person C each pay part of the consideration for the supply, the supply is treated as a supply from person A to person B. However, person B and person C may agree, recording their agreement in a document, that the supply is to be treated as a supply made to person C, but no such agreement can be made if person B has claimed input tax in relation to the supply.
 
 - **(5)**
 
@@ -17,5 +17,6 @@
 ## History
 
 - Section 60B: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 20(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 60B(4): amended, on 2 June 2016, by section 200 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 60B(5): repealed (with effect on 1 April 2011), on 2 November 2012, by section 224(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 60B(6): amended (with effect on 1 April 2011), on 2 November 2012, by section 224(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

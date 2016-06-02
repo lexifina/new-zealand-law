@@ -18,7 +18,7 @@
 
 - **(3A)** When an individual member dies, the member's estate is severally liable in due course of administration for tax payable by the unincorporated body to the extent that it remains unpaid, whether or not the individual was a member on the date of their death.
 
-- **(3B)** For the purpose of subsections (3) and (3A), a member does not stop being a member of the unincorporated body until the date on which the Commissioner receives written notice of a change in membership of the body.
+- **(3B)** For the purpose of subsections (3) and (3A), a member does not stop being a member of the unincorporated body until the date on which the Commissioner is notified of a change in membership of the body.
 
 - **(4)** For the purposes of this Act, any notice served in accordance with this Act which is addressed to an unincorporated body by the name in which it is registered pursuant to this Act, shall be deemed to be served on that body and on all members of that body.
 
@@ -42,6 +42,7 @@
 - Section 57(3): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 111(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(3A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 111(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(3B): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 111(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(3B): amended, on 2 June 2016, by section 197 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 57(4): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 111(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(5): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 111(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(6): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 111(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

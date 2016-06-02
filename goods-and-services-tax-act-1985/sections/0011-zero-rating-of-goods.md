@@ -80,7 +80,7 @@
 
   - **(m)** the supply to a registered person of a taxable activity, or part of a taxable activity, that is a going concern at the time of the supply, if—
 
-    - **(i)** the supply is agreed by the supplier and the recipient, in writing, to be the supply of a going concern; and
+    - **(i)** the supplier and the recipient agree that the supply is the supply of a going concern, and their agreement is recorded in a document; and
 
     - **(ii)** the supplier and the recipient intend that the supply is of a taxable activity, or part of a taxable activity, that is capable of being carried on as a going concern by the recipient; or
 
@@ -112,7 +112,7 @@
 
   - **(b)** the goods have been or will be reimported into New Zealand by the supplier.
 
-- **(3B)** Subsection (3)﻿(a) does not apply to a supply of goods if the recipient gives the registered person at or before the time of the supply an undertaking in writing that neither the recipient nor an associated person will cause the goods to be reimported into New Zealand in a condition that is substantially the same as the condition the goods were in when the supply was charged with tax under subsection (1)﻿(a) to (1)﻿(l).
+- **(3B)** Subsection (3)﻿(a) does not apply to a supply of goods if the recipient gives the registered person at or before the time of the supply an undertaking, and records the undertaking in a document, that neither the recipient nor an associated person will cause the goods to be reimported into New Zealand in a condition that is substantially the same as the condition the goods were in when the supply was charged with tax under subsection (1)﻿(a) to (1)﻿(l).
 
 - **(3C)** Despite subsection (3B), a registered person is treated as having supplied goods in the course or furtherance of a taxable activity and must be charged with tax at the rate specified in section 8 if—
 
@@ -132,7 +132,7 @@
 
 - **(4)** If subsection (1)﻿(d), (e), or (eb) applies and the person required to export the goods does not do so within 28 days beginning on the day of the time of supply or a longer period that the Commissioner has allowed under subsection (5), the supply of the goods must be charged with tax at the rate specified in section 8 despite subsection (1)﻿(d), (e), and (eb) but subject to subsection (1)﻿(a), (1)﻿(b) and subsection (5).
 
-- **(5)** The Commissioner may extend the 28-day period before a supply of goods is charged with tax at the rate specified in section 8 if the Commissioner has determined, after the supplier has applied in writing, that—
+- **(5)** The Commissioner may extend the 28-day period before a supply of goods is charged with tax at the rate specified in section 8 if the Commissioner has determined, after the supplier has applied, that—
 
   - **(a)** circumstances beyond the control of the supplier and the recipient have prevented, or will prevent, the export of the goods within 28 days beginning on the day of the time of supply; or
 
@@ -152,7 +152,7 @@
 
     - **(iii)** the proposed and actual date of export.
 
-- **(8)** The Commissioner may extend the 60-day period if the Commissioner is satisfied, upon the written application of the supplier, that circumstances beyond the control of the supplier and the recipient have prevented, or will prevent, the export of the boat or aircraft within the period.
+- **(8)** The Commissioner may extend the 60-day period if the Commissioner is satisfied, upon the application of the supplier, that circumstances beyond the control of the supplier and the recipient have prevented, or will prevent, the export of the boat or aircraft within the period.
 
 - **(8B)** Whether a supply of goods is zero-rated under subsection (1)﻿(mb) is determined at the time of settlement of the transaction relating to the supply.
 
@@ -216,6 +216,7 @@
 - Section 11(1)﻿(l)﻿(i): substituted (with effect on 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)﻿(l)﻿(ii): substituted (with effect on 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)﻿(l)﻿(iib): inserted (with effect on 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)﻿(m)﻿(i): replaced, on 2 June 2016, by section 185(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 11(1)﻿(mb): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(1)﻿(n): amended, on 1 January 2009 (applying to supplies made on or after 1 January 2009), by section 79(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11(1)﻿(o): substituted (with effect on 1 July 2010), on 21 December 2010, by section 10(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -223,10 +224,13 @@
 - Section 11(1)﻿(p): inserted, on 1 April 2014, by section 125 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 11(1)﻿(p)﻿(ii): amended, on 30 June 2014, by section 188(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 11(3B): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 11(3B): amended, on 2 June 2016, by section 185(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 11(3C): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(3D): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(4): amended (with effect on 17 May 2007), on 19 December 2007, by section 273(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(4): amended (with effect on 17 May 2007), on 19 December 2007, by section 273(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(5): amended, on 2 June 2016, by section 185(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 11(8): amended, on 2 June 2016, by section 185(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 11(8B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(8C): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(8C): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 238(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

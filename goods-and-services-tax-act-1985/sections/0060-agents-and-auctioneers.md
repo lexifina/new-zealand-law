@@ -4,7 +4,7 @@
 
   provided that, where that supply is a taxable supply, that agent, being a registered person, may, notwithstanding anything in this Act, issue a tax invoice or a credit note or a debit note in relation to that supply as if that agent had made a taxable supply, and to the extent that that tax invoice or credit note or debit note relates to that supply, that principal shall not also issue, as the case may be, a tax invoice or a credit note or a debit note.
 
-- **(1B)** Despite subsection (1), when a principal and their agent agree in writing, either in relation to a particular supply or for a type of supply, that this subsection applies to a supply of goods or services, the supply is treated for the purposes of the Act as 2 separate supplies, being—
+- **(1B)** Despite subsection (1), when a principal and their agent agree, and record their agreement in a document, either in relation to a particular supply or for a type of supply, that this subsection applies to a supply of goods or services, the supply is treated for the purposes of the Act as 2 separate supplies, being—
 
   - **(a)** a supply of goods and services from the principal to the agent; and
 
@@ -50,6 +50,7 @@
 
 - Section 60(1): substituted (with effect on 3 December 1985), on 8 August 1986, by section 31(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(1B): inserted, on 17 July 2013, by section 143 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 60(1B): amended, on 2 June 2016, by section 199 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 60(2) proviso: amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(6): added (with effect on 3 December 1985), on 8 August 1986, by section 31(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

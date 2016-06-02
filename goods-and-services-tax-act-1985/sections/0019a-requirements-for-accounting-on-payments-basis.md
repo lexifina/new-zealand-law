@@ -24,7 +24,7 @@
 
   - **(a)** direct that the registered person account for tax payable on an invoice basis; or
 
-  - **(b)** if the registered person so requests in writing, direct that the registered person account for tax payable on a hybrid basis.
+  - **(b)** on application by the registered person, direct that the registered person account for tax payable on a hybrid basis.
 
 - **(3)** For the purposes of subsection (2), a registered person shall not be treated as having ceased to satisfy the conditions of subsection (1) by reason only that the total value of the registered person's taxable supplies has exceeded, or as the case may be will exceed, the amount specified by or under subsection (1)﻿(b) solely as a consequence of—
 
@@ -40,4 +40,5 @@
 - Section 19A(1)﻿(a)﻿(iv): inserted, on 1 April 2014, by section 127(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 19A(1)﻿(b)﻿(i): amended, on 30 March 2009, by section 26 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section 19A(2): amended, on 23 September 1997, by section 111 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 19A(2)﻿(b): amended, on 2 June 2016, by section 188 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 19A(3)﻿(a): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 96(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

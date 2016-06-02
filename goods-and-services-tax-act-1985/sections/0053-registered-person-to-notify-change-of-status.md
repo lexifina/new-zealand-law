@@ -1,6 +1,6 @@
 # Section 53: Registered person to notify change of status
 
-- **(1)** Subject to this Act, every registered person shall within 21 days notify the Commissioner in writing of—
+- **(1)** Subject to this Act, every registered person shall within 21 days notify the Commissioner of—
 
   - **(a)** any change in the name, address, constitution, or nature of the principal taxable activity or activities of that registered person:
 
@@ -16,7 +16,7 @@
 
   provided that paragraphs (a) to (cb) shall not apply to the notification of any changes in the ownership of any company.
 
-- **(2)** Any registered person who wishes to change, or to adopt, any trading name used or to be used by the registered person for the purpose of issuing or creating tax invoices and credit and debit notes under this Act, shall notify the Commissioner in writing of—
+- **(2)** Any registered person who wishes to change, or to adopt, any trading name used or to be used by the registered person for the purpose of issuing or creating tax invoices and credit and debit notes under this Act, shall notify the Commissioner of—
 
   - **(a)** the new trading name; and
 
@@ -24,6 +24,7 @@
 
 ## History
 
+- Section 53(1): amended, on 2 June 2016, by section 194(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 53(1)﻿(c): substituted (with effect on 17 March 1988), on 24 March 1988, by section 2(4) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
 - Section 53(1)﻿(c): amended (with effect on 1 October 2007), on 17 July 2013, by section 139 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 53(1)﻿(c): amended, on 1 October 2007, by section 294 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -32,3 +33,4 @@
 - Section 53(1)﻿(cb): amended, on 1 April 1991, by section 5(6) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 53(1) proviso: amended (with effect on 17 March 1988), on 24 March 1988, by section 2(5) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
 - Section 53(2): added, on 13 March 1992, by section 9 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 53(2): amended, on 2 June 2016, by section 194(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

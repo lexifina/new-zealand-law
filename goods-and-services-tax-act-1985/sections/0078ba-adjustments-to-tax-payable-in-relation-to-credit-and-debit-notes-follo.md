@@ -20,7 +20,7 @@
 
     - **(i)** been issued with a debit note or credit note; or
 
-    - **(ii)** received written or other notice, or otherwise knows that any tax invoice held is incorrect,—
+    - **(ii)** received notice, or otherwise knows that any tax invoice held is incorrect,—
 
     for which payment has not been made as at the time of the receipt of that debit note or credit note, or other notice, or knowledge,—
 
@@ -47,3 +47,4 @@
 ## History
 
 - Section 78BA: inserted (with effect on 1 July 1989), on 19 December 1989, by section 17(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 78BA(2)﻿(c)﻿(ii): amended, on 2 June 2016, by section 204 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

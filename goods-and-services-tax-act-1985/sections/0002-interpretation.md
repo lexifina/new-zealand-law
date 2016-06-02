@@ -4,6 +4,10 @@
 
   **adjustment period**, for a supply of goods or services to which sections 8(4B)﻿(b), 9(2)﻿(h), 20(3C) to (3J), and 21 to 21H apply, means a first or subsequent adjustment period referred to in section 21G(2)
 
+  **apply**, for a mode of communication, has the meaning set out in section 14C of the Tax Administration Act 1994
+
+  **ask**, for a mode of communication, has the meaning set out in section 14B of the Tax Administration Act 1994
+
   **associated supply** means—
 
   - **(a)** a supply for which the supplier and recipient are associated persons:
@@ -134,6 +138,8 @@
 
   **income year** means an income year as defined in section YA 1 of the Income Tax Act 2007
 
+  **inform**, for a mode of communication, has the meaning set out in section 14B of the Tax Administration Act 1994
+
   **insurance** means insurance or guarantee against loss, damage, injury, or risk of any kind whatever, whether pursuant to any contract or any enactment; and includes reinsurance; and **contract of insurance** includes a policy of insurance, an insurance cover, and a renewal of a contract of insurance:
 
   provided that nothing in this definition shall apply to any insurance specified in section 3
@@ -220,6 +226,14 @@
 
   **non-resident** means a person to the extent that the person is not resident in New Zealand
 
+  **notice**, for an item of information, means the form or manner in which the item is notified or communicated, as described in section 14C or 14D of the Tax Administration Act 1994, as appropriate
+
+  **notify**—
+
+  - **(a)** means to give notice; and
+
+  - **(b)** for a mode of communication, has the meaning set out in section 14C or 14D of the Tax Administration Act 1994, as appropriate
+
   **Office of Parliament** means the administrative and support services and staff of—
 
   - **(a)** the Parliamentary Commissioner for the Environment:
@@ -275,6 +289,8 @@
   **registered person** means a person who is registered or is liable to be registered under this Act
 
   **registration number**, in relation to any registered person, means the number allocated to that registered person for the purposes of this Act
+
+  **request**, for a mode of communication, has the meaning set out in section 14B of the Tax Administration Act 1994
 
   **resident** means resident as determined in accordance with sections YD 1 and YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007:
 
@@ -379,6 +395,8 @@
 - Section 2(1): amended, on 1 October 2000 (applying on and after 10 October 1996), by section 82(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *additional tax*: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(1) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *adjustment period*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *apply*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 2(1) *ask*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *associated persons*: repealed, on 10 October 2000 (applying on 10 October 2000), by section 82(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *associated supply*: inserted, on 3 April 2006, by section 283(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *balance date*: substituted, on 1 October 2007, by section 283(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -409,6 +427,7 @@
 - Section 2(1) *hospital*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) *income year*: inserted, on 1 October 2007, by section 283(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *income year*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *inform*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *input tax*: repealed, on 10 October 2000 (applying on 10 October 2000), by section 82(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *land*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *land*: amended (with effect on 1 April 2011), on 2 November 2012, by section 207(2)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -428,6 +447,8 @@
 - Section 2(1) *New Zealand unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 704(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *non-profit body* paragraph (b): amended (with effect on 1 July 1994), on 14 September 1994, by section 2(b) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 2(1) *non-resident*: inserted, on 25 November 2003, by section 140(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 2(1) *notice*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 2(1) *notify*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *Office of Parliament*: inserted, on 1 July 1991, by section 2(2) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 2(1) *Office of Parliament* paragraph (b): repealed, on 1 July 1993, by section 129(1) of the Privacy Act 1993 (1993 No 28).
 - Section 2(1) *officer of the department*: inserted (with effect on 1 April 1995), on 2 September 1996, by section 51(2) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
@@ -447,6 +468,7 @@
 - Section 2(1) *Railways assets and liabilities, Railways assets*, and *Railways liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *Railways vesting*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *refiner of fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) *request*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *resident*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *resident* proviso: substituted (with effect on 3 December 1985), on 8 August 1986, by section 2(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *resident* proviso: amended, on 21 December 2004, by section 144(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

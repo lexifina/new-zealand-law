@@ -40,17 +40,17 @@
 
 - **(4)** This section shall not require the retention of any records—
 
-  - **(a)** in respect of which the Commissioner has given notice in writing that retention is not required:
+  - **(a)** in respect of which the Commissioner has given notice that retention is not required:
 
   - **(b)** of a company which has been liquidated.
 
-- **(5)** The Commissioner may, by notice in writing given before the expiry of the 7-year retention period specified in subsection (3), require a registered person to retain the records specified in that subsection for a further period not exceeding 3 years following the expiry of the 7-year period where—
+- **(5)** The Commissioner may, by notice given before the expiry of the 7-year retention period specified in subsection (3), require a registered person to retain the records specified in that subsection for a further period not exceeding 3 years following the expiry of the 7-year period where—
 
   - **(a)** the affairs of the registered person are or have been under audit or investigation by the Commissioner; or
 
   - **(b)** the Commissioner intends to conduct such an audit or investigation before the expiry of the retention period as so extended, or is actively considering any such audit or investigation.
 
-- **(6)** The Commissioner may, upon application in writing by a registered person or another person, authorise for the purposes of subsection (3BA),—
+- **(6)** The Commissioner may, upon application by a registered person or another person, authorise for the purposes of subsection (3BA),—
 
   - **(a)** a registered person to keep and retain a record or a type of record—
 
@@ -89,7 +89,10 @@
 - Section 75(3D): amended (with effect on 1 April 2011), on 2 November 2012, by section 225(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 75(3E): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 243(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3E): amended (with effect on 1 April 2011), on 2 November 2012, by section 225(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 75(4)﻿(a): amended, on 2 June 2016, by section 201(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(4)﻿(b): amended (with effect on 1 July 1994), on 14 September 1994, by section 9 of the Goods and Services Amendment Act 1994 (1994 No 77).
 - Section 75(5): added, on 1 April 1992, by section 10(2) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 75(5): amended, on 2 June 2016, by section 201(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(6): inserted (with effect on 2 November 2012), on 17 July 2013, by section 144(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 75(6): amended, on 2 June 2016, by section 201(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(7): inserted (with effect on 2 November 2012), on 17 July 2013, by section 144(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
