@@ -6,7 +6,7 @@
 
   - **(b)** the Commissioner has designated a separate challenge as a test case.
 
-- **(2)** The disputant and the Commissioner may agree in writing to suspend the proceedings in the dispute because there is significant similarity between the facts and questions of law in the dispute and the facts and questions of law in the challenge that has been designated as a test case.
+- **(2)** The disputant and the Commissioner may agree, recording their agreement in a document, to suspend the proceedings in the dispute because there is significant similarity between the facts and questions of law in the dispute and the facts and questions of law in the challenge that has been designated as a test case.
 
 - **(3)** A suspension that is agreed under subsection (2) starts on the date of the agreement and ends on the earliest of—
 
@@ -31,4 +31,5 @@
 ## History
 
 - Section 89O: inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 103(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89O(2): amended, on 2 June 2016, by section 134 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 89O(5): replaced, on 3 April 2006, by section 236 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

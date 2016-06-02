@@ -6,7 +6,7 @@
 
   - **(b)** every notice of assessment issued by the Commissioner under a provision of the Inland Revenue Acts on or after 1 October 1996, if before that date, a taxpayer has made a competent objection to a notice of assessment that precedes the notice of reassessment for the same particular item or matter.
 
-- **(2)** The Commissioner may, with the written agreement of a taxpayer, specify that a notice of assessment or reassessment—
+- **(2)** The Commissioner may, after being notified that the taxpayer agrees, specify that a notice of assessment or reassessment—
 
   - **(a)** issued before 1 October 1996, is to be treated as if it had been issued on or after that date (in which case the provisions of Parts 4A and 8A are to apply to the notice); and
 
@@ -18,5 +18,6 @@
 
 - Section 124A: inserted, on 1 October 1996, by section 37 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 124A(1): replaced, on 20 May 1999 (applying on and after 1 October 1996), by section 104(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 124A(2): amended, on 2 June 2016, by section 161 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 124A(3): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 104(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 124A(3): amended, on 10 October 2000 (applying on and after 20 May 1999), by section 71(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

@@ -31,9 +31,23 @@
 
   - **(g)** **EDW** for salary or wages for employment as an election day worker:
 
-  - **(gb)** **NSW** for salary or wages for employment as a non-resident seasonal worker:
+  - **(gb)** **NSW** for salary or wages for employment as a non-resident seasonal worker.
 
-  - **(h)** **no notification** when the employee has not provided their employer with a tax code notification or a tax code certificate.
+  - **(h)**
+
+- **(3B)** An employee has a *no notification* tax code if—
+
+  - **(a)** an employee does not notify their employer of their tax code under subsection (3); and
+
+  - **(b)** the Commissioner has not provided the employer with a—
+
+    - **(i)** tax code notification; or
+
+    - **(ii)** tax code certificate; or
+
+    - **(iii)** special tax code notification; or
+
+    - **(iv)** special tax code certificate.
 
 - **(4)** If another Act requires an employer to withhold the amount of tax for a PAYE income payment to an employee and pay the amount to the Commissioner, the tax code may be combined with another code applying under that Act.
 
@@ -50,3 +64,5 @@
 - Section 24B(3)﻿(d): replaced, on 1 April 2009, by section 16(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)﻿(e): replaced, on 1 October 2008, by section 18(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 24B(3)﻿(gb): inserted (with effect on 1 April 2009), on 6 October 2009 (applying for 2009–10 and later income years), by section 607(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 24B(3)﻿(h): repealed, on 2 June 2016, by section 88(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24B(3B): inserted, on 2 June 2016, by section 88(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

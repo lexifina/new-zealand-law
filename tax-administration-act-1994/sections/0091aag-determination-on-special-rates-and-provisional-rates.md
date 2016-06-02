@@ -1,6 +1,6 @@
 # Section 91AAG: Determination on special rates and provisional rates
 
-- **(1)** A person may apply, in writing, to the Commissioner for the issue of a determination allowing them to use for an item, for a specified income year or years,—
+- **(1)** A person may apply to the Commissioner for the issue of a determination allowing them to use for an item, for a specified income year or years,—
 
   - **(a)** a special rate higher or lower than the economic rate set in a determination under section 91AAF; or
 
@@ -46,6 +46,7 @@
 ## History
 
 - Section 91AAG: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AAG(1): amended, on 2 June 2016, by section 137 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91AAG(1)﻿(b): replaced (with effect on 1 April 2005), on 6 October 2009 (applying for 2005–06 and later income years), by section 647(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAG(2): amended, on 1 October 2005 (applying for 2005–06 and subsequent income years), by section 138(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 91AAG(2)﻿(a): repealed, on 1 October 2005 (applying for 2005–06 and subsequent income years), by section 138(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

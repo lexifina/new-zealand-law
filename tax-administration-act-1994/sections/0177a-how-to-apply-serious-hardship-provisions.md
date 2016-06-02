@@ -10,7 +10,7 @@
 
   - **(d)** for the purposes of section 177C, recovery of the outstanding tax would place the taxpayer, being a natural person, in serious hardship.
 
-- **(2)** The Commissioner makes a decision under this section by determining whether financial information, after allowing for payment of a relevant amount of outstanding tax, and subject to subsections (3) and (4), shows that the taxpayer would, after the application under section 177 (the **application**), likely have significant financial difficulties because, after the application,—
+- **(2)** The Commissioner makes a decision under this section by determining whether financial information, after allowing for payment of a relevant amount of outstanding tax, and subject to subsections (3) and (4), shows that the taxpayer would, after the request under section 177 (the **request**), likely have significant financial difficulties because, after the request,—
 
   - **(a)** the taxpayer or their dependant has a serious illness:
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 177A: replaced, on 30 June 2014, by section 179 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 177A(2): amended, on 2 June 2016, by section 175 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

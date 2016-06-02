@@ -30,16 +30,9 @@
 
   - **(b)** where the stay of a challenge lapses, any time limits or periods so specified are to be treated as if they were extended by the period commencing with the date of the notice staying proceedings, and ending with the day on which the stay lapses.
 
-- **(8)** The Commissioner may give notices required by this section—
-
-  - **(a)** personally; or
-
-  - **(b)** by sending a copy of the notice to the disputant by registered post to the disputant at the disputant's usual or last known place of abode or business in New Zealand, in which case it shall be deemed to have been received when in the ordinary course of post it would be delivered; or
-
-  - **(c)** by service on a solicitor who accepts service in writing on behalf of the disputant, which service shall be deemed for the purposes of this section to be personal service on the disputant; or
-
-  - **(d)** by effective delivery to an address for service supplied by the disputant to the Commissioner.
+- **(8)** The Commissioner may give notices required by this section by formally notifying either the disputant or a solicitor who is authorised to accept service on their behalf at the contact address referred to in section 14G(c) or by effective delivery to an address supplied by the disputant.
 
 ## History
 
 - Section 138R: inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 138R(8): replaced, on 2 June 2016, by section 167 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

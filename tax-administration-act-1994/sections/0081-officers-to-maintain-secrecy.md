@@ -18,6 +18,14 @@
 
     - **(v)** the public availability of the information.
 
+- **(1BB)** An Inland Revenue officer does not breach subsection (1) in relation to a communication of a matter by an Inland Revenue officer who—
+
+  - **(a)** makes the communication to a person (the *recipient*) who is an Inland Revenue officer or a person to whom section 87 applies; and
+
+  - **(b)** makes the communication at a place, and in conditions relating to the secrecy of information, in which the Commissioner expects Inland Revenue officers to perform their duties; and
+
+  - **(c)** does not intend, and takes the care that is reasonable in the place and conditions to prevent, the receipt of the communication by the recipient.
+
 - **(1C)** For the purposes of subsection (1), the legislation is—
 
   - **(a)** the Inland Revenue Acts, or another Act that is or was administered by or in Inland Revenue:
@@ -82,6 +90,12 @@
 
     - **(ii)** the Commissioner considers is not undesirable to disclose and is essential to enable the person to carry out any duty lawfully conferred on the person relating to the determination of the problem gambling levy rate:
 
+  - **(ec)** communicating to a person who is an officer or employee of the Ministry of Business, Innovation and Employment, WorkSafe New Zealand, or an agency designated under section 28B of the Health and Safety in Employment Act 1992, information that—
+
+    - **(i)** the person is authorised by the Ministry, WorkSafe New Zealand, or agency, as applicable, to receive under workplace legislation; and
+
+    - **(ii)** the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable the person to carry out a function, duty, or power conferred on the person under or in relation to workplace legislation:
+
   - **(f)** communicating to any person, being an officer, employee, or agent of the responsible department or of the Accident Compensation Corporation or of the Ministry of Justice, any information, being information—
 
     - **(i)** which the person is authorised by the chief executive of Social Welfare or the Managing Director or chief executive of the Accident Compensation Corporation or the chief executive of the Ministry of Justice to receive; and
@@ -122,17 +136,19 @@
 
   - **(i)** communicating to any person, or employee of that person, being a person engaged by the Commissioner for the performance of services necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner, such information as the Commissioner considers necessary for the performance of those services:
 
-  - **(j)** communicating any information of a general nature, being information which does not reveal the identity of any taxpayer, to any person authorised by the Minister to receive it, where the Minister—
+  - **(j)** communicating to a person information requested by the person if—
 
-    - **(i)** is satisfied that it is in the public interest to communicate that information, and that such information is readily available in the department; and
+    - **(i)** the information is statistical or other general information that is in the public interest to communicate; and
 
-    - **(ii)** considers that it is reasonable and practicable to communicate that information:
+    - **(ii)** the information does not reveal the identity of a taxpayer; and
+
+    - **(iii)** the Commissioner considers that it is reasonable to communicate the information with regard to the considerations described in subsection (1B)﻿(b)﻿(i) to (v):
 
   - **(k)** communicating any information to any authorised officer of the Government of any country or territory outside New Zealand where the application of a provision of any of the Inland Revenue Acts affecting the incidence of tax or duty is expressed to be conditional on the existence of a reciprocal law or concession in any such country or territory, or where under a provision in any of the Inland Revenue Acts a reciprocal arrangement has been made with the Government of any such country or territory affecting the incidence of tax or duty:
 
     provided that any such communication shall be limited to such information as is necessary to enable that Government to give effect to the reciprocal law or concession or to the reciprocal arrangement:
 
-  - **(l)** permitting a copy of, or details of and from, any document or information (including details of taxes and duties paid and payable), in the possession of, or obtained by, or on behalf of, the Commissioner for the purposes of any of the Inland Revenue Acts, including all Acts (whether or not repealed) at any time administered by or in the department, or for the purpose of any other function lawfully conferred on the Commissioner, to be given to the person from whom, or on behalf of whom, or in relation to whom such document or information is held or was obtained, or to the legal personal representative of that person or to the agent of that person or of that legal personal representative authorised in writing or in such other manner as the Commissioner prescribes in that behalf:
+  - **(l)** permitting a copy of, or details of and from, any document or information (including details of taxes and duties paid and payable), in the possession of, or obtained by, or on behalf of, the Commissioner for the purposes of any of the Inland Revenue Acts, including all Acts (whether or not repealed) at any time administered by or in the department, or for the purpose of any other function lawfully conferred on the Commissioner, to be given to the person from whom, or on behalf of whom, or in relation to whom such document or information is held or was obtained, or to the legal personal representative of that person or to the agent of that person or of that legal personal representative authorised in a manner as the Commissioner prescribes in that behalf:
 
     provided that no information shall be given under this paragraph unless the Commissioner—
 
@@ -148,6 +164,12 @@
 
     - **(ii)** any decision of the Commissioner removing the person from the list of tax agents or refusing to list the person as a tax agent:
 
+  - **(ld)** communicating information relating to a person (the *software client*), who uses an accepted software package to communicate information to, and receive information from, the Commissioner,—
+
+    - **(i)** to a person, or an employee or agent of a person, who maintains the accepted software package for the software client; and
+
+    - **(ii)** as a consequence of communicating the information to the software client using the accepted software package:
+
   - **(m)** publishing a product ruling issued under Part 5A:
 
   - **(mb)** publishing a list of organisations that are approved organisations:
@@ -155,6 +177,18 @@
   - **(mc)** publishing the name of a company that has given the Commissioner a notice under section EX 33B(1)﻿(b) or (2)﻿(b) of the Income Tax Act 2004:
 
   - **(n)** communicating to any Registrar, in accordance with section 104A of the Summary Proceedings Act 1957, any information required under subsection (1) of that section:
+
+  - **(nb)** communicating, to a person (the *officer*) who is an officer or employee of a public sector agency, as defined in the Privacy Act 1993, information if—
+
+    - **(i)** the officer is authorised by the public sector agency to receive the information; and
+
+    - **(ii)** the information relates to a record of the voice of a person (the *client*), used by the Commissioner to verify the identity of the client, or relates to an analysis of the record; and
+
+    - **(iii)** the information is obtained, held, and communicated by the Commissioner for a purpose relating to verifying the identity of the client; and
+
+    - **(iv)** the public sector agency is authorised by the client to receive the information; and
+
+    - **(v)** the Minister of Revenue has been notified by the Commissioner that such information will be communicated to the public sector agency:
 
   - **(o)** communicating, for the purpose of section 82A, information to a person who is an officer, employee, or agent of the responsible department and who is authorised to receive the information by the chief executive of that department:
 
@@ -224,12 +258,47 @@
 
     - **(ii)** implement the tax system:
 
-    - **(iii)** improve, research, or reform the tax system.
+    - **(iii)** improve, research, or reform the tax system:
+
+  - **(c)** **workplace legislation** means—
+
+    - **(i)** Electricity Act 1992:
+
+    - **(ii)** Employment Relations Act 2000:
+
+    - **(iii)** Equal Pay Act 1972:
+
+    - **(iv)** Gas Act 1992:
+
+    - **(v)** Hazardous Substances and New Organisms Act 1996:
+
+    - **(vi)** Health and Safety in Employment Act 1992:
+
+    - **(vii)** Health and Safety at Work Act 2015:
+
+    - **(viii)** Holidays Act 2003:
+
+    - **(ix)** Machinery Act 1950:
+
+    - **(x)** Minimum Wage Act 1983:
+
+    - **(xi)** Parental Leave and Employment Protection Act 1987:
+
+    - **(xii)** Volunteers Employment Protection Act 1973:
+
+    - **(xiii)** Wages Protection Act 1983:
+
+    - **(xiv)** WorkSafe New Zealand Act 2013:
+
+    - **(xv)** an Act under or in relation to which a labour inspector or an employee of WorkSafe New Zealand or a designated agency exercise their functions:
+
+    - **(xvi)** any regulations made under the Acts listed in subparagraphs (i) to (xv).
 
 ## History
 
 - Section 81(1): replaced, on 29 August 2011, by section 162(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(1B): inserted, on 29 August 2011, by section 162(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(1BB): inserted, on 2 June 2016, by section 122(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(1C): inserted, on 29 August 2011, by section 162(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(1D): inserted, on 29 August 2011, by section 162(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(1E): inserted, on 29 August 2011, by section 162(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -247,6 +316,7 @@
 - Section 81(4)﻿(c): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 81(4)﻿(d): amended, on 15 December 1994, pursuant to section 2(7) of the Statistics Amendment Act 1994 (1994 No 159).
 - Section 81(4)﻿(eb): inserted, on 25 November 2003, by section 117(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 81(4)﻿(ec): inserted, on 2 June 2016, by section 122(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(4)﻿(f): amended (with effect on 21 December 2004), on 3 April 2006, by section 230(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 81(4)﻿(f)﻿(i): amended, on 21 December 2004, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 81(4)﻿(f)﻿(i): amended, on 21 December 2004, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -259,15 +329,19 @@
 - Section 81(4)﻿(gba): inserted (with effect on 1 April 2012), on 12 April 2012, pursuant to section 58 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 81(4)﻿(gbb): inserted, on 14 May 2016, by section 81(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 81(4)﻿(gc): inserted, on 1 December 2009, by section 216 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 81(4)﻿(j): replaced, on 2 June 2016, by section 122(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 81(4)﻿(l): amended, on 2 June 2016, by section 122(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(4)﻿(l): amended, on 29 August 2011, by section 162(4)﻿(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(4)﻿(l): amended, on 7 October 1998 (applying on and after 1 April 1999), by section 23(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 81(4)﻿(lb): inserted, on 26 March 2003, by section 106 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 81(4)﻿(lb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 81(4)﻿(lc): inserted, on 19 December 2007, by section 220(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 81(4)﻿(ld): inserted, on 2 June 2016, by section 122(5) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(4)﻿(m): inserted, on 10 April 1995, by section 9(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 81(4)﻿(mb): inserted, on 1 October 2006, by section 230(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 81(4)﻿(mc): inserted, on 1 April 2007, by section 189 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 81(4)﻿(n): inserted, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 81(4)﻿(nb): inserted, on 2 June 2016, by section 122(6) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(4)﻿(o): inserted, on 25 November 2003, by section 117(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 81(4)﻿(o): amended, on 21 December 2004, by section 91(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 81(4)﻿(p): replaced, on 6 October 2009, by section 638(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -288,3 +362,4 @@
 - Section 81(7): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(8): inserted, on 29 August 2011, by section 162(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(8)﻿(aa): inserted, on 13 May 2016, by section 41 of the New Zealand Business Number Act 2016 (2016 No 16).
+- Section 81(8)﻿(c): inserted, on 2 June 2016, by section 122(7) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

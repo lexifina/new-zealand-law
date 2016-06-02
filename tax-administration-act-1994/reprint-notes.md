@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Transformation:
+First Phase Simplification and Other Measures) Act 2016 (2016 No 27):
+Part 2
+
 Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21):
 Part 4
 

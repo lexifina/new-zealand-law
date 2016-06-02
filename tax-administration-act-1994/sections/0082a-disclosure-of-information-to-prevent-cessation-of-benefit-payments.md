@@ -4,7 +4,7 @@
 
 - **(2)** For the purpose of subsection (1), an authorised officer or agent of the department for the time being responsible for the administration of the Social Security Act 1964 may give to the Commissioner any information about a beneficiary that is held by that department if the information may assist in identifying the beneficiary to the Inland Revenue Department.
 
-- **(3)** A disclosure of information must not be made under subsection (2) until 10 working days after the department for the time being responsible for the administration of the Social Security Act 1964 requests, orally or in writing, a beneficiary to supply the beneficiary's tax file number and the beneficiary does not provide it to the department.
+- **(3)** A disclosure of information must not be made under subsection (2) until 10 working days after the department for the time being responsible for the administration of the Social Security Act 1964 requests a beneficiary to supply the beneficiary's tax file number and the beneficiary does not provide it to the department.
 
 - **(4)** The Commissioner may compare the information referred to in subsection (2) with other information held by the Inland Revenue Department.
 
@@ -31,6 +31,7 @@
 ## History
 
 - Section 82A: inserted, on 7 October 1998 (applying on 7 October 1998), by section 24(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 82A(3): amended, on 2 June 2016, by section 123 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 82A(5): amended (with effect on 25 November 2003), on 3 April 2006, by section 231 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 82A(8) *beneficiary information*: repealed, on 20 May 1999 (applying on and after 7 October 1998), by section 71(1)﻿(a) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 82A(8) *information about a beneficiary*: inserted, on 20 May 1999 (applying on and after 7 October 1998), by section 71(1)﻿(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

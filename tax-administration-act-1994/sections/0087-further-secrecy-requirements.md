@@ -34,6 +34,8 @@
 
     - **(ii)** by virtue of the person's access to the information processing and storage systems of the department; or
 
+  - **(ab)** being a person, other than an Inland Revenue officer, who is employed by, or provides services to, a government agency and is required by the agency to perform their duties in a place, and with facilities, shared with Inland Revenue officers who are expected by the Commissioner to perform their duties in the place and with the facilities; or
+
   - **(b)** being a person who, by the nature of his or her physical access to the premises or the information processing and storage systems of the department may or is likely to have access to restricted information, has been required by the Commissioner to certify in the manner prescribed by subsection (3); or
 
   - **(c)** accompanies the Commissioner or an authorised officer, as permitted by section 16(2A), to a place where the person may or is likely to have access to restricted information; or
@@ -54,6 +56,7 @@
 - Section 87(5)﻿(a)﻿(i): amended, on 28 March 2007, by section 44(6) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 87(5)﻿(a)﻿(i): amended, on 21 June 2005, by section 136 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 87(5)﻿(a)﻿(i): amended, on 21 December 2004 (applying for secrecy certificates that are signed on or after 21 December 2004), by section 94(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 87(5)﻿(ab): inserted, on 2 June 2016, by section 127 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 87(5)﻿(b): amended, on 26 March 2003, by section 107(a) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 87(5)﻿(c): inserted, on 26 March 2003, by section 107(b) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 87(5)﻿(c): amended, on 25 November 2003 (applying on and after 25 November 2003), by section 119(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

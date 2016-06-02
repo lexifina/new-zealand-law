@@ -20,7 +20,7 @@
 
   - **(a)** the Commissioner considers that the person has been responsible for serious default or neglect in complying with their obligations under the Inland Revenue Acts in the 2-year period leading up to that time; or
 
-  - **(b)** the person asks for revocation of the status.
+  - **(b)** the person applies for revocation of the status.
 
 - **(4)** The Commissioner must notify the person of a revocation under subsection (3).
 
@@ -34,5 +34,6 @@
 - Section 32M(1): replaced (with effect on 1 August 2010), on 21 December 2010, by section 145(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(2): replaced (with effect on 1 August 2010), on 21 December 2010, by section 145(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(2B): inserted (with effect on 1 August 2010), on 21 December 2010, by section 145(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 32M(3)﻿(b): amended, on 2 June 2016, by section 105 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 32M(4B): inserted (with effect on 1 August 2010), on 21 December 2010, by section 145(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(5): amended (with effect on 1 August 2010), on 21 December 2010, by section 145(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

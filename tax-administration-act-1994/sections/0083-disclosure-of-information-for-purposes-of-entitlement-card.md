@@ -6,7 +6,7 @@
 
   - **(b)** for the purpose of verifying the entitlement or eligibility of any cardholder to or for an entitlement card.
 
-- **(2)** For the purpose of subsection (1)﻿(a), on request, by notice, from the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964, the Commissioner may, at any time, supply to any authorised officer of the department all or any of the following information that is held by the department in relation to a WFF tax credit for the year commencing on 1 April 1990 or any subsequent year:
+- **(2)** For the purpose of subsection (1)﻿(a), on application by the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964, the Commissioner may, at any time, supply to any authorised officer of the department all or any of the following information that is held by the department in relation to a WFF tax credit for the year commencing on 1 April 1990 or any subsequent year:
 
   - **(a)** the names and addresses of persons in receipt of that credit of tax; and
 
@@ -50,6 +50,7 @@
 
 - Section 83(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 83(1)﻿(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 83(2): amended, on 2 June 2016, by section 124 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 83(2): amended, on 1 April 2008, by section 222 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 83(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 83(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

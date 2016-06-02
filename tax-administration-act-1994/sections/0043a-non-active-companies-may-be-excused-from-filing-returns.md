@@ -6,7 +6,7 @@
 
   - **(b)** has made and furnished to the Commissioner, in a form approved by the Commissioner,—
 
-    - **(i)** a declaration that it is a non-active company, and that it will inform the Commissioner if it ceases to be a non-active company; and
+    - **(i)** a declaration that it is a non-active company, and that it will notify the Commissioner if it ceases to be a non-active company; and
 
     - **(ii)** a statement of such other matters as the Commissioner may require; and
 
@@ -44,7 +44,7 @@
 
 - **(6)** Where at any time any paragraph of subsection (2) ceases to apply to a company that has made a declaration under this section, the company must—
 
-  - **(a)** inform the Commissioner that it has ceased to be a non-active company; and
+  - **(a)** notify the Commissioner that it has ceased to be a non-active company; and
 
   - **(b)** provide the Commissioner with a statement, in a form approved by the Commissioner, as to—
 
@@ -61,6 +61,7 @@
 - Section 43A: inserted, on 10 April 1995, by section 8 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 43A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(1)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 43A(1)﻿(b)﻿(i): amended, on 2 June 2016, by section 112(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 43A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(2)﻿(a): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -79,6 +80,7 @@
 - Section 43A(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 43A(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(5): amended (with effect on 1 April 2003), on 25 November 2003, by section 109(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 43A(6)﻿(a): amended, on 2 June 2016, by section 112(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 43A(6)﻿(b)﻿(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 43A(6)﻿(b)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(6)﻿(b)﻿(i): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).

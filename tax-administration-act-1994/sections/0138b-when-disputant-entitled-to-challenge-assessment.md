@@ -14,7 +14,7 @@
 
 - **(2)** A disputant is entitled to challenge an assessment by commencing proceedings in a hearing authority if—
 
-  - **(a)** the assessment was the subject of an adjustment proposed by the disputant which the Commissioner has rejected by written notice within the applicable response period; and
+  - **(a)** the assessment was the subject of an adjustment proposed by the disputant which the Commissioner has rejected by notice within the applicable response period; and
 
   - **(b)** the disputant is subsequently issued with an amended assessment; and
 
@@ -22,7 +22,7 @@
 
 - **(3)** Subject to subsection (4), a disputant is entitled to challenge an assessment by commencing proceedings in a hearing authority if—
 
-  - **(a)** the assessment was the subject of an adjustment proposed by the disputant which the Commissioner has rejected by written notice within the applicable response period; and
+  - **(a)** the assessment was the subject of an adjustment proposed by the disputant which the Commissioner has rejected by notice within the applicable response period; and
 
   - **(b)** the Commissioner has issued a challenge notice to the disputant; and
 
@@ -30,7 +30,7 @@
 
 - **(4)** Despite subsection (3), the disputant is entitled to challenge an assessment by commencing proceedings in a hearing authority if—
 
-  - **(a)** the assessment was the subject of an adjustment (the **adjustment**) notified to the Commissioner in writing specifying the adjustment and sufficient details to identify how the adjustment meets paragraph (c); and
+  - **(a)** the assessment was the subject of an adjustment (the **adjustment**) notified to the Commissioner specifying the adjustment and sufficient details to identify how the adjustment meets paragraph (c); and
 
   - **(b)** the Commissioner has issued a challenge notice to the disputant; and
 
@@ -45,5 +45,8 @@
 ## History
 
 - Section 138B: inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 138B(2)﻿(a): amended, on 2 June 2016, by section 166(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 138B(3): replaced, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by section 177(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 138B(3)﻿(a): amended, on 2 June 2016, by section 166(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 138B(4): inserted, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by section 177(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 138B(4)﻿(a): amended, on 2 June 2016, by section 166(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

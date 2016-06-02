@@ -14,7 +14,7 @@
 
     - **(i)** the time by which the person is required by section 20D to claim that the document is a tax advice document for the person:
 
-    - **(ii)** the time at which the person informs the Commissioner that the person does not claim that the document is a tax advice document for the person.
+    - **(ii)** the time at which the person notifies the Commissioner that the person does not claim that the document is a tax advice document for the person.
 
 - **(3)** If the person makes a claim under section 20D that the document is a tax advice document for the person, the document must be treated as being a tax advice document for the person from the time of the claim until—
 
@@ -24,9 +24,9 @@
 
     - **(ii)** a court or Taxation Review Authority, if the claim is made in response to a discovery obligation in proceedings before the court or Authority:
 
-  - **(b)** the person agrees in writing that the document is not eligible to be a tax advice document for the person:
+  - **(b)** the person notifies the Commissioner that the document is not eligible to be a tax advice document for the person:
 
-  - **(c)** the person withdraws in writing the claim that the document is a tax advice document for the person:
+  - **(c)** the person notifies the Commissioner that they withdraw the claim that the document is a tax advice document for the person:
 
   - **(d)** an approved advisor group informs the Commissioner that a tax advisor is not or was not a member of the approved advisor group at a time—
 
@@ -45,10 +45,11 @@
 - Section 20C(2): amended, on 29 August 2011, by section 151(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(2)﻿(a): replaced, on 6 October 2009, by section 601(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20C(2)﻿(b)﻿(i): amended, on 29 August 2011, by section 151(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20C(2)﻿(b)﻿(ii): amended, on 2 June 2016, by section 84(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 20C(2)﻿(b)﻿(ii): amended, on 29 August 2011, by section 151(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(3): amended, on 29 August 2011, by section 151(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(3)﻿(a): replaced, on 6 October 2009, by section 601(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20C(3)﻿(a): amended, on 29 August 2011, by section 151(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20C(3)﻿(b): amended, on 29 August 2011, by section 151(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20C(3)﻿(c): amended, on 29 August 2011, by section 151(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20C(3)﻿(b): replaced, on 2 June 2016, by section 84(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 20C(3)﻿(c): replaced, on 2 June 2016, by section 84(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 20C(4): amended, on 29 August 2011, by section 151(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

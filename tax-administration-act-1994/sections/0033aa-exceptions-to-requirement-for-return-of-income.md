@@ -4,7 +4,7 @@
 
   - **(a)** derives no assessable income other than income meeting the requirements of subsection (2); and
 
-  - **(b)** derives no income from employment for which an amount of tax that is withheld or deducted is determined under a special tax code certificate issued under section 24F; and
+  - **(b)** derives no income from employment for which an amount of tax that is withheld or deducted is determined under a special tax code issued under section 24F; and
 
   - **(c)** derives from schedular payments a total amount of $200 or less, not including an amount or proportion of an amount for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007; and
 
@@ -110,6 +110,7 @@
 
 - Section 33AA: inserted, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by section 177(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 33AA(1)﻿(a): replaced, on 1 April 2016 (applying for the 2016–17 and later tax years), by section 248(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 33AA(1)﻿(b): amended (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 2 June 2016, by section 106(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 33AA(1)﻿(c): amended, on 1 April 2016 (applying for the 2016–17 and later tax years), by section 248(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 33AA(1)﻿(d): replaced, on 1 April 2016 (applying for the 2016–17 and later tax years), by section 248(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 33AA(1)﻿(lb): inserted, on 1 April 2016, by section 155 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

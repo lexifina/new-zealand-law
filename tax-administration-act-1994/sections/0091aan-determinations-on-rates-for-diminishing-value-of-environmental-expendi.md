@@ -1,6 +1,6 @@
 # Section 91AAN: Determinations on rates for diminishing value of environmental expenditure
 
-- **(1)** A person or a group of persons may request the Commissioner in writing to set a rate or an assumed life for the purpose of section DB 46 of the Income Tax Act 2007.
+- **(1)** A person or a group of persons may apply to the Commissioner to set a rate or an assumed life for the purpose of section DB 46 of the Income Tax Act 2007.
 
 - **(2)** The Commissioner may determine that the person, group, or a class of persons is to use for a type of expenditure listed in Schedule 19, Part A of the Income Tax Act 2007 or, for expenditure that is part of such a type of expenditure, for the purposes of section DB 46(4)﻿(c) of that Act,—
 
@@ -32,7 +32,7 @@
 
 - **(7)** A person affected by a determination made under this section may dispute or challenge the determination under Parts 4A and 8A.
 
-- **(8)** Within 30 days of issuing a determination under subsection (1), the Commissioner must give notice of the determination to the person or group who requested the determination.
+- **(8)** Within 30 days of issuing a determination under subsection (1), the Commissioner must give notice of the determination to the person or group who applied for the determination.
 
 - **(9)** Within 30 days of issuing a determination under subsection (1) that is expressed to apply to a class of persons, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
 
@@ -43,9 +43,11 @@
 ## History
 
 - Section 91AAN: inserted, on 21 June 2005, by section 140 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 91AAN(1): amended, on 2 June 2016, by section 139(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91AAN(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(2)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(2)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(3)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAN(8): amended, on 2 June 2016, by section 139(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91AAN(9): amended, on 7 September 2010, by section 148 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

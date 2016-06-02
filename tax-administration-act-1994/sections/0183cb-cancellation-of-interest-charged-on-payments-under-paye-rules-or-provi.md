@@ -30,6 +30,9 @@
 
     - **(ii)** the first day on or after the due date of the instalment on which it is clear that the earner has an income tax liability.
 
+- **(4)** For the purposes of subsection (1), the term **Canterbury earthquake** has the meaning set out in the Canterbury Earthquake Recovery Act 2011, which continues to apply for this purpose in the same manner as it applied immediately before the repeal of that Act by the Greater Christchurch Regeneration Act 2016.
+
 ## History
 
 - Section 183CB: inserted (with effect on 4 September 2010), on 29 August 2011, by section 188 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 183CB(4): inserted (with effect on 19 April 2016), on 2 June 2016, by section 177 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

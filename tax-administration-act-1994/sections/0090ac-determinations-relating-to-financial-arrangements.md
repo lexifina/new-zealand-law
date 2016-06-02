@@ -38,7 +38,9 @@
 
   - **(a)** make a determination that varies, cancels, restricts or extends in scope an earlier determination under this section:
 
-  - **(b)** issue a notice that cancels a determination made under this section.
+  - **(b)** issue a notice that cancels a determination made under this section:
+
+  - **(c)** correct a typographical or minor error without cancelling the determination and making a new determination, provided that the correction does not change the meaning of the determination.
 
 ## History
 
@@ -72,3 +74,5 @@
 - Section 90AC(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 90AC(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(6): replaced, on 21 December 2004, by section 105 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AC(6)﻿(b): amended, on 2 June 2016, by section 135(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 90AC(6)﻿(c): inserted, on 2 June 2016, by section 135(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

@@ -22,9 +22,9 @@
 
     - **(vii)**
 
-    - **(viii)** the disputant and the Commissioner agree in writing that they have reached a position in which the dispute would be resolved more efficiently by being submitted to the court or Taxation Review Authority without completion of the disputes process:
+    - **(viii)** the disputant and the Commissioner agree, recording their agreement in a document, that they have reached a position in which the dispute would be resolved more efficiently by being submitted to the court or Taxation Review Authority without completion of the disputes process:
 
-    - **(ix)** the disputant and the Commissioner agree in writing to suspend proceedings in the dispute pending a decision in a test case referred to in section 89O.
+    - **(ix)** the disputant and the Commissioner agree, recording their agreement in a document, to suspend proceedings in the dispute pending a decision in a test case referred to in section 89O.
 
 - **(2)** If this section applies, the Commissioner may not amend an assessment under section 113 before one of the following occurs:
 
@@ -54,4 +54,6 @@
 - Section 89N(1)﻿(c)﻿(vi): amended, on 3 April 2006, by section 235(1)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89N(1)﻿(c)﻿(vi): amended, on 3 April 2006, by section 235(1)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89N(1)﻿(c)﻿(vii): repealed, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by section 173(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 89N(1)﻿(c)﻿(viii): amended, on 2 June 2016, by section 133(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 89N(1)﻿(c)﻿(ix): amended, on 2 June 2016, by section 133(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 89N(5): replaced, on 3 April 2006, by section 235(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

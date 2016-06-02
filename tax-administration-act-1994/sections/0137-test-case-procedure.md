@@ -2,7 +2,7 @@
 
 - **(1)** Where—
 
-  - **(a)** an objector has given notice under section 134 or section 136(2)﻿(a) or section 136(3)﻿(a) requiring or requesting that an objection be heard and determined by a Taxation Review Authority, or that a case be stated for the opinion of the High Court in respect of an objection; and
+  - **(a)** an objector has given notice under section 134 or section 136(2)﻿(a) or section 136(3)﻿(a) requiring or seeking that an objection be heard and determined by a Taxation Review Authority, or that a case be stated for the opinion of the High Court in respect of an objection; and
 
   - **(b)** the Commissioner considers that determination of the objection, whether on a question of law only or on both a question of fact and a question of law, is likely to be determinative of all or a substantial number of the issues involved in 1 or more other objections,—
 
@@ -45,21 +45,15 @@
 
   - **(b)** where the stay of an objection lapses under subsection (9), any time limits or periods so specified shall be treated as if they were extended by the period commencing with the date of the Commissioner's notice under subsection (3), and ending with the day on which the stay lapses under subsection (9).
 
-- **(11)** Service of notices by the Commissioner under subsections (3) and (7) may be effected—
-
-  - **(a)** personally; or
-
-  - **(b)** by sending a copy of the notice to the objector by registered post to the objector at the objector's usual or last known place of abode or business in New Zealand, in which case it shall be deemed to have been received when in the ordinary course of post it would be delivered; or
-
-  - **(c)** by service on a solicitor who accepts service in writing on behalf of the objector, which service shall be deemed for the purposes of this section to be personal service on the objector; or
-
-  - **(d)** by effective delivery to an address for service supplied by the objector to the Commissioner.
+- **(11)** The Commissioner may serve a notice under subsections (3) and (7) by formally notifying either the objector or a solicitor who is authorised to accept service on their behalf at the contact address referred to in section 14G(c) or by effective delivery to an address supplied by the objector.
 
 ## History
 
+- Section 137(1)﻿(a): amended, on 2 June 2016, by section 165(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 137(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 137(3): amended, on 1 October 1996, by section 41 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 137(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 137(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 137(9)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 137(10)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 137(11): replaced, on 2 June 2016, by section 165(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

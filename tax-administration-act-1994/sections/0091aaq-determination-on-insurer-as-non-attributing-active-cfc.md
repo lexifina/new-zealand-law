@@ -1,6 +1,6 @@
 # Section 91AAQ: Determination on insurer as non-attributing active CFC
 
-- **(1)** A person may apply in writing to the Commissioner for a determination that, for the purposes of section EX 21B of the Income Tax Act 2007,—
+- **(1)** A person may apply to the Commissioner for a determination that, for the purposes of section EX 21B of the Income Tax Act 2007,—
 
   - **(a)** a CFC is a non-attributing active CFC, if the CFC satisfies subsection (2); or
 
@@ -79,6 +79,7 @@
 ## History
 
 - Section 91AAQ: inserted (with effect on 30 June 2009), on 6 October 2009, by section 652 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAQ(1): amended, on 2 June 2016, by section 140 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91AAQ(2)﻿(a)﻿(i): replaced (with effect on 7 March 2012), on 2 November 2012, by section 194(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 91AAQ(2)﻿(a)﻿(ii): replaced (with effect on 7 March 2012), on 2 November 2012, by section 194(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 91AAQ(3)﻿(b)﻿(i): amended (with effect on 7 March 2012), on 2 November 2012, by section 194(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

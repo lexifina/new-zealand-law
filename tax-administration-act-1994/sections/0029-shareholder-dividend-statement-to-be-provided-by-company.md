@@ -40,17 +40,11 @@
 
   - **(b)** before the date that is 3 months after the time of emigration, if the company is treated under section FL 2 of the Income Tax Act 2007 (which relates to an emigrating company) as paying the dividend.
 
-- **(2)** A shareholder dividend statement shall be deemed to have been given to a shareholder where the statement—
+- **(2)** For the purposes of this section, a shareholder dividend statement is treated as given to a shareholder if it is delivered in a way described in section 14F(4) to—
 
-  - **(a)** is given to the shareholder personally; or
+  - **(a)** the shareholder; or
 
-  - **(b)** is sent by post addressed to the shareholder's usual or last known place of abode or business; or
-
-  - **(c)** is given personally to any person authorised to act on behalf of the shareholder; or
-
-  - **(d)** is sent by post addressed to that other person at that other person's last known place of abode or business; or
-
-  - **(e)** is made available electronically to the shareholder or to a person authorised to act on behalf of the shareholder and the shareholder or the authorised person agrees to having the shareholder dividend statement made available in this way.
+  - **(b)** a person authorised to act on behalf of the shareholder.
 
 ## History
 
@@ -71,5 +65,4 @@
 - Section 29(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1C): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 213(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 29(1C)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 29(2)﻿(d): amended, on 2 November 2012, by section 174 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 29(2)﻿(e): inserted, on 2 November 2012, by section 174 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 29(2): replaced, on 2 June 2016, by section 98 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

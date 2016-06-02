@@ -24,7 +24,7 @@
 
 - **(3)** Nothing in subsection (2) shall prevent the Commissioner from adducing any evidence in any proceedings.
 
-- **(4)** Subsection (2) shall not apply unless the Commissioner, by a separate notice issued prior to or contemporaneously with a notice of assessment, informs the taxpayer claiming a deduction in respect of any offshore payment referred to in any requisition that the Commissioner considers that,—
+- **(4)** Subsection (2) shall not apply unless the Commissioner, by a separate notice issued prior to or contemporaneously with a notice of assessment, notifies the taxpayer claiming a deduction in respect of any offshore payment referred to in any requisition that the Commissioner considers that,—
 
   - **(a)** the taxpayer; or
 
@@ -81,6 +81,7 @@
 - Section 21(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 21(2): amended, on 1 October 1996, by section 9(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 21(2): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 21(4): amended, on 2 June 2016, by section 86 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 21(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 21(4): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 21(6): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(4) of the Taxation (Core Provisions) Act 1996 (1996 No 67).

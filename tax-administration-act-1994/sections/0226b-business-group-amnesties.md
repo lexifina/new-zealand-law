@@ -60,10 +60,11 @@
 
 - **(10)** The Commissioner may make an assessment, make an amended assessment, or bring a prosecution, that would otherwise be contrary to subsection (8) or (9), if the assessment or prosecution arises from an investigation of which the person is given notice, and that the Commissioner begins, before the affected person gives the notice under subsection (5).
 
-- **(11)** The Commissioner must report in writing to the Minister on the results of a business group amnesty in a report accompanying a report under section 141L.
+- **(11)** The Commissioner must notify the Minister by providing a report on the results of a business group amnesty in a report accompanying a report under section 141L.
 
 - **(12)** The Minister must lay a copy of the report before the House of Representatives at the same time as the report under section 141L.
 
 ## History
 
 - Section 226B: inserted, on 19 December 2007, by section 268 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 226B(11): amended, on 2 June 2016, by section 180 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

@@ -6,7 +6,7 @@
 
 - **(1B)** Tax assessed under subsection (1A) in respect of a person is payable by the person unless the person disputes the assessment and complies with the requirements of section 89D.
 
-- **(1C)** Subsection (1A) applies if a person to whom an income statement is issued does not inform the Commissioner of the reasons why the person considers the income statement is incorrect and provides the information the person considers necessary to correct the income statement by the date prescribed in section 80F.
+- **(1C)** Subsection (1A) applies if a person to whom an income statement is issued does not notify the Commissioner of the reasons why the person considers the income statement is incorrect and provide the information the person considers necessary to correct the income statement by the date prescribed in section 80F.
 
 - **(1D)** If a person who is required to provide a GST tax return for a GST return period does not provide a GST tax return for the return period, or provides a GST tax return with which the Commissioner is not satisfied, the Commissioner may make an assessment of the GST payable by the person for the return period.
 
@@ -21,5 +21,7 @@
 - Section 106(1A): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 27(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 106(1B): replaced, on 25 November 2003 (applying for 2002–03 and subsequent income years), by section 125(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 106(1C): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 27(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 106(1C): amended, on 2 June 2016, by section 158(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 106(1C): amended, on 2 June 2016, by section 158(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 106(1D): inserted, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 114(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 106(1E): inserted, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 114(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

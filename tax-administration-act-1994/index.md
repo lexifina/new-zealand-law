@@ -28,9 +28,14 @@
 - [Section 11: Appointment of other officers](sections/0011-appointment-of-other-officers.md) *(repealed)*
 - [Section 12: Official seal](sections/0012-official-seal.md)
 - [Section 13: Proof of signature of Commissioner](sections/0013-proof-of-signature-of-commissioner.md)
-- [Section 14: Giving of notices by Commissioner](sections/0014-giving-of-notices-by-commissioner.md)
-- [Section 14B: Giving of notices to Commissioner](sections/0014b-giving-of-notices-to-commissioner.md)
-- [Section 14C: Giving of notices to other persons](sections/0014c-giving-of-notices-to-other-persons.md)
+- [Section 13B: Use of electronic signatures for tax administration purposes](sections/0013b-use-of-electronic-signatures-for-tax-administration-purposes.md)
+- [Section 14: Modes of communication: general provisions](sections/0014-modes-of-communication-general-provisions.md)
+- [Section 14B: Asking, requesting, or informing](sections/0014b-asking-requesting-or-informing.md)
+- [Section 14C: Applying or notifying](sections/0014c-applying-or-notifying.md)
+- [Section 14D: Formally notifying](sections/0014d-formally-notifying.md)
+- [Section 14E: Overriding provisions](sections/0014e-overriding-provisions.md)
+- [Section 14F: Giving information by personal delivery, post, fax, or electronic means](sections/0014f-giving-information-by-personal-delivery-post-fax-or-electronic-means.md)
+- [Section 14G: Contact addresses](sections/0014g-contact-addresses.md)
 - [Section 15: Annual report](sections/0015-annual-report.md)
 
 ### Part 2A: Taxpayer's tax obligations
@@ -150,10 +155,11 @@
 - [Section 24C: Tax code for payment that includes income-tested benefits](sections/0024c-tax-code-for-payment-that-includes-income-tested-benefits.md)
 - [Section 24D: Tax code for parental leave payment](sections/0024d-tax-code-for-parental-leave-payment.md) *(repealed)*
 - [Section 24E: Tax code for employment as private domestic worker](sections/0024e-tax-code-for-employment-as-private-domestic-worker.md)
-- [Section 24F: Special tax code certificates](sections/0024f-special-tax-code-certificates.md)
+- [Section 24F: Special tax codes](sections/0024f-special-tax-codes.md)
 - [Section 24G: Use of incorrect tax codes](sections/0024g-use-of-incorrect-tax-codes.md)
 - [Section 24H: When entitlement to use tax code ends](sections/0024h-when-entitlement-to-use-tax-code-ends.md)
 - [Section 24I: PAYE tax code notification and certificate](sections/0024i-paye-tax-code-notification-and-certificate.md)
+- [Section 24IB: Special tax code notification](sections/0024ib-special-tax-code-notification.md)
 
 *PAYE certificates, notification, and applications*
 
@@ -273,7 +279,7 @@
 - [Section 53: Disclosure of certain financial arrangement transactions where interest payable to exempt person, etc](sections/0053-disclosure-of-certain-financial-arrangement-transactions-where-interes.md)
 - [Section 54: Information in relation to recipients of resident passive income](sections/0054-information-in-relation-to-recipients-of-resident-passive-income.md)
 - [Section 55: Consequence of inability to provide tax file numbers](sections/0055-consequence-of-inability-to-provide-tax-file-numbers.md)
-- [Section 56: Returns of special accounts](sections/0056-returns-of-special-accounts.md)
+- [Section 56: Returns of special accounts](sections/0056-returns-of-special-accounts.md) *(repealed)*
 - [Section 57: Maori authority to make returns of income](sections/0057-maori-authority-to-make-returns-of-income.md)
 - [Section 57B: Return requirements for multi-rate PIEs](sections/0057b-return-requirements-for-multi-rate-pies.md)
 - [Section 58: Returns of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0058-returns-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
@@ -417,7 +423,7 @@
 - [Section 86: Other persons to maintain secrecy](sections/0086-other-persons-to-maintain-secrecy.md)
 - [Section 87: Further secrecy requirements](sections/0087-further-secrecy-requirements.md)
 - [Section 88: Secrecy obligations not to prevent disclosure in arrangements for relief from double taxation and exchange of information](sections/0088-secrecy-obligations-not-to-prevent-disclosure-in-arrangements-for-reli.md)
-- [Section 89: Commissioner to inform Minister where funds of gift-exempt body applied for non-charitable purpose, etc](sections/0089-commissioner-to-inform-minister-where-funds-of-gift-exempt-body-applie.md)
+- [Section 89: Commissioner to notify Minister where funds of gift-exempt body applied for non-charitable purpose, etc](sections/0089-commissioner-to-notify-minister-where-funds-of-gift-exempt-body-applie.md)
 
 ### Part 4A: Disputes procedures
 
@@ -557,7 +563,7 @@
 
 *Private rulings*
 
-- [Section 91E: Commissioner to make private rulings on request](sections/0091e-commissioner-to-make-private-rulings-on-request.md)
+- [Section 91E: Commissioner to make private rulings on application](sections/0091e-commissioner-to-make-private-rulings-on-application.md)
 - [Section 91EA: Effect of a private ruling](sections/0091ea-effect-of-a-private-ruling.md)
 - [Section 91EB: Application of a private ruling](sections/0091eb-application-of-a-private-ruling.md)
 - [Section 91EC: Applying for a private ruling](sections/0091ec-applying-for-a-private-ruling.md)
@@ -588,7 +594,7 @@
 
 - [Section 91G: Effect of legislative change on binding ruling](sections/0091g-effect-of-legislative-change-on-binding-ruling.md)
 - [Section 91GA: Applying for ruling on effect of change in legislation](sections/0091ga-applying-for-ruling-on-effect-of-change-in-legislation.md)
-- [Section 91GB: Commissioner to make status rulings on request](sections/0091gb-commissioner-to-make-status-rulings-on-request.md)
+- [Section 91GB: Commissioner to make status rulings on application](sections/0091gb-commissioner-to-make-status-rulings-on-application.md)
 - [Section 91GC: Requirements for status ruling applications](sections/0091gc-requirements-for-status-ruling-applications.md)
 - [Section 91GD: Commissioner may request further information](sections/0091gd-commissioner-may-request-further-information.md)
 - [Section 91GE: Right to consultation](sections/0091ge-right-to-consultation.md)
@@ -614,7 +620,7 @@
 - [Section 94: Assessment of qualifying company election tax and additional tax](sections/0094-assessment-of-qualifying-company-election-tax-and-additional-tax.md)
 - [Section 94A: Assessment of shortfall penalties](sections/0094a-assessment-of-shortfall-penalties.md)
 - [Section 94B: Liability of wholly-owned group and other bodies to pay shortfall penalties](sections/0094b-liability-of-wholly-owned-group-and-other-bodies-to-pay-shortfall-pena.md)
-- [Section 95: Assessment of withdrawal tax](sections/0095-assessment-of-withdrawal-tax.md)
+- [Section 95: Assessment of withdrawal tax](sections/0095-assessment-of-withdrawal-tax.md) *(repealed)*
 - [Section 96: Assessment of New Zealand superannuitant surcharge](sections/0096-assessment-of-new-zealand-superannuitant-surcharge.md) *(repealed)*
 - [Section 97: Assessment of imputation penalty tax](sections/0097-assessment-of-imputation-penalty-tax.md)
 - [Section 97B: Assessment of Maori authority distribution penalty tax](sections/0097b-assessment-of-maori-authority-distribution-penalty-tax.md)
@@ -945,7 +951,7 @@
 - [Section 174A: Partial refunds of GST](sections/0174a-partial-refunds-of-gst.md)
 - [Section 175: Small amounts of additional tax, etc, not to be charged](sections/0175-small-amounts-of-additional-tax-etc-not-to-be-charged.md) *(repealed)*
 - [Section 176: Recovery of tax by Commissioner](sections/0176-recovery-of-tax-by-commissioner.md)
-- [Section 177: Taxpayer may apply for financial relief](sections/0177-taxpayer-may-apply-for-financial-relief.md)
+- [Section 177: Taxpayer may request financial relief](sections/0177-taxpayer-may-request-financial-relief.md)
 - [Section 177A: How to apply serious hardship provisions](sections/0177a-how-to-apply-serious-hardship-provisions.md)
 - [Section 177B: Instalment arrangements](sections/0177b-instalment-arrangements.md)
 - [Section 177C: Write-off of tax by Commissioner](sections/0177c-write-off-of-tax-by-commissioner.md)

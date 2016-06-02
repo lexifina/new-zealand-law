@@ -50,7 +50,7 @@
 
   - **(l)** a person to whom section DV 8 of the Income Tax Act 2007 applies and who would, but for that section, have net income of an amount less than the amount set out in the section for their most recently ended accounting year.
 
-- **(3)** The person must apply in writing to the Commissioner, and the application must—
+- **(3)** The person must apply to the Commissioner, and the application must—
 
   - **(a)** state the basis of exemption under subsection (2); and
 
@@ -67,3 +67,4 @@
 - Section 32E(2)﻿(i)﻿(ii): replaced (with effect on 1 April 2008), on 6 October 2009, by section 616(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)﻿(kb): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 32E(2)﻿(kc): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 32E(3): amended, on 2 June 2016, by section 103 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

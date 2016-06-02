@@ -2,7 +2,7 @@
 
 - **(1)** The purpose of this section is to facilitate the exchange of information between the Corporation and the department for the purpose of verifying entitlement to the child tax credit.
 
-- **(2)** For the purpose of this section, the Corporation or any authorised officer of the Corporation shall, on request, on notice, of the Commissioner, provide the following information:
+- **(2)** For the purpose of this section, the Corporation or any authorised officer of the Corporation must, when notified by the Commissioner, provide the following information:
 
   - **(a)** the name and address of a person who has been in continuous receipt of weekly compensation for the continuation period or longer; and
 
@@ -34,7 +34,7 @@
 
 - Section 46A: inserted, on 1 July 1996, by section 10(1) of the Tax Administration Amendment Act 1996 (1996 No 19).
 - Section 46A(1): amended, on 24 May 1999 (applying on and after 1 October 1999), by section 18(1) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
-- Section 46A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 46A(2): amended, on 2 June 2016, by section 115 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 46A(3): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 46A(3): amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 46A(3): amended, on 24 May 1999 (applying on and after 1 October 1999), by section 18(1) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).

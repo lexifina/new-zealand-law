@@ -1,6 +1,6 @@
 # Section 24I: PAYE tax code notification and certificate
 
-- **(1)** An employee who wishes to have the amount of tax for a PAYE income payment reduced may notify their employer of the applicable tax code.
+- **(1)** If section 24IB does not apply, an employee who wishes to have the amount of tax for a PAYE income payment reduced may notify their employer of the applicable tax code.
   This subsection applies separately for each employment situation.
 
 - **(2)** If an employee finds it difficult or impractical to notify their employer as described in subsection (1), they may notify the Commissioner who must then provide a tax code certificate to the employer setting out the applicable tax code.
@@ -23,4 +23,5 @@
 ## History
 
 - Section 24I: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 24I(1): amended, on 2 June 2016, by section 91 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24I(4): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

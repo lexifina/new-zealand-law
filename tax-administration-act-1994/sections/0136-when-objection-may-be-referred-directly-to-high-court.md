@@ -32,7 +32,7 @@
 
   the objector shall serve on the Commissioner, by delivery to the National Office of the Inland Revenue Department at Wellington or to such other address as the Commissioner has given notice of to the objector for the purpose, a notice in the prescribed form of the objector's points of objection.
 
-- **(6)** The points of objection shall state, with sufficient particularity so as to fairly inform the Commissioner and the court,—
+- **(6)** The points of objection shall state, with sufficient particularity so as to fairly advise the Commissioner and the court,—
 
   - **(a)** the facts upon which the objector relies in support of the objection; and
 
@@ -72,7 +72,7 @@
 
 - **(11)** A copy of the case so filed shall be served by the Commissioner on the objector either personally or by sending it to the objector by registered post addressed to the objector at the address for service specified by the objector in the points of objection, or at such other address as the objector has given notice of to the Commissioner for the purpose, and the copy so sent by registered post shall be deemed to have been received when in the ordinary course of post it would be delivered.
 
-- **(12)** The High Court may, on the written application of the objector or the Commissioner,—
+- **(12)** The High Court may, on the application of the objector or the Commissioner,—
 
   - **(a)** extend the time for service by the objector on the Commissioner of the points of objection; or
 
@@ -88,7 +88,7 @@
 
   - **(b)** may, where it refuses to make such an order, make such other orders as in the circumstances it thinks fit, whether relating to the filing of the case in the High Court, the remitting of the objection to a Taxation Review Authority for hearing and determination, or otherwise.
 
-- **(14)** The contents of the case shall not be conclusive as to the matters set forth in it either against the objector or the Commissioner, except so far as agreed to in writing by or on behalf of the objector and the Commissioner.
+- **(14)** The contents of the case shall not be conclusive as to the matters set forth in it either against the objector or the Commissioner, except so far as agreed to by or on behalf of the objector and the Commissioner, with the agreement recorded in a document.
 
 - **(15)** At any time before the case stated is set down for hearing—
 
@@ -128,7 +128,10 @@
 - Section 136(2)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 136(3)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 136(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(6): amended, on 2 June 2016, by section 164(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 136(5): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 471 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 136(11): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(12): amended, on 2 June 2016, by section 164(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 136(14): amended, on 2 June 2016, by section 164(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 136(17)﻿(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 136(19)﻿(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

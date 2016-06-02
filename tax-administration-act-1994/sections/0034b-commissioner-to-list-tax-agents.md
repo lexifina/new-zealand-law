@@ -30,7 +30,7 @@
 
   - **(b)** listing the applicant as a tax agent would not adversely affect the integrity of the tax system.
 
-- **(6)** An applicant is listed as a tax agent from the date given in the Commissioner's notice informing the applicant of the Commissioner's decision to list the applicant as a tax agent.
+- **(6)** An applicant is listed as a tax agent from the date given in the Commissioner's notice advising the applicant of the Commissioner's decision to list the applicant as a tax agent.
 
 - **(7)** The Commissioner must refuse to list an applicant as a tax agent if the Commissioner is satisfied that—
 
@@ -56,7 +56,7 @@
 
     - **(iii)** allowed by the Commissioner of more than 30 days, if the Commissioner considers such a period is appropriate in the circumstances.
 
-- **(10)** A person listed as a tax agent is removed from the list on the date of the Commissioner's notice that informs the person of the Commissioner's decision to remove the person from the list.
+- **(10)** A person listed as a tax agent is removed from the list on the date of the Commissioner's notice that advises the person of the Commissioner's decision to remove the person from the list.
 
 - **(11)** An entity that is not a natural person must provide to the Commissioner the information described in subsection (12) if the entity—
 
@@ -88,3 +88,5 @@
 
 - Section 34B: inserted, on 19 December 2007, by section 199 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 34B(2)﻿(b)﻿(iii): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 34B(6): amended, on 2 June 2016, by section 108(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 34B(10): amended, on 2 June 2016, by section 108(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

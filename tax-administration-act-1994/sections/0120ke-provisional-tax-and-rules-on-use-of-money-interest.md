@@ -36,7 +36,7 @@
 
   - **(a)** the day after the date—
 
-    - **(i)** on which they notify the Commissioner under section RC 18(2); or
+    - **(i)** on which they inform the Commissioner under section RC 18(2); or
 
     - **(ii)** set out in section RC 18(3) (as the case may be):
 
@@ -60,4 +60,5 @@
 - Section 120KE(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(6): replaced (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by section 240(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 120KE(6)﻿(a)﻿(i): amended, on 2 June 2016, by section 160 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 120KE(8): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

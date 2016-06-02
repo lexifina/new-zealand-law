@@ -2,7 +2,7 @@
 
 - **(1)** Despite anything in the Search and Surveillance Act 2012, but subject to subsections (2) and (3), any information or document shall, for the purposes of sections 16 to 19, 143(1)﻿(b), 143A(1)﻿(b), 143B(1)﻿(b), and 143F, be privileged from disclosure, if—
 
-  - **(a)** it is a confidential communication, whether oral or written, passing between—
+  - **(a)** it is a confidential communication passing between—
 
     - **(i)** a legal practitioner in the practitioner's professional capacity and another legal practitioner in such capacity; or
 
@@ -33,6 +33,7 @@
 - Section 20(1): amended, on 1 September 2013, by section 302(10) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 20(1): amended, on 29 August 2011, by section 149(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(1): amended, on 26 July 1996, by section 8 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 20(1)﻿(a): amended, on 2 June 2016, by section 83 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 20(2): amended, on 29 August 2011, by section 149(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(2): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 20(3): amended, on 29 August 2011, by section 149(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

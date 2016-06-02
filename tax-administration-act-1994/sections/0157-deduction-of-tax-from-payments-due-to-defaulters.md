@@ -36,9 +36,11 @@
 
   - **(b)** $10 per week.
 
-- **(4)** Any notice under this section may be at any time revoked by the Commissioner by a subsequent notice to the person to whom the original notice was given (in this section referred to as the **debtor**), and shall be so revoked at the request, by notice, of the taxpayer (being a taxpayer who is a taxpayer otherwise than as an employer) at any time when the Commissioner is satisfied that all income tax then due and payable by the taxpayer has been paid, and that the Commissioner holds to the credit of the taxpayer an amount not less than the amount of the income tax (if any) to become due and payable by the taxpayer during the then current tax year.
+- **(4)** Any notice under this section may be at any time revoked by the Commissioner by a subsequent notice to the person to whom the original notice was given (in this section referred to as the **debtor**), and must be revoked by the Commissioner on application for revocation by the taxpayer (being a taxpayer who is a taxpayer otherwise than as an employer) at any time when the Commissioner is satisfied that all income tax then due and payable by the taxpayer has been paid, and that the Commissioner holds to the credit of the taxpayer an amount not less than the amount of the income tax (if any) to become due and payable by the taxpayer during the then current tax year.
 
-- **(5)** A copy of every notice given, under subsection (1) or subsection (4), to any person in respect of any taxpayer shall be given forthwith by the Commissioner to the taxpayer.
+- **(5)** The Commissioner must provide a copy of a notice given to a person under subsection (1) or (4) to the affected taxpayer, and the copy must be provided at the time the notice is given.
+
+- **(5B)** Despite subsection (5), for a notice relating to an amount of wages or salary described in subsection (3), the Commissioner may dispense with the requirement to send a copy of the notice to the affected taxpayer if, after making reasonable inquiries, the Commissioner has, or can find, no valid address for the affected taxpayer.
 
 - **(6)** Whenever by virtue of a notice under this section any deduction or extraction is made from any amount payable to any taxpayer, the taxpayer shall be entitled to receive from the debtor a notice of the fact of the deduction or extraction and of the purpose for which it was made.
 
@@ -82,7 +84,7 @@
 
   - **(d)** a Home Lay-by Account within the meaning of the Post Office Act 1959; or
 
-  - **(e)** a Home Ownership Account within the meaning of the Home Ownership Savings Act 1974; or
+  - **(e)**
 
   - **(f)** a Farm Ownership Account within the meaning of the Farm Ownership Savings Act 1974; or
 
@@ -137,11 +139,14 @@
 - Section 157(1)﻿(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 157(1A): inserted (with effect on 1 April 1997), on 23 September 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(1B): inserted (with effect on 1 April 1997), on 23 September 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 157(4): amended, on 2 June 2016, by section 172(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 157(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(5): replaced, on 2 June 2016, by section 172(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 157(5B): inserted, on 2 June 2016, by section 172(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 157(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) *amount payable* paragraph (c): amended, on 29 August 2011, by section 186 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 157(10) *amount payable* paragraph (cb): inserted, on 29 August 2011, by section 186 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 157(10) *amount payable* paragraph (e): repealed, on 2 June 2016, by section 172(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 157(10) *income tax* paragraph (a): replaced (with effect on 1 April 1995), on 23 September 1997, by section 99(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(10) *income tax* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) *income tax* paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

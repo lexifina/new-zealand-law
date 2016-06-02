@@ -10,7 +10,7 @@
 
   - **(a)** identify the adjustment or adjustments proposed to be made to the assessment; and
 
-  - **(b)** provide a concise statement of the key facts and the law in sufficient detail to inform the disputant of the grounds for the Commissioner's proposed adjustment or adjustments; and
+  - **(b)** provide a concise statement of the key facts and the law in sufficient detail to advise the disputant of the grounds for the Commissioner's proposed adjustment or adjustments; and
 
   - **(c)** state how the law applies to the facts.
 
@@ -18,7 +18,7 @@
 
   - **(a)** identify the adjustment or adjustments proposed to be made to the assessment; and
 
-  - **(b)** provide a statement of the facts and the law in sufficient detail to inform the Commissioner of the grounds for the disputant's proposed adjustment or adjustments; and
+  - **(b)** provide a statement of the facts and the law in sufficient detail to advise the Commissioner of the grounds for the disputant's proposed adjustment or adjustments; and
 
   - **(c)** state how the law applies to the facts; and
 
@@ -27,3 +27,5 @@
 ## History
 
 - Section 89F: replaced, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 99(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89F(2)﻿(b): amended, on 2 June 2016, by section 129(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 89F(3)﻿(b): amended, on 2 June 2016, by section 129(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

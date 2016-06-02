@@ -1,4 +1,4 @@
-# Section 91E: Commissioner to make private rulings on request
+# Section 91E: Commissioner to make private rulings on application
 
 - **(1)** Subject to section 91EF, the Commissioner must make a private ruling on how a taxation law applies, or would apply, to a person and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
 
@@ -34,7 +34,13 @@
 
   - **(g)** the Commissioner is auditing or investigating how the taxation law applies to the person and to the arrangement for a period or a tax year to which the proposed ruling would apply; or
 
-  - **(ga)** the application is for a ruling in respect of a tax type or a separately identifiable issue, for an arrangement, that is the subject of a notice of proposed adjustment for the arrangement; or
+  - **(ga)** a notice of proposed adjustment has been issued, and the proposed ruling would apply to the same—
+
+    - **(i)** person; and
+
+    - **(ii)** arrangement; and
+
+    - **(iii)** tax type or separately identifiable issue; or
 
   - **(h)** in the Commissioner's opinion the applicant has not provided sufficient information in relation to the application after the Commissioner has requested further information; or
 
@@ -51,6 +57,7 @@
 ## History
 
 - Section 91E: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91E heading: amended, on 2 June 2016, by section 142(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91E(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 82(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3)﻿(b): amended, on 7 September 2010, by section 154(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(3)﻿(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 82(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -67,7 +74,7 @@
 - Section 91E(4)﻿(f): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91E(4)﻿(g): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 82(7) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)﻿(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91E(4)﻿(ga): replaced, on 7 September 2010, by section 154(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91E(4)﻿(ga): replaced, on 2 June 2016, by section 142(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91E(4)﻿(i): amended, on 26 November 1998, by section 29 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 91E(4)﻿(j): inserted, on 26 November 1998, by section 29 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 91E(4)﻿(j): amended, on 7 September 2010, by section 154(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

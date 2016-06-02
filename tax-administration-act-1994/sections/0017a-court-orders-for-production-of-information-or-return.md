@@ -6,7 +6,7 @@
 
   - **(b)** failing to provide tax returns required to be provided by the tax laws.
 
-- **(2)** If a person fails to provide information to the Commissioner as required by a written notice under section 17 and within the time limit specified in the notice, the Commissioner may apply to the District Court for an order requiring the person to produce the information for review.
+- **(2)** If a person fails to provide information to the Commissioner as required by a notice under section 17 and within the time limit specified in the notice, the Commissioner may apply to the District Court for an order requiring the person to produce the information for review.
 
 - **(3)** If a taxpayer does not provide a tax return on time, the Commissioner may apply to the District Court for an order requiring the taxpayer to provide the tax return.
 
@@ -68,7 +68,7 @@
 
   - **(b)** may be copied by the Commissioner, without liability for a fee or payment.
 
-- **(14)** A person who is required to produce information for review under this section must, if the information is not kept in written form, make the necessary arrangements to ensure that the information can be viewed and copied.
+- **(14)** A person who is required to produce information for review under this section must, if the information is not kept in a document, make the necessary arrangements to ensure that the information can be viewed and copied.
 
 - **(15)** In this section—
 
@@ -79,7 +79,9 @@
 ## History
 
 - Section 17A: inserted, on 1 October 1996, by section 7(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 17A(2): amended, on 2 June 2016, by section 82(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 17A(7)﻿(b)﻿(ii): amended, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 17A(7)﻿(b)﻿(iii): inserted, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 17A(7)﻿(b)﻿(iv): inserted, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(14): amended, on 2 June 2016, by section 82(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 17A(15) *information*: amended, on 29 August 2011, by section 147 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

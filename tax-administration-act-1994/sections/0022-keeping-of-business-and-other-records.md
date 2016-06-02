@@ -146,7 +146,7 @@
 
   - **(e)** for the purposes of subsection (2)﻿(kc), other documents evidencing research and development activities.
 
-- **(8)** The Commissioner may, upon application in writing by the taxpayer or person, authorise for the purposes of subsection (2BA),—
+- **(8)** The Commissioner may, upon application by the taxpayer or person, authorise for the purposes of subsection (2BA),—
 
   - **(a)** a taxpayer to keep and retain a record or type of record—
 
@@ -254,4 +254,5 @@
 - Section 22(7)﻿(d)﻿(iii)﻿(C): amended, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(7)﻿(e): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(8): inserted, on 2 November 2012, by section 171(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(8): amended, on 2 June 2016, by section 87 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 22(9): inserted, on 2 November 2012, by section 171(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

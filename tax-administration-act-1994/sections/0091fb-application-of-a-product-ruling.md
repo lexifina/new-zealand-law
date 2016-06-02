@@ -12,7 +12,7 @@
 
   - **(b)** there was a material omission or misrepresentation in, or in connection with, the application for the ruling; or
 
-  - **(c)** the Commissioner makes an assumption about a future event or another matter that is material to the application of the ruling, and the assumption subsequently proves to be incorrect; or
+  - **(c)** the product ruling states an assumption that the Commissioner made about a future event or other matter, and the assumption subsequently proves to be materially incorrect; or
 
   - **(d)** the Commissioner stipulates a condition that is not satisfied.
 
@@ -23,5 +23,5 @@
 - Section 91FB(1)﻿(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 91(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FB(1)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91FB(2): amended, on 7 September 2010, by section 162(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91FB(2)﻿(c): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 91(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FB(2)﻿(c): replaced, on 2 June 2016, by section 149 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91FB(2)﻿(d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 91(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

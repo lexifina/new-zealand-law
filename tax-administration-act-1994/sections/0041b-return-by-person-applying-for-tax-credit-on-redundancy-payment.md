@@ -12,7 +12,7 @@
 
     - **(iii)** the date on which the redundancy payment was made; and
 
-  - **(b)** written verification of the details referred to in paragraph (a), in a document signed by the payer of the redundancy payment or other form satisfactory to the Commissioner.
+  - **(b)** verification of the details referred to in paragraph (a), in a document signed by the payer of the redundancy payment or other form satisfactory to the Commissioner.
 
 - **(3)** An application for a refund must be made in the period—
 
@@ -20,7 +20,7 @@
 
   - **(b)** ending with the day that is 4 years after the date of the redundancy payment.
 
-- **(4)** When the Commissioner has considered an application for a refund, the Commissioner must, by notice, inform the taxpayer of the amount of the tax credit the taxpayer has under sections ML 1 to ML 3 of the Income Tax Act 2007 and the amount of refund allowed.
+- **(4)** When the Commissioner has considered an application for a refund, the Commissioner must notify the taxpayer of the amount of the tax credit the taxpayer has under sections ML 1 to ML 3 of the Income Tax Act 2007 and the amount of refund allowed.
 
 - **(5)** A refund allowed under subsection (1) must be paid as if it were tax paid in excess.
 
@@ -36,4 +36,6 @@
 - Section 41B heading: replaced (with effect on 1 April 2008), on 6 October 2009, by section 624(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41B(1): replaced (with effect on 1 April 2008), on 6 October 2009, by section 624(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41B(2)﻿(a)﻿(i): amended, on 1 April 2008, by section 203(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 41B(2)﻿(b): amended, on 2 June 2016, by section 111(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 41B(4): replaced (with effect on 1 April 2008), on 6 October 2009, by section 624(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41B(4): amended, on 2 June 2016, by section 111(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

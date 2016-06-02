@@ -6,9 +6,9 @@
 
 - **(3)** Where—
 
-  - **(a)** a disputant does not, within the response period for replying to a notice from the Commissioner rejecting an adjustment proposed by the disputant, reject in writing all or part of the Commissioner's notice, the disputant is deemed to accept the matters specified in the Commissioner's notice; or
+  - **(a)** a disputant does not, within the response period for replying to a notice from the Commissioner rejecting an adjustment proposed by the disputant, notify the Commissioner that they reject all or part of the Commissioner's notice, the disputant is deemed to accept the matters specified in the Commissioner's notice; or
 
-  - **(b)** the disputant accepts all or part of the Commissioner's notice in writing,—
+  - **(b)** the disputant notifies the Commissioner that they accept all or a part of the Commissioner’s notice,—
 
   then, in those circumstances,—
 
@@ -21,4 +21,6 @@
 ## History
 
 - Section 89H: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89H(3)﻿(a): amended, on 2 June 2016, by section 130(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 89H(3)﻿(b): replaced, on 2 June 2016, by section 130(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 89H(4): inserted, on 29 August 2011, (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011) by section 168(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -42,7 +42,7 @@
 
   - **(e)** if the requirement to disclose information is under a discovery obligation, by the date by which the discovery obligation requires the disclosure of information.
 
-- **(5)** If a tax advisor acting on behalf of a person claims that a document is a tax advice document for the person, the claim must include written confirmation from the tax advisor that the tax advisor is authorised to act on behalf of the person for the purposes of sections 20C to 20G.
+- **(5)** If a tax advisor acting on behalf of a person claims that a document is a tax advice document for the person, the claim must include notification by the tax advisor that the tax advisor is authorised to act on behalf of the person for the purposes of sections 20C to 20G.
 
 ## History
 
@@ -63,4 +63,5 @@
 - Section 20D(4)﻿(a): amended, on 18 December 2006, by section 174 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 20D(4)﻿(d): amended, on 6 October 2009, by section 602(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20D(4)﻿(e): inserted, on 6 October 2009, by section 602(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20D(5): amended, on 2 June 2016, by section 85 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 20D(5): amended, on 29 August 2011, by section 152(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
