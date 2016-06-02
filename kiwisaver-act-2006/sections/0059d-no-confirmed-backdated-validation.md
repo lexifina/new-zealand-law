@@ -1,6 +1,10 @@
-# Section 59D: What happens when initial back-dated validation ends, with no confirmed back-dated validation?
+# Section 59D: No confirmed backdated validation
 
-- **(1)** This section applies when the period of initial back-dated validation under section 59B ends, and confirmed back-dated validation under section 59C has not occurred.
+- **(1)** This section applies when—
+
+  - **(a)** in relation to a person described in section 59C(1)﻿(a) or (b)﻿(i), confirmed backdated validation under section 59C does not occur in the period of initial back-dated validation under section 59B:
+
+  - **(b)** in relation to a person described in section 59CB(1), the person opts out under section 59CB(3).
 
 - **(2)** The relevant provider must immediately—
 
@@ -54,6 +58,8 @@
 ## History
 
 - Section 59D: inserted (with effect on 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59D heading: amended, on 2 June 2016, by section 216(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59D(1): replaced, on 2 June 2016, by section 216(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 59D(2)﻿(a)﻿(i): amended, on 1 July 2013, by section 184(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 59D(2)﻿(b): replaced, on 1 July 2013, by section 184(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 59D(2)﻿(c): inserted, on 1 July 2013, by section 184(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Transformation:
+First Phase Simplification and Other Measures) Act 2016 (2016 No 27): sections 210–218
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
 KiwiSaver Budget Measures Act 2015

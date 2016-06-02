@@ -129,7 +129,8 @@
 - [Section 59A: When this subpart applies](sections/0059a-when-this-subpart-applies.md)
 - [Section 59B: Initial back-dated validation](sections/0059b-initial-back-dated-validation.md)
 - [Section 59C: Confirmed back-dated validation](sections/0059c-confirmed-back-dated-validation.md)
-- [Section 59D: What happens when initial back-dated validation ends, with no confirmed back-dated validation?](sections/0059d-what-happens-when-initial-back-dated-validation-ends-with-no-confirmed.md)
+- [Section 59CB: Confirmed back-dated validation for those under 18 years at time of enrolment or opt-in](sections/0059cb-confirmed-back-dated-validation-for-those-under-18-years-at-time-of-en.md)
+- [Section 59D: No confirmed backdated validation](sections/0059d-no-confirmed-backdated-validation.md)
 
 ### Part 3: KiwiSaver contributions
 
