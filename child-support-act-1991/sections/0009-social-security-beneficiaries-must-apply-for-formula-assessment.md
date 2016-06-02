@@ -8,9 +8,13 @@
 
   - **(c)** is not already a receiving carer in respect of the child (but *see* subsection (4)).
 
-- **(2)** A person to whom this section applies must apply for a formula assessment of child support in relation to every parent of the child.
+- **(2)** A person to whom this section applies must apply for a formula assessment of child support in relation to every parent of the child unless subsection (5B) applies.
 
-- **(3)** An application for a formula assessment must be made at the same time as an application for social security benefit is made, and at any other time when the Commissioner notifies the beneficiary that an application for a formula assessment is required in relation to a qualifying child.
+- **(3)** A social security beneficiary who is required under subsection (2) to apply for a formula assessment of child support in relation to a parent of the child, must make the application—
+
+  - **(a)** at the same time as an application for social security benefit is made:
+
+  - **(b)** at a time other than when an application for social security benefit is made, when notified by the Commissioner that an application for a formula assessment is required in relation to the qualifying child.
 
 - **(4)** If a person who is or becomes a social security beneficiary receives child support pursuant to an order under Part 4 that relates to an overseas order (as referred to in section 67(b)),—
 
@@ -26,11 +30,44 @@
 
 - **(5)** If the person is in receipt of an unsupported child's benefit in respect of 1 or more children, but is not in receipt of any other social security benefit, subsection (2) applies only in relation to the child or children in respect of whom the unsupported child's benefit is paid.
 
-- **(6)** Any social security beneficiary who fails to comply with their obligations under this section is liable under section 70A of the Social Security Act 1964 to have their rate of benefit reduced.
+- **(5B)** A social security beneficiary is not required to apply for a formula assessment in relation to a parent of the child if the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 is satisfied that—
 
-- **(7)** In order to ensure the enforcement of section 70A of the Social Security Act 1964, the Commissioner may notify the chief executive of the department responsible for the administration of that Act if any social security beneficiary fails to comply with his or her obligations under this section, or if his or her application for a formula assessment is not properly completed.
+  - **(a)** there is insufficient evidence available to establish who in law that parent is:
+
+  - **(b)** if the beneficiary made an application for a formula assessment of child support or took steps to make an application for a formula assessment of child support in relation to that parent, there would be a risk of violence—
+
+    - **(i)** to the beneficiary:
+
+    - **(ii)** if the beneficiary is a sole parent, to any of the beneficiary’s children:
+
+    - **(iii)** if the beneficiary is in receipt of an unsupported child’s benefit, to the beneficiary’s partner, the beneficiary’s children, the qualifying child, a parent of the qualifying child, or a sibling of the qualifying child:
+
+  - **(c)** that parent died before the application for social security benefit was made:
+
+  - **(d)** the child was conceived as a result of incest or sexual violation:
+
+  - **(e)** the beneficiary cannot make an application for a formula assessment of child support in relation to that parent because of a compelling circumstance, other than a circumstance mentioned elsewhere in this subsection.
+
+- **(6)** Unless subsection (6B) applies, a social security beneficiary who does not comply with their obligations under this section, and who is described in section 70A(1)﻿(a) and (b) of the Social Security Act 1964, is liable to have their rate of benefit reduced under that section.
+
+- **(6B)** A social security beneficiary who does not apply for a formula assessment of child support in relation to a parent of a qualifying child when required by this section, and who is described in section 70A(1)﻿(a) and (b) of the Social Security Act 1964, is not liable to have their rate of benefit reduced under that section if the chief executive of the department for the time being responsible for the administration of that Act is satisfied that the beneficiary is taking active steps to identify who in law that parent is.
+
+- **(7)** In order to ensure the enforcement of section 70A of the Social Security Act 1964, the Commissioner may notify the chief executive of the department responsible for the administration of that Act if any social security beneficiary who is described in section 70A(1)﻿(a) and (b) of that Act fails to comply with his or her obligations under this section, or if his or her application for a formula assessment is not properly completed.
+
+- **(8)** In this section,—
+
+  **sole parent** has the same meaning as in section 3 of the Social Security Act 1964
+
+  **violence** has the same meaning as in section 3 of the Domestic Violence Act 1995.
 
 ## History
 
 - Section 9: replaced, on 1 April 2015, by section 10 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 9(1)﻿(c): amended, on 1 April 2015, by section 207 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 9(2): amended, on 2 June 2016, by section 220(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(3): replaced, on 2 June 2016, by section 220(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(5B): inserted, on 2 June 2016, by section 220(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(6): replaced, on 2 June 2016, by section 220(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(6B): inserted, on 2 June 2016, by section 220(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(7): amended, on 2 June 2016, by section 220(5) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(8): inserted, on 2 June 2016, by section 220(6) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

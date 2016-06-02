@@ -8,8 +8,9 @@
 
   shall be a compellable witness for the Commissioner against the person who, in relation to that eligible applicant, is the liable parent, and for the liable parent against the Commissioner.
 
-- **(2)** Section 70A of the Social Security Act 1964 applies to any person who fails to comply with this section.
+- **(2)** A person who fails to comply with this section, and who is described in section 70A(1)﻿(a) and (b) of the Social Security Act 1964, is liable to have their rate of benefit reduced under that section.
 
 ## History
 
 - Section 122(1)﻿(a): replaced, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 122(2): replaced, on 2 June 2016, by section 221 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
