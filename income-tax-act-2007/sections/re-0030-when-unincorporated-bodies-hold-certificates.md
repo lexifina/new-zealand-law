@@ -56,8 +56,9 @@
 
   **member** means a partner, joint venturer, a trustee, or a member of a body.
 
-*Defined in this Act: amount, member, partner, partnership, pay, RWT, RWT exemption certificate, RWT rules, taxable activity, trustee*
+*Defined in this Act: amount, member, notify, partner, partnership, pay, RWT, RWT exemption certificate, RWT rules, taxable activity, trustee*
 
 ## History
 
 - Section RE 30(10) *partnership* and *partner*: repealed, on 1 April 2008, by section 22(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section RE 30 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

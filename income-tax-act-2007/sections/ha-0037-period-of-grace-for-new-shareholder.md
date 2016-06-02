@@ -16,4 +16,8 @@
 
 - **(3)** The Commissioner may extend the 63-day period in subsection (2) on the application of the company, the new shareholder, the existing shareholder, or a person who is entitled to make an election as shareholder under section HA 5.
 
-*Defined in this Act: Commissioner, company, qualifying company, share, shareholder*
+*Defined in this Act: apply, Commissioner, company, qualifying company, share, shareholder*
+
+## History
+
+- Section HA 37 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

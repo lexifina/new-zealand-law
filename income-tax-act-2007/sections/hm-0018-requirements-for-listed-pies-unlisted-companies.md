@@ -28,7 +28,7 @@
 
 - **(4)** Despite subsections (2) and (3), the Commissioner may grant a further extension of time if it is reasonable in the circumstances.
 
-*Defined in this Act: Commissioner, company, listed company, listed PIE, New Zealand, PIE, recognised exchange, shareholder*
+*Defined in this Act: apply, Commissioner, company, listed company, listed PIE, New Zealand, PIE, recognised exchange, shareholder*
 
 ## History
 
@@ -39,3 +39,4 @@
 - Section HM 18(3): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 48(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 18(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 48(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 18(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 48(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 18 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

@@ -19,9 +19,10 @@
 
   - **(c)** notified the Commissioner before 1 June 2007 that they did not wish the application to be treated under section HR 8(5) (Transitional residents) as an election under section HR 8(4).
 
-*Defined in this Act: amount, civil union partner, Commissioner, de facto partner, income tax, notify, pay, shortfall penalty, spouse, tax credit, tax year, transitional resident*
+*Defined in this Act: amount, apply, civil union partner, Commissioner, de facto partner, income tax, notify, pay, shortfall penalty, spouse, tax credit, tax year, transitional resident*
 
 ## History
 
 - Section MF 5(1): amended, on 1 April 2008, by section 487 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 5(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 364(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MF 5 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

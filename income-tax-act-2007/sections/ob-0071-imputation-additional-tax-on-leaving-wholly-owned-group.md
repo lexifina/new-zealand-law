@@ -67,7 +67,7 @@
 - **(9)** An election under this section must follow the form of an election under section OB 13(5).
   However, if subsection (3) or (4) apply to transfer a debit or treat an amount of tax as having been paid, company A must also provide a notice of agreement from company B in relation to the amount of excess tax payment.
 
-*Defined in this Act: amount, Commissioner, company, excess tax payment, imputation additional tax, imputation credit account, income tax, income tax liability, pay, provisional tax, tax loss, tax pooling account, tax year, ultimate owner, wholly-owned group of companies*
+*Defined in this Act: amount, Commissioner, company, excess tax payment, imputation additional tax, imputation credit account, income tax, income tax liability, notice, pay, provisional tax, tax loss, tax pooling account, tax year, ultimate owner, wholly-owned group of companies*
 
 ## History
 
@@ -82,3 +82,4 @@
 - Section OB 71(5)﻿(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 398(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 71(6): amended (with effect on 1 April 2008), on 7 September 2010, by section 100(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 71(9): amended (with effect on 1 April 2008), on 6 October 2009, by section 398(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 71 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

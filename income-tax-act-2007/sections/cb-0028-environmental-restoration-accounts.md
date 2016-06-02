@@ -2,7 +2,7 @@
 
 ### Income from refund
 
-- **(1)** A person who receives a refund for a tax year under section EK 12 (Refund if request or excess balance) derives for the person’s corresponding income year an amount of income calculated using the formula—
+- **(1)** A person who receives a refund for a tax year under section EK 12 (Refund if application or excess balance) derives for the person’s corresponding income year an amount of income calculated using the formula—
 
 > refund ÷ tax rate.
 
@@ -48,8 +48,10 @@
 
   - **(b)** the total deduction for the expenditure that the person would have had under section DB 46 for the period referred to in paragraph (a), if the period of the resource consent at the time of the grant had been 35 years.
 
-*Defined in this Act: corresponding income year, environmental restoration account, income, income tax, resource consent, taxable income, tax year*
+*Defined in this Act: apply, corresponding income year, environmental restoration account, income, income tax, resource consent, taxable income, tax year*
 
 ## History
 
+- Section CB 28(1): amended, on 2 June 2016, by section 6(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CB 28(5)﻿(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CB 28 list of defined terms *apply*: inserted, on 2 June 2016, by section 6(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

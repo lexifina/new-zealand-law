@@ -154,7 +154,7 @@
 
   - **(b)** applying the average of the close of trading spot exchange rates for the 15th day of each complete month that falls in the accounting period.
 
-*Defined in this Act: accounting period, attributed CFC income, attributed CFC loss, attributable FIF income method, branch equivalent income, branch equivalent loss, CFC, close of trading spot exchange rate, company, FIF net loss, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, resident group member, tax year, wholly-owned group, wholly-owned group of companies*
+*Defined in this Act: accounting period, attributed CFC income, attributed CFC loss, attributable FIF income method, branch equivalent income, branch equivalent loss, CFC, close of trading spot exchange rate, company, FIF net loss, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, notice, resident group member, tax year, wholly-owned group, wholly-owned group of companies*
 
 ## History
 
@@ -172,4 +172,5 @@
 - Section IQ 2B list of defined terms *close of trading spot exchange rate*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 77(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section IQ 2B list of defined terms *company*: inserted (with effect on 30 June 2009), on 29 August 2011, by section 95(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2B list of defined terms *FIF net loss*: inserted (with effect on 30 June 2009), on 29 August 2011, by section 95(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 2B list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section IQ 2B list of defined terms *tax loss*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

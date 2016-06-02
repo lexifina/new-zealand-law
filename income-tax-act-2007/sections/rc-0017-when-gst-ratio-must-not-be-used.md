@@ -28,7 +28,7 @@
 
 - **(4)** Despite subsections (2) and (3), a person may use a GST ratio for an instalment period referred to in subsection (3) if—
 
-  - **(a)** they apply in writing or by telephone to the Commissioner; and
+  - **(a)** they ask the Commissioner; and
 
   - **(b)** the Commissioner considers—
 
@@ -52,11 +52,13 @@
 
   - **(b)** the instalment period begins on or after the due date of the return described in paragraph (a).
 
-*Defined in this Act: assessment, Commissioner, corresponding income year, GST ratio, income tax liability, notify, pay, provisional tax, residual income tax, return of income, tax year, taxable period*
+*Defined in this Act: ask, assessment, Commissioner, corresponding income year, GST ratio, income tax liability, notice, notify, pay, provisional tax, residual income tax, return of income, tax year, taxable period*
 
 ## History
 
 - Section RC 17(1)﻿(bb): inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by section 222(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section RC 17(4)﻿(a): amended, on 1 April 2008, by section 532 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 17(4)﻿(a): replaced, on 2 June 2016, by section 52(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RC 17 list of defined terms *ask*: inserted, on 2 June 2016, by section 52(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RC 17 list of defined terms *notice*: inserted, on 2 June 2016, by section 52(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RC 17 list of defined terms *residual income tax*: inserted, on 1 April 2016, by section 222(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RC 17 list of defined terms *return of income*: inserted, on 1 April 2016, by section 222(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

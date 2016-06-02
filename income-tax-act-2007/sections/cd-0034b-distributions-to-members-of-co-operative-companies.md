@@ -4,7 +4,7 @@
 
 - **(1)** This section applies to a distribution by a co-operative company, or by a company (a *subsidiary*) in which the co-operative company has a voting interest of 100%, if—
 
-  - **(a)** the distribution is made after the Commissioner has received, from the co-operative company, an election in writing to apply this section; and
+  - **(a)** the distribution is made after the co-operative company has notified the Commissioner that they have elected to apply this section; and
 
   - **(b)** the election has not been revoked.
 
@@ -82,9 +82,11 @@
 
   - **(b)** for the purposes of section 125(1) of the Companies Act 1993, the co-operative company or the subsidiary, as the case may be, fixes a date in relation to members' entitlements to receive distributions before the entitlements arise, and that date is within the year or period to which the distributions relate.
 
-*Defined in this Act: Commissioner, company, co-operative company, dividend, limited non-transaction shares, projected transaction shareholding, resident in New Zealand, share, trading stock, trading transactions, transaction shares*
+*Defined in this Act: Commissioner, company, co-operative company, dividend, limited non-transaction shares, notify, projected transaction shareholding, resident in New Zealand, share, trading stock, trading transactions, transaction shares*
 
 ## History
 
 - Section CD 34B: inserted (with effect on 1 April 2010), on 7 September 2010, by section 9 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CD 34B(1)﻿(a): replaced, on 2 June 2016, by section 7(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CD 34B(8)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 34B list of defined terms *notify*: inserted, on 2 June 2016, by section 7(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

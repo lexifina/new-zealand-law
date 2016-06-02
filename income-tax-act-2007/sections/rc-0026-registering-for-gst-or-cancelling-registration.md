@@ -34,8 +34,11 @@
 
 - **(6)** The amount of each instalment is calculated under section RC 10.
 
-*Defined in this Act: amount, Commissioner, corresponding income year, GST, pay, provisional tax, provisional tax rules, registered person, tax year, taxable period*
+*Defined in this Act: amount, apply, ask, Commissioner, corresponding income year, GST, notify, pay, provisional tax, provisional tax rules, registered person, tax year, taxable period*
 
 ## History
 
 - Section RC 26(5): substituted, on 1 April 2008, by section 537 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 26 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RC 26 list of defined terms *ask*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RC 26 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

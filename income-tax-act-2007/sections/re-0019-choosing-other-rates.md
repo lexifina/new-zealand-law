@@ -16,7 +16,7 @@
 
 - **(4)** The rate chosen under subsection (2) or (3) applies to amounts of tax withheld from the date on which notice is given.
 
-*Defined in this Act: amount of tax, company, notify, pay, replacement payment, resident passive income, share-lending arrangement, tax withheld*
+*Defined in this Act: amount of tax, company, notice, notify, pay, replacement payment, resident passive income, share-lending arrangement, tax withheld*
 
 ## History
 
@@ -24,3 +24,4 @@
 - Section RE 19(2): amended (with effect from 1 April 2008), on 29 May 2008, by section 46(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 19(2): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 19(3): amended (with effect from 1 April 2008), on 29 May 2008, by section 46(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RE 19 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

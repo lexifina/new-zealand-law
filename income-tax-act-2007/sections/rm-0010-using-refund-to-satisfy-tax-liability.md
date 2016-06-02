@@ -18,7 +18,7 @@
 
 - **(4)** Despite subsection (3), the Commissioner must not apply the amount of a refund under section LA 7(1)﻿(a) (Remaining refundable credits: tax credits for social policy and other initiatives) or RM 8 to satisfy a liability of the person.
 
-*Defined in this Act: amount, amount of tax, Commissioner, Inland Revenue Acts, refundable tax credit*
+*Defined in this Act: amount, amount of tax, ask, Commissioner, Inland Revenue Acts, refundable tax credit, request*
 
 ## History
 
@@ -29,4 +29,6 @@
 - Section RM 10(4): amended (with effect on 1 April 2008), on 2 November 2012, by section 153 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RM 10(4): amended (with effect on 1 April 2008), on 6 October 2009, by section 543(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 10(4): amended, on 1 April 2008, by section 546 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RM 10 list of defined terms *ask*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RM 10 list of defined terms *refundable tax credit*: added (with effect on 1 April 2008), on 6 October 2009, by section 543(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RM 10 list of defined terms *request*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

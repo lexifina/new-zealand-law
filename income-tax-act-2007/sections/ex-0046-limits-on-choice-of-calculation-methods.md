@@ -132,7 +132,7 @@
 
   - **(b)** is not the trustee of a trust.
 
-*Defined in this Act: accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, foreign company, foreign PIE equivalent, generally accepted accounting practice, gifting settlor, grey list company, income, income year, loss, market value, PIE, portfolio investment entity, recognised exchange, share, shareholder, superannuation scheme, tax, trustee*
+*Defined in this Act: accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, foreign company, foreign PIE equivalent, generally accepted accounting practice, gifting settlor, grey list company, income, income year, loss, market value, PIE, portfolio investment entity, recognised exchange, request, share, shareholder, superannuation scheme, tax, trustee*
 
 ## History
 
@@ -175,3 +175,4 @@
 - Section EX 46 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 173(12)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms *gifting settlor*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 46 list of defined terms *PIE*: inserted, on 1 April 2010, by section 173(12)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46 list of defined terms *request*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

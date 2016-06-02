@@ -12,8 +12,9 @@
 
 - **(2)** The rate of NRWT payable on the amount is 0%.
 
-*Defined in this Act: amount, company, life insurer, New Zealand, non-resident passive income, NRWT, pay, resident in New Zealand*
+*Defined in this Act: amount, apply, company, life insurer, New Zealand, non-resident passive income, NRWT, pay, resident in New Zealand*
 
 ## History
 
 - Section RF 12C: inserted (with effect on 1 April 2008), on 6 October 2009, by section 536(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 12C list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

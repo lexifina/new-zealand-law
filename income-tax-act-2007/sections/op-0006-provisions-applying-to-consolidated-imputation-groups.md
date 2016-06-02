@@ -56,7 +56,7 @@
 
   - **(b)** a credit in the imputation credit account for the purposes of those sections were reduced by the amount of a refund to a company that is part of the group.
 
-*Defined in this Act: Commissioner, company, consolidated group, consolidated imputation group, further income tax, ICA company, imputation additional tax, imputation credit account, imputation group, imputation penalty tax, income tax, notify, pay, tax*
+*Defined in this Act: apply, Commissioner, company, consolidated group, consolidated imputation group, further income tax, ICA company, imputation additional tax, imputation credit account, imputation group, imputation penalty tax, income tax, notify, pay, tax*
 
 ## History
 
@@ -72,6 +72,7 @@
 - Section OP 6(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(7): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(7): amended (with effect on 1 April 2013), on 17 July 2013, by section 83 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section OP 6 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section OP 6 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6 list of defined terms *consolidated group*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6 list of defined terms *ICA company*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

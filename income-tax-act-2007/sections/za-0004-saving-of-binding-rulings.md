@@ -32,4 +32,8 @@
 
   - **(b)** this subsection applies to the arrangement or to the person and the arrangement.
 
-*Defined in this Act: arrangement, binding ruling, commencement of this Act, Commissioner, taxation law*
+*Defined in this Act: apply, arrangement, binding ruling, commencement of this Act, Commissioner, taxation law*
+
+## History
+
+- Section ZA 4 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

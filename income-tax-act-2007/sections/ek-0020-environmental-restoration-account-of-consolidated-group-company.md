@@ -20,4 +20,8 @@
 
 - **(4)** If the nominated company relies on the audited consolidated financial statements for the consolidated group, the consolidated figures for the anticipated liabilities and incurred expenditure of the consolidated group are attributed to the group companies on the basis of the individual obligations of the companies to incur expenditure of a kind listed in schedule 19, part B (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant) and not in schedule 19, part C.
 
-*Defined in this Act: consolidated group, environmental restoration account, nominated company, pay*
+*Defined in this Act: apply, consolidated group, environmental restoration account, nominated company, pay*
+
+## History
+
+- Section EK 20 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

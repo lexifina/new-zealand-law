@@ -28,13 +28,15 @@
 
 - **(5)** To obtain a refund of the credit, the person must—
 
-  - **(a)** ask the Commissioner for the refund after the 31 May that follows the end of the tax year; and
+  - **(a)** apply to the Commissioner for the refund after the 31 May that follows the end of the tax year; and
 
   - **(b)** meet the requirements of section 78D of the Tax Administration Act 1994.
 
-*Defined in this Act: amount, Commissioner, company, dividend, exempt income, FDP credit, non-resident, pay, resident in New Zealand, shareholder, tax credit, tax year*
+*Defined in this Act: amount, apply, Commissioner, company, dividend, exempt income, FDP credit, non-resident, pay, resident in New Zealand, shareholder, tax credit, tax year*
 
 ## History
 
 - Section LF 8(1): substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 108(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section LF 8(1)﻿(b): amended (with effect on 1 July 2011), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 116(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section LF 8(5)﻿(a): amended, on 2 June 2016, by section 49(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section LF 8 list of defined terms *apply*: inserted, on 2 June 2016, by section 49(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

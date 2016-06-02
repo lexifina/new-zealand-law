@@ -24,7 +24,7 @@
 
     - **(ii)** is transferred under section RP 19.
 
-*Defined in this Act: amount, Commissioner, company, group of companies, intermediary, provisional tax, tax pooling account*
+*Defined in this Act: amount, ask, Commissioner, company, group of companies, intermediary, provisional tax, tax pooling account*
 
 ## History
 
@@ -34,5 +34,6 @@
 - Section RP 17(2) heading: added, on 29 August 2011, by section 125(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17(2): added, on 29 August 2011, by section 125(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17 list of defined terms *amount*: inserted, on 29 August 2011, by section 125(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17 list of defined terms *ask*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 17 list of defined terms *company*: inserted, on 29 August 2011, by section 125(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17 list of defined terms *group of companies*: inserted, on 29 August 2011, by section 125(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

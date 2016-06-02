@@ -48,7 +48,7 @@
 
     - **(ii)** at any time during the period of 70 days, the person and their spouse, civil union partner, or de facto partner do not receive a social assistance payment and do not have a suspended entitlement to an income-tested benefit.
 
-*Defined in this Act: assessment, civil union partner, de facto partner, dependent child, income-tested benefit, parental entitlement period, parental tax credit, social assistance payment, spouse, tax credit*
+*Defined in this Act: apply, assessment, civil union partner, de facto partner, dependent child, income-tested benefit, parental entitlement period, parental tax credit, social assistance payment, spouse, tax credit*
 
 ## History
 
@@ -57,3 +57,4 @@
 - Section MD 11(5)﻿(b): replaced, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MD 11(6)﻿(b): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(2) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 11(6)﻿(b)﻿(ii): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(3) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 11 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

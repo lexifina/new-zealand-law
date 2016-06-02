@@ -49,7 +49,7 @@
 
     - **(iv)** for secondary code ST, $70,001.
 
-*Defined in this Act: amount, amount of tax, employee, extra pay, pay, PAYE income payment*
+*Defined in this Act: amount, amount of tax, employee, extra pay, notify, pay, PAYE income payment*
 
 ## History
 
@@ -63,3 +63,4 @@
 - Section RD 17(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

@@ -175,7 +175,7 @@
 
     - **(ii)** the life insurer and the employer have entered an agreement about who pays the premium.
 
-*Defined in this Act: amount, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurer, life reinsurance, pay, policyholder base allowable deduction, policyholder base income, shareholder base allowable deduction, shareholder base income, workplace group policy*
+*Defined in this Act: amount, apply, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurer, life reinsurance, notice, pay, policyholder base allowable deduction, policyholder base income, shareholder base allowable deduction, shareholder base income, workplace group policy*
 
 ## History
 
@@ -226,6 +226,8 @@
 - Section EY 30(14): amended, on 1 July 2010, by section 38(10) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(15) heading: added, on 1 July 2010, by section 38(11) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(15): substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(15) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 30 list of defined terms *employer sponsored group policy*: repealed, on 1 July 2010, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 30 list of defined terms *pay*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(16) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30 list of defined terms *workplace group policy*: added, on 1 July 2010, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

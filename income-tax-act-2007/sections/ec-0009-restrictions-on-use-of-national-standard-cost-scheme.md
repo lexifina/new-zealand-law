@@ -24,4 +24,8 @@
 
 - **(5)** The national standard cost scheme is not available to a person to value specified livestock in an income year if a determination made under section EC 24 precludes the use of the national standard cost scheme for the livestock.
 
-*Defined in this Act: Commissioner, cost price, income year, lease, long-term bailment, national standard cost scheme, profit-sharing arrangement, specified livestock, type*
+*Defined in this Act: Commissioner, cost price, income year, lease, long-term bailment, national standard cost scheme, notice, profit-sharing arrangement, specified livestock, type*
+
+## History
+
+- Section EC 9 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

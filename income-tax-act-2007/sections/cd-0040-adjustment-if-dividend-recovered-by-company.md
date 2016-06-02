@@ -32,7 +32,7 @@
 
   - **(b)** if the shareholder is an imputation credit account (ICA) company or foreign dividend payment account (FDPA) company, the imputation credit account or FDP account of the shareholder.
 
-*Defined in this Act: assessment, Commissioner, company, dividend, FDP, FDP account, FDP credit, FDP penalty tax, FDP rules, FDPA company, ICA company, imputation credit, imputation credit account, imputation rules, income tax, notice, NRWT, NRWT rules, RWT, RWT rules, shareholder*
+*Defined in this Act: assessment, Commissioner, company, dividend, FDP, FDP account, FDP credit, FDP penalty tax, FDP rules, FDPA company, ICA company, imputation credit, imputation credit account, imputation rules, income tax, notice, notify, NRWT, NRWT rules, RWT, RWT rules, shareholder*
 
 ## History
 
@@ -42,5 +42,6 @@
 - Section CD 40(5): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 13(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CD 40 list of defined terms *FDP rules*: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 13(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CD 40 list of defined terms *imputation rules*: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 13(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 40 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CD 40 list of defined terms *NRWT rules*: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 13(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CD 40 list of defined terms *RWT rules*: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 13(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

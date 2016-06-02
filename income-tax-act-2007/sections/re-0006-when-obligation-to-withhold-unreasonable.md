@@ -16,4 +16,8 @@
 
   - **(b)** for an amount that is a redemption payment, person A could not reasonably be expected to be aware of the amount that consisted of resident passive income.
 
-*Defined in this Act: amount, pay, redemption payment, resident passive income, RWT*
+*Defined in this Act: amount, pay, redemption payment, request, resident passive income, RWT*
+
+## History
+
+- Section RE 6 list of defined terms *request*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

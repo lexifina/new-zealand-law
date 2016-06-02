@@ -42,7 +42,7 @@
 
 - **(5)** If the details described in subsection (3) are not provided within 5 working days after a deposit is made, the Commissioner must refund the deposit.
 
-*Defined in this Act: amount, Commissioner, intermediary, notify, pay, tax account with the Commissioner, tax file number, tax pooling account, working day*
+*Defined in this Act: amount, Commissioner, intermediary, notify, pay, request, tax account with the Commissioner, tax file number, tax pooling account, working day*
 
 ## History
 
@@ -53,3 +53,4 @@
 - Section RP 18(2B): inserted, on 6 October 2009, by section 552(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 18(4) heading: substituted, on 6 October 2009, by section 552(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 18(4): substituted, on 6 October 2009, by section 552(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 18 list of defined terms *request*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

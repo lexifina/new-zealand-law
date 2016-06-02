@@ -57,7 +57,7 @@
 
   - **(d)** each partner must have the same net position in the partnership as to relevant assets and liabilities, and associated rights and obligations, as would arise on the winding up of the qualifying company or companies at the end of the income year before the transitional income year, treating any person who dies in the transitional year as still being a partner.
 
-*Defined in this Act: ASC, Commissioner, company, income year, Inland Revenue Acts, limited partnership, memorandum account, partner, partnership, QCP transitional process, qualifying company, tax situation, transfer*
+*Defined in this Act: ASC, Commissioner, company, income year, Inland Revenue Acts, limited partnership, memorandum account, notice, partner, partnership, QCP transitional process, qualifying company, tax situation, transfer*
 
 ## History
 
@@ -70,5 +70,6 @@
 - Section HZ 4B(3)﻿(d): amended, on 24 February 2016, by section 195(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HZ 4B(5): amended (with effect on 1 April 2011), on 2 November 2012, by section 111(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HZ 4B(5)﻿(a): replaced (with effect on 1 April 2011), on 2 November 2012, by section 111(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HZ 4B list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HZ 4B list of defined terms *tax position*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HZ 4B list of defined terms *tax situation*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

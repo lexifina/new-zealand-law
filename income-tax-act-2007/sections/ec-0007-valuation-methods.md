@@ -29,7 +29,7 @@
 
 - **(5)** Restrictions apply to the use of valuation methods, as described in sections EC 8 to EC 10.
 
-### Exception to subsection (2): express written notice required in certain cases
+### Exception to subsection (2): express notice required in certain cases
 
 - **(6)** Subsection (2) does not apply to the extent to which an election requires a notice under section EC 11.
 
@@ -40,5 +40,6 @@
 - Section EC 7(5) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 40(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 7(5): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 40(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 7(6) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 40(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 7(6) heading: amended, on 2 June 2016, by section 13 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EC 7(6): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 40(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 7 list of defined terms *notice*: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 40(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -50,7 +50,7 @@
 
 ### Commissioner’s estimate
 
-- **(4)** If an excess debt entity is unable to calculate the debt percentage of their worldwide group for an income year, they may ask the Commissioner to estimate the percentage under this subpart.
+- **(4)** If an excess debt entity is unable to calculate the debt percentage of their worldwide group for an income year, they may apply to the Commissioner to estimate the percentage under this subpart.
   The estimate is then treated as the percentage applying for the purposes of this subpart.
 
 ### Default percentage
@@ -73,7 +73,7 @@
 
     - **(iii)** no member of the entity's worldwide group, other than the entity, is not resident in New Zealand.
 
-*Defined in this Act: amount, associated person, Commissioner, deduction, excess debt entity, excess debt outbound company, financial arrangement, generally accepted accounting practice, income year, ownership interest, recognised exchange, resident in New Zealand, settlor, total group assets, total group debt, trustee*
+*Defined in this Act: amount, apply, associated person, Commissioner, deduction, excess debt entity, excess debt outbound company, financial arrangement, generally accepted accounting practice, income year, ownership interest, recognised exchange, resident in New Zealand, settlor, total group assets, total group debt, trustee*
 
 ## History
 
@@ -85,9 +85,11 @@
 - Section FE 18(3B) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3B): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3B)﻿(b)﻿(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 174(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FE 18(4): amended, on 2 June 2016, by section 45(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section FE 18(4): amended (with effect on 30 June 2009), on 6 October 2009, by section 217(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 18(5): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 90(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 18(5)﻿(a)﻿(iii): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 18 list of defined terms *apply*: inserted, on 2 June 2016, by section 45(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section FE 18 list of defined terms *associated person*: inserted, on 1 April 2015, by section 112(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18 list of defined terms *excess debt outbound company*: inserted, on 1 April 2015, by section 112(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18 list of defined terms *financial arrangement*: inserted, on 1 April 2015, by section 112(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

@@ -24,7 +24,7 @@
 
   - **(e)** plans in the current year to acquire depreciable property (the *replacement property*) meeting the requirements of subsection (7); and
 
-  - **(f)** gives written notice to the Commissioner under subsection (9)—
+  - **(f)** notifies the Commissioner under subsection (9)—
 
     - **(i)** specifying the affected property and affected class; and
 
@@ -116,7 +116,7 @@
 
 ### Notice of election for affected property
 
-- **(9)** A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from the insurance or compensation for affected property must give written notice to the Commissioner—
+- **(9)** A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from the insurance or compensation for affected property must notify the Commissioner—
 
   - **(a)** for the earliest income year (the *estimate year*) in which the amount of the insurance or compensation for the affected property can be reasonably estimated, by the later of 31 January 2012 and the date on which the return of income is filed for the estimate year; and
 
@@ -168,13 +168,14 @@
 
 - **(12)** This section overrides subpart EE (Depreciation).
 
-*Defined in this Act: adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable intangible property, depreciable property, depreciation loss, depreciation recovery income, grandparented structure, income year, liquidation, notice, pool, pool method, return of income, straight-line method*
+*Defined in this Act: adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable intangible property, depreciable property, depreciation loss, depreciation recovery income, grandparented structure, income year, liquidation, notice, notify, pool, pool method, return of income, straight-line method*
 
 ## History
 
 - Section EZ 23B: inserted (with effect on 4 September 2010), on 29 August 2011, by section 43 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EZ 23B(1) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(1): replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(1)﻿(f): amended, on 2 June 2016, by section 41(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 23B(2) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(2): replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(2B) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -194,7 +195,9 @@
 - Section EZ 23B(7)﻿(b): repealed (with effect on 4 September 2010), on 27 February 2014, by section 64(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(8) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(8): replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(9): amended, on 2 June 2016, by section 41(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 23B(11B) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(11B): inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(11C) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(11C): inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B list of defined terms *notify*: inserted, on 2 June 2016, by section 41(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

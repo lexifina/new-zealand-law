@@ -1,4 +1,4 @@
-# Section EK 12: Refund if request or excess balance
+# Section EK 12: Refund if application or excess balance
 
 ### When this section applies
 
@@ -8,7 +8,7 @@
 
   - **(b)** the amount in the person’s environmental restoration account is more than the maximum account balance for an income year.
 
-### Refund if request made
+### Refund if application made
 
 - **(2)** The Commissioner must make a refund under this section to a person if—
 
@@ -62,8 +62,11 @@
 
 - **(7)** Section EK 17 overrides subsections (5) and (6).
 
-*Defined in this Act: amount, Commissioner, environmental restoration account, income tax, income year, maximum account balance, pay, tax year, taxable income*
+*Defined in this Act: amount, apply, Commissioner, environmental restoration account, income tax, income year, maximum account balance, pay, tax year, taxable income*
 
 ## History
 
+- Section EK 12 heading: amended, on 2 June 2016, by section 30(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EK 12(2) heading: amended, on 2 June 2016, by section 30(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EK 12(4)﻿(b)﻿(i): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EK 12 list of defined terms *apply*: inserted, on 2 June 2016, by section 30(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

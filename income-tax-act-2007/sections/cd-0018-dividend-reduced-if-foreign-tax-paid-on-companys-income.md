@@ -26,8 +26,9 @@
 
   - **(b)** **earlier reductions** is the total amount of reductions under this section that, by the time that the person derives the dividend, have affected other dividends derived by the person from the company.
 
-*Defined in this Act: Commissioner, company, dividend, foreign company, income, income tax, New Zealand, pay*
+*Defined in this Act: Commissioner, company, dividend, foreign company, income, income tax, New Zealand, pay, request*
 
 ## History
 
 - Section CD 18(3)﻿(a): amended, on 24 February 2016, by section 73 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 18 list of defined terms *request*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

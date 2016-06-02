@@ -12,7 +12,7 @@
 
 - **(3)** A person is allowed a deduction for an income year of the amount set out in section EK 8 (Deduction for transfer) if in an income year the person receives—
 
-  - **(a)** a transfer under section EK 15 (Transfer on request) that is treated under section EK 15(3) as being a payment by the person:
+  - **(a)** a transfer under section EK 15 (Transfer on application) that is treated under section EK 15(3) as being a payment by the person:
 
   - **(b)** a transfer under section EK 16(3)﻿(b) (Transfer on death, bankruptcy, or liquidation):
 
@@ -27,4 +27,9 @@
 - **(5)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
-*Defined in this Act: capital limitation, deduction, general limitation, general permission, income year, pay, supplement*
+*Defined in this Act: apply, capital limitation, deduction, general limitation, general permission, income year, pay, supplement*
+
+## History
+
+- Section DQ 4(3)﻿(a): amended, on 2 June 2016, by section 12(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section DQ 4 list of defined terms *apply*: inserted, on 2 June 2016, by section 12(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

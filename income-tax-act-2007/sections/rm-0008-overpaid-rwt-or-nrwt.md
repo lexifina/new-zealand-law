@@ -52,7 +52,7 @@
 
 - **(6)** An amount of a refund paid under subsection (4) or (5) may be used under section RM 10 to satisfy a liability under the Inland Revenue Acts.
 
-*Defined in this Act: amount, amount of tax, attributing interest, Commissioner, corresponding income year, FIF, Inland Revenue Acts, notify, NRWT, pay, resident passive income, RWT*
+*Defined in this Act: amount, amount of tax, apply, attributing interest, Commissioner, corresponding income year, FIF, Inland Revenue Acts, notify, NRWT, pay, resident passive income, RWT*
 
 ## History
 
@@ -64,6 +64,7 @@
 - Section RM 8(5): added (with effect on 1 April 2008), on 7 December 2009, by section 117(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8(6) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 117(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8(6): added (with effect on 1 April 2008), on 7 December 2009, by section 117(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RM 8 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RM 8 list of defined terms *attributing interest*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8 list of defined terms *corresponding income year*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8 list of defined terms *FIF*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

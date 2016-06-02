@@ -46,8 +46,9 @@
 
   - **(b)** no later than the later of 30 November 2012 and the day by which the person is required to make a return of income for the corresponding tax year.
 
-*Defined in this Act: Commissioner, generally accepted accounting practice, income year, return of income, total group assets*
+*Defined in this Act: Commissioner, generally accepted accounting practice, income year, notice, return of income, total group assets*
 
 ## History
 
 - Section FZ 7: replaced (with effect on 4 September 2010), on 27 February 2014, by section 76 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section FZ 7 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

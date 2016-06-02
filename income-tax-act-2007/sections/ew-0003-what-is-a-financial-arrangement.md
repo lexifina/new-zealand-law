@@ -32,4 +32,8 @@
 
   - **(b)** an excepted financial arrangement that ceases to be an excepted financial arrangement for a party through the operation of section EW 8 is a financial arrangement for the party.
 
-*Defined in this Act: consideration, excepted financial arrangement, financial arrangement, legal defeasance, money, pay*
+*Defined in this Act: consideration, excepted financial arrangement, financial arrangement, legal defeasance, money, notice, pay*
+
+## History
+
+- Section EW 3 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

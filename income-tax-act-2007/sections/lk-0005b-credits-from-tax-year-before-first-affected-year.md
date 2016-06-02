@@ -82,7 +82,7 @@
 
 - **(8)**
 
-*Defined in this Act: attributed CFC income, attributed CFC loss, CFC, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, resident group member, tax year, wholly-owned group, wholly-owned group of companies*
+*Defined in this Act: attributed CFC income, attributed CFC loss, CFC, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, notice, resident group member, tax year, wholly-owned group, wholly-owned group of companies*
 
 ## History
 
@@ -93,3 +93,4 @@
 - Section LK 5B(8): repealed (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 79(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section LK 5B list of defined terms *branch equivalent income*: repealed (with effect on 1 July 2009), on 7 May 2012, by section 79(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section LK 5B list of defined terms *branch equivalent loss*: repealed (with effect on 1 July 2009), on 7 May 2012, by section 79(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section LK 5B list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

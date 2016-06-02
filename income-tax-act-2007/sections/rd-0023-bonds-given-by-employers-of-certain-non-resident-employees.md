@@ -32,8 +32,10 @@
 - **(6)** An amount paid to the Commissioner under subsection (5) is treated as the amount of tax for a PAYE income payment made on the date of the Commissioner’s notice.
   Section 120U of the Tax Administration Act 1994 overrides this subsection.
 
-*Defined in this Act: amount, amount of tax, arrangement, Commissioner, double tax agreement, employee, employer, employer monthly schedule, exempt income, income tax, notify, pay, PAYE income payment, PAYE intermediary*
+*Defined in this Act: amount, amount of tax, apply, arrangement, Commissioner, double tax agreement, employee, employer, employer monthly schedule, exempt income, income tax, notice, notify, pay, PAYE income payment, PAYE intermediary*
 
 ## History
 
 - Section RD 23(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RD 23 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 23 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

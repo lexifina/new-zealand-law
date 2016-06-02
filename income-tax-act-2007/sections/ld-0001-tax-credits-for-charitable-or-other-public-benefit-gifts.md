@@ -26,7 +26,7 @@
 
 - **(5)** A credit under this section is a refundable tax credit under section LA 7 (Remaining refundable credits: tax credits for social policy and other initiatives) and is excluded from the application of sections LA 2 to LA 6 (which relate to a person’s income tax liability).
 
-*Defined in this Act: amount, charitable or other public benefit gift, refundable tax credit, tax agent, tax credit, tax year*
+*Defined in this Act: amount, apply, charitable or other public benefit gift, refundable tax credit, tax agent, tax credit, tax year*
 
 ## History
 
@@ -35,3 +35,4 @@
 - Section LD 1(5): amended (with effect on 1 April 2015), on 24 February 2016, by section 200 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 1(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 321 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LD 1(5): amended, on 1 April 2008, by section 440(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LD 1 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

@@ -34,9 +34,9 @@
 
 - **(5)** The following provisions apply to an allocation for the purposes of subsections (2) and (3):
 
-  - **(a)** for an allocation under subsection (2), the person must apply in writing to the Commissioner no later than 6 years after the end of the income year in which they receive the payment; and
+  - **(a)** for an allocation under subsection (2), the person must apply to the Commissioner no later than 6 years after the end of the income year in which they receive the payment; and
 
-  - **(b)** for an allocation under subsection (3), the person must apply in writing to the Commissioner no later than 8 years after the first publication of the work.
+  - **(b)** for an allocation under subsection (3), the person must apply to the Commissioner no later than 8 years after the first publication of the work.
 
 ### Some definitions
 
@@ -48,4 +48,10 @@
 
   **lump sum payment** includes an advance on account of royalties.
 
-*Defined in this Act: author, Commissioner, first publication, income, income year, lump sum payment, pay, royalty, tax year, year*
+*Defined in this Act: apply, author, Commissioner, first publication, income, income year, lump sum payment, pay, royalty, tax year, year*
+
+## History
+
+- Section EI 3(5)﻿(a): amended, on 2 June 2016, by section 27(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EI 3(5)﻿(b): amended, on 2 June 2016, by section 27(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EI 3 list of defined terms *apply*: inserted, on 2 June 2016, by section 27(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

@@ -18,8 +18,9 @@
 
 - **(4)** Despite subsections (2) and (3), tax credits under subpart LJ (Tax credits for foreign income tax) may be used in accordance with section HM 51 in either part-year, if they are attributable to the first part-year.
 
-*Defined in this Act: deduction, income, income tax liability, income year, notified investor rate, PIE, tax credit, tax year*
+*Defined in this Act: deduction, income, income tax liability, income year, notice, notified investor rate, PIE, tax credit, tax year*
 
 ## History
 
 - Section HM 42B: inserted, on 1 October 2010, by section 69 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 42B list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

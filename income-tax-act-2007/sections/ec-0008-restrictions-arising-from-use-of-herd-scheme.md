@@ -42,7 +42,7 @@
 
 - **(6)** A person who values livestock of a particular type under the herd scheme must value all male breeding stock of that type under the herd scheme in an income year if, in the income year, they also value any livestock of that type under the national standard cost scheme or under the cost price method.
 
-*Defined in this Act: amount, class, class closing animal balance, cost price, herd scheme, income year, national standard cost scheme*
+*Defined in this Act: amount, class, class closing animal balance, cost price, herd scheme, income year, national standard cost scheme, notice*
 
 ## History
 
@@ -57,3 +57,4 @@
 - Section EC 8(6): inserted (with effect on 28 March 2012), on 17 July 2013, by section 41(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 8 list of defined terms *amount*: inserted (with effect on 28 March 2012), on 17 July 2013, by section 41(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 8 list of defined terms *class closing animal balance*: inserted (with effect on 28 March 2012), on 17 July 2013, by section 41(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 8 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

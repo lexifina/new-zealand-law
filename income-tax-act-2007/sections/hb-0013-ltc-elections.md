@@ -18,7 +18,7 @@
 
 ### Legal incapacities
 
-- **(2)** If a person owns a look-through interest in the LTC, and either they are under 18 years old with a guardian or a contract they enter into could be unenforceable, cancelled, void, or voidable due to any legal incapacity other than age, the notice requirement in subsection (1)﻿(d) is modified so as to require a guardian, person with power of attorney, or other legal representative to sign and date the written notice, instead of the person.
+- **(2)** If a person owns a look-through interest in the LTC, and either they are under 18 years old with a guardian or a contract they enter into could be unenforceable, cancelled, void, or voidable due to any legal incapacity other than age, the notice requirement in subsection (1)﻿(d) is modified so as to require a guardian, person with power of attorney, or other legal representative to sign and date the notice, instead of the person.
 
 ### Time of receipt of LTC elections
 
@@ -49,4 +49,5 @@
 ## History
 
 - Section HB 13: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HB 13(2): amended, on 2 June 2016, by section 48 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HB 13(5): amended (with effect on 1 April 2011), on 2 November 2012, by section 81 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

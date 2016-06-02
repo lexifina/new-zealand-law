@@ -8,4 +8,8 @@
 
 - **(2)** The Commissioner may extend the 12-month period referred to in subsection (1) on the application of the company, the personal representative of the deceased person, or a person who is entitled as a shareholder to make an election under section HA 5.
 
-*Defined in this Act: Commissioner, company, qualifying company, shareholder*
+*Defined in this Act: apply, Commissioner, company, qualifying company, shareholder*
+
+## History
+
+- Section HA 34 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

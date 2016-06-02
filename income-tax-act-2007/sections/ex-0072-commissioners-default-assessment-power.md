@@ -30,7 +30,7 @@
 
   - **(f)** the change in the market value of the interest over the period.
 
-*Defined in this Act: amount, assessment, attributable FIF income method, attributed CFC income, attributing interest, CFC, Commissioner, control interest, FIF, FIF income, income interest, loss, market value, net attributable CFC income, net attributable FIF income, shareholder*
+*Defined in this Act: amount, assessment, attributable FIF income method, attributed CFC income, attributing interest, CFC, Commissioner, control interest, FIF, FIF income, income interest, loss, market value, net attributable CFC income, net attributable FIF income, request, shareholder*
 
 ## History
 
@@ -42,3 +42,4 @@
 - Section EX 72 list of defined terms *branch equivalent income*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 49(3)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 72 list of defined terms *net attributable CFC income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 49(3)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 72 list of defined terms *net attributable FIF income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 49(3)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 72 list of defined terms *request*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

@@ -34,10 +34,15 @@
 
 ### When circumstances change
 
-- **(6)** An employer may ask the Commissioner to amend the starting point of the 24-hour period, or to treat the election as revoked, if the employer’s circumstances have changed in a way that—
+- **(6)** An employer may apply to the Commissioner to amend the starting point of the 24-hour period, or to treat the election as revoked, if the employer’s circumstances have changed in a way that—
 
   - **(a)** is more than minor; and
 
   - **(b)** makes the starting point no longer relevant to the employer’s business.
 
-*Defined in this Act: business, Commissioner, day, employer, income year, motor vehicle, notify, quarter, tax year*
+*Defined in this Act: apply, business, Commissioner, day, employer, income year, motor vehicle, notify, quarter, tax year*
+
+## History
+
+- Section RD 30(6): amended, on 2 June 2016, by section 58(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 30 list of defined terms *apply*: inserted, on 2 June 2016, by section 58(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

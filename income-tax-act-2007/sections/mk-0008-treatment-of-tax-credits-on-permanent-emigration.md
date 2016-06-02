@@ -18,7 +18,7 @@
 
 - **(3)** If the fund provider does not pay the amount under subsection (2) as soon as practicable, they are treated as having an amount of tax credit paid in excess of that properly payable.
 
-*Defined in this Act: amount, Commissioner, complying superannuation fund, employee’s superannuation accumulation, fund provider, KiwiSaver scheme, New Zealand, pay, tax credit*
+*Defined in this Act: amount, ask, Commissioner, complying superannuation fund, employee’s superannuation accumulation, fund provider, KiwiSaver scheme, New Zealand, pay, tax credit*
 
 ## History
 
@@ -28,3 +28,4 @@
 - Section MK 8(1): amended, on 1 July 2013, by section 94(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section MK 8(1): amended, on 1 July 2013, by section 94(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section MK 8(2)﻿(a): amended, on 1 April 2008, by section 131 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 8 list of defined terms *ask*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

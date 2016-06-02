@@ -13,4 +13,8 @@
 
 - **(3)** In subsections (1) and (2), **extended return date** means the 31 March that, for company A and the tax year in which the amount of the tax loss is subtracted, is the latest date to which the time for providing the return of income may be extended under section 37(5) of the Tax Administration Act 1994.
 
-*Defined in this Act: amount, Commissioner, company, extended return date, notify, pay, return of income, tax loss, tax year*
+*Defined in this Act: amount, Commissioner, company, extended return date, notice, notify, pay, return of income, tax loss, tax year*
+
+## History
+
+- Section IC 9 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

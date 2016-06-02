@@ -16,10 +16,15 @@
 
 - **(2)** An application for a refund must—
 
-  - **(a)** be in writing; and
+  - **(a)**
 
   - **(b)** state the grounds on which it is made; and
 
   - **(c)** state the amount applied for.
 
-*Defined in this Act: amount, Commissioner, liquidation, main income equalisation account, person, trustee*
+*Defined in this Act: amount, apply, Commissioner, liquidation, main income equalisation account, person, trustee*
+
+## History
+
+- Section EH 12(2)﻿(a): repealed, on 2 June 2016, by section 17(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 12 list of defined terms *apply*: inserted, on 2 June 2016, by section 17(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

@@ -16,4 +16,8 @@
 
 - **(2)** The person must provide the information required by subsection (1) within 2 working days from the day of the payment.
 
-*Defined in this Act: Commissioner, environmental restoration account, income year, maximum payment, pay, working day*
+*Defined in this Act: Commissioner, environmental restoration account, income year, maximum payment, notice, pay, working day*
+
+## History
+
+- Section EK 5 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

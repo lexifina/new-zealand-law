@@ -1,5 +1,7 @@
 # Section RZ 9: Relief in certain cases
 
-If the Commissioner is satisfied that an amount of withdrawal tax is more than the total tax credit allowed in relation to a person’s account under section LZ 9(2) (Savings in special home ownership accounts), the Commissioner must reduce the amount of the withdrawal tax as is fair and reasonable in the circumstances.
+*[repealed]*
 
-*Defined in this Act: amount, Commissioner, tax credit, withdrawal tax*
+## History
+
+- Section RZ 9: repealed, on 2 June 2016, by section 70 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

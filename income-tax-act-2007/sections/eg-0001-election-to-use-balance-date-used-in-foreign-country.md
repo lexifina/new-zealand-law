@@ -28,9 +28,9 @@
 
 - **(4)** The election applies to all the person’s foreign source income and foreign expenditure to which subsection (1) applies, except for—
 
-  - **(a)** income or expenditure under the financial arrangements rules, unless the Commissioner agrees in writing; or
+  - **(a)** income or expenditure under the financial arrangements rules, unless the Commissioner notifies the person that the election can apply; or
 
-  - **(b)** dividends, unless the Commissioner agrees in writing and the person is not a company; or
+  - **(b)** dividends, unless the Commissioner notifies the person that the election can apply and the person is not a company; or
 
   - **(c)** attributed controlled foreign company (CFC) income; or
 
@@ -46,7 +46,7 @@
 
 - **(6)** An election made by a person under subsection (2) applies for the income year referred to in subsection (1)﻿(c) and all later income years, unless—
 
-  - **(a)** the Commissioner agrees in writing to allow the person to revoke the election; or
+  - **(a)** the person seeks the Commissioner’s agreement to revoke the election, and the Commissioner notifies them that they may revoke the election; or
 
   - **(b)** the person’s net income for the relevant income year would be more than $100,000 if their only income in the income year were foreign source income.
 
@@ -92,11 +92,15 @@
 
   **foreign source income** means income that does not have a source in New Zealand and that is not exempt income.
 
-*Defined in this Act: annual income tax balance date, assessable income, attributed CFC income, attributing interest, Commissioner, company, deduction, dividend, exempt income, FIF income, financial arrangements rules, foreign expenditure, foreign source income, income, income tax, income year, net income, pay, resident in New Zealand, return of income, source in New Zealand, tax year*
+*Defined in this Act: annual income tax balance date, assessable income, attributed CFC income, attributing interest, Commissioner, company, deduction, dividend, exempt income, FIF income, financial arrangements rules, foreign expenditure, foreign source income, income, income tax, income year, net income, notify, pay, resident in New Zealand, return of income, source in New Zealand, tax year*
 
 ## History
 
+- Section EG 1(4)﻿(a): amended, on 2 June 2016, by section 16(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EG 1(4)﻿(b): amended, on 2 June 2016, by section 16(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EG 1(6): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 69(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EG 1(6)﻿(a): replaced, on 2 June 2016, by section 16(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EG 1(10) *foreign source income*: amended, on 21 December 2010, by section 55(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EG 1 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 55(2)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EG 1 list of defined terms *notify*: inserted, on 2 June 2016, by section 16(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EG 1 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 55(2)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

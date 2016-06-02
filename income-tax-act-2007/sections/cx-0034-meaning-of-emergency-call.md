@@ -18,4 +18,8 @@
 
 - **(d)** except when paragraph (b)﻿(iv) applies, the services are required to be performed between the hours of 6.00 pm and 6.00 am on days other than a Saturday, Sunday, or statutory public holiday, and at any time on other days.
 
-*Defined in this Act: business, emergency call, employee, employer, employment, local authority, public authority*
+*Defined in this Act: business, emergency call, employee, employer, employment, local authority, public authority, request*
+
+## History
+
+- Section CX 34 list of defined terms *request*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

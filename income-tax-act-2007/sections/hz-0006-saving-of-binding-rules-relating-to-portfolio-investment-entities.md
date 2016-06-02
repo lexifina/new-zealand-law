@@ -36,8 +36,9 @@
 
   - **(b)** this subsection applies to the arrangement or to the person and the arrangement.
 
-*Defined in this Act: arrangement, binding ruling, Commissioner, PIE rules, portfolio investment entity*
+*Defined in this Act: apply, arrangement, binding ruling, Commissioner, PIE rules, portfolio investment entity*
 
 ## History
 
 - Section HZ 6: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 295(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HZ 6 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

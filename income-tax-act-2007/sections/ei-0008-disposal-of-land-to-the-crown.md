@@ -23,7 +23,7 @@
 
 - **(4)** The following provisions apply to an allocation for the purposes of subsection (2):
 
-  - **(a)** the person, or another person for them, must make a written application to the Commissioner:
+  - **(a)** the person, or another person for them, must apply to the Commissioner:
 
   - **(b)** the application must be made within 1 year after the end of the tax year in which the person derives the income or within a longer time if the Commissioner agrees:
 
@@ -47,10 +47,12 @@
 
   - **(b)** if the period of 3 income years after the income year of derivation has not expired before the start of the 2015–16 income year, divide the remaining amount into equal portions based on the number of income years left in the period, and allocate a portion to each of those income years falling after the end of the 2014–15 income year.
 
-*Defined in this Act: amount, Commissioner, deduction, income, income tax liability, income year, tax year, year*
+*Defined in this Act: amount, apply, Commissioner, deduction, income, income tax liability, income year, tax year, year*
 
 ## History
 
 - Section EI 8(2): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 72(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EI 8(4)﻿(a): replaced, on 2 June 2016, by section 28(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EI 8(6) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 72(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EI 8(6): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 72(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EI 8 list of defined terms *apply*: inserted, on 2 June 2016, by section 28(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

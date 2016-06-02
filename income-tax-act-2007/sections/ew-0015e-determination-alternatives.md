@@ -52,7 +52,7 @@
 
   - **(b)** a requirement that all companies in a group of companies to which the person belongs choose to use the determination alternative is treated as met if—
 
-    - **(i)** all companies in the group choose *Determination G9C or G14B* in writing on or before the 63rd day after the person enters into the financial arrangement, or a later time as the Commissioner allows; and
+    - **(i)** all companies in the group notify the Commissioner that they choose *Determination G9C or G14B* on or before the 63rd day after the person entered into the financial arrangement, or a later time as the Commissioner allows; and
 
     - **(ii)** the financial arrangement is the first financial arrangement of the group for which *Determination G9C or G14B* may be used.
 
@@ -68,7 +68,7 @@
 
 - **(4)** For the purposes of this section, the determinations set out in subsection (2)﻿(a) to (c) include a determination that succeeds the determination.
 
-*Defined in this Act: amount, company, derivative instrument, financial arrangement, financial arrangements rules, group of companies, IFRS, income year, New Zealand, pay, return of income*
+*Defined in this Act: amount, Commissioner, company, derivative instrument, financial arrangement, financial arrangements rules, group of companies, IFRS, income year, New Zealand, notify, pay, return of income*
 
 ## History
 
@@ -81,7 +81,10 @@
 - Section EW 15E(2)﻿(e): amended (with effect on 1 April 2009), on 7 December 2009, by section 19(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EW 15E(2)﻿(e)﻿(ii): amended (with effect on 1 April 2009), on 7 December 2009, by section 19(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EW 15E(2)﻿(e)﻿(iii): amended (with effect on 1 April 2009), on 7 December 2009, by section 19(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EW 15E(3)﻿(b)﻿(i): replaced, on 2 June 2016, by section 35(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EW 15E(3B) heading: inserted (with effect on 1 April 2009), on 6 October 2009, by section 136(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E(3B): inserted (with effect on 1 April 2009), on 6 October 2009, by section 136(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15E list of defined terms *Commissioner*: inserted, on 2 June 2016, by section 35(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EW 15E list of defined terms *derivative instrument*: inserted (with effect on 1 April 2009), on 6 October 2009, by section 136(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E list of defined terms *New Zealand*: inserted (with effect on 1 April 2009), on 6 October 2009, by section 136(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15E list of defined terms *notify*: inserted, on 2 June 2016, by section 35(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

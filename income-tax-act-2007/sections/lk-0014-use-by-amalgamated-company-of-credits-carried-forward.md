@@ -24,4 +24,8 @@
 
     - **(ii)** otherwise, on a pro rata basis.
 
-*Defined in this Act: amalgamated company, amalgamating company, amalgamation, Commissioner, income tax liability, pay, tax credit, tax year*
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, Commissioner, income tax liability, notice, pay, tax credit, tax year*
+
+## History
+
+- Section LK 14 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

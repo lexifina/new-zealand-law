@@ -1,4 +1,4 @@
-# Section EH 14: Income when refund given on request
+# Section EH 14: Income when refund given on application
 
 ### Year of income
 
@@ -16,4 +16,9 @@
 
 - **(3)** The refund is income, under section CB 27, and is allocated to the income year to which the specified period or the longer period relates.
 
-*Defined in this Act: accounting year, Commissioner, income, income year, person, specified period*
+*Defined in this Act: accounting year, apply, Commissioner, income, income year, person, specified period*
+
+## History
+
+- Section EH 14 heading: amended, on 2 June 2016, by section 19(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 14 list of defined terms *apply*: inserted, on 2 June 2016, by section 19(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

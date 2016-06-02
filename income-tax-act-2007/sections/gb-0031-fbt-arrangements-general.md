@@ -38,4 +38,8 @@
 
 - **(4)** Schedule 5, clause 4(c) (Fringe benefit values for motor vehicles) may apply to treat the cost of a motor vehicle as equal to its market value.
 
-*Defined in this Act: arrangement, Commissioner, employee, employer, employment, FBT rules*
+*Defined in this Act: arrangement, Commissioner, employee, employer, employment, FBT rules, notify*
+
+## History
+
+- Section GB 31 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

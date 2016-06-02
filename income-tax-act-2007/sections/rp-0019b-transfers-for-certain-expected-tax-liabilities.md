@@ -38,7 +38,7 @@
 
     - **(iii)** an amount referred to in section RP 17B(6) consisting of deferrable tax, or agreed delay tax, and interest payable under Part 7 of the Tax Administration Act 1994 on the deferrable tax or agreed delay tax:
 
-  - **(b)** secondly, the amount is transferred with an effective date that is no earlier than the date on which the Commissioner received the later request:
+  - **(b)** secondly, the amount is transferred with an effective date that is no earlier than the date on which the Commissioner received the later application:
 
   - **(c)** thirdly, the amount is refunded to the person.
 
@@ -46,9 +46,12 @@
 
 - **(6)** This section overrides section RP 17B(7)﻿(a).
 
-*Defined in this Act: amount, Commissioner, instalment date, provisional tax, provisional tax rules, return of income, tax pooling account, tax year, terminal tax*
+*Defined in this Act: amount, apply, Commissioner, instalment date, provisional tax, provisional tax rules, request, return of income, tax pooling account, tax year, terminal tax*
 
 ## History
 
 - Section RP 19B: inserted, on 29 August 2011, by section 128 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 19B(5): replaced (with effect on 3 July 2014), on 24 February 2016, by section 232 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 19B(5)﻿(b): amended, on 2 June 2016, by section 67(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RP 19B list of defined terms *apply*: inserted, on 2 June 2016, by section 67(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RP 19B list of defined terms *request*: inserted, on 2 June 2016, by section 67(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

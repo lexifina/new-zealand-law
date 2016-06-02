@@ -37,7 +37,7 @@
 
   - **(a)** including the percentage figure on the person’s preprinted GST return form; or
 
-  - **(b)** advising them in writing or by telephone; or
+  - **(b)**
 
   - **(c)** some other means.
 
@@ -91,14 +91,16 @@
 
 - **(9)** Sections RZ 4 (GST ratio method: 2010–11 to 2013–14 income years) and RZ 5D (Standard method or GST method: transition for Maori authorities) modify this section.
 
-*Defined in this Act: amount, assessment, base amount, Commissioner, corresponding income year, GST, GST ratio, income tax, instalment date, pay, provisional tax, residual income tax, return, tax year, taxable supply, total taxable supplies, transitional year*
+*Defined in this Act: amount, assessment, base amount, Commissioner, corresponding income year, GST, GST ratio, income tax, inform, instalment date, pay, provisional tax, residual income tax, return, tax year, taxable supply, total taxable supplies, transitional year*
 
 ## History
 
 - Section RC 8(3B) heading: inserted, on 1 April 2008, by section 528(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 8(3B): inserted, on 1 April 2008, by section 528(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 8(4)﻿(b): repealed, on 2 June 2016, by section 51(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RC 8(7B) heading: inserted, on 1 April 2008, by section 528(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 8(7B): inserted, on 1 April 2008, by section 528(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 8(9): amended (with effect on 1 October 2010), on 21 December 2010, by section 122 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RC 8(9): amended, on 1 October 2010, by section 26 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 8(9): amended, on 1 October 2008, by section 40 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RC 8 list of defined terms *inform*: inserted, on 2 June 2016, by section 51(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

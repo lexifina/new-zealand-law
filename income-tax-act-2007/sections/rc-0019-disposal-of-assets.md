@@ -22,14 +22,16 @@
 
 ### Informing Commissioner
 
-- **(3)** For the purposes of subsection (2), the person must inform the Commissioner of both the disposal of the asset and the value of its supply, and may do this either in writing or by telephone.
+- **(3)** For the purposes of subsection (2), the person must inform the Commissioner of both the disposal of the asset and the value of its supply.
 
 ### Rounding percentages
 
 - **(4)** In the determination of the value of the supply of the asset under subsection (1)﻿(b)﻿(i), the amount must be rounded to a whole percentage number.
 
-*Defined in this Act: amount, base amount, business, Commissioner, GST, GST ratio, income year, pay, provisional tax, revenue account property, taxable activity, taxable period, taxable supply, total taxable supplies*
+*Defined in this Act: amount, base amount, business, Commissioner, GST, GST ratio, income year, inform, pay, provisional tax, revenue account property, taxable activity, taxable period, taxable supply, total taxable supplies*
 
 ## History
 
 - Section RC 19(2): substituted, on 1 April 2008, by section 534 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 19(3): amended, on 2 June 2016, by section 54(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RC 19 list of defined terms *inform*: inserted, on 2 June 2016, by section 54(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

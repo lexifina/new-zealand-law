@@ -34,4 +34,8 @@ In the adverse event income equalisation scheme,—
 
 - **(b)** the period from the end of the accounting year that corresponds to the tax year to the date 1 month after the date by which the person must, under section 37 of the Tax Administration Act 1994, file their return of income for the accounting year that corresponds to the tax year.
 
-*Defined in this Act: accounting year, adverse event deposit, adverse event income equalisation account, adverse event income equalisation scheme, Commissioner, date the deposit ends, deposit, interest, liquidation, pay, person, return of income, specified period, tax year*
+*Defined in this Act: accounting year, adverse event deposit, adverse event income equalisation account, adverse event income equalisation scheme, apply, Commissioner, date the deposit ends, deposit, interest, liquidation, pay, person, return of income, specified period, tax year*
+
+## History
+
+- Section EH 62 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

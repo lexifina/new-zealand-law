@@ -28,10 +28,11 @@
 
 - **(3)** For an underpayment of the entitlement, an amount equal to the shortfall is used to satisfy the person's income tax liability, and any balance remaining is treated as tax paid in excess and available for use under section LA 7(2) (Remaining refundable credits: tax credits for social policy and other initiatives).
 
-*Defined in this Act: amount, Commissioner, family scheme, income tax liability, notice of entitlement, pay, tax, tax credit, tax year*
+*Defined in this Act: amount, apply, Commissioner, family scheme, income tax liability, notice of entitlement, pay, tax, tax credit, tax year*
 
 ## History
 
 - Section MF 6: substituted (with effect on 1 April 2008), on 6 October 2009, by section 365(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MF 6(1)﻿(a): amended, on 1 April 2008, by section 488 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 6(3): amended, on 1 April 2016, by section 212 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MF 6 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

@@ -8,7 +8,7 @@
 
     - **(i)** insurance or compensation, if a Canterbury earthquake as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011 damages the land and damages each building, or the neighbourhood of the building, causing the building to be useless for the purpose of deriving income and consequently to be demolished or abandoned for later demolition:
 
-    - **(ii)** an amount from a purchase by the Crown from the person under section 53(1), 54, or 55 of the Canterbury Earthquake Recovery Act 2011; and
+    - **(ii)** an amount from a purchase by the Crown from the person under section 91, 103, or 104 of the Greater Christchurch Regeneration Act 2016; and
 
   - **(b)** in the absence of this section, would have in or before the current year a total amount of income (the *insurance income*) under sections CB 6, CB 7, CB 12, CB 13, and CG 6 (which relate to income from certain disposals of land and from compensation for trading stock) from the consideration, compensation, or insurance for the affected property that exceeds the total amount of deductions under sections DB 23 and DB 27 (which relate to deductions for the cost or value of land) for the affected property; and
 
@@ -20,7 +20,7 @@
 
     - **(iii)** having a cost exceeding the total amount of deductions under sections DB 23 and DB 27 for the affected property; and
 
-  - **(d)** gives written notice to the Commissioner under subsection (6) in relation to the affected property.
+  - **(d)** notifies the Commissioner under subsection (6) in relation to the affected property.
 
 ### Suspended recovery income
 
@@ -58,7 +58,7 @@
 
 ### Notice of election for affected property
 
-- **(6)** A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from the insurance for affected property must give written notice to the Commissioner—
+- **(6)** A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from the insurance for affected property must notify the Commissioner—
 
   - **(a)** by the later of 31 January 2012 and the date on which the return of income is filed for the earliest income year (the *estimate year*) in which the amount of the insurance for the affected property can be reasonably estimated; and
 
@@ -84,19 +84,22 @@
 
 - **(8)** This section overrides section CG 6.
 
-*Defined in this Act: amount, deduction, income, income year, notice, return of income*
+*Defined in this Act: amount, deduction, income, income year, notice, notify, return of income*
 
 ## History
 
 - Section CZ 25: inserted (with effect on 4 September 2010), on 2 November 2012, by section 19 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CZ 25(1): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(1)﻿(a)﻿(i): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)﻿(a)﻿(ii): amended (with effect on 19 April 2016), on 2 June 2016, by section 10(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CZ 25(1)﻿(a)﻿(ii): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section CZ 25(1)﻿(a)﻿(ii): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(1)﻿(b): replaced (with effect on 4 September 2010), on 27 February 2014, by section 28(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(1)﻿(c): replaced (with effect on 4 September 2010), on 27 February 2014, by section 28(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)﻿(d): amended, on 2 June 2016, by section 10(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CZ 25(2): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(3)﻿(a): replaced (with effect on 4 September 2010), on 27 February 2014, by section 28(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(4)﻿(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(9) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(5) heading: amended (with effect on 4 September 2010), on 27 February 2014, by section 28(10) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(5)﻿(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(11) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(6): amended, on 2 June 2016, by section 10(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CZ 25 list of defined terms *notify*: inserted, on 2 June 2016, by section 10(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

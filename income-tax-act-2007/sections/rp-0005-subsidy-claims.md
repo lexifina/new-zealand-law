@@ -12,4 +12,8 @@
 
 - **(3)** Despite subsection (2), the Commissioner may choose to use the amount of an overpayment resulting from an amendment to pay a subsidy claim made after the end of the 14-day period referred to in section 15M(3) of that Act.
 
-*Defined in this Act: amount, Commissioner, listed PAYE intermediary, pay, subsidy claim form*
+*Defined in this Act: amount, Commissioner, listed PAYE intermediary, notice, pay, subsidy claim form*
+
+## History
+
+- Section RP 5 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

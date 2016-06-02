@@ -2,11 +2,11 @@
 
 ### Requirements for change from straight-line and market value method
 
-- **(1)** A person may change from the straight-line method or the market value method if they change to a method that is not a method for IFRS under section EW 15B, and the Commissioner has given written authorisation for the change.
+- **(1)** A person may change from the straight-line method or the market value method if they change to a method that is not a method for IFRS under section EW 15B, and the Commissioner has authorised the change and notified the person of the authorisation.
 
 ### Change of other method
 
-- **(2)** A person may change from any spreading method to any other method if the Commissioner's written authorisation under subsection (1) is not required for the change, and they have a sound commercial reason for the change.
+- **(2)** A person may change from any spreading method to any other method if the Commissioner's notification under subsection (1) is not required for the change, and they have a sound commercial reason for the change.
   The advancement, deferral, or reduction of an income tax liability is not a sound commercial reason.
 
 ### Spreading method adjustment
@@ -49,12 +49,14 @@
 
 - **(8)** Section EZ 52C (Change of spreading method: *Determination G22* to *Determination G22A*) modifies this section.
 
-*Defined in this Act: Commissioner, creditor workout, fair value method, financial arrangement, financial statements, IFRS, income, income tax liability, income year, sound commercial reason, spreading method*
+*Defined in this Act: Commissioner, creditor workout, fair value method, financial arrangement, financial statements, IFRS, income, income tax liability, income year, notify, sound commercial reason, spreading method*
 
 ## History
 
 - Section EW 26(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 145(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 26(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 145(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 26(1): amended, on 2 June 2016, by section 36(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EW 26(2): amended, on 2 June 2016, by section 36(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EW 26(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 145(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 26(6) heading: added, on 1 April 2008, by section 377(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 26(6): substituted (with effect on 1 April 2008), on 6 October 2009, by section 145(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -67,4 +69,5 @@
 - Section EW 26 list of defined terms *fair value method*: inserted, on 1 April 2008, by section 377(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 26 list of defined terms *financial statements*: inserted, on 1 April 2008, by section 377(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 26 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 377(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26 list of defined terms *notify*: inserted, on 2 June 2016, by section 36(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EW 26 list of defined terms *sound commercial reason*: inserted, on 1 April 2008, by section 377(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

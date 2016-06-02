@@ -28,7 +28,7 @@
 
   - **(f)** holds the voting interest in the owning company or is the settlor of a trust of which the trustee holds the voting interest; and
 
-  - **(g)** gives written notice to the Commissioner under subsection (10).
+  - **(g)** notifies the Commissioner under subsection (10).
 
 ### Suspended recovery income
 
@@ -108,7 +108,7 @@
 
 ### Notice of election for affected property
 
-- **(10)** A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from earthquake compensation must give written notice under this section, or under section EZ 23B for years before the current year, to the Commissioner—
+- **(10)** A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from earthquake compensation must give notice under this section, or under section EZ 23B for years before the current year, to the Commissioner—
 
   - **(a)** for the earliest income year (the *estimate year*) in which the amount of the earthquake compensation for the affected property can be reasonably estimated, by the later of 31 January 2012 and the date on which the return of income is filed for the estimate year; and
 
@@ -168,9 +168,12 @@
 
 - **(15)** This section overrides subpart EE (Depreciation).
 
-*Defined in this Act: adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable property, depreciation loss, depreciation recovery income, grandparented structure, income year, liquidation, notice, return of income, settlor*
+*Defined in this Act: adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable property, depreciation loss, depreciation recovery income, grandparented structure, income year, liquidation, notice, notify, return of income, settlor*
 
 ## History
 
 - Section EZ 23BB: inserted (with effect on 4 September 2010), on 27 February 2014, by section 65 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23BB(1)﻿(g): amended, on 2 June 2016, by section 42(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EZ 23BB(10): amended, on 2 June 2016, by section 42(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EZ 23BB list of defined terms *notify*: inserted, on 2 June 2016, by section 42(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 23BB list of defined terms *settlor*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

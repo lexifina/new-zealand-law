@@ -28,8 +28,9 @@ In sections EZ 64 to EZ 67,—
 
 **Railways vesting** means the vesting of the Railways assets and liabilities in KiwiRail Holdings Limited on 31 December 2012 in accordance with the New Zealand Railways Corporation Restructuring Act 1990.
 
-*Defined in this Act: asset, land, legal and equitable rights, liabilities, New Zealand, Railways assets and liabilities, Railways vesting*
+*Defined in this Act: apply, asset, land, legal and equitable rights, liabilities, New Zealand, Railways assets and liabilities, Railways vesting*
 
 ## History
 
 - Section EZ 68: inserted (with effect on 31 December 2012), on 17 July 2013, by section 54 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EZ 68 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

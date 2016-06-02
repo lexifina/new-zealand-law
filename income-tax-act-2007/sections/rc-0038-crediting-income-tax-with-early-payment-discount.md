@@ -36,4 +36,8 @@
 
   - **(b)** the rate set by the Governor-General by Order in Council.
 
-*Defined in this Act: amount, balance date, Commissioner, corresponding income year, early-payment discount, income, income tax, income year, pay, residual income tax, return of income, small-business person, tax account with the Commissioner, tax year, terminal tax*
+*Defined in this Act: amount, apply, balance date, Commissioner, corresponding income year, early-payment discount, income, income tax, income year, pay, residual income tax, return of income, small-business person, tax account with the Commissioner, tax year, terminal tax*
+
+## History
+
+- Section RC 38 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

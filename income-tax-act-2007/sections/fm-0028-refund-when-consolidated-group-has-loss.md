@@ -39,8 +39,9 @@
 
 - **(5)** This section overrides section RM 21 (Refunds when loss balances used to reduce net income).
 
-*Defined in this Act: amount, Commissioner, company, consolidated group, FDP, FDP account, foreign dividend, income tax, income year, nominated company, pay, return of income, tax loss component, tax year*
+*Defined in this Act: amount, apply, Commissioner, company, consolidated group, FDP, FDP account, foreign dividend, income tax, income year, nominated company, pay, return of income, tax loss component, tax year*
 
 ## History
 
 - Section FM 28(4)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section FM 28 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

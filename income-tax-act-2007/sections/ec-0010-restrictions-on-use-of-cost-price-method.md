@@ -24,4 +24,8 @@
 
 - **(5)** The cost price method is not available to a person to value a type of specified livestock in an income year if they have made specified livestock available to another person under a profit-sharing arrangement and, in the income year, the other person, or another person has also made livestock of the type available under the profit-sharing arrangement, values any livestock of the type under the national standard cost scheme.
 
-*Defined in this Act: associated person, Commissioner, cost price, income year, lease, long-term bailment, national standard cost scheme, profit-sharing arrangement, short-term bailment, specified livestock, type*
+*Defined in this Act: associated person, Commissioner, cost price, income year, lease, long-term bailment, national standard cost scheme, notice, profit-sharing arrangement, short-term bailment, specified livestock, type*
+
+## History
+
+- Section EC 10 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

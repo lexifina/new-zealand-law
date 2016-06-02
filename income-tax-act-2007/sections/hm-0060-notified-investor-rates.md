@@ -50,7 +50,7 @@
 
 - **(6)** If an investor does not advise a multi-rate PIE of their notified investor rate, the rate applying for a period is 28%.
 
-*Defined in this Act: Commissioner, excluded income, income, investor, multi-rate PIE, notified foreign investor, notified investor rate, notify, pay, PIE, prescribed investor rate, tax file number*
+*Defined in this Act: Commissioner, excluded income, income, investor, multi-rate PIE, notice, notified foreign investor, notified investor rate, notify, pay, PIE, prescribed investor rate, tax file number*
 
 ## History
 
@@ -75,4 +75,5 @@
 - Section HM 60(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(6): amended, on 1 October 2010, by section 9(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section HM 60(6): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HM 60 list of defined terms *notified foreign investor*: inserted, on 29 August 2011, by section 82(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

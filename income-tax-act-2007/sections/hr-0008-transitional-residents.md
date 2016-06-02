@@ -76,7 +76,7 @@
 
   - **(b)** if the person or their tax agent applies for it, a further time allowed by the Commissioner.
 
-*Defined in this Act: foreign-sourced amount, New Zealand resident, non-resident, notice, resident in New Zealand, tax credit, transitional resident*
+*Defined in this Act: apply, foreign-sourced amount, New Zealand resident, non-resident, notice, resident in New Zealand, tax credit, transitional resident*
 
 ## History
 
@@ -91,3 +91,4 @@
 - Section HR 8(4): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HR 8(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 293(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(7): added (with effect on 1 April 2008), on 6 October 2009, by section 293(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

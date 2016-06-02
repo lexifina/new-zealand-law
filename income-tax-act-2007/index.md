@@ -1737,8 +1737,8 @@
 *Refunds: on application*
 
 - [Section EH 12: Application for refund by person, trustee of estate, Official Assignee, or liquidator](sections/eh-0012-application-for-refund-by-person-trustee-of-estate-official-assignee-o.md)
-- [Section EH 13: Refund on request](sections/eh-0013-refund-on-request.md)
-- [Section EH 14: Income when refund given on request](sections/eh-0014-income-when-refund-given-on-request.md)
+- [Section EH 13: Refund on application](sections/eh-0013-refund-on-application.md)
+- [Section EH 14: Income when refund given on application](sections/eh-0014-income-when-refund-given-on-application.md)
 - [Section EH 15: Refund for development or recovery](sections/eh-0015-refund-for-development-or-recovery.md)
 - [Section EH 16: Income when refund given for development or recovery](sections/eh-0016-income-when-refund-given-for-development-or-recovery.md)
 - [Section EH 17: Refund on retirement](sections/eh-0017-refund-on-retirement.md)
@@ -1799,8 +1799,8 @@
 *Refunds: on application*
 
 - [Section EH 44: Application for refund by person, trustee of estate, Official Assignee, or liquidator](sections/eh-0044-application-for-refund-by-person-trustee-of-estate-official-assignee-o.md)
-- [Section EH 45: Refund on request](sections/eh-0045-refund-on-request.md)
-- [Section EH 46: Income when refund given on request](sections/eh-0046-income-when-refund-given-on-request.md)
+- [Section EH 45: Refund on application](sections/eh-0045-refund-on-application.md)
+- [Section EH 46: Income when refund given on application](sections/eh-0046-income-when-refund-given-on-application.md)
 - [Section EH 47: Refund on retirement](sections/eh-0047-refund-on-retirement.md)
 - [Section EH 48: Income when refund given on retirement, and election to allocate amount to earlier year](sections/eh-0048-income-when-refund-given-on-retirement-and-election-to-allocate-amount.md)
 - [Section EH 49: Refund on death](sections/eh-0049-refund-on-death.md)
@@ -1855,8 +1855,8 @@
 *Refunds: on application*
 
 - [Section EH 70: Application for refund by person or liquidator](sections/eh-0070-application-for-refund-by-person-or-liquidator.md)
-- [Section EH 71: Refund on request](sections/eh-0071-refund-on-request.md)
-- [Section EH 72: Income when refund given on request](sections/eh-0072-income-when-refund-given-on-request.md)
+- [Section EH 71: Refund on application](sections/eh-0071-refund-on-application.md)
+- [Section EH 72: Income when refund given on application](sections/eh-0072-income-when-refund-given-on-application.md)
 - [Section EH 73: Refund for development or recovery](sections/eh-0073-refund-for-development-or-recovery.md)
 - [Section EH 74: Income when refund given for development or recovery](sections/eh-0074-income-when-refund-given-for-development-or-recovery.md)
 - [Section EH 75: Refund on liquidation](sections/eh-0075-refund-on-liquidation.md)
@@ -1971,10 +1971,10 @@
 - [Section EK 9: Refund of payment if excess, lacking details](sections/ek-0009-refund-of-payment-if-excess-lacking-details.md)
 - [Section EK 10: Certain refunds not income](sections/ek-0010-certain-refunds-not-income.md)
 - [Section EK 11: Application for refund](sections/ek-0011-application-for-refund.md)
-- [Section EK 12: Refund if request or excess balance](sections/ek-0012-refund-if-request-or-excess-balance.md)
-- [Section EK 13: Income when refund given on request](sections/ek-0013-income-when-refund-given-on-request.md)
+- [Section EK 12: Refund if application or excess balance](sections/ek-0012-refund-if-application-or-excess-balance.md)
+- [Section EK 13: Income when refund given on application](sections/ek-0013-income-when-refund-given-on-application.md)
 - [Section EK 14: Application for transfer](sections/ek-0014-application-for-transfer.md)
-- [Section EK 15: Transfer on request](sections/ek-0015-transfer-on-request.md)
+- [Section EK 15: Transfer on application](sections/ek-0015-transfer-on-application.md)
 - [Section EK 16: Transfer on death, bankruptcy, or liquidation](sections/ek-0016-transfer-on-death-bankruptcy-or-liquidation.md)
 - [Section EK 17: Minimum refund or transfer](sections/ek-0017-minimum-refund-or-transfer.md)
 - [Section EK 18: Payments from which refunds come](sections/ek-0018-payments-from-which-refunds-come.md)
@@ -3111,7 +3111,7 @@
 - [Section GC 8: Insufficient amount receivable by person](sections/gc-0008-insufficient-amount-receivable-by-person.md)
 - [Section GC 9: Compensating arrangement: person paying less than arm’s length amount](sections/gc-0009-compensating-arrangement-person-paying-less-than-arms-length-amount.md)
 - [Section GC 10: Compensating arrangement: person receiving more than arm’s length amount](sections/gc-0010-compensating-arrangement-person-receiving-more-than-arms-length-amount.md)
-- [Section GC 11: Requests for matching treatment](sections/gc-0011-requests-for-matching-treatment.md)
+- [Section GC 11: Applications for matching treatment](sections/gc-0011-applications-for-matching-treatment.md)
 - [Section GC 12: Effect on person's withholding obligations](sections/gc-0012-effect-on-person-s-withholding-obligations.md)
 - [Section GC 13: Calculation of arm’s length amounts](sections/gc-0013-calculation-of-arms-length-amounts.md)
 - [Section GC 14: Definitions for sections GC 6 to GC 13](sections/gc-0014-definitions-for-sections-gc-6-to-gc-13.md)
@@ -4154,6 +4154,8 @@
 
 > Heading: repealed, on 30 June 2014, by section 134 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
+> Heading: repealed, on 2 June 2016, by section 50 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
 
 *Underlying foreign tax credits*
 
@@ -4174,10 +4176,10 @@
 
 *Credits for savings in special home ownership accounts*
 
-- [Section LZ 9: Savings in special home ownership accounts](sections/lz-0009-savings-in-special-home-ownership-accounts.md)
-- [Section LZ 10: Maximum amount for 1 special home ownership account for 1 tax year](sections/lz-0010-maximum-amount-for-1-special-home-ownership-account-for-1-tax-year.md)
-- [Section LZ 11: Maximum amount for all special home ownership accounts for all tax years](sections/lz-0011-maximum-amount-for-all-special-home-ownership-accounts-for-all-tax-yea.md)
-- [Section LZ 12: Meaning of increase in savings](sections/lz-0012-meaning-of-increase-in-savings.md)
+- [Section LZ 9: Savings in special home ownership accounts](sections/lz-0009-savings-in-special-home-ownership-accounts.md) *(repealed)*
+- [Section LZ 10: Maximum amount for 1 special home ownership account for 1 tax year](sections/lz-0010-maximum-amount-for-1-special-home-ownership-account-for-1-tax-year.md) *(repealed)*
+- [Section LZ 11: Maximum amount for all special home ownership accounts for all tax years](sections/lz-0011-maximum-amount-for-all-special-home-ownership-accounts-for-all-tax-yea.md) *(repealed)*
+- [Section LZ 12: Meaning of increase in savings](sections/lz-0012-meaning-of-increase-in-savings.md) *(repealed)*
 
 ### Part M: Tax credits paid in cash
 
@@ -5754,6 +5756,8 @@
 
 #### Subpart RZ: Terminating provisions
 
+> Heading: repealed, on 2 June 2016, by section 70 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
 > Heading: inserted (with effect on 3 July 2014), on 24 February 2016, by section 233 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 > Heading: inserted (with effect on 3 July 2014), on 24 February 2016, by section 234 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -5776,10 +5780,10 @@
 
 *Withdrawal income*
 
-- [Section RZ 7: Withdrawal income](sections/rz-0007-withdrawal-income.md)
-- [Section RZ 8: Payment and rate of withdrawal tax](sections/rz-0008-payment-and-rate-of-withdrawal-tax.md)
-- [Section RZ 9: Relief in certain cases](sections/rz-0009-relief-in-certain-cases.md)
-- [Section RZ 10: Recovery of amounts payable to Commissioner](sections/rz-0010-recovery-of-amounts-payable-to-commissioner.md)
+- [Section RZ 7: Withdrawal income](sections/rz-0007-withdrawal-income.md) *(repealed)*
+- [Section RZ 8: Payment and rate of withdrawal tax](sections/rz-0008-payment-and-rate-of-withdrawal-tax.md) *(repealed)*
+- [Section RZ 9: Relief in certain cases](sections/rz-0009-relief-in-certain-cases.md) *(repealed)*
+- [Section RZ 10: Recovery of amounts payable to Commissioner](sections/rz-0010-recovery-of-amounts-payable-to-commissioner.md) *(repealed)*
 
 *Refunds for life insurers*
 
@@ -5797,6 +5801,7 @@
 - [Section YA 1: Definitions](sections/ya-0001-definitions.md)
 - [Section YA 2: Meaning of income tax varied](sections/ya-0002-meaning-of-income-tax-varied.md)
 - [Section YA 3: Treatment of qualifying company election tax, FBT, FDP penalty tax, imputation penalty tax, and withdrawal tax](sections/ya-0003-treatment-of-qualifying-company-election-tax-fbt-fdp-penalty-tax-imput.md) *(repealed)*
+- [Section YA 4: General rules for giving information or communicating matters](sections/ya-0004-general-rules-for-giving-information-or-communicating-matters.md)
 
 #### Subpart YB: Associated persons and nominees
 
@@ -5915,6 +5920,7 @@
 - [Section YZ 1: Source rule for interest](sections/yz-0001-source-rule-for-interest.md)
 - [Section YZ 2: Saving of effect of section 394L(4A) of Income Tax Act 1976](sections/yz-0002-saving-of-effect-of-section-394l-4a-of-income-tax-act-1976.md)
 - [Section YZ 3: Saving effect of section DF 5 of Income Tax Act 1994](sections/yz-0003-saving-effect-of-section-df-5-of-income-tax-act-1994.md)
+- [Section YZ 4: Saving of effect of certain terms defined in Canterbury Earthquake Recovery Act 2011](sections/yz-0004-saving-of-effect-of-certain-terms-defined-in-canterbury-earthquake-rec.md)
 
 ### Part Z: Repeals, amendments, and savings
 

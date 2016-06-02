@@ -28,11 +28,11 @@
 
 - **(4)** For this section to apply,—
 
-  - **(a)** the company must apply to the Commissioner in writing; and
+  - **(a)** the company must apply to the Commissioner; and
 
   - **(b)** the company must meet the return requirements of section 71B of the Tax Administration Act 1994 for the income year in which the dividend is paid; and
 
-  - **(c)** if group company B’s tax loss is used, group company B must make an election to use the tax loss in writing.
+  - **(c)** if group company B’s tax loss is used, group company B must notify the Commissioner of its election to use the tax loss.
 
 ### Reduction in tax loss
 
@@ -52,8 +52,12 @@
 
 - **(7)** Group company A is entitled to a refund of a late payment penalty imposed under section 139B of the Tax Administration Act 1994 in relation to the failure to pay the amount that is refunded.
 
-*Defined in this Act: amount, Commissioner, company, corresponding income year, foreign dividend, FDP, FDP account, group of companies, income tax, income year, loss balance, net income, pay, tax loss, tax year*
+*Defined in this Act: amount, apply, Commissioner, company, corresponding income year, foreign dividend, FDP, FDP account, group of companies, income tax, income year, loss balance, net income, notify, pay, tax loss, tax year*
 
 ## History
 
 - Section RM 21(2)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RM 21(4)﻿(a): amended, on 2 June 2016, by section 64(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RM 21(4)﻿(c): amended, on 2 June 2016, by section 64(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RM 21 list of defined terms *apply*: inserted, on 2 June 2016, by section 64(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RM 21 list of defined terms *notify*: inserted, on 2 June 2016, by section 64(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

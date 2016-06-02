@@ -6,11 +6,11 @@
 
 ### Named companies bearing liability
 
-- **(2)** Despite section FM 3(5), the nominated company may ask the Commissioner for approval for 1 or more named companies in the consolidated group to bear the consolidated group’s income tax liability for the tax year.
+- **(2)** Despite section FM 3(5), the nominated company may apply to the Commissioner for approval for 1 or more named companies in the consolidated group to bear the consolidated group’s income tax liability for the tax year.
 
 ### Approval by Commissioner
 
-- **(3)** The Commissioner must approve a request under subsection (2) unless limiting the liability to the named companies will significantly prejudice the recovery, or likely recovery, of the income tax liability of the consolidated group for the tax year.
+- **(3)** The Commissioner must approve an application under subsection (2) unless limiting the liability to the named companies will significantly prejudice the recovery, or likely recovery, of the income tax liability of the consolidated group for the tax year.
 
 ### Liability limited to named companies
 
@@ -28,4 +28,10 @@
 
   - **(b)** the Commissioner determines that the income tax liability of the consolidated group that is attributable to the taxable income of a company other than a named company is to be recovered from the other company.
 
-*Defined in this Act: assessment, Commissioner, company, consolidated group, income tax liability, nominated company, pay, provisional tax, tax year, taxable income*
+*Defined in this Act: apply, assessment, Commissioner, company, consolidated group, income tax liability, nominated company, pay, provisional tax, tax year, taxable income*
+
+## History
+
+- Section FM 4(2): amended, on 2 June 2016, by section 46(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section FM 4(3): amended, on 2 June 2016, by section 46(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section FM 4 list of defined terms *apply*: inserted, on 2 June 2016, by section 46(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

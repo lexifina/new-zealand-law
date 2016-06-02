@@ -54,10 +54,10 @@
 
 ### Application to Commissioner
 
-- **(8)** An application under subsection (2) must be made in writing within the relevant time limits described in subsections (6) and (7).
+- **(8)** An application under subsection (2) must be made within the relevant time limits described in subsections (6) and (7).
   The application must relate only to replacement breeding stock acquired before the application is made.
 
-*Defined in this Act: amount, bloodstock, business, Commissioner, income, income year, pay*
+*Defined in this Act: amount, apply, bloodstock, business, Commissioner, income, income year, pay*
 
 ## History
 
@@ -66,4 +66,6 @@
 - Section EC 48(1)﻿(b)﻿(i): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EC 48(1)﻿(b)﻿(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EC 48(2): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 48(8): amended, on 2 June 2016, by section 15(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EC 48(8): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 48 list of defined terms *apply*: inserted, on 2 June 2016, by section 15(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

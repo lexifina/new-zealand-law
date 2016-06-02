@@ -40,7 +40,7 @@
 
   - **(g)** provide the PIE with information about the investor and investor interest that may be relevant to any eligibility requirements of the PIE.
 
-*Defined in this Act: amount, attribution period, Commissioner, foreign investment PIE, income, income tax, investor, investor interest, multi-rate PIE, notified foreign investor, notify, PIE*
+*Defined in this Act: amount, attribution period, Commissioner, foreign investment PIE, income, income tax, investor, investor interest, multi-rate PIE, notice, notified foreign investor, notify, PIE*
 
 ## History
 
@@ -48,4 +48,5 @@
 - Section HM 33(2)﻿(bb): inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 68(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 33(3)﻿(db): inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 68(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 33 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 68(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 33 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HM 33 list of defined terms *notified foreign investor*: inserted, on 29 August 2011, by section 68(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

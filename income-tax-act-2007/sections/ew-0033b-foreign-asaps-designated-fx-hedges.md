@@ -22,7 +22,11 @@
 
     - **(ii)** services, the sale or purchase of which, as relevant for the person, gives rise to assessable income or deductions under this Act outside of the financial arrangements rules; and
 
-  - **(b)** the person has made, at the time of filing a return of income for the income year in which they enter into the financial arrangement or at the time of filing a return of income for an earlier income year, an irrevocable election in writing to apply this section to all financial arrangements for property and services described in paragraph (a)﻿(i) and (ii); and
+  - **(b)** the person notifies the Commissioner that they have made an irrevocable election to apply this section to all financial arrangements for property and services described in paragraph (a)﻿(i) and (ii), at the time of—
+
+    - **(i)** filing a return of income for the income year in which they enter into the financial arrangement; or
+
+    - **(ii)** filing a return of income for an earlier income year; and
 
   - **(c)** the person holds a non-IFRS designated FX hedge in relation to the financial arrangement.
 
@@ -42,8 +46,11 @@
 
 - **(6)** Sections EZ 75 and EZ 76 (which relate to some ASAPs before the 2014–15 income year) override this section.
 
-*Defined in this Act: depreciable property, financial arrangement, foreign ASAP, IFRS, IFRS designated FX hedge, non-IFRS designated FX hedge, revenue account property, spreading method*
+*Defined in this Act: Commissioner, depreciable property, financial arrangement, foreign ASAP, IFRS, IFRS designated FX hedge, non-IFRS designated FX hedge, notify, revenue account property, spreading method*
 
 ## History
 
 - Section EW 33B: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 82(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 33B(2)﻿(b): replaced, on 2 June 2016, by section 37(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EW 33B list of defined terms *Commissioner*: inserted, on 2 June 2016, by section 37(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EW 33B list of defined terms *notify*: inserted, on 2 June 2016, by section 37(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

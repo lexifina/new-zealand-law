@@ -20,8 +20,9 @@
 
 - **(4)** If the Commissioner is satisfied that the person will use the refund for either or both of the purposes, the Commissioner must refund to them the amount applied for, regardless of the length of time it has been in the account.
 
-*Defined in this Act: amount, business, Commissioner, date the deposit ends, deposit, forestry business, person, thinning operations income equalisation account*
+*Defined in this Act: amount, apply, business, Commissioner, date the deposit ends, deposit, forestry business, person, thinning operations income equalisation account*
 
 ## History
 
+- Section EH 73 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EH 73 list of defined terms *forestry business*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

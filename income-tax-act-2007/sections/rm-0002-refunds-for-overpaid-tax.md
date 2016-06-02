@@ -20,7 +20,7 @@
 
 - **(2)**
 
-*Defined in this Act: amount of tax, assessment, Commissioner, pay, refundable tax credit, tax*
+*Defined in this Act: amount of tax, assessment, Commissioner, notice, pay, refundable tax credit, tax*
 
 ## History
 
@@ -29,4 +29,5 @@
 - Section RM 2(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 541(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 2(2) heading: repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, pursuant to section 87(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 2(2): repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by section 87(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 2 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RM 2 list of defined terms *refundable tax credit*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 541(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

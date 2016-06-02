@@ -1,4 +1,4 @@
-# Section EK 15: Transfer on request
+# Section EK 15: Transfer on application
 
 ### When this section applies
 
@@ -10,7 +10,7 @@
 
   - **(c)** none of sections EK 9, EK 12, EK 16, and EK 19 applies.
 
-### Transfer if request made
+### Transfer if application made
 
 - **(2)** The Commissioner must make a transfer under this section to an environmental restoration account of the person nominated in the application.
 
@@ -30,4 +30,10 @@
 
 - **(5)** The transfer under subsection (4) is treated as taking place at the time of the original transfer under subsection (2).
 
-*Defined in this Act: Commissioner, environmental restoration account, pay*
+*Defined in this Act: apply, Commissioner, environmental restoration account, pay*
+
+## History
+
+- Section EK 15 heading: amended, on 2 June 2016, by section 33(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EK 15(2) heading: amended, on 2 June 2016, by section 33(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EK 15 list of defined terms *apply*: inserted, on 2 June 2016, by section 33(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

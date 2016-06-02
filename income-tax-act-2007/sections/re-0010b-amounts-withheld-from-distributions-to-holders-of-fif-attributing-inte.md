@@ -26,8 +26,9 @@
 
 - **(4)** Subsection (2) does not apply if the payer or the holder applies under section RM 8(4) or (5) (Overpaid RWT or NRWT), as applicable, for a refund in relation to the amount withheld before the next 31 March after the date on which the amount of tax was withheld.
 
-*Defined in this Act: amount of tax, attributing interest, FIF, pay, resident passive income, RWT, tax*
+*Defined in this Act: amount of tax, apply, attributing interest, FIF, pay, resident passive income, RWT, tax*
 
 ## History
 
 - Section RE 10B: inserted (with effect on 1 April 2008), on 7 December 2009, by section 107(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RE 10B list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

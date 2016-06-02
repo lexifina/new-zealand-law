@@ -28,4 +28,8 @@ In the thinning operations income equalisation scheme,—
 
 **thinning operations income equalisation account**, for a person, means the account that the Commissioner keeps in the person’s name under section EH 65.
 
-*Defined in this Act: Commissioner, date the deposit ends, interest, liquidation, pay, person, return of income, specified period, tax year, thinning operations, thinning operations deposit, thinning operations income equalisation account, thinning operations income equalisation scheme*
+*Defined in this Act: apply, Commissioner, date the deposit ends, interest, liquidation, pay, person, return of income, specified period, tax year, thinning operations, thinning operations deposit, thinning operations income equalisation account, thinning operations income equalisation scheme*
+
+## History
+
+- Section EH 79 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

@@ -52,7 +52,7 @@
 
     - **(ii)** the day of final decision.
 
-*Defined in this Act: amount, business, charitable purpose, council-controlled organisation, day of final decision, exempt income, income, local authority, tax charity, trustee*
+*Defined in this Act: amount, business, charitable purpose, council-controlled organisation, day of final decision, exempt income, income, local authority, notify, tax charity, trustee*
 
 ## History
 
@@ -64,5 +64,6 @@
 - Section CW 41(5)﻿(c): amended (with effect on 14 April 2014), on 30 June 2014, by section 30(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 41(5)﻿(d): inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by section 30(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 41 list of defined terms *day of final decision*: inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by section 30(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 41 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CW 41 list of defined terms *registered as a charitable entity*: repealed, on 1 July 2008, by section 20(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 41 list of defined terms *tax charity*: inserted, on 1 July 2008, by section 20(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

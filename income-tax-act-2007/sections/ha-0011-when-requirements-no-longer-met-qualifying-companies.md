@@ -61,7 +61,7 @@
 
   - **(c)** the kinds of transactions that the company made during the periods of time described in paragraphs (a) and (b).
 
-*Defined in this Act: amount, beneficiary income, Commissioner, company, dividend, foreign non-dividend income, income year, qualifying company, trustee*
+*Defined in this Act: amount, apply, beneficiary income, Commissioner, company, dividend, foreign non-dividend income, income year, qualifying company, trustee*
 
 ## History
 
@@ -69,4 +69,5 @@
 - Section HA 11(4) heading: repealed (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), pursuant to section 59(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HA 11(4): repealed (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 59(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HA 11(5): substituted (with effect on 1 April 2008), on 6 October 2009, by section 254(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 11 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HA 11 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

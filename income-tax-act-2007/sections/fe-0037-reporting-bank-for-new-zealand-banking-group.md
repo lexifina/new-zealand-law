@@ -28,4 +28,8 @@
 
   - **(b)** if paragraph (a) does not apply, the registered bank chosen by the Commissioner.
 
-*Defined in this Act: Commissioner, fixed establishment, income year, New Zealand banking group, notice, registered bank, reporting bank*
+*Defined in this Act: Commissioner, fixed establishment, income year, New Zealand banking group, notice, notify, registered bank, reporting bank*
+
+## History
+
+- Section FE 37 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

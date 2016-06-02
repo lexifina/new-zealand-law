@@ -16,7 +16,7 @@
 
 ### Transfer to other person
 
-- **(2)** Subsection (3) applies if the Commissioner is informed, by the administrator of the person’s estate, the Official Assignee, or the person’s liquidator, that the obligation to which the balance in the person’s environmental restoration account relates has been transferred to another person.
+- **(2)** Subsection (3) applies if the Commissioner is notified, by the administrator of the person’s estate, the Official Assignee, or the person’s liquidator, that the obligation to which the balance in the person’s environmental restoration account relates has been transferred to another person.
 
 ### Transfer by Commissioner
 
@@ -44,4 +44,9 @@
 
 - **(7)** The amount of a transfer under this section is income, under section CB 28 (Environmental restoration accounts), derived by the person on the day before the day on which the amount of the transfer is determined under subsection (4).
 
-*Defined in this Act: amount, Commissioner, environmental restoration account, income, liquidation, pay*
+*Defined in this Act: amount, Commissioner, environmental restoration account, income, liquidation, notify, pay*
+
+## History
+
+- Section EK 16(2): amended, on 2 June 2016, by section 34(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EK 16 list of defined terms *notify*: inserted, on 2 June 2016, by section 34(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

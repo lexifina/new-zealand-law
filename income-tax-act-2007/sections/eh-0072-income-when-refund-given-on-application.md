@@ -1,4 +1,4 @@
-# Section EH 72: Income when refund given on request
+# Section EH 72: Income when refund given on application
 
 ### Year of income
 
@@ -16,4 +16,9 @@
 
 - **(3)** The refund is income under section CB 27 in the corresponding income year to which the specified period or the longer period relates.
 
-*Defined in this Act: accounting year, Commissioner, corresponding income year, income, income year, person, specified period*
+*Defined in this Act: accounting year, apply, Commissioner, corresponding income year, income, income year, person, specified period*
+
+## History
+
+- Section EH 72 heading: amended, on 2 June 2016, by section 25(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 72 list of defined terms *apply*: inserted, on 2 June 2016, by section 25(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

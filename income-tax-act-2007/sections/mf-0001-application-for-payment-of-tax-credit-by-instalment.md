@@ -18,8 +18,9 @@
 
 - **(3)** **Selected period** is a relationship period chosen by the person for the purposes of this section and sections 80KA to 80KG of the Tax Administration Act 1994.
 
-*Defined in this Act: Commissioner, pay, principal caregiver, relationship period, selected period, tax credit, tax year*
+*Defined in this Act: ask, Commissioner, pay, principal caregiver, relationship period, selected period, tax credit, tax year*
 
 ## History
 
 - Section MF 1(1)﻿(a): amended, on 1 April 2008, by section 483 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 1 list of defined terms *ask*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

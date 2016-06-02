@@ -34,7 +34,7 @@
 
 - **(7)**
 
-*Defined in this Act: amount, Commissioner, corresponding income year, GST ratio, instalment date, pay, provisional tax, ratio instalment date, residual income tax, tax year*
+*Defined in this Act: amount, Commissioner, corresponding income year, GST ratio, inform, instalment date, pay, provisional tax, ratio instalment date, residual income tax, tax year*
 
 ## History
 
@@ -42,5 +42,6 @@
 - Section RC 7(6): substituted, on 1 April 2008, by section 527 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 7(7) heading: repealed, on 6 October 2009, pursuant to section 499(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RC 7(7): repealed, on 6 October 2009, by section 499(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RC 7 list of defined terms *inform*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RC 7 list of defined terms *qualifying event*: repealed, on 6 October 2009, by section 499(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RC 7 list of defined terms *self-assessed adverse event*: repealed, on 6 October 2009, by section 499(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
