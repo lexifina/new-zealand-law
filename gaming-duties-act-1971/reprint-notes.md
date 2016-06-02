@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Transformation:
+First Phase Simplification and Other Measures) Act 2016 (2016 No 27): section 226
+
 Gambling Amendment Act 2015 (2015 No 3): section 129
 
 Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): section 185

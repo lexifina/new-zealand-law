@@ -22,5 +22,5 @@
 
 - Section 12K: inserted, on 20 December 1991 (applying to all dutiable games played on or after 1 March 1992 by means of a gaming machine), by section 3 of the Gaming Duties Amendment Act 1991 (1991 No 148).
 - Section 12K(4): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 12K(4)(b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 12K(4)(c): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 12K(4)﻿(b): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 12K(4)﻿(c): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).

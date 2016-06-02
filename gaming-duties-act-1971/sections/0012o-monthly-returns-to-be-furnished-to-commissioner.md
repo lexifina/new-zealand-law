@@ -17,8 +17,8 @@
 ## History
 
 - Section 12O: inserted, on 20 December 1991 (applying to all casino wins arising on or after that date), by section 3 of the Gaming Duties Amendment Act 1991 (1991 No 148).
-- Section 12O(1)(a): amended, on 14 December 1992, by section 6(a) of the Gaming Duties Amendment Act 1992 (1992 No 119).
-- Section 12O(1)(b): amended, on 14 December 1992, by section 6(b) of the Gaming Duties Amendment Act 1992 (1992 No 119).
+- Section 12O(1)﻿(a): amended, on 14 December 1992, by section 6(a) of the Gaming Duties Amendment Act 1992 (1992 No 119).
+- Section 12O(1)﻿(b): amended, on 14 December 1992, by section 6(b) of the Gaming Duties Amendment Act 1992 (1992 No 119).
 - Section 12O(2): amended, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 12O(2)(a): amended, on 14 December 1992, by section 6(c) of the Gaming Duties Amendment Act 1992 (1992 No 119).
-- Section 12O(2)(b): amended, on 14 December 1992, by section 6(d) of the Gaming Duties Amendment Act 1992 (1992 No 119).
+- Section 12O(2)﻿(a): amended, on 14 December 1992, by section 6(c) of the Gaming Duties Amendment Act 1992 (1992 No 119).
+- Section 12O(2)﻿(b): amended, on 14 December 1992, by section 6(d) of the Gaming Duties Amendment Act 1992 (1992 No 119).

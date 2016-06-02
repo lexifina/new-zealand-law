@@ -28,6 +28,8 @@
 
   - **(b)** the amount of $10 per week.
 
+- **(4B)** Despite subsection (2), for a notice relating to an amount of wages or salary described in subsection (4), the Commissioner may dispense with the requirement to send a copy of the notice to the defaulter if, after making reasonable inquiries, the Commissioner has, or can find, no valid address for the defaulter.
+
 - **(5)** Any person making any deduction pursuant to a notice under this section shall be deemed to have been acting under the authority of the defaulter to whom the notice relates and of all other persons concerned, and is hereby indemnified in respect of such deduction.
 
 - **(6)** The sum deducted from any amount pursuant to a notice under this section shall be deemed to be held in trust for the Crown, and, without prejudice to any other remedies against the person making the deduction or any other person, shall be recoverable in the same manner in all respects as if it were gaming machine duty payable by the person.
@@ -43,4 +45,5 @@
 - Section 12L(1B): inserted, on 23 October 1997, by section 120(4) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 12L(1C): inserted, on 21 December 2010, by section 185 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 12L(1D): inserted, on 21 December 2010, by section 185 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 12L(4B): inserted, on 2 June 2016, by section 226 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 12L(8): repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in respect of all races run, all lotteries drawn, all dutiable games played by means of a gaming machine, and all casino wins arising, on or after 1 April 1997), by section 11 of the Gaming Duties Amendment Act 1996 (1996 No 61).

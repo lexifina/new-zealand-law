@@ -9,5 +9,5 @@
 - Section 12H: inserted, on 20 December 1991 (applying to all dutiable games played on or after 1 March 1992 by means of a gaming machine), by section 3 of the Gaming Duties Amendment Act 1991 (1991 No 148).
 - Section 12H heading: replaced, on 1 October 1996, by section 7 of the Gaming Duties Amendment Act 1996 (1996 No 61).
 - Section 12H(1): amended, on 1 October 1996, by section 7 of the Gaming Duties Amendment Act 1996 (1996 No 61).
-- Section 12H(2): amended, on 23 September 1997, by section 120(3)(a) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 12H(2): amended, on 23 September 1997, by section 120(3)(b) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 12H(2): amended, on 23 September 1997, by section 120(3)﻿(a) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 12H(2): amended, on 23 September 1997, by section 120(3)﻿(b) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
