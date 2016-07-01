@@ -1,31 +1,13 @@
 # Section 238G: Sanctions
 
-- **(1)** If it finds that a signatory to the code has committed a serious breach of the code of practice, the IEAA may recommend to the review panel that—
+- **(1)** If satisfied that the signatory provider has breached the code or failed to comply with a notice under section 238FB, the code administrator may—
 
-  - **(a)** the provider be removed as a signatory to the code; or
+  - **(a)** impose limitations on the signatory provider’s power to enrol international students; or
 
-  - **(b)** the provider be suspended for a specified period as a signatory to the code.
+  - **(b)** impose new, or amend or revoke any existing, conditions on the signatory provider’s approval as a code signatory.
 
-- **(2)** If it finds that a signatory to the code has committed a breach of the code other than a serious breach, the IEAA may impose an appropriate sanction (other than a sanction referred to in subsection (1)﻿(a) or (b)) provided in the code.
-
-- **(3)** If it considers that the sanction it has imposed on a provider under subsection (2) has not been complied with to its satisfaction, the IEAA can recommend to the review panel that—
-
-  - **(a)** the provider be removed as a signatory to the code; or
-
-  - **(b)** the provider be suspended for a specified period as a signatory to the code.
-
-- **(4)** The review panel may—
-
-  - **(a)** impose the sanction referred to in subsection (1)﻿(a) or (b) that is recommended by the IEAA; or
-
-  - **(b)** substitute the other sanction referred to in subsection (1); or
-
-  - **(c)** substitute an appropriate lesser sanction provided for in the code; or
-
-  - **(d)** set aside the recommendation made by the IEAA.
-
-- **(5)** At any time pending a final determination by the review panel, it may refer a matter back to the IEAA with directions to reconsider the whole or any specified part of the matter.
+- **(2)** If satisfied that a signatory provider has not complied with a sanction imposed under subsection (1) or a notice under section 238FB, the code administrator may remove the signatory provider as a signatory to the code.
 
 ## History
 
-- Section 238G: inserted, on 25 October 2001, by section 48 of the Education Standards Act 2001 (2001 No 88).
+- Section 238G: replaced, on 1 July 2016, by section 27 of the Education Amendment Act 2015 (2015 No 1).

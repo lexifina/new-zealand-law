@@ -2,37 +2,42 @@
 
 In this Part, unless the context otherwise requires,—
 
-**administrator** means the person or organisation responsible for administering the code
-
 **code** means the code of practice established under section 238F
 
-**IEAA** means the International Education Appeal Authority established by the code
+**code administrator** means the person or agency appointed under section 238FA(1)
 
-**international student** means a person who—
+**DRS** means the International Student Contract Dispute Resolution Scheme established by section 238J
 
-- **(a)**
+**DRS operator** means the person or agency appointed under section 238J(4)﻿(a)
 
-- **(b)** is enrolled by a provider; and
+**DRS rules** means the rules prescribed under section 238M
 
-- **(c)** in relation to a provider, is an international student as defined in section 2(1)
+**international student**—
 
-**provider** means—
+- **(a)** has the meaning given by section 2(1); and
+
+- **(b)** in relation to a provider, means an international student enrolled by the provider
+
+**provider** means a person or body that is—
 
 - **(a)** a registered school; or
 
-- **(b)** an institution as defined in section 159; or
+- **(b)** an institution within the meaning of section 159; or
 
-- **(c)** a private training establishment holding a current registration under Part 18; or
+- **(c)** a registered private training establishment registered under section 233; or
 
-- **(d)** an organisation that provides adult and community education and receives funding under section 159YA or 159ZC
+- **(d)** an organisation that provides adult and community education that receives funding under section 159YA or 159ZC
 
-**review panel** means the review panel established by the code.
+**signatory provider** means a provider that is a signatory to the code
+
+**student claimant**, in relation to a provider, means a person who—
+
+- **(a)** is an international student enrolled by the provider; or
+
+- **(b)** is a former international student enrolled by the provider; or
+
+- **(c)** intends to be, or is in the process of being, enrolled by the provider as an international student.
 
 ## History
 
-- Section 238D: inserted, on 25 October 2001, by section 48 of the Education Standards Act 2001 (2001 No 88).
-- Section 238D *international student* paragraph (a): repealed, on 12 December 2002, by section 28 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 238D *international student* paragraph (c): replaced, on 30 August 2011, by section 33 of the Education Amendment Act 2011 (2011 No 66).
-- Section 238D *provider* paragraph (c): amended, on 17 May 2006, by section 46(a) of the Education Amendment Act 2006 (2006 No 19).
-- Section 238D *provider* paragraph (d): inserted, on 17 May 2006, by section 46(b) of the Education Amendment Act 2006 (2006 No 19).
-- Section 238D *provider* paragraph (d): amended, on 1 January 2008, by section 34 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 238D: replaced, on 1 July 2016, by section 24 of the Education Amendment Act 2015 (2015 No 1).

@@ -2,19 +2,31 @@
 
 - **(1)** The Minister may publish a code of practice that provides a framework for the pastoral care of international students.
 
-- **(2)** Without limiting subsection (1), the code may include provisions for all or any of the following purposes:
+- **(1A)** The purpose of the code is to support the Government’s objectives for international education by—
 
-  - **(a)** designating the administrator:
+  - **(a)** requiring providers to take all reasonable steps to protect international students; and
 
-  - **(b)** setting out requirements relating to the manner in which providers may assess and recruit prospective international students, including the information to be given by providers about courses, procedures, and costs:
+  - **(b)** ensuring, so far as is possible, that international students have in New Zealand a positive experience that supports their educational achievement.
 
-  - **(c)** providing for the welfare of international students, including the support services to be provided by a provider and any reporting obligations:
+- **(1B)** The scope of the code is to prescribe, alongside other quality assurance prescribed by this Act,—
 
-  - **(d)** requiring providers to review their own performance to ensure compliance with the code, and providing for the designation or appointment of an independent person or organisation to monitor the performance of providers to ensure compliance with the code:
+  - **(a)** outcomes sought from providers for their international students; and
 
-  - **(e)** establishing the IEAA to investigate and determine complaints from international students or their authorised representatives about alleged breaches of the code, after all internal grievance procedures have been exhausted, to investigate and determine complaints from the administrator about alleged breaches of the code, and to refer appropriate cases to the review panel; setting out rules of procedure or empowering the IEAA to regulate its own procedure; and, subject to section 238G, specifying the remedies and sanctions it may impose:
+  - **(b)** key processes required of providers to support the well-being, achievement, and rights of international students.
 
-  - **(f)** establishing the review panel to determine whether a signatory should be removed or suspended as a signatory to the code; setting out rules of procedure or empowering the review panel to regulate its own procedure; and, subject to section 238G, specifying the remedies and sanctions it may impose:
+- **(2)** Without limiting subsections (1) to (1B), the code may include provisions for all or any of the following purposes:
+
+  - **(a)**
+
+  - **(b)**
+
+  - **(c)**
+
+  - **(d)**
+
+  - **(e)**
+
+  - **(f)**
 
   - **(g)** despite everything in the Public Finance Act 1989, requiring providers to indemnify the administrator:
 
@@ -24,10 +36,18 @@
 
 - **(4)** The code is binding on all parties who are signatories to the code.
 
-- **(5)** The Minister must notify the making of the code in the *Gazette* and make copies available for inspection free of charge, or for purchase at a reasonable cost, in such form and at such places as the Minister determines.
+- **(5)** The code is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 238F: inserted, on 25 October 2001, by section 48 of the Education Standards Act 2001 (2001 No 88).
-- Section 238F(2)﻿(e): amended, on 30 August 2011, by section 35(a) of the Education Amendment Act 2011 (2011 No 66).
-- Section 238F(2)﻿(e): amended, on 30 August 2011, by section 35(b) of the Education Amendment Act 2011 (2011 No 66).
+- Section 238F(1A): inserted, on 1 July 2016, by section 26(1) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(1B): inserted, on 1 July 2016, by section 26(1) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2): amended, on 1 July 2016, by section 26(2) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2)﻿(a): repealed, on 1 July 2016, by section 26(3) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2)﻿(b): repealed, on 1 July 2016, by section 26(3) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2)﻿(c): repealed, on 1 July 2016, by section 26(3) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2)﻿(d): repealed, on 1 July 2016, by section 26(3) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2)﻿(e): repealed, on 1 July 2016, by section 26(3) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2)﻿(f): repealed, on 1 July 2016, by section 26(3) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(5): replaced, on 1 July 2016, by section 26(4) of the Education Amendment Act 2015 (2015 No 1).

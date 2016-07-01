@@ -1128,9 +1128,16 @@
 - [Section 238E: Signatories to code may enrol persons as international students](sections/0238e-signatories-to-code-may-enrol-persons-as-international-students.md)
 - [Section 238EA: Obligation on provider to enrol person as international student](sections/0238ea-obligation-on-provider-to-enrol-person-as-international-student.md)
 - [Section 238F: Code](sections/0238f-code.md)
+- [Section 238FA: Appointment of code administrator](sections/0238fa-appointment-of-code-administrator.md)
+- [Section 238FB: Code administrator may issue compliance notices](sections/0238fb-code-administrator-may-issue-compliance-notices.md)
+- [Section 238FC: Signatory providers to comply with compliance notices](sections/0238fc-signatory-providers-to-comply-with-compliance-notices.md)
 - [Section 238G: Sanctions](sections/0238g-sanctions.md)
 - [Section 238H: Export education levy](sections/0238h-export-education-levy.md)
 - [Section 238I: Purpose and administration of export education levy](sections/0238i-purpose-and-administration-of-export-education-levy.md)
+- [Section 238J: International Student Contract Dispute Resolution Scheme](sections/0238j-international-student-contract-dispute-resolution-scheme.md)
+- [Section 238K: Cap of $200,000 on amount that can be required to be paid](sections/0238k-cap-of-200-000-on-amount-that-can-be-required-to-be-paid.md)
+- [Section 238L: District Court to enforce DRS](sections/0238l-district-court-to-enforce-drs.md)
+- [Section 238M: Rules of International Student Contract Dispute Resolution Scheme](sections/0238m-rules-of-international-student-contract-dispute-resolution-scheme.md)
 
 ### Part 19: Vice-Chancellors Committee
 
