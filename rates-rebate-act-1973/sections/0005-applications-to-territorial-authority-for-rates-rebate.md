@@ -16,7 +16,7 @@
 
   - **(c)** the amount then remaining shall be deemed to be the amount of the rates payable in respect of the property to the territorial authority for that rating year:
 
-  provided that any the amount of a penalty added under section 57 of the Local Government (Rating) Act 2002 must be calculated as if the rebate had not been granted.
+  provided that the amount of a penalty added under section 57 of the Local Government (Rating) Act 2002 must be calculated as if the rebate had not been granted.
 
 - **(6)** The chief executive of the territorial authority or other authorised officer shall not be under any obligation to verify the accuracy of any statement as to his income or the income of any other person or as to the occupancy of the property made by any ratepayer in his application for a rebate.
 

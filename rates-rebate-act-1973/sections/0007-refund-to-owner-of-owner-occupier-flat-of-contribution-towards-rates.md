@@ -22,13 +22,13 @@
 
   - **(d)** be left at the public office of the territorial authority in whose district the property is situated (whether the rates are payable to that territorial authority or to any other local authority), or sent by post addressed to that office.
 
-- **(3)** Where no part of the annual contribution made by an applicant in respect of outgoings on the property of which his owner-occupier flat forms part is specifically made in respect of rates, then, for the purposes of this section the applicant shall be deemed to have contributed in respect of rates an amount that bears to the total amount of rates payable in respect of the property the same proportion as the amount of his contribution bears to the total amount of the contributions of all the owners of owner-occupier flats on the property.
+- **(3)** Where no part of the annual contribution made by an applicant in respect of outgoings on the property of which his owner-occupier flat forms part is specifically made in respect of rates, then, for the purposes of this section, the applicant shall be deemed to have contributed in respect of rates an amount that bears to the total amount of rates payable in respect of the property the same proportion as the amount of his contribution bears to the total amount of the contributions of all the owners of owner-occupier flats on the property.
 
 - **(4)** The provisions of subsection (4) of section 5 shall apply with respect to any application for a refund made under this section.
 
 - **(5)** Where application for a refund is made under this section and the chief executive of the territorial authority or other officer authorised by the chief executive for the purpose is satisfied that the application has been properly completed, the chief executive or authorised officer must grant the application and pay to the ratepayer the amount of the refund to which the ratepayer is entitled.
 
-- **(6)** In this section the term **owner-occupier flat** means a residential flat in respect of which the applicant has a right of occupation under a lease or licence held by him by virtue of being a shareholder in a company owning the land on which the building comprising or including the owner-occupier flat is erected or by virtue of being the owner of an estate or interest in the land on which the building comprising or including the owner-occupier flat is erected.
+- **(6)** In this section, the term **owner-occupier flat** means a residential flat in respect of which the applicant has a right of occupation under a lease or licence held by him by virtue of being a shareholder in a company owning the land on which the building comprising or including the owner-occupier flat is erected or by virtue of being the owner of an estate or interest in the land on which the building comprising or including the owner-occupier flat is erected.
 
 ## History
 

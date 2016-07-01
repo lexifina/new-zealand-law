@@ -8,7 +8,7 @@
 
     - **(ii)** where no rebate was granted to the applicant for the immediately preceding rating year, the rebate to which he would be entitled if the amount of the rates in respect of the residential property of which the applicant is the ratepayer assessed for the current rating year was the same as the amount of all rates assessed on the property for the immediately preceding rating year divided by the number of instalments of rates still to be paid for the current rating year:
 
-    provided that in respect of instalments payable after the date on which the rates for the rating year are set the amount of the rebate on each such instalment shall be the total rebate granted for the rating year, less any rebate already allowed for that year, apportioned equally, or as nearly equally as is possible, among the instalments of rates still to be paid:
+    provided that, in respect of instalments payable after the date on which the rates for the rating year are set, the amount of the rebate on each such instalment shall be the total rebate granted for the rating year, less any rebate already allowed for that year, apportioned equally, or as nearly equally as is possible, among the instalments of rates still to be paid:
 
   - **(b)** where the rebate is granted after the rates for the rating year have been set, the amount of that rebate shall be apportioned equally, or as nearly equally as possible, among the instalments of rates still to be paid to the local authority:
 

@@ -32,7 +32,7 @@
 
     - **(ii)** any war widows' pensions or war disablement pension:
 
-    - **(iii)** any pension or periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) which the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 determines is analogous to a payment described in subparagraph (ii):
+    - **(iii)** any pension or periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) that the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 determines is analogous to a payment described in subparagraph (ii):
 
     - **(iv)** any money received as a grant to meet funeral expenses:
 
@@ -48,9 +48,9 @@
 
   **preceding tax year** means the period of 12 months ending with 31 March preceding the commencement of the rating year in respect of which the application is made
 
-  **property** has the meaning given to the term *rating unit* by section 5A of the Rating Valuations Act 1998
+  **property** has the meaning given to the term *rating unit* by sections 5B and 5C of the Rating Valuations Act 1998
 
-  **ratepayer** has the meaning given to that term in section 11 of the Local Government (Rating) Act 2002
+  **ratepayer** has the meaning given to that term in section 10 of the Local Government (Rating) Act 2002
 
   **rates**, in relation to a residential property, means a general rate or targeted rate or uniform annual general charge that is assessed on the property, but does not include—
 
@@ -74,7 +74,7 @@
 
 - **(2)** For the purposes of paragraph (c) of the definition of the term *income* in subsection (1), any income of any person allowed by any provision of the Income Tax Act 2007 to be spread back or forward or allowed to be apportioned to a financial year earlier or later than that in which it was derived shall be included in the income of that person for the financial year in which it was derived.
 
-- **(3)** For the purposes of the rating year commencing on 1 July 1990, the expression immediately preceding rating year shall refer—
+- **(3)** For the purposes of the rating year commencing on 1 July 1990, the expression immediately preceding rating year shall refer,—
 
   - **(a)** in sections 3(1)﻿(a)﻿(ii) and 4, to the period of 12 months ending on 30 June 1990:
 

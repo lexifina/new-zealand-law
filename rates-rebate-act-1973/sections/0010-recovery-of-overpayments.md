@@ -8,7 +8,7 @@
 
   the amount of the rebate or refund granted, or, as the case may be, the amount of the excess, shall be deemed to be a rate payable to the territorial authority in respect of the property, and shall be payable and recoverable accordingly.
 
-- **(2)** Where in any case to which subsection (1) does not apply—
+- **(2)** Where, in any case to which subsection (1) does not apply,—
 
   - **(a)** a rates rebate or refund has been granted under section 5 or section 6; and
 

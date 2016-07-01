@@ -1,6 +1,6 @@
 # Section 14: Offences
 
-- **(1)** Every person commits an offence who—
+- **(1)** Every person commits an offence who,—
 
   - **(a)** for the purpose of obtaining any rates rebate under this Act, for himself or for any other person, makes any statement or declaration knowing it to be false in any particular, or wilfully misleads or attempts to mislead any person concerned in the administration of this Act or any other person whatsoever; or
 
