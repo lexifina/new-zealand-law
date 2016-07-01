@@ -21,6 +21,7 @@
 - [Section 7C: Public notice of decision to exempt action](sections/0007c-public-notice-of-decision-to-exempt-action.md)
 - [Section 7D: Regulations may continue exemption](sections/0007d-regulations-may-continue-exemption.md)
 - [Section 7E: Border information supplied using JBMS must be supplied in approved form and manner](sections/0007e-border-information-supplied-using-jbms-must-be-supplied-in-approved-fo.md)
+- [Section 7F: Duty to use JBMS to supply border information to Ministry](sections/0007f-duty-to-use-jbms-to-supply-border-information-to-ministry.md)
 
 ### Part 2: Functions, powers, and duties
 
