@@ -1,6 +1,6 @@
 # Section 2AB: Multiple employments of certain medical practitioners
 
-- **(1)** This section applies to a medical practitioner who is an employee of a district health board and,—
+- **(1)** This section applies to a medical practitioner who is an employee of a district health board and—
 
   - **(a)** is undertaking training that is described by the Minister by notice in the *Gazette* as training to which this section applies; and
 

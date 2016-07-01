@@ -14,7 +14,7 @@
 
     - **(ii)** stating the expected date of delivery; or
 
-  - **(c)** if given by the pregnant woman's spouse or partner shall be accompanied by—
+  - **(c)** if given by the pregnant woman's spouse or partner, shall be accompanied by—
 
     - **(i)** a certificate or a copy of a certificate from a medical practitioner or a midwife certifying that the woman named in the certificate is pregnant and stating the expected date of delivery; and
 

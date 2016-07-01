@@ -1,6 +1,6 @@
 # Section 77: Savings provisions
 
-- **(1)** Notwithstanding the repeal of the Maternity Leave and Employment Protection Act 1980 by section 74 a female employee shall be entitled after the commencement of this Act to take maternity leave in accordance with that Act in respect of a child—
+- **(1)** Notwithstanding the repeal of the Maternity Leave and Employment Protection Act 1980 by section 74, a female employee shall be entitled after the commencement of this Act to take maternity leave in accordance with that Act in respect of a child—
 
   - **(a)** the expected date of delivery of whom is on or after 1 October 1987 but before 1 January 1988; or
 

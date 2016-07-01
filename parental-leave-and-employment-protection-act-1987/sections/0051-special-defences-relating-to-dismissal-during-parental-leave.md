@@ -2,7 +2,7 @@
 
 Where the termination is proved to have taken place during the employee's absence on parental leave, it shall be a defence for the employer to prove—
 
-- **(a)** that—
+- **(a)** that,—
 
   - **(i)** in the case of a period of parental leave to which section 40(1) applies, on the ground of the occurrence of a redundancy situation that occurred in the employer's business after the employer gave the employee notice in terms of section 36(1)﻿(c)﻿(i), the employer was unable to keep the employee's position open; or
 
