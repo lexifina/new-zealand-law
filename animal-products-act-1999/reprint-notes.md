@@ -25,7 +25,7 @@ Standards and Accreditation Act 2015 (2015 No 91): section 45(2)
 
 Food Act 2014 (2014 No 32): section 447
 
-Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): section 16
+Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): sections 16 and 18(2)
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 

@@ -14,6 +14,7 @@
 - [Section 5: Product processed fit for intended purpose](sections/0005-product-processed-fit-for-intended-purpose.md)
 - [Section 6: References to this Act include references to Animal Products (Ancillary and Transitional Provisions) Act 1999, etc](sections/0006-references-to-this-act-include-references-to-animal-products-ancillary.md)
 - [Section 6A: Border information supplied using JBMS must be supplied in approved form and manner](sections/0006a-border-information-supplied-using-jbms-must-be-supplied-in-approved-fo.md)
+- [Section 6B: Duty to use JBMS to supply border information](sections/0006b-duty-to-use-jbms-to-supply-border-information.md)
 
 *Application of Act generally*
 
