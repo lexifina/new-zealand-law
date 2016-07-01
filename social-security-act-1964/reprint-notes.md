@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Long-term Residential Care) Amendment Regulations 2016
+
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): sections 10, 11
 
 Social Security (Rates of Benefits and Allowances) Order 2016 (LI 2016/53): clause 4
@@ -28,8 +30,6 @@ Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Mat
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
 Social Security Amendment Act (No 2) 2015
-
-Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2015
 
 Social Security (Commencement of Benefits) Amendment Act 2015
 
@@ -45,8 +45,6 @@ Social Security Amendment Act 2015
 Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): clauses 3, 4, 6(1)
 
 Veterans' Support Act 2014 (2014 No 56): section 278
-
-Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014
 
 Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014
 
