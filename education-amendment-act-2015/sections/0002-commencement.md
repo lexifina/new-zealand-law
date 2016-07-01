@@ -12,4 +12,5 @@
 
 ## History
 
-- Section 2(1): sections 6, 39(2), 40, 41(2), 41(3), and 42 to 50 brought into force, on 1 July 2015, by the Education Amendment Act 2015 Commencement Order 2015 (LI 2015/105).
+- Section 2(1)﻿(a): sections 6, 39(2), 40, 41(2), 41(3), and 42 to 50 brought into force, on 1 July 2015, by the Education Amendment Act 2015 Commencement Order 2015 (LI 2015/105).
+- Section 2(1)﻿(a): sections 24–29 brought into force, on 1 July 2016, by the Education Amendment Act 2015 Commencement Order 2016 (LI 2016/43).
