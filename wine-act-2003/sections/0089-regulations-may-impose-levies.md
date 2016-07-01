@@ -20,7 +20,7 @@
 
     - **(i)** whether or not any person is required to pay, or collect, the levy concerned; or
 
-    - **(ii)** the amount of levy any person is required to pay or collect;—
+    - **(ii)** the amount of levy any person is required to pay or collect—
 
     and provide for related matters, including procedures and remuneration for arbitrators or mediators.
 

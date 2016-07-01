@@ -23,7 +23,7 @@ Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section
 
 Food Act 2014 (2014 No 32): section 447
 
-Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): section 16
+Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): sections 16 and 18(5)
 
 Wine Amendment Act 2013
 
