@@ -358,6 +358,7 @@
 - [Section 134: Use of unique user identifier presumed secure](sections/0134-use-of-unique-user-identifier-presumed-secure.md)
 - [Section 134A: Conditions on registration of registered users](sections/0134a-conditions-on-registration-of-registered-users.md)
 - [Section 134B: Border information supplied using JBMS must be supplied in approved form and manner](sections/0134b-border-information-supplied-using-jbms-must-be-supplied-in-approved-fo.md)
+- [Section 134C: Duty to use JBMS to supply border information to Customs](sections/0134c-duty-to-use-jbms-to-supply-border-information-to-customs.md)
 - [Section 135: Cancellation or suspension of registration](sections/0135-cancellation-or-suspension-of-registration.md)
 - [Section 136: Customs must keep records of transmissions](sections/0136-customs-must-keep-records-of-transmissions.md)
 
