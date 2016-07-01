@@ -192,6 +192,8 @@
 
   - **(o)** communicating, for the purpose of section 82A, information to a person who is an officer, employee, or agent of the responsible department and who is authorised to receive the information by the chief executive of that department:
 
+  - **(ob)** communicating to a relevant professional body appropriate details of a failure by 1 of its members to satisfy, as agent, a person’s liability to pay RLWT in accordance with the RLWT rules:
+
   - **(p)** communicating, for the purpose of section 85F, information to a person who is an officer, employee, or agent of the New Zealand Film Commission responsible for the administration of a scheme under which government screen production payments are made and who is authorised to receive the information by the chief executive of the New Zealand Film Commission:
 
   - **(q)** communicating, for the purpose of section 85H, information to a person who is an officer, employee, or agent of the department for the time being responsible for the administration of the Parental Leave and Employment Protection Act 1987 and who is authorised to receive the information by the chief executive of that department:
@@ -344,6 +346,7 @@
 - Section 81(4)﻿(nb): inserted, on 2 June 2016, by section 122(6) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(4)﻿(o): inserted, on 25 November 2003, by section 117(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 81(4)﻿(o): amended, on 21 December 2004, by section 91(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(4)﻿(ob): inserted, on 1 July 2016, by section 81(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 81(4)﻿(p): replaced, on 6 October 2009, by section 638(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)﻿(q): inserted, on 21 June 2005, by section 133 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 81(4)﻿(r): replaced, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

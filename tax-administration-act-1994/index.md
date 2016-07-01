@@ -278,6 +278,10 @@
 - [Section 52: Disclosure of interest payments when no requirement to withhold RWT](sections/0052-disclosure-of-interest-payments-when-no-requirement-to-withhold-rwt.md)
 - [Section 53: Disclosure of certain financial arrangement transactions where interest payable to exempt person, etc](sections/0053-disclosure-of-certain-financial-arrangement-transactions-where-interes.md)
 - [Section 54: Information in relation to recipients of resident passive income](sections/0054-information-in-relation-to-recipients-of-resident-passive-income.md)
+- [Section 54B: Return of statement for RLWT](sections/0054b-return-of-statement-for-rlwt.md)
+- [Section 54C: Information in relation to payment of RLWT](sections/0054c-information-in-relation-to-payment-of-rlwt.md)
+- [Section 54D: Information in relation to repayment of RLWT](sections/0054d-information-in-relation-to-repayment-of-rlwt.md)
+- [Section 54E: RLWT certificate of exemption](sections/0054e-rlwt-certificate-of-exemption.md)
 - [Section 55: Consequence of inability to provide tax file numbers](sections/0055-consequence-of-inability-to-provide-tax-file-numbers.md)
 - [Section 56: Returns of special accounts](sections/0056-returns-of-special-accounts.md) *(repealed)*
 - [Section 57: Maori authority to make returns of income](sections/0057-maori-authority-to-make-returns-of-income.md)
