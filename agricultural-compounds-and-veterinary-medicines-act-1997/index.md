@@ -13,6 +13,7 @@
 - [Section 4: Purpose of Act](sections/0004-purpose-of-act.md)
 - [Section 4A: Scheme of Act](sections/0004a-scheme-of-act.md)
 - [Section 4B: Border information supplied using JBMS must be supplied in approved form and manner](sections/0004b-border-information-supplied-using-jbms-must-be-supplied-in-approved-fo.md)
+- [Section 4C: Duty to use JBMS to supply border information](sections/0004c-duty-to-use-jbms-to-supply-border-information.md)
 
 ### Part 2: Importation, manufacture, and sale of agricultural compounds
 
