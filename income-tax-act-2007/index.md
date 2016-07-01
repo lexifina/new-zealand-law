@@ -3895,6 +3895,7 @@
 - [Section LB 4B: Tax credit for R&D tax losses](sections/lb-0004b-tax-credit-for-r-d-tax-losses.md)
 - [Section LB 5: Tax credits for non-resident withholding tax](sections/lb-0005-tax-credits-for-non-resident-withholding-tax.md)
 - [Section LB 6: Tax credits for RSCT](sections/lb-0006-tax-credits-for-rsct.md)
+- [Section LB 6B: Tax credits for RLWT](sections/lb-0006b-tax-credits-for-rlwt.md)
 - [Section LB 7: Tax credits related to personal service rehabilitation payments: providers](sections/lb-0007-tax-credits-related-to-personal-service-rehabilitation-payments-provid.md)
 - [Section LB 8: Tax credits related to personal service rehabilitation payments: payers](sections/lb-0008-tax-credits-related-to-personal-service-rehabilitation-payments-payers.md)
 
@@ -5261,6 +5262,7 @@
 - [Section RA 5: Tax obligations for employment-related taxes](sections/ra-0005-tax-obligations-for-employment-related-taxes.md)
 - [Section RA 6: Withholding and payment obligations for passive income](sections/ra-0006-withholding-and-payment-obligations-for-passive-income.md)
 - [Section RA 6B: Withholding and payment obligations for retirement scheme contributions](sections/ra-0006b-withholding-and-payment-obligations-for-retirement-scheme-contribution.md)
+- [Section RA 6C: Withholding and payment obligations for residential land](sections/ra-0006c-withholding-and-payment-obligations-for-residential-land.md)
 - [Section RA 7: Payment of tax by public authorities](sections/ra-0007-payment-of-tax-by-public-authorities.md)
 - [Section RA 8: Liability of persons receiving payments or benefits](sections/ra-0008-liability-of-persons-receiving-payments-or-benefits.md)
 - [Section RA 9: Treatment of amounts withheld as received](sections/ra-0009-treatment-of-amounts-withheld-as-received.md)
@@ -5643,6 +5645,17 @@
 
 - [Section RH 5: Calculating amounts of tax for retirement scheme contribution](sections/rh-0005-calculating-amounts-of-tax-for-retirement-scheme-contribution.md)
 - [Section RH 6: Calculating amounts of tax on failure to withhold](sections/rh-0006-calculating-amounts-of-tax-on-failure-to-withhold.md)
+
+#### Subpart RL: Residential land withholding tax
+
+> Subpart RL: inserted, on 1 July 2016, by section 49 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+- [Section RL 1: Residential land withholding tax](sections/rl-0001-residential-land-withholding-tax.md)
+- [Section RL 2: Vendors: who must pay, and how?](sections/rl-0002-vendors-who-must-pay-and-how.md)
+- [Section RL 3: Associated persons: who must pay, and how?](sections/rl-0003-associated-persons-who-must-pay-and-how.md)
+- [Section RL 4: How much RLWT?](sections/rl-0004-how-much-rlwt.md)
+- [Section RL 5: Paying RLWT](sections/rl-0005-paying-rlwt.md)
+- [Section RL 6: Commissioner repaying RLWT](sections/rl-0006-commissioner-repaying-rlwt.md)
 
 #### Subpart RM: Refunds
 

@@ -8,7 +8,9 @@
 
   - **(b)** to withhold and pay, or pay, under section RA 6 an amount to the Commissioner for a payment received or benefit provided by them; or
 
-  - **(c)** to withhold and pay under section RA 6B an amount of tax to the Commissioner for a retirement scheme contribution.
+  - **(c)** to withhold and pay under section RA 6B an amount of tax to the Commissioner for a retirement scheme contribution; or
+
+  - **(d)** to pay under section RA 6C(1) or to withhold and pay under section RA 6C(2), an amount to the Commissioner for a residential land purchase amount.
 
 ### When payment due
 
@@ -34,7 +36,7 @@
 
     - **(ii)** for the second payment period, the last day of the month:
 
-  - **(b)** for PAYE, RWT, NRWT, and RSCT payable monthly under section RD 4(1)﻿(a), RE 21(2) and (7), RF 13(3), or RH 2(2) (which set out the basis for payment of PAYE, RWT, NRWT, and RSCT), as applicable, the last day of a month:
+  - **(b)** for PAYE, RWT, NRWT, RSCT, and RLWT payable monthly under section RD 4(1)﻿(a), RE 21(2) and (7), RF 13(3), RH 2(2), or RL 5 (which set out the basis for payment of PAYE, RWT, NRWT, RSCT, and RLWT), as applicable, the last day of a month:
 
   - **(c)** for FBT payable quarterly under sections RD 58, RD 59, and RD 62 (which set out the basis for payment of FBT), the last day of a quarter:
 
@@ -72,19 +74,25 @@
 
 - **(7)** The Commissioner may extend the time for payment of NRWT.
 
-*Defined in this Act: amount of tax, assessment, close company, Commissioner, end date, ESCT, FBT, first payment period, income year, non-resident passive income, NRWT, pay, PAYE, quarter, resident passive income, retirement scheme contribution, RSCT, RWT, second payment period, tax year, terminal tax*
+*Defined in this Act: amount of tax, assessment, close company, Commissioner, end date, ESCT, FBT, first payment period, income year, non-resident passive income, NRWT, pay, PAYE, quarter, resident passive income, residential land purchase amount, retirement scheme contribution, RLWT, RSCT, RWT, second payment period, tax year, terminal tax*
 
 ## History
 
 - Section RA 15(1)﻿(b): amended, on 1 April 2008, by section 524(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RA 15(1)﻿(c): added, on 1 April 2008, by section 524(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15(1)﻿(c): amended, on 1 July 2016, by section 48(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section RA 15(1)﻿(d): inserted, on 1 July 2016, by section 48(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15(2)﻿(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 492(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(2)﻿(c): substituted (with effect on 1 April 2009), on 6 October 2009, by section 492(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(2)﻿(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 492(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(2)﻿(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 492(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(3)﻿(b): substituted, on 1 April 2008, by section 524(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15(3)﻿(b): amended, on 1 July 2016, by section 48(2)﻿(a) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section RA 15(3)﻿(b): amended, on 1 July 2016, by section 48(2)﻿(b) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15(3)﻿(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 492(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 492(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15 list of defined terms *residential land purchase amount*: inserted, on 1 July 2016, by section 48(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 524(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15 list of defined terms *RLWT*: inserted, on 1 July 2016, by section 48(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15 list of defined terms *RSCT*: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RA 15 compare note: amended, on 1 April 2008, by section 524(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

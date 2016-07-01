@@ -12,6 +12,8 @@
 
   - **(cb)** section LB 6 (Tax credits for RSCT):
 
+  - **(cc)** section LB 6B (Tax credits for RLWT):
+
   - **(d)** subpart LF (Tax credits for foreign dividend payment (FDP) credits):
 
   - **(db)** subpart LH (Tax credits for expenditure on research and development), although modified by section LH 2(6) (Tax credits relating to expenditure on research and development):
@@ -51,6 +53,7 @@
 ## History
 
 - Section LA 6(1)﻿(cb): inserted, on 1 April 2008, by section 433(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LA 6(1)﻿(cc): inserted, on 1 July 2016, by section 43 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section LA 6(1)﻿(db): inserted, on 1 April 2008, by section 433(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LA 6(1)﻿(e): amended (with effect on 1 April 2008), on 6 October 2009, by section 308(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LA 6(1)﻿(f): added (with effect on 1 April 2008), on 6 October 2009, by section 308(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -254,7 +254,7 @@ In this Act, unless the context requires otherwise,—
 
 **amount of all consideration** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
-**amount of tax**, for a payment, includes the amount of tax that must be withheld and paid, or paid to the Commissioner under the PAYE rules, ESCT rules, RSCT rules, RWT rules, or NRWT rules
+**amount of tax**, for a payment, includes the amount of tax that must be withheld and paid, or paid to the Commissioner under the PAYE rules, ESCT rules, RSCT rules, RLWT rules, RWT rules, or NRWT rules
 
 **ancillary tax** means—
 
@@ -281,6 +281,8 @@ In this Act, unless the context requires otherwise,—
 - **(k)** ESCT:
 
 - **(kb)** RSCT:
+
+- **(kc)** RLWT:
 
 - **(l)** RWT:
 
@@ -527,7 +529,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **bribe** is defined in section DB 45(4) (Bribes) for the purposes of that section
 
-**bright-line date** is defined in section CB 6A (Disposal within 2 years: bright-line test for residential land) for the purposes of that section and section CB 16A (Main home exclusion for disposal within 2 years)
+**bright-line date** is defined in section CB 6A (Disposal within 2 years: bright-line test for residential land) for the purposes of that section, section CB 16A (Main home exclusion for disposal within 2 years), and section 54C of the Tax Administration Act 1994
 
 **broodmare** means a broodmare that is bloodstock
 
@@ -1076,6 +1078,12 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(ii)** for the amount or any part of the amount, with or without interest and whether at par or otherwise, to be converted into or repaid by the issue of shares in the company, whether the conversion or repayment by the issue of shares is mandatory or is at the option of the company or of the holder
 
+**conveyancer** means,—
+
+- **(a)** for a vendor or a purchaser, the lawyer, incorporated law firm, conveyancing practitioner, or incorporated conveyancing firm that provides *conveyancing services*, as that term is used in the Lawyers and Conveyancers Act 2006, to the vendor or purchaser using a New Zealand-based trust account; but
+
+- **(b)** for a purchaser who does not have a conveyancer described in paragraph (a), the purchaser themselves
+
 **co-operative company** does not include a statutory producer board
 
 **copyright in a sound recording** means the copyright in the version of the recording of which copies have been sold or offered for sale to the public
@@ -1222,7 +1230,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 **current value** is defined in section HR 3(4) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
 
-**date of acquisition** is defined in section CB 6A (Disposal within 2 years: bright-line test for residential land) for the purposes of that section and section CB 16A (Main home exclusion for disposal within 2 years)
+**date of acquisition** is defined in section CB 6A (Disposal within 2 years: bright-line test for residential land) for the purposes of that section, section CB 16A (Main home exclusion for disposal within 2 years), and section 54C of the Tax Administration Act 1994
 
 **date of transfer**, in subpart FB (Transfers of relationship property), and in the definitions of **year of transfer**, for property transferred under a relationship agreement, means the date on which the property was transferred
 
@@ -3362,6 +3370,8 @@ Canterbury earthquake relief) for the purposes of that section
 
 **licence-specific assets** is defined in section DZ 5(6) (Farm-out arrangements for petroleum mining before 16 December 1991) for the purposes of that section
 
+**licensed security holder** is defined in section RL 4(8) (How much RLWT?) for the purposes of section RL 4
+
 **life financial reinsurance** is defined in section EY 12 (Meaning of life reinsurance)
 
 **life fund PIE** means a separate identifiable fund forming part of a life insurer that—
@@ -4397,6 +4407,44 @@ Canterbury earthquake relief) for the purposes of that section
 **offshore development**
 
 **offshore permit area** is defined in section CW 57 (Non-resident company involved in exploration and development activities) for the purposes of that section
+
+**offshore RLWT person** means, for the purposes of subpart RL (Residential land withholding tax),—
+
+- **(a)** a natural person, if—
+
+  - **(i)** the person is a New Zealand citizen who is outside New Zealand and they have not been in New Zealand within the last 3 years:
+
+  - **(ii)** the person holds a residence class visa granted under the Immigration Act 2009, and they are outside New Zealand and have not been in New Zealand within the last 12 months:
+
+  - **(iii)** the person is not a New Zealand citizen and they do not hold a residence class visa granted under the Immigration Act 2009:
+
+- **(b)** a person that is a trustee of a trust, if—
+
+  - **(i)** more than 25% of the trustees of the trust are offshore RLWT persons:
+
+  - **(ii)** more than 25% of the people that have the power to appoint or remove a trustee of the trust, or to amend the trust deed, are offshore RLWT persons:
+
+  - **(iii)** all natural person beneficiaries and all natural person discretionary beneficiaries of the trust are offshore RLWT persons:
+
+  - **(iv)** all beneficiaries and all discretionary beneficiaries of the trust are offshore RLWT persons:
+
+  - **(v)** a beneficiary, including a discretionary beneficiary (a *beneficiary*), that is an offshore RLWT person has received a distribution from the trust in 1 of the last 4 years before the relevant disposal of residential land and, if the beneficiary is a natural person, the total distributions to the beneficiary for the relevant year are more than $5,000:
+
+  - **(vi)** the trust has disposed of residential land within 4 years before the relevant disposal of residential land and the trust has a beneficiary, including a discretionary beneficiary, that is an offshore RLWT person:
+
+- **(c)** a person, if—
+
+  - **(i)** the person is incorporated outside New Zealand:
+
+  - **(ii)** the person is not a natural person and is registered outside New Zealand:
+
+  - **(iii)** the person is constituted under foreign law:
+
+  - **(iv)** the person is a company or a partner in a limited partnership and more than 25% of the company’s directors or of the limited partnership’s general partners are offshore RLWT persons:
+
+  - **(v)** the person is a company and more than 25% of the company’s shareholder decision-making rights are held directly or indirectly by offshore RLWT persons:
+
+  - **(vi)** the person is a partner in a limited partnership or an owner of an effective look-through interest in a look-through company (*LTC*), and more than 25% of the partnership’s partnership shares or of the LTC’s effective look-through interests are held directly or indirectly by offshore RLWT persons
 
 **old company tax rate** means a 30% or 33% basic tax rate applying before the 2011–12 income year
 
@@ -5531,6 +5579,8 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(ii)** farmland
 
+**residential land purchase amount** means, in relation to residential land located in New Zealand, an amount paid or payable for the disposal of the land, but excludes a deposit or part payment (the **part-amount**) if deposits and part payments, including the part-amount, total, in aggregate, less than 50% of the purchase price for the land
+
 **residential mortgage backed security** means a security that is backed by New Zealand-originated first mortgages on New Zealand residential property
 
 **residential purposes** is defined in section CB 18(3) (Residential exclusion from section CB 14) for the purposes of that section
@@ -5570,6 +5620,8 @@ Canterbury earthquake relief) for the purposes of that section
   - **(iii)** section LB 5 (Tax credits for non-resident withholding tax):
 
   - **(iiib)** section LB 6 (Tax credits for RSCT):
+
+  - **(iiibb)** section LB 6B (Tax credits for RLWT):
 
   - **(iiic)** section LC 13 (Tax credits for independent earners):
 
@@ -5659,6 +5711,18 @@ PIE investments and retirement scheme contributions)
 **rights date** means, for an agreement for the sale and purchase of property or services, the date on which the first right in the property is transferred or the services are provided
 
 **ring-fenced tax loss** means an amount referred to in section IA 7 (Restrictions relating to ring-fenced tax losses)
+
+**RLWT** means residential land withholding tax and refers to an amount payable under the RLWT rules
+
+**RLWT certificate of exemption** means a certificate of exemption issued by the Commissioner under section 54E of the Tax Administration Act 1994
+
+**RLWT rules** means—
+
+- **(a)** sections LA 4, LA 6, and LB 6B (which relate to tax credits for RLWT); and
+
+- **(b)** subpart RL (Residential land withholding tax); and
+
+- **(c)** sections 54B, 54C, 54D, and 54E, and Part 9 of the Tax Administration Act 1994
 
 **RMBS special purpose vehicle**
 
@@ -6924,9 +6988,11 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *amalgamating company*: substituted (with effect on 30 September 2010), on 29 August 2011, by section 130(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *amalgamation*: substituted (with effect on 30 September 2010), on 29 August 2011, by section 130(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *amortising property* paragraph (b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 *amount of tax*: amended, on 1 July 2016, by section 50(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 *amount of tax*: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 117(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *amount of tax*: amended, on 1 April 2008, by section 550(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *ancillary tax* paragraph (kb): inserted, on 1 April 2008, by section 550(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *ancillary tax* paragraph (kc): inserted, on 1 July 2016, by section 50(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 *ancillary tax* paragraph (n): repealed, on 2 June 2016, by section 71(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 *apply*: inserted, on 2 June 2016, by section 71(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 *arm's length amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6968,6 +7034,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *branch equivalent tax account*: replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 132(8) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *bribe*: amended, on 7 November 2015, by section 5(2) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 *bright-line date*: inserted (with effect on 1 October 2015), on 16 November 2015, by section 19(2) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 *bright-line date*: amended, on 1 July 2016, by section 50(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 *building*: substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 132(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *calculation method*: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(9) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *calculation period*: inserted, on 1 April 2010, by section 557(24) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -7018,6 +7085,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *contractor R&D consideration*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *control*: repealed, on 1 April 2010, by section 557(31) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *convert*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 557(32) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *conveyancer*: inserted, on 1 July 2016, by section 50(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 *core technology*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 235(7) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *corpus*: replaced (with effect on 4 September 2010), on 27 February 2014, by section 127(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *cost* paragraph (a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -7044,6 +7112,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *CTRA*: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(15) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *current accounting year*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(38) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *date of acquisition*: inserted (with effect on 1 October 2015), on 16 November 2015, by section 19(3) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 *date of acquisition*: amended, on 1 July 2016, by section 50(6) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 *day of final decision*: inserted (with effect on 14 April 2014), on 30 June 2014, by section 144(8) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *debt security*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(39) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *debt value*: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 98(12) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -7341,6 +7410,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *lessor* paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by section 118(12)﻿(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *lessor* paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by section 118(12)﻿(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 98(24) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 *licensed security holder*: inserted, on 1 July 2016, by section 50(7) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 *life financial reinsurance*: inserted, on 1 January 2010, by section 557(110) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *life fund PIE*: inserted, on 1 April 2010, by section 557(111) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *life insurance rules*: repealed, on 2 November 2012, by section 154(21) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -7490,6 +7560,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *NZIAS 39*: amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 *NZIAS 41*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *offshore development*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(138) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *offshore RLWT person*: inserted, on 1 July 2016, by section 50(8) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 *old company tax rate*: inserted, on 1 April 2008, by section 550(36) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *old company tax rate*: amended (with effect on 1 October 2010), on 7 May 2012, by section 132(30)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *old company tax rate*: amended (with effect on 1 October 2010), on 7 May 2012, by section 132(30)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -7693,9 +7764,11 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *resident in Australia*: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *resident mining operator*: repealed, on 1 April 2014, by section 127(47) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *residential land*: inserted (with effect on 1 October 2015), on 16 November 2015, by section 19(11) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 *residential land purchase amount*: inserted, on 1 July 2016, by section 50(9) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 *residential mortgage backed security*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(184) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *residual expenditure* paragraph (b)﻿(i): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 127(48) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 *residual income tax* paragraph (b)﻿(iiib): inserted, on 1 April 2008, by section 550(56) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *residual income tax* paragraph (b)﻿(iiibb): inserted, on 1 July 2016, by section 50(10) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 *residual income tax* paragraph (b)﻿(iiic): inserted (with effect on 1 April 2009), on 21 December 2010, by section 132(39) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *residual income tax* paragraph (b)﻿(vb): inserted, on 1 April 2008, by section 550(56) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *residual income tax* paragraph (d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 132(31) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -7710,6 +7783,9 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *revenue account property* paragraph (d): added (with effect on 1 January 2009), on 29 August 2011, by section 130(14) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *right*: amended, on 24 February 2016, by section 235(56) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 *rights date*: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 144(42) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 *RLWT*: inserted, on 1 July 2016, by section 50(11) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section YA 1 *RLWT certificate of exemption*: inserted, on 1 July 2016, by section 50(12) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section YA 1 *RLWT rules*: inserted, on 1 July 2016, by section 50(13) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 *RMBS special purpose vehicle*: repealed (with effect on 1 June 2010), on 7 September 2010, by section 117(25) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *routine government action*: repealed, on 7 November 2015, by section 5(1) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 *RSCT*: inserted, on 1 April 2008, by section 550(58) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
