@@ -15,3 +15,7 @@
 - **(3)** The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates and appointing different dates for different purposes.
 
 - **(4)** Any provision that has not earlier been brought into force comes into force on 1 January 2018.
+
+## History
+
+- Section 2(3): section 10 brought into force, on 1 July 2016, by the Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2016 (LI 2016/110).
