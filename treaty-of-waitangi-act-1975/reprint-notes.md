@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Hineuru Claims Settlement Act 2016 (2016 No 33): section 16
+
 Te Rarawa Claims Settlement Act 2015 (2015 No 79): section 16
 
 NgāiTakoto Claims Settlement Act 2015 (2015 No 78): section 16
