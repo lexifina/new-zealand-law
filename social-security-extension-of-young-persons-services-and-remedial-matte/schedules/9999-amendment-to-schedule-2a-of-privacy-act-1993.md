@@ -1,0 +1,6 @@
+# Schedule : Amendment to Schedule 2A of Privacy Act 1993
+
+*Made under s 48*
+
+| Information sharing to support services for disengaged youth: information sharing agreement between the Ministry of Education and the Ministry of Social Development made on 8 August 2012 |  | To provide services to encourage and help young persons who have ceased to be enrolled at a registered school or a tertiary education organisation to move into, or remain in, education, training, and employment rather than to receiving financial support under the Social Security Act 1964 |  | http://www.youthservice.govt.nz/for-providers/provider-guide/neet-clients/information-sharing.html |  | Ministry of Social Development |  | astudent name (and any alternative names):bgender:cethnicity:ddate of birth:eresidency information (if known):faddress:ghome and mobile phone numbers (if known):hemail address:ischools attended (including geographical regions and deciles):jnumber of schools attended:kdate left school and year level:lleaving reason (for each school):mqualification information at time of leaving school:ndetails of any interventions that student may have participated in:oany information on student’s participation in tertiary education. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
