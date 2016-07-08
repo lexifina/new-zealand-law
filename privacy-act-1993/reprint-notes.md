@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36): section 48
+
 Harmful Digital Communications Act 2015 (2015 No 63): sections 40, 41
 
 Privacy (Information Sharing Agreement for Improving Public Services for Vulnerable Children) Order 2015 (LI 2015/162): clause 16

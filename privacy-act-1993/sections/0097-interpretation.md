@@ -90,7 +90,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(l)** the Education Council of Aotearoa New Zealand established under Part 32 of the Education Act 1989:
 
-- **(la)** the agency or agencies appointed under section 100 of the Housing Restructuring and Tenancy Matters Act 1992.
+- **(m)** the agency or agencies appointed under section 100 of the Housing Restructuring and Tenancy Matters Act 1992.
 
 ## History
 
@@ -119,4 +119,4 @@ In this Part, unless the context otherwise requires,—
 - Section 97 *specified agency* paragraph (k): inserted, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
 - Section 97 *specified agency* paragraph (l): inserted, on 20 May 2010, by section 78(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 97 *specified agency* paragraph (l): amended, on 1 July 2015, by section 45(2) of the Education Amendment Act 2015 (2015 No 1).
-- Section 97 *specified agency* paragraph (la): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 97 *specified agency* paragraph (m): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
