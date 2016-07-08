@@ -4,7 +4,7 @@
 
 | *Row* | *Person* |  | *Decision* |
 | --- | --- | --- | --- |
-| 1 | An applicant or beneficiary affected by the decision (with beneficiary and affected having, in this row, the same meanings as in section 12J(1) read in the light of section 12J(4) and (5)) |  | A decision of the chief executive made under any enactment referred to in any of the paragraphs of section 12J(1) (but not being a decision referred to in section 12J(2) or (3)) |
+| 1 | An applicant or a beneficiary |  | A decision of the chief executive made in relation to the applicant or beneficiary under any enactment referred to in any of the paragraphs of section 12J(1) (other than a decision referred to in section 12J(2) or (3)) |
 | 2 | An applicant or beneficiary or other person |  | A decision of the chief executive made—ain relation to the applicant or beneficiary or other person; andbusing a power under section 19D(1)﻿(a) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (referred to in section 12J(7)) |
 | 3 | A beneficiary's spouse or partner |  | A decision of the chief executive made—ain relation to the beneficiary's spouse or partner; andbunder section 86(3) (referred to in section 12J(8), and including the component decisions specified in section 12J(9)) |
 | 4 | The personal representative of a deceased beneficiary |  | A decision of the chief executive made—ain relation to the estate of the deceased beneficiary; andbunder section 86(4) (referred to in section 12J(10)) |
@@ -62,6 +62,7 @@
 - Section 10A: inserted, on 23 June 1987, by section 4 of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 10A heading: amended, on 7 July 2014, by section 4(1) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 10A(1): replaced, on 7 July 2014, by section 4(2) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 10A(1) table: amended, on 8 July 2016, by section 7 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 10A(1A): inserted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Section 10A(1A): amended, on 7 July 2010, by section 4 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 10A(1B): inserted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).

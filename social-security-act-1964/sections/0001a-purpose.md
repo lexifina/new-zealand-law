@@ -18,7 +18,7 @@ The purpose of this Act is—
 
   - **(ii)** any financial support that they are eligible for or already receive, otherwise than under this Act, from publicly funded sources:
 
-- **(ca)** to provide services to encourage and help young persons to move to education, training, and employment rather than to receiving financial support under this Act:
+- **(ca)** to provide services to encourage and help young persons to move into or remain in education, training, and employment rather than to receiving financial support under this Act:
 
 - **(d)** to impose, on the following specified people or young persons, the following specified requirements or obligations:
 
@@ -32,4 +32,5 @@ The purpose of this Act is—
 
 - Section 1A: inserted, on 24 September 2007, by section 23 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 1A(ca): inserted, on 20 August 2012, by section 4(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 1A(ca): amended, on 8 July 2016, by section 4 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 1A(d): replaced, on 15 July 2013, by section 5 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

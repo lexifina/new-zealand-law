@@ -394,6 +394,8 @@
 
   **Minister**, in relation to any provisions of this Act, means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions
 
+  **NCEA level 2** means a level 2 National Certificate of Educational Achievement issued by the New Zealand Qualifications Authority established under Part 20 of the Education Act 1989
+
   **New Zealand superannuation** means New Zealand superannuation payable under the New Zealand Superannuation and Retirement Income Act 2001
 
   **non-entitlement period**, in relation to a person, means a period when the person is not entitled to a benefit because he or she—
@@ -632,6 +634,12 @@
 
   **young parent payment** means a young parent payment payable under Part 5
 
+  **young person**,—
+
+  - **(a)** in sections 1A(ca) and 123E, means a person who is aged at least 15 years but is under the age of 18 years; and
+
+  - **(b)** in all other cases, means a person who is aged at least 16 years but is under the age of 20 years
+
   **youth payment** means a youth payment payable under Part 5
 
   **youth support payment** means a young parent payment or youth payment.
@@ -837,6 +845,7 @@
 - Section 3(1) *midwife*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *Minister*: inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *national superannuation*: repealed, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 3(1) *NCEA level 2*: inserted, on 8 July 2016, by section 5(1) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 3(1) *net average wage*: repealed, on 1 April 1997, by section 2(3) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) *New Zealand superannuation*: replaced, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 3(1) *New Zealand superannuation*: amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
@@ -942,6 +951,7 @@
 - Section 3(1) *work-tested widow's beneficiary*: repealed, on 15 July 2013, by section 70(9) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *working day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 3(1) *young parent payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) *young person*: inserted, on 8 July 2016, by section 5(1) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 3(1) *youth payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *youth support payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(2): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).

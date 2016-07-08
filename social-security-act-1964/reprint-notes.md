@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016
+
 Social Security (Long-term Residential Care) Amendment Regulations 2016
 
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): sections 10, 11

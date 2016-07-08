@@ -18,6 +18,8 @@
 
   - **(a)** sole parent support:
 
+  - **(ab)** a supported living payment on the ground of caring for a patient requiring care, under section 40D:
+
   - **(b)**
 
   - **(c)**
@@ -30,6 +32,7 @@
 
 - Section 162: inserted, on 20 August 2012, by section 24 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 162(2)﻿(a): replaced, on 15 July 2013, by section 78 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 162(2)﻿(ab): inserted, on 8 July 2016, by section 26(2) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 162(2)﻿(b): repealed, on 15 July 2013, by section 78 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 162(2)﻿(c): repealed, on 15 July 2013, by section 109 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 162(2)﻿(e): replaced, on 15 July 2013, by section 128(1)﻿(n) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

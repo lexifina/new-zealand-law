@@ -2,7 +2,7 @@
 
 ### Decisions or determinations under specified social assistance enactments
 
-- **(1)** Any applicant or beneficiary affected may appeal to the Appeal Authority against any decision or determination of the chief executive under—
+- **(1)** An applicant or beneficiary may appeal to the Appeal Authority against any decision or determination of the chief executive made in relation to the applicant or beneficiary under—
 
   - **(a)** any of the provisions of Parts 1A to 1P, Part 2, Part 4, or Part 5; or
 
@@ -24,13 +24,17 @@
 
 - **(4)** Subsection (1) applies to a person in respect of whom a decision or determination is made under Part 4 or under regulations made under section 155 as if the person were a beneficiary.
 
-- **(5)** For the purposes of subsection (1), an applicant or beneficiary is not affected by a decision or determination that relates only to all or any of the temporary deferral, rate, or method or methods, of debt recovery from another person.
+- **(5)** For the purposes of subsection (1), a decision or determination is not made in relation to an applicant or a beneficiary by reason only that the decision or determination has an economic or other effect on the applicant or beneficiary.
 
-- **(6)** A decision referred to in subsection (1), and that is a decision by the chief executive that section 83AA applies to a beneficiary in respect of a benefit apportioned under section 83(1) or (2), includes, without limitation, any component decisions that 1 or both of the following apply to some or all of the proportion of the benefit paid to the beneficiary's spouse or partner:
+- **(6)** A beneficiary’s spouse or partner—
 
-  - **(a)** it is an amount in excess of the amount to which the spouse or partner is by law entitled or to which the spouse or partner has no entitlement; and
+  - **(a)** may appeal to the Appeal Authority against a decision by the chief executive that section 83AA applies to the beneficiary in respect of a benefit apportioned under section 83(1) or (2) or against any component decision that some or all of the benefit paid to the spouse or partner—
 
-  - **(b)** it is an amount obtained by fraud by the spouse or partner.
+    - **(i)** is an amount in excess of the amount to which the spouse or partner is by law entitled or is an amount to which the spouse or partner has no entitlement; or
+
+    - **(ii)** is an amount obtained by fraud by the spouse or partner; but
+
+  - **(b)** may not appeal against a decision or determination of the chief executive that relates only to the temporary deferral, rate, or method or methods of debt recovery from the beneficiary.
 
 ### Decisions under mutual assistance provisions in reciprocity agreements
 
@@ -89,5 +93,8 @@
 ## History
 
 - Section 12J: replaced, on 7 July 2014, by section 5 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 12J(1): amended, on 8 July 2016, by section 9(1) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 12J(1)﻿(c): repealed, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 12J(1)﻿(cb): inserted, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 12J(5): replaced, on 8 July 2016, by section 9(2) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 12J(6): replaced, on 8 July 2016, by section 9(2) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).

@@ -30,7 +30,7 @@
 
   - **(d)** has left or finished training, and is not or may not be in employment.
 
-- **(5)** An order of the kind referred to in subsection (2) or (3) must not be made except on the recommendation of the Minister; and the Minister must not recommend the making of the order unless satisfied that the chief executive has consulted on the proposed order in the manner required by section 123G for an agreement under section 123F(1).
+- **(5)** An order of the kind referred to in subsection (2) or (3) must not be made except on the recommendation of the Minister; and the Minister must not recommend the making of the order unless satisfied that the chief executive has consulted on the proposed order in the manner required by section 96O of the Privacy Act 1993 for an agreement under section 123F(1).
 
 - **(6)** Orders under subsection (2) or (3) may specify particular agencies, or agencies of any specified class or description.
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 125D: inserted, on 20 August 2012, by section 22(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 125D(5): amended, on 8 July 2016, by section 22 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).

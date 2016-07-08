@@ -18,6 +18,14 @@
 
     - **(ii)** to, or for the benefit of, the spouse or partner of the beneficiary or any dependent child or children of the beneficiary.
 
+- **(3A)** If any instalment of a benefit is payable after the beneficiary’s death, that instalment may be paid,—
+
+  - **(a)** on application by the surviving spouse or partner of the beneficiary, to that spouse or partner; or
+
+  - **(b)** if the beneficiary has no surviving spouse or partner but has a surviving dependent child, on application by the person who has the care of the child, to that person (or to another person appointed by the chief executive for the purpose) for the benefit of that child and any other surviving dependent children of the beneficiary; or
+
+  - **(c)** in any other case, in the manner in which that instalment would have been paid if the beneficiary had not died.
+
 - **(4)** Except as otherwise provided in this Act, every instalment of benefit shall be paid in a manner and at the place determined by the chief executive from time to time, and no appeal under this Act shall lie against that determination.
 
 - **(5)** If any instalment of any benefit, or any part of any instalment, is not collected within such time as the chief executive may specify, the authority to collect such instalment, or part, shall lapse and the amount of benefit so unpaid shall be forfeited unless the chief executive is satisfied in any particular case that there was good cause for not collecting that instalment or that part of the instalment.
@@ -109,6 +117,7 @@
 - Section 82(3) proviso: amended, on 23 June 1987, by section 2(3)﻿(d) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 82(3) proviso paragraph (a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(3) proviso paragraph (b)﻿(ii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 82(3A): inserted, on 8 July 2016, by section 13 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 82(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(4): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 82(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

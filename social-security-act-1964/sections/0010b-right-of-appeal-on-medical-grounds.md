@@ -1,6 +1,6 @@
 # Section 10B: Right of appeal on medical grounds
 
-- **(1)** Any applicant or beneficiary affected may appeal to the Board against a decision of the chief executive that is—
+- **(1)** Any applicant or beneficiary affected may appeal to the Board against a decision of the chief executive made in relation to the applicant or beneficiary that is—
 
   - **(a)** a decision that a claim for a child disability allowance is declined, or that any such allowance is cancelled, in either case on the ground that the child is not a child with a serious disability (within the meaning of section 39A(1) and (2)); or
 
@@ -67,4 +67,5 @@
 ## History
 
 - Section 10B: inserted, on 15 July 2013, by section 62 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 10B(1): amended, on 8 July 2016, by section 8 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 10B(1)﻿(l): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).

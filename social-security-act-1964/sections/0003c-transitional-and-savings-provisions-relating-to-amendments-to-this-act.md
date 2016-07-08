@@ -10,8 +10,10 @@
 | Social Security (Benefit Categories and Work Focus) Amendment Act 2013 |  | Part 2 |
 | Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 |  | Part 3 |
 | Social Security Amendment Act (No 2) 2015 |  | Part 4 |
+| Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 |  | Part 5 |
 
 ## History
 
 - Section 3C: replaced, on 7 July 2014, by section 14 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 3C(2) table: amended, on 8 July 2016, by section 6 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 3C(2) table: amended, on 1 April 2016, by section 5 of the Social Security Amendment Act (No 2) 2015 (2015 No 116).

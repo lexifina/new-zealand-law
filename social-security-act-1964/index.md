@@ -697,10 +697,10 @@
 
 *Young persons services*
 
-- [Section 123E: Services to encourage young persons to move to education, training, and employment](sections/0123e-services-to-encourage-young-persons-to-move-to-education-training-and.md)
+- [Section 123E: Services to encourage young persons to move into or remain in education, training, and employment](sections/0123e-services-to-encourage-young-persons-to-move-into-or-remain-in-educatio.md)
 - [Section 123F: Chief executive may enter into information-sharing agreement with chief executive of Ministry of Education](sections/0123f-chief-executive-may-enter-into-information-sharing-agreement-with-chie.md)
-- [Section 123G: Consultation on proposed agreement](sections/0123g-consultation-on-proposed-agreement.md)
-- [Section 123H: Agreements to be reviewed after 3 years](sections/0123h-agreements-to-be-reviewed-after-3-years.md)
+- [Section 123G: Consultation on proposed agreement](sections/0123g-consultation-on-proposed-agreement.md) *(repealed)*
+- [Section 123H: Agreements to be reviewed after 3 years](sections/0123h-agreements-to-be-reviewed-after-3-years.md) *(repealed)*
 
 *Welfare programmes and other money payable*
 
@@ -719,7 +719,7 @@
 - [Section 125D: Information-sharing in relation to young persons](sections/0125d-information-sharing-in-relation-to-young-persons.md)
 - [Section 125E: Chief executive may adopt existing contracts](sections/0125e-chief-executive-may-adopt-existing-contracts.md)
 - [Section 125F: Information on provision of contracted services to be published](sections/0125f-information-on-provision-of-contracted-services-to-be-published.md)
-- [Section 125G: Actions of contracted service providers to be treated for certain purposes as if actions of department](sections/0125g-actions-of-contracted-service-providers-to-be-treated-for-certain-purp.md)
+- [Section 125G: Actions of contracted service providers in relation to young persons to be treated for certain purposes as if actions of department](sections/0125g-actions-of-contracted-service-providers-in-relation-to-young-persons-t.md)
 - [Section 125H: Operation of certain provisions to be reviewed after 3 years](sections/0125h-operation-of-certain-provisions-to-be-reviewed-after-3-years.md)
 - [Section 125I: Complaints to Privacy Commissioner](sections/0125i-complaints-to-privacy-commissioner.md)
 
@@ -917,4 +917,4 @@
 - [Schedule 29: Powers, functions, and discretions of the Director-General that may be delegated to the chief executive of the Department of Labour](schedules/0029-powers-functions-and-discretions-of-the-director-general-that-may-be-d.md) *(repealed)*
 - [Schedule 30: Method of calculating ability to make payments towards costs of home-based disability support services under section 69FA](schedules/0030-method-of-calculating-ability-to-make-payments-towards-costs-of-home-b/index.md)
 - [Schedule 31: Asset and income limits that may be applied to certain assistance](schedules/0031-asset-and-income-limits-that-may-be-applied-to-certain-assistance.md)
-- [Schedule 32: Transitional and savings provisions related to amendments to this Act](schedules/0032-transitional-and-savings-provisions-related-to-amendments-to-this-act/index.md)
+- [Schedule 32: Validation, transitional, and savings provisions related to amendments to this Act](schedules/0032-validation-transitional-and-savings-provisions-related-to-amendments-t/index.md)

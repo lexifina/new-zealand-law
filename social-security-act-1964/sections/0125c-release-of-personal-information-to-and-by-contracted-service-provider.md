@@ -22,7 +22,7 @@
 
   - **(b)** the circumstances in which the chief executive and employees of the department may release or disclose to a contracted service provider and its employees information to which this section applies held by the department and the conditions with which the contracted service provider and its employees must comply in dealing with the information.
 
-- **(4)** Regulations of the kind referred to in subsection (3) must not be made except on the recommendation of the Minister; and the Minister must not recommend the making of the regulations unless satisfied that the chief executive has consulted on the proposed regulations in the manner required by section 123G for an agreement under section 123F(1).
+- **(4)** Regulations of the kind referred to in subsection (3) must not be made except on the recommendation of the Minister; and the Minister must not recommend the making of the regulations unless satisfied that the chief executive has consulted on the proposed regulations in the manner required by section 96O of the Privacy Act 1993 for an agreement under section 123F(1).
 
 - **(5)** If satisfied on reasonable grounds that its disclosure is in accordance with regulations of the kind referred to in subsection (3), the chief executive, an employee of the department, a contracted service provider, or an employee of a contracted service provider may release or disclose information to which this section applies.
 
@@ -40,3 +40,4 @@
 - Section 125C(1)﻿(a): amended, on 15 July 2013, by section 56(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 125C(1)﻿(b): amended, on 15 July 2013, by section 56(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 125C(2): amended, on 15 July 2013, by section 56(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 125C(4): amended, on 8 July 2016, by section 21 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).

@@ -10,8 +10,6 @@ In this Part and in Schedule 26,—
 
 **in-hand allowance** means the component of a youth support payment set out in clause 6 of Schedule 26 under that name
 
-**NCEA level 2** means a level 2 National Certificate of Educational Achievement issued by the New Zealand Qualifications Authority established under Part 20 of the Education Act 1989
-
 **parents**, in relation to a young person,—
 
 - **(a)** means the parents or guardians or other person who had the care of the young person most recently before the young person turned 16 years; and
@@ -30,7 +28,7 @@ In this Part and in Schedule 26,—
 
 - **(a)**
 
-- **(b)** an emergency benefit, supported living payment, or jobseeker support; or
+- **(b)** an emergency benefit, supported living payment under section 40B, or jobseeker support; or
 
 - **(c)** New Zealand superannuation paid at a rate specified in clause 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
 
@@ -40,19 +38,16 @@ In this Part and in Schedule 26,—
 
 **WFF tax credit** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-**work-based learning**, in relation to any person, means a course or programme undertaken (or to be undertaken) in the course of or by virtue of his or her employment that comprises, or includes a component of, practical or on-the-job vocational learning (for example, an industry training programme or apprenticeship)
-
-**young person**,—
-
-- **(a)** except in section 123E, means a person aged at least 16 years but under the age of 20 years; and
-
-- **(b)** in section 123E, means a person aged at least 15 years but under the age of 18 years.
+**work-based learning**, in relation to any person, means a course or programme undertaken (or to be undertaken) in the course of or by virtue of his or her employment that comprises, or includes a component of, practical or on-the-job vocational learning (for example, an industry training programme or apprenticeship).
 
 ## History
 
 - Section 157: inserted, on 20 August 2012, by section 24 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 157 *NCEA level 2*: repealed, on 8 July 2016, by section 25(1) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 157 *specified beneficiary* paragraph (a): repealed, on 15 July 2013, by section 93(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 157 *specified beneficiary* paragraph (b): amended, on 8 July 2016, by section 25(2) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 157 *specified beneficiary* paragraph (b): amended, on 15 July 2013, by section 93(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 *specified beneficiary* paragraph (b): amended, on 15 July 2013, by section 108 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 *specified beneficiary* paragraph (b): amended, on 15 July 2013, by section 128(2)﻿(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 *specified beneficiary* paragraph (d): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 157 *young person*: repealed, on 8 July 2016, by section 25(1) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).

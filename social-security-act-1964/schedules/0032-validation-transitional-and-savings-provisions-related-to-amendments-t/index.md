@@ -1,4 +1,4 @@
-# Schedule 32: Transitional and savings provisions related to amendments to this Act
+# Schedule 32: Validation, transitional, and savings provisions related to amendments to this Act
 
 *Made under s 3C*
 
@@ -46,6 +46,14 @@
 
 - [Clause 21: Regulations for provision of financial assistance to financially disadvantaged persons](0021-regulations-for-provision-of-financial-assistance-to-financially-disad.md)
 
+### Part 5: Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016
+
+> Schedule 32 Part 5: inserted, on 8 July 2016, by section 36(2) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+
+- [Clause 22: Validation of certain payments made after death of beneficiary](0022-validation-of-certain-payments-made-after-death-of-beneficiary.md)
+- [Clause 23: Validation of other payments](0023-validation-of-other-payments.md)
+
 ## History
 
 - Schedule 32: inserted, on 15 July 2013, by section 140 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule 32 heading: amended, on 8 July 2016, by section 36(1) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).

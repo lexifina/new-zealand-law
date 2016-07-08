@@ -18,13 +18,19 @@
 
   - **(e)** if a contracted service provider assigned to the young person by the chief executive has so required, to attend and participate in any interview with that provider:
 
+  - **(ea)** to give to the department or to a contracted service provider assigned to the young person (within 20 working days starting on the day after the date on which the chief executive informs the young person of the requirement) the following information:
+
+    - **(i)** details of the young person’s accommodation costs and service costs and other lawful debts and liabilities; and
+
+    - **(ii)** any other information reasonably required by the chief executive to effect money management under section 179:
+
   - **(f)** to report to the department, or to any contracted service provider assigned to the young person by the chief executive, on his or her compliance with the obligations in paragraphs (a) to (c) and subsection (2) as often as, and in the manner that, the chief executive (or, as the case requires, the provider) reasonably requires:
 
   - **(g)** to co-operate with the chief executive, or with any contracted service provider assigned to the young person by the chief executive, in managing the spending of the young person’s youth payment or young parent payment, and (in particular)—
 
     - **(i)** attend and participate in regular discussions on budgeting with an officer of the department (or, as the case requires, the provider); and
 
-    - **(ii)** at any discussion or when otherwise required, provide information on—
+    - **(ii)** at any discussion or when otherwise required, provide details of—
 
       - **(A)** the young person’s accommodation costs and service costs and other lawful debts and liabilities for the purpose of section 179(4); and
 
@@ -61,4 +67,6 @@
 ## History
 
 - Section 170: inserted, on 20 August 2012, by section 24 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 170(1)﻿(ea): inserted, on 8 July 2016, by section 30(1) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 170(1)﻿(g)﻿(ii): amended, on 8 July 2016, by section 30(2) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 170(2)﻿(c): amended, on 15 July 2013, by section 117 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
