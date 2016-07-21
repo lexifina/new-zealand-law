@@ -1,6 +1,6 @@
 # Section 19: Inquiries relating to members of visiting forces
 
-- **(1)** If a death has been reported to a coroner under section 15(2)(a) or section 16(2)(b) of the Coroners Act 2006 and the coroner is satisfied that the person was a member of a visiting force, a member of its civilian component, or a dependant, then, unless the Attorney-General otherwise directs, the following provisions apply:
+- **(1)** If a responsible coroner in relation to a death is satisfied that the dead person was a member of a visiting force, a member of its civilian component, or a dependant, then, unless the Attorney-General otherwise directs, the following provisions apply:
 
   - **(a)** if the coroner has not opened an inquiry into the death, he or she must not open an inquiry into the death:
 
@@ -17,13 +17,13 @@
 
 - **(4)** When a direction referred to in subsection (3) takes effect, the following apply:
 
-  - **(a)** the provisions of the Births, Deaths, Marriages, and Relationships Registration Act 1995, other than section 42(2)(a) (which requires the notification of a Registrar before a body is removed from New Zealand):
+  - **(a)** the provisions of the Births, Deaths, Marriages, and Relationships Registration Act 1995, other than section 42(2)﻿(a) (which requires the notification of a Registrar before a body is removed from New Zealand):
 
   - **(b)** the provisions of the Coroners Act 2006, except section 25 (which relates to viewing, touching, or remaining with or near the body).
 
-- **(5)** The Births, Deaths, Marriages, and Relationships Registration Act 1995 applies in relation to a death to which subsection (1) applies only to the extent provided in subsection (4)(a).
+- **(5)** The Births, Deaths, Marriages, and Relationships Registration Act 1995 applies in relation to a death to which subsection (1) applies only to the extent provided in subsection (4)﻿(a).
 
-- **(6)** If a death has been reported to a coroner under section 15(2)(a) or section 16(2)(b) of the Coroners Act 2006 and the coroner is informed that a member of a visiting force, a member of its civilian component, or a dependant has been or may be charged with an offence against the service law of the sending State relating to the death or its circumstances, then, unless the Attorney-General otherwise directs, the following provisions apply:
+- **(6)** If a responsible coroner in relation to a death is informed that a member of a visiting force, a member of its civilian component, or a dependant has been or may be charged with an offence against the service law of the sending State relating to the death or its circumstances, then, unless the Attorney-General otherwise directs, the following provisions apply:
 
   - **(a)** if the coroner has not opened an inquiry into the death, he or she must not open an inquiry into the death until the criminal or disciplinary proceedings against the person have been finally concluded:
 
@@ -37,15 +37,18 @@
 
   - **(c)** authorising the release of the body.
 
+- **(8)** In this section, **responsible coroner** has the meaning given in section 9 of the Coroners Act 2006.
+
 ## History
 
 - Section 19 heading: amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 19(1): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 19(1)(a): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 19(1)(b): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 19(4)(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 19(4)(b): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(1): amended, on 21 July 2016, by section 75 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 19(1)﻿(a): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(1)﻿(b): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(4)﻿(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 19(4)﻿(b): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 - Section 19(5): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 19(6): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 19(6)(a): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 19(6)(b): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(6): amended, on 21 July 2016, by section 75 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 19(6)﻿(a): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(6)﻿(b): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(8): inserted, on 21 July 2016, by section 75 of the Coroners Amendment Act 2016 (2016 No 29).

@@ -30,7 +30,7 @@
 
   - **(c)** seize or take possession of any property, article, or thing found on or in the possession of any person referred to in paragraph (a) or in or on any ship, aircraft, vehicle, or premises referred to in paragraph (b).
 
-- **(5)** Section 99 of the Armed Forces Discipline Act 1971, with the necessary modifications, applies to property, articles, and things referred to in subsection (4)(c) that—
+- **(5)** Section 99 of the Armed Forces Discipline Act 1971, with the necessary modifications, applies to property, articles, and things referred to in subsection (4)﻿(c) that—
 
   - **(a)** are seized or taken into possession by the service authorities of a visiting force; and
 
