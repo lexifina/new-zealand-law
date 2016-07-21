@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 17(1)(a): substituted, on 23 March 2010, by section 13 of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
-- Section 17(1)(b): substituted, on 23 March 2010, by section 13 of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
-- Section 17(1)(c): added, on 23 March 2010, by section 13 of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Section 17(1)﻿(a): substituted, on 23 March 2010, by section 13 of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Section 17(1)﻿(b): substituted, on 23 March 2010, by section 13 of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Section 17(1)﻿(c): added, on 23 March 2010, by section 13 of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Section 17(3): added, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).

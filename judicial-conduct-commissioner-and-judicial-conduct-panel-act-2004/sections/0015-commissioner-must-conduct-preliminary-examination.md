@@ -34,8 +34,8 @@
 
 ## History
 
-- Section 15(1)(a): substituted, on 23 March 2010, by section 10(1) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
-- Section 15(1)(b): substituted, on 23 March 2010, by section 10(1) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
-- Section 15(1)(c): added, on 23 March 2010, by section 10(1) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
-- Section 15(1)(d): added, on 23 March 2010, by section 10(1) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
-- Section 15(5)(aa): inserted, on 23 March 2010, by section 10(2) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Section 15(1)﻿(a): substituted, on 23 March 2010, by section 10(1) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Section 15(1)﻿(b): substituted, on 23 March 2010, by section 10(1) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Section 15(1)﻿(c): added, on 23 March 2010, by section 10(1) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Section 15(1)﻿(d): added, on 23 March 2010, by section 10(1) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Section 15(5)﻿(aa): inserted, on 23 March 2010, by section 10(2) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).

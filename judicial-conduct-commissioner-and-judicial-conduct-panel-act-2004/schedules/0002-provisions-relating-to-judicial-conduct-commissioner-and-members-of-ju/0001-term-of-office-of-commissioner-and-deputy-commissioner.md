@@ -20,5 +20,5 @@
 - Schedule 2 clause 1(1): amended, on 23 March 2010, by section 9(3) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Schedule 2 clause 1(2): amended, on 23 March 2010, by section 9(3) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Schedule 2 clause 1(3): amended, on 23 March 2010, by section 9(3) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
-- Schedule 2 clause 1(3)(a): amended, on 23 March 2010, by section 9(3) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Schedule 2 clause 1(3)﻿(a): amended, on 23 March 2010, by section 9(3) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Schedule 2 clause 1(4): amended, on 23 March 2010, by section 9(3) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).

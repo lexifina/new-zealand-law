@@ -2,9 +2,9 @@
 
 - **(1)** Any person may appeal to the Court of Appeal against—
 
-  - **(a)** any order made under section 29(2)(a) by a Judicial Conduct Panel to hold a hearing or part of a hearing in private:
+  - **(a)** any order made under section 29(2)﻿(a) by a Judicial Conduct Panel to hold a hearing or part of a hearing in private:
 
-  - **(b)** the refusal of a Panel to make any order under section 29(2)(a):
+  - **(b)** the refusal of a Panel to make any order under section 29(2)﻿(a):
 
   - **(c)** any order made under section 30(1) or (3) by a Panel:
 

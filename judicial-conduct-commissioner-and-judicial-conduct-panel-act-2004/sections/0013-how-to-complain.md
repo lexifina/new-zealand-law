@@ -10,7 +10,7 @@
 
   - **(d)** state the subject matter of the complaint.
 
-- **(2)** The Commissioner may require a complainant to complete a statutory declaration setting out the matters in subsection (1)(b) to (d).
+- **(2)** The Commissioner may require a complainant to complete a statutory declaration setting out the matters in subsection (1)﻿(b) to (d).
 
 - **(3)** The Commissioner must give reasonable assistance to any person who wishes to make a complaint to assist that person to meet the requirements of this section.
 

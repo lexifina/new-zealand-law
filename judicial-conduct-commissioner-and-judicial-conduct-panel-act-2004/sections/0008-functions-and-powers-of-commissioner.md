@@ -14,7 +14,7 @@
 
   - **(a)** must not be carried out by the Commissioner if they relate to a complaint in relation to which the Commissioner has decided that he or she has a conflict of interest; and
 
-  - **(b)** are not carried out by the Commissioner in relation to any complaints in the situations specified in section 8B(1)(b)(i) and (ii).
+  - **(b)** are not carried out by the Commissioner in relation to any complaints in the situations specified in section 8B(1)﻿(b)﻿(i) and (ii).
 
 - **(1C)** The Commissioner must refer promptly to the Head of Bench a complaint—
 

@@ -61,5 +61,5 @@
 
 ### Schedules
 
-- [Schedule 1: Overview of process forJudicial Conduct Commissionerand Judicial Conduct Panel](schedules/0001-overview-of-process-forjudicial-conduct-commissionerand-judicial-condu.md)
+- [Schedule 1: Overview of process for Judicial Conduct Commissioner and Judicial Conduct Panel](schedules/0001-overview-of-process-for-judicial-conduct-commissioner-and-judicial-con.md)
 - [Schedule 2: Provisions relating to Judicial Conduct Commissioner and members of Judicial Conduct Panel](schedules/0002-provisions-relating-to-judicial-conduct-commissioner-and-members-of-ju/index.md)

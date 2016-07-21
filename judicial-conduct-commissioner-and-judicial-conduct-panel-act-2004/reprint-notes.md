@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Coroners Amendment Act 2016 (2016 No 29): section 75
+
 Judicial Conduct Commissioner and Judicial Conduct Panel Amendment Act 2015
 
 Criminal Procedure Act 2011 (2011 No 81): section 413

@@ -12,7 +12,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** a complaint initiated under section 12(3) by the Commissioner
 
-**coroner** means a person who is not a District Court Judge, but holds office as the chief coroner or acting chief coroner, or as a coroner or relief coroner, under the Coroners Act 2006
+**coroner** means a person who is not a District Court Judge, but holds office as the chief coroner, deputy chief coroner, or acting chief coroner, or as a coroner or relief coroner, under the Coroners Act 2006
 
 **Deputy Commissioner** means a Deputy Judicial Conduct Commissioner appointed under section 8A
 
@@ -85,6 +85,7 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 5 *coroner*: inserted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
+- Section 5 *coroner*: amended, on 21 July 2016, by section 75 of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 5 *Deputy Commissioner*: inserted, on 23 March 2010, by section 4(1) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Section 5 *District Court Judge*: inserted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *Head of Bench* paragraph (eaa): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
@@ -92,8 +93,8 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *Head of Bench* paragraph (ea): inserted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 5 *Head of Bench* paragraph (h): substituted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *Head of Bench* paragraph (i): added, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
-- Section 5 *Judge* paragraph (a)(iva): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
-- Section 5 *Judge* paragraph (a)(v): amended, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 5 *Judge* paragraph (a)(viii): substituted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
-- Section 5 *Judge* paragraph (a)(ix): added, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
+- Section 5 *Judge* paragraph (a)﻿(iva): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 5 *Judge* paragraph (a)﻿(v): amended, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 5 *Judge* paragraph (a)﻿(viii): substituted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
+- Section 5 *Judge* paragraph (a)﻿(ix): added, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *Judicial Conduct Commissioner* or *Commissioner*: substituted, on 23 March 2010, by section 4(2) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).

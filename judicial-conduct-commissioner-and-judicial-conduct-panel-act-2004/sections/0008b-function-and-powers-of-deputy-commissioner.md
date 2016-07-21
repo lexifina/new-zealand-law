@@ -22,9 +22,9 @@
 
   - **(b)** promptly refer the complaint to the Head of Bench (unless the Deputy Commissioner refers the complaint to the Commissioner as soon as practicable under subsection (4)).
 
-- **(4)** The Deputy Commissioner may refer a complaint to the Commissioner as soon as practicable (instead of referring it promptly to the Head of Bench under subsection (3)(b)) if the Deputy Commissioner—
+- **(4)** The Deputy Commissioner may refer a complaint to the Commissioner as soon as practicable (instead of referring it promptly to the Head of Bench under subsection (3)﻿(b)) if the Deputy Commissioner—
 
-  - **(a)** is carrying out the Commissioner's functions in relation to the complaint in 1 or more of the situations specified in subsection (1)(b)(i) to (iii); and
+  - **(a)** is carrying out the Commissioner's functions in relation to the complaint in 1 or more of the situations specified in subsection (1)﻿(b)﻿(i) to (iii); and
 
   - **(b)** decides that he or she has, in relation to the complaint, a conflict of interest; but
 
@@ -37,4 +37,4 @@
 ## History
 
 - Section 8B: inserted, on 23 March 2010, by section 7 of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
-- Section 8B(1)(b)(iv): inserted, on 26 March 2015, by section 4 of the Judicial Conduct Commissioner and Judicial Conduct Panel Amendment Act 2015 (2015 No 16).
+- Section 8B(1)﻿(b)﻿(iv): inserted, on 26 March 2015, by section 4 of the Judicial Conduct Commissioner and Judicial Conduct Panel Amendment Act 2015 (2015 No 16).

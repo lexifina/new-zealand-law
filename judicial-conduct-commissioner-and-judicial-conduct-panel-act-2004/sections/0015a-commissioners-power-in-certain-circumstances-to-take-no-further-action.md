@@ -8,7 +8,7 @@
 
   - **(b)** that the complaint is genuine and made in good faith, but is based on a misunderstanding:
 
-  - **(c)** that the complaint is one in respect of which the Commissioner, having started the preliminary examination required by section 15, concludes that there is no reasonable prospect of there being available to him or her information that would enable him or her to form an opinion on the matters specified in section 15(1)(b), (c), and (d).
+  - **(c)** that the complaint is one in respect of which the Commissioner, having started the preliminary examination required by section 15, concludes that there is no reasonable prospect of there being available to him or her information that would enable him or her to form an opinion on the matters specified in section 15(1)﻿(b), (c), and (d).
 
 - **(3)** The fact that a complaint has been resolved to the complainant’s satisfaction because of an apology by the Judge who is the subject of the complaint is not, by itself, a reason why further consideration of a complaint would, in all the circumstances, be unjustified.
 
