@@ -26,7 +26,7 @@
 
   **disposal** includes burial and cremation
 
-  **doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **doctor's certificate**, in relation to a death or a body, means a doctor's certificate referred to in section 46B or 46C relating to the cause of death or, as the case may require, the cause of death of the person whose body it is
 

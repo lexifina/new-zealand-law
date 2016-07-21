@@ -31,4 +31,4 @@
 ## History
 
 - Section 46F: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 46F(2)(b)(i): amended, on 24 January 2009, by section 130(2) of the Policing Act 2008 (2008 No 72).
+- Section 46F(2)﻿(b)﻿(i): amended, on 24 January 2009, by section 130(2) of the Policing Act 2008 (2008 No 72).

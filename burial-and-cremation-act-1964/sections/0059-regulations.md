@@ -8,7 +8,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(c)** prohibiting or regulating the admission of animals to any cemetery or burial ground or Maori burial ground:
 
-- **(d)** providing for the removal, after due notice to any known persons entitled to maintain them, of dilapidated or neglected monuments and tablets from cemeteries and burial grounds and from any closed cemetery or closed burial ground in respect of which an notice is not in force under section 45:
+- **(d)** providing for the removal, after due notice to any known persons entitled to maintain them, of dilapidated or neglected monuments and tablets from cemeteries and burial grounds and from any closed cemetery or closed burial ground in respect of which a notice is not in force under section 45:
 
 - **(e)** regulating the management of any closed cemetery or closed burial ground and any of the matters specified in paragraphs (a) to (c) in relation to any closed cemetery or closed burial ground:
 

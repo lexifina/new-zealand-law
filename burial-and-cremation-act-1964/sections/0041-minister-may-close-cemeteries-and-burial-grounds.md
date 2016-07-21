@@ -16,7 +16,7 @@
 
 - Section 41 heading: amended, on 1 January 1969, pursuant to section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
 - Section 41(1): amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
-- Section 41(1)(a): amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
-- Section 41(1)(b): amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
+- Section 41(1)﻿(a): amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
+- Section 41(1)﻿(b): amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
 - Section 41(2): amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
 - Section 41(3): amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).

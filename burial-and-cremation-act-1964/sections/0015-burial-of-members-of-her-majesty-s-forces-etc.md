@@ -21,5 +21,5 @@
 ## History
 
 - Section 15: substituted, on 1 November 1997, by section 3 of the Burial and Cremation Amendment Act 1997 (1997 No 36).
-- Section 15(1)(a)(ii): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 15(1)﻿(a)﻿(ii): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 15(2): amended, on 22 October 2003, by section 3 of the Burial and Cremation Amendment Act 2003 (2003 No 63).
