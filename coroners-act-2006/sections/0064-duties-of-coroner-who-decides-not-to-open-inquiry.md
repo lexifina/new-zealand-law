@@ -8,4 +8,8 @@
 
   - **(a)** is signed by the person making it; and
 
-  - **(b)** shows that the person's signature has been witnessed either by a member of the police or by a person (not being a member of the police) the coroner authorised to witness that signature.
+  - **(b)** shows that the person's signature has been witnessed either by a constable or by a person (not being a constable) the coroner authorised to witness that signature.
+
+## History
+
+- Section 64(3)﻿(b): amended, on 21 July 2016, by section 42 of the Coroners Amendment Act 2016 (2016 No 29).

@@ -30,23 +30,53 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes a part so received or removed that is an organ, limb, hand, foot, or digit
 
-**chief coroner** means the person appointed under section 105; and includes a person appointed as the acting chief coroner under section 106
+**chief coroner** means the person appointed under section 105, and includes either of the following people while he or she is authorised to act for the chief coroner under section 105A or 106:
+
+- **(a)** the deputy chief coroner:
+
+- **(b)** the acting chief coroner
 
 **coroner** has the meaning given to it by section 10
 
 **craft** includes any aircraft, ship, boat, or other machine or vessel, used or capable of being used for the carriage or transportation of persons or goods, or both, by air or water or over or under water
 
-**death**, in relation to reporting to a member of the police or a coroner, includes the finding of a body
+**death**, in relation to reporting to a Police employee or a coroner, includes the finding of a body
 
-**death in official custody or care** means a death described in any of paragraphs (e) to (l) of section 13(1) (deaths that must be reported under section 14(2))
+**death in official custody or care** means the death of any of the following:
 
-**designated coroner**, in relation to a death,—
+- **(a)** a patient who is required to be detained in an institution pursuant to an order under section 9 of the Alcoholism and Drug Addiction Act 1966 (whether or not the death occurred in the institution):
 
-- **(a)** means the coroner designated by the chief coroner under section 133 to receive reports of, and perform every other part of the coroner's role in relation to, all deaths in the area in which the death occurred or that fall into another specified class into which the death falls; and
+- **(b)** a child or young person who has been placed in a residence within the meaning of section 2(1) or 364 of the Children, Young Persons, and Their Families Act 1989 (whether or not the death occurred in the residence):
 
-- **(b)** includes a replacement designated coroner designated by the chief coroner under sections 16(2)﻿(a) and 133
+- **(c)** a child or young person who—
+
+  - **(i)** is in the custody or care of an iwi social service, a cultural social service, a residential disability care operator, or the director of a child and family support service pursuant to section 43, 78, 101, 102, 110, 139, 140, 141, 142, 234, 238, or 345 of the Children, Young Persons, and Their Families Act 1989; or
+
+  - **(ii)** is in the charge of any person or organisation pursuant to section 362 of that Act:
+
+- **(d)** a patient within the meaning of section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (whether or not the death occurred in the hospital concerned):
+
+- **(e)** a care recipient or proposed care recipient within the meaning of section 5(1) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 (whether or not the death occurred in the facility concerned):
+
+- **(f)** a prisoner within the meaning of section 3(1) of the Corrections Act 2004 (whether or not the death occurred in the prison concerned):
+
+- **(g)** a person in the custody of the New Zealand Police:
+
+- **(h)** a person under the control of a security officer (as defined in section 3(1) of the Corrections Act 2004):
+
+- **(i)** a resident within the meaning of section 3 of the Public Safety (Public Protection Orders) Act 2014
+
+**dentist** means a health practitioner who is, or is deemed to be, registered with the Dental Council established by section 114(2) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dentistry
+
+**designated coroner**, in relation to a death, means the coroner designated by the chief coroner under section 133 to receive reports of all deaths of that kind
 
 **doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+
+**expert** has the same meaning as in section 4(1) of the Evidence Act 2006
+
+**expert evidence** has the same meaning as in section 4(1) of the Evidence Act 2006
+
+**health practitioner** means a person who is or is deemed to be registered with an authority as a practitioner of a particular health profession under the Health Practitioners Competence Assurance Act 2003
 
 **immediate family**, in relation to a dead person,—
 
@@ -68,6 +98,16 @@ In this Act, unless the context otherwise requires,—
 
 **inquiry** means an inquiry into a death opened and conducted by a coroner under Part 3; and includes any related inquest held by the coroner
 
+**interested party**, in relation to the death, or suspected death, of a person means—
+
+- **(a)** a person who is recognised under section 22 as a representative of the immediate family of the person who is, or is suspected to be, dead; and
+
+- **(b)** a member of the immediate family of the person who is, or is suspected to be, dead who has asked to be notified of matters, and has given the responsible coroner contact details for that purpose, because the member considers that the member’s interests are not represented by a representative recognised under section 22; and
+
+- **(c)** a person whose conduct is, in the view of the responsible coroner, likely to be called into question during the course of any inquiry in relation to the death or suspected death; and
+
+- **(d)** any other person or organisation that the responsible coroner considers has an interest in the death or suspected death (apart from any interest in common with the public)
+
 **investigation**, in relation to a death and a coroner, means every function, power, or duty the coroner may or must perform or exercise in relation to the death, including, without limitation, the coroner's functions, powers, or duties relating to—
 
 - **(a)** a post-mortem of the body concerned; and
@@ -78,9 +118,15 @@ In this Act, unless the context otherwise requires,—
 
 **irrecoverable** means impossible or impracticable to recover
 
-**listed pathologist** means a pathologist whose name appears on the list maintained by the chief coroner under section 7(d)
+**Justice** has the same meaning as in section 2 of the Justices of the Peace Act 1957
 
 **marae** includes the area of land on which all buildings such as the wharenui (meeting house), the wharekai (dining room), ablution blocks, and any other associated buildings are situated
+
+**medical procedure**—
+
+- **(a)** means a medical, surgical, or dental treatment or operation, or any procedure of a similar kind; and
+
+- **(b)** includes the administration of a medicine (as defined in section 3 of the Medicines Act 1981) or an anaesthetic
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -96,7 +142,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** the Civil Aviation Authority of New Zealand established by section 72A of the Civil Aviation Act 1990:
 
-- **(c)** the Corporation as defined in section 39 of the Injury Prevention, Rehabilitation, and Compensation Act 2001:
+- **(c)** the Corporation as defined in section 39 of the Accident Compensation Act 2001:
 
 - **(d)** the Director or a Deputy Director or a district inspector as defined in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 
@@ -122,11 +168,21 @@ In this Act, unless the context otherwise requires,—
 
 - **(o)** an inquiry to which section 6 of the Inquiries Act 2013 applies
 
+**overseas death** means a death that occurs outside New Zealand other than a death on or from—
+
+- **(a)** a New Zealand registered aircraft (as defined in section 2(1) of the Civil Aviation Act 1990); or
+
+- **(b)** a New Zealand ship (as defined in section 2(1) of the Maritime Transport Act 1994); or
+
+- **(c)** an aircraft or a ship of the Armed Forces (as defined in section 2(1) of the Defence Act 1990)
+
 **pathologist**—
 
 - **(a)** means a doctor who is competent to perform post-mortems because his or her scope of practice (as defined in section 5(1) of the Health Practitioners Competence Assurance Act 2003) includes the branch of medicine of pathology; and
 
 - **(b)** in relation to a post-mortem directed under section 31, means the pathologist directed to perform the post-mortem; and includes another pathologist who, with a coroner's authorisation under section 38(1)﻿(b), is attending, participating in, and helping with, the post-mortem
+
+**pathologist’s report** means a report given by a pathologist to a coroner under section 31(6)
 
 **post-mortem** means a post-mortem examination
 
@@ -134,23 +190,44 @@ In this Act, unless the context otherwise requires,—
 
 **Remuneration Authority** means the Authority established by section 4(1) of the Remuneration Authority Act 1977
 
+**responsible coroner**, in relation to a death, means,—
+
+- **(a)** until a replacement coroner is appointed under section 133A(2), the coroner who is—
+
+  - **(i)** the designated coroner to whom the death is reported under section 15(2)﻿(a); or
+
+  - **(ii)** if the death is reported to another coroner under section 15(2)﻿(b), the responsible coroner appointed by the chief coroner under section 133A(1); and
+
+- **(b)** on and after the date on which the chief coroner appoints a replacement coroner under section 133A(2), the coroner who is the replacement coroner
+
 **responsible department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **Secretary** means the chief executive of the responsible department
-
-**specified recommendations or comments** means, in relation to a death, recommendations or comments by the designated coroner on either or both of the following:
-
-- **(a)** the avoidance of circumstances similar to those in which the death occurred:
-
-- **(b)** the way in which any person should act in circumstances of that kind
 
 **vehicle** means a conveyance for use on land, whether or not it is also capable of being used on or over water.
 
 ## History
 
 - Section 9 *body* paragraph (b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 9 *chief coroner*: replaced, on 21 July 2016, by section 7(1) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *death*: amended, on 21 July 2016, by section 7(2) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *death in official custody or care*: replaced, on 21 July 2016, by section 7(3) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *dentist*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *designated coroner*: replaced, on 21 July 2016, by section 7(4) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *expert*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *expert evidence*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *health practitioner*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *interested party*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *Justice*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *listed pathologist*: repealed, on 21 July 2016, by section 7(7) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *medical procedure*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *other investigating authority* paragraph (c): amended, on 21 July 2016, by section 7(5) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *other investigating authority* paragraph (g): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 9 *other investigating authority* paragraph (h): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 9 *other investigating authority* paragraph (i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9 *other investigating authority* paragraph (l): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 9 *other investigating authority* paragraph (o): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
+- Section 9 *overseas death*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *pathologist’s report*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *responsible coroner*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *specified recommendations or comments*: repealed, on 21 July 2016, by section 7(7) of the Coroners Amendment Act 2016 (2016 No 29).

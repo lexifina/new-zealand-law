@@ -2,11 +2,9 @@
 
 - **(1)** This section applies to a body if—
 
-  - **(a)** a death has been reported to a coroner under section 15(2)﻿(a) or section 16(2)﻿(b); and
+  - **(a)** the responsible coroner's exclusive right to custody of the body, under section 19, is being exercised by the responsible coroner or on the responsible coroner’s behalf; and
 
-  - **(b)** the coroner's exclusive right to custody of the body, under section 19, is being exercised by him or her or on his or her behalf; and
-
-  - **(c)** 1 or more people to whom subsection (2) applies wish to view, touch, or remain with or near the body.
+  - **(b)** 1 or more people to whom subsection (2) applies wish to view, touch, or remain with or near the body.
 
 - **(2)** This subsection applies to the following people:
 
@@ -21,3 +19,7 @@
   - **(a)** if authorised to do so by the coroner; and
 
   - **(b)** in accordance with any conditions the coroner imposes.
+
+## History
+
+- Section 25(1): replaced, on 21 July 2016, by section 19 of the Coroners Amendment Act 2016 (2016 No 29).

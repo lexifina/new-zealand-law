@@ -1,6 +1,6 @@
 # Section 68: Procedure if person charged with offence
 
-- **(1)** This subsection applies to a coroner to whom a death has been reported under section 15(2)﻿(a) or section 16(2)﻿(b) and who—
+- **(1)** This subsection applies to a responsible coroner in relation to a death who—
 
   - **(a)** has been informed that some person has been, or may be, charged with a criminal offence relating to the death or its circumstances; and
 
@@ -28,4 +28,5 @@
 
 ## History
 
+- Section 68(1): amended, on 21 July 2016, by section 44 of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 68(4): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

@@ -14,8 +14,15 @@
 
   - **(f)** any other doctor, or person training to be a doctor, if authorised to attend (for training purposes, or for any other purposes specified) by a coroner on an application for the purpose by or on behalf of the pathologist directed to perform the post-mortem:
 
-  - **(g)** a member of the police:
+  - **(fa)** a dentist, if authorised to attend by a coroner:
+
+  - **(g)** a Police employee:
 
   - **(h)** any other person, if authorised to attend by a coroner.
 
 - **(2)** No doctor, nurse, or funeral director is responsible for the conduct of, or may participate in otherwise than by observing, a post-mortem just because he or she attends the post-mortem as a representative in accordance with subsection (1)﻿(d) or (e).
+
+## History
+
+- Section 38(1)﻿(fa): inserted, on 21 July 2016, by section 24(1) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 38(1)﻿(g): replaced, on 21 July 2016, by section 24(2) of the Coroners Amendment Act 2016 (2016 No 29).

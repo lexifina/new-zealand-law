@@ -1,8 +1,8 @@
-# Section 75: Review of coroner's decision as to making public of details, evidence, etc
+# Section 75: Review of decisions relating to publication of details, evidence, etc
 
 - **(1)** This subsection applies to a person affected by—
 
-  - **(a)** a refusal to authorise the making public of particulars of a death under section 71; or
+  - **(a)** a refusal by the chief coroner to grant an exemption under section 71A from a restriction applying to the publication of details of self-inflicted deaths; or
 
   - **(b)** a prohibition under section 74.
 
@@ -17,3 +17,8 @@
   - **(b)** confirm, modify, or revoke the prohibition.
 
 - **(5)** An authority may be issued under subsection (4)﻿(a) unconditionally, or subject to conditions the Judge thinks fit.
+
+## History
+
+- Section 75 heading: replaced, on 21 July 2016, by section 47(1) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 75(1)﻿(a): replaced, on 21 July 2016, by section 47(2) of the Coroners Amendment Act 2016 (2016 No 29).

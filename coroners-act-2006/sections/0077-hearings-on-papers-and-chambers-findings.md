@@ -1,13 +1,19 @@
 # Section 77: Hearings on papers and chambers findings
 
-- **(1)** This subsection applies to a coroner who is satisfied that no person who, under section 76, is a person from whom evidence is generally to be heard for the purposes of an inquiry wishes to give evidence in person for the purposes of the inquiry.
+- **(1)** A coroner may, instead of holding an inquest, hold a hearing on the papers and make chambers findings if the coroner—
 
-- **(2)** A coroner to whom subsection (1) applies may, instead of holding an inquest, hold a hearing on the papers and make chambers findings if the coroner—
+  - **(a)** gives notice to the persons specified in subsection (2) of the coroner's proposal to hold a hearing on the papers and make chambers findings; and
 
-  - **(a)** gives notice under section 81 (date, etc, and notice of inquest) of the coroner's proposal to hold a hearing on the papers and make chambers findings, as if that proposal were an inquest; and
+  - **(b)** has not, at the end of the period stated in the notice (which must be a period that the coroner considers reasonable in the circumstances), received any notification of an intention to give evidence, or cross-examine witnesses, in person.
 
-  - **(b)** has, at or after the end of the period referred to in subsection (3), received no notification of an intention to give evidence in person from a person who, under section 76, is a person from whom evidence is generally to be heard for the purposes of an inquiry.
+- **(2)** The persons to whom the coroner must give notice under subsection (1)﻿(a) are—
 
-- **(3)** The notice given under subsection (2)﻿(a) must state the period (which must be a period that the coroner considers reasonable in the circumstances) within which a person to whom the notice is to be given may notify the coroner of an intention to give evidence in person.
+  - **(a)** those persons who, under section 76, are persons from whom evidence is generally to be heard for the purposes of an inquiry; and
 
-- **(4)** A coroner who has given notice under subsection (2)﻿(a) must hold an inquest instead of holding a hearing on the papers and making chambers findings if he or she receives a notification of the kind referred to in subsection (2)﻿(b).
+  - **(b)** those persons who, under section 89, are entitled to cross-examine witnesses at an inquest.
+
+- **(3)** A coroner who has given notice under subsection (1)﻿(a) must hold an inquest instead of holding a hearing on the papers and making chambers findings if he or she receives a notification of the kind referred to in subsection (1)﻿(b).
+
+## History
+
+- Section 77: replaced, on 21 July 2016, by section 48 of the Coroners Amendment Act 2016 (2016 No 29).

@@ -1,19 +1,27 @@
 # Section 24: Significant matters referred to in section 23(1)
 
-The significant matters referred to in section 23(1) include, without limitation:
+- **(1)** The significant matters referred to in section 23(1) include, without limitation,—
 
-- **(a)** for people specified in section 23(1)﻿(a) and (b) only, the right to object to a proposed post-mortem if, under section 33, specified family members have that right:
+  - **(a)** a direction by the coroner that a post-mortem of the body concerned be performed; and
 
-- **(b)** a direction by the coroner that a post-mortem of the body concerned be performed:
+  - **(b)** the coroner's reasons for directing that a post-mortem be performed; and
 
-- **(c)** the coroner's reasons for directing that a post-mortem be performed:
+  - **(c)** the fact that a copy of the pathologist's report on a post-mortem can be obtained under section 27 or 29; and
 
-- **(d)** for people specified in section 23(1)﻿(a) and (b) only, the retention or proposed retention of a body part or bodily sample, under section 48(2)﻿(a) or (b) and for the purposes of the post-mortem (and, in particular, the matters in section 50(2) and (3)):
+  - **(d)** the opening of an inquiry; and
 
-- **(e)** that a copy of the pathologist's report on a post-mortem can be obtained under section 27:
+  - **(e)** the date, time, and place fixed for an inquest; and
 
-- **(f)** the opening of an inquiry:
+  - **(f)** the completion of an inquiry.
 
-- **(g)** the date, time, and place fixed for an inquest:
+- **(2)** For representatives recognised under section 22, and any member of the dead person's immediate family who has asked to be notified of matters and has provided contact details to the coroner, the significant matters also include—
 
-- **(h)** the completion of an inquiry.
+  - **(a)** the right to object to a proposed post-mortem if, under section 33, immediate family members have that right; and
+
+  - **(b)** the receipt or removal of a body part, or the taking of a bodily sample, under section 47; and
+
+  - **(c)** the retention of a body part or bodily sample under section 48(2)﻿(a) or (b) (and, in particular, the matters in section 50(4)).
+
+## History
+
+- Section 24: replaced, on 21 July 2016, by section 18 of the Coroners Amendment Act 2016 (2016 No 29).

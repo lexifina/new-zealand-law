@@ -4,7 +4,7 @@
 
   - **(a)** investigations, and the identification of the causes and circumstances, of sudden or unexplained deaths, or deaths in special circumstances; and
 
-  - **(b)** the making of specified recommendations or comments (as defined in section 9) that, if drawn to public attention, may reduce the chances of the occurrence of other deaths in circumstances similar to those in which those deaths occurred.
+  - **(b)** the making of recommendations or comments that, if drawn to public attention, may reduce the chances of further deaths occurring in circumstances similar to those in which the deaths occurred.
 
 - **(2)** To help to achieve its purpose, this Act—
 
@@ -19,3 +19,7 @@
   - **(c)** provides for an independent coronial system for investigations of deaths by coroners liaising with other authorities permitted or required by law to investigate those deaths:
 
   - **(d)** repeals and replaces the Coroners Act 1988.
+
+## History
+
+- Section 3(1)﻿(b): replaced, on 21 July 2016, by section 4 of the Coroners Amendment Act 2016 (2016 No 29).

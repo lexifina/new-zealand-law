@@ -1,7 +1,19 @@
 # Section 80: Decision to hold inquest
 
-A coroner conducting an inquiry into a death—
+- **(1)** A coroner conducting an inquiry into a death must decide whether to hold an inquest for the purposes of the inquiry.
 
-- **(a)** must decide to hold an inquest for the purposes of the inquiry if the death appears to have been a death in official custody or care (as defined in section 9); and
+- **(2)** Without limiting subsection (1), a coroner deciding whether to hold an inquest into a death must consider whether either, or both, of the following applies:
 
-- **(b)** may decide to hold an inquest for the purposes of the inquiry if the death does not appear to have been a death in official custody or care (as so defined).
+  - **(a)** the death was a death in official custody or care and the death would not reasonably have been expected by a doctor who had access to the person’s health information (as defined in section 22B of the Health Act 1956):
+
+  - **(b)** an inquest would assist the inquiry into the death by providing an opportunity for persons who have not been involved in the inquiry to—
+
+    - **(i)** scrutinise evidence considered by the coroner as part of the inquiry; or
+
+    - **(ii)** offer new evidence in respect of the death.
+
+- **(3)** A coroner who decides under this section not to hold an inquest must comply with section 77.
+
+## History
+
+- Section 80: replaced, on 21 July 2016, by section 49 of the Coroners Amendment Act 2016 (2016 No 29).

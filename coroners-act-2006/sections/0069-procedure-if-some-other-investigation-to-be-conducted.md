@@ -1,6 +1,6 @@
 # Section 69: Procedure if some other investigation to be conducted
 
-- **(1)** This subsection applies to a coroner to whom a death has been reported under section 15(2)﻿(a) or section 16(2)﻿(b) and who is satisfied that—
+- **(1)** This subsection applies to a responsible coroner in relation to a death who is satisfied that—
 
   - **(a)** an investigation into the death or the circumstances in which it occurred is being or is likely to be conducted under some enactment other than this Act; and either
 
@@ -25,3 +25,7 @@
     - **(ii)** to open or resume the inquiry will not prejudice the investigation or any person interested in it.
 
 - **(4)** This section does not limit section 119.
+
+## History
+
+- Section 69(1): amended, on 21 July 2016, by section 45 of the Coroners Amendment Act 2016 (2016 No 29).

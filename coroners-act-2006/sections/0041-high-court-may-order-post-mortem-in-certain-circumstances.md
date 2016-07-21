@@ -30,7 +30,7 @@
 
 - **(6)** The following sections apply to a post-mortem ordered to be directed to be performed under this section as if the Solicitor-General were a coroner who had directed the pathologist concerned to perform it:
 
-  - **(a)** section 23 (coroner must give family representative, immediate family, and certain others notice of significant matters):
+  - **(a)** section 23 (coroner must give interested parties notice of significant matters):
 
   - **(b)** section 37 (post-mortem may be performed early in some cases):
 
@@ -39,3 +39,7 @@
   - **(d)** section 40 (coroner may require person's doctor to report):
 
   - **(e)** section 131 (power to seize evidence relevant to post-mortem).
+
+## History
+
+- Section 41(6)﻿(a): amended, on 21 July 2016, by section 27 of the Coroners Amendment Act 2016 (2016 No 29).

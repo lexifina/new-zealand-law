@@ -13,3 +13,15 @@
   - **(b)** the retention is, in the pathologist's opinion, necessary for the purposes of the post-mortem, and is authorised by the coroner in accordance with section 49; or
 
   - **(c)** the pathologist explained to the family members or other people to whom the body is to be released that the pathologist proposed to retain the part or sample for a specified purpose and none of those members or people objected to the pathologist's proposal.
+
+- **(3)** The pathologist must notify the coroner if the pathologist retains, or intends to retain, a part or sample under subsection (2)﻿(a).
+
+- **(4)** In this section, **minute**, in relation to a body part or bodily sample, has the meaning given by the Secretary by notice in the *Gazette* (both printed and online versions).
+
+- **(5)** A notice under subsection (4) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 48(3): inserted, on 21 July 2016, by section 31 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 48(4): inserted, on 21 July 2016, by section 31 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 48(5): inserted, on 21 July 2016, by section 31 of the Coroners Amendment Act 2016 (2016 No 29).

@@ -10,7 +10,11 @@
 
 - **(5)** Every relief coroner vacates that office, if he or she has not earlier done so in another way, on attaining the age of 70 years.
 
-- **(6)** However, a former coroner or former relief coroner of or over the age of 70 years may from time to time be reappointed as a relief coroner for a term not exceeding 12 months specified in the warrant of reappointment.
+- **(6)** However, a former coroner or a former relief coroner of or over the age of 70 years may be appointed or reappointed as a relief coroner for 1 term that—
+
+  - **(a)** is specified in a warrant of appointment or reappointment; and
+
+  - **(b)** does not exceed 2 years.
 
 - **(7)** The number of relief coroners (which is unaffected by the maximum number of coroners permitted by section 109(1)), and their locations, are determined from time to time by the Minister on the advice of the chief coroner.
 
@@ -21,4 +25,4 @@
 ## History
 
 - Section 104(5): amended, on 1 July 2007, by section 5(1) of the Coroners Act 2006 Amendment Act 2007 (2007 No 6).
-- Section 104(6): amended, on 1 July 2007, by section 5(2) of the Coroners Act 2006 Amendment Act 2007 (2007 No 6).
+- Section 104(6): replaced, on 21 July 2016, by section 57 of the Coroners Amendment Act 2016 (2016 No 29).

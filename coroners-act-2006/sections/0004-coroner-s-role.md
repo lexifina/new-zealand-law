@@ -34,8 +34,12 @@
 
     - **(v)** the circumstances of the death; and
 
-  - **(b)** to make specified recommendations or comments (as defined in section 9) that, in the coroner's opinion, may, if drawn to public attention, reduce the chances of the occurrence of other deaths in circumstances similar to those in which the death occurred; and
+  - **(b)** to make recommendations or comments under section 57A that, in the coroner's opinion, may, if drawn to public attention, reduce the chances of the occurrence of other deaths in circumstances similar to those in which the death occurred; and
 
   - **(c)** to determine whether the public interest would be served by the death being investigated by other investigating authorities in the performance or exercise of their functions, powers, or duties, and to refer the death to them if satisfied that the public interest would be served by their investigating it in the performance or exercise of their functions, powers, or duties.
 
 - **(3)** This section is only a general guide to a coroner's role.
+
+## History
+
+- Section 4(2)﻿(b): amended, on 21 July 2016, by section 5 of the Coroners Amendment Act 2016 (2016 No 29).

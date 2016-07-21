@@ -10,7 +10,7 @@
 
   - **(d)** a certificate under section 94 of a coroner's findings in relation to a death (which includes a written statement of the reasons for those findings).
 
-- **(2)** A copy may be obtained under subsection (1) despite a prohibition under section 74 (which empowers the coroner to prohibit the making public of evidence given at any part of inquiry proceedings), but nothing in this section permits a person to make public any information in contravention of section 71 (which relates to restrictions on the making public of details of self-inflicted deaths).
+- **(2)** A copy may be obtained under subsection (1) despite a prohibition under section 74 (which empowers the coroner to prohibit the making public of evidence given at any part of inquiry proceedings), but nothing in this section permits a person to make public any information in contravention of section 71 or 74.
 
 - **(3)** Subsections (1) and (2) apply to the following certificates and notices given to the Secretary under the Coroners Act 1988 (but, for the purposes of this subsection, the references in subsection (2) to sections 74 and 71 must be read as references to sections 25(2)﻿(b) and 29 of that Act respectively):
 
@@ -19,3 +19,7 @@
   - **(b)** a notice under section 28(7) of that Act of a coroner's decision not to open or resume an inquest under that Act:
 
   - **(c)** a certificate under section 31 of that Act of a coroner's findings in relation to a death.
+
+## History
+
+- Section 28(2): amended, on 21 July 2016, by section 21 of the Coroners Amendment Act 2016 (2016 No 29).

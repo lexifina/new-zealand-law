@@ -20,4 +20,8 @@
 
 - **(4)** Notifications, or opportunities to be heard, required to be given to a body corporate or unincorporated body must be given to an officer or other representative of the body who is, or appears to be, authorised by the body for the purpose.
 
-- **(5)** This section overrides section 57 (purposes of inquiries), but is subject to section 68 (procedure if person charged with offence).
+- **(5)** This section overrides sections 57 to 57B, but is subject to section 68 (procedure if person charged with offence).
+
+## History
+
+- Section 58(5): amended, on 21 July 2016, by section 37 of the Coroners Amendment Act 2016 (2016 No 29).

@@ -1,13 +1,15 @@
 # Section 60: Deaths into which inquiries must be opened
 
-- **(1)** A coroner to whom a death is reported under section 15(2)﻿(a) or section 16(2)﻿(b) must open and conduct an inquiry into it—
+- **(1)** A responsible coroner must open and conduct an inquiry into a death if—
 
-  - **(a)** if it appears to have been—
+  - **(a)** the death appears to have been self-inflicted; or
 
-    - **(i)** self-inflicted; or
+  - **(b)** the dead person appears to have been a person in official custody or care; or
 
-    - **(ii)** a death in official custody or care (as defined in section 9); or
+  - **(c)** the coroner is not satisfied that the matters required by this Act to be established by an inquiry are already adequately disclosed in respect of the death by information arising from investigations or examinations the coroner has made or caused to be made.
 
-  - **(b)** if the coroner is not satisfied that the matters required by this Act to be established by an inquiry are already adequately disclosed in respect of the death by information arising from investigations or examinations the coroner has made or caused to be made.
+- **(2)** This section is subject to sections 59 and 59A.
 
-- **(2)** This section is subject to section 59 (jurisdiction of coroners to open inquiries) and section 61 (deaths where coroner may decide not to open inquiries).
+## History
+
+- Section 60: replaced, on 21 July 2016, by section 39 of the Coroners Amendment Act 2016 (2016 No 29).

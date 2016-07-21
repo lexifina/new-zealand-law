@@ -14,7 +14,7 @@
 
   - **(b)** section 106 (acting chief coroner):
 
-  - **(c)** section 107 (concurrent office or employment):
+  - **(c)**
 
   - **(d)** sections 105(5) and 110(4) (resignation as chief coroner but not as coroner):
 
@@ -38,6 +38,11 @@
 
   - **(b)** section 104 (relief coroners):
 
-  - **(c)** section 107 (concurrent office or employment):
+  - **(c)**
 
   - **(d)** section 109 (maximum number of coroners).
+
+## History
+
+- Section 10(2)﻿(c): repealed, on 21 July 2016, by section 8 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 10(4)﻿(c): repealed, on 21 July 2016, by section 8 of the Coroners Amendment Act 2016 (2016 No 29).
