@@ -13,6 +13,6 @@
 ## History
 
 - Section 282I: inserted, on 6 April 2012, by section 26 of the Customs and Excise Amendment Act 2012 (2012 No 25).
-- Section 282I(1): 1 August 2016 appointed for the purposes of this subsection, on 25 June 2015, by clause 3 of the Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2015 (LI 2015/112).
+- Section 282I(1): 1 September 2017 appointed for the purposes of this subsection, on 29 July 2016, by clause 3 of the Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2016 (LI 2016/148).
 - Section 282I(1A): inserted, on 24 June 2014, by section 29(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 282I(2): amended, on 24 June 2014, by section 29(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).

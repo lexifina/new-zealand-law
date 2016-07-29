@@ -19,14 +19,14 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2016 (LI 2016/148): clause 3
+
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25):
 Part 1
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
 Customs and Excise Amendment Act (No 2) 2015
-
-Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2015 (LI 2015/112): clause 3
 
 Customs and Excise Amendment Act 2015
 
