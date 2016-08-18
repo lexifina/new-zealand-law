@@ -4,7 +4,7 @@
 
 | *Column 1* |  | *Column 2* |  | *Column 3* |  | *Column 4* |  | *Column 5* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| *Vote* |  | *Volume and page reference in Estimates**(B.5)* |  | *Appropriation* |  | *Period of appropriation* |  | *Amount* *$(000)* |
+| *Vote* |  | *Volume and page reference in Estimates**(B﻿.﻿5)* |  | *Appropriation* |  | *Period of appropriation* |  | *Amount* *$(000)* |
 |  |  |  |  |  |  |  |  |  |
 | *Arts, Culture and Heritage* |  | 8/5 |  | *Departmental Output Expenses* |  |  |  |  |
 |  |  |  |  | Cultural Diplomacy International Programme |  | Period from 1 July 2015 to 30 June 2020 (inclusive) |  | 8,345 |

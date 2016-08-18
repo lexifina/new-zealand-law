@@ -4,7 +4,7 @@
 
 | *Column 1* |  | *Column 2* |  | *Column 3* | *Column 4* |
 | --- | --- | --- | --- | --- | --- |
-| *Vote* |  | *Volume and page reference in Estimates**(B.5)* |  | *Appropriation* | *Amount* *$(000)* |
+| *Vote* |  | *Volume and page reference in Estimates**(B﻿.﻿5)* |  | *Appropriation* | *Amount* *$(000)* |
 |  |  |  |  |  |  |
 | *Arts, Culture and Heritage* |  | 8/3 |  | *Departmental Output Expenses* |  |
 |  |  |  | Heritage Services | 8,768 |  |

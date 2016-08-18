@@ -4,7 +4,7 @@
 
 | *Column 1* |  | *Column 2* |  | *Column 3* |
 | --- | --- | --- | --- | --- |
-| *Department or Office of Parliament* |  | *Volume and page reference in Estimates**(B.5)* |  | *Amount* *$(000)* |
+| *Department or Office of Parliament* |  | *Volume and page reference in Estimates**(B﻿.﻿5)* |  | *Amount* *$(000)* |
 |  |  |  |  |  |
 | Business, Innovation and Employment, Ministry of |  | 1/21 |  | 48,768 |
 | Conservation, Department of |  | 3/5 |  | 10,800 |

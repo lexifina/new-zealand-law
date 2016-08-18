@@ -4,7 +4,7 @@
 
   **2015/16 financial year** means the financial year ending with 30 June 2016
 
-  **Estimates** means *The Estimates of Appropriations for the Government of New Zealand for the year ending 30 June 2016* (B.5)
+  **Estimates** means *The Estimates of Appropriations for the Government of New Zealand for the year ending 30 June 2016* (B﻿.﻿5)
 
   **scope shown in the Estimates** means the scope as set out in the Details of Appropriations and Capital Injections for the relevant Vote in the Estimates as follows:
 
