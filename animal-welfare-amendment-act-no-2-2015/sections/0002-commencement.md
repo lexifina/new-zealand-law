@@ -15,3 +15,7 @@
 - **(5)** The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
 - **(6)** One or more Orders in Council may be made under subsection (1) or (2) appointing different dates for different provisions.
+
+## History
+
+- Section 2(1)﻿(a): sections 23 to 26 brought into force, on 25 August 2016, by the Animal Welfare Amendment Act (No 2) 2015 Commencement Order 2016 (LI 2016/172).
