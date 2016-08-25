@@ -106,7 +106,7 @@
 - [Section 38: Purpose](sections/0038-purpose.md)
 - [Section 39: Effect of this Part](sections/0039-effect-of-this-part.md)
 - [Section 40: Animal welfare export certificate](sections/0040-animal-welfare-export-certificate.md)
-- [Section 41: Guidelines for issue of animal welfare export certificates](sections/0041-guidelines-for-issue-of-animal-welfare-export-certificates.md)
+- [Section 41: Guidelines for issue of animal welfare export certificates](sections/0041-guidelines-for-issue-of-animal-welfare-export-certificates.md) *(repealed)*
 - [Section 42: Application for animal welfare export certificate](sections/0042-application-for-animal-welfare-export-certificate.md)
 - [Section 43: Consideration of application](sections/0043-consideration-of-application.md)
 - [Section 44: Decision on application](sections/0044-decision-on-application.md)
