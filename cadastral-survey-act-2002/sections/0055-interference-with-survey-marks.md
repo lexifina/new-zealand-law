@@ -30,4 +30,4 @@
 - Section 55(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 55(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 55(3): amended, on 15 December 2005, by section 5(2) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
-- Section 55(6)(a): amended, on 15 December 2005, by section 5(3) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
+- Section 55(6)﻿(a): amended, on 15 December 2005, by section 5(3) of the Cadastral Survey Amendment Act 2005 (2005 No 92).

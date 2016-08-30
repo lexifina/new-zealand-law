@@ -24,4 +24,4 @@
 
 - **(7)** The Board, on hearing the application, may order that the name of the applicant be restored to the register, and may order that the person may, for a period not exceeding 3 years, practise but only subject to any conditions as to employment, supervision, or otherwise that the Board may specify in the order.
 
-- **(8)** All costs and expenses payable, under this section are recoverable as debts due to the Board.
+- **(8)** All costs and expenses payable under this section are recoverable as debts due to the Board.

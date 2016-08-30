@@ -16,6 +16,8 @@
 
   - **(g)** to set standards for determining when cadastral survey datasets may be used to define interests under tenure systems:
 
+  - **(ga)** to issue guidelines about standards set by the Surveyor-General under this Act:
+
   - **(h)** to provide advice to agencies or officers responsible under any enactment for tenure systems on matters relating to the spatial definition of interests under those systems:
 
   - **(i)** to undertake research and liaise with persons and organisations for the purposes of his or her functions:
@@ -35,3 +37,10 @@
   - **(c)** the efficiency with which the costs and benefits of those measures will be allocated among the Crown, cadastral surveyors, current and future owners of land, and other parties; and
 
   - **(d)** the use of cadastral survey data for purposes other than cadastral surveys.
+
+- **(3)** Guidelines issued under section 7(1)﻿(ga) do not have legal effect.
+
+## History
+
+- Section 7(1)﻿(ga): inserted, on 30 August 2016, by section 12(2) of the Canterbury Property Boundaries and Related Matters Act 2016 (2016 No 40).
+- Section 7(3): inserted, on 30 August 2016, by section 12(3) of the Canterbury Property Boundaries and Related Matters Act 2016 (2016 No 40).

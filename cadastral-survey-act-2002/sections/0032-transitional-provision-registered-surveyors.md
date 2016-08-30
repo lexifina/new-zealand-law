@@ -8,10 +8,10 @@
 
   - **(c)** pay to the Board, for the purposes of this section, the amount determined by the Board.
 
-- **(2)** The amount determined by the Board under subsection (1)(c) must—
+- **(2)** The amount determined by the Board under subsection (1)﻿(c) must—
 
   - **(a)** be paid by a date determined by the Board; and
 
   - **(b)** not exceed the fee payable under section 47(4) of the Survey Act 1986 for the year 1 July 2001 to 30 June 2002.
 
-- **(3)** A person who does not pay the amount determined by the Board by the date determined by the Board must be treated from that date as not holding a licence under subsection (1)(a).
+- **(3)** A person who does not pay the amount determined by the Board by the date determined by the Board must be treated from that date as not holding a licence under subsection (1)﻿(a).

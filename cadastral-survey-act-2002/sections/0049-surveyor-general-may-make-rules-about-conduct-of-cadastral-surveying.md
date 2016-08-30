@@ -8,7 +8,7 @@
 
 - **(2)** Before making any rules under this section, the Surveyor-General must consult—
 
-  - **(a)** the Board in relation to rules that have implications for the standards set by the Board under section 11(1)(d); and
+  - **(a)** the Board in relation to rules that have implications for the standards set by the Board under section 11(1)﻿(d); and
 
   - **(b)** the body or bodies representing cadastral surveyors; and
 
@@ -34,11 +34,11 @@
 
 - **(5)** The Surveyor-General must—
 
-  - **(a)** notify rules made under this section in a publication of a body referred to in subsection (2)(b); and
+  - **(a)** notify rules made under this section in a publication of a body referred to in subsection (2)﻿(b); and
 
   - **(b)** supply, on request for a reasonable fee, a copy of rules made under this section.
 
 ## History
 
-- Section 49(1)(a): amended, on 15 December 2005, by section 4 of the Cadastral Survey Amendment Act 2005 (2005 No 92).
-- Section 49(4)(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 49(1)﻿(a): amended, on 15 December 2005, by section 4 of the Cadastral Survey Amendment Act 2005 (2005 No 92).
+- Section 49(4)﻿(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

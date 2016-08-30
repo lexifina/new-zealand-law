@@ -22,7 +22,7 @@
 
   - **(h)** to have been convicted of any offence against section 31 or section 58(b) or (c):
 
-  - **(i)** to have failed to comply with any conditions imposed by the Board under section 39(2)(c) or (7) or the High Court on any appeal against an order under section 39:
+  - **(i)** to have failed to comply with any conditions imposed by the Board under section 39(2)﻿(c) or (7) or the High Court on any appeal against an order under section 39:
 
   - **(j)** to have failed to comply with any requirement imposed under section 52:
 

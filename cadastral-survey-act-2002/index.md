@@ -116,6 +116,6 @@
 
 - [Schedule 1: Further provisions applying to Board](schedules/0001-further-provisions-applying-to-board.md)
 - [Schedule 2: Professional misconduct](schedules/0002-professional-misconduct.md)
-- [Schedule 3: Amendments to Survey Act 1986 and Survey Regulations 1998 for purposes of section 50(1)(a)(ii)](schedules/0003-amendments-to-survey-act-1986-and-survey-regulations-1998-for-purposes.md)
+- [Schedule 3: Amendments to Survey Act 1986 and Survey Regulations 1998 for purposes of section 50(1)﻿(a)﻿(ii)](schedules/0003-amendments-to-survey-act-1986-and-survey-regulations-1998-for-purposes.md)
 - [Schedule 4: Acts amended](schedules/0004-acts-amended.md)
 - [Schedule 5: Enactments repealed or revoked](schedules/0005-enactments-repealed-or-revoked.md)

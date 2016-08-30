@@ -12,4 +12,4 @@
 
 - **(3)** The office of Surveyor-General may be held in conjunction with the office of chief executive.
 
-- **(4)** However, a chief executive who has, at any time, been appointed to the office of chief executive in accordance with a direction given under section 35(11)(a) of the State Sector Act 1988 may not, at any time, hold the office of Surveyor-General in conjunction with the office of chief executive.
+- **(4)** However, a chief executive who has, at any time, been appointed to the office of chief executive in accordance with a direction given under section 35(11)﻿(a) of the State Sector Act 1988 may not, at any time, hold the office of Surveyor-General in conjunction with the office of chief executive.

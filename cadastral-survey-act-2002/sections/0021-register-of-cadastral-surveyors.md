@@ -18,4 +18,4 @@
 
   - **(b)** charge any person who wishes to purchase a copy of the register or part of the register.
 
-- **(6)** The fee charged under subsection (5)(b) must be not more than the fee that may be charged by a department of State for providing information under the Official Information Act 1982.
+- **(6)** The fee charged under subsection (5)﻿(b) must be not more than the fee that may be charged by a department of State for providing information under the Official Information Act 1982.

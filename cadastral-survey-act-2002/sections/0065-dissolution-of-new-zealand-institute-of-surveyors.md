@@ -18,7 +18,7 @@
 
   - **(f)** all proceedings by or against the Institute may be continued, completed, or enforced by or against the society.
 
-- **(4)** The employment agreement of an employee who becomes an employee of the society under subsection (3)(e) is to be treated as not having been broken, and the employee is not entitled to any payment or benefit because the employee becomes an employee of the society under that provision.
+- **(4)** The employment agreement of an employee who becomes an employee of the society under subsection (3)﻿(e) is to be treated as not having been broken, and the employee is not entitled to any payment or benefit because the employee becomes an employee of the society under that provision.
 
 - **(5)** In this section, **property**—
 

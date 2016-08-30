@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 52(1): amended, on 27 March 2008, by section 7(1)(a) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
-- Section 52(1): amended, on 27 March 2008, by section 7(1)(b) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
+- Section 52(1): amended, on 27 March 2008, by section 7(1)﻿(a) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
+- Section 52(1): amended, on 27 March 2008, by section 7(1)﻿(b) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
 - Section 52(3): added, on 27 March 2008, by section 7(2) of the Cadastral Survey Amendment Act 2008 (2008 No 7).

@@ -2,7 +2,7 @@
 
 For the purposes of this Act, the functions of the chief executive are—
 
-- **(a)** to determine whether cadastral survey datasets and cadastral surveys comply with standards set under section 7(1)(c):
+- **(a)** to determine whether cadastral survey datasets and cadastral surveys comply with standards set under section 7(1)﻿(c):
 
 - **(b)** to provide facilities to receive cadastral survey datasets:
 

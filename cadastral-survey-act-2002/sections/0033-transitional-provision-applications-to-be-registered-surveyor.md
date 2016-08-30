@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a person who, before the commencement of this Act,—
 
-  - **(a)** had qualified to sit the examinations specified in regulations 6 and 7(1)(b) of the Surveyors Professional Regulations 1977; and
+  - **(a)** had qualified to sit the examinations specified in regulations 6 and 7(1)﻿(b) of the Surveyors Professional Regulations 1977; and
 
   - **(b)** had applied to the Survey Board of New Zealand to sit the examinations.
 

@@ -14,7 +14,7 @@
 
   - **(b)** make a copy of its annual report available to all cadastral surveyors.
 
-- **(4)** The Board complies with subsection (3)(b) if it publishes its annual report on the Internet.
+- **(4)** The Board complies with subsection (3)﻿(b) if it publishes its annual report on the Internet.
 
 ## History
 

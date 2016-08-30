@@ -16,18 +16,18 @@
 
   - **(g)** to perform any other functions or duties conferred on it by this Act or any other enactment.
 
-- **(2)** Fees set under subsection (1)(c) must be set to cover only the cost of the functions of the Board.
+- **(2)** Fees set under subsection (1)﻿(c) must be set to cover only the cost of the functions of the Board.
 
-- **(3)** For the purposes of subsection (1)(d),—
+- **(3)** For the purposes of subsection (1)﻿(d),—
 
-  - **(a)** the standards must relate to the competencies required by cadastral surveyors to meet the standards set by the Surveyor-General under section 7(1)(c):
+  - **(a)** the standards must relate to the competencies required by cadastral surveyors to meet the standards set by the Surveyor-General under section 7(1)﻿(c):
 
   - **(b)** the standards must also relate to the legislative requirements for the subdivision of land to the extent that they are relevant to cadastral surveying:
 
   - **(c)** the standards must take into account any assignments for the Survey Board of New Zealand begun by applicants before the commencement of this Act for completion after the commencement of this Act:
 
-  - **(d)** the Board may conduct, or arrange for the conduct of, examinations for the purpose of determining whether persons proposing to apply or applying for licences under this Act meet the standards set under subsection (1)(d).
+  - **(d)** the Board may conduct, or arrange for the conduct of, examinations for the purpose of determining whether persons proposing to apply or applying for licences under this Act meet the standards set under subsection (1)﻿(d).
 
-- **(4)** The Board must, from time to time, for the purpose of setting standards under subsection (1)(d), consult the Surveyor-General about the competencies required by licensed cadastral surveyors to meet standards for cadastral surveying set by or under this Act.
+- **(4)** The Board must, from time to time, for the purpose of setting standards under subsection (1)﻿(d), consult the Surveyor-General about the competencies required by licensed cadastral surveyors to meet standards for cadastral surveying set by or under this Act.
 
-- **(5)** For the purposes of subsection (1)(d), the Board may, before issuing standards under that provision, adopt and apply the competencies that applied, immediately before the commencement of this Act, to the registration of surveyors.
+- **(5)** For the purposes of subsection (1)﻿(d), the Board may, before issuing standards under that provision, adopt and apply the competencies that applied, immediately before the commencement of this Act, to the registration of surveyors.
