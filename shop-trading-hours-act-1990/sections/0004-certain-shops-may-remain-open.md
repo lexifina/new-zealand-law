@@ -12,7 +12,7 @@
 
     - **(i)** goods intended to be bought as souvenirs:
 
-    - **(ii)** duty free goods (that is to say goods sold from or through any premises licensed as an export warehouse under Part 4 of the Customs Act 1966 to people intending to take the goods out of New Zealand):
+    - **(ii)** duty free goods (that is to say goods sold from or through an export warehouse (within the meaning of section 2(1) of the Customs and Excise Act 1996) to people intending to take the goods out of New Zealand):
 
     - **(iii)** prepared or cooked food ready to be eaten immediately in the form in which it is sold; or
 
@@ -31,3 +31,7 @@
   - **(a)** on 31 July 1990 there was in force in respect of the area in which the shop is situated an order under section 20 of the repealed Act (applied for under section 18(2) of that Act) authorising shops to be open at that time on that day; and
 
   - **(b)** all conditions (if any) subject to which the order was made are being (or, as the case may be, have been) complied with.
+
+## History
+
+- Section 4(1)﻿(b)﻿(ii): amended, on 30 August 2016, by section 12 of the Shop Trading Hours Amendment Act 2016 (2016 No 39).

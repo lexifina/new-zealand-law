@@ -1,6 +1,6 @@
 # Section 7: Consequential protection for certain workers
 
-- **(1)** In this section, and (both as part of this Act and when deemed by this section to have been inserted into any industrial document) in the provisions set out in the Schedule, unless the context otherwise requires,—
+- **(1)** In this section, and (both as part of this Act and when deemed by this section to have been inserted into any industrial document) in the provisions set out in Schedule 1, unless the context otherwise requires,—
 
   **at night** means at any time between 9 pm on any day and 7 am the next day
 
@@ -12,11 +12,11 @@
 
   **protected worker**, in relation to an employer on any day, means a worker who has or had been employed by the employer (or persons whose successor the employer is) for the continuous period including all or part of that day and beginning before 1 August 1990 (whether or not the location or designation of the worker has or had changed during that period)
 
-  **protective provisions** means the provisions set out in the Schedule
+  **protective provisions** means the provisions set out in Schedule 1
 
   **shop worker** means a person who is employed to work in or from any shop or shops, or whose employment at any time is dependent on any shop's being open at that time
 
-  **subsequent document**, in relation to an existing document or a subsequent document, means an industrial document that is (in terms of sections 2(2) and 2(3) of the Labour Relations Act 1987) subsequent to that existing or subsequent document.
+  **subsequent document**, in relation to an existing document or a subsequent document, means an industrial document that is (in terms of section 2(2) and (3) of the Labour Relations Act 1987) subsequent to that existing or subsequent document.
 
 - **(2)** In any provision deemed by this section to have been inserted in any industrial document, the term *shop*, unless the context otherwise requires, has the meaning assigned to it by section 2.
 
@@ -40,7 +40,7 @@
 
   be contained in a subsequent document a provision declared (in the provision itself or another provision of the document) to be the protective provision in an amended form; and in that case the protective provision concerned shall not thereafter be deemed by subsection (4) to have been inserted into the subsequent document or any further subsequent document (whether in its original form or in any amended form).
 
-- **(7)** To every industrial document into which any protective provisions are deemed by subsection (4) to have been inserted there shall be attached an annex, numbered in accordance with the Schedule,—
+- **(7)** To every industrial document into which any protective provisions are deemed by subsection (4) to have been inserted there shall be attached an annex, numbered in accordance with Schedule 1,—
 
   - **(a)** setting out in full—
 
@@ -73,3 +73,10 @@
   - **(b)** subject to paragraph (a), to the extent that other provisions of the document give workers protection greater or more advantageous than the protection given by the inserted provisions, they shall prevail over the inserted provisions; and
 
   - **(c)** subject to paragraphs (a) and (b), to the extent that the inserted provisions conflict with other provisions of the document, the inserted provisions shall prevail.
+
+## History
+
+- Section 7(1): amended, on 30 August 2016, by section 17(1) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 7(1) *protective provisions*: amended, on 30 August 2016, by section 17(1) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 7(1) *subsequent document*: amended, on 30 August 2016, by section 17(2) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 7(7): amended, on 30 August 2016, by section 17(1) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).

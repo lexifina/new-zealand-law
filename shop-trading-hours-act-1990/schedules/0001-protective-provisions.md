@@ -1,4 +1,4 @@
-# Schedule: Protective provisions
+# Schedule 1: Protective provisions
 
 *Made under s 7*
 
@@ -35,3 +35,7 @@
   - **(b)** in order to do so, must leave home or work (as the case may be) when suitable public transport (by train, bus, ferry, boat, cable car, or a combination of 2 or more of those means of transport) is not available.
 
 - **(11)** The employer shall ensure that the personal security of every worker who works alone at night is reasonably protected (for example by ensuring reasonable access to the presence and support of another worker or some other person).
+
+## History
+
+- Schedule 1 heading: amended, on 30 August 2016, by section 21 of the Shop Trading Hours Amendment Act 2016 (2016 No 39).

@@ -1,6 +1,6 @@
 # Section 3: Shops to be closed on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day
 
-- **(1)** Subject to sections 4 and 4A, every shop shall remain closed—
+- **(1)** Subject to sections 4, 4A, and 4B, every shop shall remain closed—
 
   - **(a)** before 1 pm on Anzac Day; and
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 3(1): amended, on 11 April 2001, by section 3 of the Shop Trading Hours Act Repeal Amendment Act 2001 (2001 No 16).
+- Section 3(1): amended, on 30 August 2016, by section 10 of the Shop Trading Hours Amendment Act 2016 (2016 No 39).

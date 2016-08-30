@@ -1,10 +1,10 @@
-# Shop Trading Hours Act Repeal Act 1990: reprint notes
+# Shop Trading Hours Act 1990: reprint notes
 
 ### Notes
 
 ### 1: General
 
-This is a reprint of the Shop Trading Hours Act Repeal Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Shop Trading Hours Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -17,6 +17,8 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Shop Trading Hours Amendment Act 2016
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
 

@@ -14,6 +14,10 @@
 
 - **(2B)** Subsection (2A) does not apply to a shop that, before the commencement of the Shop Trading Hours Act Repeal Amendment Act 2001, was entitled to be open on Easter Sunday under section 4.
 
+- **(2C)** A mandatory opening provision in a lease, licence, contract, covenant, or agreement that was entered into or made before the commencement of the Shop Trading Hours Amendment Act 2016 must not be interpreted as requiring a shop to which section 4B applies to open on Easter Sunday.
+
+- **(2D)** Subsection (2C) does not apply to a shop that, before the commencement of the Shop Trading Hours Amendment Act 2016, was entitled to open on Easter Sunday under section 4 or 4A.
+
 - **(3)** In this section, **mandatory opening provision**, in relation to a shop, means a provision—
 
   - **(a)** requiring the shop to be open at all times when it may lawfully be open; or
@@ -26,3 +30,5 @@
 
 - Section 8(2A): inserted, on 11 April 2001, by section 6 of the Shop Trading Hours Act Repeal Amendment Act 2001 (2001 No 16).
 - Section 8(2B): inserted, on 11 April 2001, by section 6 of the Shop Trading Hours Act Repeal Amendment Act 2001 (2001 No 16).
+- Section 8(2C): inserted, on 30 August 2016, by section 19 of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 8(2D): inserted, on 30 August 2016, by section 19 of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
