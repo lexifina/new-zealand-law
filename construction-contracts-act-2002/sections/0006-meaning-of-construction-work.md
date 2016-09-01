@@ -36,8 +36,18 @@
 
   - **(g)** the painting or decorating of the internal or external surfaces of any building or structure.
 
+- **(1A)** **Construction work** includes—
+
+  - **(a)** design or engineering work carried out in New Zealand in respect of work of the kind referred to in subsection (1)﻿(a) to (d) and (f):
+
+  - **(b)** quantity surveying work carried out in New Zealand in respect of work of the kind referred to in subsection (1)﻿(a) to (g).
+
 - **(2)** Despite subsection (1), **construction work** does not include any of the following work:
 
   - **(a)** drilling for or extracting oil or natural gas:
 
   - **(b)** extracting (whether by underground or surface working) minerals, including tunnelling or boring, or constructing underground works, for that purpose.
+
+## History
+
+- Section 6(1A): inserted, on 1 September 2016, by section 6 of the Construction Contracts Amendment Act 2015 (2015 No 92).
