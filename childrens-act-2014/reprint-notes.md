@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164): regulation 6
+
 Vulnerable Children Act Commencement Order 2015
 
 Vulnerable Children (Children’s Worker Safety Checking—Indecency Offence) Amendment Act 2015

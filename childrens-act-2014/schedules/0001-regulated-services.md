@@ -82,4 +82,24 @@ The following are regulated services for the purposes of Part 3:
 
 ### Policing services
 
-- **(33)** specialist child and family policing services provided by Police employees (as defined in section 4 of the Policing Act 2008).
+- **(33)** specialist child and family policing services provided by Police employees (as defined in section 4 of the Policing Act 2008):
+
+### Local authority services
+
+- **(34)** social and support services, including (but not limited to) mentoring and counselling services and community outreach, advocacy, and engagement services:
+
+- **(35)** education services, including (but not limited to) learn-to-swim programmes and digital literacy programmes:
+
+- **(36)** services provided at community facilities, including (but not limited to) sports and recreation centres, libraries, swimming pools, galleries, and community centres:
+
+- **(37)** services provided in public environments, including (but not limited to) surf and beach patrols, skate park guardians, and road safety co-ordinators.
+
+> Schedule 1 heading: inserted, on 1 September 2016, by regulation 6 of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
+
+> Schedule 1 item 34: inserted, on 1 September 2016, by regulation 6 of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
+
+> Schedule 1 item 35: inserted, on 1 September 2016, by regulation 6 of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
+
+> Schedule 1 item 36: inserted, on 1 September 2016, by regulation 6 of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
+
+> Schedule 1 item 37: inserted, on 1 September 2016, by regulation 6 of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
