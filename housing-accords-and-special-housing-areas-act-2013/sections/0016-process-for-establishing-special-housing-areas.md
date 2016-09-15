@@ -26,6 +26,15 @@
 
     - **(ii)** the Minister, after endeavouring to negotiate in good faith with the territorial authority in an attempt to conclude a housing accord, has been unable to reach an agreement with that territorial authority.
 
+- **(4A)** For the purpose of defining the boundaries of a special housing area, an Order in Council under this section may incorporate a map, plan, or similar document prepared or issued by any person or body.
+
+- **(4B)** Sections 52 to 55 of the Legislation Act 2012 apply in relation to material incorporated under subsection (4A) as if it were incorporated under section 49 of that Act.
+
 - **(5)** The Minister has no obligation to recommend the making of an Order in Council under this section, even if the Minister is satisfied that all criteria for making a recommendation are met.
 
 - **(6)** The chief executive must, as soon as practicable after an Order in Council is made under this section, notify each local authority in whose district or region the special housing area falls of the making of the Order in Council.
+
+## History
+
+- Section 16(4A): inserted, on 15 September 2016, by section 5 of the Housing Legislation Amendment Act 2016 (2016 No 41).
+- Section 16(4B): inserted, on 15 September 2016, by section 5 of the Housing Legislation Amendment Act 2016 (2016 No 41).

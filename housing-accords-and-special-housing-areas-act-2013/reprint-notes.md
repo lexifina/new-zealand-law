@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Housing Legislation Amendment Act 2016 (2016 No 41):
+Part 1
+
 Housing Accords and Special Housing Areas (Schedule 1) Order (No 2) 2014
 
 Housing Accords and Special Housing Areas (Schedule 1) Order 2014

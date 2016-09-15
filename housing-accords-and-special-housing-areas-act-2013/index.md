@@ -40,6 +40,7 @@
 - [Section 16: Process for establishing special housing areas](sections/0016-process-for-establishing-special-housing-areas.md)
 - [Section 17: Establishing special housing areas in district covered by housing accord](sections/0017-establishing-special-housing-areas-in-district-covered-by-housing-acco.md)
 - [Section 18: Disestablishing special housing areas](sections/0018-disestablishing-special-housing-areas.md)
+- [Section 18A: Amending special housing areas to excise land if no development progress](sections/0018a-amending-special-housing-areas-to-excise-land-if-no-development-progre.md)
 
 ### Part 2: Resource consents, plan changes, and variations to proposed plans relating to qualifying developments in special housing areas
 
@@ -136,6 +137,14 @@
 *Concurrent plan change or variation processes*
 
 - [Section 75: Interface between concurrent plan change or variation processes under this Act and Resource Management Act 1991](sections/0075-interface-between-concurrent-plan-change-or-variation-processes-under.md)
+
+#### Subpart 3A: Applications and requests made during development of new plan
+
+> Subpart 3A: inserted, on 15 September 2016, by section 8 of the Housing Legislation Amendment Act 2016 (2016 No 41).
+
+- [Section 75A: Interpretation](sections/0075a-interpretation.md)
+- [Section 75B: Requests for plan changes and variation of proposed plan and concurrent applications](sections/0075b-requests-for-plan-changes-and-variation-of-proposed-plan-and-concurren.md)
+- [Section 75C: Applications for resource consents (other than concurrent applications)](sections/0075c-applications-for-resource-consents-other-than-concurrent-applications.md)
 
 #### Subpart 4: Other provisions of Resource Management Act 1991 that apply in relation to applications, etc, under subparts 2 and 3
 
