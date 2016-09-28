@@ -22,7 +22,7 @@
 
   - **(d)** the provision described in section EZ 22(4) (Base value and total deductions in section EE 56: before 1 April 1995).
 
-### Treatment of assets not available for use
+### Second amount for purposes of subsection (1)
 
 - **(3)** The amount is all deductions for amounts of depreciation loss, calculated using the method described in subsection (4), that, in the period described in subsection (5),—
 

@@ -4,9 +4,13 @@
 
 ## 1: Income threshold
 
-- **(1)** The threshold income for an applicant who is not a member of a group of applicants is $80,000.
+- **(1)** The threshold income for an applicant who is not a member of a group of applicants is $85,000.
 
-- **(2)** The threshold income for the members of a group of applicants is $120,000 in total for the group.
+- **(2)** The threshold income for the members of a group of applicants is $130,000 in total for the group.
+
+> Schedule 34 clause 1(1): amended (with effect on 1 August 2016), on 29 September 2016, by regulation 3(2) of the Taxation (Thresholds for Community Housing Entities) Regulations 2016 (LI 2016/220).
+
+> Schedule 34 clause 1(2): amended (with effect on 1 August 2016), on 29 September 2016, by regulation 3(3) of the Taxation (Thresholds for Community Housing Entities) Regulations 2016 (LI 2016/220).
 
 ## 2: Threshold asset value
 
@@ -14,11 +18,17 @@
 
 - **(2)** The threshold asset value for an applicant who has been a land owner before applying for assistance from the entity in a proposed purchase is—
 
-  - **(a)** $110,000, if the proposed purchase is of an estate in land in Auckland:
+  - **(a)** $120,000, if the proposed purchase is of an estate in land in Auckland:
 
-  - **(b)** $90,000, if the proposed purchase is of an estate in land in Hamilton City, Tauranga City, Western Bay of Plenty District, Kapiti Coast District, Porirua City, Upper Hutt City, Hutt City, Wellington City, Nelson City, Tasman District, Waimakariri District, Christchurch City, Selwyn District, or Queenstown Lakes District:
+  - **(b)** $100,000, if the proposed purchase is of an estate in land in Hamilton City, Tauranga City, Western Bay of Plenty District, Kapiti Coast District, Porirua City, Upper Hutt City, Hutt City, Wellington City, Nelson City, Tasman District, Waimakariri District, Christchurch City, Selwyn District, or Queenstown Lakes District:
 
-  - **(c)** $70,000, if the proposed purchase is of an estate in land in a geographical area of New Zealand not listed in paragraphs (a) and (b).
+  - **(c)** $80,000, if the proposed purchase is of an estate in land in a geographical area of New Zealand not listed in paragraphs (a) and (b).
+
+> Schedule 34 clause 2(2)﻿(a): amended (with effect on 1 August 2016), on 29 September 2016, by regulation 3(4) of the Taxation (Thresholds for Community Housing Entities) Regulations 2016 (LI 2016/220).
+
+> Schedule 34 clause 2(2)﻿(b): amended (with effect on 1 August 2016), on 29 September 2016, by regulation 3(5) of the Taxation (Thresholds for Community Housing Entities) Regulations 2016 (LI 2016/220).
+
+> Schedule 34 clause 2(2)﻿(c): amended (with effect on 1 August 2016), on 29 September 2016, by regulation 3(6) of the Taxation (Thresholds for Community Housing Entities) Regulations 2016 (LI 2016/220).
 
 ## 3: Meaning of terms
 
