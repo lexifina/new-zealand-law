@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Medicines (Deferral of Expiry of Part 7A) Order 2016 (LI 2016/186): clause 3
+
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
 Medicines Amendment Act 2013
@@ -26,8 +28,6 @@ Medicines Amendment Act 2013
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-Medicines (Deferral of Expiry of Part 7A) Order 2011 (SR 2011/283): clause 3
 
 Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
