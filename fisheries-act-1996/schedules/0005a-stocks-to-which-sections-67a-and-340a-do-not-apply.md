@@ -2,17 +2,7 @@
 
 *Made under ss 67A, 340A*
 
-ANG11
-
-ANG12
-
 ANG13
-
-ANG14
-
-ANG15
-
-ANG16
 
 COC1A
 
@@ -40,6 +30,16 @@ CRA9
 
 CRA10
 
+LFE11
+
+LFE12
+
+LFE14
+
+LFE15
+
+LFE16
+
 LFE17
 
 OYS7
@@ -60,7 +60,21 @@ SCA7
 
 SCACS
 
+SFE11
+
+SFE12
+
+SFE14
+
+SFE15
+
+SFE16
+
 SFE17
+
+> Schedule 5A: amended, on 1 October 2016, by clause 8(2) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+
+> Schedule 5A: amended, on 1 October 2016, by clause 8(3) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 
 > Schedule 5A: amended, on 1 October 2013, by clause 3 of the Fisheries (Schedules 5A and 6) Order 2012 (SR 2012/353).
 

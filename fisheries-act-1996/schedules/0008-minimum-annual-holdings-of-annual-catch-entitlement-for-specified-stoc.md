@@ -6,12 +6,7 @@
 
 | *Stock* | *Minimum holding**(tonnes)* |
 | --- | --- |
-| ANG11 | 4 |
-| ANG12 | 4 |
 | ANG13 | 4 |
-| ANG14 | 4 |
-| ANG15 | 4 |
-| ANG16 | 4 |
 | CRA1 | 3 |
 | CRA2 | 3 |
 | CRA3 | 3 |
@@ -22,6 +17,11 @@
 | CRA8 | 3 |
 | CRA9 | 3 |
 | CRA10 | 3 |
+| LFE11 | 2 |
+| LFE12 | 2 |
+| LFE14 | 2 |
+| LFE15 | 2 |
+| LFE16 | 2 |
 | OYS7 | 3 |
 | PAU1 | 1 |
 | PAU2 | 1 |
@@ -36,6 +36,15 @@
 | PAU10 | 1 |
 | SCA1 | 3 |
 | SCA7 | 3 |
+| SFE11 | 2 |
+| SFE12 | 2 |
+| SFE14 | 2 |
+| SFE15 | 2 |
+| SFE16 | 2 |
+
+> Schedule 8 Part 1: amended, on 1 October 2016, by clause 4(2) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
+
+> Schedule 8 Part 1: amended, on 1 October 2016, by clause 4(3) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
 
 > Schedule 8 Part 1: amended, on 1 October 2007, by clause 6 of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
 
