@@ -149,6 +149,22 @@
 
   - **((b))** **prizes** is the total amount of all prizes paid and payable in money in relation to the supply.
 
+- **(14B)** If a supply of services is treated as having been made under section 5(10B), the consideration for the supply is calculated using the formula—
+
+> amounts received from residents − prizes paid to residents.
+
+- **(14C)** In the formula in subsection (14B),—
+
+  - **(a)** *amounts received from residents* is the total amount in money received in relation to the supply by the non-resident person who conducts the gambling or the prize competition, as applicable, from all persons resident in New Zealand:
+
+  - **(b)** *prizes paid to residents* is the total amount of all prizes paid and payable in money to persons resident in New Zealand in relation to the supply.
+
+- **((14D))** If amounts of consideration calculated under subsection (14B) for all of the non-resident’s supplies of gambling or prize competitions for a taxable period are added together (the *total consideration*), and the total consideration is a negative amount, then the negative amount may be used to reduce a corresponding positive amount of total consideration for the next taxable period.
+
+- **(14E)** If, after the use of the negative amount described in subsection (14D), an excess negative amount remains, the excess amount may be used to reduce a positive amount of total consideration in the immediately following taxable period.
+
+- **(14F)** Subsection (14E) continues to apply until the excess amount is extinguished.
+
 - **(15)** For the purposes of subsection (14), the terms *gambling* and *New Zealand lottery* have the meanings set out in section 4(1) of the Gambling Act 2003.
 
 - **(15A)** If a supply is treated as having been made under section 5(11B), the consideration in money for the supply (less any amount paid out by the casino as winnings in respect of gambling or for the redemption of chips) must be treated—
@@ -159,7 +175,7 @@
 
 - **(15B)** For the purposes of subsection (15A), the terms **casino venue**, **chip**, and **gambling** have the meanings set out in section 4(1) of the Gambling Act 2003.
 
-- **(15C)** If a non-resident makes a supply of services to a resident who is a member of the same group of companies under section IA 6 of the Income Tax Act 2007 as the supplier, or who is treated by section 56B as being a separate person from the supplier, and the supply is treated by sections 5B and 8(4B) as being made in New Zealand by the recipient of the supply, the value of the supply is determined as if the consideration for the supply did not include—
+- **(15C)** If a non-resident makes a supply of services to a resident who is a member of the same group of companies under section IA 6 of the Income Tax Act 2007 as the supplier, or who is treated by section 56B as being a separate person from the supplier, and the supply is treated by sections 5B and 8(4B) as being made in New Zealand by the recipient of the supply, or section 20(3JC) applies, the value of the supply is determined as if the consideration for the supply did not include—
 
   - **(a)** the amount of the consideration for the supply that represents salary or wages paid to an employee of—
 
@@ -236,10 +252,16 @@
 - Section 10(12A): repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 10(13): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 10(14): replaced, on 17 July 2013, by section 123 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 10(14B): inserted, on 1 October 2016, by section 57(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 10(14C): inserted, on 1 October 2016, by section 57(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 10(14D): inserted, on 1 October 2016, by section 57(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 10(14E): inserted, on 1 October 2016, by section 57(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 10(14F): inserted, on 1 October 2016, by section 57(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 10(15): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 10(15A): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 10(15B): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 10(15C): inserted, on 1 January 2005, by section 148(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(15C): amended, on 1 October 2016, by section 57(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 10(15C): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(15C)﻿(a)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(15C)﻿(b)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

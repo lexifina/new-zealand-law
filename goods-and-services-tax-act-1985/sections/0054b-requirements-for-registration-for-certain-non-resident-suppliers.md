@@ -1,4 +1,4 @@
-# Section 54B: Non-residents: registration
+# Section 54B: Requirements for registration for certain non-resident suppliers
 
 - **(1)** Despite section 51(3), the Commissioner may register a person who is a non-resident and has not become liable to be registered under section 51(1) if the Commissioner is satisfied that the person meets the following requirements:
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 54B: inserted, on 1 April 2014, by section 141 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 54B heading: replaced, on 1 October 2016, by section 68 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

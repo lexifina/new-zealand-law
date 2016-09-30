@@ -123,7 +123,9 @@
 
   - **(b)** for a prize competition, by the person who conducts the prize competition.
 
-- **(11)** For the purposes of subsection (10)—
+- **(10B)** For the purposes of this Act, when a person who is resident in New Zealand pays an amount of money to participate in gambling or in a prize competition through a supply of remote services that are physically performed outside New Zealand, the payment is treated as a payment for a supply of services by the person who conducts the gambling or prize competition, as applicable.
+
+- **(11)** For the purposes of subsections (10) and (10B)—
 
   - **(a)** the terms **gambling**, **New Zealand lottery**, **licensed promoter**, and **society** have the meanings set out in section 4(1) of the Gambling Act 2003:
 
@@ -187,7 +189,9 @@
 
   - **(b)** that payment is in respect of an entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the Accident Compensation Act 2001); or
 
-  - **(c)** the supply of the contract of insurance is a supply that is chargeable with tax only because sections 5B and 8(4B) apply to it.
+  - **(c)** the supply of the contract of insurance is a supply that is chargeable with tax only because sections 5B and 8(4B) apply to it; or
+
+  - **(d)** the supply of the contract of insurance is a supply of remote services that is zero-rated under section 11A(1)﻿(x).
 
 - **(13A)** For the purposes of this Act, if a registered person receives any refund of excise duty or excise-equivalent duty paid out of a Crown Bank Account under section 41 of the Land Transport Management Act 2003, that refund is, to the extent that it relates to excise duty or excise-equivalent duty incurred for the principal purpose of making taxable supplies, deemed to be consideration received for a supply of services by that registered person in the course or furtherance of that person's taxable activity.
 
@@ -246,6 +250,22 @@
 
 - **(26)** A supply under subsection (25) is treated for tax purposes in the same way as the supply to which the amount charged for the late payment relates.
 
+- **(27)** The Commissioner may treat a person resident in New Zealand who receives a supply of remote services to which section 8(3)﻿(c) applies as if they were making a supply of services that is chargeable with tax under section 8(1) if—
+
+  - **(a)** the person has, for the purposes of avoiding the payment of tax, knowingly notified a fact or provided information under section 8B(6) that is altered, false, or misleading; and
+
+  - **(b)** after the date on which the services have been physically performed, it is found that the notification or provision of information has led to the supply being treated as—
+
+    - **(i)** zero-rated under section 11A(1)﻿(x); or
+
+    - **(ii)** not being a service supplied in New Zealand; and
+
+  - **(c)** either—
+
+    - **(i)** the act of the person described in paragraph (a) is a repeated occurrence:
+
+    - **(ii)** the amount of tax that was not charged on the supply through the act described in paragraph (a) is substantial.
+
 ## History
 
 - Section 5(2): substituted, on 19 December 1989, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
@@ -286,7 +306,9 @@
 - Section 5(8): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 5(9): repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 5(10): replaced, on 17 July 2013, by section 121(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 5(10B): inserted, on 1 October 2016, by section 53(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 5(11): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(11): amended, on 1 October 2016, by section 53(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 5(11A): repealed, on 1 August 1990, by section 3(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 5(11B): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 5(11C): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
@@ -313,6 +335,8 @@
 - Section 5(13) proviso paragraph (b): amended (with effect on 1 January 2005), on 2 November 2012, by section 209(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 5(13) proviso paragraph (b): amended, on 1 April 2002, by section 338 of the Accident Compensation Act 2001 (2001 No 49).
 - Section 5(13) proviso paragraph (c): inserted (with effect on 1 January 2005), on 2 November 2012, by section 209(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 5(13) proviso paragraph (c): amended, on 1 October 2016, by section 53(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 5(13) proviso paragraph (d): inserted, on 1 October 2016, by section 53(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 5(13A): substituted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 5(13A): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
 - Section 5(13B): inserted, on 2 September 1996 (applying to supplies made on or after 1 October 1986), by section 52(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
@@ -331,3 +355,4 @@
 - Section 5(24): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(25): inserted (with effect on 1 April 2003), on 2 November 2012, by section 209(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 5(26): inserted (with effect on 1 April 2003), on 2 November 2012, by section 209(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 5(27): inserted, on 1 October 2016, by section 53(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

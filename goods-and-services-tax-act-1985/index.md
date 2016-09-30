@@ -22,6 +22,7 @@
 
 - [Section 8: Imposition of goods and services tax on supply](sections/0008-imposition-of-goods-and-services-tax-on-supply.md)
 - [Section 8A: Certain supplies of telecommunications services](sections/0008a-certain-supplies-of-telecommunications-services.md)
+- [Section 8B: Remote services: determining residence and status of recipients](sections/0008b-remote-services-determining-residence-and-status-of-recipients.md)
 - [Section 9: Time of supply](sections/0009-time-of-supply.md)
 - [Section 10: Value of supply of goods and services](sections/0010-value-of-supply-of-goods-and-services.md)
 - [Section 11: Zero-rating of goods](sections/0011-zero-rating-of-goods.md)
@@ -134,8 +135,8 @@
 - [Section 52: Cancellation of registration](sections/0052-cancellation-of-registration.md)
 - [Section 53: Registered person to notify change of status](sections/0053-registered-person-to-notify-change-of-status.md)
 - [Section 54: Liabilities not affected by ceasing to be registered person](sections/0054-liabilities-not-affected-by-ceasing-to-be-registered-person.md)
-- [Section 54B: Non-residents: registration](sections/0054b-non-residents-registration.md)
-- [Section 54C: Non-residents: cancellation of registration](sections/0054c-non-residents-cancellation-of-registration.md)
+- [Section 54B: Requirements for registration for certain non-resident suppliers](sections/0054b-requirements-for-registration-for-certain-non-resident-suppliers.md)
+- [Section 54C: Cancellation of registration of certain non-resident suppliers](sections/0054c-cancellation-of-registration-of-certain-non-resident-suppliers.md)
 
 ### Part 9: Special cases
 
@@ -147,6 +148,8 @@
 - [Section 59: Liability of agent of absentee principal for returns and tax](sections/0059-liability-of-agent-of-absentee-principal-for-returns-and-tax.md)
 - [Section 60: Agents and auctioneers](sections/0060-agents-and-auctioneers.md)
 - [Section 60B: Nominated recipients of supplies](sections/0060b-nominated-recipients-of-supplies.md)
+- [Section 60C: Electronic marketplaces](sections/0060c-electronic-marketplaces.md)
+- [Section 60D: Approved marketplaces](sections/0060d-approved-marketplaces.md)
 - [Section 61: Liability for tax payable by company left with insufficient assets](sections/0061-liability-for-tax-payable-by-company-left-with-insufficient-assets.md)
 - [Section 61A: Company amalgamations](sections/0061a-company-amalgamations.md)
 - [Section 61B: Application of Part 9 of Tax Administration Act 1994](sections/0061b-application-of-part-9-of-tax-administration-act-1994.md) *(repealed)*
@@ -174,7 +177,7 @@
 - [Section 75: Keeping of records](sections/0075-keeping-of-records.md)
 - [Section 75B: General rules for giving information or communicating matters](sections/0075b-general-rules-for-giving-information-or-communicating-matters.md)
 - [Section 76: Avoidance](sections/0076-avoidance.md)
-- [Section 77: New Zealand currency](sections/0077-new-zealand-currency.md)
+- [Section 77: New Zealand or foreign currency](sections/0077-new-zealand-or-foreign-currency.md)
 - [Section 78: Effect of imposition or alteration of tax](sections/0078-effect-of-imposition-or-alteration-of-tax.md)
 - [Section 78AA: Exceptions to effect of increase of tax](sections/0078aa-exceptions-to-effect-of-increase-of-tax.md)
 - [Section 78A: Returns to be furnished in 2 parts for taxable period in which change in rate of tax occurs](sections/0078a-returns-to-be-furnished-in-2-parts-for-taxable-period-in-which-change.md)
@@ -196,5 +199,6 @@
 - [Section 84: Supplies prior to 1 October 1986](sections/0084-supplies-prior-to-1-october-1986.md)
 - [Section 84B: Supplies of services made before insertion of section 8(4B)](sections/0084b-supplies-of-services-made-before-insertion-of-section-8-4b.md)
 - [Section 85: Certain contracts entered into on or before 20 August 1985](sections/0085-certain-contracts-entered-into-on-or-before-20-august-1985.md)
+- [Section 85B: Certain contracts entered into before 1 October 2016](sections/0085b-certain-contracts-entered-into-before-1-october-2016.md)
 - [Section 86: Alternative method of accounting for transitional supplies](sections/0086-alternative-method-of-accounting-for-transitional-supplies.md)
 - [Section 87: Change of accounting basis: transitional provision for certain local authorities](sections/0087-change-of-accounting-basis-transitional-provision-for-certain-local-au.md)

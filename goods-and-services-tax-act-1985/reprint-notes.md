@@ -22,6 +22,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Taxation (Transformation:
 First Phase Simplification and Other Measures) Act 2016 (2016 No 27): sections 182–207
 
+Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21):
+Part 3
+
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): sections 273–282
 
 Taxation (Social Housing Reform) Act 2015
@@ -178,8 +181,6 @@ Goods and Services Tax Amendment Act 1992 (1992 No 2)
 Goods and Services Tax Amendment Act (No 3) 1991
 
 Goods and Services Tax Amendment Act 1991 (1991 No 11)
-
-Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93)
 
 Goods and Services Tax Amendment Act 1990
 

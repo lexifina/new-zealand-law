@@ -28,15 +28,17 @@
 - **(2F)** For the purposes of subsections (2B) and (2C), services that consist of the facilitation of inbound tour operations means the services that a registered person provides in packaging 1 or more domestic tourism products and services in New Zealand and selling them outside New Zealand to a non-resident person.
   The tourism products and services may include accommodation, meals, transport, and other activities.
 
-- **(3)** Despite subsection (2), goods and services are treated as being supplied in New Zealand if the supplier is a non-resident and either—
+- **(3)** Despite subsection (2), goods and services are treated as being supplied in New Zealand if the supplier is a non-resident and—
 
   - **(a)** the goods are in New Zealand at the time of the supply; or
 
-  - **(b)** the services are physically performed in New Zealand by a person who is in New Zealand at the time the services are performed.
+  - **(b)** the services are physically performed in New Zealand by a person who is in New Zealand at the time the services are performed; or
 
-- **(4)** Despite subsection (3), if a supplier who is a non-resident supplies goods and services, to which subsection (3) would apply but for this subsection, to a registered person for the purposes of carrying on the registered person's taxable activity, the goods and services are treated as being supplied outside New Zealand unless the supplier and the recipient of the supply agree that this subsection will not apply to the supply.
+  - **(c)** the services are remote services supplied to a person resident in New Zealand, other than services that are physically performed in New Zealand by a person who is in New Zealand at the time the services are performed.
 
-- **(4B)** Despite subsection (2), a supply of services that is not treated as being made in New Zealand by subsections (3)﻿(b) and (4) is treated as being made in New Zealand if—
+- **(4)** Despite subsection (3), if a supplier who is a non-resident supplies goods and services, to which subsection (3)﻿(a) or (b) would apply but for this subsection, to a registered person for the purposes of carrying on the registered person's taxable activity, the goods and services are treated as being supplied outside New Zealand unless the supplier and the recipient of the supply agree that this subsection will not apply to the supply.
+
+- **(4B)** Despite subsection (2), a supply of services that is treated as not being made in New Zealand by subsections (4) or (4D) is treated as being made in New Zealand if—
 
   - **(a)** the services are supplied by a non-resident to a resident; and
 
@@ -50,7 +52,9 @@
 
 - **(4C)** An allocation of costs by a non-resident to a resident is treated as being a supply of services that satisfies section 8(4B)﻿(a) and (c), and the amount provided to the non-resident by the resident under the allocation is treated as being the consideration for the supply.
 
-- **(5)** Subsections (3), (4) and (4B) do not apply to supplies of telecommunications services.
+- **(4D)** Despite subsection (3), if a non-resident supplier supplies remote services to which subsection (3)﻿(c) would apply but for this subsection to a registered person for the purposes of carrying on the registered person’s taxable activity, the services are treated as being supplied outside New Zealand unless the supplier chooses to treat the supply as made in New Zealand.
+
+- **(5)** Subsections (3), (4), (4B), and (4D) do not apply to supplies of telecommunications services.
 
 - **(6)** Despite subsection (2), telecommunications services are treated as being supplied in New Zealand if the supplier is a non-resident and a person, physically in New Zealand, initiates the supply from a telecommunications supplier, whether or not the person initiates the supply on behalf of another person.
 
@@ -83,14 +87,21 @@
 - Section 8(2E): amended, on 2 June 2016, by section 184 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 8(2F): inserted (with effect on 1 July 2007), on 8 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 8(3): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(3): amended, on 1 October 2016, by section 54(1)﻿(a) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(3): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(3)﻿(b): amended, on 1 October 2016, by section 54(1)﻿(b) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 8(3)﻿(c): inserted, on 1 October 2016, by section 54(1)﻿(c) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(4): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(4): amended, on 1 October 2016, by section 54(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(4): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(4B): inserted, on 1 January 2005, by section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(4B): amended, on 1 October 2016, by section 54(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(4B)﻿(b): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 7(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 8(4B)﻿(b)﻿(ii): amended (with effect on 1 April 2011), on 2 November 2012, by section 210 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 8(4C): inserted, on 1 January 2005, by section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(4D): inserted, on 1 October 2016, by section 54(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(5): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(5): amended, on 1 October 2016, by section 54(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(5): amended, on 1 January 2005, by section 146(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(6): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(6): amended, on 25 November 2003, by section 146(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

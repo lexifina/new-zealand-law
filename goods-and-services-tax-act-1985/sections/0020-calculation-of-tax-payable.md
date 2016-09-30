@@ -56,11 +56,19 @@
 
     - **(v)** does not apply where that payment is made in respect of any entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the Accident Compensation Act 2001):
 
-    - **(vi)** does not apply to the supply of a contract of insurance when the supplier is not required to account for output tax on the supply; and
+    - **(vi)** does not apply to the supply of a contract of insurance when the supplier is not required to account for output tax on the supply:
+
+    - **(vii)** does not apply to the supply of a contract of insurance that is zero-rated under section 11A(1)﻿(x); and
 
   - **(da)**
 
   - **(db)** an amount equal to the tax fraction of the payment of a recovered amount to which section 5(13B) applies; and
+
+  - **(dc)** an amount of output tax charged on a supply of remote services to the extent that the supplier has, in relation to the supply, incurred liability for, returned, and paid a consumption tax in another country or territory, when the remote services are—
+
+    - **(i)** physically performed in New Zealand; and
+
+    - **(ii)** supplied to a non-resident person in New Zealand who is not a registered person; and
 
   - **(e)** any amount calculated under sections 21D(1) and (3)﻿(a), and 21F; and
 
@@ -165,6 +173,22 @@
 
   - **(b)** make adjustments under section 20G(4) and (5) in relation to the taxable supply referred to in paragraph (a).
 
+- **(3JC)** For a supply of remote services to which section 11A(1)﻿(j) or (x) applies, if the recipient of the supply—
+
+  - **(a)** estimates at the time of acquisition that the percentage intended use of the services is less than 95%, then the recipient must, on acquisition—
+
+    - **(i)** identify the nominal amount of tax (the **nominal GST component**) that would be chargeable on the value of the supply, as if the value were equal to the consideration charged for the supply, at the rate set out in section 8(1); and
+
+    - **(ii)** based on the percentage intended use of the services, account for output tax under subsection (4) for the proportion of the nominal GST component for any non-taxable use of the services:
+
+  - **(b)** determines at the end of an adjustment period that the percentage actual use of the services is less than 95%, then the recipient must, at the end of the adjustment period—
+
+    - **(i)** identify the nominal GST component that would have been chargeable on the value of the supply, as if the value were equal to the consideration charged for the supply, at the rate set out in section 8(1); and
+
+    - **(ii)** based on their percentage actual use of the services, account for output tax under subsection (4) for the proportion of the nominal GST component for any non-taxable use of the services:
+
+  - **(c)** is required to account for output tax under paragraph (a) or (b), then the recipient must, for later adjustment periods, make adjustments under the apportionment rules set out in sections 20G and 21 to 21H in relation to the taxable supply referred to in paragraph (a) or (b).
+
 - **(3K)** For the purposes of subsections (3) and (3C), and the definitions of **percentage actual use** and **percentage intended use** in section 21G(1), to the extent to which a non-profit body that is resident in New Zealand uses goods or services other than for making exempt supplies, the goods or services are treated as being used for making taxable supplies.
 
 - **(3L)** For the purposes of subsection (3), for a non-resident person who is registered under section 54B, input tax may be deducted only to the extent to which the goods or services are used for, or are available for use in, making taxable supplies, treating all the supplies made by the person as if they were made and received in New Zealand.
@@ -196,6 +220,10 @@
 
 - **(4B)** A person who is treated under section 5(23) as a supplier of goods under section 11(1)﻿(mb) is denied a deduction under subsection (3) in relation to the supply.
   However, this subsection does not apply to a person required to account for tax under section 5(23) who is either a registered person or later becomes a registered person and uses the relevant goods for making taxable supplies.
+
+- **(4C)** For a supply of remote services to which section 8(3)﻿(c) applies, a recipient of the supply is denied a deduction of input tax in relation to the supply unless the recipient has obtained a tax invoice under section 24(5B).
+
+- **(4D)** Subsection (4C) does not apply to a supply of remote services that is treated by section 5B as being made by the recipient and the recipient has accounted for the output tax charged on the supply.
 
 - **(5)** If, in relation to any taxable period and any registered person, the total amount that may be deducted under subsection (3) exceeds the aggregate amount of the output tax of that registered person attributable to that taxable period, the amount of the excess shall, subject to this Act, be refunded to that registered person by the Commissioner pursuant to section 46.
 
@@ -245,8 +273,11 @@
 - Section 20(3)﻿(d) proviso subparagraph (v): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 20(3)﻿(d) proviso subparagraph (v): amended, on 1 April 2002, by section 338 of the Accident Compensation Act 2001 (2001 No 49).
 - Section 20(3)﻿(d) proviso subparagraph (vi): inserted (with effect on 1 January 2005), on 2 November 2012, by section 214(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 20(3)﻿(d) proviso subparagraph (vi): amended, on 1 October 2016, by section 60(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 20(3)﻿(d) proviso subparagraph (vii): inserted, on 1 October 2016, by section 60(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(3)﻿(da): repealed, on 1 August 1990, by section 8(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 20(3)﻿(db): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 99(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)﻿(dc): inserted, on 1 October 2016, by section 60(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(3)﻿(e): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3)﻿(ea): repealed, on 10 October 2000 (applying on 10 October 2000), by section 99(7) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 20(3)﻿(g): added, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 11(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
@@ -273,6 +304,7 @@
 - Section 20(3J)﻿(a)﻿(iii): amended (with effect on 1 April 2011), on 2 November 2012, by section 214(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 20(3J)﻿(b): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 130(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3JB): inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 130(4) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 20(3JC): inserted, on 1 October 2016, by section 60(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(3K): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3K): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 190(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 20(3K): amended, on 1 April 2014, by section 130(5) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -288,4 +320,6 @@
 - Section 20(4)﻿(c): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(4B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(4B): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 190(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 20(4C): inserted, on 1 October 2016, by section 60(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 20(4D): inserted, on 1 October 2016, by section 60(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(5): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 99(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

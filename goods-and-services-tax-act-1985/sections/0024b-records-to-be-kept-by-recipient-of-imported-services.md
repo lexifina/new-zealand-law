@@ -1,6 +1,6 @@
 # Section 24B: Records to be kept by recipient of imported services
 
-A registered person who receives a supply of services that is treated by section 8(4B) as being made in New Zealand must maintain sufficient records of the supply to enable the following particulars to be ascertained:
+A registered person who receives a supply of services that is treated by section 8(4B) as being made in New Zealand, or who is required to account for output tax under section 20(3JC), must maintain sufficient records of the supply to enable the following particulars to be ascertained:
 
 - **(a)** the name and address of the supplier:
 
@@ -19,3 +19,4 @@ A registered person who receives a supply of services that is treated by section
 ## History
 
 - Section 24B: inserted, on 1 January 2005, by section 158 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 24B: amended, on 1 October 2016, by section 63 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

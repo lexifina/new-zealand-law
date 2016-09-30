@@ -56,9 +56,37 @@
 
   - **(e)** the consideration for the supply and a statement that it includes a charge in respect of tax:
 
-  provided that this subsection shall not apply to a supply that is charged with tax pursuant to section 11, 11A, 11AB or 11B.
+  provided that this subsection does not apply to a supply—
 
-- **(5)** Notwithstanding any other provision of this Act, a supplier shall not be required to provide a tax invoice if the consideration in money for a supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare).
+  - **(f)** that is charged with tax pursuant to section 11, 11A, 11AB, or 11B:
+
+  - **(g)** for which a supplier made an election under subsection (5B).
+
+- **(5)** Notwithstanding any other provision of this Act, a supplier is not required to provide a tax invoice if—
+
+  - **(a)** the consideration in money for a supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare):
+
+  - **(b)** the supplier is a non-resident supplier of remote services to which section 8(3)﻿(c) applies.
+
+- **(5B)** Despite subsection (5), a supplier may choose to provide a tax invoice to the recipient of the services if—
+
+  - **(a)** the supplier is a non-resident supplier of remote services to which section 8(3)﻿(c) applies, and—
+
+    - **(i)** section 8(4) was incorrectly applied to the treatment of the supply, so that the services were treated as being supplied in New Zealand when they should have been treated as being supplied outside New Zealand; or
+
+    - **(ii)** section 11A(1)﻿(x) was incorrectly applied to the treatment of the supply, so that the supply was not zero-rated when it should have been; and
+
+  - **(b)** the consideration in money for the supply, in New Zealand currency as at the time of the supply, does not exceed $1,000; and
+
+  - **(c)** the recipient—
+
+    - **(i)** notifies the supplier that they are a registered person:
+
+    - **(ii)** provides their registration number or New Zealand business number to the supplier.
+
+- **(5C)** Subsection (5B) does not apply to the supply of a contract of insurance.
+
+- **(5D)** If an election is made under subsection (5B) in circumstances where section 8(4) was incorrectly applied to the treatment of the supply, the supplier and the recipient are treated as agreeing that section 8(4) will not apply to the supply.
 
 - **(6)** Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a tax invoice be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,—
 
@@ -115,9 +143,11 @@
 - Section 24(3)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(3)﻿(d): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(4): amended, on 10 October 2000 (applying on and after 1 October 2000), by section 102(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 24(4) proviso: amended, on 1 July 2003, by section 159 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 24(4) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by section 102(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 24(5): amended, on 8 August 1990 (applying with respect to taxable supplies made on or after 1 October 1990), by section 7(1)﻿(b) of the Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93).
+- Section 24(4) proviso: replaced, on 1 October 2016, by section 62(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(5): replaced, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(5B): inserted, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(5C): inserted, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(5D): inserted, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24(6): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(6A): inserted, on 19 December 1989, by section 11(4) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 24(7): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

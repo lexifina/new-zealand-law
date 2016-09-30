@@ -1,4 +1,4 @@
-# Section 54C: Non-residents: cancellation of registration
+# Section 54C: Cancellation of registration of certain non-resident suppliers
 
 - **(1)** Section 52 applies to the cancellation of registration of a non-resident person registered under section 54B as modified by this section.
 
@@ -17,5 +17,6 @@
 ## History
 
 - Section 54C: inserted, on 1 April 2014, by section 141 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 54C heading: replaced, on 1 October 2016, by section 69 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 54C(3)﻿(a): amended (with effect on 1 April 2014), on 30 June 2014, by section 195(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 54C(3)﻿(b): amended (with effect on 1 April 2014), on 30 June 2014, by section 195(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

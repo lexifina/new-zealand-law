@@ -1,6 +1,6 @@
 # Section 21G: Definitions and requirements for apportioned supplies and adjustment periods
 
-- **(1)** For the purposes of this section and sections 8(4B)﻿(b), 9(2)﻿(h), 20(3H), 20G, 21 to 21F, and 21H,—
+- **(1)** For the purposes of this section and sections 8(4B)﻿(b), 9(2)﻿(h), 20(3H) and (3JC), 20G, 21 to 21F, and 21H,—
 
   - **(a)** **percentage actual use**, for a registered person and an adjustment period,—
 
@@ -64,6 +64,7 @@
 ## History
 
 - Section 21G: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 15(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21G(1): amended, on 1 October 2016, by section 61 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 21G(1): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 134(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 21G(2): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 134(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 21G(4): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 134(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

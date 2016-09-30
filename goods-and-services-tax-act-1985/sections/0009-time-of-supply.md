@@ -24,7 +24,7 @@
 
   - **(d)** where that supply is deemed to be made pursuant to section 5(8), when and to the extent that the amount of the money is dealt with as specified in that section:
 
-  - **(e)** if the supply is made under section 5(10),—
+  - **(e)** if the supply is made under section 5(10) or (10B),—
 
     - **(i)** for an amount of money paid by a person to participate in gambling (including a New Zealand lottery), on the date on which the first drawing or determination of a result commences, but this subparagraph does not apply to an instant game that is a *New Zealand lottery* or *gambling* played by means of a gaming machine as defined in section 4(1) of the Gambling Act 2003:
 
@@ -95,6 +95,7 @@
 - Section 9(2)﻿(c) proviso: amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 9(2)﻿(d): substituted (with effect on 3 December 1985), on 8 August 1986, by section 7(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(2)﻿(e): replaced, on 17 July 2013, by section 122 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 9(2)﻿(e): amended, on 1 October 2016, by section 56 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 9(2)﻿(g): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 9(2)﻿(g): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 8(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 9(2)﻿(h): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 8(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

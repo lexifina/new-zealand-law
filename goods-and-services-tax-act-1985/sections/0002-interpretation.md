@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, other than in section 12, unless the context otherwise requires,—
 
-  **adjustment period**, for a supply of goods or services to which sections 8(4B)﻿(b), 9(2)﻿(h), 20(3C) to (3J), and 21 to 21H apply, means a first or subsequent adjustment period referred to in section 21G(2)
+  **adjustment period**, for a supply of goods or services to which sections 8(4B)﻿(b), 9(2)﻿(h), 20(3C) to (3J) and (3JC), and 21 to 21H apply, means a first or subsequent adjustment period referred to in section 21G(2)
 
   **apply**, for a mode of communication, has the meaning set out in section 14C of the Tax Administration Act 1994
 
@@ -98,6 +98,14 @@
 
   - **(c)** excludes a commercial dwelling
 
+  **electronic marketplace**—
+
+  - **(a)** means a marketplace that is operated by electronic means through which a person (the underlying supplier) makes a supply of remote services by electronic means through another person (the operator of the marketplace) to a third person (the recipient); and
+
+  - **(b)** includes a website, internet portal, gateway, store, distribution platform, or other similar marketplace; and
+
+  - **(c)** does not include a marketplace that solely processes payments
+
   **emissions unit** means a unit as defined in section 4(1) of the Climate Change Response Act 2002
 
   **exempt supply** means a supply that is exempt from tax pursuant to section 14
@@ -120,7 +128,7 @@
 
   - **(c)** the supplier carries on, or is to carry on, that taxable activity or that part of a taxable activity up to the time of its transfer to the recipient
 
-  **goods** means all kinds of personal or real property; but does not include choses in action, money or a product that is transmitted by a non-resident to a resident by means of a wire, cable, radio, optical or other electromagnetic system or by means of a similar technical system
+  **goods** means all kinds of personal or real property; but does not include choses in action, money or a product that is transmitted by means of a wire, cable, radio, optical or other electromagnetic system or by means of a similar technical system
 
   **hire**, in relation to goods, includes a letting on any terms, including a lease
 
@@ -196,6 +204,12 @@
 
   **loyalty programme** means a consumer incentive scheme under which a customer can obtain loyalty points that are redeemable for goods or services
 
+  **marketplace** means—
+
+  - **(a)** an electronic marketplace:
+
+  - **(b)** a marketplace approved under section 60D as a supplier of remote services
+
   **member** includes a partner, a joint venturer, a trustee, or a member of an unincorporated body
 
   **money** includes—
@@ -250,11 +264,11 @@
 
   **partnership** and **partner** have the meanings set out in the Partnership Act 1908
 
-  **percentage actual use** is defined in section 21G(1)﻿(a) for the purposes of sections 8(4B)﻿(b), 9(2)﻿(h), and 21 to 21H
+  **percentage actual use** is defined in section 21G(1)﻿(a) for the purposes of sections 8(4B)﻿(b), 9(2)﻿(h), 20(3JC), 20G, and 21 to 21H
 
-  **percentage difference** is defined in section 21G(1)﻿(c) for the purposes of sections 21 to 21H
+  **percentage difference** is defined in section 21G(1)﻿(c) for the purposes of sections 20G and 21 to 21H
 
-  **percentage intended use** is defined in section 21G(1)﻿(b) for the purposes of sections 8(4B)﻿(b), 20(3H), and 21 to 21H
+  **percentage intended use** is defined in section 21G(1)﻿(b) for the purposes of sections 8(4B)﻿(b), 20(3H), 20(3JC), 20G, and 21 to 21H
 
   **person** includes a company, an unincorporated body of persons, a public authority, and a local authority
 
@@ -289,6 +303,12 @@
   **registered person** means a person who is registered or is liable to be registered under this Act
 
   **registration number**, in relation to any registered person, means the number allocated to that registered person for the purposes of this Act
+
+  **remote services** means a service that, at the time of the performance of the service, has no necessary connection between—
+
+  - **(a)** the place where the service is physically performed; and
+
+  - **(b)** the location of the recipient of the services
 
   **request**, for a mode of communication, has the meaning set out in section 14B of the Tax Administration Act 1994
 
@@ -395,6 +415,7 @@
 - Section 2(1): amended, on 1 October 2000 (applying on and after 10 October 1996), by section 82(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *additional tax*: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(1) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *adjustment period*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *adjustment period*: amended, on 1 October 2016, by section 52(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *apply*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *ask*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *associated persons*: repealed, on 10 October 2000 (applying on 10 October 2000), by section 82(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -418,9 +439,11 @@
 - Section 2(1) *dwelling*: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *dwelling* paragraph (b)﻿(ii): amended (with effect on 1 April 2011), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *dwelling* paragraph (b)﻿(iii): inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 2(1) *electronic marketplace*: inserted, on 1 October 2016, by section 52(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *emissions unit*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 704(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *going concern*: inserted, on 10 April 1995 (applying with respect to supplies made pursuant to a contract or agreement entered into on or after 10 April 1995), by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 2(1) *goods*: amended, on 1 October 2016, by section 52(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *goods*: amended, on 1 January 2005, by section 140(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 2(1) *hire purchase agreement*: inserted, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) *hire purchase agreement*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -440,6 +463,7 @@
 - Section 2(1) *local authority* paragraph (b)﻿(viii): amended (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *local authority* paragraph (b)﻿(ix): inserted (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *loyalty programme*: inserted, on 6 October 2009, by section 704(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 2(1) *marketplace*: inserted, on 1 October 2016, by section 52(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *member*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *name*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 2(1) *new fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -455,8 +479,11 @@
 - Section 2(1) *partnership* and *partner*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *penal tax*: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(4) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *percentage actual use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *percentage actual use*: amended, on 1 October 2016, by section 52(6) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *percentage difference*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *percentage difference*: amended, on 1 October 2016, by section 52(7) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *percentage intended use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *percentage intended use*: amended, on 1 October 2016, by section 52(8) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *previous actual use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *principal place of residence*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *principal place of residence*: amended (with effect from 1 April 2011), on 29 August 2011, by section 235(1)﻿(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -468,6 +495,7 @@
 - Section 2(1) *Railways assets and liabilities, Railways assets*, and *Railways liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *Railways vesting*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *refiner of fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) *remote services*: inserted, on 1 October 2016, by section 52(9) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) *request*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *resident*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *resident* proviso: substituted (with effect on 3 December 1985), on 8 August 1986, by section 2(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

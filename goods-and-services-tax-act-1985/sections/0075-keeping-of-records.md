@@ -38,6 +38,12 @@
 
 - **(3E)** The agent must maintain sufficient records in relation to the undisclosed principal to enable the name, address, and, if the principal is a registered person or expects to be a registered person, the registration number of the principal to be ascertained.
 
+- **(3F)** Subsection (3BA) does not apply to require a non-resident supplier whose only supplies are supplies of remote services to which section 8(3)﻿(c) applies, to keep and retain records—
+
+  - **(a)** in English or in a language authorised by the Commissioner; or
+
+  - **(b)** at a place in New Zealand or at a place outside New Zealand authorised by the Commissioner.
+
 - **(4)** This section shall not require the retention of any records—
 
   - **(a)** in respect of which the Commissioner has given notice that retention is not required:
@@ -89,6 +95,7 @@
 - Section 75(3D): amended (with effect on 1 April 2011), on 2 November 2012, by section 225(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 75(3E): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 243(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3E): amended (with effect on 1 April 2011), on 2 November 2012, by section 225(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 75(3F): inserted, on 1 October 2016, by section 73 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 75(4)﻿(a): amended, on 2 June 2016, by section 201(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(4)﻿(b): amended (with effect on 1 July 1994), on 14 September 1994, by section 9 of the Goods and Services Amendment Act 1994 (1994 No 77).
 - Section 75(5): added, on 1 April 1992, by section 10(2) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).

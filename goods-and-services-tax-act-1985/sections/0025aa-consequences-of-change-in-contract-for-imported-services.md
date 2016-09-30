@@ -10,7 +10,9 @@
 
     - **(iii)** the previously agreed consideration for the supply of services has been altered, whether due to the offer of a discount or otherwise:
 
-    - **(iv)** the services or part of the services supplied have been returned to the non-resident; and
+    - **(iv)** the services or part of the services supplied have been returned to the non-resident:
+
+    - **(v)** the supplier has provided the recipient with a tax invoice under section 24(5B); and
 
   - **(b)** an incorrect return has been made for the taxable period for which output tax on the supply is attributable.
 
@@ -29,3 +31,5 @@
 ## History
 
 - Section 25AA: inserted, on 1 January 2005, by section 160 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 25AA(1)﻿(a)﻿(iv): amended, on 1 October 2016, by section 65(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 25AA(1)﻿(a)﻿(v): inserted, on 1 October 2016, by section 65(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

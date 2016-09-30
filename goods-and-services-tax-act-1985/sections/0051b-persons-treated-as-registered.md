@@ -32,6 +32,8 @@
 
   - **(b)** the Commissioner so determines, on application by the person.
 
+- **(7)** For the purposes of this Act, in relation to a supply of remote services to which section 8(3)﻿(c) applies, a recipient who is treated as a supplier under section 5(27) is treated as registered from the date on which the services are physically performed.
+
 ## History
 
 - Section 51B: inserted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by section 158(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -40,3 +42,4 @@
 - Section 51B(4): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51B(5): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51B(6): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 51B(7): inserted, on 1 October 2016, by section 67 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
