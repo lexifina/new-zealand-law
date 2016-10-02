@@ -223,7 +223,7 @@
 - [Section 114: Regulations regarding application or distribution of net proceeds from class 4 gambling](sections/0114-regulations-regarding-application-or-distribution-of-net-proceeds-from.md)
 - [Section 115: Payment of commission prohibited](sections/0115-payment-of-commission-prohibited.md)
 - [Section 115A: Duty on grant recipients](sections/0115a-duty-on-grant-recipients.md)
-- [Section 116: Secretary may limit or exclude costs of corporate society](sections/0116-secretary-may-limit-or-exclude-costs-of-corporate-society.md)
+- [Section 116: Secretary may limit or exclude operating costs of corporate society](sections/0116-secretary-may-limit-or-exclude-operating-costs-of-corporate-society.md)
 - [Section 117: Secretary may investigate and audit licensees, grant recipients, management services providers, and businesses at class 4 venues](sections/0117-secretary-may-investigate-and-audit-licensees-grant-recipients-managem.md)
 - [Section 118: Certain persons must not seek, receive, or offer benefits with improper conditions attached](sections/0118-certain-persons-must-not-seek-receive-or-offer-benefits-with-improper.md)
 
