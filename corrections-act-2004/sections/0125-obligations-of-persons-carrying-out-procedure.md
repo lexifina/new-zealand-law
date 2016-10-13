@@ -18,4 +18,4 @@ On requiring a prisoner to submit to a prescribed procedure under section 124, t
 
 ## History
 
-- Section 125(a)(iii): amended, on 4 June 2013, by section 33 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 125(a)﻿(iii): amended, on 4 June 2013, by section 33 of the Corrections Amendment Act 2013 (2013 No 5).

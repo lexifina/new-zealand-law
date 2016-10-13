@@ -2,23 +2,23 @@
 
 In this section and sections 179D and 179E, unless the context otherwise requires,—
 
-**act or omission** means any act or omission described in section 179E(1)(a)
+**act or omission** means any act or omission described in section 179E(1)﻿(a)
 
 **epidemic emergency affecting a prison or prisoners** means an epidemic—
 
 - **(a)** that occurs while an epidemic notice is in force; and
 
-- **(b)** in respect of which the chief executive reasonably believes that the corrections system is no longer able to fulfil its purpose in section 5(1)(a) in relation to the prison or prisoners affected
+- **(b)** in respect of which the chief executive reasonably believes that the corrections system is no longer able to fulfil its purpose in section 5(1)﻿(a) in relation to the prison or prisoners affected
 
 **epidemic notice** means a notice under section 5 of the Epidemic Preparedness Act 2006
 
-**failure** means any failure described in section 179E(1)(b)
+**failure** means any failure described in section 179E(1)﻿(b)
 
 **prison emergency** means an emergency—
 
 - **(a)** affecting the safety or health of the prisoners or any class or group of prisoners, or the security of the prison; and
 
-- **(b)** in respect of which the chief executive reasonably believes that the corrections system is no longer able to fulfil its purpose in section 5(1)(a) in relation to the prison or prisoners affected
+- **(b)** in respect of which the chief executive reasonably believes that the corrections system is no longer able to fulfil its purpose in section 5(1)﻿(a) in relation to the prison or prisoners affected
 
 **regulations** means regulations made under section 200
 
@@ -26,7 +26,7 @@ In this section and sections 179D and 179E, unless the context otherwise require
 
 - **(a)** within the meaning of section 4 of the Civil Defence Emergency Management Act 2002; and
 
-- **(b)** in respect of which the chief executive reasonably believes that the corrections system is no longer able to fulfil its purpose in section 5(1)(a) in relation to the prison or prisoners affected.
+- **(b)** in respect of which the chief executive reasonably believes that the corrections system is no longer able to fulfil its purpose in section 5(1)﻿(a) in relation to the prison or prisoners affected.
 
 ## History
 

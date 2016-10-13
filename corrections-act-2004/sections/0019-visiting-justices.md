@@ -28,7 +28,7 @@
 
   - **(h)** reporting in writing to the chief executive on any of the matters referred to in paragraphs (a) to (g) or on any other matters related to the prison, as often as the Visiting Justice considers appropriate, and whenever requested to do so by the chief executive.
 
-- **(5)** Whenever a Visiting Justice reports to the chief executive under subsection (4)(h) about any matter concerning a Police jail or a prisoner detained in a Police jail, the Visiting Justice must forward a copy of his or her report to the Commissioner of Police.
+- **(5)** Whenever a Visiting Justice reports to the chief executive under subsection (4)﻿(h) about any matter concerning a Police jail or a prisoner detained in a Police jail, the Visiting Justice must forward a copy of his or her report to the Commissioner of Police.
 
 - **(6)** A Visiting Justice appointed under subsection (2)—
 
@@ -52,6 +52,6 @@
 
 ## History
 
-- Section 19(4)(f): repealed, on 4 June 2013, by section 6 of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 19(7)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 19(7)(e): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).
+- Section 19(4)﻿(f): repealed, on 4 June 2013, by section 6 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 19(7)﻿(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 19(7)﻿(e): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).

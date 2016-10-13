@@ -8,4 +8,4 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 
 > Section 142: amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).
 
-> Section 142(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+> Section 142(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

@@ -22,9 +22,9 @@
 
 - **(6)** The Minister must—
 
-  - **(a)** make a declaration under subsection (5)(b) in respect of any land and buildings as soon as practicable after receiving a notice from the chief executive under section 194(2)(a) relating to the land and buildings in question:
+  - **(a)** make a declaration under subsection (5)﻿(b) in respect of any land and buildings as soon as practicable after receiving a notice from the chief executive under section 194(2)﻿(a) relating to the land and buildings in question:
 
-  - **(b)** publish in the *Gazette* a notice of any declaration under subsection (4) or subsection (5)(b) as soon as practicable after the declaration is made.
+  - **(b)** publish in the *Gazette* a notice of any declaration under subsection (4) or subsection (5)﻿(b) as soon as practicable after the declaration is made.
 
 ## History
 

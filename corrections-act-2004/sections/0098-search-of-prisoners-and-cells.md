@@ -8,7 +8,7 @@
 
   - **(c)** a search of any cell in a prison.
 
-- **(2)** Nothing in subsection (1)(c) limits or affects any power or authority to search or inspect any cell in any prison for any purpose relating to the security of the prison.
+- **(2)** Nothing in subsection (1)﻿(c) limits or affects any power or authority to search or inspect any cell in any prison for any purpose relating to the security of the prison.
 
 - **(3)** An officer may conduct a strip search of a prisoner—
 
@@ -20,7 +20,7 @@
 
   - **(b)** in the situations referred to in subsection (6).
 
-- **(4)** Despite subsection (3)(a)(ii), it is not necessary to obtain the approval of a prison manager for the conduct of a strip search under subsection (3) if the delay involved in obtaining that approval would endanger the health or safety of any person or prejudice the maintenance of security at the prison.
+- **(4)** Despite subsection (3)﻿(a)﻿(ii), it is not necessary to obtain the approval of a prison manager for the conduct of a strip search under subsection (3) if the delay involved in obtaining that approval would endanger the health or safety of any person or prejudice the maintenance of security at the prison.
 
 - **(5)** The power to conduct a strip search of a prisoner under subsection (3) may only be exercised—
 
@@ -28,7 +28,7 @@
 
   - **(b)** if a strip search is necessary in the circumstances for the purpose of detecting an unauthorised item.
 
-- **(6)** The situations referred to in subsection (3)(b) are as follows:
+- **(6)** The situations referred to in subsection (3)﻿(b) are as follows:
 
   - **(a)** immediately before the prisoner is locked in a cell to undergo a penalty of cell confinement imposed under subpart 5 of Part 2:
 
@@ -56,7 +56,7 @@
 
   - **(i)** immediately after any person has visited the prisoner:
 
-  - **(j)** if the prisoner is required under section 124 to submit to a prescribed procedure in the situation referred to in section 124(2)(d), immediately before the prisoner submits to that procedure.
+  - **(j)** if the prisoner is required under section 124 to submit to a prescribed procedure in the situation referred to in section 124(2)﻿(d), immediately before the prisoner submits to that procedure.
 
 - **(7)** Every prisoner must be required to undergo a strip search conducted by an officer—
 
@@ -70,7 +70,7 @@
 
   - **(c)** on being received in a prison on transfer from another prison.
 
-- **(7A)** Every prisoner who is subject to a direction under section 60(1)(b) because of risk of self-harm must be required to undergo a strip search conducted by an officer—
+- **(7A)** Every prisoner who is subject to a direction under section 60(1)﻿(b) because of risk of self-harm must be required to undergo a strip search conducted by an officer—
 
   - **(a)** when the prisoner is first placed in a segregation area pursuant to the direction; and
 
@@ -82,7 +82,7 @@
 
   **segregation direction** means any direction under section 60.
 
-- **(8)** A prisoner who is required under section 124 (other than in the situation referred to in section 124(2)(d)) to submit to a prescribed procedure for the purpose of detecting whether or not the prisoner has used drugs or consumed alcohol, or both, may, immediately before the prisoner supplies a sample in accordance with that procedure, be required to undergo a strip search conducted by an officer, but only if—
+- **(8)** A prisoner who is required under section 124 (other than in the situation referred to in section 124(2)﻿(d)) to submit to a prescribed procedure for the purpose of detecting whether or not the prisoner has used drugs or consumed alcohol, or both, may, immediately before the prisoner supplies a sample in accordance with that procedure, be required to undergo a strip search conducted by an officer, but only if—
 
   - **(a)** the nature of the prescribed procedure is such that there is a risk that the prisoner may dilute, contaminate, or otherwise tamper with the sample; and
 
@@ -92,13 +92,13 @@
 
 ## History
 
-- Section 98(6)(b): amended, on 4 June 2013, by section 23(1) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 98(6)(g): amended, on 3 April 2009, by section 10(1) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 98(6)(g)(iv): inserted, on 3 April 2009, by section 10(2) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 98(6)(j): inserted, on 3 April 2009, by section 10(3) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 98(7)(b): replaced, on 4 June 2013, by section 23(2) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(6)﻿(b): amended, on 4 June 2013, by section 23(1) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(6)﻿(g): amended, on 3 April 2009, by section 10(1) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 98(6)﻿(g)﻿(iv): inserted, on 3 April 2009, by section 10(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 98(6)﻿(j): inserted, on 3 April 2009, by section 10(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 98(7)﻿(b): replaced, on 4 June 2013, by section 23(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(7A): inserted, on 4 June 2013, by section 23(3) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(7B): inserted, on 4 June 2013, by section 23(3) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 98(8): amended, on 3 April 2009, by section 10(4) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 98(8)(a): amended, on 4 June 2013, by section 23(4) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 98(8)(b): amended, on 4 June 2013, by section 23(5) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(8)﻿(a): amended, on 4 June 2013, by section 23(4) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 98(8)﻿(b): amended, on 4 June 2013, by section 23(5) of the Corrections Amendment Act 2013 (2013 No 5).

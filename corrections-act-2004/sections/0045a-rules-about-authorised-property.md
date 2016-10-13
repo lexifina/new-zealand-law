@@ -24,7 +24,7 @@
 
   - **(b)** may make rules specifying conditions that attach to an item of property so declared; and
 
-  - **(c)** must arrange for the rules to be made available and published in accordance with subsection (1)(c) to (e).
+  - **(c)** must arrange for the rules to be made available and published in accordance with subsection (1)﻿(c) to (e).
 
 - **(3)** Rules made under subsection (1) or (2) are deemed to be regulations for the purposes of the Regulations (Disallowance) Act 1989 but not for the purposes of the Acts and Regulations Publication Act 1989.
 

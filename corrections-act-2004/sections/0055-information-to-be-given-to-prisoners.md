@@ -18,7 +18,7 @@
 
   - **(e)** the transfer is being made under section 65(1) or (3) (which relates to removal for judicial purposes).
 
-- **(3)** A prisoner to whom subsection (2)(a), (b), or (c) applies must, on arrival at the destination, be allowed 1 free phone call within New Zealand to advise a member of his or her family of that destination.
+- **(3)** A prisoner to whom subsection (2)﻿(a), (b), or (c) applies must, on arrival at the destination, be allowed 1 free phone call within New Zealand to advise a member of his or her family of that destination.
 
 - **(4)** Subsection (3) does not apply to a prisoner if that prisoner—
 
@@ -26,4 +26,4 @@
 
   - **(b)** is provided with a reasonable opportunity to inform a member of his or her family of the impending transfer before it is made.
 
-- **(5)** A prisoner to whom subsection (2)(d) applies must be informed of the transfer before departure and, if the prisoner does not have a reasonable opportunity to inform a member of his or her family before the transfer is made, then, on arrival at the destination, that prisoner must be allowed 1 free phone call within New Zealand to advise a member of his or her family of that destination.
+- **(5)** A prisoner to whom subsection (2)﻿(d) applies must be informed of the transfer before departure and, if the prisoner does not have a reasonable opportunity to inform a member of his or her family before the transfer is made, then, on arrival at the destination, that prisoner must be allowed 1 free phone call within New Zealand to advise a member of his or her family of that destination.

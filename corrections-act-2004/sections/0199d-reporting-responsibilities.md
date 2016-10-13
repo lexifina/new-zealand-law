@@ -1,6 +1,6 @@
 # Section 199D: Reporting responsibilities
 
-- **(1)** If there is any variation of the controlling interests in a contractor, that contractor must promptly give notice of that variation to the chief executive and to the monitor appointed in respect of that prison under section 199E(1)(a).
+- **(1)** If there is any variation of the controlling interests in a contractor, that contractor must promptly give notice of that variation to the chief executive and to the monitor appointed in respect of that prison under section 199E(1)﻿(a).
 
 - **(1A)** A contractor must, at any intervals (not exceeding 4 months) that are determined by the chief executive, report in writing to the chief executive on—
 
@@ -10,7 +10,7 @@
 
 - **(1B)** A subcontractor referred to in section 199C must, at any intervals (not exceeding 4 months) that are determined by the chief executive, report in writing on the exercise of any functions, duties, or powers, delegated under section 199AB to the subcontractor or employee of that subcontractor.
 
-- **(2)** The manager of a contract prison must, at any intervals (not exceeding 4 months) that are determined by the chief executive, arrange for written reports on the following matters to be prepared and forwarded to the chief executive and to the monitor appointed in respect of that prison under section 199E(1)(a):
+- **(2)** The manager of a contract prison must, at any intervals (not exceeding 4 months) that are determined by the chief executive, arrange for written reports on the following matters to be prepared and forwarded to the chief executive and to the monitor appointed in respect of that prison under section 199E(1)﻿(a):
 
   - **(a)** the training provided to staff members of the prison (including the amount and quality of that training), and the level of training achieved by those staff members:
 
@@ -46,7 +46,7 @@
 
   - **(m)** any other matters in respect of which the chief executive reasonably considers that information is necessary to enable the chief executive to carry out his or her responsibilities under this Act or any other enactment.
 
-- **(3)** The manager of a contract prison must, promptly after the occurrence in that prison of any of the events specified in subsection (4), arrange for a written report on that occurrence to be prepared and forwarded to the chief executive and to the monitor appointed in respect of that prison under section 199E(1)(a).
+- **(3)** The manager of a contract prison must, promptly after the occurrence in that prison of any of the events specified in subsection (4), arrange for a written report on that occurrence to be prepared and forwarded to the chief executive and to the monitor appointed in respect of that prison under section 199E(1)﻿(a).
 
 - **(4)** The events are—
 

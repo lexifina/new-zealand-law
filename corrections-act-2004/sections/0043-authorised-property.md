@@ -34,7 +34,7 @@
 
     - **(i)** subject to a penalty of forfeiture of privileges imposed under subpart 5 of Part 2; or
 
-    - **(ii)** the subject of a direction under section 60 for the reason described in section 60(1)(b) (which relates to assessing or ensuring the prisoner's mental health); or
+    - **(ii)** the subject of a direction under section 60 for the reason described in section 60(1)﻿(b) (which relates to assessing or ensuring the prisoner's mental health); or
 
     - **(iii)** subject to cell confinement imposed as a penalty under subpart 5 of Part 2; or
 
@@ -45,4 +45,4 @@
 ## History
 
 - Section 43(1): replaced, on 4 June 2013, by section 11(1) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 43(3)(c): amended, on 4 June 2013, by section 11(2) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 43(3)﻿(c): amended, on 4 June 2013, by section 11(2) of the Corrections Amendment Act 2013 (2013 No 5).

@@ -22,7 +22,7 @@
 
   - **(a)** be employed under this section only in work of a kind described in subsection (6) that is approved by the chief executive and under the conditions approved by the chief executive; and
 
-  - **(b)** only be directed, under subsection (1)(a), to perform work of a kind specified in subsection (6)(b).
+  - **(b)** only be directed, under subsection (1)﻿(a), to perform work of a kind specified in subsection (6)﻿(b).
 
 - **(6)** The work referred to in subsection (5) is work that is—
 

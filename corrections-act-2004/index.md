@@ -373,7 +373,7 @@
 - [Section 180A: Prisoner information may be disclosed for social assistance purposes](sections/0180a-prisoner-information-may-be-disclosed-for-social-assistance-purposes.md)
 - [Section 180B: Information that may be requested and disclosed](sections/0180b-information-that-may-be-requested-and-disclosed.md)
 - [Section 180C: Social assistance may be suspended immediately if discrepancy discovered](sections/0180c-social-assistance-may-be-suspended-immediately-if-discrepancy-discover.md)
-- [Section 180D: Notice required by section 180C(1)(d)](sections/0180d-notice-required-by-section-180c-1-d.md)
+- [Section 180D: Notice required by section 180C(1)﻿(d)](sections/0180d-notice-required-by-section-180c-1-d.md)
 
 *Disclosure of offender information*
 

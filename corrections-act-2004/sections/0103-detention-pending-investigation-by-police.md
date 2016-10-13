@@ -16,12 +16,12 @@
 
 - **(4)** A person must not be detained under this section for a period exceeding 4 hours.
 
-- **(5)** A person who is detained under this section is not a **prisoner** (within the meaning of section (3)(1)).
+- **(5)** A person who is detained under this section is not a **prisoner** (within the meaning of section (3)﻿(1)).
 
 ## History
 
-- Section 103(2): amended, on 1 October 2012, by section 324(5)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 103(2): amended, on 1 October 2012, by section 324(5)(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 103(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 103(3)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 103(3)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 103(2): amended, on 1 October 2012, by section 324(5)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 103(2): amended, on 1 October 2012, by section 324(5)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 103(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 103(3)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 103(3)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

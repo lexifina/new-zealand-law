@@ -10,7 +10,7 @@ In this section and sections 189B and 189C, unless the context otherwise require
 
 **unauthorised electronic communication**—
 
-- **(a)** means any electronic communication made in contravention of section 141A(1)(a); and
+- **(a)** means any electronic communication made in contravention of section 141A(1)﻿(a); and
 
 - **(b)** includes any electronic communication received on an electronic communication device that the prisoner uses or possesses in contravention of that section.
 

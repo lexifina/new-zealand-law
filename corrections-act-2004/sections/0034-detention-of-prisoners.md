@@ -14,7 +14,7 @@
 
     - **(i)** the maximum period of detention; or
 
-    - **(ii)** any longer period required for the purposes of section 65(1)(a) or for giving effect to an order under section 65(3); or
+    - **(ii)** any longer period required for the purposes of section 65(1)﻿(a) or for giving effect to an order under section 65(3); or
 
   - **(b)** any corrections prison designated for the purpose by the chief executive.
 
@@ -34,7 +34,7 @@
 
     a period of detention not exceeding 14 days after the date on which the Visiting Justice authorises that extended period of detention in a Police jail.
 
-- **(6)** The chief executive must consult with the Commissioner of Police before exercising the power conferred by subsection (5)(b).
+- **(6)** The chief executive must consult with the Commissioner of Police before exercising the power conferred by subsection (5)﻿(b).
 
 - **(7)** In this section, references to persons sentenced to imprisonment include references to persons committed to prison or otherwise liable to be detained in custody, except for the purposes of any remand pending or during trial or sentence.
 

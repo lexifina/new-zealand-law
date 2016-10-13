@@ -12,4 +12,4 @@
 
 - **(4)** If there is any dispute as to the entitlement of any person to compensation under this section, or as to the amount of the compensation, or as to the liability of the Crown or other person to pay the compensation, the matter may be determined by a court of competent jurisdiction.
 
-- **(5)** For the purposes of this section the Minister, or a person authorised by the Minister, ceases to be in control of a requisitioned property once a declaration is made in respect of that property by the Minister under section 32(5)(b).
+- **(5)** For the purposes of this section the Minister, or a person authorised by the Minister, ceases to be in control of a requisitioned property once a declaration is made in respect of that property by the Minister under section 32(5)﻿(b).

@@ -2,7 +2,7 @@
 
 - **(1)** The department's annual report under section 43 of the Public Finance Act 1989 must—
 
-  - **(a)** include a report on the way in which the chief executive has carried out his or her functions under section 8(1)(k) and the way in which prison managers have undertaken their functions under section 12(d), during the year to which the report relates; and
+  - **(a)** include a report on the way in which the chief executive has carried out his or her functions under section 8(1)﻿(k) and the way in which prison managers have undertaken their functions under section 12(d), during the year to which the report relates; and
 
   - **(b)** include a report on the work undertaken by inspectors of corrections during the year to which the report relates which includes—
 
@@ -32,25 +32,25 @@
 
   - **(h)** include a report on the operation of every contract prison that was in operation for the whole or any part of the year to which the annual report relates.
 
-- **(2)** Without limiting subsection (1)(g), every report referred to in that paragraph must include—
+- **(2)** Without limiting subsection (1)﻿(g), every report referred to in that paragraph must include—
 
   - **(a)** a summary of—
 
     - **(i)** the reports forwarded to the chief executive under section 171(2) or (3) (and, if applicable, the reports forwarded under section 36ZC(2) or (3) of the Penal Institutions Act 1954); and
 
-    - **(ii)** the reports made to the chief executive under section 172(2)(b) (and, if applicable, the reports, if any, made under section 36ZD(2)(b) of the Penal Institutions Act 1954)—
+    - **(ii)** the reports made to the chief executive under section 172(2)﻿(b) (and, if applicable, the reports, if any, made under section 36ZD(2)﻿(b) of the Penal Institutions Act 1954)—
 
     during the year to which the annual report relates; and
 
   - **(b)** a summary of any actions taken, during that year, in relation to the operation of security contracts as a result of any matters raised in any report so forwarded or made, whether during that year or any previous year.
 
-- **(3)** Without limiting subsection (1)(h), every report referred to in that paragraph must include—
+- **(3)** Without limiting subsection (1)﻿(h), every report referred to in that paragraph must include—
 
   - **(a)** a summary of—
 
     - **(i)** the reports forwarded to the chief executive under section 199D(1A), (2), and (3); and
 
-    - **(ii)** the reports made to the chief executive under section 199E(3)(b)—
+    - **(ii)** the reports made to the chief executive under section 199E(3)﻿(b)—
 
     during the year to which the annual report relates; and
 
@@ -59,7 +59,7 @@
 ## History
 
 - Section 190(1): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 190(1)(b)(i): amended, on 15 December 2005, by section 5 of the Corrections Amendment Act 2005 (2005 No 97).
-- Section 190(3)(a)(i): amended, on 5 March 2013, by section 41 of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 190(3)(a)(i): amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
-- Section 190(3)(a)(ii): amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 190(1)﻿(b)﻿(i): amended, on 15 December 2005, by section 5 of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 190(3)﻿(a)﻿(i): amended, on 5 March 2013, by section 41 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 190(3)﻿(a)﻿(i): amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 190(3)﻿(a)﻿(ii): amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).

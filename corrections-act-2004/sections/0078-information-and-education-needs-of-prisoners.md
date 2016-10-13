@@ -14,7 +14,7 @@
 
     - **(iii)** his or her reintegration into the community.
 
-- **(2)** The Crown is not required to provide a prisoner with any of the education referred to in subsection (1)(c) free of charge unless—
+- **(2)** The Crown is not required to provide a prisoner with any of the education referred to in subsection (1)﻿(c) free of charge unless—
 
   - **(a)** there is an entitlement to receive that education free of charge (whether under the Education Act 1989 or under another enactment); or
 

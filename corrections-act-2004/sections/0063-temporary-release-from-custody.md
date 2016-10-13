@@ -12,4 +12,4 @@
 
   - **(c)** breaches any condition imposed under subsection (1) requiring the person to stay at any place or within any geographical area, to stay with a particular person or group, or to attend a particular programme or course.
 
-- **(4)** If any person released under this section is at large without reasonable excuse (the proof of which excuse lies on him or her) after the expiry of the period for which he or she was released, after the giving of a direction under subsection (2), or after the person breaches any condition referred to in subsection (3)(c), he or she is deemed to have escaped from lawful custody and is liable accordingly.
+- **(4)** If any person released under this section is at large without reasonable excuse (the proof of which excuse lies on him or her) after the expiry of the period for which he or she was released, after the giving of a direction under subsection (2), or after the person breaches any condition referred to in subsection (3)﻿(c), he or she is deemed to have escaped from lawful custody and is liable accordingly.

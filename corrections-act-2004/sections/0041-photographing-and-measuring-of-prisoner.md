@@ -10,7 +10,7 @@
 
   - **(d)** be required to undergo any other prescribed procedure designed to create a record to enable the subsequent identification of the prisoner.
 
-- **(2)** No procedure that purports to authorise the taking of a bodily sample from a prisoner may be prescribed for the purposes of subsection (1)(d).
+- **(2)** No procedure that purports to authorise the taking of a bodily sample from a prisoner may be prescribed for the purposes of subsection (1)﻿(d).
 
 - **(3)** The powers conferred by subsection (1)—
 

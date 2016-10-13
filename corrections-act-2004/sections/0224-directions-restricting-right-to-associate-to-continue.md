@@ -6,4 +6,4 @@
 
   - **(b)** may be revoked under section 7(1B) of that Act.
 
-- **(2)** Despite subsection (1)(a) every direction given under section 7(1A) of the Penal Institutions Act 1954 that is still in force on the day that is 3 months after the date on which this section comes into force expires at the close of that day.
+- **(2)** Despite subsection (1)﻿(a) every direction given under section 7(1A) of the Penal Institutions Act 1954 that is still in force on the day that is 3 months after the date on which this section comes into force expires at the close of that day.

@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of section 182A, **child sex offender** means a person who—
 
-  - **(a)** has been convicted of a relevant offence as defined in section 107B(1) of the Parole Act 2002 (other than where the offence is one referred to in section 107B(3) (pornography offences)); and
+  - **(a)** has been convicted of a qualifying offence or a corresponding offence as defined in section 4 of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016; and
 
   - **(b)** whose sentence for the relevant offence has not been quashed or otherwise set aside; and
 
@@ -17,5 +17,6 @@
 ## History
 
 - Section 182B: inserted, on 7 July 2004, by section 14(5) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 182B(1)(c): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 182B(2)(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182B(1)﻿(a): replaced, on 14 October 2016, by section 58 of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42).
+- Section 182B(1)﻿(c): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182B(2)﻿(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

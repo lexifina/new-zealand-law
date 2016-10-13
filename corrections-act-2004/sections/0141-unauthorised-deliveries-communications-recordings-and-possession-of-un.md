@@ -18,23 +18,23 @@
 
   - **(h)** attempts to do any of the things described in paragraphs (a) to (g).
 
-- **(1A)** Subsection (1)(g) does not apply to a prisoner.
+- **(1A)** Subsection (1)﻿(g) does not apply to a prisoner.
 
 - **(1B)** A person is liable on conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $5,000, or to both, who—
 
-  - **(a)** commits an offence against subsection (1)(a), (b), (c), or (g); or
+  - **(a)** commits an offence against subsection (1)﻿(a), (b), (c), or (g); or
 
-  - **(b)** commits an offence against subsection (1)(h) by attempting to do any thing described in subsection (1)(a), (b), (c), or (g).
+  - **(b)** commits an offence against subsection (1)﻿(h) by attempting to do any thing described in subsection (1)﻿(a), (b), (c), or (g).
 
 - **(1C)** A person is liable on conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both, who—
 
-  - **(a)** commits an offence against any of subsection (1)(d) to (f); or
+  - **(a)** commits an offence against any of subsection (1)﻿(d) to (f); or
 
-  - **(b)** commits an offence against subsection (1)(h) by attempting to do any thing described in any of subsection (1)(d) to (f).
+  - **(b)** commits an offence against subsection (1)﻿(h) by attempting to do any thing described in any of subsection (1)﻿(d) to (f).
 
-- **(2)** Subsection (1)(e) and (f) do not apply to anything done by an officer, staff member, or probation officer in the course of his or her duties.
+- **(2)** Subsection (1)﻿(e) and (f) do not apply to anything done by an officer, staff member, or probation officer in the course of his or her duties.
 
-- **(3)** Despite anything in subsection (1B) or (1C), if an officer, staff member, or probation officer is convicted of an offence against subsection (1)(a), (b), (c), (d), or (g), or of an attempt to commit any offence of that kind, he or she is liable to imprisonment for a term not exceeding 12 months, to a fine not exceeding $5,000, or to both.
+- **(3)** Despite anything in subsection (1B) or (1C), if an officer, staff member, or probation officer is convicted of an offence against subsection (1)﻿(a), (b), (c), (d), or (g), or of an attempt to commit any offence of that kind, he or she is liable to imprisonment for a term not exceeding 12 months, to a fine not exceeding $5,000, or to both.
 
 - **(4)** In this section and in sections 142 to 148, **person** includes—
 
@@ -47,16 +47,16 @@
 ## History
 
 - Section 141 heading: amended, on 3 April 2009, by section 25(1) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1): amended, on 3 April 2009, by section 25(2)(a) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1): amended, on 3 April 2009, by section 25(2)(b) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1)(e): amended, on 3 April 2009, by section 25(3) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1)(f): amended, on 3 April 2009, by section 25(4) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1)(g): replaced, on 3 April 2009, by section 25(5) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(1)(h): inserted, on 3 April 2009, by section 25(5) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1): amended, on 3 April 2009, by section 25(2)﻿(a) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1): amended, on 3 April 2009, by section 25(2)﻿(b) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1)﻿(e): amended, on 3 April 2009, by section 25(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1)﻿(f): amended, on 3 April 2009, by section 25(4) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1)﻿(g): replaced, on 3 April 2009, by section 25(5) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(1)﻿(h): inserted, on 3 April 2009, by section 25(5) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(1A): inserted, on 3 April 2009, by section 25(6) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(1B): inserted, on 3 April 2009, by section 25(6) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(1B): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).
 - Section 141(1C): inserted, on 3 April 2009, by section 25(6) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 141(1C): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).
-- Section 141(3): amended, on 3 April 2009, by section 25(7)(a) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 141(3): amended, on 3 April 2009, by section 25(7)(b) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(3): amended, on 3 April 2009, by section 25(7)﻿(a) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 141(3): amended, on 3 April 2009, by section 25(7)﻿(b) of the Corrections Amendment Act 2009 (2009 No 3).

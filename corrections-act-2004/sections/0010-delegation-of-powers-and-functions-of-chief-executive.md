@@ -14,9 +14,9 @@ Despite anything in sections 41 and 42 of the State Sector Act 1988 or in any ot
 
 - **(ea)** the power to reconsider a prisoner's security classification under section 48(2); or
 
-- **(f)** the powers conferred by section 58 or section 59(1)(b) (which relate to the segregation of prisoners on the grounds of security, good order, or safety; or for the purpose of protective custody); or
+- **(f)** the powers conferred by section 58 or section 59(1)﻿(b) (which relate to the segregation of prisoners on the grounds of security, good order, or safety; or for the purpose of protective custody); or
 
-- **(g)** the power to grant approvals under sections 66(5)(a) and 66A(2) (which relate to the types and conditions of work in which prisoners will be employed); or
+- **(g)** the power to grant approvals under sections 66(5)﻿(a) and 66A(2) (which relate to the types and conditions of work in which prisoners will be employed); or
 
 - **(ga)** the power to approve an employee for the purposes of any regulations made under this Act; or
 

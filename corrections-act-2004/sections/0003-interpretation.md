@@ -172,7 +172,7 @@
 
   **mail** means any letter, package, parcel, or postcard sent or delivered to or by a prisoner
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003, as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003, as a practitioner of the profession of medicine
 
   **medicine** has the same meaning as in section 3 of the Medicines Act 1981
 
@@ -182,7 +182,7 @@
 
   **monitor** means any person appointed under section 199E(1) or (2)
 
-  **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
+  **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
   **offender**—
 
@@ -252,7 +252,7 @@
 
   - **(e)** a person who is subject to conditions under the Parole Act 2002 or under section 80N or 93 of the Sentencing Act 2002
 
-  **Police jail** means a prison established or deemed to be established as a Police jail under section 32(1)(b)
+  **Police jail** means a prison established or deemed to be established as a Police jail under section 32(1)﻿(b)
 
   **prescribed** means prescribed by this Act or by any regulations made under this Act
 
@@ -428,7 +428,7 @@
 - Section 3(1) *contract prison*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *contractor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *electronic communication device*: inserted, on 3 April 2009, by section 4(1) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 3(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 3(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 3(1) *family* paragraph (b): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(1) *health centre manager*: inserted, on 4 June 2013, by section 4(5) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *Independent Police Conduct Authority*: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
@@ -436,18 +436,18 @@
 - Section 3(1) *legal adviser* paragraph (b): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) *monitor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *nurse*: inserted, on 4 June 2013, by section 4(5) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 3(1) *offender* paragraph (c)(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(2) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 3(1) *officer* paragraph (a)(vi): inserted, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *offender* paragraph (c)﻿(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 3(1) *officer* paragraph (a)﻿(v): amended, on 3 April 2009, by section 4(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *officer* paragraph (a)﻿(v): amended, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *officer* paragraph (a)﻿(vi): inserted, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *official agency* paragraph (i): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *official agency* paragraph (j): amended, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *official agency* paragraph (k): inserted, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *person under control or supervision*: replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *Police Complaints Authority*: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *prison management contract*: inserted, on 8 December 2009, by section 4 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
-- Section 3(1) *staff member of a prison* or *staff member* paragraph (a)(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 3(1) *staff member of a prison* or *staff member* paragraph (b)(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *staff member of a prison* or *staff member* paragraph (a)﻿(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *staff member of a prison* or *staff member* paragraph (b)﻿(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *unauthorised item* paragraph (ba): inserted, on 5 March 2013, by section 4(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *unauthorised item* paragraph (bb): inserted, on 5 March 2013, by section 4(2) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *unauthorised item* paragraph (c): replaced, on 3 April 2009, by section 4(6) of the Corrections Amendment Act 2009 (2009 No 3).

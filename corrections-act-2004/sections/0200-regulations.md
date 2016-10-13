@@ -46,4 +46,4 @@
 
 ## History
 
-- Section 200(1)(b)(v): inserted, on 15 December 2005, by section 6 of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 200(1)﻿(b)﻿(v): inserted, on 15 December 2005, by section 6 of the Corrections Amendment Act 2005 (2005 No 97).

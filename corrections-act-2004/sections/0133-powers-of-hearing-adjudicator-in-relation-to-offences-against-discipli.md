@@ -12,13 +12,13 @@
 
   - **(c)** confinement in a cell for any period not exceeding 7 days.
 
-- **(3A)** The hearing adjudicator must take into account the prisoner's circumstances before imposing any forfeiture or postponement of privileges under subsection (3)(a).
+- **(3A)** The hearing adjudicator must take into account the prisoner's circumstances before imposing any forfeiture or postponement of privileges under subsection (3)﻿(a).
 
 - **(4)** If the offence proved is—
 
   - **(a)** any offence against section 128(1), 129, 130, or 131, the hearing adjudicator may, after giving the prisoner an opportunity to provide reasons why the order should not be made, and whether or not he or she imposes a penalty under subsection (3), order that any article or thing used to commit the offence or in respect of which the offence was committed be forfeited to the Crown:
 
-  - **(b)** an offence against section 128(1)(h), the hearing adjudicator may, whether or not he or she imposes any penalty under subsection (3), order that a specified amount (not exceeding the lesser of the value of the damage to, or loss of, property or $100) be withdrawn or withheld from the earnings payable under section 66 or section 67 and credited to the prisoner:
+  - **(b)** an offence against section 128(1)﻿(h), the hearing adjudicator may, whether or not he or she imposes any penalty under subsection (3), order that a specified amount (not exceeding the lesser of the value of the damage to, or loss of, property or $100) be withdrawn or withheld from the earnings payable under section 66 or section 67 and credited to the prisoner:
 
   - **(c)** an offence against section 130(1) or (2), the hearing adjudicator may, after giving the prisoner an opportunity to provide reasons why the order should not be made, and whether or not he or she imposes any penalty under subsection (3), order the forfeiture to the Crown of a specified amount not exceeding $100 from earnings payable under section 67 and credited to the prisoner.
 
@@ -32,6 +32,6 @@
 
 ## History
 
-- Section 133(3)(a): amended, on 4 June 2013, by section 36(1) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 133(3)﻿(a): amended, on 4 June 2013, by section 36(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 133(3A): inserted, on 4 June 2013, by section 36(2) of the Corrections Amendment Act 2013 (2013 No 5).
-- Section 133(4)(a): replaced, on 3 April 2009, by section 23 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 133(4)﻿(a): replaced, on 3 April 2009, by section 23 of the Corrections Amendment Act 2009 (2009 No 3).

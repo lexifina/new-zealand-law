@@ -1,6 +1,6 @@
 # Section 199G: Monitors to report on certain matters
 
-- **(1)** Without limiting section 199E(3), the monitor appointed in respect of a contract prison under section 199E(1)(a) must, for the purposes of the report under section 199E(3)(b), review the following matters:
+- **(1)** Without limiting section 199E(3), the monitor appointed in respect of a contract prison under section 199E(1)﻿(a) must, for the purposes of the report under section 199E(3)﻿(b), review the following matters:
 
   - **(a)** determinations made under Part 1 of the Parole Act 2002 of—
 
@@ -36,13 +36,13 @@
 
   - **(i)** the matters in respect of which the monitor is entitled to receive a report under section 199D(1A), (2), and (3).
 
-- **(2)** Without limiting section 199E(3), a monitor appointed in respect of a contract prison under section 199E(1)(a) may, at the request of the chief executive or on the monitor's own initiative, investigate any matter relating to that prison, or any prisoner in that prison, and report to the chief executive the results of that examination.
+- **(2)** Without limiting section 199E(3), a monitor appointed in respect of a contract prison under section 199E(1)﻿(a) may, at the request of the chief executive or on the monitor's own initiative, investigate any matter relating to that prison, or any prisoner in that prison, and report to the chief executive the results of that examination.
 
-- **(3)** A monitor appointed in respect of a contract prison under section 199E(1)(b) may, at the request of the monitor appointed in respect of the prison under section 199E(1)(a), or at the request of the chief executive, investigate any matter relating to that prison, or any prisoner in that prison, and report to that person the results of that investigation.
+- **(3)** A monitor appointed in respect of a contract prison under section 199E(1)﻿(b) may, at the request of the monitor appointed in respect of the prison under section 199E(1)﻿(a), or at the request of the chief executive, investigate any matter relating to that prison, or any prisoner in that prison, and report to that person the results of that investigation.
 
 - **(4)** A monitor appointed for a particular purpose under section 199E(2) may, at the request of the chief executive or on the monitor's own initiative, investigate any matter relating to any 1 or more prisons, or any prisoner in any prison, and report to the chief executive the results of that investigation.
 
 ## History
 
 - Section 199G: inserted, on 8 December 2009, by section 5 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
-- Section 199G(1)(i): amended, on 5 March 2013, by section 45 of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 199G(1)﻿(i): amended, on 5 March 2013, by section 45 of the Corrections Amendment Act 2013 (2013 No 5).

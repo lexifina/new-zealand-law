@@ -6,9 +6,9 @@
 
   - **(b)** intentionally fails to provide assistance under section 191.
 
-- **(2)** It is a defence in any proceedings for an offence against subsection (1)(a) if the court is satisfied that the Minister did not have reasonable grounds for believing that in all the circumstances of the case the direction to requisition property was necessary for the safe custody and welfare of prisoners.
+- **(2)** It is a defence in any proceedings for an offence against subsection (1)﻿(a) if the court is satisfied that the Minister did not have reasonable grounds for believing that in all the circumstances of the case the direction to requisition property was necessary for the safe custody and welfare of prisoners.
 
-- **(3)** It is a defence in any proceedings for an offence against subsection (1)(b) if the court is satisfied that the person had reasonable grounds for not providing assistance.
+- **(3)** It is a defence in any proceedings for an offence against subsection (1)﻿(b) if the court is satisfied that the person had reasonable grounds for not providing assistance.
 
 - **(4)** Every person who commits an offence against subsection (1) is liable on conviction,—
 

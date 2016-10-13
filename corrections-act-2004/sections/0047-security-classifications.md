@@ -14,7 +14,7 @@
 
     - **(ii)** whenever there is a significant change in the prisoner's circumstances.
 
-- **(4)** For the purposes of subsection (3)(b)(ii), there is a significant change in a prisoner's circumstances if—
+- **(4)** For the purposes of subsection (3)﻿(b)﻿(ii), there is a significant change in a prisoner's circumstances if—
 
   - **(a)** there is a change to the length of the period that the prisoner is required to serve in detention (whether as a consequence of the imposition of another sentence or as a consequence of an increase, or reduction, of the term of the prisoner's existing sentence, on appeal or otherwise); or
 

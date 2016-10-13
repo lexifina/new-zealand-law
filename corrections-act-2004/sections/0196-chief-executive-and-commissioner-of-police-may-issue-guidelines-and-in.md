@@ -20,4 +20,4 @@
 
   - **(c)** information about official policy and guidance on the interpretation of provisions of this Act, the Sentencing Act 2002, the Parole Act 2002, or any regulations made under any of those Acts.
 
-- **(3)** Instructions issued under subsection (1)(b) or subsection (2)(b) may not impose obligations on any person other than contractors, security contractors, employees of contractors or security contractors, employees of the department, employees of the Police, or staff members of prisons.
+- **(3)** Instructions issued under subsection (1)﻿(b) or subsection (2)﻿(b) may not impose obligations on any person other than contractors, security contractors, employees of contractors or security contractors, employees of the department, employees of the Police, or staff members of prisons.

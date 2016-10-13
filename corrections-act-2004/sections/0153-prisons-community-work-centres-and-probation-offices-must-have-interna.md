@@ -14,4 +14,4 @@
 
 - **(4)** Notices providing details of an impending visit by an inspector of corrections or an ombudsman must be prominently displayed within each unit in a prison, in each community work centre, and in each place that is staffed permanently as a probation office.
 
-- **(5)** The controlling officer of a probation area must ensure that persons under control or supervision in that area who are not prisoners or persons required to regularly attend at a community work centre or permanently staffed probation office are given information on the matters referred to in subsection (3)(a) to (c).
+- **(5)** The controlling officer of a probation area must ensure that persons under control or supervision in that area who are not prisoners or persons required to regularly attend at a community work centre or permanently staffed probation office are given information on the matters referred to in subsection (3)﻿(a) to (c).

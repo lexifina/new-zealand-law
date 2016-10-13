@@ -32,7 +32,7 @@
 
 - **(5)** The chief executive may end the child’s placement if the chief executive considers that—
 
-  - **(a)** subsection (2)(b)(i) or (ii) is not being met; or
+  - **(a)** subsection (2)﻿(b)﻿(i) or (ii) is not being met; or
 
   - **(b)** the mother’s responsibilities under the parenting agreement are not being met.
 

@@ -1,6 +1,6 @@
 # Section 203: Regulations relating to treatment of prisoners
 
-Regulations made under section 200(1)(d) may include (without limitation) provisions—
+Regulations made under section 200(1)﻿(d) may include (without limitation) provisions—
 
 - **(a)** requiring different regimes for different classes of prisoners (for example, provisions designed to ensure the safety and welfare of young persons in prisons or persons detained solely as a consequence of a warrant or other order issued under the Immigration Act 2009):
 

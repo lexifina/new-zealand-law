@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 108(1)(d): amended, on 3 April 2009, by section 16(1) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 108(1)(d)(iv): amended, on 3 April 2009, by section 16(2) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 108(1)(d)(v): inserted, on 3 April 2009, by section 16(2) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 108(1)(d)(vi): inserted, on 3 April 2009, by section 16(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 108(1)﻿(d): amended, on 3 April 2009, by section 16(1) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 108(1)﻿(d)﻿(iv): amended, on 3 April 2009, by section 16(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 108(1)﻿(d)﻿(v): inserted, on 3 April 2009, by section 16(2) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 108(1)﻿(d)﻿(vi): inserted, on 3 April 2009, by section 16(2) of the Corrections Amendment Act 2009 (2009 No 3).

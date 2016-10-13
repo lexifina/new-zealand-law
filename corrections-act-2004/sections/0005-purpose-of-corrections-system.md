@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 5(1)(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 5(1)﻿(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

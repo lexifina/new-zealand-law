@@ -10,4 +10,4 @@
 
   - **(a)** promptly give the Minister a notice stating that the land or buildings in question which have been requisitioned under section 191 are no longer required as a temporary corrections prison, unless the chief executive is satisfied that the land and buildings will continue to be needed for use as a temporary corrections prison; and
 
-  - **(b)** where a declaration is made under section 32(5)(b), ensure that as soon as is reasonably practicable in the circumstances, a written statement of the making of that declaration and its effect is given to the owner or person formerly in charge of the land or buildings in question.
+  - **(b)** where a declaration is made under section 32(5)﻿(b), ensure that as soon as is reasonably practicable in the circumstances, a written statement of the making of that declaration and its effect is given to the owner or person formerly in charge of the land or buildings in question.

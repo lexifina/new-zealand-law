@@ -8,7 +8,7 @@
 
 - **(2)** The chief executive may appoint, under the State Sector Act 1988, 1 or more monitors for particular purposes specified by the chief executive.
 
-- **(3)** The monitor appointed under subsection (1)(a) in respect of a contract prison—
+- **(3)** The monitor appointed under subsection (1)﻿(a) in respect of a contract prison—
 
   - **(a)** is responsible to the chief executive for the assessment and review of the management of that prison; and
 
@@ -18,7 +18,7 @@
 
     - **(ii)** whether or not the contractor responsible for the management of that prison is complying with that contractor's prison management contract and with the provisions of this Act, and any regulations made under this Act, and any instructions or guidelines issued by the chief executive under section 196 that are applicable to the prison.
 
-- **(4)** A monitor appointed under subsection (1)(a) may, at any time that he or she considers appropriate, make recommendations to the chief executive on any matters relating to the contract prison in respect of which the monitor is appointed.
+- **(4)** A monitor appointed under subsection (1)﻿(a) may, at any time that he or she considers appropriate, make recommendations to the chief executive on any matters relating to the contract prison in respect of which the monitor is appointed.
 
 - **(5)** A monitor appointed under subsection (2) may, at any time that he or she considers appropriate, make recommendations to the chief executive on any matters relating to any prison.
 

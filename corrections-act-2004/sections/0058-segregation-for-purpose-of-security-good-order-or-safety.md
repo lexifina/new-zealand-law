@@ -8,7 +8,7 @@
 
 - **(2)** If a direction is given under subsection (1),—
 
-  - **(a)** the prisoner concerned must promptly be given the reasons in writing for the direction and any subsequent direction under subsection (3)(c):
+  - **(a)** the prisoner concerned must promptly be given the reasons in writing for the direction and any subsequent direction under subsection (3)﻿(c):
 
   - **(b)** the chief executive must promptly be informed of the direction and the reasons for it.
 
@@ -26,4 +26,4 @@
 
     - **(ii)** expire after 3 months unless a Visiting Justice directs that it continue in force:
 
-  - **(e)** if it continues in force because of a direction under paragraph (d)(ii), must be reviewed by a Visiting Justice at intervals of not more than 3 months.
+  - **(e)** if it continues in force because of a direction under paragraph (d)﻿(ii), must be reviewed by a Visiting Justice at intervals of not more than 3 months.

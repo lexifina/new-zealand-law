@@ -18,7 +18,7 @@
 
   - **(d)** specify the actions taken to date in respect of the emergency; and
 
-  - **(e)** specify any action proposed to be taken to enable the corrections system to fulfil its purpose in section 5(1)(a).
+  - **(e)** specify any action proposed to be taken to enable the corrections system to fulfil its purpose in section 5(1)﻿(a).
 
 - **(3)** The chief executive must notify the Minister within 7 days of determining that the emergency no longer exists.
 

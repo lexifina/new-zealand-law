@@ -18,7 +18,7 @@
 
   - **(d)** may have regard to any other circumstances that it considers relevant.
 
-- **(4)** For the purposes of subsection (3)(a), a failure by the applicant to insure against the loss or damage must, if the court considers that the failure was imprudent, having regard to the circumstances of the case and to normal practice, be treated as a failure to take reasonable steps to avoid the loss or damage.
+- **(4)** For the purposes of subsection (3)﻿(a), a failure by the applicant to insure against the loss or damage must, if the court considers that the failure was imprudent, having regard to the circumstances of the case and to normal practice, be treated as a failure to take reasonable steps to avoid the loss or damage.
 
 - **(5)** No compensation may be awarded under this section unless the application is made within 1 year from the time the loss or damage occurs, but the court may, at any time before or after the expiry of that period, extend the time for making an application for any further period if, in the circumstances of the case, the court considers it appropriate to do so.
 

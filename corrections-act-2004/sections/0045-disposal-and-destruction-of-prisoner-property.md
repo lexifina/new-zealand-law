@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 45(1)(d): replaced, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 45(1)﻿(d): replaced, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).

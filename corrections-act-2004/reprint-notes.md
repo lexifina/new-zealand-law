@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42): sections 57, 58
+
 Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69): section 29
 
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): section 144
@@ -45,7 +47,7 @@ Corrections Amendment Act 2009
 
 Corrections (Mothers with Babies) Amendment Act 2008
 
-Policing Act 2008 (2008 No 72): sections 116(a)(ii), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), 130(1)
 
 Corrections (Social Assistance) Amendment Act 2008
 
