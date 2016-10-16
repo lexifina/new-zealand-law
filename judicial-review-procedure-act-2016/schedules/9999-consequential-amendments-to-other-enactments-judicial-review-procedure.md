@@ -90,6 +90,8 @@ In section 32(4)﻿(a), replace section 8 of the Judicature Amendment Act 1972 w
 
 In section 32(4)﻿(b), replace section 8 of the Judicature Amendment Act 1972 with section 15 of the Judicial Review Procedure Act 2016.
 
+In section 37(a), replace section 4(1) of the Judicature Amendment Act 1972 with section 8 of the Judicial Review Procedure Act 2016.
+
 ### Major Events Management Act 2007 (2007 No 35)
 
 In section 29(2), replace Judicature Amendment Act 1972 with Judicial Review Procedure Act 2016.
