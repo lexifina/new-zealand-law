@@ -6,4 +6,8 @@
 
 - **(3)** The decision of the Court of Appeal on an appeal or any application for leave to appeal is final.
 
-- **(4)** Except as provided in this section, the procedures in respect of an appeal under this section must be in accordance with the applicable provisions of the High Court Rules and the Court of Appeal Rules, as the case may be.
+- **(4)** Except as provided in this section, the procedures in respect of an appeal under this section must be in accordance with the applicable provisions of the High Court Rules 2016 and the Court of Appeal Rules, as the case may be.
+
+## History
+
+- Section 72(4): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
