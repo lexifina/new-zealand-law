@@ -14,6 +14,10 @@
 
   - **(c)** without delay, inform every party to the proceeding of the action taken under this section.
 
-- **(5)** Subsections (3) and (4) apply in substitution for any provision of the High Court Rules relating to the transfer of notices of application filed at a time when a Judge is not present.
+- **(5)** Subsections (3) and (4) apply in substitution for any provision of the High Court Rules 2016 relating to the transfer of notices of application filed at a time when a Judge is not present.
 
 - **(6)** The High Court must either uphold the objection, or dismiss it by ordering that the coroner may direct under section 31 that the post-mortem be performed.
+
+## History
+
+- Section 35(5): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
