@@ -20,7 +20,7 @@
 
 - **(3A)** Where an application has been filed, orders for representation must be made in respect of the following persons:
 
-  - **(a)** the persons referred to in subsection (3)(a) to (c); and
+  - **(a)** the persons referred to in subsection (3)﻿(a) to (c); and
 
   - **(b)** any other person entitled to apply who the court considers, in its discretion, ought to be represented because there are special circumstances rendering that desirable.
 

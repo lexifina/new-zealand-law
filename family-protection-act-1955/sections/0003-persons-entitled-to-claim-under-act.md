@@ -30,10 +30,10 @@
 
 ## History
 
-- Section 3(1)(aa): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 5(1) of the Family Protection Amendment Act 2001 (2001 No 8).
-- Section 3(1)(a): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 3(1)(b): replaced, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
-- Section 3(1)(c): replaced, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
-- Section 3(1)(e): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(1)﻿(aa): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 5(1) of the Family Protection Amendment Act 2001 (2001 No 8).
+- Section 3(1)﻿(a): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(1)﻿(b): replaced, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
+- Section 3(1)﻿(c): replaced, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
+- Section 3(1)﻿(e): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(1A): inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2): inserted, on 15 November 1967, by section 3(2) of the Family Protection Amendment Act 1967 (1967 No 43).
