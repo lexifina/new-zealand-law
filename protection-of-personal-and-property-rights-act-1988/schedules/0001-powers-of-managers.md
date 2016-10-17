@@ -94,11 +94,11 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
 - **(p)** subdivide any freehold or leasehold land belonging to the person subject to a property order or in which the person has any share or interest, and construct, dedicate, make, and maintain, or contribute money towards the construction, dedication, making and maintenance of roads, streets, access ways, service lanes, footpaths, and reserves, and sewerage, water, electricity, drainage, and other works (whether on land belonging to the person or elsewhere), and do all such other things and make all such other payments as are required by any law or bylaw relating to subdivisions or as the manager thinks are necessary or are likely to be beneficial to the person or to his or her estate or to any part of it:
 
-- **(q)** grant, reserve, or acquire easements and *profits a prendre*, and enter into party wall agreements and agreements that relate to fencing, or to which section 4 of the Fencing Act 1978 applies, and execute all necessary documents to give effect thereto:
+- **(q)** grant, reserve, or acquire easements and *profits à prendre*, and enter into party wall agreements and agreements that relate to fencing, or to which section 4 of the Fencing Act 1978 applies, and execute all necessary documents to give effect thereto:
 
 - **(r)** let or sublet or lease or sublease any property of the person subject to a property order for such term, at such rent (with or without a fine, premium, or foregift) and on and subject to such covenants and conditions as the manager thinks fit, with power at any time to reduce the rent or otherwise vary or modify the terms, and with further power—
 
-  - **(i)** to grant to a lessee or sublessee a right of renewal for on or more terms at a rent to be fixed or made ascertainable in a manner specified in the original lease or sublease:
+  - **(i)** to grant to a lessee or sublessee a right of renewal for one or more terms at a rent to be fixed or made ascertainable in a manner specified in the original lease or sublease:
 
   - **(ii)** to grant a lease with an optional or compulsory purchasing clause:
 
@@ -144,7 +144,7 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
 ## 2
 
-For the purpose of exercising the powers conferred by this Act, where appropriate, a manager may execute, give, and do all such assurances, notices, and things as the manager considers necessary for or reasonable incidental to the exercise of a power or the doing of an act or thing that the manager is authorised to exercise or do as a manager; and all assurances, notices, and things so executed, given, or done shall have the same force and effect as if executed, given, or done by the person who subject to a property order and as if the person had not been so subject.
+For the purpose of exercising the powers conferred by this Act, where appropriate, a manager may execute, give, and do all such assurances, notices, and things as the manager considers necessary for or reasonable incidental to the exercise of a power or the doing of an act or thing that the manager is authorised to exercise or do as a manager; and all assurances, notices, and things so executed, given, or done shall have the same force and effect as if executed, given, or done by the person who is subject to a property order and as if the person had not been so subject.
 
 ## 3
 
