@@ -10,4 +10,8 @@
 
   - **(d)** a notice setting out the respondent's rights and the procedures relating to the application.
 
-- **(2)** The service must comply with the High Court Rules governing personal service.
+- **(2)** The service must comply with the High Court Rules 2016 governing personal service.
+
+## History
+
+- Section 105(2): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
