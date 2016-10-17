@@ -4,7 +4,7 @@
 
 ### Electoral Act 1993 (1993 No 87)
 
-Paragraph (d)(i) of the definition of **public servant** in section 3(1): omit Civil List Act 1979 and substitute Members of Parliament (Remuneration and Services) Act 2013.
+Paragraph (d)﻿(i) of the definition of **public servant** in section 3(1): omit Civil List Act 1979 and substitute Members of Parliament (Remuneration and Services) Act 2013.
 
 ### Finance Act 1988 (1988 No 107)
 
@@ -12,7 +12,7 @@ Section 6: repeal.
 
 ### Goods and Services Tax Act 1985 (1985 No 141)
 
-Section 6(3)(c)(i): omit Civil List Act 1979 and substitute Members of Parliament (Remuneration and Services) Act 2013.
+Section 6(3)﻿(c)﻿(i): omit Civil List Act 1979 and substitute Members of Parliament (Remuneration and Services) Act 2013.
 
 ### Government Superannuation Fund Act 1956 (1956 No 47)
 
@@ -42,8 +42,6 @@ An amount is exempt income of a person to the extent that it is income of the pe
 
 - **(d)** international travel, international accommodation, or communications services provided to a member of the Executive.
 
-.
-
 Section CX 12: repeal and substitute:
 
 ## CX 12: Services for members and former members of Parliament
@@ -56,8 +54,6 @@ Section CX 12: repeal and substitute:
 
 - **(2)** This section overrides sections CX 5 (relationship with exempt income) and CX 28 (accommodation).
 
-.
-
 Section CX 33B: omit Civil List Act 1979 and substitute Members of Parliament (Remuneration and Services) Act 2013.
 
 Section YA 1: insert in their appropriate alphabetical order:
@@ -65,8 +61,6 @@ Section YA 1: insert in their appropriate alphabetical order:
 **family member** means a family member as defined in section 5 of the Members of Parliament (Remuneration and Services) Act 2013
 
 **qualifying electoral candidate** means a qualifying electoral candidate as defined in section 5 of the Members of Parliament (Remuneration and Services) Act 2013
-
-.
 
 ### Parliamentary Superannuation Determination 2003 (SR 2003/306)
 

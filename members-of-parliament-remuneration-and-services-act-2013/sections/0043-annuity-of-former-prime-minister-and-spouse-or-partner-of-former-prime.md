@@ -18,7 +18,7 @@
 
   - **(b)** holds an office for which a salary (other than the salary of an ordinary member of Parliament) is payable under this Act or the Governor-General Act 2010.
 
-- **(4)** The yearly rate under subsection (1)(a) must be determined by the Remuneration Authority.
+- **(4)** The yearly rate under subsection (1)﻿(a) must be determined by the Remuneration Authority.
 
 - **(5)** A determination made under this section is a legislative instrument for the purposes of the Legislation Act 2012, but is not required to be presented to the House of Representatives under section 41 of that Act and is not a disallowable instrument for the purposes of that Act.
 

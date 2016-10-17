@@ -4,9 +4,9 @@
 
   - **(a)** the total expenses incurred against the appropriation in section 22(1) to provide each category of travel service and accommodation service determined by the Remuneration Authority under section 17; and
 
-  - **(b)** the total expenses incurred to provide each category of travel service directed by the Speaker under section 23(1)(a); and
+  - **(b)** the total expenses incurred to provide each category of travel service directed by the Speaker under section 23(1)﻿(a); and
 
-  - **(c)** the total expenses incurred to provide the travel services directed by the Speaker under section 23(1)(f); and
+  - **(c)** the total expenses incurred to provide the travel services directed by the Speaker under section 23(1)﻿(f); and
 
   - **(d)** the total expenses incurred to provide the international travel and international accommodation services directed by the Speaker under section 23(3).
 

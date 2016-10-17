@@ -1,6 +1,6 @@
 # Section 46: Conflicting claims
 
-- **(1)** If more than 1 person claims to be entitled to an annuity under section 43(1)(b) or to a payment under section 45(2) or (3), an authorised person must decide—
+- **(1)** If more than 1 person claims to be entitled to an annuity under section 43(1)﻿(b) or to a payment under section 45(2) or (3), an authorised person must decide—
 
   - **(a)** whether more than 1 person is entitled to the annuity or payment; and
 
@@ -8,7 +8,7 @@
 
 - **(2)** In this section, **authorised person** means,—
 
-  - **(a)** in relation to an annuity under section 43(1)(b), a person who has been authorised to make decisions under this section by the Minister Responsible for Ministerial Services; and
+  - **(a)** in relation to an annuity under section 43(1)﻿(b), a person who has been authorised to make decisions under this section by the Minister Responsible for Ministerial Services; and
 
   - **(b)** in relation to a payment made under section 45(2) or (3), the General Manager.
 
@@ -18,6 +18,10 @@
 
 - **(5)** If a person who claims to be entitled to an annuity or payment referred to in this section is dissatisfied with a decision made by an authorised person under subsection (1), he or she may appeal against the decision to the High Court.
 
-- **(6)** The High Court Rules and sections 74 to 78 of the District Courts Act 1947 apply, with all necessary modifications, to an appeal under subsection (5) as if it were an appeal under section 72 of that Act against a decision of a District Court.
+- **(6)** The High Court Rules 2016 and sections 74 to 78 of the District Courts Act 1947 apply, with all necessary modifications, to an appeal under subsection (5) as if it were an appeal under section 72 of that Act against a decision of a District Court.
 
 - **(7)** The provisions of the Judicature Act 1908 relating to appeals to the Court of Appeal against a decision of the High Court apply to an order or a decision of the High Court on an appeal under subsection (5).
+
+## History
+
+- Section 46(6): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).

@@ -12,4 +12,4 @@ Section 17A is amended by repealing paragraphs (a) and (b) and substituting the 
 
   - **(i)** about the taxation consequences of the Authority's proposed determination; and
 
-  - **(ii)** as required under section 16(2)(a) of the Members of Parliament (Remuneration and Services Act 2013).
+  - **(ii)** as required under section 16(2)﻿(a) of the Members of Parliament (Remuneration and Services Act 2013).

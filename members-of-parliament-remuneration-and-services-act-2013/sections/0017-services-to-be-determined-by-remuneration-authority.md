@@ -18,7 +18,7 @@
 
 - **(2)** The accommodation services that the Remuneration Authority must determine under subsection (1) do not include—
 
-  - **(a)** accommodation services in respect of members of Parliament participating in the political exchange programme (*see* section 23(1)(f) in respect of these services); and
+  - **(a)** accommodation services in respect of members of Parliament participating in the political exchange programme (*see* section 23(1)﻿(f) in respect of these services); and
 
   - **(b)** international accommodation services in respect of members of Parliament travelling for parliamentary purposes where the costs of those accommodation services are met from the party and member support funding appropriated in respect of the party of the member undertaking the travel and are a charge against the leadership funding allocation (*see* section 23(3) in respect of these services); and
 

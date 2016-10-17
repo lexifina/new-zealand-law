@@ -10,7 +10,7 @@
 
     - **(ii)** the day on which the member's seat becomes vacant.
 
-- **(2)** Subsection (1)(a) does not apply if—
+- **(2)** Subsection (1)﻿(a) does not apply if—
 
   - **(a)** a member is returned at a by-election that is not contested; or
 

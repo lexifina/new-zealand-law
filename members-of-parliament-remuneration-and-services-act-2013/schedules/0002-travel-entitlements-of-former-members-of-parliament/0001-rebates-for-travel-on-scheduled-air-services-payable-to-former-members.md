@@ -24,9 +24,8 @@
 
   - **(g)** in the case of international travel, the fare used may be an economy, a discounted, or a business-class fare and the rebate is calculated on the basis of whichever fare is used.
 
-| *Table of rebates applicable* |  |  |
-| --- | --- | --- |
 | *Number of complete Parliaments through which former member served* |  | *Percentage of fare payable (%)* |
+| --- | --- | --- |
 | Less than 2 |  | Nil |
 | 2 |  | If former member has served as a Speaker or as a Minister (not including Parliamentary Under-Secretary): 50Other cases: nil |
 | 2 (and part of a third) |  | If former member has served as a Speaker or as a Minister (not including Parliamentary Under-Secretary): 50Other cases: nil |

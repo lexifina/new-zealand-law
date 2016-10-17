@@ -18,7 +18,7 @@
 
   - **(f)** the entitlements to travel services of members of Parliament and employees of the Parliamentary Service nominated to participate in the political exchange programme.
 
-- **(2)** The Speaker's directions must not allow for accommodation services for a member of Parliament to be provided from party and member support funding or to be provided as services under subsection (1)(b), except as provided in subsection (3).
+- **(2)** The Speaker's directions must not allow for accommodation services for a member of Parliament to be provided from party and member support funding or to be provided as services under subsection (1)﻿(b), except as provided in subsection (3).
 
 - **(3)** The Speaker's directions may allow for the costs of international travel and international accommodation services for a member of Parliament travelling for parliamentary purposes, and the costs specified in subsection (4), to be met from the party and member support funding appropriated for that member's party as a charge against the leadership funding allocation.
 

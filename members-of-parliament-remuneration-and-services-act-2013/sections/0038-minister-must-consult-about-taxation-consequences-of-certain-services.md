@@ -4,4 +4,4 @@ The Minister Responsible for Ministerial Services must consult the Commissioner 
 
 - **(a)** international travel and international accommodation services:
 
-- **(b)** communications services (additional or alternative to the communications services for members of Parliament set out in directions issued by the Speaker under section 23(1)(c)).
+- **(b)** communications services (additional or alternative to the communications services for members of Parliament set out in directions issued by the Speaker under section 23(1)﻿(c)).

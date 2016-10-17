@@ -44,7 +44,7 @@
 
 ## History
 
-- Section 16(1)(c): replaced, on 20 March 2015, by section 11(1) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
-- Section 16(2)(a)(iii): inserted, on 20 March 2015, by section 11(2) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
-- Section 16(2)(b): replaced, on 20 March 2015, by section 11(3) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
-- Section 16(2)(c): replaced, on 20 March 2015, by section 11(3) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 16(1)﻿(c): replaced, on 20 March 2015, by section 11(1) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 16(2)﻿(a)﻿(iii): inserted, on 20 March 2015, by section 11(2) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 16(2)﻿(b): replaced, on 20 March 2015, by section 11(3) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 16(2)﻿(c): replaced, on 20 March 2015, by section 11(3) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
