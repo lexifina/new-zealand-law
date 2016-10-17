@@ -36,12 +36,12 @@
 
 ## History
 
-- Section 108(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 108(1)(b): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
+- Section 108(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 108(1)﻿(b): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
 - Section 108(2): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
 - Section 108(3): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
-- Section 108(3)(a): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
-- Section 108(3)(b): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
+- Section 108(3)﻿(a): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
+- Section 108(3)﻿(b): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
 - Section 108(4): amended, on 1 October 2012, by section 266(10) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 108(4): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
 - Section 108(5): amended, on 1 October 2012, by section 266(11) of the Search and Surveillance Act 2012 (2012 No 24).

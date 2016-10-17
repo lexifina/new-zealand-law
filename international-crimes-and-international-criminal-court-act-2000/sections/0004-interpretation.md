@@ -6,7 +6,7 @@
 
   **forfeiture order**—
 
-  - **(a)** means an order made by the ICC under Article 77(2)(b) of the Statute or under the Rules for the forfeiture of tainted property; and
+  - **(a)** means an order made by the ICC under Article 77(2)﻿(b) of the Statute or under the Rules for the forfeiture of tainted property; and
 
   - **(b)** includes a forfeiture order that is treated for the purposes of enforcement as a profit forfeiture order under section 131
 
@@ -16,7 +16,7 @@
 
   - **(a)** sentenced to imprisonment by the ICC; or
 
-  - **(b)** the subject of a request by the ICC under section 171(1)(b) to be held in custody during a sitting of the ICC in New Zealand
+  - **(b)** the subject of a request by the ICC under section 171(1)﻿(b) to be held in custody during a sitting of the ICC in New Zealand
 
   **international crime** means, in relation to the ICC, a crime in respect of which the ICC has jurisdiction under Article 5 of the Statute
 
@@ -77,8 +77,8 @@
 - Section 4(1) *New Zealand prisoner* or *prisoner*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) *prison officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) *tainted property*: substituted, on 1 December 2009, by section 197(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 4(2)(a): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 4(2)(b): substituted, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
-- Section 4(2)(ba): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 4(2)(c): repealed (without coming into force), on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
-- Section 4(2)(d): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 4(2)﻿(a): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 4(2)﻿(b): substituted, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 4(2)﻿(ba): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4(2)﻿(c): repealed (without coming into force), on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 4(2)﻿(d): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

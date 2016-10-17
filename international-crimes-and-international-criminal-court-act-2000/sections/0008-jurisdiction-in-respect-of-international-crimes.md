@@ -18,7 +18,7 @@
 
     - **(iii)** whether or not the person accused was in New Zealand at the time that the act constituting the offence occurred or at the time a decision was made to charge the person with an offence.
 
-- **(2)** Subsection (3) applies if a person to whom subsection (1)(a)(ii) applies is convicted of an offence against section 9 or section 10.
+- **(2)** Subsection (3) applies if a person to whom subsection (1)﻿(a)﻿(ii) applies is convicted of an offence against section 9 or section 10.
 
 - **(3)** If this subsection applies, the maximum term of imprisonment or the maximum fine that may be imposed on the offender is either—
 
@@ -26,7 +26,7 @@
 
   - **(b)** the maximum term or the maximum fine that can be imposed on the day on which sentence is to be passed, if that maximum is less than that prescribed at the time of the offence.
 
-- **(4)** In subsection (1)(a)(ii), **applicable date** means,—
+- **(4)** In subsection (1)﻿(a)﻿(ii), **applicable date** means,—
 
   - **(a)** in relation to an offence against section 9, 28 March 1979:
 

@@ -16,4 +16,4 @@
 
   - **(b)** the issue of disclosure arises in the circumstances specified in section 160(1); and
 
-  - **(c)** the ICC orders disclosure in accordance with Article 72(7)(b)(i) of the Statute.
+  - **(c)** the ICC orders disclosure in accordance with Article 72(7)﻿(b)﻿(i) of the Statute.

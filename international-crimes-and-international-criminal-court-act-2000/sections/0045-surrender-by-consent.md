@@ -16,4 +16,4 @@
 
   - **(a)** a person arrested under a provisional warrant may consent to surrender before a request for surrender is received, in which case the Minister may make a surrender order as if a request for surrender had been received; and
 
-  - **(b)** if paragraph (a) applies, section 38(1)(a) does not apply.
+  - **(b)** if paragraph (a) applies, section 38(1)﻿(a) does not apply.

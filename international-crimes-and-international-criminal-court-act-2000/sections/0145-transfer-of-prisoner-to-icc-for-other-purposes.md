@@ -8,9 +8,9 @@
 
 - **(2)** The Minister,—
 
-  - **(a)** if subsection (1)(a) applies, must direct that the ICC prisoner be transferred to the ICC:
+  - **(a)** if subsection (1)﻿(a) applies, must direct that the ICC prisoner be transferred to the ICC:
 
-  - **(b)** if subsection (1)(b) applies, may direct that the ICC prisoner be transferred to the ICC if the Minister is satisfied that the interests of justice require the prisoner’s attendance at the ICC.
+  - **(b)** if subsection (1)﻿(b) applies, may direct that the ICC prisoner be transferred to the ICC if the Minister is satisfied that the interests of justice require the prisoner’s attendance at the ICC.
 
 - **(3)** If the Minister gives a direction under subsection (2), section 144(3) and (4) apply, with any necessary modifications.
 

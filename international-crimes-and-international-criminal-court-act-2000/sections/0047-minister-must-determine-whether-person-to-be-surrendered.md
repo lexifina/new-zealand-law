@@ -14,7 +14,7 @@
 
 - **(3)** The Minister must not make a surrender order in respect of a person until the later of the following times:
 
-  - **(a)** until the expiration of 15 days after the date of the issue of the warrant of detention of that person under section 46(2)(a); or
+  - **(a)** until the expiration of 15 days after the date of the issue of the warrant of detention of that person under section 46(2)﻿(a); or
 
   - **(b)** if an appeal, or an application for review or habeas corpus in respect of a determination under this Act, or any appeal from such an appeal or application, is pending, until after the date that the proceedings are finally determined and the result is that the person is eligible to be surrendered.
 

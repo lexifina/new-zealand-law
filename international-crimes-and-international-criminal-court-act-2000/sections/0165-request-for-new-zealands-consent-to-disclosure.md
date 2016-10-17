@@ -6,4 +6,4 @@
 
   - **(b)** undertake to resolve the matter with the ICC.
 
-- **(2)** The provision of an undertaking under subsection (1)(b) does not prevent the Attorney-General from refusing the assistance sought in accordance with section 164(4).
+- **(2)** The provision of an undertaking under subsection (1)﻿(b) does not prevent the Attorney-General from refusing the assistance sought in accordance with section 164(4).

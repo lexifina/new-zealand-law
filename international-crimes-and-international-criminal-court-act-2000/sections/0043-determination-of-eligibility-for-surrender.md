@@ -10,11 +10,11 @@
 
   - **(b)** the District Court is satisfied that the person is the person to whom the warrant or judgment relates; and
 
-  - **(c)** the District Court is satisfied that the person was arrested in accordance with the proper process as provided in Article 59(2)(b) of the Statute; and
+  - **(c)** the District Court is satisfied that the person was arrested in accordance with the proper process as provided in Article 59(2)﻿(b) of the Statute; and
 
-  - **(d)** the District Court is satisfied that the person’s rights were respected as provided in Article 59(2)(c) of the Statute.
+  - **(d)** the District Court is satisfied that the person’s rights were respected as provided in Article 59(2)﻿(c) of the Statute.
 
-- **(4)** Neither subsection (3)(c) nor subsection (3)(d) applies unless the person puts the matter at issue.
+- **(4)** Neither subsection (3)﻿(c) nor subsection (3)﻿(d) applies unless the person puts the matter at issue.
 
 - **(5)** Despite subsection (3), the person is not eligible for surrender if the person satisfies the District Court that a mandatory restriction on the surrender of the person specified in section 55(1) applies.
 

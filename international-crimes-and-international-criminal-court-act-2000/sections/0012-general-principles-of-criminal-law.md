@@ -32,13 +32,13 @@
 
   - **(d)** despite paragraphs (b) and (c), the fact that an act done outside New Zealand is not an offence under the law of the place where it was done is not a justification, excuse, or defence.
 
-- **(2)** For the purposes of subsection (1)(a), the Articles of the Statute specified in that subsection (other than Article 20) apply as if—
+- **(2)** For the purposes of subsection (1)﻿(a), the Articles of the Statute specified in that subsection (other than Article 20) apply as if—
 
   - **(a)** a reference to the ICC were a reference to the New Zealand court exercising jurisdiction in respect of the proceedings; and
 
   - **(b)** a reference to the Statute includes a reference to this Act.
 
-- **(3)** If there is any inconsistency between the provisions specified in subsection (1)(a) and the provisions and principles specified in subsections (1)(b) and (1)(c), the provisions specified in subsection (1)(a) prevail.
+- **(3)** If there is any inconsistency between the provisions specified in subsection (1)﻿(a) and the provisions and principles specified in subsections (1)﻿(b) and (1)﻿(c), the provisions specified in subsection (1)﻿(a) prevail.
 
 - **(4)** For the purposes of interpreting and applying Articles 6 to 8 of the Statute in proceedings for an offence against section 9 or section 10 or section 11,—
 

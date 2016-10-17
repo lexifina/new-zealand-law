@@ -4,4 +4,4 @@
 
 - **(2)** Without limiting subsection (1), this section applies if the Attorney-General learns that information or documents are being, or are likely to be, disclosed at any stage of the proceedings, and intervenes in accordance with Article 72(4) of the Statute.
 
-- **(3)** If, having followed the specified process, the matter has not been resolved and the ICC has not made an order for disclosure under Article 72(7)(b)(i) of the Statute, the Attorney-General may refuse the request or decline to authorise the provision of the information or giving of the evidence, as the case may be.
+- **(3)** If, having followed the specified process, the matter has not been resolved and the ICC has not made an order for disclosure under Article 72(7)﻿(b)﻿(i) of the Statute, the Attorney-General may refuse the request or decline to authorise the provision of the information or giving of the evidence, as the case may be.

@@ -4,7 +4,7 @@
 
   - **(a)** the ICC—
 
-    - **(i)** makes an order under Article 77(2)(b) of the Statute for the forfeiture of tainted property; and
+    - **(i)** makes an order under Article 77(2)﻿(b) of the Statute for the forfeiture of tainted property; and
 
     - **(ii)** requests assistance under Article 109(1) of the Statute to enforce the forfeiture order; and
 

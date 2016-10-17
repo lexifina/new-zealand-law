@@ -1,6 +1,6 @@
 # Section 95: Request for temporary transfer of prisoner
 
-- **(1)** This section applies if the ICC requests assistance under Article 93(1)(f) of the Statute in facilitating the temporary transfer to the ICC of a New Zealand prisoner.
+- **(1)** This section applies if the ICC requests assistance under Article 93(1)﻿(f) of the Statute in facilitating the temporary transfer to the ICC of a New Zealand prisoner.
 
 - **(2)** The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 

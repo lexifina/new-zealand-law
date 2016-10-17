@@ -4,7 +4,7 @@
 
   - **(a)** the ICC—
 
-    - **(i)** orders payment of a fine under Article 77(2)(a) of the Statute; and
+    - **(i)** orders payment of a fine under Article 77(2)﻿(a) of the Statute; and
 
     - **(ii)** requests that the order be enforced in accordance with Article 109 of the Statute; and
 
@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 125(3)(b)(i): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 125(3)﻿(b)﻿(i): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

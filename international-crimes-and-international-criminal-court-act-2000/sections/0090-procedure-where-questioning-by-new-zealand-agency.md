@@ -1,6 +1,6 @@
 # Section 90: Procedure where questioning by New Zealand agency
 
-- **(1)** This section applies if there are grounds to believe that a person who is to be questioned by a New Zealand agency following a request under Article 91(1)(c) of the Statute has committed a crime within the jurisdiction of the ICC.
+- **(1)** This section applies if there are grounds to believe that a person who is to be questioned by a New Zealand agency following a request under Article 91(1)﻿(c) of the Statute has committed a crime within the jurisdiction of the ICC.
 
 - **(2)** If this section applies, the person to be questioned must be informed, before being questioned, that there are grounds to believe that the person has committed a crime within the jurisdiction of the ICC and that the person has the right—
 
@@ -12,7 +12,7 @@
 
 - **(3)** If there is any inconsistency between subsection (2) and any other enactment, subsection (2) prevails.
 
-- **(4)** If the person seeks to have legal assistance assigned under subsection (2)(b), that assistance may be provided under the Legal Services Act 2000.
+- **(4)** If the person seeks to have legal assistance assigned under subsection (2)﻿(b), that assistance may be provided under the Legal Services Act 2000.
 
 - **(5)** This section does not give any person a power to require another person to answer questions.
 

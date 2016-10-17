@@ -6,7 +6,7 @@
 
   - **(b)** the request would interfere with an investigation or prosecution for a different offence against New Zealand law, as provided in section 58; or
 
-  - **(c)** a request of the kind referred to in section 66(1)(c) is made to the ICC.
+  - **(c)** a request of the kind referred to in section 66(1)﻿(c) is made to the ICC.
 
 - **(2)** Even if a case is one to which subsection (1) applies, the Minister may decide not to postpone the execution of the request; and, in that event, the Minister may take such steps under this Part as may be appropriate in the circumstances, including making a surrender order with immediate effect under section 47 or with effect at a later date under section 48 or a temporary surrender order under section 49.
 

@@ -1,6 +1,6 @@
 # Section 92: Request for voluntary appearance of witness
 
-- **(1)** This section applies if the ICC requests assistance under any of Articles 19(8), 56, 64, or 93(1)(e) of the Statute in facilitating the voluntary appearance of a witness before the ICC.
+- **(1)** This section applies if the ICC requests assistance under any of Articles 19(8), 56, 64, or 93(1)﻿(e) of the Statute in facilitating the voluntary appearance of a witness before the ICC.
 
 - **(2)** The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 

@@ -1,6 +1,6 @@
 # Section 113: Request for other types of assistance
 
-- **(1)** This section applies if the ICC requests any other type of assistance under Article 93(1)(l) of the Statute for the purposes of facilitating the investigation and prosecution of crimes within the jurisdiction of the ICC.
+- **(1)** This section applies if the ICC requests any other type of assistance under Article 93(1)﻿(l) of the Statute for the purposes of facilitating the investigation and prosecution of crimes within the jurisdiction of the ICC.
 
 - **(2)** The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 

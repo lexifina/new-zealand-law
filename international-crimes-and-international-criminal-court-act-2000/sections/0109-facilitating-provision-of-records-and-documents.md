@@ -1,6 +1,6 @@
 # Section 109: Facilitating provision of records and documents
 
-- **(1)** This section applies if the ICC makes a request under Article 93(1)(i) of the Statute for the provision of records and documents, including official records and documents.
+- **(1)** This section applies if the ICC makes a request under Article 93(1)﻿(i) of the Statute for the provision of records and documents, including official records and documents.
 
 - **(2)** The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 

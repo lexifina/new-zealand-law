@@ -14,13 +14,13 @@
 
   - **(a)** a description of the transferee:
 
-  - **(b)** in the case of a person described in subsection (1)(a),—
+  - **(b)** in the case of a person described in subsection (1)﻿(a),—
 
     - **(i)** a brief statement of the facts of the case and their legal characterisation; and
 
     - **(ii)** a copy of the warrant for arrest and surrender:
 
-  - **(c)** in the case of a person described in subsection (1)(b), such information as the Minister may request about the reasons for the temporary transfer.
+  - **(c)** in the case of a person described in subsection (1)﻿(b), such information as the Minister may request about the reasons for the temporary transfer.
 
 - **(4)** Despite subsection (3), the Minister must not refuse a request for transit unless the Minister considers that transit through New Zealand would impede or delay the surrender or transfer of the transferee.
 

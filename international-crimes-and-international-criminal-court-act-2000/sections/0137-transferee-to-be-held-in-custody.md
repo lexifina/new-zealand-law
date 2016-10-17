@@ -12,8 +12,8 @@
 
 - **(4)** If subsection (3) applies, the period of detention of the transferee may not be extended beyond 96 hours from the time of the unscheduled landing, unless the request for transit from the ICC is received within that time.
 
-- **(5)** If a District Court orders, under subsection (2)(b), that a transferee be held in custody, the transferee may be detained in a prison or any other place in which a person could be detained under section 42.
+- **(5)** If a District Court orders, under subsection (2)﻿(b), that a transferee be held in custody, the transferee may be detained in a prison or any other place in which a person could be detained under section 42.
 
 ## History
 
-- Section 137(2)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 137(2)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

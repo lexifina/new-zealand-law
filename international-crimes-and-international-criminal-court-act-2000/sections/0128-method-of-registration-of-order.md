@@ -6,7 +6,7 @@
 
   - **(b)** a copy of the order or amendment authenticated in accordance with subsection (2).
 
-- **(2)** A document is authenticated for the purposes of subsection (1)(b) if it purports to be—
+- **(2)** A document is authenticated for the purposes of subsection (1)﻿(b) if it purports to be—
 
   - **(a)** signed or certified by a Judge, the Registrar, the Deputy Registrar, or a member of the staff of the ICC; or
 

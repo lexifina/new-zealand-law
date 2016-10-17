@@ -1,6 +1,6 @@
 # Section 101: Request for search and seizure
 
-- **(1)** This section applies if the ICC makes a request under any of Articles 19(8), 56, 64, or 93(1)(h) of the Statute for search and seizure.
+- **(1)** This section applies if the ICC makes a request under any of Articles 19(8), 56, 64, or 93(1)﻿(h) of the Statute for search and seizure.
 
 - **(2)** The Attorney-General may give authority for the request to proceed if he or she is satisfied that—
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 101(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 101(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

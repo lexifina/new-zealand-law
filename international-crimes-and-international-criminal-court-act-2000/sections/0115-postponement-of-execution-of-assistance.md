@@ -6,11 +6,11 @@
 
   - **(b)** a ruling on admissibility is pending before the ICC and section 118 applies; or
 
-  - **(c)** there are competing requests from the ICC and from another State to which New Zealand is under an international obligation and section 119(2)(a) applies; or
+  - **(c)** there are competing requests from the ICC and from another State to which New Zealand is under an international obligation and section 119(2)﻿(a) applies; or
 
-  - **(d)** the request is for assistance under Article 93(1)(l) of the Statute and is one to which section 113(4) applies; or
+  - **(d)** the request is for assistance under Article 93(1)﻿(l) of the Statute and is one to which section 113(4) applies; or
 
-  - **(e)** a request of the kind referred to in section 120(2)(c) is made to the ICC.
+  - **(e)** a request of the kind referred to in section 120(2)﻿(c) is made to the ICC.
 
 - **(2)** Even if a case is one to which subsection (1) applies, the Attorney-General may decide not to postpone the execution of the request, and in that event the request must be dealt with in accordance with this Part.
 

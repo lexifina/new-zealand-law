@@ -16,4 +16,4 @@
 
   - **(d)** if the District Court does not receive the notice within the time fixed by the District Court under paragraph (c), and does not extend that time under subsection (2), the District Court must discharge the person.
 
-- **(2)** The District Court may, from time to time, in its discretion, extend any time fixed by it under subsection (1)(c).
+- **(2)** The District Court may, from time to time, in its discretion, extend any time fixed by it under subsection (1)﻿(c).

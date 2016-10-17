@@ -12,4 +12,4 @@
 
   - **(b)** it is not possible for the Minister and the ICC to reach agreement relating to the prompt removal of the transferee.
 
-- **(3)** The Minister may not issue the certificate referred to in subsection (1)(b) unless the Minister is satisfied that, because of the special circumstances of the transferee, it would be inappropriate to make a removal order.
+- **(3)** The Minister may not issue the certificate referred to in subsection (1)﻿(b) unless the Minister is satisfied that, because of the special circumstances of the transferee, it would be inappropriate to make a removal order.

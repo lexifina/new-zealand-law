@@ -24,10 +24,10 @@
 
 ## History
 
-- Section 41(1)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 41(1)(b): substituted, on 19 December 2002, by section 4(1) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Section 41(1)(b)(i): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 41(1)(b)(iii): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 41(1)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 41(1)﻿(b): substituted, on 19 December 2002, by section 4(1) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(1)﻿(b)﻿(i): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 41(1)﻿(b)﻿(iii): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 41(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(4): repealed, on 19 December 2002, by section 4(3) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).

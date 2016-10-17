@@ -26,6 +26,6 @@
 
 ## History
 
-- Section 97(2)(b)(i): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 97(2)﻿(b)﻿(i): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 97(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 97(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

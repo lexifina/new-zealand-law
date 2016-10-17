@@ -8,4 +8,4 @@
 
   - **(b)** order the release of the person subject to such conditions, if any, that the Judge thinks fit.
 
-- **(3)** A warrant for the detention of the person issued under subsection (2)(a) may authorise the detention of the person in any place specified in section 153(3).
+- **(3)** A warrant for the detention of the person issued under subsection (2)﻿(a) may authorise the detention of the person in any place specified in section 153(3).

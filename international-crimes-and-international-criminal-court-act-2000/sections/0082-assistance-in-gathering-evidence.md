@@ -1,6 +1,6 @@
 # Section 82: Assistance in gathering evidence
 
-- **(1)** This section applies if the ICC requests, under any of Articles 19(8), 56, 64, or 93(1)(b) of the Statute, that—
+- **(1)** This section applies if the ICC requests, under any of Articles 19(8), 56, 64, or 93(1)﻿(b) of the Statute, that—
 
   - **(a)** evidence be taken in New Zealand; or
 

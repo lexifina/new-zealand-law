@@ -10,8 +10,8 @@
 
   - **(b)** order the release of the person subject to such conditions, if any, that the Judge thinks fit.
 
-- **(4)** A warrant for the detention of the person issued under subsection (3)(a) may authorise the detention of the person in a prison or any other place in which a person could be detained under section 42.
+- **(4)** A warrant for the detention of the person issued under subsection (3)﻿(a) may authorise the detention of the person in a prison or any other place in which a person could be detained under section 42.
 
 ## History
 
-- Section 152(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 152(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

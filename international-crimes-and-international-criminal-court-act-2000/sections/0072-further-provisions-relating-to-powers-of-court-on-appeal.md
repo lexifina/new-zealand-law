@@ -16,7 +16,7 @@
 
 - **(4)** If the appeal is against a determination that a person is not eligible for surrender, and the High Court determines that the determination includes an error of law, the High Court may—
 
-  - **(a)** exercise the powers of a District Court under section 46 as if it were a District Court, although subsection (2)(c) of that section does not apply:
+  - **(a)** exercise the powers of a District Court under section 46 as if it were a District Court, although subsection (2)﻿(c) of that section does not apply:
 
   - **(b)** if it remits the determination to the District Court, issue a warrant for the arrest and detention of the person pending the District Court’s reconsideration of the determination or rehearing of the proceedings to determine whether the person is eligible for surrender; and section 69(3) applies to any warrant issued under this paragraph as if the warrant were issued under that section.
 

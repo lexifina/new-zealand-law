@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if the ICC requests—
 
-  - **(a)** assistance under Article 93(1)(j) of the Statute in protecting victims and witnesses or preserving evidence:
+  - **(a)** assistance under Article 93(1)﻿(j) of the Statute in protecting victims and witnesses or preserving evidence:
 
   - **(b)** assistance under Article 19(8), or paragraphs (2) or (3) of Article 56, in preserving evidence.
 

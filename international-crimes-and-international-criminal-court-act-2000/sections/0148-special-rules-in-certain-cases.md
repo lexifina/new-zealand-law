@@ -14,9 +14,9 @@
 
 - **(2)** Despite subsection (1),—
 
-  - **(a)** a person to whom subsection (1)(a) applies may not be extradited to another country without the prior agreement of the ICC:
+  - **(a)** a person to whom subsection (1)﻿(a) applies may not be extradited to another country without the prior agreement of the ICC:
 
-  - **(b)** a person to whom subsection (1)(b) or subsection (1)(c) applies may not be required to serve a sentence in New Zealand or to undergo trial for an offence under New Zealand law, as the case may be, that relates to an act or omission that occurred before the designation referred to in section 140(1)(c), without the prior agreement of the ICC.
+  - **(b)** a person to whom subsection (1)﻿(b) or subsection (1)﻿(c) applies may not be required to serve a sentence in New Zealand or to undergo trial for an offence under New Zealand law, as the case may be, that relates to an act or omission that occurred before the designation referred to in section 140(1)﻿(c), without the prior agreement of the ICC.
 
 - **(3)** Subsection (2) does not apply to a person who—
 

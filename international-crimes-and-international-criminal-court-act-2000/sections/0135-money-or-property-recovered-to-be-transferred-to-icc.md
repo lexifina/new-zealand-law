@@ -4,6 +4,6 @@
 
 - **(2)** Subsection (1) applies—
 
-  - **(a)** subject to section 130(3)(b) and (3)(c); but
+  - **(a)** subject to section 130(3)﻿(b) and (3)﻿(c); but
 
   - **(b)** despite any other provision in this Part or in any other Act.

@@ -18,4 +18,4 @@
 
 - **(4)** If advice is given under subsection (1), the Minister may, at any time, advise the ICC that New Zealand is no longer willing to allow ICC prisoners to serve their sentences in New Zealand.
 
-- **(5)** Any advice given under subsection (4) does not affect the enforcement of sentences for which the Minister has accepted the designation of the ICC under section 140(1)(c).
+- **(5)** Any advice given under subsection (4) does not affect the enforcement of sentences for which the Minister has accepted the designation of the ICC under section 140(1)﻿(c).

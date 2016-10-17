@@ -26,7 +26,7 @@
 
     - **(ii)** in a case where the order requires the restitution of assets, property or other tangible items, take such steps as are necessary to enforce the order as if it were an order for the restitution of property made under section 404(1) of the Crimes Act 1961; or
 
-    - **(iii)** in a case where the order requires another remedy, take such steps as are necessary to enforce the order as if it were enforceable under Part 6 of the High Court Rules; and
+    - **(iii)** in a case where the order requires another remedy, take such steps as are necessary to enforce the order as if it were enforceable under Part 6 of the High Court Rules 2016; and
 
   - **(c)** that agency must, without delay, make such report to the Attorney-General on the results of any action taken as it considers to be appropriate in the circumstances.
 
@@ -34,7 +34,7 @@
 
   - **(a)** section 145 of the Sentencing Act 2002 and Part 3 of the Summary Proceedings Act 1957 (which relate, respectively, to the enforcement of a sentence of reparation and the enforcement of fines) apply with any necessary modifications to an order of the ICC for monetary payment as if it were an order of the District Court made in summary proceedings; and
 
-  - **(b)** Part 6 of the High Court Rules apply, with any necessary modifications, to an order referred to in subsection (3)(b)(iii).
+  - **(b)** Part 6 of the High Court Rules 2016 apply, with any necessary modifications, to an order referred to in subsection (3)﻿(b)﻿(iii).
 
 - **(5)** Despite subsection (4), an order may not be made under Part 3 of the Summary Proceedings Act 1957—
 
@@ -48,5 +48,7 @@
 
 ## History
 
-- Section 124(3)(b)(i): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 124(4)(a): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 124(3)﻿(b)﻿(i): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 124(3)﻿(b)﻿(iii): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
+- Section 124(4)﻿(a): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 124(4)﻿(b): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).

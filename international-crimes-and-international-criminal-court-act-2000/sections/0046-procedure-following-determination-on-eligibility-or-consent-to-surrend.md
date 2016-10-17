@@ -12,7 +12,7 @@
 
   - **(b)** send to the Minister a copy of the warrant of detention and such report on the case as the court thinks fit; and
 
-  - **(c)** inform a person to whom subsection (1)(a) applies that,—
+  - **(c)** inform a person to whom subsection (1)﻿(a) applies that,—
 
     - **(i)** subject to section 70, the person will not be surrendered until the expiration of 15 days after the date of the issue of the warrant; and
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 46(2)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 46(2)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

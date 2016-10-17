@@ -6,7 +6,7 @@
 
   - **(b)** issue a certificate under section 150 giving the prisoner temporary authority to remain in New Zealand.
 
-- **(2)** The Minister must not issue the certificate referred to in subsection (1)(b) unless the Minister is satisfied that,—
+- **(2)** The Minister must not issue the certificate referred to in subsection (1)﻿(b) unless the Minister is satisfied that,—
 
   - **(a)** because of the special circumstances of the ICC prisoner, it would be inappropriate to make a removal order; or
 
