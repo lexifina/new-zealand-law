@@ -12,7 +12,7 @@
 
     - **(iii)** section 100L(1)﻿(a) or 100P(1) of the Summary Proceedings Act 1957; or
 
-    - **(iv)** a sale order issued under rule 17.63 of the High Court Rules.
+    - **(iv)** a sale order issued under rule 17.63 of the High Court Rules 2016.
 
 - **(2)** A court registrar may enter in the register a financing change statement that—
 
@@ -41,4 +41,5 @@
 - Section 167A: inserted, on 13 February 2012 (except as it relates to subparagraphs (i), (ii), and (iv) of section 167A(1)﻿(b)), by section 5 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
 - Section 167A(1)﻿(b)﻿(i): brought into force, on 14 April 2014, by section 5 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
 - Section 167A(1)﻿(b)﻿(ii): brought into force, on 1 August 2012, by section 5 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
+- Section 167A(1)﻿(b)﻿(iv): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
 - Section 167A(1)﻿(b)﻿(iv): not yet in force.

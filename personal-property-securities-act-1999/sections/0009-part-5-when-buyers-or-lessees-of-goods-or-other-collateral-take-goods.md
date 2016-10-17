@@ -1,4 +1,4 @@
-# Section 9: Part 5 (When buyers or lessees of goods or other collateral take goods or other collateral free of unperfected security interests)
+# Section 9: Part 5 (When buyers or lessees of goods or other collateral take goods or other collateral free of security interest)
 
 Part 5 sets out when buyers of goods or other collateral or lessees of goods or other collateral get the goods or other collateral without being subject to a prior security interest.
 

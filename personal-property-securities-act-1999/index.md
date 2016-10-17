@@ -15,7 +15,7 @@
 - [Section 6: Part 2 (Preliminary provisions)](sections/0006-part-2-preliminary-provisions.md)
 - [Section 7: Part 3 (Principles relating to enforceability of security interests)](sections/0007-part-3-principles-relating-to-enforceability-of-security-interests.md)
 - [Section 8: Part 4 (Attachment and perfection of security interests in particular kinds of personal property)](sections/0008-part-4-attachment-and-perfection-of-security-interests-in-particular-k.md)
-- [Section 9: Part 5 (When buyers or lessees of goods or other collateral take goods or other collateral free of unperfected security interests)](sections/0009-part-5-when-buyers-or-lessees-of-goods-or-other-collateral-take-goods.md)
+- [Section 9: Part 5 (When buyers or lessees of goods or other collateral take goods or other collateral free of security interest)](sections/0009-part-5-when-buyers-or-lessees-of-goods-or-other-collateral-take-goods.md)
 - [Section 9A: Part 6 (Additional provisions relating to when buyers or lessees of motor vehicles take motor vehicles free of security interest)](sections/0009a-part-6-additional-provisions-relating-to-when-buyers-or-lessees-of-mot.md)
 - [Section 10: Part 7 (Priority between security interests)](sections/0010-part-7-priority-between-security-interests.md)
 - [Section 11: Part 8 (Priority of other interests in collateral)](sections/0011-part-8-priority-of-other-interests-in-collateral.md)

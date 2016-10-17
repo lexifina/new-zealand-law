@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Senior Courts Act 2016 (2016 No 48): section 183(c)
+
 Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): section 82
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
