@@ -58,7 +58,7 @@
 
   - **(e)** make any other order as to costs or otherwise that the Judge or Registrar considers appropriate in the circumstances.
 
-- **(3)** If a Registrar considering an application under subsection (1)﻿(a) is satisfied that any of subparagraphs (i) or (iv) to (vii) of subsection (1)﻿(a) applies, the Registrar must not exercise the power conferred by subsection (2)﻿(a) or (b) except with the consent of the informant.
+- **(3)** If a Registrar considering an application under subsection (1)﻿(a) is satisfied that any of subparagraphs (i) or (iv) to (vii) of subsection (1)﻿(a) apply, the Registrar must not exercise the power conferred by subsection (2)﻿(a) or (b) except with the consent of the informant.
 
 - **(4)** A Registrar may not exercise the power conferred by subsection (2)﻿(d) except where the application is made under subsection (1)﻿(a)﻿(viii) or (1)﻿(b).
 

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Senior Courts Act 2016 (2016 No 48): section 183(c)
+
 Employment Relations Amendment Act 2016 (2016 No 9): section 39
 
 Health and Safety at Work Act 2015 (2015 No 70): section 232

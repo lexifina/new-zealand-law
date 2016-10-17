@@ -10,8 +10,9 @@
 
   - **(a)** under the District Courts Act 1947 and the District Courts Rules 2009 unless that order is removed into the High Court; or
 
-  - **(b)** under the High Court Rules if that order is removed into the High Court.
+  - **(b)** under the High Court Rules 2016 if that order is removed into the High Court.
 
 ## History
 
 - Section 88A: replaced, on 13 February 2012, by section 27 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 88A(4)﻿(b): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
