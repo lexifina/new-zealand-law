@@ -56,10 +56,10 @@
 
 ## History
 
-- Section 4(1)(i): amended, on 9 June 1999, by section 39 of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 4(1)(i): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
-- Section 4(1)(l): replaced, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
-- Section 4(1)(n): repealed, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
-- Section 4(1)(o): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 4(1)﻿(i): amended, on 9 June 1999, by section 39 of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 4(1)﻿(i): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 4(1)﻿(l): replaced, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 4(1)﻿(n): repealed, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 4(1)﻿(o): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 4(2): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 4(4) proviso: amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).

@@ -27,4 +27,4 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2 *Collision Regulations*: replaced, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2 *New Zealand territorial waters*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
-- Section 2 *New Zealand territorial waters*: amended, on 1 October 1977, pursuant to section 33(2)(a) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
+- Section 2 *New Zealand territorial waters*: amended, on 1 October 1977, pursuant to section 33(2)﻿(a) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).

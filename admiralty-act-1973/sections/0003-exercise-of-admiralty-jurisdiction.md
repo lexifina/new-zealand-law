@@ -12,9 +12,9 @@
 
 ## History
 
-- Section 3(1)(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 3(1)(b): amended, on 1 April 1980, pursuant to section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 3(1)(b): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 3(1)﻿(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 3(1)﻿(b): amended, on 1 April 1980, pursuant to section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 3(1)﻿(b): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 3(2): replaced, on 9 October 1975, by section 2 of the Admiralty Amendment Act 1975 (1975 No 57).
 - Section 3(3): inserted, on 9 October 1975, by section 2 of the Admiralty Amendment Act 1975 (1975 No 57).
 - Section 3(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
