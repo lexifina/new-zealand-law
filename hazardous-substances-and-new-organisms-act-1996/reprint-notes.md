@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Senior Courts Act 2016 (2016 No 48): section 183(c)
+
 Hazardous Substances and New Organisms Amendment Act 2015
 
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): sections 16, 18(4)
