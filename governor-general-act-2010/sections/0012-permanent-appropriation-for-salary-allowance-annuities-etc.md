@@ -14,7 +14,7 @@ Expenses may be incurred, without further appropriation than this section, to me
 
 - **(f)** specified benefits and privileges under an agreement made under section 11(1):
 
-- **(g)** specified benefits and privileges under an agreement referred to in section 28(1)(d).
+- **(g)** specified benefits and privileges under an agreement referred to in section 28(1)﻿(d).
 
 ## History
 
