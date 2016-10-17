@@ -122,8 +122,6 @@
 
   **environment** has the meaning given in section 2(1) of the Resource Management Act 1991
 
-  **High Court Rules** has the same meaning as in the Judicature Act 1908
-
   **infrastructure** has the meaning given in section 2(1) of the Resource Management Act 1991
 
   **kaitiakitanga** has the meaning given in section 2(1) of the Resource Management Act 1991
@@ -248,5 +246,6 @@
 
 ## History
 
+- Section 9(1) *High Court Rules*: repealed, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
 - Section 9(1) *privilege* paragraph (a): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 9(1) *wāhi tapu* and *wāhi tapu area*: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

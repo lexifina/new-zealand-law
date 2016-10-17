@@ -14,8 +14,6 @@ Section 2(1): insert in their appropriate alphabetical order:
 
 **planning document** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 Section 7(1) and (1A): omit or foreshore in each place it appears.
 
 Section 17H: add:
@@ -31,8 +29,6 @@ Section 24(7C): add or under section 39 or 43 of the Marine and Coastal Area (Ta
 Section 26ZS(1)﻿(ab): repeal and substitute:
 
 - **(ab)** the Marine and Coastal Area (Takutai Moana) Act 2011:
-
-.
 
 Section 39(7): omit all foreshore and seabed and substitute any marine and coastal area.
 
@@ -50,8 +46,6 @@ Section 2(1): definition of **access arrangement**: repeal and substitute:
 
   - **(ii)** in the case of land in the common marine and coastal area that is not a customary marine title area, the appropriate Minister
 
-.
-
 Section 2(1): definition of **public foreshore and seabed**: repeal.
 
 Section 2(1): insert in their appropriate alphabetical order:
@@ -65,8 +59,6 @@ Section 2(1): insert in their appropriate alphabetical order:
 **customary marine title group** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **customary marine title order** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
-
-.
 
 Section 2(2): insert or land in the common marine and coastal area after Crown land.
 
@@ -130,15 +122,11 @@ Section 2(1): insert the following definitions in their appropriate alphabetical
 
 **protected customary rights order** and **agreement** have the meanings given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 Section 11(2)﻿(c): repeal and substitute:
 
 - **(c)** sections 7 and 8 of the Hauraki Gulf Marine Park Act 2000 (for the Hauraki Gulf as defined in that Act); and
 
 - **(d)** a planning document lodged with the Minister of Fisheries by a customary marine title group under section 91 of the Marine and Coastal Area (Takutai Moana) Act 2011—
-
-.
 
 Heading to section 89B: omit *customary rights orders* and substitute *protected customary rights*.
 
@@ -162,8 +150,6 @@ Paragraph (a)﻿(v) and (va) of the definition of **state area** in section 2(1)
 
 - **(va)** reclaimed land vested in the Crown under section 30 or 31 of that Act; and
 
-.
-
 ### Hauraki Gulf Marine Park Act 2000 (2000 No 1)
 
 Section 33(2)﻿(c): omit foreshore and seabed that is land owned by the Crown and substitute the common marine and coastal area.
@@ -184,8 +170,6 @@ Section 2: insert in their appropriate alphabetical order:
 **customary marine title area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **planning document** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
-
-.
 
 Section 14: insert after subsection (3A):
 
@@ -210,8 +194,6 @@ Section 5: insert in their appropriate alphabetical order:
 **customary marine title area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **structure** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
-
-.
 
 Schedule 1:
 Part 1: clause 2(b) and (c): repeal.
@@ -241,15 +223,11 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **common marine and coastal area** has the same meaning as in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 Paragraph (a) of the definition of **railway** in section 2(1): insert or forming part of the common marine and coastal area after the Reserves Act 1977.
 
 Section 24: insert after paragraph (a):
 
 - **(ab)** occupy, use, or manage any railway that is located in the common marine and coastal area:
-
-.
 
 Section 117(1): insert or of the common marine and coastal area after a public reserve.
 
@@ -266,8 +244,6 @@ If taonga tūturu are found in a part of the common marine and coastal area for 
 Section 2: insert in its appropriate alphabetical order:
 
 **common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
-
-.
 
 Definition of **Government work** in section 2: omit public foreshore and seabed and substitute common marine and coastal area.
 
@@ -311,8 +287,6 @@ Section 2(1): insert in their appropriate alphabetical order:
 
 **RMA permission right** means the right provided for a customary marine title group by sections 66 and 68 of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 Definition of **affected order holder** in section 2AA(2): repeal.
 
 Definition of **limited notification** in section 2AA(2): omit or affected order holder.
@@ -353,21 +327,15 @@ Section 30(1)﻿(d)﻿(ii): repeal and substitute:
 
 - **(ii)** the occupation of space in, and the extraction of sand, shingle, shell, or other natural material from, the coastal marine area, to the extent that it is within the common marine and coastal area:
 
-.
-
 Section 33(2): omit board of a foreshore and seabed reserve,.
 
 Section 35(2)﻿(e): repeal and substitute:
 
 - **(e)** in the case of a regional council, the exercise of a protected customary right in its region, including any controls imposed on the exercise of that right under Part 3 of the Marine and Coastal Area (Takutai Moana) Act 2011—
 
-.
-
 Section 35(5)﻿(jb): repeal and substitute:
 
 - **(jb)** in the case of a regional council, records of every protected customary rights order or agreement relating to a part of the common marine and coastal area within its region; and
-
-.
 
 Section 37B(d): repeal.
 
@@ -392,8 +360,6 @@ Section 61(2A): repeal and substitute:
 Section 62(1)﻿(b): repeal and substitute:
 
 - **(b)** the resource management issues of significance to iwi authorities in the region; and
-
-.
 
 Section 64A(1): omit coastal marine area (relating to land of the Crown in the coastal marine area or land in the coastal marine area vested in the regional council) and substitute common marine and coastal area.
 
@@ -435,8 +401,6 @@ Section 85B(2)﻿(a): repeal and substitute:
 
 - **(a)** the effects of the proposed activity on the exercise of a protected customary right; and
 
-.
-
 Section 85B(2)﻿(b): omit recognised customary activity and substitute protected customary right.
 
 Section 85B(2)﻿(d): omit recognised customary activity and substitute exercise of a protected customary right.
@@ -450,8 +414,6 @@ Section 87A(2)﻿(a): repeal and substitute:
   - **(i)** section 106 applies; or
 
   - **(ii)** section 55(2) of the Marine and Coastal Area (Takutai Moana) Act 2011 applies; and
-
-.
 
 Section 95B(1): omit or affected order holders and substitute an affected protected customary rights group or affected customary marine title group.
 
@@ -492,8 +454,6 @@ Section 104(3)﻿(c)﻿(iv): repeal and substitute:
 - **(iv)** wāhi tapu conditions included in a customary marine title order or agreement:
 
 - **(v)** section 55(2) of the Marine and Coastal Area (Takutai Moana) Act 2011:
-
-.
 
 Sections 107A to 107D: repeal.
 
@@ -604,8 +564,6 @@ Section 360(1)﻿(c): repeal and substitute:
 
   - **(iv)** the use of geothermal energy:
 
-.
-
 Schedule 1: clause 2(2)﻿(c): repeal and substitute:
 
 - **(c)** any customary marine title group in the region.
@@ -636,8 +594,6 @@ Section 4: insert in its appropriate alphabetical order:
 
 **common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 Section 4: paragraph (b) of the definition of **land**: omit public foreshore and seabed and substitute common marine and coastal area.
 
 Section 43(7): repeal.
@@ -656,21 +612,15 @@ Clause 3: insert in its appropriate alphabetical order:
 
 **customary marine title** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 Clause 16(g)﻿(ii): revoke and substitute:
 
 - **(ii)** claims made under section 94 of the Marine and Coastal Area (Takutai Moana) Act 2011 for recognition of a protected customary right or customary marine title; and
-
-.
 
 ### Marine Mammals Protection Regulations 1992 (SR 1992/322)
 
 Regulation 2: insert in its appropriate alphabetical order:
 
 **customary marine title area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
-
-.
 
 Regulation 6: add:
 
@@ -683,5 +633,3 @@ Regulation 10(2)﻿(h): omit the holder of a customary rights order who and subs
 Regulation 10(2): insert after paragraph (h):
 
 - **(ha)** a customary marine title group that, in the opinion of the consent authority, may be adversely affected by the grant of a resource consent for an accommodated activity:
-
-.
