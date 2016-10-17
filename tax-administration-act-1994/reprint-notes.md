@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Senior Courts Act 2016 (2016 No 48): section 183(c)
+
 Taxation (Transformation:
 First Phase Simplification and Other Measures) Act 2016 (2016 No 27):
 Part 2
