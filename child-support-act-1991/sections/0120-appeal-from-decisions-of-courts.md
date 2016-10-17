@@ -8,7 +8,7 @@
 
   - **(b)** section 226A to appoint, or to direct the Registrar to appoint, a lawyer to assist the court.
 
-- **(1A)** The High Court Rules and sections 74 to 78 of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 72 of that Act.
+- **(1A)** The High Court Rules 2016 and sections 74 to 78 of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 72 of that Act.
 
 - **(2)** On the *ex parte* application of the appellant, the Family Court may order that the appellant must not be required under section 74(1) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
 
@@ -16,7 +16,7 @@
 
 - **(3)** The Commissioner may appeal to the High Court, against the decision, against an order or declaration of a Family Court made under this Act in relation to any of the matters specified in section 102 or 103.
 
-- **(3A)** The High Court Rules and sections 75 to 78 of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (3) as if it were an appeal under section 72 of that Act.
+- **(3A)** The High Court Rules 2016 and sections 75 to 78 of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (3) as if it were an appeal under section 72 of that Act.
 
 - **(4)** With the leave of the Court of Appeal, a party to an appeal under subsection (1) or subsection (3) may appeal to the Court of Appeal against all or part of any determination of the High Court made in the appeal.
 
@@ -39,12 +39,14 @@
 - Section 120(1): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 120(1AA): inserted, on 31 March 2014, by section 4 of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
 - Section 120(1A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(1A): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
 - Section 120(2): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 120(2A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 120(3): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 120(3): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 120(3): amended, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
 - Section 120(3A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(3A): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
 - Section 120(4): substituted, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
 - Section 120(6): repealed, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
 - Section 120(7): repealed, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
