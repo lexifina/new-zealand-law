@@ -94,8 +94,6 @@
 
   **psychologist** means a psychologist registered under the Psychologists Act 1981
 
-  .
-
 ## History
 
 - Section 5(1) *inmate*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
