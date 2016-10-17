@@ -33,7 +33,7 @@
 
 - Section 3(1): replaced, on 1 January 1962, by section 2(1) of the Law Reform (Testamentary Promises) Amendment Act 1961 (1961 No 19).
 - Section 3(1): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 3(2)(b): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 3(2)﻿(b): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 3(6): replaced, on 1 January 1962, by section 2(2) of the Law Reform (Testamentary Promises) Amendment Act 1961 (1961 No 19).
 - Section 3(8): inserted, on 1 January 1962, by section 2(3) of the Law Reform (Testamentary Promises) Amendment Act 1961 (1961 No 19).
 - Section 3(9): inserted, on 17 November 2007, by section 17 of the Succession (Homicide) Act 2007 (2007 No 95).

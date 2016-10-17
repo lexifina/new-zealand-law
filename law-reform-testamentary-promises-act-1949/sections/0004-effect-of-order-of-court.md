@@ -17,6 +17,6 @@
 ## History
 
 - Section 4(2): replaced, on 1 January 1962, by section 3 of the Law Reform (Testamentary Promises) Amendment Act 1961 (1961 No 19).
-- Section 4(2)(a): repealed, on 1 January 1969, by section 100(1) of the Estate and Gift Duties Act 1968 (1968 No 35).
-- Section 4(2)(b): amended, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 4(2)﻿(a): repealed, on 1 January 1969, by section 100(1) of the Estate and Gift Duties Act 1968 (1968 No 35).
+- Section 4(2)﻿(b): amended, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 4(3): repealed, on 1 January 1969, by section 100(1) of the Estate and Gift Duties Act 1968 (1968 No 35).
