@@ -311,7 +311,7 @@
 - [Section 109: Representation at proceedings](sections/0109-representation-at-proceedings.md)
 - [Section 110: Dismissal of appeal](sections/0110-dismissal-of-appeal.md)
 - [Section 111: Date of hearing](sections/0111-date-of-hearing.md)
-- [Section 112: Application of High Court Rules](sections/0112-application-of-high-court-rules.md)
+- [Section 112: Application of High Court Rules 2016](sections/0112-application-of-high-court-rules-2016.md)
 
 *Appeal to Court of Appeal*
 
