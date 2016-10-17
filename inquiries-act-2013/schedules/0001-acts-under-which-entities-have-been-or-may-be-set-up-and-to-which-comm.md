@@ -1,6 +1,6 @@
 # Schedule 1: Acts under which entities have been, or may be, set up and to which Commissions of Inquiry Act 1908 applies
 
-*Made under s 38(2)(b)*
+*Made under s 38(2)﻿(b)*
 
 | *Act under which commission of inquiry powers derived* |  | *Relevant provisions* |
 | --- | --- | --- |

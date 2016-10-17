@@ -20,7 +20,7 @@
 
   - **(i)** threatens or intimidates an inquiry, a member of an inquiry, or an officer of an inquiry.
 
-- **(2)** However, a person does not commit an offence under subsection (1)(a) to (e) if—
+- **(2)** However, a person does not commit an offence under subsection (1)﻿(a) to (e) if—
 
   - **(a)** compliance would be prevented by a privilege or immunity that the person would have as a witness or counsel, were that person giving evidence or acting as counsel in civil proceedings before a court; or
 

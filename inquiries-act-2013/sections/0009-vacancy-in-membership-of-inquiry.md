@@ -14,4 +14,4 @@
 
     - **(ii)** in the case of a government inquiry, by the appointing Minister, by notice in the *Gazette*.
 
-- **(3)** The power under subsection (2)(a) or (b) must not be exercised if to do so would be contrary to the principles of natural justice.
+- **(3)** The power under subsection (2)﻿(a) or (b) must not be exercised if to do so would be contrary to the principles of natural justice.

@@ -26,15 +26,11 @@ Definition of *other investigating authority* in section 9: add:
 
 - **(o)** an inquiry to which section 6 of the Inquiries Act 2013 applies
 
-.
-
 ### Health Practitioners Competence Assurance Act 2003 (2003 No 48)
 
 Definition of *investigation* in section 53: insert after paragraph (a):
 
 - **(aa)** an inquiry to which section 6 of the Inquiries Act 2013 applies:
-
-.
 
 Section 61(1): add:
 
@@ -51,8 +47,6 @@ Paragraph (c) of the definition of *legal proceedings* in section 2: repeal and 
   - **(ii)** a tribunal or other body having any of the powers of a commission of inquiry under any other enactment; or
 
   - **(iii)** an inquiry to which section 6 of the Inquiries Act 2013 applies
-
-.
 
 ### New Zealand Public Health and Disability Act 2000 (2000 No 91)
 
@@ -72,33 +66,25 @@ Paragraph (c) of the definition of *legal proceedings* in section 4: repeal and 
 
   - **(iii)** an inquiry to which section 6 of the Inquiries Act 2013 applies
 
-.
-
 ### Official Information Act 1982 (1982 No 156)
 
 Definition of *official information* in section 2(1): insert after paragraph (h):
 
 - **(ha)** does not include—
 
-  - **(i)** any matter subject to an order under section 15(1)(a) of the Inquiries Act 2013; or
+  - **(i)** any matter subject to an order under section 15(1)﻿(a) of the Inquiries Act 2013; or
 
-  - **(ii)** documents referred to in section 32(2)(b) of the Inquiries Act 2013; and
-
-.
+  - **(ii)** documents referred to in section 32(2)﻿(b) of the Inquiries Act 2013; and
 
 Section 2(6): insert after paragraph (e):
 
 - **(ea)** an inquiry to which section 6 of the Inquiries Act 2013 applies; or
-
-.
 
 ### Privacy Act 1993 (1993 No 28)
 
 Paragraph (b) of the definition of *agency* in section 2(1): add:
 
 - **(xiv)** an inquiry to which section 6 of the Inquiries Act 2013 applies
-
-.
 
 Section 55(b): repeal and substitute:
 
@@ -111,8 +97,6 @@ Section 55(b): repeal and substitute:
   - **(iii)** an inquiry to which section 6 of the Inquiries Act 2013 applies,—
 
   at any time before the report of the Royal Commission, commission of inquiry, or inquiry, as the case may be, has been published or, in the case of evidence given or submissions made in the course of a public hearing, at any time before the report has been presented to the Governor-General or appointing Minister, as the case may be; or
-
-.
 
 ### Transport Accident Investigation Commission Act 1990 (1990 No 99)
 

@@ -6,7 +6,7 @@
 
   - **(b)** must not make orders for general discovery.
 
-- **(2)** An order given under subsection (1)(a) may impose appropriate terms and conditions in relation to—
+- **(2)** An order given under subsection (1)﻿(a) may impose appropriate terms and conditions in relation to—
 
   - **(a)** any disclosure required under that subsection; and
 

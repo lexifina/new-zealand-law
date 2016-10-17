@@ -4,7 +4,7 @@
 
 - **(2)** However, the following are not official information for the purposes of the Official Information Act 1982:
 
-  - **(a)** any matter subject to an order under section 15(1)(a):
+  - **(a)** any matter subject to an order under section 15(1)﻿(a):
 
   - **(b)** any documents that relate to the internal deliberations of the inquiry and are—
 
