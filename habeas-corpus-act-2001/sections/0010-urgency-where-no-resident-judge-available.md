@@ -10,8 +10,9 @@
 
   - **(c)** without delay, inform every party to the proceeding of the action taken under this section.
 
-- **(3)** This section applies in substitution for any provision of the High Court Rules relating to the transfer of notices of application filed at a time when a Judge is not present.
+- **(3)** This section applies in substitution for any provision of the High Court Rules 2016 relating to the transfer of notices of application filed at a time when a Judge is not present.
 
 ## History
 
 - Section 10(1): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 10(3): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).

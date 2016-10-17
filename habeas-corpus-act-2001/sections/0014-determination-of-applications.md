@@ -27,5 +27,5 @@
 ## History
 
 - Section 14(1A): inserted, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by section 6(1) of the Habeas Corpus Amendment Act 2013 (2013 No 9).
-- Section 14(2)(a): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 14(2)﻿(a): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 14(3): amended, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by section 6(2) of the Habeas Corpus Amendment Act 2013 (2013 No 9).

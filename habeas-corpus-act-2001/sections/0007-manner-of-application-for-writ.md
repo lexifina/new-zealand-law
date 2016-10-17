@@ -1,6 +1,6 @@
 # Section 7: Manner of application for writ
 
-- **(1)** An application for a writ of habeas corpus must be made to the High Court by originating application in the manner provided by the High Court Rules.
+- **(1)** An application for a writ of habeas corpus must be made to the High Court by originating application in the manner provided by the High Court Rules 2016.
 
 - **(2)** Despite subsection (1), nothing in that subsection excludes the inherent jurisdiction of the High Court to hear and to make an order on an oral application at any time in circumstances of unusual urgency.
 
@@ -17,3 +17,7 @@
 - **(6)** No fee is payable to the High Court for filing any document in respect of an application.
 
 - **(7)** Section 51E of the Judicature Act 1908 does not apply in respect of the form and manner of any application made under this Act.
+
+## History
+
+- Section 7(1): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).

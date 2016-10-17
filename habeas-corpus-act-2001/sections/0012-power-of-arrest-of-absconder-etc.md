@@ -14,8 +14,8 @@
 
 - **(5)** If the constable is not in uniform and a person in actual occupation of the premises requires the constable to produce evidence of his or her authority, the constable must, before entering on the premises, produce his or her badge or other evidence of membership of the Police.
 
-> Section 12(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+> Section 12(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 
-> Section 12(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+> Section 12(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 
-> Section 12(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+> Section 12(5): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
