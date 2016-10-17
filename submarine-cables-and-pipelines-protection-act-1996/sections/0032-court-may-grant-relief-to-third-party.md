@@ -12,7 +12,7 @@
 
 - **(4)** Except as modified by subsection (3), the rules relating to the practice and procedure of District Courts for the time being in force under the District Courts Act 1947 apply with respect to every such application made to the District Court that ordered the forfeiture.
 
-- **(5)** Where the property forfeited under section 31(1) exceeds $200,000 in value, the application shall be by way of originating application made to the High Court and the High Court Rules apply with respect to every such application.
+- **(5)** Where the property forfeited under section 31(1) exceeds $200,000 in value, the application shall be by way of originating application made to the High Court and the High Court Rules 2016 apply with respect to every such application.
 
 - **(6)** If the court is satisfied that—
 
@@ -31,3 +31,7 @@
     - **(ii)** declaring that there is payable by the Crown to the applicant an amount equal to the value of the interest declared by the court.
 
 - **(7)** The court may make an order under this section on such terms and conditions as the court thinks fit.
+
+## History
+
+- Section 32(5): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).

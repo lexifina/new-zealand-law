@@ -64,5 +64,5 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *cable*: amended, on 20 December 2001, by section 158 of the Telecommunications Act 2001 (2001 No 103).
 - Section 2 *Director*: amended, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 2 *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2 *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 2 *internal waters of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).

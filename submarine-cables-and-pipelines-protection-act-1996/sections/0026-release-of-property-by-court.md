@@ -10,4 +10,8 @@
 
 - **(2)** Where the property does not exceed $200,000 in value, the application shall be by way of originating application made to a District Court and the rules relating to the practice and procedure of District Courts for the time being in force under the District Courts Act 1947 apply with respect to every such application.
 
-- **(3)** Where the property exceeds $200,000 in value, the application shall be by way of originating application made to the High Court and the High Court Rules apply with respect to every such application.
+- **(3)** Where the property exceeds $200,000 in value, the application shall be by way of originating application made to the High Court and the High Court Rules 2016 apply with respect to every such application.
+
+## History
+
+- Section 26(3): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
