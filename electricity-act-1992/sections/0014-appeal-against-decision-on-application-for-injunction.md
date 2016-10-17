@@ -2,7 +2,7 @@
 
 - **(1)** A party to proceedings in a District Court on an application under section 13(3) may appeal to the High Court against any decision of the District Court.
 
-- **(1A)** The High Court Rules and sections 74 to 78 of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 72 of that Act.
+- **(1A)** The High Court Rules 2016 and sections 74 to 78 of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 72 of that Act.
 
 - **(2)** On the *ex parte* application of the appellant, the District Court may order that the appellant must not be required under section 74(1) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
 
@@ -20,5 +20,6 @@
 
 - Section 14(1): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 14(1A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 14(1A): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
 - Section 14(2): substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 14(2A): inserted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
