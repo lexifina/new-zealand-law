@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Sleepover Wages (Settlement) Act 2011 (2011 No 98): section 7(1)
+
 Employment Relations Amendment Act 2016 (2016 No 9): section 39
 
 Legislation Act 2012 (2012 No 119): section 77(3)
