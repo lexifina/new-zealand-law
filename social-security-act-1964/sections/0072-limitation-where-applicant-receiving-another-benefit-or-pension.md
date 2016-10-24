@@ -16,7 +16,7 @@ Notwithstanding anything to the contrary in this Act,—
 
   shall be granted any benefit:
 
-  provided further that any person may receive a supported living payment on the ground of sickness, injury, disability, or total blindness, or jobseeker support on the ground of sickness, injury, or disability, or a youth payment or young parent payment granted pursuant to section 158(2)﻿(c)﻿(ii) or 164(2)﻿(c)﻿(ii) to a person who qualifies for an exemption under section 105 from the obligation to undertake education or training or work-based learning in section 170(1)﻿(a) on the ground of his or her sickness, injury, or disability or a child disability allowance, in addition to a children’s pension under section 72 of the Veterans' Support Act 2014:
+  provided that any person may receive a supported living payment on the ground of sickness, injury, disability, or total blindness, or jobseeker support on the ground of sickness, injury, or disability, or a youth payment or young parent payment granted pursuant to section 158(2)﻿(c)﻿(ii) or 164(2)﻿(c)﻿(ii) to a person who qualifies for an exemption under section 105 from the obligation to undertake education or training or work-based learning in section 170(1)﻿(a) on the ground of his or her sickness, injury, or disability or a child disability allowance, in addition to a children’s pension under section 72 of the Veterans' Support Act 2014:
 
 - **(c)** where any part of a benefit is payable in respect of the spouse or partner of an applicant, that part shall not be paid for any period when a personal benefit is payable in respect of the spouse or partner.
 

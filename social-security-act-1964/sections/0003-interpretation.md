@@ -70,7 +70,7 @@
 
     - **(iv)** any payment contingent on the completion of a fixed-term engagement; or
 
-    - **(v)** any retirement payment (as defined in section 80B(3)),—
+    - **(v)** any retirement payment (as defined in section 80B),—
 
     a date which is the number of days (excluding Saturdays and Sundays) after the date on which the person's employment terminated which is equal to the nearest whole number produced by dividing the aggregate amount of any such payments by the amount of the person's normal daily wage or salary before termination of his or her employment
 
@@ -276,7 +276,7 @@
 
       - **(B)** where the person is a dependent child, under a contract of insurance on the life of his or her deceased parent or step-parent; or
 
-      - **(C)** under any superannuation scheme, not being a payment which the chief executive considers, having regard to the matters specified in subsection (4), is for an income-related purpose; or
+      - **(C)** under any superannuation scheme, not being a payment which the chief executive considers, having regard to the matters specified in subsection (4), is for an income-related purpose:
 
     - **(xv)** any part of a lump sum income-related insurance payment received on the occurrence of a contingency by an applicant for a benefit that has been used or committed by the applicant—
 
@@ -636,9 +636,21 @@
 
   **young person**,—
 
-  - **(a)** in sections 1A(ca) and 123E, means a person who is aged at least 15 years but is under the age of 18 years; and
+  - **(a)** in sections 1A(ca) and 123E,—
 
-  - **(b)** in all other cases, means a person who is aged at least 16 years but is under the age of 20 years
+    - **(i)** means a person who is aged at least 15 years but is under the age of 18 years; and
+
+    - **(ii)** includes a person aged 18 years or over who continues to receive services under section 123E(2); and
+
+  - **(b)** in all other cases,—
+
+    - **(i)** means a person who is aged at least 16 years but is under the age of 20 years; and
+
+    - **(ii)** includes—
+
+      - **(A)** a person aged 20 years or over in respect of whom a young parent payment continues under section 168; and
+
+      - **(B)** a person aged 20 years or over to whom obligations in section 170(1) continue to apply under section 171(5)
 
   **youth payment** means a youth payment payable under Part 5
 
@@ -951,7 +963,7 @@
 - Section 3(1) *work-tested widow's beneficiary*: repealed, on 15 July 2013, by section 70(9) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *working day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 3(1) *young parent payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 3(1) *young person*: inserted, on 8 July 2016, by section 5(1) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 3(1) *young person*: replaced, on 25 October 2016, by section 5(2) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 3(1) *youth payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *youth support payment*: inserted, on 20 August 2012, by section 5(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(2): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).

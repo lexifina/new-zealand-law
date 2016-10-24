@@ -24,7 +24,7 @@
 
 - **(3)** The chief executive shall not issue a notice to any employer pursuant to subsection (1) more than once in any 12-month period.
 
-- **(4)** Where the chief executive obtains information pursuant to a notice issued under subsection (1), and that information, when used in an information-matching programme, produces a discrepancy, the chief executive shall not take adverse action against any individual in relation to that discrepancy—
+- **(4)** Where the chief executive obtains information pursuant to a notice issued under subsection (1), and that information, when used in an information matching programme, produces a discrepancy, the chief executive shall not take adverse action against any individual in relation to that discrepancy—
 
   - **(a)** unless the chief executive has given that individual written notice—
 

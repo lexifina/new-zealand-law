@@ -114,7 +114,7 @@
 
 > Schedule 18 Part 2 clause 6(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-*Made under ss 61E, 61EA, 61FC, 61FD*
+*Made under ss 61DH, 61E, 61EA, 61EC*
 
 ## Contents
 

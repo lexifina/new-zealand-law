@@ -6,7 +6,7 @@
 
   - **(a)** payments, required to be made under a mortgage security to the Housing Corporation of New Zealand or the Crown in right of the Ministry of Maori Development, that in the chief executive's opinion are required to be made at a concessionary rate; or
 
-  - **(b)** rent paid in respect of premises (whether owned by the Crown, the company, or any other person) let by or on behalf of the company for occupation by any person as a place of residence;
+  - **(b)** rent paid in respect of premises (whether owned by the Crown, the company, or any other person) let by or on behalf of the company for occupation by any person as a place of residence; or
 
   - **(c)** if the person has been assessed by the agency as being eligible to be allocated social housing, rent paid in respect of premises owned by a registered community housing provider or let by or on behalf of the provider for occupation by any person as a place of residence.
 

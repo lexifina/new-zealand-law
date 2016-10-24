@@ -1,6 +1,6 @@
 # Section 11: Power to obtain information
 
-- **(1)** Subject to this section and to the code of conduct established under section 11B, the chief executive, for any purpose specified in subsection (2), may by notice in writing require any person (including any person who is an officer or employee in the service of the Crown in a government department or public body (other than as an officer of a court), in his or her official capacity,)—
+- **(1)** Subject to this section and to the code of conduct established under section 11B, the chief executive, for any purpose specified in subsection (2), may by notice in writing require any person (including any person who is an officer or employee in the service of the Crown in a government department or public body (other than as an officer of a court), in his or her official capacity)—
 
   - **(a)** to provide the department or a specified employee of the department with such information as the chief executive requires; or
 

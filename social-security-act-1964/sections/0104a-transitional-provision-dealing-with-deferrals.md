@@ -1,6 +1,6 @@
 # Section 104A: Transitional provision dealing with deferrals
 
-- **(1)** This section applies to a work-tested beneficiary who, immediately before 1 July 2001, was subject to a deferral of work test obligations granted under section 107 of the principal Act before its repeal on that date.
+- **(1)** This section applies to a work-tested beneficiary who, immediately before 1 July 2001, was subject to a deferral of work test obligations granted under section 107 before its repeal on that date.
 
 - **(2)** On and after 1 July 2001, the deferral becomes an exemption from the work test as if the exemption were granted under section 105 and,—
 

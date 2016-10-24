@@ -6,7 +6,7 @@
 
 - **(2)** The basic qualifications for entitlement to a young parent payment are that the young person—
 
-  - **(a)** is aged 16 to 18 years; and
+  - **(a)** is aged 16 to 19 years; and
 
   - **(b)** is a parent or step-parent of a dependent child or dependent children; and
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 164: inserted, on 20 August 2012, by section 24 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 164(2)﻿(a): amended, on 25 October 2016, by section 27 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).

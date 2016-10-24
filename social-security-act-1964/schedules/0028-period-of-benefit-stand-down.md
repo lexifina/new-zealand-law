@@ -6,7 +6,7 @@ The stand down period for a benefit to which section 80BA applies is—
 
 | 1 | For a person who is married or in a civil union or in a de facto relationship— |  |  |  |
 | --- | --- | --- | --- | --- |
-|  | (a) | with average income less than the average wage plus $80 for each dependent child |  | 1 week |
+|  | (a) | with average income of less than the average wage plus $80 for each dependent child |  | 1 week |
 |  | (b) | *[Repealed]* |  |  |
 |  | (c) | *[Repealed]* |  |  |
 |  | (d) | *[Repealed]* |  |  |

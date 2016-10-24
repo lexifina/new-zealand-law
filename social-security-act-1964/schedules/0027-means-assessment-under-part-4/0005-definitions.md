@@ -40,7 +40,7 @@ but does not include the following:
 
 - **(b)** $1,928, if the person's spouse or partner is a resident assessed as requiring care; or
 
-- **(c)** $2,892 if the person's spouse or partner is not a resident assessed as requiring care.
+- **(c)** $2,892, if the person's spouse or partner is not a resident assessed as requiring care.
 
 ## History
 

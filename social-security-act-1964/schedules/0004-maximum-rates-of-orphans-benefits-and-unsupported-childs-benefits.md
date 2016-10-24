@@ -1,4 +1,6 @@
-# Schedule 4: Maximum rates of orphans' benefits and unsupported childs' benefits
+# Schedule 4: Maximum rates of orphans' benefits and unsupported child’s benefits
+
+*Made under s 29A*
 
 | 1 | (a) | In respect of a child aged 14 years or over |  | $204.46 a week |
 | --- | --- | --- | --- | --- |

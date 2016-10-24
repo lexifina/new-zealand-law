@@ -8,7 +8,7 @@
 
   - **(c)**
 
-  - **(d)** that the applicant has directly or indirectly deprived himself of any income or property which results in his qualifying for that or any other benefit or an increased rate of benefit:
+  - **(d)** that the applicant has directly or indirectly deprived himself of any income or property which results in his qualifying for that or any other benefit or an increased rate of benefit; or
 
   - **(e)** that the applicant has failed to take reasonable steps to obtain any maintenance or has foregone her rights to any maintenance to which she may be entitled in respect of herself under the Family Proceedings Act 1980 or any other Act.
 

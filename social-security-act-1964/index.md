@@ -57,7 +57,7 @@
 
 - [Section 10B: Right of appeal on medical grounds](sections/0010b-right-of-appeal-on-medical-grounds.md)
 
-*Information and information-matching*
+*Information and information matching*
 
 - [Section 11: Power to obtain information](sections/0011-power-to-obtain-information.md)
 - [Section 11A: Power to obtain information for matching purposes](sections/0011a-power-to-obtain-information-for-matching-purposes.md)
@@ -859,19 +859,21 @@
 - [Section 165: Young parent payment: single young persons](sections/0165-young-parent-payment-single-young-persons.md)
 - [Section 166: Young parent payment: persons who are or have been married, or in civil union or de facto relationship](sections/0166-young-parent-payment-persons-who-are-or-have-been-married-or-in-civil.md)
 - [Section 167: Young parent payment: ground of hardship](sections/0167-young-parent-payment-ground-of-hardship.md)
-- [Section 168: Young parent payment: continuation after age 19](sections/0168-young-parent-payment-continuation-after-age-19.md)
+- [Section 168: Young parent payment: continuation after turning 20](sections/0168-young-parent-payment-continuation-after-turning-20.md)
 - [Section 169: Young parent payment: rate and components](sections/0169-young-parent-payment-rate-and-components.md)
 
 *Obligations*
 
 - [Section 170: Youth support payments: obligations](sections/0170-youth-support-payments-obligations.md)
-- [Section 171: Obligations of spouses and partners of specified beneficiaries](sections/0171-obligations-of-spouses-and-partners-of-specified-beneficiaries.md)
+- [Section 171: Obligations of, and incentives for, spouses and partners of specified beneficiaries](sections/0171-obligations-of-and-incentives-for-spouses-and-partners-of-specified-be.md)
 - [Section 172: Department to explain obligations to young person](sections/0172-department-to-explain-obligations-to-young-person.md)
 
 *Sanction regime*
 
 - [Section 173: Sanctions for failure by young person receiving youth payment to comply with obligations under section 170](sections/0173-sanctions-for-failure-by-young-person-receiving-youth-payment-to-compl.md)
 - [Section 174: Sanctions for failure by young person receiving young parent payment to comply with obligations under section 170](sections/0174-sanctions-for-failure-by-young-person-receiving-young-parent-payment-t.md)
+- [Section 174A: Sanctions for failure by young spouse or partner of specified beneficiary to comply with obligations](sections/0174a-sanctions-for-failure-by-young-spouse-or-partner-of-specified-benefici.md)
+- [Section 174AB: Sanctions for failure by young person required to receive youth services to comply with obligations](sections/0174ab-sanctions-for-failure-by-young-person-required-to-receive-youth-servic.md)
 - [Section 175: Effect of sanctions on supplementary benefits](sections/0175-effect-of-sanctions-on-supplementary-benefits.md)
 - [Section 176: Sanctions generally](sections/0176-sanctions-generally.md)
 - [Section 177: Effect of sanction on young parent payment](sections/0177-effect-of-sanction-on-young-parent-payment.md)
@@ -889,7 +891,7 @@
 - [Schedule 2: Rates of age benefits](schedules/0002-rates-of-age-benefits.md) *(repealed)*
 - [Schedule 3: Rates of generally abolished former widows' benefits under section 21 as saved by clause 3 of Schedule 32 for reciprocity agreement applicants or recipients](schedules/0003-rates-of-generally-abolished-former-widows-benefits-under-section-21-a.md)
 - [Schedule 3A: Rate of sole parent support](schedules/0003a-rate-of-sole-parent-support/index.md)
-- [Schedule 4: Maximum rates of orphans' benefits and unsupported childs' benefits](schedules/0004-maximum-rates-of-orphans-benefits-and-unsupported-childs-benefits.md)
+- [Schedule 4: Maximum rates of orphans' benefits and unsupported child’s benefits](schedules/0004-maximum-rates-of-orphans-benefits-and-unsupported-childs-benefits.md)
 - [Schedule 5: Rates of family benefits](schedules/0005-rates-of-family-benefits.md) *(repealed)*
 - [Schedule 6: Rates of supported living payment benefits](schedules/0006-rates-of-supported-living-payment-benefits.md)
 - [Schedule 7: Rates of miners' benefits and miners' widows' benefits](schedules/0007-rates-of-miners-benefits-and-miners-widows-benefits.md) *(repealed)*

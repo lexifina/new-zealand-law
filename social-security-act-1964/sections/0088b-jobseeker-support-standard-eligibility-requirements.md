@@ -22,7 +22,7 @@
 
   - **(a)** must be aged at least 18 years, in the case of an applicant without a dependent child:
 
-  - **(b)** must be aged at least 19 years, in any other case.
+  - **(b)** must be aged at least 20 years, in any other case.
 
 - **(3)** An applicant for jobseeker support must meet the residential requirements in section 74AA.
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 88B: inserted, on 15 July 2013, by section 43 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 88B(2)﻿(b): amended, on 25 October 2016, by section 14(2) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).

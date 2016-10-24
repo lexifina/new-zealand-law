@@ -10,7 +10,7 @@
 
   - **(a)** in the case of an applicant without a dependent child, he or she is aged at least 18 years:
 
-  - **(b)** in any other case, he or she is aged at least 19 years.
+  - **(b)** in any other case, he or she is aged at least 20 years.
 
 - **(3)** An applicant for a supported living payment under this section must meet the residential requirements in section 74AA.
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 40D: inserted, on 15 July 2013, by section 17 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40D(2)﻿(b): amended, on 25 October 2016, by section 12 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).

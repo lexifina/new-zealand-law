@@ -12,7 +12,7 @@
 
   - **(d)** for how long assistance may be given; and
 
-  - **(e)** any conditions subject which assistance is to be given.
+  - **(e)** any conditions subject to which assistance is to be given.
 
 - **(3)** The programme, and the matters stated in the notice establishing it, override every other provision of this Act.
 

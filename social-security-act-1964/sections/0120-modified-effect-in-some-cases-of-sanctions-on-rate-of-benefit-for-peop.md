@@ -18,7 +18,7 @@
 
   - **(b)** the spouses or partners are entitled to receive half that rate (and the appropriate income test applies to that rate).
 
-- **(3)** Section (2)﻿(b) is subject to section 83.
+- **(3)** Subsection (2)﻿(b) is subject to section 83.
 
 ## History
 

@@ -52,6 +52,9 @@
 
 - [Clause 22: Validation of certain payments made after death of beneficiary](0022-validation-of-certain-payments-made-after-death-of-beneficiary.md)
 - [Clause 23: Validation of other payments](0023-validation-of-other-payments.md)
+- [Clause 24: Transfer to young parent payment on commencement date, and savings](0024-transfer-to-young-parent-payment-on-commencement-date-and-savings.md)
+- [Clause 25: Saving of existing information-sharing agreement](0025-saving-of-existing-information-sharing-agreement.md)
+- [Clause 26: Obligations of spouses or partners of specified beneficiaries](0026-obligations-of-spouses-or-partners-of-specified-beneficiaries.md)
 
 ## History
 
