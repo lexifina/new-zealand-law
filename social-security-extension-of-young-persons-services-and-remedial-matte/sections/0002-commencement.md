@@ -5,3 +5,7 @@
 - **(2)** One or more orders may be made under subsection (1) bringing different provisions into force on different dates.
 
 - **(3)** The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+## History
+
+- Section 2(1): sections 5(2), 11, 12, 14(2), 17(3), 26(1), 27, 28, 29(1)–(4), 31, 34, 36(3), 37(1) and (2), 39, 43(1), and 44 brought into force, on 25 October 2016, by the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 Commencement Order 2016 (LI 2016/194).
