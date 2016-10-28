@@ -25,7 +25,6 @@
 | New Zealand Geographic Board |  | New Zealand Geographic Board Act 1946 (1946 No 3) |
 | New Zealand Patriotic Fund Board |  | Patriotic and Canteen Funds Act 1947 (1947 No 63) |
 | New Zealand Wool Board |  | Wool Industry Act 1944 (1944 No 27) |
-| Ngarimu VC and 28th (Maori) Battalion Memorial Fund Board |  | Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945 (1945 No 33) |
 | Ngāti Whātua Ōrākei Reserves Board (previously known as Ngati Whatua o Orakei Reserves Board) |  | Established by the Orakei Act 1991 and continued by the Ngāti Whātua Ōrākei Claims Settlement Act 2012. |
 | Price Tribunal |  | Control of Prices Act 1947 (1947 No 51) |
 | Valuers Registration Board |  | Valuers Act 1948 (1948 No 63) |
@@ -65,7 +64,7 @@
 
 > Schedule 1 Joint Management Committee: inserted, on 25 March 2005, by section 81 of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
 
-> Schedule 1 King George the Fifth Memorial Fund Board: repealed, on 1 April 1954, by section 34(1)(c) of the King George the Fifth Memorial Children's Health Camps Act 1953 (1953 No 51).
+> Schedule 1 King George the Fifth Memorial Fund Board: repealed, on 1 April 1954, by section 34(1)﻿(c) of the King George the Fifth Memorial Children's Health Camps Act 1953 (1953 No 51).
 
 > Schedule 1 Local Authorities Loans Board: repealed, on 1 July 1998, by section 16(1) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
 
@@ -98,6 +97,8 @@
 > Schedule 1 New Zealand Poultry Board: repealed, on 1 January 1981, by section 26(1) of the Poultry Board Act 1980 (1980 No 50).
 
 > Schedule 1 New Zealand Trades Certification Board: repealed, on 2 September 1966, by section 22(b) of the Trades Certification Act 1966 (1966 No 6).
+
+> Schedule 1 Ngarimu VC and 28th (Maori) Battalion Memorial Fund Board: repealed, on 29 October 2016, by section 109(1) of the Education Legislation Act 2016 (2016 No 72).
 
 > Schedule 1 Ngāti Whātua Ōrākei Reserves Board: replaced, on 1 February 2013, by section 101 of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
 
@@ -133,11 +134,11 @@
 
 > Schedule 1 Soil Conservation and Rivers Control Council: repealed, on 1 April 1984, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
 
-> Schedule 1 Standards Council: repealed, on 1 April 1966, by section 47(1)(c) of the Standards Act 1965 (1965 No 59).
+> Schedule 1 Standards Council: repealed, on 1 April 1966, by section 47(1)﻿(c) of the Standards Act 1965 (1965 No 59).
 
 > Schedule 1 Stock Remedies Registration Board: repealed, on 1 January 1968, by section 68(1) of the Animal Remedies Act 1967 (1967 No 51).
 
-> Schedule 1 Survey Board: repealed, on 2 September 1966, by section 42(1)(d) of the Surveyors Act 1966 (1966 No 15).
+> Schedule 1 Survey Board: repealed, on 2 September 1966, by section 42(1)﻿(d) of the Surveyors Act 1966 (1966 No 15).
 
 > Schedule 1 Tobacco Board: repealed, on 31 August 1974, by section 53 of the Tobacco Growing Industry Act 1974 (1974 No 50).
 
