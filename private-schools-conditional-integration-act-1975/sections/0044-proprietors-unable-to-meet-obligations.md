@@ -11,7 +11,7 @@
 
 - **(2)** When the Minister acts in accordance with paragraph (a) or paragraph (b) of subsection (1), the provisions of this Act relating to the cancellation of an integration agreement or to the closure of an integrated school, as the case may be, shall apply accordingly.
 
-- **(3)** In any case where in accordance with paragraph (c) of subsection (1) the land, buildings, and chattels relating to an integrated school that is a primary school have been acquired by the Crown, the education board of the education district in which that school is situated shall, on the direction of the Minister, establish that school as a State school.
+- **(3)** In any case where, in accordance with paragraph (c) of subsection (1), the land, buildings, and chattels relating to an integrated school that is a primary school have been acquired by the Crown, the education board of the education district in which that school is situated shall, on the direction of the Minister, establish that school as a State school.
 
 ## History
 

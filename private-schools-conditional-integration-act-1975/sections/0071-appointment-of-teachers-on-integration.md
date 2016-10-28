@@ -1,6 +1,6 @@
 # Section 71: Appointment of teachers on integration
 
-- **(1)** Where, in accordance with sections 7 and 8, an integration agreement is executed in respect of any private school:
+- **(1)** Where, in accordance with sections 7 and 8, an integration agreement is executed in respect of any private school,—
 
   - **(a)** the contract of service as a teacher at that school of every teacher at that school shall be deemed to have been determined from the effective date of integration; and
 

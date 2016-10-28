@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Legislation Act 2016 (2016 No 72):
+Part 2 subpart 4
+
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
 
 Education Amendment Act 2000 (2000 No 21): section 32

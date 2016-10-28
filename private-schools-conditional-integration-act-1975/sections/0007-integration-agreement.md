@@ -41,6 +41,8 @@
 
 - **(9)** If the Minister and the proprietors so agree, the terms of an integration agreement may from time to time be varied by a supplementary agreement.
 
+- **(9A)** Despite subsection (1), the Minister’s power under subsection (9) to enter into a supplementary agreement may be delegated under section 28 of the State Sector Act 1988.
+
 - **(10)** An integration agreement shall for all purposes be a binding agreement between the proprietors and Her Majesty the Queen.
 
 ## History
@@ -51,4 +53,5 @@
 - Section 7(6)﻿(b): amended, on 19 December 1998, by section 4(2) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
 - Section 7(6)﻿(d): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
 - Section 7(6)﻿(e): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
+- Section 7(9A): inserted, on 29 October 2016, by section 105 of the Education Legislation Act 2016 (2016 No 72).
 - Section 7(10): inserted, on 29 July 1977, by section 4(3) of the Private Schools Conditional Integration Amendment Act 1977 (1977 No 10).

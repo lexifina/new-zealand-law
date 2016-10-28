@@ -1,6 +1,6 @@
 # Section 40: Powers and responsibilities of proprietors
 
-- **(1)** The proprietors of an integrated school shall subject to section 3, exercise such powers and accept such responsibilities as may be specified in any integration agreement to which they are a party.
+- **(1)** The proprietors of an integrated school shall, subject to section 3, exercise such powers and accept such responsibilities as may be specified in any integration agreement to which they are a party.
 
 - **(2)** Subject to the provisions of subsection (1), the proprietors of an integrated school—
 

@@ -10,7 +10,7 @@
 
   - **(b)** continue to have the right to determine from time to time what is necessary to preserve and safeguard the special character of the education provided by the school and described in the integration agreement.
 
-- **(4)** If in the opinion of a proprietor the special character of the school as defined and described in the integration agreement has been or is likely to be jeopardised, or the education with a special character provided by the school as defined and described in the integration agreement is no longer preserved and safeguarded, he may invoke the powers conferred upon him by this Act.
+- **(4)** If, in the opinion of a proprietor, the special character of the school as defined and described in the integration agreement has been or is likely to be jeopardised, or the education with a special character provided by the school as defined and described in the integration agreement is no longer preserved and safeguarded, he may invoke the powers conferred upon him by this Act.
 
 ## History
 
