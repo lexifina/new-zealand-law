@@ -8,18 +8,18 @@
 
   - **(c)** will enable the financial statements of the Foundation to be readily and properly audited.
 
-- **(2)** The Board must establish and maintain a satisfactory system of control of those accounting records.
+- **(2)**
 
-- **(3)** The accounting records must be kept—
+- **(3)**
 
-  - **(a)** in written form in English; or
+- **(4)**
 
-  - **(b)** in a form or manner in which they are easily accessible and convertible into written form in English.
-
-- **(4)** Separate accounting records must be kept in respect of every trust fund or trust property under the control of the Board.
-
-- **(5)** The accounting records must be open at all reasonable times to the inspection of any trustee.
+- **(5)**
 
 ## History
 
 - Section 28: replaced, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(2): repealed, on 29 October 2016, by section 98 of the Education Legislation Act 2016 (2016 No 72).
+- Section 28(3): repealed, on 29 October 2016, by section 98 of the Education Legislation Act 2016 (2016 No 72).
+- Section 28(4): repealed, on 29 October 2016, by section 98 of the Education Legislation Act 2016 (2016 No 72).
+- Section 28(5): repealed, on 29 October 2016, by section 98 of the Education Legislation Act 2016 (2016 No 72).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 31(3): repealed, on 1 October 1973, by section 2(2)(c) of the Payroll Tax Repeal Act 1973 (1973 No 21).
+- Section 31(3): repealed, on 1 October 1973, by section 2(2)﻿(c) of the Payroll Tax Repeal Act 1973 (1973 No 21).

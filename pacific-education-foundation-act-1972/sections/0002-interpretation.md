@@ -2,33 +2,36 @@
 
 In this Act, unless the context otherwise requires,—
 
-**Board** means the Board of Trustees of the Foundation
+**Board** means the Board of the Foundation
 
-**contributor** means a person who is for the time being a contributor to the Foundation within the meaning of section 6
+**contributor** means a contributor to the Foundation within the meaning of section 6
 
 **education** includes pre-school education
 
+**fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest
+
 **financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
 
-**financial year** means a period of 12 months ending with the last day of December
+**financial year** means a period of 12 months ending with the last day of June
 
-**Foundation** means the Pacific Islands Polynesian Education Foundation constituted by this Act
+**Foundation** means the Pacific Education Foundation continued under section 4(1)
 
 **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
-**Polynesian** means a member of the Polynesian race living in New Zealand who is both—
-
-- **(a)** a native of any island of the Pacific Ocean (other than New Zealand); and
-
-- **(b)** a New Zealand citizen or a person who has been granted permanent residence or who has been permitted to enter New Zealand with the intention of permanent residence,—
-
-and includes any descendant of any such member of the Polynesian race
-
 **Minister** means the Minister of Education
 
-**trustee** means a member of the Board.
+**Pacific person** means—
+
+- **(a)** a person living in New Zealand who is both—
+
+  - **(i)** a native of the Cook Islands, Fiji, Kiribati, Niue, Samoa, Tokelau, Tonga, or Tuvalu; and
+
+  - **(ii)** a New Zealand citizen or a person who has been granted permanent residence or who has been permitted to enter New Zealand with the intention of permanent residence; and
+
+- **(b)** a descendant of a person described in paragraph (a)
+
+**Public Service** has the same meaning as in section 2 of the State Sector Act 1988.
 
 ## History
 
-- Section 2 *financial statements*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 2 *generally accepted accounting practice*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2: replaced, on 29 October 2016, by section 78 of the Education Legislation Act 2016 (2016 No 72).

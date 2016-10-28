@@ -1,7 +1,7 @@
 # Section 3: Administration of Act
 
-This Act shall be administered by the Ministry of Education under the control of the Minister.
+*[repealed]*
 
 ## History
 
-- Section 3: amended, on 1 October 1989, pursuant to section 144(2) of the Education Act 1989 (1989 No 80).
+- Section 3: repealed, on 29 October 2016, by section 80 of the Education Legislation Act 2016 (2016 No 72).
