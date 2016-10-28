@@ -209,7 +209,7 @@
 - [Section 74: Selection of contributing schools](sections/0074-selection-of-contributing-schools.md) *(repealed)*
 - [Section 75: Organisation and conduct of State primary schools and intermediate departments of secondary schools](sections/0075-organisation-and-conduct-of-state-primary-schools-and-intermediate-dep.md) *(repealed)*
 - [Section 76: Regulations](sections/0076-regulations.md) *(repealed)*
-- [Section 77: State primary schools to be kept open at certain times](sections/0077-state-primary-schools-to-be-kept-open-at-certain-times.md)
+- [Section 77: Teaching in State primary schools must be secular](sections/0077-teaching-in-state-primary-schools-must-be-secular.md)
 - [Section 78: Religious instruction and observances in State primary schools](sections/0078-religious-instruction-and-observances-in-state-primary-schools.md)
 - [Section 78A](sections/0078a.md)
 - [Section 79: Attendance at religious instruction or observances not compulsory](sections/0079-attendance-at-religious-instruction-or-observances-not-compulsory.md)
