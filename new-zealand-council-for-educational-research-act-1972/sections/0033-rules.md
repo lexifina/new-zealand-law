@@ -1,19 +1,18 @@
 # Section 33: Rules
 
-- **(1)** The Council may from time to time, by resolution, make rules not inconsistent with this Act for all or any of the following purposes:
+- **(1)** The Council must, as soon as practicable, by resolution, make rules prescribing the method of election of members of the Council.
 
-  - **(a)** regulating the proceedings of the Council and the conduct of its meetings:
+- **(1A)** Rules made under subsection (1) must require the notification of elections.
 
-  - **(b)** prescribing the method of election of members of the Council and matters incidental thereto:
-
-  - **(c)** prescribing the form and manner of compiling and keeping the electoral roll of the electoral college:
-
-  - **(d)** providing for the custody of the property and funds of the Council, and the custody and use of the common seal of the Council:
-
-  - **(e)** prescribing the duties of officers and other servants of the Council:
-
-  - **(f)** providing for the establishment of local branches, to be known as institutes, to further the work of the Council, and prescribing such other matters as may be necessary for the efficient functioning of the institutes:
-
-  - **(g)** such other purposes as may be deemed necessary or expedient for duly carrying out the work of the Council.
+- **(1B)** The Council may from time to time, by resolution, make rules that are reasonably necessary to enable the Council to perform its functions.
 
 - **(2)** Subject to section 11, notice of every resolution proposed to be submitted to any meeting for the making, amendment, or revocation of any rule shall be given to every member of the Council not less than 14 clear days before the day fixed for the meeting.
+
+- **(3)** Rules made under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+## History
+
+- Section 33(1): replaced, on 29 October 2016, by section 60(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 33(1A): inserted, on 29 October 2016, by section 60(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 33(1B): inserted, on 29 October 2016, by section 60(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 33(3): inserted, on 29 October 2016, by section 60(2) of the Education Legislation Act 2016 (2016 No 72).

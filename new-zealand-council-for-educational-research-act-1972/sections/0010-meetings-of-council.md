@@ -2,15 +2,25 @@
 
 - **(1)** Meetings of the Council shall be held at such times and places as the Council determines.
 
-- **(2)** The chairman of the Council or any 4 members of the Council may at any time call a special meeting of the Council.
+- **(2)** The chairperson of the Council or any 4 members of the Council may at any time call a special meeting of the Council.
 
 - **(3)** At any meeting of the Council 4 members shall form a quorum.
 
-- **(4)** Subject to section 11, every question before the Council shall be decided at a meeting of the Council by a majority of the valid votes recorded on the question.
+- **(4)**
 
-- **(5)** The chairman shall preside at all meetings of the Council at which he is present.
+- **(5)** The chairperson must preside at all meetings of the Council at which he or she is present.
 
-- **(6)** In the absence of the chairman from any meeting of the Council, the deputy chairman, if present, shall preside.
-  In the absence from any meeting of both the chairman and the deputy chairman, the members present shall appoint one of their number to be the chairman of that meeting.
+- **(6)** The deputy chairperson (if present) must preside at any meeting of the Council from which the chairperson is absent.
 
-- **(7)** At any meeting of the Council the chairman shall have a deliberative vote, and in the case of an equality of votes shall also have a casting vote.
+- **(7)** At any meeting from which both the chairperson and the deputy chairperson are absent, the members present must appoint one of their number to chair the meeting.
+
+- **(8)** At any meeting of the Council, the chairperson has a deliberative vote and, in the case of an equality of votes, also has a casting vote.
+
+## History
+
+- Section 10(2): amended, on 29 October 2016, by section 50(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 10(4): repealed, on 29 October 2016, by section 50(2) of the Education Legislation Act 2016 (2016 No 72).
+- Section 10(5): replaced, on 29 October 2016, by section 50(3) of the Education Legislation Act 2016 (2016 No 72).
+- Section 10(6): replaced, on 29 October 2016, by section 50(3) of the Education Legislation Act 2016 (2016 No 72).
+- Section 10(7): replaced, on 29 October 2016, by section 50(3) of the Education Legislation Act 2016 (2016 No 72).
+- Section 10(8): inserted, on 29 October 2016, by section 50(3) of the Education Legislation Act 2016 (2016 No 72).

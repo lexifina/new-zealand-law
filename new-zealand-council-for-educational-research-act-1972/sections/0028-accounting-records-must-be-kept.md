@@ -8,14 +8,12 @@
 
   - **(c)** will enable the financial statements of the Council to be readily and properly audited.
 
-- **(2)** The Council must establish and maintain a satisfactory system of control of those accounting records.
+- **(2)**
 
-- **(3)** The accounting records must be kept—
-
-  - **(a)** in written form in English; or
-
-  - **(b)** in a form or manner in which they are easily accessible and convertible into written form in English.
+- **(3)**
 
 ## History
 
 - Section 28: replaced, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(2): repealed, on 29 October 2016, by section 58 of the Education Legislation Act 2016 (2016 No 72).
+- Section 28(3): repealed, on 29 October 2016, by section 58 of the Education Legislation Act 2016 (2016 No 72).

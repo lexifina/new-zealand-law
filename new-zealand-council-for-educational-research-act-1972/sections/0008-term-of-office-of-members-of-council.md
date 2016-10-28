@@ -1,7 +1,9 @@
 # Section 8: Term of office of members of Council
 
-- **(1)** Unless otherwise provided by this Act, every member of the Council, except a co-opted member, shall be appointed for a term of 4 years, commencing on 1 October in the year of his appointment, and any member may from time to time be reappointed.
+- **(1)** Unless otherwise provided by this Act, each member of the Council is appointed for a term of up to 4 years and may be reappointed.
 
-- **(2)** Notwithstanding anything in this Act, every member of the Council except a co-opted member shall, unless he sooner vacates his office, continue to hold office until his successor comes into office.
+- **(2)** Despite anything in this Act, each member of the Council continues to hold office (unless the member earlier vacates the office) until a successor comes into office.
 
-- **(3)** Every co-opted member shall retire on the first date after his appointment on which any other member of the Council goes out of office by reason of effluxion of time, but may be reappointed.
+## History
+
+- Section 8: replaced, on 29 October 2016, by section 48 of the Education Legislation Act 2016 (2016 No 72).

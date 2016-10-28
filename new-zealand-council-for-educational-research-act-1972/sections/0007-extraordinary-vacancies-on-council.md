@@ -4,7 +4,7 @@
 
   - **(a)** dies; or
 
-  - **(b)** resigns his office by writing under his hand delivered to the chairman of the Council; or
+  - **(b)** resigns by signed notice of resignation given to the chairperson of the Council; or
 
   - **(c)** becomes ineligible for appointment as a member of the Council under paragraph (a), paragraph (b), or paragraph (d) of section 5; or
 
@@ -16,7 +16,7 @@
 
 - **(1A)** If a property order is made in respect of a member under section 30 of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders),—
 
-  - **(a)** subsection (1)(c) does not apply to the member by virtue only of the making of that order; but
+  - **(a)** subsection (1)﻿(c) does not apply to the member by virtue only of the making of that order; but
 
   - **(b)** while the order remains in force, the member is deemed to have been granted leave of absence and is not capable of acting as a member during that period.
 
@@ -36,4 +36,5 @@
 
 ## History
 
+- Section 7(1)﻿(b): replaced, on 29 October 2016, by section 47 of the Education Legislation Act 2016 (2016 No 72).
 - Section 7(1A): inserted, on 10 September 2008, by section 12(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

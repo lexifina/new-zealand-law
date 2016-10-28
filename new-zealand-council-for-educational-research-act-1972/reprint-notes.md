@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Legislation Act 2016 (2016 No 72):
+Part 2 subpart 1
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
@@ -32,8 +35,6 @@ Public Audit Act 2001 (2001 No 10): sections 52, 53
 Estate Duty Repeal Act 1999 (1999 No 64): section 15(1)
 
 Stamp Duty Abolition Act 1999 (1999 No 61): section 7
-
-New Zealand Council for Educational Research Amendment Act 1991 (1991 No 139)
 
 National Provident Fund Restructuring Act 1990 (1990 No 126): section 80
 
