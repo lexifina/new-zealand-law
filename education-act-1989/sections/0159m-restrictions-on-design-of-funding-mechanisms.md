@@ -4,16 +4,21 @@ In determining a design for a funding mechanism under section 159L, the Minister
 
 - **(a)** identify a specified organisation or organisations to which funding is to be provided or denied under any funding mechanism; or
 
-- **(b)** specify conditions under section 159L(3)﻿(d) that set limits on the fees that organisations may charge domestic students until 2 months after the date on which the Minister has published a notice in the *Gazette* that—
+- **(b)** specify conditions under section 159L(3)﻿(d) that set limits on the fees that organisations may charge domestic students until—
 
-  - **(i)** states that the Minister proposes to specify conditions of that kind; and
+  - **(i)** the Minister has published a notice in the *Gazette* that—
 
-  - **(ii)** sets out the proposed conditions; and
+    - **(A)** states that the Minister proposes to specify conditions of that kind; and
 
-  - **(iii)** invites submissions on the proposed conditions; and
+    - **(B)** sets out the proposed conditions; and
 
-  - **(iv)** specifies the date by which submissions must be received, which must be a date no later than 21 days after the date of the *Gazette* notice.
+    - **(C)** invites submissions on the proposed conditions; and
+
+    - **(D)** specifies the date by which submissions must be received, which must be a date no later than 21 days after the date of the *Gazette* notice; and
+
+  - **(ii)** the date by which submissions must be received has passed.
 
 ## History
 
 - Section 159M: replaced, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159M(b): replaced, on 29 October 2016, by section 30 of the Education Legislation Act 2016 (2016 No 72).

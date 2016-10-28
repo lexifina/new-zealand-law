@@ -4,7 +4,7 @@
 
   - **(a)** no more than 7 and no fewer than 3 parent representatives; and
 
-  - **(b)** the principal of the school or, in the case of a combined board, the principals of the schools administered by the board; and
+  - **(b)** the principal of the school or, in the case of a combined board, the principal or principals of the schools administered by the board; and
 
   - **(c)** except where the principal is the only member of the school staff, 1 staff representative; and
 
@@ -28,3 +28,4 @@
 
 - Section 94: replaced, on 1 January 1992, by section 13 of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 94(1)﻿(b): replaced, on 8 July 2000, by section 11 of the Education Amendment Act 2000 (2000 No 21).
+- Section 94(1)﻿(b): amended, on 29 October 2016, by section 20 of the Education Legislation Act 2016 (2016 No 72).

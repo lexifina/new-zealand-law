@@ -2,13 +2,17 @@
 
 - **(1)** As soon as practicable after the end of each academic year of an institution ending after the commencement of this section the council of the institution shall give to the Minister a report on the operations of the institution during that year.
 
-- **(2)** A council must include in every annual report of the council the financial statements prepared by the council, in accordance with section 154 of the Crown Entities Act 2004, in respect of the academic year to which the report relates, together with the audit report and the statement of responsibility under section 155 of that Act relating to those financial statements.
+- **(2)** A council must comply with sections 154 to 156B and 157A of the Crown Entities Act 2004 in respect of the report.
 
-- **(2AA)** A council must comply with sections 154 to 157 of the Crown Entities Act 2004 except that, despite section 155(d) of that Act, the statement of responsibility must be signed by—
+- **(2AA)** Despite subsection (2),—
 
-  - **(a)** the chairperson of the council and the chief executive of the institution; or
+  - **(a)** the statement of responsibility referred to in section 155 of the Crown Entities Act 2004 is not required to be signed in accordance with that section, but must instead be signed by—
 
-  - **(b)** if there is no chairperson, the chief executive of the institution and the chief financial officer.
+    - **(i)** the chairperson of the council and the chief executive of the institution; or
+
+    - **(ii)** if there is no chairperson, the chief executive of the institution and the chief financial officer:
+
+  - **(b)** a council of an institution that is a parent Crown entity must comply with section 154 of the Crown Entities Act 2004 (even though the institution is a member of a Crown entity group to which section 156A(1) of that Act would otherwise apply).
 
 - **(2A)** A council shall include in every annual report—
 
@@ -34,13 +38,16 @@
 
 - **(4)** The first report by the council of an institution that is a body to which section 162(1) applied shall extend to operations during the part of the academic year before the council became the governing body of the institution.
 
+- **(5)** In this section, **parent Crown entity** has the meaning set out in section 8 of the Crown Entities Act 2004.
+
 ## History
 
 - Section 220: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
-- Section 220(2): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 220(2AA): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 220(2): replaced, on 29 October 2016, by section 34(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 220(2AA): replaced, on 29 October 2016, by section 34(1) of the Education Legislation Act 2016 (2016 No 72).
 - Section 220(2A): inserted, on 25 June 1993, by section 26(2) of the Education Amendment Act 1993 (1993 No 51).
 - Section 220(2A)﻿(e)﻿(ii): amended, on 20 May 2010, by section 48 of the Education Amendment Act 2010 (2010 No 25).
 - Section 220(2A)﻿(f): replaced, on 1 January 2008, by section 30 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 220(2B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 220(3): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 220(5): inserted, on 29 October 2016, by section 34(2) of the Education Legislation Act 2016 (2016 No 72).

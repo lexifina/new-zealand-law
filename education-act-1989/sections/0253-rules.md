@@ -102,7 +102,7 @@
 
   - **(b)** made available in printed form for purchase at a reasonable price on request by members of the public.
 
-- **(7)** Any rules made under this section are regulations for the purposes of the Regulations (Disallowance) Act 1989, but are not regulations for the purposes of the Acts and Regulations Publication Act 1989.
+- **(7)** Rules made under this section are disallowable instruments, but not legislative instruments, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
@@ -112,3 +112,4 @@
 - Section 253(1)﻿(pa): inserted, on 13 February 2015, by section 34(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 253(1)﻿(pb): inserted, on 13 February 2015, by section 34(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 253(3A): inserted, on 13 February 2015, by section 34(2) of the Education Amendment Act 2015 (2015 No 1).
+- Section 253(7): replaced, on 29 October 2016, by section 36 of the Education Legislation Act 2016 (2016 No 72).

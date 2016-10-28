@@ -4,7 +4,7 @@
 
   - **(a)** enter and inspect any registered school:
 
-  - **(b)** inspect, photocopy, print out, or copy onto disk any documents (whether held in electronic or paper form) that the person believes on reasonable grounds to be those of the board of the school:
+  - **(b)** inspect, photocopy, print out, or copy onto disk any documents (whether held in electronic or paper form) that the person believes on reasonable grounds to be those of the board, manager, or sponsor of the school:
 
   - **(c)** remove any document described in paragraph (b), whether in its original form or as an electronic or paper copy.
 
@@ -40,6 +40,7 @@
 
 - Section 78A: replaced, on 23 July 1990, by section 19(1) of the Education Amendment Act 1990 (1990 No 60).
 - Section 78A(1): replaced, on 19 December 1998, by section 24(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 78A(1)﻿(b): amended, on 29 October 2016, by section 12 of the Education Legislation Act 2016 (2016 No 72).
 - Section 78A(1A): inserted, on 19 December 1998, by section 24(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 78A(2): replaced, on 19 December 1998, by section 24(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 78A(4): amended, on 19 December 1998, by section 24(2)﻿(a) of the Education Amendment Act (No 2) 1998 (1998 No 118).

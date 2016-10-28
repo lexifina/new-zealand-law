@@ -8,13 +8,21 @@ In this Part, unless the context otherwise requires,—
 
 **foreign student** has the same meaning as in section 2(1)
 
-**home-based education and care service** means the provision of education or care, for gain or reward, to fewer than 5 children under the age of 6 (in addition to any child enrolled at school who is the child of the person who provides education or care), in—
+**home-based education and care service**—
 
-- **(a)** their own home; or
+- **(a)** means the provision of education or care, for gain or reward, to children who are under the age of 5 years, or who are 5 years of age but not enrolled in school, in—
 
-- **(b)** the home of the person providing the education or care; or
+  - **(i)** the children’s own home; or
 
-- **(c)** any other home nominated by the parents of the children
+  - **(ii)** the home of the person providing the education or care; or
+
+  - **(iii)** any other home nominated by the parents of the children; and
+
+- **(b)** includes the provision of education or care to any child of the person providing the service who is—
+
+  - **(i)** under the age of 5 years; or
+
+  - **(ii)** 5 years of age but not enrolled in school
 
 **hospital-based education and care service** means the provision of education or care to 3 or more children under the age of 6 who are receiving hospital care within the meaning of section 4(1) of the Health and Disability Services (Safety) Act 2001
 
@@ -61,6 +69,7 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 309: replaced, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 309 *home-based education and care service*: replaced, on 29 October 2016, by section 37 of the Education Legislation Act 2016 (2016 No 72).
 - Section 309 *hospital-based education and care service*: replaced, on 20 May 2010, by section 68(1) of the Education Amendment Act 2010 (2010 No 25).
 - Section 309 *playgroup*: replaced, on 20 May 2010, by section 68(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 309 *unsupervised access to children*: inserted, on 20 May 2010, by section 68(3) of the Education Amendment Act 2010 (2010 No 25).

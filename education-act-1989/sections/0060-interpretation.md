@@ -16,6 +16,8 @@ In this Part, Part 7A, and Part 8, unless the context otherwise requires,—
 
 **domestic student** has the same meaning as in section 2(1)
 
+**half-day**, in relation to a school, means a period of 2 hours or more during which the school is open for instruction
+
 **international student** has the same meaning as in section 2(1)
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
@@ -51,6 +53,7 @@ In this Part, Part 7A, and Part 8, unless the context otherwise requires,—
 - Section 60 *domestic student*: replaced, on 30 August 2011, by section 15(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 *exempt student*: repealed, on 30 August 2011, by section 15(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 *foreign student*: repealed, on 30 August 2011, by section 15(1) of the Education Amendment Act 2011 (2011 No 66).
+- Section 60 *half-day*: inserted, on 29 October 2016, by section 6 of the Education Legislation Act 2016 (2016 No 72).
 - Section 60 *international student*: inserted, on 30 August 2011, by section 15(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 *Minister*: inserted, on 1 January 1992, by section 2(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60 *Ministry*: inserted, on 1 January 1992, by section 2(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).

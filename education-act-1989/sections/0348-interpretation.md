@@ -36,6 +36,8 @@ In this Part and Schedule 21, unless the context otherwise requires,—
 
 - **(c)** other educational institutions and services established or deemed to have been established, or provided, under this Act or the Education Act 1964
 
+**half-day** has the meaning given by section 60
+
 **list of authorised people** means the list kept under section 371(1)
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
@@ -75,3 +77,4 @@ In this Part and Schedule 21, unless the context otherwise requires,—
 ## History
 
 - Section 348: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 348 *half-day*: inserted, on 29 October 2016, by section 41 of the Education Legislation Act 2016 (2016 No 72).

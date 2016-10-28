@@ -32,7 +32,7 @@
 
     - **(x)** prescribing fees payable on application for, or renewal of, a licence, and for the return or refund of any fees in specified circumstances:
 
-  - **(f)** establishing a complaints procedure relating to complaints by students, parents, or boards, about hostels:
+  - **(f)** establishing a complaints procedure relating to complaints by students, parents, boards, or sponsors about hostels:
 
   - **(g)** providing for any other matters necessary or expedient for giving effect to the purpose described in section 144B.
 
@@ -45,3 +45,4 @@
 - Section 144C(1)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 144C(1)﻿(c): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 144C(1)﻿(e)﻿(vii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 144C(1)﻿(f): amended, on 29 October 2016, by section 23 of the Education Legislation Act 2016 (2016 No 72).

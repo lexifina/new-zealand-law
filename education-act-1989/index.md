@@ -124,7 +124,7 @@
 - [Section 32: Hearings of proceedings may be private](sections/0032-hearings-of-proceedings-may-be-private.md)
 - [Section 33: Evidence of school roll, etc](sections/0033-evidence-of-school-roll-etc.md)
 - [Section 34: Burden of proof on parents](sections/0034-burden-of-proof-on-parents.md)
-- [Section 35: Fines to be paid to boards](sections/0035-fines-to-be-paid-to-boards.md)
+- [Section 35: Fines to be paid to board or sponsor (as applicable)](sections/0035-fines-to-be-paid-to-board-or-sponsor-as-applicable.md)
 
 *Registration of private schools*
 
@@ -247,7 +247,8 @@
 - [Section 73: Restrictions on acquisition of securities](sections/0073-restrictions-on-acquisition-of-securities.md)
 - [Section 74: Work for other boards](sections/0074-work-for-other-boards.md)
 - [Section 75: Functions and powers of boards](sections/0075-functions-and-powers-of-boards.md)
-- [Section 76: Principals](sections/0076-principals.md)
+- [Section 75A: Appointment of principals](sections/0075a-appointment-of-principals.md)
+- [Section 76: Role of principal](sections/0076-role-of-principal.md)
 - [Section 77: Guidance and counselling](sections/0077-guidance-and-counselling.md)
 - [Section 77A: Enrolment records](sections/0077a-enrolment-records.md)
 - [Section 78: Regulations relating to control and management of schools](sections/0078-regulations-relating-to-control-and-management-of-schools.md)
@@ -284,7 +285,7 @@
 
 ### Part 8: Financial
 
-- [Section 79: Grants for boards](sections/0079-grants-for-boards.md)
+- [Section 79: Grants for boards or sponsors](sections/0079-grants-for-boards-or-sponsors.md)
 - [Section 80: No transfer between grants](sections/0080-no-transfer-between-grants.md) *(repealed)*
 - [Section 81: Payment of teacher salaries from sources other than grants](sections/0081-payment-of-teacher-salaries-from-sources-other-than-grants.md) *(repealed)*
 - [Section 81A: Grants for correspondence schools](sections/0081a-grants-for-correspondence-schools.md)
@@ -304,15 +305,19 @@
 - [Section 90: Application of Public Finance Act 1989](sections/0090-application-of-public-finance-act-1989.md) *(repealed)*
 - [Section 91: Transitional arrangements for payment of teacher salaries](sections/0091-transitional-arrangements-for-payment-of-teacher-salaries.md) *(repealed)*
 
-### Part 8A: Payment of teacher salaries
+### Part 8A: Payment of teacher salaries, limitations on staffing, and powers of Secretary to employ teachers and create positions
 
 > Part 8A: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
 
-> Heading: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
+> Part 8A heading: amended, on 29 October 2016, by section 15 of the Education Legislation Act 2016 (2016 No 72).
 
 > Heading: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
 
 > Heading: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
+
+> Heading: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
+
+> Heading: inserted, on 29 October 2016, by section 18 of the Education Legislation Act 2016 (2016 No 72).
 
 - [Section 91A: Interpretation](sections/0091a-interpretation.md)
 - [Section 91B: Application](sections/0091b-application.md)
@@ -323,7 +328,7 @@
 - [Section 91D: Agreements to move from central payment of teacher salaries](sections/0091d-agreements-to-move-from-central-payment-of-teacher-salaries.md) *(repealed)*
 - [Section 91E: Payment of salaries of certain teachers out of grants](sections/0091e-payment-of-salaries-of-certain-teachers-out-of-grants.md) *(repealed)*
 - [Section 91F: Restrictions on payment of salaries of regular teachers by boards of payrolled schools](sections/0091f-restrictions-on-payment-of-salaries-of-regular-teachers-by-boards-of-p.md)
-- [Section 91G: Relieving teachers](sections/0091g-relieving-teachers.md)
+- [Section 91G: Payment of salaries of relieving teachers and employment-based trainee teachers](sections/0091g-payment-of-salaries-of-relieving-teachers-and-employment-based-trainee.md)
 
 *Limitations on staffing*
 
@@ -336,7 +341,11 @@
 *Application period may be extended*
 
 - [Section 91M: Application period may be extended](sections/0091m-application-period-may-be-extended.md)
+
+*Powers of Secretary to employ teachers and create positions*
+
 - [Section 91N: Power of Secretary to employ teachers](sections/0091n-power-of-secretary-to-employ-teachers.md)
+- [Section 91O: Employment-based trainee teaching positions](sections/0091o-employment-based-trainee-teaching-positions.md)
 
 ### Part 9: School boards
 
@@ -377,7 +386,7 @@
 - [Section 114: Allocation of employees after combined board split](sections/0114-allocation-of-employees-after-combined-board-split.md)
 - [Section 115: Transfer of assets of split combined board](sections/0115-transfer-of-assets-of-split-combined-board.md)
 - [Section 116: Each school to be represented on combined board](sections/0116-each-school-to-be-represented-on-combined-board.md)
-- [Section 116A: Appointment of principal of combined board](sections/0116a-appointment-of-principal-of-combined-board.md)
+- [Section 116A: Appointment of principal of combined board](sections/0116a-appointment-of-principal-of-combined-board.md) *(repealed)*
 - [Section 117: Other provisions applying to boards](sections/0117-other-provisions-applying-to-boards.md)
 - [Section 118: Regulations](sections/0118-regulations.md)
 - [Section 119: Savings](sections/0119-savings.md)
@@ -636,6 +645,8 @@
 - [Section 158W: Application of New Zealand Bill of Rights Act 1990 to partnership schools kura hourua](sections/0158w-application-of-new-zealand-bill-of-rights-act-1990-to-partnership-scho.md)
 - [Section 158X: Application of Privacy Act 1993 to partnership schools kura hourua](sections/0158x-application-of-privacy-act-1993-to-partnership-schools-kura-hourua.md)
 - [Section 158Y: Official Information Act 1982 not to apply to partnership schools kura hourua](sections/0158y-official-information-act-1982-not-to-apply-to-partnership-schools-kura.md)
+- [Section 158Z: Application of State Sector Act 1988 to institutions sponsoring partnership schools kura hourua](sections/0158z-application-of-state-sector-act-1988-to-institutions-sponsoring-partne.md)
+- [Section 158ZA: Application of Ombudsmen Act 1975 to institutions sponsoring partnership schools kura hourua](sections/0158za-application-of-ombudsmen-act-1975-to-institutions-sponsoring-partnersh.md)
 
 ### Part 13: General provisions relating to tertiary education
 
@@ -822,6 +833,7 @@
 
 > Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
+- [Section 164A: Interpretation](sections/0164a-interpretation.md)
 
 *Councils*
 
@@ -935,6 +947,7 @@
 - [Section 218: Taxes and duties where disestablished institution incorporated into other institution](sections/0218-taxes-and-duties-where-disestablished-institution-incorporated-into-ot.md)
 - [Section 219: Taxes and duties in other cases](sections/0219-taxes-and-duties-in-other-cases.md)
 - [Section 220: Annual report](sections/0220-annual-report.md)
+- [Section 220A: Minister may require related entities to prepare statements or reports](sections/0220a-minister-may-require-related-entities-to-prepare-statements-or-reports.md)
 - [Section 221: Annual report to be available for inspection](sections/0221-annual-report-to-be-available-for-inspection.md)
 - [Section 222: Delegation by council](sections/0222-delegation-by-council.md)
 
@@ -1459,6 +1472,7 @@
 - [Section 315A: Payment of fees for attendance of children at kindergartens](sections/0315a-payment-of-fees-for-attendance-of-children-at-kindergartens.md) *(repealed)*
 - [Section 316: Certain service providers may be licensed](sections/0316-certain-service-providers-may-be-licensed.md)
 - [Section 317: Regulations relating to licensing](sections/0317-regulations-relating-to-licensing.md)
+- [Section 317A: Requirements for licensed home-based education and care service](sections/0317a-requirements-for-licensed-home-based-education-and-care-service.md)
 - [Section 318: Playgroups may be certificated](sections/0318-playgroups-may-be-certificated.md)
 - [Section 319: Regulations relating to certification of playgroups](sections/0319-regulations-relating-to-certification-of-playgroups.md)
 - [Section 319AA: Application of Legislation Act 2012 to certain material incorporated by reference](sections/0319aa-application-of-legislation-act-2012-to-certain-material-incorporated-b.md)
@@ -1540,20 +1554,20 @@
 
 ### Part 29: Learning Media Limited
 
-> Part 29: inserted, on 25 June 1993, by section 27 of the Education Amendment Act 1993 (1993 No 51).
+> Part 29: repealed, on 29 October 2016, by section 39 of the Education Legislation Act 2016 (2016 No 72).
 
-- [Section 329: Interpretation](sections/0329-interpretation.md)
+- [Section 329: Interpretation](sections/0329-interpretation.md) *(repealed)*
 - [Section 330: Incorporation of company](sections/0330-incorporation-of-company.md) *(repealed)*
-- [Section 331: Principal objective of company](sections/0331-principal-objective-of-company.md)
+- [Section 331: Principal objective of company](sections/0331-principal-objective-of-company.md) *(repealed)*
 - [Section 332: Crown shareholding](sections/0332-crown-shareholding.md) *(repealed)*
-- [Section 333: Application of Government Superannuation Fund Act 1956](sections/0333-application-of-government-superannuation-fund-act-1956.md)
+- [Section 333: Application of Government Superannuation Fund Act 1956](sections/0333-application-of-government-superannuation-fund-act-1956.md) *(repealed)*
 - [Section 334: Application of Public Finance Act 1989](sections/0334-application-of-public-finance-act-1989.md) *(repealed)*
 - [Section 335: Auditor](sections/0335-auditor.md) *(repealed)*
 - [Section 336: Application of Companies Act 1955](sections/0336-application-of-companies-act-1955.md) *(repealed)*
 - [Section 337: Personnel policy](sections/0337-personnel-policy.md) *(repealed)*
 - [Section 338: Equal employment opportunities programme](sections/0338-equal-employment-opportunities-programme.md) *(repealed)*
 - [Section 339: Consultation with State Services Commissioner](sections/0339-consultation-with-state-services-commissioner.md) *(repealed)*
-- [Section 340: Existing rights, assets, liabilities, and debts](sections/0340-existing-rights-assets-liabilities-and-debts.md)
+- [Section 340: Existing rights, assets, liabilities, and debts](sections/0340-existing-rights-assets-liabilities-and-debts.md) *(repealed)*
 
 ### Part 30: National student numbers
 

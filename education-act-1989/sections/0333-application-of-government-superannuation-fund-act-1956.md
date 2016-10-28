@@ -1,7 +1,7 @@
 # Section 333: Application of Government Superannuation Fund Act 1956
 
-Section 2A of the Government Superannuation Fund Act 1956 applies to the company.
+*[repealed]*
 
 ## History
 
-- Section 333: inserted, on 25 June 1993, by section 27 of the Education Amendment Act 1993 (1993 No 51).
+- Section 333: repealed, on 29 October 2016, by section 39 of the Education Legislation Act 2016 (2016 No 72).

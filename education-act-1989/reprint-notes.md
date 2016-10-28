@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Legislation Act 2016 (2016 No 72):
+Part 1
+
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): section 7
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14

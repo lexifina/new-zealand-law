@@ -1,6 +1,6 @@
 # Section 158C: Minister must appoint advisory group
 
-- **(1)** The Minister must appoint an advisory group, consisting of 1 or more members, for the purpose of advising the Minister in relation to—
+- **(1)** The Minister must appoint an advisory group, consisting of at least 5, but no more than 9, members, for the purpose of advising the Minister in relation to—
 
   - **(a)** the approval of sponsors under section 158B; and
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 158C: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+- Section 158C(1): amended, on 29 October 2016, by section 26 of the Education Legislation Act 2016 (2016 No 72).

@@ -6,17 +6,29 @@
 
   - **(b)** a means for ascertaining or determining those terms.
 
-- **(2)** Except as provided in this Act, every board shall ensure that the schools it administers are in every year open for instruction on every day during the terms prescribed, ascertained, or determined for the year under subsection (1).
+- **(2)** Every board must ensure that each school it administers is open for instruction for 1 half-day that finishes at or before noon and 1 half-day that starts at or after noon on every day during the terms prescribed, ascertained, or determined under subsection (1).
 
-- **(3)** For the purposes of section 65A and subsection (2)—
+- **(3)** However, a board may vary the time at which any 1 or more half-days take place (for example, by starting a second half-day before noon) if the board—
 
-  - **(a)** on any day, a school is open for instruction for a **half-day** only, if—
+  - **(a)** has adequately consulted parents, staff, the local community, and any other person who the board considers may be affected, about the proposed variation and it is generally acceptable; and
 
-    - **(i)** it is in fact open for instruction for 2 hours or more before noon; but is not in fact open for instruction for 2 hours or more after noon; or
+  - **(b)** is satisfied that the adoption of the proposal will not result in the students of the school spending less time in school than other students in comparable schools and other local schools; and
 
-    - **(ii)** it is in fact open for instruction for 2 hours or more after noon; but is not in fact open for instruction for 2 hours or more before noon; and
+  - **(c)** has taken all reasonable steps to notify students and parents in writing of the board’s final decision on the proposed variation.
 
-  - **(b)** on any day, a school is not open for instruction at all if it is not in fact open for instruction for 2 hours or more before noon and for 2 hours or more after noon.
+- **(3A)** A board may also vary the time at which any 1 or more half-days take place without satisfying the requirements in subsection (3)﻿(a) if—
+
+  - **(a)** the variation is made for operational reasons; and
+
+  - **(b)** the variation applies for no more than 2 days; and
+
+  - **(c)** the board has not made a variation under this subsection during the previous 6 weeks.
+
+- **(3B)** A student enrolled at a State school must comply with section 25 even if the school’s board varies the time of any 1 or more half-days.
+
+- **(3C)** On any day, a school is not open for instruction at all if it is open for less than 1 half-day.
+
+- **(3D)** To avoid doubt, if a school opens on any day for only 1 half-day, that half-day may be counted towards the number of half-days prescribed by the Minister under section 65A(1).
 
 - **(4)** Where the Minister has not in fact prescribed terms, or a means of ascertaining or determining them, under subsection (1) in respect of any year, the Minister shall be deemed to have prescribed in respect of the year the terms or means prescribed (or deemed under this subsection to have been prescribed) in respect of the year before.
 
@@ -24,6 +36,9 @@
 
 - Section 65B: inserted, on 23 July 1990, by section 17(1) of the Education Amendment Act 1990 (1990 No 60).
 - Section 65B(1): amended, on 20 May 2010, by section 18 of the Education Amendment Act 2010 (2010 No 25).
-- Section 65B(3)﻿(a)﻿(i): amended, on 25 June 1993, by section 8(1) of the Education Amendment Act 1993 (1993 No 51).
-- Section 65B(3)﻿(a)﻿(ii): amended, on 25 June 1993, by section 8(1) of the Education Amendment Act 1993 (1993 No 51).
-- Section 65B(3)﻿(b): amended, on 25 June 1993, by section 8(1) of the Education Amendment Act 1993 (1993 No 51).
+- Section 65B(2): replaced, on 29 October 2016, by section 8 of the Education Legislation Act 2016 (2016 No 72).
+- Section 65B(3): replaced, on 29 October 2016, by section 8 of the Education Legislation Act 2016 (2016 No 72).
+- Section 65B(3A): inserted, on 29 October 2016, by section 8 of the Education Legislation Act 2016 (2016 No 72).
+- Section 65B(3B): inserted, on 29 October 2016, by section 8 of the Education Legislation Act 2016 (2016 No 72).
+- Section 65B(3C): inserted, on 29 October 2016, by section 8 of the Education Legislation Act 2016 (2016 No 72).
+- Section 65B(3D): inserted, on 29 October 2016, by section 8 of the Education Legislation Act 2016 (2016 No 72).

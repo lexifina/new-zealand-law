@@ -14,7 +14,9 @@
 
   - **(d)** research purposes:
 
-  - **(e)** ensuring that students' educational records are accurately maintained.
+  - **(e)** ensuring that students' educational records are accurately maintained:
+
+  - **(f)** establishing and maintaining student identities to support students’ participation in online learning.
 
 - **(3)** Every authorisation or requirement under this section must be made by notice in the *Gazette*, and—
 
@@ -32,3 +34,4 @@
 
 - Section 344: inserted, on 17 May 2006, by section 54 of the Education Amendment Act 2006 (2006 No 19).
 - Section 344(2)﻿(ab): inserted, on 13 June 2013, by section 37 of the Education Amendment Act 2013 (2013 No 34).
+- Section 344(2)﻿(f): inserted, on 29 October 2016, by section 40 of the Education Legislation Act 2016 (2016 No 72).

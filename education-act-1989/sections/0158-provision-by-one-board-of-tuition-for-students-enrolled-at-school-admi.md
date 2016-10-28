@@ -1,10 +1,8 @@
 # Section 158: Provision by one board of tuition for students enrolled at school administered by another
 
-- **(1)** By agreement between the boards concerned,—
+- **(1)** By agreement between the boards or sponsors concerned, students enrolled at a specified school may receive tuition at or from another specified school.
 
-  - **(a)** students enrolled at one State school may receive tuition at or from another; and
-
-  - **(b)** notwithstanding section 79, the board of the school at which the students are enrolled may pay the board of the school giving that tuition for that tuition.
+- **(1A)** Despite section 79, the board or sponsor of the specified school at which the students are enrolled may pay the board or sponsor of the specified school giving the tuition for that tuition.
 
 - **(2)** If satisfied that facilities at a State school were provided or constructed for the use of students enrolled at several State schools, the Minister may, by written notice to the school's board, require the board (in accordance with arrangements specified in the notice) to do either or both of the following:
 
@@ -14,9 +12,14 @@
 
 - **(3)** A notice under subsection (2) shall provide for the making of payments by the board of the school at which the students required to be provided with tuition are enrolled to the board of the school whose facilities are to be used; and payments shall, notwithstanding section 79, be made in accordance with the provisions of the notice.
 
+- **(3A)** In subsections (1) and (1A), **specified school** means a State school or a partnership school kura hourua.
+
 - **(4)**
 
 ## History
 
 - Section 158: inserted, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+- Section 158(1): replaced, on 29 October 2016, by section 24(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 158(1A): inserted, on 29 October 2016, by section 24(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 158(3A): inserted, on 29 October 2016, by section 24(2) of the Education Legislation Act 2016 (2016 No 72).
 - Section 158(4): repealed, on 19 December 1998, by section 41(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
