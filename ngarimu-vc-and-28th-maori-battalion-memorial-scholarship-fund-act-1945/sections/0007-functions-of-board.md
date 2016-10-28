@@ -1,15 +1,22 @@
 # Section 7: Functions of Board
 
-- **(1)** The general function of the Board shall be to administer the Fund in accordance with the provisions of this Act for the purpose of granting assistance by way of scholarship, subsidy, special grant, or bursary for the education of any Maori, or for the purpose of promoting the study and encouraging the maintenance of the Maori language and of Maori history, tradition, and culture.
+- **(1)** The general function of the Board shall be to administer the Fund in accordance with the provisions of this Act for the purpose of granting assistance for the education of any Māori, or for the purpose of promoting the study and encouraging the maintenance of the Māori language and of Māori history, tradition, and culture.
 
-- **(2)** Without limiting the general provisions hereinbefore contained, the Board may from time to time apply moneys towards all or any of the following purposes:
+- **(2)** Without limiting subsection (1), the Board may apply money towards all or any of the following purposes:
 
-  - **(a)** the provision for Maori children or older Maoris of scholarships of such value and upon such conditions of tenure as the Board in its discretion may determine:
+  - **(a)** the provision of tertiary education scholarships for Māori:
 
-  - **(b)** the provision of books and other equipment for the holders of such scholarships, and the making of grants generally for the purpose of assisting the parents or guardians of the infant holders of any such scholarships to provide for their children's education:
+  - **(b)** the provision of prizes for competitions relating to the overseas war service of Māori or to any other subject connected with Māori people:
 
-  - **(c)** the provision of prizes for essays relating to the overseas war service of the Maoris or to any other subject connected with the Maori people:
+  - **(c)** the provision of grants for the education of primary and secondary school students:
 
-  - **(d)** the preparation or production of textbooks relating to the Maori language and to Maori history, tradition, and culture.
+  - **(d)** the granting of leadership awards:
+
+  - **(e)** the promotion of Māori leaders who demonstrate the qualities of Second Lieutenant Te Moana-nui-a-Kiwa Ngarimu and the 28th (Māori) Battalion.
 
 - **(3)** In making any grant for any of the purposes specified herein the Board may in its discretion impose such conditions as it thinks fit for the purpose of ensuring that the grant is expended only for the purposes for which it is made and to the best advantage; but the Board shall not be obliged to see to the application of any grant or of any other moneys expended under this Act otherwise than by the Board itself.
+
+## History
+
+- Section 7(1): amended, on 29 October 2016, by section 70(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 7(2): replaced, on 29 October 2016, by section 70(2) of the Education Legislation Act 2016 (2016 No 72).

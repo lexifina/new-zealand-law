@@ -2,19 +2,23 @@
 
 In this Act, unless the context otherwise requires,—
 
-**Board** means the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Board established by this Act
+**Board** means the Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Board established by this Act
 
-**financial year** means a year ending on 31 December
+**fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest
 
-**Fund** means the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund established by this Act
+**financial year** means a year ending on 30 June
+
+**Fund** means the Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund established by this Act
 
 **local authority** means a local authority within the meaning of the Local Government Act 2002
 
-**Maori** means a person belonging to the aboriginal race of New Zealand, and includes a person descended from a Maori
+**Māori** means a person of the Māori race of New Zealand; and includes a descendant of any such person
 
 **Minister** means the Minister of Education.
 
 ## History
 
-- Section 2 *financial year*: amended, on 12 September 1974, by section 2 of the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1974 (1974 No 52).
+- Section 2 *fees framework*: inserted, on 29 October 2016, by section 64(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 2 *financial year*: amended, on 29 October 2016, by section 64(2) of the Education Legislation Act 2016 (2016 No 72).
 - Section 2 *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *Māori*: replaced, on 29 October 2016, by section 64(3) of the Education Legislation Act 2016 (2016 No 72).

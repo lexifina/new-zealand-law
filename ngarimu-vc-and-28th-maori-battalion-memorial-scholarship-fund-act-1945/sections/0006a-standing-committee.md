@@ -1,16 +1,20 @@
 # Section 6A: Standing Committee
 
-- **(1)** The Board may establish a Standing Committee consisting of the Chairman of the Board and any 2 other members of the Board.
+- **(1)** The Board may establish a Standing Committee consisting of the chairperson of the Board and any 2 other members of the Board.
 
 - **(2)** The Board may delegate such of its functions and powers as it sees fit to the Standing Committee, except this power of delegation.
 
-- **(3)** The Deputy Chairman of the Board may act in the place of the Chairman of the Board at any meeting of the Standing Committee from which the Chairman of the Board is absent.
+- **(3)** The chairperson must preside over every meeting of the Standing Committee at which the chairperson is present.
 
-- **(4)** Any member of the Board may, at the request of the Chairman or the Deputy Chairman, act in the place of any member of the Committee (other than the Chairman) at any meeting of the Committee from which the member of the Committee is absent.
+- **(3A)** If the chairperson is absent from any meeting of the Standing Committee, the members present must appoint a present member to be the chairperson for that meeting.
 
-- **(5)** The Chairman of the Board, or in his absence the Deputy Chairman of the Board, shall be the Chairman of the Committee.
+- **(4)** Any member of the Board may, at the request of the chairperson, act in the place of any member of the Committee (other than the chairperson) at any meeting of the Committee from which the member of the Committee is absent.
 
-- **(6)** While the Deputy Chairman acts in the place of the Chairman, or any member of the Board acts in the place of any member of the Committee (other than the Chairman), under this section the Deputy Chairman or the member, as the case may require, shall be deemed for all purposes to be a member of the Standing Committee; and the fact that the Deputy Chairman or any member of the Board attends any meeting shall be sufficient evidence of his authority to do so.
+- **(5)**
+
+- **(6)** While a member of the Board acts in the place of the chairperson or any other member of the Standing Committee, the member of the Board is for all purposes a member of the Committee.
+
+- **(6A)** The fact that a member of the Board attends any meeting of the Standing Committee is sufficient evidence of the member’s authority to do so.
 
 - **(7)** Subject to the provisions of this section and to any general or special conditions attached by the Board, the Standing Committee may exercise and perform any functions and powers delegated to it by the Board in the same manner and with the same effect as if those functions and powers had been directly conferred on the Committee by this Act and not by delegation.
 
@@ -25,3 +29,11 @@
 ## History
 
 - Section 6A: inserted, on 12 September 1974, by section 3 of the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1974 (1974 No 52).
+- Section 6A(1): amended, on 29 October 2016, by section 69(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(3): replaced, on 29 October 2016, by section 69(2) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(3A): inserted, on 29 October 2016, by section 69(2) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(4): amended, on 29 October 2016, by section 69(1) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(4): amended, on 29 October 2016, by section 69(3) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(5): repealed, on 29 October 2016, by section 69(4) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(6): replaced, on 29 October 2016, by section 69(5) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(6A): inserted, on 29 October 2016, by section 69(5) of the Education Legislation Act 2016 (2016 No 72).
