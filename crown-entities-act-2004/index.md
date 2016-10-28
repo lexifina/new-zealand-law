@@ -330,7 +330,7 @@
 
 *Multi-parent subsidiaries: exemptions from reporting requirements under this subpart*
 
-- [Section 157: Multi-parent subsidiaries part-owned by school board of trustees or tertiary education institution](sections/0157-multi-parent-subsidiaries-part-owned-by-school-board-of-trustees-or-te.md)
+- [Section 157: Multi-parent subsidiaries part-owned by school board of trustees](sections/0157-multi-parent-subsidiaries-part-owned-by-school-board-of-trustees.md)
 - [Section 157A: Other multi-parent subsidiaries](sections/0157a-other-multi-parent-subsidiaries.md)
 
 #### Subpart 3: Other provisions for financial accountability
