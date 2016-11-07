@@ -94,7 +94,7 @@ Section 141: omit member of the Police in each place it appears and substitute i
 
 Section 19(3)﻿(c): omit member of the police and substitute Police employee.
 
-### Crimes Act 1961 (1961 No 64)
+### Crimes Act 1961 (1961 No 43)
 
 Definition of **constable** in section 2: repeal and substitute:
 

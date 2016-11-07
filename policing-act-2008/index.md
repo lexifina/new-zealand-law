@@ -158,6 +158,18 @@
 
 - [Section 79: Restriction on resignation by constable](sections/0079-restriction-on-resignation-by-constable.md)
 
+### Part 4A: Cost recovery
+
+> Part 4A: inserted, on 8 November 2016, by section 4 of the Policing (Cost Recovery) Amendment Act 2016 (2016 No 81).
+
+- [Section 79A: Purpose of this Part](sections/0079a-purpose-of-this-part.md)
+- [Section 79B: Policing services that may be subject to cost recovery](sections/0079b-policing-services-that-may-be-subject-to-cost-recovery.md)
+- [Section 79C: Criteria for cost recovery](sections/0079c-criteria-for-cost-recovery.md)
+- [Section 79D: Consultation](sections/0079d-consultation.md)
+- [Section 79E: Methods of cost recovery](sections/0079e-methods-of-cost-recovery.md)
+- [Section 79F: Payment of fee or charge](sections/0079f-payment-of-fee-or-charge.md)
+- [Section 79G: Exemptions, waivers, and refunds](sections/0079g-exemptions-waivers-and-refunds.md)
+
 ### Part 5: Biometric information, international policing, and other miscellaneous provisions
 
 
@@ -211,6 +223,7 @@
 - [Section 100: Scope of review by State Services Commissioner](sections/0100-scope-of-review-by-state-services-commissioner.md)
 - [Section 101: Annual report](sections/0101-annual-report.md)
 - [Section 102: Regulations](sections/0102-regulations.md)
+- [Section 102A: Regulations relating to cost recovery](sections/0102a-regulations-relating-to-cost-recovery.md)
 
 *Transitional and savings provisions*
 

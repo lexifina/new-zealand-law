@@ -18,7 +18,7 @@ Regulation 7(1)﻿(c): omit rank and substitute level of position.
 
 Form D in Schedule 1: omit Rank and substitute Level of position.
 
-### Evidence Regulation 2007 (SR 2007/204)
+### Evidence Regulations 2007 (SR 2007/204)
 
 Form in the Schedule: omit Designation/rank and substitute Designation/level of position.
 

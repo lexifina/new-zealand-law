@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Policing (Cost Recovery) Amendment Act 2016
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
 Policing Amendment Act 2015
@@ -37,7 +39,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Summary Proceedings Amendment Act 2011 (2011 No 32): section 26
 
-Policing (Storage of Youth Identifying Particulars) Amendment Act 2011
+Policing (Storage of Youth Identifying Particulars) Amendment Act 2011
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): section 100(3)
 
