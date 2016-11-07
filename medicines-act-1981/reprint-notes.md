@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82): section 11
+
 Medicines (Deferral of Expiry of Part 7A) Order 2016 (LI 2016/186): clause 3
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)

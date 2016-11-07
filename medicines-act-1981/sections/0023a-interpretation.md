@@ -16,7 +16,7 @@ In this section, and in sections 23B and 23C, unless the context otherwise requi
 
 - **(a)** trade secrets; and
 
-- **(b)** information that has commercial value that would be, or would be likely to be, diminished by disclosure
+- **(b)** information with a commercial value that would, or would be likely to, be diminished by disclosure of the information
 
 **confidential supporting information** means confidential information given—
 
@@ -71,3 +71,4 @@ In this section, and in sections 23B and 23C, unless the context otherwise requi
 ## History
 
 - Section 23A: inserted, on 1 January 1995, by section 2 of the Medicines Amendment Act 1994 (1994 No 128).
+- Section 23A *confidential information*: replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
