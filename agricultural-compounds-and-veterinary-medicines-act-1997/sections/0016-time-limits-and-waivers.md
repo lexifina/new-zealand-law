@@ -10,7 +10,7 @@
 
     - **(ii)** where the application is publicly notified, not more than 25 working days after the closing date for submissions.
 
-- **(2)** The Director-General must, unless the agricultural compound is also a hazardous substance or new organism, publicly notify his or her decision not later than 15 working days after the consideration of the application.
+- **(2)** The Director-General must, unless the trade name product contains an agricultural compound that is also a hazardous substance or new organism, publicly notify his or her decision not later than 15 working days after the consideration of the application.
 
 - **(3)** If the trade name product contains an agricultural compound that is also a hazardous substance or new organism and the time limits under subsections (1) and (2) have expired, the Director-General must publicly notify his or her decision not later than 5 working days after the decision under the Hazardous Substances and New Organisms Act 1996.
 
@@ -41,3 +41,7 @@
   - **(b)** any of those parties who have not so consented will not be unduly prejudiced,—
 
   but in all cases must ensure the matter is carried out as promptly as is reasonable in the circumstances.
+
+## History
+
+- Section 16(2): amended, on 8 November 2016, by section 10 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).

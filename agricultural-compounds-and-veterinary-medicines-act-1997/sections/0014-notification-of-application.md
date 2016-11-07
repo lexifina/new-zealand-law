@@ -14,4 +14,8 @@
 
   - **(e)** a closing date for receipt of the submissions by the Director-General, being no later than 30 working days after the date of public notification; and
 
-  - **(f)** the place where the application and the accompanying information, other than information protected in accordance with sections 73, 109, or 121, may be viewed and the address for service of the Director-General and the applicant.
+  - **(f)** the place where the application and the accompanying information, other than information protected in accordance with section 74A, may be viewed and the address for service of the Director-General and the applicant.
+
+## History
+
+- Section 14(2)﻿(f): amended, on 8 November 2016, by section 10 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).

@@ -60,7 +60,7 @@
 
     - **(ii)** fees, charges, or levies that are payable on an ongoing basis by a person given a particular status under this Act (for example, for ongoing recognition under Part 3A):
 
-  - **(i)** prescribing persons, organisations, or classes of persons or organisations for the purposes of section 74(1)﻿(c):
+  - **(i)** prescribing persons, organisations, or classes of persons or organisations for the purposes of section 74H(4)﻿(g):
 
   - **(j)** providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
@@ -96,5 +96,6 @@
 - Section 75(1)﻿(hc): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 75(1)﻿(hd): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 75(1)﻿(he): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 75(1)﻿(i): amended, on 8 November 2016, by section 10 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 75(1A): inserted, on 18 October 2007, by section 44(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 75(3A): inserted, on 18 October 2007, by section 44(4) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

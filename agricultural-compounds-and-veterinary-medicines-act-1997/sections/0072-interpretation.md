@@ -1,45 +1,45 @@
 # Section 72: Interpretation
 
-In this Part, unless the context otherwise requires,—
+- **(1)** In this Part, unless the context otherwise requires,—
 
-**application** means an application for registration of an agricultural compound under section 9 or for provisional registration of an agricultural compound under section 26
+  **application to authorise a new use or method of use** means an application under section 9(2) to vary 1 or more conditions on a registered trade name product that relate to—
 
-**confidential information** includes—
+  - **(a)** a purpose of use described in paragraph (a) or (b)﻿(i) or (ii) of the definition of agricultural compound in section 2(1); or
 
-- **(a)** trade secrets; and
+  - **(b)** 1 or more of the following:
 
-- **(b)** information that has commercial value that would be, or would be likely to be, diminished by disclosure
+    - **(i)** the rate at which the product must be applied:
 
-**confidential supporting information** means confidential information given—
+    - **(ii)** when the product must or must not be applied:
 
-- **(a)** in, or in relation to, an innovative agricultural compound application; and
+    - **(iii)** how the product must be applied:
 
-- **(b)** about the agricultural compound that is or was, as the case may be, the subject of that application
+    - **(iv)** the withholding period for the product
 
-**ingredient** includes a chemical or biological entity
+  **confidential information** has the meaning given to it in section 73
 
-**innovative agricultural compound application** means an application that refers to an active ingredient—
+  **innovative TNP application** means an application under section 9(1) or 26 to register or provisionally register a trade name product that includes an active ingredient to which the following apply:
 
-- **(a)** that is an active ingredient of the trade name product to which the application relates; and
+  - **(a)** the ingredient is referred to in the application as an active ingredient of the trade name product; and
 
-- **(b)** that has not, before that application is received by the Director-General, been referred to in any other application (except an application by the applicant for provisional registration under section 26 or an application by the applicant for an experimental use permit under the Pesticides Act 1979) as an active ingredient of—
+  - **(b)** at the time the Director-General receives the application, the ingredient has not previously been an active ingredient of—
 
-  - **(i)** a trade name product; or
+    - **(i)** a trade name product registered under section 21; or
 
-  - **(ii)** a pesticide under the Pesticides Act 1979; or
+    - **(ii)** a pesticide that was registered under the Pesticides Act 1979; or
 
-  - **(iii)** an animal remedy under the Animal Remedies Act 1967
+    - **(iii)** an animal remedy the manufacture or importation of which was licensed under the Animal Remedies Act 1967 (otherwise than by a provisional licence)
 
-**protected period** means, in relation to confidential supporting information relating to an innovative agricultural compound application, a period commencing on the date that information is received by the Director-General and ending,—
+  **innovative trade name product** means a trade name product registered on the granting of an innovative TNP application
 
-- **(a)** where—
+  **non-innovative TNP application** means an application under section 9(1) or 26 to register or provisionally register a trade name product (other than an innovative TNP application)
 
-  - **(i)** the Director-General has either registered the agricultural compound under section 21, or refused to grant such registration, in relation to the agricultural compound that is the subject of the innovative agricultural compound application; and
+  **non-innovative trade name product** means a trade name product registered on the granting of a non-innovative TNP application
 
-  - **(ii)** the date of that issue or refusal is not more than 5 years after the Director-General received an application in relation to that agricultural compound,—
+  **protected period** has the meaning given to it in section 74.
 
-  on the date 5 years after the date of that registration or refusal; or
+- **(2)** The grant of an experimental use permit for a pesticide under section 25 of the Pesticides Act 1979 does not constitute the registration of that pesticide for the purposes of paragraph (b)﻿(ii) of the definition of innovative TNP application.
 
-- **(b)** in any other case, on the date 5 years after the innovative agricultural compound application to which that information relates is or was, as the case may be, received by the Director-General
+## History
 
-**WTO country** means a country that is a party to the Agreement establishing the World Trade Organisation adopted at Marrakesh on the 15th day of April 1994.
+- Section 72: replaced, on 8 November 2016, by section 8 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).

@@ -9,6 +9,7 @@
 ### Part 1: Preliminary
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Purpose of Act](sections/0004-purpose-of-act.md)
 - [Section 4A: Scheme of Act](sections/0004a-scheme-of-act.md)
@@ -16,6 +17,8 @@
 - [Section 4C: Duty to use JBMS to supply border information](sections/0004c-duty-to-use-jbms-to-supply-border-information.md)
 
 ### Part 2: Importation, manufacture, and sale of agricultural compounds
+
+> Heading: amended, on 8 November 2016, by section 10 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
 > Heading: inserted, on 18 October 2007, by section 25 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
@@ -33,7 +36,7 @@
 - [Section 8B: Director-General may list as exempt substances generally recognised as safe](sections/0008b-director-general-may-list-as-exempt-substances-generally-recognised-as.md)
 - [Section 8C: Director-General may approve agricultural compound as exempt in special circumstances](sections/0008c-director-general-may-approve-agricultural-compound-as-exempt-in-specia.md)
 
-*Registration of agricultural compounds*
+*Registration of agricultural compounds as trade name products*
 
 - [Section 9: Application for registration](sections/0009-application-for-registration.md)
 - [Section 10: Form of application](sections/0010-form-of-application.md)
@@ -50,7 +53,7 @@
 - [Section 21: Decision on application](sections/0021-decision-on-application.md)
 - [Section 22: Term of registration](sections/0022-term-of-registration.md)
 - [Section 23: Conditions on trade name products](sections/0023-conditions-on-trade-name-products.md)
-- [Section 24: Register of agricultural compounds](sections/0024-register-of-agricultural-compounds.md)
+- [Section 24: Register of trade name products](sections/0024-register-of-trade-name-products.md)
 - [Section 25: Certificate of registration](sections/0025-certificate-of-registration.md)
 - [Section 26: Application for provisional registration](sections/0026-application-for-provisional-registration.md)
 - [Section 27: Decision on application for provisional registration](sections/0027-decision-on-application-for-provisional-registration.md)
@@ -210,11 +213,46 @@
 - [Section 70: Powers of entry with warrant](sections/0070-powers-of-entry-with-warrant.md)
 - [Section 71: Disposal of property seized](sections/0071-disposal-of-property-seized.md)
 
-### Part 6: Protection of certain confidential information about innovative agricultural compounds
+### Part 6: Protection of confidential information about trade name products
+
+> Part 6: replaced, on 8 November 2016, by section 8 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+> Heading: inserted, on 8 November 2016, by section 8 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+> Heading: inserted, on 8 November 2016, by section 8 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+> Heading: inserted, on 8 November 2016, by section 8 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+> Heading: inserted, on 8 November 2016, by section 8 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+> Heading: inserted, on 8 November 2016, by section 8 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+
+*Interpretation*
 
 - [Section 72: Interpretation](sections/0072-interpretation.md)
-- [Section 73: Protection of confidential supporting information about innovative agricultural compounds](sections/0073-protection-of-confidential-supporting-information-about-innovative-agr.md)
-- [Section 74: Circumstances where protection under section 73 does not apply](sections/0074-circumstances-where-protection-under-section-73-does-not-apply.md)
+- [Section 73: Meaning of confidential information](sections/0073-meaning-of-confidential-information.md)
+- [Section 74: Meaning of protected period](sections/0074-meaning-of-protected-period.md)
+
+*Director-General must protect confidential information during protected period*
+
+- [Section 74A: Director-General must protect confidential information during protected period](sections/0074a-director-general-must-protect-confidential-information-during-protecte.md)
+
+*Protected periods for information about innovative trade name products*
+
+- [Section 74B: Innovative TNP application for full registration](sections/0074b-innovative-tnp-application-for-full-registration.md)
+- [Section 74C: Innovative TNP application for provisional registration](sections/0074c-innovative-tnp-application-for-provisional-registration.md)
+- [Section 74D: Application to authorise new use or method of use](sections/0074d-application-to-authorise-new-use-or-method-of-use.md)
+
+*Protected periods for information about non-innovative trade name products*
+
+- [Section 74E: Non-innovative TNP application for full registration](sections/0074e-non-innovative-tnp-application-for-full-registration.md)
+- [Section 74F: Non-innovative TNP application for provisional registration](sections/0074f-non-innovative-tnp-application-for-provisional-registration.md)
+- [Section 74G: Application to authorise new use or method of use](sections/0074g-application-to-authorise-new-use-or-method-of-use.md)
+
+*Director-General may disclose or use confidential information*
+
+- [Section 74H: Director-General may disclose or use confidential information](sections/0074h-director-general-may-disclose-or-use-confidential-information.md)
 
 ### Part 7: Miscellaneous provisions
 
@@ -313,7 +351,7 @@
 
 ### Schedules
 
-- [Schedule 1: Search warrant](schedules/0001-search-warrant.md) *(repealed)*
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
 - [Schedule 4: Regulations and orders revoked](schedules/0004-regulations-and-orders-revoked.md)

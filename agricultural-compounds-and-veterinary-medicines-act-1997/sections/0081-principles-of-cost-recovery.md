@@ -1,6 +1,6 @@
 # Section 81: Principles of cost recovery
 
-- **(1)** The Minister and the Director-General must take all reasonable steps to ensure that the direct and indirect costs of administering this Act that are not provided for by money appropriated by Parliament for the purpose are recovered under this section and sections 81A to 83 (referred to in this section and those sections as the **cost recovery sections**), whether by way of fees, levies, or otherwise.
+- **(1)** The Minister and the Director-General must take all reasonable steps to ensure that the direct and indirect costs of administering this Act that are not provided for by money appropriated by Parliament for the purpose are recovered under this section and sections 81A to 81L (referred to in this section and those sections as the **cost recovery sections**), whether by way of fees, levies, or otherwise.
 
 - **(2)** In determining the most appropriate method of cost recovery under section 81A, and its level, in any particular case or class of cases of agricultural compound, business, person, or other matter, the Minister and Director-General must have regard, as far as is reasonably practicable, to the following criteria:
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 81: replaced, on 18 October 2007, by section 51 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 81(1): amended, on 8 November 2016, by section 9 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).

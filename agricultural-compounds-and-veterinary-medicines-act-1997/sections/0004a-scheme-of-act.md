@@ -4,14 +4,14 @@
 
 - **(2)** The 2 main mechanisms for authorising use of an agricultural compound are—
 
-  - **(a)** an assessment of the compound, and its registration for use subject to specifically imposed conditions:
+  - **(a)** an assessment of the compound, and its registration (as a trade name product) for use subject to specifically imposed conditions:
 
   - **(b)** an exemption from the requirement to register the compound, so long as any specified conditions for exemption are met.
 
 - **(3)** A range of conditions may be imposed to manage the risks associated with agricultural compounds.
   These conditions may relate to substances, products, systems, or people’s behaviour, and may be imposed—
 
-  - **(a)** directly by the Director-General when an agricultural compound is registered or exempted from the requirement to be registered; or
+  - **(a)** directly by the Director-General when an agricultural compound is registered (as a trade name product) or exempted from the requirement to be registered; or
 
   - **(b)** generally, by regulations.
 
@@ -28,5 +28,7 @@
 ## History
 
 - Section 4A: inserted, on 18 October 2007, by section 6 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 4A(2)﻿(a): amended, on 8 November 2016, by section 10 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 4A(3)﻿(a): amended, on 8 November 2016, by section 10 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 4A(5): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4A(5)﻿(a): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

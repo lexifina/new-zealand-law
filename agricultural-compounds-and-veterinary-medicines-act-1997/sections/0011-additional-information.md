@@ -6,4 +6,8 @@
 
   - **(b)** with the permission of the applicant, request any other person to supply such additional information as the Director-General may specify in writing.
 
-- **(2)** The Director-General may request any person to provide additional information other than information protected by sections 73, 109, and 121 for the purpose of verifying any information supplied to the Director-General, by any person for the purpose of assessing the application.
+- **(2)** The Director-General may request any person to provide additional information other than information protected by section 74A for the purpose of verifying any information supplied to the Director-General, by any person for the purpose of assessing the application.
+
+## History
+
+- Section 11(2): amended, on 8 November 2016, by section 10 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
