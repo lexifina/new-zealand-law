@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82): section 11
+
 Senior Courts Act 2016 (2016 No 48): section 183(c)
 
 Hazardous Substances and New Organisms Amendment Act 2015
@@ -92,8 +94,6 @@ Hazardous Substances and New Organisms Amendment Act 1999
 Land Transport Act 1998 (1998 No 110): section 215(1)
 
 District Courts Amendment Act 1998 (1998 No 76): section 7
-
-Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87): section 85
 
 Hazardous Substances and New Organisms Act 1996 (1996 No 30): sections 142A(6), 152(1)
 

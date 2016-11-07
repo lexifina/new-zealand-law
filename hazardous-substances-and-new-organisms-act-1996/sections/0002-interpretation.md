@@ -238,6 +238,14 @@
 
   - **(c)** a genetically modified organism
 
+  **innovative medicine application** has the meaning given to it in section 23A of the Medicines Act 1981
+
+  **innovative TNP application**—
+
+  - **(a)** has the meaning given to it in section 72(1) of the Agricultural Compounds and Veterinary Medicines Act 1997; and
+
+  - **(b)** includes an innovative agricultural compound application (as defined in section 72 of that Act as in force immediately before the commencement of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016)
+
   **inseparable organism** means any organism which is unable to be separated from any other organism
 
   **intrinsic values**, in relation to ecosystems, means those aspects of ecosystems and their constituent parts which have value in their own right, including—
@@ -426,6 +434,8 @@
 - Section 2(1) *human cells*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *importation*: amended, on 1 October 1996, pursuant to section 290(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *incidentally imported new organism*: inserted, on 9 April 2008, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 2(1) *innovative medicine application*: inserted, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 2(1) *innovative TNP application*: inserted, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 2(1) *laboratory*: inserted, on 31 December 2000, by section 3(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 2(1) *light rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *local authority*: inserted, on 22 December 2005, by section 3(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).

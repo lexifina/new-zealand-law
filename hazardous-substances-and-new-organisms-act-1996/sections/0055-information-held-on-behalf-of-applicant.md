@@ -12,60 +12,42 @@
 
 - **(2)** Where any information supplied under subsection (1) is held by the Authority on behalf of any person, that information shall be returned upon request.
 
-- **(3)** Where—
+- **(3)** Sections 23A to 23C of the Medicines Act 1981 apply (with the necessary modifications) to the Authority (as if it were the Minister of Health) in relation to confidential information received in respect of an application made under this Act if—
 
-  - **(a)** any information is held by the Authority relating to any application made under this Act in respect of a hazardous substance or new organism; and
+  - **(a)** the hazardous substance or new organism to which the application relates is or has been the subject of an innovative medicine application; and
 
-  - **(b)** the substance or organism that is the subject of the application is also the subject of an innovative medicine application as defined in section 23A of the Medicines Act 1981; and
+  - **(b)** the confidential information is about that substance or organism; and
 
-  - **(c)** that information includes trade secrets or information that has commercial value that would be, or would be likely to be, diminished by disclosure,—
+  - **(c)** the Minister of Health is, at the time the Authority wants to disclose or use the information, required under section 23B of the Medicines Act 1981 to protect information provided in, or in relation to, the innovative medicine application.
 
-  the provisions of sections 23A to 23C of the Medicines Act 1981, with the necessary modifications, shall apply to that information as if the information were confidential supporting information as defined in section 23A of that Act.
+- **(4)** Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997 applies (with the necessary modifications) to the Authority (as if it were the Director-General) in relation to confidential information received in respect of an application made under this Act if—
 
-- **(4)** The provisions of sections 23A to 23C of the Medicines Act 1981, with the necessary modifications, shall also apply to the Authority in respect of the information referred to in subsection (3) as if the Authority were the Minister of Health, and as if references in those sections to applications were references to applications in respect of hazardous substances or new organisms; but—
+  - **(a)** the hazardous substance or new organism to which the application relates is or has been the subject of an innovative TNP application; and
 
-  - **(a)** the protected period (as defined in section 23A of the Medicines Act 1981) shall be the same period for which the information is protected under the Medicines Act 1981; and
+  - **(b)** the confidential information is about that substance or organism; and
 
-  - **(b)** the Authority may disclose the information to any prescribed person or organisation or prescribed class of persons or organisations; and
+  - **(c)** the Director-General is, at the time the Authority wants to disclose or use the information, required under Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997 to protect information provided in support of the innovative TNP application.
 
-  - **(c)** the Authority shall provide a summary of the effects of any substance or organism in respect of which subsection (3) of this section applies where an application for approval is required to be publicly notified in accordance with section 53.
+- **(5)** Despite subsections (3) and (4),—
 
-- **(4A)** Where—
+  - **(a)** the Authority must make available a summary of the effects of a hazardous substance or new organism for the purposes of section 53(3)﻿(c) if the Authority is required to publicly notify the application that relates to that substance or organism under section 53:
 
-  - **(a)** any information is held by the Authority relating to any application made under this Act in respect of a hazardous substance or new organism; and
+  - **(b)** the Authority may disclose confidential information to prescribed persons or organisations or persons or organisations within prescribed classes of persons or organisations.
 
-  - **(b)** the substance or organism that is the subject of the application is also the subject of an innovative agricultural compound application as defined in Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997; and
+- **(6)** For the purposes of subsection (5)﻿(b), the Governor-General may, by Order in Council, make regulations prescribing persons, organisations, or classes of persons or organisations.
 
-  - **(c)** that information includes trade secrets or information that has commercial value that would be, or would be likely to be, diminished by disclosure,—
+- **(7)** In this section, **confidential information** means information that includes either or both of the following:
 
-  the provisions of Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997, with the necessary modifications, apply to that information as if the information were confidential supporting information as defined in that Part of that Act.
+  - **(a)** trade secrets:
 
-- **(4B)** The provisions of Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997, with the necessary modifications, apply to the Authority in respect of the information referred to in subsection (4A) as if the Authority were the Director-General, and as if references in those sections to applications were references to applications in respect of hazardous substances or new organisms; but—
-
-  - **(a)** the protected period (as defined in Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997) is the same period for which the information is protected under the Agricultural Compounds and Veterinary Medicines Act 1997; and
-
-  - **(b)** the Authority may disclose the information to any prescribed person or organisation or prescribed class of persons or organisations; and
-
-  - **(c)** the Authority must provide a summary of the effects of any substance or organism in respect of which subsection (4A) applies where an application for approval is required to be publicly notified in accordance with section 53.
-
-- **(5)**
-
-- **(6)**
-
-- **(7)** The Governor-General may, from time to time, by Order in Council, make regulations prescribing persons or organisations or classes of persons or organisations for the purposes of subsections (4)﻿(b) and (4B)﻿(b).
+  - **(b)** information with a commercial value that would, or would be likely to, be diminished by disclosure of the information.
 
 ## History
 
-- Section 55(3)﻿(a): substituted, on 30 October 2003, by section 33(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(3)﻿(b): amended, on 30 October 2003, by section 33(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4): amended, on 30 October 2003, by section 33(3)﻿(a) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4)﻿(c): amended, on 30 October 2003, by section 33(3)﻿(b) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4A): inserted, on 2 July 2001, by section 85 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
-- Section 55(4A)﻿(a): substituted, on 30 October 2003, by section 33(4) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4A)﻿(b): amended, on 30 October 2003, by section 33(5) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4B): inserted, on 2 July 2001, by section 85 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
-- Section 55(4B): amended, on 30 October 2003, by section 33(6)﻿(a) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4B)﻿(c): amended, on 30 October 2003, by section 33(6)﻿(b) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(5): repealed, on 2 July 2001, by section 85 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
-- Section 55(6): repealed, on 2 July 2001, by section 85 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
-- Section 55(7): amended, on 30 October 2003, by section 33(7) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 55(3): replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(4): replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(4A): repealed, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(4B): repealed, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(5): replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(6): replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(7): replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).

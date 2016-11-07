@@ -24,15 +24,11 @@
 
 - **(5)** The restriction on the importation of a new organism does not apply to biological material of the organism that cannot, without human intervention, be used to reproduce the organism.
 
-- **(6)** No person may do any of the things specified in subsection (1)﻿(a) or (b) in relation to any hazardous substance or new organism that is the subject of an innovative agricultural compound application or an innovative medicine application unless the person has applied for and been granted an approval to do that thing.
+- **(6)** No person may do any of the things specified in subsection (1)﻿(a) or (b) in relation to any hazardous substance or new organism that is or has been the subject of an innovative TNP application or an innovative medicine application unless the person has applied for and been granted an approval to do that thing.
 
-- **(7)** Subsection (6) ceases to apply in respect of a hazardous substance or new organism on the date that section 55(3) to (4B) ceases to apply either to the Authority or to any information held by the Authority in relation to the hazardous substance or new organism concerned.
+- **(7)** Subsection (6) ceases to apply in respect of a hazardous substance or new organism on the date that section 55(3) or (4) ceases to apply to the Authority.
 
-- **(8)** In this section,—
-
-  **innovative agricultural compound application** has the same meaning as in section 72 of the Agricultural Compounds and Veterinary Medicines Act 1997
-
-  **innovative medicine application** has the same meaning as in section 23A of the Medicines Act 1981.
+- **(8)**
 
 ## History
 
@@ -45,5 +41,6 @@
 - Section 25(5): added, on 30 October 2003, by section 12(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 25(5): amended, on 9 April 2008, by section 6(3) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 25(6): added, on 30 October 2003, by section 12(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 25(7): added, on 30 October 2003, by section 12(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 25(8): added, on 30 October 2003, by section 12(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 25(6): amended, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 25(7): replaced, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 25(8): repealed, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
