@@ -122,7 +122,7 @@ After section 94, insert:
 
 - **(9)** If a local transition period is extended a third or further time,—
 
-  - **(a)** the person (other than the Minister) who extends the period must give the Minister a copy of the notice at the same time as notifying the public of that extension under section 94F(4)﻿(ab); and
+  - **(a)** the person (other than the Minister) who extends the period must give the Minister a copy of the notice at the same time as notifying the public of that extension under section 94F(4); and
 
   - **(b)** the Minister must advise the House of Representatives as soon as practicable.
 
