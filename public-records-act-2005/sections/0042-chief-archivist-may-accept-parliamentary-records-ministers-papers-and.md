@@ -16,9 +16,9 @@
 
   - **(d)** records referred to in section 3(a) to (d) of the Archives Act 1957 that were made or received by a government office before the commencement of this Act.
 
-- **(2)** Parliamentary records deposited under subsection (1)(a) may be subject to conditions agreed to in writing between the Chief Archivist and the Clerk of the House.
+- **(2)** Parliamentary records deposited under subsection (1)﻿(a) may be subject to conditions agreed to in writing between the Chief Archivist and the Clerk of the House.
 
-- **(3)** Papers and records deposited under subsection (1)(b) or (c)—
+- **(3)** Papers and records deposited under subsection (1)﻿(b) or (c)—
 
   - **(a)** remain under the care of the Chief Archivist; and
 
@@ -36,7 +36,7 @@
 
 - **(4)** Papers and records referred to in subsection (1) are not subject to the Official Information Act 1982 just because they are deposited in Archives New Zealand.
 
-- **(5)** Records deposited under subsection (1)(d) remain—
+- **(5)** Records deposited under subsection (1)﻿(d) remain—
 
   - **(a)** under the control of the controlling public office; and
 

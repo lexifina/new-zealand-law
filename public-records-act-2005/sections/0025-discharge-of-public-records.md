@@ -32,8 +32,8 @@
 
   - **(b)** ceases to have status as a public record or to be subject to this Act.
 
-- **(4)** A public record discharged under this section must be noted in the discharge register, in accordance with section 19(1)(b).
+- **(4)** A public record discharged under this section must be noted in the discharge register, in accordance with section 19(1)﻿(b).
 
 ## History
 
-- Section 25(1)(f): amended, on 1 February 2011, by section 14 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 25(1)﻿(f): amended, on 1 February 2011, by section 14 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).

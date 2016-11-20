@@ -14,9 +14,9 @@
 
     - **(ii)** the transfer of the public record may be deferred for a specified period.
 
-- **(2)** In subsection (1)(a), **schedule** has the meaning given to it in section 2 of the Statistics Act 1975.
+- **(2)** In subsection (1)﻿(a), **schedule** has the meaning given to it in section 2 of the Statistics Act 1975.
 
-- **(3)** In the case of public records referred to in subsection (1)(a), the records—
+- **(3)** In the case of public records referred to in subsection (1)﻿(a), the records—
 
   - **(a)** must be transferred to the control of the Chief Archivist and the possession of Archives New Zealand after a period of 100 years from the day appointed by the Governor-General by Proclamation under section 23(2) of the Statistics Act 1975; and
 
@@ -24,9 +24,9 @@
 
   - **(c)** are not subject to Part 3.
 
-- **(4)** An agreement entered into under subsection (1)(b) may be renewed for further specified periods by agreement between the administrative head of the controlling public office and the Chief Archivist.
+- **(4)** An agreement entered into under subsection (1)﻿(b) may be renewed for further specified periods by agreement between the administrative head of the controlling public office and the Chief Archivist.
 
-- **(5)** An instruction issued under subsection (1)(c)—
+- **(5)** An instruction issued under subsection (1)﻿(c)—
 
   - **(a)** must identify the public records to which the instruction relates; and
 
@@ -36,7 +36,7 @@
 
   - **(d)** may specify a date for the transfer of the records to the control of the Chief Archivist.
 
-- **(6)** Subsection (1)(d) applies only if a public record contains information the release of which would be likely to—
+- **(6)** Subsection (1)﻿(d) applies only if a public record contains information the release of which would be likely to—
 
   - **(a)** prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 
@@ -50,10 +50,10 @@
 
   - **(d)** endanger the safety of any person.
 
-- **(7)** A deferral permitted under subsection (1)(d) may be renewed by the responsible Minister, after consultation with the Minister.
+- **(7)** A deferral permitted under subsection (1)﻿(d) may be renewed by the responsible Minister, after consultation with the Minister.
 
-- **(8)** Every transfer deferred under this section must be noted in the register of deferred transfers, in accordance with section 19(1)(a).
+- **(8)** Every transfer deferred under this section must be noted in the register of deferred transfers, in accordance with section 19(1)﻿(a).
 
 ## History
 
-- Section 22(5)(b): amended, on 1 February 2011, by section 13 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 22(5)﻿(b): amended, on 1 February 2011, by section 13 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).

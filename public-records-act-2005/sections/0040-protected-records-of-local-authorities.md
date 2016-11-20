@@ -16,4 +16,4 @@
 
   - **(a)** direct the local authority in writing to transfer the protected record to the control of the Chief Archivist, subject to conditions (if any) agreed by the administrative head of the local authority and the Chief Archivist; or
 
-  - **(b)** authorise the disposal of the protected record identified under subsection (3)(b).
+  - **(b)** authorise the disposal of the protected record identified under subsection (3)﻿(b).

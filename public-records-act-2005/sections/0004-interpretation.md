@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**discharge register** means the register referred to in section 19(1)(b)
+**discharge register** means the register referred to in section 19(1)﻿(b)
 
 **discharged record** means a record the status of which as a public record is cancelled in accordance with section 25
 
@@ -118,7 +118,7 @@ In this Act, unless the context otherwise requires,—
 
 **protected record** means a local authority record declared under section 40 to be a protected record for the purposes of this Act
 
-**public access register** means the register referred to in section 19(1)(d)
+**public access register** means the register referred to in section 19(1)﻿(d)
 
 **public archive** means a public record that is under the control of the Chief Archivist
 
@@ -150,7 +150,9 @@ In this Act, unless the context otherwise requires,—
 
   - **(x)** the New Zealand Security Intelligence Service; and
 
-  - **(xi)** any person or class of persons declared by an Order in Council made under section 5(1)(a)(i) to be a public office for the purposes of this Act
+  - **(xa)** the Approved Agency under the Harmful Digital Communications Act 2015, in its role under that Act; and
+
+  - **(xi)** any person or class of persons declared by an Order in Council made under section 5(1)﻿(a)﻿(i) to be a public office for the purposes of this Act
 
 **public record**—
 
@@ -158,7 +160,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes—
 
-  - **(i)** a record or a class of records declared under section 5(1)(a)(ii) to be a public record for the purposes of this Act; and
+  - **(i)** a record or a class of records declared under section 5(1)﻿(a)﻿(ii) to be a public record for the purposes of this Act; and
 
   - **(ii)** estray records; but
 
@@ -196,7 +198,7 @@ In this Act, unless the context otherwise requires,—
 
 **student** means a person enrolled at a tertiary education institution
 
-**tertiary education institution** has the same meaning as in section 7(1)(e) of the Crown Entities Act 2004
+**tertiary education institution** has the same meaning as in section 7(1)﻿(e) of the Crown Entities Act 2004
 
 **tikanga Māori** means Māori customary values and practices.
 
@@ -206,3 +208,4 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *chief executive*: inserted, on 1 February 2011, by section 4(3) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Section 4 *department*: inserted, on 1 February 2011, by section 4(3) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Section 4 *Minister*: substituted, on 1 February 2011, by section 4(2) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 4 *public office* paragraph (c)﻿(xa): inserted, on 21 November 2016, by section 28 of the Harmful Digital Communications Act 2015 (2015 No 63).

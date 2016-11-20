@@ -6,7 +6,7 @@
 
   - **(b)** pending the classification, repair, or other treatment of the public archive or protected record.
 
-- **(2)** A prohibition on public access must be noted in the public access register, in accordance with section 19(1)(d).
+- **(2)** A prohibition on public access must be noted in the public access register, in accordance with section 19(1)﻿(d).
 
 - **(3)** The administrative head of a local authority may prohibit the public from accessing or copying a local authority archive for any period that he or she thinks necessary—
 

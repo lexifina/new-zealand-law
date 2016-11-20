@@ -24,7 +24,7 @@
 
   - **(c)** any standards.
 
-- **(3)** Subsection (1)(b)(i) does not apply to the public offices referred to in paragraph (c)(i) and (v) to (x) of the definition of public office in section 4.
+- **(3)** Subsection (1)﻿(b)﻿(i) does not apply to the public offices referred to in paragraph (c)﻿(i) and (v) to (x) of the definition of public office in section 4.
 
 - **(4)** The Governor-General may, by Order in Council made on the recommendation of the Minister, amend or revoke an Order in Council made under subsection (1).
 
@@ -32,15 +32,15 @@
 
   - **(a)** consult,—
 
-    - **(i)** in the case of a recommendation made under subsection (1)(a)(i) or subsection (4), with the Minister of the Crown for the time being having responsibility for the person or body or class of person or body that is to be the subject of the recommendation; and
+    - **(i)** in the case of a recommendation made under subsection (1)﻿(a)﻿(i) or subsection (4), with the Minister of the Crown for the time being having responsibility for the person or body or class of person or body that is to be the subject of the recommendation; and
 
-    - **(ii)** in the case of a recommendation made under subsection (1)(a)(ii) or subsection (4), with the person or class of persons who have possession of the record or class of records; and
+    - **(ii)** in the case of a recommendation made under subsection (1)﻿(a)﻿(ii) or subsection (4), with the person or class of persons who have possession of the record or class of records; and
 
-    - **(iii)** in the case of a recommendation made under subsection (1)(b)(i) or (ii) or subsection (4), with the responsible Minister of the controlling public office affected; and
+    - **(iii)** in the case of a recommendation made under subsection (1)﻿(b)﻿(i) or (ii) or subsection (4), with the responsible Minister of the controlling public office affected; and
 
   - **(b)** in each case, have regard to advice received from the Archives Council.
 
-- **(6)** Before making a recommendation in relation to local authority records under subsection (1)(b)(iii) or subsection (4), the Minister must—
+- **(6)** Before making a recommendation in relation to local authority records under subsection (1)﻿(b)﻿(iii) or subsection (4), the Minister must—
 
   - **(a)** consult with the Minister of the Crown for the time being responsible for the administration of the Local Government Act 2002; and
 

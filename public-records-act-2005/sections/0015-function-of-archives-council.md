@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 15(1)(a)(v): amended, on 1 February 2011, by section 9 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 15(1)﻿(a)﻿(v): amended, on 1 February 2011, by section 9 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).

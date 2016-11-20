@@ -22,7 +22,7 @@
 
     - **(ii)** before transferring the prescribed record to another person, has informed that other person that the record is a prescribed record.
 
-- **(5)** The Chief Archivist must note the status of a prescribed record in the register of prescribed records, in accordance with section 19(1)(c).
+- **(5)** The Chief Archivist must note the status of a prescribed record in the register of prescribed records, in accordance with section 19(1)﻿(c).
 
 - **(6)** The Chief Archivist must—
 

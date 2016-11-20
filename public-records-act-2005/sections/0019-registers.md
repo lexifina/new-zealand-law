@@ -16,7 +16,7 @@
 
     - **(iii)** the grounds for the prohibitions and restrictions recorded under this paragraph; and
 
-    - **(iv)** the conditions agreed to under section 40(4)(a) as to public access for protected records transferred to the control of the Chief Archivist.
+    - **(iv)** the conditions agreed to under section 40(4)﻿(a) as to public access for protected records transferred to the control of the Chief Archivist.
 
 - **(2)** The Chief Archivist must make the registers available for public inspection.
 

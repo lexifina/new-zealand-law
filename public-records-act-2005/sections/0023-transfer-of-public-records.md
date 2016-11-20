@@ -6,6 +6,6 @@
 
   - **(b)** if paragraph (a) does not apply, the public office designated by the Chief Archivist as the public office responsible for those public records.
 
-- **(2)** A public office that takes over responsibilities under subsection (1)(a) must give notice to the Chief Archivist of the transfer of the public records not later than 3 months after the transfer has taken place.
+- **(2)** A public office that takes over responsibilities under subsection (1)﻿(a) must give notice to the Chief Archivist of the transfer of the public records not later than 3 months after the transfer has taken place.
 
 - **(3)** Subsection (1) applies, with the necessary modifications, to local authority records.
