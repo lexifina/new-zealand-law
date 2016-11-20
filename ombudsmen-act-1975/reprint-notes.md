@@ -29,6 +29,8 @@ Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45
 
+Harmful Digital Communications Act 2015 (2015 No 63): section 28
+
 Ombudsmen Amendment Act 2015
 
 Education Amendment Act 2015 (2015 No 1): section 44

@@ -264,6 +264,8 @@ Animal Control Products Limited
 
 Animal Remedies Board
 
+Approved Agency under the Harmful Digital Communications Act 2015, in its role under that Act
+
 Arts Board
 
 Arts Council of New Zealand Toi Aotearoa
@@ -559,6 +561,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Alcohol Advisory Council of New Zealand: repealed, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 > Schedule 1 Part 2 Animal Control Products Limited: inserted, on 25 January 2005, by section 5 of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+
+> Schedule 1 Part 2 Approved Agency under the Harmful Digital Communications Act 2015, in its role under that Act: inserted, on 21 November 2016, by section 28 of the Harmful Digital Communications Act 2015 (2015 No 63).
 
 > Schedule 1 Part 2 Arts Board: inserted, on 1 July 1994, by section 34(1) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 
