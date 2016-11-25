@@ -10,17 +10,21 @@ In this Act, unless the context requires otherwise,—
 
 **court** means the High Court
 
+**enduring New Zealand geographical indication** has the meaning given to it in section 6A
+
 **foreign geographical indication** has the meaning given to it in section 6(3)
 
 **foreign registered geographical indication** has the meaning given to it in section 7(3)
 
 **geographical indication** has the meaning given to it in section 6(1)
 
+**homonymous geographical indication** has the meaning given to it in section 19(2)
+
 **international agreement** means any bilateral or multilateral treaty, convention, or agreement to which New Zealand is a party, and any arrangement between New Zealand and any other country, concerning the protection of geographical indications
 
 **ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**New Zealand Geographic Board** means the New Zealand Geographic Board established under section 3 of the New Zealand Geographic Board Act 1946
+**New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa** means the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa continued under section 7(1) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008
 
 **New Zealand geographical indication** has the meaning given to it in section 6(2)
 
@@ -34,7 +38,9 @@ In this Act, unless the context requires otherwise,—
 
 **registered geographical indication** has the meaning given to it in section 7(1)
 
-**Registrar** means the Registrar of Registered Geographical Indications appointed under section 34
+**registrant**, in relation to a registered geographical indication, means the person upon whose application a geographical indication was registered, renewed, or re-registered (as the case may be)
+
+**Registrar** means the Registrar of Geographical Indications appointed under section 34
 
 **spirit** means a potable alcoholic distillate, including whisky, brandy, rum, gin, and vodka, produced by distillation of fermented liquor derived from food sources, so as to have the taste, aroma, and other characteristics generally attributable to that particular spirit
 
@@ -64,4 +70,10 @@ In this Act, unless the context requires otherwise,—
 
 ## History
 
+- Section 4 *enduring New Zealand geographical indication*: inserted, on 26 November 2016, by section 6(1) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 4 *homonymous geographical indication*: inserted, on 26 November 2016, by section 6(1) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 4 *New Zealand Geographic Board*: repealed, on 26 November 2016, by section 6(2) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 4 *New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa*: inserted, on 26 November 2016, by section 6(2) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 4 *registrant*: inserted, on 26 November 2016, by section 6(1) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 4 *Registrar*: amended, on 26 November 2016, by section 6(3) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 - Section 4 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

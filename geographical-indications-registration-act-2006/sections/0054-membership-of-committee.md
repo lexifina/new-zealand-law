@@ -6,7 +6,7 @@
 
   - **(a)** the Surveyor-General (or the Surveyor-General's representative) acting in his or her capacity as Surveyor-General:
 
-  - **(b)** a member of the New Zealand Geographic Board, who is not the Surveyor-General, acting in his or her capacity as a member of that board:
+  - **(b)** a member of the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa, who is not the Surveyor-General, acting in his or her capacity as a member of that board:
 
   - **(c)** 1 or more persons who, in the Registrar's opinion, have appropriate knowledge of the wine or spirits industry, as the case may be.
 
@@ -17,3 +17,7 @@
 - **(5)** The Registrar may appoint as members of the committee any other persons who, in the opinion of the Registrar, have appropriate knowledge or expertise in relation to the matter to be considered by the committee.
 
 - **(6)** A member of the committee may resign office by notice in writing to the Registrar.
+
+## History
+
+- Section 54(2)﻿(b): amended, on 26 November 2016, by section 33 of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).

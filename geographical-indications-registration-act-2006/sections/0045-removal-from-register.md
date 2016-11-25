@@ -8,10 +8,17 @@
 
   - **(c)** it should not have been registered because it did not meet the requirements of the definition of a geographical indication in section 6(1):
 
-  - **(d)** it should not have been registered because it fell under 1 or more of the restrictions in sections 10 to 15:
+  - **(d)** it should not have been registered because it fell under 1 or more of the restrictions in sections 10 to 17:
 
   - **(e)** it has become a term customary in common language as the common name for a wine or spirit in New Zealand.
 
 - **(2)** The Registrar may remove a registered geographical indication under subsection (1) on his or her own initiative, or on the application of any interested person.
 
 - **(3)** The Registrar may refuse an application for removal that in the Registrar's opinion is vexatious or frivolous.
+
+- **(4)** The Registrar must remove a registered geographical indication from the register on its expiry.
+
+## History
+
+- Section 45(1)﻿(d): amended, on 26 November 2016, by section 26(1) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 45(4): inserted, on 26 November 2016, by section 26(2) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).

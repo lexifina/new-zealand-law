@@ -24,4 +24,12 @@
 
   - **(g)** any other factors that the Registrar considers relevant.
 
-- **(3)** The function of the committee is to advise the Registrar on issues relating to the boundaries and the use of a place name as a geographical indication.
+- **(3)** The function of the committee is to advise the Registrar on issues relating to the matters specified in subsection (1), including—
+
+  - **(a)** the boundaries of a geographical indication; and
+
+  - **(b)** the use of a place name as a geographical indication.
+
+## History
+
+- Section 53(3): replaced, on 26 November 2016, by section 32 of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).

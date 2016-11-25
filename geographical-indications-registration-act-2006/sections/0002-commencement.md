@@ -4,6 +4,9 @@
 
 - **(2)** One or more Orders in Council may be made appointing different dates for the commencement of different provisions.
 
+- **(3)** Any provision of this Act that is not already in force on 1 July 2018 comes into force on that date.
+
 ## History
 
 - Section 2(1): section 62 brought into force, on 14 April 2008, by clause 2 of the Geographical Indications Act 1994 Repeal Order 2008 (SR 2008/64).
+- Section 2(3): inserted, on 26 November 2016, by section 4 of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
