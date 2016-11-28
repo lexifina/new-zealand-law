@@ -14,4 +14,4 @@
 
 - **(2)** No person or body other than Heritage New Zealand Pouhere Taonga may, either alone or with another person or body, operate or carry on activities under a name listed or described in subsection (1).
 
-- **(3)** Subsections (1) and (2) do not apply to a body that, immediately before the commencement of this Act, included a name listed in subsection (1)(a) to (e).
+- **(3)** Subsections (1) and (2) do not apply to a body that, immediately before the commencement of this Act, included a name listed in subsection (1)﻿(a) to (e).

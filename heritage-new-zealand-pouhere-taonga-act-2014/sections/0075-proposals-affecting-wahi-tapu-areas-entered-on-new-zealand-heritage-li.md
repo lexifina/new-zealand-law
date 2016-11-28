@@ -8,7 +8,7 @@
 
     - **(i)** section 44 (applications for authorities); or
 
-    - **(ii)** section 56(1)(b) (applications for authorities to carry out exploratory investigations); or
+    - **(ii)** section 56(1)﻿(b) (applications for authorities to carry out exploratory investigations); or
 
   - **(c)** proposes to take any action in respect of a wāhi tapu area.
 
@@ -26,4 +26,4 @@
 
     - **(iv)** the appropriate iwi or hapū.
 
-- **(3)** Not later than 15 working days after receiving a reference from Heritage New Zealand Pouhere Taonga under subsection (2)(a), the Council must advise Heritage New Zealand Pouhere Taonga of any comment or recommendation it wishes to make on an application referred to it under this section.
+- **(3)** Not later than 15 working days after receiving a reference from Heritage New Zealand Pouhere Taonga under subsection (2)﻿(a), the Council must advise Heritage New Zealand Pouhere Taonga of any comment or recommendation it wishes to make on an application referred to it under this section.

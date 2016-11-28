@@ -4,4 +4,4 @@ Despite sections 67(4) and 68(4), Heritage New Zealand Pouhere Taonga may enter 
 
 - **(a)** Heritage New Zealand Pouhere Taonga or the Council, as appropriate, receives an application under section 67 or 68; and
 
-- **(b)** all of the persons who have the right to be notified under section 67(4)(b)(i) or 68(4)(b)(i) and (ii) have given their written approval to the proposal in the application.
+- **(b)** all of the persons who have the right to be notified under section 67(4)﻿(b)﻿(i) or 68(4)﻿(b)﻿(i) and (ii) have given their written approval to the proposal in the application.

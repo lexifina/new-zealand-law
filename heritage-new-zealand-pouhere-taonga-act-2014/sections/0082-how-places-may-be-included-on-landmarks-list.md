@@ -26,7 +26,7 @@
 
   - **(c)** the owner has prepared an appropriate risk management plan approved for the purpose by Heritage New Zealand Pouhere Taonga.
 
-- **(5)** The plan required by subsection (4)(c) must include details to establish—
+- **(5)** The plan required by subsection (4)﻿(c) must include details to establish—
 
   - **(a)** how the effects on the place of natural disasters are to be mitigated; and
 

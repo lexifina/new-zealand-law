@@ -20,4 +20,4 @@
 
   - **(b)** notify the applicant, and any other person directly affected, of the determination as soon as practicable.
 
-- **(5)** Despite subsection (4)(a), if an application for approval under this section is made concurrently with an application under section 44, the determination and notification of both applications must be made within the relevant time period specified in section 50.
+- **(5)** Despite subsection (4)﻿(a), if an application for approval under this section is made concurrently with an application under section 44, the determination and notification of both applications must be made within the relevant time period specified in section 50.

@@ -14,7 +14,7 @@
 
   - **(e)** section 53 (a power to review conditions):
 
-  - **(f)** section 54(4)(a) (a power to specify the duration of an authority):
+  - **(f)** section 54(4)﻿(a) (a power to specify the duration of an authority):
 
   - **(g)** section 56 (a power to conduct an exploratory investigation of a site or locality):
 

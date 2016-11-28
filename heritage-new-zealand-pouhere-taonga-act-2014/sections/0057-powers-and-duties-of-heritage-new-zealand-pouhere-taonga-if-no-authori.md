@@ -16,7 +16,7 @@
 
   - **(a)** enter the site or locality in accordance with section 15; and
 
-  - **(b)** carry out an exploratory investigation of the site or locality to ascertain whether an authority is required for the activity referred to in subsection (1)(a); and
+  - **(b)** carry out an exploratory investigation of the site or locality to ascertain whether an authority is required for the activity referred to in subsection (1)﻿(a); and
 
   - **(c)** if the site or locality proves to be, or to include, an archaeological site, recover the cost of the exploratory investigation from the owner or occupier of the land or the person carrying out the activity without an authority, as the case may be.
 

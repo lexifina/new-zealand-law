@@ -34,4 +34,4 @@
 
     - **(i)** vacates or is removed from office; or
 
-    - **(ii)** ceases to be a member of the Board, in the case of a member appointed under subsection (2)(a).
+    - **(ii)** ceases to be a member of the Board, in the case of a member appointed under subsection (2)﻿(a).

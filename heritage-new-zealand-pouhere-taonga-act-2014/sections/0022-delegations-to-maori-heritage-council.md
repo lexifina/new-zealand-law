@@ -2,7 +2,7 @@
 
 - **(1)** The Board may, in writing, delegate to the Council any of its functions and powers other than those set out in section 21.
 
-- **(2)** Clause 14(1)(b) of Schedule 5 of the Crown Entities Act 2004 does not limit subsection (1).
+- **(2)** Clause 14(1)﻿(b) of Schedule 5 of the Crown Entities Act 2004 does not limit subsection (1).
 
 - **(3)** Subject to any general or special directions given by the Board, the Council may carry out the functions and exercise the powers delegated under subsection (1) in the same manner and with the same effect as if they had been conferred on the Council directly by this Act and not by delegation.
 

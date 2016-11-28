@@ -8,10 +8,10 @@
 
 - **(2)** A notice of appeal must—
 
-  - **(a)** set out the matters required by section 58(3)(a) and (b); and
+  - **(a)** set out the matters required by section 58(3)﻿(a) and (b); and
 
   - **(b)** be lodged with the Environment Court not later than 14 days after notice of the decision is given under section 62(6); and
 
-  - **(c)** be served as required by section 58(3)(c) and (d), but not later than 3 days after being lodged with the Environment Court.
+  - **(c)** be served as required by section 58(3)﻿(c) and (d), but not later than 3 days after being lodged with the Environment Court.
 
 - **(3)** The provisions of section 59 apply, with the necessary modifications, to an appeal under this section.

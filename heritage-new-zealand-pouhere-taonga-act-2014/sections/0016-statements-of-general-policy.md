@@ -2,7 +2,7 @@
 
 - **(1)** As soon as is reasonably practicable after the commencement of this Act, Heritage New Zealand Pouhere Taonga must confirm the statements of general policy adopted by the New Zealand Historic Places Trust under section 57 of the Historic Places Act 1993 before the commencement of this Act for the management, administration, control, and use of the historic places owned or controlled by, or vested in, Heritage New Zealand Pouhere Taonga.
 
-- **(2)** Not later than 18 months after the commencement of this Act, Heritage New Zealand Pouhere Taonga must consult on and adopt 1 or more statements of general policy for each of the matters listed in section 17(1)(b).
+- **(2)** Not later than 18 months after the commencement of this Act, Heritage New Zealand Pouhere Taonga must consult on and adopt 1 or more statements of general policy for each of the matters listed in section 17(1)﻿(b).
 
 - **(3)** In the case of the requirement under subsection (1) to confirm the adoption of existing statements of general policy relating to historic places, Heritage New Zealand Pouhere Taonga may—
 

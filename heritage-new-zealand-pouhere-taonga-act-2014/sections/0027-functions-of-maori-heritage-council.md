@@ -10,7 +10,7 @@
 
   - **(d)** to develop its own iwi and other consultative and reporting processes and to recommend such processes for adoption by the Board and staff of Heritage New Zealand Pouhere Taonga when dealing with matters of interest to Māori:
 
-  - **(e)** to make recommendations to Heritage New Zealand Pouhere Taonga on applications referred by Heritage New Zealand Pouhere Taonga under section 49(1)(a) that relate to sites of interest to Māori:
+  - **(e)** to make recommendations to Heritage New Zealand Pouhere Taonga on applications referred by Heritage New Zealand Pouhere Taonga under section 49(1)﻿(a) that relate to sites of interest to Māori:
 
   - **(f)** to consider and determine suitable applications to enter wāhi tūpuna, wāhi tapu, and wāhi tapu areas on the New Zealand Heritage List/Rārangi Kōrero:
 
@@ -24,4 +24,4 @@
 
   - **(k)** to perform the other functions imposed on the Council by this Act or any other Act.
 
-- **(2)** In performing its functions under subsection (1)(i), the Council must recognise the interests of an owner, as far as those interests are known, in a particular historic place, historic area, wāhi tūpuna, wāhi tapu, or wāhi tapu area.
+- **(2)** In performing its functions under subsection (1)﻿(i), the Council must recognise the interests of an owner, as far as those interests are known, in a particular historic place, historic area, wāhi tūpuna, wāhi tapu, or wāhi tapu area.

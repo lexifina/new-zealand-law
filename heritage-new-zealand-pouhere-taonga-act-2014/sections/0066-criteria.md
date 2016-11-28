@@ -2,7 +2,7 @@
 
 - **(1)** Heritage New Zealand Pouhere Taonga may enter any historic place or historic area in the New Zealand Heritage List/Rārangi Kōrero if it is satisfied that the place or area has aesthetic, archaeological, architectural, cultural, historical, scientific, social, spiritual, technological, or traditional significance or value.
 
-- **(2)** Heritage New Zealand Pouhere Taonga may assign the status of Category 1 or Category 2 to any historic place, having regard to the nature of the places to which those categories may be assigned (as described in section 65(4)(a)).
+- **(2)** Heritage New Zealand Pouhere Taonga may assign the status of Category 1 or Category 2 to any historic place, having regard to the nature of the places to which those categories may be assigned (as described in section 65(4)﻿(a)).
 
 - **(3)** Heritage New Zealand Pouhere Taonga may assign a status under subsection (2) only if it is satisfied that the place has significance or value in relation to 1 or more of the following criteria:
 

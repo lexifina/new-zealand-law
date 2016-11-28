@@ -10,6 +10,6 @@
 
 - **(3)** After considering the recommendation of Heritage New Zealand Pouhere Taonga, the Minister must consult the Minister of Māori Affairs and any other Minister that the Minister considers appropriate.
 
-- **(4)** After considering the recommendation given under subsection (2)(b), the Minister may reject the application in whole or in part.
+- **(4)** After considering the recommendation given under subsection (2)﻿(b), the Minister may reject the application in whole or in part.
 
 - **(5)** The Minister must advise the owner of the place, and any person with a registered interest in it, of the outcome of the review.

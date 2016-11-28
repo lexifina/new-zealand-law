@@ -14,9 +14,9 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
   - **(ii)** the manner in which such documentation is to be provided:
 
-- **(c)** prescribing administrative charges for the matters set out in section 14(1)(j)(i) and (ii):
+- **(c)** prescribing administrative charges for the matters set out in section 14(1)﻿(j)﻿(i) and (ii):
 
-- **(d)** providing for discounts on administrative charges imposed under section 14(1)(k) if and when Heritage New Zealand Pouhere Taonga is responsible for an application for an authority not being dealt with in accordance with the time limits prescribed by or under this Act:
+- **(d)** providing for discounts on administrative charges imposed under section 14(1)﻿(k) if and when Heritage New Zealand Pouhere Taonga is responsible for an application for an authority not being dealt with in accordance with the time limits prescribed by or under this Act:
 
 - **(e)** prescribing time limits for actions to be taken or decisions to be made that are not otherwise provided for in this Act:
 

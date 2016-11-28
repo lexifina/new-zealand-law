@@ -14,7 +14,7 @@
 
 - **(2)** If a heritage covenant applies to land that comprises part of the land in a certificate of title, the Registrar-General of Land may require the deposit of a plan in accordance with section 167 of the Land Transfer Act 1952.
 
-- **(3)** If a provision of a heritage covenant registered under the Land Transfer Act 1952 is varied or cancelled by agreement under section 39(2)(c), or has expired, the Registrar-General of Land must make an entry in the register noting that the heritage covenant has been varied or cancelled or has expired.
+- **(3)** If a provision of a heritage covenant registered under the Land Transfer Act 1952 is varied or cancelled by agreement under section 39(2)﻿(c), or has expired, the Registrar-General of Land must make an entry in the register noting that the heritage covenant has been varied or cancelled or has expired.
 
 - **(4)** As the case may require, the provisions of the covenant—
 

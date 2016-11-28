@@ -8,7 +8,7 @@ Despite section 73 of the Crown Entities Act 2004, the Board must not delegate t
 
 - **(c)** grant an authority under section 48, if the costs of an investigation or scientific investigation are likely to exceed $100,000:
 
-- **(d)** confirm entries on the New Zealand Heritage List/Rārangi Kōrero under section 73(1)(a):
+- **(d)** confirm entries on the New Zealand Heritage List/Rārangi Kōrero under section 73(1)﻿(a):
 
 - **(e)** vary an entry on, or remove an entry from, the New Zealand Heritage List/Rārangi Kōrero under section 78:
 

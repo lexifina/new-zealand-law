@@ -1,6 +1,6 @@
 # Section 42: Archaeological sites not to be modified or destroyed
 
-- **(1)** Unless an authority is granted under section 48, 56(1)(b), or 62 in respect of an archaeological site, no person may modify or destroy, or cause to be modified or destroyed, the whole or any part of that site if that person knows, or ought reasonably to have suspected, that the site is an archaeological site.
+- **(1)** Unless an authority is granted under section 48, 56(1)﻿(b), or 62 in respect of an archaeological site, no person may modify or destroy, or cause to be modified or destroyed, the whole or any part of that site if that person knows, or ought reasonably to have suspected, that the site is an archaeological site.
 
 - **(2)** Subsection (1) applies whether or not an archaeological site is a recorded archaeological site or is entered on—
 

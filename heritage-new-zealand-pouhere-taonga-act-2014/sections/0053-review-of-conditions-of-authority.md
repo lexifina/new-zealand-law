@@ -8,11 +8,11 @@
 
 - **(2)** The holder of an authority must ensure that all activities being carried out under the authority, or such work as is specified by Heritage New Zealand Pouhere Taonga, is ceased immediately if, as appropriate,—
 
-  - **(a)** an application is made under subsection (1)(a); or
+  - **(a)** an application is made under subsection (1)﻿(a); or
 
-  - **(b)** Heritage New Zealand Pouhere Taonga gives notice under subsection (6)(a) of its intention to initiate a review.
+  - **(b)** Heritage New Zealand Pouhere Taonga gives notice under subsection (6)﻿(a) of its intention to initiate a review.
 
-- **(3)** An application under subsection (1)(a) must include—
+- **(3)** An application under subsection (1)﻿(a) must include—
 
   - **(a)** the details of the authority and the area of land to which it applies; and
 
@@ -20,7 +20,7 @@
 
   - **(c)** the reasons for the application.
 
-- **(4)** Not later than 5 working days after the application under subsection (1)(a) is received, Heritage New Zealand Pouhere Taonga must—
+- **(4)** Not later than 5 working days after the application under subsection (1)﻿(a) is received, Heritage New Zealand Pouhere Taonga must—
 
   - **(a)** determine whether it meets the requirements of subsection (3); and
 
@@ -32,7 +32,7 @@
 
   - **(b)** give notice to the applicant, with written reasons, of its determination.
 
-- **(6)** If Heritage New Zealand Pouhere Taonga initiates a review under subsection (1)(b), the following provisions apply:
+- **(6)** If Heritage New Zealand Pouhere Taonga initiates a review under subsection (1)﻿(b), the following provisions apply:
 
   - **(a)** Heritage New Zealand Pouhere Taonga must give notice to the holder of the authority that it will initiate a review, stating—
 
@@ -50,7 +50,7 @@
 
 - **(7)** Sections 48 and 52 apply to a determination made under subsection (5) or (6), with any necessary modifications.
 
-- **(8)** In determining a review under subsection (6)(c), Heritage New Zealand Pouhere Taonga may—
+- **(8)** In determining a review under subsection (6)﻿(c), Heritage New Zealand Pouhere Taonga may—
 
   - **(a)** change or cancel any conditions:
 

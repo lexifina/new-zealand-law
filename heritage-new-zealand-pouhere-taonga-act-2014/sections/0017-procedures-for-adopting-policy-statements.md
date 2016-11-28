@@ -14,7 +14,7 @@
 
     - **(iv)** for the administration of the Landmarks list; and
 
-    - **(v)** for the statutory role of advocacy conferred on Heritage New Zealand Pouhere Taonga by section 13(1)(c) and on the Council by section 27(1)(i).
+    - **(v)** for the statutory role of advocacy conferred on Heritage New Zealand Pouhere Taonga by section 13(1)﻿(c) and on the Council by section 27(1)﻿(i).
 
 - **(2)** Before adopting a statement, Heritage New Zealand Pouhere Taonga must—
 

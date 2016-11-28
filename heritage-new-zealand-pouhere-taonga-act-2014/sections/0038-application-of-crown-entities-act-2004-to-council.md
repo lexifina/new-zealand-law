@@ -4,7 +4,7 @@
 
   - **(a)** sections 43, 57, and 77, and sections 120 to 126 (which relate to immunities and indemnities); and
 
-  - **(b)** sections 135, 152(1)(e) and (f), 152(2), 189, and 190 (which provide for the status of members as officials and for disclosure and transitional arrangements); and
+  - **(b)** sections 135, 152(1)﻿(e) and (f), 152(2), 189, and 190 (which provide for the status of members as officials and for disclosure and transitional arrangements); and
 
   - **(c)** section 48 (which relates to the payment of the expenses of members).
 
