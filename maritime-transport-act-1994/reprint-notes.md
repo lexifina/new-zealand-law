@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): section 42
+
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
 Health and Safety at Work Act 2015 (2015 No 70): section 232
