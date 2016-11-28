@@ -2,9 +2,27 @@
 
 In this Act, unless the context otherwise requires,—
 
-**administering authority** means, in relation to a Civil Defence Emergency Management Group, the administering authority appointed under section 23
+**administering authority** means, in relation to a Civil Defence Emergency Management Group, the administering authority described in section 23
 
-**area**, in relation to a Civil Defence Emergency Management Group, means the area that encompasses all the districts of the local authorities that are members of the Group
+**area**, in relation to a Civil Defence Emergency Management Group,—
+
+- **(a)** means all the districts of the local authorities that are members of the Group; and
+
+- **(b)** extends to—
+
+  - **(i)** the landward boundary of the territorial authorities in the Group; and
+
+  - **(ii)** the seaward boundary of the regions of regional councils or unitary authorities in the Group
+
+**chief executive officer**, in relation to a provider, means—
+
+- **(a)** in relation to a company, the person occupying the position of chief executive of the company, by whatever name called:
+
+- **(b)** in relation to a partnership, a partner nominated for the purpose by the partnership:
+
+- **(c)** in relation to an individual provider, the provider:
+
+- **(d)** in relation to any other provider, including an unincorporated body, a person occupying a position that is comparable with that of chief executive officer of a company, by whatever name called
 
 **civil defence emergency management**—
 
@@ -12,7 +30,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** are necessary or desirable for the safety of the public or property; and
 
-  - **(ii)** are designed to guard against, prevent, reduce, or overcome any hazard or harm or loss that may be associated with any emergency; and
+  - **(ii)** are designed to guard against, prevent, reduce, recover from, or overcome any hazard or harm or loss that may be associated with any emergency; and
 
 - **(b)** includes, without limitation, the planning, organisation, co-ordination, and implementation of those measures, knowledge, and practices
 
@@ -23,6 +41,12 @@ In this Act, unless the context otherwise requires,—
 **civil defence emergency management group plan** means a plan prepared and approved under section 48
 
 **civil defence emergency management plan** means a national civil defence emergency management plan or a civil defence emergency management group plan
+
+**constable**—
+
+- **(a)** has the same meaning as in section 4 of the Policing Act 2008; and
+
+- **(b)** in Part 5B, includes any person acting under the authority of a constable
 
 **Controller** means the person who is the National Controller in accordance with section 10, or a Group Controller appointed under section 26
 
@@ -40,17 +64,23 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** cannot be dealt with by emergency services, or otherwise requires a significant and co-ordinated response under this Act
 
-**emergency services** means the New Zealand Police, New Zealand Fire Service, National Rural Fire Authority, rural fire authorities, and hospital and health services
+**emergency services** means the New Zealand Police, New Zealand Fire Service, National Rural Fire Authority, rural fire authorities, and providers of health and disability services
 
 **Group Controller** means a person appointed as a Group Controller under section 26
 
+**Group Recovery Manager** means a person appointed as a Group Recovery Manager under section 29
+
 **hazard** means something that may cause, or contribute substantially to the cause of, an emergency
 
-**hospital and health service** has the same meaning as in section 2 of the Health and Disability Services Act 1993
+**health and disability services** means health services and disability support services within the meaning of the New Zealand Public Health and Disability Act 2000
 
 **lifeline utility** means an entity named or described in Part A of Schedule 1, or that carries on a business described in Part B of Schedule 1
 
 **local authority** means a local authority within the meaning of the Local Government Act 2002
+
+**Local Recovery Manager** means a person appointed as a Local Recovery Manager under section 30
+
+**local transition period** means a local transition period notified under section 94B
 
 **member** means a local authority that is a member of a Civil Defence Emergency Management Group
 
@@ -61,6 +91,8 @@ In this Act, unless the context otherwise requires,—
 **national civil defence emergency management strategy** means a strategy completed under section 31
 
 **National Controller** means the person who is the National Controller in accordance with section 10
+
+**National Recovery Manager** means the person who is delegated specified functions and powers of the Director under section 11A
 
 **national significance** includes, without limitation, any case where the Minister or the Director considers that—
 
@@ -76,23 +108,43 @@ In this Act, unless the context otherwise requires,—
 
 - **(f)** it results or is likely to result in or contribute to significant or irreversible changes to the environment (including the global environment)
 
+**national transition period** means a national transition period notified under section 94A
+
+**owner**, in relation to a structure, includes (but is not limited to) a person who owns part of the structure
+
+**provider of health and disability services** means provider within the meaning of the New Zealand Public Health and Disability Act 2000
+
 **public place** means a place that, at any material time, is—
 
 - **(a)** open to or is being used by the public, whether free or on payment of a charge, and whether or not any owner or occupier of the place is lawfully entitled to exclude or reject any person; and
 
 - **(b)** includes, without limitation, any aircraft, hovercraft, ship or ferry or other vessel, train, or vehicle carrying or available to carry passengers for reward
 
-**recovery activities** means activities carried out under this Act or any civil defence emergency management plan after an emergency occurs, including, without limitation,—
+**recovery** means the co-ordinated efforts and processes used to bring about the immediate, medium-term, and long-term holistic regeneration and enhancement of a community following an emergency
 
-- **(a)** the assessment of the needs of a community affected by the emergency; and
+**recovery activity** means an activity carried out under this Act or any civil defence emergency management plan to deal with the consequences of an emergency, including, without limitation,—
 
-- **(b)** the co-ordination of resources made available to the community; and
+- **(a)** the assessment and ongoing monitoring of the needs of a community affected by the emergency; and
 
-- **(c)** actions relating to community rehabilitation and restoration; and
+- **(b)** the co-ordination and integration of planning, decisions, actions, and resources; and
 
-- **(d)** new measures to reduce hazards and risks
+- **(c)** measures to support—
 
-**Recovery Co-ordinator** means a Recovery Co-ordinator appointed under section 29
+  - **(i)** the regeneration, restoration, and enhancement of communities across the 4 environments (built, natural, social, and economic); and
+
+  - **(ii)** the cultural and physical well-being of individuals and their communities; and
+
+  - **(iii)** government and non-government organisations and entities working together; and
+
+- **(d)** measures to enable community participation in recovery planning; and
+
+- **(e)** new measures—
+
+  - **(i)** to reduce risks from hazards; and
+
+  - **(ii)** to build resilience
+
+**Recovery Manager** means the National Recovery Manager, a Group Recovery Manager, or a Local Recovery Manager, and includes any person acting under the authority of the National Recovery Manager, a Group Recovery Manager, or a Local Recovery Manager
 
 **region** means a region within the meaning of the Local Government Act 2002
 
@@ -116,6 +168,8 @@ In this Act, unless the context otherwise requires,—
 
 **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
+**transition period** means a national transition period or a local transition period
+
 **unitary authority** means a unitary authority within the meaning of the Local Government Act 2002
 
 **working day** means any day of the week other than—
@@ -128,10 +182,31 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *administering authority*: amended, at 9.59 pm on 29 November 2016, by section 4(1) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *area*: replaced, at 9.59 pm on 29 November 2016, by section 4(2) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *chief executive officer*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *civil defence emergency management* paragraph (a)﻿(ii): amended, at 9.59 pm on 29 November 2016, by section 4(3) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *constable*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *emergency services*: amended, at 9.59 pm on 29 November 2016, by section 4(4) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *Group Recovery Manager*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *health and disability services*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *hospital and health service*: repealed, at 9.59 pm on 29 November 2016, by section 4(6) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *Local Recovery Manager*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *local transition period*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *National Recovery Manager*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *national transition period*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *owner*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *provider of health and disability services*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *recovery*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *recovery activities*: repealed, at 9.59 pm on 29 November 2016, by section 4(7) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *recovery activity*: inserted, at 9.59 pm on 29 November 2016, by section 4(7) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *Recovery Co-ordinator*: repealed, at 9.59 pm on 29 November 2016, by section 4(8) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 *Recovery Manager*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *transition period*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *unitary authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

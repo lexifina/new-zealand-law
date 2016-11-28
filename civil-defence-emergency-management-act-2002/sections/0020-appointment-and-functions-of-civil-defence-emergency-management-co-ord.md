@@ -8,9 +8,11 @@
 
   - **(c)** a senior member of the Fire Service who is assigned for the purpose by the National Commander; and
 
-  - **(d)** the chief executive officer of the hospital and health services operating in the area or a person acting on the chief executive officer's behalf; and
+  - **(d)** the chief executive or a senior member of a provider of health and disability services operating in the area; and
 
   - **(e)** any other persons that may be co-opted by the Civil Defence Emergency Management Group.
+
+- **(1A)** A person co-opted under subsection (1)﻿(e) may include a senior ambulance service officer.
 
 - **(2)** Each Executive Group is responsible to the Civil Defence Emergency Management Group for—
 
@@ -23,3 +25,5 @@
 ## History
 
 - Section 20(1)﻿(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 20(1)﻿(d): replaced, at 9.59 pm on 29 November 2016, by section 11(1) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 20(1A): inserted, at 9.59 pm on 29 November 2016, by section 11(2) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).

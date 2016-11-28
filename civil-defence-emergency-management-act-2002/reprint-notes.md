@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Civil Defence Emergency Management Amendment Act 2016
+
+Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016
+
 Health and Safety at Work Act 2015 (2015 No 70): section 232
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8

@@ -16,7 +16,7 @@
 
   - **(d)** respond to and manage the adverse effects of emergencies in its area:
 
-  - **(e)** carry out recovery activities:
+  - **(e)** plan and carry out recovery activities:
 
   - **(f)** when requested, assist other Groups in the implementation of civil defence emergency management in their areas (having regard to the competing civil defence emergency management demands within the Group's own area and any other requests for assistance from other Groups):
 
@@ -60,6 +60,7 @@
 
 ## History
 
+- Section 17(1)﻿(e): amended, at 9.59 pm on 29 November 2016, by section 10 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 17(3)﻿(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 17(3)﻿(g): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 17(3)﻿(ha): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

@@ -1,5 +1,7 @@
 # Section 83: Restriction on disclosure of information
 
-- **(1)** If information is received by any person following a requirement to give information imposed under section 60 or section 76 or following the execution of a warrant issued under section 78, that person must not disclose or use that information except for the purposes of this Act.
+A person who receives information following a requirement to give information imposed under section 60, 76, 91(2), or 94N(2), or in the execution of a warrant issued under section 78, may use or disclose that information only for the purposes of this Act.
 
-- **(2)** No person to whom any information is disclosed under subsection (1) may disclose or use that information except for the purposes of this Act.
+## History
+
+- Section 83: replaced, at 9.59 pm on 29 November 2016, by section 25 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).

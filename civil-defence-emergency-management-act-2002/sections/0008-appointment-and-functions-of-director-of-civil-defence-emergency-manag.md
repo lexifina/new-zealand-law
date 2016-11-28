@@ -18,6 +18,10 @@
 
   - **(g)** promote civil defence emergency management that is consistent with the purpose of this Act:
 
-  - **(h)** during a state of national emergency, direct and control for the purposes of this Act the resources available for civil defence emergency management.
+  - **(h)** during a state of national emergency or a national transition period, direct and control for the purposes of this Act the resources available for civil defence emergency management.
 
 - **(3)** The Director also has any other functions that are conferred or imposed on the Director by or under this Act or any other enactment.
+
+## History
+
+- Section 8(2)﻿(h): amended, at 9.59 pm on 29 November 2016, by section 6 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).

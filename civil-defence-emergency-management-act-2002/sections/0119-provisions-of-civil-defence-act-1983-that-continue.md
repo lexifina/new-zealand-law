@@ -10,6 +10,10 @@
 
 - **(3)** Sections 58 to 68 of the Civil Defence Act 1983 (which relate to emergency powers) continue to apply while the provisions referred to in subsection (2) continue to apply.
 
-- **(4)** Sections 69 to 72 of the Civil Defence Act 1983 (which relate to the appointment and functions, duties, and powers of disaster recovery co-ordinators) continue to apply in each district until the regional council or the territorial authority, as the case may be, has joined a Civil Defence Emergency Management Group and the first plan for that Group becomes operative.
+- **(4)**
 
 - **(5)** Sections 73 to 79 of the Civil Defence Act 1983 (which are general provisions) continue to apply for the purposes of provisions continued by this section.
+
+## History
+
+- Section 119(4): repealed, at 9.59 pm on 29 November 2016, by section 40 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).

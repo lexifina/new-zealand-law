@@ -10,7 +10,7 @@
 
   - **(c)** the objectives of the plan and the relationship of each objective to the national civil defence emergency management strategy:
 
-  - **(d)** the co-ordination of civil defence emergency management during a state of national emergency:
+  - **(d)** the co-ordination of civil defence emergency management during a state of national emergency or a national transition period:
 
   - **(e)** the period for which the plan remains in force.
 
@@ -20,4 +20,5 @@
 
 ## History
 
+- Section 39(2)﻿(d): amended, at 9.59 pm on 29 November 2016, by section 18 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 39(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

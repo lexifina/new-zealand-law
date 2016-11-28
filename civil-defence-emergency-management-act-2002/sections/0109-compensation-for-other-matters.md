@@ -6,6 +6,10 @@
 
 - **(3)** A person who has suffered loss or damage, as a result of any action or measure duly taken under instructions issued under any of sections 86 to 92 by a Group Controller, or a person authorised by him or her, may recover compensation from the Civil Defence Emergency Management Group that appointed the Group Controller if the action or measure was such that the good done, or likely to be done, by the action or measure for that person was disproportionately less than the loss or damage suffered by that person as a result of that action or that measure.
 
+- **(3A)** A person who has suffered loss or damage as a result of any action or measure duly taken under instructions issued under any of sections 94K to 94N by the National Recovery Manager or a constable, or a person authorised by the National Recovery Manager or constable, may recover compensation from the Crown if the action or measure was such that the good done, or likely to be done, by the action or measure for that person was disproportionately less than the loss or damage suffered by that person as a result of that action or that measure.
+
+- **(3B)** A person who has suffered loss or damage as a result of any action or measure duly taken under instructions issued under any of sections 94K to 94N by a Group Recovery Manager or a Local Recovery Manager, or a person authorised by the Group Recovery Manager or Local Recovery Manager, may recover compensation from the Civil Defence Emergency Management Group that appointed the Group Recovery Manager or Local Recovery Manager if the action or measure was such that the good done, or likely to be done, by the action or measure for that person was disproportionately less than the loss or damage suffered by that person as a result of that action or that measure.
+
 - **(4)** In determining the amount of compensation payable under this section for any loss or damage, any amount that the person has, or is likely to, recover under a contract of insurance or by any other means must be taken into account.
 
 - **(5)** If a claim is brought against the Crown or a Civil Defence Emergency Management Group for compensation under this section, a court, in determining whether subsection (2) or subsection (3) applies, must take into account—
@@ -56,4 +60,8 @@
 
   - **(c)** personal property, excluding livestock, not exceeding $20,000 less any insurance cover for that personal property (if any).
 
-> Section 109(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+## History
+
+- Section 109(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 109(3A): inserted, at 9.59 pm on 29 November 2016, by section 36 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 109(3B): inserted, at 9.59 pm on 29 November 2016, by section 36 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).

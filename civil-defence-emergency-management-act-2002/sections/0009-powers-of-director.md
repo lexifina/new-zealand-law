@@ -4,7 +4,7 @@
 
 - **(2)** Without limiting the generality of subsection (1), the Director may—
 
-  - **(a)** co-ordinate the use of and, during a state of national emergency, use, for the purposes of this Act, the personnel, material, information, services, and any other resources made available by departments, Civil Defence Emergency Management Groups, emergency services, New Zealand Defence Force (as provided in the Defence Act 1990), and other persons and in particular, without limitation, for—
+  - **(a)** co-ordinate the use of and, during a state of national emergency or a national transition period, use, for the purposes of this Act, the personnel, material, information, services, and any other resources made available by departments, Civil Defence Emergency Management Groups, emergency services, New Zealand Defence Force (as provided in the Defence Act 1990), and other persons and in particular, without limitation, for—
 
     - **(i)** the provision of transport:
 
@@ -18,7 +18,9 @@
 
     - **(vi)** the provision of other services necessary to restore community services and provide for the welfare of the public:
 
-  - **(b)** during a state of national emergency, control the exercise and performance of the functions, duties, and powers of Civil Defence Emergency Management Groups and Group Controllers:
+  - **(b)** during a state of national emergency, control the performance of the functions and duties and the exercise of the powers of Civil Defence Emergency Management Groups and Group Controllers:
+
+  - **(ba)** during a national transition period, control the performance of the functions and duties and the exercise of the powers of Civil Defence Emergency Management Groups and Recovery Managers:
 
   - **(c)** enter into arrangements, including employment arrangements, with any person for the purpose of carrying out civil defence emergency management as may be agreed:
 
@@ -38,14 +40,25 @@
 
   - **(a)** the establishment and operation of Civil Defence Emergency Management Groups and Co-ordinating Executive Groups:
 
-  - **(b)** the development of Civil Defence Emergency Management Group plans and operational plans for responding to specific emergencies:
+  - **(b)** the development of Civil Defence Emergency Management Group plans and operational plans for the response to, and recovery from, specific emergencies:
+
+  - **(ba)** the development of strategic recovery planning for emergencies:
 
   - **(c)** the development of Civil Defence Emergency Management plans by the Crown, local government agencies, emergency services, and lifeline utilities:
 
-  - **(d)** the operational role of controllers, recovery co-ordinators, and other persons with responsibilities under this Act:
+  - **(d)** the operational role of controllers, Recovery Managers, and other persons with responsibilities under this Act:
 
   - **(e)** any other matters that—
 
     - **(i)** the Director considers necessary; and
 
     - **(ii)** are consistent with the purposes of this Act.
+
+## History
+
+- Section 9(2)﻿(a): amended, at 9.59 pm on 29 November 2016, by section 7(1) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 9(2)﻿(b): replaced, at 9.59 pm on 29 November 2016, by section 7(2) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 9(2)﻿(ba): inserted, at 9.59 pm on 29 November 2016, by section 7(2) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 9(3)﻿(b): amended, at 9.59 pm on 29 November 2016, by section 7(3) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 9(3)﻿(ba): inserted, at 9.59 pm on 29 November 2016, by section 7(4) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 9(3)﻿(d): amended, at 9.59 pm on 29 November 2016, by section 7(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).

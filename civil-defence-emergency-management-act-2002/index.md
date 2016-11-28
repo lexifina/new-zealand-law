@@ -11,11 +11,18 @@
 
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 - [Section 5: Act to bind the Crown](sections/0005-act-to-bind-the-crown.md)
 - [Section 6: Act not to affect functions, duties, and powers under other Acts or general law](sections/0006-act-not-to-affect-functions-duties-and-powers-under-other-acts-or-gene.md)
 - [Section 7: Precautionary approach](sections/0007-precautionary-approach.md)
 
 ### Part 2: Appointment, functions, and powers of persons involved in civil defence emergency management
+
+> Heading: inserted, at 9.59 pm on 29 November 2016, by section 8 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+> Heading: replaced, at 9.59 pm on 29 November 2016, by section 12 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+> Heading: replaced, at 9.59 pm on 29 November 2016, by section 17 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 
 *Director of Civil Defence Emergency Management*
@@ -27,6 +34,11 @@
 
 - [Section 10: Delegation of certain functions and powers of Director to National Controller](sections/0010-delegation-of-certain-functions-and-powers-of-director-to-national-con.md)
 - [Section 11: Further provisions relating to delegation to National Controller](sections/0011-further-provisions-relating-to-delegation-to-national-controller.md)
+
+*National Recovery Manager*
+
+- [Section 11A: Delegation of certain functions and powers of Director to National Recovery Manager](sections/0011a-delegation-of-certain-functions-and-powers-of-director-to-national-rec.md)
+- [Section 11B: Further provisions relating to delegation to National Recovery Manager](sections/0011b-further-provisions-relating-to-delegation-to-national-recovery-manager.md)
 
 *Civil Defence Emergency Management Groups*
 
@@ -44,20 +56,21 @@
 - [Section 23: Establishment of administering authorities](sections/0023-establishment-of-administering-authorities.md)
 - [Section 24: Functions and costs of administering authorities and chief executives of administering authorities](sections/0024-functions-and-costs-of-administering-authorities-and-chief-executives.md)
 
-*Appointment of persons who may declare state of local emergency*
+*Persons authorised to declare state of local emergency or give notice of local transition period*
 
-- [Section 25: Appointment of persons who may declare state of local emergency](sections/0025-appointment-of-persons-who-may-declare-state-of-local-emergency.md)
+- [Section 25: Persons appointed and otherwise authorised to declare state of local emergency or give notice of local transition period](sections/0025-persons-appointed-and-otherwise-authorised-to-declare-state-of-local-e.md)
 
 *Group Controllers*
 
 - [Section 26: Appointment of Group Controllers](sections/0026-appointment-of-group-controllers.md)
-- [Section 27: Appointment of Local Controller](sections/0027-appointment-of-local-controller.md)
+- [Section 27: Appointment of Local Controllers](sections/0027-appointment-of-local-controllers.md)
 - [Section 28: Functions of Group Controllers](sections/0028-functions-of-group-controllers.md)
 
-*Recovery Co-ordinator*
+*Group Recovery Managers and Local Recovery Managers*
 
-- [Section 29: Appointment and functions of Recovery Co-ordinator](sections/0029-appointment-and-functions-of-recovery-co-ordinator.md)
-- [Section 30: Powers of Recovery Co-ordinator](sections/0030-powers-of-recovery-co-ordinator.md)
+- [Section 29: Appointment of Group Recovery Managers](sections/0029-appointment-of-group-recovery-managers.md)
+- [Section 30: Appointment of Local Recovery Managers](sections/0030-appointment-of-local-recovery-managers.md)
+- [Section 30A: Functions of Recovery Managers](sections/0030a-functions-of-recovery-managers.md)
 
 ### Part 3: Civil defence emergency management planning and civil defence emergency management duties
 
@@ -170,9 +183,37 @@
 - [Section 89: Removal of aircraft, vessels, vehicles, etc](sections/0089-removal-of-aircraft-vessels-vehicles-etc.md)
 - [Section 90: Requisitioning powers](sections/0090-requisitioning-powers.md)
 - [Section 91: Power to give directions](sections/0091-power-to-give-directions.md)
+- [Section 91A: Notice requirements](sections/0091a-notice-requirements.md)
 - [Section 92: Power to carry out inspections, etc](sections/0092-power-to-carry-out-inspections-etc.md)
 - [Section 93: Person exercising emergency powers to provide proof of identity](sections/0093-person-exercising-emergency-powers-to-provide-proof-of-identity.md)
 - [Section 94: Contracts in urgent cases](sections/0094-contracts-in-urgent-cases.md)
+
+### Part 5A: Transition periods
+
+> Part 5A: inserted, at 9.59 pm on 29 November 2016, by section 27 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+- [Section 94A: Minister may give notice of national transition period](sections/0094a-minister-may-give-notice-of-national-transition-period.md)
+- [Section 94B: Notice of local transition period](sections/0094b-notice-of-local-transition-period.md)
+- [Section 94C: Commencement and duration of transition periods](sections/0094c-commencement-and-duration-of-transition-periods.md)
+- [Section 94D: Extension of transition periods](sections/0094d-extension-of-transition-periods.md)
+- [Section 94E: Termination of transition periods](sections/0094e-termination-of-transition-periods.md)
+- [Section 94F: Content and publication of transition period notices and their extensions](sections/0094f-content-and-publication-of-transition-period-notices-and-their-extensi.md)
+
+### Part 5B: Powers in relation to transition periods
+
+> Part 5B: inserted, at 9.59 pm on 29 November 2016, by section 27 of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+- [Section 94G: Application](sections/0094g-application.md)
+- [Section 94H: General transition period powers](sections/0094h-general-transition-period-powers.md)
+- [Section 94I: Power to require information](sections/0094i-power-to-require-information.md)
+- [Section 94J: Minister's power of direction](sections/0094j-minister-s-power-of-direction.md)
+- [Section 94K: Evacuation of premises and places](sections/0094k-evacuation-of-premises-and-places.md)
+- [Section 94L: Entry on premises and places](sections/0094l-entry-on-premises-and-places.md)
+- [Section 94M: Closing roads and public places](sections/0094m-closing-roads-and-public-places.md)
+- [Section 94N: Power to give directions](sections/0094n-power-to-give-directions.md)
+- [Section 94NA: Notice requirements](sections/0094na-notice-requirements.md)
+- [Section 94O: Person exercising emergency powers to provide proof of identity](sections/0094o-person-exercising-emergency-powers-to-provide-proof-of-identity.md)
+- [Section 94P: Reporting](sections/0094p-reporting.md)
 
 ### Part 6: Offences, penalties, and proceedings
 
@@ -200,6 +241,7 @@
 - [Section 113: Recovery of costs by Civil Defence Emergency Management Groups](sections/0113-recovery-of-costs-by-civil-defence-emergency-management-groups.md)
 - [Section 114: Service of documents](sections/0114-service-of-documents.md)
 - [Section 115: Regulations](sections/0115-regulations.md)
+- [Section 115A: Permanent legislative authority for payment of certain expenses](sections/0115a-permanent-legislative-authority-for-payment-of-certain-expenses.md)
 - [Section 116: Repeal of Civil Defence Act 1983](sections/0116-repeal-of-civil-defence-act-1983.md)
 - [Section 117: Amendments to other Acts](sections/0117-amendments-to-other-acts.md)
 
@@ -212,5 +254,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Lifeline utilities](schedules/0001-lifeline-utilities.md)
 - [Schedule 2: Acts amended](schedules/0002-acts-amended.md)
