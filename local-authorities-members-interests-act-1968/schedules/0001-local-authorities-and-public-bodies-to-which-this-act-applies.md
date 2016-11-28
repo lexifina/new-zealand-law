@@ -85,17 +85,17 @@
 
 > Schedule 1 Part 1: amended, on 1 July 1988, by section 28 of the Access Training Scheme Act 1988 (1988 No 108).
 
-> Schedule 1 Part 1: amended, on 1 April 1988, by section 43(5)(g) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+> Schedule 1 Part 1: amended, on 1 April 1988, by section 43(5)﻿(g) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 > Schedule 1 Part 1: amended, on 1 March 1983, by section 89(1) of the Dog Control and Hydatids Act 1982 (1982 No 42).
 
 > Schedule 1 Part 1: amended, on 16 November 1982, by section 49(2) of the Vocational Training Council Act 1982 (1982 No 54).
 
-> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)(a) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
+> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)﻿(a) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 
-> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)(b) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
+> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)﻿(b) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 
-> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)(c) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
+> Schedule 1 Part 1: amended, on 5 November 1982, by section 4(2)﻿(c) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 
 > Schedule 1 Part 1: amended, on 1 April 1981, by section 80(1) of the National Parks Act 1980 (1980 No 66).
 
@@ -123,9 +123,9 @@
 
 > Schedule 1 Part 1: amended, on 23 October 1969, by section 2(1) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 1: amended, on 23 October 1969, by section 2(2)(a) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 1: amended, on 23 October 1969, by section 2(2)﻿(a) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 1: amended, on 23 October 1969, by section 2(2)(b) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 1: amended, on 23 October 1969, by section 2(2)﻿(b) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
 ### Part 2: Particular local authorities and public bodies
 
@@ -275,7 +275,7 @@
 
 > Schedule 1 Part 2: amended, on 1 July 1991, by section 36 of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
 
-> Schedule 1 Part 2: amended, on 1 January 1991, pursuant to section 165(1)(b) of the Education Act 1989 (1989 No 60).
+> Schedule 1 Part 2: amended, on 1 January 1991, pursuant to section 165(1)﻿(b) of the Education Act 1989 (1989 No 60).
 
 > Schedule 1 Part 2: amended, on 1 October 1990, by section 53(2) of the Health Research Council Act 1990 (1990 No 68).
 
@@ -295,13 +295,13 @@
 
 > Schedule 1 Part 2: amended, on 1 December 1988, by section 15 of the Broadcasting Amendment Act (No 2) 1988 (1988 No 161).
 
-> Schedule 1 Part 2: amended, on 1 April 1988, by section 42(2)(d) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+> Schedule 1 Part 2: amended, on 1 April 1988, by section 42(2)﻿(d) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 > Schedule 1 Part 2: amended, on 1 October 1987, by section 5(2) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
 
 > Schedule 1 Part 2: amended, on 16 July 1987, by section 64(3) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
 
-> Schedule 1 Part 2: amended, on 1 April 1987, by section 40(1)(d) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
+> Schedule 1 Part 2: amended, on 1 April 1987, by section 40(1)﻿(d) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
 
 > Schedule 1 Part 2: amended, on 17 December 1985, by section 19(4) of the Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)).
 
@@ -313,7 +313,7 @@
 
 > Schedule 1 Part 2: amended, on 13 January 1981, by section 3(2) of the New Zealand Film Commission Amendment Act 1980 (1980 No 125).
 
-> Schedule 1 Part 2: amended, on 1 December 1978, by section 4(8)(h) of the New Zealand Airways Corporation Dissolution Act 1978 (1978 No 48).
+> Schedule 1 Part 2: amended, on 1 December 1978, by section 4(8)﻿(h) of the New Zealand Airways Corporation Dissolution Act 1978 (1978 No 48).
 
 > Schedule 1 Part 2: amended, on 12 October 1978, by section 16 of the Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1978 (1978 No 29).
 
@@ -349,40 +349,40 @@
 
 > Schedule 1 Part 2: amended, on 1 January 1970, by section 12(3) of the Taratahi Agricultural Training Centre (Wairarapa) Act 1969 (1969 No 138).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(a) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(a) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(b) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(b) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(c) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(c) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(d) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(d) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(e) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(e) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(f) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(f) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(g) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(g) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(h) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(h) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(i) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(i) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(j) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(j) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(k) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(k) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(l) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(l) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(m) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(m) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(n) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(n) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(o) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(o) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(p) of the Local Authorities (Members' Interests) Amendment Act 1969(1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(p) of the Local Authorities (Members' Interests) Amendment Act 1969(1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(q) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(q) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(r) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(r) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
 
-> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)(s) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).
+> Schedule 1 Part 2: amended, on 23 October 1969, by section 2(3)﻿(s) of the Local Authorities (Members' Interests) Amendment Act 1969 (1969 No 90).

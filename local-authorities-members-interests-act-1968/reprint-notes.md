@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): section 42
+
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 78
 
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
@@ -40,8 +42,6 @@ National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 
 Masterton Trust Lands Act 2003 (2003 No 1 (L)): section 36
 
 Local Government Act 2002 (2002 No 84): section 262
-
-Civil Defence Emergency Management Act 2002 (2002 No 33): section 117
 
 Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): section 28(1)
 
@@ -87,7 +87,7 @@ New Zealand Council for Postgraduate Medical Education Act Repeal Act 1990 (1990
 
 Education Amendment Act 1989 (1989 No 156): section 49(6)
 
-Education Act 1989 (1989 No 80): section 165(1)(b)
+Education Act 1989 (1989 No 80): section 165(1)﻿(b)
 
 Sale of Liquor Act 1989 (1989 No 63): section 230(2)
 
@@ -103,13 +103,13 @@ Broadcasting Amendment Act (No 2) 1988 (1988 No 161): section 15
 
 Access Training Scheme Act 1988 (1988 No 108): section 28
 
-Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48): sections 42(2)(d),43(5)(g)
+Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48): sections 42(2)﻿(d),43(5)﻿(g)
 
 Protection of Personal and Property Rights 1988 (1988 No 4): section 117(3)
 
 New Zealand Horticulture Export Authority Act 1987 (1987 No 93): section 64(3)
 
-Sport, Fitness, and Leisure Act 1987 (1987 No 13): section 40(1)(d)
+Sport, Fitness, and Leisure Act 1987 (1987 No 13): section 40(1)﻿(d)
 
 Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4): section 5(2)
 
@@ -135,7 +135,7 @@ Local Authorities (Members' Interests) Amendment Act 1979 (1979 No 97)
 
 Local Government Amendment Act 1979 (1979 No 59): section 8(3)
 
-New Zealand National Airways Corporation Dissolution Act 1978 (1978 No 48): section 4(8)(h)
+New Zealand National Airways Corporation Dissolution Act 1978 (1978 No 48): section 4(8)﻿(h)
 
 Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1978 (1978 No 29): section 16
 

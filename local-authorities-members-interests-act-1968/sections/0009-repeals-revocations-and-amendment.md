@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 9(3): repealed, on 1 December 1978, by section 4(8)(h) of the New Zealand National Airways Corporation Dissolution Act 1978 (1978 No 48).
+- Section 9(3): repealed, on 1 December 1978, by section 4(8)﻿(h) of the New Zealand National Airways Corporation Dissolution Act 1978 (1978 No 48).
