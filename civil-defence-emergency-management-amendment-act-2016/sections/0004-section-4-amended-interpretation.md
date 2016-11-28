@@ -48,6 +48,8 @@
 
   **national transition period** means a national transition period notified under section 94A
 
+  **owner**, in relation to a structure, includes (but is not limited to) a person who owns part of the structure
+
   **provider of health and disability services** means provider within the meaning of the New Zealand Public Health and Disability Act 2000
 
   **recovery** means the co-ordinated efforts and processes used to bring about the immediate, medium-term, and long-term holistic regeneration and enhancement of a community following an emergency
@@ -83,3 +85,7 @@
     - **(ii)** to build resilience
 
 - **(8)** In section 4, repeal the definition of **Recovery Co-ordinator**.
+
+## History
+
+- Section 4(5) *owner*: inserted, at 9.59 pm on 29 November 2016, by section 5 of the Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016 (2016 No 92).

@@ -33,6 +33,8 @@
 - [Section 24: Section 82 amended (Certain information not to be disclosed or seized)](sections/0024-section-82-amended-certain-information-not-to-be-disclosed-or-seized.md)
 - [Section 25: Section 83 replaced (Restriction on disclosure of information)](sections/0025-section-83-replaced-restriction-on-disclosure-of-information.md)
 - [Section 26: Section 86 amended (Evacuation of premises and places)](sections/0026-section-86-amended-evacuation-of-premises-and-places.md)
+- [Section 26A: Section 91 amended (Power to give directions)](sections/0026a-section-91-amended-power-to-give-directions.md)
+- [Section 26B: New section 91A inserted (Notice requirements)](sections/0026b-new-section-91a-inserted-notice-requirements.md)
 - [Section 27: New Parts 5A and 5B inserted](sections/0027-new-parts-5a-and-5b-inserted.md)
 - [Section 28: Section 96 amended (Withholding information or giving false or misleading information)](sections/0028-section-96-amended-withholding-information-or-giving-false-or-misleadi.md)
 - [Section 29: Section 97 amended (Disclosing information)](sections/0029-section-97-amended-disclosing-information.md)
