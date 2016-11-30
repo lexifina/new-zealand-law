@@ -42,8 +42,8 @@
 - [Clause 24: Registrar to amend register](0024-registrar-to-amend-register.md)
 - [Clause 25: Restriction on making regulated offers and accepting contributions if requirements have not been complied with](0025-restriction-on-making-regulated-offers-and-accepting-contributions-if.md)
 - [Clause 26: Issuer may amend or replace governing document with FMA's consent](0026-issuer-may-amend-or-replace-governing-document-with-fma-s-consent.md)
-- [Clause 27: Conversion of governing documents to separate governing documents](0027-conversion-of-governing-documents-to-separate-governing-documents.md)
-- [Clause 28: Amalgamation of schemes](0028-amalgamation-of-schemes.md)
+- [Clause 27: Conversion of governing documents to separate governing documents](0027-conversion-of-governing-documents-to-separate-governing-documents.md) *(repealed)*
+- [Clause 28: Amalgamation of schemes](0028-amalgamation-of-schemes.md) *(repealed)*
 - [Clause 29: Amended enactments continue to apply or have effect in connection with securities in accordance with regulations](0029-amended-enactments-continue-to-apply-or-have-effect-in-connection-with.md)
 - [Clause 30: Issuer must send notification to security holders](0030-issuer-must-send-notification-to-security-holders.md)
 - [Clause 31: PDS treated as having been given](0031-pds-treated-as-having-been-given.md)
