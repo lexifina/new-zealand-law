@@ -19,6 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taranaki Iwi Claims Settlement Act 2016 (2016 No 95): section 16
+
+Te Atiawa Claims Settlement Act 2016 (2016 No 94): section 16
+
+Ngāruahine Claims Settlement Act 2016 (2016 No 93): section 16
+
 Hineuru Claims Settlement Act 2016 (2016 No 33): section 16
 
 Te Rarawa Claims Settlement Act 2015 (2015 No 79): section 16
