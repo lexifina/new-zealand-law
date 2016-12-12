@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016
+
 Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016
 
 Sale and Supply of Alcohol (Rugby World Cup 2015 Extended Trading Hours) Amendment Act 2015
@@ -33,6 +35,6 @@ Sale and Supply of Alcohol Amendment Act 2013
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
-Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
+Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150

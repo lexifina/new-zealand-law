@@ -6,13 +6,15 @@
 
   - **(b)** any body corporate; or
 
+  - **(ba)** any company within the meaning of the Companies Act 1993 that is not prevented by a restriction in its constitution (if any) from selling alcohol or from holding a licence (or a licence of the kind or kinds concerned); or
+
   - **(c)** a board, organisation, or other body, that is authorised by an enactment other than this Act to sell alcohol or hold a licence (or a licence of the kind or kinds concerned); or
 
   - **(d)** a licensing trust or community trust; or
 
   - **(e)** a limited partnership registered under section 51 of the Limited Partnerships Act 2008 whose partnership agreement does not contain a restriction preventing it from selling alcohol, or from holding a licence (or a licence of the kind or kinds concerned); or
 
-  - **(f)** a partnership each member of which is a person, body corporate, board, organisation, body, trust, or partnership, of a kind referred to in any of paragraphs (a) to (e); or
+  - **(f)** a partnership each member of which is a person, body corporate, company, board, organisation, body, trust, or partnership, of a kind referred to in any of paragraphs (a) to (e); or
 
   - **(g)** a department of State or other instrument of the Crown; or
 
@@ -33,3 +35,8 @@
   - **(a)** any provision of the constitution of a company incorporated in New Zealand; or
 
   - **(b)** any provision of the constitution or equivalent governing document of any other body corporate.
+
+## History
+
+- Section 28(1)﻿(ba): inserted, on 13 December 2016, by section 5(1) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
+- Section 28(1)﻿(f): amended, on 13 December 2016, by section 5(2) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).

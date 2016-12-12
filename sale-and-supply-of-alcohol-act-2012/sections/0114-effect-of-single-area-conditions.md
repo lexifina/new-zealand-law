@@ -30,6 +30,8 @@
 
   - **(c)** no display or promotion of, or advertisement for, a product that is not alcohol occurs on the premises at any place inside the sub-area designated as the overflow sub-area unless it occurs at a time when no display or promotion of, or advertisement for, alcohol is occurring inside that sub-area.
 
+- **(4A)** The effect of a single-area condition set out in subsections (1) to (4) does not apply in relation to the display or promotion of, or the advertisement for, low-alcohol or non-alcoholic beer, wine, or mead.
+
 - **(5)** For the purposes of this section,—
 
   - **(a)** neither of the following is a promotion of alcohol:
@@ -40,4 +42,12 @@
 
   - **(b)** **described** means described under section 113; and
 
-  - **(c)** **designated** means designated under section 113(3)﻿(b).
+  - **(c)** **designated** means designated under section 113(3)﻿(b); and
+
+  - **(d)** **low-alcohol or non-alcoholic beer, wine, or mead** means a product that is specified in section 58(1)﻿(a) to (d) but that is not alcohol.
+
+## History
+
+- Section 114(4A): inserted, on 13 December 2016, by section 6(1) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
+- Section 114(5)﻿(c): amended, on 13 December 2016, by section 6(2) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
+- Section 114(5)﻿(d): inserted, on 13 December 2016, by section 6(3) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).

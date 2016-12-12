@@ -364,11 +364,13 @@
 
   **wine**, except in section 58(3), means a product that is grape wine or fruit or vegetable wine within the meaning of section 58(3)
 
-  **working day** means a day that is not—
+  **working day** means a day of the week other than—
 
-  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, or Labour Day; or
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
-  - **(b)** a day in the period commencing on 20 December in one year and ending with 15 January in the next year.
+  - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+
+  - **(c)** a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
 
 - **(2)** Any term or expression that is defined in the Local Electoral Act 2001 and used in any of sections 300 to 396 (which relate to licensing trusts and community trusts), but not defined in this Act, has the same meaning as in the Local Electoral Act 2001.
 
@@ -380,3 +382,4 @@
 - Section 5(1) *permitted trading hours* paragraph (c): inserted, on 14 April 2016, by section 4(2) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) *RNZRSA*: inserted, on 14 April 2016, by section 4(1) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) *RNZRSA club*: inserted, on 14 April 2016, by section 4(1) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 5(1) *working day*: replaced, on 13 December 2016, by section 4 of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
