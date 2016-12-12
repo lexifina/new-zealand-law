@@ -72,6 +72,8 @@ Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement A
 
 Pouakani Claims Settlement Act 2000, section 12(3) and (4)
 
+Rangitāne o Manawatu Claims Settlement Act 2016, section 15(4) and (5)
+
 Raukawa Claims Settlement Act 2014, section 15(8) and (9)
 
 Rongowhakaata Claims Settlement Act 2012, section 15(4) and (5)
@@ -101,6 +103,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 13 December 2016, by section 16(2) of the Rangitāne o Manawatu Claims Settlement Act 2016 (2016 No 100).
 
 > Schedule 3: amended, on 6 December 2016, by section 16(2) of the Taranaki Iwi Claims Settlement Act 2016 (2016 No 95).
 
