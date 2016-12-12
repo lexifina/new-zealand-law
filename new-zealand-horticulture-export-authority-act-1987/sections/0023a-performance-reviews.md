@@ -59,12 +59,12 @@
 ## History
 
 - Section 23A: inserted, on 27 October 1992, by section 4 of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
-- Section 23A(5)(a): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 23A(5)(b): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 23A(5)﻿(a): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 23A(5)﻿(b): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 23A(6): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 23A(6)(a): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 23A(6)(b): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 23A(6)﻿(a): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 23A(6)﻿(b): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 23A(7): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 23A(8): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 23A(10): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 23A(12)(a): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 23A(12)﻿(a): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).

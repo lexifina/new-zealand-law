@@ -6,7 +6,11 @@
 
   - **(b)** is of sound financial standing and of sound business repute; and
 
-  - **(ba)** is likely to be competent in handling, exporting, and marketing the product for which the licence is sought; and
+  - **(ba)** is likely to be competent in handling, exporting, and marketing the product for which the licence is sought, having regard to any relevant requirements that—
+
+    - **(i)** are specified in the current export marketing strategy for the product; and
+
+    - **(ii)** apply in relation to that licence; and
 
   - **(bb)** understands the current export marketing strategy for the product, and is willing and able to carry on its business in a way that does not prejudice that strategy; and
 
@@ -20,7 +24,11 @@
 
   - **(a)** asking the recognised product group concerned for its views on—
 
-    - **(i)** the applicant's suitability as an exporter of the product for which the licence is sought; and
+    - **(i)** the applicant’s suitability as an exporter of the product for which the licence is sought, having regard to any requirements that—
+
+      - **(A)** are specified in the current export marketing strategy for the product; and
+
+      - **(B)** apply in relation to that licence; and
 
     - **(ii)** the likelihood that the applicant would carry on export operations in a way that would not prejudice the current export marketing strategy for the product; and
 
@@ -46,11 +54,7 @@
 
   - **(b)** where it has determined to grant a licence, issue the licence to the applicant on payment of the prescribed fee (if any).
 
-- **(6)** Unless earlier revoked or cancelled,—
-
-  - **(a)** every export licence granted before the commencement of the New Zealand Horticulture Export Authority Amendment Act 1992 shall expire with the close of the fifth anniversary of that commencement; and
-
-  - **(b)** every other export licence shall expire with the close of the fifth anniversary of the day on which it was granted.
+- **(6)** An export licence expires at the end of the fifth anniversary of the date on which it was granted, unless the licence is revoked or cancelled earlier.
 
 - **(7)** Nothing in subsection (6) limits or affects the ability of—
 
@@ -63,13 +67,14 @@
 ## History
 
 - Section 36(1): amended, on 31 October 2003, by section 7(1) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
-- Section 36(1): amended, on 27 October 1992, by section 9(1)(a) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
-- Section 36(1): amended, on 27 October 1992, by section 9(1)(b) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
-- Section 36(1)(ba): inserted, on 27 October 1992, by section 9(2) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
-- Section 36(1)(bb): inserted, on 27 October 1992, by section 9(2) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 36(1): amended, on 27 October 1992, by section 9(1)﻿(a) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 36(1): amended, on 27 October 1992, by section 9(1)﻿(b) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 36(1)﻿(ba): replaced, on 13 December 2016, by section 22(1) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 36(1)﻿(bb): inserted, on 27 October 1992, by section 9(2) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 - Section 36(1A): inserted, on 27 October 1992, by section 9(3) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 36(1A)﻿(a)﻿(i): replaced, on 13 December 2016, by section 22(2) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 36(2): amended, on 27 October 1992, by section 9(4) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 - Section 36(3): amended, on 31 October 2003, by section 7(2) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
 - Section 36(4A): repealed, on 31 October 2003, by section 7(3) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
-- Section 36(6): added, on 27 October 1992, by section 9(6) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 36(6): replaced, on 13 December 2016, by section 22(3) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 36(7): added, on 27 October 1992, by section 9(6) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).

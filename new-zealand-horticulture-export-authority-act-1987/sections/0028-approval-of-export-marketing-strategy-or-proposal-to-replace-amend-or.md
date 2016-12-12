@@ -27,4 +27,4 @@
 ## History
 
 - Section 28(2): amended, on 27 October 1992, by section 8(1) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
-- Section 28(2)(c): substituted, on 27 October 1992, by section 8(2) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 28(2)﻿(c): substituted, on 27 October 1992, by section 8(2) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).

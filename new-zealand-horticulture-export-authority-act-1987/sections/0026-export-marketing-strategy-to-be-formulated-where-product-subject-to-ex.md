@@ -2,13 +2,31 @@
 
 - **(1)** The recognised product group for a product that is specified by Order in Council to be subject to export licensing shall, as soon as practicable after the making of that order, formulate an export marketing strategy for the product.
 
-- **(2)** The export marketing strategy shall set out the general marketing objectives for the export of the product and the means by which it is proposed to attain those objectives, and may include matters relating to—
+- **(2)** The export marketing strategy must set out—
 
-  - **(a)** the distribution, transport, form, production, promotion, market development, selling, and export pricing of the product; and
+  - **(a)** the general marketing objectives for the export of the product and the means by which those objectives are to be achieved; and
 
-  - **(b)** the provision of export market information, and product and market research; and
+  - **(b)** the anticipated costs of giving effect to the strategy and how those costs are to be funded.
 
-  - **(c)** the auditing of compliance with, and the effectiveness of, the strategy.
+- **(2AA)** The export marketing strategy may also do 1 or both of the following:
+
+  - **(a)** specify up to 5 tiers of licence that are distinguished on the basis of—
+
+    - **(i)** the markets to which a licensed exporter may export the product; and
+
+    - **(ii)** the requirements that apply to licensed exporters exporting to those markets:
+
+  - **(b)** include matters relating to—
+
+    - **(i)** the distribution, transport, form (including grade standards), production, promotion, market development, selling, and export price reporting of the product; and
+
+    - **(ii)** the provision of export market information, and product and market research; and
+
+    - **(iii)** the auditing of compliance with, and the effectiveness of, the strategy.
+
+- **(2AB)** Requirements of the kind referred to in subsection (2AA)﻿(a)﻿(ii) may relate only to the matters specified in subsection (2AA)﻿(b)﻿(i) to (iii).
+
+- **(2AC)** An export marketing strategy that specifies more than 1 tier of licence must rank the tiers of licence from the lowest to the highest tier.
 
 - **(2A)** The export marketing strategy must not include—
 
@@ -30,7 +48,10 @@
 
 ## History
 
-- Section 26(2)(a): amended, on 31 October 2003, by section 5(1) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
+- Section 26(2): replaced, on 13 December 2016, by section 16 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 26(2AA): inserted, on 13 December 2016, by section 16 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 26(2AB): inserted, on 13 December 2016, by section 16 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 26(2AC): inserted, on 13 December 2016, by section 16 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 26(2A): inserted, on 27 October 1992, by section 6 of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 - Section 26(2A): amended, on 31 October 2003, by section 5(2) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
 - Section 26(2B): repealed, on 31 October 2003, by section 5(3) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).

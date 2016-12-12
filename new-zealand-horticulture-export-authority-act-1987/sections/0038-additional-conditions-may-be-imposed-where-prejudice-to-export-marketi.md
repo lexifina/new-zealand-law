@@ -16,7 +16,7 @@
 
   - **(c)** a day by which the exporter may make submissions to the Authority on the matter, or request the Authority for a hearing.
 
-- **(2A)** The day referred to in subsection (2)(c) shall be—
+- **(2A)** The day referred to in subsection (2)﻿(c) shall be—
 
   - **(a)** a day not less than 7 days after the day on which the notice concerned was served, if the Authority is satisfied (on reasonable grounds) that, in the light of—
 
@@ -64,7 +64,7 @@
 
   - **(a)** may, notwithstanding that the export marketing strategy deals with such matters in a general way rather than imposing obligations on individual exporters, set requirements relating to—
 
-    - **(i)** the distribution and export pricing of the product by the exporter; and
+    - **(i)** the distribution of the product by the exporter; and
 
     - **(ii)** the markets or market segments to which the exporter may export the product; and
 
@@ -82,5 +82,6 @@
 
 ## History
 
-- Section 38(2)(c): amended, on 27 October 1992, by section 10(2) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 38(2)﻿(c): amended, on 27 October 1992, by section 10(2) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 - Section 38(2A): inserted, on 27 October 1992, by section 10(1) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 38(7)﻿(a)﻿(i): amended, on 13 December 2016, by section 23 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).

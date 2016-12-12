@@ -34,7 +34,7 @@
 
   - **(a)** award any of the costs of the appeal, as between the Authority and the appellant, as the arbitrator thinks fit; and
 
-  - **(b)** order either party to the appeal to the pay the costs, or part of the costs, of the other party in connection with the appeal.
+  - **(b)** order either party to the appeal to pay the costs, or part of the costs, of the other party in connection with the appeal.
 
 - **(7)** The decision of the arbitrator shall be notified in writing to the appellant and the Authority.
 
@@ -49,3 +49,4 @@
 - Section 43(4): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 43(6): substituted, on 31 October 2003, by section 12(3) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
 - Section 43(6A): inserted, on 31 October 2003, by section 12(3) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
+- Section 43(6A)﻿(b): amended, on 13 December 2016, by section 29 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).

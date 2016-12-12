@@ -10,6 +10,8 @@
 
     - **(ii)** the product or products in respect of which the licence was granted:
 
+    - **(iia)** if applicable, the tier of licence granted:
+
     - **(iii)** the date on which the licence was granted and where appropriate, the period for which it is valid:
 
     - **(iv)** any condition attached by the Authority to the licence, and, where appropriate, the period for which the condition is in force:
@@ -31,3 +33,7 @@
   - **(c)** such other particulars as may be prescribed by the Authority.
 
 - **(3)** Any person may, on application to the Registrar and on payment of the prescribed fee (if any), search, inspect, and obtain particulars of any entry in the register during ordinary office hours.
+
+## History
+
+- Section 42(2)﻿(a)﻿(iia): inserted, on 13 December 2016, by section 27 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).

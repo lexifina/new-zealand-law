@@ -12,20 +12,22 @@
 
   - **(a)** the product group named in the order so requests; or
 
-  - **(b)** the Minister, having regard to the matters specified in section 25(3), considers that another product group would be more suitable to carry out the functions of a recognised product group in respect of the product, and that other product group is willing to be named as the recognised product group.
+  - **(b)** the Minister, having regard to the matters specified in section 25(2), considers that another product group would be more suitable to carry out the functions of a recognised product group in respect of the product, and that other product group is willing to be named as the recognised product group.
 
 - **(4)** Before recommending any amendment of an Order in Council made under section 24 that would exclude any specified variety or cultivar from the order, the Minister shall—
 
   - **(a)** consult with the Authority and the recognised product group; and
 
-  - **(b)** have regard to the matters specified in section 25(2).
+  - **(b)** have regard to the matters specified in section 25(3).
 
 ## History
 
 - Section 32 heading: amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 32(1): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 32(2): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 32(2)(b): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 32(2)﻿(b): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 32(3): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 32(3)(b): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 32(3)﻿(b): amended, on 13 December 2016, by section 34 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 32(3)﻿(b): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 32(4): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 32(4)﻿(b): amended, on 13 December 2016, by section 34 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).

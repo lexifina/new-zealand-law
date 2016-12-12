@@ -10,7 +10,7 @@
 
 - **(2)** The Authority may at any time revoke or vary a condition imposed under paragraph (b) or paragraph (c) of subsection (1) after giving such notice to the licensed exporter as is reasonable in all the circumstances.
 
-- **(3)** A licensed exporter who is dissatisfied with any condition imposed under subsection (1)(b) or (c), or any variation of a condition under subsection (2), may, within 30 days of receiving notice of the condition or variation concerned, request the Authority to reconsider its imposition or variation of the condition, and if necessary afford the exporter a hearing.
+- **(3)** A licensed exporter who is dissatisfied with any condition imposed under subsection (1)﻿(b) or (c), or any variation of a condition under subsection (2), may, within 30 days of receiving notice of the condition or variation concerned, request the Authority to reconsider its imposition or variation of the condition, and if necessary afford the exporter a hearing.
 
 - **(4)** If the exporter requests a hearing on the matter, the Authority must appoint a time and place for the hearing and give reasonable notice of the appointed time and place to the exporter.
 

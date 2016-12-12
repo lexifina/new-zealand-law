@@ -1,9 +1,7 @@
 # Section 64: Consequential amendments
 
-- **(1)**
-
-- **(2)–(4)** *Amendment(s) incorporated in the Act(s).*
+*[repealed]*
 
 ## History
 
-- Section 64(1): repealed, on 3 July 1990, by section 2(4)(n) of the Ministry of Agriculture and Fisheries Amendment Act 1990 (1990 No 53).
+- Section 64: repealed, on 13 December 2016, by section 33 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).

@@ -8,6 +8,10 @@ The Authority shall, in addition to its functions under section 6, have in relat
 
 - **(c)** to promote compliance with such grade standards relating to prescribed products as may be prescribed by regulations made under this or any other Act:
 
-- **(d)** to institute and carry out such matters relating to the imposition and collection of a levy on any prescribed product as may be prescribed by regulations made under this Act:
+- **(d)**
 
 - **(e)** such other functions as may be conferred on the Authority in relation to prescribed products by or under this or any other Act.
+
+## History
+
+- Section 7(d): repealed, on 13 December 2016, by section 34 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).

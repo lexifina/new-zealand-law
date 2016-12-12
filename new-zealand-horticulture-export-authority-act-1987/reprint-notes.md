@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Horticulture Export Authority Amendment Act 2016
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
@@ -26,8 +28,6 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-New Zealand Horticulture Export Authority Amendment Act 2008
 
 New Zealand Horticulture Export Authority Amendment Act 2003
 
@@ -37,17 +37,13 @@ Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
 
 Public Audit Act 2001 (2001 No 10): sections 52, 53
 
-Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 5(1)(c)
+Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 5(1)﻿(c)
 
 New Zealand Horticulture Export Authority Amendment Act 1992
 
 Judicature Amendment Act 1991 (1991 No 60): section 3(5)
 
 National Provident Fund Restructuring Act 1990 (1990 No 126): section 80
-
-Ministry of Agriculture and Fisheries Amendment Act 1990 (1990 No 53): section 2(4)(n)
-
-New Zealand Horticulture Export Authority Amendment Act (No 2) 1990 (1990 No 47)
 
 Land Tax Amendment Act 1989 (1989 No 50): section 10
 

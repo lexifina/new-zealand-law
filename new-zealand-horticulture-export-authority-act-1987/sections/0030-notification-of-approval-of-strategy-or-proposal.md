@@ -8,7 +8,7 @@
 
     - **(ii)** the date fixed under section 29 for the coming into force of the strategy; and
 
-    - **(iii)** that, from the date fixed for the coming into force of the strategy, any person who wishes to export the prescribed product will be required to hold an export licence; and
+    - **(iii)** that, from the date fixed for the coming into force of the strategy, any person who wishes to export the prescribed product will be required to hold an export licence that allows the licence holder to export the product to the intended market; and
 
     - **(iv)** the method by which application may be made for an export licence; and
 
@@ -34,10 +34,11 @@
 
     - **(i)** publish the amended date in the *Gazette*, and such trade journals or other publications as the Authority thinks fit; and
 
-    - **(ii)** notify the persons and bodies specified in subsection (1)(b); and
+    - **(ii)** notify the persons and bodies specified in subsection (1)﻿(b); and
 
   - **(b)** in every case, notify the amended date as soon as possible to the recognised product group and to all licensed exporters of the product.
 
 ## History
 
-- Section 30(1)(b): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 30(1)﻿(a)﻿(iii): amended, on 13 December 2016, by section 18 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 30(1)﻿(b): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).

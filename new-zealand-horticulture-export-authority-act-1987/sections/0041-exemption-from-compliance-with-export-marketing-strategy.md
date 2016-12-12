@@ -8,7 +8,7 @@
 
   - **(a)** the granting of the exemption would not unduly prejudice the current export marketing strategy for the product; or
 
-  - **(b)** notwithstanding any prejudice to the current export market strategy, the granting of the exemption could benefit the export marketing of that product, or of horticultural products generally, or would otherwise be in the interests of New Zealand; or
+  - **(b)** notwithstanding any prejudice to the current export marketing strategy, the granting of the exemption could benefit the export marketing of that product, or of horticultural products generally, or would otherwise be in the interests of New Zealand; or
 
   - **(c)** failure to grant the exemption would cause undue hardship to the applicant,—
 
@@ -19,3 +19,7 @@
 - **(5)** Where in all the circumstances it is not practicable for the application to be made or the exemption to be granted in writing, the application or grant may be made orally, but shall be reduced to writing as soon as possible.
 
 - **(6)** The Authority, or any member or officer authorised by the Authority in that behalf, may at any time revoke an exemption granted under this section, or revoke or vary any conditions attached to any such exemption, after giving such notice to the licensed exporter as is reasonable in all the circumstances.
+
+## History
+
+- Section 41(3)﻿(b): amended, on 13 December 2016, by section 26 of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
