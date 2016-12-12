@@ -202,8 +202,6 @@
 |  |  |  |
 | The New Zealand Council for Educational Research |  | New Zealand Council for Educational Research Act 1972 (1972 No 35) |
 |  |  |  |
-| The New Zealand Horticulture Export Authority |  | New Zealand Horticulture Export Authority Act 1987 (1987 No 93) |
-|  |  |  |
 | The New Zealand Maori Arts and Crafts Institute |  | New Zealand Maori Arts and Crafts Institute Act 1963 (1963 No 51) |
 |  |  |  |
 | The New Zealand Trades Certification Board |  | Trades Certification Act 1966 (1966 No 6) |
@@ -236,6 +234,8 @@
 |  |  |  |
 | The Winston Churchill Memorial Trust Board |  | Winston Churchill Memorial Trust Board Act 1965 (1965 No 39) |
 |  |  |  |
+
+> Schedule 1 Part 2: amended, on 13 December 2016, by section 35(2) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 > Schedule 1 Part 2: amended, on 1 June 2010, by section 12 of the Carter Observatory Act Repeal Act 2010 (2010 No 34).
 

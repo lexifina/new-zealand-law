@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99): section 35
+
 Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): section 42
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 78
@@ -29,7 +31,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Carter Observatory Act Repeal Act 2010 (2010 No 34): section 12
 
-Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): section 185
+Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): section 185
 
 Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65): section 20
 
@@ -43,7 +45,7 @@ Masterton Trust Lands Act 2003 (2003 No 1 (L)): section 36
 
 Local Government Act 2002 (2002 No 84): section 262
 
-Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): section 28(1)
+Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): section 28(1)
 
 Education Standards Act 2001 (2001 No 88): section 17
 
@@ -53,7 +55,7 @@ Public Audit Act 2001 (2001 No 10): section 52
 
 Museum of Transport and Technology Act 2000 (2000 No 1 (P)): section 28(2)
 
-Children's Health Camps Board Dissolution Act 1999 (1999 No 141): section 7
+Children's Health Camps Board Dissolution Act 1999 (1999 No 141): section 7
 
 Local Authorities (Members' Interests) Order 1997 (SR 1997/112)
 
@@ -107,7 +109,7 @@ Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48): sections 
 
 Protection of Personal and Property Rights 1988 (1988 No 4): section 117(3)
 
-New Zealand Horticulture Export Authority Act 1987 (1987 No 93): section 64(3)
+New Zealand Horticulture Export Authority Act 1987 (1987 No 93): section 64(3)
 
 Sport, Fitness, and Leisure Act 1987 (1987 No 13): section 40(1)﻿(d)
 
@@ -135,7 +137,7 @@ Local Authorities (Members' Interests) Amendment Act 1979 (1979 No 97)
 
 Local Government Amendment Act 1979 (1979 No 59): section 8(3)
 
-New Zealand National Airways Corporation Dissolution Act 1978 (1978 No 48): section 4(8)﻿(h)
+New Zealand National Airways Corporation Dissolution Act 1978 (1978 No 48): section 4(8)﻿(h)
 
 Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1978 (1978 No 29): section 16
 
@@ -145,7 +147,7 @@ Local Government Amendment Act (No 3) 1977 (1977 No 122): section 8(1)
 
 Town and Country Planning Act 1977 (1977 No 121): section 178(2)
 
-Queen Elizabeth the Second National Trust Act 1977 (1977 No 102): section 14(2)
+Queen Elizabeth the Second National Trust Act 1977 (1977 No 102): section 14(2)
 
 Reserves Act 1977 (1977 No 66): section 124(2)
 
@@ -177,7 +179,7 @@ Pacific Islands Polynesian Education Foundation Act 1972 (1972 No 138): section
 
 Fire Services Act 1972 (1972 No 119): section 100(1)
 
-New Zealand Council for Educational Research Act 1972 (1972 No 35): section 34(2)
+New Zealand Council for Educational Research Act 1972 (1972 No 35): section 34(2)
 
 National Art Gallery, Museum, and War Memorial Act 1972 (1972 No 11): section 31
 
