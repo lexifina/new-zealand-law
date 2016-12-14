@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016
+
 Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82): section 11
 
 Senior Courts Act 2016 (2016 No 48): section 183(c)

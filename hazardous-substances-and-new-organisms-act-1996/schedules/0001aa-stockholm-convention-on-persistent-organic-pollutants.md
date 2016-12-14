@@ -661,18 +661,26 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Use | TermiticideTermiticide in structures of housesTermiticide (subterranean)Wood treatmentIn use in underground cable boxes |  |
 | Hexabromobiphenyl*CAS No: 36355-01-8 | Production | None |
 | Use | None |  |
+| Hexabromocyclododecane | Production | As allowed for the parties listed in the Register in accordance with the provisions of Part VII of this Annex |
+| Use | Expanded polystyrene and extruded polystyrene in buildings in accordance with the provisions of Part VII of this Annex |  |
 | Hexabromodiphenyl ether* andheptabromodiphenyl ether* | Production | None |
 | Use | Articles in accordance with the provisions of Part IV of this Annex |  |
 | HexachlorobenzeneCAS No: 118-74-1 | Production | As allowed for the Parties listed in the Register |
 | Use | IntermediateSolvent in pesticideClosed system site limited intermediate |  |
+| Hexachlorobutadiene CAS No: 87-68-3 | Production | None |
+| Use | None |  |
 | Lindane*CAS No: 58-89-9 | Production | None |
 | Use | Human health pharmaceutical for control of head lice and scabies as second line treatment |  |
 | Mirex*CAS No: 2385-85-5 | Production | As allowed for the Parties listed in the Register |
 | Use | Termiticide |  |
 | Pentachlorobenzene*CAS No: 608-93-5 | Production | None |
 | Use | None |  |
+| Pentachlorophenol and its salts and esters | Production | As allowed for the parties listed in the Register in accordance with the provisions of Part VIII of this Annex |
+| Use | Pentachlorophenol for utility poles and cross-arms in accordance with the provisions of Part VIII of this Annex |  |
 | Polychlorinated Biphenyls (PCB)* | Production | None |
 | Use | Articles in use in accordance with the provisions of Part II of this Annex |  |
+| Polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene | Production | Intermediates in production of polyfluorinated naphthalenes, including octafluoronaphthalene |
+| Use | Production of polyfluorinated naphthalenes, including octafluoronaphthalene |  |
 | Technical endosulfan*CAS No: 115-29-7 and its related isomers* CAS No: 959-98-8 and CAS No: 33213-65-9 | Production | As allowed for the parties listed in the Register of Specific Exemptions |
 | Use | Crop-pest complexes as listed in accordance with the provisions of Part VI of this Annex |  |
 | Tetrabromodiphenyl ether* andpentabromodiphenyl ether* | Production | None |
@@ -699,13 +707,19 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 
 - **(iv)** All the specific exemptions in this Annex may be exercised by Parties that have registered exemptions in respect of them in accordance with Article 4 with the exception of the use of polychlorinated biphenyls in articles in use in accordance with the provisions of Part II, and the use of hexabromodiphenyl ether and heptabromodiphenyl ether in accordance with the provisions of Part IV, and the use of tetrabromodiphenyl ether and pentabromodiphenyl ether in accordance with the provisions of Part V of this Annex, which may be exercised by all Parties;
 
-- **(v)** Technical endosulfan (CAS No:115-29-7), its related isomers (CAS No: 959-98-8 and CAS No: 33213-65-9) and endosulfan sulfate (CAS No: 1031-07-8) were assessed and identified as persistent organic pollutants.
+- **(v)** Technical endosulfan (CAS No:115-29-7), its related isomers (CAS No: 959-98-8 and CAS No: 33213-65-9) and endosulfan sulfate (CAS No: 1031-07-8) were assessed and identified as persistent organic pollutants;
 
-> Schedule 1AA Annex A Part I table: amended, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+- **(vi)** Pentachlorophenol (CAS No: 87-86-5), sodium pentachlorophenate (CAS No: 131-52-2 and 27735-64-4 (as monohydrate) and pentachlorophenyl laurate (CAS No: 3772-94-9), when considered together with their transformation product pentachloroanisole (CAS No: 1825-21-4), were identified as persistent organic pollutants.
 
-> Schedule 1AA Annex A Part I note (iv): substituted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+> Schedule 1AA Annex A Part I table: amended, on 15 December 2016, by clause 4(1) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
 
-> Schedule A Annex A Part I note (v): added, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+> Schedule 1AA Annex A Part I table: amended, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 1AA Annex A Part I note (iv): substituted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 1AA Annex A Part I note (v): added, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 1AA Annex A Part I note (vi): inserted, on 15 December 2016, by clause 4(2) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
 
 ### Part II: Polychlorinated biphenyls
 
@@ -749,6 +763,10 @@ For the purpose of this Annex:
 - **(a)** Hexabromodiphenyl ether and heptabromodiphenyl ether mean 2,2′,4,4′,5,5′-hexabromodiphenyl ether (BDE-153, CAS No: 68631-49-2), 2,2′,4,4′,5,6′-hexabromodiphenyl ether (BDE-154, CAS No: 207122-15-4), 2,2′,3,3′,4,5′,6-heptabromodiphenyl ether (BDE-175, CAS No: 446255-22-7), 2,2′,3,4,4′,5′,6-heptabromodiphenyl ether (BDE-183, CAS No: 207122-16-5) and other hexa- and heptabromodiphenyl ethers present in commercial octabromodiphenyl ether.
 
 - **(b)** Tetrabromodiphenyl ether and pentabromodiphenyl ether means 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47, CAS No: 5436-43-1) and 2,2′,4,4′,5-pentabromodiphenyl ether (BDE-99, CAS No: 60348-60-9) and other tetra- and pentabromodiphenyl ethers present in commercial pentabromodiphenyl ether.
+
+- **(c)** Hexabromocyclododecane means hexabromocyclododecane (CAS No: 25637-99-4), 1,2,5,6,9,10-hexabromocyclododecane (CAS No: 3194-55-6) and its main diastereoisomers: alpha-hexabromocyclododecane (CAS No: 134237-50-6); beta-hexabromocyclododecane (CAS No: 134237-51-7); and gamma-hexabromocyclododecane (CAS No: 134237-52-8).
+
+> Schedule 1AA Annex A Part III paragraph (c): inserted, on 15 December 2016, by clause 4(3) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
 
 ### Part IV: Hexabromodiphenyl ether and heptabromodiphenyl ether
 
@@ -814,6 +832,19 @@ Specific exemptions may be available for the use of endosulfan for the following
 | Groundnuts |  | Aphids |
 | Mustard |  | Aphids, gall midge |
 
+### Part VII: Hexabromocyclododecane
+
+> Schedule 1AA Annex A Part VII: inserted, on 15 December 2016, by clause 4(4) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+
+Each Party that has registered for the exemption pursuant to Article 4 for the production and use of hexabromocyclododecane for expanded polystyrene and extruded polystyrene in buildings shall take necessary measures to ensure that expanded polystyrene and extruded polystyrene containing hexabromocyclododecane can be easily identified by labelling or other means throughout its life cycle.
+
+### Part VIII: Pentachlorophenol and its salts and esters
+
+> Schedule 1AA Annex A Part VIII: inserted, on 15 December 2016, by clause 4(4) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+
+Each Party that has registered for the exemption, pursuant to Article 4, for the production and use of pentachlorophenol for utility poles and cross-arms shall take the necessary measures to ensure that utility poles and cross-arms containing pentachlorophenol can be easily identified by labelling or other means throughout their life cycles.
+Articles treated with pentachlorophenol should not be reused for purposes other than those exempted.
+
 ### Annex B: Restriction
 
 ### Part I
@@ -849,7 +880,7 @@ Specific exemptions may be available for the use of endosulfan for the following
 
 - **(iv)** All the specific exemptions in this Annex may be exercised by Parties that have registered in respect of them in accordance with Article 4.
 
-> Schedule 1AA Annex B Part I table: substituted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+> Schedule 1AA Annex B Part I table: substituted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
 ### Part II: DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)
 
@@ -958,13 +989,15 @@ This Annex applies to the following persistent organic pollutants when formed an
 
 | Chemical |
 | --- |
-| Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF)Hexachlorobenzene (HCB) (CAS No: 118-74-1)Pentachlorobenzene (PeCB) (CAS No: 608-93-5)Polychlorinated biphenyls (PCB) |
+| Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF)Polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthaleneHexachlorobenzene (HCB) (CAS No: 118-74-1)Pentachlorobenzene (PeCB) (CAS No: 608-93-5)Polychlorinated biphenyls (PCB) |
 
-> Schedule 1AA Annex C Part I table: amended, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+> Schedule 1AA Annex C Part I table: amended, on 15 December 2016, by clause 4(5) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+
+> Schedule 1AA Annex C Part I table: amended, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
 ### Part II: Source categories
 
-Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlorinated dibenzo-p-dioxins and dibenzofurans are unintentionally formed and released from thermal processes involving organic matter and chlorine as a result of incomplete combustion or chemical reactions.
+Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlorinated dibenzo-p-dioxins and dibenzofurans, polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene, are unintentionally formed and released from thermal processes involving organic matter and chlorine as a result of incomplete combustion or chemical reactions.
 The following industrial source categories have the potential for comparatively high formation and release of these chemicals to the environment:
 
 - **(a)** Waste incinerators, including co-incinerators of municipal, hazardous or medical waste or of sewage sludge;
@@ -983,11 +1016,13 @@ The following industrial source categories have the potential for comparatively 
 
   - **(iv)** Secondary zinc production.
 
-> Schedule 1AA Annex C Part II: amended, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+> Schedule 1AA Annex C Part II: amended, on 15 December 2016, by clause 4(6) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+
+> Schedule 1AA Annex C Part II: amended, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
 ### Part III: Source categories
 
-Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlorinated dibenzo-p-dioxins and dibenzofurans may also be unintentionally formed and released from the following source categories, including:
+Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlorinated dibenzo-p-dioxins and dibenzofurans, polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene, may also be unintentionally formed and released from the following source categories, including:
 
 - **(a)** Open burning of waste, including burning of landfill sites;
 
@@ -1015,7 +1050,9 @@ Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlori
 
 - **(m)** Waste oil refineries.
 
-> Schedule 1AA Annex C Part III: amended, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+> Schedule 1AA Annex C Part III: amended, on 15 December 2016, by clause 4(7) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+
+> Schedule 1AA Annex C Part III: amended, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
 ### Part IV: Definitions
 
