@@ -22,11 +22,11 @@
 
   - **(d)** has in possession in any conservation area any animal or animal product; or
 
-  - **(e)** whether or not any animal or animal product is taken, takes or uses in or over any conservation area any aircraft, dog, hunting weapon, net, poison, ship, snare, or vehicle, for the purpose of molesting, pursuing, capturing, killing, poisoning, tranquillising, trapping, or immobilising, by any means, any animal; or
+  - **(e)** whether or not any animal or animal product is taken, takes or uses in or over any conservation area any aircraft, dog, hunting weapon, net, trap, poison, ship, snare, or vehicle, for the purpose of molesting, pursuing, capturing, killing, poisoning, tranquillising, trapping, or immobilising, by any means, any animal; or
 
   - **(f)** takes any animal product in a conservation area; or
 
-  - **(g)** whether or not any animal product is taken, takes or uses in or over any conservation area any aircraft, dog, net, ship, or vehicle, for the purpose of taking any animal product; or
+  - **(g)** whether or not any animal product is taken, takes or uses in or over any conservation area any aircraft, dog, net, trap, ship, or vehicle, for the purpose of taking any animal product; or
 
   - **(h)** enters any conservation area with a hunting weapon, net, trap, or snare, or with poison; or
 
@@ -45,3 +45,5 @@
 ## History
 
 - Section 38(4): amended, on 2 May 1996, by section 4 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 38(4)﻿(e): amended, on 17 December 2016, by section 26 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 38(4)﻿(g): amended, on 17 December 2016, by section 26 of the Statutes Amendment Act 2016 (2016 No 104).
