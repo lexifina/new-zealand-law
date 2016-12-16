@@ -16,4 +16,4 @@
 
   - **(c)** unless otherwise stated, apply and have effect subject to any contrary intention expressed in the Act under which the trustees are incorporated.
 
-- **(4)** Nothing in subsection (3)⁠(c) affects any Act which applies to all trustees, whether corporations or not.
+- **(4)** Nothing in subsection (3)﻿(c) affects any Act which applies to all trustees, whether corporations or not.

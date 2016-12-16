@@ -38,6 +38,7 @@
 
 *Restructuring of community trusts*
 
+- [Section 16A: Adjustment to areas or regions of adjoining community trusts](sections/0016a-adjustment-to-areas-or-regions-of-adjoining-community-trusts.md)
 - [Section 17: Merger of community trusts](sections/0017-merger-of-community-trusts.md)
 - [Section 18: Formation of separate community trusts in place of existing community trust](sections/0018-formation-of-separate-community-trusts-in-place-of-existing-community.md)
 
