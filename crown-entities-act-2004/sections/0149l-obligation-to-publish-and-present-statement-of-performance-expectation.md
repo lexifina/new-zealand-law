@@ -4,7 +4,7 @@
 
 - **(2)** However, if the final statement of performance expectations relates to a period commencing on or after the next Budget day, the responsible Minister may require the Crown entity not to publish the statement in the pre-Budget period.
 
-- **(3)** The responsible Minister (or another entity's responsible Minister, if subsection (5) applies) must present a copy of the final statement of performance expectations to the House of Representatives—
+- **(3)** The responsible Minister (or another Minister, if subsection (5) applies) must present a copy of the final statement of performance expectations to the House of Representatives—
 
   - **(a)** in the same document as the entity's annual report for the previous financial year (*see* section 150); or
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 149L: inserted, on 1 July 2014, by section 58 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 149L(3): amended, on 17 December 2016, by section 42 of the Statutes Amendment Act 2016 (2016 No 104).
