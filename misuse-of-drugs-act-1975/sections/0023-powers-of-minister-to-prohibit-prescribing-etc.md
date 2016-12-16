@@ -16,7 +16,7 @@
 
   - **(c)** in the case of a veterinarian, except on the recommendation of the Veterinary Council of New Zealand; or
 
-  - **(ca)** in the case of a midwife, except on the recommendation of the Nursing Council of New Zealand; or
+  - **(ca)** in the case of a midwife, except on the recommendation of the Midwifery Council; or
 
   - **(d)** in the case of a pharmacist, except on the recommendation of the Pharmacy Council; or
 
@@ -51,6 +51,7 @@
 - Section 23(1)﻿(aa): repealed, on 1 July 2014, by section 44(2) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 23(2)﻿(c): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 23(2)﻿(ca): inserted, on 28 August 1990, by section 16(2) of the Nurses Amendment Act 1990 (1990 No 107).
+- Section 23(2)﻿(ca): amended, on 17 December 2016, by section 68 of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 23(2)﻿(ca): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(2)﻿(d): amended, on 22 June 2005, by section 15 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 23(2)﻿(da): inserted, on 1 July 2014, by section 44(3) of the Medicines Amendment Act 2013 (2013 No 141).
