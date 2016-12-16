@@ -12,8 +12,12 @@
 
 - **(3)** There may be paid to any honorary fishery officer out of money appropriated by Parliament for the purpose—
 
-  - **(a)** an honorarium not exceeding $1,000 in any one year; and
+  - **(a)** an honorarium at a rate determined by the chief executive; and
 
   - **(b)** reimbursement of actual and reasonable expenses incurred in the course of carrying out his or her powers and duties, where the chief executive has given prior authorisation and has subsequently approved the expenses.
 
 - **(4)** No person appointed as an honorary fishery officer under this section shall be deemed to be employed by the Crown by reason of the appointment or any money paid to the person under this section.
+
+## History
+
+- Section 197(3)﻿(a): amended, on 17 December 2016, by section 49 of the Statutes Amendment Act 2016 (2016 No 104).

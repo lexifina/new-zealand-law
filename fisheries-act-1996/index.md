@@ -14,6 +14,7 @@
 - [Section 4: Meaning of terms overseas person, ordinarily resident in New Zealand, and nominee](sections/0004-meaning-of-terms-overseas-person-ordinarily-resident-in-new-zealand-an.md) *(repealed)*
 - [Section 5: Application of international obligations and Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](sections/0005-application-of-international-obligations-and-treaty-of-waitangi-fisher.md)
 - [Section 6: Application of Resource Management Act 1991](sections/0006-application-of-resource-management-act-1991.md)
+- [Section 6A: Transitional, savings, and related provisions](sections/0006a-transitional-savings-and-related-provisions.md)
 - [Section 7: Act to bind the Crown](sections/0007-act-to-bind-the-crown.md)
 
 ### Part 2: Purpose and principles
@@ -997,6 +998,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions.md)
 - [Schedule 1A: Agreement for the implementation of the provisions of the United Nations Convention on the Law of the Sea of 10 December 1982 relating to the conservation and management of straddling fish stocks and highly migratory fish stocks](schedules/0001a-agreement-for-the-implementation-of-the-provisions-of-the-united-natio.md)
 - [Schedule 1](schedules/0001.md)
 - [Schedule 2: Stocks whose abundance is highly variable](schedules/0002-stocks-whose-abundance-is-highly-variable.md)

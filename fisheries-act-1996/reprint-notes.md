@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2016 (2016 No 104):
+Part 12
+
 Fisheries (Schedule 8) Order 2016 (LI 2016/145): clause 4
 
 Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144): clauses 6–8
