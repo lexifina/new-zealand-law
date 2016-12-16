@@ -1,4 +1,4 @@
-# Schedule 1A
+# Schedule 1A: Departmental agencies and their host departments
 
 *Made under ss 27A, 30A*
 

@@ -138,9 +138,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(ab)** includes a Crown entity; and
 
-- **(aba)** organisations named or described in Schedule 4, and companies named in Schedule 4A, of the Public Finance Act 1989; and
+- **(aba)** includes organisations named or described in Schedule 4, and companies named in Schedule 4A, of the Public Finance Act 1989; and
 
-- **(ac)** includes a Crown Research Institute; and
+- **(ac)**
 
 - **(b)** includes the education service; but
 
@@ -211,7 +211,8 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *senior executive service*: repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 *State services* paragraph (ab): inserted, on 25 January 2005, by section 4(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 *State services* paragraph (aba): inserted, on 18 July 2013, by section 6(6) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 2 *State services* paragraph (ac): inserted, on 25 January 2005, by section 4(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *State services* paragraph (aba): amended, on 17 December 2016, by section 106(1) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 2 *State services* paragraph (ac): repealed, on 17 December 2016, by section 106(2) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 2 *State services* paragraph (b): amended, on 1 January 2001, by section 108(b) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2 *State services* paragraph (c)﻿(vi): substituted, on 25 January 2005, by section 4(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 *stewardship*: inserted, on 18 July 2013, by section 6(7) of the State Sector Amendment Act 2013 (2013 No 49).
