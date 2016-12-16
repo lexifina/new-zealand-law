@@ -2,9 +2,9 @@
 
 - **(1)** A driver must—
 
-  - **(a)** retain a logbook required to be maintained by that driver under section 30ZF for a period of 36 months after the date of the last entry in that logbook; and
+  - **(a)** retain a logbook required to be maintained by that driver under section 30ZF for a period of 12 months after the date of the last entry in that logbook; and
 
-  - **(b)** in the case of a driver who is an employee, deliver a copy of each completed logbook record to the driver's employer within 14 days after completing that record, and the employer must retain the copy of each logbook record for a period of 36 months from the date of the record.
+  - **(b)** in the case of a driver who is an employee, deliver a copy of each completed logbook record to the driver's employer within 14 days after completing that record, and the employer must retain the copy of each logbook record for a period of 12 months from the date of the record.
 
 - **(1A)** Despite anything in subsection (1), if the logbook only contains entries for a light RUC vehicle (as defined in section 5(1) of the Road User Charges Act 2012), the driver must retain the logbook only for a period of 12 months.
 
@@ -35,7 +35,7 @@
 ## History
 
 - Section 30ZH: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30ZH(1)﻿(a): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
-- Section 30ZH(1)﻿(b): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
+- Section 30ZH(1)﻿(a): amended, on 17 December 2016, by section 59 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 30ZH(1)﻿(b): amended, on 17 December 2016, by section 59 of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 30ZH(1A): inserted, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 30ZH(2)﻿(a): amended, on 1 October 2007, by section 6 of the Land Transport Amendment Act 2007 (2007 No 66).

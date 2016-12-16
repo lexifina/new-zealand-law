@@ -1,10 +1,10 @@
 # Section 98: Release of vehicle after 28 days
 
-- **(1)** On or after the close of the 28-day impoundment period, the person in respect of the vehicle, or a person authorised for the purpose by the person, or a bailiff or a constable executing a warrant to seize property under section 94 of the Summary Proceedings Act 1957, or a Registrar, bailiff, or constable executing a warrant of confiscation under section 132 of the Sentencing Act 2002, is entitled to remove the vehicle from storage by—
+- **(1)** On or after the close of the 28-day impoundment period, the owner of the vehicle, or a person authorised for the purpose by the owner, or a bailiff or a constable executing a warrant to seize property under section 94 of the Summary Proceedings Act 1957, or a Registrar, bailiff, or constable executing a warrant of confiscation under section 132 of the Sentencing Act 2002, is entitled to remove the vehicle from storage by—
 
   - **(a)** showing the storage provider proof of identity and either,—
 
-    - **(i)** in the case of the person in respect of the vehicle, or a person authorised for the purpose by him or her, proof of ownership of the vehicle or the owner's copy of the notice of acknowledgement of seizure and impoundment; or
+    - **(i)** in the case of the owner of the vehicle, or a person authorised for the purpose by him or her, proof of ownership of the vehicle or the owner's copy of the notice of acknowledgement of seizure and impoundment; or
 
     - **(ii)** in the case of a Registrar, bailiff, or constable, the warrant; and
 
@@ -69,8 +69,8 @@
 ## History
 
 - Section 98(1): substituted, on 1 December 2009, by section 25(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 98(1): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 98(1)﻿(a)﻿(i): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 98(1): amended, on 17 December 2016, by section 60(1) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 98(1)﻿(a)﻿(i): amended, on 17 December 2016, by section 60(2) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 98(2): amended, on 1 December 2009, by section 25(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(4): amended, on 1 December 2009, by section 25(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(4)﻿(a): amended, on 16 January 2006, by section 52 of the Land Transport Amendment Act 2005 (2005 No 77).

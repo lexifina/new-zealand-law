@@ -8,7 +8,7 @@
 
   - **(c)** material formulated by a specialist public sector organisation or a specialist private sector organisation:
 
-  - **(d)** any other material or document that, in the opinion of the Minister or the Agency, is too large or impractical to be printed as part of the rule.
+  - **(d)** any other material or document that, in the opinion of the Minister or the Agency (as the case may be), is too large or impractical to be printed as part of the rule.
 
 - **(2)** Material may be incorporated by reference in a rule—
 
@@ -50,6 +50,7 @@
 
 - Section 165: substituted, on 10 May 2011, by section 86 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 165(1)﻿(b): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Section 165(1)﻿(d): amended, on 17 December 2016, by section 62 of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 165(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 165(8): repealed, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 165(9): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
