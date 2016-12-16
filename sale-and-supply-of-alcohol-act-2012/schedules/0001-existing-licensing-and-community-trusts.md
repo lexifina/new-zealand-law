@@ -34,14 +34,18 @@ Hawarden Licensing Trust
 
 Mt Wellington Licensing Trust
 
-Parakai Licensing Trust
-
 Rimutaka Licensing Trust
 
 Te Kauwhata Licensing Trust
 
 Wiri Licensing Trust
 
+> Schedule 1 Part 2 Parakai Licensing Trust: repealed, on 17 December 2016, by section 93(1) of the Statutes Amendment Act 2016 (2016 No 104).
+
 ### Part 3: Community trusts
 
+Parakai Community Trust
+
 Porirua Community Trust
+
+> Schedule 1 Part 3 Parakai Community Trust: inserted, on 17 December 2016, by section 93(2) of the Statutes Amendment Act 2016 (2016 No 104).

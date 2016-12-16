@@ -679,6 +679,7 @@
 - [Section 413: Interpretation of documents constituting certain existing bodies corporate](sections/0413-interpretation-of-documents-constituting-certain-existing-bodies-corpo.md)
 - [Section 414: Permanent club charters unaffected](sections/0414-permanent-club-charters-unaffected.md)
 - [Section 415: Matters not completed by District Licensing Agencies](sections/0415-matters-not-completed-by-district-licensing-agencies.md)
+- [Section 415A: Application of amendments to section 360 and Schedule 1](sections/0415a-application-of-amendments-to-section-360-and-schedule-1.md)
 
 *Amendment to Children, Young Persons, and Their Families Act 1989*
 

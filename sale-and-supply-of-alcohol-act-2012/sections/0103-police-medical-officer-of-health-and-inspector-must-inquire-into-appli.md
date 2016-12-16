@@ -24,6 +24,10 @@
 
   - **(b)** if either has any matters in opposition to it, must file with the licensing committee a report on it within 15 working days after receiving the copy of it.
 
-- **(4)** The licensing committee may assume that, if no report is received from the Police or Medical Officer of Health within 15 working days after sending the copy of the application to them, the Police or Medical Officer of Health does not oppose the application.
+- **(4)** The licensing committee may assume that, if no report is received from the Police or Medical Officer of Health within 15 working days after the Police or Medical Officer of Health received the copy of the application, the Police or Medical Officer of Health does not oppose the application.
 
 - **(5)** The secretary must send to the applicant a copy of any report filed with the licensing committee under this section.
+
+## History
+
+- Section 103(4): amended, on 17 December 2016, by section 89 of the Statutes Amendment Act 2016 (2016 No 104).
