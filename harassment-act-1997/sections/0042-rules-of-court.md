@@ -36,12 +36,12 @@
 
   - **(g)** provide for information about proceedings under this Act to be transferred between courts (whether District Courts, Family Courts, the High Court, the Court of Appeal, or the Supreme Court), including (without limitation) between different courts, or between different divisions of the same court, or between courts exercising civil jurisdiction and courts exercising criminal jurisdiction, or between courts exercising appellate jurisdiction and courts exercising original jurisdiction:
 
-  - **(h)** apply, with or without modification, provisions of the District Courts Rules 2009.
+  - **(h)** apply, with or without modification, provisions of the District Courts Rules 2014.
 
-- **(3)** In the absence of any rules under this section or in any situation not covered by any such rules, the District Courts Rules 2009 apply, with all necessary modifications, to proceedings under this Act.
+- **(3)** In the absence of any rules under this section or in any situation not covered by any such rules, the District Courts Rules 2014 apply, with all necessary modifications, to proceedings under this Act.
 
 ## History
 
 - Section 42(2)﻿(g): amended, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
-- Section 42(2)﻿(h): amended, on 1 November 2009, pursuant to rule 17.1 of the District Court Rules 2009 (SR 2009/257).
-- Section 42(3): amended, on 1 November 2009, pursuant to rule 17.1 of the District Court Rules 2009 (SR 2009/257).
+- Section 42(2)﻿(h): amended, on 17 December 2016, by section 55(1) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 42(3): amended, on 17 December 2016, by section 55(2) of the Statutes Amendment Act 2016 (2016 No 104).

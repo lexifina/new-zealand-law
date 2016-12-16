@@ -19,14 +19,15 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2016 (2016 No 104):
+Part 14
+
 Senior Courts Act 2016 (2016 No 48): section 183(c)
 
 Harmful Digital Communications Act 2015 (2015 No 63):
 Part 2 subpart 2
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-District Court Rules 2009 (SR 2009/257): rule 17.1
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
