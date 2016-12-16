@@ -58,11 +58,11 @@
 
 ## History
 
-- Section 26(3)﻿(i): repealed, on 15 December 1995, by section 6(2) of the Commodity Levies Amendment Act 1995 (1995 No 85).
-- Section 26(3)﻿(l): repealed, on 15 December 1995, by section 5(2)﻿(a) of the Commodity Levies Amendment Act 1995 (1995 No 85).
-- Section 26(3)﻿(ma): repealed, on 15 December 1995, by section 5(2)﻿(a) of the Commodity Levies Amendment Act 1995 (1995 No 85).
-- Section 26(3)﻿(mb): repealed, on 15 December 1995, by section 5(2)﻿(a) of the Commodity Levies Amendment Act 1995 (1995 No 85).
-- Section 26(3)﻿(mc): repealed, on 15 December 1995, by section 5(2)﻿(a) of the Commodity Levies Amendment Act 1995 (1995 No 85).
-- Section 26(3)﻿(n): repealed, on 15 December 1995, by section 6(2) of the Commodity Levies Amendment Act 1995 (1995 No 85).
-- Section 26(3)﻿(s): repealed, on 15 December 1995, by section 7(2) of the Commodity Levies Amendment Act 1995 (1995 No 85).
-- Section 26(4): amended, on 15 December 1995, by section 5(2)﻿(b) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(3)﻿(i): repealed, on 15 December 1995, by section 6(2) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(3)﻿(l): repealed, on 15 December 1995, by section 5(2)﻿(a) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(3)﻿(ma): repealed, on 15 December 1995, by section 5(2)﻿(a) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(3)﻿(mb): repealed, on 15 December 1995, by section 5(2)﻿(a) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(3)﻿(mc): repealed, on 15 December 1995, by section 5(2)﻿(a) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(3)﻿(n): repealed, on 15 December 1995, by section 6(2) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(3)﻿(s): repealed, on 15 December 1995, by section 7(2) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 26(4): amended, on 15 December 1995, by section 5(2)﻿(b) of the Commodity Levies Amendment Act 1995 (1995 No 85).

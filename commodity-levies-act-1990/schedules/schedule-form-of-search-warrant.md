@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under s 19(1)*
+*Made under s 19(1)*
 
 ## History
 

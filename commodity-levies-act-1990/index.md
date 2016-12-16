@@ -6,6 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Act binds the Crown](sections/0003-act-binds-the-crown.md)
 
 ### Part 1: Levy orders
@@ -19,7 +20,7 @@
 - [Section 10: Use of levy](sections/0010-use-of-levy.md)
 - [Section 11: Resolution of disputes](sections/0011-resolution-of-disputes.md)
 - [Section 12: Orders are confirmable instruments](sections/0012-orders-are-confirmable-instruments.md)
-- [Section 13: Levy orders to expire after 6 years](sections/0013-levy-orders-to-expire-after-6-years.md)
+- [Section 13: Levy orders in force no more than 6 years unless extended](sections/0013-levy-orders-in-force-no-more-than-6-years-unless-extended.md)
 
 ### Part 2: Miscellaneous provisions
 
@@ -39,4 +40,5 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions.md)
 - [Schedule: Form of search warrant](schedules/schedule-form-of-search-warrant.md) *(repealed)*

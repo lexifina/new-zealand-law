@@ -89,5 +89,5 @@
 - Section 2(1) *potential levy payer*: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 2(1) *support referendum*: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 2(1) *supporter*: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 2(1) *thing*: inserted, on 15 December 1995, by section 2 of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 2(1) *thing*: inserted, on 15 December 1995, by section 2 of the Commodity Levies Amendment Act 1995 (1995 No 85).
 - Section 2(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
