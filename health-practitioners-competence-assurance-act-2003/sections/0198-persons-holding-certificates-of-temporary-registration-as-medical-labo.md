@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 198(1): amended, on 1 August 2011, by clause 7(4) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
-- Section 198(3): amended, on 1 August 2011, by clause 7(5) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
+- Section 198(1): amended, on 1 August 2011, by clause 7(4) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
+- Section 198(3): amended, on 1 August 2011, by clause 7(5) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).

@@ -16,4 +16,4 @@
 | Podiatrists Board (being the Board continued by section 4B(1) of the Medical Auxiliaries Act 1966) |  | Practice of podiatry |
 | Psychologists Board (being the Board continued by section 3(1) of the Psychologists Act 1981) |  | Practice of psychology |
 
-> Schedule 2: amended, on 1 August 2011, by clause 7(6) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
+> Schedule 2: amended, on 1 August 2011, by clause 7(6) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 163(1): amended, on 1 August 2011, by clause 7(2) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
+- Section 163(1): amended, on 1 August 2011, by clause 7(2) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).

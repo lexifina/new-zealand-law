@@ -16,6 +16,13 @@
 
   - **(c)** it is in the public interest that the protections conferred by sections 59 to 62 should apply in respect of the activity.
 
-- **(4)** Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years after the date on which it is issued, but this subsection does not prevent the Minister from issuing another notice in respect of the same quality assurance activity.
+- **(4)** Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+- **(4A)** Subsection (4) does not prevent the Minister from issuing another notice in respect of the same quality assurance activity.
 
 - **(5)** The Director-General of Health may from time to time, by notice in the *Gazette*, state requirements relating to the form, content, and quality standards of an application under subsection (1); and such requirements may, without limitation, require statements in the application to be verified by statutory declaration.
+
+## History
+
+- Section 54(4): replaced, on 17 December 2016, by section 57 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 54(4A): inserted, on 17 December 2016, by section 57 of the Statutes Amendment Act 2016 (2016 No 104).

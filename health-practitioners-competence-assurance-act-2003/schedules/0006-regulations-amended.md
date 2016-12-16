@@ -6,7 +6,7 @@
 
 *Amendment(s) incorporated in the regulations.*
 
-### Accident Insurance (Insurer Returns) Regulations 1999 (SR 1999/163)
+### Accident Insurance (Insurer Returns) Regulations 1999 (SR 1999/163)
 
 *Amendment(s) incorporated in the regulations.*
 
@@ -38,7 +38,7 @@
 
 *Amendment(s) incorporated in the regulations.*
 
-### Criminal Investigations (Blood Samples) Regulations 1996 (SR 1996/190)
+### Criminal Investigations (Blood Samples) Regulations 1996 (SR 1996/190)
 
 *Amendment(s) incorporated in the regulations.*
 
@@ -90,7 +90,7 @@
 
 *Amendment(s) incorporated in the regulations.*
 
-### Health (Retention of Health Information) Regulations 1996 (SR 1996/343)
+### Health (Retention of Health Information) Regulations 1996 (SR 1996/343)
 
 *Amendment(s) incorporated in the regulations.*
 
