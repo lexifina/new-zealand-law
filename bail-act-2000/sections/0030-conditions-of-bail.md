@@ -12,7 +12,7 @@
 
   - **(b)** a condition that the defendant report to the Police at the time or times and at the place or places that the judicial officer or Registrar orders.
 
-- **(2A)** However, a Registrar must not impose an EM condition under subsection (2)(a) unless the prosecution agrees.
+- **(2A)** However, a Registrar must not impose an EM condition under subsection (2)﻿(a) unless the prosecution agrees.
 
 - **(3)** When considering bail pending sentencing, a judicial officer or Registrar may impose any condition that the judicial officer or Registrar considers reasonably necessary to ensure that the defendant takes the steps necessary for the proceedings to be progressed within a reasonable timeframe.
 

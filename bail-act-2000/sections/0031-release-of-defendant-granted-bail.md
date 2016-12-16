@@ -30,7 +30,7 @@
 
 - Section 31: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 31(1A): inserted, on 4 September 2013, by section 20(1) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 31(2)(c): amended, on 4 September 2013, by section 20(2) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 31(3)(a): amended, on 4 September 2013, by section 20(3) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 31(3)(b): amended, on 4 September 2013, by section 20(4) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 31(2)﻿(c): amended, on 4 September 2013, by section 20(2) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 31(3)﻿(a): amended, on 4 September 2013, by section 20(3) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 31(3)﻿(b): amended, on 4 September 2013, by section 20(4) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 31(4): amended, on 4 September 2013, by section 20(5) of the Bail Amendment Act 2013 (2013 No 66).

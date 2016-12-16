@@ -14,9 +14,9 @@
 
   - **(a)** that permits publication of other details; or
 
-  - **(b)** that prohibits publication of all or any of the details set out in subsection (1)(a) to (d).
+  - **(b)** that prohibits publication of all or any of the details set out in subsection (1)﻿(a) to (d).
 
-- **(3)** The general prohibition on publication of details of a bail hearing under subsection (1), and any specific prohibition that is ordered under subsection (2)(b), applies until—
+- **(3)** The general prohibition on publication of details of a bail hearing under subsection (1), and any specific prohibition that is ordered under subsection (2)﻿(b), applies until—
 
   - **(a)** the conclusion of the defendant's trial; or
 

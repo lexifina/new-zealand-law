@@ -1,10 +1,20 @@
 # Section 14: Exercise of discretion when considering bail pending appeal
 
-- **(1)** If a person is in custody or subject to a sentence of home detention under a conviction and is appealing the conviction or sentence, or both, the court must not grant bail unless it is satisfied on the balance of probabilities that it would be in the interests of justice in the particular case to do so.
+- **(1)** This section applies if an appellant—
+
+  - **(a)** is appealing his or her conviction or sentence, or both; and
+
+  - **(b)** is—
+
+    - **(i)** in custody; or
+
+    - **(ii)** in a home detention residence subject to a sentence of home detention.
+
+- **(1A)** The court must not grant bail to the appellant unless it is satisfied on the balance of probabilities that it would be in the interests of justice in the particular case to do so.
 
 - **(2)** The onus is on the appellant to show cause why bail should be granted.
 
-- **(3)** When considering the interests of justice under subsection (1) the court may, instead of the considerations in section 8, take into account the following considerations:
+- **(3)** When considering the interests of justice under subsection (1A) the court may, instead of the considerations in section 8, take into account the following considerations:
 
   - **(a)** the apparent strength of the grounds of appeal:
 
@@ -18,4 +28,6 @@
 
 ## History
 
-- Section 14(1): amended, on 23 October 2013, by section 4 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 14(1): replaced, on 17 December 2016, by section 8(1) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 14(1A): inserted, on 17 December 2016, by section 8(1) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 14(3): amended, on 17 December 2016, by section 8(2) of the Statutes Amendment Act 2016 (2016 No 104).

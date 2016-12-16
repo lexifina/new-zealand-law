@@ -1,6 +1,6 @@
 # Section 28: Warrant for detention of defendant remanded on bail
 
-If the defendant is granted bail under section 27 but the defendant is not released within the period specified in section 31(3)(a), a judicial officer or Registrar may—
+If the defendant is granted bail under section 27 but the defendant is not released within the period specified in section 31(3)﻿(a), a judicial officer or Registrar may—
 
 - **(a)** issue a warrant for the detention of the defendant in custody until a date, time, and place appointed for bail to be reconsidered (which date and time must be as soon as reasonably practicable); and
 

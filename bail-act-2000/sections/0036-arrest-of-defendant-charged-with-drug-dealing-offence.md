@@ -20,9 +20,9 @@
 
   - **(b)** release the defendant.
 
-- **(5)** If a defendant is released under subsection (4)(b), the defendant's bail continues in force in all respects as if the defendant had not been arrested under subsection (1).
+- **(5)** If a defendant is released under subsection (4)﻿(b), the defendant's bail continues in force in all respects as if the defendant had not been arrested under subsection (1).
 
-- **(6)** Despite subsections (4)(b) and (5), if a defendant was arrested under subsection (1)(d), the Judge may release the defendant under subsection (4)(b) only if—
+- **(6)** Despite subsections (4)﻿(b) and (5), if a defendant was arrested under subsection (1)﻿(d), the Judge may release the defendant under subsection (4)﻿(b) only if—
 
   - **(a)** the surety consents in writing to the release; or
 

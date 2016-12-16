@@ -6,7 +6,7 @@
 
   - **(b)** on the application of an EM assessor, make an order varying the EM address.
 
-- **(1A)** However, in the case of the variation of an EM condition, a High Court Judge may only make the following orders under subsection (1)(a) in relation to that EM condition:
+- **(1A)** However, in the case of the variation of an EM condition, a High Court Judge may only make the following orders under subsection (1)﻿(a) in relation to that EM condition:
 
   - **(a)** an order authorising absence from the EM address:
 
@@ -43,6 +43,6 @@
 - Section 34(1B): inserted, on 4 September 2013, by section 23(3) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 34(2): replaced, on 4 September 2013, by section 23(4) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 34(4): amended, on 4 September 2013, by section 23(5) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 34(4)(a): amended, on 4 September 2013, by section 23(5) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 34(4)(a)(iii): amended, on 4 September 2013, by section 23(6) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 34(4)(b): amended, on 4 September 2013, by section 23(5) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 34(4)﻿(a): amended, on 4 September 2013, by section 23(5) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 34(4)﻿(a)﻿(iii): amended, on 4 September 2013, by section 23(6) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 34(4)﻿(b): amended, on 4 September 2013, by section 23(5) of the Bail Amendment Act 2013 (2013 No 66).

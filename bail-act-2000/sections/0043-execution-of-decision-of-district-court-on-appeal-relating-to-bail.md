@@ -22,4 +22,4 @@
 
 - Section 43: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 43(1): amended, on 4 September 2013, by section 30(1) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 43(3)(a)(iii): amended, on 4 September 2013, by section 30(2) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 43(3)﻿(a)﻿(iii): amended, on 4 September 2013, by section 30(2) of the Bail Amendment Act 2013 (2013 No 66).

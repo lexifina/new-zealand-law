@@ -43,7 +43,7 @@
 ## History
 
 - Section 8: substituted, on 1 October 2007, by section 4 of the Bail Amendment Act 2007 (2007 No 26).
-- Section 8(1)(a): amended, on 17 December 2008, by section 4(1) of the Bail Amendment Act 2008 (2008 No 107).
+- Section 8(1)﻿(a): amended, on 17 December 2008, by section 4(1) of the Bail Amendment Act 2008 (2008 No 107).
 - Section 8(3): repealed, on 17 December 2008, by section 4(2) of the Bail Amendment Act 2008 (2008 No 107).
 - Section 8(4A): inserted, on 4 September 2013, by section 6 of the Bail Amendment Act 2013 (2013 No 66).
 - Section 8(4B): inserted, on 4 September 2013, by section 6 of the Bail Amendment Act 2013 (2013 No 66).

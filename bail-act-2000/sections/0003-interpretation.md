@@ -14,7 +14,7 @@ In this Act, unless the context otherwise requires,—
 
 **drug dealing offence** means—
 
-- **(a)** any offence against section 6 or 12C(1)(a) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug or a Class B controlled drug; or
+- **(a)** any offence against section 6 or 12C(1)﻿(a) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug or a Class B controlled drug; or
 
 - **(b)** an attempt to commit an offence referred to in paragraph (a)
 

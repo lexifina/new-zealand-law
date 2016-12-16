@@ -6,7 +6,7 @@
 
   - **(b)** on the application of an EM assessor, make an order varying the EM address.
 
-- **(1A)** However, in the case of the variation of an EM condition, the court may only make the following orders under subsection (1)(a) in relation to that EM condition:
+- **(1A)** However, in the case of the variation of an EM condition, the court may only make the following orders under subsection (1)﻿(a) in relation to that EM condition:
 
   - **(a)** an order authorising absence from the EM address:
 
@@ -45,5 +45,5 @@
 - Section 33(1B): inserted, on 4 September 2013, by section 22(3) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 33(2): amended, on 4 September 2013, by section 22(4) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 33(4): amended, on 4 September 2013, by section 22(5) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 33(5)(a)(iii): amended, on 4 September 2013, by section 22(6) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 33(5)﻿(a)﻿(iii): amended, on 4 September 2013, by section 22(6) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 33(6): amended, on 4 September 2013, by section 22(7) of the Bail Amendment Act 2013 (2013 No 66).

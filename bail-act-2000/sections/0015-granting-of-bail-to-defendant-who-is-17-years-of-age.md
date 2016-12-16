@@ -20,6 +20,6 @@
 
 - Section 15 heading: amended, on 4 September 2013, by section 9(1) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 15(1): replaced, on 4 September 2013, by section 9(2) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 15(2)(a): amended, on 4 September 2013, by section 9(3) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 15(2)(b): replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+- Section 15(2)﻿(a): amended, on 4 September 2013, by section 9(3) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 15(2)﻿(b): replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 15(3): amended, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).

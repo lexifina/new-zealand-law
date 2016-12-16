@@ -22,4 +22,4 @@
 
 - Section 46: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 46(1): amended, on 4 September 2013, by section 31(1) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 46(3)(a)(iii): amended, on 4 September 2013, by section 31(2) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 46(3)﻿(a)﻿(iii): amended, on 4 September 2013, by section 31(2) of the Bail Amendment Act 2013 (2013 No 66).

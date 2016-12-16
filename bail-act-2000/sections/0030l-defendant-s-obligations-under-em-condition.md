@@ -16,7 +16,7 @@
 
     - **(v)** to surrender himself or herself to Police custody; and
 
-  - **(c)** remain in the area of the EM address that has been defined by an EM assessor under section 30K, except when leaving the EM address as permitted under paragraph (b)(i) to (v); and
+  - **(c)** remain in the area of the EM address that has been defined by an EM assessor under section 30K, except when leaving the EM address as permitted under paragraph (b)﻿(i) to (v); and
 
   - **(d)** co-operate with, and comply with any lawful direction given by, an EM assessor; and
 

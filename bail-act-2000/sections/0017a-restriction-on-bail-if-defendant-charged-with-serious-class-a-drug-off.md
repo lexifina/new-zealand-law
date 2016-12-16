@@ -8,7 +8,7 @@
 
 - **(4)** In this section, **serious Class A drug offence** means—
 
-  - **(a)** an offence under section 6 or 12C(1)(a) of the Misuse of Drugs Act 1975 for contravention of section 6(1)(a), (b), (c), or (f) in relation to a Class A controlled drug; or
+  - **(a)** an offence under section 6 or 12C(1)﻿(a) of the Misuse of Drugs Act 1975 for contravention of section 6(1)﻿(a), (b), (c), or (f) in relation to a Class A controlled drug; or
 
   - **(b)** an attempt to commit an offence in paragraph (a).
 
