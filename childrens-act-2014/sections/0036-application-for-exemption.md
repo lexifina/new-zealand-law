@@ -14,7 +14,13 @@
 
     - **(iv)** the sentence expiry date (if any):
 
-  - **(c)** whether the person is subject to any conditions imposed under the Parole Act 2002 or the Criminal Justice Act 1985:
+  - **(c)** whether the person is subject to any conditions imposed under—
+
+    - **(i)** the Parole Act 2002; or
+
+    - **(ii)** the Sentencing Act 2002; or
+
+    - **(iii)** the Criminal Justice Act 1985:
 
   - **(d)** any other information prescribed by regulations made under section 33:
 
@@ -27,3 +33,7 @@
   - **(a)** whether the person has previously applied for an exemption, and the outcome of that application; and
 
   - **(b)** whether the person has ever had an exemption revoked.
+
+## History
+
+- Section 36(1)﻿(c): replaced, on 17 December 2016, by section 109 of the Statutes Amendment Act 2016 (2016 No 104).

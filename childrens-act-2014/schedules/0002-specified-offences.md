@@ -66,7 +66,7 @@
 
   - **(30)** section 191 (aggravated wounding or injury):
 
-  - **(31)** section 194 (assault on child):
+  - **(31)** section 194(a) (assault on child):
 
   - **(32)** section 195 (ill-treatment or neglect of child or vulnerable adult):
 
@@ -85,6 +85,8 @@
   - **(39)** section 210 (abduction of young person under 16).
 
 > Schedule 2 clause 1(2A): inserted, on 7 May 2015, by section 4 of the Vulnerable Children (Children’s Worker Safety Checking—Indecency Offence) Amendment Act 2015 (2015 No 46).
+
+> Schedule 2 clause 1(31): replaced, on 17 December 2016, by section 110 of the Statutes Amendment Act 2016 (2016 No 104).
 
 - **(2)** An offence that is equivalent to an offence against any section of the Crimes Act 1961 referred to in clause 1, but that was committed against a provision of the Crimes Act 1961 that has been repealed, is a specified offence.
 
