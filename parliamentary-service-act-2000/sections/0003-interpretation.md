@@ -20,11 +20,11 @@ In this Act, unless the context otherwise requires,—
 
 **electioneering** means—
 
-- **(a)** a communication of the kind described in section 3B(2)(a); and
+- **(a)** a communication of the kind described in section 3B(2)﻿(a); and
 
-- **(b)** an advertisement of the kind described in section 3B(2)(b); and
+- **(b)** an advertisement of the kind described in section 3B(2)﻿(b); and
 
-- **(c)** an advertisement of the kind described in section 3B(2)(c)
+- **(c)** an advertisement of the kind described in section 3B(2)﻿(c)
 
 **funding entitlements for parliamentary purposes** has the meaning given to it by section 3B
 

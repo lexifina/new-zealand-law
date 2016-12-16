@@ -2,7 +2,7 @@
 
 - **(1)** A member of the Parliamentary Service Commission may, by notice in writing, appoint a member of Parliament to attend 1 or more meetings of the Commission as the deputy of that member.
 
-- **(2)** No person who holds office as a Minister of the Crown or as a Parliamentary Under-Secretary may be appointed as the deputy of a member of the Commission who holds office under section 15(1)(d).
+- **(2)** No person who holds office as a Minister of the Crown or as a Parliamentary Under-Secretary may be appointed as the deputy of a member of the Commission who holds office under section 15(1)﻿(d).
 
 - **(3)** The appointment of a deputy ceases if—
 

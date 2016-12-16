@@ -8,6 +8,6 @@
 
   - **(c)** an obligation that, if entered into by a natural person, would not be required to be in writing may be entered into on behalf of the Corporation in writing or orally by a person acting under the Corporation's express or implied authority.
 
-- **(2)** Subclause (1)(b) and (c) do not prevent the Corporation from entering into any obligation in accordance with paragraph (a) of that subclause.
+- **(2)** Subclause (1)﻿(b) and (c) do not prevent the Corporation from entering into any obligation in accordance with paragraph (a) of that subclause.
 
 - **(3)** Despite subclause (1), no obligation entered into by or on behalf of the Corporation, under the authority of a general or specific resolution of the Corporation, is invalid only because the obligation was not entered into in accordance with this clause.

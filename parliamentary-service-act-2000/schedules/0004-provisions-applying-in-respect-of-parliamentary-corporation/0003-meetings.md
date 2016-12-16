@@ -8,4 +8,4 @@
 
   - **(b)** the General Manager or a deputy appointed, under clause 5, by the General Manager; and
 
-  - **(c)** 1 member appointed under section 29(1)(c) or a deputy appointed, under clause 5, by such a member.
+  - **(c)** 1 member appointed under section 29(1)﻿(c) or a deputy appointed, under clause 5, by such a member.

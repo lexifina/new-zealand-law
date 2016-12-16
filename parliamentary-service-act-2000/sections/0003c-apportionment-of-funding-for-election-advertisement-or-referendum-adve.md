@@ -18,7 +18,7 @@
 
   - **(a)** the expenses for the publication of the advertisement must be apportioned so that only a fair proportion of the expenses is attributed to the publication of the advertisement during the regulated period; and
 
-  - **(b)** only expenses attributed to the publication of the advertisement during the regulated period in accordance with paragraph (a) are excluded from funding entitlements for parliamentary purposes under section 3B(2)(b) and (c); and
+  - **(b)** only expenses attributed to the publication of the advertisement during the regulated period in accordance with paragraph (a) are excluded from funding entitlements for parliamentary purposes under section 3B(2)﻿(b) and (c); and
 
   - **(c)** expenditure under Vote Parliamentary Service in respect of the publication of the advertisement is invalid only to the extent, and from the date, that expenses are attributed to the publication of the advertisement during the regulated period in accordance with paragraph (a).
 
