@@ -4,7 +4,7 @@
 
   - **(a)** fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under section 9A; or
 
-  - **(b)** fails, without reasonable excuse, to comply with the requirements of section 9C(1)(a) or with a request made under section 9C(1)(b).
+  - **(b)** fails, without reasonable excuse, to comply with the requirements of section 9C(1)﻿(a) or with a request made under section 9C(1)﻿(b).
 
 - **(2)** Every person commits an offence against this section who makes a false declaration under section 9C(2) in relation to any statement, forecast, report, agreement, particulars, or information supplied under section 9C(1).
 

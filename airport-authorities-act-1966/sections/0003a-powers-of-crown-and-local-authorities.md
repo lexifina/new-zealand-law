@@ -45,7 +45,7 @@
 ## History
 
 - Section 3A: inserted, on 18 December 1986, by section 4 of the Airport Authorities Amendment Act 1986 (1986 No 128).
-- Section 3A(1)(a): amended, on 1 February 1998, by section 2(1) of the Airport Authorities Amendment Act 1996 (1996 No 93).
+- Section 3A(1)﻿(a): amended, on 1 February 1998, by section 2(1) of the Airport Authorities Amendment Act 1996 (1996 No 93).
 - Section 3A(2): replaced, on 12 September 1990, by section 27 of the Finance Act (No 2) 1988 (1988 No 128).
 - Section 3A(3): repealed, on 12 September 1990, by section 27 of the Finance Act (No 2) 1988 (1988 No 128).
 - Section 3A(4): amended, on 1 July 1989, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).

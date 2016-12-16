@@ -40,9 +40,9 @@
 
   - **(b)** the disclosure financial statements and disclosure financial forecasts of different classes of airport company (and, in particular, of specified airport companies).
 
-- **(3)** No guidelines are permitted to be made pursuant to regulations made under subsection (1)(h) except after consultation with such persons, representative groups within the aviation industry or elsewhere, substantial customers of airport companies, government departments, and Crown agencies as the person or persons making the guidelines think appropriate.
+- **(3)** No guidelines are permitted to be made pursuant to regulations made under subsection (1)﻿(h) except after consultation with such persons, representative groups within the aviation industry or elsewhere, substantial customers of airport companies, government departments, and Crown agencies as the person or persons making the guidelines think appropriate.
 
-- **(4)** Any guidelines made under subsection (1)(h) are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** Any guidelines made under subsection (1)﻿(h) are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
