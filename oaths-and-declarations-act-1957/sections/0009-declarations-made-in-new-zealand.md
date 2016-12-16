@@ -35,9 +35,9 @@
 ## History
 
 - Section 9: replaced, on 27 September 2001, by section 3 of the Oaths And Declarations Amendment Act 2001 (2001 No 75).
-- Section 9(1)(ca): inserted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
-- Section 9(1)(i): replaced, on 19 December 2002, by section 4(1) of the Oaths and Declarations Amendment Act 2002 (2002 No 71).
-- Section 9(1)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 9(1)(ia): inserted, on 19 December 2002, by section 4(1) of the Oaths and Declarations Amendment Act 2002 (2002 No 71).
-- Section 9(1)(j): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 9(1)﻿(ca): inserted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
+- Section 9(1)﻿(i): replaced, on 19 December 2002, by section 4(1) of the Oaths and Declarations Amendment Act 2002 (2002 No 71).
+- Section 9(1)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(1)﻿(ia): inserted, on 19 December 2002, by section 4(1) of the Oaths and Declarations Amendment Act 2002 (2002 No 71).
+- Section 9(1)﻿(j): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 9(2): inserted, on 19 December 2002, by section 4(2) of the Oaths and Declarations Amendment Act 2002 (2002 No 71).

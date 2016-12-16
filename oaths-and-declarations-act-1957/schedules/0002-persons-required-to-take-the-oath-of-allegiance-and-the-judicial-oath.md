@@ -10,7 +10,7 @@ The Judges of the Court Martial
 
 The appointed Judges of the Court Martial Appeal Court (other than retired High Court Judges)
 
-The Judges of the Arbitration Court
+Employment Court Judges
 
 The Judge of the Compensation Court
 
@@ -30,6 +30,8 @@ Sheriffs
 
 Referees of the Disputes Tribunals established under the Disputes Tribunals Act 1988
 
+> Schedule 2: amended, on 17 December 2016, by section 73 of the Statutes Amendment Act 2016 (2016 No 104).
+
 > Schedule 2: amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 
 > Schedule 2: amended, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
@@ -42,7 +44,7 @@ Referees of the Disputes Tribunals established under the Disputes Tribunals Act 
 
 > Schedule 2: amended, on 1 March 1989, by section 82(2) of the Disputes Tribunals Act 1988 (1988 No 110).
 
-> Schedule 2: amended, on 4 December 1982, by section 5(6)(b) of the Maori Purposes Act 1982 (1982 No 124).
+> Schedule 2: amended, on 4 December 1982, by section 5(6)﻿(b) of the Maori Purposes Act 1982 (1982 No 124).
 
 > Schedule 2: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 
