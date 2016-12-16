@@ -77,9 +77,9 @@
 |  |  | Rainbow skink (*Lampropholis delicata*) |
 |  | Red-eared slider turtle (*Trachemys scripta elegans*) |  |
 
-> Schedule 5: amended, on 18 September 2012, by section 91(4)(a) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+> Schedule 5: amended, on 18 September 2012, by section 91(4)﻿(a) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
-> Schedule 5: amended, on 18 September 2012, by section 91(4)(b) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+> Schedule 5: amended, on 18 September 2012, by section 91(4)﻿(b) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 > Schedule 5: amended, on 9 June 2011, by clause 4 of the Wildlife (Canada Goose) Order 2011 (SR 2011/128).
 

@@ -29,7 +29,7 @@
 ## History
 
 - Section 61(2): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 61(3)(c): repealed, on 10 April 1990, by section 83 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 61(3)(g): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 61(3)﻿(c): repealed, on 10 April 1990, by section 83 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 61(3)﻿(g): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 61(6): amended, on 25 October 2013, by section 24 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 61(6): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

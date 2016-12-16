@@ -61,13 +61,13 @@
 ## History
 
 - Section 18(1): amended, on 6 December 1983, by section 4(1) of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 18(1)(c)(iii): replaced, on 17 November 1964, by section 5 of the Wildlife Amendment Act 1964 (1964 No 63).
-- Section 18(1)(d): replaced, on 21 November 1973, by section 2(1) of the Wildlife Amendment Act 1973 (1973 No 99).
-- Section 18(1)(f)(ii): repealed, on 17 November 1964, by section 4(2) of the Wildlife Amendment Act 1964 (1964 No 63).
-- Section 18(1)(f)(iii): amended, on 21 November 1973, by section 2(2) of the Wildlife Amendment Act 1973 (1973 No 99).
-- Section 18(1)(f)(v): amended, on 21 October 1959, by section 7(a) of the Wildlife Amendment Act 1959 (1959 No 49).
-- Section 18(1)(f)(v) proviso: amended, on 21 October 1959, by section 7(b) of the Wildlife Amendment Act 1959 (1959 No 49).
-- Section 18(1)(f)(vi): amended, on 6 December 1983, by section 4(2) of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 18(1)(g): amended, on 21 October 1959, by section 7(c) of the Wildlife Amendment Act 1959 (1959 No 49).
+- Section 18(1)﻿(c)﻿(iii): replaced, on 17 November 1964, by section 5 of the Wildlife Amendment Act 1964 (1964 No 63).
+- Section 18(1)﻿(d): replaced, on 21 November 1973, by section 2(1) of the Wildlife Amendment Act 1973 (1973 No 99).
+- Section 18(1)﻿(f)﻿(ii): repealed, on 17 November 1964, by section 4(2) of the Wildlife Amendment Act 1964 (1964 No 63).
+- Section 18(1)﻿(f)﻿(iii): amended, on 21 November 1973, by section 2(2) of the Wildlife Amendment Act 1973 (1973 No 99).
+- Section 18(1)﻿(f)﻿(v): amended, on 21 October 1959, by section 7(a) of the Wildlife Amendment Act 1959 (1959 No 49).
+- Section 18(1)﻿(f)﻿(v) proviso: amended, on 21 October 1959, by section 7(b) of the Wildlife Amendment Act 1959 (1959 No 49).
+- Section 18(1)﻿(f)﻿(vi): amended, on 6 December 1983, by section 4(2) of the Wildlife Amendment Act 1983 (1983 No 48).
+- Section 18(1)﻿(g): amended, on 21 October 1959, by section 7(c) of the Wildlife Amendment Act 1959 (1959 No 49).
 - Section 18(1A): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 18(2) *row boat*: amended, on 21 October 1959, by section 7(d) of the Wildlife Amendment Act 1959 (1959 No 49).

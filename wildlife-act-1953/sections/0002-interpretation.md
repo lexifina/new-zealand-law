@@ -114,7 +114,7 @@
 
     - **(iii)** any document purporting to be a lease (whether or not the document gives the lessee exclusive possession of the land concerned) and issued under this Act before the commencement of the said section 2; but
 
-  - **(b)** does not include a licence referred to in paragraph (b)(ii) of the definition of the term licence;—
+  - **(b)** does not include a licence referred to in paragraph (b)﻿(ii) of the definition of the term licence;—
 
   and **lessee** has a corresponding meaning
 
@@ -238,4 +238,4 @@
 - Section 2(1) *wildlife refuge*: replaced, on 19 September 1980, by section 2(4) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 2(1) *wildlife sanctuary* or *sanctuary*: replaced, on 19 September 1980, by section 2(4) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 2(1A): inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
-- Section 2(2): repealed, on 17 November 1964, by section 2(2)(a) of the Wildlife Amendment Act 1964 (1964 No 63).
+- Section 2(2): repealed, on 17 November 1964, by section 2(2)﻿(a) of the Wildlife Amendment Act 1964 (1964 No 63).

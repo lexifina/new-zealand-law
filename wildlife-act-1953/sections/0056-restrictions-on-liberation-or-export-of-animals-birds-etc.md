@@ -16,9 +16,9 @@
 
 - **(3)** Before granting any authority under paragraph (b) or paragraph (c) of subsection (1) to export anything referred to in either of those paragraphs, the Director-General may require the applicant to satisfy him that a permit for its importation into the country to which it is proposed to be exported has been granted by the appropriate authority in that country.
 
-- **(4)** Every person who contravenes subsection (1)(ab) commits an offence against this Act and is liable on conviction to the penalty set out in section 67B.
+- **(4)** Every person who contravenes subsection (1)﻿(ab) commits an offence against this Act and is liable on conviction to the penalty set out in section 67B.
 
-- **(5)** Every person who contravenes subsection (1)(a) or (b) commits an offence against this Act and,—
+- **(5)** Every person who contravenes subsection (1)﻿(a) or (b) commits an offence against this Act and,—
 
   - **(a)** in respect of an offence committed in relation to absolutely protected wildlife, is liable on conviction to the penalty set out in section 67A(1):
 
@@ -31,10 +31,10 @@
 - Section 56(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 56(1): amended, on 21 October 1959, by section 9 of the Wildlife Amendment Act 1959 (1959 No 49).
 - Section 56(1): amended, on 10 May 1956, by section 7(2) of the Wildlife Amendment Act 1956 (1956 No 5).
-- Section 56(1)(a): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 56(1)(ab): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 56(1)(b): amended, on 6 December 1983, by section 11 of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 56(1)(c): repealed, on 1 April 1976, by section 24(a) of the Protected Objects Act 1975 (1975 No 41).
+- Section 56(1)﻿(a): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 56(1)﻿(ab): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 56(1)﻿(b): amended, on 6 December 1983, by section 11 of the Wildlife Amendment Act 1983 (1983 No 48).
+- Section 56(1)﻿(c): repealed, on 1 April 1976, by section 24(a) of the Protected Objects Act 1975 (1975 No 41).
 - Section 56(1A): inserted, on 10 May 1956, by section 7(1) of the Wildlife Amendment Act 1956 (1956 No 5).
 - Section 56(1A): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 56(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

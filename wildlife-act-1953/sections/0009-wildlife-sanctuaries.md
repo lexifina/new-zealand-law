@@ -67,17 +67,17 @@
 - Section 9(1) proviso paragraph (aa): amended, on 24 May 2013, by section 4(2) of the Wildlife Amendment Act 2013 (2013 No 18).
 - Section 9(1) proviso paragraph (aa): amended, on 24 May 2013, by section 4(4) of the Wildlife Amendment Act 2013 (2013 No 18).
 - Section 9(1) proviso paragraph (aa): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 9(1) proviso paragraph (aa): amended, on 1 September 1972, pursuant to section 6(2)(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+- Section 9(1) proviso paragraph (aa): amended, on 1 September 1972, pursuant to section 6(2)﻿(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
 - Section 9(1) proviso paragraph (b): replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 9(1) proviso paragraph (d): repealed, on 1 April 1987, by section 65 (1) of the Conservation Act 1987 (1987 No 65).
 - Section 9(2): amended, on 24 May 2013, by section 4(5) of the Wildlife Amendment Act 2013 (2013 No 18).
-- Section 9(2)(c): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
-- Section 9(2)(d): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
-- Section 9(2)(e): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
-- Section 9(2)(f): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
-- Section 9(2)(h): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
-- Section 9(2)(i): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
-- Section 9(2)(n): replaced, on 19 September 1980, by section 4 of the Wildlife Amendment Act 1980 (1980 No 17).
+- Section 9(2)﻿(c): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
+- Section 9(2)﻿(d): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
+- Section 9(2)﻿(e): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
+- Section 9(2)﻿(f): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
+- Section 9(2)﻿(h): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
+- Section 9(2)﻿(i): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
+- Section 9(2)﻿(n): replaced, on 19 September 1980, by section 4 of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 9(3): amended, on 24 May 2013, by section 4(6) of the Wildlife Amendment Act 2013 (2013 No 18).
 - Section 9(3): amended, on 24 May 2013, by section 4(7) of the Wildlife Amendment Act 2013 (2013 No 18).
 - Section 9(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

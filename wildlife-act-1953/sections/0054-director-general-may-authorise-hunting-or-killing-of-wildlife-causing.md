@@ -13,9 +13,9 @@
 - Section 54 heading: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 54(1): amended, on 10 April 1990, by section 81(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 54(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 54(1): amended, on 17 November 1964, by section 8(2)(a) of the Wildlife Amendment Act 1964 (1964 No 63).
-- Section 54(1): amended (with effect on 1 April 1956), on 10 May 1956, by section 2(4)(a) of the Wildlife Amendment Act 1956 (1956 No 5).
-- Section 54(1): amended (with effect on 1 April 1956), on 10 May 1956, by section 2(4)(b) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 54(1): amended, on 17 November 1964, by section 8(2)﻿(a) of the Wildlife Amendment Act 1964 (1964 No 63).
+- Section 54(1): amended (with effect on 1 April 1956), on 10 May 1956, by section 2(4)﻿(a) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 54(1): amended (with effect on 1 April 1956), on 10 May 1956, by section 2(4)﻿(b) of the Wildlife Amendment Act 1956 (1956 No 5).
 - Section 54(1A): inserted, on 17 November 1964, by section 8(1) of the Wildlife Amendment Act 1964 (1964 No 63).
 - Section 54(2): replaced, on 10 April 1990, by section 81(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 54(3): inserted, on 10 April 1990, by section 81(2) of the Conservation Law Reform Act 1990 (1990 No 31).

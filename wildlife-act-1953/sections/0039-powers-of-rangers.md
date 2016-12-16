@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 39(1)(f) proviso: amended, on 1 October 2012, by section 309(2)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 39(1)(f) proviso: amended, on 1 October 2012, by section 309(2)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 39(1)﻿(f) proviso: amended, on 1 October 2012, by section 309(2)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 39(1)﻿(f) proviso: amended, on 1 October 2012, by section 309(2)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 39(3): inserted, on 1 October 2012, by section 309(3) of the Search and Surveillance Act 2012 (2012 No 24).

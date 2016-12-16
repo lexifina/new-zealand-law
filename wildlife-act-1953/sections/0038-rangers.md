@@ -28,7 +28,7 @@
 
 - Section 38(1): amended, on 1 April 1988, pursuant to section 88(1) of the State Sector Act 1988 (1988 No 20).
 - Section 38(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 38(2)(c): amended, on 10 April 1990, by section 76(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 38(2)﻿(c): amended, on 10 April 1990, by section 76(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 38(4): amended, on 10 April 1990, by section 76(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 38(4): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 38(5): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

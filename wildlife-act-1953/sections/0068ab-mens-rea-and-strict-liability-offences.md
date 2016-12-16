@@ -18,11 +18,11 @@
 
 - **(5)** The provisions are—
 
-  - **(a)** section 17(6)(c) (which relates to hunting or killing waterfowl where a person knows that food has been placed or artificial waters formed):
+  - **(a)** section 17(6)﻿(c) (which relates to hunting or killing waterfowl where a person knows that food has been placed or artificial waters formed):
 
   - **(b)** section 40(1) (which relates to obstructing a ranger):
 
-  - **(c)** section 58(1)(a) (which relates to shooting at, killing, disabling, or injuring a homing pigeon):
+  - **(c)** section 58(1)﻿(a) (which relates to shooting at, killing, disabling, or injuring a homing pigeon):
 
   - **(d)** section 59(5A) (which relates to interfering with vehicles, animals, equipment, or supplies brought onto land):
 

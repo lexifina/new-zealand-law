@@ -8,13 +8,13 @@
 
 - **(2)** The provisions are—
 
-  - **(a)** section 56(5)(a) (which relates to capturing, having in possession for the purpose of liberating, or exporting absolutely protected wildlife):
+  - **(a)** section 56(5)﻿(a) (which relates to capturing, having in possession for the purpose of liberating, or exporting absolutely protected wildlife):
 
-  - **(b)** section 63(1A)(a) (which relates to hunting, killing, buying, or selling absolutely protected wildlife, or robbing or disturbing the nest of absolutely protected wildlife):
+  - **(b)** section 63(1A)﻿(a) (which relates to hunting, killing, buying, or selling absolutely protected wildlife, or robbing or disturbing the nest of absolutely protected wildlife):
 
-  - **(c)** section 65(2)(a) (which relates to receiving absolutely protected wildlife taken without authority):
+  - **(c)** section 65(2)﻿(a) (which relates to receiving absolutely protected wildlife taken without authority):
 
-  - **(d)** section 65(3)(a) (which relates to being a party to an offence committed in respect of absolutely protected wildlife).
+  - **(d)** section 65(3)﻿(a) (which relates to being a party to an offence committed in respect of absolutely protected wildlife).
 
 ## History
 

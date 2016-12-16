@@ -42,8 +42,8 @@
 
 ## History
 
-- Section 41(1)(aa): inserted, on 19 September 1980, by section 7(1) of the Wildlife Amendment Act 1980 (1980 No 17).
-- Section 41(1)(b): amended, on 19 September 1980, by section 7(2) of the Wildlife Amendment Act 1980 (1980 No 17).
-- Section 41(1)(c): amended, on 10 April 1990, by section 77(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 41(1)(fa): inserted, on 10 April 1990, by section 77(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 41(2)(h): inserted, on 6 December 1983, by section 10 of the Wildlife Amendment Act 1983 (1983 No 48).
+- Section 41(1)﻿(aa): inserted, on 19 September 1980, by section 7(1) of the Wildlife Amendment Act 1980 (1980 No 17).
+- Section 41(1)﻿(b): amended, on 19 September 1980, by section 7(2) of the Wildlife Amendment Act 1980 (1980 No 17).
+- Section 41(1)﻿(c): amended, on 10 April 1990, by section 77(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 41(1)﻿(fa): inserted, on 10 April 1990, by section 77(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 41(2)﻿(h): inserted, on 6 December 1983, by section 10 of the Wildlife Amendment Act 1983 (1983 No 48).

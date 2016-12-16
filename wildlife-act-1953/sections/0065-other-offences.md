@@ -44,13 +44,13 @@
 
 - Section 65(1): amended, on 25 October 2013, by section 26 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 65(1): amended, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 65(1)(a): amended, on 25 November 1994, by section 5(a) of the Wildlife Amendment Act 1994 (1994 No 109).
-- Section 65(1)(b): amended, on 25 November 1994, by section 5(a) of the Wildlife Amendment Act 1994 (1994 No 109).
-- Section 65(1)(c): amended, on 25 November 1994, by section 5(a) of the Wildlife Amendment Act 1994 (1994 No 109).
-- Section 65(1)(d): amended, on 25 November 1994, by section 5(a) of the Wildlife Amendment Act 1994 (1994 No 109).
-- Section 65(1)(f): amended, on 1 July 1996, by section 8 of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 65(1)(g): repealed, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 65(1)(i): repealed, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 65(1)(j): amended, on 25 November 1994, by section 5(b) of the Wildlife Amendment Act 1994 (1994 No 109).
+- Section 65(1)﻿(a): amended, on 25 November 1994, by section 5(a) of the Wildlife Amendment Act 1994 (1994 No 109).
+- Section 65(1)﻿(b): amended, on 25 November 1994, by section 5(a) of the Wildlife Amendment Act 1994 (1994 No 109).
+- Section 65(1)﻿(c): amended, on 25 November 1994, by section 5(a) of the Wildlife Amendment Act 1994 (1994 No 109).
+- Section 65(1)﻿(d): amended, on 25 November 1994, by section 5(a) of the Wildlife Amendment Act 1994 (1994 No 109).
+- Section 65(1)﻿(f): amended, on 1 July 1996, by section 8 of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 65(1)﻿(g): repealed, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 65(1)﻿(i): repealed, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 65(1)﻿(j): amended, on 25 November 1994, by section 5(b) of the Wildlife Amendment Act 1994 (1994 No 109).
 - Section 65(2): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 65(3): inserted, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).

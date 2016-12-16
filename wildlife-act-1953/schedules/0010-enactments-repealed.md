@@ -28,4 +28,4 @@
 
 ## History
 
-- Schedule 10 schedule number: replaced, on 6 December 1983, by section 2(2)(b) of the Wildlife Amendment Act 1983 (1983 No 48).
+- Schedule 10 schedule number: replaced, on 6 December 1983, by section 2(2)﻿(b) of the Wildlife Amendment Act 1983 (1983 No 48).

@@ -32,7 +32,7 @@
 
   - **(l)**
 
-  - **(m)** section 65(3)(d) (which relates to being a party to an offence, other than an offence committed in respect of absolutely protected or partially protected wildlife or game).
+  - **(m)** section 65(3)﻿(d) (which relates to being a party to an offence, other than an offence committed in respect of absolutely protected or partially protected wildlife or game).
 
   - **(n)**
 
@@ -58,7 +58,7 @@
 
   - **(f)**
 
-  - **(g)** section 56(5)(c) (which relates to capturing, having in possession for the purpose of liberating, or exporting wildlife that is not absolutely protected or partially protected).
+  - **(g)** section 56(5)﻿(c) (which relates to capturing, having in possession for the purpose of liberating, or exporting wildlife that is not absolutely protected or partially protected).
 
   - **(h)**
 
@@ -103,18 +103,18 @@
 ## History
 
 - Section 67F: inserted, on 15 October 2000, by section 6 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 67F(2)(a): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 67F(2)(c): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 67F(2)(d): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 67F(2)(h): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 67F(2)(j): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 67F(2)(l): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 67F(2)(n): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 67F(2)(o): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 67F(4)(d): repealed, on 25 October 2013, by section 32(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 67F(4)(e): repealed, on 25 October 2013, by section 32(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 67F(4)(f): repealed, on 25 October 2013, by section 32(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 67F(4)(h): repealed, on 25 October 2013, by section 32(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)﻿(a): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)﻿(c): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)﻿(d): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)﻿(h): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)﻿(j): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)﻿(l): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)﻿(n): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(2)﻿(o): repealed, on 25 October 2013, by section 32(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(4)﻿(d): repealed, on 25 October 2013, by section 32(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(4)﻿(e): repealed, on 25 October 2013, by section 32(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(4)﻿(f): repealed, on 25 October 2013, by section 32(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(4)﻿(h): repealed, on 25 October 2013, by section 32(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 67F(5): inserted, on 25 October 2013, by section 32(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 67F(6): inserted, on 25 October 2013, by section 32(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 67F(7): inserted, on 25 October 2013, by section 32(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).

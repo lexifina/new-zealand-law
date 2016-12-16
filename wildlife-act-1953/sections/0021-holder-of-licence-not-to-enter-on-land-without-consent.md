@@ -15,7 +15,7 @@
 ## History
 
 - Section 21: replaced, on 6 December 1983, by section 6 of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 21(2)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 21(2)(b): amended, on 10 April 1990, by section 72(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 21(2)(c): amended, on 10 April 1990, by section 72(b) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 21(2)(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 21(2)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 21(2)﻿(b): amended, on 10 April 1990, by section 72(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 21(2)﻿(c): amended, on 10 April 1990, by section 72(b) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 21(2)﻿(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

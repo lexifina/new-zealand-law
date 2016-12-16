@@ -16,7 +16,7 @@
 
 - **(4)** The Board shall not release its annual report for public information until it has furnished the report to the Minister in accordance with section 44K.
 
-- **(5)** The power conferred by subsection (2)(b) shall include the right to appear before courts and tribunals in New Zealand and be heard on matters affecting or relating to the Board's functions.
+- **(5)** The power conferred by subsection (2)﻿(b) shall include the right to appear before courts and tribunals in New Zealand and be heard on matters affecting or relating to the Board's functions.
 
 ## History
 

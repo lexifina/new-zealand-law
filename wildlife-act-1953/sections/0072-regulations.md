@@ -96,28 +96,28 @@
 
 ## History
 
-- Section 72(2)(a): amended, on 13 March 1996, by section 9 of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 72(2)(b): amended, on 13 March 1996, by section 9 of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 72(2)(c): amended, on 13 March 1996, by section 9 of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 72(2)(h): amended, on 6 December 1983, by section 14(1) of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 72(2)(m): repealed, on 17 October 1960, by section 21(1) of the Animals Protection Act 1960 (1960 No 30).
-- Section 72(2)(n): repealed, on 17 October 1960, by section 21(1) of the Animals Protection Act 1960 (1960 No 30).
-- Section 72(2)(o): repealed, on 18 September 2012, by section 91(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 72(2)(p): repealed, on 10 April 1990, by section 86(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 72(2)(q): repealed, on 10 April 1990, by section 86(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 72(2)(r): repealed, on 10 April 1990, by section 86(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 72(2)(s): repealed, on 10 April 1990, by section 86(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 72(2)(u): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 72(2)(v): repealed (with effect on 1 April 1956), on 10 May 1956, by section 2(5) of the Wildlife Amendment Act 1956 (1956 No 5).
-- Section 72(2)(wa): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 72(2)(wb): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 72(2)(wc): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 72(2)(wd): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 72(2)(we): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 72(2)(x): amended, on 25 October 2013, by section 34(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 72(2)﻿(a): amended, on 13 March 1996, by section 9 of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 72(2)﻿(b): amended, on 13 March 1996, by section 9 of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 72(2)﻿(c): amended, on 13 March 1996, by section 9 of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 72(2)﻿(h): amended, on 6 December 1983, by section 14(1) of the Wildlife Amendment Act 1983 (1983 No 48).
+- Section 72(2)﻿(m): repealed, on 17 October 1960, by section 21(1) of the Animals Protection Act 1960 (1960 No 30).
+- Section 72(2)﻿(n): repealed, on 17 October 1960, by section 21(1) of the Animals Protection Act 1960 (1960 No 30).
+- Section 72(2)﻿(o): repealed, on 18 September 2012, by section 91(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 72(2)﻿(p): repealed, on 10 April 1990, by section 86(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 72(2)﻿(q): repealed, on 10 April 1990, by section 86(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 72(2)﻿(r): repealed, on 10 April 1990, by section 86(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 72(2)﻿(s): repealed, on 10 April 1990, by section 86(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 72(2)﻿(u): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 72(2)﻿(v): repealed (with effect on 1 April 1956), on 10 May 1956, by section 2(5) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 72(2)﻿(wa): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 72(2)﻿(wb): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 72(2)﻿(wc): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 72(2)﻿(wd): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 72(2)﻿(we): inserted, on 17 May 1993, by section 5 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 72(2)﻿(x): amended, on 25 October 2013, by section 34(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 72(2A): inserted, on 20 October 1972, by section 3(1) of the Wildlife Amendment Act 1972 (1972 No 116).
-- Section 72(2A)(b)(i): amended, on 25 October 2013, by section 34(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 72(2A)(b)(ii): amended, on 25 October 2013, by section 34(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 72(2A)﻿(b)﻿(i): amended, on 25 October 2013, by section 34(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 72(2A)﻿(b)﻿(ii): amended, on 25 October 2013, by section 34(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 72(2B): inserted, on 6 December 1983, by section 14(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 72(3A): inserted, on 2 September 1996, by section 2 of the Wildlife Amendment Act (No 2) 1996 (1996 No 151).
 - Section 72(3B): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

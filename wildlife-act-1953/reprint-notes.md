@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2016 (2016 No 104):
+Part 29
+
 Wildlife Amendment Act 2015
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89):
@@ -48,7 +51,7 @@ Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
-Customs and Excise Amendment Act 2004 (2004 No 55): section 47(4)(c)
+Customs and Excise Amendment Act 2004 (2004 No 55): section 47(4)﻿(c)
 
 Wildlife Amendment Act 2003
 
@@ -125,7 +128,7 @@ Wildlife (Canada Goose) Order 1973 (SR 1973/2): clause 2
 
 Wildlife Amendment Act 1972 (1972 No 116)
 
-Ministry of Transport Amendment Act 1972 (1972 No 4): section 6(2)(a)
+Ministry of Transport Amendment Act 1972 (1972 No 4): section 6(2)﻿(a)
 
 Wildlife Amendment Act 1971 (1971 No 140)
 

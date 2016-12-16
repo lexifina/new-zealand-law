@@ -8,5 +8,5 @@ provided also that nothing in any such Act shall derogate from the provisions of
 
 ## History
 
-- Section 71: amended, on 6 December 1983, by section 2(2)(c) of the Wildlife Amendment Act 1983 (1983 No 48).
+- Section 71: amended, on 6 December 1983, by section 2(2)﻿(c) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 71 first proviso: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

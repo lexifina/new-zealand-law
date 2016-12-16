@@ -40,11 +40,11 @@
 
   - **(h)** section 22(1) (which relates to shooting at or attempting to shoot at a game bird not in flight):
 
-  - **(i)** section 63(1A)(c) (which relates to hunting, killing, buying, or selling game, or robbing or disturbing the nest of game):
+  - **(i)** section 63(1A)﻿(c) (which relates to hunting, killing, buying, or selling game, or robbing or disturbing the nest of game):
 
-  - **(j)** section 65(2)(c) (which relates to receiving game taken without authority):
+  - **(j)** section 65(2)﻿(c) (which relates to receiving game taken without authority):
 
-  - **(k)** section 65(3)(c) (which relates to being a party to an offence committed in respect of game).
+  - **(k)** section 65(3)﻿(c) (which relates to being a party to an offence committed in respect of game).
 
 ## History
 

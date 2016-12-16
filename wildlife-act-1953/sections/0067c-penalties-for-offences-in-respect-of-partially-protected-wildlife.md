@@ -8,13 +8,13 @@
 
 - **(2)** The provisions are—
 
-  - **(a)** section 56(5)(b) (which relates to capturing, having in possession for the purpose of liberating, or exporting partially protected wildlife):
+  - **(a)** section 56(5)﻿(b) (which relates to capturing, having in possession for the purpose of liberating, or exporting partially protected wildlife):
 
-  - **(b)** section 63(1A)(b) (which relates to hunting, killing, buying, or selling partially protected wildlife, or robbing or disturbing the nest of partially protected wildlife):
+  - **(b)** section 63(1A)﻿(b) (which relates to hunting, killing, buying, or selling partially protected wildlife, or robbing or disturbing the nest of partially protected wildlife):
 
-  - **(c)** section 65(2)(b) (which relates to receiving partially protected wildlife taken without authority):
+  - **(c)** section 65(2)﻿(b) (which relates to receiving partially protected wildlife taken without authority):
 
-  - **(d)** section 65(3)(b) (which relates to being a party to an offence committed in respect of partially protected wildlife).
+  - **(d)** section 65(3)﻿(b) (which relates to being a party to an offence committed in respect of partially protected wildlife).
 
 ## History
 
