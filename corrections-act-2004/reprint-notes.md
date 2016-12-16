@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2016 (2016 No 104):
+Part 9
+
 Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42): sections 57, 58
 
 Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69): section 29

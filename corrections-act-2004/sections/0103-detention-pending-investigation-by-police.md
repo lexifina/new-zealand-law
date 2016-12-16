@@ -6,7 +6,7 @@
 
   - **(b)** for the purposes of paragraph (a), use any physical force (and no more) that is reasonably necessary in the circumstances.
 
-- **(2)** An officer may detain a person under this section only for the purpose of obtaining the attendance of a constable who is entitled to exercise any power conferred by section 18 of the Misuse of Drugs Act 1975 or section 13 or section 13A of the Misuse of Drugs Amendment Act 1978 or section 23 of the Search and Surveillance Act 2012.
+- **(2)** An officer may detain a person under this section only for the purpose of obtaining the attendance of a constable who is entitled in the circumstances to exercise any statutory search power.
 
 - **(3)** An officer who detains a person under this section must—
 
@@ -20,8 +20,6 @@
 
 ## History
 
-- Section 103(2): amended, on 1 October 2012, by section 324(5)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 103(2): amended, on 1 October 2012, by section 324(5)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 103(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 103(2): replaced, on 17 December 2016, by section 34 of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 103(3)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 103(3)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

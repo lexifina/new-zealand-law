@@ -6,7 +6,7 @@
 
   - **(b)** ensuring the safe custody and welfare of prisoners (other than prisoners detained in Police jails or in institutions that are not corrections prisons):
 
-  - **(c)** ensuring the welfare of offenders serving a sentence of imprisonment on home detention, or subject to community-based sentences or sentences of home detention or conditions imposed under the Parole Act 2002 or Sentencing Act 2002, during periods while, in the presence of any employee of the department, those offenders carry out their sentences or undergo any supervision forming part of the conditions to which they are subject:
+  - **(c)** ensuring the welfare of offenders subject to community-based sentences or sentences of home detention or conditions imposed under the Parole Act 2002 or Sentencing Act 2002, during periods while, in the presence of any employee of the department, those offenders carry out their sentences or undergo any supervision forming part of the conditions to which they are subject:
 
   - **(d)** exercising the powers conferred by section 62 (which relates to the temporary release or removal of prisoners):
 
@@ -43,3 +43,4 @@
 ## History
 
 - Section 8(1)﻿(c): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 8(1)﻿(c): amended, on 17 December 2016, by section 29 of the Statutes Amendment Act 2016 (2016 No 104).

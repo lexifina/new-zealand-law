@@ -2,7 +2,7 @@
 
 - **(1)** The chief executive must ensure that every prisoner who is subject to a sentence of imprisonment for a term exceeding 3 months is assigned a security classification that reflects the level of risk posed by that prisoner while inside or outside prison, including the risk of escape and the risk that escape would pose to the public.
 
-- **(2)** Subsection (1) does not apply in respect of any prisoner who is released on home detention within 3 months of the commencement of his or her sentence.
+- **(2)**
 
 - **(3)** The security classification of each prisoner must—
 
@@ -23,3 +23,7 @@
   - **(c)** the prisoner does anything that, in the opinion of the prison manager, involves serious misconduct; or
 
   - **(d)** in the opinion of the prison manager, there is an event, or a change in the prisoner's circumstances or behaviour, that indicates that the prisoner's present security classification may be inappropriate.
+
+## History
+
+- Section 47(2): repealed, on 17 December 2016, by section 33 of the Statutes Amendment Act 2016 (2016 No 104).

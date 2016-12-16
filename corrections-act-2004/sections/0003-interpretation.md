@@ -20,7 +20,7 @@
 
   - **(h)** any other person or body of persons the proceedings, or any part of the proceedings, of whom or of which are deemed to be a judicial proceeding for the purposes of section 108 of the Crimes Act 1961 (which relates to perjury)
 
-  **authorised property** means property that is declared by rules made under section 45A as property that may be issued to a prisoner
+  **authorised property** means property that is declared by rules made under section 45A as property that prisoners may be issued with or allowed to keep
 
   **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
@@ -248,7 +248,7 @@
 
   - **(c)** a person who is subject to a sentence of home detention:
 
-  - **(d)** a person who is serving a sentence of imprisonment on home detention:
+  - **(d)**
 
   - **(e)** a person who is subject to conditions under the Parole Act 2002 or under section 80N or 93 of the Sentencing Act 2002
 
@@ -425,6 +425,7 @@
 - Section 3(1): amended, on 15 December 2005, by section 3 of the Corrections Amendment Act 2005 (2005 No 97).
 - Section 3(1) *attendance for judicial purposes* paragraph (g): repealed, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) *authorised property*: replaced, on 4 June 2013, by section 4(1) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 3(1) *authorised property*: amended, on 17 December 2016, by section 28(1) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 3(1) *contract prison*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *contractor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *electronic communication device*: inserted, on 3 April 2009, by section 4(1) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -444,6 +445,7 @@
 - Section 3(1) *official agency* paragraph (j): amended, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *official agency* paragraph (k): inserted, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *person under control or supervision*: replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) *person under control or supervision* paragraph (d): repealed, on 17 December 2016, by section 28(2) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 3(1) *Police Complaints Authority*: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *prison management contract*: inserted, on 8 December 2009, by section 4 of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *staff member of a prison* or *staff member* paragraph (a)﻿(ii): amended, on 3 April 2009, by section 4(5) of the Corrections Amendment Act 2009 (2009 No 3).

@@ -2,7 +2,7 @@
 
 - **(1)** It is the function of every probation officer—
 
-  - **(a)** to supervise all persons placed under the officer's supervision under a sentence of supervision or intensive supervision or community detention or home detention, or while serving a sentence of imprisonment on home detention, and to ensure that the conditions of the sentence or of the release are complied with:
+  - **(a)** to supervise all persons placed under the officer's supervision under a sentence of supervision or intensive supervision or community detention or home detention, and to ensure that the conditions of the sentence or of the release are complied with:
 
   - **(ab)** to supervise all persons placed under the officer's supervision under an extended supervision order made under Part 1A of the Parole Act 2002, and to ensure that the conditions of the order are complied with:
 
@@ -37,6 +37,7 @@
 ## History
 
 - Section 25(1)﻿(a): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 25(1)﻿(a): amended, on 17 December 2016, by section 31 of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 25(1)﻿(ab): inserted, on 7 July 2004, by section 14(3) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 25(1)﻿(ac): inserted, on 15 December 2005, by section 4 of the Corrections Amendment Act 2005 (2005 No 97).
 - Section 25(1)﻿(ad): inserted, on 15 December 2005, by section 4 of the Corrections Amendment Act 2005 (2005 No 97).
