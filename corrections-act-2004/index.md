@@ -67,6 +67,8 @@
 
 #### Subpart 3: Establishment and operation of prisons
 
+> Heading: inserted, on 22 December 2016, by section 7 of the Corrections (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 45).
+
 - [Section 32: Establishment of prisons](sections/0032-establishment-of-prisons.md)
 - [Section 33: Manager may make rules for prison](sections/0033-manager-may-make-rules-for-prison.md)
 
@@ -126,7 +128,12 @@
 - [Section 62: Temporary release from custody or temporary removal from prison](sections/0062-temporary-release-from-custody-or-temporary-removal-from-prison.md)
 - [Section 63: Temporary release from custody](sections/0063-temporary-release-from-custody.md)
 - [Section 64: Temporary removal from prison](sections/0064-temporary-removal-from-prison.md)
+- [Section 64A: Electronic monitoring for persons temporarily released from custody or temporarily removed from prison](sections/0064a-electronic-monitoring-for-persons-temporarily-released-from-custody-or.md)
 - [Section 65: Removal of prisoner for judicial purposes](sections/0065-removal-of-prisoner-for-judicial-purposes.md)
+
+*Electronic monitoring of prisoners employed in work or accommodated outside secure perimeter*
+
+- [Section 65A: Electronic monitoring of prisoners employed in work or accommodated outside secure perimeter](sections/0065a-electronic-monitoring-of-prisoners-employed-in-work-or-accommodated-ou.md)
 
 *Work and earnings*
 
