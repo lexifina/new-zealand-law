@@ -12,7 +12,13 @@
 
   - **(d)** to verify that the offender has not tampered or otherwise interfered with the ability of the electronic monitoring equipment to operate effectively and accurately.
 
-- **(3)** To avoid doubt, an offender who is subject to an electronic monitoring condition may be required to have equipment attached to his or her body.
+- **(3)** An offender who is subject to an electronic monitoring condition—
+
+  - **(a)** may be required to have electronic monitoring equipment attached to his or her body; and
+
+  - **(b)** must comply with written instructions from a probation officer that are reasonably necessary for the effective administration of the electronic monitoring (for example, an instruction to regularly charge the equipment); and
+
+  - **(c)** breaches the electronic monitoring condition if he or she does not comply with those written instructions.
 
 - **(4)** The annual report of the Department of Corrections must include the following information about the use of electronic monitoring in the year reported on:
 
@@ -34,4 +40,5 @@
 - Section 15A(1): amended, on 1 October 2007, by section 12(1) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 15A(2)﻿(a): amended, on 1 October 2007, by section 12(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 15A(2)﻿(d): added, on 1 October 2007, by section 12(3) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15A(3): replaced, on 22 December 2016, by section 5 of the Parole (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 46).
 - Section 15A(4)﻿(c): substituted, on 1 October 2007, by section 12(4) of the Parole Amendment Act 2007 (2007 No 28).

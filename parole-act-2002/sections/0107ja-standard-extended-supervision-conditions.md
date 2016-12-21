@@ -32,7 +32,7 @@
 
   - **(k)** the offender must not associate with, or contact, any person or class of person specified in a written direction given to the offender for the purposes of this paragraph.
 
-- **(2)** In this section, **contact**, includes communicating, or attempting to communicate, with a person by any means, such as by telephone or via the Internet.
+- **(2)** In this section, **contact** includes communicating, or attempting to communicate, with a person by any means, such as by telephone or via the Internet.
 
 - **(3)** The condition in subsection (1)﻿(i) applies to extended supervision orders made before and after the commencement of section 17 of the Parole (Extended Supervision Orders) Amendment Act 2014.
 

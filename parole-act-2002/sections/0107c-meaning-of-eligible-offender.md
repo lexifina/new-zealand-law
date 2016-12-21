@@ -18,7 +18,7 @@
 
     - **(iii)** resides or intends to reside in New Zealand; or
 
-  - **(c)** has been convicted of a relevant offence and in respect of that offence has been determined to be a returning prisoner under the Returning Offenders (Management and Information) Act 2015:
+  - **(c)** has been convicted of a relevant offence and in respect of that offence has been determined to be a returning prisoner under the Returning Offenders (Management and Information) Act 2015; or
 
   - **(d)** is a person to whom subpart 3 of Part 2 of the Returning Offenders (Management and Information) Act 2015 applies.
 

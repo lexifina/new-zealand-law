@@ -26,7 +26,7 @@
 
   - **(d)**
 
-  - **(e)** the Director of Area Mental Health Services (in the case of an offender currently detained, or on leave from, in a hospital):
+  - **(e)** the Director of Area Mental Health Services (in the case of an offender currently detained in, or on leave from, a hospital):
 
   - **(ea)** the compulsory care co-ordinator (in the case of an offender currently detained in, or on leave from, a secure facility):
 

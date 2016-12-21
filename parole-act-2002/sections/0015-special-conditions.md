@@ -12,7 +12,7 @@
 
   - **(d)** comply, in the case of an offender subject to an extended supervision order, with an order of the court, made under section 107IAC, to impose an intensive monitoring condition.
 
-- **(3)** The kinds of conditions that may be imposed as a special condition include, without limitation,—
+- **(3)** The kinds of conditions that may be imposed as special conditions include, without limitation,—
 
   - **(a)** conditions relating to the offender's place of residence (which may include a condition that the offender reside at a particular place), or his or her finances or earnings:
 
@@ -26,7 +26,7 @@
 
   - **(e)** conditions prohibiting the offender from entering or remaining in specified places or areas, at specified times, or at all times:
 
-  - **(f)** conditions requiring the offender to submit to the electronic monitoring of compliance with any release conditions, or conditions of an extended supervision order, that relate to the whereabouts of the offender:
+  - **(f)** conditions requiring the offender to submit to the electronic monitoring of compliance with any release conditions or conditions of an extended supervision order, imposed under paragraph (ab) or (e), that relate to the whereabouts of the offender:
 
   - **(g)** an intensive monitoring condition, which must, and may only, be imposed if a court orders (under section 107IAC) the imposition of an intensive monitoring condition.
 
@@ -49,8 +49,9 @@
 - Section 15(1): replaced, on 2 September 2015, by section 7 of the Parole Amendment Act 2015 (2015 No 4).
 - Section 15(2)﻿(c): replaced, on 12 December 2014, by section 5(1) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 15(2)﻿(d): inserted, on 12 December 2014, by section 5(1) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 15(3): amended, on 22 December 2016, by section 4(1) of the Parole (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 46).
 - Section 15(3)﻿(ab): inserted, on 1 October 2007, by section 11(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 15(3)﻿(e): added, on 7 July 2004, by section 5 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 15(3)﻿(f): added, on 7 July 2004, by section 5 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 15(3)﻿(f): replaced, on 22 December 2016, by section 4(2) of the Parole (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 46).
 - Section 15(3)﻿(g): inserted, on 12 December 2014, by section 5(2) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 15(3A): inserted, on 22 January 2014, by section 47 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
