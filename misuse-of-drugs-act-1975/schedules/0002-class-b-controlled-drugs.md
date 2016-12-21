@@ -6,6 +6,12 @@
 
 ## *1*: *The following substances, namely:*
 
+**25B-NBOMe** (2-(4-bromo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine)
+
+**25C-NBOMe** (2-(4-chloro-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine)
+
+**25I-NBOMe** (2-(4-iodo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine)
+
 **Amphetamine** (2-amino-1-phenylpropane)
 
 **Cannabis** preparations: that is, any preparation containing any tetrahydrocannabinols, including cannabis resin (commonly known as hashish) and cannabis oil (commonly know as hash oil), produced by subjecting cannabis plant material to any kind of processing
@@ -19,6 +25,12 @@
 **Opium**
 
 **Tetrahydrocannabinols**, except when contained in a Class C controlled drug.
+
+> Schedule 2 Part 1 clause 1 *25B-NBOMe*: inserted, on 22 December 2016, by clause 3 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+
+> Schedule 2 Part 1 clause 1 *25C-NBOMe*: inserted, on 22 December 2016, by clause 3 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+
+> Schedule 2 Part 1 clause 1 *25I-NBOMe*: inserted, on 22 December 2016, by clause 3 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
 
 > Schedule 2 Part 1 clause 1 *Amphetamine*: inserted, on 9 September 2005, by clause 4(1) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 

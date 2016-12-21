@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2016 (2016 No 104):
 Part 19
 
+Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016
+
 Misuse of Drugs Amendment Act 2015
 
 Medicines Amendment Act 2013 (2013 No 141): sections 41–47
@@ -36,7 +38,7 @@ Search and Surveillance Act 2012 (2012 No 24): sections 332, 333
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Misuse of Drugs (Classification of Tapentadol) Order 2011 (SR 2011/247): clause 3
+Misuse of Drugs (Classification of Tapentadol) Order 2011 (SR 2011/247): clause 3
 
 Misuse of Drugs Amendment Act (No 2) 2011
 

@@ -6,8 +6,10 @@
 
 The controlled drugs listed in the first column are presumed to be for supply at and over the amount, level, or quantity listed in the second column.
 
-|  |  |  |
+| 25B-NBOMe (2-(4-bromo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine) |  | 25 milligrams or 25 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | --- | --- | --- |
+| 25C-NBOMe (2-(4-chloro-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine) |  | 25 milligrams or 25 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| 25I-NBOMe (2-(4-iodo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine) |  | 25 milligrams or 25 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | Amphetamine |  | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | Morphine |  | 5 grams, whether or not contained in a substance, preparation, or mixture |
 | Cocaine |  | half a gram, whether or not contained in a substance, preparation, or mixture |
@@ -30,6 +32,12 @@ The controlled drugs listed in the first column are presumed to be for supply at
 | Methamphetamine |  | 5 grams, whether or not contained in a substance, preparation, or mixture |
 | Ephedrine |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
 | Pseudoephedrine |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
+
+> Schedule 5 clause 1 25B-NBOMe: inserted, on 22 December 2016, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+
+> Schedule 5 clause 1 25C-NBOMe: inserted, on 22 December 2016, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+
+> Schedule 5 clause 1 25I-NBOMe: inserted, on 22 December 2016, by clause 4 of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
 
 > Schedule 5 clause 1 Amphetamine: inserted, on 9 September 2005, by clause 4 of the Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005 (SR 2005/174).
 
