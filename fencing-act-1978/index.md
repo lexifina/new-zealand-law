@@ -22,7 +22,7 @@
 ### Part 3: Liability for work on a fence
 
 - [Section 9: Adjoining occupiers to share cost of fencing](sections/0009-adjoining-occupiers-to-share-cost-of-fencing.md)
-- [Section 9A: Contributions where fence required by Fencing of Swimming Pools Act 1987](sections/0009a-contributions-where-fence-required-by-fencing-of-swimming-pools-act-19.md)
+- [Section 9A: Contributions where Building Act 2004 requires pool to have means of restricting access](sections/0009a-contributions-where-building-act-2004-requires-pool-to-have-means-of-r.md)
 - [Section 10: Notice to do work to be given](sections/0010-notice-to-do-work-to-be-given.md)
 - [Section 11: Objections to proposed fence](sections/0011-objections-to-proposed-fence.md)
 - [Section 12: Service of notices](sections/0012-service-of-notices.md)

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Building (Pools) Amendment Act 2016 (2016 No 71): section 20
+
 Te Urewera Act 2014 (2014 No 51): section 138
 
 Disputes Tribunals Amendment Act 2009 (2009 No 22): section 8
