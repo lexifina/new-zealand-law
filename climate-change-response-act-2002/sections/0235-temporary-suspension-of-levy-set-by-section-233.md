@@ -2,30 +2,40 @@
 
 - **(1)** This section applies to suspend temporarily the operation of section 233 in relation to the calculation of the levy.
 
-- **(2)** Despite anything in section 233, the operation of that section is suspended for the period—
-
-  - **(a)** beginning on the date on which this section comes into force; and
-
-  - **(b)** ending on the close of the date specified for the purpose of this section as the closure date by the Governor-General by Order in Council made on the recommendation of the Minister.
+- **(2)** Despite anything in section 233, the operation of that section is suspended for the period starting on 1 January 2013 and ending on 31 December 2018.
 
 - **(3)** Instead, subsection (4) applies to the calculation of the levy rate while the operation of section 233 is suspended.
 
 - **(4)** The levy rate that applies to a class of leviable motor vehicles or an item or a class of leviable goods in a levy year must be calculated in accordance with the following formula:
 
-> R = A × B × GWP × 0.5
+> R = A × B × GWP × C
 
   where—
 
   - **(a)** items A, B, GWP, and R have the same meanings as in section 233(1); and
 
+  - **(aa)** item C means—
+
+    - **(i)** one-half, for the period starting on 1 January 2013 and ending on 31 December 2016:
+
+    - **(ii)** two-thirds, for the levy year starting on 1 January 2017:
+
+    - **(iii)** five-sixths, for the levy year starting on 1 January 2018; and
+
   - **(b)** section 233(4) applies to the calculation of item B.
 
-- **(5)** Before the Minister may make a recommendation under subsection (2)﻿(b), the Minister must be satisfied that section 63A no longer applies to any person and no person is liable to surrender, or is restricted to surrendering, 1 unit for each 2 whole tonnes of emissions.
+- **(5)** This section is repealed on 1 January 2019.
 
-- **(6)** This section is repealed on the day after the closure date specified in an Order in Council made under subsection (2)﻿(b).
+- **(6)**
 
-- **(7)** An Order in Council made under subsection (2)﻿(b) may be revoked, replaced, or amended at any time before the closure date specified in that order.
+- **(7)**
 
 ## History
 
 - Section 235: inserted, on 1 January 2013, by section 100 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 235(2): replaced, on 1 January 2017, by section 8(1) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 235(4): amended, on 1 January 2017, by section 8(2) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 235(4)﻿(aa): inserted, on 1 January 2017, by section 8(3) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 235(5): replaced, on 1 January 2017, by section 8(4) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 235(6): repealed, on 1 January 2017, by section 8(4) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 235(7): repealed, on 1 January 2017, by section 8(4) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).

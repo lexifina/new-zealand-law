@@ -4,16 +4,21 @@
 
 - **(2)** This section applies to the allocation entitlement (including the provisional allocation entitlement) of an eligible person in respect of an eligible industrial activity calculated under sections 81 to 84.
 
-- **(3)** Despite anything in this Act, an eligible person who carries out an eligible industrial activity is entitled to be allocated, in respect of an application made under section 86, only half of the person's allocation entitlement during the period—
+- **(3)** Despite anything in this Act, an eligible person who carries out an eligible industrial activity is entitled to be allocated, in respect of an application made under section 86, only the following:
 
-  - **(a)** beginning on the day that this section comes into force; and
+  - **(a)** for the period starting on 1 January 2013 and ending on 31 December 2016, one-half of the person’s allocation entitlement:
 
-  - **(b)** ending on the close of the date specified for the purpose of this section as the closure date by an Order in Council made by the Governor-General on the recommendation of the Minister.
+  - **(b)** for the year starting on 1 January 2017, two-thirds of the person’s allocation entitlement:
 
-- **(4)** Before the Minister may make a recommendation under subsection (3)﻿(b), the Minister must be satisfied that the relevant participants face full surrender obligations.
+  - **(c)** for the year starting on 1 January 2018, five-sixths of the person’s allocation entitlement.
 
-- **(5)** This section is repealed on the day after the closure date specified in an Order in Council made under subsection (3)﻿(b).
+- **(4)** This section is repealed on 1 January 2019.
+
+- **(5)**
 
 ## History
 
 - Section 84A: inserted, on 1 January 2013, by section 34 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 84A(3): replaced, on 1 January 2017, by section 6 of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 84A(4): replaced, on 1 January 2017, by section 6 of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 84A(5): repealed, on 1 January 2017, by section 6 of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).

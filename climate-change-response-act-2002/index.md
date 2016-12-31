@@ -209,7 +209,7 @@
 - [Section 84A: Temporary suspension of allocation entitlement for eligible industrial activities](sections/0084a-temporary-suspension-of-allocation-entitlement-for-eligible-industrial.md)
 - [Section 85: Allocation of New Zealand units in relation to agriculture](sections/0085-allocation-of-new-zealand-units-in-relation-to-agriculture.md)
 - [Section 85A: Temporary suspension of phase-out rates for assistance under sections 81, 83(2), and 85(2)](sections/0085a-temporary-suspension-of-phase-out-rates-for-assistance-under-sections.md)
-- [Section 85B: Temporary suspension of allocation entitlement for eligible agricultural activities](sections/0085b-temporary-suspension-of-allocation-entitlement-for-eligible-agricultur.md)
+- [Section 85B: Temporary suspension of allocation entitlement for eligible agricultural activities](sections/0085b-temporary-suspension-of-allocation-entitlement-for-eligible-agricultur.md) *(repealed)*
 - [Section 86: Applications for allocation of New Zealand units for industry and agriculture](sections/0086-applications-for-allocation-of-new-zealand-units-for-industry-and-agri.md)
 - [Section 86A: Provisional allocation to industry in and after 2013](sections/0086a-provisional-allocation-to-industry-in-and-after-2013.md)
 - [Section 86B: Decisions on applications for allocations of New Zealand units to industry and agriculture](sections/0086b-decisions-on-applications-for-allocations-of-new-zealand-units-to-indu.md)
