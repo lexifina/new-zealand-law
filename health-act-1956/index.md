@@ -314,12 +314,14 @@
 
 ### Part 3: Infectious and notifiable diseases
 
+> Heading: repealed, on 4 January 2017, by section 10 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
 - [Section 70: Special powers of medical officer of health](sections/0070-special-powers-of-medical-officer-of-health.md)
 - [Section 71: Powers of medical officer of health on outbreak of infectious disease](sections/0071-powers-of-medical-officer-of-health-on-outbreak-of-infectious-disease.md)
 - [Section 71A: Power of constables to assist medical officer of health in relation to infectious diseases](sections/0071a-power-of-constables-to-assist-medical-officer-of-health-in-relation-to.md)
 - [Section 72: Offences relating to obstructing medical officer of health or people assisting medical officer of health](sections/0072-offences-relating-to-obstructing-medical-officer-of-health-or-people-a.md)
 - [Section 73: Medical officer of health may cause sanitary works to be undertaken](sections/0073-medical-officer-of-health-may-cause-sanitary-works-to-be-undertaken.md)
-- [Section 74: Medical practitioners to give notice of cases of notifiable disease](sections/0074-medical-practitioners-to-give-notice-of-cases-of-notifiable-disease.md)
+- [Section 74: Health practitioners to give notice of cases of notifiable disease](sections/0074-health-practitioners-to-give-notice-of-cases-of-notifiable-disease.md)
 - [Section 74AA: Medical laboratories to give notice of cases of notifiable disease](sections/0074aa-medical-laboratories-to-give-notice-of-cases-of-notifiable-disease.md)
 - [Section 74A: National Cervical Screening Register](sections/0074a-national-cervical-screening-register.md) *(repealed)*
 - [Section 74B: Medical laboratories may be required to give notice of cases of disease during epidemic](sections/0074b-medical-laboratories-may-be-required-to-give-notice-of-cases-of-diseas.md)
@@ -329,7 +331,7 @@
 - [Section 76: Duty of master of vessel in harbour as to infectious disease](sections/0076-duty-of-master-of-vessel-in-harbour-as-to-infectious-disease.md)
 - [Section 77: Medical officer of health may enter premises](sections/0077-medical-officer-of-health-may-enter-premises.md)
 - [Section 78: Director-General of Health may order post-mortem examination](sections/0078-director-general-of-health-may-order-post-mortem-examination.md)
-- [Section 79: Isolation of persons likely to spread infectious disease](sections/0079-isolation-of-persons-likely-to-spread-infectious-disease.md)
+- [Section 79: Isolation of persons likely to spread infectious disease](sections/0079-isolation-of-persons-likely-to-spread-infectious-disease.md) *(repealed)*
 - [Section 80: Offences in respect of infectious or communicable diseases](sections/0080-offences-in-respect-of-infectious-or-communicable-diseases.md)
 - [Section 81: Power of local authority to disinfect premises](sections/0081-power-of-local-authority-to-disinfect-premises.md)
 - [Section 82: Medical officer of health may order premises to be disinfected](sections/0082-medical-officer-of-health-may-order-premises-to-be-disinfected.md)
@@ -342,28 +344,136 @@
 
 *Venereal disease*
 
-- [Section 88: Persons suffering from venereal disease to undergo treatment](sections/0088-persons-suffering-from-venereal-disease-to-undergo-treatment.md)
-- [Section 89: Duty of medical practitioner as to patient suffering from venereal disease](sections/0089-duty-of-medical-practitioner-as-to-patient-suffering-from-venereal-dis.md)
-- [Section 90: Treatment of children](sections/0090-treatment-of-children.md)
-- [Section 91: Persons other than medical practitioners treating venereal disease](sections/0091-persons-other-than-medical-practitioners-treating-venereal-disease.md)
-- [Section 92: Infecting any person with venereal disease](sections/0092-infecting-any-person-with-venereal-disease.md)
+- [Section 88: Persons suffering from venereal disease to undergo treatment](sections/0088-persons-suffering-from-venereal-disease-to-undergo-treatment.md) *(repealed)*
+- [Section 89: Duty of medical practitioner as to patient suffering from venereal disease](sections/0089-duty-of-medical-practitioner-as-to-patient-suffering-from-venereal-dis.md) *(repealed)*
+- [Section 90: Treatment of children](sections/0090-treatment-of-children.md) *(repealed)*
+- [Section 91: Persons other than medical practitioners treating venereal disease](sections/0091-persons-other-than-medical-practitioners-treating-venereal-disease.md) *(repealed)*
+- [Section 92: Infecting any person with venereal disease](sections/0092-infecting-any-person-with-venereal-disease.md) *(repealed)*
 
-### Part 3A: Trading in human blood and controlled human substance
+### Part 3A: Management of infectious diseases
 
-> Part 3A: repealed, on 1 November 2008, by section 93(2) of the Human Tissue Act 2008 (2008 No 28).
+> Part 3A: replaced, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
-- [Section 92A: Interpretation](sections/0092a-interpretation.md) *(repealed)*
-- [Section 92B: Trading in own blood or controlled human substance prohibited](sections/0092b-trading-in-own-blood-or-controlled-human-substance-prohibited.md) *(repealed)*
-- [Section 92C: Collection of blood or controlled human substance](sections/0092c-collection-of-blood-or-controlled-human-substance.md) *(repealed)*
-- [Section 92D: Charging for administered blood or controlled human substance](sections/0092d-charging-for-administered-blood-or-controlled-human-substance.md) *(repealed)*
-- [Section 92E: Exemptions](sections/0092e-exemptions.md) *(repealed)*
-- [Section 92F: Unauthorised advertising prohibited](sections/0092f-unauthorised-advertising-prohibited.md) *(repealed)*
-- [Section 92G: Liability of employers, principals, and directors](sections/0092g-liability-of-employers-principals-and-directors.md) *(repealed)*
-- [Section 92H: Appointed entities to collect and distribute blood and controlled human substances](sections/0092h-appointed-entities-to-collect-and-distribute-blood-and-controlled-huma.md) *(repealed)*
-- [Section 92I: Exemption from Part 2 of Commerce Act 1986](sections/0092i-exemption-from-part-2-of-commerce-act-1986.md) *(repealed)*
-- [Section 92J: Protection of appointed entities](sections/0092j-protection-of-appointed-entities.md) *(repealed)*
-- [Section 92K: Exemption from Part 2 of Commerce Act 1986](sections/0092k-exemption-from-part-2-of-commerce-act-1986.md) *(repealed)*
-- [Section 92L: Protection of trustees of blood transfusion trust](sections/0092l-protection-of-trustees-of-blood-transfusion-trust.md) *(repealed)*
+
+#### Subpart 1: Overarching principles
+
+> Subpart 1 heading: inserted, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+- [Section 92A: Principles to be taken into account](sections/0092a-principles-to-be-taken-into-account.md)
+- [Section 92B: Paramount consideration](sections/0092b-paramount-consideration.md)
+- [Section 92C: Respect for individuals](sections/0092c-respect-for-individuals.md)
+- [Section 92D: Voluntary compliance](sections/0092d-voluntary-compliance.md)
+- [Section 92E: Individual to be informed](sections/0092e-individual-to-be-informed.md)
+- [Section 92F: Principle of proportionality](sections/0092f-principle-of-proportionality.md)
+- [Section 92G: Least restrictive alternative](sections/0092g-least-restrictive-alternative.md)
+- [Section 92H: Measures to apply no longer than necessary](sections/0092h-measures-to-apply-no-longer-than-necessary.md)
+
+#### Subpart 2: Directions
+
+> Subpart 2 heading: inserted, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+> Heading: inserted, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+> Heading: inserted, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+- [Section 92I: Medical officer of health may give directions to individual posing public health risk](sections/0092i-medical-officer-of-health-may-give-directions-to-individual-posing-pub.md)
+- [Section 92J: Medical officer of health may give directions to contacts of individuals posing public health risk](sections/0092j-medical-officer-of-health-may-give-directions-to-contacts-of-individua.md)
+- [Section 92K: Direction for medical examination](sections/0092k-direction-for-medical-examination.md)
+- [Section 92L: Direction to close educational institutions](sections/0092l-direction-to-close-educational-institutions.md)
+- [Section 92M: Director-General may require copies of directions given under this Part](sections/0092m-director-general-may-require-copies-of-directions-given-under-this-par.md)
+
+*General provisions concerning directions and notices*
+
+- [Section 92N: Written directions and notices to be served on individual](sections/0092n-written-directions-and-notices-to-be-served-on-individual.md)
+- [Section 92O: Duration of directions](sections/0092o-duration-of-directions.md)
+- [Section 92P: Medical officer of health must review directions](sections/0092p-medical-officer-of-health-must-review-directions.md)
+- [Section 92Q: Directions may be extended](sections/0092q-directions-may-be-extended.md)
+- [Section 92R: Repeated directions may be given](sections/0092r-repeated-directions-may-be-given.md)
+- [Section 92S: Directions may be varied or rescinded](sections/0092s-directions-may-be-varied-or-rescinded.md)
+- [Section 92T: Appeal against directions](sections/0092t-appeal-against-directions.md)
+- [Section 92U: Confidentiality](sections/0092u-confidentiality.md)
+
+*Compliance with directions*
+
+- [Section 92V: Offence for failing to comply with directions](sections/0092v-offence-for-failing-to-comply-with-directions.md)
+- [Section 92W: Offence to obstruct compliance with directions](sections/0092w-offence-to-obstruct-compliance-with-directions.md)
+- [Section 92X: Duty of care relating to individuals under 16 years and persons lacking in legal capacity](sections/0092x-duty-of-care-relating-to-individuals-under-16-years-and-persons-lackin.md)
+- [Section 92Y: Force not permissible](sections/0092y-force-not-permissible.md)
+
+#### Subpart 3: Orders
+
+> Subpart 3 heading: inserted, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+> Heading: inserted, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+> Heading: inserted, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+> Heading: inserted, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+> Heading: inserted, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+> Heading: inserted, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+
+*Public health orders*
+
+- [Section 92Z: District Court may make public health order](sections/0092z-district-court-may-make-public-health-order.md)
+- [Section 92ZA: Public health order may impose certain requirements on individual](sections/0092za-public-health-order-may-impose-certain-requirements-on-individual.md)
+- [Section 92ZB: Matters that District Court may take into account in assessing public health risk](sections/0092zb-matters-that-district-court-may-take-into-account-in-assessing-public.md)
+- [Section 92ZC: Duration of public health order](sections/0092zc-duration-of-public-health-order.md)
+- [Section 92ZD: Public health order may be extended](sections/0092zd-public-health-order-may-be-extended.md)
+- [Section 92ZE: Relationship between directions and public health orders](sections/0092ze-relationship-between-directions-and-public-health-orders.md)
+
+*Urgent public health orders*
+
+- [Section 92ZF: Medical officer of health may make urgent public health order](sections/0092zf-medical-officer-of-health-may-make-urgent-public-health-order.md)
+- [Section 92ZG: Duration of urgent public health order](sections/0092zg-duration-of-urgent-public-health-order.md)
+
+*Medical examination orders and orders concerning contacts*
+
+- [Section 92ZH: Medical examination orders](sections/0092zh-medical-examination-orders.md)
+- [Section 92ZI: District Court may make public health order contingent on examinations establishing infectious disease](sections/0092zi-district-court-may-make-public-health-order-contingent-on-examinations.md)
+- [Section 92ZJ: Order for contacts](sections/0092zj-order-for-contacts.md)
+
+*Proceedings*
+
+- [Section 92ZK: Proceedings under this Part in District Court to be heard by Family Court Judges, if practicable](sections/0092zk-proceedings-under-this-part-in-district-court-to-be-heard-by-family-co.md)
+- [Section 92ZL: Proceedings under this Part not open to public](sections/0092zl-proceedings-under-this-part-not-open-to-public.md)
+- [Section 92ZM: District Court may appoint lawyers to act for individuals under 16 years](sections/0092zm-district-court-may-appoint-lawyers-to-act-for-individuals-under-16-yea.md)
+
+*General provisions concerning orders*
+
+- [Section 92ZN: Application for order](sections/0092zn-application-for-order.md)
+- [Section 92ZO: Prior consultation with individual and individual’s family or whānau](sections/0092zo-prior-consultation-with-individual-and-individuals-family-or-whanau.md)
+- [Section 92ZP: Case conferences](sections/0092zp-case-conferences.md)
+- [Section 92ZQ: Medical officer of health must review orders](sections/0092zq-medical-officer-of-health-must-review-orders.md)
+- [Section 92ZR: District Court may cancel or vary orders](sections/0092zr-district-court-may-cancel-or-vary-orders.md)
+- [Section 92ZS: Confidentiality](sections/0092zs-confidentiality.md)
+
+#### Subpart 4: Appeals and enforcement
+
+> Subpart 4 heading: inserted, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+- [Section 92ZT: Appeals to High Court](sections/0092zt-appeals-to-high-court.md)
+- [Section 92ZU: Appeals to Court of Appeal](sections/0092zu-appeals-to-court-of-appeal.md)
+- [Section 92ZV: Enforcement of order by medical officer of health](sections/0092zv-enforcement-of-order-by-medical-officer-of-health.md)
+- [Section 92ZW: Offence not to comply with order](sections/0092zw-offence-not-to-comply-with-order.md)
+- [Section 92ZX: Offence to obstruct compliance with order](sections/0092zx-offence-to-obstruct-compliance-with-order.md)
+
+#### Subpart 5: Contact tracing
+
+> Subpart 5 heading: inserted, on 4 January 2017, by section 11 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+- [Section 92ZY: Purpose of contact tracing](sections/0092zy-purpose-of-contact-tracing.md)
+- [Section 92ZZ: What contact tracing involves](sections/0092zz-what-contact-tracing-involves.md)
+- [Section 92ZZA: Who may be contact tracer](sections/0092zza-who-may-be-contact-tracer.md)
+- [Section 92ZZB: Appropriateness of contact tracing](sections/0092zzb-appropriateness-of-contact-tracing.md)
+- [Section 92ZZC: Duty of individual with infectious disease to provide information about contacts](sections/0092zzc-duty-of-individual-with-infectious-disease-to-provide-information-abou.md)
+- [Section 92ZZD: Consideration as to whether contact tracing can be undertaken by individual](sections/0092zzd-consideration-as-to-whether-contact-tracing-can-be-undertaken-by-indiv.md)
+- [Section 92ZZE: When contact tracer may undertake contact tracing](sections/0092zze-when-contact-tracer-may-undertake-contact-tracing.md)
+- [Section 92ZZF: Contact tracer may require certain persons to provide information](sections/0092zzf-contact-tracer-may-require-certain-persons-to-provide-information.md)
+- [Section 92ZZG: Duty of confidentiality](sections/0092zzg-duty-of-confidentiality.md)
+- [Section 92ZZH: Offence to fail to comply with direction to provide required information about contacts](sections/0092zzh-offence-to-fail-to-comply-with-direction-to-provide-required-informati.md)
 
 ### Part 4: Quarantine
 
@@ -473,14 +583,31 @@
 - [Section 112ZO: Application of Standards and Accreditation Act 2015 not affected](sections/0112zo-application-of-standards-and-accreditation-act-2015-not-affected.md)
 - [Section 112ZP: Offences](sections/0112zp-offences.md)
 
-### Part 5: Air pollution
+### Part 5: Artificial UV tanning services
 
-> Part 5: repealed, on 1 April 1974, pursuant to section 56(2) of the Clean Air Act 1972 (1972 No 31).
+> Part 5: replaced, on 4 January 2017, by section 22 of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
-- [Section 113: Commencement of this Part](sections/0113-commencement-of-this-part.md) *(repealed)*
-- [Section 114: Inspection of chemical works](sections/0114-inspection-of-chemical-works.md) *(repealed)*
-- [Section 115: Duties of occupier of chemical works](sections/0115-duties-of-occupier-of-chemical-works.md) *(repealed)*
-- [Section 116: Duties of occupiers of fertiliser works and sulphuric acid works](sections/0116-duties-of-occupiers-of-fertiliser-works-and-sulphuric-acid-works.md) *(repealed)*
+> Heading: inserted, on 4 January 2017, by section 22 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+> Heading: inserted, on 4 January 2017, by section 22 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+> Heading: inserted, on 4 January 2017, by section 22 of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+
+*Preliminary provision*
+
+- [Section 113: Interpretation](sections/0113-interpretation.md)
+
+*Ban on provision of services to persons under 18 years*
+
+- [Section 114: Ban on providing artificial UV tanning services to persons under 18 years](sections/0114-ban-on-providing-artificial-uv-tanning-services-to-persons-under-18-ye.md)
+
+*Infringement offences*
+
+- [Section 115: Infringement offences](sections/0115-infringement-offences.md)
+- [Section 116: Commission of infringement offences](sections/0116-commission-of-infringement-offences.md)
+- [Section 116A: Infringement notices](sections/0116a-infringement-notices.md)
+- [Section 116B: Payment of infringement fees](sections/0116b-payment-of-infringement-fees.md)
 
 ### Part 6: Regulations
 

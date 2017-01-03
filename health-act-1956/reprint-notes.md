@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Health (Protection) Amendment Act 2016
+
 Standards and Accreditation Act 2015 (2015 No 91): section 45
 
 Infectious and Notifiable Diseases Order 2014
@@ -169,13 +171,11 @@ Health Amendment Act 1976 (1976 No 91)
 
 Plumbers, Gasfitters, and Drainlayers Act 1976 (1976 No 69): section 68(2)
 
-Children and Young Persons Act 1974 (1974 No 72): section 109
-
 Health Amendment Act 1973 (1973 No 111)
 
 Health Amendment Act 1972 (1972 No 65)
 
-Clean Air Act 1972 (1972 No 31): section 56(1), (2), (4)
+Clean Air Act 1972 (1972 No 31): section 56(1), (2)
 
 Health Amendment Act 1971 (1971 No 100)
 

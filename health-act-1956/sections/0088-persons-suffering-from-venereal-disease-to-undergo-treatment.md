@@ -1,11 +1,7 @@
 # Section 88: Persons suffering from venereal disease to undergo treatment
 
-- **(1)** Every person suffering from any venereal disease, or who has reason to believe that he is suffering from any such disease, shall forthwith consult a medical practitioner with respect thereto, and shall place himself under treatment by that medical practitioner, or by some other medical practitioner, or shall attend for treatment at any hospital or other place available for the treatment of venereal diseases.
-
-- **(2)** Every person undergoing treatment for any venereal disease as aforesaid shall, until he has been cured of that disease or is free from that disease in a communicable form, continue to submit himself to such treatment at such intervals as may be prescribed, not exceeding in any case an interval of 4 weeks.
-
-- **(3)** Every person commits an offence against this Act who contravenes or fails to comply in any respect with any of the provisions of this section.
+*[repealed]*
 
 ## History
 
-- Section 88(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 88: repealed, on 4 January 2017, by section 10 of the Health (Protection) Amendment Act 2016 (2016 No 35).

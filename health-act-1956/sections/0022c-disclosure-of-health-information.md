@@ -46,6 +46,8 @@
 
   - **(b)** by a representative of that individual.
 
+- **(4)** Information provided or obtained under Part 3A may not be used or disclosed by anyone except as authorised or required under a provision of this Act or another Act.
+
 ## History
 
 - Section 22C: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
@@ -58,3 +60,4 @@
 - Section 22C(2)﻿(h): replaced, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 22C(2)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 22C(2)﻿(j): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22C(4): inserted, on 4 January 2017, by section 6 of the Health (Protection) Amendment Act 2016 (2016 No 35).

@@ -74,8 +74,6 @@ Yersiniosis
 
 ### Section B: Infectious diseases notifiable to medical officer of health
 
-Acquired Immunodeficiency Syndrome
-
 Anthrax
 
 Arboviral diseases
@@ -138,11 +136,17 @@ Severe Acute Respiratory Syndrome
 
 Tetanus
 
+Tuberculosis
+
 Verotoxin-producing or shiga toxin-producing *Escherichia coli*
 
 Viral haemorrhagic fevers
 
 Yellow fever
+
+> Schedule 1 Part 1 Section B: amended, on 4 January 2017, by section 14(1) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+> Schedule 1 Part 1 Section B: amended, on 4 January 2017, by section 14(2) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 > Schedule 1 Part 1 Section B: amended, on 5 September 2014, by clause 3(2) of the Infectious and Notifiable Diseases Order 2014 (LI 2014/293).
 
@@ -186,11 +190,25 @@ Yellow fever
 
 > Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(2) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
+### Section C: Infectious diseases notifiable to medical officer of health without identifying information of patient or deceased person
+
+> Schedule 1 Part 1 Section C heading: inserted, on 4 January 2017, by section 14(3) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+Acquired Immunodeficiency Syndrome
+
+Gonorrhoeal infection
+
+Human Immunodeficiency Virus (HIV) infection
+
+Syphilis
+
+> Schedule 1 Part 1 Section C: inserted, on 4 January 2017, by section 14(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
 ### Part 2: Other infectious diseases
 
 Chancroid
 
-Gonorrhoeal infection
+Chlamydia
 
 Herpes simplex
 
@@ -204,13 +222,23 @@ Pediculosis
 
 Scabies
 
-Streptococcal infection group A
+Soft chancre
 
-Syphilis
+Streptococcal infection group A
 
 Varicella-zoster infection
 
-Venereal granuloma
+Venereal granuloma (*Lymphogranuloma venereum or granuloma inguinale*)
+
+Venereal warts
+
+> Schedule 1 Part 2: amended, on 4 January 2017, by section 14(5)﻿(a) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+> Schedule 1 Part 2: amended, on 4 January 2017, by section 14(5)﻿(b) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+> Schedule 1 Part 2: amended, on 4 January 2017, by section 14(5)﻿(c) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+> Schedule 1 Part 2: amended, on 4 January 2017, by section 14(6) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 > Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(a) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 

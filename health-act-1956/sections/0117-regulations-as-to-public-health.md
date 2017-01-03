@@ -10,6 +10,8 @@
 
   - **(d)** the vaccination of persons for the prevention of quarantinable diseases and other diseases, and the adoption of any other measures for the prevention and mitigation of disease:
 
+  - **(da)** the management of persons with, or suspected of having, infectious diseases, including persons subject to an urgent public health order or a court order under Part 3A, and their contacts:
+
   - **(e)** the provision of medical aid, transport, accommodation, and curative treatment for the sick:
 
   - **(f)** the transportation and disposal of the dead:
@@ -17,6 +19,8 @@
   - **(g)** the isolation, disinfection, and treatment of persons suffering from any infectious disease:
 
   - **(h)** the isolation or medical observation and surveillance of persons suspected to be suffering from any infectious disease, of persons in charge of or in attendance on persons suffering from any infectious disease, and of other persons who may have been exposed to the infection of any infectious disease:
+
+  - **(ha)** the identification of, and communication with, contacts of persons with, or suspected of having, infectious diseases:
 
   - **(i)** the prevention of the spread of any infectious disease by persons who are contacts or carriers within the meaning of this Act, and the keeping of such persons under medical surveillance, and the restriction of the movements and the preventive treatment of such persons:
 
@@ -36,7 +40,17 @@
 
   - **(q)** the regulation or restriction of traffic and the movements of persons within or from any area in which an infectious disease is prevalent:
 
-  - **(r)** the notifications with respect to disease by medical practitioners and other persons, and prescribing the fees payable to medical practitioners, veterinary surgeons, or persons in charge of laboratories in respect of such notifications:
+  - **(r)** prescribing the form and content of the notifications with respect to disease by medical practitioners and other persons, and prescribing the fees payable to medical practitioners, veterinary surgeons, or persons in charge of laboratories in respect of such notifications:
+
+  - **(ra)** prescribing identifying information for the purpose of section 74(3C)﻿(b):
+
+  - **(rb)** prescribing, for the purposes of section 115, the infringement fee or infringement fees payable in respect of an infringement offence, which,—
+
+    - **(i)** in the case of an individual, may not exceed $1,000:
+
+    - **(ii)** in the case of a body corporate, may not exceed $5,000:
+
+  - **(rc)** prescribing, for the purposes of section 116A (and for the purposes of the procedure in section 21 of the Summary Proceedings Act 1957 as modified and applied by section 116A), the form of infringement notices and reminder notices for infringement offences, and any other particulars to be contained in infringement notices and reminder notices:
 
   - **(s)** the prohibition or regulation of the importation into New Zealand of any animal or thing likely to introduce or disseminate disease:
 
@@ -72,7 +86,13 @@
 
 - Section 117(1)﻿(a): replaced, on 22 January 1996, by section 3(3) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 - Section 117(1)﻿(c): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 117(1)﻿(da): inserted, on 4 January 2017, by section 12(1) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 117(1)﻿(ha): inserted, on 4 January 2017, by section 12(2) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 117(1)﻿(r): amended, on 4 January 2017, by section 12(3) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 117(1)﻿(r): amended, on 3 November 1964, by section 7(a) of the Health Amendment Act 1964 (1964 No 34).
+- Section 117(1)﻿(ra): inserted, on 4 January 2017, by section 12(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 117(1)﻿(rb): inserted, on 4 January 2017, by section 12(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 117(1)﻿(rc): inserted, on 4 January 2017, by section 12(4) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 117(1)﻿(w): amended, on 3 November 1964, by section 7(b) of the Health Amendment Act 1964 (1964 No 34).
 - Section 117(1)﻿(y): amended, on 20 October 1972, by section 3 of the Health Amendment Act 1972 (1972 No 65).
 - Section 117(1)﻿(y): amended, on 3 November 1964, by section 7(c) of the Health Amendment Act 1964 (1964 No 34).

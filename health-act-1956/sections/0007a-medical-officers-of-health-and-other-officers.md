@@ -14,7 +14,10 @@
 
 - **(7)** Where by virtue of any enactment, a reasonable belief in any particular state of affairs is a prerequisite for the exercise of any power by a medical officer of health, health protection officer, or other officer designated by the Director-General, it shall be sufficient if that officer exercises that power at the direction of the Director-General (or any other person designated by the Director-General for the purposes of this subsection) so long as, at the time of giving the direction, the Director-General or other person held such a belief in that state of affairs.
 
+- **(8)** A medical officer of health for any health district may perform or exercise in that or any other health district any of the functions, duties, or powers of a medical officer of health that relate to contact tracing.
+
 ## History
 
 - Section 7A: inserted, on 1 July 1993, by section 4 of the Health Amendment Act 1993 (1993 No 24).
 - Section 7A(2): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Section 7A(8): inserted, on 4 January 2017, by section 5 of the Health (Protection) Amendment Act 2016 (2016 No 35).
