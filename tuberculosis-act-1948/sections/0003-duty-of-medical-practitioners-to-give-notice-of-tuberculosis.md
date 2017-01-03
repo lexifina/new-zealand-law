@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 3(2)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 3(2)﻿(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(3A): repealed, on 22 January 1996, by section 3(3) of the Health and Disability Services Amendment Act 1995 (1995 No 84).

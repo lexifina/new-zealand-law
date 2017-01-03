@@ -40,8 +40,8 @@
 
 ## History
 
-- Section 30(2)(g): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 30(2)(h): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 30(2)(h): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 30(2)(l): amended, on 21 November 1973, by section 3(2) of the Tuberculosis Amendment Act 1973 (1973 No 97).
+- Section 30(2)﻿(g): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 30(2)﻿(h): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 30(2)﻿(h): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 30(2)﻿(l): amended, on 21 November 1973, by section 3(2) of the Tuberculosis Amendment Act 1973 (1973 No 97).
 - Section 30(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).
