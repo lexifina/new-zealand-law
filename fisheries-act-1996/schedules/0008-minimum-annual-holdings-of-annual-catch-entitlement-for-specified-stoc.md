@@ -6,7 +6,6 @@
 
 | *Stock* | *Minimum holding**(tonnes)* |
 | --- | --- |
-| ANG13 | 4 |
 | CRA1 | 3 |
 | CRA2 | 3 |
 | CRA3 | 3 |
@@ -19,6 +18,7 @@
 | CRA10 | 3 |
 | LFE11 | 2 |
 | LFE12 | 2 |
+| LFE13 | 2 |
 | LFE14 | 2 |
 | LFE15 | 2 |
 | LFE16 | 2 |
@@ -38,19 +38,22 @@
 | SCA7 | 3 |
 | SFE11 | 2 |
 | SFE12 | 2 |
+| SFE13 | 2 |
 | SFE14 | 2 |
 | SFE15 | 2 |
 | SFE16 | 2 |
 
-> Schedule 8 Part 1: amended, on 1 October 2016, by clause 4(2) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
+> Schedule 8 Part 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by clause 5(2) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
 
-> Schedule 8 Part 1: amended, on 1 October 2016, by clause 4(3) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
+> Schedule 8 Part 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by clause 5(3) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
+
+> Schedule 8 Part 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by clause 4(2) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
+
+> Schedule 8 Part 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by clause 4(3) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
 
 > Schedule 8 Part 1: amended, on 1 October 2007, by clause 6 of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
 
 > Schedule 8 Part 1: amended, on 31 March 2003, by clause 3 of the Fisheries (Removal of Packhorse Rock Lobster from Eighth Schedule) Order 2003 (SR 2003/28).
-
-> Schedule 8 Part 1: amended, on 1 July 2000, by section 17(5) of the Fisheries Amendment Act 2000 (2000 No 20).
 
 ### Part 2
 
