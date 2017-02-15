@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Governor-General (Allowance) Order 2017 (LI 2017/10): clause 3
+
 Senior Courts Act 2016 (2016 No 48): section 183(c)
 
 Governor-General Amendment Act 2015

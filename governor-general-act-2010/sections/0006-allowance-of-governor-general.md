@@ -18,4 +18,5 @@
 
 ## History
 
+- Section 6: $31,210 per annum is the allowance payable under this section (with effect on 1 October 2016), on 16 February 2017, by clause 3 of the Governor-General (Allowance) Order 2017 (LI 2017/10).
 - Section 6(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
