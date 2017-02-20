@@ -1,0 +1,33 @@
+# Section 77: Heading and section DE 12 replaced
+
+- **(1)** Replace the heading before section DE 12 and section DE 12 with:
+
+### Kilometre rates
+
+## DE 12: Kilometre rate method
+
+### When this section applies
+
+- **(1)** This section applies for the purposes of calculating a deduction for the business use of a motor vehicle under section DE 2(1) if a person made an election under section DE 2B to apply this section.
+
+### Amount of deduction
+
+- **(2)** The amount of the deduction allowed for the business use of the vehicle in an income year is the sum of the amounts calculated under the following formula for each applicable kilometre rate for the vehicle for the income year:
+
+> kilometre rate × kilometres travelled × business proportion.
+
+### Definition of items in formula
+
+- **(3)** In the formula,—
+
+  - **(a)** *kilometre rate* is the applicable kilometre rate that is published by the Commissioner:
+
+  - **(b)** *kilometres travelled* is the total number of kilometres the vehicle has travelled, for both business purposes and other purposes, to which the applicable kilometre rate applies:
+
+  - **(c)** *business proportion* is the proportion of business use of the vehicle for the income year, calculated using a method described in sections DE 5 to DE 11, and expressed as a decimal.
+
+### Setting kilometre rates
+
+- **(4)** For the purposes of this section, the Commissioner must from time to time set and publish kilometre rates.
+
+- **(2)** This section applies for the 2017–18 and later income years.
