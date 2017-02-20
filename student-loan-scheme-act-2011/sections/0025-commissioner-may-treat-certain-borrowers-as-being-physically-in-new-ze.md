@@ -20,10 +20,16 @@
 
   - **(i)** the borrower is undertaking study that meets the requirements of clause 9 of Schedule 1; or
 
+  - **(ia)** the borrower is undertaking study that meets the requirements of clause 9A of Schedule 1; or
+
+  - **(ib)** the borrower is undertaking an internship that meets the requirements of clause 9B of Schedule 1; or
+
   - **(j)** the borrower is in 1 or more of Niue, the Cook Islands, Tokelau, or the Ross Dependency.
 
 - **(2)** Subsection (1)﻿(b) to (j) are subject to the conditions set out in, as applicable, clauses 2 to 11 of Schedule 1.
 
 ## History
 
+- Section 25(1)﻿(ia): inserted, on 21 February 2017, by section 131 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 25(1)﻿(ib): inserted, on 21 February 2017, by section 131 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 25(2): amended (with effect on 1 April 2012), on 12 April 2012, by section 8 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

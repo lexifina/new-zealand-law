@@ -12,10 +12,11 @@
 
     - **(ii)** the period within which arguments against the proposed decision may be provided (which must be a period of at least 30 days after the date of the notice); and
 
-  - **(b)** consider any arguments against the proposed decision that the applicant provides within that period.
+  - **(b)** consider any arguments against the proposed decision that the entity provides within that period.
 
 - **(4)** The Commissioner must notify the entity in writing of the final decision under this section.
 
 ## History
 
 - Section 27E: inserted, on 14 May 2016, by section 7 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 27E(3)﻿(b): amended (with effect on 14 May 2016), on 21 February 2017, by section 132 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
