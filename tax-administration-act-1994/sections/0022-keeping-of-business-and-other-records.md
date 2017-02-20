@@ -130,11 +130,11 @@
 
   - **(c)** accounts (whether contained in a manual, mechanical, or electronic format) to be maintained under the imputation rules, the FDP rules, or section OA 3 for accounts under subparts OE and OJ, of the Income Tax Act 2007, and any statement to be retained under section 31 or 71 of this Act:
 
-  - **(d)** in the case of a foreign trust, other than for the period for which section 59B(3) applies,—
+  - **(d)** in the case of a foreign trust, other than for the period for which section 59C(3) applies,—
 
-    - **(i)** documents that evidence the creation and constitution of the foreign trust; and
+    - **(i)**
 
-    - **(ii)** particulars of settlements made on, and distributions made by, the foreign trust, including the date of the settlement or distribution, the name and address (if known) of the settlor of the settlement, the name and address (if known) of the recipient of the distribution; and
+    - **(ii)**
 
     - **(iii)** a record of—
 
@@ -251,6 +251,9 @@
 - Section 22(7)﻿(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(7)﻿(c): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by section 140(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(7)﻿(d): inserted, on 1 October 2006, by section 211(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(7)﻿(d): amended, on 21 February 2017, by section 10(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 22(7)﻿(d)﻿(i): repealed, on 21 February 2017, by section 10(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 22(7)﻿(d)﻿(ii): repealed, on 21 February 2017, by section 10(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 22(7)﻿(d)﻿(iii)﻿(C): amended, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(7)﻿(e): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(8): inserted, on 2 November 2012, by section 171(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

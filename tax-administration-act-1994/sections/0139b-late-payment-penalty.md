@@ -1,20 +1,27 @@
 # Section 139B: Late payment penalty
 
-- **(1)** This section applies to a taxpayer if and to the extent to which the taxpayer does not pay by the due date (the *default date*) an amount of tax (the *unpaid tax*), calculated by the taxpayer as payable or for which the taxpayer is assessed, and—
+- **(1)** This section applies to a taxpayer if and to the extent to which the taxpayer does not pay by the default date an amount of tax (the *unpaid tax*), calculated by the taxpayer as payable or for which the taxpayer is assessed, and—
 
   - **(a)** the unpaid tax is provisional tax or a penalty relating to a failure to pay provisional tax:
 
-  - **(b)** ignoring any failure to pay for which a penalty or interest is remitted under section 183AA, the taxpayer has failed to pay on time an amount of tax due for payment in the period—
+  - **(b)** ignoring any failure to pay for which a penalty or interest is remitted under section 183AA, the Commissioner determines that the taxpayer has failed to pay on time an amount of tax due for payment in the period—
 
     - **(i)** beginning with the later of 1 April 2008 and the day 2 years before the default date; and
 
     - **(ii)** ending before the default date:
 
-  - **(c)** ignoring any failure to pay for which a penalty or interest is remitted under section 183AA, the taxpayer has paid on time all amounts of tax due for payment in the period referred to in paragraph (b) and—
+  - **(c)** ignoring any failure to pay for which a penalty or interest is remitted under section 183AA, the Commissioner determines that the taxpayer has paid on time amounts of tax due for payment in the period referred to in paragraph (b) and—
 
     - **(i)** the Commissioner gives the taxpayer a notice setting a further date for payment of the unpaid tax; and
 
     - **(ii)** the taxpayer does not pay the unpaid tax before the date that is the earlier of the further date and the date that is 1 month after the date of the notice.
+
+- **(1B)** When determining whether a person has paid amounts of tax on time or failed to pay amounts of tax on time under subsection (1)﻿(b) or (c), the Commissioner has a discretion to ignore any failure to pay tax on time for any tax type that the Commissioner decides it is appropriate to ignore.
+  The discretion may only be exercised if—
+
+  - **(a)** it is necessary because of resource constraints imposed on the Commissioner during the period of co-existence of 2 Inland Revenue Department software platforms; and
+
+  - **(b)** it does not impose a penalty greater than that which the person would otherwise be liable for in the absence of this subsection.
 
 - **(2)** The taxpayer is liable to pay a late payment penalty consisting of—
 
@@ -66,6 +73,12 @@
 
 - **(6)** In this section and section 139BA—
 
+  - **(aa)** the term *default date* means, for an amount of tax,—
+
+    - **(i)** its due date; or
+
+    - **(ii)** its collection date, described in section 142A(6), if the amount has a new due date set under section 142A(5):
+
   - **(a)** the term **tax to pay** means, at any time, an amount equal to the unpaid tax together with any late payment penalty that has been imposed in whole or in part in respect of the unpaid tax, to the extent that at that time the amount remains unpaid:
 
   - **(b)** the unpaid tax is deemed to be the last part of any tax to pay that a taxpayer pays:
@@ -76,12 +89,16 @@
 
 - Section 139B: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 139B(1): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139B(1): amended (with effect on 5 February 2017), on 21 February 2017, by section 119(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(1): amended, on 1 April 2016, by section 266 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 139B(1): amended, on 1 April 2016, by section 201 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 139B(1)﻿(b): amended (with effect on 5 February 2017), on 21 February 2017, by section 119(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(1)﻿(b): amended (with effect on 1 October 2010), on 21 December 2010, by section 157(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139B(1)﻿(b): amended, on 1 October 2010, by section 55(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 139B(1)﻿(c): amended (with effect on 5 February 2017), on 21 February 2017, by section 119(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(1)﻿(c): amended (with effect on 1 October 2010), on 21 December 2010, by section 157(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139B(1)﻿(c): amended, on 1 October 2010, by section 55(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 139B(1B): inserted (with effect on 5 February 2017), on 21 February 2017, by section 119(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(2): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2B): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -96,4 +113,5 @@
 - Section 139B(5B): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for unpaid tax that becomes due for payment on or after 1 April 2008), by section 672(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 139B(5C): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for unpaid tax that becomes due for payment on or after 1 April 2008), by section 672(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 139B(6): amended, on 17 October 2002 (applying on and after 1 December 2002), by section 88(7) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 139B(6)﻿(aa): inserted (with effect on 5 February 2017), on 21 February 2017, by section 119(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(6)﻿(c): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section 672(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

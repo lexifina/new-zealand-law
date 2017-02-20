@@ -18,7 +18,7 @@
 
     - **(iii)** for a provisional taxpayer to whom section 120KE(7) applies, the day after whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date; and
 
-  - **(b)** for overpaid tax, other than GST or FBT for the final quarter of a tax year, means the later of the following days—
+  - **(b)** for overpaid tax, other than a GST refund provided by section 19C(8) or 20(5) of the Goods and Services Tax Act 1985, or FBT for the final quarter of a tax year, means the later of the following days—
 
     - **(i)** if a taxpayer pays too much tax by or after a due date and subparagraph (iv) does not apply—
 
@@ -38,7 +38,7 @@
 
       - **(B)** the day after their last ratio instalment date; and
 
-  - **(c)** for a GST refund, other than a refund for a non-resident person who is registered under section 54B of the Goods and Services Tax Act 1985, means the latest of the following days:
+  - **(c)** for a GST refund provided by section 19C(8) or 20(5) of the Goods and Services Tax Act 1985, other than a refund for a non-resident person who is registered under section 54B of the Goods and Services Tax Act 1985, means the latest of the following days:
 
     - **(i)** the day after the earlier of—
 
@@ -48,7 +48,7 @@
 
     - **(ii)** the day after the day on which the tax return is provided; and
 
-    - **(iii)** the day after the date on which the payment is made; and
+    - **(iii)**
 
   - **(d)** for overpaid tax, being FBT for the final quarter of a tax year, means the later of 31 May next following the end of the final quarter and the date on which the return for the final quarter is filed; and
 
@@ -102,6 +102,7 @@
 
 - Section 120C: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 120C(1) *date interest starts* paragraph (a)﻿(iii): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120C(1) *date interest starts* paragraph (b): amended (with effect on 5 February 2017), on 21 February 2017, by section 113(a) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120C(1) *date interest starts* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) *date interest starts* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 120C(1) *date interest starts* paragraph (b): amended, on 25 September 2000 (applying on and after 1 April 2000), by section 37(1) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
@@ -110,8 +111,9 @@
 - Section 120C(1) *date interest starts* paragraph (b)﻿(iv): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) *date interest starts* paragraph (b)﻿(v): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 242(1)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120C(1) *date interest starts* paragraph (b)﻿(v)﻿(A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120C(1) *date interest starts* paragraph (c): amended (with effect on 5 February 2017), on 21 February 2017, by section 113(b) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120C(1) *date interest starts* paragraph (c): amended, on 1 April 2014, by section 114 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 120C(1) *date interest starts* paragraph (c)﻿(iii): amended, on 25 September 2000 (applying on and after 1 April 2000), by section 37(2) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
+- Section 120C(1) *date interest starts* paragraph (c)﻿(iii): repealed (with effect on 5 February 2017), on 21 February 2017, by section 113(c) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120C(1) *date interest starts* paragraph (d): inserted, on 25 September 2000 (applying on and after 1 April 2000), by section 37(2) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 120C(1) *date interest starts* paragraph (d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120C(1) *date interest starts* paragraph (d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

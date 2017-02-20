@@ -1,10 +1,19 @@
 # Section 173L: Transfer of excess tax within taxpayer's accounts
 
-- **(1)** A taxpayer or their agent may request that the Commissioner transfer all or part of the excess to another period or another tax type of the taxpayer.
+- **(1)** A taxpayer or their agent may request that the Commissioner transfer an amount of the excess to another period or another tax type of the taxpayer.
+  If the date chosen under subsection (2) is after the start of the requested period for the taxpayer, the maximum amount that the Commissioner may transfer is the total of—
 
-- **(2)** The taxpayer may choose the date on which all or part of the excess is transferred, being—
+  - **(a)** debt owing by the taxpayer to the Commissioner for the requested period at the date chosen under subsection (2); and
 
-  - **(a)** in the case of a GST refund, a day after the end of the GST return period in which the refund arose:
+  - **(b)** the taxpayer’s deferrable tax for the requested period at the date chosen under subsection (2); and
+
+  - **(c)** the amount of an adjustment for the requested period under a notice of proposed adjustment, if there is no deferrable tax under paragraph (b) for the period; and
+
+  - **(d)** any amount agreed with the Commissioner.
+
+- **(2)** The taxpayer may choose the date on which the amount is transferred, being—
+
+  - **(a)** in the case of a GST refund provided by section 19C(8) or 20(5) of the Goods and Services Tax Act 1985, a day after the end of the GST return period in which the refund arose:
 
   - **(b)** in the case of tax withheld or deducted on the taxpayer's behalf, a day after the end of the accounting year in which the amount was withheld or deducted occurred:
 
@@ -17,6 +26,9 @@
 ## History
 
 - Section 173L: inserted, on 17 October 2002, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 173L(1): replaced (with effect on 5 February 2017), on 21 February 2017, by section 125(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 173L(2): amended (with effect on 5 February 2017), on 21 February 2017, by section 125(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 173L(2)﻿(a): amended (with effect on 5 February 2017), on 21 February 2017, by section 125(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 173L(2)﻿(a): amended, on 1 April 2005, by section 134 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 173L(2)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 173L(2)﻿(bb): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 691(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

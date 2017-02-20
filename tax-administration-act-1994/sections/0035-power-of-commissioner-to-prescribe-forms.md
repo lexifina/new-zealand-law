@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of the Inland Revenue Acts and any other Acts administered by the department, the Commissioner may from time to time prescribe any forms and any electronic formats that are not otherwise specifically prescribed.
 
-- **(2)**
+- **(2)** For the purposes of the Inland Revenue Acts, the Commissioner may allow a person to provide the information required in a prescribed form in a manner other than writing if the Commissioner is satisfied that in the circumstances it is appropriate.
 
 - **(3)** The production by the Commissioner of any document purporting to be—
 
@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 35(2): repealed, on 1 April 1999, by section 10(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 35(2): inserted, on 21 February 2017, by section 108 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 35(3)﻿(b): repealed, on 1 April 1999, by section 10(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

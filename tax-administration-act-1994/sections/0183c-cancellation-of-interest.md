@@ -24,6 +24,18 @@
 
   the Commissioner shall cancel the taxpayer's liability to pay interest under Part 7 for the period commencing on the day after the date on which the statement of account is issued and ending with the day on which payment is made.
 
+- **(4B)** Subsection (4C) applies, if—
+
+  - **(a)** the Commissioner issues another statement of account (the *second statement*) to a taxpayer within 30 days of a statement described in subsection (4) (the *first statement*); and
+
+  - **(b)** the first and second statements are for GST and penalties related to the GST; and
+
+  - **(c)** the liability for GST is the same in the first and second statements; and
+
+  - **(d)** the GST and related penalties in the second statement, together with any interest payable under Part 7 in relation to the period before the date of the first statement is paid to the Commissioner on or before the 30th day after the date on which the second statement of account is issued, or the due date of the tax, whichever occurs first.
+
+- **(4C)** The Commissioner shall cancel the taxpayer’s liability to pay interest under Part 7 in relation to the GST and related penalties for the period commencing on the day after the date on which the first statement is issued and ending with the day on which the payment described in subsection (4B)﻿(d) is made.
+
 - **(5)** If the Commissioner issues both a notice of assessment and a statement of account to a taxpayer and the 30th day referred to in subsection (3) occurs on or before the 30th day referred to in subsection (4), the Commissioner must cancel a taxpayer's liability to pay interest under Part 7 for the period starting on the day after the date on which the notice of assessment is issued and ending on the date on which payment is made if payment is made on or before the 30th day referred to in subsection (3).
 
 - **(6)** For the purpose of subsection (5), a payment that is made is a payment of the tax assessed in the notice of assessment, together with any interest payable under Part 7 for the period before the date of the notice.
@@ -33,6 +45,8 @@
 - Section 183C: replaced (with effect on 1 April 1997, except so far as it applies to subsection (4) and (5)), on 23 September 1997, by section 104(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 183C(2): repealed, on 1 April 2003, by section 149 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 183C(4)﻿(b): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by section 79(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 183C(4B): inserted (with effect on 5 February 2017), on 21 February 2017, by section 128 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 183C(4C): inserted (with effect on 5 February 2017), on 21 February 2017, by section 128 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 183C(5): replaced, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by section 55(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 183C(5): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by section 79(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 183C(6): inserted, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by section 55(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).

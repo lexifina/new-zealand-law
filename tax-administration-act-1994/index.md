@@ -288,7 +288,10 @@
 - [Section 57B: Return requirements for multi-rate PIEs](sections/0057b-return-requirements-for-multi-rate-pies.md)
 - [Section 58: Returns of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0058-returns-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
 - [Section 59: Disclosure of trust particulars](sections/0059-disclosure-of-trust-particulars.md)
-- [Section 59B: Disclosure of foreign trust particulars](sections/0059b-disclosure-of-foreign-trust-particulars.md)
+- [Section 59B: Foreign trust with resident foreign trustee: registration and disclosure](sections/0059b-foreign-trust-with-resident-foreign-trustee-registration-and-disclosur.md)
+- [Section 59C: Time limits for registration and disclosure of changes](sections/0059c-time-limits-for-registration-and-disclosure-of-changes.md)
+- [Section 59D: Annual return for foreign trust](sections/0059d-annual-return-for-foreign-trust.md)
+- [Section 59E: Fees: regulations and exemption](sections/0059e-fees-regulations-and-exemption.md)
 - [Section 60: Returns of inter-related arrangements](sections/0060-returns-of-inter-related-arrangements.md) *(repealed)*
 - [Section 61: Disclosure of interest in foreign company or foreign investment fund](sections/0061-disclosure-of-interest-in-foreign-company-or-foreign-investment-fund.md)
 - [Section 62: Returns as to debentures and interest on debentures](sections/0062-returns-as-to-debentures-and-interest-on-debentures.md)
@@ -483,6 +486,8 @@
 
 > Heading: inserted, on 1 April 2015, by section 158 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
+> Heading: inserted, on 21 February 2017, by section 14 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
 - [Section 90: Determinations in relation to financial arrangements](sections/0090-determinations-in-relation-to-financial-arrangements.md)
 - [Section 90AA: Application of determinations made under section 90](sections/0090aa-application-of-determinations-made-under-section-90.md)
 - [Section 90AB: Application for determination](sections/0090ab-application-for-determination.md)
@@ -539,6 +544,12 @@
 *Determinations relating to certain employment expenditure*
 
 - [Section 91AAT: Determinations relating to certain employment expenditure](sections/0091aat-determinations-relating-to-certain-employment-expenditure.md)
+
+*Determinations relating to foreign account information-sharing agreements*
+
+- [Section 91AAU: Participating jurisdictions for CRS applied standard](sections/0091aau-participating-jurisdictions-for-crs-applied-standard.md)
+- [Section 91AAV: Suspension of reportable jurisdictions for CRS applied standard](sections/0091aav-suspension-of-reportable-jurisdictions-for-crs-applied-standard.md)
+- [Section 91AAW: Non-reporting financial institutions and excluded accounts for CRS applied standard](sections/0091aaw-non-reporting-financial-institutions-and-excluded-accounts-for-crs-app.md)
 
 ### Part 5A: Binding rulings
 
@@ -1088,10 +1099,13 @@
 - [Section 226: Power to extend time for doing anything under Act](sections/0226-power-to-extend-time-for-doing-anything-under-act.md)
 - [Section 226B: Business group amnesties](sections/0226b-business-group-amnesties.md)
 - [Section 226C: Secure credit or debit card payments and fees](sections/0226c-secure-credit-or-debit-card-payments-and-fees.md)
+- [Section 226D: Reportable jurisdictions for CRS standard and Part 11B](sections/0226d-reportable-jurisdictions-for-crs-standard-and-part-11b.md)
+- [Section 226E: Application of changes to CRS standard](sections/0226e-application-of-changes-to-crs-standard.md)
 
 ### Part 14: Transitional provisions and savings
 
 - [Section 227: Transitional provisions and savings](sections/0227-transitional-provisions-and-savings.md)
+- [Section 227B: Regulations providing for transitional exemptions and other matters](sections/0227b-regulations-providing-for-transitional-exemptions-and-other-matters.md)
 - [Section 228: Commissioner and department](sections/0228-commissioner-and-department.md)
 - [Section 229: References to department, etc](sections/0229-references-to-department-etc.md)
 

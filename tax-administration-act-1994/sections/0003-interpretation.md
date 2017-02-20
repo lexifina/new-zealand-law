@@ -582,16 +582,6 @@
 
   **qualifying person** is defined in sections 83(7), 84(6), and 85G(6) for the purposes of those sections
 
-  **qualifying resident foreign trustee** means a person who is a resident foreign trustee and who,—
-
-  - **(a)** if a natural person, is a member of an approved organisation; and
-
-  - **(b)** if not a natural person, has a director, or other natural person in a position allowing significant influence over the management or administration of the person, who is—
-
-    - **(i)** resident in New Zealand within the meaning of section YD 1 of the Income Tax Act 2007; and
-
-    - **(ii)** a member of an approved organisation
-
   **ratio instalment date** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **reconciliation statement** means a reconciliation statement under section 49
@@ -675,10 +665,6 @@
     - **(iii)** an extra pay
 
   **security**, for the purposes of section 7A, means a security given to the Commissioner to secure the performance of a tax obligation, and includes a mortgage or charge or other encumbrance over, or pledge of, an asset or right, and a guarantee or indemnity
-
-  **settlement**, in section 59, has the same meaning as in section YA 1 of the Income Tax Act 2007
-
-  **settlor**, in section 59, is defined in section HC 27 of the Income Tax Act 2007
 
   **shortfall penalty** means a penalty imposed under any of sections 141AA to 141K for taking an incorrect tax position or for doing or failing to do anything specified or described in those sections
 
@@ -886,6 +872,8 @@
 
   - **(b)** includes a tax form issued by another taxpayer that the taxpayer provides to the Commissioner; but
 
+  - **(bb)** does not include a report required by section 185N to be provided to the Commissioner; and
+
   - **(c)** does not include the prescribed form or electronic format under section 185K
 
   **tax shortfall**, for a return period, means the difference between the tax effect of—
@@ -910,6 +898,8 @@
 
   whether as principal, or as an agent or employee or officer of another person, or otherwise
 
+  **taxpayer identification number**, for a person and a jurisdiction other than New Zealand, means the functional equivalent of the person’s tax file number in that jurisdiction
+
   **taxpayer's paying rate** is defined in section 120C for the purposes of Part 7
 
   **taxpayer's tax position** means—
@@ -925,6 +915,8 @@
   - **(b)**
 
   **taxpayer's total tax figure** is defined in section 141B for the purposes of that section
+
+  **TIN** means a taxpayer identification number
 
   **unacceptable tax position** is defined in section 141B
 
@@ -1166,8 +1158,7 @@
 - Section 3(1) *provisional tax payable*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *provisional taxpayer*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *qualifying person*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *qualifying resident foreign trustee*: inserted, on 1 October 2006, by section 210(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(1) *qualifying resident foreign trustee* paragraph (b)﻿(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *qualifying resident foreign trustee*: repealed, on 21 February 2017, by section 9(8) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *qualifying tax in dispute*: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(48) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *ratio instalment date*: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(10) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *ratio instalment date*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1200,8 +1191,8 @@
 - Section 3(1) *secondary employment earnings*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *security*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by section 3(55) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *separated person*: repealed, on 17 October 2002 (applying on 1 December 2002), by section 73(6) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 3(1) *settlement*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *settlor*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *settlement*: repealed, on 21 February 2017, by section 9(9) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *settlor*: repealed, on 21 February 2017, by section 9(10) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *shortfall penalty*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(56) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *shortfall penalty*: amended (with effect on 1 April 2005), on 21 June 2005, by section 120(4) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) *special account*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1284,16 +1275,19 @@
 - Section 3(1) *tax recovery agreement*: inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *tax return*: replaced, on 1 July 2014, by section 151(6) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *tax return* paragraph (a): amended, on 2 June 2016, by section 76(12) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) *tax return* paragraph (bb): inserted, on 21 February 2017, by section 9(11) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *tax shortfall*: replaced (with effect on 1 April 1997), on 23 September 1997, by section 68(4) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) *tax to pay*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *taxation law*: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(8) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) *taxpayer*: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(62) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *taxpayer identification number*: inserted, on 21 February 2017, by section 9(12) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *taxpayer's paying rate*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(62) of the Tax Administration Amendment Act (No 2) Act 1996 (1996 No 56).
 - Section 3(1) *taxpayer's tax position*: replaced, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(e) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *taxpayer's tax position* paragraph (a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 189(7)﻿(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *taxpayers tax position* paragraph (b): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 189(7)﻿(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *taxpayer's total tax figure*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(62) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *third instalment date*: repealed, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(17) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *TIN*: inserted, on 21 February 2017, by section 9(13) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *trade credit*: repealed, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(i) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *trustee income*: repealed, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(18) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *unacceptable tax position*: inserted, 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by section 82(10) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

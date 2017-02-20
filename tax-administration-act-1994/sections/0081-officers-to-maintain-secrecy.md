@@ -226,7 +226,9 @@
 
     - **(i)** primary business data (as defined in section 20(2) of the New Zealand Business Number Act 2016) for inclusion in the New Zealand Business Number Register; or
 
-    - **(ii)** communicated for the purposes of section 82AA.
+    - **(ii)** communicated for the purposes of section 82AA:
+
+  - **(z)** communicating to a person who is a member of the New Zealand Police or an officer, employee, or agent of the Department of Internal Affairs any information relating to a registration, or absence of registration, for a foreign trust that the person is authorised by the Commissioner of Police or the chief executive of the Department of Internal Affairs to receive.
 
 - **(5)** For the purposes of this section, unless the context otherwise requires, every reference to the New Zealand Superannuation Act 1974 shall be deemed to include a reference to Part 1 of the Superannuation Schemes Act 1976, and every reference to the New Zealand Superannuation Corporation shall be deemed to include a reference to the National Provident Fund Board in relation to its functions under Part 1 of the Superannuation Schemes Act 1976.
 
@@ -361,6 +363,7 @@
 - Section 81(4)﻿(w): inserted, on 1 April 2016, by section 255(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 81(4)﻿(x): inserted, on 1 April 2016, by section 255(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 81(4)﻿(y): inserted, on 13 May 2016, by section 41 of the New Zealand Business Number Act 2016 (2016 No 16).
+- Section 81(4)﻿(z): inserted, on 21 February 2017, by section 12 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 81(7): inserted (with effect on 1 April 1997), on 23 September 1997, by section 71 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 81(7): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(8): inserted, on 29 August 2011, by section 162(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

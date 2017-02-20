@@ -18,9 +18,13 @@
 
   - **(a)** is a person who carries on a business of developing land or dividing land into lots or erecting buildings; and
 
-  - **(b)** has had tax obligations under the Inland Revenue Acts before applying for the certificate; and
+  - **(b)** has had tax obligations under the Inland Revenue Acts (*obligations*) for the 2 years before applying for the certificate, or has an associate (the *counted associate*) that has had obligations for the 2 years before the person applies for the certificate and the counted associate is,—
 
-  - **(c)** has complied with all tax obligations for the 2 years before they apply for the certificate, and the Commissioner is satisfied that the person will continue to so comply.
+    - **(i)** in the same group of companies as the person; or
+
+    - **(ii)** if the person is a limited partnership, a partner of the person; and
+
+  - **(c)** has complied with all obligations for the 2 years before the person applies for the certificate, or the counted associate has complied with all obligations for the 2 years before the person applies for the certificate.
 
 - **(4)** The requirements in this subsection are that the person, for the residential land, will meet the requirements in section CB 16A.
 
@@ -29,3 +33,5 @@
 ## History
 
 - Section 54E: inserted, on 1 July 2016, by section 80 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 54E(3)﻿(b): replaced (with effect on 1 July 2016), on 21 February 2017, by section 109 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 54E(3)﻿(c): replaced (with effect on 1 July 2016), on 21 February 2017, by section 109 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
