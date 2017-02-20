@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): subpart 1 of Part 1, subpart 1 of Part 2, subpart 1 of Part 3
+
 Taxation (Thresholds for Community Housing Entities) Regulations 2016
 
 Taxation (Transformation:

@@ -22,5 +22,7 @@
 
 - Section CB 15B: inserted (with effect on 22 November 2013 and applying for disposals of land occurring on or after that date), on 30 June 2014, by section 7(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CB 15B(1): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 7(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section CB 15B(3) heading: replaced (with effect on 22 November 2013), on 13 May 2016, by section 41 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section CB 15B(3): replaced (with effect on 22 November 2013), on 13 May 2016, by section 41 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section CB 15B(3) heading: replaced (with effect on 22 November 2013), on 21 February 2017, by section 63 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CB 15B(3): replaced (with effect on 22 November 2013), on 21 February 2017, by section 63 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CB 15B(3) heading: replaced (with effect on 14 May 2016), on 21 February 2017, by section 64 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CB 15B(3): replaced (with effect on 14 May 2016), on 21 February 2017, by section 64 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

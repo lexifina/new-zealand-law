@@ -8,7 +8,7 @@
 
   - **(b)** has been agreed between—
 
-    - **(i)** the government of any territory outside New Zealand and the government of New Zealand; or
+    - **(i)** 1 or more governments of territories outside New Zealand and the government of New Zealand; or
 
     - **(ii)** the Taipei Economic and Cultural Office in New Zealand and the New Zealand Commerce and Industry Office; and
 
@@ -68,6 +68,7 @@
 
 ## History
 
+- Section BH 1(1)﻿(b)﻿(i): amended (with effect on 21 October 2013), on 21 February 2017, by section 4 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section BH 1(4): amended, on 1 July 2014, by section 6(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section BH 1(5B) heading: inserted, on 1 July 2014, by section 6(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section BH 1(5B): inserted, on 1 July 2014, by section 6(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

@@ -4,6 +4,7 @@
 
 - **(1)** The total amount (*RLWT*) that the relevant person described in section RL 2 or RL 3 must pay or withhold for residential land purchase amounts is equal to the lesser of the amounts described in subsections (2), (4), and (6).
   The RLWT is paid or withheld for each residential land purchase amount, up to the maximum of the relevant residential land purchase amount.
+  All amounts in this section are GST exclusive.
 
 ### Calculation of amount
 
@@ -64,3 +65,4 @@
 ## History
 
 - Section RL 4: inserted, on 1 July 2016, by section 49 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section RL 4(1): amended (with effect on 1 July 2016), on 21 February 2017, by section 97 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

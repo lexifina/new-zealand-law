@@ -25,9 +25,9 @@
 
 - **(6)** Despite subsection (5), if the paying agent fails to satisfy the vendor’s liability, then,—
 
-  - **(a)** for the purposes of Part 9 of the Tax Administration Act 1994, the paying agent is treated as failing to pay an amount of withholding tax equal to the amount of RLWT liability they failed to satisfy, if the paying agent has subtracted or retained an amount from a residential land purchase; or
+  - **(a)** for the purposes of Part 9 of the Tax Administration Act 1994, the paying agent is treated as failing to pay an amount of withholding tax equal to the amount of RLWT liability they failed to satisfy, if the paying agent has subtracted or retained an amount from a residential land purchase amount; or
 
-  - **(b)** for the purposes of Part 9 of the Tax Administration Act 1994 other than section 139B, the paying agent is treated as failing to pay an amount of withholding tax equal to the amount of RLWT liability they failed to satisfy, if the paying agent has not subtracted or retained an amount from a residential land purchase.
+  - **(b)** for the purposes of Part 9 of the Tax Administration Act 1994 other than section 139B, the paying agent is treated as failing to pay an amount of withholding tax equal to the amount of RLWT liability they failed to satisfy, if the paying agent has not subtracted or retained an amount from a residential land purchase amount.
 
 ### Liability of conveyancers: reasonable reliance
 
@@ -39,7 +39,7 @@
 
 ### Treatment of amount
 
-- **(8)** An amount subtracted or retained from a residential land purchase by a paying agent to satisfy the vendor’s RLWT liability—
+- **(8)** An amount subtracted or retained from a residential land purchase amount by a paying agent to satisfy the vendor’s RLWT liability—
 
   - **(a)** is treated as received—
 
@@ -54,3 +54,6 @@
 ## History
 
 - Section RL 2: inserted, on 1 July 2016, by section 49 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section RL 2(6)﻿(a): amended, (with effect on 1 July 2016), on 21 February 2017, by section 96(a) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RL 2(6)﻿(b): amended, (with effect on 1 July 2016), on 21 February 2017, by section 96(b) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RL 2(8): amended, (with effect on 1 July 2016), on 21 February 2017, by section 96(c) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

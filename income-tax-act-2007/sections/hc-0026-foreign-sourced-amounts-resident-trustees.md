@@ -10,28 +10,62 @@
 
     - **(i)** a superannuation fund; or
 
-    - **(ii)** a testamentary trust or an inter vivos trust of which a settlor died resident in New Zealand (whether or not they died in the income year).
+    - **(ii)** a testamentary trust or an inter vivos trust of which a settlor died resident in New Zealand (whether or not they died in the income year); and
+
+  - **(c)** for a foreign trust for which a resident trustee applies for registration within the period (the *application period*) given by section 59C of the Tax Administration Act 1994 and that is registered by the end of the income year (the *post-deadline year*) beginning next after the end of the application period,—
+
+    - **(i)** the trust has a trust deed; and
+
+    - **(ii)** the income year ends after the day on which the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 receives the Royal assent; and
+
+    - **(iii)** for an income year that includes part of the application period or is the post-deadline year, the trust is registered before the end of the post-deadline year and is not deregistered before the foreign-sourced amount is derived; and
+
+    - **(iv)** for an income year beginning after the end of the post-deadline year, the trust is registered when the foreign-sourced amount is derived; and
+
+    - **(v)** the trustee complies with the requirements under sections 22, 59B, 59C, and 59D of the Tax Administration Act 1994 that the trustee must meet during the income year; and
+
+  - **(d)** for a foreign trust to which paragraph (c) does not apply,—
+
+    - **(i)** the trust has a trust deed; and
+
+    - **(ii)** the trust is registered at the beginning of the income year; and
+
+    - **(iii)** the trust is registered when the foreign-sourced amount is derived; and
+
+    - **(iv)** the trustee complies with the requirements under sections 22, 59B, 59C, and 59D of the Tax Administration Act 1994 that the trustee must meet during the income year.
+
+### Time for compliance with requirements
+
+- **(1B)** For a trustee to satisfy subsection (1)﻿(c)﻿(v) or (d)﻿(iv) for an income year, the trustee must—
+
+  - **(a)** comply in the income year with the requirements referred to in the subparagraph:
+
+  - **(b)** satisfy the Commissioner that the trustee made reasonable efforts in the income year to comply with the requirements referred to in the subparagraph and corrected the failure to comply within a reasonable period of time after the trustee became aware of the failure.
 
 ### When subsection (3) applies
 
-- **(2)** Subsection (3) applies for an income year to a resident foreign trustee of a foreign trust to which sections 22(2)﻿(fb) and (m), and 59B of the Tax Administration Act 1994 applies.
+- **(2)**
 
 ### When knowledge offence committed
 
-- **(3)** Subsection (1) does not apply if the trustee—
-
-  - **(a)** is not a qualifying resident foreign trustee for the income year; and
-
-  - **(b)** is convicted of an offence under section 143A of the Tax Administration Act 1994; and
-
-  - **(c)** has committed the offence in connection with information relating to the income year.
+- **(3)**
 
 ### Exception
 
-- **(4)** Subsection (3) does not apply to an offence under section 143A(1)﻿(b) of that Act if the information is supplied to the Commissioner after the conviction is entered.
+- **(4)**
 
 *Defined in this Act: Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, New Zealand resident, qualifying resident foreign trustee, resident foreign trustee, settlor, superannuation fund, transitional resident, trustee*
 
 ## History
 
-- Section HC 26(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HC 26(1)﻿(b)﻿(ii): amended, on 21 February 2017, by section 6(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1)﻿(c): inserted, on 21 February 2017, by section 6(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1)﻿(d): inserted, on 21 February 2017, by section 6(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1B) heading: inserted, on 21 February 2017, by section 6(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1B): inserted, on 21 February 2017, by section 6(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(2) heading: repealed, on 21 February 2017, pursuant to section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(2): repealed, on 21 February 2017, by section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(3) heading: repealed, on 21 February 2017, pursuant to section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(3): repealed, on 21 February 2017, by section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(4) heading: repealed, on 21 February 2017, pursuant to section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(4): repealed, on 21 February 2017, by section 6(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

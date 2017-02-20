@@ -4440,11 +4440,11 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(iii)** the person is constituted under foreign law:
 
-  - **(iv)** the person is a company or a partner in a limited partnership and more than 25% of the company’s directors or of the limited partnership’s general partners are offshore RLWT persons:
+  - **(iv)** the person is a company or a limited partnership and more than 25% of the company’s directors or of the limited partnership’s general partners are offshore RLWT persons:
 
   - **(v)** the person is a company and more than 25% of the company’s shareholder decision-making rights are held directly or indirectly by offshore RLWT persons:
 
-  - **(vi)** the person is a partner in a limited partnership or an owner of an effective look-through interest in a look-through company (*LTC*), and more than 25% of the partnership’s partnership shares or of the LTC’s effective look-through interests are held directly or indirectly by offshore RLWT persons
+  - **(vi)** the person is a limited partnership or a look-through company (*LTC*), and more than 25% of the partnership’s partnership shares or of the LTC’s effective look-through interests are held directly or indirectly by offshore RLWT persons
 
 **old company tax rate** means a 30% or 33% basic tax rate applying before the 2011–12 income year
 
@@ -7561,6 +7561,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *NZIAS 41*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *offshore development*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(138) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *offshore RLWT person*: inserted, on 1 July 2016, by section 50(8) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section YA 1 *offshore RLWT person* paragraph (c)﻿(iv): amended (with effect on 1  July 2016), on 21 February 2017, by section 98(7)﻿(a) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section YA 1 *offshore RLWT person* paragraph (c)﻿(vi): amended (with effect on 1  July 2016), on 21 February 2017, by section 98(7)﻿(b) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 *old company tax rate*: inserted, on 1 April 2008, by section 550(36) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *old company tax rate*: amended (with effect on 1 October 2010), on 7 May 2012, by section 132(30)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *old company tax rate*: amended (with effect on 1 October 2010), on 7 May 2012, by section 132(30)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

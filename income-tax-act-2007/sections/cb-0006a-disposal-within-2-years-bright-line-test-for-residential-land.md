@@ -32,6 +32,22 @@
 
 - **(4)** Despite subsection (1), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the result of the completion of a land development or subdivision, is income if the bright-line date for the freehold estate is within 2 years of the person acquiring an interest, in relation to the land, that is contingent upon the completion of the land development or subdivision.
 
+### Start of 2-year period for transfers by registration if trustees change
+
+- **(4B)** If the person referred to in subsection (1)﻿(a) or (2)﻿(a) is a trustee of a trust who has been transferred the land or undivided land from a trustee of the trust, the date on which the instrument was registered is treated as occurring on—
+
+  - **(a)** for subsection (1)﻿(a)—
+
+    - **(i)** the earliest date (*first date*) on which an instrument to transfer the land to a trustee of the trust was registered under the relevant law referred to in the subsection, if there has been no intervening transfer to a person who is not a trustee; or
+
+    - **(ii)** the first date following the intervening transfer, if there has been an intervening transfer to a person who is not a trustee:
+
+  - **(b)** for subsection (2)﻿(a)—
+
+    - **(i)** the earliest date (the *undivided date*) on which an instrument to transfer the undivided land to a trustee of the trust was registered under the relevant law referred to in the subsection, if there has been no intervening transfer to a person who is not a trustee; or
+
+    - **(ii)** the undivided date following the intervening transfer, if there has been an intervening transfer to a person who is not a trustee.
+
 ### Exception: disposal of land by executor, administrator, or beneficiary
 
 - **(5)** This section does not apply to an amount that an executor or administrator described in section FC 1(1)﻿(a) (What this subpart does), or a beneficiary described in section FC 1(1)﻿(b), derives from disposing of residential land that was transferred to them on the death of a person.
@@ -60,10 +76,13 @@
 
   **date of acquisition** means the latest date on which the person acquires the estate or interest in the residential land.
 
-*Defined in this Act: amount, bright-line date, date of acquisition, dispose, estate, income, interest, land, mortgage, person, residential land, year*
+*Defined in this Act: amount, bright-line date, date of acquisition, dispose, estate, income, interest, land, mortgage, person, residential land, trustee, year*
 
 ## History
 
 - Section CB 6A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 4(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section CB 6A(3): amended (with effect on 1 October 2015), on 13 May 2016, by section 40(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section CB 6A(4): amended (with effect on 1 October 2015), on 13 May 2016, by section 40(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section CB 6A(4B) heading: inserted (with effect on 1 October 2015), on 21 February 2017, by section 62(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CB 6A(4B): inserted (with effect on 1 October 2015), on 21 February 2017, by section 62(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CB 6A list of defined terms *trustee*: inserted (with effect on 1 October 2015), on 21 February 2017, by section 62(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

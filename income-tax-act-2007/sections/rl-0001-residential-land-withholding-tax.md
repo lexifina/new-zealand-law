@@ -21,6 +21,10 @@
 - **(4)** This subpart does not apply if the vendor holds an RLWT certificate of exemption that applies for the disposal of the relevant residential land.
   Section 54E of the Tax Administration Act 1994 provides for the issue of RLWT certificates of exemption to vendors.
 
+### When this subpart does not apply: relationship property
+
+- **(4B)** This subpart does not apply if section FB 3A(2) (Residential land) applies for the disposal of the relevant residential land.
+
 ### Specific rules
 
 - **(5)** In this subpart,—
@@ -45,3 +49,5 @@
 ## History
 
 - Section RL 1: inserted, on 1 July 2016, by section 49 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section RL 1(4B) heading: inserted, (with effect on 1 July 2016), on 21 February 2017, by section 95 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RL 1(4B): inserted, (with effect on 1 July 2016), on 21 February 2017, by section 95 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
