@@ -10,13 +10,13 @@
 
   **CRS applied standard** means the CRS standard as modified by section 185O for the determination of requirements under this Act
 
-  **CRS publication** means the *Standard for Automatic Exchange of Financial Account Information in Tax Matters*, published by the Organisation for Economic and Cultural Development
+  **CRS publication** means the *Standard for Automatic Exchange of Financial Account Information in Tax Matters*, published by the Organisation for Economic Co-operation and Development
 
   **CRS standard** means the *Common Standard on Reporting and Due Diligence for Financial Account Information*, as amended from time to time, which is a standard—
 
-  - **(a)** developed by the Organisation for Economic and Cultural Development and the Group of Twenty countries; and
+  - **(a)** developed by the Organisation for Economic Co-operation and Development and the Group of Twenty countries; and
 
-  - **(b)** agreed by the Council for the Organisation for Economic and Cultural Development on 15 July 2014; and
+  - **(b)** agreed by the Council for the Organisation for Economic Co-operation and Development on 15 July 2014; and
 
   - **(c)** contained in Part IIB of the CRS publication
 
