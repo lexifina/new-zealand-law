@@ -16,7 +16,7 @@
 
   may issue a search warrant to every officer named in the warrant.
 
-- **(3)** A search warrant is also required pursuant to subsection (2) in the case of entry to any other land or premises for the purpose of the exercise of the power under section 37(1)(d).
+- **(3)** A search warrant is also required pursuant to subsection (2) in the case of entry to any other land or premises for the purpose of the exercise of the power under section 37(1)﻿(d).
 
 - **(4)** The provisions of Part 4 of the Search and Surveillance Act 2012 apply.
 
@@ -24,7 +24,7 @@
 
 - Section 38(2): amended, on 26 March 2015, by section 4(1) of the Trade in Endangered Species Amendment Act 2015 (2015 No 38).
 - Section 38(2): amended, on 26 March 2015, by section 4(2) of the Trade in Endangered Species Amendment Act 2015 (2015 No 38).
-- Section 38(2): amended, on 1 October 2012, by section 303(4)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 38(2): amended, on 1 October 2012, by section 303(4)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 38(2): amended, on 1 October 2012, by section 303(4)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 38(2): amended, on 1 October 2012, by section 303(4)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 38(3): added, on 14 May 1998, by section 10 of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
 - Section 38(4): inserted, on 1 October 2012, by section 303(5) of the Search and Surveillance Act 2012 (2012 No 24).

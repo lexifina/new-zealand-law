@@ -10,7 +10,7 @@
 
   - **(b)** if the Director-General declines the application, that specimen shall be forfeited to the Crown and shall be disposed of in accordance with section 42.
 
-- **(4)** Any specimen that has been surrendered in accordance with this section shall not be released under subsection (2) or subsection (3)(a) to the person who had possession of it at the time of surrender, until that person has paid all costs and expenses incurred by the Crown in relation to the custody of the specimen, including any costs of transporting the specimen.
+- **(4)** Any specimen that has been surrendered in accordance with this section shall not be released under subsection (2) or subsection (3)﻿(a) to the person who had possession of it at the time of surrender, until that person has paid all costs and expenses incurred by the Crown in relation to the custody of the specimen, including any costs of transporting the specimen.
 
 ## History
 

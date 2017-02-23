@@ -24,7 +24,7 @@
 
 - **(6)** Any officer lawfully exercising his or her powers under this section may make or take copies of any document, and for this purpose may take possession of and remove from the place where it is kept, for such period of time as is reasonable in the circumstances, any such document.
 
-- **(7)** Every officer proposing to take a sample under subsection (1)(d) from any live animal—
+- **(7)** Every officer proposing to take a sample under subsection (1)﻿(d) from any live animal—
 
   - **(a)** must do so either personally or, where requested by the owner or person in charge of the animal, by instructing a veterinary surgeon to do so; and
 
@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 37(1)(d): added, on 14 May 1998, by section 9(a) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 37(1)﻿(d): added, on 14 May 1998, by section 9(a) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
 - Section 37(2): amended, on 14 May 1998, by section 9(b) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
 - Section 37(3): repealed, on 1 October 2012, by section 303(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 37(4): repealed, on 1 October 2012, by section 303(2) of the Search and Surveillance Act 2012 (2012 No 24).

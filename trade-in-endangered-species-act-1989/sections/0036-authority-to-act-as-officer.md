@@ -27,4 +27,4 @@
 ## History
 
 - Section 36(1): amended, on 12 August 1991, by section 6 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
-- Section 36(3)(c): amended, on 1 October 1996, pursuant to section 294(2) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 36(3)﻿(c): amended, on 1 October 1996, pursuant to section 294(2) of the Customs and Excise Act 1996 (1996 No 27).

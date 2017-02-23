@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 7(1)(b): substituted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
-- Section 7(1)(c): substituted, on 7 May 1999, by section 2 of the Trade in Endangered Species Amendment Act 1999 (1999 No 50).
-- Section 7(1)(d): substituted, on 7 May 1999, by section 2 of the Trade in Endangered Species Amendment Act 1999 (1999 No 50).
-- Section 7(1)(e): substituted, on 7 May 1999, by section 2 of the Trade in Endangered Species Amendment Act 1999 (1999 No 50).
+- Section 7(1)﻿(b): substituted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 7(1)﻿(c): substituted, on 7 May 1999, by section 2 of the Trade in Endangered Species Amendment Act 1999 (1999 No 50).
+- Section 7(1)﻿(d): substituted, on 7 May 1999, by section 2 of the Trade in Endangered Species Amendment Act 1999 (1999 No 50).
+- Section 7(1)﻿(e): substituted, on 7 May 1999, by section 2 of the Trade in Endangered Species Amendment Act 1999 (1999 No 50).
