@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): section 8
+
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126

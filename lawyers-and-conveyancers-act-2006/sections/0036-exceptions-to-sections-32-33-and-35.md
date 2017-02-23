@@ -32,6 +32,12 @@
 
   - **(c)** no charge is made, directly or indirectly, for the filling in of the form or any service in relation to the filling in of the form.
 
+- **(4A)** A patent attorney does not commit an offence against any provision of sections 32, 33, and 35 by reason only of—
+
+  - **(a)** preparing documents, transacting business, and conducting proceedings for the purposes of the Patents Act 2013:
+
+  - **(b)** exercising any other rights and privileges as may be prescribed under the joint registration regime provided for in Part 6 of the Patents Act 2013.
+
 - **(5)** Section 35 does not prevent a statutory officer or Crown organisation, or any employee of a statutory officer or Crown organisation,—
 
   - **(a)** from discharging any of his, her, or its duties, or exercising any of his, her, or its powers, under any enactment; or
@@ -42,3 +48,5 @@
 
 - Section 36(2): amended, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
 - Section 36(2A): inserted, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
+- Section 36(4A): inserted, on 24 February 2017, by section 8 of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+- Section 36 compare note: amended, on 24 February 2017, by section 8 of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).

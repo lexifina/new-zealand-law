@@ -262,7 +262,7 @@ whether of New Zealand or any other country
 
 **Office of Parliament** has the meaning given to it by section 2(1) of the Public Finance Act 1989
 
-**patent attorney** means a person registered as a patent attorney under section 100 of the Patents Act 1953
+**patent attorney** has the same meaning as **registered patent attorney** in Part 6 of the Patents Act 2013
 
 **postal operator** means a person for the time being registered as a postal operator under the Postal Services Act 1998
 
@@ -454,6 +454,7 @@ whether of New Zealand or any other country
 - Section 6 *health professional organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 6 *incorporated conveyancing firm* paragraph (d)﻿(i): amended, on 20 November 2012, by section 8(1) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 6 *incorporated law firm* paragraph (d)﻿(i): amended, on 20 November 2012, by section 8(2) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 6 *patent attorney*: replaced, on 24 February 2017, by section 8 of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 - Section 6 *qualifying trust*: inserted, on 20 November 2012, by section 8(3) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 6 *relative* paragraph (e): amended, on 20 November 2012, by section 8(4) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 6 *union*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

@@ -20,7 +20,7 @@ This Part does not limit or affect—
 
 - **(i)** section 108(3) of the Human Rights Act 1993; or
 
-- **(j)** section 101 of the Patents Act 1953; or
+- **(j)** the provisions of the joint registration regime for patent attorneys in Part 6 of the Patents Act 2013; or
 
 - **(k)** section 10 of the Criminal Procedure Act 2011; or
 
@@ -29,4 +29,5 @@ This Part does not limit or affect—
 ## History
 
 - Section 47(b): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 47(j): replaced, on 24 February 2017, by section 8 of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 - Section 47(k): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
