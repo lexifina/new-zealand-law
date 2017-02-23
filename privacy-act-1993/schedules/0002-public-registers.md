@@ -45,7 +45,6 @@
 | Local Government (Rating) Act 2002 |  | Section 27 |
 | Marriage Act 1955 |  | Section 7 |
 | Motor Vehicle Sales Act 2003 |  | Sections 52 and 73 |
-| Patents Act 1953 |  | Section 100 |
 | Patents Act 2013 |  | Section 194 |
 | Personal Property Securities Act 1999 |  | Sections 139 and 171 to 174 |
 | Plumbers, Gasfitters, and Drainlayers Act 2006 |  | Section 70 |
@@ -61,6 +60,8 @@
 | Trade Marks Act 2002 |  | Section 181 |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 82S |
+
+> Schedule 2 Part 1: amended, on 24 February 2017, by section 8 of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 
 > Schedule 2 Part 1: amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 
