@@ -56,7 +56,7 @@
 
     - **(iii)** the number of that figure of the drawings which the applicant suggest should accompany the abstract when the abstract is published; in exceptional cases, the applicant may suggest more than one figure.
 
-  - **(b)** The list shall be completed by the applicant, failing which the receiving Office shall make the necessary indications, except that the number referred to in paragraph (a)(iii) shall not be indicated by the receiving Office.
+  - **(b)** The list shall be completed by the applicant, failing which the receiving Office shall make the necessary indications, except that the number referred to in paragraph (a)﻿(iii) shall not be indicated by the receiving Office.
 
 ### *Particulars*
 
@@ -140,7 +140,7 @@
 
 - **(4.6)**
 
-  - **(a)** Where Rule 4.1(a)(v) applies, the request shall indicate the name and address of the inventor or, if there are several inventors, of each of them.
+  - **(a)** Where Rule 4.1(a)﻿(v) applies, the request shall indicate the name and address of the inventor or, if there are several inventors, of each of them.
 
   - **(b)** If the applicant is the inventor, the request, in lieu of the indication under paragraph (a), shall contain a statement to that effect.
 
@@ -173,9 +173,9 @@
 
   - **(c)** The confirmation of any designation made under paragraph (b) shall be effected by
 
-    - **(i)** filing with the receiving Office a written notice containing an indication as referred to in paragraph (a)(i) or (ii), and
+    - **(i)** filing with the receiving Office a written notice containing an indication as referred to in paragraph (a)﻿(i) or (ii), and
 
-    - **(ii)** paying to the receiving Office the designation fee and the confirmation fee referred to in Rule 15.5 within the time limit under paragraph (b)(ii).
+    - **(ii)** paying to the receiving Office the designation fee and the confirmation fee referred to in Rule 15.5 within the time limit under paragraph (b)﻿(ii).
 
 ### *Priority Claim*
 
@@ -331,7 +331,7 @@
   - **(a)** Any claim which includes all the features of one or more other claims (claim in dependent form, hereinafter referred to as dependent claim) shall do so by a reference, if possible at the beginning, to the other claim or claims and shall then state the additional features claimed.
     Any dependent claim which refers to more than one other claim (multiple dependent claim) shall refer to such claims in the alternative only.
     Multiple dependent claims shall not serve as a basis for any other multiple dependent claim.
-    Where the national law of the national Office acting as International Searching Authority does not allow multiple dependent claims to be drafted in a manner different from that provided for in the preceding two sentences, failure to use that manner of claiming may result in an indication under Article 17(2)(b) in the international search report.
+    Where the national law of the national Office acting as International Searching Authority does not allow multiple dependent claims to be drafted in a manner different from that provided for in the preceding two sentences, failure to use that manner of claiming may result in an indication under Article 17(2)﻿(b) in the international search report.
     Failure to use the said manner of claiming shall have no effect in a designated State if the manner of claiming actually used satisfies the national law of that State.
 
   - **(b)** Any dependent claim shall be construed as including all the limitations contained in the claim to which it refers or, if the dependent claim is a multiple dependent claim, all the limitations contained in the particular claim in relation to which it is considered.
@@ -350,7 +350,7 @@
 
 ### *Time Limit*
 
-- **(7.2)** The time limit referred to in Article 7(2)(ii) shall be reasonable under the circumstances of the case and shall, in no case, be shorter than two months from the date of the written invitation requiring the filing of drawings or additional drawings under the said provision.
+- **(7.2)** The time limit referred to in Article 7(2)﻿(ii) shall be reasonable under the circumstances of the case and shall, in no case, be shorter than two months from the date of the written invitation requiring the filing of drawings or additional drawings under the said provision.
 
 ## Rule 8: The Abstract
 
@@ -374,12 +374,12 @@
 
 - **(8.2)**
 
-  - **(a)** If the applicant fails to make the indication referred to in Rule 3.3(a)(iii), or if the International Searching Authority finds that a figure or figures other than that figure or those figures suggested by the applicant would, among all the figures of all the drawings, better characterize the invention, it shall, subject to paragraph (b), indicate the figure or figures which should accompany the abstract when the latter is published by the International Bureau.
+  - **(a)** If the applicant fails to make the indication referred to in Rule 3.3(a)﻿(iii), or if the International Searching Authority finds that a figure or figures other than that figure or those figures suggested by the applicant would, among all the figures of all the drawings, better characterize the invention, it shall, subject to paragraph (b), indicate the figure or figures which should accompany the abstract when the latter is published by the International Bureau.
     In such case, the abstract shall be accompanied by the figure or figures so indicated by the International Searching Authority.
     Otherwise, the abstract shall, subject to paragraph (b), be accompanied by the figure or figures suggested by the applicant.
 
   - **(b)** If the International Searching Authority finds that none of the figures of the drawings is useful for the understanding of the abstract, it shall notify the International Bureau accordingly.
-    In such case, the abstract, when published by the International Bureau, shall not be accompanied by any figure of the drawings even where the applicant has made a suggestion under Rule 3.3(a)(iii).
+    In such case, the abstract, when published by the International Bureau, shall not be accompanied by any figure of the drawings even where the applicant has made a suggestion under Rule 3.3(a)﻿(iii).
 
 ### *Guiding Principles in Drafting*
 
@@ -438,9 +438,9 @@
 
 - **(11.1)**
 
-  - **(a)** Subject to the provisions of paragraph (b), the international application and each of the documents referred to in the check list (Rule 3.3(a)(ii)) shall be filed in one copy.
+  - **(a)** Subject to the provisions of paragraph (b), the international application and each of the documents referred to in the check list (Rule 3.3(a)﻿(ii)) shall be filed in one copy.
 
-  - **(b)** Any receiving Office may require that the international application and any of the documents referred to in the check list (Rule 3.3(a)(ii)), except the receipt for the fees paid or the check for the payment of the fees, be filed in two or three copies.
+  - **(b)** Any receiving Office may require that the international application and any of the documents referred to in the check list (Rule 3.3(a)﻿(ii)), except the receipt for the fees paid or the check for the payment of the fees, be filed in two or three copies.
     In that case, the receiving Office shall be responsible for verifying the identity of the second and the third copies with the record copy.
 
 ### *Fitness for Reproduction*
@@ -662,15 +662,15 @@
 
 ### *Definition*
 
-- **(13 bis.1)** For the purposes of this Rule, **reference to a deposited microorganism** means particulars given in an international application with respect to the deposit of a microorganism with a depositary institution or to the microorganism so deposited.
+- **(13 bis﻿.﻿1)** For the purposes of this Rule, **reference to a deposited microorganism** means particulars given in an international application with respect to the deposit of a microorganism with a depositary institution or to the microorganism so deposited.
 
 ### *References (General)*
 
-- **(13 bis.2)** Any reference to a deposited microorganism shall be made in accordance with this Rule and, if so made, shall be considered as satisfying the requirements of the national law of each designated State.
+- **(13 bis﻿.﻿2)** Any reference to a deposited microorganism shall be made in accordance with this Rule and, if so made, shall be considered as satisfying the requirements of the national law of each designated State.
 
 ### *References: Contents; Failure to Include Reference or Indication*
 
-- **(13 bis.3)**
+- **(13 bis﻿.﻿3)**
 
   - **(a)** A reference to a deposited microorganism shall indicate,
 
@@ -680,30 +680,30 @@
 
     - **(iii)** the accession number given to the deposit by that institution; and
 
-    - **(iv)** any additional matter of which the International Bureau has been notified pursuant to Rule 13 bis.7(a)(i), provided that the requirement to indicate that matter was published in the Gazette in accordance with Rule 13 bis.7(c) at least two months before the filing of the international application.
+    - **(iv)** any additional matter of which the International Bureau has been notified pursuant to Rule 13 bis﻿.﻿7(a)﻿(i), provided that the requirement to indicate that matter was published in the Gazette in accordance with Rule 13 bis﻿.﻿7(c) at least two months before the filing of the international application.
 
   - **(b)** Failure to include a reference to a deposited microorganism or failure to include, in a reference to a deposited microorganism, an indication in accordance with paragraph (a), shall have no consequence in any designated State whose national law does not require such reference or such indication in a national application.
 
 ### *References: Time of Furnishing Indications*
 
-- **(13 bis.4)** If any of the indications referred to in Rule 13 bis.3(a) is not included in a reference to a deposited microorganism in the international application as filed but is furnished by the applicant to the International Bureau within 16 months after the priority date, the indication shall be considered by any designated Office to have been furnished in time unless its national law requires the indication to be furnished at an earlier time in the case of a national application and the International Bureau has been notified of such requirement pursuant to Rule 13 bis.7(a)(ii), provided that the International Bureau has published such requirement in the Gazette in accordance with Rule 13 bis.7(c) at least two months before the filing of the international application.
-  In the event that the applicant makes a request for early publication under Article 21(2)(b), however, any designated Office may consider any indication not furnished by the time such request is made as not having been furnished in time.
+- **(13 bis﻿.﻿4)** If any of the indications referred to in Rule 13 bis﻿.﻿3(a) is not included in a reference to a deposited microorganism in the international application as filed but is furnished by the applicant to the International Bureau within 16 months after the priority date, the indication shall be considered by any designated Office to have been furnished in time unless its national law requires the indication to be furnished at an earlier time in the case of a national application and the International Bureau has been notified of such requirement pursuant to Rule 13 bis﻿.﻿7(a)﻿(ii), provided that the International Bureau has published such requirement in the Gazette in accordance with Rule 13 bis﻿.﻿7(c) at least two months before the filing of the international application.
+  In the event that the applicant makes a request for early publication under Article 21(2)﻿(b), however, any designated Office may consider any indication not furnished by the time such request is made as not having been furnished in time.
   Irrespective of whether the applicable time limit under the preceding sentences has been observed, the International Bureau shall notify the applicant and the designated Offices of the date on which it has received any indication not included in the international application as filed.
   The International Bureau shall indicate that date in the international publication of the international application if the indication has been furnished to it before the completion of technical preparations for international publication.
 
 ### *References and Indications for the Purposes of One or More Designated States: Different Deposits for Different Designated States; Deposits with Depositary Institutions Other Than Those Notified*
 
-- **(13 bis.5)**
+- **(13 bis﻿.﻿5)**
 
   - **(a)** A reference to a deposited microorganism shall be considered to be made for the purposes of all designated States, unless it is expressly made for the purposes of certain of the designated States only; the same applies to the indications included in the reference.
 
   - **(b)** References to different deposits of the microorganism may be made for different designated States.
 
-  - **(c)** Any designated Office shall be entitled to disregard a deposit made with a depositary institution other than one notified by it under Rule 13 bis.7(b).
+  - **(c)** Any designated Office shall be entitled to disregard a deposit made with a depositary institution other than one notified by it under Rule 13 bis﻿.﻿7(b).
 
 ### *Furnishing of Samples*
 
-- **(13 bis.6)**
+- **(13 bis﻿.﻿6)**
 
   - **(a)** Where the international application contains a reference to a deposited microorganism, the applicant shall, upon the request of the International Searching Authority or the International Preliminary Examining Authority, authorize and assure the furnishing of a sample of that microorganism by the depositary institution to the said Authority, provided that the said Authority has notified the International Bureau that it may require the furnishing of samples and that such samples will be used solely for the purposes of international search or international preliminary examination, as the case may be, and such notification has been published in the Gazette.
 
@@ -713,13 +713,13 @@
 
 ### *National Requirements: Notification and Publication*
 
-- **(13 bis.7)**
+- **(13 bis﻿.﻿7)**
 
   - **(a)** Any national Office may notify the International Bureau of any requirement of the national law,
 
-    - **(i)** that any matter specified in the notification, in addition to those referred to in Rule 13 bis.3(a)(i), (ii) and (iii), is required to be included in a reference to a deposited microorganism in a national application;
+    - **(i)** that any matter specified in the notification, in addition to those referred to in Rule 13 bis﻿.﻿3(a)﻿(i), (ii) and (iii), is required to be included in a reference to a deposited microorganism in a national application;
 
-    - **(ii)** that one or more of the indications referred to in Rule 13 bis.3(a) are required to be included in a national application as filed or are required to be furnished at a time specified in the notification which is earlier than 16 months after the priority date.
+    - **(ii)** that one or more of the indications referred to in Rule 13 bis﻿.﻿3(a) are required to be included in a national application as filed or are required to be furnished at a time specified in the notification which is earlier than 16 months after the priority date.
 
   - **(b)** Each national Office shall notify the International Bureau of the depositary institutions with which the national law permits deposits of microorganisms to be made for the purposes of patent procedure before that Office or, if the national law does not provide for or permit such deposits, of that fact.
 
@@ -729,7 +729,7 @@
 
 ### *Sequence Listing for International Authorities*
 
-- **(13 ter.1)**
+- **(13 ter﻿.﻿1)**
 
   - **(a)** If the International Searching Authority finds that a nucleotide and/or amino acid sequence listing does not comply with the standard prescribed in the Administrative Instructions under Rule 5.2, and/or is not in a machine readable form provided for in those Instructions, it may invite the applicant, within a time limit fixed in the invitation, as the case may be:
 
@@ -741,7 +741,7 @@
 
   - **(c)** If the applicant does not comply with the invitation within the time limit fixed in the invitation, the International Searching Authority shall not be required to search the international application to the extent that such non-compliance has the result that a meaningful search cannot be carried out.
 
-  - **(d)** If the International Searching Authority chooses, under paragraph (a)(ii), to transcribe the sequence listing into a machine readable form, it shall send a copy of such transcription in machine readable form to the applicant.
+  - **(d)** If the International Searching Authority chooses, under paragraph (a)﻿(ii), to transcribe the sequence listing into a machine readable form, it shall send a copy of such transcription in machine readable form to the applicant.
 
   - **(e)** The International Searching Authority shall, upon request, make available to the International Preliminary Examining Authority a copy of any sequence listing furnished to it, or as transcribed by it, under paragraph (a).
 
@@ -749,11 +749,11 @@
 
 ### *Sequence Listing for Designated Office*
 
-- **(13 ter.2)**
+- **(13 ter﻿.﻿2)**
 
-  - **(a)** Once the processing of the international application has started before a designated Office, that Office may require the applicant to furnish to it a copy of any sequence listing furnished to the International Searching Authority, or as transcribed by that Authority, under Rule 13 ter.1(a).
+  - **(a)** Once the processing of the international application has started before a designated Office, that Office may require the applicant to furnish to it a copy of any sequence listing furnished to the International Searching Authority, or as transcribed by that Authority, under Rule 13 ter﻿.﻿1(a).
 
-  - **(b)** If a designated Office finds that a nucleotide and/or amino acid sequence listing does not comply with the standard prescribed in the Administrative Instructions under Rule 5.2, and/or is not in a machine readable form provided for in those Instructions, and/or no listing of the sequence was furnished to the International Searching Authority, or transcribed by that Authority, under Rule 13 ter.1(a), that Office may require the applicant;
+  - **(b)** If a designated Office finds that a nucleotide and/or amino acid sequence listing does not comply with the standard prescribed in the Administrative Instructions under Rule 5.2, and/or is not in a machine readable form provided for in those Instructions, and/or no listing of the sequence was furnished to the International Searching Authority, or transcribed by that Authority, under Rule 13 ter﻿.﻿1(a), that Office may require the applicant;
 
     - **(i)** to furnish to it a listing of the sequence complying with the prescribed standard, and/or
 
@@ -822,7 +822,7 @@
 
   - **(a)** Notwithstanding Rule 15.4(b), the confirmation under Rule 4.9(c) of any designations made under Rule 4.9(b) shall be subject to the payment to the receiving Office of as many designation fees (for the benefit of the International Bureau) as there are national patents and regional patents sought by the applicant by virtue of the confirmation, together with a confirmation fee (for the benefit of the receiving Office), as set out in the Schedule of Fees.
 
-  - **(b)** Where moneys paid by the applicant within the time limit under Rule 4.9(b)(ii) are not sufficient to cover the fees due under paragraph (a), the receiving Office shall allocate any moneys paid as specified by the applicant or, in the absence of such specification, as prescribed by the Administrative Instructions.
+  - **(b)** Where moneys paid by the applicant within the time limit under Rule 4.9(b)﻿(ii) are not sufficient to cover the fees due under paragraph (a), the receiving Office shall allocate any moneys paid as specified by the applicant or, in the absence of such specification, as prescribed by the Administrative Instructions.
 
 ### *Refund*
 
@@ -865,19 +865,19 @@
 
 ### *Partial Refund*
 
-- **(16.3)** Where the international application claims the priority of an earlier international application which has been the subject of an international search by the same International Searching Authority, that Authority shall refund the search fee paid in connection with the later international application to the extent and under the conditions provided for in the agreement under Article 16(3)(b), if the international search report on the later international application could wholly or partly be based on the results of the international search effected on the earlier international application.
+- **(16.3)** Where the international application claims the priority of an earlier international application which has been the subject of an international search by the same International Searching Authority, that Authority shall refund the search fee paid in connection with the later international application to the extent and under the conditions provided for in the agreement under Article 16(3)﻿(b), if the international search report on the later international application could wholly or partly be based on the results of the international search effected on the earlier international application.
 
 ## Rule 16 bis: Extension of Time Limits for Payment of Fees
 
 ### *Invitation by the Receiving Office*
 
-- **(16 bis.1)**
+- **(16 bis﻿.﻿1)**
 
-  - **(a)** Where, by the time they are due under Rule 14.1(b), Rule 15.4(a) and Rule 16.1(f), the receiving Office finds that in respect of an international application no fees were paid to it by the applicant, or that the amount paid to it by the applicant is less than what is necessary to cover the transmittal fee, the basic fee and search fee, the receiving Office shall invite the applicant to pay to it the amount required to cover those fees, together with, where applicable, the late payment fee under Rule 16 bis.2, within one month from the date of the invitation.
+  - **(a)** Where, by the time they are due under Rule 14.1(b), Rule 15.4(a) and Rule 16.1(f), the receiving Office finds that in respect of an international application no fees were paid to it by the applicant, or that the amount paid to it by the applicant is less than what is necessary to cover the transmittal fee, the basic fee and search fee, the receiving Office shall invite the applicant to pay to it the amount required to cover those fees, together with, where applicable, the late payment fee under Rule 16 bis﻿.﻿2, within one month from the date of the invitation.
 
-  - **(b)** Where, by the time they are due under Rule 15.4(b), the receiving Office finds that in respect of an international application the payment made by the applicant is insufficient to cover the designation fees necessary to cover all the designations under Rule 4.9(a), the receiving Office shall invite the applicant to pay to it the amount required to cover those fees, together with, where applicable, the late payment fee under Rule 16 bis.2, within one month from the date of the invitation.
+  - **(b)** Where, by the time they are due under Rule 15.4(b), the receiving Office finds that in respect of an international application the payment made by the applicant is insufficient to cover the designation fees necessary to cover all the designations under Rule 4.9(a), the receiving Office shall invite the applicant to pay to it the amount required to cover those fees, together with, where applicable, the late payment fee under Rule 16 bis﻿.﻿2, within one month from the date of the invitation.
 
-  - **(c)** Where the receiving Office has sent to the applicant an invitation under paragraph (a) or (b) and the applicant has not, within one month from the date of the invitation, paid in full the amount due, including, where applicable, the late payment fee under Rule 16 bis.2, the receiving Office shall:
+  - **(c)** Where the receiving Office has sent to the applicant an invitation under paragraph (a) or (b) and the applicant has not, within one month from the date of the invitation, paid in full the amount due, including, where applicable, the late payment fee under Rule 16 bis﻿.﻿2, the receiving Office shall:
 
     - **(i)** allocate any moneys paid as specified by the applicant or, in the absence of such specification, as prescribed by the Administrative Instructions.
 
@@ -887,9 +887,9 @@
 
 ### *Late Payment Fee*
 
-- **(16 bis.2)**
+- **(16 bis﻿.﻿2)**
 
-  - **(a)** The payment of fees in response to an invitation under Rule 16 bis.1(a) or (b) may be subjected by the receiving Office to the payment to it of a late payment fee.
+  - **(a)** The payment of fees in response to an invitation under Rule 16 bis﻿.﻿1(a) or (b) may be subjected by the receiving Office to the payment to it of a late payment fee.
     The amount of that fee shall be:
 
     - **(i)** 50% of the amount of unpaid fees which is specified in the invitation, or,
@@ -1003,9 +1003,9 @@
 
   - **(a)** In cases where all the sheets pertaining to the same purported international application are not received on the same day by the receiving Office, that Office shall correct the date marked on the request (still leaving legible, however, the earlier date or dates already marked) so that it indicates the day on which the papers completing the international application were received, provided that
 
-    - **(i)** where no invitation under Article 11(2)(a) to correct was sent to the applicant, the said papers are received within 30 days from the date on which sheets were first received;
+    - **(i)** where no invitation under Article 11(2)﻿(a) to correct was sent to the applicant, the said papers are received within 30 days from the date on which sheets were first received;
 
-    - **(ii)** where an invitation under Article 11(2)(a) to correct was sent to the applicant, the said papers are received within the applicable time limit under Rule 20.6;
+    - **(ii)** where an invitation under Article 11(2)﻿(a) to correct was sent to the applicant, the said papers are received within the applicable time limit under Rule 20.6;
 
     - **(iii)** in the case of Article 14(2), the missing drawings are received within 30 days from the date on which the incomplete papers were filed;
 
@@ -1015,7 +1015,7 @@
 
 ### *Corrected International Application*
 
-- **(20.3)** In the case referred to in Article 11(2)(b), the receiving Office shall correct the date marked on the request (still leaving legible, however, the earlier date or dates already marked) so that it indicates the day on which the last required correction was received.
+- **(20.3)** In the case referred to in Article 11(2)﻿(b), the receiving Office shall correct the date marked on the request (still leaving legible, however, the earlier date or dates already marked) so that it indicates the day on which the last required correction was received.
 
 ### *Determination under article 11(1)*
 
@@ -1023,9 +1023,9 @@
 
   - **(a)** Promptly after receipt of the papers purporting to be an international application, the receiving Office shall determine whether the papers comply with the requirements of Article 11(1).
 
-  - **(b)** For the purposes of Article 11(1)(iii)(c), it shall be sufficient to indicate the name of the applicant in a way which allows his identity to be established even if the name is misspelled, the given names are not fully indicated, or, in the case of legal entities, the indication of the name is abbreviated or incomplete.
+  - **(b)** For the purposes of Article 11(1)﻿(iii)﻿(c), it shall be sufficient to indicate the name of the applicant in a way which allows his identity to be established even if the name is misspelled, the given names are not fully indicated, or, in the case of legal entities, the indication of the name is abbreviated or incomplete.
 
-  - **(c)** For the purposes of Article 11(1)(ii), it shall be sufficient that the elements referred to in Article 11(1)(iii)(d) and (e) be in a language admitted under Rule 12.1(a) or (c).
+  - **(c)** For the purposes of Article 11(1)﻿(ii), it shall be sufficient that the elements referred to in Article 11(1)﻿(iii)﻿(d) and (e) be in a language admitted under Rule 12.1(a) or (c).
 
   - **(d)** If, on July 12, 1991, paragraph (c) is not compatible with the national law applied by the receiving Office, paragraph (c) shall not apply to that receiving Office for as long as it continues not to be compatible with that law, provided that the said Office informs the International Bureau accordingly by December 31, 1991.
     The information received shall be promptly published by the International Bureau in the Gazette.
@@ -1175,29 +1175,29 @@
 
 - **(26.1)**
 
-  - **(a)** The receiving Office shall issue the invitation to correct provided for in Article 14(1)(b) as soon as possible, preferably within one month from the receipt of the international application.
+  - **(a)** The receiving Office shall issue the invitation to correct provided for in Article 14(1)﻿(b) as soon as possible, preferably within one month from the receipt of the international application.
 
-  - **(b)** If the receiving Office issues an invitation to correct the defect referred to in Article 14(1)(a)(iii) or (iv) (missing title or missing abstract), it shall notify the International Searching Authority accordingly.
+  - **(b)** If the receiving Office issues an invitation to correct the defect referred to in Article 14(1)﻿(a)﻿(iii) or (iv) (missing title or missing abstract), it shall notify the International Searching Authority accordingly.
 
 ### *Time Limit for Correction*
 
-- **(26.2)** The time limit referred to in Article 14(1)(b) shall be reasonable under the circumstances and shall be fixed in each case by the receiving Office.
+- **(26.2)** The time limit referred to in Article 14(1)﻿(b) shall be reasonable under the circumstances and shall be fixed in each case by the receiving Office.
   It shall not be less than one month from the date of the invitation to correct.
   It may be extended by the receiving Office at any time before a decision is taken.
 
-### *Checking of Physical Requirements under Article 14(1)(a)(v)*
+### *Checking of Physical Requirements under Article 14(1)﻿(a)﻿(v)*
 
 - **(26.3)** The physical requirements referred to in Rule 11 shall be checked only to the extent that compliance therewith is necessary for the purpose of reasonably uniform international publication.
 
-### *Invitation to Correct Defects under Article 14(1)(b)*
+### *Invitation to Correct Defects under Article 14(1)﻿(b)*
 
-- **(26.3 bis)** The receiving Office shall not be required to issue the invitation to correct a defect under Article 14(1)(a)(v) where the physical requirements referred to in Rule 11 are complied with to the extent necessary for the purpose of reasonably uniform international publication.
+- **(26.3 bis)** The receiving Office shall not be required to issue the invitation to correct a defect under Article 14(1)﻿(a)﻿(v) where the physical requirements referred to in Rule 11 are complied with to the extent necessary for the purpose of reasonably uniform international publication.
 
-### *Invitation to Correct Defects under Article 3(4)(i)*
+### *Invitation to Correct Defects under Article 3(4)﻿(i)*
 
 - **(26.3 ter)**
 
-  - **(a)** Where any element of the international application, other than those referred to in Article 11(1)(iii)(d) and (e), does not comply with Rule 12.1, the receiving Office shall invite the applicant to file the required correction.
+  - **(a)** Where any element of the international application, other than those referred to in Article 11(1)﻿(iii)﻿(d) and (e), does not comply with Rule 12.1, the receiving Office shall invite the applicant to file the required correction.
     Rules 26.1(a), 26.2, 26.5 and 29.1 shall apply *mutatis mutandis*.
 
   - **(b)** If, on July 12, 1991, paragraph (a) is not compatible with the national law applied by the receiving Office, paragraph (a) shall not apply to that receiving Office for as long as it continues not to be compatible with that law, provided that the said Office informs the International Bureau accordingly by December 31, 1991.
@@ -1229,7 +1229,7 @@
 
   - **(a)** If, as provided in Article 14(2), the international application refers to drawings which in fact are not included in that application, the receiving Office shall so indicate in the said application.
 
-  - **(b)** The date on which the applicant receives the notification provided for in Article 14(2) shall have no effect on the time limit fixed under Rule 20.2(a)(iii).
+  - **(b)** The date on which the applicant receives the notification provided for in Article 14(2) shall have no effect on the time limit fixed under Rule 20.2(a)﻿(iii).
 
 ## Rule 27: Lack of Payment of Fees
 
@@ -1237,9 +1237,9 @@
 
 - **(27.1)**
 
-  - **(a)** For the purposes of Article 14(3)(a), **fees prescribed under Article 3(4)(iv)** means: the transmittal fee (Rule 14), the basic fee part of the international fee (Rule 15.1(i)), the search fee (Rule 16), and, where required, the late payment fee (Rule 16 bis.2).
+  - **(a)** For the purposes of Article 14(3)﻿(a), **fees prescribed under Article 3(4)﻿(iv)** means: the transmittal fee (Rule 14), the basic fee part of the international fee (Rule 15.1(i)), the search fee (Rule 16), and, where required, the late payment fee (Rule 16 bis﻿.﻿2).
 
-  - **(b)** For the purposes of Article 14(3)(a) and (b), **the fee prescribed under Article 4(2)** means the designation fee part of the international fee (Rule 15.1(ii)) and, where required, the late payment fee (Rule 16 bis.2).
+  - **(b)** For the purposes of Article 14(3)﻿(a) and (b), **the fee prescribed under Article 4(2)** means the designation fee part of the international fee (Rule 15.1(ii)) and, where required, the late payment fee (Rule 16 bis﻿.﻿2).
 
 ## Rule 28: Defects Noted by the International Bureau
 
@@ -1247,9 +1247,9 @@
 
 - **(28.1)**
 
-  - **(a)** If, in the opinion of the International Bureau, the international application contains any of the defects referred to in Article 14(1)(a)(i), (ii) or (v), the International Bureau shall bring such defects to the attention of the receiving Office.
+  - **(a)** If, in the opinion of the International Bureau, the international application contains any of the defects referred to in Article 14(1)﻿(a)﻿(i), (ii) or (v), the International Bureau shall bring such defects to the attention of the receiving Office.
 
-  - **(b)** The receiving Office shall, unless it disagrees with the said opinion, proceed as provided in Article 14(1)(b) and Rule 26.
+  - **(b)** The receiving Office shall, unless it disagrees with the said opinion, proceed as provided in Article 14(1)﻿(b) and Rule 26.
 
 ## Rule 29: International Applications or Designations Considered Withdrawn under Article 14(1), (3) or (4)
 
@@ -1257,7 +1257,7 @@
 
 - **(29.1)**
 
-  - **(a)** If the receiving Office declares, under Article 14(1)(b) and Rule 26.5 (failure to correct certain defects), or under Article 14(3)(a) (failure to pay the prescribed fees under Rule 27.1(a)), or under Article 14(4) (later finding of non-compliance with the requirements listed in items (i) to (iii) of Article 11(1)), that the international application is considered withdrawn:
+  - **(a)** If the receiving Office declares, under Article 14(1)﻿(b) and Rule 26.5 (failure to correct certain defects), or under Article 14(3)﻿(a) (failure to pay the prescribed fees under Rule 27.1(a)), or under Article 14(4) (later finding of non-compliance with the requirements listed in items (i) to (iii) of Article 11(1)), that the international application is considered withdrawn:
 
     - **(i)** the receiving Office shall transmit the record copy (unless already transmitted), and any correction offered by the applicant, to the International Bureau;
 
@@ -1267,7 +1267,7 @@
 
     - **(iv)** the International Bureau shall not be required to notify the applicant of the receipt of the record copy.
 
-  - **(b)** If the receiving Office declares under Article 14(3)(b) (failure to pay the prescribed designation fee under Rule 27.1(b)) that the designation of any given State is considered withdrawn, the receiving Office shall promptly notify both the applicant and the International Bureau of the said declaration.
+  - **(b)** If the receiving Office declares under Article 14(3)﻿(b) (failure to pay the prescribed designation fee under Rule 27.1(b)) that the designation of any given State is considered withdrawn, the receiving Office shall promptly notify both the applicant and the International Bureau of the said declaration.
     The International Bureau shall in turn notify each designated Office which has already been notified of its designation.
 
 ### *[Deleted]*
@@ -1298,7 +1298,7 @@
   - **(a)** Requests under Article 13(1) may relate to all, some kinds of, or individual international applications in which the national Office making the request is designated.
     Requests for all or some kinds of such international applications must be renewed for each year by means of a notification addressed by that Office before November 30 of the preceding year to the International Bureau.
 
-  - **(b)** Requests under Article 13(2)(b) shall be subject to the payment of a fee covering the cost of preparing and mailing the copy.
+  - **(b)** Requests under Article 13(2)﻿(b) shall be subject to the payment of a fee covering the cost of preparing and mailing the copy.
 
 ### *Preparation of Copies*
 
@@ -1387,13 +1387,13 @@
 
 ### *When Only One International Searching Authority is Competent*
 
-- **(35.1)** Each receiving Office shall, in accordance with the terms of the applicable agreement referred to in Article 16(3)(b), inform the International Bureau which International Searching Authority is competent for the searching of the international applications filed with it, and the International Bureau shall promptly publish such information.
+- **(35.1)** Each receiving Office shall, in accordance with the terms of the applicable agreement referred to in Article 16(3)﻿(b), inform the International Bureau which International Searching Authority is competent for the searching of the international applications filed with it, and the International Bureau shall promptly publish such information.
 
 ### *When Several International Searching Authorities Are Competent*
 
 - **(35.2)**
 
-  - **(a)** Any receiving Office may, in accordance with the terms of the applicable agreement referred to in Article 16(3)(b), specify several International Searching Authorities:
+  - **(a)** Any receiving Office may, in accordance with the terms of the applicable agreement referred to in Article 16(3)﻿(b), specify several International Searching Authorities:
 
     - **(i)** by declaring all of them competent for any international application filed with it, and leaving the choice to the applicant, or
 
@@ -1405,7 +1405,7 @@
 
 ### *Definition of Minimum Requirements*
 
-- **(36.1)** The minimum requirements referred to in Article 16(3)(c) shall be the following:
+- **(36.1)** The minimum requirements referred to in Article 16(3)﻿(c) shall be the following:
 
   - **(i)** the national Office or intergovernmental organization must have at least 100 full-time employees with sufficient technical qualifications to carry out searches;
 
@@ -1438,7 +1438,7 @@
   - **(b)** The applicant may, within one month from the date of mailing of the international search report, submit comments on the abstract established by the International Searching Authority.
     Where that Authority amends the abstract established by it, it shall notify the amendment to the International Bureau.
 
-## Rule 39: Subject Matter under Article 17(2)(a)(i)
+## Rule 39: Subject Matter under Article 17(2)﻿(a)﻿(i)
 
 ### *Definition*
 
@@ -1460,15 +1460,15 @@
 
 ### *Invitation to Pay*
 
-- **(40.1)** The invitation to pay additional fees provided for in Article 17(3)(a) shall specify the reasons for which the international application is not considered as complying with the requirement of unity of invention and shall indicate the amount to be paid.
+- **(40.1)** The invitation to pay additional fees provided for in Article 17(3)﻿(a) shall specify the reasons for which the international application is not considered as complying with the requirement of unity of invention and shall indicate the amount to be paid.
 
 ### *Additional Fees*
 
 - **(40.2)**
 
-  - **(a)** The amount of the additional fee due for searching under Article 17(3)(a) shall be determined by the competent International Searching Authority.
+  - **(a)** The amount of the additional fee due for searching under Article 17(3)﻿(a) shall be determined by the competent International Searching Authority.
 
-  - **(b)** The additional fee due for searching under Article 17(3)(a) shall be payable direct to the International Searching Authority.
+  - **(b)** The additional fee due for searching under Article 17(3)﻿(a) shall be payable direct to the International Searching Authority.
 
   - **(c)** Any applicant may pay the additional fee under protest, that is, accompanied by a reasoned statement to the effect that the international application complies with the requirement of unity of invention or that the amount of the required additional fee is excessive.
     Such protest shall be examined by a three-member board or other special instance of the International Searching Authority or any competent higher authority, which, to the extent that it finds the protest justified, shall order the total or partial reimbursement to the applicant of the additional fee.
@@ -1484,20 +1484,20 @@
 
 ### *Time Limit*
 
-- **(40.3)** The time limit provided for in Article 17(3)(a) shall be fixed, in each case, according to the circumstances of the case, by the International Searching Authority; it shall not be shorter than 15 or 30 days, respectively, depending on whether the applicant's address is in the same country as or in a different country from that in which the International Searching Authority is located, and it shall not be longer than 45 days, from the date of the invitation.
+- **(40.3)** The time limit provided for in Article 17(3)﻿(a) shall be fixed, in each case, according to the circumstances of the case, by the International Searching Authority; it shall not be shorter than 15 or 30 days, respectively, depending on whether the applicant's address is in the same country as or in a different country from that in which the International Searching Authority is located, and it shall not be longer than 45 days, from the date of the invitation.
 
 ## Rule 41: Earlier Search Other Than International Search
 
 ### *Obligation to Use Results; Refund of Fee*
 
 - **(41.1)** If reference has been made in the request, in the form provided for in Rule 4.11, to an international-type search carried out under the conditions set out in Article 15(5) or to a search other than an international or international-type search, the International Searching Authority shall, to the extent possible, use the results of the said search in establishing the international search report on the international application.
-  The International Searching Authority shall refund the search fee, to the extent and under the conditions provided for in the agreement under Article 16(3)(b) or in a communication addressed to and published in the Gazette by the International Bureau, if the international search report could wholly or partly be based on the results of the said search.
+  The International Searching Authority shall refund the search fee, to the extent and under the conditions provided for in the agreement under Article 16(3)﻿(b) or in a communication addressed to and published in the Gazette by the International Bureau, if the international search report could wholly or partly be based on the results of the said search.
 
 ## Rule 42: Time Limit for International Search
 
 ### *Time Limit for International Search*
 
-- **(42.1)** The time limit for establishing the international search report or the declaration referred to in Article 17(2)(a) shall be three months from the receipt of the search copy by the International Searching Authority, or nine months from the priority date, whichever time limit expires later.
+- **(42.1)** The time limit for establishing the international search report or the declaration referred to in Article 17(2)﻿(a) shall be three months from the receipt of the search copy by the International Searching Authority, or nine months from the priority date, whichever time limit expires later.
 
 ## Rule 43: The International Search Report
 
@@ -1520,7 +1520,7 @@
 
 ### *Language*
 
-- **(43.4)** Every international search report and any declaration made under Article 17(2)(a) shall be in the language in which the international application to which it relates is published.
+- **(43.4)** Every international search report and any declaration made under Article 17(2)﻿(a) shall be in the language in which the international application to which it relates is published.
 
 ### *Citations*
 
@@ -1552,7 +1552,7 @@
 ### *Remarks Concerning Unity of Invention*
 
 - **(43.7)** If the applicant paid additional fees for the international search, the international search report shall so indicate.
-  Furthermore, where the international search was made on the main invention only or on less than all the inventions (Article 17(3)(a)), the international search report shall indicate what parts of the international application were and what parts were not searched.
+  Furthermore, where the international search was made on the main invention only or on less than all the inventions (Article 17(3)﻿(a)), the international search report shall indicate what parts of the international application were and what parts were not searched.
 
 ### *Authorised Officer*
 
@@ -1560,7 +1560,7 @@
 
 ### *Additional Matter*
 
-- **(43.9)** The international search report shall contain no matter other than that specified in Rules 33.1(b) and (c), 43.1 to 43.3, 43.5 to 43.8, and 44.2(a), and the indication referred to in Article 17(2)(b), provided that the Administrative Instructions may permit the inclusion in the international search report of any additional matter specified in the Administrative Instructions.
+- **(43.9)** The international search report shall contain no matter other than that specified in Rules 33.1(b) and (c), 43.1 to 43.3, 43.5 to 43.8, and 44.2(a), and the indication referred to in Article 17(2)﻿(b), provided that the Administrative Instructions may permit the inclusion in the international search report of any additional matter specified in the Administrative Instructions.
   The international search report shall not contain, and the Administrative Instructions shall not permit the inclusion of, any expressions of opinion, reasoning, arguments, or explanations.
 
 ### *Form*
@@ -1571,7 +1571,7 @@
 
 ### *Copies of Report or Declaration*
 
-- **(44.1)** The International Searching Authority shall, on the same day, transmit one copy of the international search report or the declaration referred to in Article 17(2)(a) to the International Bureau and one copy to the applicant.
+- **(44.1)** The International Searching Authority shall, on the same day, transmit one copy of the international search report or the declaration referred to in Article 17(2)﻿(a) to the International Bureau and one copy to the applicant.
 
 ### *Title or Abstract*
 
@@ -1590,7 +1590,7 @@
   - **(a)** The request referred to in Article 20(3) may be presented any time during seven years from the international filing date of the international application to which the international search report relates.
 
   - **(b)** The International Searching Authority may require that the party (applicant or designated Office) presenting the request pay to it the cost of preparing and mailing the copies.
-    The level of the cost of preparing copies shall be provided for in the agreements referred to in Article 16(3)(b) between the International Searching Authorities and the International Bureau.
+    The level of the cost of preparing copies shall be provided for in the agreements referred to in Article 16(3)﻿(b) between the International Searching Authorities and the International Bureau.
 
   - **(c)** *[Deleted]*
 
@@ -1600,7 +1600,7 @@
 
 ### *Languages*
 
-- **(45.1)** International search reports and declarations referred to in Article 17(2)(a) shall, when not in English, be translated into English.
+- **(45.1)** International search reports and declarations referred to in Article 17(2)﻿(a) shall, when not in English, be translated into English.
 
 ## Rule 46: Amendment of Claims Before the International Bureau
 
@@ -1657,7 +1657,7 @@
     Each designated Office shall be informed, separately from the communication, about the sending and the date of mailing of the notice.
     The notice shall be accepted by all designated Offices as conclusive evidence that the communication has duly taken place on the date specified in the notice.
 
-  - **(d)** Each designated Office shall, when it so requires, receive the international search reports and the declarations referred to in Article 17(2)(a) also in the translation referred to in Rule 45.1.
+  - **(d)** Each designated Office shall, when it so requires, receive the international search reports and the declarations referred to in Article 17(2)﻿(a) also in the translation referred to in Rule 45.1.
 
   - **(e)** Where any designated Office has waived the requirement provided under Article 20, the copies of the documents which otherwise would have been sent to that Office shall, at the request of that Office or the applicant, be sent to the applicant at the time of the notice referred to in paragraph (c).
 
@@ -1703,7 +1703,7 @@
 
     - **(iv)** the drawings, if any,
 
-    - **(v)** subject to paragraph (g), the international search report or the declaration under Article 17(2)(a); the publication of the international search report in the pamphlet shall, however, not be required to include the part of the international search report which contains only matter referred to in Rule 43 already appearing on the front page of the pamphlet,
+    - **(v)** subject to paragraph (g), the international search report or the declaration under Article 17(2)﻿(a); the publication of the international search report in the pamphlet shall, however, not be required to include the part of the international search report which contains only matter referred to in Rule 43 already appearing on the front page of the pamphlet,
 
     - **(vi)** any statement filed under Article 19(1), unless the International Bureau finds that the statement does not comply with the provisions of Rule 46.4,
 
@@ -1719,19 +1719,19 @@
 
     - **(iii)** the abstract; if the abstract is both in English and in another language, the English text shall appear first.
 
-  - **(c)** Where a declaration under Article 17(2)(a) has issued, the front page shall conspicuously refer to that fact and need include neither a drawing nor an abstract.
+  - **(c)** Where a declaration under Article 17(2)﻿(a) has issued, the front page shall conspicuously refer to that fact and need include neither a drawing nor an abstract.
 
-  - **(d)** The figure or figures referred to in paragraph (b)(ii) shall be selected as provided in Rule 8.2.
+  - **(d)** The figure or figures referred to in paragraph (b)﻿(ii) shall be selected as provided in Rule 8.2.
     Reproduction of such figure or figures on the front page may be in a reduced form.
 
-  - **(e)** If there is not enough room on the front page for the totality of the abstract referred to in paragraph (b)(iii), the said abstract shall appear on the back of the front page.
+  - **(e)** If there is not enough room on the front page for the totality of the abstract referred to in paragraph (b)﻿(iii), the said abstract shall appear on the back of the front page.
     The same shall apply to the translation of the abstract when such translation is required to be published under Rule 48.3(c).
 
   - **(f)** If the claims have been amended under Article 19, the publication shall contain either the full text of the claims both as filed and as amended or the full text of the claims as filed and specify the amendments.
     Any statement referred to in Article 19(1) shall be included as well, unless the International Bureau finds that the statement does not comply with the provisions of Rule 46.4.
     The date of receipt of the amended claims by the International Bureau shall be indicated.
 
-  - **(g)** If, at the time of the completion of the technical preparations for international publication, the international search report is not yet available (for example, because of publication on the request of the applicant as provided in Articles 21(2)(b) and 64(3)(c)(i), the pamphlet shall contain, in place of the International search report, an indication to the effect that that report was not available and that either the pamphlet (then also including the international search report) will be republished or the international search report (when it becomes available) will be separately published.
+  - **(g)** If, at the time of the completion of the technical preparations for international publication, the international search report is not yet available (for example, because of publication on the request of the applicant as provided in Articles 21(2)﻿(b) and 64(3)﻿(c)﻿(i), the pamphlet shall contain, in place of the International search report, an indication to the effect that that report was not available and that either the pamphlet (then also including the international search report) will be republished or the international search report (when it becomes available) will be separately published.
 
   - **(h)** If, at the time of the completion of the technical preparations for international publication, the time limit for amending the claims under Article 19 has not expired, the pamphlet shall refer to that fact and indicate that, should the claims be amended under Article 19, then, promptly after such amendments, either the pamphlet (containing the claims as amended) will be republished or a statement reflecting all the amendments will be published.
     In the latter case, at least the front page and the claims shall be republished and, if a statement under Article 19(1) has been filed, that statement shall be published as well, unless the International Bureau finds that the statement does not comply with the provisions of Rule 46.4.
@@ -1746,33 +1746,33 @@
   - **(a)** If the international application is filed in English, French, German, Japanese, Russian or Spanish, that application shall be published in the language in which it was filed.
 
   - **(b)** If the international application is filed in a language other than English, French, German, Japanese, Russian or Spanish, that application shall be published in English translation.
-    The translation shall be prepared under the responsibility of the International Searching Authority, which shall be obliged to have it ready in time to permit international publication by the prescribed date, or, where Article 64(3)(b) applies, to permit the communication under Article 20 by the end of the 19th month after the priority date.
+    The translation shall be prepared under the responsibility of the International Searching Authority, which shall be obliged to have it ready in time to permit international publication by the prescribed date, or, where Article 64(3)﻿(b) applies, to permit the communication under Article 20 by the end of the 19th month after the priority date.
     Notwithstanding Rule 16.1(a), the International Searching Authority may charge a fee for the translation to the applicant.
     The International Searching Authority shall give the applicant an opportunity to comment on the draft translation.
     The International Searching Authority shall fix a time limit reasonable under the circumstances of the case for such comments.
     If there is no time to take the comments of the applicant into account before the translation is communicated or if there is a difference of opinion between the applicant and the said Authority as to the correct translation, the applicant may send a copy of his comments, or what remains of them, to the International Bureau and each designated Office to which the translation was communicated.
     The International Bureau shall publish the essence of the comments together with the translation of the International Searching Authority or subsequently to the publication of such translation.
 
-  - **(c)** If the International application is published in a language other than English, the international search report to the extent that it is published under Rule 48.2(a)(v), or the declaration referred to in Article 17(2)(a), the title of the invention, the abstract and any text matter pertaining to the figure or figures accompanying the abstract shall be published both in that language and in English.
+  - **(c)** If the International application is published in a language other than English, the international search report to the extent that it is published under Rule 48.2(a)﻿(v), or the declaration referred to in Article 17(2)﻿(a), the title of the invention, the abstract and any text matter pertaining to the figure or figures accompanying the abstract shall be published both in that language and in English.
     The translations shall be prepared under the responsibility of the International Bureau.
 
 ### *Earlier Publication on the Applicant's Request*
 
 - **(48.4)**
 
-  - **(a)** Where the applicant asks for publication under Articles 21(2)(b) and 64(3)(c)(i) and the international search report, or the declaration referred to in Article 17(2)(a), is not yet available for publication together with the international application, the International Bureau shall collect a special publication fee whose amount shall be fixed in the Administrative Instructions.
+  - **(a)** Where the applicant asks for publication under Articles 21(2)﻿(b) and 64(3)﻿(c)﻿(i) and the international search report, or the declaration referred to in Article 17(2)﻿(a), is not yet available for publication together with the international application, the International Bureau shall collect a special publication fee whose amount shall be fixed in the Administrative Instructions.
 
-  - **(b)** Publication under Articles 21(2)(b) and 64(3)(c)(i) shall be effected by the International Bureau promptly after the applicant has asked for it and, where a special fee is due under paragraph (a), after receipt of such fee.
+  - **(b)** Publication under Articles 21(2)﻿(b) and 64(3)﻿(c)﻿(i) shall be effected by the International Bureau promptly after the applicant has asked for it and, where a special fee is due under paragraph (a), after receipt of such fee.
 
 ### *Notification of National Publication*
 
-- **(48.5)** Where the publication of the international application by the International Bureau is governed by Article 64(3)(c)(ii), the national Office concerned shall, promptly after effecting the national publication referred to in the said provision, notify the International Bureau of the fact of such national publication.
+- **(48.5)** Where the publication of the international application by the International Bureau is governed by Article 64(3)﻿(c)﻿(ii), the national Office concerned shall, promptly after effecting the national publication referred to in the said provision, notify the International Bureau of the fact of such national publication.
 
 ### *Announcing of Certain Facts*
 
 - **(48.6)**
 
-  - **(a)** If any notification under Rule 29.1(a)(ii) reaches the International Bureau at a time later than that at which it was able to prevent the international publication of the international application, the International Bureau shall promptly publish a notice in the Gazette reproducing the essence of such notification.
+  - **(a)** If any notification under Rule 29.1(a)﻿(ii) reaches the International Bureau at a time later than that at which it was able to prevent the international publication of the international application, the International Bureau shall promptly publish a notice in the Gazette reproducing the essence of such notification.
 
   - **(b)** *[Deleted]*
 
@@ -1807,9 +1807,9 @@
   If there are several official languages and a translation must be furnished, the applicant may choose any of those languages.
   Notwithstanding the foregoing provisions of this paragraph, if there are several official languages but the national law prescribes the use of one such language for foreigners, a translation into that language may be required.
 
-### *Statements under Article 19; Indications under Rule 13 bis.4*
+### *Statements under Article 19; Indications under Rule 13 bis﻿.﻿4*
 
-- **(49.3)** For the purposes of Article 22 and the present Rule, any statement made under Article 19(1) and any indication furnished under Rule 13 bis.4 shall, subject to Rule 49.5(c) and (h), be considered part of the international application.
+- **(49.3)** For the purposes of Article 22 and the present Rule, any statement made under Article 19(1) and any indication furnished under Rule 13 bis﻿.﻿4 shall, subject to Rule 49.5(c) and (h), be considered part of the international application.
 
 ### *Use of National Form*
 
@@ -1834,7 +1834,7 @@
 
   - **(c)** Where the applicant did not furnish a translation of any statement made under Article 19(1), the designated Office may disregard such statement.
 
-  - **(c bis)** Where the applicant furnishes, to a designated Office which requires under paragraph (a)(ii) a translation of both the claims as filed and the claims as amended, only one of the required two translations, the designated Office may disregard the claims of which a translation has not been furnished or invite the applicant to furnish the missing translation within a time limit which shall be reasonable under the circumstances and shall be fixed in the invitation.
+  - **(c bis)** Where the applicant furnishes, to a designated Office which requires under paragraph (a)﻿(ii) a translation of both the claims as filed and the claims as amended, only one of the required two translations, the designated Office may disregard the claims of which a translation has not been furnished or invite the applicant to furnish the missing translation within a time limit which shall be reasonable under the circumstances and shall be fixed in the invitation.
     Where the designated Office chooses to invite the applicant to furnish the missing translation and the latter is not furnished within the time limit fixed in the invitation, the designated Office may disregard those claims of which a translation has not been furnished or consider the international application withdrawn.
 
   - **(d)** If any drawing contains text matter, the translation of that text matter shall be furnished either in the form of a copy of the original drawing with the translation pasted on the original text matter or in the form of a drawing executed anew.
@@ -1845,7 +1845,7 @@
 
   - **(g)** Where any copy of the drawings or any drawing executed anew which has been furnished under paragraph (d) or (e) does not comply with the physical requirements referred to in Rule 11, the designated Office may invite the applicant to correct the defect within a time limit which shall be reasonable under the circumstances and shall be fixed in the invitation.
 
-  - **(h)** Where the applicant did not furnish a translation of the abstract or of any indication furnished under Rule 13 bis.4, the designated Office shall invite the applicant to furnish such translation, if it deems it to be necessary, within a time limit which shall be reasonable under the circumstances and shall be fixed in the invitation.
+  - **(h)** Where the applicant did not furnish a translation of the abstract or of any indication furnished under Rule 13 bis﻿.﻿4, the designated Office shall invite the applicant to furnish such translation, if it deems it to be necessary, within a time limit which shall be reasonable under the circumstances and shall be fixed in the invitation.
 
   - **(i)** Information on any requirement and practice of designated Offices under the second sentence of paragraph (a) shall be published by the International Bureau in the Gazette.
 
@@ -1874,7 +1874,7 @@
 
 ### *Time Limit for Presenting the Request to Send Copies*
 
-- **(51.1)** The time limit referred to in Article 25(1)(c) shall be two months computed from the date of the notification sent to the applicant under Rules 20.7(i), 24.2(c), 29.1(a)(ii), or 29.1(b).
+- **(51.1)** The time limit referred to in Article 25(1)﻿(c) shall be two months computed from the date of the notification sent to the applicant under Rules 20.7(i), 24.2(c), 29.1(a)﻿(ii), or 29.1(b).
 
 ### *Copy of the Notice*
 
@@ -1882,15 +1882,15 @@
 
 ### *Time Limit for Paying National Fee and Furnishing Translation*
 
-- **(51.3)** The time limit referred to in Article 25(2)(a) shall expire at the same time as the time limit prescribed in Rule 51.1.
+- **(51.3)** The time limit referred to in Article 25(2)﻿(a) shall expire at the same time as the time limit prescribed in Rule 51.1.
 
 ## Rule 51 bis: Certain National Requirements Allowed under Article 27(1), (2), (6) and (7)
 
 ### *Certain National Requirements Allowed*
 
-- **(51 bis .1)**
+- **(51 bis ﻿.﻿1)**
 
-  - **(a)** The documents referred to in Article 27(2)(ii), or the evidence referred to in Article 27(6), which the applicant may be required to furnish under the national law applicable by the designated Office include, in particular:
+  - **(a)** The documents referred to in Article 27(2)﻿(ii), or the evidence referred to in Article 27(6), which the applicant may be required to furnish under the national law applicable by the designated Office include, in particular:
 
     - **(i)** any document relating to the identity of the inventor,
 
@@ -1912,15 +1912,15 @@
 
   - **(c)** The national law applicable by the designated Office may, in accordance with Article 27(1), require that the international application, the translation thereof or any document relating thereto be furnished in more than one copy.
 
-  - **(d)** The national law applicable by the designated Office may, in accordance with Article 27(2)(ii), require that the translation of the international application furnished by the applicant under Article 22 be verified by the applicant or the person having translated the international application in a statement to the effect that, to the best of his knowledge, the translation is complete and faithful.
+  - **(d)** The national law applicable by the designated Office may, in accordance with Article 27(2)﻿(ii), require that the translation of the international application furnished by the applicant under Article 22 be verified by the applicant or the person having translated the international application in a statement to the effect that, to the best of his knowledge, the translation is complete and faithful.
 
 ### *Opportunity to Comply with National Requirements*
 
-- **(51 bis .2)**
+- **(51 bis ﻿.﻿2)**
 
-  - **(a)** Where any of the requirements referred to in Rule 51 bis.1, or any other requirement of the national law applicable by the designated Office which that Office may apply under Article 27(1), (2), (6) or (7), is not already fulfilled during the same period within which the requirements under Article 22 must be complied with, the applicant shall have an opportunity to comply with the requirement after the expiration of that period.
+  - **(a)** Where any of the requirements referred to in Rule 51 bis﻿.﻿1, or any other requirement of the national law applicable by the designated Office which that Office may apply under Article 27(1), (2), (6) or (7), is not already fulfilled during the same period within which the requirements under Article 22 must be complied with, the applicant shall have an opportunity to comply with the requirement after the expiration of that period.
 
-  - **(b)** The national law applicable by the designated Office may, in accordance with Article 27(2)(ii), require that the applicant, upon invitation by the designated Office, furnish a certification of the translation of the international application by a public authority or a sworn translator, if the designated Office deems such certification to be necessary under the circumstances, within a time limit which shall be reasonable under the circumstances and shall be fixed in the invitation.
+  - **(b)** The national law applicable by the designated Office may, in accordance with Article 27(2)﻿(ii), require that the applicant, upon invitation by the designated Office, furnish a certification of the translation of the international application by a public authority or a sworn translator, if the designated Office deems such certification to be necessary under the circumstances, within a time limit which shall be reasonable under the circumstances and shall be fixed in the invitation.
 
 ## Rule 52: Amendment of the Claims, the Description, and the Drawings, before Designated Offices
 
@@ -2034,7 +2034,7 @@
 
   - **(i)** a resident or national of a Contracting State bound by Chapter II and the international application has been filed with a receiving Office of or acting for a Contracting State bound by Chapter II, or
 
-  - **(ii)** a person entitled to make a demand under Article 31(2)(b) and the international application has been filed as provided in the decision of the Assembly.
+  - **(ii)** a person entitled to make a demand under Article 31(2)﻿(b) and the international application has been filed as provided in the decision of the Assembly.
 
 ### *[Deleted]*
 
@@ -2061,7 +2061,7 @@
 - **(56.1)**
 
   - **(a)** The election of States subsequent to the submission of the demand (later election) shall be effected by a notice submitted to the International Bureau.
-    The notice shall identify the international application and the demand, and shall include an indication as referred to in Rule 53.7(b)(ii).
+    The notice shall identify the international application and the demand, and shall include an indication as referred to in Rule 53.7(b)﻿(ii).
 
   - **(b)** Subject to paragraph (c), the notice referred to in paragraph (a) shall be signed by the applicant for the elected States concerned or, if there is more than one applicant for those States, by all of them.
 
@@ -2073,7 +2073,7 @@
 
   - **(d)** An applicant for a State elected by a later election need not have been indicated as an applicant in the demand.
 
-  - **(e)** If a notice effecting a later election is submitted after the expiration of 19 months from the priority date, the International Bureau shall notify the applicant that the election does not have the effect provided for under Article 39(1)(a) and that the acts referred to in Article 22 must be performed in respect of the elected Office concerned within the time limit applicable under Article 22.
+  - **(e)** If a notice effecting a later election is submitted after the expiration of 19 months from the priority date, the International Bureau shall notify the applicant that the election does not have the effect provided for under Article 39(1)﻿(a) and that the acts referred to in Article 22 must be performed in respect of the elected Office concerned within the time limit applicable under Article 22.
 
   - **(f)** If, notwithstanding paragraph (a), a notice effecting a later election is submitted by the applicant to the International Preliminary Examining Authority rather than the International Bureau, that Authority shall mark the date of receipt on the notice and transmit it promptly to the International Bureau.
     The notice shall be considered to have been submitted to the International Bureau on the date marked.
@@ -2181,15 +2181,15 @@
 
 ## Rule 59: The Competent International Preliminary Examining Authority
 
-### *Demands under Article 31(2)(a)*
+### *Demands under Article 31(2)﻿(a)*
 
-- **(59.1)** For demands made under Article 31(2)(a), each receiving Office of or acting for a Contracting State bound by the provisions of Chapter II shall, in accordance with the terms of the applicable agreement referred to in Article 32(2) and (3), inform the International Bureau which International Preliminary Examining Authority is or which International Preliminary Examining Authorities are competent for the international preliminary examination of international applications filed with it.
+- **(59.1)** For demands made under Article 31(2)﻿(a), each receiving Office of or acting for a Contracting State bound by the provisions of Chapter II shall, in accordance with the terms of the applicable agreement referred to in Article 32(2) and (3), inform the International Bureau which International Preliminary Examining Authority is or which International Preliminary Examining Authorities are competent for the international preliminary examination of international applications filed with it.
   The International Bureau shall promptly publish such information.
   Where several International Preliminary Examining Authorities are competent, the provisions of Rule 35.2 shall apply *mutatis mutandis*.
 
-### *Demands under Article 31(2)(b)*
+### *Demands under Article 31(2)﻿(b)*
 
-- **(59.2)** As to demands made under Article 31(2)(b), the Assembly, in specifying the International Preliminary Examining Authority competent for international applications filed with a national Office which is an International Preliminary Examining Authority, shall give preference to that Authority; if the national Office is not an International Preliminary Examining Authority, the Assembly shall give preference to the International Preliminary Examining Authority recommended by that Office.
+- **(59.2)** As to demands made under Article 31(2)﻿(b), the Assembly, in specifying the International Preliminary Examining Authority competent for international applications filed with a national Office which is an International Preliminary Examining Authority, shall give preference to that Authority; if the national Office is not an International Preliminary Examining Authority, the Assembly shall give preference to the International Preliminary Examining Authority recommended by that Office.
 
 ## Rule 60: Certain Defects in the Demand or Elections
 
@@ -2197,7 +2197,7 @@
 
 - **(60.1)**
 
-  - **(a)** If the demand does not comply with the requirements specified in Rules 53.1, 53.2(a)(i) to (iv), 53.2(b), 53.3 to 53.8 and 55, the International Preliminary Examining Authority shall invite the applicant to correct the defects within a time limit which shall be reasonable under the circumstances.
+  - **(a)** If the demand does not comply with the requirements specified in Rules 53.1, 53.2(a)﻿(i) to (iv), 53.2(b), 53.3 to 53.8 and 55, the International Preliminary Examining Authority shall invite the applicant to correct the defects within a time limit which shall be reasonable under the circumstances.
     That time limit shall not be less than one month from the date of the invitation.
     It may be extended by the International Preliminary Examining Authority at any time before a decision is taken.
 
@@ -2365,7 +2365,7 @@
     - **(vii)** considers that a nucleotide and/or amino acid sequence listing is not available to it in such a form that a meaningful international preliminary examination can be carried out,
 
     the said Authority shall notify the applicant accordingly in writing.
-    Where the national law of the national Office acting as International Preliminary Examining Authority does not allow multiple dependent claims to be drafted in a manner different from that provided for in the second and third sentences of Rule 6.4(a), the International Preliminary Examining Authority may, in case of failure to use that manner of claiming, apply Article 34(4)(b).
+    Where the national law of the national Office acting as International Preliminary Examining Authority does not allow multiple dependent claims to be drafted in a manner different from that provided for in the second and third sentences of Rule 6.4(a), the International Preliminary Examining Authority may, in case of failure to use that manner of claiming, apply Article 34(4)﻿(b).
     In such case, it shall notify the applicant accordingly in writing.
 
   - **(b)** The notification shall fully state the reasons for the opinion of the International Preliminary Examining Authority.
@@ -2433,7 +2433,7 @@
 
 - **(66.9)** If the international application has been filed in a language other than the language in which it is published, any amendment, as well as any letter referred to in Rule 66.8(a), shall be submitted in the language of publication.
 
-## Rule 67: Subject Matter under Article 34(4)(a)(i)
+## Rule 67: Subject Matter under Article 34(4)﻿(a)﻿(i)
 
 ### *Definition*
 
@@ -2455,7 +2455,7 @@
 
 ### *No Invitation to Restrict or Pay*
 
-- **(68.1)** Where the International Preliminary Examining Authority finds that the requirement of unity of invention is not complied with and chooses not to invite the applicant to restrict the claims or to pay additional fees, it shall proceed with the international preliminary examination, subject to Article 34(4)(b) and Rule 66.1(e) in respect of the entire international application, but shall indicate, in any written opinion and in the international preliminary examination report, that it considers that the requirement of unity of invention is not fulfilled and it shall specify the reasons therefor.
+- **(68.1)** Where the International Preliminary Examining Authority finds that the requirement of unity of invention is not complied with and chooses not to invite the applicant to restrict the claims or to pay additional fees, it shall proceed with the international preliminary examination, subject to Article 34(4)﻿(b) and Rule 66.1(e) in respect of the entire international application, but shall indicate, in any written opinion and in the international preliminary examination report, that it considers that the requirement of unity of invention is not fulfilled and it shall specify the reasons therefor.
 
 ### *Invitation to Restrict or Pay*
 
@@ -2466,9 +2466,9 @@
 
 - **(68.3)**
 
-  - **(a)** The amount of the additional fee due for international preliminary examination under Article 34(3)(a) shall be determined by the competent International Preliminary Examining Authority.
+  - **(a)** The amount of the additional fee due for international preliminary examination under Article 34(3)﻿(a) shall be determined by the competent International Preliminary Examining Authority.
 
-  - **(b)** The additional fee due for international preliminary examination under Article 34(3)(a) shall be payable direct to the International Preliminary Examining Authority.
+  - **(b)** The additional fee due for international preliminary examination under Article 34(3)﻿(a) shall be payable direct to the International Preliminary Examining Authority.
 
   - **(c)** Any applicant may pay the additional fee under protest, that is, accompanied by a reasoned statement to the effect that the international application complies with the requirement of unity of invention or that the amount of the required additional fee is excessive.
     Such protest shall be examined by a three-member board or other special instance of the International Preliminary Examining Authority, or any competent higher authority, which, to the extent that it finds the protest justified, shall order the total or partial reimbursement to the applicant of the additional fee.
@@ -2483,11 +2483,11 @@
 
 ### *Procedure in the Case of Insufficient Restriction of the Claims*
 
-- **(68.4)** If the applicant restricts the claims but not sufficiently to comply with the requirement of unity of invention, the International Preliminary Examining Authority shall proceed as provided in Article 34(3)(c).
+- **(68.4)** If the applicant restricts the claims but not sufficiently to comply with the requirement of unity of invention, the International Preliminary Examining Authority shall proceed as provided in Article 34(3)﻿(c).
 
 ### *Main Invention*
 
-- **(68.5)** In case of doubt which invention is the main invention for the purposes of Article 34(3)(c), the invention first mentioned in the claims shall be considered the main invention.
+- **(68.5)** In case of doubt which invention is the main invention for the purposes of Article 34(3)﻿(c), the invention first mentioned in the claims shall be considered the main invention.
 
 ## Rule 69: Start of and Time Limit for International Preliminary Examination
 
@@ -2495,11 +2495,11 @@
 
 - **(69.1)**
 
-  - **(a)** Subject to paragraphs (b) to (e), the International Preliminary Examining Authority shall start the international preliminary examination when it is in possession both of the demand and of either the international search report or a notice of the declaration by the International Searching Authority under Article 17(2)(a) that no international search report will be established.
+  - **(a)** Subject to paragraphs (b) to (e), the International Preliminary Examining Authority shall start the international preliminary examination when it is in possession both of the demand and of either the international search report or a notice of the declaration by the International Searching Authority under Article 17(2)﻿(a) that no international search report will be established.
 
   - **(b)** If the competent International Preliminary Examining Authority is part of the same national Office or intergovernmental organisation as the competent International Searching Authority, the international preliminary examination may, if the International Preliminary Examining Authority so wishes and subject to paragraph (d), start at the same time as the international search.
 
-  - **(c)** Where the statement concerning amendments contains an indication that amendments under Article 19 are to be taken into account (Rule 53.9(a)(i)), the International Preliminary Examining Authority shall not start the international preliminary examination before it has received a copy of the amendments concerned.
+  - **(c)** Where the statement concerning amendments contains an indication that amendments under Article 19 are to be taken into account (Rule 53.9(a)﻿(i)), the International Preliminary Examining Authority shall not start the international preliminary examination before it has received a copy of the amendments concerned.
 
   - **(d)** Where the statement concerning amendments contains an indication that the start of the international preliminary examination is to be postponed (Rule 53.9(b)), the International Preliminary Examining Authority shall not start the international preliminary examination before
 
@@ -2606,9 +2606,9 @@
 
 - **(70.12)** If the International Preliminary Examining Authority considers that, at the time it prepares the report:
 
-  - **(i)** the international application contains any of the defects referred to in Rule 66.2(a)(iii), it shall include this opinion and the reasons therefor in the report;
+  - **(i)** the international application contains any of the defects referred to in Rule 66.2(a)﻿(iii), it shall include this opinion and the reasons therefor in the report;
 
-  - **(ii)** the international application calls for any of the observations referred to in Rule 66.2(a)(v), it may include this opinion in the report and, if it does, it shall also indicate in the report the reasons for such opinion;
+  - **(ii)** the international application calls for any of the observations referred to in Rule 66.2(a)﻿(v), it may include this opinion in the report and, if it does, it shall also indicate in the report the reasons for such opinion;
 
   - **(iii)** any of the situations referred to in Article 34(4) exists, it shall state this opinion and the reasons therefore in the report;
 
@@ -2617,7 +2617,7 @@
 ### *Remarks Concerning Unity of Invention*
 
 - **(70.13)** If the applicant paid additional fees for the international preliminary examination, or if the international application or the international preliminary examination was restricted under Article 34(3), the report shall so indicate.
-  Furthermore, where the international preliminary examination was carried out on restricted claims (Article 34(3)(a)), or on the main invention only (Article 34(3)(c)), the report shall indicate what parts of the international application were and what parts were not the subject of international preliminary examination.
+  Furthermore, where the international preliminary examination was carried out on restricted claims (Article 34(3)﻿(a)), or on the main invention only (Article 34(3)﻿(c)), the report shall indicate what parts of the international application were and what parts were not the subject of international preliminary examination.
   The report shall contain the indications provided for in Rule 68.1, where the International Preliminary Examining Authority chose not to invite the applicant to restrict the claims or to pay additional fees.
 
 ### *Authorised Officer*
@@ -2682,18 +2682,18 @@
 
 ### *Preparation of Copies*
 
-- **(73.1)** The International Bureau shall prepare the copies of the documents to be communicated under Article 36(3)(a).
+- **(73.1)** The International Bureau shall prepare the copies of the documents to be communicated under Article 36(3)﻿(a).
 
 ### *Time Limit for Communication*
 
-- **(73.2)** The communication provided for in Article 36(3)(a) shall be effected as promptly as possible but not earlier than the communication under Article 20.
+- **(73.2)** The communication provided for in Article 36(3)﻿(a) shall be effected as promptly as possible but not earlier than the communication under Article 20.
 
 ## Rule 74: Translations of Annexes of the International Preliminary Examination Report and Transmittal Thereof
 
 ### *Content of Translation and Time Limit for Transmittal Thereof*
 
 - **(74.1)** Where the furnishing of a translation of the international application is required by the elected Office under Article 39(1), the applicant shall, within the time limit applicable under Article 39(1), transmit a translation of any replacement sheet referred to in Rule 70.16 which is annexed to the international preliminary examination report.
-  The same time limit shall apply where the furnishing of a translation of the international application to the elected Office must, because of a declaration made under Article 64(2)(a)(i), be elected within the time limit applicable under Article 22.
+  The same time limit shall apply where the furnishing of a translation of the international application to the elected Office must, because of a declaration made under Article 64(2)﻿(a)﻿(i), be elected within the time limit applicable under Article 22.
 
 ## Rule 75
 
@@ -2734,13 +2734,13 @@
 - **(76.6)** If, on July 12, 1991, Rule 76.5(iv) is not compatible with the national law applied by the elected Office in respect of claims amended under Article 19, Rule 76.5(iv) shall not apply in that respect to that elected Office for as long as it continues not to be compatible with that law, provided that the said Office informs the International Bureau accordingly by December 31, 1991.
   The information received shall be promptly published by the International Bureau in the Gazette.
 
-## Rule 77: Faculty under Article 39(1)(b)
+## Rule 77: Faculty under Article 39(1)﻿(b)
 
 ### *Exercise of Faculty*
 
 - **(77.1)**
 
-  - **(a)** Any Contracting State allowing a time limit expiring later than the time limit provided for in Article 39(1)(a) shall notify the International Bureau of the time limit so fixed.
+  - **(a)** Any Contracting State allowing a time limit expiring later than the time limit provided for in Article 39(1)﻿(a) shall notify the International Bureau of the time limit so fixed.
 
   - **(b)** Any notification received by the International Bureau under paragraph (a) shall be promptly published by the International Bureau in the Gazette.
 
@@ -2754,7 +2754,7 @@
 
 - **(78.1)**
 
-  - **(a)** Where the election of any Contracting State is effected prior to the expiration of the 19th month from the priority date, the applicant shall, if he so wishes, exercise the right under Article 41 to amend the claims, the description and the drawings, before the elected Office concerned within one month from the fulfilment of the requirements under Article 39(1)(a), provided that, if the transmittal of the international preliminary examination report under Article 36(1) has not taken place by the expiration of the time limit applicable under Article 39, he shall exercise the said right not later than four months after such expiration date.
+  - **(a)** Where the election of any Contracting State is effected prior to the expiration of the 19th month from the priority date, the applicant shall, if he so wishes, exercise the right under Article 41 to amend the claims, the description and the drawings, before the elected Office concerned within one month from the fulfilment of the requirements under Article 39(1)﻿(a), provided that, if the transmittal of the international preliminary examination report under Article 36(1) has not taken place by the expiration of the time limit applicable under Article 39, he shall exercise the said right not later than four months after such expiration date.
     In either case, the applicant may exercise the said right at any other time if so permitted by the national law of the said State.
 
   - **(b)** In any elected State in which the national law provides that examination starts only on special request, the national law may provide that the time limit within or the time at which the applicant may exercise the right under Article 41 shall, where the election of any Contracting State is effected prior to the expiration of the 19th month from the priority date, be the same as that provided by the national law for the filing of amendments in the case of the examination, on special request, of national applications, provided that such time limit shall not expire prior to, or such time shall not come before, the expiration of the time limit applicable under paragraph (a).
@@ -2891,7 +2891,7 @@
 
 ### *Meaning of *Time Limit* in Article 48(2)*
 
-- **(82 bis.1)** The reference to **any time limit** in Article 48(2) shall be construed as comprising a reference:
+- **(82 bis﻿.﻿1)** The reference to **any time limit** in Article 48(2) shall be construed as comprising a reference:
 
   - **(i)** to any time limit fixed in the Treaty or these Regulations;
 
@@ -2901,7 +2901,7 @@
 
 ### *Reinstatement of Rights and Other Provisions to Which Article 48(2) Applies*
 
-- **(82 bis.2)** The provisions of the national law which is referred to in Article 48(2) concerning the excusing, by the designated or elected State, of any delay in meeting any time limit are those provisions which provide for reinstatement of rights, restoration, *restitutio in integrum* or further processing in spite of non-compliance with a time limit, and any other provision providing for the extension of time limits or for excusing delays in meeting time limits.
+- **(82 bis﻿.﻿2)** The provisions of the national law which is referred to in Article 48(2) concerning the excusing, by the designated or elected State, of any delay in meeting any time limit are those provisions which provide for reinstatement of rights, restoration, *restitutio in integrum* or further processing in spite of non-compliance with a time limit, and any other provision providing for the extension of time limits or for excusing delays in meeting time limits.
 
 ### *Rectification of errors made by the receiving Office or by the International Bureau*
 
@@ -2909,7 +2909,7 @@
 
 ### *Errors Concerning the International Filing Date and the Priority Claim*
 
-- **(82 ter.1)** If the applicant proves to the satisfaction of any designated or elected Office that the international filing date is incorrect due to an error made by the receiving Office or that the declaration made under Article 8(1) has been erroneously cancelled or corrected by the receiving Office or the International Bureau, and if the error is an error such that, had it been made by the designated or elected Office itself, that Office would rectify it under the national law or national practice, the said Office shall rectify the error and shall treat the international application as if it had been accorded the rectified international filing date or as if the declaration under Article 8(1) had not been cancelled or corrected, as the case may be.
+- **(82 ter﻿.﻿1)** If the applicant proves to the satisfaction of any designated or elected Office that the international filing date is incorrect due to an error made by the receiving Office or that the declaration made under Article 8(1) has been erroneously cancelled or corrected by the receiving Office or the International Bureau, and if the error is an error such that, had it been made by the designated or elected Office itself, that Office would rectify it under the national law or national practice, the said Office shall rectify the error and shall treat the international application as if it had been accorded the rectified international filing date or as if the declaration under Article 8(1) had not been cancelled or corrected, as the case may be.
 
 ## Rule 83: Right to Practice Before International Authorities
 
@@ -2937,7 +2937,7 @@
 
 ### *Voting by Correspondence*
 
-- **(85.1)** In the case provided for in Article 53(5)(b), the International Bureau shall communicate the decisions of the Assembly (other than those concerning the Assembly's own procedure) to the Contracting States which were not represented and shall invite them to express in writing their vote or abstention within a period of three months from the date of the communication.
+- **(85.1)** In the case provided for in Article 53(5)﻿(b), the International Bureau shall communicate the decisions of the Assembly (other than those concerning the Assembly's own procedure) to the Contracting States which were not represented and shall invite them to express in writing their vote or abstention within a period of three months from the date of the communication.
   If, at the expiration of that period, the number of Contracting States having thus expressed their vote or abstention attains the number of Contracting States which was lacking for attaining the quorum in the session itself, such decisions shall take effect provided that at the same time the required majority still obtains.
 
 ## Rule 86: The Gazette
@@ -3022,13 +3022,13 @@
 
 ### *Requirement of Absence of Opposition by Certain States*
 
-- **(88.3)** Amendment of the following provisions of these Regulations shall require that no State referred to in Article 58(3)(a)(ii) and having the right to vote in the Assembly vote against the proposed amendment:
+- **(88.3)** Amendment of the following provisions of these Regulations shall require that no State referred to in Article 58(3)﻿(a)﻿(ii) and having the right to vote in the Assembly vote against the proposed amendment:
 
   - **(i)** Rule 34 (Minimum Documentation),
 
-  - **(ii)** Rule 39 (Subject Matter under Article 17(2)(a)(i)),
+  - **(ii)** Rule 39 (Subject Matter under Article 17(2)﻿(a)﻿(i)),
 
-  - **(iii)** Rule 67 (Subject Matter under Article 34(4)(a)(i)),
+  - **(iii)** Rule 67 (Subject Matter under Article 34(4)﻿(a)﻿(i)),
 
   - **(iv)** the present paragraph (ie, Rule 88.3.
 
@@ -3105,7 +3105,7 @@
 
   - **(b)** If there are two or more agents representing the same applicant or applicants, any act by or in relation to any of those agents shall have the effect of an act by or in relation to the said applicant or applicants.
 
-  - **(c)** Subject to Rule 90 bis.5(a), second sentence, any act by or in relation to a common representative or his agent shall have the effect of an act by or in relation to all the applicants.
+  - **(c)** Subject to Rule 90 bis﻿.﻿5(a), second sentence, any act by or in relation to a common representative or his agent shall have the effect of an act by or in relation to all the applicants.
 
 ### *Manner of Appointment of Agent or Common Representative*
 
@@ -3114,7 +3114,7 @@
   - **(a)** The appointment of an agent shall be effected by the applicant signing the request, the demand or a separate power of attorney.
     Where there are two or more applicants, the appointment of a common agent or common representative shall be effected by each applicant signing, at his choice, the request, the demand or a separate power of attorney.
 
-  - **(b)** Subject to Rule 90.5, a separate power of attorney shall be submitted to either the receiving Office or the International Bureau, provided that, where a power of attorney appoints an agent under Rule 90.1(b), (c) or (d)(ii), it shall be submitted to the International Searching Authority or the International Preliminary Examining Authority, as the case may be.
+  - **(b)** Subject to Rule 90.5, a separate power of attorney shall be submitted to either the receiving Office or the International Bureau, provided that, where a power of attorney appoints an agent under Rule 90.1(b), (c) or (d)﻿(ii), it shall be submitted to the International Searching Authority or the International Preliminary Examining Authority, as the case may be.
 
   - **(c)** If the separate power of attorney is not signed, or if the required separate power of attorney is missing, or if the indication of the name or address of the appointed person does not comply with Rule 4.4, the power of attorney shall be considered non-existent unless the defect is corrected.
 
@@ -3128,7 +3128,7 @@
 
     - **(ii)** a copy of it is attached to the request, the demand or the separate notice, as the case may be; that copy need not be signed.
 
-  - **(b)** The general power of attorney shall be deposited with the receiving Office, provided that, where it appoints an agent under Rule 90.1(b), (c) or (d)(ii), it shall be deposited with the International Searching Authority or the International Preliminary Examining Authority, as the case may be.
+  - **(b)** The general power of attorney shall be deposited with the receiving Office, provided that, where it appoints an agent under Rule 90.1(b), (c) or (d)﻿(ii), it shall be deposited with the International Searching Authority or the International Preliminary Examining Authority, as the case may be.
 
 ### *Revocation and Renunciation*
 
@@ -3149,7 +3149,7 @@
 
 ### *Withdrawal of the International Application*
 
-- **(90 bis.1)**
+- **(90 bis﻿.﻿1)**
 
   - **(a)** The applicant may withdraw the international application at any time prior to the expiration of 20 months from the priority date or, where Article 39(1) applies, prior to the expiration of 30 months from the priority date.
 
@@ -3159,14 +3159,14 @@
 
 ### *Withdrawal of Designations*
 
-- **(90 bis.2)**
+- **(90 bis﻿.﻿2)**
 
   - **(a)** The applicant may withdraw the designation of any designated State at any time before the expiration of 20 months from the priority date or, where Article 39(1) applies in respect of that State, prior to the expiration of 30 months from the priority date.
-    Withdrawal of the designation of a State which has been elected shall entail withdrawal of the corresponding election under Rule 90 bis.4.
+    Withdrawal of the designation of a State which has been elected shall entail withdrawal of the corresponding election under Rule 90 bis﻿.﻿4.
 
   - **(b)** Where a State has been designated for the purpose of obtaining both a national patent and a regional patent, withdrawal of the designation for designation of that State shall be taken to mean withdrawal of only the designation for the purpose of obtaining a national patent, except where otherwise indicated.
 
-  - **(c)** Withdrawal of the designations of all designated States shall be treated as withdrawal of the international application under Rule 90 bis.1
+  - **(c)** Withdrawal of the designations of all designated States shall be treated as withdrawal of the international application under Rule 90 bis﻿.﻿1
 
   - **(d)** Withdrawal shall be effective on receipt of a notice addressed by the applicant, at his option, to the International Bureau, to the receiving Office or, where Article 39(1) applies, to the International Preliminary Examining Authority.
 
@@ -3174,7 +3174,7 @@
 
 ### *Withdrawal of Priority Claim*
 
-- **(90 bis.3)**
+- **(90 bis﻿.﻿3)**
 
   - **(a)** The applicant may withdraw a priority claim, made in the international application under Article 8(1), at any time prior to the expiration of 20 months from the priority date or, where Article 39(1) applies, 30 months from the priority date.
 
@@ -3184,11 +3184,11 @@
 
   - **(d)** Where the withdrawal of a priority claim causes a change in the priority date, any time limit which is computed from the original priority date and which has not already expired shall, subject to paragraph (e), be computed from the priority date resulting from that change.
 
-  - **(e)** In the case of the time limit referred to in Article 21(2)(a), the International Bureau may nevertheless proceed with the international publication on the basis of the said time limit as computed from the original priority date if the notice of withdrawal sent by the applicant or transmitted by the receiving Office or the International Preliminary Examining Authority reaches the International Bureau after the completion of the technical preparations for international publication.
+  - **(e)** In the case of the time limit referred to in Article 21(2)﻿(a), the International Bureau may nevertheless proceed with the international publication on the basis of the said time limit as computed from the original priority date if the notice of withdrawal sent by the applicant or transmitted by the receiving Office or the International Preliminary Examining Authority reaches the International Bureau after the completion of the technical preparations for international publication.
 
 ### *Withdrawal of the Demand or of Elections*
 
-- **(90 bis.4)**
+- **(90 bis﻿.﻿4)**
 
   - **(a)** The applicant may withdraw the demand or any or all elections at any time before the expiration of 30 months from the priority date.
 
@@ -3199,34 +3199,34 @@
 
 ### *Signature*
 
-- **(90 bis.5)**
+- **(90 bis﻿.﻿5)**
 
-  - **(a)** Any notice of withdrawal referred to in Rules 90 bis.1 to 90 bis.4 shall, subject to paragraph (b), be signed by the applicant.
+  - **(a)** Any notice of withdrawal referred to in Rules 90 bis﻿.﻿1 to 90 bis﻿.﻿4 shall, subject to paragraph (b), be signed by the applicant.
     Where one of the applicants is considered to be the common representative under Rule 90.2(b), such notice shall, subject to paragraph (b), require the signature of all the applicants.
 
-  - **(b)** Where two or more applicants file an international application which designates a State whose national law requires that national applications be filed by the inventor and where an applicant for that designated State who is an inventor could not be found or reached after diligent effort, a notice of withdrawal referred to in Rules 90 bis.1 to 90 bis.4 need not be signed by that applicant (*the applicant concerned*) if it is signed by at least one applicant and
+  - **(b)** Where two or more applicants file an international application which designates a State whose national law requires that national applications be filed by the inventor and where an applicant for that designated State who is an inventor could not be found or reached after diligent effort, a notice of withdrawal referred to in Rules 90 bis﻿.﻿1 to 90 bis﻿.﻿4 need not be signed by that applicant (*the applicant concerned*) if it is signed by at least one applicant and
 
     - **(i)** a statement is furnished explaining, to the satisfaction of the receiving Office, the International Bureau or the International Preliminary Examining Authority, as the case may be, the lack of signature of the applicant concerned, or
 
-    - **(ii)** in the case of a notice of withdrawal referred to in Rule 90 bis.1(b), 90 bis.2(d), or 90 bis.3(c), the applicant concerned did not sign the request but the requirements of Rule 4.15(b) were complied with, or
+    - **(ii)** in the case of a notice of withdrawal referred to in Rule 90 bis﻿.﻿1(b), 90 bis﻿.﻿2(d), or 90 bis﻿.﻿3(c), the applicant concerned did not sign the request but the requirements of Rule 4.15(b) were complied with, or
 
-    - **(iii)** in the case of a notice of withdrawal referred to in Rule 90 bis.4(b), the applicant concerned did not sign the demand but the requirements of Rule 53.8(b) were complied with, or did not sign the later election concerned but the requirements of Rule 56.1(c) were complied with.
+    - **(iii)** in the case of a notice of withdrawal referred to in Rule 90 bis﻿.﻿4(b), the applicant concerned did not sign the demand but the requirements of Rule 53.8(b) were complied with, or did not sign the later election concerned but the requirements of Rule 56.1(c) were complied with.
 
 ### *Effect of Withdrawal*
 
-- **(90 bis.6)**
+- **(90 bis﻿.﻿6)**
 
   - **(a)** Withdrawal under Rule 90 bis of the international application, any designation, any priority claim, the demand or any election shall have no effect in any designated or elected Office where the processing or examination of the international application has already started under Article 23(2) or Article 40(2).
 
-  - **(b)** Where the international application is withdrawn under Rule 90 bis.1, the international processing of the international application shall be discontinued.
+  - **(b)** Where the international application is withdrawn under Rule 90 bis﻿.﻿1, the international processing of the international application shall be discontinued.
 
-  - **(c)** Where the demand or all elections are withdrawn under Rule 90 bis.4, the processing of the international application by the International Preliminary Examining Authority shall be discontinued.
+  - **(c)** Where the demand or all elections are withdrawn under Rule 90 bis﻿.﻿4, the processing of the international application by the International Preliminary Examining Authority shall be discontinued.
 
-### *Faculty under Article 37(4)(b)*
+### *Faculty under Article 37(4)﻿(b)*
 
-- **(90 bis.7)**
+- **(90 bis﻿.﻿7)**
 
-  - **(a)** Any Contracting State whose national law provides for what is described in the second part of Article 37(4)(b) shall notify the International Bureau in writing.
+  - **(a)** Any Contracting State whose national law provides for what is described in the second part of Article 37(4)﻿(b) shall notify the International Bureau in writing.
 
   - **(b)** The notification referred to in paragraph (a) shall be promptly published by the International Bureau in the Gazette, and shall have effect in respect of international applications filed more than one month after the date of such publication.
 
@@ -3270,11 +3270,11 @@
 
     - **(iii)** where it is given by the International Bureau, if it is given before the expiration of 17 months from the priority date.
 
-  - **(g bis)** If the notification made under paragraph (g)(i) reaches the International Bureau, or if the rectification made under paragraph (g)(iii) is authorized by the International Bureau, after the expiration of 17 months from the priority date but before the technical preparations for international publication have been completed, the authorization shall be effective and the rectification shall be incorporated in the said publication.
+  - **(g bis)** If the notification made under paragraph (g)﻿(i) reaches the International Bureau, or if the rectification made under paragraph (g)﻿(iii) is authorized by the International Bureau, after the expiration of 17 months from the priority date but before the technical preparations for international publication have been completed, the authorization shall be effective and the rectification shall be incorporated in the said publication.
 
-  - **(g ter)** Where the applicant has asked the International Bureau to publish his international application before the expiration of 18 months from the priority date, any notification made under paragraph (g)(i) must reach, and any rectification made under paragraph (g)(iii) must be authorized by, the International Bureau, in order for the authorization to be effective, not later than at the time of the completion of the technical preparations for international publication.
+  - **(g ter)** Where the applicant has asked the International Bureau to publish his international application before the expiration of 18 months from the priority date, any notification made under paragraph (g)﻿(i) must reach, and any rectification made under paragraph (g)﻿(iii) must be authorized by, the International Bureau, in order for the authorization to be effective, not later than at the time of the completion of the technical preparations for international publication.
 
-  - **(g quater)** Where the international application is not published by virtue of Article 64(3), any notification made under paragraph (g)(i) must reach, and any rectification made under paragraph (g)(iii) must be authorized by, the International Bureau, in order for the authorization to be effective, not later than at the time of the communication of the international application under Article 20.
+  - **(g quater)** Where the international application is not published by virtue of Article 64(3), any notification made under paragraph (g)﻿(i) must reach, and any rectification made under paragraph (g)﻿(iii) must be authorized by, the International Bureau, in order for the authorization to be effective, not later than at the time of the communication of the international application under Article 20.
 
 ## Rule 92: Correspondence
 
@@ -3332,9 +3332,9 @@
 
     provided that, where the document transmitted contains defects, or shows that the original contains defects, in respect of which the national Office or intergovernmental organization may issue an invitation to correct, that Office or organization may issue such an invitation in addition to, or instead of, proceeding under item (i) or (ii).
 
-  - **(f)** Where the furnishing of the original of a document is not required under paragraph (d) but the national Office or intergovernmental organization considers it necessary to receive the original of the said document, it may issue an invitation as provided for under paragraph (e)(ii).
+  - **(f)** Where the furnishing of the original of a document is not required under paragraph (d) but the national Office or intergovernmental organization considers it necessary to receive the original of the said document, it may issue an invitation as provided for under paragraph (e)﻿(ii).
 
-  - **(g)** If the applicant fails to comply with an invitation under paragraph (e)(ii) or (f):
+  - **(g)** If the applicant fails to comply with an invitation under paragraph (e)﻿(ii) or (f):
 
     - **(i)** where the document concerned is the international application, the latter shall be considered withdrawn and the receiving Office shall so declare;
 
@@ -3346,7 +3346,7 @@
 
 ### *Recording of Changes by the International Bureau*
 
-- **(92 bis.1)**
+- **(92 bis﻿.﻿1)**
 
   - **(a)** The International Bureau shall, on the request of the applicant or the receiving Office, record changes in the following indications appearing in the request or demand:
 
@@ -3358,7 +3358,7 @@
 
     - **(i)** of the time limit referred to in Article 22(1), where Article 39(1) is not applicable with respect to any Contracting State;
 
-    - **(ii)** of the time limit referred to in Article 39(1)(a), where Article 39(1) is applicable with respect to at least one Contracting State.
+    - **(ii)** of the time limit referred to in Article 39(1)﻿(a), where Article 39(1) is applicable with respect to at least one Contracting State.
 
 ## Rule 93: Keeping of Records and Files
 
