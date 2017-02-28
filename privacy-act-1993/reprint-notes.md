@@ -21,6 +21,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): section 8
 
+Judicial Review Procedure Act 2016 (2016 No 50): section 24
+
+District Court Act 2016 (2016 No 49): section 261
+
 Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36): section 48
 
 Harmful Digital Communications Act 2015 (2015 No 63): sections 40, 41

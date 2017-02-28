@@ -4,8 +4,12 @@
 
   - **(a)** any investigation by or proceedings before the Commissioner or the Tribunal under this Act; or
 
-  - **(b)** any application under section 4(1) of the Judicature Amendment Act 1972 for the review of any decision under this Act;—
+  - **(b)** any application under section 8 of the Judicial Review Procedure Act 2016 for the review of any decision under this Act;—
 
   but not so as to give any party any information that he or she would not, apart from this section, be entitled to.
 
 - **(2)** Nothing in subsection (1) affects section 32.
+
+## History
+
+- Section 119(1)﻿(b): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
