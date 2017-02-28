@@ -18,11 +18,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Protected Objects Amendment Act 2006 (2006 No 37): section 35
 

@@ -12,4 +12,4 @@
 
   - **(e)** comply with any condition imposed by the Minister in respect of the designation of that postal operator.
 
-- **(2)** Where 2 or more postal operators are designated under section 48, each of those designated postal operators must pay such proportion of the fees, charges, and payments referred to in subsection (1)(c) as the Minister from time to time directs by notice in writing given by the Minister to each of those designated postal operators.
+- **(2)** Where 2 or more postal operators are designated under section 48, each of those designated postal operators must pay such proportion of the fees, charges, and payments referred to in subsection (1)﻿(c) as the Minister from time to time directs by notice in writing given by the Minister to each of those designated postal operators.

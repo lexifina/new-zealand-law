@@ -26,9 +26,9 @@
 
   - **(c)** if requested in writing by the Secretary, produce to the Secretary all or part of the records kept by the postal operator under this section; and the Secretary may produce or make a printout or copy of the records or any part of the records.
 
-- **(5)** Where a request is made to a postal operator under subsection (4)(c), the postal operator must comply with that request within 20 working days after receiving the request or within such further period as the Secretary in any particular case allows.
+- **(5)** Where a request is made to a postal operator under subsection (4)﻿(c), the postal operator must comply with that request within 20 working days after receiving the request or within such further period as the Secretary in any particular case allows.
 
-- **(6)** Every person must, on entering any premises under subsection (4)(a), and when requested at any subsequent time, produce—
+- **(6)** Every person must, on entering any premises under subsection (4)﻿(a), and when requested at any subsequent time, produce—
 
   - **(a)** evidence of that person's authority to enter the premises; and
 

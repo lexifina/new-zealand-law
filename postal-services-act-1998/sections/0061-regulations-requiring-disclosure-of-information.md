@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 61(2)(a): substituted, on 27 September 2001, by section 3 of the Postal Services Amendment Act 2001 (2001 No 77).
+- Section 61(2)﻿(a): substituted, on 27 September 2001, by section 3 of the Postal Services Amendment Act 2001 (2001 No 77).

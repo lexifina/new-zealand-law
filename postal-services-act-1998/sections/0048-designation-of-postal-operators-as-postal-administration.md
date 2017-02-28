@@ -10,4 +10,4 @@
 
 - **(3)** The Minister may designate 1 or more postal operators under subsection (1).
 
-- **(4)** Nothing in section 60(b) limits the powers of the Minister under subsection (2)(b) of this section or under section 54.
+- **(4)** Nothing in section 60(b) limits the powers of the Minister under subsection (2)﻿(b) of this section or under section 54.

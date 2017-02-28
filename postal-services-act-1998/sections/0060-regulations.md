@@ -16,7 +16,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
   and prescribing the information that the postal operator must disclose:
 
-- **(c)** prescribing the form of the financial statements required by any regulations made under paragraph (a)(ii):
+- **(c)** prescribing the form of the financial statements required by any regulations made under paragraph (a)﻿(ii):
 
 - **(d)** prescribing rules and procedures to be followed by postal operators for the purposes of ensuring the orderly and efficient operation of the New Zealand postal system, including (without limitation) rules and procedures relating to—
 

@@ -28,6 +28,6 @@
 
   - **(a)** is found to have been posted in contravention of section 21 or section 22 or section 24; or
 
-  - **(b)** is believed, on reasonable grounds, to be in contravention, or to have been posted in contravention, of any enactment referred to in section 5(1)(b), or of any other enactment (other than this Act),—
+  - **(b)** is believed, on reasonable grounds, to be in contravention, or to have been posted in contravention, of any enactment referred to in section 5(1)﻿(b), or of any other enactment (other than this Act),—
 
   the provisions of this Act apply as if the postal article had been detained under section 5(1).
