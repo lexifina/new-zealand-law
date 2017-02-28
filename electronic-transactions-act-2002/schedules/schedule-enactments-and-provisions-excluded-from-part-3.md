@@ -12,9 +12,13 @@
 
 ### Electoral Regulations 1996 (SR 1996/93)
 
+### Electronic Courts and Tribunals Act 2016 (2016 No 52)
+
 ### Fish and Game Council Elections Regulations 1990 (SR 1990/361)
 
 ### Local Electoral Act 2001 (2001 No 35)
+
+> Schedule Part 1 Electronic Courts and Tribunals Act 2016: inserted, on 1 March 2017, by section 35(2) of the Electronic Courts and Tribunals Act 2016 (2016 No 52).
 
 ### Part 2: Provisions
 
@@ -144,15 +148,15 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 
 - **(1A)** the Supreme Court:
 
-- **(1)** the Court of Appeal or the High Court continued by the Judicature Act 1908:
+- **(1)** the Court of Appeal or the High Court continued by the Senior Courts Act 2016:
 
-- **(2)** District Courts continued by the District Courts Act 1947:
+- **(2)** the District Court reconstituted under section 7 of the District Court Act 2016:
 
-- **(3)** Family Courts established under the Family Courts Act 1980:
+- **(3)** the Family Court established under the Family Court Act 1980:
 
-- **(4)** Youth Courts established under the Children, Young Persons, and Their Families Act 1989:
+- **(4)** the Youth Court established under the Children, Young Persons, and Their Families Act 1989:
 
-- **(5)** Disputes Tribunals established under the Disputes Tribunals Act 1988:
+- **(5)** the Disputes Tribunal established under the Disputes Tribunal Act 1988:
 
 - **(6)** the Maori Appellate Court and the Maori Land Court continued under Te Ture Whenua Maori Act 1993:
 
@@ -207,6 +211,16 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 - **(30)** the Psychologists Board continued by, and Complaints Assessment Committees established under, the Psychologists Act 1981.
 
 > Schedule Part 4 item (1A): inserted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
+
+> Schedule Part 4 item (1): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
+
+> Schedule Part 4 item (2): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+
+> Schedule Part 4 item (3): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+
+> Schedule Part 4 item (4): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+
+> Schedule Part 4 item (5): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 
 > Schedule Part 4 item (7): substituted, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
