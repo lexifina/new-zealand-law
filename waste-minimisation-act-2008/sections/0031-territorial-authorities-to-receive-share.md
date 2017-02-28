@@ -4,9 +4,7 @@
 
 - **(2)** A territorial authority’s share is calculated using the following formula:
 
-|  | territorial authority’s share |  | = |  | (levy collected − levy refunded) |  | × |  | district’s population |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 2 |  |  | total population |  |  |  |
+> territorial authority’s share = [(levy collected − levy refunded) ÷ 2] × (district’s population ÷ total population)
 
 | where— |  |  |  |  |
 | --- | --- | --- | --- | --- |
