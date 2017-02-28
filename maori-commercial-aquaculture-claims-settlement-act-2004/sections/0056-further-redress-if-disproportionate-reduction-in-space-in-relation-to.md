@@ -10,7 +10,7 @@
 
 - **(2)** If this section applies, the iwi aquaculture organisation may apply to the Minister to provide for redress.
 
-- **(3)** If the Minister is satisfied that there has been a disproportionate effect as referred to in subsection (1)(c), the Minister must provide redress by way of financial equivalent.
+- **(3)** If the Minister is satisfied that there has been a disproportionate effect as referred to in subsection (1)﻿(c), the Minister must provide redress by way of financial equivalent.
 
 ## History
 

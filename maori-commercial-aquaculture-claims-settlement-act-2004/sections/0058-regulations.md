@@ -20,7 +20,7 @@
 
   - **(d)** providing for notation referring to settlement space on authorisations and coastal permits transferred to the trustee for allocation to iwi aquaculture organisations.
 
-- **(2)** Regulations made under subsection (1)(c) may be made only on the recommendation of the Minister after consulting the trustee.
+- **(2)** Regulations made under subsection (1)﻿(c) may be made only on the recommendation of the Minister after consulting the trustee.
 
 ## History
 

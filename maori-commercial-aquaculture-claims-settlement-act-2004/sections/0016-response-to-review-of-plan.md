@@ -1,6 +1,6 @@
 # Section 16: Response to review of plan
 
-- **(1)** If the plan prepared under section 14 or a review of the plan prepared under section 15 shows that the Crown needs to take action in order to meet its obligations under section 9, the Crown may do so under section 9(1)(a), (b), or (c), as appropriate.
+- **(1)** If the plan prepared under section 14 or a review of the plan prepared under section 15 shows that the Crown needs to take action in order to meet its obligations under section 9, the Crown may do so under section 9(1)﻿(a), (b), or (c), as appropriate.
 
 - **(2)** Before taking action under subsection (1), the Crown must consult—
 

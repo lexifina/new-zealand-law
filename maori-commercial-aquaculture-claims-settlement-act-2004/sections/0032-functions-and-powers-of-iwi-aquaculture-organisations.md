@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 32(2)(ba): inserted, on 30 March 2010, by section 10 of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+- Section 32(2)﻿(ba): inserted, on 30 March 2010, by section 10 of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).

@@ -38,6 +38,6 @@
 
 ## History
 
-- Section 5(1)(a): amended, on 1 October 2011, by section 5(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
-- Section 5(1)(aa): inserted, on 1 October 2011, by section 5(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
-- Section 5(1)(ab): inserted, on 30 March 2010, by section 6 of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+- Section 5(1)﻿(a): amended, on 1 October 2011, by section 5(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 5(1)﻿(aa): inserted, on 1 October 2011, by section 5(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 5(1)﻿(ab): inserted, on 30 March 2010, by section 6 of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).

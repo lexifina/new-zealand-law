@@ -4,9 +4,9 @@
 
 - **(2)** Without limiting subsection (1), the provision of authorisations under section 13 is not to be used—
 
-  - **(a)** as evidence that an applicant group did not hold a specified area of the common marine and coastal area in accordance with tikanga for the purposes of section 58(1)(a) of the Marine and Coastal Area (Takutai Moana) Act 2011; or
+  - **(a)** as evidence that an applicant group did not hold a specified area of the common marine and coastal area in accordance with tikanga for the purposes of section 58(1)﻿(a) of the Marine and Coastal Area (Takutai Moana) Act 2011; or
 
-  - **(b)** as evidence of a substantial interruption of the exclusive use and occupation of a specified area of the common marine and coastal area for the purposes of section 58(1)(b) of the Marine and Coastal Area (Takutai Moana) Act 2011.
+  - **(b)** as evidence of a substantial interruption of the exclusive use and occupation of a specified area of the common marine and coastal area for the purposes of section 58(1)﻿(b) of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
 ## History
 

@@ -16,7 +16,7 @@
 
   - **(b)** the iwi aquaculture organisation and other iwi aquaculture organisations in the region, but only if the transfer is approved by the iwi aquaculture organisation before the settlement assets are transferred.
 
-- **(3)** A notice given under subsection (1)(a) must specify—
+- **(3)** A notice given under subsection (1)﻿(a) must specify—
 
   - **(a)** the approximate proportion of the total value of settlement assets held by the iwi aquaculture organisation that is affected by the proposed transfer; and
 
@@ -24,13 +24,13 @@
 
   - **(c)** a reasonable estimate of the likely market value of the settlement assets affected.
 
-- **(4)** An approval obtained under subsection (1)(b) may authorise the iwi aquaculture organisation or company to transfer or ask the trustee to transfer—
+- **(4)** An approval obtained under subsection (1)﻿(b) may authorise the iwi aquaculture organisation or company to transfer or ask the trustee to transfer—
 
   - **(a)** specified settlement assets; or
 
   - **(b)** not more than a specified proportion of settlement assets.
 
-- **(5)** An approval obtained under subsection (1)(b)—
+- **(5)** An approval obtained under subsection (1)﻿(b)—
 
   - **(a)** has effect on and from the date on which it is given; and
 

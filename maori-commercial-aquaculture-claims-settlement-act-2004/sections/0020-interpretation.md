@@ -14,19 +14,19 @@ In sections 22 to 31, **pre-commencement space** means—
 
   - **(ii)** in relation to which a permit under section 67J or section 67P of the Fisheries Act 1983 is subsequently granted; and
 
-- **(c)** space that, at the close of 31 December 2004, is subject to an application for a permit under section 67J or section 67Q(2)(a) of the Fisheries Act 1983 which is subsequently granted; and
+- **(c)** space that, at the close of 31 December 2004, is subject to an application for a permit under section 67J or section 67Q(2)﻿(a) of the Fisheries Act 1983 which is subsequently granted; and
 
 - **(d)** space that—
 
-  - **(i)** became the subject of a permit granted under section 67J or section 67Q(2)(a) of the Fisheries Act 1983 during the period beginning on 21 September 1992 and ending on the close of 31 December 2004, and the permit that was granted is for aquaculture activities; and
+  - **(i)** became the subject of a permit granted under section 67J or section 67Q(2)﻿(a) of the Fisheries Act 1983 during the period beginning on 21 September 1992 and ending on the close of 31 December 2004, and the permit that was granted is for aquaculture activities; and
 
-  - **(ii)** at the close of 31 December 2004 is still subject to a permit granted under sections 67J or 67Q(2)(a) of the Fisheries Act 1983; and
+  - **(ii)** at the close of 31 December 2004 is still subject to a permit granted under sections 67J or 67Q(2)﻿(a) of the Fisheries Act 1983; and
 
 - **(e)** space in relation to which section 8(b) applies.
 
 ## History
 
 - Section 20(c): amended, on 13 December 2006, by section 4(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79).
-- Section 20(d)(i): amended, on 13 December 2006, by section 4(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79).
-- Section 20(d)(i): amended, on 13 December 2006, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79).
-- Section 20(d)(ii): amended, on 13 December 2006, by section 4(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79).
+- Section 20(d)﻿(i): amended, on 13 December 2006, by section 4(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79).
+- Section 20(d)﻿(i): amended, on 13 December 2006, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79).
+- Section 20(d)﻿(ii): amended, on 13 December 2006, by section 4(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2006 (2006 No 79).

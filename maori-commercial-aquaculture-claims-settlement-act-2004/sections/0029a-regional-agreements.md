@@ -16,7 +16,7 @@
 
 - **(4)** To avoid doubt, a regional agreement is enforceable as a contract in accordance with its terms.
 
-- **(5)** Section 22(3)(c) does not prevent the Crown from making a payment to the trustee under a regional agreement before 1 January 2013.
+- **(5)** Section 22(3)﻿(c) does not prevent the Crown from making a payment to the trustee under a regional agreement before 1 January 2013.
 
 - **(6)** No court or tribunal has jurisdiction to inquire into the quantification or the adequacy of the benefits to be provided by or under a regional agreement.
 

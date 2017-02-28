@@ -8,7 +8,7 @@
 
   - **(c)** entering into 1 or more regional agreements under section 10.
 
-- **(2)** The settlement assets provided under subsection (1)(a) must be representative of 20% of the anticipated new space.
+- **(2)** The settlement assets provided under subsection (1)﻿(a) must be representative of 20% of the anticipated new space.
 
 ## History
 

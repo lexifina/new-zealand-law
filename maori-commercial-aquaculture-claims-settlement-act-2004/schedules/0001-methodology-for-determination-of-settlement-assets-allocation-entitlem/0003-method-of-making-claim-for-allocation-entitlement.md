@@ -24,6 +24,6 @@
 
   - **(d)** all affected iwi for that claim.
 
-- **(3)** In the case of a harbour claim, for the purposes of subclause (2)(b), the points must be the entrance points of the harbour.
+- **(3)** In the case of a harbour claim, for the purposes of subclause (2)﻿(b), the points must be the entrance points of the harbour.
 
 - **(4)** A group of claims submitted by an iwi aquaculture organisation under this clause may cover all, or only some, of the claims that the iwi is entitled to make.

@@ -20,7 +20,7 @@
 
 - **(3)** As soon as practicable after completing the plan, the Minister must provide copies to the relevant regional council, the trustee, and the relevant iwi aquaculture organisations, mandated iwi organisations, and recognised iwi organisations.
 
-- **(4)** Without limiting subsection (1)(c), the processes and methods must—
+- **(4)** Without limiting subsection (1)﻿(c), the processes and methods must—
 
   - **(a)** avoid increasing the demand for coastal permits, which would increase the value of space; and
 
