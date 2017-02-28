@@ -28,13 +28,13 @@
 
 - **(6)**
 
-- **(7)** For the purposes of this section the expression **court of competent jurisdiction** means a court (other than a Disputes Tribunal) in which proceedings could be taken to enforce the claim or, in the case of a claim that could not be the subject of proceedings in New Zealand, a court in which proceedings could be taken to enforce a similar claim in New Zealand.
+- **(7)** For the purposes of this section the expression **court of competent jurisdiction** means a court (other than the Disputes Tribunal) in which proceedings could be taken to enforce the claim or, in the case of a claim that could not be the subject of proceedings in New Zealand, a court in which proceedings could be taken to enforce a similar claim in New Zealand.
 
 - **(8)** Nothing in this section shall limit or affect—
 
   - **(a)** the Deaths by Accidents Compensation Act 1952; or
 
-  - **(b)** section 50 of the District Courts Act 1947; or
+  - **(b)** section 98 of the District Court Act 2016; or
 
   - **(c)** the Accident Compensation Act 2001; or
 
@@ -49,9 +49,9 @@
 - Section 12(5): amended, on 26 April 2005, by section 7(1) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
 - Section 12(5): amended, on 26 April 2005, by section 7(2) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
 - Section 12(6): repealed, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 12(7): amended, on 1 March 1989, by section 80 of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 12(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 12(7): amended, on 1 November 1976, by section 45 of the Small Claims Tribunals Act 1976 (1976 No 35).
-- Section 12(8)﻿(b): amended, on 1 April 1980, pursuant to section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12(8)﻿(b): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 12(8)﻿(c): substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 12(8)﻿(c): amended, on 1 April 2011, by section 40 of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 12(8)﻿(c): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).

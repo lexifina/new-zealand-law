@@ -36,7 +36,7 @@
 
 - **(4)** Nothing in this section shall apply to—
 
-  - **(a)** any contract approved by a District Court pursuant to section 9; or
+  - **(a)** any contract approved by the District Court pursuant to section 9; or
 
   - **(b)** the compromise or settlement of any claim for money or damages made by or on behalf of any minor (whether alone or in conjunction with any other person).
 
@@ -47,4 +47,4 @@
 - Section 6 heading: substituted, on 26 April 2005, by section 6(1) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
 - Section 6(1): substituted, on 26 April 2005, by section 6(2) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
 - Section 6(2): substituted, on 8 December 1971, by section 2 of the Minors' Contracts Amendment Act 1971 (1971 No 111).
-- Section 6(4)﻿(a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 6(4)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

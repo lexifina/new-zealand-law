@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): section 23
 
 Employment Relations Amendment Act 2010 (2010 No 125): section 40
@@ -41,11 +43,11 @@ District Courts Amendment Act 1991 (1991 No 61): section 19(1)
 
 Defence Act 1990 (1990 No 28): section 105(2)
 
-Disputes Tribunals Act 1988 (1988 No 110): sections 79–81
+Disputes Tribunals Act 1988 (1988 No 110): section 81
 
 Insurance Law Reform Act 1985 (1985 No 117): sections 10, 11(e)
 
-District Courts Amendment Act 1979 (1979 No 125): sections 2(3), 18(2)
+District Courts Amendment Act 1979 (1979 No 125): section 18(2)
 
 Small Claims Tribunals Act 1976 (1976 No 35): section 45
 

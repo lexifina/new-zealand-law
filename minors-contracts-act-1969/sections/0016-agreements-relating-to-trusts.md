@@ -8,15 +8,15 @@
 
   provided that nothing in this subsection shall prevent any contract approved pursuant to section 9 or subsection (2) from having effect according to its tenor.
 
-- **(2)** Every agreement entered into by a minor who is or has been married, in a civil union, or in a de facto relationship whereby a trust is extinguished or the terms of a trust are varied shall have effect as if the minor were of full age if, before the agreement is entered into by the minor, it is approved under this subsection by a District Court.
+- **(2)** Every agreement entered into by a minor who is or has been married, in a civil union, or in a de facto relationship whereby a trust is extinguished or the terms of a trust are varied shall have effect as if the minor were of full age if, before the agreement is entered into by the minor, it is approved under this subsection by the District Court.
 
-- **(3)** An application to a District Court under subsection (2) may be made by the minor or any other person who will be a party to the proposed agreement, or by the trustee or trustees of the trust.
+- **(3)** An application to the District Court under subsection (2) may be made by the minor or any other person who will be a party to the proposed agreement, or by the trustee or trustees of the trust.
 
 - **(4)** Subsections (3) to (5) of section 9, with any necessary modifications, shall apply to applications under this section.
 
 ## History
 
 - Section 16: substituted, on 8 November 1974, by section 3(1) of the Minors' Contracts Amendment Act 1974 (1974 No 107).
+- Section 16(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 16(2): amended, on 26 April 2005, by section 8 of the Minors' Contracts Amendment Act 2005 (2005 No 16).
-- Section 16(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 14(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 16(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

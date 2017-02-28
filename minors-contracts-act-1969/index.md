@@ -23,8 +23,8 @@
 - [Section 11: Contracts to marry](sections/0011-contracts-to-marry.md) *(repealed)*
 - [Section 12: Settlement of claims by minors](sections/0012-settlement-of-claims-by-minors.md)
 - [Section 13: Variation of certain orders made under section 12](sections/0013-variation-of-certain-orders-made-under-section-12.md)
-- [Section 14: Jurisdiction of District Courts](sections/0014-jurisdiction-of-district-courts.md)
-- [Section 14A: Jurisdiction of Disputes Tribunals](sections/0014a-jurisdiction-of-disputes-tribunals.md)
+- [Section 14: Jurisdiction of District Court](sections/0014-jurisdiction-of-district-court.md)
+- [Section 14A: Jurisdiction of Disputes Tribunal](sections/0014a-jurisdiction-of-disputes-tribunal.md)
 - [Section 15: Act to be a code](sections/0015-act-to-be-a-code.md)
 - [Section 16: Agreements relating to trusts](sections/0016-agreements-relating-to-trusts.md)
 - [Section 17: Insurances by minors and dealings by minors with policies](sections/0017-insurances-by-minors-and-dealings-by-minors-with-policies.md) *(repealed)*

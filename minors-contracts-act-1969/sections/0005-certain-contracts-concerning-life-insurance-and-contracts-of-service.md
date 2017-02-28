@@ -32,7 +32,7 @@
 
 - **(5)** Nothing in this section shall apply to—
 
-  - **(a)** any contract approved by a District Court pursuant to section 9; or
+  - **(a)** any contract approved by the District Court pursuant to section 9; or
 
   - **(b)** the compromise or settlement of any claim for money or damages made by or on behalf of any minor (whether alone or in conjunction with any other person).
 
@@ -44,4 +44,4 @@
 - Section 5(4)﻿(a): repealed, on 23 April 2014, by section 23 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 - Section 5(4)﻿(c): amended, on 1 April 1990, pursuant to section 105(2) of the Defence Act 1990 (1990 No 28).
 - Section 5(4)﻿(c): amended (with effect on 1 January 1970), on 8 November 1974, by section 2 of the Minors' Contracts Amendment Act 1974 (1974 No 107).
-- Section 5(5)﻿(a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 5(5)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
