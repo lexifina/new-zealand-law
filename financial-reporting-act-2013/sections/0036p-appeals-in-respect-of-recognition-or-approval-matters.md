@@ -1,6 +1,6 @@
 # Section 36P: Appeals in respect of recognition or approval matters
 
-- **(1)** A person may appeal to a District Court against any decision of the Institute, an accredited body, an approved association, or the Registrar—
+- **(1)** A person may appeal to the District Court against any decision of the Institute, an accredited body, an approved association, or the Registrar—
 
   - **(a)** to decline to recognise the person for the purposes of section 36(1); or
 
@@ -8,7 +8,7 @@
 
   - **(c)** to cancel or suspend that recognition or approval.
 
-- **(2)** An association may appeal to a District Court against any decision of the Registrar—
+- **(2)** An association may appeal to the District Court against any decision of the Registrar—
 
   - **(a)** to decline to approve the association for the purposes of section 36(1)﻿(c)﻿(i); or
 
@@ -18,7 +18,7 @@
 
 - **(4)** Subsection (1) does not apply to a decision under sections 36R to 36T.
 
-- **(5)** An appeal to a District Court under this section must be brought—
+- **(5)** An appeal to the District Court under this section must be brought—
 
   - **(a)** in accordance with the rules of court; and
 
@@ -27,3 +27,6 @@
 ## History
 
 - Section 36P: inserted, on 1 July 2015, by section 8 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 36P(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 36P(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 36P(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
