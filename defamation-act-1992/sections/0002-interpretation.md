@@ -16,7 +16,7 @@
 
   - **(a)** in the case of any proceedings before the High Court, a Judge of that court:
 
-  - **(b)** in the case of any proceedings before a District Court, a Judge of that court
+  - **(b)** in the case of any proceedings before the District Court, a Judge of that court
 
   **news medium** means a medium for the dissemination, to the public or to a section of the public, of news, or observations on news, or advertisements
 
@@ -42,4 +42,5 @@
 
 ## History
 
+- Section 2(1) *Judge* paragraph (b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

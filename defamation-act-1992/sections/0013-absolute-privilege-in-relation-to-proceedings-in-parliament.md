@@ -21,5 +21,5 @@
 - Section 13 heading: amended, on 8 August 2014, by section 34(2) of the Parliamentary Privilege Act 2014 (2014 No 58).
 - Section 13(1): amended, on 8 August 2014, by section 34(3) of the Parliamentary Privilege Act 2014 (2014 No 58).
 - Section 13(2): amended, on 8 August 2014, by section 34(3) of the Parliamentary Privilege Act 2014 (2014 No 58).
-- Section 13(3)(c): amended, on 8 August 2014, by section 34(4) of the Parliamentary Privilege Act 2014 (2014 No 58).
+- Section 13(3)﻿(c): amended, on 8 August 2014, by section 34(4) of the Parliamentary Privilege Act 2014 (2014 No 58).
 - Section 13(4): inserted, on 8 August 2014, by section 34(5) of the Parliamentary Privilege Act 2014 (2014 No 58).
