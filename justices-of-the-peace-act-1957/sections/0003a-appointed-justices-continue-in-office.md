@@ -6,7 +6,7 @@ Every Justice appointed under section 3(1) continues in office until he or sheâ€
 
 - **(b)** retires or resigns, by notice in writing to the Secretary; or
 
-- **(c)** ceases to be a Justice by the operation of section 5B(1) or 8(1)(b).
+- **(c)** ceases to be a Justice by the operation of section 5B(1) or 8(1)ï»¿(b).
 
 ## History
 

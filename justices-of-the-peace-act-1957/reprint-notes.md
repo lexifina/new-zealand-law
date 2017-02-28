@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
 
 Justices of the Peace Amendment Act 2011
@@ -27,5 +29,3 @@ Justices of the Peace Amendment Act 2007
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 
 Constitution Act 1986 (1986 No 114): section 29(2)
-
-District Courts Amendment Act 1979 (1979 No 125): section 18(2)

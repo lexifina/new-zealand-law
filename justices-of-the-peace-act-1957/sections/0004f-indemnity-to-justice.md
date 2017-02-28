@@ -18,7 +18,7 @@
 
   - **(c)** the amount paid or agreed to be paid was fair and reasonable.
 
-- **(5)** If the High Court Judge is not satisfied of the matter in subsection (4)(c), the Judge may issue the certificate in respect of any lesser sum that in the Judge's opinion is adequate to settle the plaintiff's claim, and in that case the Justice must be indemnified by the Crown to the amount specified in the certificate.
+- **(5)** If the High Court Judge is not satisfied of the matter in subsection (4)﻿(c), the Judge may issue the certificate in respect of any lesser sum that in the Judge's opinion is adequate to settle the plaintiff's claim, and in that case the Justice must be indemnified by the Crown to the amount specified in the certificate.
 
 - **(6)** Application for a certificate under any of subsections (2), (4), or (5) may be made by a Justice at any time to a Judge in Chambers, and the Judge has power to grant the certificate after considering all evidence that is given before him or her either orally or in the form of affidavits.
 
