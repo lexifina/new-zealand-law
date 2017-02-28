@@ -2,7 +2,7 @@
 
 Where by this Act any money is declared to be a charge on any land the following provisions shall apply:
 
-- **(a)** if any question or dispute arises as to the fact or amount of the charge, or as to the land subject thereto, or as to the persons liable to pay the amount of the charge, it shall be determined by a District Court on the application of any interested party, and the court's decision shall be final:
+- **(a)** if any question or dispute arises as to the fact or amount of the charge, or as to the land subject thereto, or as to the persons liable to pay the amount of the charge, it shall be determined by the District Court on the application of any interested party, and the court's decision shall be final:
 
 - **(b)** subject to any decision of the court, a certificate under the hand of the medical officer of health or of the mayor, chairperson, or chief executive of the local authority is sufficient evidence of the amount of the charge, the land subject to the charge, and the persons liable to pay the amount of the charge:
 
@@ -13,5 +13,5 @@ Where by this Act any money is declared to be a charge on any land the following
 
 ## History
 
-- Section 132(a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 132(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 132(b): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

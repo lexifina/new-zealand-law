@@ -10,9 +10,9 @@
 
 - **(5)** If the destruction was necessary in the interests of public health, and without any such breach or neglect as aforesaid, the compensation shall be payable out of money to be appropriated by Parliament for the purpose.
 
-- **(6)** All questions and disputes relating to claims for compensation shall be heard and determined by a District Court, whose decision shall be final.
+- **(6)** All questions and disputes relating to claims for compensation shall be heard and determined by the District Court, whose decision shall be final.
 
 ## History
 
 - Section 87(1): amended, on 26 July 1988, pursuant to section 2(5) of the Health Amendment Act 1988 (1988 No 99).
-- Section 87(6): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 87(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

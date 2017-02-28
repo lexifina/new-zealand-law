@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Health (Protection) Amendment Act 2016
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45
@@ -157,7 +159,7 @@ Summary Offences Act 1981 (1981 No 113): section 51(3)
 
 Public Works Act 1981 (1981 No 35): section 248(1)
 
-District Courts Amendment Act 1979 (1979 No 125): sections 2(3), 18(2)
+District Courts Amendment Act 1979 (1979 No 125): section 18(2)
 
 Judicature Amendment Act 1979 (1979 No 124): section 12
 

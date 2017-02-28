@@ -1,6 +1,6 @@
 # Section 33: Proceedings in respect of nuisances
 
-- **(1)** All proceedings under this Act in respect of nuisances shall be heard and determined by a District Court presided over by a District Court Judge alone.
+- **(1)** All proceedings under this Act in respect of nuisances shall be heard and determined by the District Court presided over by a District Court Judge alone.
 
 - **(2)** The court, if satisfied that a nuisance exists on the premises, or that, though abated, it is likely to recur, may by order—
 
@@ -31,5 +31,6 @@
 
 ## History
 
+- Section 33(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 33(1): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 33(10): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
