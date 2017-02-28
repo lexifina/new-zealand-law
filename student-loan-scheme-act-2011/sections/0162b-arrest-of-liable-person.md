@@ -2,7 +2,7 @@
 
 - **(1)** A District Court Judge or, if a District Court Judge is not available and the case appears to be urgent, a Registrar may, on an application in writing by the Commissioner, issue a warrant for the arrest of a person (the **liable person**) if the Judge or Registrar (as the case may be) is satisfied that the person has committed the offence in section 162A and is about to leave or attempt to leave New Zealand.
 
-- **(2)** The liable person must be brought as soon as possible before a District Court, which, if it is satisfied that the person is about to leave or attempt to leave New Zealand without making reasonable efforts to pay the amount in default or without making arrangements with the Inland Revenue Department to pay the amount in default, may order that the liable person—
+- **(2)** The liable person must be brought as soon as possible before the District Court, which, if it is satisfied that the person is about to leave or attempt to leave New Zealand without making reasonable efforts to pay the amount in default or without making arrangements with the Inland Revenue Department to pay the amount in default, may order that the liable person—
 
   - **(a)** pay the amount in default:
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 162B: inserted, on 8 March 2014, by section 8 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+- Section 162B(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
