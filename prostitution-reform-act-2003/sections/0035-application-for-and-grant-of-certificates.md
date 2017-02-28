@@ -2,7 +2,7 @@
 
 - **(1)** An applicant for a certificate must apply to the Registrar.
 
-- **(2)** In this Part, **Registrar** means the Registrar of the District Court at Auckland, or the Registrar of any other District Court identified in regulations made under this Act as the, or a, Registrar who may accept applications under this section.
+- **(2)** In this Part, **Registrar** means the Registrar of the District Court at Auckland, or the Registrar of any other office of the District Court identified in regulations made under this Act as the, or a, Registrar who may accept applications under this section.
 
 - **(3)** The application must be in the prescribed form and be accompanied by the prescribed fee.
 
@@ -35,3 +35,7 @@
 - **(6)** Every certificate must be in the prescribed form and must contain a photograph of the holder.
 
 - **(7)** If a certificate is refused, the Registrar must notify the applicant in writing, with reasons, and give information about how to apply for a waiver of disqualification under section 37.
+
+## History
+
+- Section 35(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
