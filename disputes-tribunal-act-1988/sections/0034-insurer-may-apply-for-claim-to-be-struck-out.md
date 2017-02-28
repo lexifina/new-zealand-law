@@ -1,6 +1,6 @@
 # Section 34: Insurer may apply for claim to be struck out
 
-- **(1)** Where, in any proceedings before a Tribunal,—
+- **(1)** Where, in any proceedings before the Tribunal,—
 
   - **(a)** a claim for relief to which section 28 applies is made; and
 
@@ -12,7 +12,7 @@
 
   - **(d)** on the application of the applicant's insurer, strike out the claim; or
 
-  - **(e)** if the parties so agree, order that the proceedings be transferred to a District Court in its ordinary civil jurisdiction.
+  - **(e)** if the parties so agree, order that the proceedings be transferred to the District Court in its ordinary civil jurisdiction.
 
 - **(2)** In striking out a claim pursuant to subsection (1), or in ordering the transfer of a claim pursuant to that subsection, the Tribunal may require the applicant's insurer to give a written undertaking that—
 
@@ -37,3 +37,8 @@
 - **(3)** An undertaking given by an insurer pursuant to subsection (2) is binding on the insurer, and is deemed to be a contract between the insurer and the applicant.
 
 - **(4)** Any provision in any agreement (including one made before the commencement of this Act) that is inconsistent with any provision of this section or of sections 28 to 33, or that purports to exclude, modify, or restrict the operation of any such provision, shall be of no effect.
+
+## History
+
+- Section 34(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 34(1)﻿(e): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

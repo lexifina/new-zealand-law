@@ -1,10 +1,10 @@
 # Section 47: Enforcement of agreed settlements
 
-- **(1)** Where a term of an agreed settlement approved by a Tribunal under section 18(3) provides for a party to pay money or deliver specific property to another party, that term shall be deemed to be an order of the District Court of which the Tribunal is a division, and may be enforced accordingly.
+- **(1)** Where a term of an agreed settlement approved by the Tribunal under section 18(3) provides for a party to pay money or deliver specific property to another party, that term is taken to be an order of the District Court and, subject to this section, may be enforced accordingly.
 
 - **(2)** Where—
 
-  - **(a)** a term of an agreed settlement approved by a Tribunal under section 18(3) provides for a party to make good a defect in any property, or a deficiency in the performance of services, by doing such work or attending to such matters (including the replacement of any property) as may be specified in the agreement; and
+  - **(a)** a term of an agreed settlement approved by the Tribunal under section 18(3) provides for a party to make good a defect in any property, or a deficiency in the performance of services, by doing such work or attending to such matters (including the replacement of any property) as may be specified in the agreement; and
 
   - **(b)** a party who would benefit by the enforcement of that term considers that the term has not been complied with by the other party,—
 
@@ -15,3 +15,8 @@
   - **(a)** if the parties so agree, vary the term of the agreed settlement that is sought to be enforced, or any other term of that settlement:
 
   - **(b)** strike out the term of the agreed settlement that is sought to be enforced and, subject to section 19(4), order the party against whom enforcement of the term is sought to pay money to the party seeking to enforce it.
+
+## History
+
+- Section 47(1): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 47(2)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

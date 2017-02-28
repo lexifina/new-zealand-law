@@ -1,6 +1,6 @@
 # Section 22: Orders and approved settlements to be recorded in writing
 
-- **(1)** A Tribunal shall make or cause to be made a written record of the terms of—
+- **(1)** The Tribunal shall make or cause to be made a written record of the terms of—
 
   - **(a)** every agreed settlement approved by it under section 18(3):
 
@@ -11,3 +11,7 @@
 - **(2)** The Tribunal shall, at the conclusion of the hearing, provide every party to the proceedings who is present at the hearing with a copy of every record made under subsection (1) in those proceedings.
 
 - **(3)** The Registrar shall send a copy of every record made under subsection (1) in any proceedings to every party to those proceedings who is not present at the hearing.
+
+## History
+
+- Section 22(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

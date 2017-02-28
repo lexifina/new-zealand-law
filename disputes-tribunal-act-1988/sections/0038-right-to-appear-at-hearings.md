@@ -16,13 +16,13 @@
 
   - **(e)** any other person, if the Tribunal is satisfied that for sufficient cause that person is unable to appear in person or is unable to present his or her case adequately.
 
-- **(4)** Where a representative of a party is proposed for a Tribunal's approval, the Tribunal shall satisfy itself that the person proposed has sufficient knowledge of the case and sufficient authority to bind the party.
+- **(4)** Where a representative of a party is proposed for the Tribunal's approval, the Tribunal shall satisfy itself that the person proposed has sufficient knowledge of the case and sufficient authority to bind the party.
 
-- **(5)** A Tribunal may permit any person nominated by a party to be present at the hearing and to assist the party in the presentation of his or her case if it appears to the Tribunal to be proper in all the circumstances to so permit, and the Tribunal approves such person.
+- **(5)** The Tribunal may permit any person nominated by a party to be present at the hearing and to assist the party in the presentation of his or her case if it appears to the Tribunal to be proper in all the circumstances to so permit, and the Tribunal approves such person.
 
-- **(6)** No person approved by a Tribunal under subsection (5) shall be entitled to be heard at the hearing, and the Tribunal may exclude any such person from the hearing at any time.
+- **(6)** No person approved by the Tribunal under subsection (5) shall be entitled to be heard at the hearing, and the Tribunal may exclude any such person from the hearing at any time.
 
-- **(7)** A Tribunal shall not—
+- **(7)** The Tribunal shall not—
 
   - **(a)** appoint under section 27(2)﻿(a); or
 
@@ -36,4 +36,12 @@
 
   - **(e)** the party seeking to be represented is a company and the person proposed for approval under subsection (3) is the majority shareholder of the company.
 
-- **(8)** Where a Tribunal appoints any person under section 27(2)﻿(a) or approves any person under subsection (2) or subsection (3) or subsection (5) of this section, the Tribunal may impose in respect of any such appointment or approval such conditions as it considers necessary to ensure that any other party to the proceedings is not substantially disadvantaged by that appointment or approval.
+- **(8)** Where the Tribunal appoints any person under section 27(2)﻿(a) or approves any person under subsection (2) or subsection (3) or subsection (5) of this section, the Tribunal may impose in respect of any such appointment or approval such conditions as it considers necessary to ensure that any other party to the proceedings is not substantially disadvantaged by that appointment or approval.
+
+## History
+
+- Section 38(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 38(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 38(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 38(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 38(8): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

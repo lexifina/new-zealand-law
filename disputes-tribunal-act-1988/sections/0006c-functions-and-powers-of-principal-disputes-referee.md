@@ -6,7 +6,7 @@
 
   - **(b)** to oversee and maintain the integrity of the selection process for Referees:
 
-  - **(c)** to oversee the administrative performance of the Tribunals and of Referees:
+  - **(c)** to oversee the administrative performance of the Tribunal and of Referees:
 
   - **(d)** to give legal advice to Referees, as appropriate, to enhance the consistency of decision making:
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 6C: inserted, on 3 July 1998, by section 3 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 6C(1)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

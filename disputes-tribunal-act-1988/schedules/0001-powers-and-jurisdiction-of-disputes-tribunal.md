@@ -1,8 +1,10 @@
-# Schedule 1: Powers and jurisdiction of Disputes Tribunals
+# Schedule 1: Powers and jurisdiction of Disputes Tribunal
 
 *Made under s 10(1A), (2)*
 
-### Part 1: Enactments under which Disputes Tribunals may exercise powers
+### Part 1: Enactments under which Disputes Tribunal may exercise powers
+
+> Schedule 1 Part 1 heading: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No  49).
 
 Contracts (Privity) Act 1982
 
@@ -14,7 +16,9 @@ Frustrated Contracts Act 1944
 
 Illegal Contracts Act 1970
 
-### Part 2: Enactments that confer jurisdiction on Disputes Tribunals
+### Part 2: Enactments that confer jurisdiction on Disputes Tribunal
+
+> Schedule 1 Part 2 heading: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No  49).
 
 Consumer Guarantees Act 1993
 
@@ -37,3 +41,4 @@ Motor Vehicle Securities Act 1989
 ## History
 
 - Schedule 1: substituted, on 19 December 2002, by section 8 of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Schedule 1 heading: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No  49).

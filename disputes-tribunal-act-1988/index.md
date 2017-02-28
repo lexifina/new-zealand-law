@@ -1,16 +1,20 @@
-# Disputes Tribunals Act 1988
+# Disputes Tribunal Act 1988
 
 - Act 1988 No 110
 
 ## Contents
 
-- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1: Title and commencement](sections/0001-title-and-commencement.md)
+- [Section 1A: Purpose](sections/0001a-purpose.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-### Part 1: Establishment of Tribunals
+### Part 1: Establishment of Tribunal
 
-- [Section 4: Establishment of Tribunals](sections/0004-establishment-of-tribunals.md)
+> Part 1 heading: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+
+- [Section 4: Disputes Tribunal is division of District Court](sections/0004-disputes-tribunal-is-division-of-district-court.md)
+- [Section 4A: Offices of Tribunal](sections/0004a-offices-of-tribunal.md)
 - [Section 5: Exercise of Tribunal's jurisdiction](sections/0005-exercise-of-tribunal-s-jurisdiction.md)
 - [Section 6: Rostering and training of Referees](sections/0006-rostering-and-training-of-referees.md)
 - [Section 6A: Appointment of Principal Disputes Referee](sections/0006a-appointment-of-principal-disputes-referee.md)
@@ -21,9 +25,11 @@
 - [Section 8A: Salary and allowances of Principal Disputes Referee](sections/0008a-salary-and-allowances-of-principal-disputes-referee.md)
 - [Section 9: Salary and allowances](sections/0009-salary-and-allowances.md)
 
-### Part 2: Jurisdiction, functions, and orders of Tribunals
+### Part 2: Jurisdiction, functions, and orders of Tribunal
 
-- [Section 10: Jurisdiction of Tribunals](sections/0010-jurisdiction-of-tribunals.md)
+> Part 2 heading: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+
+- [Section 10: Jurisdiction of Tribunal](sections/0010-jurisdiction-of-tribunal.md)
 - [Section 11: Further limitations on jurisdiction](sections/0011-further-limitations-on-jurisdiction.md)
 - [Section 12: Recovery of consequential loss](sections/0012-recovery-of-consequential-loss.md)
 - [Section 13: Extension of jurisdiction by agreement between the parties](sections/0013-extension-of-jurisdiction-by-agreement-between-the-parties.md)
@@ -38,7 +44,9 @@
 - [Section 22: Orders and approved settlements to be recorded in writing](sections/0022-orders-and-approved-settlements-to-be-recorded-in-writing.md)
 - [Section 23: Decisions of Tribunal to be final](sections/0023-decisions-of-tribunal-to-be-final.md)
 
-### Part 3: Proceedings of Tribunals
+### Part 3: Proceedings of Tribunal
+
+> Part 3 heading: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 
 
 *Claims*
@@ -160,10 +168,10 @@
 ### Part 7: Repeals, consequential amendments, and transitional provisions
 
 - [Section 82: Repeals and consequential amendments](sections/0082-repeals-and-consequential-amendments.md)
-- [Section 83: References to Small Claims Tribunals, etc, deemed references to Disputes Tribunals](sections/0083-references-to-small-claims-tribunals-etc-deemed-references-to-disputes.md)
+- [Section 83: References to Small Claims Tribunals, etc, deemed references to Disputes Tribunal](sections/0083-references-to-small-claims-tribunals-etc-deemed-references-to-disputes.md)
 - [Section 84: Transitional provisions](sections/0084-transitional-provisions.md)
 
 ### Schedules
 
-- [Schedule 1: Powers and jurisdiction of Disputes Tribunals](schedules/0001-powers-and-jurisdiction-of-disputes-tribunals.md)
+- [Schedule 1: Powers and jurisdiction of Disputes Tribunal](schedules/0001-powers-and-jurisdiction-of-disputes-tribunal.md)
 - [Schedule 2: Consequential amendments](schedules/0002-consequential-amendments.md)

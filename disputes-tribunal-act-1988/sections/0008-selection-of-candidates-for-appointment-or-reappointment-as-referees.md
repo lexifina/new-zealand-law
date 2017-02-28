@@ -8,7 +8,7 @@
 
 - **(2)** Every assessment panel appointed under subsection (1)﻿(b) shall consist of—
 
-  - **(a)** a Registrar of a District Court; and
+  - **(a)** a Registrar; and
 
   - **(b)** a Referee; and
 
@@ -24,4 +24,5 @@
 
 - Section 8(1): amended, on 1 July 1995, pursuant to section 3(1)﻿(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 8(1)﻿(a): amended, on 1 July 1995, pursuant to section 3(1)﻿(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 8(2)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 8(2)﻿(c): amended, on 1 July 1995, pursuant to section 3(1)﻿(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

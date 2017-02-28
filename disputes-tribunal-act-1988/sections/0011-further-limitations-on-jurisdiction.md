@@ -6,15 +6,15 @@
 
   - **(b)** the applicant either—
 
-    - **(i)** satisfies the Registrar before the claim is lodged in a Tribunal; or
+    - **(i)** satisfies the Registrar before the claim is lodged in the Tribunal; or
 
     - **(ii)** not having lodged or attempted to lodge the claim pursuant to subparagraph (i), satisfies the Tribunal at a hearing—
 
     that the claim is in the nature of a counterclaim by a respondent against an applicant; or
 
-  - **(c)** the claim is transferred to a Tribunal pursuant to section 37.
+  - **(c)** the claim is transferred to the Tribunal pursuant to section 37.
 
-- **(2)** Notwithstanding subsection (1), a Tribunal may,—
+- **(2)** Notwithstanding subsection (1), the Tribunal may,—
 
   - **(a)** where a respondent raises a debt or liquidated demand as a defence by way of set-off, give effect to that defence:
 
@@ -24,7 +24,7 @@
 
 - **(4)** Nothing in subsection (3) shall apply in respect of any claim under this Act to recover any damages in excess of the amount ordered to be paid to the applicant under any sentence of reparation.
 
-- **(5)** Except as provided in an enactment referred to in section 10(1A) or (2), a Tribunal shall have no jurisdiction in respect of any claim—
+- **(5)** Except as provided in an enactment referred to in section 10(1A) or (2), the Tribunal shall have no jurisdiction in respect of any claim—
 
   - **(a)** for the recovery of land or any estate or interest in any land:
 
@@ -42,14 +42,20 @@
 
 - **(6)** In subsection (5) **land** does not include fixtures.
 
-- **(7)** Without limiting section 10(1A) or (2), nothing in subsection (1) of that section in so far as it confers jurisdiction in quasi-contract on a Tribunal shall be construed as authorising a claim in respect of money due under any enactment.
+- **(7)** Without limiting section 10(1A) or (2), nothing in subsection (1) of that section in so far as it confers jurisdiction in quasi-contract on the Tribunal shall be construed as authorising a claim in respect of money due under any enactment.
 
 - **(8)** In subsection (7) **enactment** means a provision of any Act or of any other instrument that has legislative effect and that is authorised by or pursuant to any Act.
 
-- **(9)** A Tribunal may hear and determine a claim in the nature of a counterclaim to which subsection (1)﻿(b) applies notwithstanding that the original claim is withdrawn, abandoned, or struck out.
+- **(9)** The Tribunal may hear and determine a claim in the nature of a counterclaim to which subsection (1)﻿(b) applies notwithstanding that the original claim is withdrawn, abandoned, or struck out.
 
 ## History
 
+- Section 11(1)﻿(b)﻿(i): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 11(1)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 11(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 11(3): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 11(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 11(5): amended, on 19 December 2002, by section 4(1) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 11(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 11(7): amended, on 19 December 2002, by section 4(2) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 11(9): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

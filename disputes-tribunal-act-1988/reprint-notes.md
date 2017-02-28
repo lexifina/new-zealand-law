@@ -1,10 +1,10 @@
-# Disputes Tribunals Act 1988: reprint notes
+# Disputes Tribunal Act 1988: reprint notes
 
 ### Reprints notes
 
 ### 1: General
 
-This is a reprint of the Disputes Tribunals Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Disputes Tribunal Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -18,6 +18,8 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): sections 257–261
 
 Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): section 82
 
@@ -39,8 +41,6 @@ Arbitration Amendment Act 2007 (2007 No 94): section 11
 
 Credit Contracts and Consumer Finance Act 2003 (2003 No 52): section 139
 
-State Sector Amendment Act 2003 (2003 No 41): section 14(1)
-
 Motor Vehicle Sales Act 2003 (2003 No 12): section 145
 
 Disputes Tribunals Amendment Act 2002
@@ -59,7 +59,7 @@ Credit Contracts Amendment Act 1999 (1999 No 2): section 3
 
 Disputes Tribunals Amendment Act 1998
 
-Department of Justice (Restructuring) Act 1995 (1995 No 39): sections 3(1)﻿(b), 10(1)
+Department of Justice (Restructuring) Act 1995 (1995 No 39): section 3(1)﻿(b)
 
 Disputes Tribunals Amendment Act 1995 (1995 No 8)
 
