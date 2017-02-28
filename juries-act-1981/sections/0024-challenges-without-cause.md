@@ -4,7 +4,7 @@
 
 - **(2)** However, if 2 or more defendants in a criminal case are charged together, the Crown or other prosecutor is entitled to challenge without cause 8 jurors only.
 
-- **(3)** If a juror is discharged and is to be replaced with another under section 22A(1)(b), each party is entitled in the selection of the new juror to exercise the number of challenges without cause that the party has not already exercised.
+- **(3)** If a juror is discharged and is to be replaced with another under section 22A(1)﻿(b), each party is entitled in the selection of the new juror to exercise the number of challenges without cause that the party has not already exercised.
 
 ## History
 

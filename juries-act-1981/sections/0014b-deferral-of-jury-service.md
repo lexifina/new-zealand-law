@@ -10,13 +10,13 @@
 
 - **(2)** However, the Registrar may exercise that power—
 
-  - **(a)** only in respect of a summons that is not a replacement summons under section 14C(1)(d); and
+  - **(a)** only in respect of a summons that is not a replacement summons under section 14C(1)﻿(d); and
 
   - **(b)** only once for each summons of that kind; and
 
   - **(c)** only if satisfied, on a written application for the purpose made by or on behalf of that person, that, because of 1 or more matters specified in subsection (3), attendance on that occasion would cause or result in undue hardship or serious inconvenience to that person, any other person, or the general public.
 
-- **(3)** The matters referred to in subsection (2)(c) (and in section 15(1A)(a) and (c)) are—
+- **(3)** The matters referred to in subsection (2)﻿(c) (and in section 15(1A)﻿(a) and (c)) are—
 
   - **(a)** the nature of that person's occupation or business, or of any special and pressing commitment arising in the course of that person's occupation or business:
 

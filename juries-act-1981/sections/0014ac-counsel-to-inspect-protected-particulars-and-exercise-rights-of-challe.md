@@ -16,7 +16,7 @@
 
   - **(b)** are payable out of public money appropriated by Parliament for the purpose.
 
-- **(5)** The chief executive may from time to time give written general directions as to how the Registrar must determine under subsection (4)(a) the fees and expenses.
+- **(5)** The chief executive may from time to time give written general directions as to how the Registrar must determine under subsection (4)﻿(a) the fees and expenses.
 
 - **(6)** The general directions are in force until revoked or revoked and replaced in writing, and may (without limitation) require the Registrar, unless satisfied in a particular case that a specified exception applies, to determine the fees and expenses using specified, or specified ranges of, rates or amounts.
 

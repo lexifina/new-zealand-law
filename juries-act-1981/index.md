@@ -80,7 +80,7 @@
 - [Section 32A: Employees absent on jury service not to be prejudiced](sections/0032a-employees-absent-on-jury-service-not-to-be-prejudiced.md)
 - [Section 32B: Identity and address of serving or former juror or prospective juror not generally to be disclosed](sections/0032b-identity-and-address-of-serving-or-former-juror-or-prospective-juror-n.md)
 - [Section 33: Verdicts not affected by informalities](sections/0033-verdicts-not-affected-by-informalities.md)
-- [Section 34: District from which jury to be summoned for Court of Appeal](sections/0034-district-from-which-jury-to-be-summoned-for-court-of-appeal.md)
+- [Section 34: District from which jury to be summoned for Court of Appeal](sections/0034-district-from-which-jury-to-be-summoned-for-court-of-appeal.md) *(repealed)*
 - [Section 35: Jury rules](sections/0035-jury-rules.md)
 - [Section 36: Transitional](sections/0036-transitional.md)
 - [Section 36A: Purpose and application of 2012 amendments on jury service](sections/0036a-purpose-and-application-of-2012-amendments-on-jury-service.md)

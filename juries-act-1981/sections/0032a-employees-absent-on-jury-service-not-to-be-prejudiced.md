@@ -8,9 +8,9 @@
 
 - **(2)** If an employer is alleged to have committed, or is convicted of, an offence against subsection (1) in respect of an action and an employee, then that employee,—
 
-  - **(a)** if that action consists of or includes dismissal, may have a personal grievance, for the purposes of section 103(1)(a) of the Employment Relations Act 2000, because of an unjustifiable dismissal, and Part 9 of that Act applies accordingly; and
+  - **(a)** if that action consists of or includes dismissal, may have a personal grievance, for the purposes of section 103(1)﻿(a) of the Employment Relations Act 2000, because of an unjustifiable dismissal, and Part 9 of that Act applies accordingly; and
 
-  - **(b)** if that action consists of an action other than dismissal or includes an action in addition to dismissal, may have a personal grievance, for the purposes of section 103(1)(b) of the Employment Relations Act 2000, because of an action described in that paragraph, and Part 9 of that Act applies accordingly.
+  - **(b)** if that action consists of an action other than dismissal or includes an action in addition to dismissal, may have a personal grievance, for the purposes of section 103(1)﻿(b) of the Employment Relations Act 2000, because of an action described in that paragraph, and Part 9 of that Act applies accordingly.
 
 - **(3)** In this section,—
 

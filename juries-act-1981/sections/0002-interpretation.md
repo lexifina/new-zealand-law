@@ -48,7 +48,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** a statutory public body or board (including, without limitation, a local authority)
 
-**Registrar** means a Registrar of the High Court; and includes a Deputy Registrar of that court; and, in relation to a jury district constituted under section 5(2), means the Registrar and a Deputy Registrar of the District Court in that district
+**Registrar** means a Registrar of the High Court; and includes a Deputy Registrar of that court; and, in relation to a jury district constituted under section 5(2), means the Registrar and a Deputy Registrar of the office of the District Court in that district
 
 **traffic officer** means an enforcement officer under the Land Transport Act 1998
 
@@ -77,4 +77,5 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *probation officer*: repealed, on 1 July 2013, by section 7 of the Juries Amendment Act 2011 (2011 No 90).
 - Section 2 *protected particulars*: inserted, on 29 April 2013, by section 15 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 2 *public prosecution*: inserted, on 29 April 2013, by section 15 of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 2 *Registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2 *traffic officer*: replaced, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

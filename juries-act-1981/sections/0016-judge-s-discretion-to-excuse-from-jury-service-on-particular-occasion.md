@@ -16,7 +16,7 @@
 
   - **(b)** that the person objects to jury service on grounds of conscience, whether or not of a religious character.
 
-- **(5)** Subsection (4)(a) applies whether or not the Registrar has declined to do either or both of the following:
+- **(5)** Subsection (4)﻿(a) applies whether or not the Registrar has declined to do either or both of the following:
 
   - **(a)** permit the person to defer jury service under section 14B:
 

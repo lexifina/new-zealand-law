@@ -16,7 +16,7 @@
 
   - **(d)** a Police employee who is performing a function of the Police in respect of, but is not personally concerned in the facts of, or closely connected with a party or witness or prospective witness in, proceedings that are due to be heard during that week.
 
-- **(3)** A barrister or solicitor to whom a copy of protected particulars is made available under subsections (1) and (2)(a) or (b) must use the copy or any copies of it (the **document**) to help the party referred to in subsection (2)(a) or (b) to exercise rights of challenge under sections 23 to 26.
+- **(3)** A barrister or solicitor to whom a copy of protected particulars is made available under subsections (1) and (2)﻿(a) or (b) must use the copy or any copies of it (the **document**) to help the party referred to in subsection (2)﻿(a) or (b) to exercise rights of challenge under sections 23 to 26.
 
 - **(4)** However, an eligible person (despite subsection (3)),—
 

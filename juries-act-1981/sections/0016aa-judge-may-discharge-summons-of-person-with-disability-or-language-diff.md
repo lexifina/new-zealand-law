@@ -19,4 +19,4 @@
 - Section 16AA heading: amended, on 10 September 2008, by section 5(6) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 16AA(1): amended, on 25 December 2008, by section 13(2) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 16AA(1): amended, on 10 September 2008, by section 5(7) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 16AA(3)(b): amended, on 25 December 2008, by section 13(3) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 16AA(3)﻿(b): amended, on 25 December 2008, by section 13(3) of the Juries Amendment Act 2008 (2008 No 40).

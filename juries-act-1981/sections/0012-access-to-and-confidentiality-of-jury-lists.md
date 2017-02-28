@@ -19,5 +19,5 @@
 ## History
 
 - Section 12: replaced, on 30 July 2000, by section 7 of the Juries Amendment Act 2000 (2000 No 2).
-- Section 12(2)(b): amended, on 25 December 2008, by section 7 of the Juries Amendment Act 2008 (2008 No 40).
-- Section 12(3)(b): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 12(2)﻿(b): amended, on 25 December 2008, by section 7 of the Juries Amendment Act 2008 (2008 No 40).
+- Section 12(3)﻿(b): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).

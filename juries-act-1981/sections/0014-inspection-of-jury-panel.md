@@ -25,10 +25,10 @@
 ## History
 
 - Section 14(1): replaced, on 25 December 2008, by section 9(1) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 14(1)(b): amended, on 29 April 2013, by section 17(1) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 14(1)﻿(b): amended, on 29 April 2013, by section 17(1) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 14(1A): inserted, on 25 December 2008, by section 9(1) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 14(1A)(b): replaced, on 29 April 2013, by section 17(2) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 14(1A)(c): replaced, on 29 April 2013, by section 17(2) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 14(1A)(d): replaced, on 29 April 2013, by section 17(2) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 14(1A)﻿(b): replaced, on 29 April 2013, by section 17(2) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 14(1A)﻿(c): replaced, on 29 April 2013, by section 17(2) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 14(1A)﻿(d): replaced, on 29 April 2013, by section 17(2) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 14(3): repealed, on 25 December 2008, by section 9(2) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 14(4): repealed, on 29 April 2013, by section 17(3) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).

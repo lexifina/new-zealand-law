@@ -2,7 +2,7 @@
 
 - **(1)** For every city or town (in this section referred to as a court town) at which sittings of the High Court are held there shall be a jury district (in this section referred to as a High Court jury district).
 
-- **(2)** For every city or town (in this section also referred to as a court town) at which jury trials are held before a District Court there shall be a jury district (in this section referred to as a District Court jury district).
+- **(2)** For every city or town (in this section also referred to as a court town) at which jury trials are held before an office of the District Court there shall be a jury district (in this section referred to as a District Court jury district).
 
 - **(3)** Every jury district comprises every place that is within—
 
@@ -29,6 +29,7 @@
 ## History
 
 - Section 5(1): amended (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1AA) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 5(3): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 5(3A): repealed (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(1) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 5(4): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by section 4(3) of the Juries Amendment Act 2008 (2008 No 40).

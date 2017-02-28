@@ -12,7 +12,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 
 - **(d)** visiting Justices under the Corrections Act 2004, and members of the Parole Board:
 
-- **(e)** Justices who have agreed to make themselves available from time to time to exercise the summary jurisdiction of District Courts:
+- **(e)** Justices who have agreed to make themselves available from time to time to exercise the summary jurisdiction of the District Court:
 
 - **(f)** lawyers within the meaning of the Lawyers and Conveyancers Act 2006:
 
@@ -26,7 +26,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 
   - **(iii)**
 
-  - **(iv)** as an officer of the High Court or of a District Court; or
+  - **(iv)** as an officer of the High Court or of the District Court; or
 
 - **(haa)**
 
@@ -49,10 +49,12 @@ The following persons shall not serve on any jury in any court on any occasion:
 - Section 8(c): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 8(d): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 8(d): amended, on 1 October 1985, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 8(e): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 8(f): replaced, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 8(g): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 8(h): replaced, on 30 July 2000, by section 6(2) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 8(h)(iii): repealed, on 1 October 2003, by section 12(2) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 8(h)﻿(iii): repealed, on 1 October 2003, by section 12(2) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 8(h)﻿(iv): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 8(haa): repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 8(ha): inserted, on 30 July 2000, by section 6(2) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 8(ha): amended, on 8 December 2009, by section 8(2) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).

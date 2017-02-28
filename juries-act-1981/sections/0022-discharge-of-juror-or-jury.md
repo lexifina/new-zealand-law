@@ -6,7 +6,7 @@
 
   - **(b)** discharge the juror or jurors concerned from the panel and jury and, subject to subsection (1A), proceed with the remaining jurors and take their verdict (whether unanimous or majority).
 
-- **(1A)** The court may proceed with fewer than 10 jurors under subsection (1)(b) only if all parties consent to doing so and the court, having regard to the interests of justice, considers that it should do so.
+- **(1A)** The court may proceed with fewer than 10 jurors under subsection (1)﻿(b) only if all parties consent to doing so and the court, having regard to the interests of justice, considers that it should do so.
 
 - **(2)** Subsection (1) applies if, and only if, before or after the jury is constituted but before the jury’s verdict is taken, the court considers that—
 
@@ -37,5 +37,5 @@
 ## History
 
 - Section 22: replaced, on 25 December 2008 (applying only to any trial for which a jury is constituted on or after that date), by section 15(1) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 22(1)(b): amended, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by section 5(1) of the Juries Amendment Act 2011 (2011 No 90).
+- Section 22(1)﻿(b): amended, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by section 5(1) of the Juries Amendment Act 2011 (2011 No 90).
 - Section 22(1A): inserted, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by section 5(2) of the Juries Amendment Act 2011 (2011 No 90).

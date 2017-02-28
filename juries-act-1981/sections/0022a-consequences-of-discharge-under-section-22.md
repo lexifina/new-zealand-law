@@ -1,6 +1,6 @@
 # Section 22A: Consequences of discharge under section 22
 
-- **(1)** If a juror is discharged under section 22(1)(b),—
+- **(1)** If a juror is discharged under section 22(1)﻿(b),—
 
   - **(a)** the discharge of the juror does not affect the juror’s liability to serve on any other jury:
 
@@ -12,9 +12,9 @@
 
 - **(2)**
 
-- **(3)** If the court proceeds with fewer than 12 jurors under section 22(1)(b), their verdict (whether unanimous or majority) has, despite section 17, the same effect as a verdict of 12 jurors.
+- **(3)** If the court proceeds with fewer than 12 jurors under section 22(1)﻿(b), their verdict (whether unanimous or majority) has, despite section 17, the same effect as a verdict of 12 jurors.
 
-- **(4)** On discharging the jury under section 22(1)(a) or (3), the court must either—
+- **(4)** On discharging the jury under section 22(1)﻿(a) or (3), the court must either—
 
   - **(a)** direct that a new jury be empanelled during the sitting of the court; or
 
@@ -23,6 +23,6 @@
 ## History
 
 - Section 22A: inserted, on 25 December 2008 (applying only to any trial for which a jury is constituted on or after that date), by section 15(1) of the Juries Amendment Act 2008 (2008 No 40).
-- Section 22A(1)(b): amended, on 1 July 2013, by section 7 of the Juries Amendment Act 2011 (2011 No 90).
+- Section 22A(1)﻿(b): amended, on 1 July 2013, by section 7 of the Juries Amendment Act 2011 (2011 No 90).
 - Section 22A(2): repealed, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by section 6(1) of the Juries Amendment Act 2011 (2011 No 90).
 - Section 22A(3): amended, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by section 6(2) of the Juries Amendment Act 2011 (2011 No 90).

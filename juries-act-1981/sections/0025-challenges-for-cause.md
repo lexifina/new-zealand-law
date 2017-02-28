@@ -13,5 +13,5 @@
 ## History
 
 - Section 25(1): replaced, on 30 July 2000, by section 13 of the Juries Amendment Act 2000 (2000 No 2).
-- Section 25(1)(b): amended, on 10 September 2008, by section 5(9) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 25(1)﻿(b): amended, on 10 September 2008, by section 5(9) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 25(3): amended, on 17 December 1985, by section 3 of the Juries Amendment Act 1985 (1985 No 181).
