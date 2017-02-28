@@ -20,7 +20,7 @@
 
 - **(4)** The Director shall, if requested by the owner or the person for the time being in charge of an aircraft detained or an aeronautical product seized under subsection (1), provide in writing to the owner or that person the reasons for the detention or seizure.
 
-- **(5)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 66.
+- **(5)** Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under section 66.
 
 - **(6)** For the purpose of subsections (1) and (2), the Director shall notify any prohibitions or conditions to such persons as he or she considers necessary by such means of communication, whether or not of a permanent nature, as the Director considers appropriate in the circumstances.
 
@@ -29,5 +29,6 @@
 ## History
 
 - Section 21(1)﻿(c): amended, on 10 August 1992, by section 14(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 21(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 21(6): amended, on 10 August 1992, by section 14(b) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 21(7): repealed, on 10 August 1992, by section 14(c) of the Civil Aviation Amendment Act 1992 (1992 No 75).

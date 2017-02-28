@@ -34,7 +34,7 @@
 
 - **(6)** The whole or any part of an aviation document may be suspended under this section.
 
-- **(7)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 66.
+- **(7)** Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under section 66.
 
 ## History
 
@@ -48,3 +48,4 @@
 - Section 17(4A): amended, on 1 June 2004, by section 10(3)﻿(a) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 17(4A): amended, on 1 June 2004, by section 10(3)﻿(b) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 17(5): amended, on 1 June 2002, by section 6(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 17(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

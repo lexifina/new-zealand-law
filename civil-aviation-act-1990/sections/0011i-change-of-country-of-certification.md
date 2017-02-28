@@ -24,8 +24,9 @@
 
   - **(b)** withdraw the privileges attaching to the AOC.
 
-- **(4)** Any person in respect of whom a decision is taken under subsection (3) may appeal against that decision to a District Court under section 66.
+- **(4)** Any person in respect of whom a decision is taken under subsection (3) may appeal against that decision to the District Court under section 66.
 
 ## History
 
 - Section 11I: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 11I(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

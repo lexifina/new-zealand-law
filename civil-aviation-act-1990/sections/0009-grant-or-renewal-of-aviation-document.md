@@ -24,7 +24,7 @@
 
 - **(3)** It shall be a condition of every current aviation document that the holder and any person who has or is likely to have control over the exercise of the privileges under the document continue to satisfy the fit and proper person test specified in subsection (1)﻿(b)﻿(ii).
 
-- **(4)** Where the Director declines to grant an application for the grant or renewal of an aviation document under this section, the applicant may appeal against that decision to a District Court under section 66.
+- **(4)** Where the Director declines to grant an application for the grant or renewal of an aviation document under this section, the applicant may appeal against that decision to the District Court under section 66.
 
 ## History
 
@@ -37,3 +37,4 @@
 - Section 9(3): amended, on 13 August 1996, by section 6 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 9(3): amended, on 10 August 1992, by section 6(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 9(4): substituted, on 10 August 1992, by section 6(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 9(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

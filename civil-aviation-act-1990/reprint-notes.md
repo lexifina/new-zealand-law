@@ -19,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): section 183(c)
+District Court Act 2016 (2016 No 49): section 261
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
@@ -64,8 +64,6 @@ Civil Aviation Amendment Act (No 2) 2004
 Civil Aviation Amendment Act 2004
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
-
-District Courts Amendment Act 2002 (2002 No 63): section 4
 
 Civil Defence Emergency Management Act 2002 (2002 No 33): section 117
 

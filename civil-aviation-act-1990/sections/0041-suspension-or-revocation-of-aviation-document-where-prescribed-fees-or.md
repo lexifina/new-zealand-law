@@ -12,8 +12,9 @@
 
 - **(4)** Where a fee or a charge is payable in respect of an application under this Act or the provision of a service under this Act, the Authority or the Director or other person asked to process the application or provide the service, as the case may be, may, unless the safety of any person would be put at risk, decline to process that application or provide that service until the appropriate fee or charge has been paid, or arrangements acceptable to the Authority or the Director, as the case may be, for payment of the fee or charge have been made.
 
-- **(5)** The holder of an aviation document that is suspended under subsection (1) or revoked under subsection (2) may appeal against that decision to a District Court under section 66.
+- **(5)** The holder of an aviation document that is suspended under subsection (1) or revoked under subsection (2) may appeal against that decision to the District Court under section 66.
 
 ## History
 
 - Section 41: substituted, on 10 August 1992, by section 22 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 41(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -1,6 +1,6 @@
 # Section 66: Appeal to District Court
 
-- **(1)** A person may appeal to a District Court against a specified decision made under this Act by the Director if another section of this Act gives that person a right of appeal under this section, and—
+- **(1)** A person may appeal to the District Court against a specified decision made under this Act by the Director if another section of this Act gives that person a right of appeal under this section, and—
 
   - **(a)** the person—
 
@@ -41,6 +41,7 @@
 ## History
 
 - Section 66: substituted, on 1 June 2002, by section 14 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 66(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 66(5)﻿(e): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 66(5)﻿(f): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 66(5)﻿(g): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).

@@ -18,9 +18,10 @@
 
   - **(b)** if the whole document is revoked, immediately surrender the document to the Director.
 
-- **(5)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 66.
+- **(5)** Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under section 66.
 
 ## History
 
 - Section 18: substituted, on 1 June 2002, by section 7 of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 18(1A): inserted, on 30 March 2007, by section 11 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 18(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

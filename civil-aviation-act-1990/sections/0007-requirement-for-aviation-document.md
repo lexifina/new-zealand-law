@@ -44,9 +44,10 @@
 
 - **(3)** Subject to any rules made under this Act, an aviation document may be issued by the Director for such specified period and subject to such conditions as the Director considers appropriate in each particular case.
 
-- **(4)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 66.
+- **(4)** Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under section 66.
 
 ## History
 
 - Section 7(1)﻿(s): added, on 1 April 2002, by section 6 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 7(3): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 7(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
