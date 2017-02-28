@@ -1,6 +1,6 @@
 # Section 69XN: Purpose
 
-The purpose of this subpart is to ensure that––
+The purpose of this subpart is to ensure that—
 
 - **(a)** the vesting of the designated assets and liabilities in Chorus does not give rise to tax consequences under the Inland Revenue Acts for Telecom or Chorus that would not have arisen if they were the same person:
 

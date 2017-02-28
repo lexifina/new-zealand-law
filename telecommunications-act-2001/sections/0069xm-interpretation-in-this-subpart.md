@@ -1,8 +1,8 @@
 # Section 69XM: Interpretation in this subpart
 
-In this subpart, unless the context requires otherwise,––
+In this subpart, unless the context requires otherwise,—
 
-**appointed day** means,––
+**appointed day** means,—
 
 - **(a)** for a purpose specified in a proposal approved by Order in Council made under section 46 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011, a day specified in that proposal for that purpose:
 
@@ -10,11 +10,11 @@ In this subpart, unless the context requires otherwise,––
 
 **Chorus company** means a member of the group of companies comprising ChorusCo and the companies that are, or will be, its subsidiaries immediately following the demerger distribution and the vesting of the designated assets and liabilities
 
-**demerger distribution** means a distribution, or an entitlement to a distribution, to each holder of ordinary shares in Telecom Corporation of New Zealand Limited, where the distribution or entitlement––
+**demerger distribution** means a distribution, or an entitlement to a distribution, to each holder of ordinary shares in Telecom Corporation of New Zealand Limited, where the distribution or entitlement—
 
 - **(a)** arises under the demerger arrangement; and
 
-- **(b)** comprises––
+- **(b)** comprises—
 
   - **(i)** an amount determined by reference to the value of a holder's entitlement to ordinary shares in ChorusCo:
 

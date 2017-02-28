@@ -1,6 +1,6 @@
 # Section 69XY: Finance leases: financial arrangements rules
 
-- **(1)** For the purposes of the financial arrangements rules as defined in section EW 1(2) of the Income Tax Act 2007, for a finance lease that a Telecom company is party to immediately before the appointed day and vests in a Chorus company on the appointed day,––
+- **(1)** For the purposes of the financial arrangements rules as defined in section EW 1(2) of the Income Tax Act 2007, for a finance lease that a Telecom company is party to immediately before the appointed day and vests in a Chorus company on the appointed day,—
 
   - **(a)** if the finance lease is an asset of the Telecom company, the Chorus company is treated as paying to the Telecom company an amount of consideration for the finance lease that is equal to the tax book value of the finance lease on the relevant day:
 
@@ -12,7 +12,7 @@
 
   - **(e)** sections EW 38, EW 42, and GB 21 of that Act do not apply for the vesting.
 
-- **(2)** In this section,––
+- **(2)** In this section,—
 
   - **(a)** **finance lease** has the same meaning as in the Income Tax Act 2007:
 

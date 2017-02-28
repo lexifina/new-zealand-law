@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of the Income Tax Act 2007, for a designated asset or liability that is revenue account property (the *property*), the property is treated as being disposed of by the relevant Telecom company and acquired by the relevant Chorus company for an amount equal to the property's tax book value.
 
-- **(2)** In this section, **tax book value** means,––
+- **(2)** In this section, **tax book value** means,—
 
   - **(a)** for the property, if it is trading stock or an excepted financial arrangement acquired by the relevant Telecom company before the vesting year, the opening value of the property under section DB 49 of the Income Tax Act 2007 for that Telecom company for the vesting year:
 

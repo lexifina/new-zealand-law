@@ -1,6 +1,6 @@
 # Section 69XR: Prepayments
 
-- **(1)** For the purposes of the Income Tax Act 2007,––
+- **(1)** For the purposes of the Income Tax Act 2007,—
 
   - **(a)** for the vesting year, the relevant Telecom company is treated as having an unexpired amount of expenditure under section EA 3 of that Act (the **unexpired portion**) for expenditure connected with the designated assets and liabilities, calculated by applying section EA 3(4) to (7) of that Act as if the day before the appointed day were the end of an income year:
 

@@ -2,11 +2,11 @@
 
 In this Part, unless the context otherwise requires,—
 
-**asset**––
+**asset**—
 
 - **(a)** means property of any kind, whether or not situated in New Zealand, whether tangible or intangible, real or personal, corporeal or incorporeal, and whether or not subject to rights; and
 
-- **(b)** includes––
+- **(b)** includes—
 
   - **(i)** estates or interests in any land, including rights of occupation of land or buildings:
 

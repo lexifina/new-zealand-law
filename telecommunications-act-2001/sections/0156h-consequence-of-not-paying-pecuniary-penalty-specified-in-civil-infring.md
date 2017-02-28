@@ -6,7 +6,7 @@
 
   - **(b)** fails to pay the whole, or any part, of the pecuniary penalty on or before the later of the time specified in that notice or in the notice under section 156F(1)﻿(c).
 
-- **(2)** The consequence is that the Commission may recover from the person, as a debt due to the Commission, in a District Court,—
+- **(2)** The consequence is that the Commission may recover from the person, as a debt due to the Commission, in the District Court,—
 
   - **(a)** the unpaid portion of the pecuniary penalty; and
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 156H: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156H(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

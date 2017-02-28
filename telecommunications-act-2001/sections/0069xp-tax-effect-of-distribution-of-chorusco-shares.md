@@ -8,7 +8,7 @@
 
   - **(c)** a transaction necessary for carrying into effect the vesting of the designated assets and liabilities, or the demerger distribution, if, for that transaction, there is no party other than Chorus companies and Telecom companies.
 
-- **(2)** The demerger distribution on the appointed day––
+- **(2)** The demerger distribution on the appointed day—
 
   - **(a)** is not a dividend or other kind of assessable income for the purposes of the Income Tax Act 2007:
 
@@ -16,7 +16,7 @@
 
   - **(c)** is, for any relevant Telecom company, a disposition for the cost price of the share, for the purposes of the Income Tax Act 2007.
 
-- **(3)** For the purposes of the Income Tax Act 2007, a person who receives a demerger distribution by virtue of holding a Telecom Corporation of New Zealand Limited share or shares is treated as––
+- **(3)** For the purposes of the Income Tax Act 2007, a person who receives a demerger distribution by virtue of holding a Telecom Corporation of New Zealand Limited share or shares is treated as—
 
   - **(a)** acquiring the relevant ChorusCo share or shares at the same time and for the same purposes as the Telecom Corporation of New Zealand Limited share or shares that give rise to that person's entitlement to the demerger distribution:
 
@@ -36,7 +36,7 @@
 | --- | --- | --- | --- |
 |  | combined mv |  |  |
 
-- **(6)** In the formulas in subsections (4) and (5),––
+- **(6)** In the formulas in subsections (4) and (5),—
 
   - **(a)** **pre-calculation amount paid** is the person's expenditure or loss incurred in acquiring the relevant Telecom Corporation of New Zealand Limited share or shares, ignoring this section:
 
@@ -46,13 +46,13 @@
 
   - **(d)** **combined mv** is the total market capitalisation of ChorusCo and of Telecom Corporation of New Zealand Limited calculated in the manner prescribed in a proposal approved by Order in Council under section 46 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011, or, if none is prescribed, the total of the market capitalisation of ChorusCo and of Telecom Corporation of New Zealand Limited determined in accordance with paragraphs (b) and (c).
 
-- **(7)** Subsection (8) applies where––
+- **(7)** Subsection (8) applies where—
 
   - **(a)** an arrangement entered into on or before the appointed day would, but for the demerger distribution, be a returning share transfer or share-lending arrangement in respect of which the original share is a Telecom Corporation of New Zealand Limited share; and
 
   - **(b)** if, under the relevant arrangement in respect of the Telecom Corporation of New Zealand Limited share, the share user is required to transfer a Telecom Corporation of New Zealand Limited share or shares and a ChorusCo share or shares to the share supplier.
 
-- **(8)** If subsection (7) applies,––
+- **(8)** If subsection (7) applies,—
 
   - **(a)** the relevant ChorusCo share or shares are treated as part of the relevant Telecom Corporation of New Zealand Limited share or shares for the purposes of the definitions of identical share, original share, returning share transfer, and share-lending arrangement in the Income Tax Act 2007:
 

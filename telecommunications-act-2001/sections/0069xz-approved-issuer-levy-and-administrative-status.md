@@ -5,7 +5,7 @@
 
 - **(2)** The relevant Telecom company and the relevant Chorus company are treated as the same person, for the period prior to and including the appointed day, for the purposes of the making, giving, or receiving of any election, notice, certificate, and filing provided for under the Inland Revenue Acts.
 
-- **(3)** A Telecom company and the relevant Chorus company are treated as the same person for the purposes of receiving the benefit of––
+- **(3)** A Telecom company and the relevant Chorus company are treated as the same person for the purposes of receiving the benefit of—
 
   - **(a)** a provisional rate, as defined in section EE 67 of the Income Tax Act 2007:
 
