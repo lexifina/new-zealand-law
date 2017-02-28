@@ -28,7 +28,9 @@ Coroners
 
 Sheriffs
 
-Referees of the Disputes Tribunals established under the Disputes Tribunals Act 1988
+Referees of the Disputes Tribunal established under the Disputes Tribunal Act 1988
+
+> Schedule 2: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 
 > Schedule 2: amended, on 17 December 2016, by section 73 of the Statutes Amendment Act 2016 (2016 No 104).
 

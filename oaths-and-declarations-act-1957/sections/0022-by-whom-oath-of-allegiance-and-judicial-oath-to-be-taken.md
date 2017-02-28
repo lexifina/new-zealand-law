@@ -4,7 +4,7 @@
 
 - **(2)** The oaths to be taken under this section shall be administered by the following persons in such manner as the person administering the oath sees fit to adopt:
 
-  - **(a)** in the case of the Chief Justice, a Judge of the High Court, or a Master of the High Court, by a Judge of the High Court:
+  - **(a)** in the case of the Chief Justice, a Judge of the High Court, or an Associate Judge of the High Court, by a Judge of the High Court:
 
   - **(aaa)** in the case of a Judge of the Court Martial, by the Judge Advocate General or a Judge of the High Court:
 

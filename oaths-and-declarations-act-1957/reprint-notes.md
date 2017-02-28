@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2016 (2016 No 104):
 Part 21
 
+District Court Act 2016 (2016 No 49): section 261
+
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Policing Act 2008 (2008 No 72): section 130(4)
@@ -44,7 +46,7 @@ Local Government Act 2002 (2002 No 84): section 262
 
 Oaths and Declarations Amendment Act 2002
 
-Oaths And Declarations Amendment Act 2001
+Oaths and Declarations Amendment Act 2001
 
 Public Audit Act 2001 (2001 No 10): section 53
 
