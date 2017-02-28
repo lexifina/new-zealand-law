@@ -45,7 +45,7 @@
 
     - **(i)** the area concerned; and
 
-    - **(ii)** the stocks subject to the quota management system in the area that are the reason for the chief executive's view under subsection (5)(b); and
+    - **(ii)** the stocks subject to the quota management system in the area that are the reason for the chief executive's view under subsection (5)﻿(b); and
 
   - **(b)** specify the chief executive's reasons for deciding subsection (5) applies; and
 
@@ -65,7 +65,7 @@
 
 - **(11)** For the purposes of this section, the references in section 67J(10) of the principal Act to adverse effects on fishing or the sustainability of any fisheries resource must be read as if it were a reference to adverse effects on fishing.
 
-- **(12)** Any person wishing to seek, under Part 1 of the Judicature Amendment Act 1972, judicial review of a decision under this section must do so within 30 working days after the public notification of the decision.
+- **(12)** Any person wishing to seek, under the Judicial Review Procedure Act 2016, judicial review of a decision under this section must do so within 30 working days after the public notification of the decision.
 
 - **(13)** The provisions of Part 1 of Schedule 2 have effect in relation to aquaculture agreements and compensation.
 
@@ -82,3 +82,4 @@
 ## History
 
 - Section 50A: inserted, on 1 October 2011, by section 30 of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
+- Section 50A(12): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).

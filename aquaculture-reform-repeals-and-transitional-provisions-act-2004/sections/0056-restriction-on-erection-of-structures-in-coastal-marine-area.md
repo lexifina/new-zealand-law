@@ -8,7 +8,7 @@
 
 - **(2)** The person must not erect a structure for the purpose of an aquaculture activity unless—
 
-  - **(a)** the application referred to in subsection (1)(b) is granted; and
+  - **(a)** the application referred to in subsection (1)﻿(b) is granted; and
 
   - **(b)** the structure is to be erected in an area covered by—
 

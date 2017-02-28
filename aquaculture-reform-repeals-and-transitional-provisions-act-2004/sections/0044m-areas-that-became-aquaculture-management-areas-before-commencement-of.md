@@ -12,7 +12,7 @@
 
   - **(b)** which became an aquaculture management area under section 52(3).
 
-- **(5)** To avoid doubt, subsection (4) does not affect the application of section 186GA(a) of the Fisheries Act 1996 or section 107F(2)(a) of the Resource Management Act 1991 to the area referred to in that subsection.
+- **(5)** To avoid doubt, subsection (4) does not affect the application of section 186GA(a) of the Fisheries Act 1996 or section 107F(2)﻿(a) of the Resource Management Act 1991 to the area referred to in that subsection.
 
 - **(6)** This section applies subject to section 44O.
 

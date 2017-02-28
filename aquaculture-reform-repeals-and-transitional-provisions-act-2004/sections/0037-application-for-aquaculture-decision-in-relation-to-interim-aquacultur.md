@@ -2,7 +2,7 @@
 
 - **(1)** A regional council may request the chief executive to make an aquaculture decision in relation to an interim aquaculture management area.
 
-- **(2)** However, a regional council must not make a request in relation to an area to which section 39(1)(a), (b), or (c) applies.
+- **(2)** However, a regional council must not make a request in relation to an area to which section 39(1)﻿(a), (b), or (c) applies.
 
 ## History
 

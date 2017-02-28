@@ -8,7 +8,7 @@
 
   - **(c)** an application for a coastal permit under the principal Act to occupy a coastal marine area for the purpose of an aquaculture activity has been made but not determined.
 
-- **(2)** However, subsection (1)(c) does not apply to the following applications:
+- **(2)** However, subsection (1)﻿(c) does not apply to the following applications:
 
   - **(a)** applications to which section 150B(2) of the principal Act applies:
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 39(1)(c): amended, on 28 September 2008, by section 4(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 39(1)﻿(c): amended, on 28 September 2008, by section 4(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
 - Section 39(2): added, on 28 September 2008, by section 4(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).

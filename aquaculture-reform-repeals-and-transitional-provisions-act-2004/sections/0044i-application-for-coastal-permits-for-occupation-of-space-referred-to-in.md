@@ -2,13 +2,13 @@
 
 - **(1)** This section applies to agreed space or identified space if—
 
-  - **(a)** authorisations for the space have been allocated to the trustee under section 44D(2)(b) or 44E; and
+  - **(a)** authorisations for the space have been allocated to the trustee under section 44D(2)﻿(b) or 44E; and
 
   - **(b)** the agreed or identified space is subject to a reservation relating to commercial fishing for stocks subject to the quota management system.
 
 - **(2)** The only person who may apply for a coastal permit to occupy the agreed space or identified space for aquaculture activities is the holder of—
 
-  - **(a)** an authorisation for the space, being an authorisation allocated under section 44D(2)(b) or 44E; and
+  - **(a)** an authorisation for the space, being an authorisation allocated under section 44D(2)﻿(b) or 44E; and
 
   - **(b)** either—
 

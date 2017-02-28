@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 49(1)(b): repealed, on 1 October 2011, by section 28(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
+- Section 49(1)﻿(b): repealed, on 1 October 2011, by section 28(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
 - Section 49(4): amended, on 1 October 2011, by section 28(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).

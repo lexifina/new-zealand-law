@@ -8,13 +8,13 @@
 
   - **(b)** from the stage they had reached immediately before their processing and determination were prevented under the principal Act.
 
-- **(3)** For the purposes of subsection (2)(b), the provisions of the principal Act apply subject to the following:
+- **(3)** For the purposes of subsection (2)﻿(b), the provisions of the principal Act apply subject to the following:
 
   - **(a)** any action taken under a provision of the principal Act that has been amended since the date of the action is to be treated as having occurred under any corresponding provision in the principal Act in force at the time that processing of an application resumes:
 
   - **(b)** the period during which the application was unable to be processed is excluded from any period of time in a provision of the principal Act:
 
-  - **(c)** section 36AA and any regulations made under section 360(1)(hj) do not apply in respect of the application:
+  - **(c)** section 36AA and any regulations made under section 360(1)﻿(hj) do not apply in respect of the application:
 
   - **(d)** the following periods are excluded from any applicable provision listed in section 88B(2):
 
@@ -22,7 +22,7 @@
 
     - **(ii)** if a request for further information under section 92(1) is made within 12 months after the commencement of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 and is the first request made after that commencement, the period starting on the day on which the request is made and ending on the earlier of the day on which the information is provided or the day that is 12 months after the commencement of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011:
 
-  - **(e)** if the consent authority requests or has requested further information under section 92(1) and the information is provided within the applicable period specified in paragraph (d)(i) or (ii), section 95 does not prevent the consent authority from notifying the application within 10 working days after the date on which the application would have lapsed under paragraph (f) had the applicant not provided the information within the applicable period under paragraph (d):
+  - **(e)** if the consent authority requests or has requested further information under section 92(1) and the information is provided within the applicable period specified in paragraph (d)﻿(i) or (ii), section 95 does not prevent the consent authority from notifying the application within 10 working days after the date on which the application would have lapsed under paragraph (f) had the applicant not provided the information within the applicable period under paragraph (d):
 
   - **(f)** the application lapses if—
 

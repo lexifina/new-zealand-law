@@ -20,7 +20,7 @@
 
   - **(b)** amend the conditions so that they comply with the rules in the regional coastal plan and any proposed regional coastal plan that apply at the end of the moratorium.
 
-- **(5)** If a coastal permit relates to a restricted coastal activity, section 119A of the principal Act applies in relation to the amendment of conditions under subsection (4)(b).
+- **(5)** If a coastal permit relates to a restricted coastal activity, section 119A of the principal Act applies in relation to the amendment of conditions under subsection (4)﻿(b).
 
 - **(6)** At the end of the moratorium,—
 

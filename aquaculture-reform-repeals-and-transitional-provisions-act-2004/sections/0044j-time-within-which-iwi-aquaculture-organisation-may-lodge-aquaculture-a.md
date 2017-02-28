@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** authorisations for space have been allocated to the trustee under section 44D(2)(b) or 44E; and
+  - **(a)** authorisations for space have been allocated to the trustee under section 44D(2)﻿(b) or 44E; and
 
   - **(b)** the space is subject to a reservation relating to commercial fishing for stocks subject to the quota management system; and
 

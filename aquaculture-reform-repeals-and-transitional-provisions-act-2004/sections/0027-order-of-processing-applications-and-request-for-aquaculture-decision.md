@@ -18,4 +18,4 @@
 
 - Section 27 heading: amended, on 1 October 2011, by section 17(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
 - Section 27(1): amended, on 1 October 2011, by section 17(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
-- Section 27(1)(b): amended, on 1 October 2011, by section 17(3) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
+- Section 27(1)﻿(b): amended, on 1 October 2011, by section 17(3) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).

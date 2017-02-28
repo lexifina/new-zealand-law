@@ -14,7 +14,7 @@
 
   - **(b)** a coastal permit if—
 
-    - **(i)** it was granted under an application to which paragraph (a)(i) to (iii) applies; and
+    - **(i)** it was granted under an application to which paragraph (a)﻿(i) to (iii) applies; and
 
     - **(ii)** no marine farming permit or spat catching permit has been issued in relation to the coastal permit; and
 
@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 51(1)(a)(iii): amended, on 28 September 2008, by section 5(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-- Section 51(2): amended, on 28 September 2008, by section 5(2)(a) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
-- Section 51(2): amended, on 28 September 2008, by section 5(2)(b) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 51(1)﻿(a)﻿(iii): amended, on 28 September 2008, by section 5(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 51(2): amended, on 28 September 2008, by section 5(2)﻿(a) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
+- Section 51(2): amended, on 28 September 2008, by section 5(2)﻿(b) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).
 - Section 51(3): substituted, on 28 September 2008, by section 5(3) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2008 (2008 No 92).

@@ -41,8 +41,8 @@
 ## History
 
 - Section 50(2): amended, on 1 October 2011, by section 29(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
-- Section 50(4)(b): amended, on 1 October 2011, by section 29(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
-- Section 50(4)(c): added, on 1 October 2011, by section 29(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
+- Section 50(4)﻿(b): amended, on 1 October 2011, by section 29(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
+- Section 50(4)﻿(c): added, on 1 October 2011, by section 29(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
 - Section 50(5): substituted, on 1 October 2011, by section 29(3) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
 - Section 50(5A): inserted, on 1 October 2011, by section 29(3) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
 - Section 50(8): added, on 1 October 2011, by section 29(4) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).

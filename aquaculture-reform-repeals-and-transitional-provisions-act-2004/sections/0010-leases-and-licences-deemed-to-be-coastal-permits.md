@@ -62,7 +62,7 @@
 
   - **(b)** the holder of the lease or licence has not begun to farm the species of fish, aquatic life, or seaweed that the variation applies to.
 
-- **(11)** The holder of the lease or licence must not begin farming the species of fish, aquatic life, or seaweed referred to in subsection (10)(b) if doing so would have, or is likely to have, effects that are more adverse in character, intensity, or scale than the effects of farming the species of fish, aquatic life, or seaweed that the lease or licence applied to immediately before the variation.
+- **(11)** The holder of the lease or licence must not begin farming the species of fish, aquatic life, or seaweed referred to in subsection (10)﻿(b) if doing so would have, or is likely to have, effects that are more adverse in character, intensity, or scale than the effects of farming the species of fish, aquatic life, or seaweed that the lease or licence applied to immediately before the variation.
 
 - **(12)** However, subsection (11) does not apply if the holder of the lease or licence is authorised to farm the species of fish, aquatic life, or seaweed concerned by—
 
@@ -74,7 +74,7 @@
 
 ## History
 
-- Section 10(2)(b): substituted, on 1 October 2011, by section 6(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
+- Section 10(2)﻿(b): substituted, on 1 October 2011, by section 6(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
 - Section 10(4): substituted, on 1 October 2011, by section 6(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
 - Section 10(4A): inserted, on 1 October 2011, by section 6(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
 - Section 10(4B): inserted, on 1 October 2011, by section 6(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).

@@ -26,7 +26,7 @@
 
 - **(4A)** Before deciding whether to amend a deemed coastal permit under this section, the consent authority must consider—
 
-  - **(a)** the matters referred to in subsection (3)(c) and (d); and
+  - **(a)** the matters referred to in subsection (3)﻿(c) and (d); and
 
   - **(b)** where the actual space is located compared to the location of the authorised space; and
 
@@ -56,7 +56,7 @@
 
 - **(9)** As soon as practicable after receiving the advice under subsection (8), the chief executive must amend the fish farmer registration that the advice relates to.
 
-- **(10)** The holder of the deemed coastal permit may object to the consent authority about any decision under subsection (5)(b), and sections 357C, 357D, and 358 of the Resource Management Act 1991 apply to the objection as if it were an objection against a review of the conditions of a resource consent under sections 128 to 132 of that Act.
+- **(10)** The holder of the deemed coastal permit may object to the consent authority about any decision under subsection (5)﻿(b), and sections 357C, 357D, and 358 of the Resource Management Act 1991 apply to the objection as if it were an objection against a review of the conditions of a resource consent under sections 128 to 132 of that Act.
 
 - **(11)** Section 36 of the principal Act applies to the functions of the consent authority under this section as if an application to amend a deemed coastal permit were an application for resource consent.
 

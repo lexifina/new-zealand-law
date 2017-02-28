@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Judicial Review Procedure Act 2016 (2016 No 50): section 24
+
 Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2013
 
 Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011

@@ -22,9 +22,9 @@
 
 ## History
 
-- Section 4(1)(a): amended, on 1 October 2011, by section 5(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
-- Section 4(1)(b): amended, on 1 October 2011, by section 5(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
-- Section 4(1)(c): substituted, on 1 October 2011, by section 5(3) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
+- Section 4(1)﻿(a): amended, on 1 October 2011, by section 5(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
+- Section 4(1)﻿(b): amended, on 1 October 2011, by section 5(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
+- Section 4(1)﻿(c): substituted, on 1 October 2011, by section 5(3) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
 - Section 4(2): repealed, on 1 October 2011, by section 5(4) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
 - Section 4(3): repealed, on 1 October 2011, by section 5(4) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
 - Section 4(4): repealed, on 1 October 2011, by section 5(4) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).

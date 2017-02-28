@@ -26,19 +26,19 @@
 
   - **(a)** holds a coastal permit or certificate of compliance to occupy a coastal marine area for the purposes of marine farming or spat catching; and
 
-  - **(b)** has previously made an application for a marine farming permit or spat catching permit that met the criteria in subsection (1)(b), but which was declined.
+  - **(b)** has previously made an application for a marine farming permit or spat catching permit that met the criteria in subsection (1)﻿(b), but which was declined.
 
 - **(6)** The person may make 1 further application for a marine farming permit or spat catching permit in accordance with subsection (1) before the date that is 12 months after the commencement of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011.
 
 - **(7)** However, if the person has made a subsequent application for a marine farming permit or spat catching permit in accordance with subsection (1) before the commencement of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011, but which has not been determined before commencement of that Act, the person may not make a further application in accordance with subsection (1).
 
-- **(8)** In subsections (1)(a) and (5), **coastal permit to occupy a coastal marine area for the purpose of marine farming or spat catching** means—
+- **(8)** In subsections (1)﻿(a) and (5), **coastal permit to occupy a coastal marine area for the purpose of marine farming or spat catching** means—
 
   - **(a)** a coastal permit to occupy space in the coastal marine area for the purpose of marine farming or spat catching that was in force at the commencement of this Act; or
 
   - **(b)** a coastal permit to occupy the same space on the same terms that was granted by a consent authority before the expiry of the consent referred to in paragraph (a).
 
-- **(9)** A coastal permit referred to in subsection (8)(b) is not invalid because the application in respect of which it was granted did not comply with section 12A(1A) of the Resource Management Act 1991 as in force at the time the permit was granted.
+- **(9)** A coastal permit referred to in subsection (8)﻿(b) is not invalid because the application in respect of which it was granted did not comply with section 12A(1A) of the Resource Management Act 1991 as in force at the time the permit was granted.
 
 ## History
 

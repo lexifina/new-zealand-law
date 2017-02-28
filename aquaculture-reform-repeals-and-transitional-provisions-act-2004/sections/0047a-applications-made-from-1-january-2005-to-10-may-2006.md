@@ -16,7 +16,7 @@
 
     - **(ii)** commercial fishing for stocks not subject to the quota management system; or
 
-  - **(b)** made a reservation relating to commercial fishing for stocks subject to the quota management system and the applicant has not lodged an aquaculture agreement or compensation declaration within the time specified in section 44(3)(b).
+  - **(b)** made a reservation relating to commercial fishing for stocks subject to the quota management system and the applicant has not lodged an aquaculture agreement or compensation declaration within the time specified in section 44(3)﻿(b).
 
 - **(4)** The application is deemed to be cancelled on and from 28 September 2018 to the extent that, by that date,—
 
