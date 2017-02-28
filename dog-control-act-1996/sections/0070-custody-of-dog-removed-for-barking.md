@@ -6,7 +6,7 @@
 
 - **(3)** Where application is made under subsection (2) and the territorial authority is satisfied the return of the dog will not result in a resumption of the nuisance, the territorial authority shall, subject to subsection (6), return the dog.
 
-- **(4)** Any person who has sought the return of a dog under subsection (2) and is dissatisfied with the decision of the territorial authority may appeal to a District Court against that decision, and the District Court, in hearing the appeal, shall consider the matters specified in subsection (3) and any submission by the territorial authority in support of its decision and may uphold that decision or order the return of the dog.
+- **(4)** Any person who has sought the return of a dog under subsection (2) and is dissatisfied with the decision of the territorial authority may appeal to the District Court against that decision, and the District Court, in hearing the appeal, shall consider the matters specified in subsection (3) and any submission by the territorial authority in support of its decision and may uphold that decision or order the return of the dog.
 
 - **(5)** Subject to subsection (6), unless a dog is earlier returned pursuant to subsection (3) or subsection (4), the territorial authority shall keep the dog in custody until such time as it is satisfied—
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 70(1): amended, on 28 June 2006, by section 24 of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 70(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

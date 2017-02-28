@@ -18,7 +18,7 @@
 
 - **(5)** Where application is made under subsection (4) and the territorial authority is satisfied that the release of the dog will not threaten the safety of any person, stock, poultry, domestic pet, or protected wildlife, the territorial authority shall, subject to subsection (7), return the dog.
 
-- **(6)** Any person who has sought the return of a dog under subsection (4) and is dissatisfied with the decision of the territorial authority may appeal to a District Court against that decision, and the District Court, in hearing the appeal, shall consider the matters specified in subsection (5) and any submission by the territorial authority in support of its decision and may uphold that decision or order the return of the dog.
+- **(6)** Any person who has sought the return of a dog under subsection (4) and is dissatisfied with the decision of the territorial authority may appeal to the District Court against that decision, and the District Court, in hearing the appeal, shall consider the matters specified in subsection (5) and any submission by the territorial authority in support of its decision and may uphold that decision or order the return of the dog.
 
 - **(7)** Where the territorial authority has, under section 68(1)﻿(b), set fees for the sustenance of impounded dogs, the territorial authority may apply those fees to the sustenance of any dog kept in custody under this section and may require the payment of those fees before any dog is returned under subsection (5) or, unless the District Court orders otherwise, subsection (2) or subsection (6).
 
@@ -28,3 +28,4 @@
 
 - Section 71(1)﻿(a): amended, on 1 December 2003, by section 43(1) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 71(1)﻿(b): amended, on 1 December 2003, by section 43(2) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 71(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
