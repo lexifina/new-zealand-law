@@ -4,7 +4,7 @@
 
   - **(a)** the chief coroner; and
 
-  - **(b)** a person who (under section 8(d) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge; and
+  - **(b)** a person who (under section 22(a) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge; and
 
   - **(c)** a relief coroner.
 
@@ -20,7 +20,7 @@
 
   - **(e)** section 112 (resignation).
 
-- **(3)** In the following sections, *coroner* does not, except as provided in section 109(2)﻿(a), include a person who (under section 8(d) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge:
+- **(3)** In the following sections, *coroner* does not, except as provided in section 109(2)﻿(a), include a person who (under section 22(a) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge:
 
   - **(a)** section 108 (coroners act full-time unless authorised to act part-time):
 
@@ -44,5 +44,7 @@
 
 ## History
 
+- Section 10(1)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 10(2)﻿(c): repealed, on 21 July 2016, by section 8 of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 10(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 10(4)﻿(c): repealed, on 21 July 2016, by section 8 of the Coroners Amendment Act 2016 (2016 No 29).

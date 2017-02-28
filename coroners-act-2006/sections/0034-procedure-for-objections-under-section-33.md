@@ -20,8 +20,9 @@
 
 - **(4)** In calculating the 48-hour period in subsection (3), hours count only if they are hours of working days.
 
-- **(5)** An objection under subsection (3) is lodged by originating application in the manner provided by the High Court Rules 2016 (as defined in section 2 of the Judicature Act 1908).
+- **(5)** An objection under subsection (3) is lodged by originating application in the manner provided by the High Court Rules 2016.
 
 ## History
 
+- Section 34(5): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 34(5): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
