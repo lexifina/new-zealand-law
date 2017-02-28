@@ -8,7 +8,7 @@
 
 ### Declaratory Judgments Act 1908 (1908 No 220) (Reprint of Statutes, Vol II, p 51)
 
-### District Courts Act 1947 (1947 No 16)
+### District Court Act 2016 (2016 No 49)
 
 ### Evidence Act 1908 (1908 No 56) (Reprint of Statutes, Vol III, p 106)
 
@@ -19,10 +19,6 @@
 Part 2
 
 ### Inferior Courts Procedure Act 1909 (1909 No 13) (Reprint of Statutes, Vol II, p 55)
-
-### Judicature Act 1908 (1908 No 89) (Reprint of Statutes, Vol II, p 60)
-
-Section 51, Part 3, and Schedules 2 and 3
 
 ### Law Reform Act 1936 (1936 No 31)
 
@@ -36,11 +32,15 @@ Part 2
 
 ### Sea Carriage of Goods Act 1940 (1940 No 31)
 
+### Senior Courts Act 2016 (2016 No 48)
+
+> Schedule 1: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+
+> Schedule 1: amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
+
 > Schedule 1: amended, on 1 April 1986, by section 4(1)﻿(c) of the Insurance Law Reform Act 1985 (1985 No 117).
 
 > Schedule 1: amended, on 1 April 1983, by section 161(2) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).
-
-> Schedule 1: amended, on 1 April 1980, pursuant to section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
 
 > Schedule 1: amended, on 14 June 1967, by section 14 of the Carriage by Air Act 1962 (1962 No 19).
 

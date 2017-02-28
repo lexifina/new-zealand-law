@@ -19,6 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Judicial Review Procedure Act 2016 (2016 No 50): section 24
+
+District Court Act 2016 (2016 No 49): section 261
+
+Senior Courts Act 2016 (2016 No 48): section 183(b)
+
 Veterans’ Support Act 2014 (2014 No 56): section 278
 
 Food Act 2014 (2014 No 32): section 447
@@ -56,8 +62,6 @@ Civil Aviation Act 1990 (1990 No 98): section 101(3)
 Public Finance Act 1989 (1989 No 44): section 83(7)
 
 Crown Proceedings Amendment Act 1988 (1988 No 115)
-
-Disputes Tribunals Act 1988 (1988 No 110): section 82(2)
 
 Insurance Law Reform Act 1985 (1985 No 117): section 4(1)﻿(c)
 

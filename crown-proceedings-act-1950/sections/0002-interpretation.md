@@ -6,11 +6,11 @@
 
   **Attorney-General**, in respect of any power, duty, authority, or function imposed upon or vested in him or her by virtue of his or her office as Attorney-General otherwise than under section 14, includes the Solicitor-General
 
-  **civil proceedings** means any proceedings in any court other than criminal proceedings; but does not include proceedings in relation to habeas corpus, mandamus, prohibition, or certiorari or proceedings by way of an application for review under Part 1 of the Judicature Amendment Act 1972 to the extent that any relief sought in the application is in the nature of mandamus, prohibition, or certiorari
+  **civil proceedings** means any proceedings in any court other than criminal proceedings; but does not include proceedings in relation to habeas corpus, mandamus, prohibition, or certiorari or proceedings by way of an application for review under the Judicial Review Procedure Act 2016 to the extent that any relief sought in the application is in the nature of mandamus, prohibition, or certiorari
 
   **Commonwealth** means the British Commonwealth of Nations; and includes every territory for whose international relations the Government of any country of the Commonwealth is responsible
 
-  **court** means the Supreme Court, the Court of Appeal, the High Court, and (to the extent to which they respectively have jurisdiction) the Compensation Court constituted under section 70 of the Statutes Amendment Act 1939, a District Court constituted under the District Courts Act 1947, a Disputes Tribunal constituted under the Disputes Tribunals Act 1988, a Warden's Court constituted under the Mining Act 1926, and the Maori Land Court constituted under Te Ture Whenua Maori Act 1993
+  **court** means the Supreme Court, the Court of Appeal, the High Court, and (to the extent to which they respectively have jurisdiction) the Compensation Court constituted under section 70 of the Statutes Amendment Act 1939, the District Court constituted under the District Court Act 2016, the Disputes Tribunal constituted under the Disputes Tribunal Act 1988, a Warden's Court constituted under the Mining Act 1926, and the Maori Land Court constituted under Te Ture Whenua Maori Act 1993
 
   **government department** or **department**—
 
@@ -44,13 +44,12 @@
 
 ## History
 
+- Section 2(1) *civil proceedings*: amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 2(1) *civil proceedings*: amended, on 20 October 1972, by section 14(1) of the Judicature Amendment Act 1972 (1972 No 130).
+- Section 2(1) *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *court*: amended, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
 - Section 2(1) *court*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Section 2(1) *court*: amended, on 1 March 1989, by section 82(2) of the Disputes Tribunals Act 1988 (1988 No 110).
 - Section 2(1) *court*: amended, on 1 April 1980, pursuant to section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 2(1) *court*: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 2(1) *court*: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 2(1) *government department* or *department*: replaced, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) *officer*: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 2(1) *officer*: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

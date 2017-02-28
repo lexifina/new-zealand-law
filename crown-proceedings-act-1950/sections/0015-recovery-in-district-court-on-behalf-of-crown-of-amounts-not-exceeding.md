@@ -1,6 +1,6 @@
 # Section 15: Recovery in District Court on behalf of Crown of amounts not exceeding $500
 
-- **(1)** Any debt or damages payable to the Crown and not exceeding $500 may be sued for and recovered in a District Court on behalf of the Crown by and at the suit of any person appointed in that behalf by a warrant under the hand of the Attorney-General or the Solicitor-General, and judicial notice shall be taken of the signature of any such warrant.
+- **(1)** Any debt or damages payable to the Crown and not exceeding $500 may be sued for and recovered in the District Court on behalf of the Crown by and at the suit of any person appointed in that behalf by a warrant under the hand of the Attorney-General or the Solicitor-General, and judicial notice shall be taken of the signature of any such warrant.
 
 - **(1A)** The Attorney-General or the Solicitor-General may from time to time delegate the power of appointment conferred by subsection (1) to a barrister or solicitor of the High Court holding an appointment as Crown Counsel in the office of the Solicitor-General, and judicial notice shall be taken of the signature of any such barrister or solicitor.
 
@@ -33,7 +33,7 @@
 
 - Section 15 heading: amended, on 8 November 1974, by section 2 of the Crown Proceedings Amendment Act 1974 (1974 No 81).
 - Section 15 heading: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 15(1): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 15(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 15(1): amended, on 8 November 1974, by section 2(1) of the Crown Proceedings Amendment Act 1974 (1974 No 81).
 - Section 15(1A): inserted, on 23 October 1969, by section 2 of the Crown Proceedings Amendment Act 1969 (1969 No 74).
 - Section 15(1A): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
