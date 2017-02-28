@@ -42,4 +42,4 @@
 
   - **(f)** the company is in liquidation, receivership, or voluntary administration; or
 
-  - **(g)** the name of the company has been removed from the register of companies kept under section 360(1)(a) of the Companies Act 1993.
+  - **(g)** the name of the company has been removed from the register of companies kept under section 360(1)﻿(a) of the Companies Act 1993.

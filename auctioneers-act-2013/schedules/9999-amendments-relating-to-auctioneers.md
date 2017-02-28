@@ -34,15 +34,11 @@ Section 6(1): insert in its appropriate alphabetical order:
 
 **auction** has the meaning given to it in section 4 of the Auctioneers Act 2013
 
-.
-
 Definition of **sales by auction** in section 6(1): repeal.
 
 Heading above section 141: repeal and substitute:
 
 ### Exemption for car auctioneers from registration requirement under Auctioneers Act 2013
-
-.
 
 Section 141: repeal and substitute:
 
@@ -66,8 +62,6 @@ Definition of **auctioneer** in section 2(1): repeal and substitute:
 
 **auctioneer** means a person who is registered as an auctioneer under the Auctioneers Act 2013
 
-.
-
 ### Real Estate Agents Act 2008 (2008 No 66)
 
 Section 8: replace licensed as an auctioneer under the Auctioneers Act 1928 with registered as an auctioneer under the Auctioneers Act 2013.
@@ -84,7 +78,7 @@ Section 59: repeal.
 
 ### Sale and Supply of Alcohol Act 2012 (2012 No 120)
 
-Section 39(1)(b): omit holds an auctioneer's licence under the Auctioneers Act 1928 and substitute is registered as an auctioneer under the Auctioneers Act 2013.
+Section 39(1)﻿(b): omit holds an auctioneer's licence under the Auctioneers Act 1928 and substitute is registered as an auctioneer under the Auctioneers Act 2013.
 
 ### Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70)
 
@@ -92,21 +86,15 @@ Definition of **public auction** in section 4: repeal and substitute:
 
 **public auction** means an auction conducted by a registered auctioneer in the course of the registered auctioneer's business
 
-.
-
 Section 4: insert in its appropriate alphabetical order:
 
 **registered auctioneer** means a person who is registered as an auctioneer under the Auctioneers Act 2013
 
-.
-
-Section 6(4)(a): repeal and substitute:
+Section 6(4)﻿(a): repeal and substitute:
 
 - **(a)** a registered auctioneer selling secondhand articles or scrap metal in the course of the registered auctioneer's business:
 
-.
-
-Section 43(3)(a): omit licensed and substitute registered.
+Section 43(3)﻿(a): omit licensed and substitute registered.
 
 ### Trustee Companies Act 1967 (1967 No 35)
 
@@ -116,11 +104,9 @@ Section 27: omit not require to take out an auctioneer's licence and substitute 
 
 ### Unclaimed Money Act 1971 (1971 No 28)
 
-Section 5(1)(g): repeal and substitute:
+Section 5(1)﻿(g): repeal and substitute:
 
 - **(g)** any person registered as an auctioneer under the Auctioneers Act 2013:
-
-.
 
 ### Wellington Regional Water Board Act 1972 (1972 No 3 (L))
 
