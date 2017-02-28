@@ -1,6 +1,6 @@
 # Section 147ZA: Appeals
 
-- **(1)** A person who is dissatisfied with the whole or any part of any of the following decisions, directions, or orders may appeal to a District Court against the decision, direction, or order:
+- **(1)** A person who is dissatisfied with the whole or any part of any of the following decisions, directions, or orders may appeal to the District Court against the decision, direction, or order:
 
   - **(a)** any decision of the Board to decline to register the person or to decline to issue a licence to the person or to decline to renew the licence of the person:
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 147ZA: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147ZA(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

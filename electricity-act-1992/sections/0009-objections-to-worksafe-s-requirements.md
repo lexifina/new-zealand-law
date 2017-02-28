@@ -2,7 +2,7 @@
 
 - **(1)** Every person who is affected by any notice given under section 6(4)﻿(b) or section 8(1), or any requirement made under section 8(2), may, within 15 working days after receiving the notice or being made subject to the requirement, object to that notice or requirement.
 
-- **(2)** Every objection under subsection (1) shall be made by lodging a written notice of objection with the Registrar of the District Court nearest to the place where the notice was given or the requirement made, or, with the consent of WorkSafe, with the Registrar of any other District Court.
+- **(2)** Every objection under subsection (1) shall be made by lodging a written notice of objection with the Registrar of the office of the District Court nearest to the place where the notice was given or the requirement made, or, with the consent of WorkSafe, with the Registrar of any other office of the District Court.
 
 - **(3)** Every notice of objection shall specify the grounds of the objection.
 
@@ -13,6 +13,7 @@
 ## History
 
 - Section 9 heading: amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 9(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 9(2): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 9(4): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 9(5): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

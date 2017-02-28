@@ -6,7 +6,7 @@
 
   - **(b)** after taking all reasonable steps to do so, the electricity operator has been unable to negotiate an agreement for entry,—
 
-  the electricity operator may, upon giving the owner and occupier of the level crossing not less than 10 working days' notice of its intention to do so, apply to a District Court for an order under this section.
+  the electricity operator may, upon giving the owner and occupier of the level crossing not less than 10 working days' notice of its intention to do so, apply to the District Court for an order under this section.
 
 - **(2)** On being satisfied that the construction or maintenance of any works is necessary for the purposes of distributing electricity, and that the electricity operator has taken all reasonable steps to negotiate an agreement for entry, and that, in relation to the construction of any works, no practical alternative route or site exists, the court may make an order authorising the electricity operator to—
 
@@ -32,5 +32,6 @@
 
 ## History
 
+- Section 31(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 31(6): substituted, on 9 August 2005, by section 4 of the Electricity Amendment Act 2005 (2005 No 88).
 - Section 31(7): added, on 9 August 2005, by section 4 of the Electricity Amendment Act 2005 (2005 No 88).
