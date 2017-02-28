@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123
