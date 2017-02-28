@@ -34,7 +34,7 @@
 
   - **(b)** include any other matter that is consistent with the purpose of the Code and not inconsistent with any enactment.
 
-- **(3)** Variations referred to in subsection (2)(a) may be allowed by the Code only if the variations—
+- **(3)** Variations referred to in subsection (2)﻿(a) may be allowed by the Code only if the variations—
 
   - **(a)** are generally consistent with paragraphs (a) and (b) of the purpose of the Code set out in section 9; and
 

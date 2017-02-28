@@ -20,6 +20,6 @@
 
   - **(b)** the proposed amendment need not—
 
-    - **(i)** include the matters referred to in subsection (3)(c) and (d); or
+    - **(i)** include the matters referred to in subsection (3)﻿(c) and (d); or
 
-    - **(ii)** comply with section 11(2)(b) to (d).
+    - **(ii)** comply with section 11(2)﻿(b) to (d).
