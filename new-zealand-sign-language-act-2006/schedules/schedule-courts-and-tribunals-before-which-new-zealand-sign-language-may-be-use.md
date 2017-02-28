@@ -10,13 +10,13 @@ The Court of Appeal
 
 The High Court
 
-District courts
+The District Court
 
 The Employment Court
 
-Family courts
+The Family Court
 
-Youth courts
+The Youth Court
 
 The Maori Land Court
 
@@ -36,4 +36,6 @@ The Motor Vehicle Disputes Tribunals established under section 82(1) of the Moto
 
 The Tenancy Tribunal
 
-Disputes Tribunals established under the Disputes Tribunals Act 1988
+The Disputes Tribunal established under the Disputes Tribunal Act 1988
+
+> Schedule: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
