@@ -76,7 +76,7 @@
 
   - **(b)** sells any motor vehicle bought, exchanged, or taken by way of assignment for any of the purposes specified in paragraph (a); or
 
-  - **(c)** sells any motor vehicle under a right of sale conferred by a security interest (within the meaning of section 17(1)(a) of the Personal Property Securities Act 1999)
+  - **(c)** sells any motor vehicle under a right of sale conferred by a security interest (within the meaning of section 17(1)﻿(a) of the Personal Property Securities Act 1999)
 
   **former Act** means the Motor Vehicle Dealers Act 1975
 
@@ -283,13 +283,13 @@
 - Section 6(1) *mobility device*: inserted, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *moped*: substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) *motor cycle* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 6(1) *motor vehicle* paragraph (b)(i): repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 6(1) *motor vehicle* paragraph (b)(vi): amended, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 6(1) *motor vehicle* paragraph (b)(vii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 6(1) *motor vehicle* paragraph (b)(viii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *motor vehicle* paragraph (b)﻿(i): repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *motor vehicle* paragraph (b)﻿(vi): amended, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *motor vehicle* paragraph (b)﻿(vii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *motor vehicle* paragraph (b)﻿(viii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *sales by auction*: repealed, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
 - Section 6(1) *used motor vehicle* paragraph (a): amended, on 17 May 2005, by section 3(1) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
-- Section 6(1) *used motor vehicle* paragraph (a)(i)(B): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)(a) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
-- Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)(b) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
+- Section 6(1) *used motor vehicle* paragraph (a)﻿(i)﻿(B): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)﻿(a) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
+- Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)﻿(b) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 - Section 6(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

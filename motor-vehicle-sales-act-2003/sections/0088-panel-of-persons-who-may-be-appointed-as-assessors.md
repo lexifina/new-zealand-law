@@ -1,6 +1,6 @@
 # Section 88: Panel of persons who may be appointed as assessors
 
-- **(1)** The Minister must maintain a panel of persons who may be appointed as assessors under section 82(3)(b).
+- **(1)** The Minister must maintain a panel of persons who may be appointed as assessors under section 82(3)﻿(b).
 
 - **(2)** In considering the suitability of any person for inclusion on the panel, the Minister must have regard to—
 
@@ -24,8 +24,8 @@
 
   - **(d)** the person requests by writing addressed to the Minister that the person's name be removed.
 
-- **(5)** If subsection (4)(c) or (d) applies, the name of the person must not be removed from the panel until any hearings in respect of which that person was appointed to the Disputes Tribunal have concluded.
+- **(5)** If subsection (4)﻿(c) or (d) applies, the name of the person must not be removed from the panel until any hearings in respect of which that person was appointed to the Disputes Tribunal have concluded.
 
 ## History
 
-- Section 88(4)(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 88(4)﻿(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

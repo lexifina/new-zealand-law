@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Auctioneers Act 2013 (2013 No 148): section 28(3)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
@@ -37,7 +39,7 @@ New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): 
 
 Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 10
 

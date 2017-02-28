@@ -4,15 +4,15 @@
 
   - **(a)** a person who has had 2 or more convictions entered against that person's name within a period of 10 consecutive years for any of the following offences:
 
-    - **(i)** carrying on the business of motor vehicle trading without being registered under this Act, as set out in section 95(1)(a):
+    - **(i)** carrying on the business of motor vehicle trading without being registered under this Act, as set out in section 95(1)﻿(a):
 
-    - **(ii)** holding out to be a motor vehicle trader without being registered under this Act, as set out in section 95(1)(b):
+    - **(ii)** holding out to be a motor vehicle trader without being registered under this Act, as set out in section 95(1)﻿(b):
 
     - **(iii)** failing to pay money to a principal, as set out in section 103:
 
-    - **(iv)** entering false information into a record of contracts for sale, as set out in section 105(1)(a):
+    - **(iv)** entering false information into a record of contracts for sale, as set out in section 105(1)﻿(a):
 
-    - **(v)** falsifying any matter recorded in a record of contracts for sale, as set out in section 105(1)(b):
+    - **(v)** falsifying any matter recorded in a record of contracts for sale, as set out in section 105(1)﻿(b):
 
     - **(vi)** making a false statutory declaration, giving a false certificate, or providing false or misleading information, as set out in section 107:
 
@@ -44,12 +44,12 @@
 
 - **(2)** A ban under subsection (1) has effect for a period of 5 years starting on and from the date of the conviction, failure, or matter, as the case may be, for which the ban is imposed by this Act.
 
-- **(3)** For the purposes of this section, if 2 or more convictions are entered against a person's name for offences that arise out of the same set of circumstances, those convictions must be treated as a single conviction towards the number of convictions under subsection (1)(a) for which a ban may be imposed by this Act.
+- **(3)** For the purposes of this section, if 2 or more convictions are entered against a person's name for offences that arise out of the same set of circumstances, those convictions must be treated as a single conviction towards the number of convictions under subsection (1)﻿(a) for which a ban may be imposed by this Act.
 
 ## History
 
-- Section 68(1)(a)(vi): substituted, on 1 October 2010, by section 14(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 68(1)(a)(vii): added, on 1 October 2010, by section 14(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 68(1)(c): amended, on 1 October 2010, by section 14(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 68(1)(c)(i): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
-- Section 68(1)(c)(i): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 68(1)﻿(a)﻿(vi): substituted, on 1 October 2010, by section 14(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 68(1)﻿(a)﻿(vii): added, on 1 October 2010, by section 14(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 68(1)﻿(c): amended, on 1 October 2010, by section 14(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 68(1)﻿(c)﻿(i): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 68(1)﻿(c)﻿(i): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

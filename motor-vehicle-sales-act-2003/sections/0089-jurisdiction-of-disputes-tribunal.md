@@ -42,8 +42,8 @@
 
 ## History
 
-- Section 89(1)(a)(iii): substituted, on 1 October 2010, by section 16(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 89(1)(a)(iv): added, on 1 October 2010, by section 16(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 89(1)(b)(iii): substituted, on 1 October 2010, by section 16(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 89(1)(b)(iv): added, on 1 October 2010, by section 16(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)﻿(a)﻿(iii): substituted, on 1 October 2010, by section 16(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)﻿(a)﻿(iv): added, on 1 October 2010, by section 16(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)﻿(b)﻿(iii): substituted, on 1 October 2010, by section 16(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)﻿(b)﻿(iv): added, on 1 October 2010, by section 16(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 89(5): added, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).

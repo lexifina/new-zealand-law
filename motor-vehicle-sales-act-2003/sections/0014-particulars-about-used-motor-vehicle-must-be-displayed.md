@@ -2,7 +2,7 @@
 
 - **(1)** A motor vehicle trader who offers or displays a used motor vehicle for sale, or causes or permits a used motor vehicle to be offered or displayed for sale, must ensure that a notice containing the particulars set out in section 15(1) is attached to the vehicle in a prominent position.
 
-- **(1A)** If a motor vehicle is offered or displayed for sale by a motor vehicle trader through a car market operator's facility (as referred to in paragraph (a)(ii) of the definition of car market operator in section 6(1)), the motor vehicle trader complies with the obligation in subsection (1) if the notice is readily accessible (for instance, by a hyperlink) from—
+- **(1A)** If a motor vehicle is offered or displayed for sale by a motor vehicle trader through a car market operator's facility (as referred to in paragraph (a)﻿(ii) of the definition of car market operator in section 6(1)), the motor vehicle trader complies with the obligation in subsection (1) if the notice is readily accessible (for instance, by a hyperlink) from—
 
   - **(a)** the place where the motor vehicle is offered or displayed for sale; and
 

@@ -12,4 +12,4 @@
 
 - **(3)** The failure of an assessor to perform his or her duties does not prevent the adjudicator from making a decision on the application without the input of the assessor.
 
-- **(4)** An adjudicator who is satisfied that it is appropriate to do so may appoint a substitute assessor under section 82(3)(b).
+- **(4)** An adjudicator who is satisfied that it is appropriate to do so may appoint a substitute assessor under section 82(3)﻿(b).

@@ -14,7 +14,7 @@ A company is disqualified from registration if—
 
 - **(d)** the company is in liquidation; or
 
-- **(e)** the name of the company has been removed from the register of companies kept under section 360(1)(a) of the Companies Act 1993; or
+- **(e)** the name of the company has been removed from the register of companies kept under section 360(1)﻿(a) of the Companies Act 1993; or
 
 - **(f)** a person concerned in the management of the company is disqualified from registration in his or her own right under section 24; or
 

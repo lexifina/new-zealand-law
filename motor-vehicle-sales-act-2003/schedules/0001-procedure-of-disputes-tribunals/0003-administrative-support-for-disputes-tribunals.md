@@ -6,7 +6,7 @@
 
   - **(b)** appoint secretaries of the Disputes Tribunal under the State Sector Act 1988 in the numbers that may be required.
 
-- **(2)** One person may be appointed secretary of 2 or more Disputes Tribunals under subclause (1)(b).
+- **(2)** One person may be appointed secretary of 2 or more Disputes Tribunals under subclause (1)﻿(b).
 
 - **(3)** The office of secretary may be held either separately or in conjunction with any other office in the Public Service.
 

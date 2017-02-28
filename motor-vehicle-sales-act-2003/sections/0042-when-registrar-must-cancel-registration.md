@@ -10,7 +10,7 @@
 
   - **(d)** has ceased to carry on the business of motor vehicle trading.
 
-- **(1A)** Subsection (1)(c) does not apply in respect of a motor vehicle trader who is disqualified from registration by virtue only of the making of a property order under section 30 of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders).
+- **(1A)** Subsection (1)﻿(c) does not apply in respect of a motor vehicle trader who is disqualified from registration by virtue only of the making of a property order under section 30 of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders).
 
 - **(1B)** The Registrar must cancel the registration of a motor vehicle trader that is a company if the Registrar is satisfied that any person concerned in the management of the company is disqualified from registration under this Act.
 

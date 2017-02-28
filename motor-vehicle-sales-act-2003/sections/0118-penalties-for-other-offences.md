@@ -8,9 +8,9 @@
 
 - **(2)** The provisions are—
 
-  - **(a)** section 95(1)(a) (which relates to carrying on the business of motor vehicle trading without being registered under this Act):
+  - **(a)** section 95(1)﻿(a) (which relates to carrying on the business of motor vehicle trading without being registered under this Act):
 
-  - **(b)** section 95(1)(b) (which relates to holding out to be a motor vehicle trader without being registered under this Act):
+  - **(b)** section 95(1)﻿(b) (which relates to holding out to be a motor vehicle trader without being registered under this Act):
 
   - **(c)** section 96 (which relates to a person participating in the business of motor vehicle trading while banned by this Act from doing so):
 
@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 118(2)(f): substituted, on 1 October 2010, by section 23 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 118(2)(g): repealed, on 1 October 2010, by section 23 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 118(2)﻿(f): substituted, on 1 October 2010, by section 23 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 118(2)﻿(g): repealed, on 1 October 2010, by section 23 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

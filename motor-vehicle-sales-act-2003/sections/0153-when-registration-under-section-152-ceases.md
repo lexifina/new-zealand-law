@@ -2,7 +2,7 @@
 
 Unless a person referred to in section 152(1) earlier registers under this Act, the registration under that section ceases,—
 
-- **(a)** in the case of a person referred to in section 152(1)(a),—
+- **(a)** in the case of a person referred to in section 152(1)﻿(a),—
 
   - **(i)** if that person complies with section 152(2), on the later of the following dates:
 

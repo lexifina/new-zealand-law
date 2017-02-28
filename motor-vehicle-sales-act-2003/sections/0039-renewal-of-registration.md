@@ -4,9 +4,9 @@
 
 - **(1A)** The application for renewal must—
 
-  - **(a)** set out (with any necessary modifications) all the information specified in section 32(1) and (2)(a); and
+  - **(a)** set out (with any necessary modifications) all the information specified in section 32(1) and (2)﻿(a); and
 
-  - **(b)** be accompanied by the prescribed fee (which is the same as the fee for registration under section 31(2)(b), unless a separate fee is prescribed); and
+  - **(b)** be accompanied by the prescribed fee (which is the same as the fee for registration under section 31(2)﻿(b), unless a separate fee is prescribed); and
 
   - **(c)** be accompanied by the levy imposed under section 143 (if any); and
 
@@ -22,7 +22,7 @@
 
   - **(b)** that the contents of the application are true and accurate.
 
-- **(1C)** The application for renewal may be accompanied by a statutory declaration of the kind referred to in section 40A(3)(b), made by a person concerned in the management of the company, if the person has previously supplied only a certificate under section 40A(4).
+- **(1C)** The application for renewal may be accompanied by a statutory declaration of the kind referred to in section 40A(3)﻿(b), made by a person concerned in the management of the company, if the person has previously supplied only a certificate under section 40A(4).
 
 - **(2)** Sections 33 to 38 apply to an application for renewal of registration as if the application were an application for registration, except that—
 

@@ -18,4 +18,4 @@
 
   - **(b)** the respondent may appear and give evidence or call witnesses; and
 
-  - **(c)** any person referred to in subsection (1)(b)(iii) may also appear and be heard.
+  - **(c)** any person referred to in subsection (1)﻿(b)﻿(iii) may also appear and be heard.

@@ -1,6 +1,6 @@
 # Section 69: Power to ban certain persons from participating in business of motor vehicle trading
 
-- **(1)** A District Court may, on the application of any person, make an order banning any person from participating in the business of motor vehicle trading if—
+- **(1)** The District Court may, on the application of any person, make an order banning any person from participating in the business of motor vehicle trading if—
 
   - **(a)** both of the following circumstances apply:
 
@@ -10,7 +10,7 @@
 
   - **(b)** the District Court considers that there is sufficient evidence to indicate that the person is not a fit and proper person to participate in the business of motor vehicle trading.
 
-- **(2)** Every application to a District Court under this section must be made by an originating application.
+- **(2)** Every application to the District Court under this section must be made by an originating application.
 
 - **(3)** A ban under this section has effect from the date on which the order is made even though an appeal may have been lodged under section 72.
 
@@ -25,3 +25,8 @@
   - **(d)** cancelled or varied at any time by the District Court.
 
 - **(5)** As soon as practicable after an order is made, the Registrar of the District Court must send a copy of the order to the Registrar.
+
+## History
+
+- Section 69(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 69(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

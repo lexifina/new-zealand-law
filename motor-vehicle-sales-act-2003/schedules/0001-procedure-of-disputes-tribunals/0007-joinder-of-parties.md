@@ -14,10 +14,10 @@
 
 - **(3)** For the purposes of this clause, a person has sufficient connection with the proceedings in relation to an application if that person's presence as a party to the proceedings is necessary to enable the Disputes Tribunal to determine effectively and completely the questions arising on the application or to grant the relief that it considers to be due.
 
-- **(4)** A person who is joined as a party under this clause is not to be treated as a party for the purposes of section 90(1)(a).
+- **(4)** A person who is joined as a party under this clause is not to be treated as a party for the purposes of section 90(1)﻿(a).
 
 ## History
 
 - Schedule 1 clause 7(1): amended, on 1 October 2010, by section 24(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Schedule 1 clause 7(2)(aa): inserted, on 1 October 2010, by section 24(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Schedule 1 clause 7(2)﻿(aa): inserted, on 1 October 2010, by section 24(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Schedule 1 clause 7(4): added, on 1 October 2010, by section 24(3) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

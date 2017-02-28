@@ -12,6 +12,6 @@
 
   - **(c)** a person who, immediately before the date of commencement of this Act, was not required to be licensed under the former Act but, with the commencement of this Act, must be registered as a motor vehicle trader under this Act.
 
-- **(2)** A person referred to in subsection (1)(a) must, within 20 working days after receiving a written notice from the Registrar, comply with that notice.
+- **(2)** A person referred to in subsection (1)﻿(a) must, within 20 working days after receiving a written notice from the Registrar, comply with that notice.
 
-- **(3)** For the purposes of subsection (2), the Registrar must, as soon as practicable after the commencement of this Act, request every person referred to in subsection (1)(a), by written notice, to provide the Registrar with the information and other matters required under sections 31 and 32 (except the prescribed application fee referred to in section 31(2)(b)).
+- **(3)** For the purposes of subsection (2), the Registrar must, as soon as practicable after the commencement of this Act, request every person referred to in subsection (1)﻿(a), by written notice, to provide the Registrar with the information and other matters required under sections 31 and 32 (except the prescribed application fee referred to in section 31(2)﻿(b)).

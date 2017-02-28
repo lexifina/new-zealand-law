@@ -2,9 +2,9 @@
 
 - **(1)** This clause applies if—
 
-  - **(a)** the adjudicator does not receive a report within the period referred to in clause 5(2)(a); or
+  - **(a)** the adjudicator does not receive a report within the period referred to in clause 5(2)﻿(a); or
 
-  - **(b)** the adjudicator is notified in accordance with clause 5(2)(b)(ii) that either party requires the matter to be heard by the Disputes Tribunal.
+  - **(b)** the adjudicator is notified in accordance with clause 5(2)﻿(b)﻿(ii) that either party requires the matter to be heard by the Disputes Tribunal.
 
 - **(2)** If this clause applies,—
 

@@ -10,6 +10,6 @@
 
   - **(c)** state that the banned person may, within 10 working days after the date of the notice, make written representations to the Registrar as to why that person's name should not be so recorded.
 
-- **(3)** If, after considering any representations made under subsection (2)(c), the Registrar is satisfied that there are no reasons why the person's name should not be recorded on the list, the Registrar must record the person's name and give written notice to the person accordingly.
+- **(3)** If, after considering any representations made under subsection (2)﻿(c), the Registrar is satisfied that there are no reasons why the person's name should not be recorded on the list, the Registrar must record the person's name and give written notice to the person accordingly.
 
 - **(4)** This section is subject to section 45.
