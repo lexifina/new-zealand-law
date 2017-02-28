@@ -40,12 +40,12 @@ provided that the judgment shall not be enforced so long as, under this Part and
 
 - Section 4(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 4(1) proviso paragraph (b): amended, on 13 March 1992, by section 5(1) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
-- Section 4(2): amended, on 13 March 1992, by section 5(2)(c) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 4(2): amended, on 13 March 1992, by section 5(2)﻿(c) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 4(2): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 4(2)(a): amended, on 13 March 1992, by section 5(2)(a) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
-- Section 4(2)(d): amended, on 13 March 1992, by section 5(2)(b) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
-- Section 4(2)(d): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 4(2) proviso: amended, on 13 March 1992, by section 5(2)(d) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 4(2)﻿(a): amended, on 13 March 1992, by section 5(2)﻿(a) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 4(2)﻿(d): amended, on 13 March 1992, by section 5(2)﻿(b) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 4(2)﻿(d): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 4(2) proviso: amended, on 13 March 1992, by section 5(2)﻿(d) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 4(2A): inserted, on 13 March 1992, by section 5(3) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 4(3): replaced, on 13 March 1992, by section 5(4) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 4(4): amended, on 13 March 1992, by section 5(5) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).

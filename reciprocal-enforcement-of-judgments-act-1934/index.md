@@ -39,4 +39,4 @@
 - [Section 11: Issue of certificates of judgments obtained in New Zealand](sections/0011-issue-of-certificates-of-judgments-obtained-in-new-zealand.md)
 - [Section 11A: Application of Legislation Act 2012 to orders](sections/0011a-application-of-legislation-act-2012-to-orders.md)
 - [Section 12: Repeal and savings](sections/0012-repeal-and-savings.md)
-- [Section 13: Section 56 of Judicature Act 1908 modified](sections/0013-section-56-of-judicature-act-1908-modified.md)
+- [Section 13: Section 172 of Senior Courts Act 2016 modified](sections/0013-section-172-of-senior-courts-act-2016-modified.md)

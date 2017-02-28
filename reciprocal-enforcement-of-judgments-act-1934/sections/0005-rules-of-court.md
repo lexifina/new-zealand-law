@@ -19,4 +19,4 @@
 ## History
 
 - Section 5(1): amended, on 1 January 1986, pursuant to section 12(1) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
-- Section 5(1)(e): replaced, on 13 March 1992, by section 6 of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 5(1)﻿(e): replaced, on 13 March 1992, by section 6 of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
