@@ -20,8 +20,6 @@ Paragraph (d) of definition of *National Preventive Mechanism* in section 16: re
 
 - **(d)** the Registrar of the Court Martial of New Zealand appointed under section 79 of the Court Martial Act 2007:
 
-.
-
 ### Defamation Act 1992 (1992 No 105)
 
 Definition of *Court* in Part 3 of Schedule 1: omit a court martial and substitute the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007.
@@ -31,8 +29,6 @@ Definition of *Court* in Part 3 of Schedule 1: omit a court martial and substitu
 Item (8) in Part 4 of the Schedule: repeal and substitute:
 
 - **(8)** the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007:
-
-.
 
 ### Geneva Conventions Act 1958 (1958 No 19)
 
@@ -46,8 +42,6 @@ Section 14(2)﻿(a): repeal and substitute:
 
 - **(a)** a conviction of an offence by a court of competent jurisdiction, the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007, or a disciplinary officer acting under Part 5 of the Armed Forces Discipline Act 1971; or
 
-.
-
 ### Judicature Act 1908 (1908 No 89)
 
 Section 58D(4)﻿(c): omit Courts in each place where it appears and substitute in each case Court.
@@ -58,23 +52,17 @@ Definition of *Head of Bench* in section 5: insert after paragraph (d):
 
 - **(eaa)** in relation to the Court Martial, the Judge Advocate General:
 
-.
-
 Paragraph (e) of the definition of *Head of Bench* in section 5: omit Courts and substitute Court.
 
 Paragraph (a) of the definition of *Judge* in section 5: insert the following subparagraph after subparagraph (iv):
 
 - **(iva)** a Judge of the Court Martial; or
 
-.
-
 ### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
 Section 47(b): repeal and substitute:
 
 - **(b)** section 68 of the Court Martial Act 2007; or
-
-.
 
 ### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
 
@@ -86,15 +74,11 @@ Definition of *Court* in section 2(1): repeal and substitute:
 
 - **(b)** as the case may be, the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007 when acting under Part 10 of the Armed Forces Discipline Act 1971
 
-.
-
 ### Oaths and Declarations Act 1957 (1957 No 88)
 
 Section 22(2): insert after paragraph (a):
 
 - **(aaa)** in the case of a Judge of the Court Martial, by the Judge Advocate General or a Judge of the High Court:
-
-.
 
 Schedule 2: insert after the item relating to the Judges of the High Court:
 
@@ -105,8 +89,6 @@ The Judges of the Court Martial.
 Section 4: insert in its appropriate alphabetical order:
 
 **Court Martial** means the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007
-
-.
 
 Paragraph (a) of the definition of *service prisoner* in section 4: omit a court-martial and substitute the Court Martial.
 
@@ -122,8 +104,6 @@ Section 35(1)﻿(a): repeal and substitute:
 
 - **(a)** relate to criminal proceedings, proceedings of a disciplinary officer under the Armed Forces Discipline Act 1971, or proceedings of the Court Martial; and
 
-.
-
 Section 35(2)﻿(c): omit court-martial and substitute Court Martial.
 
 Section 35(2)﻿(c): omit section 145 of the Armed Forces Discipline Act 1971 and substitute section 75 of the Court Martial Act 2007.
@@ -137,8 +117,6 @@ Heading to section 37: omit *court-martial* and substitute *Court Martial*.
 Section 12B(1): insert after paragraph (b):
 
 - **(ba)** the Chief Judge of the Court Martial and the other Judges of the Court Martial; and
-
-.
 
 Schedule 4: add the following item:
 
