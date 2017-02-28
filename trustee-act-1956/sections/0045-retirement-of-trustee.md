@@ -2,7 +2,7 @@
 
 - **(1)** Where there are 2 or more trustees—
 
-  - **(a)** if one of them by deed declares that he is desirous of being discharged from the trust, and
+  - **(a)** if one of them by deed declares that he is desirous of being discharged from the trust; and
 
   - **(b)** if his co-trustees and such other person (if any) as is empowered to appoint trustees by deed consent to the discharge of the trustee, and to the vesting of the trust property in the co-trustees alone—
 

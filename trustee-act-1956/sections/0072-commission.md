@@ -24,7 +24,7 @@
 
 - **(3)** Where the court allows a commission or percentage under this section in any case in which 2 or more persons are or have been the trustees, whether acting at the same time or at different times, the amount so allowed shall be apportioned among the trustees as they mutually agree; and if there is no such agreement the court may, in its discretion, apportion the total amount allowed among the trustees in such manner as it thinks fit, and, in particular, may divide the amount in unequal shares or may make the allowance to 1 or more of the trustees to the exclusion of the other or others.
 
-- **(4)** Rules may from time to time be made in the manner prescribed by the Judicature Act 1908 for carrying the provisions of this section into effect.
+- **(4)** Rules may from time to time be made in the manner prescribed by the Senior Courts Act 2016 for carrying the provisions of this section into effect.
   The Executors Commission Rules 1935 and the Executors Commission Rules 1935, Amendment No 1, so far as they were in force on 31 December 1956, shall continue and have effect as if they had been made under this subsection and as if this section had been in force when they were made, and may be amended or revoked accordingly.
 
 ## History
@@ -34,3 +34,4 @@
 - Section 72(1A): inserted, on 6 April 1974, by section 13(1) of the Trustee Amendment Act 1974 (1974 No 15).
 - Section 72(2): replaced, on 6 April 1974, by section 13(1) of the Trustee Amendment Act 1974 (1974 No 15).
 - Section 72(3): amended, on 6 April 1974, by section 13(2)﻿(b) of the Trustee Amendment Act 1974 (1974 No 15).
+- Section 72(4): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
