@@ -4,7 +4,7 @@
 
 - **(2)** In considering an appeal,—
 
-  - **(a)** a District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the Court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the Court; and
+  - **(a)** the District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the Court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the Court; and
 
   - **(b)** the Court may—
 
@@ -12,6 +12,11 @@
 
     - **(ii)** refer the matter back to the RUC collector with directions to reconsider the whole or any part of the matter.
 
-- **(3)** Except as provided in this section, the appeal must be made and determined in accordance with the District Courts Act 1947 and the District Courts Rules 2009.
+- **(3)** Except as provided in this section, the appeal must be made and determined in accordance with the District Court Act 2016 and the District Court Rules 2014.
 
 - **(4)** Subject to sections 70 and 71, the decision of the District Court on an appeal under section 68 is final.
+
+## History
+
+- Section 69(2)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 69(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
