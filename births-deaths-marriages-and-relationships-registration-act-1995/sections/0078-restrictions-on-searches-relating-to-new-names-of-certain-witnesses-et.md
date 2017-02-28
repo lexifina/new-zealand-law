@@ -12,7 +12,7 @@
 
   - **(d)** was born more than 120 years ago.
 
-- **(3)** Except as provided in subsection (2), the Registrar-General shall not permit any person to inspect, or obtain a copy of or print-out of any information contained in, the document, except on the order of a Family Court, a District Court, or the High Court, made—
+- **(3)** Except as provided in subsection (2), the Registrar-General shall not permit any person to inspect, or obtain a copy of or print-out of any information contained in, the document, except on the order of the Family Court, the District Court, or the High Court, made—
 
   - **(a)** for the purposes of a prosecution for making a false statement; or
 
@@ -24,9 +24,9 @@
 
 - **(5)** However, the Registrar-General may do so only if he or she has the written approval of—
 
-  - **(a)** the Commissioner of Police, in the case of a new identity created as the result of a request made under section 65(1)(a); or
+  - **(a)** the Commissioner of Police, in the case of a new identity created as the result of a request made under section 65(1)﻿(a); or
 
-  - **(b)** the Director of Security, in the case of a new identity created as the result of a request made under section 65(1)(b).
+  - **(b)** the Director of Security, in the case of a new identity created as the result of a request made under section 65(1)﻿(b).
 
 - **(6)** Subsections (7) and (8) apply if a person requests, under this Act, birth information, death information, marriage information, civil union information, or name change information of a person for whom a new identity has been created.
 
@@ -36,9 +36,9 @@
 
   - **(b)** also notify—
 
-    - **(i)** the Commissioner of Police, if the new identity was created as a result of a request under section 65(1)(a); or
+    - **(i)** the Commissioner of Police, if the new identity was created as a result of a request under section 65(1)﻿(a); or
 
-    - **(ii)** the Director of Security, if the new identity was created as a result of a request under section 65(1)(b).
+    - **(ii)** the Director of Security, if the new identity was created as a result of a request under section 65(1)﻿(b).
 
 - **(8)** The Registrar-General may also inform the person who has the new identity and the Commissioner of Police or the Director of Security (whichever is notified under subsection (7)) of the following information:
 
@@ -52,7 +52,8 @@
 
 ## History
 
-- Section 78(3)(b): amended, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
+- Section 78(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 78(3)﻿(b): amended, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
 - Section 78(4): substituted, on 24 January 2009, by section 28 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78(5): added, on 24 January 2009, by section 28 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78(6): added, on 24 January 2009, by section 28 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

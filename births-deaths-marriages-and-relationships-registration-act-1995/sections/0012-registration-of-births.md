@@ -21,5 +21,5 @@
 - Section 12(1): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 12(1): amended, on 21 April 2005, by section 16 of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 12(2): amended, on 21 April 2005, by section 16 of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 12(2)(a): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 12(2)(b): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 12(2)﻿(a): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 12(2)﻿(b): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

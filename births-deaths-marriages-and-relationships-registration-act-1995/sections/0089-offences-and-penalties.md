@@ -44,9 +44,9 @@
 
   - **(h)** for a purpose contemplated by this Act, provides any means of identification knowing that it is false or having reason to suspect that it has been forged or falsified.
 
-- **(2)** Every person who commits an offence against subsection (1)(a) or subsection (1)(b) or subsection (1)(c) shall be liable on conviction to imprisonment for a term not exceeding 5 years.
+- **(2)** Every person who commits an offence against subsection (1)﻿(a) or subsection (1)﻿(b) or subsection (1)﻿(c) shall be liable on conviction to imprisonment for a term not exceeding 5 years.
 
-- **(2A)** A person who commits an offence against subsection (1)(g) or (h) is liable, on conviction, to a term of imprisonment not exceeding 3 months or a fine not exceeding $10,000, or both.
+- **(2A)** A person who commits an offence against subsection (1)﻿(g) or (h) is liable, on conviction, to a term of imprisonment not exceeding 3 months or a fine not exceeding $10,000, or both.
 
 - **(3)** A person who commits any other offence against this Act is liable, on conviction, to a fine not exceeding—
 
@@ -58,14 +58,14 @@
 
     - **(i)** a contravention of or failure to comply with a provision of this Act other than section 42, 78F(7), or 78I; or
 
-    - **(ii)** an offence against any of subsection (1)(d) to (f).
+    - **(ii)** an offence against any of subsection (1)﻿(d) to (f).
 
 - **(4)** Nothing in this section derogates from section 150 of the Crimes Act 1961.
 
 ## History
 
-- Section 89(1)(g): added, on 24 January 2009, by section 39(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 89(1)(h): added, on 24 January 2009, by section 39(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 89(1)﻿(g): added, on 24 January 2009, by section 39(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 89(1)﻿(h): added, on 24 January 2009, by section 39(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 89(2): amended, on 24 January 2009, by section 39(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89(2A): inserted, on 24 January 2009, by section 39(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

@@ -1,6 +1,6 @@
 # Section 63: Birth certificates for adopted persons
 
-- **(1)** Except as provided in section 11(4)(a) of the Adult Adoption Information Act 1985, no birth certificate shall be provided in respect of an adopted person unless it has been requested—
+- **(1)** Except as provided in section 11(4)﻿(a) of the Adult Adoption Information Act 1985, no birth certificate shall be provided in respect of an adopted person unless it has been requested—
 
   - **(a)** by reference to the names most recently included in the registration of the person's birth under section 24 or section 25 of this Act, or under a corresponding provision of a former Act (not being names derived from an adoption that has been discharged); or
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 63(1)(b): substituted, on 24 January 2009, by section 22 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 63(1)﻿(b): substituted, on 24 January 2009, by section 22 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

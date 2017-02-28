@@ -24,7 +24,7 @@
 
 - **(6A)** Sections 74 and 75 apply to information provided by the Registrar under subsection (5).
 
-- **(7)** Nothing in this section limits or affects the provisions of sections 48(3)(b) and 50.
+- **(7)** Nothing in this section limits or affects the provisions of sections 48(3)﻿(b) and 50.
 
 ## History
 

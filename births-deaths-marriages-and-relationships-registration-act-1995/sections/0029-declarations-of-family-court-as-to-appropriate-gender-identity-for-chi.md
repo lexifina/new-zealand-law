@@ -1,6 +1,6 @@
 # Section 29: Declarations of Family Court as to appropriate gender identity for children
 
-- **(1)** Subject to subsections (3) and (4), a Family Court may, on the application of the guardian of an eligible child (the *child*), declare—
+- **(1)** Subject to subsections (3) and (4), the Family Court may, on the application of the guardian of an eligible child (the *child*), declare—
 
   - **(a)** that it is in the child's best interests to be brought up as a person of a sex specified in the application (in subsection (3) referred to as the *nominated sex*); and
 
@@ -42,6 +42,7 @@
 
 ## History
 
+- Section 29(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 29(1): amended, on 24 January 2009, by section 17(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 29(2): substituted, on 24 January 2009, by section 17(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 29(3)(a): amended, on 24 January 2009, by section 17(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 29(3)﻿(a): amended, on 24 January 2009, by section 17(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

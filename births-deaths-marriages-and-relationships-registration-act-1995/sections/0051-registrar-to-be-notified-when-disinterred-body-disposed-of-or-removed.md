@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 51(2)(b): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).
-- Section 51(3)(c): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).
+- Section 51(2)﻿(b): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).
+- Section 51(3)﻿(c): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).

@@ -22,7 +22,7 @@
 
     - **(iii)** ensure that 1 form is given, sent, or posted to the registering officer of the Society of Friends or, as the case may require, the registering officer of the exempt religious body; and
 
-  - **(b)** as soon as is practicable after receiving a form under paragraph (a)(iii) or subsection (4), the registering officer of the Society of Friends or, as the case may require, the registering officer of the exempt religious body must give, send, or post it to a Registrar.
+  - **(b)** as soon as is practicable after receiving a form under paragraph (a)﻿(iii) or subsection (4), the registering officer of the Society of Friends or, as the case may require, the registering officer of the exempt religious body must give, send, or post it to a Registrar.
 
 - **(2A)** In subsection (2), *exempt religious body* has the same meaning as in section 32A(5) of the Marriage Act 1955.
 
@@ -42,9 +42,9 @@
 
 ## History
 
-- Section 55(1)(a)(ii): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 55(1)﻿(a)﻿(ii): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 55(2): substituted, on 1 January 2002, by section 46 of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 55(2)(a): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
-- Section 55(2)(a)(ii): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 55(2)﻿(a): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 55(2)﻿(a)﻿(ii): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 55(2A): inserted, on 1 January 2002, by section 46 of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 55(3)(a)(ii): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 55(3)﻿(a)﻿(ii): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).

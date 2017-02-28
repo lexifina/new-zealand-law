@@ -8,7 +8,7 @@
 
   - **(c)** a person who satisfies the Registrar-General that access is required for a purpose consistent with the purpose of recording information under this Act that cannot be met by obtaining a certificate or print-out.
 
-- **(2)** However, a person described in subsection (1)(a) may not inspect or obtain a copy of information from a register, or an index to a register, that is regarded by the Registrar-General as a source document because it is maintained in documentary form and was created before 1 January 1998.
+- **(2)** However, a person described in subsection (1)﻿(a) may not inspect or obtain a copy of information from a register, or an index to a register, that is regarded by the Registrar-General as a source document because it is maintained in documentary form and was created before 1 January 1998.
 
 ## History
 

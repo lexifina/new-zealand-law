@@ -34,7 +34,7 @@
 
   - **(c)** use or disclose the information for a purpose other than the purpose specified in the agreement.
 
-- **(8)** Subsection (7)(b) does not prevent the other party that obtains information under this section from placing the information on an Internet site that is not generally available to members of the public if the Registrar-General so agrees.
+- **(8)** Subsection (7)﻿(b) does not prevent the other party that obtains information under this section from placing the information on an Internet site that is not generally available to members of the public if the Registrar-General so agrees.
 
 ## History
 

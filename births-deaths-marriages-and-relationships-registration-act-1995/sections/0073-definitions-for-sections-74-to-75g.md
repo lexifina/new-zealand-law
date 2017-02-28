@@ -4,7 +4,7 @@ In sections 74 to 75G,—
 
 **access register** means the access register required to be kept under section 75D(1)
 
-**non-disclosure direction** means a direction described in section 75A(2)(b)
+**non-disclosure direction** means a direction described in section 75A(2)﻿(b)
 
 **personal representative**, in relation to a person, means,—
 

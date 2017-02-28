@@ -52,6 +52,6 @@
 
 ## History
 
-- Section 50(1)(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 50(2)(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 50(2)(f): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 50(1)﻿(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 50(2)﻿(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 50(2)﻿(f): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

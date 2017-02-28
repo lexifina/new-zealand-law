@@ -15,4 +15,4 @@
 ## History
 
 - Section 78D: inserted, on 24 January 2009, by section 30 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 78D(4)(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 78D(4)﻿(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

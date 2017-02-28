@@ -22,7 +22,7 @@
 
 - **(4)** The Registrar-General shall include a name or combination of names in the information recorded under this Act or a former Act relating to a person's birth (or direct a Registrar to do so) unless, in the Registrar-General's opinion, it is undesirable in the public interest for the person to bear it.
 
-- **(5)** Any person affected by a decision of the Registrar-General to decline to include any name or combination of names in the information recorded under this Act or a former Act relating to a birth, or to decline to direct a Registrar to do so, may, within 28 days of receiving written notice that the Registrar-General has so declined, appeal against the decision to the Family Court nearest the Registrar-General's office.
+- **(5)** Any person affected by a decision of the Registrar-General to decline to include any name or combination of names in the information recorded under this Act or a former Act relating to a birth, or to decline to direct a Registrar to do so, may, within 28 days of receiving written notice that the Registrar-General has so declined, appeal against the decision to the office of the Family Court nearest the Registrar-General's office.
 
 - **(6)** On an appeal under subsection (5), the Family Court shall, unless satisfied that it is undesirable in the public interest for the person concerned to bear the name or combination of names concerned, direct the Registrar concerned to include the name or combination of names in the information recorded under this Act or a former Act in respect of the person's birth.
 
@@ -42,5 +42,6 @@
 
 ## History
 
-- Section 18(1)(b)(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 18(1)(b)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 18(1)﻿(b)﻿(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 18(1)﻿(b)﻿(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 18(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

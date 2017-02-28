@@ -10,7 +10,7 @@
 
   - **(a)** has received from a party to a service marriage, or a descendant of the parties to a service marriage, or some other person on behalf of such a party or descendant,—
 
-    - **(i)** an original record of information relating to the marriage recorded under section 55(3)(a), purporting to be signed by the person who solemnised it; or
+    - **(i)** an original record of information relating to the marriage recorded under section 55(3)﻿(a), purporting to be signed by the person who solemnised it; or
 
     - **(ii)** an original certificate of its solemnisation under section 45(1) of the Marriage Act 1955 (or a corresponding provision of a former Act), containing information relating to it and purporting to be signed by the person who solemnised it; or
 

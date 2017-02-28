@@ -20,9 +20,9 @@
 
 - **(5)** The Registrar-General must adopt appropriate procedures to ensure that, if the request is made by the person’s personal representative, the personal representative has the written authority of that person or is otherwise properly authorised by that person.
 
-- **(6)** Subsection (2)(a) is subject to section 75E.
+- **(6)** Subsection (2)﻿(a) is subject to section 75E.
 
-- **(7)** Subsection (2)(b) is subject to sections 75F and 75G.
+- **(7)** Subsection (2)﻿(b) is subject to sections 75F and 75G.
 
 ## History
 

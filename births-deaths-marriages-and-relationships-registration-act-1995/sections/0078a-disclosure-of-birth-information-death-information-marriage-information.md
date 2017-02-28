@@ -8,7 +8,7 @@
 
 - **(4)** The Registrar-General may disclose birth information, death information, marriage information, civil union information, and name change information to the chief executive under this section only in accordance with Schedule 1A and an agreement entered into under subsection (2).
 
-- **(4A)** Sections 74, 75A(2)(b), 75B(2), and 75D(2) do not apply if this section applies.
+- **(4A)** Sections 74, 75A(2)﻿(b), 75B(2), and 75D(2) do not apply if this section applies.
 
 - **(5)** In this section, **specified agency** has the meaning given to it by section 97 of the Privacy Act 1993.
 

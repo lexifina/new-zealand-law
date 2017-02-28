@@ -64,7 +64,7 @@
 
   - **(b)** 120 years has passed since the birth of the person to whom the information relates.
 
-- **(8)** Except as provided in subsections (6) and (7), the Registrar-General shall not permit a person to inspect any document containing information to which subsection (2) or subsection (3) or subsection (4) applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, except on the order of a Family Court, a District Court, or the High Court, made—
+- **(8)** Except as provided in subsections (6) and (7), the Registrar-General shall not permit a person to inspect any document containing information to which subsection (2) or subsection (3) or subsection (4) applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, except on the order of the Family Court, the District Court, or the High Court, made—
 
   - **(a)** for the purposes of a prosecution for making a false statement; or
 
@@ -84,5 +84,6 @@
 
 ## History
 
-- Section 77(8)(c): amended, on 28 July 1997, by section 5 of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
-- Section 77(9)(a): amended, on 28 July 1997, by section 5 of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 77(8): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 77(8)﻿(c): amended, on 28 July 1997, by section 5 of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 77(9)﻿(a): amended, on 28 July 1997, by section 5 of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).

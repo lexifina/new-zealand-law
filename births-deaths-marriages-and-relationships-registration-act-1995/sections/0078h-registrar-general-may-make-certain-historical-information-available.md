@@ -68,9 +68,9 @@
 
     - **(v)** the registration number.
 
-- **(4)** Subsection (3) is subject to sections 75A(2)(b) and 75B(2).
+- **(4)** Subsection (3) is subject to sections 75A(2)﻿(b) and 75B(2).
 
-- **(5)** If this section applies, sections 74(2)(e) and (3) and 75D(2) do not apply.
+- **(5)** If this section applies, sections 74(2)﻿(e) and (3) and 75D(2) do not apply.
 
 ## History
 

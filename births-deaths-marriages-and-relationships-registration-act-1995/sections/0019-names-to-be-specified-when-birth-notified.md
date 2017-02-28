@@ -16,7 +16,7 @@
 
     - **(ii)** a Registrar has declined to include any name or names in the information recorded under this Act relating to a birth, and the Registrar-General has declined to direct the Registrar to do so; and
 
-  - **(b)** a Family Court has not determined that the name or names whose inclusion has been declined should be included,—
+  - **(b)** the Family Court has not determined that the name or names whose inclusion has been declined should be included,—
 
   the question of whether or not subsection (1) has been complied with must be determined as if the name or names whose inclusion has been declined had not been specified.
 
@@ -24,3 +24,4 @@
 
 - Section 19(1): substituted, on 24 January 2009, by section 12(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 19(3): amended, on 24 January 2009, by section 12(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 19(3)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

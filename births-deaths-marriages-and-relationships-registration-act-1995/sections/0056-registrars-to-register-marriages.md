@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 56(1)(a): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 56(2)(a): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 56(2)(c): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 56(1)﻿(a): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 56(2)﻿(a): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 56(2)﻿(c): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

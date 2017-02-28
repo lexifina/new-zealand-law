@@ -31,5 +31,5 @@
 ## History
 
 - Section 9: substituted, on 24 January 2009, by section 10 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 9(1)(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 9(2)(ba): inserted, on 7 July 2010, by section 6 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
+- Section 9(1)﻿(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 9(2)﻿(ba): inserted, on 7 July 2010, by section 6 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).

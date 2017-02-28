@@ -22,7 +22,7 @@
 
     - **(iii)** a copy of a deed poll executed and filed in an office of the High Court before 1 September 1995 and certified by a Registrar of the court in which it was filed.
 
-- **(3)** The eligible person or the guardian of the eligible person must declare, in the statutory declaration provided under subsection (2)(c)(i),—
+- **(3)** The eligible person or the guardian of the eligible person must declare, in the statutory declaration provided under subsection (2)﻿(c)﻿(i),—
 
   - **(a)** an intention to abandon (and to adopt some other names instead of) the names most recently included in—
 
@@ -40,7 +40,7 @@
 
     - **(iii)** a record of a name change deposited with a foreign registration authority.
 
-- **(3A)** The Registrar-General may require a person before whom the statutory declaration referred to in subsection (2)(c)(i) is made—
+- **(3A)** The Registrar-General may require a person before whom the statutory declaration referred to in subsection (2)﻿(c)﻿(i) is made—
 
   - **(a)** to verify the identity of the eligible person or the guardian of the eligible person, or both, in a manner specified by the Registrar-General; and
 
@@ -48,7 +48,7 @@
 
 - **(4)** A birth certificate, or some other certificate or evidence, that satisfies the Registrar-General of the date and place of the eligible person’s birth and the status of any other person making the application as the eligible person’s guardian must also be provided to the Registrar-General if the eligible person’s birth is not registered.
 
-- **(4A)** The Registrar-General may require a person applying for registration of a name change to provide, with the standard form referred to in subsection (2)(a) or separately, any means of identification that is reasonably necessary to confirm the identity of the eligible person or the guardian of the eligible person, or both.
+- **(4A)** The Registrar-General may require a person applying for registration of a name change to provide, with the standard form referred to in subsection (2)﻿(a) or separately, any means of identification that is reasonably necessary to confirm the identity of the eligible person or the guardian of the eligible person, or both.
 
 - **(5)** The Registrar-General must, at the option of the eligible person or the guardian of the eligible person, return or destroy the certificate or evidence provided under subsection (4) or (4A).
 

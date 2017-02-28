@@ -16,4 +16,4 @@
 
 - Section 11(1): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 11(2): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 11(3)(a): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 11(3)﻿(a): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

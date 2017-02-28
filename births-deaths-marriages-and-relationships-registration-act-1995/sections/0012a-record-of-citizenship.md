@@ -19,4 +19,4 @@
 - Section 12A: inserted, on 21 April 2005, by section 16 of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 12A(1): amended, on 7 July 2010, by section 7(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
 - Section 12A(2): amended, on 7 July 2010, by section 7(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
-- Section 12A(3)(b): substituted, on 7 July 2010, by section 7(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
+- Section 12A(3)﻿(b): substituted, on 7 July 2010, by section 7(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).

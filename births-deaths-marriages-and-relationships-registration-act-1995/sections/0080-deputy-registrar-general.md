@@ -12,8 +12,8 @@
 
   has and may exercise and perform all the powers, functions, and duties of the Registrar-General.
 
-- **(4)** The fact that a Deputy Registrar-General exercises or performs any power, function, or duty of the Registrar-General is conclusive evidence of the Deputy Registrar-General's authority to do so; and no authority given under subsection (3)(b), and no act done by a Deputy Registrar-General under any such authority or under subsection (2) or subsection (3), shall in any proceedings be questioned on the ground that the occasion for the giving of the authority had not arisen or had ceased, or that the act was contrary to a direction of the Registrar-General.
+- **(4)** The fact that a Deputy Registrar-General exercises or performs any power, function, or duty of the Registrar-General is conclusive evidence of the Deputy Registrar-General's authority to do so; and no authority given under subsection (3)﻿(b), and no act done by a Deputy Registrar-General under any such authority or under subsection (2) or subsection (3), shall in any proceedings be questioned on the ground that the occasion for the giving of the authority had not arisen or had ceased, or that the act was contrary to a direction of the Registrar-General.
 
 ## History
 
-- Section 80(3)(b): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 80(3)﻿(b): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

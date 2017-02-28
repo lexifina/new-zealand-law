@@ -1,6 +1,6 @@
 # Section 75B: Effect and duration of non-disclosure direction
 
-- **(1)** This section applies if the Registrar-General complies with a request under section 75A(2)(b) for a non-disclosure direction in respect of a person’s birth information, marriage information, civil union information, or name change information.
+- **(1)** This section applies if the Registrar-General complies with a request under section 75A(2)﻿(b) for a non-disclosure direction in respect of a person’s birth information, marriage information, civil union information, or name change information.
 
 - **(2)** During the period in which the non-disclosure direction is in force, a Registrar—
 
@@ -26,7 +26,7 @@
 
   - **(a)** to withdraw the direction; or
 
-  - **(b)** on 1 or more prescribed grounds, to reinstate the direction after it has been withdrawn or after the prescribed period referred to in subsection (3)(a) has expired.
+  - **(b)** on 1 or more prescribed grounds, to reinstate the direction after it has been withdrawn or after the prescribed period referred to in subsection (3)﻿(a) has expired.
 
 - **(5)** Section 75A(3) to (5) applies with any necessary modifications to a request under subsection (4).
 

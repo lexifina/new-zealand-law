@@ -6,7 +6,7 @@
 
   - **(b)** the person's birth information does not include information about a parent of the person as determined under that Act, or includes information about a person purporting to be a parent but who is not a parent in terms of that Act.
 
-- **(2)** The Registrar-General must amend the birth information by adding or deleting (or both) information described in subsection (1)(b).
+- **(2)** The Registrar-General must amend the birth information by adding or deleting (or both) information described in subsection (1)﻿(b).
 
 - **(3)** In this section, **AHR procedure** has the same meaning as in section 15 of the Status of Children Act 1969.
 

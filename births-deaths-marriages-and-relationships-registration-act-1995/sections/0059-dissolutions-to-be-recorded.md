@@ -8,7 +8,7 @@
 
   - **(c)** an order declaring a marriage to be void *ab initio*,—
 
-  under the Family Proceedings Act 1980, the Registrar of the Family Court concerned shall forthwith send to the Registrar-General a certificate of the order; and the Registrar-General shall record the information it contains as part of the information recorded under this Act or a former Act relating to the marriage.
+  under the Family Proceedings Act 1980, the Registrar of the office of the Family Court concerned shall forthwith send to the Registrar-General a certificate of the order; and the Registrar-General shall record the information it contains as part of the information recorded under this Act or a former Act relating to the marriage.
 
 - **(2)** The Registrar-General may record, as part of the information recorded under this Act or a former Act relating to a marriage, any information contained in—
 
@@ -18,4 +18,5 @@
 
 ## History
 
+- Section 59(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 59(1): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

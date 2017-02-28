@@ -18,9 +18,9 @@
 
 - **(3)** The Registrar-General must include additional information described in subsection (5) in the birth information of an adopted person if an application—
 
-  - **(a)** is made under subsection (4)(a); or
+  - **(a)** is made under subsection (4)﻿(a); or
 
-  - **(b)** is made under subsection (4)(b) and is accompanied by the adopted person's written consent if he or she is 16 or 17 years of age.
+  - **(b)** is made under subsection (4)﻿(b) and is accompanied by the adopted person's written consent if he or she is 16 or 17 years of age.
 
 - **(4)** The application may be made by—
 

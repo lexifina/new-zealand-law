@@ -4,7 +4,7 @@
 
 - **(2)** Subsection (1) is subject to sections 63 to 66.
 
-- **(3)** Notwithstanding sections 63(2)(c), 64(1)(c), 65(3), and 66(1)(b), if satisfied that the person to whom a birth certificate relates was still-born or is dead, the Registrar issuing it shall cause it to bear the expression still-born or, as the case requires, deceased.
+- **(3)** Notwithstanding sections 63(2)﻿(c), 64(1)﻿(c), 65(3), and 66(1)﻿(b), if satisfied that the person to whom a birth certificate relates was still-born or is dead, the Registrar issuing it shall cause it to bear the expression still-born or, as the case requires, deceased.
 
 - **(4)**
 

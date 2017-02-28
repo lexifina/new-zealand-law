@@ -14,7 +14,7 @@
 
     - **(iii)** whether or not the Registrar complied with the request.
 
-- **(3)** Subsection (2)(a) is subject to sections 75F(2) and 75G.
+- **(3)** Subsection (2)﻿(a) is subject to sections 75F(2) and 75G.
 
 ## History
 

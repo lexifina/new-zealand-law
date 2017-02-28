@@ -17,4 +17,4 @@
 ## History
 
 - Section 81(1): amended, on 24 January 2009, by section 31(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 81(2)(c): amended, on 24 January 2009, by section 31(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 81(2)﻿(c): amended, on 24 January 2009, by section 31(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

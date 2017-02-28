@@ -1,6 +1,6 @@
 # Section 28: Declarations of Family Court as to sex to be shown on birth certificates issued for adults
 
-- **(1)** Subject to subsection (3), a Family Court may, on the application of an eligible adult (the **applicant**), declare that it is appropriate that birth certificates issued in respect of the applicant should contain the information that the applicant is a person of a sex specified in the application (in subsection (3) referred to as the **nominated sex**).
+- **(1)** Subject to subsection (3), the Family Court may, on the application of an eligible adult (the **applicant**), declare that it is appropriate that birth certificates issued in respect of the applicant should contain the information that the applicant is a person of a sex specified in the application (in subsection (3) referred to as the **nominated sex**).
 
 - **(2)** The court must cause a copy of the application to be served on—
 
@@ -38,6 +38,7 @@
 
 ## History
 
+- Section 28(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 28(1): amended, on 24 January 2009, by section 16(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 28(2): substituted, on 24 January 2009, by section 16(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 28(3)(a): amended, on 24 January 2009, by section 16(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 28(3)﻿(a): amended, on 24 January 2009, by section 16(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

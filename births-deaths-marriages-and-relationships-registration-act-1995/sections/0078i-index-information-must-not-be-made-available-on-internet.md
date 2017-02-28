@@ -16,7 +16,7 @@
 
   - **(c)** the information is historical information.
 
-- **(4)** Index information may be made available on an Internet site under subsection (3)(b)(ii) only to the extent that the power of attorney or written authority does not prohibit making available the information on the Internet.
+- **(4)** Index information may be made available on an Internet site under subsection (3)﻿(b)﻿(ii) only to the extent that the power of attorney or written authority does not prohibit making available the information on the Internet.
 
 - **(5)** In this section,—
 

@@ -1,6 +1,6 @@
 # Section 75G: Searches for purposes of gathering statistics, or for health, historical, or demographic research
 
-- **(1)** Despite sections 74, 75A(2)(b), 75B(2), and 75D(2), the Registrar-General may direct a Registrar to cause a search to be made or to provide information if the request for the information is made by a person acting on behalf of a government agency or a body or person for the purpose of—
+- **(1)** Despite sections 74, 75A(2)﻿(b), 75B(2), and 75D(2), the Registrar-General may direct a Registrar to cause a search to be made or to provide information if the request for the information is made by a person acting on behalf of a government agency or a body or person for the purpose of—
 
   - **(a)** the gathering of statistics or historical or demographic research, and—
 
@@ -22,7 +22,7 @@
 
       - **(B)** the Registrar-General is satisfied that, in causing the search to be made, or providing the information, the public benefit outweighs the effect on individual privacy.
 
-- **(2)** For the purposes of subsection (1)(a)(ii)(B) and (b)(ii)(B), the Registrar-General must take into account the following matters:
+- **(2)** For the purposes of subsection (1)﻿(a)﻿(ii)﻿(B) and (b)﻿(ii)﻿(B), the Registrar-General must take into account the following matters:
 
   - **(a)** the number of individuals whose privacy will be affected:
 
@@ -34,7 +34,7 @@
 
 - **(3)** The Registrar-General may impose any conditions on the holding, use, publication, and disposal of information provided under this section that the Registrar-General considers appropriate to prevent or minimise an effect on individual privacy.
 
-- **(4)** Before exercising any powers under this section for the purposes of subsection (1)(a)(ii)(B) and (b)(ii)(B), the Registrar-General must—
+- **(4)** Before exercising any powers under this section for the purposes of subsection (1)﻿(a)﻿(ii)﻿(B) and (b)﻿(ii)﻿(B), the Registrar-General must—
 
   - **(a)** consult with, and invite comments from, the Privacy Commissioner; and
 

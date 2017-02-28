@@ -24,13 +24,13 @@
 
     - **(ii)** the person is a Registrar or celebrant; or
 
-  - **(c)** that section 11(4)(a) of the Adult Adoption Information Act 1985 so authorises (but in that case shall permit it to the extent only that the said section 11(4)(a) so authorises); or
+  - **(c)** that section 11(4)﻿(a) of the Adult Adoption Information Act 1985 so authorises (but in that case shall permit it to the extent only that the said section 11(4)﻿(a) so authorises); or
 
   - **(d)** that the adopted person concerned, the adoptive parents, and such of the adopted person's natural parents as had information relating to them recorded under this Act or a former Act as part of the information relating to the adopted person's birth, are all dead; or
 
   - **(e)** that 120 years has passed since the birth of the adopted person concerned.
 
-- **(4)** Except as provided in subsection (3), the Registrar-General shall not permit a person to inspect any document containing information to which this section applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, except on the order of a Family Court, a District Court, or the High Court, made—
+- **(4)** Except as provided in subsection (3), the Registrar-General shall not permit a person to inspect any document containing information to which this section applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, except on the order of the Family Court, the District Court, or the High Court, made—
 
   - **(a)** for the purposes of a prosecution for making a false statement; or
 
@@ -40,5 +40,6 @@
 
 ## History
 
-- Section 76(3)(b)(i): amended, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
-- Section 76(3)(c): amended, on 7 July 2010, by section 12 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
+- Section 76(3)﻿(b)﻿(i): amended, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
+- Section 76(3)﻿(c): amended, on 7 July 2010, by section 12 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
+- Section 76(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

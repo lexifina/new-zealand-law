@@ -1,6 +1,6 @@
 # Section 75F: Searches for certain authorised purposes
 
-- **(1)** Sections 75A(2)(b) and 75B(2) do not apply to a request made by any of the following persons under section 74 to access any information relating to the registration of a person’s birth, marriage, civil union, or name change:
+- **(1)** Sections 75A(2)﻿(b) and 75B(2) do not apply to a request made by any of the following persons under section 74 to access any information relating to the registration of a person’s birth, marriage, civil union, or name change:
 
   - **(a)** a person who requires the information for use in proceedings in a court or tribunal:
 
@@ -12,7 +12,7 @@
 
   - **(e)** a person who satisfies the Registrar-General that access to a source document is required for a purpose consistent with the purpose of recording information under the Act that cannot be met by obtaining a certificate or print-out.
 
-- **(2)** Sections 75A(2)(b), 75B(2), and 75D(2) do not apply to a request made by any of the following persons under section 74 to access any information relating to the registration of a person’s birth, marriage, civil union, or name change:
+- **(2)** Sections 75A(2)﻿(b), 75B(2), and 75D(2) do not apply to a request made by any of the following persons under section 74 to access any information relating to the registration of a person’s birth, marriage, civil union, or name change:
 
   - **(a)** a public sector agency that requires the information to avoid prejudice to the maintenance of the law (including the prevention, detection, investigation, prosecution, and punishment of offences):
 
