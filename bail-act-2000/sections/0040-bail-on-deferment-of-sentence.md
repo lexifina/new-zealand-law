@@ -16,10 +16,11 @@
 
 - **(4)** The provisions of sections 30 to 39, and 44 to 52, as far as they are applicable and with all necessary modifications, apply as if the offender were a defendant who had been granted bail.
 
-- **(5)** If any decision is made by a District Court under section 33(1) (as applied by subsection (4)) in respect of an offender, the provisions of section 44(3) to (6) and section 45, as far as they are applicable and with all necessary modifications, apply as if the offender were a defendant granted bail.
+- **(5)** If any decision is made by the District Court under section 33(1) (as applied by subsection (4)) in respect of an offender, the provisions of section 44(3) to (6) and section 45, as far as they are applicable and with all necessary modifications, apply as if the offender were a defendant granted bail.
 
 - **(6)** If any decision is made by the High Court under section 34(1) (as applied by subsection (4)) in respect of an offender, the provisions of sections 47 and 48, as far as they are applicable and with all necessary modifications, apply as if the offender were a defendant granted bail.
 
 ## History
 
 - Section 40: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+- Section 40(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

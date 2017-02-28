@@ -1,6 +1,6 @@
 # Section 38: Failure to answer bail
 
-A defendant commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $2,000 who, having been released on bail by the Supreme Court, the Court of Appeal, the High Court, a District Court, or a Registrar,—
+A defendant commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $2,000 who, having been released on bail by the Supreme Court, the Court of Appeal, the High Court, the District Court, or a Registrar,—
 
 - **(a)** fails without reasonable excuse to attend personally at the time and the court specified in the notice of bail or bail bond; or
 
@@ -11,3 +11,4 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 ## History
 
 - Section 38: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+- Section 38: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

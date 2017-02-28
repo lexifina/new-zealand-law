@@ -8,7 +8,7 @@
 
 - **(2)** A defendant who is arrested under subsection (1) must,—
 
-  - **(a)** if released on bail by a District Court, Registrar, or Police employee in relation to a category 1, 2, or 3 offence, be brought before a District Court as soon as possible, unless the Solicitor-General has assumed responsibility for the proceedings in accordance with section 187 of the Criminal Procedure Act 2011; or
+  - **(a)** if released on bail by the District Court, a Registrar, or a Police employee in relation to a category 1, 2, or 3 offence, be brought before the District Court as soon as possible, unless the Solicitor-General has assumed responsibility for the proceedings in accordance with section 187 of the Criminal Procedure Act 2011; or
 
   - **(b)** if released on bail in any circumstances to which paragraph (a) does not apply, be brought before a High Court Judge or a District Court Judge as soon as possible.
 
@@ -25,3 +25,4 @@
 - Section 35: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 35(1): amended, on 4 September 2013, by section 25(1) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 35(2): replaced, on 4 September 2013, by section 25(2) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 35(2)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

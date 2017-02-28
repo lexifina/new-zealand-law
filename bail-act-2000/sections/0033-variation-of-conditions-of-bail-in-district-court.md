@@ -1,6 +1,6 @@
 # Section 33: Variation of conditions of bail in District Court
 
-- **(1)** If the proceeding for the offence with which the defendant has been charged is in a District Court, the court may,—
+- **(1)** If the proceeding for the offence with which the defendant has been charged is in the District Court, the court may,—
 
   - **(a)** on the application of the defendant or the prosecutor, make an order varying or revoking any condition of bail or substituting any other condition of bail; and
 
@@ -22,7 +22,7 @@
 
 - **(4)** If a court or Registrar has, in granting bail to any defendant, imposed the condition that the defendant report to the Police at such time or times and at such place or places as the court or Registrar orders, any Registrar may, on the application of the defendant, make an order varying the time or times or the place or places at which the defendant is required to so report.
 
-- **(5)** If a District Court or Registrar varies or revokes any condition of bail or substitutes or imposes any other condition of bail under subsection (1), the following provisions apply:
+- **(5)** If the District Court or a Registrar varies or revokes any condition of bail or substitutes or imposes any other condition of bail under subsection (1), the following provisions apply:
 
   - **(a)** if the defendant is present at the court, the Registrar must—
 
@@ -41,9 +41,11 @@
 - Section 33: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 33 heading: amended, on 4 September 2013, by section 22(1) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 33(1): replaced, on 4 September 2013, by section 22(2) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 33(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 33(1A): inserted, on 4 September 2013, by section 22(3) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 33(1B): inserted, on 4 September 2013, by section 22(3) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 33(2): amended, on 4 September 2013, by section 22(4) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 33(4): amended, on 4 September 2013, by section 22(5) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 33(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 33(5)﻿(a)﻿(iii): amended, on 4 September 2013, by section 22(6) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 33(6): amended, on 4 September 2013, by section 22(7) of the Bail Amendment Act 2013 (2013 No 66).

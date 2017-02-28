@@ -14,12 +14,14 @@
 
     - **(iii)** require the defendant to authenticate the notice of bail:
 
-  - **(b)** if the defendant is not present at the High Court, the Registrar of the District Court appealed from must send written notice to the defendant requiring him or her to attend at a specified time and place for the execution of a fresh notice of bail containing the conditions (if any) required to give effect to the High Court's decision.
+  - **(b)** if the defendant is not present at the High Court, the Registrar of the office of the District Court at the place where the decision appealed from was made must send written notice to the defendant requiring him or her to attend at a specified time and place for the execution of a fresh notice of bail containing the conditions (if any) required to give effect to the High Court's decision.
 
-- **(4)** If, in any case to which subsection (3) applies, the defendant fails without reasonable excuse to attend at the time and place required, or fails to enter into a fresh notice of bail, the Registrar of the District Court appealed from must refer the matter to a District Court Judge who may issue a warrant for the arrest of the defendant.
+- **(4)** If, in any case to which subsection (3) applies, the defendant fails without reasonable excuse to attend at the time and place required, or fails to enter into a fresh notice of bail, the Registrar of the office of the District Court at the place where the decision appealed from was made must refer the matter to a District Court Judge who may issue a warrant for the arrest of the defendant.
 
 ## History
 
 - Section 46: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 46(1): amended, on 4 September 2013, by section 31(1) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 46(3)﻿(a)﻿(iii): amended, on 4 September 2013, by section 31(2) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 46(3)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 46(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

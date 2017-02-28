@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 **court** means a court presided over by a judicial officer with authority to exercise the court's jurisdiction in relation to the matter
 
-**District Court** includes a Justice or Justices, or a Community Magistrate or Community Magistrates presiding over a District Court; but does not include a Registrar
+**District Court** includes a Justice or Justices, or a Community Magistrate or Community Magistrates presiding over the District Court; but does not include a Registrar
 
 **drug dealing offence** means—
 
@@ -30,7 +30,7 @@ In this Act, unless the context otherwise requires,—
 
 **Police employee** has the same meaning as in section 4 of the Policing Act 2008
 
-**Registrar** means any Registrar of the High Court or of a District Court, as the case may require; and includes a Deputy Registrar.
+**Registrar** means any Registrar of the High Court or of the District Court, as the case may require; and includes a Deputy Registrar.
 
 **relevant occupant** means,—
 
@@ -48,6 +48,7 @@ In this Act, unless the context otherwise requires,—
 - Section 3 *Class B controlled drug*: inserted, on 4 September 2013, by section 4(1) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 *committal for trial*: repealed, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 3 *court*: inserted, on 4 September 2013, by section 4(1) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 3 *District Court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 3 *drug dealing offence*: replaced, on 4 September 2013, by section 4(2) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 *electronic monitoring address* or *EM address*: inserted, on 4 September 2013, by section 4(3) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 *electronic monitoring assessor* or *EM assessor*: inserted, on 4 September 2013, by section 4(3) of the Bail Amendment Act 2013 (2013 No 66).
@@ -56,6 +57,7 @@ In this Act, unless the context otherwise requires,—
 - Section 3 *offence*: repealed, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 3 *Police bail*: inserted, on 4 September 2013, by section 4(1) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 *Police employee*: inserted, on 4 September 2013, by section 4(1) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 3 *Registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 3 *relevant occupant*: inserted, on 4 September 2013, by section 4(3) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 *temporary EM address*: inserted, on 4 September 2013, by section 4(3) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 *working day*: inserted, on 4 September 2013, by section 4(1) of the Bail Amendment Act 2013 (2013 No 66).

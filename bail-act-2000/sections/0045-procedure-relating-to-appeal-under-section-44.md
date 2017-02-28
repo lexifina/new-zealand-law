@@ -4,7 +4,7 @@
 
 - **(2)** Despite any other enactment or rule of law, on the hearing of an appeal under section 44 it is not necessary to produce—
 
-  - **(a)** any note or transcript of the evidence adduced to the District Court appealed from; or
+  - **(a)** any note or transcript of the evidence adduced to the District Court; or
 
   - **(b)** any note of the reasons for the decision appealed against; or
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 45: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+- Section 45(2)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

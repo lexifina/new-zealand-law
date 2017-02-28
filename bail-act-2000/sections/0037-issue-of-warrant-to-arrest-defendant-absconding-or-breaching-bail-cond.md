@@ -36,7 +36,7 @@
 
 - **(7)** In this section, **judicial officer or Registrar** means, in relation to proceedings for the offence with which the defendant is charged,—
 
-  - **(a)** for proceedings in a District Court, a judicial officer or Registrar of a District Court:
+  - **(a)** for proceedings in the District Court, a judicial officer or Registrar of the District Court:
 
   - **(b)** for proceedings in the High Court, a Judge or Registrar of the High Court:
 
@@ -47,3 +47,4 @@
 - Section 37: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 37(1): amended, on 4 September 2013, by section 28(1) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 37(7): replaced, on 4 September 2013, by section 28(2) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 37(7)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

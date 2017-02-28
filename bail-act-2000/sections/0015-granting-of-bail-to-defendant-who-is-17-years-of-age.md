@@ -14,7 +14,7 @@
 
   but no other enactment.
 
-- **(3)** Subject to sections 171(1) and 172(1) of the Criminal Procedure Act 2011 and to the Children, Young Persons, and Their Families Act 1989, this section applies in respect of a defendant who is under the age of 17 years and who is charged with or convicted of any offence in a District Court or the High Court.
+- **(3)** Subject to sections 171(1) and 172(1) of the Criminal Procedure Act 2011 and to the Children, Young Persons, and Their Families Act 1989, this section applies in respect of a defendant who is under the age of 17 years and who is charged with or convicted of any offence in the District Court or the High Court.
 
 ## History
 
@@ -22,4 +22,5 @@
 - Section 15(1): replaced, on 4 September 2013, by section 9(2) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 15(2)﻿(a): amended, on 4 September 2013, by section 9(3) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 15(2)﻿(b): replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
+- Section 15(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 15(3): amended, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).

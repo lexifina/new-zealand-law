@@ -16,7 +16,7 @@
 
   - **(b)** if that Justice or those Justices or that Community Magistrate or those Community Magistrates are not available, at the discretion of a District Court Judge or some other Justice or Community Magistrate.
 
-- **(3)** Subject to the provisions of section 31 (as applied by subsection (4)), if an appellant is granted bail, the appellant must be released on condition that the appellant attend personally at the District Court dealing with the appeal on the day on which the appeal is to be heard and on any day to which the hearing may from time to time be adjourned.
+- **(3)** Subject to the provisions of section 31 (as applied by subsection (4)), if an appellant is granted bail, the appellant must be released on condition that the appellant attend personally at the District Court at the place where the appeal is being dealt with on the day on which the appeal is to be heard and on any day to which the hearing may from time to time be adjourned.
 
 - **(4)** If an appellant is granted bail under this section, the provisions of sections 30 to 33, 35, 37, 38, 39, and 51, as far as they are applicable and with any necessary modifications, apply as if the appellant were a defendant remanded in custody who had been granted bail.
 
@@ -36,5 +36,6 @@
 - Section 53 heading: amended, on 23 October 2013, by section 6(1) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 53(1): replaced, on 17 December 2016, by section 9 of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 53(2): amended, on 23 October 2013, by section 6(3) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 53(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 53(4): amended, on 23 October 2013, by section 6(4) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 53(6): replaced, on 23 October 2013, by section 6(5) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
