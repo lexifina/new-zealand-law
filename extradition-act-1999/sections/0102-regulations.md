@@ -10,7 +10,7 @@
 
   - **(d)** prescribing the costs and charges payable by any party in proceedings under this Act:
 
-  - **(e)** prescribing the practice and procedure of District Courts in relation to proceedings under this Act, including (without limitation),—
+  - **(e)** prescribing the practice and procedure of the District Court in relation to proceedings under this Act, including (without limitation),—
 
     - **(i)** the pre-hearing disclosure of information:
 
@@ -25,3 +25,7 @@
   - **(g)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 - **(2)** Regulations made under subsection (1)﻿(e) may provide for different practice and procedure in relation to proceedings under Part 3 than in relation to proceedings under Part 4.
+
+## History
+
+- Section 102(1)﻿(e): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

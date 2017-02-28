@@ -16,8 +16,13 @@
 
 - **(4)** Without limiting section 72, if the appeal is against a determination that a person is not eligible for surrender, and the court determines that the determination includes an error of law, the court may,—
 
-  - **(a)** if the proceedings are under Part 3, exercise the powers of a District Court under subsections (1) to (3) of section 26 as if it were a District Court, though paragraph (d) of section 26(1) does not apply:
+  - **(a)** if the proceedings are under Part 3, exercise the powers of the District Court under subsections (1) to (3) of section 26 as if it were the District Court, though paragraph (d) of section 26(1) does not apply:
 
-  - **(b)** if the proceedings are under Part 4, exercise the powers of a District Court under subsections (1) to (3) of section 46 as if it were a District Court, though paragraph (b) of section 46(1) does not apply and, if the court makes a surrender order under section 47(1), subsections (2) and (3) of section 47 do not apply:
+  - **(b)** if the proceedings are under Part 4, exercise the powers of the District Court under subsections (1) to (3) of section 46 as if it were the District Court, though paragraph (b) of section 46(1) does not apply and, if the court makes a surrender order under section 47(1), subsections (2) and (3) of section 47 do not apply:
 
   - **(c)** if it remits the determination to the District Court, issue a warrant for the arrest and detention of the person pending the District Court's reconsideration of the determination or rehearing of the proceedings to determine whether the person is eligible for surrender; and section 70(3) applies to any warrant issued under this paragraph as if the warrant were issued under section 70.
+
+## History
+
+- Section 73(4)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 73(4)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

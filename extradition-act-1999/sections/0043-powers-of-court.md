@@ -12,7 +12,7 @@
 
     - **(iii)** sections 38 to 44 of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
-- **(2)** A District Court presided over by 1 or more Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
+- **(2)** The District Court presided over by 1 or more Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
 
 - **(3)** Despite section 168 of the Criminal Procedure Act 2011, and section 27(2) of the Bail Act 2000, a decision under this Part to remand a person in custody or on bail may be made only by a Judge.
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 43: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
