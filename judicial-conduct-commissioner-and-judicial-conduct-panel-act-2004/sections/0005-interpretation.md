@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 **District Court Judge** includes a District Court Judge who—
 
-- **(a)** holds office as the chief coroner or acting chief coroner, or as a relief coroner, under the Coroners Act 2006, or is (under section 8(d) of the District Courts Act 1947) a coroner by virtue of holding office as a District Court Judge; and
+- **(a)** holds office as the chief coroner or acting chief coroner, or as a relief coroner, under the Coroners Act 2006, or is (under section 22(a) of the District Court Act 2016) a coroner by virtue of holding office as a District Court Judge; and
 
 - **(b)** is exercising the judicial authority conferred on a coroner by the Coroners Act 2006
 
@@ -38,7 +38,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(ea)** in relation to the Summary Appeal Court of New Zealand, the Judge Advocate General:
 
-- **(f)** in relation to a District Court, the Chief District Court Judge:
+- **(f)** in relation to the District Court, the Chief District Court Judge:
 
 - **(g)** in relation to the Environment Court, the Principal Environment Judge:
 
@@ -70,7 +70,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ix)** a coroner; and
 
-- **(b)** includes a person who holds office as a temporary Judge, temporary Associate Judge, or acting Judge of any of those courts; but
+- **(b)** includes a person who holds office as an acting Judge, or an acting Associate Judge; but
 
 - **(c)** does not include a retired Judge or a former Judge
 
@@ -88,13 +88,16 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *coroner*: amended, on 21 July 2016, by section 75 of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 5 *Deputy Commissioner*: inserted, on 23 March 2010, by section 4(1) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Section 5 *District Court Judge*: inserted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
+- Section 5 *District Court Judge* paragraph (a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 5 *Head of Bench* paragraph (eaa): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 5 *Head of Bench* paragraph (e): substituted, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 5 *Head of Bench* paragraph (ea): inserted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 5 *Head of Bench* paragraph (f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 5 *Head of Bench* paragraph (h): substituted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *Head of Bench* paragraph (i): added, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *Judge* paragraph (a)﻿(iva): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 5 *Judge* paragraph (a)﻿(v): amended, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 5 *Judge* paragraph (a)﻿(viii): substituted, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
 - Section 5 *Judge* paragraph (a)﻿(ix): added, on 1 July 2007, by section 145 of the Coroners Act 2006 (2006 No 38).
+- Section 5 *Judge* paragraph (b): replaced, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 5 *Judicial Conduct Commissioner* or *Commissioner*: substituted, on 23 March 2010, by section 4(2) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
