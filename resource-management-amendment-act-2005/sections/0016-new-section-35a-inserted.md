@@ -12,7 +12,7 @@ The principal Act is amended by inserting, after section 35, the following secti
 
   - **(c)** any area of the region or district over which 1 or more iwi or hapu exercise kaitiakitanga.
 
-- **(2)** For the purposes of subsection (1)(a) and (c),—
+- **(2)** For the purposes of subsection (1)﻿(a) and (c),—
 
   - **(a)** the Crown must provide to each local authority information on—
 
@@ -24,7 +24,7 @@ The principal Act is amended by inserting, after section 35, the following secti
 
   - **(b)** the local authority must include in its records all the information provided to it by the Crown under paragraph (a).
 
-- **(3)** In addition to any information provided by a local authority under subsection (2)(a)(iii), the local authority may also keep a record of information relevant to its region or district, as the case may be,—
+- **(3)** In addition to any information provided by a local authority under subsection (2)﻿(a)﻿(iii), the local authority may also keep a record of information relevant to its region or district, as the case may be,—
 
   - **(a)** on iwi, obtained directly from the relevant iwi authority; and
 

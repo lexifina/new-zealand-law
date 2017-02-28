@@ -62,7 +62,7 @@ Repeal and substitute:
 
 ### Clause 3
 
-Omit from subclause (1)(d) the words and tribal runanga.
+Omit from subclause (1)﻿(d) the words and tribal runanga.
 
 Add:
 
@@ -94,9 +94,9 @@ Insert, after clause 3:
 
 - **(3)** If subclause (2) applies, the parts of the triennial agreement other than the part relating to the consultative process referred to in subclause (1) may be confirmed before—
 
-  - **(a)** an agreement on the consultative process is reached under subclauses (4) and (5)(a); or
+  - **(a)** an agreement on the consultative process is reached under subclauses (4) and (5)﻿(a); or
 
-  - **(b)** the Minister makes a binding determination under subclause (5)(b).
+  - **(b)** the Minister makes a binding determination under subclause (5)﻿(b).
 
 - **(4)** Mediation must be by a mediator or a mediation process agreed to by the affected local authorities.
 
@@ -108,9 +108,9 @@ Insert, after clause 3:
 
 - **(6)** The consultative process must form part of the triennial agreement, whether or not the other parts of the triennial agreement have been confirmed, in the event that—
 
-  - **(a)** an agreement is reached under subclause (4) or subclause (5)(a) as to a consultative process, as required by subclause (1); or
+  - **(a)** an agreement is reached under subclause (4) or subclause (5)﻿(a) as to a consultative process, as required by subclause (1); or
 
-  - **(b)** the Minister makes a binding determination under subclause (5)(b).
+  - **(b)** the Minister makes a binding determination under subclause (5)﻿(b).
 
 - **(7)** In this clause, **affected local authorities** means—
 
@@ -120,7 +120,7 @@ Insert, after clause 3:
 
 ## 3B: Consultation with iwi authorities
 
-For the purposes of clause 3(1)(d), a local authority is to be treated as having consulted with iwi authorities in relation to those whose details are entered in the record kept under section 35A, if the local authority—
+For the purposes of clause 3(1)﻿(d), a local authority is to be treated as having consulted with iwi authorities in relation to those whose details are entered in the record kept under section 35A, if the local authority—
 
 - **(a)** considers ways in which it may foster the development of their capacity to respond to an invitation to consult; and
 
@@ -142,9 +142,9 @@ Omit the words , in accordance with section 168(3).
 
 ### Clause 5
 
-Repeal subclause (4)(b).
+Repeal subclause (4)﻿(b).
 
-Omit from subclause (4)(f), after the word authorities, the words and tribal runanga.
+Omit from subclause (4)﻿(f), after the word authorities, the words and tribal runanga.
 
 ### New clause 8AA
 
@@ -192,9 +192,9 @@ Repeal subclause (2) and substitute:
 
 - **(2)** If the Environment Court, in a hearing into any provision of a proposed policy statement or plan (other than a proposed regional coastal plan), directs a local authority under section 293(1), the local authority must comply with the Court's directions.
 
-Insert, in subclause (3) and paragraph (b), before the word regional, in both places where it appears, the word proposed, and insert in subclause (3)(b), after the word direction, the words given under section 293(1).
+Insert, in subclause (3) and paragraph (b), before the word regional, in both places where it appears, the word proposed, and insert in subclause (3)﻿(b), after the word direction, the words given under section 293(1).
 
-Omit the word applicant from subclause (3)(a), and substitute the word appellant.
+Omit the word applicant from subclause (3)﻿(a), and substitute the word appellant.
 
 ### Clause 16
 
@@ -222,7 +222,7 @@ Omit from subclause (2) the words , with the consent of the Environment Court,.
 
 ### Clause 20
 
-Omit from subclause (4)(f), after the word authorities, the words and tribal runanga.
+Omit from subclause (4)﻿(f), after the word authorities, the words and tribal runanga.
 
 ## 20A: Correction of operative policy statement or plan
 

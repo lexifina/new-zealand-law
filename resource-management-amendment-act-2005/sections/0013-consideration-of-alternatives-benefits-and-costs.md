@@ -1,6 +1,6 @@
 # Section 13: Consideration of alternatives, benefits, and costs
 
-- **(1)** Section 32(1)(a) of the principal Act is amended by omitting the words regulations made under section 43, and substituting the words a national environmental standard.
+- **(1)** Section 32(1)﻿(a) of the principal Act is amended by omitting the words regulations made under section 43, and substituting the words a national environmental standard.
 
 - **(2)** Section 32 of the principal Act is amended by inserting, after subsection (3), the following subsection:
 

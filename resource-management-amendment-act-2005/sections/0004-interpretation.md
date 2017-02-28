@@ -88,6 +88,4 @@
 
     - **(iii)** the Crown
 
-  .
-
 - **(2)** The definition of *declaration* in section 2 of the principal Act is amended by adding the words or section 313A.

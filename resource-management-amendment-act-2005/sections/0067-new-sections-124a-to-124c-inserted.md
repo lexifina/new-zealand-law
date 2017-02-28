@@ -14,7 +14,7 @@ The principal Act is amended by inserting, after section 124, the following sect
 
     - **(ii)** the relevant plan does not expressly say that sections 124A to 124C do not apply; and
 
-  - **(b)** they apply to the extent to which the amount of the resource sought by a person described in section 124B(1)(a) and (b) is equal to or smaller than the amount of the resource that—
+  - **(b)** they apply to the extent to which the amount of the resource sought by a person described in section 124B(1)﻿(a) and (b) is equal to or smaller than the amount of the resource that—
 
     - **(i)** is allocated to the same type of activity; and
 
@@ -36,11 +36,11 @@ The principal Act is amended by inserting, after section 124, the following sect
 
     - **(ii)** could not be fully exercised until the expiry of the existing consent.
 
-- **(2)** The application described in subsection (1)(b) is entitled to priority over every application described in subsection (1)(c).
+- **(2)** The application described in subsection (1)﻿(b) is entitled to priority over every application described in subsection (1)﻿(c).
 
-- **(3)** The consent authority must determine the application described in subsection (1)(b) before it determines any application described in subsection (1)(c).
+- **(3)** The consent authority must determine the application described in subsection (1)﻿(b) before it determines any application described in subsection (1)﻿(c).
 
-- **(4)** The consent authority must determine an application described in subsection (1)(b) by applying all the relevant provisions of this Act and the following criteria:
+- **(4)** The consent authority must determine an application described in subsection (1)﻿(b) by applying all the relevant provisions of this Act and the following criteria:
 
   - **(a)** the efficiency of the person's use of the resource; and
 
@@ -62,9 +62,9 @@ The principal Act is amended by inserting, after section 124, the following sect
 
   - **(b)** the person does not hold an existing consent for the same activity using some or all of the same natural resource; and
 
-  - **(c)** a consent granted as a result of the application could not be fully exercised until the expiry of the consent described in section 124B(1)(a); and
+  - **(c)** a consent granted as a result of the application could not be fully exercised until the expiry of the consent described in section 124B(1)﻿(a); and
 
-  - **(d)** the person makes the application more than 3 months before the expiry of the consent described in section 124B(1)(a).
+  - **(d)** the person makes the application more than 3 months before the expiry of the consent described in section 124B(1)﻿(a).
 
 - **(2)** The consent authority must—
 
@@ -76,10 +76,10 @@ The principal Act is amended by inserting, after section 124, the following sect
 
     - **(ii)** that the holder may make an application affected by section 124.
 
-- **(3)** If the holder of the existing consent notifies the consent authority in writing that the holder does not propose to make an application affected by section 124, the consent authority must process and determine the application described in subsection (1)(a).
+- **(3)** If the holder of the existing consent notifies the consent authority in writing that the holder does not propose to make an application affected by section 124, the consent authority must process and determine the application described in subsection (1)﻿(a).
 
-- **(4)** If the holder of the existing consent does not make an application affected by section 124 more than 3 months before the expiry of the consent, the consent authority must process and determine the application described in subsection (1)(a).
+- **(4)** If the holder of the existing consent does not make an application affected by section 124 more than 3 months before the expiry of the consent, the consent authority must process and determine the application described in subsection (1)﻿(a).
 
-- **(5)** If the holder of the existing consent makes an application affected by section 124 more than 3 months before the expiry of the consent, the consent authority must hold the application described in subsection (1)(a) until the determination of the holder's application and any appeal.
+- **(5)** If the holder of the existing consent makes an application affected by section 124 more than 3 months before the expiry of the consent, the consent authority must hold the application described in subsection (1)﻿(a) until the determination of the holder's application and any appeal.
 
-- **(6)** If the result of the determination of the holder's application and any appeal is that the holder's application affected by section 124 is granted, the application described in subsection (1)(a) lapses to the extent to which the use of the resource has been granted to the holder.
+- **(6)** If the result of the determination of the holder's application and any appeal is that the holder's application affected by section 124 is granted, the application described in subsection (1)﻿(a) lapses to the extent to which the use of the resource has been granted to the holder.

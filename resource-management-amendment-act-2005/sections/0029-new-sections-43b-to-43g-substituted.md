@@ -19,7 +19,7 @@ The principal Act is amended by repealing sections 43B to 43E, and substituting 
 - **(5)** A resource consent that exists when a national environmental standard is made prevails over the standard.
   This subsection does not apply to water, coastal, or discharge permits.
 
-- **(6)** A water, coastal, or discharge permit that exists when a national environmental standard is made prevails over the standard until a review of the permit's conditions under section 128(1)(ba) results in some or all of the standard prevailing over the permit.
+- **(6)** A water, coastal, or discharge permit that exists when a national environmental standard is made prevails over the standard until a review of the permit's conditions under section 128(1)﻿(ba) results in some or all of the standard prevailing over the permit.
 
 - **(7)** A national environmental standard that exists before the hearing of an application for a resource consent begins prevails over a resource consent granted as a result of the application.
 
@@ -41,7 +41,7 @@ The principal Act is amended by repealing sections 43B to 43E, and substituting 
 
   - **(b)** the designation is altered under section 181 by the alteration of conditions in it to which the standard is relevant.
 
-- **(2)** If the conditions of a designation are altered as described in subsection (1)(b), the standard—
+- **(2)** If the conditions of a designation are altered as described in subsection (1)﻿(b), the standard—
 
   - **(a)** applies to the altered conditions; and
 

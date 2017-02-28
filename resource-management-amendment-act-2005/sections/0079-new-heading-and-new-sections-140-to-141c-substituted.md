@@ -48,15 +48,15 @@ In sections 141 to 150AA,—
 
   - **(b)** references in sections 148 and 149 to a decision must be read as references to a recommendation; and
 
-  - **(c)** sections 148(3)(e) and (f) and 149(3)(e) and (f) must be read as one paragraph saying the Minister of Conservation; and
+  - **(c)** sections 148(3)﻿(e) and (f) and 149(3)﻿(e) and (f) must be read as one paragraph saying the Minister of Conservation; and
 
-  - **(d)** section 119(1)(a), (2), (6), and (7) applies to a recommendation made under section 149, as if section 119(1)(a) read a recommendation on an application for a coastal permit for a restricted coastal activity or an application for a coastal permit for an activity that is not a restricted coastal activity.
+  - **(d)** section 119(1)﻿(a), (2), (6), and (7) applies to a recommendation made under section 149, as if section 119(1)﻿(a) read a recommendation on an application for a coastal permit for a restricted coastal activity or an application for a coastal permit for an activity that is not a restricted coastal activity.
 
 - **(2)** If a matter relates partly to a coastal marine area, sections 141A to 150AA apply to the matter with the following modifications:
 
   - **(a)** references to the Minister must be read as references to the Minister for the Environment and the Minister of Conservation; and
 
-  - **(b)** sections 148(3)(e) and (f) and 149(3)(e) and (f) must be read as one paragraph saying the Minister for the Environment and the Minister of Conservation.
+  - **(b)** sections 148(3)﻿(e) and (f) and 149(3)﻿(e) and (f) must be read as one paragraph saying the Minister for the Environment and the Minister of Conservation.
 
 ## 141A: Minister's power to intervene
 
@@ -100,13 +100,13 @@ In sections 141 to 150AA,—
 
   - **(f)** if a consent authority appoints 1 or more hearings commissioners for a matter, to appoint 1 additional hearings commissioner for the matter.
 
-- **(5)** If the Minister gives a direction under subsection (4)(e),—
+- **(5)** If the Minister gives a direction under subsection (4)﻿(e),—
 
   - **(a)** the consent authorities to which it is given must hold the joint hearing; and
 
   - **(b)** section 102 applies, with the necessary modifications, to the hearing.
 
-- **(6)** If the Minister appoints a hearings commissioner under subsection (4)(f), the commissioner has the same powers, functions, and duties as a commissioner appointed by the consent authority.
+- **(6)** If the Minister appoints a hearings commissioner under subsection (4)﻿(f), the commissioner has the same powers, functions, and duties as a commissioner appointed by the consent authority.
 
 ## 141B: Minister's power to call in matters that are or are part of proposals of national significance
 

@@ -28,9 +28,9 @@ The principal Act is amended by repealing section 357, and substituting the foll
 
     - **(i)** section 124(2) (which relates to the exercise of a resource consent while applying for a new resource consent):
 
-    - **(ii)** section 125(1)(b) (which relates to the lapsing of consents):
+    - **(ii)** section 125(1)﻿(b) (which relates to the lapsing of consents):
 
-    - **(iii)** section 126(2)(b) (which relates to the cancellation of consents):
+    - **(iii)** section 126(2)﻿(b) (which relates to the cancellation of consents):
 
     - **(iv)** section 139 (which relates to certificates of compliance):
 
@@ -38,7 +38,7 @@ The principal Act is amended by repealing section 357, and substituting the foll
 
   - **(b)** in respect of a request to provide further information, for a person who has been so requested by a consent authority under section 92(1):
 
-  - **(c)** in respect of a request to consent to the commissioning of a report, for a person who has been so requested under section 92(2)(b):
+  - **(c)** in respect of a request to consent to the commissioning of a report, for a person who has been so requested under section 92(2)﻿(b):
 
   - **(d)** in respect of an application or a submission that a consent authority declines to process or to consider, as provided for by section 99(8), for the person who made the application or submission:
 
@@ -52,7 +52,7 @@ The principal Act is amended by repealing section 357, and substituting the foll
 
       - **(B)** any submissions received were withdrawn.
 
-- **(2)** Unless subsection (3) applies, subsection (1)(e) applies to—
+- **(2)** Unless subsection (3) applies, subsection (1)﻿(e) applies to—
 
   - **(a)** an application made under section 88 for a resource consent; or
 
@@ -102,4 +102,4 @@ There is a right of objection,—
 
 - **(2)** The consent authority or local authority must, within 15 working days after making its decision on the objection, give to the objector, and to every person whom the local authority considers appropriate, notice in writing of its decision on the objection and the reasons for it.
 
-- **(3)** In the case of an objection made under section 357A(1)(e), if the consent authority upholds the objection in whole or in part, that decision replaces the part of the earlier decision to which the objection relates.
+- **(3)** In the case of an objection made under section 357A(1)﻿(e), if the consent authority upholds the objection in whole or in part, that decision replaces the part of the earlier decision to which the objection relates.

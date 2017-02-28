@@ -23,5 +23,3 @@ Section 113(1) of the principal Act is amended by inserting, after paragraph (a)
 - **(ad)** a summary of the evidence heard; and
 
 - **(ae)** the main findings of fact; and
-
-.

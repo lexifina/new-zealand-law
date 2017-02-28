@@ -16,7 +16,7 @@ Section 313 of the principal Act is amended by adding, as subsections (2) and (3
 
   - **(d)** despite section 319(2), make an order to prevent the exercise of a resource consent until a decision has been made by the consent authority in accordance with an order of the Court made under paragraph (a).
 
-- **(3)** If the Environment Court gives directions under subsection (2)(b)(ii),—
+- **(3)** If the Environment Court gives directions under subsection (2)﻿(b)﻿(ii),—
 
   - **(a)** the Court must give reasons for those directions; and
 

@@ -4,8 +4,6 @@
 
   - **(ca)** the investigation of land for the purposes of identifying and monitoring contaminated land:
 
-  .
-
 - **(2)** Section 30(1) of the principal Act is amended by inserting, after paragraph (f), the following paragraphs:
 
   - **(fa)** if appropriate, the establishment of rules in a regional plan to allocate any of the following:
@@ -24,17 +22,13 @@
 
     - **(ii)** the establishment of a rule in a regional coastal plan to allocate space in a coastal marine area under Part 7A:
 
-  .
-
 - **(3)** Section 30(1) of the principal Act is amended by inserting, after paragraph (ga), the following paragraph:
 
   - **(gb)** the strategic integration of infrastructure with land use through objectives, policies, and methods:
 
-  .
-
 - **(4)** Section 30 of the principal Act is amended by adding the following subsection:
 
-  - **(4)** A rule to allocate a natural resource established by a regional council in a plan under subsection (1)(fa) or (fb) may allocate the resource in any way, subject to the following:
+  - **(4)** A rule to allocate a natural resource established by a regional council in a plan under subsection (1)﻿(fa) or (fb) may allocate the resource in any way, subject to the following:
 
     - **(a)** the rule may not, during the term of an existing resource consent, allocate the amount of a resource that has already been allocated to the consent; and
 
@@ -50,4 +44,4 @@
 
     - **(e)** the rule may allocate the resource among competing types of activities; and
 
-    - **(f)** the rule may allocate water, or heat or energy from water, as long as the allocation does not affect the activities authorised by section 14(3)(b) to (e).
+    - **(f)** the rule may allocate water, or heat or energy from water, as long as the allocation does not affect the activities authorised by section 14(3)﻿(b) to (e).

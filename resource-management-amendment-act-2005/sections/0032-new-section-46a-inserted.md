@@ -16,7 +16,7 @@ The principal Act is amended by inserting, after section 46, the following secti
 
     - **(iii)** incorporates sections 51 and 52 as if their references to a board of inquiry were references to the person who prepares the report and recommendations.
 
-- **(2)** When choosing between subsection (1)(a) and subsection (1)(b), the Minister may consider the following matters:
+- **(2)** When choosing between subsection (1)﻿(a) and subsection (1)﻿(b), the Minister may consider the following matters:
 
   - **(a)** the advantages and disadvantages of having the proposed national policy statement made quickly:
 
@@ -32,6 +32,6 @@ The principal Act is amended by inserting, after section 46, the following secti
 
   - **(d)** any other relevant matter.
 
-- **(3)** The Minister must not choose a process established under subsection (1)(b) if the proposed national policy statement includes a provision of the kind described in section 55(2A)(b).
+- **(3)** The Minister must not choose a process established under subsection (1)﻿(b) if the proposed national policy statement includes a provision of the kind described in section 55(2A)﻿(b).
 
-- **(4)** A national policy statement prepared after the use of a process established under subsection (1)(b) is a regulation for the purposes of the Regulations (Disallowance) Act 1989, but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- **(4)** A national policy statement prepared after the use of a process established under subsection (1)﻿(b) is a regulation for the purposes of the Regulations (Disallowance) Act 1989, but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.

@@ -62,7 +62,7 @@ When a direction has been served under section 141C, the local authority must, w
 
 ## 146: Minister to appoint board of inquiry
 
-- **(1)** This section applies if the Minister makes a direction under section 141B(1)(a).
+- **(1)** This section applies if the Minister makes a direction under section 141B(1)﻿(a).
 
 - **(2)** As soon as is reasonably practicable after receiving a matter from a local authority under section 143, the Minister must appoint a board of inquiry to consider the matter.
 

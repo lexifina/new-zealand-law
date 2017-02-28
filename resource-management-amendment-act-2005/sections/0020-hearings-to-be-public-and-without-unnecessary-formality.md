@@ -4,4 +4,4 @@
 
 - **(2)** Section 39(1) of the principal Act is amended by omitting the expression 357, and substituting the expression 357C.
 
-- **(3)** Section 39(1)(e) of the principal Act is amended by adding the words under section 141B(1)(a).
+- **(3)** Section 39(1)﻿(e) of the principal Act is amended by adding the words under section 141B(1)﻿(a).

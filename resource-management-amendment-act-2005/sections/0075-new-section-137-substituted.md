@@ -38,7 +38,7 @@ The principal Act is amended by repealing section 137, and substituting the foll
 
   - **(e)** if the discharge is to air and paragraph (d) does not apply, both sites are in the same region.
 
-- **(5)** An application under subsection (3)(b)—
+- **(5)** An application under subsection (3)﻿(b)—
 
   - **(a)** must be in the prescribed form; and
 

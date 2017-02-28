@@ -64,13 +64,13 @@
 
   - **(b)** to consider the person's submission.
 
-- **(9)** If the consent authority declines, under subsection (8)(a), to process the person's application,—
+- **(9)** If the consent authority declines, under subsection (8)﻿(a), to process the person's application,—
 
   - **(a)** the person may not appeal under section 120 against the decision; and
 
   - **(b)** the person may object under section 357A against the decision.
 
-- **(10)** If the consent authority declines, under subsection (8)(b), to consider the person's submission, the person—
+- **(10)** If the consent authority declines, under subsection (8)﻿(b), to consider the person's submission, the person—
 
   - **(a)** may not appeal under section 120 against—
 

@@ -4,8 +4,6 @@
 
   - **(aa)** may have 1 or more Deputy Registrars; and
 
-  .
-
 - **(2)** Section 260(2) of the principal Act is amended by inserting, after the word Registrar, the words, , a Deputy Registrar,.
 
 - **(3)** Section 260 of the principal Act is amended by inserting, after subsection (2), the following subsection:

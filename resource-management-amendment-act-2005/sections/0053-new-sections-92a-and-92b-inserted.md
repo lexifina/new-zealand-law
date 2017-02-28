@@ -12,7 +12,7 @@ The principal Act is amended by inserting, after section 92, the following secti
 
   - **(c)** tell the consent authority in a written notice that the applicant refuses to provide the information.
 
-- **(2)** A consent authority that receives a written notice under subsection (1)(b) must—
+- **(2)** A consent authority that receives a written notice under subsection (1)﻿(b) must—
 
   - **(a)** set a reasonable time within which the applicant must provide the information; and
 
@@ -24,9 +24,9 @@ The principal Act is amended by inserting, after section 92, the following secti
 
     - **(i)** the applicant does not respond within the time limit specified in subsection (1); or
 
-    - **(ii)** the applicant responds under subsection (1)(b) but does not comply with the time limit set under subsection (2); or
+    - **(ii)** the applicant responds under subsection (1)﻿(b) but does not comply with the time limit set under subsection (2); or
 
-    - **(iii)** the applicant responds under subsection (1)(c); and
+    - **(iii)** the applicant responds under subsection (1)﻿(c); and
 
   - **(b)** the authority considers that it has insufficient information to enable it to determine the application.
 
@@ -38,7 +38,7 @@ The principal Act is amended by inserting, after section 92, the following secti
 
 ## 92B: Responses to notification
 
-- **(1)** An applicant who receives a notification under section 92(2)(b) must, within 15 working days of the date of the notification, tell the consent authority in a written notice whether the applicant agrees to the commissioning of the report.
+- **(1)** An applicant who receives a notification under section 92(2)﻿(b) must, within 15 working days of the date of the notification, tell the consent authority in a written notice whether the applicant agrees to the commissioning of the report.
 
 - **(2)** The consent authority may decline the application if—
 

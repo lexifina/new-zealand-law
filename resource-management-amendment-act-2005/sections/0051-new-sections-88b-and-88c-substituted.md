@@ -20,7 +20,7 @@ The periods described in section 88C(2), (4), (6), (8), (10), and (12) must be e
 
   - **(a)** a consent authority has requested an applicant, under section 92(1), to provide further information; and
 
-  - **(b)** the applicant provides further information under section 92A(1)(a) or section 92A(1)(b) and (2).
+  - **(b)** the applicant provides further information under section 92A(1)﻿(a) or section 92A(1)﻿(b) and (2).
 
 - **(2)** The period that must be excluded from the provisions listed in section 88B is the period—
 
@@ -36,9 +36,9 @@ The periods described in section 88C(2), (4), (6), (8), (10), and (12) must be e
 
     - **(i)** the applicant does not respond within the time limit specified in section 92A(1); or
 
-    - **(ii)** the applicant responds under section 92A(1)(b) but does not comply with the time limit set under section 92A(2); or
+    - **(ii)** the applicant responds under section 92A(1)﻿(b) but does not comply with the time limit set under section 92A(2); or
 
-    - **(iii)** the applicant responds under section 92A(1)(c).
+    - **(iii)** the applicant responds under section 92A(1)﻿(c).
 
 - **(4)** The period that must be excluded from the provisions listed in section 88B is the period—
 
@@ -48,31 +48,31 @@ The periods described in section 88C(2), (4), (6), (8), (10), and (12) must be e
 
     - **(i)** the date on which the 15 working days end, for an applicant who does not respond within the time limit specified in section 92A(1):
 
-    - **(ii)** the date on which the time limit set under section 92A(2) ends, for an applicant who responds under section 92A(1)(b):
+    - **(ii)** the date on which the time limit set under section 92A(2) ends, for an applicant who responds under section 92A(1)﻿(b):
 
-    - **(iii)** the date on which the applicant responds under section 92A(1)(c), for an applicant who responds under section 92A(1)(c).
+    - **(iii)** the date on which the applicant responds under section 92A(1)﻿(c), for an applicant who responds under section 92A(1)﻿(c).
 
 - **(5)** Subsection (6) applies when—
 
-  - **(a)** a consent authority has notified an applicant, under section 92(2)(b), of its wish to commission a report; and
+  - **(a)** a consent authority has notified an applicant, under section 92(2)﻿(b), of its wish to commission a report; and
 
   - **(b)** the applicant agrees, under section 92B(1), to the commissioning of the report.
 
 - **(6)** The period that must be excluded from the provisions listed in section 88B is the period—
 
-  - **(a)** starting with the date of the notification under section 92(2)(b); and
+  - **(a)** starting with the date of the notification under section 92(2)﻿(b); and
 
   - **(b)** ending with the date on which the authority receives the report.
 
 - **(7)** Subsection (8) applies when—
 
-  - **(a)** a consent authority has notified an applicant, under section 92(2)(b), of its wish to commission a report; and
+  - **(a)** a consent authority has notified an applicant, under section 92(2)﻿(b), of its wish to commission a report; and
 
   - **(b)** the applicant does not agree, under section 92B(1), to the commissioning of the report.
 
 - **(8)** The period that must be excluded from the provisions listed in section 88B is the period—
 
-  - **(a)** starting with the date of the notification under section 92(2)(b); and
+  - **(a)** starting with the date of the notification under section 92(2)﻿(b); and
 
   - **(b)** ending with the earlier of the following:
 

@@ -4,7 +4,7 @@ The principal Act is amended by inserting, after section 150, the following sect
 
 ## 150AA: Reference to Environment Court
 
-- **(1)** This section applies if the Minister makes a direction under section 141B(1)(b).
+- **(1)** This section applies if the Minister makes a direction under section 141B(1)﻿(b).
 
 - **(2)** The matter is referred to the Environment Court by the applicant lodging a notice of motion and an affidavit under section 291(1).
 

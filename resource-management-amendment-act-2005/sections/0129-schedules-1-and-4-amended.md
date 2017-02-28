@@ -6,8 +6,6 @@
 
   - **(h)** identification of the persons affected by the proposal, the consultation undertaken, if any, and any response to the views of any person consulted:
 
-  .
-
 - **(3)** Schedule 4 of the principal Act is amended by inserting, after clause 1, the following clause:
 
 ## 1AA

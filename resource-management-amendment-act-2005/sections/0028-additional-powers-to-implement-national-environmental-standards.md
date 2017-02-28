@@ -6,17 +6,15 @@
 
   - **(b)** allow an activity:
 
-  .
+- **(3)** Section 43A(1)﻿(c) and (d) of the principal Act is amended by omitting the words the regulations in both places where they appear, and substituting in each place the words a national environmental standard.
 
-- **(3)** Section 43A(1)(c) and (d) of the principal Act is amended by omitting the words the regulations in both places where they appear, and substituting in each place the words a national environmental standard.
-
-- **(4)** Section 43A(1)(e) of the principal Act is amended by omitting—
+- **(4)** Section 43A(1)﻿(e) of the principal Act is amended by omitting—
 
   - **(a)** the words the regulations, and substituting the words a national environmental standard ; and
 
   - **(b)** the word regulation in both places where it appears, and substituting in each place the word standard.
 
-- **(5)** Section 43A(1)(f) of the principal Act is amended by omitting the words the regulations, and substituting the words a national environmental standard.
+- **(5)** Section 43A(1)﻿(f) of the principal Act is amended by omitting the words the regulations, and substituting the words a national environmental standard.
 
 - **(6)** Section 43A of the principal Act is amended by repealing subsection (2), and substituting the following subsections:
 
@@ -30,7 +28,7 @@
 
     - **(b)** may state that the activity is a prohibited activity.
 
-  - **(3)** If an activity has significant adverse effects on the environment, a national environmental standard must not, under subsections (1)(b) and (4),—
+  - **(3)** If an activity has significant adverse effects on the environment, a national environmental standard must not, under subsections (1)﻿(b) and (4),—
 
     - **(a)** allow the activity, unless it states that a resource consent is required for the activity; or
 

@@ -52,6 +52,6 @@ The principal Act is amended by repealing section 67, and substituting the follo
 
   - **(c)** a determination or reservation of the chief executive of the Ministry of Fisheries made under section 186E of the Fisheries Act 1996.
 
-- **(5)** A regional plan must record how a regional council has allocated a natural resource under section 30(1)(fa) or (fb) and (4), if the council has done so.
+- **(5)** A regional plan must record how a regional council has allocated a natural resource under section 30(1)﻿(fa) or (fb) and (4), if the council has done so.
 
 - **(6)** A regional plan may incorporate material by reference under Part 3 of Schedule 1.

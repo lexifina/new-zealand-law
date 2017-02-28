@@ -12,7 +12,7 @@
 
 - **(3)** Section 39B(1) to (4) of the principal Act applies to an application made before the commencement of those provisions if, at their respective commencement dates, the hearing has not commenced.
 
-- **(4)** Sections 67(1), (2), (3)(a) and (b), (4), and (6) and 75(1), (2), (3)(a) and (b), (4), and (5) of the principal Act, as substituted by sections 41 and 46, apply to a proposed plan that, at the commencement of this Act, has been notified.
+- **(4)** Sections 67(1), (2), (3)﻿(a) and (b), (4), and (6) and 75(1), (2), (3)﻿(a) and (b), (4), and (5) of the principal Act, as substituted by sections 41 and 46, apply to a proposed plan that, at the commencement of this Act, has been notified.
 
 - **(5)** If, at the commencement of this Act, a hearing has not commenced, the following provisions apply to an application for a resource consent made before the commencement of this Act:
 
