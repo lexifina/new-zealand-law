@@ -22,7 +22,7 @@ Section 26I(2): add:
 
 - **(l)** the Model Law on Cross-Border Insolvency as set out in Schedule 1 of the Insolvency (Cross-border) Act 2006.
 
-Schedule 2: insert after rule 458D(1)(a)(vii):
+Schedule 2: insert after rule 458D(1)﻿(a)﻿(vii):
 
 - **(viiaa)** the Model Law on Cross-Border Insolvency as set out in Schedule 1 of the Insolvency (Cross-border) Act 2006:
 
