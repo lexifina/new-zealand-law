@@ -4,7 +4,7 @@
 
 - **(2)** When considering an appeal under section 68,—
 
-  - **(a)** a District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the court; and
+  - **(a)** the District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the court; and
 
   - **(b)** the court may—
 
@@ -12,11 +12,13 @@
 
     - **(ii)** refer the matter back to the Agency with directions to reconsider the whole or any part of the matter; and
 
-  - **(c)** subject to this section, an appeal must be made and determined in accordance with the District Courts Act 1947 and the rules of the District Court made under that Act.
+  - **(c)** subject to this section, an appeal must be made and determined in accordance with the District Court Act 2016 and the rules of the District Court made under that Act.
 
 - **(3)** Subject to sections 71 and 72, the decision of the District Court on an appeal under section 68 is final.
 
 ## History
 
+- Section 69(2)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 69(2)﻿(b)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 69(2)﻿(b)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 69(2)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
