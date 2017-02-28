@@ -6,7 +6,7 @@
 
 - **(3)** No interim order made pursuant to this section shall continue in force for more than 6 months after the date on which it is made.
 
-- **(4)** An interim order made pursuant to this section may be varied, discharged, or enforced in the same manner as if it were a final order of a Family Court.
+- **(4)** An interim order made pursuant to this section may be varied, discharged, or enforced in the same manner as if it were a final order of the Family Court.
 
 - **(5)** After hearing the parties, and the person in respect of whom the application is made, on any interim order made pursuant to this section, or such of them as wish to be heard, the court may—
 
@@ -15,3 +15,7 @@
   - **(b)** make a final order; or
 
   - **(c)** dismiss the application.
+
+## History
+
+- Section 14(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

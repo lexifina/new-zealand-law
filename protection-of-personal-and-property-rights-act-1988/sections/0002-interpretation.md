@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** for the purposes of Part 9A has the meaning given to it by section 108A:
 
-- **(b)** for any other purpose of this Act, means a Family Court
+- **(b)** for any other purpose of this Act, means the Family Court
 
 **manager** means a person appointed under section 31 as manager of any property; and includes a trustee corporation that is acting as manager for any person pursuant to section 32 or section 33; but does not include a person appointed under section 11 to administer any property
 
@@ -49,6 +49,8 @@ In this Act, unless the context otherwise requires,—
 **welfare guardian** means a person appointed under section 12 as a welfare guardian.
 
 > Section 2 *court*: substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+
+> Section 2 *court* paragraph (b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 
 > Section 2 *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 

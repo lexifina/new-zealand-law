@@ -2,7 +2,7 @@
 
 - **(1)** Where—
 
-  - **(a)** an application to a Family Court for the exercise of the court's jurisdiction under this Act has been transferred to the High Court in accordance with section 14 of the Family Courts Act 1980; and
+  - **(a)** an application to the Family Court for the exercise of the court’s jurisdiction under this Act has been transferred to the High Court in accordance with section 14 of the Family Court Act 1980; and
 
   - **(b)** the High Court has made or refused to make an order,—
 
@@ -14,4 +14,5 @@
 
 ## History
 
+- Section 85(1)﻿(a): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 85(3): repealed, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).

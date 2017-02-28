@@ -22,4 +22,8 @@
 
 - **(7)** No temporary order made pursuant to this section shall continue in force for more than 3 months after the date on which it is made.
 
-- **(8)** A temporary order made pursuant to this section may be varied, discharged, or enforced in the same manner as if it were a final order of a Family Court.
+- **(8)** A temporary order made pursuant to this section may be varied, discharged, or enforced in the same manner as if it were a final order of the Family Court.
+
+## History
+
+- Section 30(8): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

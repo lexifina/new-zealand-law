@@ -18,7 +18,7 @@
 
   - **(h)** an order that the person shall not leave New Zealand without the permission of the court, or shall leave New Zealand only on conditions specified in the order:
 
-  - **(i)** an order appointing a person named in the order as next friend or guardian *ad litem* for the person for the purposes of any proceedings in a District Court:
+  - **(i)** an order appointing a person named in the order as next friend or guardian *ad litem* for the person for the purposes of any proceedings in the District Court:
 
   - **(j)** an order under section 11 that a person named in the order administer any item of property specified in the order:
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 10(1)﻿(a): repealed, on 28 March 2007, by section 11 of the Disabled Persons Employment Promotion Repeal Act 2007 (2007 No 11).
+- Section 10(1)﻿(i): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

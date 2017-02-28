@@ -1,6 +1,6 @@
 # Section 31B: Maori land or shares in Maori incorporation
 
-- **(1)** Where it appears to a Family Court that an application for the exercise of the court's jurisdiction under this Part may result in an order appointing 1 or more persons to act as the manager of—
+- **(1)** Where it appears to the Family Court that an application for the exercise of the court's jurisdiction under this Part may result in an order appointing 1 or more persons to act as the manager of—
 
   - **(a)** beneficial interests in Maori freehold land (as defined in section 4 of Te Ture Whenua Maori Act 1993); or
 
@@ -16,7 +16,7 @@
 
   - **(b)** no trustee corporation shall, under section 32(3) or section 33(4), accept any application filed under section 33 or section 34 in respect of those interests or shares.
 
-- **(4)** Where the Maori Land Court, after considering an application referred to that court under subsection (1), declines to constitute a kai tiaki trust in respect of any beneficial interests in Maori freehold land or any shares in a Maori incorporation to which that application relates, a Family Court may—
+- **(4)** Where the Maori Land Court, after considering an application referred to that court under subsection (1), declines to constitute a kai tiaki trust in respect of any beneficial interests in Maori freehold land or any shares in a Maori incorporation to which that application relates, the Family Court may—
 
   - **(a)** make a property order under section 31 in respect of those interests or shares or any of them; or
 
@@ -25,3 +25,5 @@
 ## History
 
 - Section 31B: inserted, on 1 July 1993, by section 362(1) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 31B(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 31B(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
