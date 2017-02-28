@@ -2,7 +2,7 @@
 
 The Governor-General may from time to time, by Order in Council, make regulations—
 
-- **(a)** prescribing the form mentioned in section 20(4)(b):
+- **(a)** prescribing the form mentioned in section 20(4)﻿(b):
 
 - **(b)** prescribing the form of a search warrant for the purposes of section 23:
 

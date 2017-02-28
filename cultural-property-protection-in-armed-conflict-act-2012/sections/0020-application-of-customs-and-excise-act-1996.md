@@ -6,7 +6,7 @@
 
   - **(a)** section 229 (which relates to delivery of goods seized on deposit of value):
 
-  - **(b)** sections 231(3)(b), 233(1)(c), 234, 235, and 235C(b)(ii) (which relate to the grant of relief):
+  - **(b)** sections 231(3)﻿(b), 233(1)﻿(c), 234, 235, and 235C(b)﻿(ii) (which relate to the grant of relief):
 
   - **(c)** section 236(2) to (4) (which relate to orders for the restoration of goods forfeited):
 

@@ -8,7 +8,7 @@
 
   - **(c)** centres containing a large amount of property mentioned in paragraph (a) or buildings mentioned in paragraph (b).
 
-- **(2)** Examples of property that may fall within subsection (1)(a) include—
+- **(2)** Examples of property that may fall within subsection (1)﻿(a) include—
 
   - **(a)** monuments of architecture, art, or history (whether religious or secular):
 
@@ -24,7 +24,7 @@
 
   - **(g)** collections of books or archives or of reproductions of anything mentioned in paragraphs (a) to (f).
 
-- **(3)** Examples of property that may fall within subsection (1)(b) include—
+- **(3)** Examples of property that may fall within subsection (1)﻿(b) include—
 
   - **(a)** museums:
 
@@ -32,6 +32,6 @@
 
   - **(c)** depositories of archives:
 
-  - **(d)** refuges intended to shelter movable property mentioned in subsection (1)(a) in the event of armed conflict.
+  - **(d)** refuges intended to shelter movable property mentioned in subsection (1)﻿(a) in the event of armed conflict.
 
 - **(4)** In this Act, **enhanced protection property** means cultural property that is under enhanced protection in accordance with Chapter 3 of the Second Protocol.

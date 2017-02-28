@@ -14,7 +14,7 @@ In this Part, unless the context otherwise requires,—
 
 **Registrar**—
 
-- **(a)** means a Registrar of a District Court or the High Court; and
+- **(a)** means a Registrar of the District Court or the High Court; and
 
 - **(b)** includes a Deputy Registrar of either court
 
@@ -37,3 +37,7 @@ In this Part, unless the context otherwise requires,—
 - **(b)** does not include cultural property that has been removed from the territory of New Zealand
 
 **unlawful**, in relation to an occupied territory, means under compulsion or otherwise in violation of the applicable rules of the domestic law of that territory or of international law.
+
+## History
+
+- Section 14 *Registrar* paragraph (a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

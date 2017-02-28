@@ -12,7 +12,7 @@
 
   - **(b)** an offence against section 16(1) where the offence aided, abetted, incited, counselled, or procured is an offence against section 15(1); or
 
-  - **(c)** an offence against section 16(2)(a) where the offence that the person conspired to commit is an offence against section 15(1).
+  - **(c)** an offence against section 16(2)﻿(a) where the offence that the person conspired to commit is an offence against section 15(1).
 
 - **(3)** A person who commits a non-enhanced protection offence is liable on conviction,—
 
@@ -26,9 +26,9 @@
 
   - **(b)** an offence against section 16(1) where the offence aided, abetted, incited, counselled, or procured is an offence against section 15(2); or
 
-  - **(c)** an offence against section 16(2)(a) where the offence that the person conspired to commit is an offence against section 15(2).
+  - **(c)** an offence against section 16(2)﻿(a) where the offence that the person conspired to commit is an offence against section 15(2).
 
-- **(5)** A person who commits an offence against section 16(2)(b) or (c) is liable on conviction to not more than half the maximum punishment to which the person would have been liable if the person had committed the removal offence in question.
+- **(5)** A person who commits an offence against section 16(2)﻿(b) or (c) is liable on conviction to not more than half the maximum punishment to which the person would have been liable if the person had committed the removal offence in question.
 
 ## History
 

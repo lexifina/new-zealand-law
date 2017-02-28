@@ -8,7 +8,7 @@
 
   **First Protocol Party** means a party to the First Protocol and includes a state that accepts and applies the provisions of that Protocol in accordance with its terms (but only to the extent that it accepts and applies them)
 
-  **grave violation offence** means an offence against section 7 where the act done is one mentioned in subsection (2)(a), (b), or (c) of that section
+  **grave violation offence** means an offence against section 7 where the act done is one mentioned in subsection (2)﻿(a), (b), or (c) of that section
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 

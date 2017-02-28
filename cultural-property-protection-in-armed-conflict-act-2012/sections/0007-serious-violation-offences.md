@@ -10,7 +10,7 @@
 
   - **(d)** the person knows or has reason to believe that the property is,—
 
-    - **(i)** in the case of an act mentioned in subsection (2)(a) or (b), enhanced protection property:
+    - **(i)** in the case of an act mentioned in subsection (2)﻿(a) or (b), enhanced protection property:
 
     - **(ii)** in any other case, cultural property.
 
@@ -26,7 +26,7 @@
 
   - **(e)** stealing, appropriating, or vandalising cultural property.
 
-- **(3)** Reference in subsection (2)(b) to the use of property or surroundings in support of military action includes use for purposes that are likely to expose the property to destruction or damage in the event of armed conflict.
+- **(3)** Reference in subsection (2)﻿(b) to the use of property or surroundings in support of military action includes use for purposes that are likely to expose the property to destruction or damage in the event of armed conflict.
 
 - **(4)** A person does not commit an offence against subsection (1) if the person is acting by imperative military necessity or otherwise in accordance with the Convention and the Second Protocol.
 
