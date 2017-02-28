@@ -27,6 +27,8 @@
 
 - [Section 6: Maori Land Court to continue](sections/0006-maori-land-court-to-continue.md)
 - [Section 7: Appointment of Judges](sections/0007-appointment-of-judges.md)
+- [Section 7AA: Judge not to undertake other employment or hold other office](sections/0007aa-judge-not-to-undertake-other-employment-or-hold-other-office.md)
+- [Section 7AB: Protocol relating to activities of Judges](sections/0007ab-protocol-relating-to-activities-of-judges.md)
 - [Section 7A: Judges act on full-time basis but may be authorised to act part-time](sections/0007a-judges-act-on-full-time-basis-but-may-be-authorised-to-act-part-time.md)
 - [Section 8: Chief Judge and deputy](sections/0008-chief-judge-and-deputy.md)
 - [Section 8A: Delegation to Deputy Chief Judge](sections/0008a-delegation-to-deputy-chief-judge.md)
@@ -208,7 +210,7 @@
 *Contempt of court*
 
 - [Section 89: Failure to comply with summons, etc](sections/0089-failure-to-comply-with-summons-etc.md)
-- [Section 90: Power to remove for contempt](sections/0090-power-to-remove-for-contempt.md)
+- [Section 90: Contempt of court](sections/0090-contempt-of-court.md)
 - [Section 91: Obstructing officers of court](sections/0091-obstructing-officers-of-court.md)
 
 *Rules of court*
@@ -226,6 +228,13 @@
 
 - [Section 97: Practice notes](sections/0097-practice-notes.md)
 - [Section 98: Maori Land Court Special Aid Fund](sections/0098-maori-land-court-special-aid-fund.md)
+- [Section 98A: Information regarding reserved judgments](sections/0098a-information-regarding-reserved-judgments.md)
+- [Section 98B: Recusal guidelines](sections/0098b-recusal-guidelines.md)
+- [Section 98C: Judge may make order restricting commencement or continuation of proceeding](sections/0098c-judge-may-make-order-restricting-commencement-or-continuation-of-proce.md)
+- [Section 98D: Grounds for making section 98C order](sections/0098d-grounds-for-making-section-98c-order.md)
+- [Section 98E: Terms of section 98C order](sections/0098e-terms-of-section-98c-order.md)
+- [Section 98F: Procedure and appeals relating to section 98C orders](sections/0098f-procedure-and-appeals-relating-to-section-98c-orders.md)
+- [Section 98G: References to Judge in sections 98C to 98F](sections/0098g-references-to-judge-in-sections-98c-to-98f.md)
 
 ### Part 4: Administration of estates
 

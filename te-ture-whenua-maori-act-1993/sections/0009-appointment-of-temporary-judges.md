@@ -1,6 +1,6 @@
 # Section 9: Appointment of temporary Judges
 
-- **(1)** Subject to section 11, the Governor-General may whenever in his or her opinion, it is necessary or expedient to make a temporary appointment, appoint 1 or more temporary Judges of the Māori Land Court to hold office for such period as is specified in the warrant of appointment.
+- **(1)** Subject to section 11, the Governor-General may, whenever in his or her opinion it is necessary or expedient to make a temporary appointment, appoint 1 or more temporary Judges of the Māori Land Court to hold office for such period as is specified in the warrant of appointment.
 
 - **(2)** The period specified must not exceed 2 years.
 
@@ -16,7 +16,13 @@
 
 - **(8)** A person appointed under this section is to be paid, during the term of the appointment, the salary and allowances payable under section 13 to a Judge other than the Chief Judge and the Deputy Chief Judge.
 
+- **(9)** A superannuation subsidy must not be paid to a person who is appointed as a temporary Judge under this section.
+
+- **(10)** Subsection (9) does not apply to a compulsory employer contribution within the meaning of section 101A of the KiwiSaver Act 2006.
+
 ## History
 
 - Section 9: substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 9(5): amended, on 6 March 2007, by section 5 of Te Ture Whenua Maori Amendment Act 2007 (2007 No 4).
+- Section 9(9): inserted, on 1 March 2017, by section 7 of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 9(10): inserted, on 1 March 2017, by section 7 of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).

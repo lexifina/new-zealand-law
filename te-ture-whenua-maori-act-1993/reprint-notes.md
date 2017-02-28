@@ -19,6 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Ture Whenua Maori Amendment Act 2016
+
+District Court Act 2016 (2016 No 49): section 261
+
+Senior Courts Act 2016 (2016 No 48): section 183(b)
+
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
 
 Companies Amendment Act 2013 (2013 No 111): section 14
@@ -44,8 +50,6 @@ Limitation Act 2010 (2010 No 110): section 58
 Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): section 30
-
-Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 21(2)–(4)
 

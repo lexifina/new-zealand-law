@@ -4,7 +4,7 @@
 
 - **(2)** Before issuing a recommendation that a Maori reservation (that is not a wahi tapu) be held for the common use and benefit of the people of New Zealand, the court shall be satisfied that this course is in accordance with the views of the owners, and that the local authority consents to it.
 
-- **(3)** In appointing trustees for any Maori reservation that is not a wahi tapu that is held for the common use and benefit of the people of New Zealand, the court may, on the nomination of the local authority, appoint a person or persons to represent the local authority.
+- **(3)** In appointing trustees for any Maori reservation (that is not a wahi tapu) that is held for the common use and benefit of the people of New Zealand, the court may, on the nomination of the local authority, appoint a person or persons to represent the local authority.
 
 ## History
 

@@ -1,6 +1,6 @@
 # Section 81: Enforcement of orders for payment of money
 
-- **(1)** For the purpose of enforcing any order made by the court for the payment of money, a Judge may, on the application of any party or of the Judge’s own motion, transmit a copy of the order, under the Judge’s hand and the seal of the court by which the order was made, to a District Court, where it shall be filed as of record in that court.
+- **(1)** For the purpose of enforcing any order made by the court for the payment of money, a Judge may, on the application of any party or of the Judge’s own motion, transmit a copy of the order, under the Judge’s hand and the seal of the court by which the order was made, to the District Court, where it shall be filed as of record in that court.
 
 - **(2)** On the filing of a copy of any such order, the order shall, so long as it remains in force, be deemed to be a judgment of the District Court in an action for the recovery of a debt, and may be enforced accordingly as if the order had been made in a proceeding of the District Court.
 
@@ -10,4 +10,5 @@
 
 ## History
 
+- Section 81(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 81(2): amended, on 16 September 2011, by section 6 of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
