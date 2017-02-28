@@ -1,4 +1,4 @@
-# Section 17: Payment from Publio Aooount and Cook Islands Treasury
+# Section 17: Payment from Public Account and Cook Islands Treasury
 
 *[repealed]*
 

@@ -1,4 +1,4 @@
-# Section 380: Exercise of supplementray jurisdiction
+# Section 380: Exercise of supplementary jurisdiction
 
 *[repealed]*
 

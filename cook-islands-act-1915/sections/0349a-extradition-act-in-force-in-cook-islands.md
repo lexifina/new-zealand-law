@@ -12,7 +12,7 @@
 
   - **(d)** the reference in the definition of the expression *extradition offence* in subsection (1) of section 2 of that Act to the crimes described in Schedule 1 to that Act shall be read as a reference to such of the criminal offences described in Part 5 of this Act as correspond to the crimes described in Part 1 of that Schedule, and also as a reference to such of the enactments specified in Part 2 of that Schedule as are in force in the Cook Islands:
 
-  - **(e)** the references in subsection (2) of section 2 of that Act to sections 310, 311, and 312 of the Crimes Act 196 shall be read as references to sections 263, 264, 265, 268, and 268B of this Act, as the case may require:
+  - **(e)** the references in subsection (2) of section 2 of that Act to sections 310, 311, and 312 of the Crimes Act 1961 shall be read as references to sections 263, 264, 265, 268, and 268B of this Act, as the case may require:
 
   - **(f)** the references in subsections (3) and (4) of section 5 of that Act (as amended by section 5(2) of the Criminal Justice Amendment Act 1969) to Part 5A of the Criminal Justice Act 1954 and Part 4 of the Mental Health Act 1969 shall be read as references to sections 591 and 593 of this Act, as the case may require:
 

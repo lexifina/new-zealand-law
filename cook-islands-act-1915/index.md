@@ -13,7 +13,7 @@
 
 - [Section 5: Minister for the Cook Islands](sections/0005-minister-for-the-cook-islands.md) *(repealed)*
 - [Section 6: Secretary for the Cook Islands](sections/0006-secretary-for-the-cook-islands.md) *(repealed)*
-- [Section 7: Officers agsisting the Secretary](sections/0007-officers-agsisting-the-secretary.md) *(repealed)*
+- [Section 7: Officers assisting the Secretary](sections/0007-officers-assisting-the-secretary.md) *(repealed)*
 - [Section 8: Secretary and other officers belonging to New Zealand Public Service](sections/0008-secretary-and-other-officers-belonging-to-new-zealand-public-service.md) *(repealed)*
 - [Section 9: Resident Commissioner of Rarotonga](sections/0009-resident-commissioner-of-rarotonga.md) *(repealed)*
 - [Section 10: Resident Commissioner of Niue](sections/0010-resident-commissioner-of-niue.md) *(repealed)*
@@ -23,7 +23,7 @@
 - [Section 14: Concurrent offices](sections/0014-concurrent-offices.md) *(repealed)*
 - [Section 15: Delegation of power of appointment to Resident Commissioners](sections/0015-delegation-of-power-of-appointment-to-resident-commissioners.md) *(repealed)*
 - [Section 16: Regulations as to Cook Islands Public Service](sections/0016-regulations-as-to-cook-islands-public-service.md) *(repealed)*
-- [Section 17: Payment from Publio Aooount and Cook Islands Treasury](sections/0017-payment-from-publio-aooount-and-cook-islands-treasury.md) *(repealed)*
+- [Section 17: Payment from Public Account and Cook Islands Treasury](sections/0017-payment-from-public-account-and-cook-islands-treasury.md) *(repealed)*
 - [Section 18: Appointment of acting officers by Resident Commissioner](sections/0018-appointment-of-acting-officers-by-resident-commissioner.md) *(repealed)*
 - [Section 19: Suspension of officers](sections/0019-suspension-of-officers.md) *(repealed)*
 - [Section 20: Appointment of New Zealand officers to Cook Islands Public Service.](sections/0020-appointment-of-new-zealand-officers-to-cook-islands-public-service.md) *(repealed)*
@@ -540,7 +540,7 @@
 - [Section 377: Administrative officers](sections/0377-administrative-officers.md) *(repealed)*
 - [Section 378: Rules of Court](sections/0378-rules-of-court.md) *(repealed)*
 - [Section 379: Applications to Court](sections/0379-applications-to-court.md) *(repealed)*
-- [Section 380: Exercise of supplementray jurisdiction](sections/0380-exercise-of-supplementray-jurisdiction.md) *(repealed)*
+- [Section 380: Exercise of supplementary jurisdiction](sections/0380-exercise-of-supplementary-jurisdiction.md) *(repealed)*
 - [Section 381: Powers of Judges](sections/0381-powers-of-judges.md) *(repealed)*
 - [Section 382: Sittings of Court](sections/0382-sittings-of-court.md) *(repealed)*
 - [Section 383: Summoning of witnesses](sections/0383-summoning-of-witnesses.md) *(repealed)*

@@ -1,4 +1,4 @@
-# Section 7: Officers agsisting the Secretary
+# Section 7: Officers assisting the Secretary
 
 *[repealed]*
 
