@@ -4,5 +4,5 @@ Every instrument or document, copy or extract of an instrument or document, bear
 
 ## History
 
-- This section was amended, as from 3 December 1948, by section 20(2)(d) Statutes Amendment Act 1948 (1948 No 77) by omitting the words or public auditor.
-- This section was further amended, as from 16 October 1957, by section 7(2)(c) Industrial and Provident Societies Amendment Act 1957 (1957 No 28) by inserting the words or the Deputy Registrar or any District Registrar or Assistant Registrar.
+- This section was amended, as from 3 December 1948, by section 20(2)﻿(d) Statutes Amendment Act 1948 (1948 No 77) by omitting the words or public auditor.
+- This section was further amended, as from 16 October 1957, by section 7(2)﻿(c) Industrial and Provident Societies Amendment Act 1957 (1957 No 28) by inserting the words or the Deputy Registrar or any District Registrar or Assistant Registrar.

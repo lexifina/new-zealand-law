@@ -32,16 +32,16 @@
 
   - **(e)** all documents required by this section to be sent to the Registrar shall be deposited with the rules of the society to which the same respectively relate, and shall be registered, or recorded by the Registrar, with such observations thereon (if any) as the Registrar directs.
 
-- **(2)** In subsection (1)(a)(iv), **balance date** has the same meaning as in section 41 of the Financial Reporting Act 2013.
+- **(2)** In subsection (1)﻿(a)﻿(iv), **balance date** has the same meaning as in section 41 of the Financial Reporting Act 2013.
 
-- **(3)** Subsection (1)(b) to (e) do not apply in relation to sections 8A to 8M.
+- **(3)** Subsection (1)﻿(b) to (e) do not apply in relation to sections 8A to 8M.
 
 ## History
 
-- Section 8(1)(a)(iii): repealed, on 1 April 2014, by section 99(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 8(1)(a)(iv): replaced, on 1 April 2014, by section 99(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Paragraphs (a)(vi) and (vii) were substituted, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106). *See* section 44(1) of that Act for the transitional provisions.
-- Section 8(1)(a)(vi): replaced, on 1 April 2014, by section 99(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 8(1)(a)(vii): repealed, on 1 April 2014, by section 99(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 8(1)﻿(a)﻿(iii): repealed, on 1 April 2014, by section 99(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 8(1)﻿(a)﻿(iv): replaced, on 1 April 2014, by section 99(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Paragraphs (a)﻿(vi) and (vii) were substituted, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106). *See* section 44(1) of that Act for the transitional provisions.
+- Section 8(1)﻿(a)﻿(vi): replaced, on 1 April 2014, by section 99(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 8(1)﻿(a)﻿(vii): repealed, on 1 April 2014, by section 99(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 8(2): inserted, on 1 April 2014, by section 99(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 8(3): inserted, on 1 April 2014, by section 99(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

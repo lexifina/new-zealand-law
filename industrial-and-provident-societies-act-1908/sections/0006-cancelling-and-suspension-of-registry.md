@@ -20,5 +20,5 @@ With respect to the cancelling or suspension of registry the following provision
 
 ## History
 
-- Paragraph (a)(ii) was amended, as from 12 December 1944, by section 32(a) Statutes Amendment Act 1944 (1944 No 25) by omitting the words or has ceased to exist.
-- Paragraph (a)(iii) was inserted, as from 12 December 1944, by section 32(b) Statutes Amendment Act 1944 (1944 No 25).
+- Paragraph (a)﻿(ii) was amended, as from 12 December 1944, by section 32(a) Statutes Amendment Act 1944 (1944 No 25) by omitting the words or has ceased to exist.
+- Paragraph (a)﻿(iii) was inserted, as from 12 December 1944, by section 32(b) Statutes Amendment Act 1944 (1944 No 25).

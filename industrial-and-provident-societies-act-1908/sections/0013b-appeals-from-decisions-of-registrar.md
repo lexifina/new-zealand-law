@@ -14,7 +14,7 @@
 
   provided that, to the extent that an appeal or application in respect of any such act or decision is allowed or granted, as the case may be,—
 
-  - **(a)** the Registrar shall ensure that, forthwith after the decision on the appeal or application is given, all records made by him, or by a person authorised by him for that purpose, under section 13A(1)(c) in respect of that act or decision are destroyed or expunged; and
+  - **(a)** the Registrar shall ensure that, forthwith after the decision on the appeal or application is given, all records made by him, or by a person authorised by him for that purpose, under section 13A(1)﻿(c) in respect of that act or decision are destroyed or expunged; and
 
   - **(b)** no information acquired under paragraph (a) or paragraph (b) of section 13A(1) in respect of that act or decision shall be admissible in evidence in any proceedings.
 

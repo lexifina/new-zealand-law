@@ -50,4 +50,4 @@
 - This section was substituted, as from 6 December 1983, by section 2 Industrial and Provident Societies Amendment Act 1983 (1983 No 55).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Tax Administration Act 1994 for the words Inland Revenue Department Act 1974.
 - Subsections (3), (6) and (8) were repealed, as from 1 April 1987, by section 25(1) Official Information Amendment Act 1987 (1987 No 8).
-- Subsections (5)(a), (5)(b), and (7) were substituted, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Subsections (5)﻿(a), (5)﻿(b), and (7) were substituted, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39).

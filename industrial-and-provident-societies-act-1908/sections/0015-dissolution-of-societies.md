@@ -6,7 +6,7 @@
 
     - **(i)** by the appointment by the High Court as liquidator of a named person or of an Official Assignee for the named district; or
 
-    - **(ii)** by the appointment of a named person as liquidator pursuant to a resolution of the members passed in the same manner as a resolution under section 241(2)(a) of the Companies Act 1993,—
+    - **(ii)** by the appointment of a named person as liquidator pursuant to a resolution of the members passed in the same manner as a resolution under section 241(2)﻿(a) of the Companies Act 1993,—
 
     and the provisions of Parts 16 and 17 of the Companies Act 1993 shall apply with such modifications as may be necessary in relation to any application to the Court to appoint a liquidator and in relation to the liquidation of the society:
 
@@ -38,14 +38,14 @@
 
     - **(vi)** notice shall be sent to the Registrar of any proceeding to set aside the dissolution of a society, not less than 7 days before such proceeding is commenced, by the person by whom it is taken, and notice of any order setting it aside shall be similarly sent by the society within 7 days after such order is made.
 
-- **(2)** Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence under subsection (1)(c)(iii).
+- **(2)** Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence under subsection (1)﻿(c)﻿(iii).
 
 ## History
 
 - The original paragraph (a) was amended, as from 5 July 1979, by section 3(1) Industrial and Provident Societies Amendment Act 1979 (1979 No 10) by omitting the words except that the Court having jurisdiction in the winding up shall be the Magistrate's Court.
 - Paragraph (a) was substituted, and paragraph (ab) was inserted, as from 1 July 1994, by section 3(1) Industrial and Provident Societies Amendment Act 1993 (1993 No 115). *See* section 5 of that Act as to the transitional provisions applying to liquidation of societies.
-- Paragraph (b) was amended, as from 1 July 1994, by section 3(2)(a) Industrial and Provident Societies Amendment Act 1993 (1993 No 115) by substituting the words put into liquidation for the words wound up. Section (3)(2)(b) of the same Act omitted both occurrences of the words winding up and substituted the words the liquidation for the first occurrence and liquidation for the second occurrence. *See* section 5 of that Act as to the transitional provisions applying to liquidation of societies.
-- Section 15(1)(c)(iii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- In paragraph (c)(iii) the words with or without hard labour were omitted, as from 1 January 1955, pursuant to section 40(1) Criminal Justice Act 1954 (1954 No 50).
+- Paragraph (b) was amended, as from 1 July 1994, by section 3(2)﻿(a) Industrial and Provident Societies Amendment Act 1993 (1993 No 115) by substituting the words put into liquidation for the words wound up. Section (3)﻿(2)﻿(b) of the same Act omitted both occurrences of the words winding up and substituted the words the liquidation for the first occurrence and liquidation for the second occurrence. *See* section 5 of that Act as to the transitional provisions applying to liquidation of societies.
+- Section 15(1)﻿(c)﻿(iii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- In paragraph (c)﻿(iii) the words with or without hard labour were omitted, as from 1 January 1955, pursuant to section 40(1) Criminal Justice Act 1954 (1954 No 50).
 - The words District Court were substituted for the words Magistrate's Court, as from 1 April 1980, pursuant to section 18 District Courts Amendment Act 1979 (1979 No 125).
 - Section 15(2): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

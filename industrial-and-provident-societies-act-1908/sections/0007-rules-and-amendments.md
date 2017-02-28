@@ -19,7 +19,7 @@
 ## History
 
 - Section 7(b): amended, on 20 September 2007, by section 5 of the Industrial and Provident Societies Amendment Act 2007 (2007 No 65).
-- Paragraph (b) was amended, as from 16 October 1957, by section 7(2)(b) Industrial and Provident Societies Amendment Act 1957 (1957 No 28) by inserting the figure 3.
-- Section 7(1)(f): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Paragraph (b) was amended, as from 16 October 1957, by section 7(2)﻿(b) Industrial and Provident Societies Amendment Act 1957 (1957 No 28) by inserting the figure 3.
+- Section 7(1)﻿(f): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Paragraph (f) was amended, as from 1 January 1955, by section 40(1) Criminal Justice Act 1954 (1954 No 50) by omitting the words with or without hard labour.
 - Section 7(2): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
