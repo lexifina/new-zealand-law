@@ -4,10 +4,10 @@
 
 - **(2)** The instrument of mortgage shall be made in the prescribed form.
 
-- **(3)** As soon as practicable after the lodgment of a mortgage instrument so made, the Registrar shall—
+- **(3)** As soon as practicable after the lodgement of a mortgage instrument so made, the Registrar shall—
 
   - **(a)** register the mortgage by entering in the Register particulars of the mortgage; and
 
   - **(b)** endorse on the instrument the fact of the entry having been made, together with the date and time of the making of the entry.
 
-- **(4)** Mortgage instruments lodged under this section shall be registered in the order of their lodgment.
+- **(4)** Mortgage instruments lodged under this section shall be registered in the order of their lodgement.

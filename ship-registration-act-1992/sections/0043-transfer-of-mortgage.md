@@ -2,7 +2,7 @@
 
 - **(1)** A mortgage of a ship or of a share in a ship may be transferred by an instrument of transfer made in the prescribed form.
 
-- **(2)** Where a mortgage is so transferred, the Registrar shall, as soon as practicable after the lodgment of the instrument of transfer, together with the mortgage instrument to which it relates,—
+- **(2)** Where a mortgage is so transferred, the Registrar shall, as soon as practicable after the lodgement of the instrument of transfer, together with the mortgage instrument to which it relates,—
 
   - **(a)** enter in the Register the name of the transferee as the mortgagee of the ship or share that is the subject of the mortgage; and
 

@@ -6,7 +6,7 @@
 
   - **(b)** the serial numbers of the maritime document held, in compliance with the Maritime Transport Act 1994 and any regulations or rules made under that Act, by each master in relation to the competence of that master.
 
-- **(2)** An endorsement under subsection (1) shall be made or cancelled, as the case may be, upon lodgment with the Registrar or the Director of—
+- **(2)** An endorsement under subsection (1) shall be made or cancelled, as the case may be, upon lodgement with the Registrar or the Director of—
 
   - **(a)** the certificate of registry; and
 
