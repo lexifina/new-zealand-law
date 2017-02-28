@@ -546,9 +546,9 @@ After section 133, insert:
 
 - **(1)** This section applies if seismic work on a building or a part of a building that is subject to an EPB notice is not completed by the deadline that applies under section 133AM, or is not proceeding with reasonable speed in the light of that deadline.
 
-- **(2)** The territorial authority may apply to a District Court for an order authorising the territorial authority to carry out seismic work on the building or the part of the building.
+- **(2)** The territorial authority may apply to the District Court for an order authorising the territorial authority to carry out seismic work on the building or the part of the building.
 
-- **(3)** Before the territorial authority applies to a District Court under subsection (2), the territorial authority must give the owner of the building or the part of the building not less than 10 days' written notice of its intention to do so.
+- **(3)** Before the territorial authority applies to the District Court under subsection (2), the territorial authority must give the owner of the building or the part of the building not less than 10 days' written notice of its intention to do so.
 
 - **(4)** If a territorial authority carries out seismic work on a building or a part of a building under the authority of an order made under subsection (2),—
 
@@ -702,3 +702,8 @@ After section 133, insert:
   - **(b)** may remake the decision.
 
 - **(3)** Section 133AQ(3) and (4) applies if a decision is remade under this section.
+
+## History
+
+- Section 24 new section 133AS(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 24 new section 133AS(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
