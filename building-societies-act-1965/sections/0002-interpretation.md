@@ -16,7 +16,7 @@
 
   **building society**, or **society**, means a building society incorporated under this Act or under the Building Societies Act 1908
 
-  **court** means a District Court in any case where District Courts have jurisdiction under the District Courts Act 1947 in relation to this Act or to building societies; and in any other case means the High Court or a Judge thereof
+  **court** means the District Court in any case where the District Court has jurisdiction under the District Court Act 2016 in relation to this Act or to building societies, and in any other case means the High Court or a Judge of the High Court
 
   **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
@@ -101,6 +101,7 @@
 - Section 2: replaced, on 1 September 1987, by section 2 of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 2(1) *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 5(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *appropriate District Registrar of Companies*: repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 2(1) *court*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *debt security*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *financial statements*: inserted, on 1 April 2014, by section 5(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *financial year*: replaced, on 1 April 2014, by section 5(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

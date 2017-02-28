@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Building Societies Amendment Act 2016
+
+District Court Act 2016 (2016 No 49): section 261
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): sections 5–15
@@ -64,8 +68,6 @@ Building Societies Amendment Act 1982 (1982 No 169)
 Income Tax Amendment Act 1981 (1981 No 33): section 12(3)
 
 Building Societies Amendment Act 1980
-
-District Courts Amendment Act 1979 (1979 No 125) section 18(2)
 
 Judicature Amendment Act 1979 (1979 No 124): section 12
 

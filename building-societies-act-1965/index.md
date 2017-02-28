@@ -340,6 +340,7 @@
 - [Section 134: Summary jurisdiction in respect of indictable offences](sections/0134-summary-jurisdiction-in-respect-of-indictable-offences.md) *(repealed)*
 - [Section 135: Time for filing charging document](sections/0135-time-for-filing-charging-document.md)
 - [Section 136: General penalty for offences](sections/0136-general-penalty-for-offences.md)
+- [Section 136A: Jurisdiction of District Court](sections/0136a-jurisdiction-of-district-court.md)
 - [Section 137: Regulations](sections/0137-regulations.md)
 - [Section 138: Filing of rules of existing societies with District Registrars of Companies](sections/0138-filing-of-rules-of-existing-societies-with-district-registrars-of-comp.md)
 - [Section 139: Repeals, consequential amendments, and savings](sections/0139-repeals-consequential-amendments-and-savings.md)
