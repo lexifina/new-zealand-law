@@ -28,6 +28,6 @@
 
 - Section 32B: inserted, on 1 July 1991, by section 15 of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 32B heading: replaced, on 18 December 2013, by section 14(1) of the Weights and Measures Amendment Act 2013 (2013 No 145).
-- Section 32B(1)(b): amended, on 18 December 2013, by section 14(2) of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 32B(1)﻿(b): amended, on 18 December 2013, by section 14(2) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 32B(3): inserted, on 18 December 2013, by section 14(3) of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 32B(4): inserted, on 18 December 2013, by section 14(3) of the Weights and Measures Amendment Act 2013 (2013 No 145).

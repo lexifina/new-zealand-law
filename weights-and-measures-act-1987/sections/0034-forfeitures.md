@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 34(2)(b): amended, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 34(2)﻿(b): amended, on 1 July 1991, by section 9(2) of the Weights and Measures Amendment Act 1991 (1991 No 9).

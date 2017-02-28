@@ -16,12 +16,12 @@
 
   - **(b)** any reference standards; or
 
-  - **(c)** the standards referred to in section 5(3)(a) or (b).
+  - **(c)** the standards referred to in section 5(3)﻿(a) or (b).
 
 ## History
 
 - Section 7A: inserted, on 1 July 1991, by section 5 of the Weights and Measures Amendment Act 1991 (1991 No 9).
 - Section 7A(2): amended, on 15 December 2005 (applying only to standards maintained by an accredited person that are verified after that date), by section 4(1) of the Weights and Measures Amendment Act 2005 (2005 No 118).
-- Section 7A(2)(b): amended, on 18 December 2013, by section 9 of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 7A(2)﻿(b): amended, on 18 December 2013, by section 9 of the Weights and Measures Amendment Act 2013 (2013 No 145).
 - Section 7A(3): added, on 15 December 2005 (applying only to standards maintained by an accredited person that are verified after that date), by section 4(2) of the Weights and Measures Amendment Act 2005 (2005 No 118).
-- Section 7A(3)(b): amended, on 18 December 2013, by section 9 of the Weights and Measures Amendment Act 2013 (2013 No 145).
+- Section 7A(3)﻿(b): amended, on 18 December 2013, by section 9 of the Weights and Measures Amendment Act 2013 (2013 No 145).

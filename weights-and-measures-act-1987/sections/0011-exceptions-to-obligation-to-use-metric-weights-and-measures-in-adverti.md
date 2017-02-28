@@ -10,4 +10,4 @@ Nothing in section 10 applies to the use by any person of any unit of a weight o
 
   - **(ii)** are part of a line of goods intended for sale by retail both in New Zealand and another country or were, when marked with the unit of a weight or measure of a system which is not the metric system, intended for sale by retail in another country; and
 
-- **(c)** in the case of the goods referred to in paragraph (b)(ii), those goods were required, by the law of that other country or pursuant to the terms of any contract relating to the import of those goods into that other country, to be marked with that non-metric unit.
+- **(c)** in the case of the goods referred to in paragraph (b)﻿(ii), those goods were required, by the law of that other country or pursuant to the terms of any contract relating to the import of those goods into that other country, to be marked with that non-metric unit.

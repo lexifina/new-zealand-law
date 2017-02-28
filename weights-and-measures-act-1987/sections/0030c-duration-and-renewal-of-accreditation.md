@@ -19,7 +19,7 @@
 ## History
 
 - Section 30C: inserted, on 1 July 1991, by section 13 of the Weights and Measures Amendment Act 1991 (1991 No 9).
-- Section 30C(1): amended, on 15 December 2005, by section 6(1)(a) of the Weights and Measures Amendment Act 2005 (2005 No 118).
-- Section 30C(1): amended, on 15 December 2005 (applying only to a letter of accreditation issued after that date), by section 6(1)(b) of the Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 30C(1): amended, on 15 December 2005, by section 6(1)﻿(a) of the Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 30C(1): amended, on 15 December 2005 (applying only to a letter of accreditation issued after that date), by section 6(1)﻿(b) of the Weights and Measures Amendment Act 2005 (2005 No 118).
 - Section 30C(2): amended, on 15 December 2005, by section 6(3) of the Weights and Measures Amendment Act 2005 (2005 No 118).
 - Section 30C(4): substituted, on 15 December 2005 (applying only to an application for the renewal of a letter of accreditation received by the Secretary after that date), by section 6(4) of the Weights and Measures Amendment Act 2005 (2005 No 118).

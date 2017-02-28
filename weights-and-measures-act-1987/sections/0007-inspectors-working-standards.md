@@ -24,9 +24,9 @@
 
 - **(4)** The marks must, where practicable, appear on the Inspectors' working standard,—
 
-  - **(a)** in the case of the marks described in subsection (3)(a), in close proximity to each other; and
+  - **(a)** in the case of the marks described in subsection (3)﻿(a), in close proximity to each other; and
 
-  - **(b)** in the case of the marks described in subsection (3)(c), in the form and manner (if any) prescribed by regulations made under section 41(ac).
+  - **(b)** in the case of the marks described in subsection (3)﻿(c), in the form and manner (if any) prescribed by regulations made under section 41(ac).
 
 ## History
 

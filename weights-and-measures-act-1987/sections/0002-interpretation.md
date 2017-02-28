@@ -4,7 +4,7 @@ In this Act, unless the context otherwise requires,—
 
 **accredited person** means a person accredited pursuant to section 30A
 
-**approved overseas country** means any country outside New Zealand that is declared by notice in the *Gazette* to be an approved overseas country for the purposes of section 5(3)(b)
+**approved overseas country** means any country outside New Zealand that is declared by notice in the *Gazette* to be an approved overseas country for the purposes of section 5(3)﻿(b)
 
 **automatic volumetric liquid dispensing machine** means an instrument in which self-acting machinery automatically dispenses liquids in measured quantities but which instrument is not itself a calibrated measure or calibrated measuring instrument
 
@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 **infringement fee** means the amount prescribed by regulations made under section 41B as the amount payable in respect of an infringement offence for which an infringement notice has been issued
 
-**infringement notice** means a notice, in the form prescribed by regulations made under section 41B and issued under section 32A(1)(b), in respect of an infringement offence
+**infringement notice** means a notice, in the form prescribed by regulations made under section 41B and issued under section 32A(1)﻿(b), in respect of an infringement offence
 
 **infringement offence** means—
 
@@ -94,7 +94,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** the use is for the purpose of the determination or statement of that quantity; but
 
-- **(b)** does not include such use of any weight, measure, or weighing or measuring instrument where the determination or statement of quantity referred to in paragraph (a)(iv) is a determination or statement of the quantity of goods required for despatch to a destination outside New Zealand—
+- **(b)** does not include such use of any weight, measure, or weighing or measuring instrument where the determination or statement of quantity referred to in paragraph (a)﻿(iv) is a determination or statement of the quantity of goods required for despatch to a destination outside New Zealand—
 
 and **have in possession for use for trade** has a corresponding meaning
 

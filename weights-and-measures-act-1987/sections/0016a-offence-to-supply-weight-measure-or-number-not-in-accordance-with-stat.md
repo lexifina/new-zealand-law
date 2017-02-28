@@ -14,9 +14,9 @@
 
 - **(3)** However, the weight, measure, or number of the goods in the package is deemed to be the same as that stated on the package or label if—
 
-  - **(a)** the package meets the conditions prescribed by regulations made under section 41A(1)(a); or
+  - **(a)** the package meets the conditions prescribed by regulations made under section 41A(1)﻿(a); or
 
-  - **(b)** the package is 1 package in a lot of packages that meets the conditions prescribed by regulations made under section 41A(1)(b).
+  - **(b)** the package is 1 package in a lot of packages that meets the conditions prescribed by regulations made under section 41A(1)﻿(b).
 
 - **(4)** A person charged with an offence against this section in respect of a package from a lot of packages containing desiccating goods has a defence if the person proves that—
 
@@ -33,10 +33,10 @@
 ## History
 
 - Section 16A: inserted, on 14 November 2001, by section 7 of the Weights and Measures Amendment Act 2000 (2000 No 86).
-- Section 16A(1)(d): added, on 15 December 2005, by section 5(1) of the Weights and Measures Amendment Act 2005 (2005 No 118).
-- Section 16A(4): amended, on 15 December 2005, by section 5(2)(a) of the Weights and Measures Amendment Act 2005 (2005 No 118).
-- Section 16A(4)(a): amended, on 15 December 2005, by section 5(2)(b) of the Weights and Measures Amendment Act 2005 (2005 No 118).
-- Section 16A(4)(b): amended, on 15 December 2005, by section 5(2)(c) of the Weights and Measures Amendment Act 2005 (2005 No 118).
-- Section 16A(4)(c): amended, on 15 December 2005, by section 5(2)(d) of the Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 16A(1)﻿(d): added, on 15 December 2005, by section 5(1) of the Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 16A(4): amended, on 15 December 2005, by section 5(2)﻿(a) of the Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 16A(4)﻿(a): amended, on 15 December 2005, by section 5(2)﻿(b) of the Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 16A(4)﻿(b): amended, on 15 December 2005, by section 5(2)﻿(c) of the Weights and Measures Amendment Act 2005 (2005 No 118).
+- Section 16A(4)﻿(c): amended, on 15 December 2005, by section 5(2)﻿(d) of the Weights and Measures Amendment Act 2005 (2005 No 118).
 - Section 16A(5): amended, on 15 December 2005, by section 5(3) of the Weights and Measures Amendment Act 2005 (2005 No 118).
 - Section 16A(6): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

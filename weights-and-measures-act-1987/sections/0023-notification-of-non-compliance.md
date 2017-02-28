@@ -6,7 +6,7 @@
 
   - **(b)** as soon as practicable send to the Secretary a copy of the notice.
 
-- **(2)** Where it is not possible or practicable to give a notice of non-compliance in accordance with subsection (1)(a), the accredited person shall attach the notice to the weight, measure, or weighing or measuring instrument.
+- **(2)** Where it is not possible or practicable to give a notice of non-compliance in accordance with subsection (1)﻿(a), the accredited person shall attach the notice to the weight, measure, or weighing or measuring instrument.
 
 - **(3)** Every notice of non-compliance shall be in the prescribed form, and shall contain—
 

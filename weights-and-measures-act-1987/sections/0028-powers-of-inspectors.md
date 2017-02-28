@@ -58,14 +58,14 @@
 
   - **(b)** any weighing or measuring instrument that does not comply with or is used in contravention of this Act or any regulations made under this Act, or any part of any such instrument the removal of which makes that instrument inoperative; or
 
-  - **(c)** any goods referred to in subsection (1)(a), (b), (c), or (g) where the Inspector is satisfied on reasonable grounds that an offence against this Act or any regulations made under this Act has been committed.
+  - **(c)** any goods referred to in subsection (1)﻿(a), (b), (c), or (g) where the Inspector is satisfied on reasonable grounds that an offence against this Act or any regulations made under this Act has been committed.
 
 - **(7)** The provisions of subparts 1, 3, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply.
 
 ## History
 
-- Section 28(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 28(1)(fa): inserted, on 1 July 1991, by section 11 of the Weights and Measures Amendment Act 1991 (1991 No 9).
-- Section 28(3): amended, on 1 October 2012, by section 322(2)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 28(3): amended, on 1 October 2012, by section 322(2)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 28(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 28(1)﻿(fa): inserted, on 1 July 1991, by section 11 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 28(3): amended, on 1 October 2012, by section 322(2)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 28(3): amended, on 1 October 2012, by section 322(2)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 28(7): inserted, on 1 October 2012, by section 322(3) of the Search and Surveillance Act 2012 (2012 No 24).
