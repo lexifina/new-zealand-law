@@ -10,4 +10,8 @@
 
 - **(2)** This section shall apply notwithstanding any other provision of any Act or rule of law or equity.
 
-- **(3)** The expression **final decision** in subsection (1) does not include a decision in proceedings for an interim order under section 8 of the Judicature Amendment Act 1972.
+- **(3)** The expression **final decision** in subsection (1) does not include a decision in proceedings for an interim order under section 15 of the Judicial Review Procedure Act 2016.
+
+## History
+
+- Section 21(3): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
