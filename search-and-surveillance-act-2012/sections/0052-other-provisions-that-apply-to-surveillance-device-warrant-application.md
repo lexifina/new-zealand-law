@@ -6,7 +6,7 @@
 
   - **(b)** any reference in those provisions to an issuing officer were a reference to a Judge; and
 
-  - **(c)** any reference in those provisions to a District Court were a reference to a District Court or a High Court, as the case may be.
+  - **(c)** any reference in those provisions to the District Court were a reference to the District Court or a High Court, as the case may be.
 
 - **(2)** The provisions are—
 
@@ -17,3 +17,7 @@
   - **(c)** section 100 (relating to mode of application); and
 
   - **(d)** section 101 (relating to retention of documents).
+
+## History
+
+- Section 52(1)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -48,7 +48,7 @@
 
   **Customs officer** has the meaning given to it in section 2(1) of the Customs and Excise Act 1996
 
-  **District Court Judge** means a Judge appointed under the District Courts Act 1947
+  **District Court Judge** means a Judge appointed under the District Court Act 2016
 
   **enforcement officer** means—
 
@@ -203,3 +203,7 @@
   - **(b)** whether or not either or both computers are currently turned on; and
 
   - **(c)** whether or not access is currently occurring.
+
+## History
+
+- Section 3(1) *District Court Judge*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
