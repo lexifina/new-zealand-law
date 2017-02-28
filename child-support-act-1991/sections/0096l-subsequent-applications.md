@@ -4,9 +4,9 @@
 
   - **(a)** a determination has been made in connection with that formula assessment under this Part or Part 6B; or
 
-  - **(b)** an appeal has been heard by a Family Court under section 103B or 103C in connection with that formula assessment; or
+  - **(b)** an appeal has been heard by the Family Court under section 103B or 103C in connection with that formula assessment; or
 
-  - **(c)** an application has been heard by a Family Court under section 104 in connection with that formula assessment.
+  - **(c)** an application has been heard by the Family Court under section 104 in connection with that formula assessment.
 
 - **(2)** An application may be made under this Part in connection with a formula assessment to which this section applies only if the Commissioner is satisfied, in his or her discretion, after considering the matters referred to in subsection (3), that either—
 
@@ -29,3 +29,5 @@
 ## History
 
 - Section 96L: substituted, on 26 September 2006, by section 23 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96L(1)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 96L(1)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

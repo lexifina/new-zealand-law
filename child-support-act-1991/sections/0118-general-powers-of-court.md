@@ -20,8 +20,12 @@
 
   - **(g)** make an order at any time.
 
-- **(2)** Neither the dismissal of an application or appeal under this Act by a Family Court or a District Court, nor the refusal of a Family Court or a District Court to make an order under this Act, shall be a bar to the making of a further application or appeal in the same matter and against the same or any other respondent by the same or any other applicant or appellant.
+- **(2)** Neither the dismissal of an application or appeal under this Act by the Family Court or the District Court, nor the refusal of the Family Court or the District Court to make an order under this Act, shall be a bar to the making of a further application or appeal in the same matter and against the same or any other respondent by the same or any other applicant or appellant.
 
 - **(3)** Where an order has been made or refused on an application or appeal under this Act, the court may, on the application of the applicant, appellant, or respondent, grant a rehearing of the application or appeal on such conditions as it thinks fit.
 
 - **(4)** Rules of court may make provision with respect to the making of orders under this Act (whether as to their form or otherwise) for the purpose of facilitating their enforcement and the collection of any financial support payable under them.
+
+## History
+
+- Section 118(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

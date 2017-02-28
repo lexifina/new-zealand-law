@@ -56,7 +56,7 @@
 
   **employer** has the same meaning as in paragraphs (a) and (b) of the definition of employer in section YA 1 of the Income Tax Act 2007
 
-  **Family Court** means a division of a District Court known, in accordance with section 4 of the Family Courts Act 1980, as a Family Court
+  **Family Court** means the division of the District Court known, in accordance with section 4 of the Family Court Act 1980, as the Family Court
 
   **financial support** means—
 
@@ -180,7 +180,7 @@
 
   **source deduction payment** means a PAYE income payment (as defined in section RD 3 of the Income Tax Act 2007)
 
-  **step-parent**, in relation to any child, means, in applying any provision of this Act relating to the liability of a person to pay child support, any person who has been declared to be a step-parent of the child by a Family Court under section 99
+  **step-parent**, in relation to any child, means, in applying any provision of this Act relating to the liability of a person to pay child support, any person who has been declared to be a step-parent of the child by the Family Court under section 99
 
   **tax year** has the meaning in section YA 1 of the Income Tax Act 2007
 
@@ -238,6 +238,7 @@
 - Section 2(1) *employee*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) *employer*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *employer*: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *Family Court*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *financial support* paragraph (b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *financial support* paragraph (c): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *financially independent* paragraph (b): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
@@ -281,6 +282,7 @@
 - Section 2(1) *social security benefit* paragraph (c)﻿(v): replaced, on 20 August 2012, by section 27(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 2(1) *source deduction payment*: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *spousal maintenance*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) *step-parent*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *substantially equal sharing of ongoing daily care*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *tax year*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *taxable income*: replaced, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).

@@ -1,6 +1,6 @@
 # Section 102: Appeals against decisions of Commissioner
 
-- **(1)** Where the Commissioner disallows an objection made under section 90, the objector may appeal to a Family Court against that decision.
+- **(1)** Where the Commissioner disallows an objection made under section 90, the objector may appeal to the Family Court against that decision.
 
 - **(2)** The appeal must be lodged within 2 months after the date upon which notice of disallowance of the objection is given to the objector by or on behalf of the Commissioner.
 
@@ -13,5 +13,6 @@
 ## History
 
 - Section 102 heading: amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 102(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 102(1): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 102(3): replaced, on 25 February 2016, by section 38 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

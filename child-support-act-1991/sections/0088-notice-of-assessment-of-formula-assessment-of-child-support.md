@@ -24,7 +24,7 @@
 
   - **(b)** apply to the Commissioner under Part 6A; and
 
-  - **(c)** apply to a Family Court under Part 7.
+  - **(c)** apply to the Family Court under Part 7.
 
 - **(5)** Despite anything in this section, the Commissioner may omit from a notice of assessment or any related communication the name of any parent or carer if—
 
@@ -37,3 +37,4 @@
 - Section 88: replaced, on 1 April 2015, by section 17 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 88(2): replaced, on 25 February 2016, by section 25 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88(2A): inserted, on 25 February 2016, by section 25 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88(4)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

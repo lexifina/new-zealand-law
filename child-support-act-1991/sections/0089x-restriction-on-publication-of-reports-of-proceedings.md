@@ -1,8 +1,8 @@
 # Section 89X: Restriction on publication of reports of proceedings
 
-- **(1)** No person may, without the leave of the Commissioner or a Family Court, publish a report of any proceedings under this subpart.
+- **(1)** No person may, without the leave of the Commissioner or the Family Court, publish a report of any proceedings under this subpart.
 
-- **(2)** The Commissioner or a Family Court may grant leave under subsection (1) with or without conditions.
+- **(2)** The Commissioner or the Family Court may grant leave under subsection (1) with or without conditions.
 
 - **(3)** Every person who contravenes subsection (1) commits an offence against this Act and is liable on conviction,—
 
@@ -18,11 +18,14 @@
 
 - **(5)** Nothing in section 81 of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this subpart—
 
-  - **(a)** with the leave of the Commissioner or a Family Court; or
+  - **(a)** with the leave of the Commissioner or the Family Court; or
 
   - **(b)** in accordance with subsection (4).
 
 ## History
 
 - Section 89X: substituted, on 18 May 2009, by section 4 of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 89X(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 89X(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 89X(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 89X(5)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

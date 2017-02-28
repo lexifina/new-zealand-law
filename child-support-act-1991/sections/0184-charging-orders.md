@@ -1,6 +1,6 @@
 # Section 184: Charging orders
 
-- **(1)** Where a person has a liability to pay financial support under this Act, a Family Court or a District Court may, in any case, at any time after the commencement of that liability, order that the financial support payable or to become payable under this Act shall be a charge on any property to which the person is entitled.
+- **(1)** Where a person has a liability to pay financial support under this Act, the Family Court or the District Court may, in any case, at any time after the commencement of that liability, order that the financial support payable or to become payable under this Act shall be a charge on any property to which the person is entitled.
 
 - **(2)** Subject in the case of any real property to registration under subsection (6), the property shall become subject to a charge accordingly in favour of the person to whom for the time being and from time to time the money is or becomes payable.
 
@@ -15,3 +15,7 @@
 - **(7)** The Registrar to whom the duplicate or copy is delivered shall, without fee, record it in the register against the appropriate folium of the register book and against any relevant instrument or title, or record it and note its particulars on the filed copy of the mining privilege to which it relates, as the case may require.
 
 - **(8)** An order discharging or varying a charging order may be registered or recorded in the same manner as the charging order.
+
+## History
+
+- Section 184(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

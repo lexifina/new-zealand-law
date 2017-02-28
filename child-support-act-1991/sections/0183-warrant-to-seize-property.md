@@ -4,7 +4,7 @@
 
 - **(2)** Every such warrant to seize property shall be in the prescribed form, with any necessary modifications.
 
-- **(3)** Except to the extent that they are modified or varied by this section or by any rules of procedure made under this Act, the provisions of the District Courts Act 1947 that apply to warrants to seize property shall apply, with any necessary modifications, in respect of a warrant to seize property issued under this section.
+- **(3)** Except to the extent that they are modified or varied by this section or by any rules of procedure made under this Act, the provisions of the District Court Act 2016 that apply to warrants to seize property shall apply, with any necessary modifications, in respect of a warrant to seize property issued under this section.
 
 - **(4)** For the purpose of executing any warrant to seize property, the bailiff executing it may at any time enter on any premises, by force if necessary, if the bailiff has reasonable cause to believe that the property in respect of which it is issued is on those premises:
 
@@ -20,13 +20,14 @@
 
 - **(9)** No seizure of property made under the authority of this Act shall be deemed unlawful, nor shall any person making the same be deemed a trespasser, by reason of any defect or want of form in the warrant to seize property, nor shall any such person be deemed a trespasser from the beginning by reason of any irregularity afterwards committed by that person; but all persons aggrieved by any such defect or irregularity may recover satisfaction for the special damage by action at law.
 
-- **(10)** Section 91 of the District Courts Act 1947 shall not apply in relation to a warrant to seize property issued under this section.
+- **(10)** Section 175 of the District Court Act 2016 does not apply in relation to a warrant to seize property issued under this section.
 
 ## History
 
 - Section 183 heading: replaced, on 14 April 2014, by section 43 of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 183(1): amended, on 14 April 2014, by section 43 of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 183(2): amended, on 14 April 2014, by section 43 of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 183(3): amended, on 14 April 2014, by section 43 of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 183(4): amended, on 14 April 2014, by section 43 of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 183(5): amended, on 14 April 2014, by section 43 of the District Courts Amendment Act 2011 (2011 No 30).
@@ -34,4 +35,4 @@
 - Section 183(7): amended, on 14 April 2014, by section 43 of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 183(8): repealed, on 14 April 2014, by section 43 of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 183(9): amended, on 14 April 2014, by section 43 of the District Courts Amendment Act 2011 (2011 No 30).
-- Section 183(10): amended, on 14 April 2014, by section 43 of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(10): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

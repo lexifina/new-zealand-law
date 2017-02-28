@@ -2,7 +2,7 @@
 
 - **(1)** Where a District Court Judge or, if a District Court Judge is not available and the case appears to be one of urgency, any Registrar (not being a constable), is satisfied on application in writing made by the Commissioner that there is reasonable cause to believe that any liable person is about to leave New Zealand with intent to avoid payment of any liability under this Act, the District Court Judge or Registrar may issue a warrant for the arrest of the person.
 
-- **(2)** The liable person shall thereupon be brought as soon as possible before a District Court which, if it is satisfied that the liable person is likely to leave New Zealand with intent to avoid payment of any liability under this Act, may make any 1 or more of the following orders:
+- **(2)** The liable person shall thereupon be brought as soon as possible before the District Court which, if it is satisfied that the liable person is likely to leave New Zealand with intent to avoid payment of any liability under this Act, may make any 1 or more of the following orders:
 
   - **(a)** an order that the liable person give such security (including the provision of sureties) for the payment of that liability as the court specifies:
 
@@ -18,4 +18,5 @@
 
 ## History
 
+- Section 199(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 199(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

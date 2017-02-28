@@ -16,7 +16,7 @@
 
   - **(g)** the person is the natural mother of the child; or
 
-  - **(h)** the person has been declared to be a step-parent of the child by a Family Court under section 99; or
+  - **(h)** the person has been declared to be a step-parent of the child by the Family Court under section 99; or
 
   - **(i)** a New Zealand court, or a court or public authority of any overseas jurisdiction, has appointed the person to be a guardian of the child, or has declared the person to be a guardian of the child, by reason of being the father of the child, and that appointment has not been cancelled or set aside.
 
@@ -46,6 +46,7 @@
 - Section 7(1)﻿(a): amended, on 26 September 2006, by section 5(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 7(1)﻿(d): amended, on 26 September 2006, by section 5(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 7(1)﻿(e): amended, on 26 September 2006, by section 5(2) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 7(1)﻿(h): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 7(1)﻿(i): amended, on 26 September 2006, by section 5(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 7(4)﻿(a): amended, on 1 July 2005, by section 16(a) of the Status of Children Amendment Act 2004 (2004 No 91).
 - Section 7(4)﻿(b): amended, on 1 July 2005, by section 16(b) of the Status of Children Amendment Act 2004 (2004 No 91).

@@ -10,7 +10,7 @@
 
     - **(i)** another person has been convicted of that sex offence; or
 
-    - **(ii)** another person has been proved to have committed that sex offence before a Youth Court; and
+    - **(ii)** another person has been proved to have committed that sex offence before the Youth Court; and
 
   - **(d)** in the opinion of the Commissioner, it is likely that the child was conceived as a result of that sex offence.
 
@@ -18,7 +18,7 @@
 
 - **(3)** However, the period of exemption commences on the day on which the Commissioner receives a properly completed application for formula assessment under Part 1 in relation to the child if—
 
-  - **(a)** that application for formula assessment was made on or after the day on which the person referred to in subsection (1)﻿(c) was convicted of the sex offence or was proved to have committed the sex offence before a Youth Court; and
+  - **(a)** that application for formula assessment was made on or after the day on which the person referred to in subsection (1)﻿(c) was convicted of the sex offence or was proved to have committed the sex offence before the Youth Court; and
 
   - **(b)** the liable parent made the application for the exemption under this subpart within 28 days after the date on which notice of the decision under section 17(1) was given by the Commissioner to the liable parent.
 
@@ -27,4 +27,6 @@
 ## History
 
 - Section 89Z: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89Z(1)﻿(c)﻿(ii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 89Z(3): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 89Z(3)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

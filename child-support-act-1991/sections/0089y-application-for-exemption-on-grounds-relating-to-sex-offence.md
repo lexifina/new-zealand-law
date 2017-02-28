@@ -6,7 +6,7 @@
 
     - **(i)** another person has been convicted of a sex offence; or
 
-    - **(ii)** another person has been proved to have committed a sex offence before a Youth Court; and
+    - **(ii)** another person has been proved to have committed a sex offence before the Youth Court; and
 
   - **(b)** the liable parent is the victim of that sex offence; and
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 89Y: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89Y(1)﻿(a)﻿(ii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

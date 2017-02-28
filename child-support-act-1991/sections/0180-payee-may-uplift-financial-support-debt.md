@@ -24,7 +24,7 @@
 
   - **(b)** becomes a debt payable by the liable person to the payee; and
 
-  - **(c)** without prejudice to any mode of recovery and despite section 179, may be recovered by the payee in a District Court.
+  - **(c)** without prejudice to any mode of recovery and despite section 179, may be recovered by the payee in the District Court.
 
 - **(4)** An election made under this section is irrevocable from the time that the amount of child support or domestic maintenance is unpaid and in arrear.
 
@@ -33,4 +33,5 @@
 - Section 180: substituted, on 24 July 1999, by section 31 of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 180(1): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 180(2): replaced, on 1 April 2016, by section 59 of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 65 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1)).
+- Section 180(3)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 180(4): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

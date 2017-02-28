@@ -2,7 +2,7 @@
 
 - **(1)** The fees and expenses of a lawyer appointed under section 226 or 226A must—
 
-  - **(a)** be determined in accordance with regulations made under section 16D of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+  - **(a)** be determined in accordance with regulations made under section 16D of the Family Court Act 1980 or, if no such regulations are made, by the Registrar of the court; and
 
   - **(b)** be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 226B: inserted, on 31 March 2014, by section 5 of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
+- Section 226B(1)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -1,6 +1,6 @@
 # Section 229: Power of Family Court or District Court to call witnesses
 
-- **(1)** In any proceeding before it under this Act (not being criminal proceedings) a Family Court or District Court may of its own motion call as a witness any person whose evidence may in its opinion be of assistance to the court.
+- **(1)** In any proceeding before it under this Act (not being criminal proceedings) the Family Court or District Court may of its own motion call as a witness any person whose evidence may in its opinion be of assistance to the court.
 
 - **(2)** The power conferred by subsection (1) shall include power to call as a witness any party to the proceeding or the husband or wife of any party to the proceeding.
 
@@ -14,4 +14,5 @@
 
 ## History
 
+- Section 229(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 229(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

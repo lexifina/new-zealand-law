@@ -1,6 +1,6 @@
 # Section 105: Matters as to which court must be satisfied before making order
 
-- **(1)** Where an application is made to a Family Court under section 104 for an order in relation to a child and the court is satisfied that—
+- **(1)** Where an application is made to the Family Court under section 104 for an order in relation to a child and the court is satisfied that—
 
   - **(a)** 1 or more of the grounds for departure mentioned in subsection (2) exists or exist; and
 
@@ -104,6 +104,7 @@
 
 ## History
 
+- Section 105(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 105(1)﻿(b)﻿(i): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(2)﻿(b)﻿(i): replaced, on 1 April 2015, by section 25(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(2)﻿(c)﻿(ii): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

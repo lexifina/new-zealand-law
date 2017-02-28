@@ -1,8 +1,8 @@
 # Section 112: Discharge, suspension, revival, and variation of orders
 
-- **(1)** A receiving carer or a liable parent or the Commissioner may apply to a Family Court for an order to discharge, suspend, revive, or vary any order made by a Family Court under section 103D or section 106 or section 109.
+- **(1)** A receiving carer or a liable parent or the Commissioner may apply to the Family Court for an order to discharge, suspend, revive, or vary any order made by the Family Court under section 103D or section 106 or section 109.
 
-- **(2)** If an order under section 103D or section 106 or section 109 is in force in relation to a child (whether or not all things ordered to be done by the order have been done), a Family Court may, on receipt of an application made under subsection (1) or where it is satisfied that it ought to do so, by order—
+- **(2)** If an order under section 103D or section 106 or section 109 is in force in relation to a child (whether or not all things ordered to be done by the order have been done), the Family Court may, on receipt of an application made under subsection (1) or where it is satisfied that it ought to do so, by order—
 
   - **(a)** discharge the order; or
 
@@ -48,8 +48,10 @@
 
 ## History
 
+- Section 112(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 112(1): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 112(1): amended, on 26 September 2006, by section 29(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 112(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 112(2): amended, on 26 September 2006, by section 29(2) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 112(2)﻿(d)﻿(ii): substituted, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 112(3)﻿(a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

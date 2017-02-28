@@ -6,7 +6,7 @@
 
 - **(3)** A lease granted pursuant to subsection (2) shall remain valid notwithstanding any subsequent discharge of the charge or of the receiving order.
 
-- **(4)** Subject to any directions that may be given by a Family Court or a District Court, the receiver may also pay in respect of any such land all rates, taxes, interest, insurance premiums, and other outgoings (including all instalments of principal and interest under any table mortgage secured over the land) that are due at the time of the receiver's appointment or may fall due while the receiving order continues in force, and the cost of repairing and keeping in good repair and condition all buildings and other improvements on any such land; but the receiver shall not be bound to make any such payment or to repair or keep in good repair and condition any such buildings and improvements.
+- **(4)** Subject to any directions that may be given by the Family Court or the District Court, the receiver may also pay in respect of any such land all rates, taxes, interest, insurance premiums, and other outgoings (including all instalments of principal and interest under any table mortgage secured over the land) that are due at the time of the receiver's appointment or may fall due while the receiving order continues in force, and the cost of repairing and keeping in good repair and condition all buildings and other improvements on any such land; but the receiver shall not be bound to make any such payment or to repair or keep in good repair and condition any such buildings and improvements.
 
 - **(5)** Notwithstanding subsection (4), the receiver shall not expend in any one year (being a year commencing from the date of the receiver's appointment or any subsequent year), in repairing and keeping in good repair and condition all buildings and other improvements on the land, a sum exceeding $2,000, unless the expenditure is first authorised by the court.
 
@@ -32,9 +32,11 @@
 
 - **(12)** Despite subsection (11), if the receiver is Public Trust, the remuneration of the receiver is to be determined in accordance with Public Trust's scale of charges.
 
-- **(13)** Subject to this Act, the appointment of a receiver by a Family Court or a District Court under this Part shall have the same effect, and the receiver shall have the same powers, duties, and liabilities, as if the receiver had been appointed by the High Court in the exercise of its jurisdiction in that behalf, and the Family Court or the District Court may give to the receiver any directions and confer upon the receiver any powers that the High Court may give to or confer upon any receiver so appointed by it.
+- **(13)** Subject to this Act, the appointment of a receiver by the Family Court or the District Court under this Part shall have the same effect, and the receiver shall have the same powers, duties, and liabilities, as if the receiver had been appointed by the High Court in the exercise of its jurisdiction in that behalf, and the Family Court or the District Court may give to the receiver any directions and confer upon the receiver any powers that the High Court may give to or confer upon any receiver so appointed by it.
 
 ## History
 
+- Section 188(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 188(10): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 188(12): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 188(13): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

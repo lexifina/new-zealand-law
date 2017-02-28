@@ -1,8 +1,8 @@
 # Section 96P: Restriction on publication of reports of proceedings
 
-- **(1)** No person may, without the leave of the Commissioner or a Family Court, publish a report of any proceedings under this Part.
+- **(1)** No person may, without the leave of the Commissioner or the Family Court, publish a report of any proceedings under this Part.
 
-- **(2)** The Commissioner or a Family Court may grant leave under subsection (1) with or without conditions.
+- **(2)** The Commissioner or the Family Court may grant leave under subsection (1) with or without conditions.
 
 - **(3)** Every person who contravenes subsection (1) commits an offence against this Act and is liable on conviction,—
 
@@ -18,11 +18,14 @@
 
 - **(5)** Nothing in section 81 of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this Part—
 
-  - **(a)** with the leave of the Commissioner or a Family Court; or
+  - **(a)** with the leave of the Commissioner or the Family Court; or
 
   - **(b)** in accordance with subsection (4).
 
 ## History
 
 - Section 96P: substituted, on 18 May 2009, by section 5 of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 96P(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 96P(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 96P(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 96P(5)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

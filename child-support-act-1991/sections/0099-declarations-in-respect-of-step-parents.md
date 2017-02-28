@@ -1,8 +1,8 @@
 # Section 99: Declarations in respect of step-parents
 
-- **(1)** A parent or carer of a child may apply to a Family Court for a declaration that a specified person is a step-parent of the child.
+- **(1)** A parent or carer of a child may apply to the Family Court for a declaration that a specified person is a step-parent of the child.
 
-- **(2)** Any person who wishes to be declared to be a step-parent of a child for the purposes of this Act may apply to a Family Court for a declaration to that effect.
+- **(2)** Any person who wishes to be declared to be a step-parent of a child for the purposes of this Act may apply to the Family Court for a declaration to that effect.
 
 - **(3)** Subject to section 125, the parties to the proceeding are—
 
@@ -26,11 +26,14 @@
 
 - **(5)** For the purposes of subsection (4)﻿(a), a person shall not be taken to have assumed responsibility for the maintenance of a child by reason only of meeting the child maintenance liabilities of another person who is wholly or partially maintained by him or her.
 
-- **(6)** When a Family Court makes a declaration under this section, the Commissioner shall, as soon as is practicable, take such action (if any) as is necessary to give effect to the decision.
+- **(6)** When the Family Court makes a declaration under this section, the Commissioner shall, as soon as is practicable, take such action (if any) as is necessary to give effect to the decision.
 
 ## History
 
+- Section 99(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 99(1): amended, on 25 February 2016, by section 37(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 99(1): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 99(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 99(3): replaced, on 25 February 2016, by section 37(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 99(4)﻿(d): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 99(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

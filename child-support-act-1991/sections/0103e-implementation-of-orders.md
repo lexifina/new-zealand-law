@@ -1,6 +1,6 @@
 # Section 103E: Implementation of orders
 
-- **(1)** When a decision of a Family Court making an order in determination of an appeal under section 103D becomes final, the Commissioner must, as soon as practicable, take the action necessary to give effect to the decision in relation to any—
+- **(1)** When a decision of the Family Court making an order in determination of an appeal under section 103D becomes final, the Commissioner must, as soon as practicable, take the action necessary to give effect to the decision in relation to any—
 
   - **(a)** formula assessment that has been made in relation to the child, the receiving carer, and the liable parent concerned (whether by amending the assessment or otherwise); or
 
@@ -17,6 +17,7 @@
 ## History
 
 - Section 103E: inserted, on 26 September 2006, by section 25 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 103E(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 103E(1)﻿(a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 103E(3)﻿(a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 103E(3)﻿(b): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

@@ -1,6 +1,6 @@
 # Section 187: Receiving orders
 
-- **(1)** If any amount constitutes, by virtue of section 184, a charge on any property, a Family Court or a District Court may make such order as it thinks fit, either for the sale of that property or of any part thereof, or for the appointment of Public Trust or any other person to be the receiver of the whole or any part of that property, or of the rents, profits, or income of the property, or of any part of that property:
+- **(1)** If any amount constitutes, by virtue of section 184, a charge on any property, the Family Court or the District Court may make such order as it thinks fit, either for the sale of that property or of any part thereof, or for the appointment of Public Trust or any other person to be the receiver of the whole or any part of that property, or of the rents, profits, or income of the property, or of any part of that property:
 
   provided that neither Public Trust nor any other person shall, unless that person consents, be appointed under this section as a receiver.
 
@@ -14,5 +14,6 @@
 
 ## History
 
+- Section 187(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 187(1): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 187(3): amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

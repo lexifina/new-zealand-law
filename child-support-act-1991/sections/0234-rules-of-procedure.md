@@ -1,10 +1,10 @@
 # Section 234: Rules of procedure
 
-- **(1)** The Governor-General may from time to time, by Order in Council, make rules and regulations regulating the practice and procedure of District Courts in proceedings under this Act.
+- **(1)** The Governor-General may from time to time, by Order in Council, make rules and regulations regulating the practice and procedure of the District Court in proceedings under this Act.
 
-- **(1A)** Rules may be made under section 16A of the Family Courts Act 1980 regulating the practice and procedure of Family Courts in proceedings under this Act.
+- **(1A)** Rules may be made under section 16A of the Family Court Act 1980 regulating the practice and procedure of the Family Court in proceedings under this Act.
 
-- **(2)** Without limiting the generality of the powers conferred by subsection (1) of this section or section 16A of the Family Courts Act 1980, rules made under either of those provisions may—
+- **(2)** Without limiting the generality of the powers conferred by subsection (1) of this section or section 16A of the Family Court Act 1980, rules made under either of those provisions may—
 
   - **(a)** prescribe such forms as are necessary for the purposes of this Act:
 
@@ -24,6 +24,9 @@
 
 ## History
 
+- Section 234(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 234(1): amended, on 13 September 2002, by section 6 of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 234(1A): inserted, on 13 September 2002, by section 6 of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 234(1A): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 234(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 234(2): amended, on 13 September 2002, by section 6 of the Family Courts Amendment Act 2000 (2000 No 65).

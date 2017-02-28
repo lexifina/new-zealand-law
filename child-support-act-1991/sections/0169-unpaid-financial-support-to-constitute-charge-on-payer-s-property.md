@@ -33,7 +33,7 @@
 
 - **(8)** Any charge created by this section which is registered against any property shall operate to secure any amount secured by any prior unregistered charge and unpaid at the time of registration of the charge, and also to secure any amount secured by any charge coming into existence after the registration of the charge, so that the registered charge shall operate to secure the total of all amounts for the time being owing by the payer under all charges created by this section.
 
-- **(9)** If any amount constitutes by virtue of this section a charge on any property, a Family Court or a District Court may make such order as it thinks fit, either for the sale of that property or of any part thereof, or for the appointment of a receiver of the rents, profits, or income thereof, and for the payment of the amount of the charge and the costs of the Commissioner out of the proceeds of the sale or out of the rents, profits, or income.
+- **(9)** If any amount constitutes by virtue of this section a charge on any property, the Family Court or the District Court may make such order as it thinks fit, either for the sale of that property or of any part thereof, or for the appointment of a receiver of the rents, profits, or income thereof, and for the payment of the amount of the charge and the costs of the Commissioner out of the proceeds of the sale or out of the rents, profits, or income.
 
 - **(10)** Where any property has been sold under any such order, the Family Court or, as the case may be, the District Court may, on the application of the purchaser or the Commissioner, make an order vesting the property in the purchaser.
 
@@ -53,4 +53,5 @@
 - Section 169(6B): inserted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(7): substituted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(7B): inserted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
+- Section 169(9): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 169(11): amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

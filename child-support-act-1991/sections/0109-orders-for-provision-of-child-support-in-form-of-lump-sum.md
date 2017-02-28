@@ -1,6 +1,6 @@
 # Section 109: Orders for provision of child support in form of lump sum
 
-- **(1)** Where a receiving carer or a liable parent makes an application to a Family Court under section 108 and the court is satisfied that it would be—
+- **(1)** Where a receiving carer or a liable parent makes an application to the Family Court under section 108 and the court is satisfied that it would be—
 
   - **(a)** just and equitable as regards the child, the receiving carer, and the liable parent; and
 
@@ -32,6 +32,7 @@
 
 ## History
 
+- Section 109(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 109(1): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 109(1)﻿(a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 109(3)﻿(a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
