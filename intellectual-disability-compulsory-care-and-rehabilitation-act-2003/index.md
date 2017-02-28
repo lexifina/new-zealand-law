@@ -280,7 +280,7 @@
 
 *Appeals*
 
-- [Section 133: Appeals from decisions of Family Courts](sections/0133-appeals-from-decisions-of-family-courts.md)
+- [Section 133: Appeals from decisions of Family Court](sections/0133-appeals-from-decisions-of-family-court.md)
 - [Section 134: Further appeal to Court of Appeal](sections/0134-further-appeal-to-court-of-appeal.md)
 - [Section 135: Orders stay in force during appeal](sections/0135-orders-stay-in-force-during-appeal.md)
 

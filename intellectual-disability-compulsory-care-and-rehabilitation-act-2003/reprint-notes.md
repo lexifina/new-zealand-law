@@ -18,7 +18,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): section 183(c)
+District Court Act 2016 (2016 No 49): section 261
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
