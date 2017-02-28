@@ -6,7 +6,7 @@
 
 - **(3)** The application—
 
-  - **(a)** may be made to a District Court; and
+  - **(a)** may be made to the District Court; and
 
   - **(b)** must be made in the manner provided by the rules of that court (if any).
 
@@ -26,4 +26,5 @@
 
 - Section 73(1): repealed, on 1 December 2015, by section 50(1) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 73(2): replaced, on 1 December 2015, by section 50(2) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 73(3)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 73(5): replaced, on 1 December 2015, by section 50(3) of the Construction Contracts Amendment Act 2015 (2015 No 92).

@@ -52,7 +52,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** the High Court; or
 
-- **(b)** a District Court in any proceeding in which the amount claimed or in issue does not exceed the amount to which the jurisdiction of the District Court is limited in civil cases
+- **(b)** the District Court in any proceeding in which the amount claimed or in issue does not exceed the amount to which the jurisdiction of the District Court is limited in civil cases
 
 **customised components**, in relation to a building or structure, means components that are specifically designed or modified for that particular building or structure
 
@@ -116,7 +116,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** an arbitral tribunal; or
 
-- **(b)** a Disputes Tribunal established under section 4 of the Disputes Tribunals Act 1988
+- **(b)** the Disputes Tribunal established under section 4 of the Disputes Tribunal Act 1988
 
 **working day** means a day of the week (irrespective of whether or not work is actually carried out on that day) other than—
 
@@ -135,12 +135,14 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *chief executive*: inserted, on 1 December 2015, by section 5(8) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 *construction contract* paragraph (a): replaced, on 1 December 2015, by section 5(2) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 *construction site*: replaced, on 1 December 2015, by section 5(3) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 *court* paragraph (b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 5 *defendant*: replaced, on 1 December 2015, by section 5(4) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 *plaintiff*: replaced, on 1 December 2015, by section 5(5) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 *premises*: inserted, on 1 December 2015, by section 5(8) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 *progress payment*: replaced, on 1 December 2015, by section 5(5) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 *related services*: inserted, on 1 December 2015, by section 5(8) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 *residential construction contract*: repealed, on 1 December 2015, by section 5(1) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 *tribunal* paragraph (b): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 5 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 5 *working day* paragraph (c): replaced, on 1 December 2015, by section 5(6) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 *working day* paragraph (d): amended, on 1 December 2015, by section 5(7) of the Construction Contracts Amendment Act 2015 (2015 No 92).

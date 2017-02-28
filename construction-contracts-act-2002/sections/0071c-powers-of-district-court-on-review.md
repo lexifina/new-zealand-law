@@ -6,7 +6,7 @@
 
   - **(b)** has all the powers, duties, functions, and discretions of the adjudicator in making the determination to which the application for review relates; and
 
-  - **(c)** has all the powers vested in a District Court in its civil jurisdiction.
+  - **(c)** has all the powers vested in the District Court in its civil jurisdiction.
 
 - **(2)** On hearing the application for review, the District Court may—
 
@@ -14,7 +14,7 @@
 
   - **(b)** refuse the application.
 
-- **(3)** A District Court's determination under subsection (2)﻿(a)—
+- **(3)** The District Court’s determination under subsection (2)﻿(a)—
 
   - **(a)** has effect as if it were a determination made by an adjudicator for the purposes of this Act; and
 
@@ -25,3 +25,5 @@
 ## History
 
 - Section 71C: inserted, on 1 December 2015, by section 48 of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 71C(1)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 71C(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
