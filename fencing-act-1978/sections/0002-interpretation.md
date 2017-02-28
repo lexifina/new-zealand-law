@@ -8,9 +8,9 @@ In this Act, unless the context otherwise requires,—
 
 **court** means—
 
-- **(a)** a District Court under the District Courts Act 1947:
+- **(a)** the District Court under the District Court Act 2016:
 
-- **(b)** a Disputes Tribunal that has jurisdiction under section 24A
+- **(b)** the Disputes Tribunal with jurisdiction under section 24A
 
 **fence** means a fence, whether or not continuous or extending along the whole boundary separating the lands of adjoining occupiers; and includes all gates, culverts, and channels that are part of or are incidental to a fence; and also includes any natural or artificial watercourse or live fence, or any ditch or channel or raised ground that serves as a dividing fence
 
@@ -44,7 +44,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 2 *court*: substituted, on 1 March 1989, by section 71 of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 2 *court*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2 *fencing covenant* paragraph (b): amended, on 14 December 1979, by section 2 of the Fencing Amendment Act 1979 (1979 No 88).
 - Section 2 *road*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2 *road*: amended, on 1 October 1989, pursuant to section 116(1) of the Government Roading Powers Act 1989 (1989 No 75).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Building (Pools) Amendment Act 2016 (2016 No 71): section 20
 
 Te Urewera Act 2014 (2014 No 51): section 138
@@ -33,8 +35,6 @@ Local Government Act 2002 (2002 No 84): section 262
 
 Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(2)
 
-District Courts Rules 1992 (SR 1992/109): rule 676
-
 New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105): section 35
 
 Government Roading Powers Act 1989 (1989 No 75): section 116(1)
@@ -46,7 +46,5 @@ Fencing of Swimming Pools Act 1987 (1987 No 178): section 14
 Conservation Act 1987 (1987 No 65): section 65(1)
 
 National Parks Act 1980 (1980 No 66): section 80(2)
-
-District Courts Amendment Act 1979 (1979 No 125): sections 2(3), 18(2)
 
 Fencing Amendment Act 1979 (1979 No 88)

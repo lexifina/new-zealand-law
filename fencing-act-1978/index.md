@@ -39,9 +39,9 @@
 
 ### Part 4: Procedure
 
-- [Section 23: Proceedings to be in accordance with District Courts Act 1947](sections/0023-proceedings-to-be-in-accordance-with-district-courts-act-1947.md)
+- [Section 23: Proceedings to be in accordance with District Court Act 2016](sections/0023-proceedings-to-be-in-accordance-with-district-court-act-2016.md)
 - [Section 24: Jurisdiction of the court](sections/0024-jurisdiction-of-the-court.md)
-- [Section 24A: Jurisdiction of Disputes Tribunals](sections/0024a-jurisdiction-of-disputes-tribunals.md)
+- [Section 24A: Jurisdiction of Disputes Tribunal](sections/0024a-jurisdiction-of-disputes-tribunal.md)
 - [Section 25: Power to come in and defend proceedings](sections/0025-power-to-come-in-and-defend-proceedings.md)
 
 ### Part 5: Miscellaneous provisions

@@ -54,7 +54,7 @@ If objection is made to all the proposals a statement to this effect will suffic
 
 [*Set forth any counter-proposals with the same particularity as is required in the case of a fencing notice.*]
 
-This notice is given under the Fencing Act 1978, which provides that, if we are unable to agree regarding the particulars to which objection is taken by this cross-notice and the counter-proposals that are made by this cross-notice, the matters in dispute may be determined by a District Court.
+This notice is given under the Fencing Act 1978, which provides that, if we are unable to agree regarding the particulars to which objection is taken by this cross-notice and the counter-proposals that are made by this cross-notice, the matters in dispute may be determined by the District Court.
 
 Date:
 
@@ -63,4 +63,4 @@ Signature:
 | *Delete if no counter-proposals are proposed. |
 | --- |
 
-> Schedule 1 form 2: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+> Schedule 1 form 2: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
