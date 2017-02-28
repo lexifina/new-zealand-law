@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** a defendant has been ordered by a court (other than a Youth Court) to pay any fine; and
+  - **(a)** a defendant has been ordered by a court (other than the Youth Court) to pay any fine; and
 
   - **(b)** the defendant has not made any payment in respect of the fine for at least 3 months before the date on which the Registrar proposes to arrange the publication of a notice under subsection (2) relating to the defendant; and
 
@@ -32,6 +32,7 @@
 
 - Section 87A: inserted, on 1 April 1996, by section 12 of the Summary Proceedings Amendment Act 1995 (1995 No 64).
 - Section 87A heading: amended, on 13 February 2012, by section 46 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87A(1)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 87A(1)﻿(c): amended, on 13 February 2012, by section 46 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87A(1)﻿(d): amended, on 13 February 2012, by section 21 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87A(2): amended, on 13 February 2012, by section 46 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

@@ -36,7 +36,7 @@
 
   **conviction** includes an order; and **convicted** has a corresponding meaning
 
-  **court** means a District Court constituted under the District Courts Act 1947
+  **court** means the District Court constituted under the District Court Act 2016
 
   **Crown organisation** has the same meaning as in section 4 of the Crown Organisations (Criminal Liability) Act 2002
 
@@ -109,8 +109,7 @@
 - Section 2(1) *benefit* paragraph (b)﻿(iv): replaced, on 1 April 2006, by section 21 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 2(1) *committal for trial*: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) *constable*: replaced, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) *court*: amended, on 1 April 1980, pursuant to section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 2(1) *court*: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 2(1) *court*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *court nearest to the committing court*: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) *Crown organisation*: inserted, on 18 October 2002, by section 29(1) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 2(1) *defendant*: replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
