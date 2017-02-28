@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
 
 Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34): section 47

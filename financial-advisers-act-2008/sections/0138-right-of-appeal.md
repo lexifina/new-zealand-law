@@ -1,6 +1,6 @@
 # Section 138: Right of appeal
 
-- **(1)** A person affected may appeal to a District Court against any decision of—
+- **(1)** A person affected may appeal to the District Court against any decision of—
 
   - **(a)** the FMA to—
 
@@ -22,6 +22,7 @@
 
 ## History
 
+- Section 138(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 138(1)﻿(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 138(1)﻿(a)﻿(ii): amended, on 28 July 2009, by section 13 of the Financial Advisers Amendment Act 2009 (2009 No 24).
 - Section 138(1)﻿(a)﻿(iv): amended, on 1 July 2010, by section 40 of the Financial Advisers Amendment Act 2010 (2010 No 40).
