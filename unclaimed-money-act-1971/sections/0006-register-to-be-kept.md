@@ -4,7 +4,7 @@
 
   provided that—
 
-  - **(a)** on ceasing to carry on business in New Zealand a holder shall deposit the register in the custody of the Registrar of the District Court nearest to the place where that register was theretofore kept:
+  - **(a)** on ceasing to carry on business in New Zealand a holder shall deposit the register in the custody of the Registrar of the office of the District Court nearest to the place where that register was theretofore kept:
 
   - **(b)** any holder may at any time so deposit any book or part of the register in which no entry has been made for a period of not less than 6 years immediately preceding the date of that deposit.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 6(1) proviso paragraph (a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 6(1) proviso paragraph (a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
