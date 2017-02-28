@@ -8,7 +8,7 @@ No company shall pay, on the death of a minor who is under the age of 16 years, 
 
 - **(c)** a person to whom payment may be made under section 65(2) of the Administration Act 1969; or
 
-- **(d)** any person who is entitled to that sum by virtue of an assignment approved under section 66C(1)(b).
+- **(d)** any person who is entitled to that sum by virtue of an assignment approved under section 66C(1)﻿(b).
 
 ## History
 
