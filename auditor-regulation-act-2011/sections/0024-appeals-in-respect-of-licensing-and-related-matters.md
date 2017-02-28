@@ -1,6 +1,6 @@
 # Section 24: Appeals in respect of licensing and related matters
 
-- **(1)** A person may appeal to a District Court against any decision of an accredited body or the FMA to—
+- **(1)** A person may appeal to the District Court against any decision of an accredited body or the FMA to—
 
   - **(a)** decline to issue a licence to the person; or
 
@@ -14,10 +14,16 @@
 
   - **(f)** make any other order under subpart 6 or 7 in respect of the person.
 
-- **(2)** A person may appeal to a District Court against any decision of a disciplinary body to cancel or suspend his or her licence unless the rules of the accredited body provide for an appeal against the decision to a body established to hear appeals against the decision (for example, the Appeals Council referred to in section 6(1)﻿(h) of the New Zealand Institute of Chartered Accountants Act 1996).
+- **(2)** A person may appeal to the District Court against any decision of a disciplinary body to cancel or suspend his or her licence unless the rules of the accredited body provide for an appeal against the decision to a body established to hear appeals against the decision (for example, the Appeals Council referred to in section 6(1)﻿(h) of the New Zealand Institute of Chartered Accountants Act 1996).
 
-- **(3)** An appeal to a District Court under this section must be brought—
+- **(3)** An appeal to the District Court under this section must be brought—
 
   - **(a)** in accordance with the rules of court; and
 
   - **(b)** within 20 working days after notice of the decision is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after the period expires.
+
+## History
+
+- Section 24(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 24(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 24(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
