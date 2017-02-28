@@ -26,7 +26,7 @@
 
   - **(e)** providing for any other matter contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** No regulations under subsection (1)(a) that recognise a type of overseas relationship may be made unless the Minister of Justice is satisfied that that type of overseas relationship is established or recognised under the law of another country or jurisdiction, and that the law of that country or jurisdiction—
+- **(2)** No regulations under subsection (1)﻿(a) that recognise a type of overseas relationship may be made unless the Minister of Justice is satisfied that that type of overseas relationship is established or recognised under the law of another country or jurisdiction, and that the law of that country or jurisdiction—
 
   - **(a)** does not permit or recognise the relationship unless both parties to it are at least 16 years old; and
 

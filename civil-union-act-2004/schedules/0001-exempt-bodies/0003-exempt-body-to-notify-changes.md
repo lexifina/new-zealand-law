@@ -12,7 +12,7 @@
 
 - **(3)** The Registrar-General must ask the Minister to cancel the exemption of an exempt body if the Registrar-General is satisfied that,—
 
-  - **(a)** as a result of changes referred to in subclause(1)(b) or (c), the body should no longer be an exempt body; or
+  - **(a)** as a result of changes referred to in subclause(1)﻿(b) or (c), the body should no longer be an exempt body; or
 
   - **(b)** the body has failed to conduct one or more civil unions in accordance with its rules and procedures as most recently notified to the Registrar-General.
 

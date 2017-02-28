@@ -14,6 +14,6 @@
 
   - **(a)** one of the parties posts the notice in the prescribed form to the Registrar; and
 
-  - **(b)** one of the parties, at any time before the licence is issued or (if the Registrar is to solemnise the civil union) the civil union is solemnised, makes a statutory declaration as to the matters in subsection (2)(a) to (c).
+  - **(b)** one of the parties, at any time before the licence is issued or (if the Registrar is to solemnise the civil union) the civil union is solemnised, makes a statutory declaration as to the matters in subsection (2)﻿(a) to (c).
 
 - **(4)** A person giving notice under this section must pay the prescribed notice fee.
