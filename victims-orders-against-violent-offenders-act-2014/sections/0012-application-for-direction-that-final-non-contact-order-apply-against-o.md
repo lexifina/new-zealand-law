@@ -4,7 +4,7 @@
 
   - **(a)** the person—
 
-    - **(i)** has been encouraged by the offender to engage in behaviour of the kind described in section 11(1)(a); and
+    - **(i)** has been encouraged by the offender to engage in behaviour of the kind described in section 11(1)﻿(a); and
 
     - **(ii)** has engaged in any of those kinds of behaviour; and
 
@@ -22,4 +22,4 @@
 
   - **(b)** the person engaged in the behaviour without a lawful purpose.
 
-- **(4)** Where, pursuant to subsection (3), a final non-contact order applies against any person, that person is prohibited from engaging in behaviour of the kind described in section 11(1)(a).
+- **(4)** Where, pursuant to subsection (3), a final non-contact order applies against any person, that person is prohibited from engaging in behaviour of the kind described in section 11(1)﻿(a).

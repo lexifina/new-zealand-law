@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **child** means a boy or girl under the age of 14 years
 
-**court** means a District Court, and includes a District Court Judge
+**court** means the District Court, and includes a District Court Judge
 
 **encourage** includes to incite, counsel, or procure
 
@@ -69,3 +69,7 @@ In this Act, unless the context otherwise requires,—
 **violent offender** or **offender** has the meaning given to it by section 5
 
 **young person** means a boy or girl of or over the age of 14 years but under 17 years, but does not include a person who is or has been married or is in a civil union.
+
+## History
+
+- Section 4 *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

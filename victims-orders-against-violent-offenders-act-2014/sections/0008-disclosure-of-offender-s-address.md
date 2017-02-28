@@ -12,7 +12,7 @@
 
     - **(ii)** the chief executive of the Department of Corrections.
 
-- **(2)** If this section applies, the Registrar may request either or both of the persons specified in subsection (1)(c)(i) and (ii) to supply to the Registrar the full name and address of the offender.
+- **(2)** If this section applies, the Registrar may request either or both of the persons specified in subsection (1)﻿(c)﻿(i) and (ii) to supply to the Registrar the full name and address of the offender.
 
 - **(3)** As soon as practicable after receiving a request under subsection (2), a person must—
 

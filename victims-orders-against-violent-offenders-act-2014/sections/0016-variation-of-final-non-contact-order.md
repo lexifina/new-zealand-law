@@ -6,11 +6,11 @@
 
   - **(a)** vary or discharge a prohibition specified in 1 or more of the following:
 
-    - **(i)** section 11(1)(c):
+    - **(i)** section 11(1)﻿(c):
 
-    - **(ii)** section 11(1)(d):
+    - **(ii)** section 11(1)﻿(d):
 
-    - **(iii)** section 11(1)(e):
+    - **(iii)** section 11(1)﻿(e):
 
   - **(b)** vary or discharge a condition or direction imposed under section 11(2):
 
