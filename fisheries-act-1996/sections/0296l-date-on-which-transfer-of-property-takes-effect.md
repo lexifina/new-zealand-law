@@ -2,9 +2,9 @@
 
 - **(1)** A notice under section 296H takes effect,—
 
-  - **(a)** if the specified person does not apply to a District Court under section 296K, on the date stated in the notice as the date on which it takes effect; or
+  - **(a)** if the specified person does not apply to the District Court under section 296K, on the date stated in the notice as the date on which it takes effect; or
 
-  - **(b)** if the specified person applies to a District Court and the person's application is dismissed, on the date the application is dismissed.
+  - **(b)** if the specified person applies to the District Court and the person's application is dismissed, on the date the application is dismissed.
 
 - **(2)** On the date that the notice takes effect—
 
@@ -17,3 +17,5 @@
 ## History
 
 - Section 296L: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296L(1)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 296L(1)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

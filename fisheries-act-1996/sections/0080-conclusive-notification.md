@@ -12,9 +12,9 @@
 
 - **(5)** The chief executive shall, if satisfied that a valid request for review has been received and sufficient information has been provided, conduct a review of the notification and, as soon as practicable, determine the matters that are the subject of the review and issue a new notification containing all matters specified in subsection (1) and incorporating the results of that determination.
 
-- **(6)** Any commercial fisher who is dissatisfied with any new notification issued by the chief executive under subsection (5) may, within 20 working days after the date specified for the purpose in the notification of the decision, appeal to a District Court against the decision (which appeal may relate to any matters that were the subject of the commercial fisher's request for review) and the following provisions apply in relation to every such appeal:
+- **(6)** Any commercial fisher who is dissatisfied with any new notification issued by the chief executive under subsection (5) may, within 20 working days after the date specified for the purpose in the notification of the decision, appeal to the District Court against the decision (which appeal may relate to any matters that were the subject of the commercial fisher's request for review) and the following provisions apply in relation to every such appeal:
 
-  - **(a)** the appeal shall be commenced by way of an originating application under Part 6 of the District Courts Rules 1992:
+  - **(a)** the appeal shall be commenced by way of an originating application under subpart 2 of Part 20 of the District Court Rules 2014:
 
   - **(b)** the court—
 
@@ -50,4 +50,6 @@
 - Section 80(1): substituted, on 1 October 2001, by section 30(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 80(1A): inserted, on 1 October 2001, by section 30(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 80(4): repealed (without coming into force), on 9 September 1999, by section 86 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 80(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 80(6)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 80(8): substituted, on 1 October 2001, by section 30(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

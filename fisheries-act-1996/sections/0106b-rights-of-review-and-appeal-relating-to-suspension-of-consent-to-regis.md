@@ -4,7 +4,7 @@
 
 - **(2)** The chief executive must, within 14 days after the date of receipt of an application under subsection (1), confirm, reverse, or modify the decision under review.
 
-- **(3)** If the applicant is dissatisfied with the chief executive's decision under subsection (2), the applicant may appeal to a District Court against the decision.
+- **(3)** If the applicant is dissatisfied with the chief executive's decision under subsection (2), the applicant may appeal to the District Court against the decision.
 
 - **(4)** The District Court may confirm, reverse, or modify the decision appealed against.
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 106B: inserted, on 8 August 2014, by section 5 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 106B(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

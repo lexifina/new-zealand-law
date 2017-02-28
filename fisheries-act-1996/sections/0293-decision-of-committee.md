@@ -22,7 +22,7 @@
 
 - **(3)** The Committee shall record its decisions in a register.
 
-- **(4)** Every decision of the Committee shall be final unless challenged by an application for review under Part 1 of the Judicature Amendment Act 1972.
+- **(4)** Every decision of the Committee shall be final unless challenged by an application for review under the Judicial Review Procedure Act 2016.
 
 - **(5)** Notwithstanding any other enactment or rule of law, a court shall not hear or determine, and no person shall make or commence, any application or other proceedings whatever in respect of a decision or purported decision of the Committee unless the application is, or the proceedings are, made or commenced within 90 days after the date of the decision or purported decision.
 
@@ -31,4 +31,5 @@
 ## History
 
 - Section 293(2)﻿(c): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 293(4): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 293(5): amended, on 1 October 2001, by section 29 of the Fisheries Amendment Act 2001 (2001 No 65).

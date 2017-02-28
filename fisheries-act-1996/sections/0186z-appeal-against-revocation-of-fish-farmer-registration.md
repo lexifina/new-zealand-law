@@ -1,6 +1,6 @@
 # Section 186Z: Appeal against revocation of fish farmer registration
 
-- **(1)** A fish farmer whose registration is revoked under section 186Y may appeal to a District Court against the revocation.
+- **(1)** A fish farmer whose registration is revoked under section 186Y may appeal to the District Court against the revocation.
 
 - **(2)** The District Court may—
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 186Z: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186Z(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

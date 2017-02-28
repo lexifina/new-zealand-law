@@ -12,7 +12,7 @@
 
 - **(3)** A fishing permit suspended under this section does not authorise any person to take any fish, aquatic life, or seaweed under the authority of that permit, but all other provisions of this Act continue to apply as if the fishing permit had not been suspended.
 
-- **(4)** A commercial fisher who has requested a review under section 80(2) or lodged an appeal under section 80(6) may, pending determination of the review or appeal, apply to a District Court for an order lifting any suspension imposed under this section, and the court may make such an order subject to such sureties and conditions as the court may specify.
+- **(4)** A commercial fisher who has requested a review under section 80(2) or lodged an appeal under section 80(6) may, pending determination of the review or appeal, apply to the District Court for an order lifting any suspension imposed under this section, and the court may make such an order subject to such sureties and conditions as the court may specify.
 
 - **(5)** For the purposes of subsections (1) and (2), a person or entity is to be treated as a person included with the commercial fisher if the person or entity is—
 
@@ -43,5 +43,6 @@
 ## History
 
 - Section 79: substituted, on 1 October 2001, by section 14(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 79(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 79(6)﻿(a): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 79(6)﻿(b): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

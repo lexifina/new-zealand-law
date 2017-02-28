@@ -22,6 +22,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2016 (2016 No 104):
 Part 12
 
+Judicial Review Procedure Act 2016 (2016 No 50): section 24
+
+District Court Act 2016 (2016 No 49): section 261
+
 Fisheries (Schedule 8) Order 2016 (LI 2016/145): clauses 4, 5
 
 Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144): clauses 6–8, 11–14

@@ -76,7 +76,7 @@
 
   - **(c)** the development of population management plans under the Wildlife Act 1953 and the Marine Mammals Protection Act 1978
 
-  **court** means a District Court or, where proceedings are commenced in the High Court, the High Court
+  **court** means the District Court or, where proceedings are commenced in the High Court, the High Court
 
   **customary marine title group** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
@@ -629,6 +629,7 @@
 - Section 2(1) *chief executive*: amended, on 9 September 1999, by section 2(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *commercial fisher*: substituted, on 1 October 2004, by section 3(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *conservation services*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *customary marine title group*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *deemed value*: inserted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *deemed value amount*: substituted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

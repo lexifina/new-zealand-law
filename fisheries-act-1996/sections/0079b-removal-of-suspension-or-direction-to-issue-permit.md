@@ -8,7 +8,7 @@
 
   - **(c)** who has been refused a permit under section 91(6)﻿(c).
 
-- **(2)** Such a person may apply to a District Court to—
+- **(2)** Such a person may apply to the District Court to—
 
   - **(a)** direct that the suspension be removed, either permanently or pending the final determination of the application; or
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 79B: inserted, on 1 October 2001, by section 14(1) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 79B(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

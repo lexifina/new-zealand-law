@@ -18,7 +18,7 @@
 
   but any delay or failure to give that notification or make that record does not affect the imposition of the condition.
 
-- **(5)** A commercial fisher who has requested a review under section 80(2) or lodged an appeal under section 80(6) may, pending determination of the review or appeal, apply to a District Court for an order removing or amending a condition imposed under this section, and the court may make such an order subject to such sureties and conditions as the court may specify.
+- **(5)** A commercial fisher who has requested a review under section 80(2) or lodged an appeal under section 80(6) may, pending determination of the review or appeal, apply to the District Court for an order removing or amending a condition imposed under this section, and the court may make such an order subject to such sureties and conditions as the court may specify.
 
 - **(6)** Despite subsection (2), the chief executive may—
 
@@ -76,6 +76,7 @@
 
 - Section 78: substituted, on 1 October 2001, by section 14(1) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 78(2): amended, on 1 October 2004, by section 31 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 78(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 78(12)﻿(a): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 78(12)﻿(ab): inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 78(12)﻿(b): amended, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
