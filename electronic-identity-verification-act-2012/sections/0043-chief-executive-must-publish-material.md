@@ -16,7 +16,7 @@
 
   - **(d)** reports required by the chief executive under section 48.
 
-- **(3)** The chief executive may publish the material described in subsection (2)(c) or (d)—
+- **(3)** The chief executive may publish the material described in subsection (2)﻿(c) or (d)—
 
   - **(a)** in its entirety; or
 

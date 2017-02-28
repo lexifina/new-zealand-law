@@ -4,7 +4,7 @@
 
   - **(a)** money that is funded by the Crown for the purpose; or
 
-  - **(b)** money payable to the chief executive under an agreement entered into under section 51(1)(b) or an agreement referred to in subsection (4)(a)(ii).
+  - **(b)** money payable to the chief executive under an agreement entered into under section 51(1)﻿(b) or an agreement referred to in subsection (4)﻿(a)﻿(ii).
 
 - **(2)** Examples of the costs that may be recovered include—
 
@@ -26,7 +26,7 @@
 
   - **(e)** how the fees or charges are to be paid.
 
-- **(4)** Without limiting subsection (3)(a), regulations made under subsection (1)—
+- **(4)** Without limiting subsection (3)﻿(a), regulations made under subsection (1)—
 
   - **(a)** may provide that they do not apply to any fees or charges that—
 
@@ -36,8 +36,8 @@
 
   - **(b)** do not apply to any fees or charges that—
 
-    - **(i)** are payable to a third party by any person other than the chief executive for the performance of any of the chief executive's functions or duties, or the exercise of any of the chief executive's powers, under this Act in accordance with an agreement entered into under section 51(1)(b); and
+    - **(i)** are payable to a third party by any person other than the chief executive for the performance of any of the chief executive's functions or duties, or the exercise of any of the chief executive's powers, under this Act in accordance with an agreement entered into under section 51(1)﻿(b); and
 
     - **(ii)** may be set by the third party in accordance with a separate agreement between the third party and the other person.
 
-- **(5)** Nothing in subsection (4) prevents regulations being made under subsection (1) prescribing the fees or charges that are payable for applications to which any of sections 28(1)(d), 30(2)(e), and 31(1)(b) apply even though the agreement referred to in subsection (4)(b)(i) provides for a third party to perform functions or duties, or exercise powers, in relation to those applications.
+- **(5)** Nothing in subsection (4) prevents regulations being made under subsection (1) prescribing the fees or charges that are payable for applications to which any of sections 28(1)﻿(d), 30(2)﻿(e), and 31(1)﻿(b) apply even though the agreement referred to in subsection (4)﻿(b)﻿(i) provides for a third party to perform functions or duties, or exercise powers, in relation to those applications.

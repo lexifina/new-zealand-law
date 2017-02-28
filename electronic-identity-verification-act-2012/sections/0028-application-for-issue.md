@@ -32,9 +32,9 @@
 
   - **(b)** the applicant has already been issued with an electronic identity credential and it is suspended under section 34; or
 
-  - **(c)** an order made by a court under section 64(1)(a) in respect of the applicant has not expired; or
+  - **(c)** an order made by a court under section 64(1)﻿(a) in respect of the applicant has not expired; or
 
-  - **(d)** the chief executive has not completed any action necessary to give effect to an order made by a court under section 64(1)(b); or
+  - **(d)** the chief executive has not completed any action necessary to give effect to an order made by a court under section 64(1)﻿(b); or
 
   - **(e)** the chief executive—
 

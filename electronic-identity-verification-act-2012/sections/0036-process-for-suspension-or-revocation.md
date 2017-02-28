@@ -8,7 +8,7 @@
 
 - **(2)** However, subsection (1) does not apply if the chief executive considers that giving written or electronic notice to the individual—
 
-  - **(a)** may prejudice the investigation referred to in section 34(1)(a) or the inquiries referred to in section 35(1); or
+  - **(a)** may prejudice the investigation referred to in section 34(1)﻿(a) or the inquiries referred to in section 35(1); or
 
   - **(b)** is not practicable because the individual cannot be located and his or her contact details cannot readily be established; or
 

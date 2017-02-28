@@ -2,7 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**applicable transaction or service** means a transaction or service chosen by a participating agency under section 18(4)(a) as a transaction or service for which the identity of an individual may be verified by electronic means
+**applicable transaction or service** means a transaction or service chosen by a participating agency under section 18(4)﻿(a) as a transaction or service for which the identity of an individual may be verified by electronic means
 
 **applicant**, except in section 54, means—
 
@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** an individual under 14 years of age on whose behalf an application is or has been made
 
-**application**, except in sections 19(2)(a) and 54, means any of the applications referred to in section 26
+**application**, except in sections 19(2)﻿(a) and 54, means any of the applications referred to in section 26
 
 **authenticated** means the state of having been confirmed, to the reasonable satisfaction of the chief executive, as being authoritative
 

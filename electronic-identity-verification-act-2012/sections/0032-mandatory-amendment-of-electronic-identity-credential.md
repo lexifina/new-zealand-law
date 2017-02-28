@@ -20,4 +20,4 @@
 
   - **(b)** does not limit the grounds for making an application to amend an electronic identity credential under section 30.
 
-- **(3)** If subsection (1)(b) applies, the chief executive must remove any incorrect information and replace it with new information, but only if he or she is satisfied that the new information in his or her possession is correct.
+- **(3)** If subsection (1)﻿(b) applies, the chief executive must remove any incorrect information and replace it with new information, but only if he or she is satisfied that the new information in his or her possession is correct.

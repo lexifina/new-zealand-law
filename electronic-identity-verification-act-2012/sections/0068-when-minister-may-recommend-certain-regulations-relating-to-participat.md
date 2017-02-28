@@ -1,6 +1,6 @@
 # Section 68: When Minister may recommend certain regulations relating to participating agencies
 
-The Minister may recommend the making of regulations under section 67(2)(d) to omit the name of a participating agency if, among other things,—
+The Minister may recommend the making of regulations under section 67(2)﻿(d) to omit the name of a participating agency if, among other things,—
 
 - **(a)** the agency has persistently failed to comply with—
 

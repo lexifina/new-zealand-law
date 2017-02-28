@@ -8,6 +8,8 @@
 
   - **(c)** a local organisation named in Part 3 of Schedule 1 of the Ombudsmen Act 1975:
 
+  - **(ca)** a court or tribunal specified in an order made under section 6 of the Electronic Courts and Tribunals Act 2016:
+
   - **(d)** any other organisation, whether part of the State services or not:
 
   - **(e)** a statutory office or statutory officer established or appointed by or under an Act administered by a body referred to in paragraphs (a) to (d).
@@ -24,4 +26,8 @@
 
 - **(3)** Regulations made under subsection (1) may specify a particular body, office, or officer or a class or classes of bodies, offices, or officers.
 
-- **(4)** Regulations under subsection (2)(d) may be made only on the recommendation of the Minister made in accordance with section 68.
+- **(4)** Regulations under subsection (2)﻿(d) may be made only on the recommendation of the Minister made in accordance with section 68.
+
+## History
+
+- Section 67(1)﻿(ca): inserted, on 1 March 2017, by section 34(2) of the Electronic Courts and Tribunals Act 2016 (2016 No 52).

@@ -12,4 +12,4 @@
 
   - **(b)** 1 of the individual's parents or guardians may make the application on the individual's behalf.
 
-- **(3)** Subsection (2)(b) describes the only situation in which an individual may make an application for someone else.
+- **(3)** Subsection (2)﻿(b) describes the only situation in which an individual may make an application for someone else.

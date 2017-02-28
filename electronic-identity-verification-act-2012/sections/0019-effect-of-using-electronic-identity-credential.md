@@ -48,10 +48,10 @@
 
   - **(c)** even if the requirement does not specify that an individual's electronic identity credential may be used; and
 
-  - **(d)** for matters that are additional to those addressed by the individual's current electronic identity credential and are the subject of information supplied to the participating agency by the individual,––
+  - **(d)** for matters that are additional to those addressed by the individual's current electronic identity credential and are the subject of information supplied to the participating agency by the individual,—
 
     - **(i)** the individual adequately indicates to the participating agency the individual's approval of the information that the individual supplies; and
 
     - **(ii)** alterations subsequently made in the information are detectable.
 
-- **(6)** In interpreting subsection (5)(d)(i), reference may be made to sections 6 and 22(1)(a) of the Electronic Transactions Act 2002.
+- **(6)** In interpreting subsection (5)﻿(d)﻿(i), reference may be made to sections 6 and 22(1)﻿(a) of the Electronic Transactions Act 2002.

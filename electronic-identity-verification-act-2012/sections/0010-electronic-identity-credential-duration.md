@@ -8,6 +8,6 @@
 
   - **(b)** is revoked by the chief executive under section 35; or
 
-  - **(c)** is revoked by order of a court under section 64(1)(b).
+  - **(c)** is revoked by order of a court under section 64(1)﻿(b).
 
 - **(3)** An electronic identity credential may be renewed, in accordance with section 29, for a further period or periods prescribed in regulations.

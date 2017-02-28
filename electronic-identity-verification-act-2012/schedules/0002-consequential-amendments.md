@@ -51,7 +51,7 @@ Part 2 of Schedule 1: insert in its appropriate alphabetical order:
 
 ### Customs and Excise Regulations 1996 (SR 1996/232)
 
-Regulation 74(3)(b): revoke and substitute:
+Regulation 74(3)﻿(b): revoke and substitute:
 
 - **(b)** any of the following:
 

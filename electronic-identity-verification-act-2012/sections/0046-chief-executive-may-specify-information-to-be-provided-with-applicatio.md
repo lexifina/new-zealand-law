@@ -10,7 +10,7 @@
 
   - **(c)** specify what evidence of identity is required to be provided with an application.
 
-- **(3)** Any evidence of identity requirements under subsection (2)(c) may apply—
+- **(3)** Any evidence of identity requirements under subsection (2)﻿(c) may apply—
 
   - **(a)** generally or in respect of a specified class or classes of applicants:
 
@@ -24,6 +24,6 @@
 
   - **(b)** applying for an electronic identity credential to be issued or renewed on the basis of any false or fraudulent representation or declaration; or
 
-  - **(c)** an individual to whom an electronic identity credential must not be issued because of a court order under section 64(1)(a).
+  - **(c)** an individual to whom an electronic identity credential must not be issued because of a court order under section 64(1)﻿(a).
 
 - **(6)** A comparison under subsection (5) may be carried out manually or electronically (for example, using facial recognition software).

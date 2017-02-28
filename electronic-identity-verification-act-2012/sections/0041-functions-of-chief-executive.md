@@ -6,7 +6,7 @@ The functions of the chief executive under this Act are the following:
 
 - **(b)** to provide advice and information to participating agencies on matters relating to the use of electronic identity credentials:
 
-- **(c)** to enter into and carry out any agreement with a third party under section 51(1)(b) for the performance of any function or duty, or the exercise of any power, imposed or conferred on the chief executive by this Act:
+- **(c)** to enter into and carry out any agreement with a third party under section 51(1)﻿(b) for the performance of any function or duty, or the exercise of any power, imposed or conferred on the chief executive by this Act:
 
 - **(d)** to prepare reports required by the Privacy Commissioner under section 57:
 

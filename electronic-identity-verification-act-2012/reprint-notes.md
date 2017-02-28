@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Electronic Courts and Tribunals Act 2016 (2016 No 52): section 34(2)
+
 Electronic Identity Verification Act Commencement Order 2013
 
 Electronic Identity Verification Act 2012 (2012 No 123): section 2(2)

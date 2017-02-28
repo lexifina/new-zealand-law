@@ -8,4 +8,4 @@
 
   - **(b)** may provide information about any other change in the status of an electronic identity credential to a participating agency with which an individual has used the credential if, in the chief executive's opinion, it is in the participating agency's interest to receive that information.
 
-- **(3)** Subsection (1) is subject to any direction that a court may give under section 64(1)(c).
+- **(3)** Subsection (1) is subject to any direction that a court may give under section 64(1)﻿(c).

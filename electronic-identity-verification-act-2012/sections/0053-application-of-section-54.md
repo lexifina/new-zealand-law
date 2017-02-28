@@ -14,9 +14,9 @@ Section 54 applies to the following decisions that are made by the chief executi
 
 - **(f)** a decision to cancel an electronic identity credential under section 33; or
 
-- **(g)** a decision to suspend the processing of an application under section 34(2)(a); or
+- **(g)** a decision to suspend the processing of an application under section 34(2)﻿(a); or
 
-- **(h)** a decision to suspend an electronic identity credential under section 34(2)(b); or
+- **(h)** a decision to suspend an electronic identity credential under section 34(2)﻿(b); or
 
 - **(i)** a decision to revoke an electronic identity credential under section 35; or
 

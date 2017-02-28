@@ -6,6 +6,6 @@
 
   - **(b)** by entering into an agreement with a third party (whether corporate or unincorporate).
 
-- **(2)** The chief executive must not enter into an agreement under subsection (1)(b) or agree to an extension of the term of an agreement without the written consent of the Minister.
+- **(2)** The chief executive must not enter into an agreement under subsection (1)﻿(b) or agree to an extension of the term of an agreement without the written consent of the Minister.
 
-- **(3)** Nothing in this section or in any agreement entered into under subsection (1)(b) relieves the chief executive of the obligation to perform any function or duty, or to exercise any power, imposed or conferred on the chief executive by this Act.
+- **(3)** Nothing in this section or in any agreement entered into under subsection (1)﻿(b) relieves the chief executive of the obligation to perform any function or duty, or to exercise any power, imposed or conferred on the chief executive by this Act.

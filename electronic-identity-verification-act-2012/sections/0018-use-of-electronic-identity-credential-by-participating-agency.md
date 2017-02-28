@@ -1,6 +1,6 @@
 # Section 18: Use of electronic identity credential by participating agency
 
-- **(1)** The Service may supply any of the information described in subsection (2) to a participating agency if the participating agency has paid or has made arrangements to pay any fees or charges prescribed by regulations made under this Act or set by an agreement referred to in section 71(4)(a)(ii) or (b)(ii).
+- **(1)** The Service may supply any of the information described in subsection (2) to a participating agency if the participating agency has paid or has made arrangements to pay any fees or charges prescribed by regulations made under this Act or set by an agreement referred to in section 71(4)﻿(a)﻿(ii) or (b)﻿(ii).
 
 - **(2)** The information is as follows and must, if supplied, be accompanied by the technical code for the individual's electronic identity credential:
 

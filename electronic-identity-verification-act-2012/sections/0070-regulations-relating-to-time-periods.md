@@ -18,7 +18,7 @@
 
     - **(ii)** those that are revoked by the chief executive under section 35:
 
-    - **(iii)** those that are revoked by order of a court under section 64(1)(b):
+    - **(iii)** those that are revoked by order of a court under section 64(1)﻿(b):
 
     - **(iv)** those that expire because the periods for which they are effective expire; and
 

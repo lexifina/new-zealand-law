@@ -40,13 +40,13 @@
 
     - **(iii)** proper inquiries.
 
-- **(4)** If the chief executive refuses an application because he or she is not satisfied as required by subsection (3)(a), he or she must, as soon as practicable, give the individual written or electronic notice of—
+- **(4)** If the chief executive refuses an application because he or she is not satisfied as required by subsection (3)﻿(a), he or she must, as soon as practicable, give the individual written or electronic notice of—
 
   - **(a)** the refusal; and
 
   - **(b)** the reason for the refusal.
 
-- **(5)** If the chief executive refuses an application because he or she is not satisfied as required by subsection (3)(b), he or she must, as soon as practicable, give the individual written or electronic notice of—
+- **(5)** If the chief executive refuses an application because he or she is not satisfied as required by subsection (3)﻿(b), he or she must, as soon as practicable, give the individual written or electronic notice of—
 
   - **(a)** the refusal; and
 

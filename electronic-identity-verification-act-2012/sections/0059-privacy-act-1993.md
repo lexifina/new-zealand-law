@@ -10,7 +10,7 @@
 
 - **(5)** If core identity information held in electronic identity credentials, photographs, and records of usage history held in accordance with the provisions of this Act are to be disclosed, the disclosure is made in accordance with this Act, instead of information privacy principle 11 in section 6 of the PA, as required by the precedence given to this Act by section 7(1) and (2) of the PA.
 
-- **(6)** For the purposes of the PA, Part 8, a person is taken to have breached an information privacy principle under its section 66(1)(a)(i) if the person contravenes a provision of this Act that—
+- **(6)** For the purposes of the PA, Part 8, a person is taken to have breached an information privacy principle under its section 66(1)﻿(a)﻿(i) if the person contravenes a provision of this Act that—
 
   - **(a)** imposes a prohibition or restriction in relation to the use or availability of personal information; or
 

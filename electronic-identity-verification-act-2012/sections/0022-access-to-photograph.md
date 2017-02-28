@@ -8,4 +8,4 @@
 
   - **(c)** an officer of a law enforcement agency for the purpose of any proceedings relating to a specified offence.
 
-- **(2)** A person who has access to a photograph under subsection (1)(b) or (c) may use the photograph only in the course, and for the purposes, of the person's official duties.
+- **(2)** A person who has access to a photograph under subsection (1)﻿(b) or (c) may use the photograph only in the course, and for the purposes, of the person's official duties.

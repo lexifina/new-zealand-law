@@ -18,4 +18,4 @@
 
   - **(c)** cannot be given for technical or practical reasons.
 
-- **(3)** The person described in subsection (1)(c) may be granted access to the record only if the chief executive makes the record available in a form that protects the privacy of the individual concerned.
+- **(3)** The person described in subsection (1)﻿(c) may be granted access to the record only if the chief executive makes the record available in a form that protects the privacy of the individual concerned.

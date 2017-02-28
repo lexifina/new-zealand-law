@@ -16,7 +16,7 @@
 
   - **(b)** a reasonable opportunity to make written or electronic submissions.
 
-- **(3)** However, subsection (2) does not apply if subsection (1)(b) applies and the chief executive considers that giving written or electronic notice to the participating agency may prejudice the investigation in question.
+- **(3)** However, subsection (2) does not apply if subsection (1)﻿(b) applies and the chief executive considers that giving written or electronic notice to the participating agency may prejudice the investigation in question.
 
 - **(4)** If the chief executive decides to exercise the power of suspension conferred by subsection (1) after considering any written or electronic submissions made by the participating agency, the chief executive must, as soon as practicable, give written or electronic notice of the suspension to the agency.
 
@@ -28,4 +28,4 @@
 
   - **(c)** the date on which and the time at which the suspension commences.
 
-- **(6)** Despite the suspension, the participating agency continues to be subject to the provisions of this Act and, among other things, remains liable to pay any outstanding fees or charges prescribed by regulations made under this Act or set by an agreement referred to in section 71(4)(a)(ii) or (b)(ii).
+- **(6)** Despite the suspension, the participating agency continues to be subject to the provisions of this Act and, among other things, remains liable to pay any outstanding fees or charges prescribed by regulations made under this Act or set by an agreement referred to in section 71(4)﻿(a)﻿(ii) or (b)﻿(ii).

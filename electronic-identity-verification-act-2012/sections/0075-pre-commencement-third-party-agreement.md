@@ -10,7 +10,7 @@
 
 - **(2)** On and from the commencement of this section,—
 
-  - **(a)** the pre-commencement third-party agreement must be treated as if it were an agreement entered into under section 51(1)(b) (except that section 51(2) does not apply); and
+  - **(a)** the pre-commencement third-party agreement must be treated as if it were an agreement entered into under section 51(1)﻿(b) (except that section 51(2) does not apply); and
 
   - **(b)** a reference in this Act to an agreement entered into under that section must be taken to include a reference to the pre-commencement third-party agreement; and
 
