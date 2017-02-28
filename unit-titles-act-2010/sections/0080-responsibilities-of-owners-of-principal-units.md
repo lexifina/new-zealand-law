@@ -34,10 +34,10 @@
 
 - **(2)** For the purpose of subsection (1), an owner of a future development unit that is in use as a place of residence or business or otherwise, in whole or in part, is to be treated as an owner of a principal unit.
 
-- **(3)** For the purposes of subsection (1)(a) and (i),—
+- **(3)** For the purposes of subsection (1)﻿(a) and (i),—
 
   - **(a)** a subsidiary body corporate is to be treated as the unit owner of the principal unit that was subdivided to create the subsidiary unit title development; and
 
   - **(b)** a reference to a **unit** includes any unit in the subsidiary unit title development.
 
-- **(4)** Subsection (1)(b) does not affect the right of an owner to apply for minority relief under section 210 or to object to a designated resolution under sections 212 to 216.
+- **(4)** Subsection (1)﻿(b) does not affect the right of an owner to apply for minority relief under section 210 or to object to a designated resolution under sections 212 to 216.

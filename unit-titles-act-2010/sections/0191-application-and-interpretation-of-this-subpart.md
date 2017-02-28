@@ -12,12 +12,12 @@
 
     - **(i)** the licences granted in connection with the ownership by the flat or office owning company; or
 
-    - **(ii)** the lease described in paragraph (a)(ii).
+    - **(ii)** the lease described in paragraph (a)﻿(ii).
 
 - **(2)** In this subpart, unless the context otherwise requires,—
 
-  **company** means a company to which subsection (1)(a)(i) applies
+  **company** means a company to which subsection (1)﻿(a)﻿(i) applies
 
   **member**, in relation to a company incorporated under Part 2 of the Companies Act 1993, means a shareholder as defined in section 96 of that Act and, in relation to any other company, means a member of, or shareholder in, the company
 
-  **owners** means a group of registered proprietors to whom subsection (1)(a)(ii) applies.
+  **owners** means a group of registered proprietors to whom subsection (1)﻿(a)﻿(ii) applies.

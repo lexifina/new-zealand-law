@@ -310,7 +310,7 @@
 #### Subpart 1: Disputes
 
 - [Section 171: Jurisdiction of Tenancy Tribunals](sections/0171-jurisdiction-of-tenancy-tribunals.md)
-- [Section 172: Jurisdiction of District Courts](sections/0172-jurisdiction-of-district-courts.md)
+- [Section 172: Jurisdiction of District Court](sections/0172-jurisdiction-of-district-court.md)
 - [Section 173: Jurisdiction of High Court](sections/0173-jurisdiction-of-high-court.md)
 - [Section 174: Exclusion of Tribunal’s jurisdiction prohibited](sections/0174-exclusion-of-tribunals-jurisdiction-prohibited.md)
 - [Section 175: Transfer of proceedings to District Court or High Court](sections/0175-transfer-of-proceedings-to-district-court-or-high-court.md)
@@ -324,7 +324,7 @@
 - [Section 177: Application by body corporate for cancellation of unit plan](sections/0177-application-by-body-corporate-for-cancellation-of-unit-plan.md)
 - [Section 178: Restriction on cancellation of unit plan if subsidiary unit title development exists](sections/0178-restriction-on-cancellation-of-unit-plan-if-subsidiary-unit-title-deve.md)
 - [Section 179: Cancellation of unit plan by Registrar](sections/0179-cancellation-of-unit-plan-by-registrar.md)
-- [Section 180: Effect of cancellation of unit plan—standard unit title development or head unit title development](sections/0180-effect-of-cancellation-of-unit-planstandard-unit-title-development-or.md)
+- [Section 180: Effect of cancellation of unit plan: standard unit title development or head unit title development](sections/0180-effect-of-cancellation-of-unit-plan-standard-unit-title-development-or.md)
 - [Section 181: Effect of cancellation of unit plan for subsidiary unit title development](sections/0181-effect-of-cancellation-of-unit-plan-for-subsidiary-unit-title-developm.md)
 - [Section 182: Effect of cancellation of stage unit plan](sections/0182-effect-of-cancellation-of-stage-unit-plan.md)
 - [Section 183: Extinguishment of registered interests, etc](sections/0183-extinguishment-of-registered-interests-etc.md)

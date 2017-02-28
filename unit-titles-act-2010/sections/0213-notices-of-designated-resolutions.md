@@ -16,7 +16,7 @@
 
 - **(3)** Any person served with a notice under subsection (1) may, within 28 days of being served with that notice, give written notice in the prescribed form (if any) to the body corporate of his or her objection to the designated resolution (a **notice of objection**).
 
-- **(4)** Despite subsection (3), no person may object under that subsection in respect of an easement or covenant of a kind that will, under section 180(2)(b) or (c) or 181(2)(b), continue after the cancellation of the unit plan.
+- **(4)** Despite subsection (3), no person may object under that subsection in respect of an easement or covenant of a kind that will, under section 180(2)﻿(b) or (c) or 181(2)﻿(b), continue after the cancellation of the unit plan.
 
 - **(5)** If a person served with a notice under subsection (1) has filed an application to have a matter relating to the resolution heard and determined under subpart 1 of Part 4, he or she must, by written notice to the appropriate decision-maker, withdraw that application before giving a notice of objection under this section.
 

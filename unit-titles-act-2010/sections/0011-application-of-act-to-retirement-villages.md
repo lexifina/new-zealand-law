@@ -4,7 +4,7 @@ The following sections of this Act do not apply to a unit title development that
 
 - **(a)** section 74 (which relates to a scheme following destruction or damage):
 
-- **(b)** sections 79(g), 80(1)(a)(iv), 80(1)(j), 81(3), 81(4), 83(3), 105, 106, and 107 (which relate to body corporate operational rules):
+- **(b)** sections 79(g), 80(1)﻿(a)﻿(iv), 80(1)﻿(j), 81(3), 81(4), 83(3), 105, 106, and 107 (which relate to body corporate operational rules):
 
 - **(c)** sections 115 to 120 (which relate to long-term maintenance plans, funds, and ancillary matters):
 

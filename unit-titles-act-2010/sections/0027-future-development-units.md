@@ -1,6 +1,6 @@
 # Section 27: Future development units
 
-- **(1)** The deposit of the first stage unit plan under section 24(2)(a) has the effect of creating in each future development unit a stratum estate in freehold or a stratum estate in leasehold or licence (as the case may be).
+- **(1)** The deposit of the first stage unit plan under section 24(2)﻿(a) has the effect of creating in each future development unit a stratum estate in freehold or a stratum estate in leasehold or licence (as the case may be).
 
 - **(2)** Those estates are made up of—
 

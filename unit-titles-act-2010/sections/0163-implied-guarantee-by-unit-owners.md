@@ -8,7 +8,7 @@
 
 - **(2)** Each owner for the time being of a unit in a subsidiary unit title development, and the subsidiary body corporate,—
 
-  - **(a)** are bound by the covenants, agreements, and stipulations referred to in subsection (1)(b); and
+  - **(a)** are bound by the covenants, agreements, and stipulations referred to in subsection (1)﻿(b); and
 
   - **(b)** must be treated as having guaranteed to the lessor the performance or observance by the head body corporate of those covenants, agreements, and stipulations.
 
@@ -22,7 +22,7 @@
 
   - **(a)** neglect or forbearance of the lessor in endeavouring to obtain payment of the rent or other money payable under the lease; or
 
-  - **(b)** neglect to enforce the performance or observance of the covenants, agreements, or stipulations contained or implied in the lease by the body corporate; and
+  - **(b)** neglect to enforce the performance or observance of the covenants, agreements, or stipulations contained or implied in the lease by the body corporate; or
 
   - **(c)** time or other indulgence that may be given to the body corporate by the lessor.
 

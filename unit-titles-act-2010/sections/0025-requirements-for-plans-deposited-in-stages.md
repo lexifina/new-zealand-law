@@ -4,7 +4,7 @@
 
 - **(2)** A stage unit plan required by section 24(2) must specify—
 
-  - **(a)** each unit and each part of the common property (if any) that has so far been completed to the extent necessary for the purposes of section 32(2)(a) at the date of the deposit of the plan; and
+  - **(a)** each unit and each part of the common property (if any) that has so far been completed to the extent necessary for the purposes of section 32(2)﻿(a) at the date of the deposit of the plan; and
 
   - **(b)** the balance as 1 or more future development units.
 
@@ -12,4 +12,4 @@
 
 - **(4)** Every stage unit plan (except the first) and the complete unit plan relating to a development must be deposited in substitution for the stage unit plan previously deposited in respect of that development.
 
-- **(5)** No stage unit plan and no complete unit plan may be deposited unless the certificate given under section 32(2)(a) includes a statement by the authorised officer of the territorial authority in whose district the land is situated that the plan is consistent with the relevant proposed unit development plan.
+- **(5)** No stage unit plan and no complete unit plan may be deposited unless the certificate given under section 32(2)﻿(a) includes a statement by the authorised officer of the territorial authority in whose district the land is situated that the plan is consistent with the relevant proposed unit development plan.

@@ -20,7 +20,7 @@
 
   - **(b)** for the transfer of units to the body corporate so as to form part of the common property.
 
-- **(4)** If an order is made under subsection (3)(b), sections 58(1)(c) and 59 apply to the transfer, so far as applicable, but subject to any order of the High Court to the contrary.
+- **(4)** If an order is made under subsection (3)﻿(b), sections 58(1)﻿(c) and 59 apply to the transfer, so far as applicable, but subject to any order of the High Court to the contrary.
 
 - **(5)** A notice of any application made under subsection (2) must be lodged with the Registrar who must enter on the supplementary record sheet a notification that the application has been made.
 

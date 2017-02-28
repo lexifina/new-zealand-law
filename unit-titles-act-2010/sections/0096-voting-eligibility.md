@@ -12,7 +12,7 @@
 
   - **(c)** who is a subsidiary body corporate representative.
 
-- **(2)** For subsection (1)(a)(ii), a person is a **representative of the owner of a principal unit** if—
+- **(2)** For subsection (1)﻿(a)﻿(ii), a person is a **representative of the owner of a principal unit** if—
 
   - **(a)** the person is a guardian, trustee, receiver, or other representative of the owner, and is authorised to act on the owner’s behalf; or
 
@@ -32,4 +32,4 @@
 
   - **(b)** exercising a vote on behalf of the owner in accordance with the Property Law Act 2007 or in accordance with any provision to that effect in the mortgage.
 
-- **(8)** A mortgagee must give written notice to the body corporate if it intends to exercise a vote on behalf of the owner under subsection (7)(b).
+- **(8)** A mortgagee must give written notice to the body corporate if it intends to exercise a vote on behalf of the owner under subsection (7)﻿(b).

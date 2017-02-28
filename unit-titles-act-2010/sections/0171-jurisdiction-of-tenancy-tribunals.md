@@ -48,7 +48,7 @@
 
   - **(c)** to hear any dispute relating to the title of land.
 
-- **(5)** Without limiting subsection (4)(c), a dispute relating to the title of land includes—
+- **(5)** Without limiting subsection (4)﻿(c), a dispute relating to the title of land includes—
 
   - **(a)** a redevelopment:
 
@@ -58,7 +58,7 @@
 
 - **(6)** An order of the Tribunal that exceeds any restriction specified in subsection (4) is of no effect.
 
-- **(7)** Subsection (4)(a) does not prevent a party to a unit title dispute from abandoning as much of the claim as exceeds $50,000 in order to bring the claim within the jurisdiction of the Tribunal; and in any such case, an order of the Tribunal in relation to the claim operates to discharge any person against whom the claim is made and the subsequent order made from liability in respect of the amount abandoned.
+- **(7)** Subsection (4)﻿(a) does not prevent a party to a unit title dispute from abandoning as much of the claim as exceeds $50,000 in order to bring the claim within the jurisdiction of the Tribunal; and in any such case, an order of the Tribunal in relation to the claim operates to discharge any person against whom the claim is made and the subsequent order made from liability in respect of the amount abandoned.
 
 - **(8)** The Tribunal has jurisdiction to hear and determine any claim arising under any unit title dispute that is a claim for the balance, not exceeding $50,000, after a set-off or any counterclaim made by the other party to the dispute against the claimant arising out of the same dispute, being a counterclaim admitted by the claimant.
 

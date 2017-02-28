@@ -12,4 +12,4 @@
 
   - **(e)** the making of reports to the Minister on any matter relating to unit titles that the Minister may require, or that the chief executive thinks should be drawn to the attention of the Minister.
 
-- **(2)** Except as required by the Minister under subsection (1)(e), whether or not to perform or exercise any of the functions and powers specified in that subsection in any particular case is a matter for the chief executive’s discretion, and in no circumstance is the chief executive obliged to perform or exercise any such function or power.
+- **(2)** Except as required by the Minister under subsection (1)﻿(e), whether or not to perform or exercise any of the functions and powers specified in that subsection in any particular case is a matter for the chief executive’s discretion, and in no circumstance is the chief executive obliged to perform or exercise any such function or power.

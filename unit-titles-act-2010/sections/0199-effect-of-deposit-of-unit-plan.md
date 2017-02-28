@@ -19,4 +19,4 @@
 
   - **(f)** any reference to the company in any document or instrument must, if not inconsistent with the context or subject-matter, be read as a reference to the body corporate.
 
-- **(4)** Nothing in subsection (3)(c) affects a mortgage or charge to which section 198(2) relates.
+- **(4)** Nothing in subsection (3)﻿(c) affects a mortgage or charge to which section 198(2) relates.

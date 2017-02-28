@@ -1,6 +1,6 @@
 # Section 38: Ownership interest
 
-- **(1)** Before a unit plan is deposited under section 17(1), 21(1), or 24(2)(a),—
+- **(1)** Before a unit plan is deposited under section 17(1), 21(1), or 24(2)﻿(a),—
 
   - **(a)** every principal unit and every accessory unit must be assigned an ownership interest; and
 
@@ -30,7 +30,7 @@
 
   - **(h)** the extent of the liability of the owner of the principal unit for damages and costs under section 142.
 
-- **(4)** The proposed ownership interest for a future development unit is the total of all the proposed ownership interests of the proposed principal units and proposed accessory units in the future development unit assigned under subsection (1)(b).
+- **(4)** The proposed ownership interest for a future development unit is the total of all the proposed ownership interests of the proposed principal units and proposed accessory units in the future development unit assigned under subsection (1)﻿(b).
 
 - **(5)** The proposed ownership interest is used to determine the same range of matters described in subsection (3) in so far as they apply to an owner of a future development unit.
 

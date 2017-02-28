@@ -14,4 +14,4 @@
 
   - **(d)** the erection of 1 or more new units on the common property.
 
-- **(2)** Changes that are solely to those parts of a unit title development that are not completed to the extent necessary to obtain a certificate under section 32(2)(a) are not a redevelopment for the purposes of this Act.
+- **(2)** Changes that are solely to those parts of a unit title development that are not completed to the extent necessary to obtain a certificate under section 32(2)﻿(a) are not a redevelopment for the purposes of this Act.

@@ -10,7 +10,7 @@ An owner of a principal unit—
 
 - **(d)** is entitled to have quiet enjoyment of his or her unit without interruption by other unit owners or occupiers, or the body corporate or its agents, except as authorised by this Act or the regulations:
 
-- **(e)** subject to section 80(1)(h) and (i), may make any alterations, additions, or improvements to his or her unit so long as these are within the unit boundary and do not materially affect any other unit or common property:
+- **(e)** subject to section 80(1)﻿(h) and (i), may make any alterations, additions, or improvements to his or her unit so long as these are within the unit boundary and do not materially affect any other unit or common property:
 
 - **(f)** has the right to have any dispute resolved in the manner set out in subpart 1 of Part 4:
 

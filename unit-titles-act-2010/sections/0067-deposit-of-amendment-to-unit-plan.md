@@ -10,7 +10,7 @@
 
     - **(ii)** stating that the amendment to the unit plan does not affect the ownership interest of any unit the boundary of which is not being adjusted.
 
-- **(2)** The certificate referred to in subsection (1)(a) may be relied on by the Registrar as sufficient evidence of the matters set out in it.
+- **(2)** The certificate referred to in subsection (1)﻿(a) may be relied on by the Registrar as sufficient evidence of the matters set out in it.
 
 - **(3)** On the deposit of the amendment to the unit plan and the registration of any transfers or other instruments, the Registrar must—
 

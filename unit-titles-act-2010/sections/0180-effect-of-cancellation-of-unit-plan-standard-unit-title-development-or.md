@@ -1,4 +1,4 @@
-# Section 180: Effect of cancellation of unit plan—standard unit title development or head unit title development
+# Section 180: Effect of cancellation of unit plan: standard unit title development or head unit title development
 
 - **(1)** This section applies to a unit plan for a standard unit title development or a head unit title development.
 

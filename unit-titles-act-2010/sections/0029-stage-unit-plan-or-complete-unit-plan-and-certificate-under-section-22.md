@@ -8,6 +8,6 @@
 
     - **(i)** the conditions specified in the subdivision consent are not relevant to that stage and therefore do not need to be complied with; or
 
-    - **(ii)** if the conditions specified in the subdivision consent that are relevant to that stage of the subdivision consent have not been complied with, the provisions of section 224(c)(i), (ii), and (iii) of the Resource Management Act 1991 continue to apply.
+    - **(ii)** if the conditions specified in the subdivision consent that are relevant to that stage of the subdivision consent have not been complied with, the provisions of section 224(c)﻿(i), (ii), and (iii) of the Resource Management Act 1991 continue to apply.
 
-- **(2)** If subsection (1)(b)(ii) applies, a territorial authority may issue a certificate under section 224(c) of the Resource Management Act 1991.
+- **(2)** If subsection (1)﻿(b)﻿(ii) applies, a territorial authority may issue a certificate under section 224(c) of the Resource Management Act 1991.

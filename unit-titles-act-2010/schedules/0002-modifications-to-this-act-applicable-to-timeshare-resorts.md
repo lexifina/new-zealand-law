@@ -16,11 +16,9 @@ Subsection (1): insert in their appropriate alphabetical order:
 
 **timeshare unit** means a unit owned, either wholly or as to a share, by a timeshare owner
 
-.
-
 ### Section 65
 
-Subsection (1)(b): omit The owners of the units and substitute At least 75% of the timeshare owners of the timeshare units.
+Subsection (1)﻿(b): omit The owners of the units and substitute At least 75% of the timeshare owners of the timeshare units.
 
 Subsection (2): omit The owners of the units and substitute At least 75% of the timeshare owners of the timeshare units.
 
@@ -30,7 +28,7 @@ Subsection (5): omit The unit owners and substitute At least 75% of the timeshar
 
 ### Section 68
 
-Subsection (3)(a): omit all of the owners of the units and substitute at least 75% of the timeshare owners of the timeshare units.
+Subsection (3)﻿(a): omit all of the owners of the units and substitute at least 75% of the timeshare owners of the timeshare units.
 
 ### New section 84A
 
@@ -60,7 +58,7 @@ Omit this section and substitute the following section:
 
 - **(2)** An extraordinary general meeting of a body corporate—
 
-  - **(a)** must be called by the chairperson in accordance with the regulations if a notice asking for an extraordinary general meeting to consider and decide motions proposed in the notice is—
+  - **(a)** must be called by the chairperson in accordance with the regulations if a notice asking for an extraordinary general meeting to consider and decide motions proposed in the notice is,—
 
     - **(i)** in the case of—
 

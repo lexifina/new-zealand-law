@@ -20,7 +20,7 @@
 
   - **(b)** in any case where all the registered owners of the stratum estates in leasehold in all of the units shown on the plan have purchased or acquired the reversionary estate in the base land, to vest the stratum estate in freehold in each of the units in the person who immediately before the merger was the owner of that unit.
 
-- **(5)** On the deposit of any declaration under subsection (2) or (3)(b), the Registrar, if the Registrar is satisfied that the stratum estates in leasehold in all of the units shown on the plan have merged under the provisions of this section with the reversionary estate in the base land, must—
+- **(5)** On the deposit of any declaration under subsection (2) or (3)﻿(b), the Registrar, if the Registrar is satisfied that the stratum estates in leasehold in all of the units shown on the plan have merged under the provisions of this section with the reversionary estate in the base land, must—
 
   - **(a)** note on the supplementary record sheet a memorial of the merger; and
 

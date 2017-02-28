@@ -4,7 +4,7 @@
 
 - **(2)** No computer register relating to an accessory unit may be created except as part of a computer register relating to a principal unit.
 
-- **(3)** No principal unit that is for the time being included in the same computer register as an accessory unit (not being a computer register created under section 200(1)(b)) and no interest in that principal unit may be sold, leased, mortgaged, or otherwise disposed of or dealt with except—
+- **(3)** No principal unit that is for the time being included in the same computer register as an accessory unit (not being a computer register created under section 200(1)﻿(b)) and no interest in that principal unit may be sold, leased, mortgaged, or otherwise disposed of or dealt with except—
 
   - **(a)** as part of a sale, lease, mortgage, disposition, or dealing that includes the accessory unit or a corresponding interest in the accessory unit, as the case may be; or
 

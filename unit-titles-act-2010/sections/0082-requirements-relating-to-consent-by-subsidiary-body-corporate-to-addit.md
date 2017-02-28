@@ -1,6 +1,6 @@
 # Section 82: Requirements relating to consent by subsidiary body corporate to additions or structural alterations
 
-- **(1)** The subsidiary body corporate may only consent to additions or structural alterations under section 80(1)(i) to any principal unit in the subsidiary unit title development that materially affect any other unit in the parent unit title development or the common property of its parent unit title development if the subsidiary body corporate has obtained the written consent of—
+- **(1)** The subsidiary body corporate may only consent to additions or structural alterations under section 80(1)﻿(i) to any principal unit in the subsidiary unit title development that materially affect any other unit in the parent unit title development or the common property of its parent unit title development if the subsidiary body corporate has obtained the written consent of—
 
   - **(a)** the body corporate for each unit title development located between it and its head unit title development; and
 

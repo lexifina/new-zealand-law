@@ -29,5 +29,5 @@
 - Section 138(1): replaced, on 5 December 2013, by section 15(1) of the Unit Titles Amendment Act 2013 (2013 No 140).
 - Section 138(2): repealed, on 5 December 2013, by section 15(1) of the Unit Titles Amendment Act 2013 (2013 No 140).
 - Section 138(4): amended, on 5 December 2013, by section 15(2) of the Unit Titles Amendment Act 2013 (2013 No 140).
-- Section 138(5)(b): amended, on 5 December 2013, by section 15(3) of the Unit Titles Amendment Act 2013 (2013 No 140).
-- Section 138(5)(c): inserted, on 5 December 2013, by section 15(4) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 138(5)﻿(b): amended, on 5 December 2013, by section 15(3) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 138(5)﻿(c): inserted, on 5 December 2013, by section 15(4) of the Unit Titles Amendment Act 2013 (2013 No 140).

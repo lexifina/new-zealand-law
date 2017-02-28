@@ -1,6 +1,6 @@
 # Section 47: Supplementary record sheets
 
-On the deposit of a unit plan under subpart 1 or 2, or section 24(2)(a), the Registrar must set up a supplementary record sheet on which the Registrar must note—
+On the deposit of a unit plan under subpart 1 or 2, or section 24(2)﻿(a), the Registrar must set up a supplementary record sheet on which the Registrar must note—
 
 - **(a)** that the body corporate owns the common property; and
 

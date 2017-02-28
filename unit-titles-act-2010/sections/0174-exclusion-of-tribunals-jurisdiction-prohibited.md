@@ -8,4 +8,4 @@
 
   - **(b)** the making of an award on the submission to be a condition precedent to any cause of action accruing to a party to the agreement.
 
-- **(3)** Subsection (2)(b) does not apply if a cause of action has accrued or is believed to have accrued to a person and that person has agreed to the settlement or compromise of the claim based on that cause of action.
+- **(3)** Subsection (2)﻿(b) does not apply if a cause of action has accrued or is believed to have accrued to a person and that person has agreed to the settlement or compromise of the claim based on that cause of action.

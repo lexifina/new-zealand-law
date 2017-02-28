@@ -8,7 +8,7 @@
 
 - **(2)** The owners of the units that will have their boundaries adjusted must, jointly, make an application to the Registrar for the deposit of an amendment to the unit plan.
 
-- **(3)** Sections 32(2)(a) and (c), 33(3), and 34 to 37 apply in respect of the deposit of the amendment to the unit plan under subsection (2).
+- **(3)** Sections 32(2)﻿(a) and (c), 33(3), and 34 to 37 apply in respect of the deposit of the amendment to the unit plan under subsection (2).
 
 - **(4)** Before making the application to deposit the amendment to the unit plan the unit owners in subsection (2) must obtain a certificate from the body corporate that the redevelopment is of a kind described in subsection (1).
 

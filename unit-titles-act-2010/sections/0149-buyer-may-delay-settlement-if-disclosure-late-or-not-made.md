@@ -8,6 +8,6 @@
 
 - **(2)** The buyer may, by notice in writing, postpone the settlement date—
 
-  - **(a)** in the case referred to in subsection (1)(a), until the fifth working day after the date on which the latest disclosure statement to be given was provided; or
+  - **(a)** in the case referred to in subsection (1)﻿(a), until the fifth working day after the date on which the latest disclosure statement to be given was provided; or
 
-  - **(b)** in the case referred to in subsection (1)(b), until the fifth working day after the date on which the disclosure statement is provided or, if more than 1 is required to be provided, the latest to be provided.
+  - **(b)** in the case referred to in subsection (1)﻿(b), until the fifth working day after the date on which the disclosure statement is provided or, if more than 1 is required to be provided, the latest to be provided.

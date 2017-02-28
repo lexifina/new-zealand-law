@@ -1,6 +1,6 @@
 # Section 86: Power of body corporate to sign document
 
-- **(1)** A body corporate may serve an owner of a principal unit with a notice in the prescribed form requiring the owner to sign any document in order to carry out a resolution either passed by the body corporate or, if an objection has been made, confirmed by the court under section 215(4)(b).
+- **(1)** A body corporate may serve an owner of a principal unit with a notice in the prescribed form requiring the owner to sign any document in order to carry out a resolution either passed by the body corporate or, if an objection has been made, confirmed by the court under section 215(4)﻿(b).
 
 - **(2)** If the notice relates to a designated resolution, the notice may not be served until the time for making an objection under section 213 has passed.
 

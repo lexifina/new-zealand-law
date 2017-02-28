@@ -8,7 +8,7 @@
 
 Paragraph (c) of the definition of **property** in section 2(3): omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
 
-Paragraph (a)(iii) of the definition of **specific agreement** in section 2(3): omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
+Paragraph (a)﻿(iii) of the definition of **specific agreement** in section 2(3): omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
 
 ### Fire Service Act 1975 (1975 No 42)
 
@@ -34,7 +34,7 @@ Section 20(4): repeal.
 
 ### Local Government Act 1974 (1974 No 66)
 
-Section 346D(3)(b): omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
+Section 346D(3)﻿(b): omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
 
 ### Ngai Tahu Claims Settlement Act 1998 (1998 No 97)
 
@@ -52,15 +52,15 @@ Paragraph (d) of the definition of **lease** in section 104A(1): omit Part 2 of 
 
 Clause 15(1) of Part 1 of Schedule 2: omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
 
-Clause 15(1)(a) of Part 1 of Schedule 2: omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
+Clause 15(1)﻿(a) of Part 1 of Schedule 2: omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
 
-Clause 15(1)(b) of Part 1 of Schedule 2: omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
+Clause 15(1)﻿(b) of Part 1 of Schedule 2: omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
 
-Clause 15(1)(c) of Part 1 of Schedule 2: omit section 39(1)(b) of the Unit Titles Act 1972 and substitute section 137(1)(b) of the Unit Titles Act 2010.
+Clause 15(1)﻿(c) of Part 1 of Schedule 2: omit section 39(1)﻿(b) of the Unit Titles Act 1972 and substitute section 137(1)﻿(b) of the Unit Titles Act 2010.
 
-Clause 15(1)(d) of Part 1 of Schedule 2: omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
+Clause 15(1)﻿(d) of Part 1 of Schedule 2: omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
 
-Clause 15(2)(b) of Part 1 of Schedule 2: omit section 40 of the Unit Titles Act 1972 and substitute section 141 of the Unit Titles Act 2010.
+Clause 15(2)﻿(b) of Part 1 of Schedule 2: omit section 40 of the Unit Titles Act 1972 and substitute section 141 of the Unit Titles Act 2010.
 
 Clause 15(3) of Part 1 of Schedule 2: omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
 
@@ -82,21 +82,19 @@ Definition of **unit plan** in section 2(1): omit and substitute:
 
 **unit plan** has the same meaning as in section 5(1) of the Unit Titles Act 2010
 
-.
-
 Section 224(e): omit Unit Titles Act 1972 and the Unit Titles Amendment Act 1979 and substitute Unit Titles Act 2010.
 
-Section 226(1)(c): omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
+Section 226(1)﻿(c): omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
 
-Section 408(1)(a): omit section 5(1)(g) of the Unit Titles Act 1972 or section 5(3)(c) of the Unit Titles Amendment Act 1979 and substitute section 32(2)(a) of the Unit Titles Act 2010.
+Section 408(1)﻿(a): omit section 5(1)﻿(g) of the Unit Titles Act 1972 or section 5(3)﻿(c) of the Unit Titles Amendment Act 1979 and substitute section 32(2)﻿(a) of the Unit Titles Act 2010.
 
 ### Retirement Villages Act 2003 (2003 No 112)
 
-Section 6(4)(a): omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
+Section 6(4)﻿(a): omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
 
 ### Securities Act 1978 (1978 No 103)
 
-Section 5(1)(b): omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
+Section 5(1)﻿(b): omit Unit Titles Act 1972 and substitute Unit Titles Act 2010.
 
 ### Weathertight Homes Resolution Services Act 2006 (2006 No 84)
 
@@ -112,7 +110,7 @@ Section 22(3): repeal and substitute:
 
 - **(3)** In the case of a unit title complex, a claim cannot be brought under section 19 or 20 unless a resolution has been passed in accordance with the Unit Titles Act 2010 authorising the body corporate to take the actions stated in subsection (4).
 
-Section 22(6)(c): repeal.
+Section 22(6)﻿(c): repeal.
 
 Section 23(2), (3), and (4): repeal and substitute:
 

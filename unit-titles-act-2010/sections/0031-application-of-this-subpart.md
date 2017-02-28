@@ -4,6 +4,6 @@
 
 - **(2)** In relation to any unit plan other than one referred to in subsection (1),—
 
-  - **(a)** sections 32(2)(c), 33(3), and 34 apply; and
+  - **(a)** sections 32(2)﻿(c), 33(3), and 34 apply; and
 
   - **(b)** provisions of this subpart other than those referred to in paragraph (a) apply if expressly provided elsewhere in this Part.

@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** an authorised officer of a territorial authority has given a certificate in respect of any unit plan under section 32(2)(a); and
+  - **(a)** an authorised officer of a territorial authority has given a certificate in respect of any unit plan under section 32(2)﻿(a); and
 
   - **(b)** that plan has been deposited.
 

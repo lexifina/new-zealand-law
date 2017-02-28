@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 55(1)(a): replaced, on 5 December 2013, by section 7 of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 55(1)﻿(a): replaced, on 5 December 2013, by section 7 of the Unit Titles Amendment Act 2013 (2013 No 140).

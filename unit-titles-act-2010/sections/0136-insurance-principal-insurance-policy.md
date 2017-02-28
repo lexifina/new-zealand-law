@@ -6,7 +6,7 @@
 
   - **(b)** the date specified in the notice.
 
-- **(2)** Despite subsection (1)(a), it is sufficient if the insurer sends the notice to the body corporate or mortgagee to the last address given to the insurer by the body corporate under section 134(5).
+- **(2)** Despite subsection (1)﻿(a), it is sufficient if the insurer sends the notice to the body corporate or mortgagee to the last address given to the insurer by the body corporate under section 134(5).
 
 - **(3)** If the insurer considers that a unit owner or mortgagee is in default under the principal insurance policy, the notice must specify the nature of the default and state that the lapsing or cancellation of the policy is conditional upon the default not being remedied before the date specified in the notice.
 

@@ -10,7 +10,7 @@
 
   - **(d)** subject to section 169, if the lessor purchases or acquires the stratum estate in leasehold in any unit (whether by operation of law or otherwise) that estate does not merge with the lessor’s reversionary estate.
 
-- **(2)** Any purported surrender or release in contravention of subsection (1)(a) or (b) is void and of no effect.
+- **(2)** Any purported surrender or release in contravention of subsection (1)﻿(a) or (b) is void and of no effect.
 
 - **(3)** Nothing in this section prohibits—
 

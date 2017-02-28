@@ -28,10 +28,10 @@
 
   - **(b)** in addition, show, to the satisfaction of the Registrar, the modifications to the unit plan being replaced.
 
-- **(7)** In addition to the provisions referred to in section 31(2)(a), sections 32(2)(a) and (b), and 35 to 37 apply in respect of a substituted proposed unit development plan.
+- **(7)** In addition to the provisions referred to in section 31(2)﻿(a), sections 32(2)﻿(a) and (b), and 35 to 37 apply in respect of a substituted proposed unit development plan.
 
-- **(8)** In addition to the matters required to be included in the certificate referred to in section 216, the body corporate must also certify that any consent under subsection (5)(b) has been given.
+- **(8)** In addition to the matters required to be included in the certificate referred to in section 216, the body corporate must also certify that any consent under subsection (5)﻿(b) has been given.
 
 ## History
 
-- Section 30(1)(b): amended, on 5 December 2013, by section 5 of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 30(1)﻿(b): amended, on 5 December 2013, by section 5 of the Unit Titles Amendment Act 2013 (2013 No 140).

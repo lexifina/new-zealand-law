@@ -8,6 +8,6 @@
 
   - **(c)** in a case where the unit plan relates to an estate as lessee or licensee under a registered lease or licence of any land, note an appropriate memorial on the computer register for the leasehold or licence estate.
 
-- **(2)** Despite subsection (1)(a), the Registrar must, at the request of the registered proprietor, create a separate computer register for any principal unit or future development unit.
+- **(2)** Despite subsection (1)﻿(a), the Registrar must, at the request of the registered proprietor, create a separate computer register for any principal unit or future development unit.
 
 - **(3)** A computer register created under subsection (2) may also include 1 or more accessory units.

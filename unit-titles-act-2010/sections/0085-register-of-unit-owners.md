@@ -10,4 +10,4 @@
 
   - **(b)** the transferee is only entitled to exercise the voting rights for the unit at a general meeting with the consent of the other owners of principal units who are present at the meeting.
 
-- **(4)** Nothing in subsection (3)(a) restricts the right of the owner of the principal unit to recover any amounts from a transferee that the owner has paid in respect of contributions levied by the body corporate.
+- **(4)** Nothing in subsection (3)﻿(a) restricts the right of the owner of the principal unit to recover any amounts from a transferee that the owner has paid in respect of contributions levied by the body corporate.

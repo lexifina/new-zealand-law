@@ -1,6 +1,6 @@
 # Section 197: Consents to deposit of plan
 
-- **(1)** Despite anything in section 32(1)(d), the consent of any person other than the company or a member of the company or an owner is not required to the deposit of the new unit plan if the Registrar is satisfied that every person, other than a member of the company or an owner, who has any registered estate or interest in the land in the scheme, or in any part of that land, and who does not sign the plan, has been given proper notice under section 195 and has not lodged a caveat under that section.
+- **(1)** Despite anything in section 32(1)﻿(d), the consent of any person other than the company or a member of the company or an owner is not required to the deposit of the new unit plan if the Registrar is satisfied that every person, other than a member of the company or an owner, who has any registered estate or interest in the land in the scheme, or in any part of that land, and who does not sign the plan, has been given proper notice under section 195 and has not lodged a caveat under that section.
 
 - **(2)** If any person, having lodged a caveat pursuant to section 195, consents to the new unit plan, and the caveat is still in force at the time, the consent to the plan has the effect of removing the caveat, and the Registrar must mark the Registrar’s records accordingly.
 

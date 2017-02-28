@@ -2,7 +2,7 @@
 
 - **(1)** The High Court has jurisdiction to hear and determine any unit title dispute if—
 
-  - **(a)** the order sought requires any person or body to pay any sum, or to do any work to a value, or otherwise incur expenditure, in excess of $200,000; or
+  - **(a)** the order sought requires any person or body to pay any sum, or to do any work to a value, or otherwise incur expenditure, in excess of $350,000; or
 
   - **(b)** the dispute relates to the title of land.
 
@@ -12,4 +12,5 @@
 
 ## History
 
+- Section 173(1)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 173(1A): inserted, on 5 December 2013, by section 21 of the Unit Titles Amendment Act 2013 (2013 No 140).

@@ -1,6 +1,6 @@
 # Section 24: Deposit of plans in stages to create unit title development
 
-- **(1)** If land or a principal unit is to be subdivided in stages, this section and section 25 apply instead of sections 17(1) and 21(1)(b).
+- **(1)** If land or a principal unit is to be subdivided in stages, this section and section 25 apply instead of sections 17(1) and 21(1)﻿(b).
 
 - **(2)** Subdivision in stages is effected by the successive deposit under the Land Transfer Act 1952 of—
 
