@@ -424,6 +424,8 @@
 
 #### Subpart 10: Consequential amendments to other enactments
 
+> Heading: repealed, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
+
 
 *Amendments to Crimes Act 1961*
 
@@ -476,8 +478,8 @@
 
 *Amendment to Judicature Act 1908*
 
-- [Section 206: Amendment to Judicature Act 1908](sections/0206-amendment-to-judicature-act-1908.md)
-- [Section 207: Application of Part 4A](sections/0207-application-of-part-4a.md)
+- [Section 206: Amendment to Judicature Act 1908](sections/0206-amendment-to-judicature-act-1908.md) *(repealed)*
+- [Section 207: Application of Part 4A](sections/0207-application-of-part-4a.md) *(repealed)*
 
 *Amendments to Legal Services Act 2000*
 

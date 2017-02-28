@@ -18,5 +18,5 @@ If a court makes an instrument forfeiture order, the Official Assignee must, as 
 
 ## History
 
-- Section 85(b): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 85(b): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 85(c): replaced, on 1 August 2012, by section 6 of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).

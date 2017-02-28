@@ -1,7 +1,7 @@
 # Section 207: Application of Part 4A
 
-Rule 19.2(r) of Schedule 2 is amended by omitting Proceeds of Crime Act 1991 and substituting Criminal Proceeds (Recovery) Act 2009.
+*[repealed]*
 
 ## History
 
-- Section 207: amended, on 25 February 2012, by section 18 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 207: repealed, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).

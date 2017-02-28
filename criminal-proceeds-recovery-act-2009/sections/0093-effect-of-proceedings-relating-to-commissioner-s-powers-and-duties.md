@@ -10,4 +10,8 @@
 
 - **(3)** This section applies despite any other provision of any enactment or rule of law or equity.
 
-- **(4)** A **final decision** does not include a decision in proceedings for an interim order under section 8 of the Judicature Amendment Act 1972.
+- **(4)** A **final decision** does not include a decision in proceedings for an interim order under section 15 of the Judicial Review Procedure Act 2016.
+
+## History
+
+- Section 93(4): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
