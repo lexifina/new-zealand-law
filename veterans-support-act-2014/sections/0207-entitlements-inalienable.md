@@ -8,7 +8,7 @@
 
   - **(b)** sections 4 and 5 of the Maori Housing Act 1935; or
 
-  - **(c)** sections 84F to 84M of the District Courts Act 1947; or
+  - **(c)** sections 154 to 161 of the District Court Act 2016; or
 
   - **(d)** sections 87(2)﻿(b), 88AE(1)﻿(a), 103, 104, and 105 to 106B of the Summary Proceedings Act 1957; or
 
@@ -25,3 +25,7 @@
   - **(j)** section 157 of the Tax Administration Act 1994; or
 
   - **(k)** section 41B of the Legal Services Act 2011.
+
+## History
+
+- Section 207(2)﻿(c): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

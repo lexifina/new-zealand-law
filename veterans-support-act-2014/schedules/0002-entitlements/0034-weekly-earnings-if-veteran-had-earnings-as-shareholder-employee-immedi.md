@@ -10,9 +10,7 @@
 
   - **(a)** for veterans who first commenced receiving earnings as a shareholder-employee in the tax year in which the incapacity commenced, the amount calculated using the following formula:
 
-| a |
-| --- |
-| b |
+> a ÷ b
 
     where—
 
@@ -22,9 +20,7 @@
 
   - **(b)** for veterans for whom the relevant year was the first year during which they received earnings as a shareholder-employee, the amount calculated using the following formula:
 
-| a + b |
-| --- |
-| c |
+> (a + b) ÷ c
 
     where—
 
@@ -36,9 +32,7 @@
 
   - **(c)** for all other veterans, the amount calculated using the following formula:
 
-| a |  | + |  | b |
-| --- | --- | --- | --- | --- |
-| c |  |  | d |  |
+> (a ÷ c) + (b ÷ d)
 
     where—
 

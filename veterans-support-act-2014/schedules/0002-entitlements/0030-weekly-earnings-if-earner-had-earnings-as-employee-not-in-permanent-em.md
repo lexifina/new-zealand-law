@@ -3,9 +3,7 @@
 - **(1)** This subclause applies to each of the 4 weeks after the first week of incapacity.
   The veteran's weekly earnings for each of the 4 weeks are calculated using the following formula:
 
-| a |
-| --- |
-| b |
+> a ÷ b
 
   where—
 
@@ -16,9 +14,7 @@
 - **(2)** This subclause applies to any weekly period of incapacity after the 4 weeks described in subclause (1).
   The veteran's weekly earnings for any such weekly period are calculated using the following formula:
 
-| a |
-| --- |
-| b |
+> a ÷ b
 
   where—
 
