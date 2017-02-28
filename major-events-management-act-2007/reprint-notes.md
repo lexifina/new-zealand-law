@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Judicial Review Procedure Act 2016 (2016 No 50): section 24
+
+District Court Act 2016 (2016 No 49): section 261
+
 Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2016
 
 Legislation Act 2012 (2012 No 119): section 77(3)
