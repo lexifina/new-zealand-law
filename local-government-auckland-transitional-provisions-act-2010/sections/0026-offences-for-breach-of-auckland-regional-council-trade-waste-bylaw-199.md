@@ -20,7 +20,7 @@
 
     - **(ii)** the effects of the act or omission of the defendant were adequately remedied or mitigated by the defendant after the offence occurred.
 
-- **(4)** A District Court may, on the application of Watercare Services Limited, grant an injunction restraining a person from committing a breach of the Auckland Regional Council Trade Waste Bylaw 1991.
+- **(4)** The District Court may, on the application of Watercare Services Limited, grant an injunction restraining a person from committing a breach of the Auckland Regional Council Trade Waste Bylaw 1991.
 
 - **(5)** An injunction may be granted under subsection (4)—
 
@@ -38,3 +38,4 @@
 
 - Section 26(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 26(2): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 26(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
