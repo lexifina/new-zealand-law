@@ -2,7 +2,7 @@
 
 - **(1)** Legal aid may be granted in respect of the following civil matters:
 
-  - **(a)** civil proceedings in a District Court or a Family Court:
+  - **(a)** civil proceedings in the District Court or the Family Court:
 
   - **(b)** civil proceedings in the High Court, the Court of Appeal, or the Supreme Court:
 
@@ -12,7 +12,7 @@
 
     - **(ii)** the Attorney-General certifies that a question of law of exceptional public importance is involved and that the grant of aid is desirable in the public interest:
 
-  - **(d)** proceedings commenced by way of application in a Youth Court under Part 7 of the Children, Young Persons, and Their Families Act 1989 or in respect of any review of any determination of, or any order made in, a Youth Court in any such proceedings:
+  - **(d)** proceedings commenced by way of application in the Youth Court under Part 7 of the Children, Young Persons, and Their Families Act 1989 or in respect of any review of any determination of, or any order made in, the Youth Court in any such proceedings:
 
   - **(e)** in any case where the Commissioner considers that the case is one that requires legal representation (having regard to the nature of the proceedings and to the applicant's personal interest) and considers that the applicant would suffer substantial hardship if aid were not granted, proceedings in—
 
@@ -62,7 +62,7 @@
 
 - **(3)** Paragraphs (o) and (p) of subsection (1) do not restrict any other paragraph of that subsection.
 
-- **(3A)** Despite subsection (1), legal aid is only available in proceedings under the Care of Children Act 2004 that are to be heard and determined in a Family Court if—
+- **(3A)** Despite subsection (1), legal aid is only available in proceedings under the Care of Children Act 2004 that are to be heard and determined in the Family Court if—
 
   - **(a)** a lawyer is acting in the proceedings as permitted by any of the following sections of that Act:
 
@@ -122,7 +122,10 @@
 
 ## History
 
+- Section 7(1)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 7(1)﻿(d): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 7(1)﻿(ia): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 7(3A): inserted, on 31 March 2014, by section 4(1) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
+- Section 7(3A): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 7(3B): inserted, on 31 March 2014, by section 4(1) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
 - Section 7(6): inserted, on 31 March 2014, by section 4(2) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).

@@ -50,7 +50,7 @@
 
   - **(b)** proceedings before a District Court Judge under sections 88 to 88AG of the Summary Proceedings Act 1957:
 
-  - **(c)** proceedings for contempt under section 84O of the District Courts Act 1947:
+  - **(c)** proceedings for contempt under section 163 of the District Court Act 2016:
 
   - **(d)** proceedings before a District Court Judge under the Extradition Act 1999 relating to the surrender to a foreign country of the person to whom the proceedings relate
 
@@ -205,6 +205,7 @@
 ## History
 
 - Section 4(1) *criminal proceedings* paragraph (b): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 4(1) *criminal proceedings* paragraph (c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 4(1) *prescribed repayment amount*: amended, on 2 September 2013, by section 4(1) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) *specified application*: inserted, on 2 September 2013, by section 4(2) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) *specified application* paragraph (ca): inserted, on 12 December 2014, by section 142(2) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).

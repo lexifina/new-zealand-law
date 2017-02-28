@@ -2,7 +2,7 @@
 
 Legal aid may be granted in respect of the following criminal matters:
 
-- **(a)** criminal proceedings in a District Court, a Youth Court, the High Court, the Court of Appeal, or the Supreme Court:
+- **(a)** criminal proceedings in the District Court, the Youth Court, the High Court, the Court of Appeal, or the Supreme Court:
 
 - **(b)** appeals to the Judicial Committee of the Privy Council in criminal proceedings, where the Attorney-General certifies that a question of law of exceptional public importance is involved and that the grant of criminal legal aid is desirable in the public interest:
 
@@ -16,5 +16,6 @@ Legal aid may be granted in respect of the following criminal matters:
 
 ## History
 
+- Section 6(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 6(c): replaced, on 2 September 2013, by section 5 of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 6(d): inserted, on 2 September 2013, by section 5 of the Legal Services Amendment Act 2013 (2013 No 43).

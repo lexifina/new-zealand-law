@@ -42,4 +42,8 @@
 
   - **(b)** a proceeding to which section 6(c) applies.
 
-- **(5)** Despite subsection (1)﻿(a), the Commissioner may not grant legal aid to a child or a young person (as those terms are defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989) in respect of any proceedings against that child or young person for an offence, if those proceedings are heard in a Youth Court.
+- **(5)** Despite subsection (1)﻿(a), the Commissioner may not grant legal aid to a child or a young person (as those terms are defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989) in respect of any proceedings against that child or young person for an offence, if those proceedings are heard in the Youth Court.
+
+## History
+
+- Section 8(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
