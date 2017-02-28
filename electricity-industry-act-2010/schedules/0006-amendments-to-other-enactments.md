@@ -26,8 +26,6 @@ Heading above section 43E: repeal and substitute:
 
 ### Dispute resolution
 
-.
-
 Section 43E: repeal and substitute:
 
 ## 43E: Access to dispute resolution scheme
@@ -96,8 +94,6 @@ Section 43S(1): insert the following paragraph after paragraph (f):
 
 - **(fa)** exempt or provide for exemptions (including provide for the revocation of exemptions), on any terms and conditions, of any class of persons from all or any of the requirements in sections 43EA to 43EC (which relate to dispute resolution):
 
-.
-
 Section 43ZZH(2): omit “Electricity Commission that is continued under subpart 1 of Part 15 of the Electricity Act 1992” and substitute “Electricity Authority established by section 12 of the Electricity Industry Act 2010”.
 
 Section 43ZZI(1): omit “Electricity Commission continues under both the Electricity Act 1992” and substitute “Electricity Authority continues under both the Electricity Industry Act 2010”.
@@ -136,15 +132,11 @@ Section 6(4)﻿(a) of the Local Government Act 2002 (which defines what are not 
 
 - **(a)** a body corporate that carries on an electricity business (whether or not that business is its principal or only business) or a trust that is constituted for purposes which include owning or controlling, directly or indirectly, all or part of an electricity company that carries on that business; or
 
-.
-
 ### Ombudsmen Act 1975 (1975 No 9)
 
 Schedule 1, Part 2: omit item relating to the Electricity Commission and substitute:
 
 Electricity Authority
-
-.
 
 ### Part 2: Revocations of, and amendments to, other enactments
 

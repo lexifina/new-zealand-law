@@ -6,8 +6,6 @@
 
   - **(b)** the trustees of each customer trust or community trust, or the committee of shareholders of each customer co-operative, as the case may be, that is referred to in paragraph (a) are elected by the persons who are consumers of the supplier in accordance with subsections (2A) to (2C); and
 
-  .
-
 - **(3)** Section 54D is amended by inserting the following subsections after subsection (2):
 
   - **(2A)** The requirements in respect of elections for the purposes of subsection (1)﻿(b) are as follows:

@@ -18,8 +18,6 @@
 
     - **(iii)** any fittings that are used, designed, or intended for use in or in association with the conversion, transformation, or conveyance of electricity by distribution or transmission lines
 
-  .
-
 - **(2)** The definition of **works** in section 2(1) is amended by omitting paragraph (b) and substituting the following paragraph:
 
   - **(b)** does not include any part of an electrical installation.
