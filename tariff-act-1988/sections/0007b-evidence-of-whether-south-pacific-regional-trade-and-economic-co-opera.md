@@ -6,13 +6,13 @@
 
 - **(3)** For the purposes of this section,—
 
-  **court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
+  **court** includes the Supreme Court, the Court of Appeal, the High Court, and the District Court
 
   **District Court** includes—
 
-  - **(a)** a Family Court; and
+  - **(a)** the Family Court; and
 
-  - **(b)** a Youth Court
+  - **(b)** the Youth Court
 
   **person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence
 
@@ -25,3 +25,5 @@
 ## History
 
 - Section 7B: inserted, on 1 January 2010, by section 6 of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 7B(3) *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 7B(3) *District Court*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
