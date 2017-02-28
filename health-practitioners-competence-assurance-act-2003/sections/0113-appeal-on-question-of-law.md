@@ -4,7 +4,7 @@
 
 - **(2)** If the appeal is—
 
-  - **(a)** from a District Court, it must be made to the High Court:
+  - **(a)** from the District Court, it must be made to the High Court:
 
   - **(b)** from the High Court, it must be made to the Court of Appeal.
 
@@ -20,4 +20,5 @@
 
 ## History
 
+- Section 113(2)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 113(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

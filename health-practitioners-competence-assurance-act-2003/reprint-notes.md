@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2016 (2016 No 104):
 Part 15
 
+District Court Act 2016 (2016 No 49): section 261
+
 Inquiries Act 2013 (2013 No 60): section 39
 
 Legislation Act 2012 (2012 No 119): section 77(3)

@@ -45,7 +45,7 @@
   Professional conduct committees are also required to investigate the circumstances of certain offences committed by health practitioners.
   The Part also establishes a single tribunal, called the Health Practitioners Disciplinary Tribunal, to hear and determine charges brought against practitioners by the Director of Proceedings or by a professional conduct committee.
 
-- **(5)** Part 5 provides for appeals to a District Court against the decisions of an authority, and for appeals to the High Court against decisions of the Health Practitioners Disciplinary Tribunal.
+- **(5)** Part 5 provides for appeals to the District Court against the decisions of an authority, and for appeals to the High Court against decisions of the Health Practitioners Disciplinary Tribunal.
 
 - **(6)** Part 6 continues certain registration authorities as authorities under the Act.
   It also establishes the Midwifery Council, the Osteopathic Council, and the Pharmacy Council.
@@ -75,3 +75,7 @@
 - **(7)** Part 7 contains (in subpart 1) miscellaneous provisions, including provisions of general application (such as, for example, a provision on the way notice is to be given under the Act), consequential amendments, repeals, savings, and (in subpart 2) transitional provisions, including provisions for the continued recognition of the registration of health practitioners who were, immediately before the expiry of 1 year beginning on the date on which this Act received the Royal assent, registered under a health-registration statute.
 
 - **(8)** This section is only a guide to the general scheme of this Act.
+
+## History
+
+- Section 4(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
