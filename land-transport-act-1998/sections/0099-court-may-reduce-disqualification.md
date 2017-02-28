@@ -56,7 +56,7 @@
 
   - **(b)** otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
 
-- **(5)** If the disqualification was ordered by a District Court, every application under this section concerning that disqualification must be made to a District Court Judge.
+- **(5)** If the disqualification was ordered by the District Court, every application under this section concerning that disqualification must be made to a District Court Judge.
 
 - **(6)** If a court makes an order under this section and the person to whom it applies is, before the end of the period for which the original order of disqualification was made, convicted of an offence for which the applicant is liable for disqualification, the court must, whether or not it imposes a penalty for that offence, order that the applicant be disqualified from holding or obtaining a driver licence for the balance of the disqualification period specified in the original order.
 
@@ -75,4 +75,5 @@
 - Section 99(3)﻿(b): amended, on 16 January 2006, by section 53(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(3)﻿(c): amended, on 16 January 2006, by section 53(6) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(3)﻿(d): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 99(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 99(5): amended, on 16 January 2006, by section 53(7) of the Land Transport Amendment Act 2005 (2005 No 77).

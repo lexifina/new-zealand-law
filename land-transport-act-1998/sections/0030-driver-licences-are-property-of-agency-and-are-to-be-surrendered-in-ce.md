@@ -24,7 +24,7 @@
 
 - **(4B)** A person on whom a driver licence stop order is imposed must,—
 
-  - **(a)** if the order is served in a way other than that described in section 91B(1)﻿(a), deliver or post his or her driver licence to an employee or agent of the Ministry of Justice at an office of that Ministry or at a District Court:
+  - **(a)** if the order is served in a way other than that described in section 91B(1)﻿(a), deliver or post his or her driver licence to an employee or agent of the Ministry of Justice at an office of that Ministry or at the District Court:
 
   - **(b)** if the order is served in the way described in section 91B(1)﻿(a), surrender his or her driver licence to the employee or agent of the Ministry of Justice, or to the enforcement officer, who serves the order.
 
@@ -57,4 +57,5 @@
 - Section 30(4A)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4A)﻿(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 30(4B): inserted, on 1 November 2013, by section 5(3) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 30(4B)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 30(5): substituted, on 10 May 2011, by section 14 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

@@ -6,7 +6,7 @@
 
 - **(3)** The maximum number of applications that may be made under this section in respect of a suspended driver licence is 3.
 
-- **(4)** A District Court may order that the driver licence be suspended for a further period not exceeding 28 days.
+- **(4)** The District Court may order that the driver licence be suspended for a further period not exceeding 28 days.
 
 - **(5)** A person whose driver licence has been suspended for a further period not exceeding 28 days by an order made under subsection (4) may appeal to the High Court against that order.
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 95A: inserted, on 10 May 2011, by section 58 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 95A(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

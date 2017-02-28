@@ -80,7 +80,7 @@
 
   **control**, in relation to a transport service or a proposed or approved taxi organisation, means direct or indirect control of the management of the whole or part of the transport service or taxi organisation by a shareholding or the holding of any position (however described) in the management of the whole or part of the transport service or taxi organisation that gives the person a significant influence on the operation of the whole or part of the service or organisation (whether or not other persons are also involved)
 
-  **court** means a District Court
+  **court** means the District Court
 
   **cruising** means driving repeatedly in the same direction over the same section of a road in a motor vehicle in a manner that—
 
@@ -582,7 +582,7 @@
 
   **registered**, in relation to a vehicle, means registered under Part 17
 
-  **Registrar**, in relation to the execution of a warrant of confiscation, means any Registrar of the High Court or of a District Court, as the case may require, and includes a Deputy Registrar
+  **Registrar**, in relation to the execution of a warrant of confiscation, means any Registrar of the High Court or of the District Court, as the case may require, and includes a Deputy Registrar
 
   **the regulations** means regulations made under this Act and the regulations referred to in section 218
 
@@ -892,6 +892,7 @@
 - Section 2(1) *conclusive evidential breath-testing device*: repealed, on 29 December 2001, by section 4(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) *control*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *controlled drug*: repealed (without coming into force), on 1 November 2009, by section 4(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 2(1) *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *cruising*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *cumulative work day*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *cumulative work period*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -990,6 +991,7 @@
 - Section 2(1) *registered medical practitioner*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *registered optometrist*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *Registrar*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 2(1) *Registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *rental service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rental service licence*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rental service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).

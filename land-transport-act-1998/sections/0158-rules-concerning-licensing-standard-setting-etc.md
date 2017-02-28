@@ -86,7 +86,7 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 - **(c)** provide for the appointment or approval of persons or organisations who are to carry out inspections, tests, certify things, issue licences or other documents, and provide other services under this Act:
 
-- **(d)** set out the procedure for appeals under this Act to a District Court or apply (with such modifications as may be specified in the rules) a procedure for appeals to a District Court under any other enactment.
+- **(d)** set out the procedure for appeals under this Act to the District Court or apply (with such modifications as may be specified in the rules) a procedure for appeals to the District Court under any other enactment.
 
 ## History
 
@@ -111,3 +111,4 @@ Without limiting the general power to make rules under section 152, ordinary rul
 - Section 158(b)﻿(xviii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(b)﻿(xix): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(b)﻿(xx): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(d): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

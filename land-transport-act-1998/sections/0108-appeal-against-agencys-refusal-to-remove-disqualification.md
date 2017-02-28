@@ -6,7 +6,7 @@
 
   - **(b)** considers that the Agency should have made an order under that section,—
 
-  that person may appeal to a District Court against the refusal of the Agency to make that order.
+  that person may appeal to the District Court against the refusal of the Agency to make that order.
 
 - **(2)** In determining the appeal, the court may—
 
@@ -17,6 +17,7 @@
 ## History
 
 - Section 108 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 108(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 108(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 108(1)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 108(1)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

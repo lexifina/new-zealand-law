@@ -24,7 +24,7 @@
 
 - **(7)** The Commissioner, the chief executive of the Ministry of Justice, or a Registrar, or an enforcement officer authorised for the purpose by the Commissioner, may enter into such arrangements with vehicle recovery service operators and storage providers as he or she thinks necessary for the purposes of this section.
 
-- **(8)** For the purposes of subsection (7), **Registrar** means any Registrar of the High Court or of a District Court, as the case may require, and includes a Deputy Registrar.
+- **(8)** For the purposes of subsection (7), **Registrar** means any Registrar of the High Court or of the District Court, as the case may require, and includes a Deputy Registrar.
 
 ## History
 
@@ -34,3 +34,4 @@
 - Section 97(6): substituted, on 1 December 2009, by section 24(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 97(7): amended, on 1 December 2009, by section 24(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 97(8): added, on 1 December 2009, by section 24(5) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 97(8): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

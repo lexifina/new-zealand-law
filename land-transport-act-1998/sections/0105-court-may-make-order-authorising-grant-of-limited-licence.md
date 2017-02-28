@@ -28,7 +28,7 @@
 
   - **(b)** may specify in the order such other matters as the court thinks fit.
 
-- **(4)** If the application relates to a disqualification order made by a District Court, the application must be made to a District Court Judge exercising jurisdiction in the court by which the order was made.
+- **(4)** If the application relates to a disqualification order made by the District Court, the application must be made to a District Court Judge exercising jurisdiction in the court by which the order was made.
 
 - **(5)** If an application under this section is refused,—
 
@@ -69,6 +69,7 @@
 ## History
 
 - Section 105(2)﻿(ab): inserted, on 10 May 2011, by section 66(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 105(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 105(6): substituted, on 23 July 2011, by section 11(1) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(6A): inserted, on 10 May 2011, by section 66(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 105(7)﻿(a): amended, on 23 July 2011, by section 11(2) of the Land Transport Amendment Act 2011 (2011 No 31).

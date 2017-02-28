@@ -1,6 +1,6 @@
 # Section 267: Appeal to District Court
 
-- **(1)** A person may appeal to a District Court against a specified decision made under this Part by the Registrar or an enforcement officer if the person—
+- **(1)** A person may appeal to the District Court against a specified decision made under this Part by the Registrar or an enforcement officer if the person—
 
   - **(a)** is a person in respect of whom the decision was made; and
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 267: inserted, on 1 May 2011, by section 32(14) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 267(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
