@@ -10,7 +10,7 @@
 
   - **(d)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Before making a recommendation under subsection (1)(b), the Minister—
+- **(2)** Before making a recommendation under subsection (1)﻿(b), the Minister—
 
   - **(a)** must be satisfied that the method or technology is appropriate for use in proceedings; and
 

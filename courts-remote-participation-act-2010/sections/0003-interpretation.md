@@ -6,11 +6,11 @@ In this Act, unless the context otherwise requires,—
 
 **civil proceedings** means any proceedings in a court, other than criminal proceedings
 
-**Community Magistrate** has the same meaning as in section 2(1) of the District Courts Act 1947
+**Community Magistrate** has the same meaning as in section 4 of the District Court Act 2016
 
 **court** means a New Zealand court
 
-**Court of Appeal** means the Court of Appeal of New Zealand constituted under Part 2 of the Judicature Act 1908
+**Court of Appeal** means the Court of Appeal of New Zealand constituted under Part 3 of the Senior Courts Act 2016
 
 **criminal procedural matter** means any matter, in a criminal proceeding, in respect of which no evidence is to be called
 
@@ -18,9 +18,9 @@ In this Act, unless the context otherwise requires,—
 
 **District Court** includes—
 
-- **(a)** a Family Court and a Youth Court; and
+- **(a)** the Family Court and the Youth Court; and
 
-- **(b)** a District Court sitting in its admiralty jurisdiction
+- **(b)** the District Court sitting in its admiralty jurisdiction
 
 **High Court** includes the High Court sitting in its admiralty jurisdiction, or sitting as a permanent Prize Court under the jurisdiction conferred by section 8 of the Admiralty Act 1973
 
@@ -34,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
 **New Zealand court** means—
 
-- **(a)** the Supreme Court, the Court of Appeal, the High Court, or a District Court; or
+- **(a)** the Supreme Court, the Court of Appeal, the High Court, or the District Court; or
 
 - **(b)** any of the following specialist courts: the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007, the Court Martial Appeal Court constituted by the Court Martial Appeals Act 1953, the Employment Court, the Environment Court, the Maori Appellate Court, and the Maori Land Court
 
@@ -60,6 +60,14 @@ In this Act, unless the context otherwise requires,—
 
 **Registrar** includes a Deputy Registrar
 
-**Supreme Court** has the same meaning as in section 4 of the Supreme Court Act 2003
+**Supreme Court** has the same meaning as in section 65 of the Senior Courts Act 2016
 
 **witness** means a person who gives evidence and is able to be cross-examined in a proceeding.
+
+## History
+
+- Section 3 *Community Magistrate*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 3 *Court of Appeal*: amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
+- Section 3 *District Court*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 3 *New Zealand Court* paragraph (a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 3 *Supreme Court*: amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
