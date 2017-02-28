@@ -1,8 +1,8 @@
 # Section 19: Breaches of statutory or contractual provisions
 
-- **(1)** The Commissioner may apply to a District Court for the examination of anything the Commissioner alleges to be a breach of a reviewable instrument committed after the commencement of this Act.
+- **(1)** The Commissioner may apply to the District Court for the examination of anything the Commissioner alleges to be a breach of a reviewable instrument committed after the commencement of this Act.
 
-- **(2)** If satisfied on application under subsection (1) that the holder of a reviewable instrument has after the commencement of this Act committed a breach, a District Court may—
+- **(2)** If satisfied on application under subsection (1) that the holder of a reviewable instrument has after the commencement of this Act committed a breach, the District Court may—
 
   - **(a)** order the holder—
 
@@ -42,4 +42,6 @@
 
 ## History
 
+- Section 19(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 19(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 19(4): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
