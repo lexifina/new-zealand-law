@@ -118,7 +118,7 @@ In this Act, unless the context otherwise requires,—
 
 **post-mortem** means a post-mortem examination
 
-**Registrar** means any Registrar or Deputy-Registrar of the High Court or of a District Court
+**Registrar** means any Registrar or Deputy-Registrar of the High Court or of the District Court
 
 **responsible person** has the meaning given to it by section 12
 
@@ -155,3 +155,7 @@ In this Act, unless the context otherwise requires,—
 - **(e)** does not include use of that tissue in so far as it is, or is part of, a controlled drug, a medicine, or both; and
 
 - **(f)** does not include the importation or the exportation of that tissue.
+
+## History
+
+- Section 6 *Registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
