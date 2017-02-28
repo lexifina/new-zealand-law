@@ -8,7 +8,7 @@
 
   - **(b)** the owner or person has paid, or tenders with the request payment of, the costs of the local authority or the Department in seizing, impounding, transporting, and storing the property.
 
-- **(3)** If the local authority or the Director-General refuses to return the property, the owner or person from whom it was seized may apply to a District Court to review the decision of the local authority or the Director-General.
+- **(3)** If the local authority or the Director-General refuses to return the property, the owner or person from whom it was seized may apply to the District Court to review the decision of the local authority or the Director-General.
 
 - **(4)** The District Court may—
 
@@ -21,3 +21,7 @@
   - **(a)** affects or limits the liability of any person for the offence in relation to which the property was seized; or
 
   - **(b)** affects or limits the rights of the local authority or the Director-General to commence or continue proceedings for the offence in relation to which the property was seized.
+
+## History
+
+- Section 39(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

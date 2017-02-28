@@ -36,7 +36,7 @@
 
   - **(c)** revoking a bylaw made under this section.
 
-- **(6)** Despite subsection (5)(b), a local authority may, by resolution publicly notified, make minor changes to, or correct errors in, a bylaw made under this section, but only if the changes or corrections do not affect—
+- **(6)** Despite subsection (5)﻿(b), a local authority may, by resolution publicly notified, make minor changes to, or correct errors in, a bylaw made under this section, but only if the changes or corrections do not affect—
 
   - **(a)** an existing right, interest, title, immunity, or duty of any person to whom the bylaw applies; or
 

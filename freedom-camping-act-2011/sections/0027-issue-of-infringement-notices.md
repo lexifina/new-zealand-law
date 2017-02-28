@@ -14,11 +14,11 @@
 
 - **(3)** For the purposes of the Summary Proceedings Act 1957,—
 
-  - **(a)** an infringement notice sent to a person by post under subsection (2)(b) or (c) is to be treated as having been served on the person when it would have been delivered in the ordinary course of the post:
+  - **(a)** an infringement notice sent to a person by post under subsection (2)﻿(b) or (c) is to be treated as having been served on the person when it would have been delivered in the ordinary course of the post:
 
-  - **(b)** an infringement notice attached to a vehicle under subsection (2)(d) is to be treated as having been served when it is attached to the vehicle.
+  - **(b)** an infringement notice attached to a vehicle under subsection (2)﻿(d) is to be treated as having been served when it is attached to the vehicle.
 
-- **(4)** In subsection (2)(c), **land transport document** means a licence, permit, approval, authorisation, exemption, certificate, or similar document issued under one of the following Acts:
+- **(4)** In subsection (2)﻿(c), **land transport document** means a licence, permit, approval, authorisation, exemption, certificate, or similar document issued under one of the following Acts:
 
   - **(a)** the Land Transport Act 1998:
 

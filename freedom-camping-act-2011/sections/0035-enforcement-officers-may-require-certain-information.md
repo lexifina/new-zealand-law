@@ -6,4 +6,4 @@
 
   - **(b)** the full name, date of birth, full address, telephone number, occupation, and whereabouts of any other person connected in any way with the alleged offence.
 
-- **(2)** Nothing in subsection (1)(b) overrides legal professional privilege or affects any privilege recognised by sections 54 to 64 of the Evidence Act 2006.
+- **(2)** Nothing in subsection (1)﻿(b) overrides legal professional privilege or affects any privilege recognised by sections 54 to 64 of the Evidence Act 2006.

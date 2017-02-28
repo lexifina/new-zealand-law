@@ -16,7 +16,7 @@
 
   - **(a)** generally describe the contents of the notice; and
 
-  - **(b)** specify the date on which the notice will come into force (which must be a date that is no earlier than the later of the days on which the notice is published in the *Gazette* or the newspaper under subsection (1)(a) and (b)); and
+  - **(b)** specify the date on which the notice will come into force (which must be a date that is no earlier than the later of the days on which the notice is published in the *Gazette* or the newspaper under subsection (1)﻿(a) and (b)); and
 
   - **(c)** state that copies of the notice may be inspected and obtained at the offices of the Department on payment of the specified amount.
 

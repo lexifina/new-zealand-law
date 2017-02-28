@@ -12,7 +12,7 @@
 
   - **(c)** if a vehicle was used in the commission of the offence, the person who, at the time of the alleged offence, was lawfully entitled to possession of the vehicle (whether or not jointly with any other person).
 
-- **(2)** Subsection (1)(b) and (c) apply whether or not the person, at the time the alleged offence was committed,—
+- **(2)** Subsection (1)﻿(b) and (c) apply whether or not the person, at the time the alleged offence was committed,—
 
   - **(a)** is an individual; or
 

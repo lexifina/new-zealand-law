@@ -66,7 +66,7 @@ If you do not understand it, you should consult a lawyer immediately.
   Payments should be made to the enforcement authority at the address shown on the front page of this notice.
 
   *Note*:
-  If, under section 21(3A) or (3C)(a) of the Summary Proceedings Act 1957, you enter, or have entered, into a payment by instalment arrangement with the enforcement authority in respect of an infringement fee payable by you, paragraphs 3 and 4 do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+  If, under section 21(3A) or (3C)﻿(a) of the Summary Proceedings Act 1957, you enter, or have entered, into a payment by instalment arrangement with the enforcement authority in respect of an infringement fee payable by you, paragraphs 3 and 4 do not apply and you are not entitled either to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
 
 ### Further action
 
@@ -115,7 +115,7 @@ If you do not understand it, you should consult a lawyer immediately.
   - **(c)** you adequately remedied or mitigated the effects of the act or omission after the alleged offence occurred.
 
 - **(10)** This paragraph describes a defence additional to the defences described in paragraphs 7 to 9.
-  This defence is available only if you are charged with an infringement offence against section 20(1)(b)(ii), (d), (h)(ii), or (k) of the Freedom Camping Act 2011.
+  This defence is available only if you are charged with an infringement offence against section 20(1)﻿(b)﻿(ii), (d), (h)﻿(ii), or (k) of the Freedom Camping Act 2011.
   You must prove the following to have the defence:
 
   - **(a)** that the act giving rise to the alleged offence to which the infringement notice relates was necessary in the circumstances; and
@@ -246,7 +246,7 @@ If you do not understand it, you should consult a lawyer immediately.
   - **(c)** you adequately remedied or mitigated the effects of the act or omission after the alleged offence occurred.
 
 - **(5)** This paragraph describes a defence additional to the defences described in paragraphs 3 and 4.
-  This defence is available only if you are charged with an infringement offence against section 20(1)(b)(ii), (d), (h)(ii), or (k) of the Freedom Camping Act 2011.
+  This defence is available only if you are charged with an infringement offence against section 20(1)﻿(b)﻿(ii), (d), (h)﻿(ii), or (k) of the Freedom Camping Act 2011.
   You must prove the following to have the defence:
 
   - **(a)** that the act giving rise to the alleged offence to which the infringement notice relates was necessary in the circumstances; and
@@ -311,7 +311,7 @@ Enforcement authority: [*name and contact details*]
 
   - **(b)** you have paid the outstanding costs (if any) of the enforcement authority in seizing, impounding, transporting, and storing the property.
 
-- **(4)** If the enforcement authority refuses to return the property to you, you may apply to a District Court to review the authority's decision.
+- **(4)** If the enforcement authority refuses to return the property to you, you may apply to the District Court to review the authority's decision.
 
 - **(5)** The enforcement authority may dispose of the property after 14 working days from the date of this notice and within 6 months of the date of the seizure if the property remains unclaimed.
 
@@ -329,3 +329,5 @@ Signature:
 Name:
 
 (Enforcement officer)
+
+> Schedule 2 form 3 paragraph 4: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

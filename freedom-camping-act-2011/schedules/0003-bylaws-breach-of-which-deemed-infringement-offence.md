@@ -1,5 +1,7 @@
 # Schedule 3: Bylaws breach of which deemed infringement offence
 
+*[repealed]*
+
 *Made under ss 47(1), 50*
 
 ## History

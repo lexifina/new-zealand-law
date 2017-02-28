@@ -16,7 +16,7 @@
 
 - **(6)** Part 2 has 2 subparts.
   Subpart 1 deals with freedom camping on land under the control of local authorities.
-  Subpart 2 deals with freedom camping on the land referred to in subsection (2)(b).
+  Subpart 2 deals with freedom camping on the land referred to in subsection (2)﻿(b).
   Freedom camping is permitted under this Part unless it is restricted or prohibited in accordance with the provisions of each subpart.
 
 - **(7)** Part 3 has 5 subparts, which deal with the following matters:

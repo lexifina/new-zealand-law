@@ -91,5 +91,5 @@
 
 - [Schedule 1: Great Walks Tracks](schedules/0001-great-walks-tracks.md)
 - [Schedule 2: Prescribed forms](schedules/0002-prescribed-forms.md)
-- [Schedule 3: Bylaws breach of which deemed infringement offence](schedules/0003-bylaws-breach-of-which-deemed-infringement-offence.md)
-- [Schedule 4: Bylaws breach of which deemed infringement offence if resolution passed](schedules/0004-bylaws-breach-of-which-deemed-infringement-offence-if-resolution-passe.md)
+- [Schedule 3: Bylaws breach of which deemed infringement offence](schedules/0003-bylaws-breach-of-which-deemed-infringement-offence.md) *(repealed)*
+- [Schedule 4: Bylaws breach of which deemed infringement offence if resolution passed](schedules/0004-bylaws-breach-of-which-deemed-infringement-offence-if-resolution-passe.md) *(repealed)*

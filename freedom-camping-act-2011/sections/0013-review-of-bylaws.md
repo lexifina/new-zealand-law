@@ -12,7 +12,7 @@
 
   - **(b)** should continue without amendment, it must use the special consultative procedure set out in section 83 of the Local Government Act 2002.
 
-- **(5)** For the purposes of subsection (4)(b), the statement of proposal referred to in section 83(1)(a) of the Local Government Act 2002 must include—
+- **(5)** For the purposes of subsection (4)﻿(b), the statement of proposal referred to in section 83(1)﻿(a) of the Local Government Act 2002 must include—
 
   - **(a)** a copy of the bylaw to be continued; and
 

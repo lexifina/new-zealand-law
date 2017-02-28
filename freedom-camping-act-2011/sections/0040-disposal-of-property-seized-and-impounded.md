@@ -12,7 +12,7 @@
 
   - **(c)** thirdly, any surplus to the owner of the property or the person from whom it was seized.
 
-- **(4)** Subsections (2), (3)(a), and (3)(b) also apply in the following circumstances to property that has not been returned within 6 months after it was seized and impounded:
+- **(4)** Subsections (2), (3)﻿(a), and (3)﻿(b) also apply in the following circumstances to property that has not been returned within 6 months after it was seized and impounded:
 
   - **(a)** where the person from whom the property was seized cannot be contacted after reasonable efforts to find the person have been made:
 

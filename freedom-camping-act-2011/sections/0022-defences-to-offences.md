@@ -22,7 +22,7 @@
 
   - **(c)** the effects of the act or omission were adequately remedied or mitigated by the defendant after the offence occurred.
 
-- **(3)** It is a defence to an offence against section 20(1)(b)(ii), (d), (h)(ii), or (k) if the court concerned is satisfied that—
+- **(3)** It is a defence to an offence against section 20(1)﻿(b)﻿(ii), (d), (h)﻿(ii), or (k) if the court concerned is satisfied that—
 
   - **(a)** the act giving rise to the offence was necessary in the circumstances; and
 
@@ -30,7 +30,7 @@
 
   - **(c)** the effects of the act were adequately remedied or mitigated by the defendant after the offence occurred.
 
-- **(4)** Subsection (5) applies in respect of a proceeding commenced by an enforcement officer issuing an infringement notice under section 27 and in relation to which the person to whom the notice was issued is a person described in section 26(1)(b) or (c).
+- **(4)** Subsection (5) applies in respect of a proceeding commenced by an enforcement officer issuing an infringement notice under section 27 and in relation to which the person to whom the notice was issued is a person described in section 26(1)﻿(b) or (c).
 
 - **(5)** The defences available under section 133A(3) and (4) of the Land Transport Act 1998 apply to the person as if the offence were a stationary vehicle offence within the meaning of section 2(1) of that Act.
 
