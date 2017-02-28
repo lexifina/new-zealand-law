@@ -4,9 +4,10 @@
 
 - **(2)** Subject to sections 38 and 40, the procedure for the appeal must be in accordance with rules of court.
 
-- **(3)** For the avoidance of doubt, an appeal under subsection (1) is a civil proceeding for the purposes of the Supreme Court Act 2003.
+- **(3)** For the avoidance of doubt, an appeal under subsection (1) is a civil proceeding for the purposes of the Senior Courts Act 2016.
 
 ## History
 
 - Section 58(2): amended, on 20 November 2007, by section 31 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 58(3): added, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
+- Section 58(3): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).

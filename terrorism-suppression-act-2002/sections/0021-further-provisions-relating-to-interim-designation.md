@@ -24,4 +24,8 @@ A designation under section 20—
 
 - **(e)** expires on the close of the 30th day after the day on which it is made, unless it has earlier been revoked by the Prime Minister under section 34, or by the making of a final designation in respect of the entity concerned, under section 22:
 
-- **(f)** operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under Part 1 of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court and is not sooner revoked under section 23(b) or section 34, continues to operate until those proceedings are withdrawn or finally determined.
+- **(f)** operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under the Judicial Review Procedure Act 2016 or otherwise) or other proceedings before a court and is not sooner revoked under section 23(b) or section 34, continues to operate until those proceedings are withdrawn or finally determined.
+
+## History
+
+- Section 21(f): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).

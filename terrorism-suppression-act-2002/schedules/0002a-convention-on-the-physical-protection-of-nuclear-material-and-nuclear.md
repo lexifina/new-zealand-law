@@ -421,6 +421,19 @@ Levels of Physical Protection to be Applied in International Transport of Nuclea
 
 ### Annex 2
 
+### TABLE: CATEGORIZATION OF NUCLEAR MATERIAL
+
+| *Material* | *Form* | *Category* |  |  |
+| --- | --- | --- | --- | --- |
+| *I* | *II* | *IIIc/* |  |  |
+| 1. Plutoniuma/ | Unirradiatedb/ | 2 kg or more | Less than 2 kg but more than 500 g | 500 g or less but more than 15 g |
+| 2. Uranium-235 | Unirradiatedb/ |  |  |  |
+|  | - uranium enriched to 20% 235U or more | 5 kg or more | Less than 5 kg but more than 1 kg | 1 kg or less but more than 15 g |
+|  | - uranium enriched to 10% 235U but less than 20% |  | 10 kg or more | Less than 10 kg but more than 1 kg |
+|  | - uranium enriched above natural, but less than 10% 235U |  |  | 10 kg or more |
+| 3. Uranium-233 | Unirradiatedb/ | 2 kg or more | Less than 2 kg but more than 500 g | 500 g or less but more than 15 g |
+| 4. Irradiated fuel |  |  | Depleted or natural uranium, thorium or low-enriched fuel (less than 10% fissile content)d/e/ |  |
+
 - **(a.)** All plutonium except that with isotopic concentration exceeding 80% in plutonium-238.
 
 - **(b/)** Material not irradiated in a reactor or material irradiated in a reactor but with a radiation level equal to or less than 1 gray/hour (100 rads/hour) at one metre unshielded.

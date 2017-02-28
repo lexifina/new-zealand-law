@@ -194,7 +194,7 @@ Table:
 | para-Mononitrololuene (p-MNT) |  | C7H7NO2 |  | 137 |  | 0.5% by mass |
 | ortho-Mononitrolouene (o-MNT) |  | C7H7NO2 |  | 137 |  | 0.5% by mass |
 
-Any explosive which, as a result of its normal formulation contains any of the designated dectection agents at or above the required minimum concentration level shall be deemed to be marked.
+Any explosive which, as a result of its normal formulation contains any of the designated detection agents at or above the required minimum concentration level shall be deemed to be marked.
 
 ## History
 
