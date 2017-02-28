@@ -13,4 +13,4 @@
 - Section 22(1): amended, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 22(1): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 22(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 22(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 22(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

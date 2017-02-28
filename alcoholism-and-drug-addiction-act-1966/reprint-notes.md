@@ -1,16 +1,6 @@
 # Alcoholism and Drug Addiction Act 1966: reprint notes
 
-### Reprints notes Contents
-
-- **(1)** General
-
-- **(2)** Legal status
-
-- **(3)** Editorial and format changes
-
-- **(4)** Amendments incorporated in this reprint
-
-### Notes
+### Reprints notes
 
 ### 1: General
 
@@ -29,11 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Policing Act 2008 (2008 No 72): sections 116(a)(ii), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), 130(1)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 

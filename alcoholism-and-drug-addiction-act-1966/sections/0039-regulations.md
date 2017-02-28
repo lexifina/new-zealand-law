@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 39(1)(h): amended, on 9 October 1975, by section 3(2) of the Alcoholism and Drug Addiction Amendment Act 1975 (1975 No 60).
+- Section 39(1)﻿(h): amended, on 9 October 1975, by section 3(2) of the Alcoholism and Drug Addiction Amendment Act 1975 (1975 No 60).

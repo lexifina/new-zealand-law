@@ -6,6 +6,6 @@ provided that where the sentence was imposed while he was a patient at the insti
 
 ## History
 
-- Section 12: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 12: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 12: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 12: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

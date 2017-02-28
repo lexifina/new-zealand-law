@@ -25,5 +25,5 @@
 - Section 21(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 21(2): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 21(4): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 21(5)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 21(5)(c): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 21(5)﻿(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 21(5)﻿(c): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
