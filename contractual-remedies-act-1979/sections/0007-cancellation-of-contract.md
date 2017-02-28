@@ -12,7 +12,7 @@
 
   - **(c)** it is clear that a term in the contract will be broken by another party to that contract.
 
-- **(4)** Where subsection (3)(a) or subsection (3)(b) or subsection (3)(c) applies, a party may exercise the right to cancel if, and only if,—
+- **(4)** Where subsection (3)﻿(a) or subsection (3)﻿(b) or subsection (3)﻿(c) applies, a party may exercise the right to cancel if, and only if,—
 
   - **(a)** the parties have expressly or impliedly agreed that the truth of the representation or, as the case may require, the performance of the term is essential to him; or
 
@@ -32,6 +32,6 @@
 
 ## History
 
-- Section 7(3)(b): amended, on 19 December 2002, by section 4 of the Contractual Remedies Amendment Act 2002 (2002 No 79).
-- Section 7(3)(c): amended, on 19 December 2002, by section 4 of the Contractual Remedies Amendment Act 2002 (2002 No 79).
-- Section 7(4)(a): amended, on 19 December 2002, by section 4 of the Contractual Remedies Amendment Act 2002 (2002 No 79).
+- Section 7(3)﻿(b): amended, on 19 December 2002, by section 4 of the Contractual Remedies Amendment Act 2002 (2002 No 79).
+- Section 7(3)﻿(c): amended, on 19 December 2002, by section 4 of the Contractual Remedies Amendment Act 2002 (2002 No 79).
+- Section 7(4)﻿(a): amended, on 19 December 2002, by section 4 of the Contractual Remedies Amendment Act 2002 (2002 No 79).

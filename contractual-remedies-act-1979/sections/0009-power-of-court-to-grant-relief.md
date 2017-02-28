@@ -26,7 +26,7 @@
 
   - **(f)** such other matters as it thinks proper.
 
-- **(5)** No order shall be made under subsection (2)(a) that would have the effect of depriving a person, not being a party to the contract, of the possession of or any estate or interest in any property acquired by him in good faith and for valuable consideration.
+- **(5)** No order shall be made under subsection (2)﻿(a) that would have the effect of depriving a person, not being a party to the contract, of the possession of or any estate or interest in any property acquired by him in good faith and for valuable consideration.
 
 - **(6)** No order shall be made under this section in respect of any property, if any party to the contract has so altered his position in relation to the property, whether before or after the cancellation of the contract, that, having regard to all relevant circumstances, it would in the opinion of the court be inequitable to any party to make such an order.
 

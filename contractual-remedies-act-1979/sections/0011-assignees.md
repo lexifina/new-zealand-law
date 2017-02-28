@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 11(4)(a): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 11(4)(b): repealed, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 11(4)(c): inserted, on 1 April 1994, by section 53 of the Consumer Guarantees Act 1993 (1993 No 91).
+- Section 11(4)﻿(a): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 11(4)﻿(b): repealed, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 11(4)﻿(c): inserted, on 1 April 1994, by section 53 of the Consumer Guarantees Act 1993 (1993 No 91).

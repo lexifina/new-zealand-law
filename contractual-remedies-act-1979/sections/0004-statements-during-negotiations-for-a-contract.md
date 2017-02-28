@@ -14,8 +14,9 @@
 
 - **(3)** Notwithstanding anything in section 56 or section 60(2) of the Sale of Goods Act 1908, this section shall apply to contracts for the sale of goods.
 
-- **(4)** In any proceedings properly before a Disputes Tribunal, this section shall not limit the powers of the Tribunal under section 18(7) of the Disputes Tribunals Act 1988.
+- **(4)** In any proceedings properly before the Disputes Tribunal, this section shall not limit the powers of the Tribunal under section 18(7) of the Disputes Tribunal Act 1988.
 
 ## History
 
 - Section 4(4): replaced, on 1 March 1989, by section 67 of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 4(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

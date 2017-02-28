@@ -8,6 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Statements during negotiations for a contract](sections/0004-statements-during-negotiations-for-a-contract.md)
+- [Section 4A: Stipulations not essence of contracts](sections/0004a-stipulations-not-essence-of-contracts.md)
 - [Section 5: Remedy provided in contract](sections/0005-remedy-provided-in-contract.md)
 - [Section 6: Damages for misrepresentation](sections/0006-damages-for-misrepresentation.md)
 - [Section 7: Cancellation of contract](sections/0007-cancellation-of-contract.md)
