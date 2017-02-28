@@ -1,6 +1,6 @@
 # Section 81: Right of appeal
 
-- **(1)** A person may appeal to a District Court against any of the following decisions:
+- **(1)** A person may appeal to the District Court against any of the following decisions:
 
   - **(a)** a decision of the Registrar to refuse to license the person as an immigration adviser:
 
@@ -16,4 +16,9 @@
 
   - **(a)** 20 working days after the date on which notice of the decision was communicated to the person concerned; or
 
-  - **(b)** any further time that a District Court may allow on application made before or after the expiration of that period.
+  - **(b)** any further time that the District Court may allow on application made before or after the expiration of that period.
+
+## History
+
+- Section 81(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 81(2)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
