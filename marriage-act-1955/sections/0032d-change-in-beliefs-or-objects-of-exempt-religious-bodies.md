@@ -1,6 +1,6 @@
 # Section 32D: Change in beliefs or objects of exempt religious bodies
 
-- **(1)** If an exempt religious body changes its name or any of its beliefs or objects, it must immediately give the Registrar-General notice in writing, signed in the manner required by section 32B(2)(a),—
+- **(1)** If an exempt religious body changes its name or any of its beliefs or objects, it must immediately give the Registrar-General notice in writing, signed in the manner required by section 32B(2)﻿(a),—
 
   - **(a)** of its former and new names; and
 

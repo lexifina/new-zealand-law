@@ -14,9 +14,9 @@
 
   - **(c)** a statement containing a description of the rules and procedures by which the body proposes to solemnise marriages.
 
-- **(3)** In the case of a religious body whose rules and procedures or tenets do not recognise any chief office bearer, the statement referred to in subsection (2)(a) need only be signed by 10 members of the body.
+- **(3)** In the case of a religious body whose rules and procedures or tenets do not recognise any chief office bearer, the statement referred to in subsection (2)﻿(a) need only be signed by 10 members of the body.
 
-- **(4)** The statement referred to in subsection (2)(a) (whether signed by the persons referred to in that subsection or the persons referred to in subsection (3)) is invalid unless—
+- **(4)** The statement referred to in subsection (2)﻿(a) (whether signed by the persons referred to in that subsection or the persons referred to in subsection (3)) is invalid unless—
 
   - **(a)** each signatory is of or over 18 years and includes in the statement his or her age and address; and
 

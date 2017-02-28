@@ -12,9 +12,9 @@
 
   - **(c)** in the case of the solemnisation of a marriage in accordance with the rules and procedures of a specified body that require different words to be used as a marriage vow than those set out in paragraph (a), those words.
 
-- **(4)** The solemnisation of a marriage may not be conducted in accordance with subsection (3)(c) unless the specified body in question first—
+- **(4)** The solemnisation of a marriage may not be conducted in accordance with subsection (3)﻿(c) unless the specified body in question first—
 
-  - **(a)** informs the Registrar of the words that are intended to be used in place of the words set out in subsection (3)(a) and satisfies the Registrar that the use of those words is in accordance with the rules and procedures of that body; and
+  - **(a)** informs the Registrar of the words that are intended to be used in place of the words set out in subsection (3)﻿(a) and satisfies the Registrar that the use of those words is in accordance with the rules and procedures of that body; and
 
   - **(b)** notifies the Registrar of the safeguards to be adopted by that body to ensure that—
 

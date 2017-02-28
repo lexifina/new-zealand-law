@@ -34,6 +34,6 @@
 
 - Section 18(1): amended, on 26 April 2005, by section 4 of the Marriage Amendment Act 2005 (2005 No 15).
 - Section 18(2): replaced, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
-- Section 18(2)(c)(i): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 18(2)﻿(c)﻿(i): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 18(6): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
 - Section 18(6): amended, on 1 October 1981, by section 17(1) of the Family Courts Act 1980 (1980 No 161).

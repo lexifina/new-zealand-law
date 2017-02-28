@@ -6,7 +6,7 @@ Every person commits an offence and shall be liable on conviction to imprisonmen
 
 - **(b)** makes or causes to be made, for the purpose of being inserted in any register book, a false statement of any of the particulars required to be known and registered under the provisions of this Act; or
 
-- **(c)** notifies any Registrar of the lodgment of a caveat under section 25 if in fact no such caveat has been lodged.
+- **(c)** notifies any Registrar of the lodgement of a caveat under section 25 if in fact no such caveat has been lodged.
 
 ## History
 

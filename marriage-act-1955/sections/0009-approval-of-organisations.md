@@ -70,12 +70,12 @@
 - Section 9(6B): inserted, on 8 March 1985, by section 3 of the Marriage Amendment Act 1985 (1985 No 27).
 - Section 9(6C): inserted, on 8 March 1985, by section 3 of the Marriage Amendment Act 1985 (1985 No 27).
 - Section 9(6C): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 9(6C)(d): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 9(6C)(d): amended, on 6 November 1986, by section 2(2)(a) of the Marriage Amendment Act 1986 (1986 No 97).
+- Section 9(6C)﻿(d): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 9(6C)﻿(d): amended, on 6 November 1986, by section 2(2)﻿(a) of the Marriage Amendment Act 1986 (1986 No 97).
 - Section 9(6D): inserted, on 8 March 1985, by section 3 of the Marriage Amendment Act 1985 (1985 No 27).
 - Section 9(7): replaced, on 8 March 1985, by section 3 of the Marriage Amendment Act 1985 (1985 No 27).
 - Section 9(7): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 9(7): amended, on 6 November 1986, by section 2(2)(d) of the Marriage Amendment Act 1986 (1986 No 97).
-- Section 9(7)(a): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 9(7)(a)(i): amended, on 6 November 1986, by section 2(2)(b) of the Marriage Amendment Act 1986 (1986 No 97).
-- Section 9(7)(a)(ii): amended, on 6 November 1986, by section 2(2)(c) of the Marriage Amendment Act 1986 (1986 No 97).
+- Section 9(7): amended, on 6 November 1986, by section 2(2)﻿(d) of the Marriage Amendment Act 1986 (1986 No 97).
+- Section 9(7)﻿(a): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 9(7)﻿(a)﻿(i): amended, on 6 November 1986, by section 2(2)﻿(b) of the Marriage Amendment Act 1986 (1986 No 97).
+- Section 9(7)﻿(a)﻿(ii): amended, on 6 November 1986, by section 2(2)﻿(c) of the Marriage Amendment Act 1986 (1986 No 97).
