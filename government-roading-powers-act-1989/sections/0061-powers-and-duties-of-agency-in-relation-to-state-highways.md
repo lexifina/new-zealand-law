@@ -62,7 +62,7 @@
 
   - **(h)** the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-- **(8)** The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Agency or officer of the owner's intention to do so, apply to the District Court nearest to the land concerned, and the court may thereupon summon the Agency, through any officer, or the officer, to appear before the court at a time and place to be named in the summons.
+- **(8)** The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Agency or officer of the owner's intention to do so, apply to the office of the District Court nearest to the land concerned, and the court may thereupon summon the Agency, through any officer, or the officer, to appear before the court at a time and place to be named in the summons.
 
 - **(9)** If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
@@ -95,5 +95,6 @@
 - Section 61(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(5A): inserted, on 6 August 2010, by section 24 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 61(7): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(8): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 61(8): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(10): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

@@ -4,7 +4,7 @@
 
 - **(2)** Nothing in subsection (1) shall apply in respect of any mining operations carried out pursuant to a mining permit within the meaning of the Crown Minerals Act 1991.
 
-- **(3)** Any person dissatisfied with the requirements of any such notice may, within 10 working days after receiving it, appeal against the requirements to a District Court.
+- **(3)** Any person dissatisfied with the requirements of any such notice may, within 10 working days after receiving it, appeal against the requirements to the District Court.
 
 - **(4)** Every person so appealing, and the Agency or Minister, either personally or by their counsel, shall be entitled to be present and to be heard at the hearing of the appeal.
 
@@ -16,5 +16,6 @@
 
 - Section 50(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 50(2): replaced, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
+- Section 50(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 50(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 50(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -54,7 +54,7 @@
 
   - **(h)** the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-- **(6)** The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Minister or officer of the owner's intention to do so, apply to the District Court nearest to the land concerned, and the court may thereupon summon the Minister or officer to appear before the court at a time and place to be named in the summons.
+- **(6)** The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Minister or officer of the owner's intention to do so, apply to the office of the District Court nearest to the land concerned, and the court may thereupon summon the Minister or officer to appear before the court at a time and place to be named in the summons.
 
 - **(7)** If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
@@ -71,4 +71,5 @@
 - Section 48(2): amended, on 17 December 2016, by section 52 of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 48(3A): inserted, on 6 August 2010, by section 22 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 48(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 48(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 48(8): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

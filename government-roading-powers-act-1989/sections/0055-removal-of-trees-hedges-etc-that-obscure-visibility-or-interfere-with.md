@@ -28,7 +28,7 @@
 
   - **(f)** to remove any structure that encroaches either wholly or partially on to a road or on to any land used for a public work, unless the encroachment has been authorised under section 51 and notice of termination has not been issued.
 
-- **(3)** Within 10 working days after service of a notice under subsection (2), the owner or occupier may apply to the District Court nearest to the land for an order setting aside the notice.
+- **(3)** Within 10 working days after service of a notice under subsection (2), the owner or occupier may apply to the office of the District Court nearest to the land for an order setting aside the notice.
 
 - **(4)** A copy of any such application shall be served on the responsible authority either before or immediately after it is lodged with the court.
 
@@ -52,5 +52,6 @@
 
 ## History
 
+- Section 55(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 55(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 55(9): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2016 (2016 No 104):
 Part 13
 
+District Court Act 2016 (2016 No 49): section 261
+
 Land Transport Management Amendment Act 2013 (2013 No 35): section 72
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
