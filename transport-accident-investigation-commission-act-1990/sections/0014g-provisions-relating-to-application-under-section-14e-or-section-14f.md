@@ -30,7 +30,7 @@
 
 - **(7)** Subsection (6) does not limit any other power of the court to adjourn proceedings.
 
-- **(8)** For the purpose of subsection (2)(b), a person's next of kin may include that person's civil union partner or de facto partner.
+- **(8)** For the purpose of subsection (2)﻿(b), a person's next of kin may include that person's civil union partner or de facto partner.
 
 ## History
 

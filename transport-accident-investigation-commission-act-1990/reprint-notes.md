@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Inquiries Act 2013 (2013 No 60): section 39
 
 Crown Entities Amendment Act 2013 (2013 No 51): section 72
@@ -27,7 +29,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): section 81
 

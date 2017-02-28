@@ -1,6 +1,6 @@
 # Section 5: Membership of Commission
 
-- **(1)** The Commission consists of not less than 3 and not more than 5 members appointed in accordance with section 28(1)(b) of the Crown Entities Act 2004.
+- **(1)** The Commission consists of not less than 3 and not more than 5 members appointed in accordance with section 28(1)﻿(b) of the Crown Entities Act 2004.
 
 - **(2)** Members of the Commission are the board for the purposes of the Crown Entities Act 2004.
 

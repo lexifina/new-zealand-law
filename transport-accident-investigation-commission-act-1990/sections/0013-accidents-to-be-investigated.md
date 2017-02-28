@@ -40,7 +40,7 @@
 
 - Section 13: substituted, on 13 August 1996, by section 5 of the Transport Accident Investigation Commission Amendment Act 1996 (1996 No 92).
 - Section 13(1): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 13(1)(a): repealed, on 10 September 1999, by section 5 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 13(1)﻿(a): repealed, on 10 September 1999, by section 5 of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
 - Section 13(3): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 13(4): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 13(5): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

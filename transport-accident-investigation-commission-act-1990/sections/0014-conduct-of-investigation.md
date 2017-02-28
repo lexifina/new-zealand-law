@@ -4,7 +4,7 @@
 
 - **(2)** The Commission shall permit the participation or representation of such foreign organisations in any investigation as is provided for in the Convention.
 
-- **(3)** Except with the consent of the Commission, which consent shall not be unreasonably withheld no other person (including the Civil Aviation Authority, the New Zealand Transport Agency, and Maritime New Zealand) shall—
+- **(3)** Except with the consent of the Commission, which consent shall not be unreasonably withheld, no other person (including the Civil Aviation Authority, the New Zealand Transport Agency, and Maritime New Zealand) shall—
 
   - **(a)** participate in any investigation being undertaken by the Commission; or
 
@@ -34,7 +34,7 @@
 - Section 14(3): amended, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 14(3): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
 - Section 14(3): amended, on 1 April 1993, by section 10(a) of the Transport Accident Investigation Commission Amendment Act 1992 (1992 No 112).
-- Section 14(3)(c): amended, on 10 September 1999, by section 6(1) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
-- Section 14(3)(d): added, on 10 September 1999, by section 6(2) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
-- Section 14(3)(e): added, on 10 September 1999, by section 6(2) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14(3)﻿(c): amended, on 10 September 1999, by section 6(1) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14(3)﻿(d): added, on 10 September 1999, by section 6(2) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14(3)﻿(e): added, on 10 September 1999, by section 6(2) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
 - Section 14(3A): inserted, on 10 September 1999, by section 6(3) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).

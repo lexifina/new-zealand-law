@@ -20,7 +20,7 @@
 
   - **(d)** information relating to an investigation that is provided in confidence by the Commission to any other person (unless that information is a record specified in section 14C(2)).
 
-- **(3)** Despite subsection (1), a person who made a statement or submission referred to in subsection (2)(a) or who supplied any statement contained in a record referred to in paragraph (b) or paragraph (c) of subsection (2) may disclose that information contained in the statement or submission to any person.
+- **(3)** Despite subsection (1), a person who made a statement or submission referred to in subsection (2)﻿(a) or who supplied any statement contained in a record referred to in paragraph (b) or paragraph (c) of subsection (2) may disclose that information contained in the statement or submission to any person.
 
 ## History
 

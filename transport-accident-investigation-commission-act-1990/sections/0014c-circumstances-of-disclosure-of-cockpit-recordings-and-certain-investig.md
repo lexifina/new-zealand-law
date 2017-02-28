@@ -16,7 +16,7 @@
 
   - **(c)** a document or record held by the Commission that contains information about an identifiable natural person that was supplied to the Commission in the course of an investigation (not being information included in any statement, submission, recording, transcript, or note referred to in any of paragraphs (a), (b), or (c) of section 14B(2)).
 
-- **(3)** Nothing in subsection (1) prevents a person who is recorded on a record referred to in paragraph (a) or paragraph (b) of subsection (2), or who supplied information contained in a record referred to in subsection (2)(c), from making a statement to any person about the accident or incident.
+- **(3)** Nothing in subsection (1) prevents a person who is recorded on a record referred to in paragraph (a) or paragraph (b) of subsection (2), or who supplied information contained in a record referred to in subsection (2)﻿(c), from making a statement to any person about the accident or incident.
 
 ## History
 
