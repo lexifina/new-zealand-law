@@ -36,7 +36,7 @@
 
 - **(6)** The council must not vote on a motion to undertake the proposed work until at least 20 working days after the summary of proposal is first publicised under subsection (5)﻿(d).
 
-- **(7)** An owner or occupier of land who may be affected by the work may apply to a District Court for an order under subsection (8) at any time between the publicising of the summary of proposal under subsection (5)﻿(d) and 10 days after a resolution of the council is made under subsection (6).
+- **(7)** An owner or occupier of land who may be affected by the work may apply to the District Court for an order under subsection (8) at any time between the publicising of the summary of proposal under subsection (5)﻿(d) and 10 days after a resolution of the council is made under subsection (6).
 
 - **(8)** The court may make an order or orders—
 
@@ -54,6 +54,7 @@
 - Section 446(5): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 446(6): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 446(7): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 446(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 446(8): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 446(9): replaced, on 7 July 2004, by section 15 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 446(9): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

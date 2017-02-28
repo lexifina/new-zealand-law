@@ -10,10 +10,10 @@
 
 - **(5)** In this section the term **trunk main** means a main used for the purpose of conveying water from a source of supply to a filter or reservoir, or from one filter or reservoir to another filter or reservoir, or for the purpose of conveying water in bulk from one part of the limits of supply to another part of those limits, or for the purpose of giving or taking a supply of water in bulk.
 
-- **(6)** Where the council is dissatisfied with any decision of the New Zealand Fire Service Commission under this section, it may, within 1 month after receiving notice of the decision, appeal against that decision to a District Court, whose decision shall be final.
+- **(6)** Where the council is dissatisfied with any decision of the New Zealand Fire Service Commission under this section, it may, within 1 month after receiving notice of the decision, appeal against that decision to the District Court, whose decision shall be final.
 
 ## History
 
 - Section 647: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 647(1): amended, on 7 July 2004, by section 20 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 647(6): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 647(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

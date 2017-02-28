@@ -4,7 +4,7 @@
 
 - **(2)** Where any order is made under this Act by any court directing the execution of any work or the doing of any act (other than the payment of a sum of money under a conviction, whether as a fine or otherwise) and no punishment for disobedience to the order is otherwise provided by this Act, every person disobeying the order commits an offence against this Act.
 
-- **(3)** Where a person commits a continuing breach of any provision of this Act which is an offence to which this section applies, then, notwithstanding anything in any other Act, a District Court may, on application by the council, grant an injunction restraining the further continuance of the breach by that person.
+- **(3)** Where a person commits a continuing breach of any provision of this Act which is an offence to which this section applies, then, notwithstanding anything in any other Act, the District Court may, on application by the council, grant an injunction restraining the further continuance of the breach by that person.
 
 - **(4)** An injunction may be granted under subsection (3),—
 
@@ -22,4 +22,4 @@
 
 - Section 698: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 698(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 698(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 698(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

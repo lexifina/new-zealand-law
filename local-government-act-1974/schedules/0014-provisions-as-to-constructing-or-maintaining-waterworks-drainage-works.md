@@ -10,9 +10,9 @@ Before interfering with any road or other work that is not under the control of 
 
 ## 2
 
-If that local authority or body objects to the interference, the matter shall be referred to a District Court, and the decision of the court shall be final.
+If that local authority or body objects to the interference, the matter shall be referred to the District Court, and the decision of the court shall be final.
 
-> Schedule 14 clause 2: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+> Schedule 14 clause 2: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 
 ## 3
 

@@ -20,7 +20,7 @@
 
   - **(b)** a memorandum that there are attached to the land the rights specified in subsection (1).
 
-- **(3)** If any question arises as to the liability of any owner or occupier under any provision of subsection (1), a District Court shall have jurisdiction to hear and determine the question, and the decision of the court shall be final.
+- **(3)** If any question arises as to the liability of any owner or occupier under any provision of subsection (1), the District Court shall have jurisdiction to hear and determine the question, and the decision of the court shall be final.
 
 ## History
 
@@ -29,4 +29,4 @@
 - Section 461(1): amended, on 19 January 1981, by section 39 of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 461(2): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 461(2)﻿(a): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
-- Section 461(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 461(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

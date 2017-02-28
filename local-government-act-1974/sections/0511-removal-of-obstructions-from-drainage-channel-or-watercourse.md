@@ -8,7 +8,7 @@
 
   the council may, by notice in writing, require the occupier or, if there is no occupier, the owner of the land on the banks of the drainage channel or watercourse within the district to remove the obstruction from the drainage channel or watercourse and from the banks of the drainage channel or watercourse to a distance not exceeding 3 metres from the nearest margin of the drainage channel or watercourse.
 
-- **(2)** Within 10 days after service of the notice, the occupier or owner to whom the notice is given may apply to a District Court for an order setting aside the notice.
+- **(2)** Within 10 days after service of the notice, the occupier or owner to whom the notice is given may apply to the District Court for an order setting aside the notice.
 
 - **(3)** On the hearing of the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
 
@@ -37,6 +37,6 @@
 ## History
 
 - Section 511: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 511(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 511(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 511(5A): inserted, on 15 October 1999, by section 8(1) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
 - Section 511(6): amended, on 15 October 1999, by section 8(2) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
