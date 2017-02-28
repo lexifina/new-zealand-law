@@ -134,7 +134,7 @@ If the court determines that it should make a pecuniary penalty order, the maxim
 
 ## 142H: Chief executive or Labour Inspector may enforce payment of pecuniary penalty
 
-The chief executive or a Labour Inspector may recover in a District Court as a debt due to the Crown any pecuniary penalty ordered by the court under section 142E.
+The chief executive or a Labour Inspector may recover in the District Court as a debt due to the Crown any pecuniary penalty ordered by the court under section 142E.
 
 ## 142I: Limitation period for actions for pecuniary penalty orders
 
@@ -264,7 +264,7 @@ A banning order may be—
 
 ## 142R: Offence to breach banning order
 
-A person who breaches a banning order commits an offence and is liable on conviction by a District Court or the High Court to a fine not exceeding $200,000, a term of imprisonment not exceeding 3 years, or both.
+A person who breaches a banning order commits an offence and is liable on conviction by the District Court or the High Court to a fine not exceeding $200,000, a term of imprisonment not exceeding 3 years, or both.
 
 ### Standard of proof
 
@@ -435,3 +435,8 @@ The defences described in sections 142ZC and 142ZD apply to the following procee
   - **(b)** B took all reasonable and proper steps to ensure that A complied with the provision.
 
 - **(3)** For the purposes of subsection (2)﻿(a), **another person** does not include a director, an employee, or an agent of B.
+
+## History
+
+- New section 142H: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- New section 142R: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
