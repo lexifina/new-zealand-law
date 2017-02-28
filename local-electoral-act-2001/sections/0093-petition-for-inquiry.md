@@ -18,4 +18,8 @@
 
   - **(e)** be heard and determined by a District Court Judge.
 
-- **(3)** If a petition under subsection (1) is filed at a District Court, the Registrar of that court must immediately send a copy of the petition to the electoral officer.
+- **(3)** If a petition under subsection (1) is filed at the District Court, a Registrar of that court must immediately send a copy of the petition to the electoral officer.
+
+## History
+
+- Section 93(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
