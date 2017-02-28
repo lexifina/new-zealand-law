@@ -1,6 +1,6 @@
 # Section 39: Procedure following arrest
 
-- **(1)** A person arrested on a warrant issued under section 34 or section 36 must, unless sooner discharged, be brought before a District Court as soon as possible.
+- **(1)** A person arrested on a warrant issued under section 34 or section 36 must, unless sooner discharged, be brought before the District Court as soon as possible.
 
 - **(2)** The person—
 
@@ -22,5 +22,6 @@
 
 ## History
 
+- Section 39(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 39(3): substituted, on 19 December 2002, by section 3 of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
 - Section 39(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

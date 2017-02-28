@@ -2,7 +2,7 @@
 
 - **(1)** In proceedings under this Part, except as expressly provided in this Act or in regulations made under section 179 or section 180,—
 
-  - **(a)** a District Court has the same jurisdiction and powers, and must conduct the proceedings in the same manner, as if the person were charged with a category 1 or 2 offence alleged to have been committed within the jurisdiction of New Zealand; and
+  - **(a)** the District Court has the same jurisdiction and powers, and must conduct the proceedings in the same manner, as if the person were charged with a category 1 or 2 offence alleged to have been committed within the jurisdiction of New Zealand; and
 
   - **(b)** the following provisions apply to the proceedings, so far as applicable and with the necessary modifications:
 
@@ -12,7 +12,7 @@
 
     - **(iii)** sections 38 to 44 of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
-- **(2)** In accordance with section 355 of the Criminal Procedure Act 2011, a District Court presided over by 1 or more Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
+- **(2)** In accordance with section 355 of the Criminal Procedure Act 2011, the District Court presided over by 1 or more Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
 
 - **(3)** Despite section 168(1) and (2) of the Criminal Procedure Act 2011, a decision to remand a person in custody or on bail may be made only by a Judge.
 
@@ -24,10 +24,12 @@
 
 ## History
 
+- Section 41(1)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 41(1)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(1)﻿(b): substituted, on 19 December 2002, by section 4(1) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
 - Section 41(1)﻿(b)﻿(i): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(1)﻿(b)﻿(iii): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 41(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 41(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(4): repealed, on 19 December 2002, by section 4(3) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
