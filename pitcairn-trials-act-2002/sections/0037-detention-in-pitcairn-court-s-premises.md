@@ -12,7 +12,7 @@
 
     - **(iii)** a person found guilty summarily of a contempt of court.
 
-- **(2)** Pitcairn law applies to the detention in the Pitcairn Court's premises of a person specified in subsection (1)(a) or (b).
+- **(2)** Pitcairn law applies to the detention in the Pitcairn Court's premises of a person specified in subsection (1)﻿(a) or (b).
 
 - **(3)** Detention referred to in this section must be only detention that is reasonably necessary to allow the Pitcairn trial concerned to be conducted on the particular day concerned.
 

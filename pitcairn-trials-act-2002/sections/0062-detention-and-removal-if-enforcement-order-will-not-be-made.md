@@ -8,7 +8,7 @@
 
   - **(b)** in respect of a person who is at large under an order made under section 60(3) at the time the order is made, for the cancellation of that order, for the return of the person to detention, and for his or her subsequent detention for up to 28 days.
 
-- **(3)** With respect to a person referred to in subsection (2)(b), the Minister may issue a notice for the person's apprehension; and after the notice is issued any member of the New Zealand Police may, whether or not the member has possession of the notice, apprehend the person for the purpose of returning him or her to detention.
+- **(3)** With respect to a person referred to in subsection (2)﻿(b), the Minister may issue a notice for the person's apprehension; and after the notice is issued any member of the New Zealand Police may, whether or not the member has possession of the notice, apprehend the person for the purpose of returning him or her to detention.
 
 - **(4)** New Zealand law applies to a person detained under this section, except as provided in section 18.
 
@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 62(5)(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 62(5)﻿(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 62(7): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

@@ -1,6 +1,6 @@
-# Section 11: Persons referred to in section 10(2)(a)
+# Section 11: Persons referred to in section 10(2)﻿(a)
 
-The persons referred to in section 10(2)(a) are—
+The persons referred to in section 10(2)﻿(a) are—
 
 - **(a)** a Pitcairn accused or Pitcairn offender or person subject to a hospital order:
 

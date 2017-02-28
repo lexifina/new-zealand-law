@@ -16,6 +16,6 @@
 
 - **(4)** If this section applies to an accused or offender,—
 
-  - **(a)** the order (or warrant) has effect as if it were an order under section 121(2)(b)(ii) of the Criminal Justice Act 1985; and
+  - **(a)** the order (or warrant) has effect as if it were an order under section 121(2)﻿(b)﻿(ii) of the Criminal Justice Act 1985; and
 
   - **(b)** New Zealand law applies to the accused or offender while he or she is liable to be detained under the order (or warrant), except as provided in section 18.

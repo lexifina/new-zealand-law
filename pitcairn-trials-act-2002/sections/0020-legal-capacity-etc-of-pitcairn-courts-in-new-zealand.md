@@ -10,4 +10,4 @@
 
   - **(b)** in particular, may undertake any lawful activity that is within the scope of those functions and, in doing so, has all legal capacity necessary for undertaking the activity.
 
-- **(4)** In undertaking an activity referred to in subsection (3)(b), a Pitcairn Court may be represented by the Registrar.
+- **(4)** In undertaking an activity referred to in subsection (3)﻿(b), a Pitcairn Court may be represented by the Registrar.

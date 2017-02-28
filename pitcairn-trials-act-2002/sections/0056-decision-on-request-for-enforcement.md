@@ -22,4 +22,4 @@
 
   - **(d)** it is appropriate in all the circumstances that the Minister agrees to enforce the sentence or order.
 
-- **(5)** The consent referred to in subsection (4)(b) may, if the Governor or the Minister considers it necessary in view of the person's age, or physical or mental condition, be given by a person acting on behalf of the person.
+- **(5)** The consent referred to in subsection (4)﻿(b) may, if the Governor or the Minister considers it necessary in view of the person's age, or physical or mental condition, be given by a person acting on behalf of the person.

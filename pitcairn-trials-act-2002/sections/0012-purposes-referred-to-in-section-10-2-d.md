@@ -1,6 +1,6 @@
-# Section 12: Purposes referred to in section 10(2)(d)
+# Section 12: Purposes referred to in section 10(2)﻿(d)
 
-The purposes referred to in section 10(2)(d) are—
+The purposes referred to in section 10(2)﻿(d) are—
 
 - **(a)** the conduct of a Pitcairn trial that is to be conducted, or is being conducted, by a Pitcairn Court sitting in New Zealand:
 

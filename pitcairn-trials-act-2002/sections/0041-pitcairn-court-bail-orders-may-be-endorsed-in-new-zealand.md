@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 41(4)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 41(4)﻿(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

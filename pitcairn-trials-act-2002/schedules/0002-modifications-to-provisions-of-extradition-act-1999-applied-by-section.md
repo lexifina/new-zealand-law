@@ -12,7 +12,7 @@ Section 41 must be read—
 
 ## 2
 
-Section 42 must be read as if in subsection (1)(a) there were inserted, after the word issued, the words by a Pitcairn Court sitting in New Zealand or.
+Section 42 must be read as if in subsection (1)﻿(a) there were inserted, after the word issued, the words by a Pitcairn Court sitting in New Zealand or.
 
 ## 3
 
@@ -22,9 +22,9 @@ Section 45 must be read as if in subsection (2) for the words subsections (3) an
 
 Section 54 must be read—
 
-- **(a)** as if in subsection (4)(b)(i) and (iii) for the words the extradition country there were substituted the words a Pitcairn Court's premises; and
+- **(a)** as if in subsection (4)﻿(b)﻿(i) and (iii) for the words the extradition country there were substituted the words a Pitcairn Court's premises; and
 
-- **(b)** as if in subsection (4)(b)(ii) for the words New Zealand there were substituted the words detention in a prison in New Zealand in respect of the sentence of imprisonment imposed for an offence against the law of New Zealand; and
+- **(b)** as if in subsection (4)﻿(b)﻿(ii) for the words New Zealand there were substituted the words detention in a prison in New Zealand in respect of the sentence of imprisonment imposed for an offence against the law of New Zealand; and
 
 - **(c)** as if in subsection (7) for the words the extradition country there were substituted the words custody in connection with the request; and
 
@@ -36,9 +36,9 @@ Section 54 must be read—
 
 Section 55 must be read—
 
-- **(a)** as if in subsection (1)(b) for the words New Zealand there were substituted the words detention in a prison in New Zealand in respect of the sentence of imprisonment imposed for an offence against the law of New Zealand; and
+- **(a)** as if in subsection (1)﻿(b) for the words New Zealand there were substituted the words detention in a prison in New Zealand in respect of the sentence of imprisonment imposed for an offence against the law of New Zealand; and
 
-- **(b)** as if in subsection (1)(c) there were inserted, after the words New Zealand, the words in respect of the sentence of imprisonment imposed for the offence against the law of New Zealand.
+- **(b)** as if in subsection (1)﻿(c) there were inserted, after the words New Zealand, the words in respect of the sentence of imprisonment imposed for the offence against the law of New Zealand.
 
 > Schedule 2 clause 5(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 

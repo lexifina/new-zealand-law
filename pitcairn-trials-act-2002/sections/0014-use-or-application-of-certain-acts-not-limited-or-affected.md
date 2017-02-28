@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 14(1)(b): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 14(1)﻿(b): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

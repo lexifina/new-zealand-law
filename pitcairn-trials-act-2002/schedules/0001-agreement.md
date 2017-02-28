@@ -8,37 +8,37 @@
 | --- |
 | [*This table is not part of the Agreement and is included for convenience*] |
 
-| *Article**No* |  |  | *Page**No* |
-| --- | --- | --- | --- |
-| 1 | Definitions |  | 52 |
-| 2 | Purpose and Scope of the Agreement |  | 55 |
-| 3 | The Pitcairn Court |  | 55 |
-| 4 | Juridical Personality of the Pitcairn Court |  | 56 |
-| 5 | Inviolability of the premises of the Pitcairn Court |  | 56 |
-| 6 | Law and Authority on the Premises of the Pitcairn Court |  | 57 |
-| 7 | Protection of the Premises of the Pitcairn Court |  | 57 |
-| 8 | Immunity of the Pitcairn Court |  | 57 |
-| 9 | Inviolability of Archives and Documents of the Pitcairn Court and Pitcairn Prosecutor |  | 58 |
-| 10 | Exemption from Taxes and Duties |  | 58 |
-| 11 | Communications |  | 58 |
-| 12 | Essential Services for the Premises of the Pitcairn Court |  | 59 |
-| 13 | Emblem, Markings, and Flag |  | 59 |
-| 14 | Immunities |  | 59 |
-| 15 | Defence Counsel |  | 60 |
-| 16 | The Accused |  | 60 |
-| 17 | Remand in Custody or on Bail |  | 62 |
-| 18 | Enforcement of Sentences |  | 62 |
-| 19 | Application of Article 18 |  | 65 |
-| 20 | Witnesses |  | 66 |
-| 21 | Co-operation with the Competent Authorities |  | 67 |
-| 22 | Notification |  | 67 |
-| 23 | Entry into and Exit from the Host Country |  | 67 |
-| 24 | Costs and Indemnity |  | 68 |
-| 25 | Legal Co-operation |  | 69 |
-| 26 | Subsidiary Arrangements |  | 69 |
-| 27 | Settlement of Disputes |  | 70 |
-| 28 | Final Provisions |  | 70 |
-|  |  |  |  |
+| *Article**No* |  | *Page**No* |
+| --- | --- | --- |
+| 1 | Definitions | 52 |
+| 2 | Purpose and Scope of the Agreement | 55 |
+| 3 | The Pitcairn Court | 55 |
+| 4 | Juridical Personality of the Pitcairn Court | 56 |
+| 5 | Inviolability of the premises of the Pitcairn Court | 56 |
+| 6 | Law and Authority on the Premises of the Pitcairn Court | 57 |
+| 7 | Protection of the Premises of the Pitcairn Court | 57 |
+| 8 | Immunity of the Pitcairn Court | 57 |
+| 9 | Inviolability of Archives and Documents of the Pitcairn Court and Pitcairn Prosecutor | 58 |
+| 10 | Exemption from Taxes and Duties | 58 |
+| 11 | Communications | 58 |
+| 12 | Essential Services for the Premises of the Pitcairn Court | 59 |
+| 13 | Emblem, Markings, and Flag | 59 |
+| 14 | Immunities | 59 |
+| 15 | Defence Counsel | 60 |
+| 16 | The Accused | 60 |
+| 17 | Remand in Custody or on Bail | 62 |
+| 18 | Enforcement of Sentences | 62 |
+| 19 | Application of Article 18 | 65 |
+| 20 | Witnesses | 66 |
+| 21 | Co-operation with the Competent Authorities | 67 |
+| 22 | Notification | 67 |
+| 23 | Entry into and Exit from the Host Country | 67 |
+| 24 | Costs and Indemnity | 68 |
+| 25 | Legal Co-operation | 69 |
+| 26 | Subsidiary Arrangements | 69 |
+| 27 | Settlement of Disputes | 70 |
+| 28 | Final Provisions | 70 |
+|  |  |  |
 
 The Government of New Zealand and the Government of the United Kingdom of Great Britain and Northern Ireland,
 
@@ -342,7 +342,7 @@ The Pitcairn Court shall be entitled to display on its premises its emblem and m
 
   - **(c)** shall deduct the full period of deprivation of liberty already served by the offender (if any); and
 
-  - **(d)** without prejudice to the application of Article 18(9)(b), shall not aggravate the penal position of the offender.
+  - **(d)** without prejudice to the application of Article 18(9)﻿(b), shall not aggravate the penal position of the offender.
 
 - **(7)** The transfer of the offender by the Pitcairn authorities to the authorities of the host country shall occur or take effect on a date and at a place agreed upon by both Parties.
 
@@ -356,7 +356,7 @@ The Pitcairn Court shall be entitled to display on its premises its emblem and m
 
   - **(c)** those governing the conditions for service of, and compliance with, community-based sentences, including the review of those sentences and other sanctions for breach.
 
-- **(10)** Except as provided in Article 18(6) and Article 18(9)(c), in respect of sentences to be enforced pursuant to this Agreement, the Islands shall retain exclusive jurisdiction regarding the judgments of its courts, the sentences imposed by them, and any procedures for revision, modification or cancellation of those judgments and sentences.
+- **(10)** Except as provided in Article 18(6) and Article 18(9)﻿(c), in respect of sentences to be enforced pursuant to this Agreement, the Islands shall retain exclusive jurisdiction regarding the judgments of its courts, the sentences imposed by them, and any procedures for revision, modification or cancellation of those judgments and sentences.
   The Government shall terminate enforcement of the sentence as soon as it is informed by the Governor that, as a consequence of any such revision, modification or cancellation, the sentence is no longer to be enforced.
 
 - **(11)** The competence to grant a pardon or to exercise the prerogative of mercy is reserved solely for the appropriate authority under Pitcairn law.
@@ -373,7 +373,7 @@ The Pitcairn Court shall be entitled to display on its premises its emblem and m
 
 ### Article 19: Application of Article 18
 
-- **(1)** Article 18 shall not apply if, when giving its agreement to host a trial to which Article 2(2)(b) relates, the Government notifies the Governor that it will not contemplate enforcing any sentence that the Pitcairn Court might impose in such a trial.
+- **(1)** Article 18 shall not apply if, when giving its agreement to host a trial to which Article 2(2)﻿(b) relates, the Government notifies the Governor that it will not contemplate enforcing any sentence that the Pitcairn Court might impose in such a trial.
 
 - **(2)** Nothing in this Article limits the discretion of the Government to refuse a request under Article 18(2) where no notification is given under this Article at the time that agreement to host the trial is given.
 
@@ -465,7 +465,7 @@ Any dispute relating to the interpretation or application of this Agreement shal
 - **(1)** The Parties shall notify each other when their respective requirements for entry into force have been completed.
   This Agreement shall enter into force on the date that the later notification is received.
 
-- **(2)** This Agreement may be terminated following the completion of all trials referred to in Article 2(2)(a) by either Party by giving notice to the other through the diplomatic channel.
+- **(2)** This Agreement may be terminated following the completion of all trials referred to in Article 2(2)﻿(a) by either Party by giving notice to the other through the diplomatic channel.
   The Agreement shall cease to be in force one month after the date of receipt of such notice.
 
 - **(3)** Termination shall not affect:
@@ -474,7 +474,7 @@ Any dispute relating to the interpretation or application of this Agreement shal
 
   - **(b)** the continuation of the immunity from legal process in respect of words spoken or written or other acts performed by persons in their capacity as judges, magistrates, the Registrar, the Public Prosecutor or officials of the Pitcairn Court, or defence counsel;
 
-  - **(c)** the continuation and completion of any trial that, at the time notice is given, is underway pursuant to an approval that the Government has given under Article 2(2)(b); and
+  - **(c)** the continuation and completion of any trial that, at the time notice is given, is underway pursuant to an approval that the Government has given under Article 2(2)﻿(b); and
 
   - **(d)** the serving or enforcement in the host country of any sentence imposed by the Pitcairn Court and in respect of which the Government has granted a request for transfer under Article 18 before notice is given.
 

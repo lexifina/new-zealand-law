@@ -12,6 +12,6 @@
 
   - **(a)** the court cannot make a determination under section 45(4) of that Act, but may, under section 48(4) of that Act and in the situations referred to in that subsection, refer the case to the Minister under section 48(5) of that Act; and
 
-  - **(b)** the court is not required to refer New Zealand citizens' cases to the Minister under section 48(1)(a) of that Act.
+  - **(b)** the court is not required to refer New Zealand citizens' cases to the Minister under section 48(1)﻿(a) of that Act.
 
 - **(4)** To avoid doubt, nothing in this section or section 36 or Schedule 2 prevents an accused from appearing voluntarily before a Pitcairn Court at the Pitcairn Court's premises if no proceedings (being proceedings under the provisions of the Extradition Act 1999 that are applied by this section) have been commenced in respect of the accused.

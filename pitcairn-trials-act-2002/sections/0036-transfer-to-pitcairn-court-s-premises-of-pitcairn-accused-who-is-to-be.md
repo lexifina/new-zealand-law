@@ -12,6 +12,6 @@
 
   - **(b)** that order takes effect.
 
-- **(3)** Nothing in this section prevents an accused surrendered under a temporary surrender order from being returned to detention in a prison in New Zealand in respect of a sentence of imprisonment imposed for an offence against the law of New Zealand, in accordance with undertakings given by Pitcairn under section 54(4)(b)(ii) of the Extradition Act 1999 (as applied by section 35 of this Act).
+- **(3)** Nothing in this section prevents an accused surrendered under a temporary surrender order from being returned to detention in a prison in New Zealand in respect of a sentence of imprisonment imposed for an offence against the law of New Zealand, in accordance with undertakings given by Pitcairn under section 54(4)﻿(b)﻿(ii) of the Extradition Act 1999 (as applied by section 35 of this Act).
 
 - **(4)** If, because of a surrender order under section 55(1) of the Extradition Act 1999 (as applied by section 35 of this Act), the accused is surrendered to serve a sentence that was imposed as a result of his or her having been temporarily surrendered to Pitcairn, the sentence may be served in New Zealand in accordance with an enforcement order under Part 3 of this Act.

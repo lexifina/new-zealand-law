@@ -1,6 +1,6 @@
 # Section 24: Emergencies requiring prompt protective action
 
-- **(1)** This section gives, for the purposes of section 23(2)(a), examples of an emergency requiring prompt protective action.
+- **(1)** This section gives, for the purposes of section 23(2)﻿(a), examples of an emergency requiring prompt protective action.
 
 - **(2)** One example of that kind is an earthquake, fire, flood, hurricane, landslide, or release of a hazardous substance, that has caused, is causing, or threatens to cause,—
 

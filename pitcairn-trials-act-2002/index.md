@@ -23,8 +23,8 @@
 *Entry to and removal from New Zealand*
 
 - [Section 10: Limited visas under Immigration Act 2009 for certain participants in trials](sections/0010-limited-visas-under-immigration-act-2009-for-certain-participants-in-t.md)
-- [Section 11: Persons referred to in section 10(2)(a)](sections/0011-persons-referred-to-in-section-10-2-a.md)
-- [Section 12: Purposes referred to in section 10(2)(d)](sections/0012-purposes-referred-to-in-section-10-2-d.md)
+- [Section 11: Persons referred to in section 10(2)﻿(a)](sections/0011-persons-referred-to-in-section-10-2-a.md)
+- [Section 12: Purposes referred to in section 10(2)﻿(d)](sections/0012-purposes-referred-to-in-section-10-2-d.md)
 - [Section 13: Expiry of limited visa and liability for deportation may be effective immediately upon giving or service of notice](sections/0013-expiry-of-limited-visa-and-liability-for-deportation-may-be-effective.md)
 
 *Relationship with certain Acts*

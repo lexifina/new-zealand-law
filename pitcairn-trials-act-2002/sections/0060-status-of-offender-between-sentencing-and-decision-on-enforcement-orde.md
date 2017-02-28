@@ -18,7 +18,7 @@
 
     - **(ii)** an order is made under subsection (5).
 
-- **(5)** By order under this subsection, the Minister may extend by a further 3 months the period referred to in subsection (4)(c), but only if—
+- **(5)** By order under this subsection, the Minister may extend by a further 3 months the period referred to in subsection (4)﻿(c), but only if—
 
   - **(a)** the offender has appealed to a Pitcairn Court against a conviction or sentence; and
 
