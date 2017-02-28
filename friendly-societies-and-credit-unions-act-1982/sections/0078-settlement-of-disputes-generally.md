@@ -20,9 +20,10 @@
 
   shall be decided in the manner directed by the rules of the society or branch (including the appointment of an arbitrator or umpire); and the decision so made shall be binding and conclusive on all parties.
 
-- **(3)** Where the rules of a registered society or branch direct that disputes shall be referred to Justices, or to a District Court Judge, or to a District Court, the dispute shall be determined by way of action in a District Court; and the decision of that court shall be final.
+- **(3)** Where the rules of a registered society or branch direct that disputes must be referred to Justices, or to a District Court Judge, or to the District Court, the dispute must be determined by way of action in the District Court, and the decision of that court is final.
 
 ## History
 
 - Section 78(2)﻿(a): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 78(2)﻿(b): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 78(3): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

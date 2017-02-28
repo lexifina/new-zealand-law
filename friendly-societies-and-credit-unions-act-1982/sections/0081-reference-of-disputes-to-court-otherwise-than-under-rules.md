@@ -4,8 +4,9 @@
 
 - **(2)** In the case of a society with branches, the period of 40 days referred to in subsection (1) shall not begin to run until application has been made in succession to all the bodies entitled to determine the dispute under the rules of the society or branch; but the rules of the society or branch shall not require a greater delay than 3 months between each successive determination of a dispute by the bodies entitled under the rules to determine the dispute.
 
-- **(3)** For the purposes of this section, the term **court** includes a Disputes Tribunal established under the Disputes Tribunals Act 1988.
+- **(3)** For the purposes of this section, the term **court** includes the Disputes Tribunal established under the Disputes Tribunal Act 1988.
 
 ## History
 
 - Section 81(3): substituted, on 1 March 1989, by section 82(2) of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 81(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
