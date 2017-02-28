@@ -16,7 +16,7 @@
 
 - **(4)** Notwithstanding any other enactment, rule of law, deed, or agreement, where a person is liable to pay to any other person a royalty, rent, tribute, or fine on any energy resource produced and the amount of that royalty, rent, tribute, or fine is a percentage of or calculated by reference to the selling price of that energy resource, the selling price for the purposes of calculating the royalty, rent, tribute, or fine payable shall be the amount that the selling price would have been had this Act not been passed, unless both those persons otherwise agree.
 
-- **(5)** Subsection (1) of section 94A of the Judicature Act 1908 (as inserted by section 2 of the Judicature Amendment Act 1958) shall apply to any money paid by a purchaser to a seller in excess of the amount payable under this section, notwithstanding subsection (2) of the said section 94A.
+- **(5)** Section 74A(1) of the Property Law Act 2007 applies to any money paid by a purchaser to a seller in excess of the amount payable under this section (despite section 74A(2) of that Act).
 
 - **(6)** In this section—
 
@@ -25,3 +25,7 @@
   **energy resource** means natural gas, coal, or natural gasoline
 
   **natural gasoline** means natural gasoline derived from natural gas by the Natural Gas Corporation of New Zealand (established by the Natural Gas Corporation Act 1967).
+
+## History
+
+- Section 31(5): replaced, on 1 March 2017, by section 8(2) of the Property Law Amendment Act 2016 (2016 No 66).
