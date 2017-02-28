@@ -8,7 +8,17 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of Labour
 
-**principal allowances** means allowances (not being travelling allowances or other incidental or minor allowances)
+**principal allowances**—
+
+- **(a)** means allowances (not being travelling allowances or other incidental or minor allowances); and
+
+- **(b)** to avoid doubt, in relation to any of the following Judges who does not have his or her primary place of residence in Wellington may, if the Remuneration Authority thinks fit, include an amount by way of an allowance for accommodation while that person is in Wellington:
+
+  - **(i)** a Judge of the Supreme Court:
+
+  - **(ii)** a Judge of the Court of Appeal:
+
+  - **(iii)** the Chief High Court Judge
 
 **remuneration** includes—
 
@@ -26,6 +36,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Commission*: repealed, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 2 *health service*: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
 - Section 2 *junior dental officer*: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
+- Section 2 *principal allowances*: replaced, on 1 March 2017, by section 4 of the Remuneration Authority Amendment Act 2016 (2016 No 67).
 - Section 2 *remuneration*: replaced, on 1 April 1988, by section 2(2) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
 - Section 2 *resident medical officer*: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
 - Section 2 *retirement scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
