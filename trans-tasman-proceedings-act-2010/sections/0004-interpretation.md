@@ -1,6 +1,6 @@
 # Section 4: Interpretation
 
-- **(1)** In this Act, unless the context otherwise requires,—
+- **(1)** In Parts 1 and 2, unless the context otherwise requires,—
 
   **adjudicative function**, in relation to a tribunal, means a function of the tribunal of determining the rights or liabilities of a person in a proceeding in which there are 2 or more parties (including determining that those rights or liabilities are altered)
 
@@ -24,7 +24,7 @@
 
     - **(ii)** a provision of Part VI or XII of the Trade Practices Act 1974 (Aust) in so far as it relates to any of sections 46A, 155A, or 155B of that Act; or
 
-  - **(b)** any other kind of relief specified in an order under subsection (2)(a) is sought; or
+  - **(b)** any other kind of relief specified in an order under subsection (2)﻿(a) is sought; or
 
   - **(c)** an interlocutory order is sought in relation to a proceeding of the kind mentioned in paragraph (a) or (b); or
 
@@ -76,7 +76,7 @@
 
   - **(c)** the enforcement of a child support obligation:
 
-  - **(d)** an arrangement or matter declared by an order under subsection (2)(b) to be an arrangement or matter excluded from the operation of subpart 1 or 5, or subparts 1 and 5, of Part 2
+  - **(d)** an arrangement or matter declared by an order under subsection (2)﻿(b) to be an arrangement or matter excluded from the operation of subpart 1 or 5, or subparts 1 and 5, of Part 2
 
   **exclusive choice of court agreement** has the meaning given to it by section 25(4)
 
@@ -114,7 +114,7 @@
 
   **plaintiff**, in relation to a proceeding, means the person by whom or on whose behalf the proceeding is brought
 
-  **procedural rules**, in relation to a court or tribunal, means rules, or any other laws (other than this Act or any regulations under it),—
+  **procedural rules**, in relation to a court or tribunal, means rules, or any other laws (other than Parts 1 and 2 or any regulations made under those Parts),—
 
   - **(a)** defining or governing the exercise of the court's or tribunal's jurisdiction; or
 
@@ -134,7 +134,7 @@
 
   - **(c)** a law of a State or Territory of Australia that is a corresponding law (within the meaning of the Proceeds of Crime Act 2002 (Aust)):
 
-  - **(d)** any other Australian law that is specified for the purposes of this paragraph by an order under subsection (2)(c):
+  - **(d)** any other Australian law that is specified for the purposes of this paragraph by an order under subsection (2)﻿(c):
 
   - **(e)** the Proceeds of Crime Act 1991, and sections 142A to 142Q of the Sentencing Act 2002:
 
@@ -190,8 +190,14 @@
 
 - **(2)** The Governor-General may, by Order in Council,—
 
-  - **(a)** specify other kinds of relief the seeking of which in a proceeding in the Federal Court of Australia makes it an Australian trans-Tasman market proceeding for the purposes of this Act and under paragraph (b) of the definition of that term in subsection (1):
+  - **(a)** specify other kinds of relief the seeking of which in a proceeding in the Federal Court of Australia makes it an Australian trans-Tasman market proceeding for the purposes of Parts 1 and 2 and under paragraph (b) of the definition of that term in subsection (1):
 
   - **(b)** declare an arrangement or matter to be excluded from the operation of subpart 1 or 5, or subparts 1 and 5, of Part 2 for the purposes of paragraph (d) of the definition of excluded matter in subsection (1):
 
   - **(c)** specify any other Australian law for the purposes of paragraph (d) of the definition of proceeds of crime legislation in subsection (1).
+
+## History
+
+- Section 4(1): amended, on 1 March 2017, by section 5(1) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+- Section 4(1) *procedural rules*: amended, on 1 March 2017, by section 5(2) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+- Section 4(2)﻿(a): amended, on 1 March 2017, by section 5(3) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).

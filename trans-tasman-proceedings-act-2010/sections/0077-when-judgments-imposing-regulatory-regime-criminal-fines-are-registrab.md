@@ -4,7 +4,7 @@
 
   - **(a)** is given by an Australian court in a criminal proceeding and imposes a regulatory regime criminal fine; and
 
-  - **(b)** complies with any conditions prescribed by an order under subsection (2)(b) as conditions with which a judgment imposing a regulatory regime criminal fine of that kind must comply in order to be recognised and enforced under subpart 5.
+  - **(b)** complies with any conditions prescribed by an order under subsection (2)﻿(b) as conditions with which a judgment imposing a regulatory regime criminal fine of that kind must comply in order to be recognised and enforced under subpart 5.
 
 - **(2)** The Governor-General may, by Order in Council,—
 

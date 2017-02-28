@@ -6,7 +6,7 @@
 
   - **(b)** must not, by order, stay the proceeding, if satisfied that an exclusive choice of court agreement designates a New Zealand court as the court to determine those matters.
 
-- **(2)** However, subsection (1)(a) does not apply to an exclusive choice of court agreement if the New Zealand court is satisfied that—
+- **(2)** However, subsection (1)﻿(a) does not apply to an exclusive choice of court agreement if the New Zealand court is satisfied that—
 
   - **(a)** it is null and void under the law (including, without limitation, the rules of private international law) of Australia; or
 
@@ -18,7 +18,7 @@
 
   - **(e)** the court designated by it as the court to determine the matters in issue between the parties to the proceeding has decided not to determine those matters.
 
-- **(3)** However, subsection (1)(b) does not apply to an exclusive choice of court agreement if the New Zealand court is satisfied that it is null and void under the law (including, without limitation, the rules of private international law) of New Zealand.
+- **(3)** However, subsection (1)﻿(b) does not apply to an exclusive choice of court agreement if the New Zealand court is satisfied that it is null and void under the law (including, without limitation, the rules of private international law) of New Zealand.
 
 - **(4)** **Exclusive choice of court agreement**, in relation to matters in issue between parties to a proceeding, means a written agreement between those parties that—
 

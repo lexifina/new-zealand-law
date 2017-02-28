@@ -8,6 +8,6 @@
 
   - **(a)** section 64 (which prevents enforcement of the judgment if it is not capable of being enforced in or by the original court or tribunal or in or by another Australian court or tribunal); and
 
-  - **(b)** any order under section 65(1)(a) or (b) (delaying or staying enforcement of the registered judgment so that a liable person can challenge it in an Australian court or tribunal), or any other order of a New Zealand court, delaying or staying enforcement of the judgment; and
+  - **(b)** any order under section 65(1)﻿(a) or (b) (delaying or staying enforcement of the registered judgment so that a liable person can challenge it in an Australian court or tribunal), or any other order of a New Zealand court, delaying or staying enforcement of the judgment; and
 
   - **(c)** section 67 (which relates to interest on a sum of money payable under a registered Australian judgment).

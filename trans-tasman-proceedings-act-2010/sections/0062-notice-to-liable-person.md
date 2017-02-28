@@ -4,9 +4,9 @@
 
 - **(2)** The notice must—
 
-  - **(a)** be in the form (if any) prescribed by regulations under subsection (4)(a); and
+  - **(a)** be in the form (if any) prescribed by regulations under subsection (4)﻿(a); and
 
-  - **(b)** be given in the manner (if any) prescribed by regulations under subsection (4)(b).
+  - **(b)** be given in the manner (if any) prescribed by regulations under subsection (4)﻿(b).
 
 - **(3)** The notice must be given—
 

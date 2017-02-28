@@ -8,7 +8,7 @@
 
   - **(b)** the defendant; and
 
-  - **(c)** any other person who is required or permitted, by regulations under subsection (5)(a), to be served with the defendant's application.
+  - **(c)** any other person who is required or permitted, by regulations under subsection (5)﻿(a), to be served with the defendant's application.
 
 - **(3)** The request must be made—
 
@@ -22,7 +22,7 @@
 
   - **(b)** the New Zealand court is determining with a hearing the defendant's application under section 22 for an order to stay the proceeding; and
 
-  - **(c)** the defendant has made to the New Zealand court within the period (if any) prescribed for the purposes of this paragraph by regulations under subsection (5)(b) a request to appear remotely in the hearing; and
+  - **(c)** the defendant has made to the New Zealand court within the period (if any) prescribed for the purposes of this paragraph by regulations under subsection (5)﻿(b) a request to appear remotely in the hearing; and
 
   - **(d)** a remote appearance medium is, or can reasonably be made, available.
 
@@ -30,4 +30,4 @@
 
   - **(a)** requiring or permitting the defendant's application under section 22 for a stay to be served on people other than the plaintiff and the defendant:
 
-  - **(b)** prescribing a period for the purposes of subsection (4)(c).
+  - **(b)** prescribing a period for the purposes of subsection (4)﻿(c).

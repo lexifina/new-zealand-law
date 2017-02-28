@@ -12,7 +12,7 @@
 - [Section 3: Purpose of, and guides to, this Act](sections/0003-purpose-of-and-guides-to-this-act.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: References to repealed Australian enactments](sections/0005-references-to-repealed-australian-enactments.md)
-- [Section 6: Trans-Tasman market proceedings provisions not affected](sections/0006-trans-tasman-market-proceedings-provisions-not-affected.md)
+- [Section 6: Trans-Tasman market proceedings provisions not affected](sections/0006-trans-tasman-market-proceedings-provisions-not-affected.md) *(repealed)*
 - [Section 7: Act binds the Crown](sections/0007-act-binds-the-crown.md)
 - [Section 8: Regulations](sections/0008-regulations.md)
 - [Section 9: Procedural rules](sections/0009-procedural-rules.md)
@@ -127,6 +127,30 @@
 - [Section 76: Guide to this subpart](sections/0076-guide-to-this-subpart.md)
 - [Section 77: When judgments imposing regulatory regime criminal fines are registrable under subpart 5](sections/0077-when-judgments-imposing-regulatory-regime-criminal-fines-are-registrab.md)
 - [Section 78: Registration applications may be made only to High Court](sections/0078-registration-applications-may-be-made-only-to-high-court.md)
+
+### Part 3: Special provisions applying to certain proceedings in High Court of New Zealand and Federal Court of Australia
+
+> Part 3: inserted, on 1 March 2017, by section 8 of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+- [Section 79: Part not limited by Part 1 or 2](sections/0079-part-not-limited-by-part-1-or-2.md)
+- [Section 80: Courts (Remote Participation) Act 2010 does not apply to remote appearances under this Part](sections/0080-courts-remote-participation-act-2010-does-not-apply-to-remote-appearan.md)
+- [Section 81: Interpretation](sections/0081-interpretation.md)
+- [Section 82: High Court may order New Zealand proceedings to be heard in Australia](sections/0082-high-court-may-order-new-zealand-proceedings-to-be-heard-in-australia.md)
+- [Section 83: Australian counsel entitled to practise in High Court](sections/0083-australian-counsel-entitled-to-practise-in-high-court.md)
+- [Section 84: High Court may set aside subpoena issued in New Zealand proceeding](sections/0084-high-court-may-set-aside-subpoena-issued-in-new-zealand-proceeding.md)
+- [Section 85: Injunctions and orders in New Zealand proceedings](sections/0085-injunctions-and-orders-in-new-zealand-proceedings.md)
+- [Section 86: Issue of subpoenas in New Zealand proceedings](sections/0086-issue-of-subpoenas-in-new-zealand-proceedings.md)
+- [Section 87: Powers of Federal Court of Australia](sections/0087-powers-of-federal-court-of-australia.md)
+- [Section 88: Issue of subpoenas in Australian proceedings](sections/0088-issue-of-subpoenas-in-australian-proceedings.md)
+- [Section 89: Failure of witness to comply with subpoena issued in Australian proceeding](sections/0089-failure-of-witness-to-comply-with-subpoena-issued-in-australian-procee.md)
+- [Section 90: Federal Court of Australia may administer oaths in New Zealand](sections/0090-federal-court-of-australia-may-administer-oaths-in-new-zealand.md)
+- [Section 91: Orders made by Federal Court of Australia not subject to review](sections/0091-orders-made-by-federal-court-of-australia-not-subject-to-review.md)
+- [Section 92: Contempt of Federal Court of Australia](sections/0092-contempt-of-federal-court-of-australia.md)
+- [Section 93: Arrangements to facilitate sittings](sections/0093-arrangements-to-facilitate-sittings.md)
+- [Section 94: Privileges and immunities of Judges, counsel, and witnesses in Australian proceedings](sections/0094-privileges-and-immunities-of-judges-counsel-and-witnesses-in-australia.md)
+- [Section 95: High Court may take evidence at request of Federal Court](sections/0095-high-court-may-take-evidence-at-request-of-federal-court.md)
+- [Section 96: Power to make rules for purposes of this Part](sections/0096-power-to-make-rules-for-purposes-of-this-part.md)
+- [Section 97: Transitional provision for certain proceedings commenced before commencement of this Part](sections/0097-transitional-provision-for-certain-proceedings-commenced-before-commen.md)
 
 ### Schedules
 

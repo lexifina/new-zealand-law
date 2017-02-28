@@ -8,7 +8,7 @@
 
     - **(i)** the tribunal's procedural rules permit an initiating document relating to the proceeding to be served outside New Zealand; and
 
-    - **(ii)** the tribunal is declared by an order under subsection (3)(a) to be a tribunal to which this subpart applies.
+    - **(ii)** the tribunal is declared by an order under subsection (3)﻿(a) to be a tribunal to which this subpart applies.
 
 - **(2)** However, this subpart does not apply to—
 
@@ -16,7 +16,7 @@
 
   - **(b)** a civil proceeding that relates wholly or partly to an action *in rem*; or
 
-  - **(c)** a civil proceeding in a New Zealand tribunal declared by an order under subsection (3)(b) to be a proceeding to which this subpart does not apply.
+  - **(c)** a civil proceeding in a New Zealand tribunal declared by an order under subsection (3)﻿(b) to be a proceeding to which this subpart does not apply.
 
 - **(3)** The Governor-General may, by Order in Council,—
 
@@ -24,4 +24,4 @@
 
   - **(b)** declare a civil proceeding in a New Zealand tribunal to be a proceeding to which this subpart does not apply.
 
-- **(4)** An order under subsection (3)(a) must not declare a tribunal to be one to which this subpart applies unless, when the order is made, the tribunal is prescribed for the purposes of section 66(1)(b)(i) (which relates to enforcement in Australia of New Zealand judgments) of the Australian Act.
+- **(4)** An order under subsection (3)﻿(a) must not declare a tribunal to be one to which this subpart applies unless, when the order is made, the tribunal is prescribed for the purposes of section 66(1)﻿(b)﻿(i) (which relates to enforcement in Australia of New Zealand judgments) of the Australian Act.

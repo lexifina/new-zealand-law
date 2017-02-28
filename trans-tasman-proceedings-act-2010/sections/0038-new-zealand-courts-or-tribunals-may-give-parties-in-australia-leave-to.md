@@ -26,4 +26,4 @@
 
   - **(a)** the party's counsel is entitled to practise as a barrister, a solicitor, or both in relation to the remote appearances to which the leave relates; and
 
-  - **(b)** each of those appearances is for the purposes of section 27(1)(b)(i) of the Lawyers and Conveyancers Act 2006 an appearance allowed by this Act.
+  - **(b)** each of those appearances is for the purposes of section 27(1)﻿(b)﻿(i) of the Lawyers and Conveyancers Act 2006 an appearance allowed by this Act.

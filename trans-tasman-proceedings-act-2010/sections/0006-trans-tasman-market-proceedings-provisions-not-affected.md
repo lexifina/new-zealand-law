@@ -1,3 +1,7 @@
 # Section 6: Trans-Tasman market proceedings provisions not affected
 
-Nothing in this Act limits or affects Part 1A of the Judicature Act 1908 (operating in conjunction with Part 8 of the Australian Act).
+*[repealed]*
+
+## History
+
+- Section 6: repealed, on 1 March 2017, by section 6 of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).

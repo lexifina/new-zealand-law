@@ -6,9 +6,9 @@
 
   - **(b)** both of the following are satisfied:
 
-    - **(i)** the judgment is a final and conclusive judgment that is given in a civil proceeding by an Australian tribunal declared under section 55(1)(a) to be a tribunal to which this subpart applies; and
+    - **(i)** the judgment is a final and conclusive judgment that is given in a civil proceeding by an Australian tribunal declared under section 55(1)﻿(a) to be a tribunal to which this subpart applies; and
 
-    - **(ii)** the judgment is an order declared under section 55(1)(b) to be an order to which this subpart applies; or
+    - **(ii)** the judgment is an order declared under section 55(1)﻿(b) to be an order to which this subpart applies; or
 
   - **(c)** both of the following are satisfied:
 
@@ -52,7 +52,7 @@
 
   - **(k)** is a judgment given before the commencement of this subpart (even if the judgment is, at any time, registered in an Australian court under the Foreign Judgments Act 1991 (Aust)).
 
-- **(3)** For the purposes of subsection (2)(b), the Governor-General may, by Order in Council, declare a kind of non-money judgment to be excluded from recognition and enforcement under this subpart.
+- **(3)** For the purposes of subsection (2)﻿(b), the Governor-General may, by Order in Council, declare a kind of non-money judgment to be excluded from recognition and enforcement under this subpart.
 
 - **(4)** For the purposes of subsection (1), a judgment must be treated as final and conclusive even if—
 

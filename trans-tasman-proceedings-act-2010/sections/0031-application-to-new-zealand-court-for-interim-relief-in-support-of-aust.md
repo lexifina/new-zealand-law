@@ -16,4 +16,4 @@
 
   - **(d)** any action, assistance, order, or other relief under subpart 1 or 2 of Part 4 of the Evidence Act 2006.
 
-- **(3)** The Governor-General may, by Order in Council, declare a New Zealand court (other than the High Court) to be a court to which subsection (1)(b) applies.
+- **(3)** The Governor-General may, by Order in Council, declare a New Zealand court (other than the High Court) to be a court to which subsection (1)﻿(b) applies.

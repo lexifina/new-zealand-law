@@ -4,6 +4,10 @@
 
 - **(2)** By way of explanation, the judgment therefore cannot be enforced by way of—
 
-  - **(a)** a registration or other enforcement process under Part 1 of the Reciprocal Enforcement of Judgments Act 1934, section 56 of the Judicature Act 1908, or any other enactment in force in New Zealand; or
+  - **(a)** a registration or other enforcement process under Part 1 of the Reciprocal Enforcement of Judgments Act 1934, section 172 of the Senior Courts Act 2016, or any other enactment in force in New Zealand; or
 
   - **(b)** any common law, or other non-legislative, action or claim to enforce the judgment.
+
+## History
+
+- Section 53(2)﻿(a): amended, on 1 March 2017, by section 7 of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).

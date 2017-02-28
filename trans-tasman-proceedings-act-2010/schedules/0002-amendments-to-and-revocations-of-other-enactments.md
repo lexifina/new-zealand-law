@@ -40,8 +40,6 @@ Section 150: insert in their appropriate alphabetical order:
 
 - **(c)** other submissions in relation to remote evidence
 
-.
-
 Section 151: repeal and substitute:
 
 ## 151: Meaning of specified proceeding
@@ -64,19 +62,17 @@ Nothing in the Courts (Remote Participation) Act 2010 applies to the giving or t
 
 This subpart is not subject to, and does not override, the Mutual Assistance in Criminal Matters Act 1992.
 
-.
-
 Section 154(1): omit High Court and substitute relevant court.
 
 Section 160: omit High Court in each place where it appears and substitute in each case relevant court.
 
 Section 161(a): omit High Court and substitute relevant court.
 
-Section 163(2)(a): omit Federal Court, or of the order of the Judge of the Family Court of Australia, or the order of the Judge of a Supreme Court of a State or a territory of Australia, as the case may be, and substitute court of judicature within Australia.
+Section 163(2)﻿(a): omit Federal Court, or of the order of the Judge of the Family Court of Australia, or the order of the Judge of a Supreme Court of a State or a territory of Australia, as the case may be, and substitute court of judicature within Australia.
 
-Section 165(4)(a): omit the Federal Court or a Judge of the Family Court of Australia or a Judge of a Supreme Court of an Australian State or a territory and substitute a court of judicature within Australia.
+Section 165(4)﻿(a): omit the Federal Court or a Judge of the Family Court of Australia or a Judge of a Supreme Court of an Australian State or a territory and substitute a court of judicature within Australia.
 
-Section 165(5): omit Federal Court or by the Family Court of Australia or by a Supreme Court of an Australian State or a territory and substitute court of judicature within Australia referred to in subsection (4)(a).
+Section 165(5): omit Federal Court or by the Family Court of Australia or by a Supreme Court of an Australian State or a territory and substitute court of judicature within Australia referred to in subsection (4)﻿(a).
 
 Heading above section 168: omit *Video link and telephone conferences* and substitute *Audio links and audiovisual links*.
 
@@ -120,8 +116,6 @@ Section 168: repeal and substitute:
 
   - **(b)** when so filed, is enforceable as a judgment of that District Court.
 
-.
-
 Section 169: omit submissions by video link or telephone conference and substitute examination or submissions by audio link or audiovisual link.
 
 Heading to section 170: omit *and submissions by video link* and substitute *, examination, and submissions by audiovisual link*.
@@ -158,9 +152,7 @@ Section 172: repeal and substitute:
 
   - **(b)** is not entitled otherwise than under this section to appear before the New Zealand court to examine a person giving evidence, or to make submissions, under that direction.
 
-- **(2)** The person is entitled to practise as a barrister, a solicitor, or both in relation to each appearance for the examination or submissions to which the direction relates, and each appearance of that kind is for the purposes of section 27(1)(b)(i) of the Lawyers and Conveyancers Act 2006 an appearance allowed by this Act.
-
-.
+- **(2)** The person is entitled to practise as a barrister, a solicitor, or both in relation to each appearance for the examination or submissions to which the direction relates, and each appearance of that kind is for the purposes of section 27(1)﻿(b)﻿(i) of the Lawyers and Conveyancers Act 2006 an appearance allowed by this Act.
 
 Heading above section 173: omit *Video link and telephone conferences* and substitute *Audio links and audiovisual links*.
 
@@ -170,11 +162,9 @@ Section 173: repeal and substitute:
 
 The taking of evidence, or receipt of an examination or submissions, from New Zealand in a proceeding in an Australian court is authorised if it is in accordance with the Trans-Tasman Proceedings Act 2010 (Aust).
 
-.
-
 Section 174: insert examination or before submissions in both places where it appears.
 
-Section 175(1)(b): insert , the examination is or is to be made, before or the submissions are or are to be made.
+Section 175(1)﻿(b): insert , the examination is or is to be made, before or the submissions are or are to be made.
 
 Heading to section 176: insert *or examination or submissions made* after *evidence given*.
 
@@ -200,7 +190,7 @@ Section 181 and heading above section 181: repeal.
 
 Section 189(1): omit subsection and substitute section.
 
-Section 199(1)(e): omit submissions by video link or telephone conference and substitute examinations and submissions by audio link or audiovisual link.
+Section 199(1)﻿(e): omit submissions by video link or telephone conference and substitute examinations and submissions by audio link or audiovisual link.
 
 ### Judicature Act 1908 (1908 No 89)
 
@@ -213,8 +203,6 @@ This Part is not limited or affected by the Trans-Tasman Proceedings Act 2010.
 ## 56DC: Courts (Remote Participation) Act 2010 does not apply to remote appearances under this Part
 
 Nothing in the Courts (Remote Participation) Act 2010 applies to any appearance by video link or telephone conference in accordance with this Part.
-
-.
 
 Section 56Q: add:
 
@@ -236,8 +224,6 @@ Section 369: repeal and substitute:
 
 - **(2)** A judgment given by a Court in Australia to enforce a claim in respect of liability incurred under Part II of the Protection of the Sea (Civil Liability) Act 1981 (Aust) (or any later Australian enactments corresponding to section 345 of this Act) must be treated as a registrable Australian judgment for the purposes of subpart 5 of Part 2 of the Trans-Tasman Proceedings Act 2010.
 
-.
-
 ### Reciprocal Enforcement of Judgments Act 1934 (1934 No 11)
 
 Definition of *Australian tax* in section 2(1): repeal.
@@ -258,9 +244,9 @@ Section 3B(4): omit , not being a judgment of a superior Court or an inferior Co
 
 Section 3B(5): repeal.
 
-Section 6(1)(e): omit “, not being a judgment of a superior Court or an inferior Court of Australia under which Australian tax is payable,”.
+Section 6(1)﻿(e): omit “, not being a judgment of a superior Court or an inferior Court of Australia under which Australian tax is payable,”.
 
-Section 6(3)(a)(vi): repeal.
+Section 6(3)﻿(a)﻿(vi): repeal.
 
 Part 1A: repeal.
 

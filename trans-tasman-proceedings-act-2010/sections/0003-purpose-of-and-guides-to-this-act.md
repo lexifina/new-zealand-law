@@ -40,3 +40,9 @@
 
 - **(6)** Subsections (3) to (5), and the guides to subparts 1 to 8 of Part 2, are by way of explanation only.
   They do not affect any section specified in them.
+
+- **(7)** Part 3 of this Act, which stands apart from Parts 1 and 2, sets out special provisions applying to certain proceedings in the High Court of New Zealand and the Federal Court of Australia.
+
+## History
+
+- Section 3(7): inserted, on 1 March 2017, by section 4 of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
