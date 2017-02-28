@@ -6,9 +6,9 @@
 
   **mistake** means a mistake, whether of law or of fact.
 
-- **(2)** For the purposes of this Act, and without limiting the meaning of the term mistake of law, but subject to section 6(2)(a), a mistake in the interpretation of a document is a mistake of law.
+- **(2)** For the purposes of this Act, and without limiting the meaning of the term mistake of law, but subject to section 6(2)﻿(a), a mistake in the interpretation of a document is a mistake of law.
 
-- **(3)** There is a contract for the purposes of this Act where a contract would have come into existence but for circumstances of the kind described in section 6(1)(a).
+- **(3)** There is a contract for the purposes of this Act where a contract would have come into existence but for circumstances of the kind described in section 6(1)﻿(a).
 
 ## History
 

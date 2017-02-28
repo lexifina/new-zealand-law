@@ -26,7 +26,7 @@
 
   - **(f)** any transaction entered into by any person with intent thereby to diminish, directly or indirectly, the value of that person's own estate and to increase the value of the estate of any other person
 
-  **mistaken contract** means a contract entered into in the circumstances described in section 6(1)(a).
+  **mistaken contract** means a contract entered into in the circumstances described in section 6(1)﻿(a).
 
 ## History
 

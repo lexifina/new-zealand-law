@@ -10,7 +10,7 @@
 
   - **(c)** the law relating to undue influence, fraud, breach of fiduciary duty, or misrepresentation, whether fraudulent or innocent:
 
-  - **(d)** the provisions of the Illegal Contracts Act 1970 or of sections 94A and 94B of the Judicature Act 1908:
+  - **(d)** the provisions of the Illegal Contracts Act 1970 or of sections 74A and 74B of the Property Law Act 2007:
 
   - **(e)** the Frustrated Contracts Act 1944.
 
@@ -18,5 +18,6 @@
 
 ## History
 
+- Section 5(2)﻿(d): amended, on 1 March 2017, by section 7(2) of the Property Law Amendment Act 2016 (2016 No 66).
 - Section 5(3): amended, on 19 December 2002, by section 5(a) of the Contractual Mistakes Amendment Act 2002 (2002 No 78).
 - Section 5(3): amended, on 19 December 2002, by section 5(b) of the Contractual Mistakes Amendment Act 2002 (2002 No 78).
