@@ -16,7 +16,7 @@
 
 - **(3)** If the person is deceased, the notice or other document may be served on or given to that person's personal representatives.
 
-- **(4)** If the person is absent from New Zealand and his or her place of abode or business outside New Zealand is not known to the person by whom the notice or other document is to be served or given, the notice or other document shall (unless it can be served on or given to an agent in New Zealand of the person who is absent from New Zealand) be served or given in such manner as may be directed by an order of a District Court.
+- **(4)** If the person is absent from New Zealand and his or her place of abode or business outside New Zealand is not known to the person by whom the notice or other document is to be served or given, the notice or other document shall (unless it can be served on or given to an agent in New Zealand of the person who is absent from New Zealand) be served or given in such manner as may be directed by an order of the District Court.
 
 - **(5)** Where any notice or other document is sent by post in accordance with subsection (1)﻿(c),—
 
@@ -26,10 +26,12 @@
 
   - **(c)** in proving service, it shall be sufficient to prove that the letter was properly addressed and posted.
 
-- **(6)** Notwithstanding anything in the foregoing provisions of this section, a District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving thereof.
+- **(6)** Notwithstanding anything in the foregoing provisions of this section, the District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving thereof.
 
 - **(7)** This section does not apply to notices or other documents served or given in any proceedings in any court.
 
 ## History
 
 - Section 72A: inserted, on 1 November 1992, by section 30 of the Arms Amendment Act 1992 (1992 No 95).
+- Section 72A(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 72A(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
