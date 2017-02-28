@@ -1,6 +1,6 @@
 # Section 154E: Appeal to District Court
 
-- **(1)** The following persons may appeal to a District Court:
+- **(1)** The following persons may appeal to the District Court:
 
   - **(a)** the person against whom a compliance order is made under section 154:
 
@@ -36,7 +36,7 @@
 
 ### District Courts Rules apply
 
-- **(9)** The rules of procedure under the District Courts Act 1947 apply to the making of an appeal and an application for a stay.
+- **(9)** The rules of procedure under the District Court Act 2016 apply to the making of an appeal and an application for a stay.
 
 ### Powers of District Court
 
@@ -45,3 +45,5 @@
 ## History
 
 - Section 154E: inserted, on 18 September 2012, by section 66 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 154E(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 154E(9): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
