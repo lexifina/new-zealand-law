@@ -6,7 +6,7 @@
 
   - **(a)** default in payment of a penalty or sum in the nature of a penalty other than a penalty in respect of any contract:
 
-  - **(b)** default in payment of any sum recoverable before a District Court under the Summary Proceedings Act 1957, or otherwise than under the District Courts Act 1947:
+  - **(b)** default in payment of any sum recoverable before the District Court under the Summary Proceedings Act 1957, or otherwise than under the District Court Act 2016:
 
   - **(c)** default by a trustee or person acting in a fiduciary capacity, and ordered to pay by a Court having jurisdiction in the matter any sum in his possession or control:
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 3(2)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 3(2)(b): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 3(2)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 3(2)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
