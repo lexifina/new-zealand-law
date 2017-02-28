@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
+Senior Courts Act 2016 (2016 No 48): section 183(b)
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 132): section 126
 
 Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): section 12
@@ -33,6 +37,6 @@ Search and Surveillance Act 2012 (2012 No 24): section 265
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Insurance (Prudential Supervision) Act Commencement Order (No 2) 2010
+Insurance (Prudential Supervision) Act Commencement Order (No 2) 2010
 
 Insurance (Prudential Supervision) Act Commencement Order 2010

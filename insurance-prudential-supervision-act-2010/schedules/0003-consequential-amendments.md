@@ -8,13 +8,9 @@ Paragraph (a) of the definition of **financial institution** in section 2(1): re
 
 - **(a)** an insurer that issues, or is liable under, life policies within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010; and includes any branch, division, or office of that insurer; and
 
-.
-
 Section 2(1): insert in its appropriate alphabetical order:
 
 **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
-
-.
 
 Section 39: insert or the Insurance (Prudential Supervision) Act 2010 after this Act.
 
@@ -78,13 +74,9 @@ Section 5: insert in its appropriate alphabetical order:
 
 **life insurance policy** means a life policy within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
-.
-
 Paragraph (a)﻿(xii) of the definition of **financial institution** in section 5: repeal and substitute:
 
 - **(xii)** issuing, or undertaking liability under, life insurance policies as an insurer:
-
-.
 
 ### Companies Act 1993 (1993 No 105)
 
@@ -92,13 +84,9 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
-.
-
 Section 223: insert after paragraph (d):
 
 - **(da)** if an amalgamating company is a licensed insurer, a copy of the written approval of the Reserve Bank of New Zealand given under section 44 of the Insurance (Prudential Supervision) Act 2010; and
-
-.
 
 Section 236: insert after subsection (2):
 
@@ -127,8 +115,6 @@ If a licensed insurer may be put into liquidation under or in accordance with th
 Section 241(2)﻿(c): add:
 
 - **(vii)** in the case of a licensed insurer, the Reserve Bank of New Zealand; or
-
-.
 
 Section 258A: repeal and substitute:
 
@@ -164,8 +150,6 @@ Section 373(2)﻿(ma): repeal and substitute:
 
 - **(ma)** section 258A(5) (which relates to the duty of liquidators to report suspected offences):
 
-.
-
 ### Corporations (Investigation and Management) Act 1989 (1989 No 11)
 
 Section 8: repeal and substitute:
@@ -194,21 +178,15 @@ Definition of **approved rating agency** in section 5: repeal and substitute:
 
 **approved rating agency** means a rating agency nominated or approved under the Reserve Bank of New Zealand Act 1989 or section 62 of the Insurance (Prudential Supervision) Act 2010
 
-.
-
 ### Financial Reporting Act 1993 (1993 No 106)
 
 Section 2(1): insert in its appropriate alphabetical order:
 
 **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
-.
-
 Section 4(1): insert after paragraph (d):
 
 - **(da)** every licensed insurer (other than a Lloyd's underwriter within the meaning of the Insurance (Prudential Supervision) Act 2010 or an insurer that is included in a class of insurers that is the subject of an exemption under section 238(1)﻿(b) of that Act):
-
-.
 
 Section 16: insert after subsection (1):
 
@@ -224,21 +202,15 @@ Definition of **life insurance policy** in section 2(1): repeal and substitute:
 
 **life insurance policy** means a life policy within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
-.
-
 Section 3(1)﻿(b): repeal and substitute:
 
 - **(b)** an insurer that issues, or is liable under, life insurance policies:
-
-.
 
 ### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
 
 Section 2: insert in its appropriate alphabetical order:
 
 **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
-
-.
 
 Section 11: insert after subsection (3):
 
@@ -263,8 +235,6 @@ Section 77: add as subsection (2):
 Paragraph (h)﻿(i) of article 2 of Schedule 1: repeal and substitute:
 
 - **(i)** a statutory manager appointed under subpart 4 of Part 4 of the Insurance (Prudential Supervision) Act 2010; or
-
-.
 
 ### Insurance Law Reform Act 1977 (1977 No 14)
 
@@ -293,8 +263,6 @@ New section 12A: insert after section 12:
 - **(4)** Nothing in this section affects the validity of a policy of insurance or of an allotment of shares of a company.
 
 - **(5)** In this section, **company** has the same meaning as in section 2 of the Companies Act 1993.
-
-.
 
 ### Life Insurance Act 1908 (1908 No 105)
 
@@ -326,8 +294,6 @@ Regulation 33(1)﻿(k)﻿(ii): revoke and substitute:
   - **(A)** Life Insurance Fund within the meaning of section 15 of the Life Insurance Act 1908 if the overseas person carries on any other business; or
 
   - **(B)** statutory fund or funds (within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010):
-
-.
 
 ### Securities Regulations 2009 (SR 2009/230)
 

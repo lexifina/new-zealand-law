@@ -1,6 +1,6 @@
 # Section 222: Power to ban certain persons from participating in insurance business
 
-- **(1)** A District Court may, on the application of the Bank, make an order in respect of a person under subsection (2) if the District Court considers that the person—
+- **(1)** The District Court may, on the application of the Bank, make an order in respect of a person under subsection (2) if the District Court considers that the person—
 
   - **(a)** has, in connection with an insurance business, engaged in an act, omission, or course of conduct that constitutes serious wrongdoing and that the person is not a fit and proper person to participate in insurance business in 1 or more of the ways described in subsection (2); or
 
@@ -26,7 +26,7 @@
 
   - **(g)** otherwise participating in an insurance business in any other way (whether paid or unpaid).
 
-- **(3)** Every application to a District Court under this section must be made by an originating application.
+- **(3)** Every application to the District Court under this section must be made by an originating application.
 
 - **(4)** A ban under this section has effect from the date specified in the order even though an appeal may have been lodged under section 224.
 
@@ -43,3 +43,8 @@
 - **(6)** The District Court may make any order in the matter as to costs and otherwise as it thinks fit.
 
 - **(7)** As soon as practicable after an order is made, the Registrar of the District Court must send a copy of the order to the Bank.
+
+## History
+
+- Section 222(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 222(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
