@@ -8,7 +8,7 @@
 
   **court** means the Court Martial Appeal Court constituted by this Act
 
-  **Court of Appeal** means the Court of Appeal of New Zealand constituted under Part 2 of the Judicature Act 1908
+  **Court of Appeal** means the Court of Appeal of New Zealand constituted under Part 3 of the Senior Courts Act 2016
 
   **Court Martial** means the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007
 
@@ -42,6 +42,7 @@
 - Section 2(1) *Army Board*: repealed, on 1 December 1983, by section 208(1) of the Armed Forces Discipline Act 1971 (1971 No 53).
 - Section 2(1) *Army Court Martial*: repealed, on 1 December 1983, by section 208(1) of the Armed Forces Discipline Act 1971 (1971 No 53).
 - Section 2(1) *court*: amended, on 1 July 2009, by section 5(2) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 2(1) *Court of Appeal*: amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 2(1) *Court Martial*: substituted, on 1 July 2009, by section 5(3) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 2(1) *Director of Military Prosecutions*: inserted, on 1 July 2009, by section 5(3) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 2(1) *Judge Advocate General*: inserted, on 1 July 2009, by section 5(3) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).

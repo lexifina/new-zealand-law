@@ -14,7 +14,7 @@
 
 - **(5)** The determination of any question before the court shall be according to the opinion of the majority of the Judges of the court hearing the case.
 
-- **(6)** The court shall be a superior court of record and shall, for the purposes of and subject to the provisions of this Act, have full power to determine, in accordance with this Act, any question necessary to be determined for the purpose of doing justice in any case before the court.
+- **(6)** The court shall be a senior court of record and shall, for the purposes of and subject to the provisions of this Act, have full power to determine, in accordance with this Act, any question necessary to be determined for the purpose of doing justice in any case before the court.
 
 ## History
 
@@ -23,3 +23,4 @@
 - Section 4(2): amended, on 1 July 2009, by section 8 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 4(3): amended, on 1 July 2009, by section 8 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 4(4): amended, on 1 July 2009, by section 8 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 4(6): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
