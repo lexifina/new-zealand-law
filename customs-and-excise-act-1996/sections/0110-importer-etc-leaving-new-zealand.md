@@ -6,4 +6,9 @@
 
 - **(3)** A person liable for the payment of the duty who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
-- **(4)** Section 109 of the District Courts Act 1947 or section 55 of the Judicature Act 1908, as the case may be, extends and applies in relation to a notice under this section as if it were a proceeding for the recovery of duty made in the ordinary course.
+- **(4)** Section 210 of the District Court Act 2016 or section 40 of the Senior Courts Act 2016, as the case may be, extends and applies in relation to a notice under this section as if it were a proceeding for the recovery of duty made in the ordinary course.
+
+## History
+
+- Section 110(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 110(4): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).

@@ -19,7 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2016 (LI 2016/148): clause 3
+Companies Amendment Act 2016 (2016 No 57): section 10
+
+District Court Act 2016 (2016 No 49): section 261
+
+Senior Courts Act 2016 (2016 No 48): section 183(b)
+
+Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2016 (LI 2016/148): clause 3
 
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25):
 Part 1
