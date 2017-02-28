@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Bills of Exchange Amendment Act 2016
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Credit Contracts and Consumer Finance Act 2003 (2003 No 52): section 139

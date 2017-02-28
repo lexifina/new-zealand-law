@@ -148,6 +148,7 @@
 - [Section 94: When noting equivalent to protest](sections/0094-when-noting-equivalent-to-protest.md)
 - [Section 95: Protest when notary not accessible](sections/0095-protest-when-notary-not-accessible.md)
 - [Section 96: Bill drawn at sight to be deemed a bill payable on demand](sections/0096-bill-drawn-at-sight-to-be-deemed-a-bill-payable-on-demand.md)
+- [Section 96A: Actions on other lost negotiable instruments](sections/0096a-actions-on-other-lost-negotiable-instruments.md)
 - [Section 97: Special provision in case of Maori](sections/0097-special-provision-in-case-of-maori.md) *(repealed)*
 - [Section 98: Saving](sections/0098-saving.md)
 
