@@ -48,7 +48,7 @@
 
   - **(a)** no civil or criminal proceedings shall lie against him by reason of his so doing; and
 
-  - **(b)** the issue of the warrant shall not be subject to judicial review under Part 1 of the Judicature Amendment Act 1972 or otherwise.
+  - **(b)** the issue of the warrant shall not be subject to judicial review under the Judicial Review Procedure Act 2016 or otherwise.
 
 - **(7)** Where it is necessary to prove in any proceedings in any court that any person was acting at any time pursuant to an intelligence warrant, it shall not be necessary to produce the warrant to the court, but a certificate by the Attorney-General as to any matters specified in the warrant shall be conclusive evidence as to all such matters so certified.
 
@@ -83,6 +83,7 @@
 - Section 4A(5): substituted, on 1 September 1999, by section 5 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
 - Section 4A(5): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4A(6): amended, on 13 July 2011, by section 7(5) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4A(6)﻿(b): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 4A(7): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4A(10): added, on 1 April 1999, by section 3(8) of the New Zealand Security Intelligence Service Amendment Act 1999 (1999 No 14).
 - Section 4A(10): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).

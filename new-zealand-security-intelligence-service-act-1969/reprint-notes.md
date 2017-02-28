@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Judicial Review Procedure Act 2016 (2016 No 50): section 24
+
 New Zealand Security Intelligence Service Amendment Act 2014
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123
