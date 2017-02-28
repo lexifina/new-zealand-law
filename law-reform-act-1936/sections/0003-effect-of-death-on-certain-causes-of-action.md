@@ -42,10 +42,10 @@
 ## History
 
 - Section 3(1) proviso: replaced, on 3 October 1975, by section 6(2) of the Domestic Actions Act 1975 (1975 No 53).
-- Section 3(2)(b): repealed, on 3 October 1975, by section 6(3) of the Domestic Actions Act 1975 (1975 No 53).
-- Section 3(2)(d): inserted, on 2 September 1996, by section 2(1) of the Law Reform Amendment Act 1996 (1996 No 130).
-- Section 3(3)(b): amended, on 1 January 1952, by section 35(2) of the Limitation Act 1950 (1950 No 65).
-- Section 3(3)(b) proviso: inserted, on 26 October 1955, by section 2(1) of the Law Reform Amendment Act 1955 (1955 No 73).
+- Section 3(2)﻿(b): repealed, on 3 October 1975, by section 6(3) of the Domestic Actions Act 1975 (1975 No 53).
+- Section 3(2)﻿(d): inserted, on 2 September 1996, by section 2(1) of the Law Reform Amendment Act 1996 (1996 No 130).
+- Section 3(3)﻿(b): amended, on 1 January 1952, by section 35(2) of the Limitation Act 1950 (1950 No 65).
+- Section 3(3)﻿(b) proviso: inserted, on 26 October 1955, by section 2(1) of the Law Reform Amendment Act 1955 (1955 No 73).
 - Section 3(3A): inserted, on 26 October 1955, by section 2(2) of the Law Reform Amendment Act 1955 (1955 No 73).
 - Section 3(3A): amended, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
 - Section 3(6): repealed, on 1 January 1971, by section 171(1) of the Insolvency Act 1967 (1967 No 54).

@@ -24,10 +24,11 @@
 
   - **(b)** render enforceable any agreement for indemnity which would not have been enforceable if this section had not been passed.
 
-- **(5)** Section 94 of the Judicature Act 1908 shall not hereafter apply with respect to any action or other proceeding to which this Part applies.
+- **(5)** Section 99 of the District Court Act 2016 shall not hereafter apply with respect to any action or other proceeding to which this Part applies.
 
 ## History
 
-- Section 17(1)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 17(1)(c): amended, on 1 January 1952, by section 35(2) of the Limitation Act 1950 (1950 No 65).
-- Section 17(1A): repealed, on 23 October 1963, by section 9(2)(b) of the Matrimonial Property Act 1963 (1963 No 72).
+- Section 17(1)﻿(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 17(1)﻿(c): amended, on 1 January 1952, by section 35(2) of the Limitation Act 1950 (1950 No 65).
+- Section 17(1A): repealed, on 23 October 1963, by section 9(2)﻿(b) of the Matrimonial Property Act 1963 (1963 No 72).
+- Section 17(5): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).

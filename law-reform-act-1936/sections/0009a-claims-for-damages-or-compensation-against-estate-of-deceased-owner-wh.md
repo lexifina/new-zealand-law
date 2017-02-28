@@ -25,7 +25,7 @@
 ## History
 
 - Section 9A: inserted, on 24 October 1957, by section 2 of the Law Reform Amendment Act 1957 (1957 No 59).
-- Section 9A(1)(b): amended, on 1 January 1971, pursuant to section 84(1) of the Administration Act 1969 (1969 No 52).
+- Section 9A(1)﻿(b): amended, on 1 January 1971, pursuant to section 84(1) of the Administration Act 1969 (1969 No 52).
 - Section 9A(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 9A(4): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 9A(5): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
