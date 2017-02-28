@@ -20,9 +20,9 @@
 
   - **(g)** providing for the keeping and provision of records, reports, information, and returns by permit holders for any purpose under this Act, and prescribing the nature of the records, reports, information, and returns, and the form, manner, and times in or at which they shall be kept or provided:
 
-  - **(ga)** prescribing the information that must be provided under section 90A and the form, manner, and times in or at which that information must be provided:
+  - **(ga)** prescribing the information that must be provided under section 90B and the form, manner, and times in or at which that information must be provided:
 
-  - **(gb)** prescribing the form, manner, and times in or at which the chief executive may publish any or all of the information that must be provided under section 90A:
+  - **(gb)** prescribing the form, manner, and times in or at which the chief executive may publish any or all of the information that must be provided under section 90B:
 
   - **(h)** providing for the keeping by a holder of a permit of cores, specimens, or samples obtained in the course of activities carried out under the permit and for the examination, taking, and retention of such cores, specimens, or samples by authorised persons:
 

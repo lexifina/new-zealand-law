@@ -1,6 +1,6 @@
 # Section 99L: Right of appeal
 
-- **(1)** A permit holder who has made an objection under section 99K may, in accordance with the rules of court, appeal to a District Court against the chief executive's determination of the objection.
+- **(1)** A permit holder who has made an objection under section 99K may, in accordance with the rules of court, appeal to the District Court against the chief executive's determination of the objection.
 
 - **(2)** An appeal must be made not later than 20 working days after the date on which the permit holder is notified of the chief executive's decision under section 99K(6).
 
@@ -10,7 +10,7 @@
 
   - **(b)** specify the amount of any money to be paid by the permit holder to the Crown or to be refunded to the permit holder, as the case may be.
 
-- **(4)** A decision of a District Court under subsection (3) may be appealed to the High Court, but only if—
+- **(4)** A decision of the District Court under subsection (3) may be appealed to the High Court, but only if—
 
   - **(a)** the ground of the appeal is that the decision is erroneous in point of law; or
 
@@ -21,3 +21,5 @@
 ## History
 
 - Section 99L: inserted, on 24 May 2013, by section 52 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 99L(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 99L(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
