@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Judicial Review Procedure Act 2016 (2016 No 50): section 24
+
+Senior Courts Act 2016 (2016 No 48): section 183(b)
+
 Immigration Amendment Act 2015
 
 Immigration Amendment Act 2013

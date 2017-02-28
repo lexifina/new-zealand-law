@@ -346,7 +346,7 @@ In this Act, unless the context otherwise requires,—
 
 **review proceedings** means proceedings—
 
-- **(a)** by way of an application for review under the Judicature Amendment Act 1972; or
+- **(a)** by way of an application for review under the Judicial Review Procedure Act 2016; or
 
 - **(b)** by way of an application for certiorari, mandamus, or prohibition; or
 
@@ -456,6 +456,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *mass arrival group*: inserted, on 19 June 2013, by section 4(1) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 4 *New Zealand* paragraph (c): amended, on 7 May 2015, by section 4(4) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *New Zealand address*: repealed, on 7 May 2015, by section 4(7) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *review proceedings* paragraph (a): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 4 *transit passenger*: inserted, on 6 November 2015, by section 4(5) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *transit period*: replaced, on 6 November 2015, by section 4(6) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *warrant of commitment*: replaced, on 19 June 2013, by section 4(2) of the Immigration Amendment Act 2013 (2013 No 39).

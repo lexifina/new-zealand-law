@@ -8,7 +8,7 @@
 
 - **(2)**
 
-- **(3)** In this section, **statutory power of decision** has the same meaning as in section 3 of the Judicature Amendment Act 1972.
+- **(3)** In this section, **statutory power of decision** has the same meaning as in section 4 of the Judicial Review Procedure Act 2016.
 
 - **(4)** Nothing in this section limits the time for bringing review proceedings challenging the vires of any regulations made under this Act.
 
@@ -16,3 +16,4 @@
 
 - Section 247(1): replaced, on 7 May 2015, by section 62 of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 247(2): repealed, on 7 May 2015, by section 62 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 247(3): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).

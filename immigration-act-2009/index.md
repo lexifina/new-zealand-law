@@ -425,7 +425,7 @@
 - [Section 249A: Applications for appeal and judicial review of Tribunal decision to be lodged together](sections/0249a-applications-for-appeal-and-judicial-review-of-tribunal-decision-to-be.md)
 - [Section 249B: Appeal to Court of Appeal against judicial review of matters within Tribunal’s jurisdiction](sections/0249b-appeal-to-court-of-appeal-against-judicial-review-of-matters-within-tr.md)
 - [Section 250: Certain appeals and review proceedings to be treated as priority fixture](sections/0250-certain-appeals-and-review-proceedings-to-be-treated-as-priority-fixtu.md)
-- [Section 251: Relationship with Judicature Act 1908 and Supreme Court Act 2003](sections/0251-relationship-with-judicature-act-1908-and-supreme-court-act-2003.md)
+- [Section 251: Relationship with Senior Courts Act 2016](sections/0251-relationship-with-senior-courts-act-2016.md)
 
 *General provisions relating to proceedings involving classified information*
 
