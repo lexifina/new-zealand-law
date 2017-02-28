@@ -1084,16 +1084,6 @@ Section 61(3): repeal and substitute:
 
 - **(3)** An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-### Judicature Act 1908 (1908 No 89)
-
-Section 51A: repeal and substitute:
-
-## 51A: Publication of High Court Rules under Legislation Act 2012
-
-- **(1)** The High Court Rules, and any reprint of the High Court Rules, may be published under the Legislation Act 2012 as if the rules were a legislative instrument within the meaning of that Act.
-
-- **(2)** The Legislation Act 2012 applies accordingly to rules published in that way.
-
 ### KiwiSaver Act 2006 (2006 No 40)
 
 Section 65(4): omit laid before the House of Representatives pursuant to the Regulations (Disallowance) Act 1989 and substitute presented to the House of Representatives under section 41 of the Legislation Act 2012.
@@ -2037,6 +2027,8 @@ Section 96(2)﻿(b): omit the Regulations (Disallowance) Act 1989 and substitute
 Section 120(3): repeal and substitute:
 
 - **(3)** A notice under subsection (1)﻿(o) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+
+> Schedule 1: amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 
 > Schedule 1: amended, on 5 December 2013, by section 4(2) of the Legislation Amendment Act 2013 (2013 No 122).
 
