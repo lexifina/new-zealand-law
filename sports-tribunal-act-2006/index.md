@@ -96,7 +96,7 @@
 *Temporary additional functions of Drug Free Sport NZ*
 
 - [Section 53: Additional functions of Agency prior to 1 July 2007](sections/0053-additional-functions-of-agency-prior-to-1-july-2007.md)
-- [Section 54: Use of information and evidence gathered under section 53(1)(a)](sections/0054-use-of-information-and-evidence-gathered-under-section-53-1-a.md)
+- [Section 54: Use of information and evidence gathered under section 53(1)﻿(a)](sections/0054-use-of-information-and-evidence-gathered-under-section-53-1-a.md)
 
 *Transitional provisions for Tribunal*
 

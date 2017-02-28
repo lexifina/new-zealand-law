@@ -10,7 +10,7 @@
 
   - **(d)** that copies of the rules and the material can be purchased, and the location of the place or places at which they can be purchased; and
 
-  - **(e)** if copies of the rules and the material are made available under section 22(1)(c), that the rules and the material are available in other ways, and details of where or how they can be accessed or obtained.
+  - **(e)** if copies of the rules and the material are made available under section 22(1)﻿(c), that the rules and the material are available in other ways, and details of where or how they can be accessed or obtained.
 
 - **(2)** The notice in the *Gazette* need not contain the rules or the material.
 
