@@ -32,4 +32,4 @@
 
   - **(o)** the regulation and good government of the institute in all matters within its powers.
 
-- **(2)** In making any rules under subsection (1)(f) the institute may make rules permitting any branch to charge an annual membership fee not exceeding such amount as shall be stated in those rules.
+- **(2)** In making any rules under subsection (1)﻿(f) the institute may make rules permitting any branch to charge an annual membership fee not exceeding such amount as shall be stated in those rules.

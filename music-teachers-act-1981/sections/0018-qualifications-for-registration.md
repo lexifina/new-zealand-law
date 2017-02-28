@@ -8,8 +8,9 @@
 
   - **(b)** satisfies the board that he is competent to teach in each category of music for which he is applying to be registered; or
 
-  - **(c)** obtains an order of a District Court under section 26 directing that he shall be registered.
+  - **(c)** obtains an order of the District Court under section 26 directing that he shall be registered.
 
 ## History
 
 - Section 18(1): amended, on 8 July 2000, by section 33 of the Education Amendment Act 2000 (2000 No 21).
+- Section 18(2)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

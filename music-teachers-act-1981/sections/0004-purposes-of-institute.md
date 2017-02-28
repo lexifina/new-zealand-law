@@ -1,6 +1,6 @@
 # Section 4: Purposes of institute
 
-The purposes of the institute shall be––
+The purposes of the institute shall be—
 
 - **(a)** to promote the general advancement of music teaching, and the acquisition and dissemination of knowledge and skills connected with music teaching:
 
