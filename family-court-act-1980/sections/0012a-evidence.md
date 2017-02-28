@@ -6,7 +6,7 @@
 
   - **(b)** in a court described in subsection (3).
 
-- **(2)** The Acts referred to in subsection (1)(a) are as follows:
+- **(2)** The Acts referred to in subsection (1)﻿(a) are as follows:
 
   - **(a)** Adoption Act 1955:
 
@@ -24,15 +24,15 @@
 
   - **(h)** Protection of Personal and Property Rights Act 1988.
 
-- **(3)** The courts referred to in subsection (1)(b) are as follows:
+- **(3)** The courts referred to in subsection (1)﻿(b) are as follows:
 
-  - **(a)** a Family Court:
+  - **(a)** the Family Court:
 
-  - **(b)** a District Court that has concurrent jurisdiction with a Family Court:
+  - **(b)** the District Court having concurrent jurisdiction with the Family Court:
 
-  - **(c)** a District Court acting under section 15:
+  - **(c)** the District Court acting under section 15:
 
-  - **(d)** a District Court hearing a proceeding under section 151 of the Children, Young Persons, and Their Families Act 1989:
+  - **(d)** the District Court hearing a proceeding under section 151 of the Children, Young Persons, and Their Families Act 1989:
 
   - **(e)** any other court hearing a proceeding that is—
 
@@ -48,3 +48,4 @@
 ## History
 
 - Section 12A: inserted, on 31 March 2014, by section 5 of the Family Courts Amendment Act 2013 (2013 No 78).
+- Section 12A(3): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -1,10 +1,10 @@
 # Section 11B: Publication of reports of proceedings
 
-- **(1)** Any person may publish a report of proceedings in a Family Court.
+- **(1)** Any person may publish a report of proceedings in the Family Court.
 
 - **(2)** Subsection (1) is subject to subsection (3).
 
-- **(3)** A person may not, without the leave of the court, publish a report of proceedings in a Family Court that includes identifying information where—
+- **(3)** A person may not, without the leave of the court, publish a report of proceedings in the Family Court that includes identifying information where—
 
   - **(a)** a person under the age of 18 years—
 
@@ -57,4 +57,6 @@
 ## History
 
 - Section 11B: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11B(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 11B(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 11B(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

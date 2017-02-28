@@ -1,3 +1,5 @@
-# Family Courts Act 1980: long title
+# Family Court Act 1980: long title
 
-An Act to establish Family Courts as divisions of District Courts, and to provide for the constitution, jurisdiction, powers, and procedures of Family Courts
+Title
+
+> Title: repealed, on 1 March 2017, by section 250 of the District Court Act 2016 (2016 No 49).

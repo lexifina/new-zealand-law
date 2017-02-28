@@ -12,7 +12,7 @@
 
     - **(iii)** section 159 of the Children, Young Persons, and Their Families Act 1989:
 
-    - **(iv)** section 81(1)(b) of the Domestic Violence Act 1995:
+    - **(iv)** section 81(1)﻿(b) of the Domestic Violence Act 1995:
 
     - **(v)** section 162 of the Family Proceedings Act 1980:
 
@@ -26,7 +26,7 @@
 
     - **(iii)** section 160 of the Children, Young Persons, and Their Families Act 1989:
 
-    - **(iv)** section 81(1)(a) of the Domestic Violence Act 1995:
+    - **(iv)** section 81(1)﻿(a) of the Domestic Violence Act 1995:
 
     - **(v)** section 162A of the Family Proceedings Act 1980:
 
@@ -38,7 +38,7 @@
 
   - **(b)** the expenses payable to a lawyer in respect of the lawyer's appointment.
 
-- **(3)** Regulations under subsection (2)(a) may—
+- **(3)** Regulations under subsection (2)﻿(a) may—
 
   - **(a)** prescribe the maximum hourly rate or rates for the fee payable, and different rates may be prescribed depending on—
 
@@ -54,9 +54,9 @@
 
   - **(c)** provide that any rate prescribed under paragraph (a), or any number of hours prescribed under paragraph (b), or both, may be increased by the court in a particular proceeding if the court is satisfied that the increase is justified because of exceptional circumstances.
 
-- **(4)** If no regulations are made under subsection (2)(a) in respect of any lawyer, the fees payable to that lawyer are to be determined by the Registrar of the court.
+- **(4)** If no regulations are made under subsection (2)﻿(a) in respect of any lawyer, the fees payable to that lawyer are to be determined by the Registrar of the court.
 
-- **(5)** Regulations under subsection (2)(b) may prescribe—
+- **(5)** Regulations under subsection (2)﻿(b) may prescribe—
 
   - **(a)** the types of expenses for which a lawyer may claim reimbursement:
 
@@ -90,7 +90,7 @@
 
     - **(ii)** attending as a witness in the proceedings for which the report writer prepared the report.
 
-- **(8)** Regulations under subsection (7)(a) may—
+- **(8)** Regulations under subsection (7)﻿(a) may—
 
   - **(a)** prescribe the maximum hourly rate or rates for the fee payable, and different rates may be prescribed depending on—
 
@@ -110,9 +110,9 @@
 
   - **(c)** provide that any rate prescribed under paragraph (a), or any number of hours prescribed under paragraph (b), or both, may be increased by the court in a particular proceeding if the court is satisfied that the increase is justified because of exceptional circumstances.
 
-- **(9)** If no regulations are made under subsection (7)(a) in respect of any report writer, the fees payable to that report writer are to be determined by the Registrar of the court.
+- **(9)** If no regulations are made under subsection (7)﻿(a) in respect of any report writer, the fees payable to that report writer are to be determined by the Registrar of the court.
 
-- **(10)** Regulations under subsection (7)(b) may prescribe the following:
+- **(10)** Regulations under subsection (7)﻿(b) may prescribe the following:
 
   - **(a)** the types of expenses for which a report writer may claim reimbursement:
 

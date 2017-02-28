@@ -16,7 +16,7 @@
 
   - **(e)** undertake any other task required by or under any other Act.
 
-- **(2)** To facilitate the role set out in subsection (1)(b), the lawyer must meet with the child or young person and, if it is appropriate to do so, ascertain the child's or young person's views on matters affecting the child or young person relevant to the proceedings.
+- **(2)** To facilitate the role set out in subsection (1)﻿(b), the lawyer must meet with the child or young person and, if it is appropriate to do so, ascertain the child's or young person's views on matters affecting the child or young person relevant to the proceedings.
 
 - **(3)** However, subsection (2) does not apply if, because of exceptional circumstances, a Judge directs that it is inappropriate for the lawyer to meet with the child or young person.
 

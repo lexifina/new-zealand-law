@@ -4,14 +4,16 @@
 
 - **(2)** Notwithstanding anything in subsection (1), the fact that a Family Court Judge sits in any particular court shall be conclusive evidence of his authority to do so, and no exercise of any jurisdiction or power by a Family Court Judge shall be questioned on the ground that he was not stationed in the town or authorised to sit in the court where he exercised the jurisdiction or power.
 
-- **(3)** Subject to subsection (4), sittings of a Family Court for the dispatch of its business shall be held on such days and at such times as may be appointed by the Judge exercising the jurisdiction of the court at the place at which the sittings are held.
+- **(3)** Subject to subsection (4), sessions of the Family Court for the dispatch of its business shall be held on such days and at such times as may be appointed by the Judge exercising the jurisdiction of the court at the place at which the sessions are held.
 
-- **(4)** The days appointed for regular sittings of a Family Court shall be subject to the approval of the Principal Family Court Judge.
+- **(4)** The days appointed for regular sessions of the Family Court are subject to the approval of the Principal Family Court Judge.
 
 - **(5)** In exercising his powers under this section, the Principal Family Court Judge shall consult with the Chief District Court Judge.
 
-- **(6)** This section shall be read subject to section 9 of the District Courts Act 1947.
+- **(6)** This section is subject to section 24 of the District Court Act 2016.
 
 ## History
 
-- Section 9(6): inserted, on 2 September 1996, by section 3(2) of the District Courts Amendment Act 1996 (1996 No 119).
+- Section 9(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 9(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 9(6): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

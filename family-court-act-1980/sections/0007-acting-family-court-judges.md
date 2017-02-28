@@ -1,5 +1,14 @@
 # Section 7: Acting Family Court Judges
 
-- **(1)** Whenever by reason of illness, absence from New Zealand, or any other cause the Principal Family Court Judge is prevented from exercising the duties of his office, the Governor-General may, by writing under his hand, appoint one of the Family Court Judges to act as the Principal Family Court Judge until the Principal Family Court Judge resumes his duties.
+- **(1)** The Chief District Court Judge may authorise a Family Court Judge to act in place of the Principal Family Court Judge if—
 
-- **(2)** The Governor-General may at any time during the illness or absence of any Family Court Judge, or for any other temporary purpose, by warrant under his hand, appoint 1 or more District Court Judges (including any Judge appointed pursuant to section 10 of the District Courts Act 1947 and also including any acting District Court Judge appointed pursuant to section 10A of that Act) to be a Family Court Judge or Family Court Judges to hold office for such time as is specified in the warrant.
+  - **(a)** the Principal Family Court Judge is absent for any reason; or
+
+  - **(b)** the office of the Principal Family Court Judge is vacant.
+
+- **(2)** The Governor-General may at any time during the illness or absence of any Family Court Judge, or for any other temporary purpose, by warrant under his hand, appoint 1 or more District Court Judges (including any Judge appointed under section 31 of the District Court Act 2016) to be a Family Court Judge or Family Court Judges to hold office for such time as is specified in the warrant.
+
+## History
+
+- Section 7(1): replaced, on 1 March 2017, by section 4 of the Family Courts Amendment Act 2016 (2016 No 63).
+- Section 7(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

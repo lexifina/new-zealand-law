@@ -1,6 +1,6 @@
 # Section 11A: Attendance at hearings
 
-- **(1)** Unless the Act under which proceedings are brought provides otherwise, the only persons who may attend a hearing of proceedings in a Family Court are as follows:
+- **(1)** Unless the Act under which proceedings are brought provides otherwise, the only persons who may attend a hearing of proceedings in the Family Court are as follows:
 
   - **(a)** officers of the court:
 
@@ -16,7 +16,7 @@
 
   - **(g)** any other persons whom the Family Court Judge permits to be present.
 
-- **(2)** The Family Court Judge must agree to a request under subsection (1)(f) unless the Judge considers there is a good reason why the named support persons should not be permitted to be present.
+- **(2)** The Family Court Judge must agree to a request under subsection (1)﻿(f) unless the Judge considers there is a good reason why the named support persons should not be permitted to be present.
 
 - **(3)** No support persons may help a party conduct his or her case.
 
@@ -26,7 +26,7 @@
 
   - **(b)** an accredited news media reporter:
 
-  - **(c)** a support person whom the Judge permitted to be present under subsection (1)(f).
+  - **(c)** a support person whom the Judge permitted to be present under subsection (1)﻿(f).
 
 - **(5)** Nothing in this section limits any other power of the court—
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 11A: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11A(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

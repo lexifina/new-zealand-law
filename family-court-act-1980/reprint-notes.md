@@ -1,4 +1,4 @@
-# Family Courts Act 1980: reprint notes
+# Family Court Act 1980: reprint notes
 
 ### Reprints notes
 
@@ -18,6 +18,10 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Family Courts Amendment Act 2016
+
+District Court Act 2016 (2016 No 49): sections 249–252, 261
 
 Family Courts Amendment Act 2013
 
@@ -39,13 +43,9 @@ Family Courts Amendment Act 2004
 
 State Sector Amendment Act 2003 (2003 No 41): section 14
 
-District Courts Amendment Act 2002 (2002 No 63): section 4
-
 Property (Relationships) Amendment Act 2001 (2001 No 5): section 64(2)
 
 Family Courts Amendment Act 2000
-
-District Courts Amendment Act 1996 (1996 No 119): section 3(2), (3)
 
 Child Support Act 1991 (1991 No 142): section 247
 
