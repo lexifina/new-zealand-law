@@ -30,7 +30,7 @@
 
   - **(c)** fails to comply with any requirement of a ranger under section 18(1); or
 
-  - **(d)** after being required under section 18(1)(b) to give his or her name and residential address or to produce evidence of any of those particulars,—
+  - **(d)** after being required under section 18(1)﻿(b) to give his or her name and residential address or to produce evidence of any of those particulars,—
 
     - **(i)** gives an untrue or fictitious name or address, or gives such a general description of his or her place of abode as is illusory for the purposes of discovery; or
 

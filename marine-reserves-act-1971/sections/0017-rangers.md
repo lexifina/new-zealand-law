@@ -24,4 +24,4 @@
 - Section 17(6): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 17(6): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
 - Section 17(7): replaced, on 10 April 1990, by section 54 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 17(7): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 17(7): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

@@ -72,11 +72,11 @@ and **sale** and **sold** have corresponding meanings
 
 **use** includes any attempt to use or assistance given or attempted to be given in using.
 
-> Section 2 *area* paragraph (a)(i): amended, on 1 October 1977, by section 33(1) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
+> Section 2 *area* paragraph (a)﻿(i): amended, on 1 October 1977, by section 33(1) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
 
-> Section 2 *area* paragraph (a)(ii): amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+> Section 2 *area* paragraph (a)﻿(ii): amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 
-> Section 2 *area* paragraph (a)(ii): amended, on 1 October 1977, by section 33(1) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
+> Section 2 *area* paragraph (a)﻿(ii): amended, on 1 October 1977, by section 33(1) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
 
 > Section 2 *Board*: inserted, on 10 April 1990, by section 49 of the Conservation Law Reform Act 1990 (1990 No 31).
 

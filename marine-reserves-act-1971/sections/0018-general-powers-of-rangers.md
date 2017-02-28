@@ -12,7 +12,7 @@
 
 - **(2)** The powers of a ranger under this Act shall be exercisable within any marine reserve; and if a ranger is in fresh pursuit of an offender the ranger may, without warrant, apprehend the offender outside a marine reserve and may exercise any power conferred on a ranger by this Act.
 
-- **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply in respect of any entry and search conducted under subsection (1)(d).
+- **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply in respect of any entry and search conducted under subsection (1)﻿(d).
 
 ## History
 

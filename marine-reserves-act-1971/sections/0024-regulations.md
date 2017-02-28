@@ -19,5 +19,5 @@
 ## History
 
 - Section 24(2): inserted, on 10 April 1990, by section 60 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 24(2)(f): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 24(2)(f): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 24(2)﻿(f): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 24(2)﻿(f): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).

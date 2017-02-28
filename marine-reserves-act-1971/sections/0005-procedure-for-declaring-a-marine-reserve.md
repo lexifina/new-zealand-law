@@ -83,14 +83,14 @@
 
 ## History
 
-- Section 5(1)(a): replaced, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
-- Section 5(1)(b): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 5(1)(c)(iiia): inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
-- Section 5(1)(c)(v): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 5(1)(d)(i): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 5(1)(d)(i): amended, on 9 October 1975, by section 2 of the Marine Reserves Amendment Act 1975 (1975 No 90).
-- Section 5(1)(d)(iv): inserted, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
-- Section 5(1)(d)(v): inserted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 5(1)﻿(a): replaced, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 5(1)﻿(b): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 5(1)﻿(c)﻿(iiia): inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
+- Section 5(1)﻿(c)﻿(v): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 5(1)﻿(d)﻿(i): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 5(1)﻿(d)﻿(i): amended, on 9 October 1975, by section 2 of the Marine Reserves Amendment Act 1975 (1975 No 90).
+- Section 5(1)﻿(d)﻿(iv): inserted, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
+- Section 5(1)﻿(d)﻿(v): inserted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 5(2): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
 - Section 5(3): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
 - Section 5(4): amended, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).

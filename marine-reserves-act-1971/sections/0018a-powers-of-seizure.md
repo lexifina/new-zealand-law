@@ -2,7 +2,7 @@
 
 - **(1)** A ranger may seize—
 
-  - **(a)** any vessel or vehicle or other conveyance which he or she believes on reasonable grounds is being or has been used or is intended to be used in the commission of an offence against subsection (1) or subsection (3)(d) of section 18I that involves the taking of marine life:
+  - **(a)** any vessel or vehicle or other conveyance which he or she believes on reasonable grounds is being or has been used or is intended to be used in the commission of an offence against subsection (1) or subsection (3)﻿(d) of section 18I that involves the taking of marine life:
 
   - **(b)** any fishing gear, implement, appliance, material, container, goods, equipment, or thing which he or she believes on reasonable grounds is being or has been used or is intended to be used in the commission of an offence against this Act or any regulations made under this Act:
 

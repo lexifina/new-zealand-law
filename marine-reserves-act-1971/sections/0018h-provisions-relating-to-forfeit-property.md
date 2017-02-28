@@ -14,7 +14,7 @@
 
 - **(2)** The Director-General shall, within 10 working days after the date of any forfeiture under section 255, publicly notify the details of the forfeit property and the rights of persons to apply under this section.
 
-- **(3)** Any person claiming an interest in any forfeit property may, within 35 working days after the date of the forfeiture, apply to a District Court for relief from the effect of forfeiture on that interest.
+- **(3)** Any person claiming an interest in any forfeit property may, within 35 working days after the date of the forfeiture, apply to the District Court for relief from the effect of forfeiture on that interest.
 
 - **(4)** Every application under subsection (2) shall contain sufficient information to identify the interest and the property in which it is claimed, and shall include—
 
@@ -97,3 +97,4 @@
 ## History
 
 - Section 18H: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 18H(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
