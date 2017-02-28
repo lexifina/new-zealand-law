@@ -2,7 +2,7 @@
 
 - **(1)** The prosecutor must, on request by the defendant,—
 
-  - **(a)** allow the defendant to inspect any exhibit in the possession or control of the prosecutor that is specified by the defendant and is referred to in a list of exhibits supplied under section 13(3)(e) or (f), unless subsection (3) applies; and
+  - **(a)** allow the defendant to inspect any exhibit in the possession or control of the prosecutor that is specified by the defendant and is referred to in a list of exhibits supplied under section 13(3)﻿(e) or (f), unless subsection (3) applies; and
 
   - **(b)** if that exhibit is reasonably capable of reproduction, disclose a copy of it to the defendant.
 
@@ -20,4 +20,4 @@
 
   - **(a)** that exhibit is needed for use on an ongoing basis for enforcement purposes; and
 
-  - **(b)** the imposition of conditions under subsection (2)(a) would not enable the inspection to take place without prejudicing ongoing law enforcement.
+  - **(b)** the imposition of conditions under subsection (2)﻿(a) would not enable the inspection to take place without prejudicing ongoing law enforcement.

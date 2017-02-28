@@ -10,7 +10,7 @@
 
     - **(i)** the High Court; or
 
-    - **(ii)** a District Court in a proceeding for a category 3 offence after the defendant elected a jury trial:
+    - **(ii)** the District Court in a proceeding for a category 3 offence after the defendant elected a jury trial:
 
   - **(b)** may, in any other case, be made to the High Court with the leave of that court.
 
@@ -25,5 +25,6 @@
 ## History
 
 - Section 33(3): replaced, on 1 July 2013, by section 5(1) of the Criminal Disclosure Amendment Act 2013 (2013 No 28).
+- Section 33(3)﻿(a)﻿(ii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 33(4): replaced, on 1 July 2013, by section 5(2) of the Criminal Disclosure Amendment Act 2013 (2013 No 28).
 - Section 33(5): replaced, on 1 July 2013, by section 5(2) of the Criminal Disclosure Amendment Act 2013 (2013 No 28).

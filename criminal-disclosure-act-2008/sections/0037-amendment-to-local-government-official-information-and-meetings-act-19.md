@@ -7,5 +7,3 @@ Section 17 of the Local Government Official Information and Meetings Act 1987 is
   - **(i)** for information that could be sought by the defendant under the Criminal Disclosure Act 2008; or
 
   - **(ii)** for information that could be sought by the defendant under that Act and that has been disclosed to, or withheld from, the defendant under that Act:
-
-.

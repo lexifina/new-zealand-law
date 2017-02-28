@@ -20,7 +20,7 @@
 
     - **(i)** proceedings for an offence for which a conviction may be entered, or for an infringement offence; and
 
-    - **(ii)** proceedings before a Youth Court where a child or young person is charged with an offence; and
+    - **(ii)** proceedings before the Youth Court where a child or young person is charged with an offence; and
 
   - **(b)** includes any appeal against conviction or sentence; but
 
@@ -76,7 +76,8 @@
 
 ## History
 
-- Section 6(1) *criminal proceedings* paragraph (c)(i): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 6(1) *criminal proceedings* paragraph (a)﻿(ii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 6(1) *criminal proceedings* paragraph (c)﻿(i): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) *defendant*: repealed, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) *prosecutor* paragraph (b): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) *prosecutor* paragraph (c): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).

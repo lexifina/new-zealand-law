@@ -8,6 +8,4 @@
 
     - **(ii)** for information that could be sought by the defendant under that Act and that has been disclosed to, or withheld from, the defendant under that Act; or
 
-  .
-
 - **(2)** Section 31 of the Privacy Act 1993 is repealed.

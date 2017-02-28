@@ -7,5 +7,3 @@ Section 18 of the Official Information Act 1982 is amended by inserting the foll
   - **(i)** for information that could be sought by the defendant under the Criminal Disclosure Act 2008; or
 
   - **(ii)** for information that could be sought by the defendant under that Act and that has been disclosed to, or withheld from, the defendant under that Act:
-
-.

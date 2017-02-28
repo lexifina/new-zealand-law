@@ -16,6 +16,6 @@
 
   - **(b)** even though the information may be withheld under this Act, the interests protected by the withholding of that information are outweighed by other considerations that make it desirable, in the public interest, to disclose the information.
 
-- **(2)** If the court is satisfied, on an application made under this section, that the defendant is entitled to the disclosure of any particular item of information or type of information, or that any particular item of information or type of information should be disclosed to the defendant under subsection (1)(b), the court may order that the item or type of information be disclosed to the defendant.
+- **(2)** If the court is satisfied, on an application made under this section, that the defendant is entitled to the disclosure of any particular item of information or type of information, or that any particular item of information or type of information should be disclosed to the defendant under subsection (1)﻿(b), the court may order that the item or type of information be disclosed to the defendant.
 
 - **(3)** An order made under this section may be made subject to any conditions that the court considers appropriate.

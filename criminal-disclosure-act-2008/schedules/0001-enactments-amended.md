@@ -10,8 +10,6 @@ Schedule 1: add:
 
 - **(4)** The Criminal Disclosure Act 2008
 
-.
-
 ### Crimes Act 1961 (1961 No 43)
 
 Section 367A(1) to (3) and (5) to (7): repeal.

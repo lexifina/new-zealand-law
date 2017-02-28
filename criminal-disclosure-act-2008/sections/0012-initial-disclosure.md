@@ -12,9 +12,9 @@
 
   - **(d)** a list of the defendant's previous convictions that are known to the prosecutor; and
 
-  - **(e)** a list of any previous offences proved to have been committed by the defendant and of a kind to which section 284(1)(g) of the Children, Young Persons, and Their Families Act 1989 applies, that are known to the prosecutor.
+  - **(e)** a list of any previous offences proved to have been committed by the defendant and of a kind to which section 284(1)﻿(g) of the Children, Young Persons, and Their Families Act 1989 applies, that are known to the prosecutor.
 
-- **(2)** At any time after criminal proceedings are commenced or, in the case of a child or young person who appears in a Youth Court in relation to the commission or possible commission of an offence, at any time after that person's first appearance in the Youth Court, the prosecutor must, if requested by the defendant in writing, as soon as is reasonably practicable disclose the following information to the defendant:
+- **(2)** At any time after criminal proceedings are commenced or, in the case of a child or young person who appears in the Youth Court in relation to the commission or possible commission of an offence, at any time after that person's first appearance in the Youth Court, the prosecutor must, if requested by the defendant in writing, as soon as is reasonably practicable disclose the following information to the defendant:
 
   - **(a)** the names of any witnesses whom the prosecutor intends to call at the hearing or trial; and
 
@@ -48,13 +48,15 @@
 
   - **(a)** the date that is 15 working days after the commencement of criminal proceedings:
 
-  - **(b)** in the case of a child or young person who is required to appear in a Youth Court in relation to the commission or possible commission of an offence, the date on which that person first appears in that court:
+  - **(b)** in the case of a child or young person who is required to appear in the Youth Court in relation to the commission or possible commission of an offence, the date on which that person first appears in that court:
 
   - **(c)** any later date that the court or Registrar allows, on application by the prosecutor, for the purposes of disclosure under this section.
 
 ## History
 
-- Section 12(1)(aa): inserted, on 1 July 2013, by section 4 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
-- Section 12(1)(b): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 12(1)﻿(aa): inserted, on 1 July 2013, by section 4 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 12(1)﻿(b): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 12(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 12(3): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
-- Section 12(4)(a): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 12(4)﻿(a): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 12(4)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

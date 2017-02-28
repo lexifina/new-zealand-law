@@ -12,7 +12,7 @@
 
     - **(ii)** if the defendant so requests, the grounds in support of that reason, unless the giving of those grounds would itself prejudice the interests protected by section 16, 17, or 18 and (in the case of the interests protected by section 18) there is no overriding public interest.
 
-- **(3)** The standard information referred to in subsection (2)(a) is—
+- **(3)** The standard information referred to in subsection (2)﻿(a) is—
 
   - **(a)** a copy of any statement made by a prosecution witness; and
 
@@ -51,5 +51,5 @@
 ## History
 
 - Section 13(1): replaced, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
-- Section 13(7)(a): repealed, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
-- Section 13(7)(b): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 13(7)﻿(a): repealed, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 13(7)﻿(b): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).

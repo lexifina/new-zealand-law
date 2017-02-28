@@ -10,7 +10,7 @@
 
   - **(c)** a copy of any identikit picture or other drawing made by any such witness or from information supplied by that witness.
 
-- **(3)** A Judge may, on the application of the prosecutor, make an order excusing the prosecutor from disclosing to the defendant any information referred to in subsection (2)(a), if the Judge is satisfied that the order is necessary to protect the identification witness or any other person.
+- **(3)** A Judge may, on the application of the prosecutor, make an order excusing the prosecutor from disclosing to the defendant any information referred to in subsection (2)﻿(a), if the Judge is satisfied that the order is necessary to protect the identification witness or any other person.
 
 ## History
 
