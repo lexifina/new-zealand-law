@@ -14,7 +14,7 @@
 
     - **(i)** has been convicted of a sex offence; or
 
-    - **(ii)** has been proved to have committed a sex offence before a Youth Court; and
+    - **(ii)** has been proved to have committed a sex offence before the Youth Court; and
 
   - **(b)** details of that offence, including the type of offence and the date, or approximate date, when that offence was committed; and
 
@@ -22,7 +22,7 @@
 
   - **(d)** whether a conviction for that offence has been quashed; and
 
-  - **(e)** whether a finding of a Youth Court that a sex offence has been committed has been reversed or set aside; and
+  - **(e)** whether a finding of the Youth Court that a sex offence has been committed has been reversed or set aside; and
 
   - **(f)** whether any court has ordered a new trial in relation to the matter; and
 
@@ -45,4 +45,6 @@
 ## History
 
 - Section 85K: inserted, on 26 September 2006, by section 52 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 85K(3)﻿(a)﻿(ii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 85K(3)﻿(e): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 85K(5) *authorised officer of the Police*: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
