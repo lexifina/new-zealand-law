@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): section 42
 
+District Court Act 2016 (2016 No 49): section 261
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
 Maritime Transport Amendment Act 2013 (2013 No 84): section 90
