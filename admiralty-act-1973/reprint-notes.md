@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): section 183(c)
+District Court Act 2016 (2016 No 49): section 261
+
+Senior Courts Act 2016 (2016 No 48): section 183(b), (c)
 
 Supreme Court Act 2003 (2003 No 53): section 48(2)
 
@@ -36,8 +38,6 @@ Civil Aviation Act 1990 (1990 No 98): section 101(1)
 Constitution Act 1986 (1986 No 114): section 29(2)
 
 Legislature Amendment Act 1985 (1985 No 91): section 2(2)
-
-District Courts Amendment Act 1979 (1979 No 125): sections 2(3), 18(2)
 
 Judicature Amendment Act 1979 (1979 No 124): section 12
 
