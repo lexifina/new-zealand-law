@@ -21,7 +21,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Governor-General (Allowance) Order 2017 (LI 2017/10): clause 3
 
-Senior Courts Act 2016 (2016 No 48): section 183(c)
+District Court Act 2016 (2016 No 49): section 261
+
+Senior Courts Act 2016 (2016 No 48): section 183(b)
 
 Governor-General Amendment Act 2015
 
