@@ -21,6 +21,6 @@
 - Section 62(1): replaced, on 4 December 1913, by section 7 of the Land Drainage Amendment Act 1913 (1913 No 31).
 - Section 62(1): amended, on 8 November 1974, by section 2(2) of the Land Drainage Amendment Act 1974 (1974 No 93).
 - Section 62(1A): inserted, on 4 December 1913, by section 7 of the Land Drainage Amendment Act 1913 (1913 No 31).
-- Section 62(1A)(c): inserted, on 10 May 1956, by section 9(1) of the Land Drainage Amendment Act 1956 (1956 No 7).
+- Section 62(1A)﻿(c): inserted, on 10 May 1956, by section 9(1) of the Land Drainage Amendment Act 1956 (1956 No 7).
 - Section 62(2): amended, on 10 May 1956, by section 9(1) of the Land Drainage Amendment Act 1956 (1956 No 7).
 - Section 62(2) proviso: amended, on 1 April 1980, pursuant to section 18(1) of the District Courts Amendment Act 1979 (1979 No 125).

@@ -12,4 +12,4 @@
 
 - Section 11(2): replaced, on 23 November 1967, by section 2 of the Land Drainage Amendment Act 1967 (1967 No 87).
 - Section 11(2A): inserted, on 23 November 1967, by section 2 of the Land Drainage Amendment Act 1967 (1967 No 87).
-- Section 11(3): amended, on 22 October 1952, by section 3(2)(a) of the Land Drainage Amendment Act 1952 (1952 No 47).
+- Section 11(3): amended, on 22 October 1952, by section 3(2)﻿(a) of the Land Drainage Amendment Act 1952 (1952 No 47).
