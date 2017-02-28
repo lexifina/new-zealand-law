@@ -1,6 +1,6 @@
 # Section 318: District Court may order return of seized food or food-related accessory
 
-- **(1)** This section applies when a person applies to a District Court under section 317.
+- **(1)** This section applies when a person applies to the District Court under section 317.
 
 - **(2)** The court may order that—
 
@@ -21,3 +21,7 @@
 - **(5)** The court may impose conditions on an order it makes under subsection (2).
 
 - **(6)** An order under subsection (2) is final and binding on all parties.
+
+## History
+
+- Section 318(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

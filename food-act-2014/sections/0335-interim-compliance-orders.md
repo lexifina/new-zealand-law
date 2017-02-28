@@ -1,6 +1,6 @@
 # Section 335: Interim compliance orders
 
-- **(1)** A District Court may make an interim compliance order without—
+- **(1)** The District Court may make an interim compliance order without—
 
   - **(a)** requiring service under section 332; or
 
@@ -31,3 +31,7 @@
     - **(i)** the application for a compliance order is determined; or
 
     - **(ii)** the interim order is cancelled under section 337.
+
+## History
+
+- Section 335(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

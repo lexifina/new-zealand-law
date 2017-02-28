@@ -1,6 +1,6 @@
 # Section 337: Change or cancellation of interim compliance order or compliance order
 
-- **(1)** A person against whom an interim compliance order has been made without the person having been heard may apply to a District Court to change or cancel the order.
+- **(1)** A person against whom an interim compliance order has been made without the person having been heard may apply to the District Court to change or cancel the order.
 
 - **(2)** The court—
 
@@ -8,7 +8,7 @@
 
   - **(b)** may confirm, change, or cancel the interim compliance order.
 
-- **(3)** A person directly affected by a compliance order may apply to a District Court to change or cancel the order.
+- **(3)** A person directly affected by a compliance order may apply to the District Court to change or cancel the order.
 
 - **(4)** The applicant under subsection (3) must serve notice of the application—
 
@@ -37,3 +37,8 @@
   - **(b)** refuse to change or cancel the compliance order.
 
 - **(7)** The court hearing an application under this section has the same powers under section 334 as the court that heard the original compliance order had under that section.
+
+## History
+
+- Section 337(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 337(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

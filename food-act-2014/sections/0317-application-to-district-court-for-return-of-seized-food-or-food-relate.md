@@ -2,7 +2,7 @@
 
 - **(1)** This section applies when a person claims an interest in food or a food-related accessory that has been seized and detained.
 
-- **(2)** The person may apply to a District Court for an order described in section 318.
+- **(2)** The person may apply to the District Court for an order described in section 318.
 
 - **(3)** The application must—
 
@@ -16,4 +16,9 @@
 
   - **(e)** be dealt with as an originating application; and
 
-  - **(f)** be dealt with under the rules of procedure under the District Courts Act 1947, as modified by paragraphs (a) to (e).
+  - **(f)** be dealt with under the rules of procedure under the District Court Act 2016, as modified by paragraphs (a) to (e).
+
+## History
+
+- Section 317(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 317(3)﻿(f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

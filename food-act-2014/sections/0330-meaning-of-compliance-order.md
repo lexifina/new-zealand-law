@@ -2,7 +2,7 @@
 
 - **(1)** In sections 331 to 342, **compliance order**—
 
-  - **(a)** means an order made by a District Court under this section about anything that, in the court’s opinion, breaches or is likely to breach a requirement of this Act; and
+  - **(a)** means an order made by the District Court under this section about anything that, in the court’s opinion, breaches or is likely to breach a requirement of this Act; and
 
   - **(b)** to avoid doubt, includes an order that has been confirmed or changed under section 337.
 
@@ -35,3 +35,7 @@
   - **(a)** the costs of investigation, supervision, and monitoring; and
 
   - **(b)** the costs of actions required to avoid, remedy, or mitigate the adverse effect.
+
+## History
+
+- Section 330(1)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

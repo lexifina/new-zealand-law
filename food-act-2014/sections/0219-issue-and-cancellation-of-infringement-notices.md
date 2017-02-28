@@ -12,7 +12,7 @@
 
   - **(a)** the interests of justice require cancellation; and
 
-  - **(b)** neither the particulars of a reminder notice nor a notice of hearing relating to the infringement notice has been filed in a District Court.
+  - **(b)** neither the particulars of a reminder notice nor a notice of hearing relating to the infringement notice has been filed in the District Court.
 
 - **(3)** An infringement notice is cancelled by the service of a cancellation notice.
 
@@ -44,3 +44,7 @@
     - **(iii)** the address of the person's last-known place of business.
 
 - **(6)** For the purposes of the Summary Proceedings Act 1957, an infringement notice or a cancellation notice served under subsection (5) is treated as having been served on the person when it was posted.
+
+## History
+
+- Section 219(2)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
