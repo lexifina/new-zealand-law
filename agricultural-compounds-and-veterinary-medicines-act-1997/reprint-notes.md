@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Agricultural Compounds and Veterinary Medicines Amendment Act 2016
 
+District Court Act 2016 (2016 No 49): section 261
+
 Senior Courts Act 2016 (2016 No 48): section 183(c)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
