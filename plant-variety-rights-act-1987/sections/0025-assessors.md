@@ -20,12 +20,18 @@
 
   - **(b)** payment of travelling allowances or expenses in respect of time spent travelling in connection with undertaking services as assessor,—
 
-  as if a District Court is a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+  as if the District Court is a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
 
-- **(5)** Subject to subsection (6), a District Court, after hearing an appeal under section 23, may—
+- **(5)** Subject to subsection (6), the District Court, after hearing an appeal under section 23, may—
 
   - **(a)** confirm the decision appealed against; or
 
   - **(b)** modify or reverse that decision or any part of it.
 
-- **(6)** Nothing in subsection (5) authorises a District Court to review any decision of the Commissioner, or any part of a decision of the Commissioner, if no appeal has been made against that decision or part.
+- **(6)** Nothing in subsection (5) authorises the District Court to review any decision of the Commissioner, or any part of a decision of the Commissioner, if no appeal has been made against that decision or part.
+
+## History
+
+- Section 25(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 25(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 25(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
