@@ -18,10 +18,11 @@
 
 - **(5)** If a person who claims to be entitled to an annuity or payment referred to in this section is dissatisfied with a decision made by an authorised person under subsection (1), he or she may appeal against the decision to the High Court.
 
-- **(6)** The High Court Rules 2016 and sections 74 to 78 of the District Courts Act 1947 apply, with all necessary modifications, to an appeal under subsection (5) as if it were an appeal under section 72 of that Act against a decision of a District Court.
+- **(6)** The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (5) as if it were an appeal under section 124 of that Act.
 
-- **(7)** The provisions of the Judicature Act 1908 relating to appeals to the Court of Appeal against a decision of the High Court apply to an order or a decision of the High Court on an appeal under subsection (5).
+- **(7)** The provisions of the Senior Courts Act 2016 relating to appeals to the Court of Appeal against a decision of the High Court apply to an order or a decision of the High Court on an appeal under subsection (5).
 
 ## History
 
-- Section 46(6): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
+- Section 46(6): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 46(7): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
