@@ -1,6 +1,6 @@
 # Section 186: Where appeal body established by regulations
 
-If regulations under section 187(1)﻿(a) establish a body to dispose of appeals under sections 183 to 188, any party to an appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court and in that case,—
+If regulations under section 187(1)﻿(a) establish a body to dispose of appeals under sections 183 to 188, any party to an appeal to the body who is dissatisfied with any determination of the body may appeal to the District Court and in that case,—
 
 - **(a)** within 14 days after the date of the determination, the appellant must—
 
@@ -15,3 +15,4 @@ If regulations under section 187(1)﻿(a) establish a body to dispose of appeals
 ## History
 
 - Section 186: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 186: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

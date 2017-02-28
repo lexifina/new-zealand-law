@@ -8,7 +8,7 @@
 
     - **(ii)** providing that such appeals are to be made to the Social Security Appeal Authority established by the Social Security Act 1964 as if they were appeals against decisions or determinations under that Act, and providing that sections 12J to 12N, section 12OA, and sections 12P to 12S of that Act apply, with or without modification, to the hearing and disposal of appeals; or
 
-    - **(iii)** providing, if the agency is not the Ministry, that such appeals are to be made to a District Court, and providing that the District Courts Act 1947 and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals; or
+    - **(iii)** providing, if the agency is not the Ministry, that such appeals are to be made to the District Court, and providing that the District Court Act 2016 and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals; or
 
   - **(b)** providing for any other matters contemplated by the provisions of this Part (other than sections 107 to 113), necessary for their administration, or necessary for giving them full effect.
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 136: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 136(1)﻿(a)﻿(iii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

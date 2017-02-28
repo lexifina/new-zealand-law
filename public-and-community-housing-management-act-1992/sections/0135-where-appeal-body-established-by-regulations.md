@@ -1,6 +1,6 @@
 # Section 135: Where appeal body established by regulations
 
-If the agency is not the Ministry and regulations under section 136(1)﻿(a) establish a body to dispose of appeals under sections 132 to 134, any party to any appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court and in that case,—
+If the agency is not the Ministry and regulations under section 136(1)﻿(a) establish a body to dispose of appeals under sections 132 to 134, any party to any appeal to the body who is dissatisfied with any determination of the body may appeal to the District Court and in that case,—
 
 - **(a)** within 14 days after the date of the determination, the appellant must—
 
@@ -15,3 +15,4 @@ If the agency is not the Ministry and regulations under section 136(1)﻿(a) est
 ## History
 
 - Section 135: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 135: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

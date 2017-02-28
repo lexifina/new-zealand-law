@@ -4,7 +4,7 @@
 
   - **(a)** establishing a body to dispose of appeals under section 184, prescribing how its members are to be appointed, and prescribing how it is to hear and dispose of appeals; or
 
-  - **(b)** providing that such appeals are to be made to a District Court, and providing that the District Courts Act 1947 and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals.
+  - **(b)** providing that such appeals are to be made to the District Court, and providing that the District Court Act 2016 and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals.
 
 - **(2)** Any body established under subsection (1)﻿(a) is a statutory board within the meaning of the Fees and Travelling Allowances Act 1951, and every member of it is entitled to—
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 187: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 187(1)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
