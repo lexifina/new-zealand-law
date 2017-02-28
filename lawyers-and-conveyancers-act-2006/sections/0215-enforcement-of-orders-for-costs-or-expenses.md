@@ -6,6 +6,10 @@
 
 - **(3)** The court so named must,—
 
-  - **(a)** where the amount recoverable under the order does not exceed $12,000, be a District Court; and
+  - **(a)** where the amount recoverable under the order does not exceed $12,000, be the District Court; and
 
   - **(b)** in every other case, be the High Court.
+
+## History
+
+- Section 215(3)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

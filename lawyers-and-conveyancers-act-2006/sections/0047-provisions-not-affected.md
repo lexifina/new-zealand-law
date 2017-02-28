@@ -14,7 +14,7 @@ This Part does not limit or affect—
 
 - **(f)** section 40 of the Designs Act 1953; or
 
-- **(g)** section 38 of the Disputes Tribunals Act 1988; or
+- **(g)** section 38 of the Disputes Tribunal Act 1988; or
 
 - **(h)** section 236 of the Employment Relations Act 2000; or
 
@@ -29,5 +29,6 @@ This Part does not limit or affect—
 ## History
 
 - Section 47(b): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 47(g): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 47(j): replaced, on 24 February 2017, by section 8 of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 - Section 47(k): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
