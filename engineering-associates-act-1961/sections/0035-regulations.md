@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 35(2)(d): replaced, on 13 November 1964, by section 4 of the Engineering Associates Amendment Act 1964 (1964 No 52).
-- Section 35(2)(i): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 35(2)﻿(d): replaced, on 13 November 1964, by section 4 of the Engineering Associates Amendment Act 1964 (1964 No 52).
+- Section 35(2)﻿(i): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 35(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

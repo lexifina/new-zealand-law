@@ -19,8 +19,8 @@
 
 - **(9)** Every witness giving evidence or intending to give evidence at any inquiry before the Board shall be entitled in the discretion of the Board to such sum for his expenses and loss of time as the Board may determine, which sum shall be paid out of the funds of the Board:
 
-  provided that the sum which may be so paid to any witness shall not exceed the amount to which he would have been entitled for expenses and loss of time if the inquiry had been a proceeding in a District Court.
+  provided that the sum which may be so paid to any witness shall not exceed the amount to which he would have been entitled for expenses and loss of time if the inquiry had been a proceeding in the District Court.
 
 ## History
 
-- Section 23(9): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 23(9) proviso: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
