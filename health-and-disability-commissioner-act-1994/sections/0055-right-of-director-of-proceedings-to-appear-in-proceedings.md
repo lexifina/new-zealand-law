@@ -6,7 +6,7 @@
 
   - **(b)** in any proceedings in—
 
-    - **(i)** a District Court; or
+    - **(i)** the District Court; or
 
     - **(ii)** the High Court; or
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 55(1)﻿(a): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 55(1)﻿(b)﻿(i): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
