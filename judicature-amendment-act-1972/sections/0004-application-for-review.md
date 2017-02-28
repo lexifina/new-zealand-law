@@ -27,7 +27,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 7 October 1977, by section 13(2)(a) Judicature Amendment Act 1977 (1977 No 32) by omitting the words by motion.
+- Subsection (1) was amended, as from 7 October 1977, by section 13(2)﻿(a) Judicature Amendment Act 1977 (1977 No 32) by omitting the words by motion.
 - Subsection (2A) was inserted, as from 7 October 1977, by section 11(1) Judicature Amendment Act 1977 (1977 No 32).
 - Subsection (5) was amended, as from 7 October 1977, by section 11(2) Judicature Amendment Act 1977 (1977 No 32) by substituting the words if it is satisfied that the applicant is entitled to relief under subsection (1) of this section, may, in addition to or instead of granting any other relief under the foregoing provisions of this section, for the word may.
 - Subsections (5A), (5B) and (5C) were inserted, as from 7 October 1977, by section 11(3) Judicature Amendment Act 1977 (1977 No 32).
