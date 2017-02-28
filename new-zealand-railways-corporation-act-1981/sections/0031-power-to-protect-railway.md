@@ -8,7 +8,7 @@
 
   - **(b)** to remove, lower, or trim to the satisfaction of the Corporation any tree or hedge, or to lower any fence or wall, if in the opinion of the Corporation, the tree, hedge, fence, or wall is likely, by reason of its obstructing the view, to cause danger to the traffic on that or any other railway.
 
-- **(3)** Within 10 days after service of the notice the occupier or owner may apply to a District Court for an order setting aside the notice.
+- **(3)** Within 10 days after service of the notice the occupier or owner may apply to the District Court for an order setting aside the notice.
 
 - **(4)** On the hearing of the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
 
@@ -27,6 +27,7 @@
 ## History
 
 - Section 31(1): amended, on 1 April 1988, by section 3 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
+- Section 31(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 31(5A): inserted, on 16 December 1983, by section 2 of the New Zealand Railways Corporation Amendment Act (No 2) 1983 (1983 No 127).
 - Section 31(7): amended, on 1 April 1988, by section 3 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
 - Section 31(9): added, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
