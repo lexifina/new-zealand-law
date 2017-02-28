@@ -1,6 +1,6 @@
 # Schedule 2: Process for completing water conservation applications partly heard before transition day
 
-*Made under s 5, Schedule 1 cl 6*
+*Made under s 5, Schedule 1 cl 6*
 
 ## Contents
 
