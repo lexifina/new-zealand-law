@@ -1,6 +1,6 @@
 # Section 23: Non-payment of fines or costs
 
-If money payable by a person under section 22(1)(d) or section 22(4) remains unpaid for 60 days or more, the Registration Authority may—
+If money payable by a person under section 22(1)﻿(d) or section 22(4) remains unpaid for 60 days or more, the Registration Authority may—
 
 - **(a)** remove the person's registration; or
 

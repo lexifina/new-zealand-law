@@ -10,9 +10,9 @@
 
   - **(d)** the person must pay a fine not exceeding $5,000.
 
-- **(2)** The Registration Authority may make only 1 type of order in subsection (1) in relation to a case, except that it may impose a fine under subsection (1)(d) in addition to an order under subsection (1)(b) or subsection (1)(c).
+- **(2)** The Registration Authority may make only 1 type of order in subsection (1) in relation to a case, except that it may impose a fine under subsection (1)﻿(d) in addition to an order under subsection (1)﻿(b) or subsection (1)﻿(c).
 
-- **(3)** No fine may be imposed under subsection (1)(d) in relation to an act or omission that constitutes an offence for which the person has been convicted by a court.
+- **(3)** No fine may be imposed under subsection (1)﻿(d) in relation to an act or omission that constitutes an offence for which the person has been convicted by a court.
 
 - **(4)** In any case to which section 21 applies, the Registration Authority may order that the person must pay costs and expenses of, and incidental to, the inquiry by the Authority.
 

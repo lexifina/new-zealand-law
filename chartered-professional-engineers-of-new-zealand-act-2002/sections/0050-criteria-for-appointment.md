@@ -12,8 +12,8 @@
 
 - **(2)** The Minister must—
 
-  - **(a)** recommend persons under subsection (1)(a), (b), and (d) who are knowledgeable about professional engineering; and
+  - **(a)** recommend persons under subsection (1)﻿(a), (b), and (d) who are knowledgeable about professional engineering; and
 
-  - **(b)** in recommending persons under subsection (1)(a), (b), and (d), have regard to the aim that the members collectively represent the range of engineering practices and disciplines; and
+  - **(b)** in recommending persons under subsection (1)﻿(a), (b), and (d), have regard to the aim that the members collectively represent the range of engineering practices and disciplines; and
 
   - **(c)** not recommend a person who is a member of the governing body of the Registration Authority or an employee of the Registration Authority.

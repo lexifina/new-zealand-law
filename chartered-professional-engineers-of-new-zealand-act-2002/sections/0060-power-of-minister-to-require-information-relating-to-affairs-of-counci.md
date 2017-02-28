@@ -8,7 +8,7 @@
 
     - **(i)** the request had been made under section 12 of that Act; and
 
-    - **(ii)** section 9(2)(a) of that Act applied to all persons, whether natural persons or not; and
+    - **(ii)** section 9(2)﻿(a) of that Act applied to all persons, whether natural persons or not; and
 
     - **(iii)** the need to protect the privacy of any person is not outweighed by the Minister's need to have the information in order to discharge the Minister's ministerial duties; or
 

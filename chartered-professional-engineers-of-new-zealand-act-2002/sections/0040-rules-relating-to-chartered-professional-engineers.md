@@ -14,7 +14,7 @@
 
   - **(a)** the form of words, initials, and abbreviations that may be used to represent a person as a chartered professional engineer (without limiting any others that may be used consistently with this Act):
 
-  - **(b)** the form of words, initials, and abbreviations that must be used if the title chartered professional engineer (or words, initials, or abbreviations of that title to which section 7(1)(b) applies) is used in representing qualifications or titles awarded by overseas agencies that are similar to New Zealand professional engineering qualifications or titles:
+  - **(b)** the form of words, initials, and abbreviations that must be used if the title chartered professional engineer (or words, initials, or abbreviations of that title to which section 7(1)﻿(b) applies) is used in representing qualifications or titles awarded by overseas agencies that are similar to New Zealand professional engineering qualifications or titles:
 
 ### Classes of registration of chartered professional engineers
 
@@ -58,7 +58,7 @@
 
 ## History
 
-- Section 40(1)(a): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 40(1)(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 40(2)(ba) heading: inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 40(2)(ba): inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 40(1)﻿(a): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 40(1)﻿(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 40(2)﻿(ba) heading: inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 40(2)﻿(ba): inserted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
