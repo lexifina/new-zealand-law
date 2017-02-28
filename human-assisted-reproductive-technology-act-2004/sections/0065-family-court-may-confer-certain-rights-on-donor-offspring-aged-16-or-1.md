@@ -6,4 +6,8 @@
 
 - **(3)** If satisfied that it is in the best interests of the donor offspring to do so, a Family Court Judge may make an order that requires a named provider or the Registrar-General, or both, to treat, for the purposes of 1 or more of the provisions specified in subsection (2), the donor offspring as a donor offspring who is 18 years old.
 
-- **(4)** Rules may be made under section 16A of the Family Courts Act 1980 relating to the practice and procedure of Family Courts in proceedings under this Act.
+- **(4)** Rules may be made under section 16A of the Family Court Act 1980 relating to the practice and procedure of the Family Court in proceedings under this Act.
+
+## History
+
+- Section 65(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
