@@ -18,7 +18,7 @@
 
 - **(2A)**
 
-- **(3)** If a Family Court or the High Court makes a declaration under section 10(2) or (3), or a Family Court makes a paternity order under the Family Proceedings Act 1980,—
+- **(3)** If the Family Court or the High Court makes a declaration under section 10(2) or (3), or the Family Court makes a paternity order under the Family Proceedings Act 1980,—
 
   - **(a)** the Registrar of the court must forward a copy of the declaration or order, as the case may require, to the Registrar-General for filing in his or her office under this section; and
 
@@ -32,5 +32,6 @@
 - Section 9(2): amended, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(2A): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(3): replaced, on 1 July 2005, by section 11 of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 9(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 9(4): replaced, on 1 September 1995, by section 95 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 - Section 9(4): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

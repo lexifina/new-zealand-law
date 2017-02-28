@@ -10,21 +10,21 @@
 
   - **(d)** in the case of the administration of the estate of any deceased person, inquired from the solicitor (if any) last known to him to have acted for the deceased person in his lifetime whether the solicitor knows of the existence of any claimant.
 
-- **(2)** Compliance with the requirements of section 5A(2)(a) in respect of the estate of any deceased person or any part of such an estate constitutes compliance with the requirements of subsection (1)(b) in respect of the same estate or part thereof unless—
+- **(2)** Compliance with the requirements of section 5A(2)﻿(a) in respect of the estate of any deceased person or any part of such an estate constitutes compliance with the requirements of subsection (1)﻿(b) in respect of the same estate or part thereof unless—
 
-  - **(a)** compliance with the requirements of subsection (1)(b) is material—
+  - **(a)** compliance with the requirements of subsection (1)﻿(b) is material—
 
     - **(i)** because a person other than a parent or child could claim; or
 
     - **(ii)** for any other reason; or
 
-  - **(b)** a period of 3 years or more has elapsed since the requirements of section 5A(2)(a) were complied with.
+  - **(b)** a period of 3 years or more has elapsed since the requirements of section 5A(2)﻿(a) were complied with.
 
-- **(3)** It shall not be necessary for an executor, administrator, or trustee to fulfil the requirements of subsection (1)(c) on more than 1 occasion in respect of the same estate or property:
+- **(3)** It shall not be necessary for an executor, administrator, or trustee to fulfil the requirements of subsection (1)﻿(c) on more than 1 occasion in respect of the same estate or property:
 
   provided that where subsection (3) of section 6 applies, the executor, administrator, or trustee shall, before each distribution subsequent to the first distribution mentioned in that subsection, look through the papers (if any) that have come to his notice in the ordinary course of the administration of the estate or property since the immediately preceding distribution of the estate or property.
 
-- **(4)** It shall not be necessary for an executor, administrator, or trustee to fulfil the requirements of subsection (1)(d) on more than 1 occasion in respect of the same estate.
+- **(4)** It shall not be necessary for an executor, administrator, or trustee to fulfil the requirements of subsection (1)﻿(d) on more than 1 occasion in respect of the same estate.
 
 ## History
 

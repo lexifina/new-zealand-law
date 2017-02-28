@@ -28,15 +28,16 @@
 
     - **(i)** without notice of the existence of a person who is entitled by reason only of this Act and the provisions of the enactments governing the distribution of intestate estates or the provisions of the will, deed, or other document governing the distribution of the estate or property; or
 
-    - **(ii)** after the expiration of any notice under section 6C(1) and without notice of any declaration of paternity made by a Family Court or by the High Court under section 10.
+    - **(ii)** after the expiration of any notice under section 6C(1) and without notice of any declaration of paternity made by the Family Court or by the High Court under section 10.
 
 - **(4)** No action shall lie against an executor, administrator, or trustee for any decision that he makes in applying the proviso to paragraph (b) of subsection (2) if he establishes that in making that decision he acted honestly.
 
 ## History
 
-- Section 7(1)(b): replaced, on 1 October 1978, by section 3(1) of the Status of Children Amendment Act 1978 (1978 No 8).
-- Section 7(1)(c): inserted, on 1 October 1978, by section 3(1) of the Status of Children Amendment Act 1978 (1978 No 8).
+- Section 7(1)﻿(b): replaced, on 1 October 1978, by section 3(1) of the Status of Children Amendment Act 1978 (1978 No 8).
+- Section 7(1)﻿(c): inserted, on 1 October 1978, by section 3(1) of the Status of Children Amendment Act 1978 (1978 No 8).
 - Section 7(2): replaced, on 1 October 1978, by section 3(2) of the Status of Children Amendment Act 1978 (1978 No 8).
 - Section 7(3): inserted, on 1 October 1978, by section 3(2) of the Status of Children Amendment Act 1978 (1978 No 8).
-- Section 7(3)(b)(ii): replaced, on 1 July 2005, by section 10 of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 7(3)﻿(b)﻿(ii): replaced, on 1 July 2005, by section 10 of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 7(3)﻿(b)﻿(ii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 7(4): inserted, on 1 October 1978, by section 3(2) of the Status of Children Amendment Act 1978 (1978 No 8).
