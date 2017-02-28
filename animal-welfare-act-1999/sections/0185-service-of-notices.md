@@ -12,10 +12,15 @@
 
 - **(3)** If the person is deceased, the notice or other document may be served on or given to the person's personal representatives.
 
-- **(4)** If the person is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representatives, the notice or other document must be served or given in such manner as may be directed by an order of a District Court.
+- **(4)** If the person is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representatives, the notice or other document must be served or given in such manner as may be directed by an order of the District Court.
 
 - **(5)** If any such notice or other document is sent to any person by post, it is, unless the contrary is shown, deemed to have been delivered to the person on the 7th day after the day on which it was posted; and in proving the delivery it is sufficient to prove that the letter was properly addressed and posted.
 
-- **(6)** Despite anything in subsections (1) to (5), a District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving of the notice or document.
+- **(6)** Despite anything in subsections (1) to (5), the District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving of the notice or document.
 
 - **(7)** This section does not apply to notices or other documents served or given in any proceedings in any court.
+
+## History
+
+- Section 185(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 185(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

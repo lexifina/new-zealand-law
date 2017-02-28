@@ -14,7 +14,7 @@
 
     - **(ii)** the owner of that animal or those animals cannot be located.
 
-- **(2)** If this section applies, a District Court, on its own motion, or on an application by a constable or an inspector, may make an order authorising—
+- **(2)** If this section applies, the District Court, on its own motion, or on an application by a constable or an inspector, may make an order authorising—
 
   - **(a)** the sale of the animal or animals; or
 
@@ -64,3 +64,4 @@
 
 - Section 136A: inserted, on 1 October 2012, by section 196 of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 136A(1)﻿(a): amended, on 10 May 2015, by section 52 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 136A(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
