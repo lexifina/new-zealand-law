@@ -50,7 +50,7 @@
 
 - **(10)** For the purpose of subsection (1), the Director shall notify any prohibitions or conditions to such persons as he or she considers necessary by such means of communication, whether or not of a permanent nature, as the Director considers appropriate in the circumstances.
 
-- **(11)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 424.
+- **(11)** Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under section 424.
 
 ## History
 
@@ -58,3 +58,4 @@
 - Section 397(2)﻿(b): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(2)﻿(c): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(7): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 397(11): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

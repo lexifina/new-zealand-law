@@ -14,4 +14,8 @@
 
 - **(5)** Where a fee or charge is payable to the Authority or the Director in respect of an application or the provision of a service, the Authority or the Director, as the case may be, may, unless the marine environment would as a result be put at risk, decline to process that application or provide that service until the appropriate fee or charge has been paid, or arrangements acceptable to the Authority or the Director, as the case may be, for payment of the fee or charge have been made.
 
-- **(6)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 424.
+- **(6)** Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under section 424.
+
+## History
+
+- Section 274(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

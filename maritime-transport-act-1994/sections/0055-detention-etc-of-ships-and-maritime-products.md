@@ -32,7 +32,7 @@
 
 - **(6)** The Director shall, if requested by the owner or the person for the time being in charge of a ship detained or a maritime product seized under subsection (1), provide in writing to the owner or that person the reasons for the detention or seizure.
 
-- **(7)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 424.
+- **(7)** Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under section 424.
 
 - **(8)** For the purpose of subsection (1), the Director shall notify any prohibitions or conditions to such persons as he or she considers necessary by such means of communication, whether or not of a permanent nature, as the Director considers appropriate in the circumstances.
 
@@ -46,4 +46,5 @@
 
 ## History
 
+- Section 55(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 55(10): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

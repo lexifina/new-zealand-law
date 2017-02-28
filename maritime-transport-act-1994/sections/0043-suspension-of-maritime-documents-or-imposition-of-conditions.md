@@ -46,7 +46,7 @@
 
 - **(6)** The whole or any part of a maritime document, or the recognition of the whole or any part of a document recognised as a maritime document, may be suspended under this section.
 
-- **(7)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 424.
+- **(7)** Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under section 424.
 
 ## History
 
@@ -54,3 +54,4 @@
 - Section 43(4): replaced, on 23 October 2013, by section 13 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 43(5): substituted, on 9 June 1999, by section 5 of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 43(5A): inserted, on 9 June 1999, by section 5 of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 43(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -30,7 +30,7 @@ In this Part, unless the context otherwise requires,—
 
 **Commissioner** means the Commissioner of Police
 
-**court** means a District Court
+**court** means the District Court
 
 **designated safety, security, or marine environmental duties** means, in relation to a ship, the duties identified as safety, security, or marine environmental duties in any of the following documents:
 
@@ -83,3 +83,4 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 40A: inserted, on 23 October 2013, by section 12 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 40A *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

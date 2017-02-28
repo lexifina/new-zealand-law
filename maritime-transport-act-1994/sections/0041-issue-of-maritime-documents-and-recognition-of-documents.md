@@ -30,6 +30,10 @@
 
 - **(5)** It shall be a condition of every current maritime document issued or recognised by the Director that the holder shall continue to satisfy the fit and proper person criteria specified in subsection (1)﻿(b)﻿(ii).
 
-- **(6)** Where the Director declines to grant an application under section 35, the applicant may appeal against that decision to a District Court under section 424.
+- **(6)** Where the Director declines to grant an application under section 35, the applicant may appeal against that decision to the District Court under section 424.
 
 - **(7)** Nothing in this section applies in respect of any ship, crew, or maritime product in respect of which section 42 applies.
+
+## History
+
+- Section 41(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

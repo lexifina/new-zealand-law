@@ -38,9 +38,10 @@
 
 - **(5)** Subject to any marine protection rules, a marine protection document may be issued or a document may be recognised as a marine protection document, as the case may be, by the Director for such specified period and subject to such conditions as the Director considers appropriate in each particular case.
 
-- **(6)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 424.
+- **(6)** Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under section 424.
 
 ## History
 
 - Section 387(1)﻿(d): repealed, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 387(4): amended, on 1 October 2014, by section 98 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 387(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

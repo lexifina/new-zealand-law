@@ -20,6 +20,10 @@
 
   - **(b)** notify in writing such recognition.
 
-- **(5)** Where the Director declines to grant an application under section 269, the applicant may appeal against that decision to a District Court under section 424.
+- **(5)** Where the Director declines to grant an application under section 269, the applicant may appeal against that decision to the District Court under section 424.
 
 - **(6)** Nothing in this section applies in respect of any ship, crew, or marine protection product in respect of which section 271 applies.
+
+## History
+
+- Section 270(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

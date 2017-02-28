@@ -14,7 +14,7 @@
 
 - **(3)** Any appeal under this section shall be by way of rehearing.
 
-- **(4)** Subject to this section, every such appeal shall be made and determined in accordance with the District Courts Act 1947 and the rules of court made under that Act.
+- **(4)** Subject to this section, every such appeal shall be made and determined in accordance with the District Court Act 2016 and the rules of court made under that Act.
 
 - **(5)** Subject to section 427, the decision of the District Court shall be final.
 
@@ -22,3 +22,4 @@
 
 - Section 425(2)﻿(b)﻿(i): amended, on 23 October 2013, by section 73 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 425(2)﻿(b)﻿(ii): amended, on 23 October 2013, by section 73 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 425(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

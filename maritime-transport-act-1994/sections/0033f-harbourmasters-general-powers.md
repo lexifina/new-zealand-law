@@ -72,8 +72,9 @@
 
   - **(c)** in any case, to an additional penalty under section 409.
 
-- **(7)** Any person affected by a direction given under subsection (1)﻿(c) may appeal against that direction to a District Court under section 424.
+- **(7)** Any person affected by a direction given under subsection (1)﻿(c) may appeal against that direction to the District Court under section 424.
 
 ## History
 
 - Section 33F: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33F(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

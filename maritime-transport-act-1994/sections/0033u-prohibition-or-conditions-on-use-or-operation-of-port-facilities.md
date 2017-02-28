@@ -24,7 +24,7 @@
 
   - **(b)** provide the owner or the person for the time being in charge of the port with the reasons, in writing, for the prohibition or conditions.
 
-- **(5)** A person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 424.
+- **(5)** A person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under section 424.
 
 - **(6)** Every person who, without reasonable excuse, acts in contravention of or fails to comply with any prohibition or condition imposed under this section commits an offence and is liable,—
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 33U: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33U(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
