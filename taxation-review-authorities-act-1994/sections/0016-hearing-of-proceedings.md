@@ -15,10 +15,10 @@
 ## History
 
 - Section 16 heading: substituted, on 26 July 1996 (applying on and after 1 October 1996), by section 4 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 16(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(1)(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 16(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(1)(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 16(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(1)﻿(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 16(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(1)﻿(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 16(2): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(2) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 16(3)(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(3) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 16(3)(b): amended (with effect on 1 April 2008), on 6 October 2009 (applying for the 2008–09 and later income years), by section 859(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 16(3)(b): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(3) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 16(3)﻿(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(3) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 16(3)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009 (applying for the 2008–09 and later income years), by section 859(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 16(3)﻿(b): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(3) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 16(4): amended, on 26 July 1996 (applying on and after 1 October 1996) by section 4(4) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).

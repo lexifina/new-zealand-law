@@ -16,12 +16,13 @@
 
   and the provisions of sections 25 to 29 shall apply accordingly with any necessary modifications.
 
-- **(3)** For the purpose of enforcing any order of an Authority made under this section, a duplicate of the order may be lodged in a District Court, and shall be enforceable in all respects as a final judgment of that court in its civil jurisdiction.
+- **(3)** For the purpose of enforcing any order of an Authority made under this section, a duplicate of the order may be lodged in the District Court, and shall be enforceable in all respects as a final judgment of that court in its civil jurisdiction.
 
 ## History
 
 - Section 22(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 22(1)(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 22(1)(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 22(1)(b): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 22(2)(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 22(1)﻿(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 22(1)﻿(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 22(1)﻿(b): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 22(2)﻿(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 22(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

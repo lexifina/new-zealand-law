@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 26(1)(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 12(1)(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 26(1)(b): repealed, on 26 July 1996 (applying on and after 1 October 1996), by section 12(1)(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 26(1)﻿(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 12(1)﻿(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 26(1)﻿(b): repealed, on 26 July 1996 (applying on and after 1 October 1996), by section 12(1)﻿(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 26(8): added, on 26 July 1996 (applying on and after 1 October 1996), by section 12(2) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).

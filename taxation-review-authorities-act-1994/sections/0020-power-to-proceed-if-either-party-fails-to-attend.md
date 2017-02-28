@@ -13,9 +13,9 @@
 
 ## History
 
-- Section 20(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 6(1)(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 20(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 6(1)(c) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 20(1)(b): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 6(1)(c) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 20(1)(c): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 6(1)(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 20(1)(c): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 6(1)(c) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 20(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 6(1)﻿(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 20(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 6(1)﻿(c) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 20(1)﻿(b): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 6(1)﻿(c) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 20(1)﻿(c): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 6(1)﻿(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 20(1)﻿(c): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 6(1)﻿(c) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 20(2): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 20(2) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).

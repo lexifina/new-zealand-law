@@ -17,5 +17,5 @@
 ## History
 
 - Section 6(3): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 6(4)(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 2(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 6(4)(b): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 2(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 6(4)﻿(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 2(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 6(4)﻿(b): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 2(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).

@@ -8,4 +8,4 @@
 
 - **(4)** Every Authority shall be appointed by the Governor-General on the recommendation of the Minister of Justice.
 
-- **(5)** No person shall be deemed to be employed in the service of Her Majesty for the purposes of the State Sector Act 1988 or the Government Superannuation Act 1956 by reason only of the person being an Authority.
+- **(5)** No person shall be deemed to be employed in the service of Her Majesty for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of the person being an Authority.
