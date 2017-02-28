@@ -36,7 +36,7 @@
 
   - **(a)** the constitution of a flat-owning or office-owning company; or
 
-  - **(b)** the lease of any dwellinghouse in a cross-lease complex; or
+  - **(b)** the lease of any dwellinghouse in a cross-lease complex.
 
   - **(c)**
 

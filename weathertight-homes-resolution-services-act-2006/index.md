@@ -212,7 +212,7 @@
 - [Section 122: Exclusion of liability](sections/0122-exclusion-of-liability.md)
 - [Section 123: Regulations](sections/0123-regulations.md)
 - [Section 124: Notifications to territorial authorities for land information memorandum purposes](sections/0124-notifications-to-territorial-authorities-for-land-information-memorand.md)
-- [Section 125: Rules of Court: District Courts](sections/0125-rules-of-court-district-courts.md)
+- [Section 125: Rules of Court: District Court](sections/0125-rules-of-court-district-court.md)
 
 ### Part 1A: Financial assistance package
 

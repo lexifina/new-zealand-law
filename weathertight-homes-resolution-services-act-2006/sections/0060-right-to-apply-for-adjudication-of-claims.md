@@ -18,7 +18,7 @@
 
   - **(b)** proceedings initiated by the claimant (including by way of counterclaim) by way of—
 
-    - **(i)** proceedings in a court or a Disputes Tribunal; or
+    - **(i)** proceedings in a court or the Disputes Tribunal; or
 
     - **(ii)** proceedings under section 177 of the Building Act 2004.
 
@@ -35,3 +35,7 @@
   - **(a)** the claimant has a full assessor's report in respect of the claim; or
 
   - **(b)** the work needed to make the dwellinghouse concerned weathertight and repair the damage in respect of which the claim is brought has been done, and the claimant holds receipts for all payments required to be made for that work.
+
+## History
+
+- Section 60(5)﻿(b)﻿(i): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

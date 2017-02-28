@@ -30,7 +30,7 @@
 
   - **(d)** the work needed to make weathertight the dwellinghouses and common areas in the multi-unit complex (both in relation to the deficiencies that enabled the damage to occur and in relation to any deficiencies that are likely in future to enable damage to be caused to dwellinghouses or common areas by water penetrating them); and
 
-  - **(e)** the estimated cost of the work referred to in paragraphs (c) and (d)); and
+  - **(e)** the estimated cost of the work referred to in paragraphs (c) and (d); and
 
   - **(f)** the persons who should be parties to the claim.
 

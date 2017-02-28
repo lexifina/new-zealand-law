@@ -106,9 +106,13 @@ In any adjudication the tribunal may, if it thinks fit, dispense with any eviden
 
 ## 15: Discovery
 
-- **(1)** The tribunal may, in relation to discovery, make any order that a District Court may make under section 56A or 56B of the District Courts Act 1947; and those sections apply accordingly with all necessary modifications.
+- **(1)** The tribunal may, in relation to discovery, make any order that the District Court may make under section 105 or 106 of the District Court Act 2016; and those sections apply accordingly with all necessary modifications.
 
-- **(2)** Every application for an order under section 56A or 56B of the District Courts Act 1947 (as applied by subclause (1)) is to be dealt with in accordance with regulations made under this Act.
+- **(2)** Every application for an order under section 105 or 106 of the District Court Act 2016 (as applied by subclause (1)) is to be dealt with in accordance with regulations made under this Act.
+
+> Schedule 3 clause 15(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+
+> Schedule 3 clause 15(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 
 ## 16: Power to award interest
 

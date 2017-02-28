@@ -48,7 +48,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** a High Court; or
 
-- **(b)** a District Court, if the amount claimed or in issue does not exceed the amount to which the jurisdiction of the District Court is limited in civil cases
+- **(b)** the District Court, if the amount claimed or in issue does not exceed the amount to which the jurisdiction of the District Court is limited in civil cases
 
 **cross-lease complex** means a complex containing dwellinghouses held under the arrangement commonly referred to as a cross-lease title
 
@@ -58,7 +58,7 @@ In this Act, unless the context otherwise requires,—
 
 **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act (except any justice provisions)
 
-**Disputes Tribunal** means a Disputes Tribunal established under section 4 of the Disputes Tribunals Act 1988
+**Disputes Tribunal** means the Disputes Tribunal established under section 4 of the Disputes Tribunal Act 1988
 
 **dwellinghouse**—
 
@@ -213,7 +213,9 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 8 *civil proceedings* paragraph (b): amended, on 23 July 2011, by section 6 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 8 *court of competent jurisdiction* paragraph (b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 8 *damages*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
+- Section 8 *Disputes Tribunal*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 8 *general damages*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 *mental distress*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 *relevant mental distress*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
