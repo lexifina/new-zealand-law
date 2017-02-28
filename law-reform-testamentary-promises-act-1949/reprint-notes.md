@@ -19,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): section 183(c)
+District Court Act 2016 (2016 No 49): section 261
 
 Succession (Homicide) Act 2007 (2007 No 95): section 17
 
