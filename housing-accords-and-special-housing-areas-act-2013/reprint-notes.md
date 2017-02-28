@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Judicial Review Procedure Act 2016 (2016 No 50): section 24
+
 Housing Legislation Amendment Act 2016 (2016 No 41):
 Part 1
 
