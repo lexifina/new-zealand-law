@@ -1,6 +1,6 @@
 # Section 10: District Court may order removal of abandoned submarine cable or pipeline
 
-- **(1)** On the application of the Minister, a District Court may order that a submarine cable or submarine pipeline, or part of the cable or pipeline, that, in its opinion,—
+- **(1)** On the application of the Minister, the District Court may order that a submarine cable or submarine pipeline, or part of the cable or pipeline, that, in its opinion,—
 
   - **(a)** is unlikely to be used again; and
 
@@ -13,3 +13,7 @@
   - **(a)** carry out all or any part of the work ordered to be carried out, and do all things incidental to the work; and
 
   - **(b)** recover the costs for carrying out the work referred to in paragraph (a) from the owner of the submarine cable or submarine pipeline, as the case may be, as a debt due to the Crown.
+
+## History
+
+- Section 10(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -8,11 +8,11 @@
 
   - **(b)** a person who did not acquire his or her interest in the property in good faith and who knew or had reason to believe at the time of the acquisition that the property was or would be involved in the commission of the offence in respect of which the property has been forfeited.
 
-- **(3)** Where the property forfeited under section 31(1) does not exceed $200,000 in value, the application shall be by way of originating application made to, and filed in, the office of the District Court that ordered the forfeiture.
+- **(3)** Where the property forfeited under section 31(1) does not exceed $350,000 in value, the application shall be by way of originating application made to, and filed in, the office of the District Court that ordered the forfeiture.
 
-- **(4)** Except as modified by subsection (3), the rules relating to the practice and procedure of District Courts for the time being in force under the District Courts Act 1947 apply with respect to every such application made to the District Court that ordered the forfeiture.
+- **(4)** Except as modified by subsection (3), the rules relating to the practice and procedure of the District Court for the time being in force under the District Court Act 2016 apply with respect to every such application made to the District Court that ordered the forfeiture.
 
-- **(5)** Where the property forfeited under section 31(1) exceeds $200,000 in value, the application shall be by way of originating application made to the High Court and the High Court Rules 2016 apply with respect to every such application.
+- **(5)** Where the property forfeited under section 31(1) exceeds $350,000 in value, the application shall be by way of originating application made to the High Court and the High Court Rules 2016 apply with respect to every such application.
 
 - **(6)** If the court is satisfied that—
 
@@ -34,4 +34,7 @@
 
 ## History
 
+- Section 32(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 32(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 32(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 32(5): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).

@@ -12,10 +12,14 @@
 
   - **(a)** the property may be reseized at any time at the direction of the Minister; and
 
-  - **(b)** the Minister may, in the case of failure to comply with the conditions of a bond, apply to a District Court for an order for estreat of the bond.
+  - **(b)** the Minister may, in the case of failure to comply with the conditions of a bond, apply to the District Court for an order for estreat of the bond.
 
 - **(3)** If the Minister applies for an order for estreat of the bond, the Registrar shall fix a time and place for the hearing of the application, and shall, not less than 14 days before the time fixed, cause to be served on every person bound by the bond a notice of the time and place so fixed.
 
 - **(4)** If, on the hearing of the application, it is proved to the satisfaction of the court that a condition of the bond has not been kept, the court may make an order to estreat the bond to such an amount as it thinks fit to any person bound by the bond on whom notice is proved to have been served in accordance with subsection (3).
 
 - **(5)** A penalty payable under subsection (4) is recoverable as if it were a fine.
+
+## History
+
+- Section 25(2)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
