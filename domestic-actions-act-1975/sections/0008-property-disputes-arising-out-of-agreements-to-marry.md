@@ -22,11 +22,11 @@
 
 - **(6)** Where any property in dispute is a gift from a third party and the court is satisfied that the third party does not wish the gift to be returned to him, the court may make such orders with respect to that property as appear just in all the circumstances, but without taking into account or attempting to ascertain or apportion responsibility for the termination of the agreement.
 
-- **(7)** An order made under this section shall be subject to appeal in the same way as an order made by a District Court or the High Court in an action in a District Court or in the High Court, respectively, would be.
+- **(7)** An order made under this section shall be subject to appeal in the same way as an order made by the District Court or the High Court in an action in the District Court or in the High Court, respectively, would be.
 
 - **(8)** Nothing in this section shall limit or affect the right of any person to bring an action for money had and received.
 
 ## History
 
-- Section 8(7): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 8(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 8(7): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
