@@ -4,9 +4,9 @@
 
 - **(2)** The appeal is to—
 
-  - **(a)** the nearest District Court if a District Court had jurisdiction to hear the dispute as a court of first instance; or
+  - **(a)** the District Court if the District Court had jurisdiction to hear the dispute as a court of first instance; or
 
-  - **(b)** in the case of a dispute referred to a District Court under section 66(3), the High Court; or
+  - **(b)** in the case of a dispute referred to the District Court under section 66(3), the High Court; or
 
   - **(c)** the High Court in any other case.
 
@@ -17,3 +17,8 @@
 - **(5)** The appeal must be filed in the appropriate court within 20 working days after the disputes panel has made the decision.
 
 - **(6)** The decision of the court hearing the appeal is final, and there is no further appeal.
+
+## History
+
+- Section 75(2)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 75(2)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

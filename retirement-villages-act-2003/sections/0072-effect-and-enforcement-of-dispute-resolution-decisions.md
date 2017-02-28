@@ -10,8 +10,12 @@
 
   - **(a)** has effect and is enforceable as if it were an order of—
 
-    - **(i)** the District Court if a District Court had jurisdiction to hear the dispute as a court of first instance; or
+    - **(i)** the District Court if the District Court had jurisdiction to hear the dispute as a court of first instance; or
 
     - **(ii)** the High Court in any other case:
 
   - **(b)** if it is an order to pay money, creates a judgment debt.
+
+## History
+
+- Section 72(4)﻿(a)﻿(i): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -6,6 +6,10 @@
 
 - **(3)** Nothing in section 82 or section 83 limits or affects the Illegal Contracts Act 1970.
 
-- **(4)** For the purposes of sections 81 and 82, a reference to **court** includes a reference to a District Court and also, for the purposes of section 82, a Disputes Tribunal.
+- **(4)** For the purposes of sections 81 and 82, a reference to **court** includes a reference to the District Court and also, for the purposes of section 82, the Disputes Tribunal.
 
 - **(5)** Nothing in section 82 or section 83 affects section 317 of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+
+## History
+
+- Section 84(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
