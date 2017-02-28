@@ -22,7 +22,7 @@
 
   - **(e)** knowledge and use of the Māori language enhance the lives of iwi and Māori:
 
-  - **(f)** knowledge and use of the Māori language are sustained though transmission of the language from generation to generation among whānau and by daily communication in the community:
+  - **(f)** knowledge and use of the Māori language are sustained through transmission of the language from generation to generation among whānau and by daily communication in the community:
 
 ### Māori language and the Crown
 

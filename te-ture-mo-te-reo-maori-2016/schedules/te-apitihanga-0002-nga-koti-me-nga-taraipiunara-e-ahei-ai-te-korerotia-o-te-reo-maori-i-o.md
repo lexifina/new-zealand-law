@@ -10,13 +10,13 @@ Te Kōti Pīra o Aotearoa
 
 Te Kōti Teitei
 
-Ngā Kōti ā-Rohe
+Te Kōti ā-Rohe
 
 Te Kōti Taiao o Aotearoa
 
 Te Kōti Take ā-mahi o Aotearoa
 
-Ngā Kōti ā-Whānau
+Te Kōti ā-Whānau
 
 Ngā Kōti Taitamariki, Taiohi hoki
 
@@ -36,4 +36,4 @@ Te Taraipiunara Mana Tangata
 
 Te Taraipiunara Retihanga
 
-Ngā Rōpū Wawao Tautohe
+Te Rōpū Wawao Tautohe

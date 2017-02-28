@@ -10,21 +10,23 @@ The Court of Appeal
 
 The High Court
 
-District Courts
+The District Court
 
 The Environment Court
 
 The Employment Court
 
-Family Courts
+The Family Court
 
 Children and Young Persons Courts
 
-Youth Courts
+The Youth Court
 
 The Māori Land Court
 
 The Māori Appellate Court
+
+> Schedule 2 Part A: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 
 ### Part B: Tribunals
 
@@ -36,4 +38,6 @@ The Human Rights Review Tribunal
 
 The Tenancy Tribunal
 
-Disputes Tribunals
+The Disputes Tribunal
+
+> Schedule 2 Part B: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
