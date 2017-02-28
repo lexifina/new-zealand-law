@@ -10,7 +10,7 @@
 
 - **(4A)** Any Judge of the High Court may, on the application of the appellant or intending appellant,—
 
-  - **(a)** review a decision of a District Court to refuse to extend the time allowed for lodging an appeal under section 68, and confirm the decision or reverse it and allow any extension of time that he or she thinks fit:
+  - **(a)** review a decision of the District Court to refuse to extend the time allowed for lodging an appeal under section 68, and confirm the decision or reverse it and allow any extension of time that he or she thinks fit:
 
   - **(b)** in any other case, extend any time allowed for lodging an appeal under section 68.
 
@@ -22,3 +22,4 @@
 
 - Section 69(4): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 69(4A): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 69(4A)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

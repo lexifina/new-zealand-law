@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Parole (Electronic Monitoring of Offenders) Amendment Act 2016
 
 Returning Offenders (Management and Information) Act 2015 (2015 No 112): section 35
