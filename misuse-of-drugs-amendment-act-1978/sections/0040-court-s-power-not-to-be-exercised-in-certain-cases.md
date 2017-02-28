@@ -6,8 +6,8 @@
 
   - **(b)** In respect of any money or assets in relation to which the power has been previously exercised by any Court.
 
-- **(2)** The powers conferred by sections 38 and 39(1) of this Act shall not be exercised by any District Court so as to impose a fine greater than the maximum prescribed by section 6(3) of the principal Act.
+- **(2)** The powers conferred by sections 38 and 39(1) of this Act shall not be exercised by the District Court so as to impose a fine greater than the maximum prescribed by section 6(3) of the principal Act.
 
 ## History
 
-- The words District Court were substituted, as from 1 April 1980, for the words Magistrate's Court pursuant to section 18(1) District Courts Amendment Act 1979 (1979 No 125).
+- Section 40(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -23,4 +23,4 @@
 ## History
 
 - Sections 13A to 13M (and the preceding heading Internal concealment) were inserted, as from 1 October 1985, by section 2 Misuse of Drugs Amendment Act 1985 (1985 No 130).
-- Subsection (1)(a) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27), by substituting the words Chief Executive of the New Zealand Customs Service for the words Comptroller of Customs.
+- Subsection (1)﻿(a) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27), by substituting the words Chief Executive of the New Zealand Customs Service for the words Comptroller of Customs.

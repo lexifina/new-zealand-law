@@ -51,5 +51,5 @@
 ## History
 
 - Sections 13A to 13M (and the preceding heading Internal concealment) were inserted, as from 1 October 1985, by section 2 Misuse of Drugs Amendment Act 1985 (1985 No 130).
-- Subsection (2)(ca) was inserted, as from 22 June 2005, by section 27(1) Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Subsection (2)﻿(ca) was inserted, as from 22 June 2005, by section 27(1) Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Subsection (5) was amended, as from 22 June 2005, by section 27(2) Misuse of Drugs Amendment Act 2005 (2005 No 81) by inserting the words or paragraph (ca) after the words or paragraph (c).

@@ -12,6 +12,8 @@ This eprint is not an official version of the legislation under section 18 of th
 
 ### 3: Amendments incorporated in this eprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Misuse of Drugs Amendment Act 1978 Amendment Act 2015
 
 Search and Surveillance Act 2012 (2012 No 24): section 334

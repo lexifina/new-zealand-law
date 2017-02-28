@@ -12,7 +12,7 @@
 
   **Drug dealing offence** means,
 
-  - **(a)** In sections 30, 34, 38 to 41, 43, and 47, any offence against section 12C(1)(a) of the principal Act:
+  - **(a)** In sections 30, 34, 38 to 41, 43, and 47, any offence against section 12C(1)﻿(a) of the principal Act:
 
   - **(b)** Any offence against section 6 of the principal Act—
 

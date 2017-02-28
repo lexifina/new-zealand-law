@@ -6,7 +6,7 @@
 
 - **(3)** In subsection (2), **Registrar**—
 
-  - **(a)** means any Registrar of the High Court or a District Court; and
+  - **(a)** means any Registrar of the High Court or the District Court; and
 
   - **(b)** includes any Deputy Registrar.
 
@@ -14,3 +14,4 @@
 
 - Section 43: replaced, on 13 February 2012, by section 4 of the Misuse of Drugs Amendment Act 1978 Amendment Act 2011 (2011 No 41).
 - Section 43(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(3)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -1,6 +1,6 @@
 # Section 13EE: Reporting search associated with detention warrant
 
-A member of the police or a Customs officer who undertakes a search under section 13EA must, within 3 working days of the search, give a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable cause to suspect required by section 13EA(2)(b) to,—
+A member of the police or a Customs officer who undertakes a search under section 13EA must, within 3 working days of the search, give a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable cause to suspect required by section 13EA(2)﻿(b) to,—
 
 - **(a)** in the case of a member of the police, the Commissioner of Police; and
 
