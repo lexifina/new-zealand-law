@@ -26,7 +26,7 @@
 
   provided further that this subsection shall not apply to any fee, charge, or other amount prescribed or determined which is required by virtue of that Act or regulation to be paid by any public authority to any person other than a public authority.
 
-- **(4)** Where any alteration in the law takes place so as to operate retrospectively from any date, this section shall also apply retrospectively in the same manner and from the same date, and section 94A(1) of the Judicature Act 1908 shall apply to any money paid by a recipient to a supplier in excess of the amount which by virtue of the application of this section is properly payable in respect of that agreement, contract, Act or regulation, notwithstanding section 94A(2) of the Judicature Act 1908.
+- **(4)** Where any alteration in the law takes place so as to operate retrospectively from any date, this section shall also apply retrospectively in the same manner and from the same date, and section 74A(1) of the Property Law Act 2007 shall apply to any money paid by a recipient to a supplier in excess of the amount which by virtue of the application of this section is properly payable in respect of that agreement, contract, Act or regulation, notwithstanding section 74A(2) of the Property Law Act 2007.
 
 - **(5)** Where any supply is or becomes charged with tax pursuant to this Act, the amount of any increase in consideration in respect of that supply attributable to the tax charged on that supply shall be recoverable by the supplier from the recipient of the taxable supply.
 
@@ -47,5 +47,6 @@
 - Section 78(3)﻿(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(4): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 78(5): substituted (with effect on 3 December 1985), on 8 August 1986, by section 34(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(6): added, on 25 November 2003, by section 168 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
