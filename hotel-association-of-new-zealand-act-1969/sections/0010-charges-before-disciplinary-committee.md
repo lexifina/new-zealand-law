@@ -22,4 +22,4 @@
 
 - Section 10(1): substituted, on 1 July 1994, by section 10(1) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
 - Section 10(1): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
-- Section 10(2)(d): repealed, on 1 July 1994, by section 10(2) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 10(2)﻿(d): repealed, on 1 July 1994, by section 10(2) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).

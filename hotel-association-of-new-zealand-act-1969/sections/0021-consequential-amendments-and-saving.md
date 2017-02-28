@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 21(1)(d): repealed, on 16 December 1977, by section 6(4)(b) of the Sale of Liquor Amendment Act 1977 (1977 No 88).
+- Section 21(1)﻿(d): repealed, on 16 December 1977, by section 6(4)﻿(b) of the Sale of Liquor Amendment Act 1977 (1977 No 88).

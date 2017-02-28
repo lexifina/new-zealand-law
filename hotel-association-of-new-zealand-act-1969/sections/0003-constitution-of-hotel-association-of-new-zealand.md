@@ -36,5 +36,5 @@
 
 - Section 3(2): substituted, on 1 July 1994, by section 3(1) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
 - Section 3(2): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
-- Section 3(2)(c): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 3(2)﻿(c): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 3(3): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).

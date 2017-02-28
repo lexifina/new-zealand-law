@@ -21,8 +21,8 @@
 
 ## History
 
-- Section 9(2)(a): amended, on 1 July 1994, by section 9(1) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
-- Section 9(2)(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 9(2)(c): amended, on 1 July 1994, by section 9(1) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
-- Section 9(3): amended, on 1 July 1994, by section 9(2)(a) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
-- Section 9(3): amended, on 1 July 1994, by section 9(2)(b) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 9(2)﻿(a): amended, on 1 July 1994, by section 9(1) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 9(2)﻿(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 9(2)﻿(c): amended, on 1 July 1994, by section 9(1) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 9(3): amended, on 1 July 1994, by section 9(2)﻿(a) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 9(3): amended, on 1 July 1994, by section 9(2)﻿(b) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).

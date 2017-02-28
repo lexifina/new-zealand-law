@@ -36,5 +36,5 @@
 
 ## History
 
-- Section 8(1)(b): substituted, on 1 July 1994, by section 8(1) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
-- Section 8(1)(k): substituted, on 1 July 1994, by section 8(2) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 8(1)﻿(b): substituted, on 1 July 1994, by section 8(1) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 8(1)﻿(k): substituted, on 1 July 1994, by section 8(2) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
