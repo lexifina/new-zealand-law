@@ -14,7 +14,7 @@
 
     - **(iv)** the address of the rating unit that is subject to the judgment and its legal description and location; and
 
-  - **(b)** the fee as fixed by regulations made under section 100A of the Judicature Act 1908.
+  - **(b)** the fee as fixed by regulations made under section 156 of the Senior Courts Act 2016.
 
 - **(3)** Subsection (1) does not apply to land that is subject to enactments that prohibit the alienation or transfer of that land.
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 67(2)﻿(a): amended, on 7 July 2004, by section 6 of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 67(2)﻿(b): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
