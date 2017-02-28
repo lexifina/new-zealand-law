@@ -44,23 +44,23 @@
 
   - **(c)** an adoption order made before 1 April 1954 shall not affect the operation of any rule of Maori custom as to intestate succession to Maori land.
 
-- **(4)** Subsection (2)(i) applies to all maintenance orders, whether made before, on, or after 1 July 1992.
+- **(4)** Subsection (2)﻿(i) applies to all maintenance orders, whether made before, on, or after 1 July 1992.
 
-- **(5)** The first proviso to subsection (2)(a) applies subject to section 6(2) of the Child Support Act 1991.
+- **(5)** The first proviso to subsection (2)﻿(a) applies subject to section 6(2) of the Child Support Act 1991.
 
-- **(6)** The first proviso to subsection (2)(i) applies subject to section 25(2)(b) of the Child Support Act 1991.
+- **(6)** The first proviso to subsection (2)﻿(i) applies subject to section 25(2)﻿(b) of the Child Support Act 1991.
 
 ## History
 
 - Section 16(1): replaced, on 1 September 1995, by section 95 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 - Section 16(1A): inserted, on 1 September 1995, by section 95 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 - Section 16(1B): inserted, on 1 September 1995, by section 95 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
-- Section 16(2)(a) proviso: amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
-- Section 16(2)(b) proviso: amended, on 26 April 2005, by section 40(1) of the Civil Union Act 2004 (2004 No 102).
-- Section 16(2)(e): replaced, on 1 January 1978, by section 30(2) of the Citizenship Act 1977 (1977 No 61).
-- Section 16(2)(f) proviso: repealed, on 1 January 1981, by section 14(2) of the Domicile Act 1976 (1976 No 17).
-- Section 16(2)(g): repealed, on 1 January 1981, by section 14(2) of the Domicile Act 1976 (1976 No 17).
-- Section 16(2)(i) proviso: amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 16(2)﻿(a) proviso: amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 16(2)﻿(b) proviso: amended, on 26 April 2005, by section 40(1) of the Civil Union Act 2004 (2004 No 102).
+- Section 16(2)﻿(e): replaced, on 1 January 1978, by section 30(2) of the Citizenship Act 1977 (1977 No 61).
+- Section 16(2)﻿(f) proviso: repealed, on 1 January 1981, by section 14(2) of the Domicile Act 1976 (1976 No 17).
+- Section 16(2)﻿(g): repealed, on 1 January 1981, by section 14(2) of the Domicile Act 1976 (1976 No 17).
+- Section 16(2)﻿(i) proviso: amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 16(4): inserted, on 1 July 1992, by section 243 of the Child Support Act 1991 (1991 No 142).
 - Section 16(5): inserted, on 1 July 1992, by section 243 of the Child Support Act 1991 (1991 No 142).
 - Section 16(6): inserted, on 1 July 1992, by section 243 of the Child Support Act 1991 (1991 No 142).

@@ -16,7 +16,7 @@ In this Act, unless the context otherwise requires,—
 
 **Commonwealth representative** means an Ambassador, High Commissioner, Minister, Chargé d'Affaires, Consular Officer, Trade Commissioner, or Tourist Commissioner of a Commonwealth country (including New Zealand); and includes any person lawfully acting for any such officer; and also includes any diplomatic secretary on the staff of any such Ambassador, High Commissioner, Minister, or Chargé d'Affaires
 
-**court** means a Family Court or a District Court of civil jurisdiction; and includes the High Court acting in its jurisdiction on appeal under this Act
+**court** means the Family Court or the District Court in its civil jurisdiction; and includes the High Court acting in its jurisdiction on appeal under this Act
 
 **department** means the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989
 
@@ -57,6 +57,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *child*: amended, on 1 January 1971, by section 6 of the Age of Majority Act 1970 (1970 No 137).
 - Section 2 *child welfare officer*: repealed, on 1 April 1972, by section 23(1) of the Department of Social Welfare Act 1971 (1971 No 60).
 - Section 2 *court*: replaced, on 1 October 1981, by section 17(1) of the Family Courts Act 1980 (1980 No 161).
+- Section 2 *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2 *department*: inserted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *Director-General*: repealed, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *father*: repealed, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
@@ -64,8 +65,8 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Registrar*: amended (with effect on 27 October 1955), on 24 September 1965, by section 2(2) of the Adoption Amendment Act 1965 (1965 No 32).
 - Section 2 *relative*: replaced, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
 - Section 2 *social worker*: replaced, on 23 March 1995, by section 2(2) of the Adoption Amendment Act 1995 (1995 No 4).
-- Section 2 *social worker* paragraph (a)(i): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2 *social worker* paragraph (a)(ii): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2 *social worker* paragraph (b)(i): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2 *social worker* paragraph (b)(ii): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 *social worker* paragraph (a)﻿(i): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 *social worker* paragraph (a)﻿(ii): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 *social worker* paragraph (b)﻿(i): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 *social worker* paragraph (b)﻿(ii): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *Superintendent of Child Welfare*: repealed, on 1 April 1972, by section 23(2) of the Department of Social Welfare Act 1971 (1971 No 60).

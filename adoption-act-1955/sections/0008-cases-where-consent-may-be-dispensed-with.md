@@ -16,7 +16,7 @@
 
 - **(5)** In any case where a mentally disordered person is a parent or guardian of a child in respect of whom an application for an adoption order has been made, service of notice of the application on the manager or administrator of the estate of the parent or guardian, or on the person with whom the parent or guardian resides or under whose care he is, shall (unless the court otherwise orders) be sufficient service thereof for the purposes of this section.
 
-- **(5A)** In any case where a District Court has refused to make an order dispensing with the consent of any parent or guardian or spouse, the person or persons who sought the dispensation may, within 1 month after the date of the refusal, appeal to the High Court against the refusal; and the High Court may dispense with the consent if it thinks fit.
+- **(5A)** In any case where the District Court has refused to make an order dispensing with the consent of any parent or guardian or spouse, the person or persons who sought the dispensation may, within 1 month after the date of the refusal, appeal to the High Court against the refusal; and the High Court may dispense with the consent if it thinks fit.
 
 - **(6)** Any person whose consent is dispensed with under this section may, on notice to every applicant for an adoption order in respect of the child and within 1 month after the making of the order dispensing with consent, make application for the revocation of that order and of any consequential interim order to the High Court; and the court to which the application is so made may in its discretion revoke any such order.
 
@@ -32,7 +32,7 @@
 - Section 8(5): amended, on 1 April 1970, pursuant to section 129(4) of the Mental Health Act 1969 (1969 No 16).
 - Section 8(5): amended, on 1 April 1970, pursuant to section 129(7) of the Mental Health Act 1969 (1969 No 16).
 - Section 8(5A): inserted, on 24 September 1965, by section 3 of the Adoption Amendment Act 1965 (1965 No 32).
-- Section 8(5A): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 8(5A): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 8(5A): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 8(6): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 8(6): amended, on 1 April 1963, by section 4(1) of the Adoption Amendment Act 1962 (1962 No 134).

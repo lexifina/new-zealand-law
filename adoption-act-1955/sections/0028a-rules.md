@@ -2,12 +2,15 @@
 
 Rules may be made regulating the practice and procedure of courts in proceedings under this Act,—
 
-- **(a)** in the case of the High Court, under section 51C of the Judicature Act 1908:
+- **(a)** in the case of the High Court, under section 148 of the Senior Courts Act 2016:
 
-- **(b)** in the case of District Courts, under section 122 of the District Courts Act 1947:
+- **(b)** in the case of the District Court, under section 228 of the District Court Act 2016:
 
-- **(c)** in the case of Family Courts, under section 16A of the Family Courts Act 1980.
+- **(c)** in the case of the Family Court, under section 16A of the Family Court Act 1980.
 
 ## History
 
 - Section 28A: inserted, on 13 September 2002, by section 6 of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 28A(a): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
+- Section 28A(b): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 28A(c): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

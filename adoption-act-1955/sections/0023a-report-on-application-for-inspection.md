@@ -1,6 +1,6 @@
 # Section 23A: Report on application for inspection
 
-- **(1)** A court may require a social worker to prepare a report following an application for an order under section 23(3)(b) on a ground referred to in subparagraph (iii) of that paragraph (any other special ground).
+- **(1)** A court may require a social worker to prepare a report following an application for an order under section 23(3)﻿(b) on a ground referred to in subparagraph (iii) of that paragraph (any other special ground).
 
 - **(2)** A social worker preparing a report required under subsection (1)—
 

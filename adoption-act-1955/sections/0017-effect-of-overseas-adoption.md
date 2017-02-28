@@ -34,8 +34,8 @@
 
 ## History
 
-- Section 17(2)(b): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
-- Section 17(2)(c)(i): replaced, on 24 September 1965, by section 6(1) of the Adoption Amendment Act 1965 (1965 No 32).
+- Section 17(2)﻿(b): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 17(2)﻿(c)﻿(i): replaced, on 24 September 1965, by section 6(1) of the Adoption Amendment Act 1965 (1965 No 32).
 - Section 17(2A): inserted, on 24 September 1965, by section 6(2) of the Adoption Amendment Act 1965 (1965 No 32).
 - Section 17(5): inserted, on 1 January 1999, by section 25 of the Adoption (Intercountry) Act 1997 (1997 No 109).
 - Section 17(6): inserted, on 1 January 1999, by section 25 of the Adoption (Intercountry) Act 1997 (1997 No 109).

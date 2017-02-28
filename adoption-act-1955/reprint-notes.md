@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
+Senior Courts Act 2016 (2016 No 48): section 183(b)
+
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
 Child Support Amendment Act 2013 (2013 No 12): section 35
@@ -73,7 +77,7 @@ Citizenship Act 1977 (1977 No 61): section 30(2)
 
 Domicile Act 1976 (1976 No 17): section 14(2)
 
-Department of Social Welfare Act 1971 (1971 No 60): section 23(1), (2), (4)(b)
+Department of Social Welfare Act 1971 (1971 No 60): section 23(1), (2), (4)﻿(b)
 
 Age of Majority Act 1970 (1970 No 137): section 6
 

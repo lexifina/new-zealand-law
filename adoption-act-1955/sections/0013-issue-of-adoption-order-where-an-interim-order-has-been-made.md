@@ -18,9 +18,9 @@
 
   - **(b)** the interim order did not require the application to be dealt with by the court;
 
-  - **(c)** no proceedings for the revocation of the interim order are pending in a District Court or on an appeal to the High Court; and
+  - **(c)** no proceedings for the revocation of the interim order are pending in the District Court or on an appeal to the High Court; and
 
-  - **(d)** a District Court has not, within the immediately preceding month, refused to revoke the interim order,—
+  - **(d)** the District Court has not, within the immediately preceding month, refused to revoke the interim order,—
 
   but the adoption order shall not be issued without a further hearing in any other case.
 
@@ -38,19 +38,19 @@
 
 ## History
 
-- Section 13(1)(b): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 13(1)﻿(b): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
 - Section 13(2): replaced, on 1 April 1963, by section 5 of the Adoption Amendment Act 1962 (1962 No 134).
 - Section 13(2A): inserted, on 1 April 1963, by section 5 of the Adoption Amendment Act 1962 (1962 No 134).
 - Section 13(3): replaced, on 1 April 1963, by section 5 of the Adoption Amendment Act 1962 (1962 No 134).
-- Section 13(3)(a): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
-- Section 13(3)(b): amended, on 24 September 1965, by section 5(3) of the Adoption Amendment Act 1965 (1965 No 32).
-- Section 13(3)(c): replaced, on 24 September 1965, by section 5(4) of the Adoption Amendment Act 1965 (1965 No 32).
-- Section 13(3)(c): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 13(3)(c): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 13(3)(d): inserted, on 24 September 1965, by section 5(4) of the Adoption Amendment Act 1965 (1965 No 32).
-- Section 13(3)(d): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 13(3)﻿(a): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 13(3)﻿(b): amended, on 24 September 1965, by section 5(3) of the Adoption Amendment Act 1965 (1965 No 32).
+- Section 13(3)﻿(c): replaced, on 24 September 1965, by section 5(4) of the Adoption Amendment Act 1965 (1965 No 32).
+- Section 13(3)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 13(3)﻿(c): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 13(3)﻿(d): inserted, on 24 September 1965, by section 5(4) of the Adoption Amendment Act 1965 (1965 No 32).
+- Section 13(3)﻿(d): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 13(4): replaced, on 1 April 1963, by section 5 of the Adoption Amendment Act 1962 (1962 No 134).
-- Section 13(4)(a): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
-- Section 13(4)(b): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
-- Section 13(4)(c): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
-- Section 13(4)(d): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 13(4)﻿(a): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 13(4)﻿(b): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 13(4)﻿(c): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 13(4)﻿(d): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).

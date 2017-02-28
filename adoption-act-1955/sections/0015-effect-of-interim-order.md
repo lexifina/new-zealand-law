@@ -26,6 +26,6 @@
 
 ## History
 
-- Section 15(2)(a): replaced, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
-- Section 15(2)(b): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
-- Section 15(2)(d): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 15(2)﻿(a): replaced, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 15(2)﻿(b): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 15(2)﻿(d): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).

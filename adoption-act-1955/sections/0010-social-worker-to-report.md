@@ -14,8 +14,8 @@
 
 ## History
 
-- Section 10 heading: amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
-- Section 10(1)(a): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
-- Section 10(1)(b): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
-- Section 10(1)(c): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
-- Section 10(2): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 10 heading: amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 10(1)﻿(a): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 10(1)﻿(b): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 10(1)﻿(c): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 10(2): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).

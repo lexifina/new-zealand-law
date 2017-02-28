@@ -18,7 +18,7 @@
 
 - **(2)** No other person may attend a hearing of an application under this Act.
 
-- **(3)** The Judge must agree to a request under subsection (1)(f) unless the Judge considers there is a good reason why the named support persons should not be permitted to be present.
+- **(3)** The Judge must agree to a request under subsection (1)﻿(f) unless the Judge considers there is a good reason why the named support persons should not be permitted to be present.
 
 - **(4)** No support persons may help an applicant conduct his or her case.
 
@@ -26,7 +26,7 @@
 
   - **(a)** an accredited news media reporter:
 
-  - **(b)** a support person whom the Judge permitted to be present under subsection (1)(f).
+  - **(b)** a support person whom the Judge permitted to be present under subsection (1)﻿(f).
 
 - **(6)** Nothing in this section limits any other power of the court—
 

@@ -24,8 +24,8 @@
 
 ## History
 
-- Section 6(1)(a): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
-- Section 6(2): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
-- Section 6(3): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 6(1)﻿(a): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 6(2): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 6(3): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
 - Section 6(4): replaced, on 1 November 1989, by section 450(1) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
-- Section 6(4)(b): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 6(4)﻿(b): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).

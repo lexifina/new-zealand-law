@@ -46,4 +46,4 @@
 
 - Section 20(5): replaced, on 1 April 1963, by section 6 of the Adoption Amendment Act 1962 (1962 No 134).
 - Section 20(5): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 20(6)(b): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 20(6)﻿(b): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).

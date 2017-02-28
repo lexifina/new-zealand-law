@@ -32,7 +32,7 @@
 
 - **(8)** Except where it is given by the chief executive, a document signifying consent to an adoption shall not be admissible unless,—
 
-  - **(a)** if given in New Zealand, it is witnessed by a District Court Judge, a Registrar of the High Court or of a District Court, or a solicitor, or a Judge or Commissioner or Registrar of the Maori Land Court:
+  - **(a)** if given in New Zealand, it is witnessed by a District Court Judge, a Registrar of the High Court or of the District Court, or a solicitor, or a Judge or Commissioner or Registrar of the Maori Land Court:
 
   - **(aa)** if given in the Cook Islands or Niue, it is witnessed by—
 
@@ -50,16 +50,17 @@
 
 ## History
 
-- Section 7(2)(b): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
-- Section 7(3)(a): replaced, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
-- Section 7(3)(a): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
-- Section 7(3)(b): replaced, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
-- Section 7(3)(b): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
-- Section 7(3)(c): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 7(2)﻿(b): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 7(3)﻿(a): replaced, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
+- Section 7(3)﻿(a): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 7(3)﻿(b): replaced, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
+- Section 7(3)﻿(b): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 7(3)﻿(c): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
 - Section 7(4): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 7(5): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 7(8): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 7(8)(a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 7(8)(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 7(8)(aa): replaced, on 25 March 1987, by section 2(1) of the Adoption Amendment Act 1987 (1987 No 19).
+- Section 7(8)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 7(8)﻿(a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 7(8)﻿(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 7(8)﻿(aa): replaced, on 25 March 1987, by section 2(1) of the Adoption Amendment Act 1987 (1987 No 19).
 - Section 7(9): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).

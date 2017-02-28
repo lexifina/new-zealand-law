@@ -10,7 +10,7 @@
 
   provided that the chief executive may in his discretion approve in particular cases of advertisements published by any group or society caring for the welfare of children.
 
-- **(2)** An organisation approved as a New Zealand accredited body under Part 2 of the Adoption (Intercountry) Act 1997 does not commit an offence against subsection (1)(c) by publicly notifying—
+- **(2)** An organisation approved as a New Zealand accredited body under Part 2 of the Adoption (Intercountry) Act 1997 does not commit an offence against subsection (1)﻿(c) by publicly notifying—
 
   - **(a)** that it is a New Zealand accredited body under that Act; or
 
@@ -19,6 +19,6 @@
 ## History
 
 - Section 26(1): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 26(1): amended, on 1 April 1972, by section 23(4)(b) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 26(1): amended, on 1 April 1972, by section 23(4)﻿(b) of the Department of Social Welfare Act 1971 (1971 No 60).
 - Section 26(1) proviso: amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 26(2): inserted, on 1 January 1999, by section 27 of the Adoption (Intercountry) Act 1997 (1997 No 109).
