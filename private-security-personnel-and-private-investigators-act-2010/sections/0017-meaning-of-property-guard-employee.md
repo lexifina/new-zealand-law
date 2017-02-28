@@ -10,4 +10,4 @@ In this Act, **property guard employee** means an individual who in the course o
 
   - **(ii)** a camera or similar device; or
 
-- **(c)** responds to any device in paragraph (b)(i) or (ii) that has been activated and that is on any part of any premises that are not owned or occupied by the property guard, the property guard's firm, or any of the property guard's partners.
+- **(c)** responds to any device in paragraph (b)﻿(i) or (ii) that has been activated and that is on any part of any premises that are not owned or occupied by the property guard, the property guard's firm, or any of the property guard's partners.

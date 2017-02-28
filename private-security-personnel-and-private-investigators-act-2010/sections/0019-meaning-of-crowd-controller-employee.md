@@ -10,6 +10,6 @@
 
 - **(2)** A person is not a crowd controller employee if—
 
-  - **(a)** he or she is not employed or engaged primarily to do work of a kind specified in subsection (1)(a), (b), or (c), but performs that work incidentally to the principal work he or she performs; or
+  - **(a)** he or she is not employed or engaged primarily to do work of a kind specified in subsection (1)﻿(a), (b), or (c), but performs that work incidentally to the principal work he or she performs; or
 
-  - **(b)** he or she does the work specified in section 18(b) and no other work of a kind specified in subsection (1)(a), (b), or (c).
+  - **(b)** he or she does the work specified in section 18(b) and no other work of a kind specified in subsection (1)﻿(a), (b), or (c).

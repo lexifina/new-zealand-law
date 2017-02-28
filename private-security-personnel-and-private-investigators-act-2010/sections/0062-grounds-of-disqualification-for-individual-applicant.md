@@ -4,7 +4,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
 - **(a)** has been ordered by a court to be detained in a hospital owing to his or her mental condition and is currently subject to such an order; or
 
-- **(b)** has ever had an order made in relation to him or her under section 34(1)(b) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, section 118 of the Criminal Justice Act 1985, or section 39J of the Criminal Justice Act 1954 (being an order imposed, instead of passing sentence, that the offender be treated or cared for in a manner that the offender's mental impairment requires, either in the offender's interest, or for the safety of the public, or for the safety of a person or class of person); or
+- **(b)** has ever had an order made in relation to him or her under section 34(1)﻿(b) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, section 118 of the Criminal Justice Act 1985, or section 39J of the Criminal Justice Act 1954 (being an order imposed, instead of passing sentence, that the offender be treated or cared for in a manner that the offender's mental impairment requires, either in the offender's interest, or for the safety of the public, or for the safety of a person or class of person); or
 
 - **(c)** has ever been ordered by a court to be detained in a penal institution following conviction for an offence and that conviction or order has not been quashed on appeal; or
 
@@ -36,11 +36,11 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
 - **(h)** has, within the preceding 7 years, had a licence or certificate of approval cancelled under this Act or the Private Investigators and Security Guards Act 1974; or
 
-- **(i)** does not meet the requirements prescribed in regulations made under section 114(1)(h); or
+- **(i)** does not meet the requirements prescribed in regulations made under section 114(1)﻿(h); or
 
 - **(j)** in the case of an applicant for a licence, has not, within the preceding 5 years, had 12 months' relevant experience as a licensee or responsible employee in the class or classes of private security business to which the application relates.
 
 ## History
 
-- Section 62(f)(iii): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
-- Section 62(f)(iiia): inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 62(f)﻿(iii): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 62(f)﻿(iiia): inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).

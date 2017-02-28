@@ -14,7 +14,7 @@ In this Act, unless the context otherwise requires,—
 
 **credit bureau** means a person, or an association of persons whether incorporated or unincorporated, who, in consideration of the payment of a subscription, fee, or levy, supplies to a subscriber to the service provided by that person or association, or to a member of that association, but to no other person, information relating to the financial position of a person
 
-**creditor** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003, and includes a creditor referred to in section 83B(2)(b) of that Act
+**creditor** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003, and includes a creditor referred to in section 83B(2)﻿(b) of that Act
 
 **crowd controller** has the meaning given to it in section 11
 

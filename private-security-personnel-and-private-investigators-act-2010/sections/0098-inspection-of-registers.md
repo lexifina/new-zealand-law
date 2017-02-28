@@ -8,6 +8,6 @@
 
 - **(2)** Despite subsection (1),—
 
-  - **(a)** no residential address recorded under section 97(2)(a) or (3)(a) may be made available to the public for inspection; and
+  - **(a)** no residential address recorded under section 97(2)﻿(a) or (3)﻿(a) may be made available to the public for inspection; and
 
-  - **(b)** no copy of a register or part of a register provided to a member of the public may contain a residential address recorded under section 97(2)(a) or (3)(a).
+  - **(b)** no copy of a register or part of a register provided to a member of the public may contain a residential address recorded under section 97(2)﻿(a) or (3)﻿(a).

@@ -12,7 +12,7 @@
 
   - **(b)** of repossessing consumer goods in the course of his or her employment, or engagement as a contractor, by a person who carries on a business referred to in paragraph (a) or by a creditor.
 
-- **(5)** Subsection (4) also applies for the purposes of section 63(1)(f) (as well as section 62(j)).
+- **(5)** Subsection (4) also applies for the purposes of section 63(1)﻿(f) (as well as section 62(j)).
 
 - **(6)** Subsections (4) and (5) do not apply to applications for licences made after the day that is 5 years after the date on which this section comes into force.
 

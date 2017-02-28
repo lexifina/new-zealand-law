@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 23(1)(da): inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 23(1)﻿(da): inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 23(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

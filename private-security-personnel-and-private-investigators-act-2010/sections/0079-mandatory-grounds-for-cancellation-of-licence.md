@@ -10,7 +10,7 @@
 
   - **(a)** the licensee is a company; and
 
-  - **(b)** the reason that the Licensing Authority is satisfied that the licensee is unsuitable to be a licensee under subsection (1)(a) is because an officer of the company is disqualified under section 62.
+  - **(b)** the reason that the Licensing Authority is satisfied that the licensee is unsuitable to be a licensee under subsection (1)﻿(a) is because an officer of the company is disqualified under section 62.
 
 - **(3)** The Licensing Authority must not cancel the company's licence if—
 

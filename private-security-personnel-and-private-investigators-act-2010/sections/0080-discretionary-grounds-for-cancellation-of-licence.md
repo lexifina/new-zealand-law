@@ -22,7 +22,7 @@
 
   - **(h)** in the case of a licensee that is a company, the High Court makes an order for the winding up of the licensee, or the licensee passes a resolution for voluntary winding up:
 
-  - **(i)** in the case of a licensee that is a company, the licensee fails to comply with an order made under section 78(1)(c)(viii) in respect of any officer of the company:
+  - **(i)** in the case of a licensee that is a company, the licensee fails to comply with an order made under section 78(1)﻿(c)﻿(viii) in respect of any officer of the company:
 
   - **(j)** the Licensing Authority determines that a false statement was made in the application for a licence of any person specified in subsection (2).
 

@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 110(1)(a): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 110(1)(b): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 110(1)﻿(a): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 110(1)﻿(b): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 110(3): amended, on 5 December 2013, by section 6 of the Private Security Personnel and Private Investigators Amendment Act 2013 (2013 No 128).

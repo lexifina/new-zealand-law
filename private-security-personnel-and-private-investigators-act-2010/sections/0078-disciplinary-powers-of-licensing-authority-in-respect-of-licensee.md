@@ -1,6 +1,6 @@
 # Section 78: Disciplinary powers of Licensing Authority in respect of licensee
 
-- **(1)** If, after a hearing in accordance with section 77, the Licensing Authority is satisfied that the grounds for disciplinary action in the complaint or under section 77(1)(b), as the case may be, have been proved, the Licensing Authority—
+- **(1)** If, after a hearing in accordance with section 77, the Licensing Authority is satisfied that the grounds for disciplinary action in the complaint or under section 77(1)﻿(b), as the case may be, have been proved, the Licensing Authority—
 
   - **(a)** must cancel the licence if section 79 applies:
 
@@ -46,4 +46,4 @@
 
   - **(d)** the chief investigator of the Complaints, Investigation, and Prosecution Unit.
 
-- **(7)** If the Licensing Authority makes an order under subsection (1)(c)(viii), it must as soon as practicable also give notice in writing of the order to the officer to whom it relates.
+- **(7)** If the Licensing Authority makes an order under subsection (1)﻿(c)﻿(viii), it must as soon as practicable also give notice in writing of the order to the officer to whom it relates.

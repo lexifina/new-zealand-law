@@ -22,7 +22,7 @@
 
     - **(ii)** requiring a person to have met a specified standard or other measure of competency, knowledge, and skills:
 
-  - **(i)** prescribe the organisation or organisations that may provide the courses of study or training referred to in paragraph (h)(i) and provide for the monitoring of those organisations by the Licensing Authority:
+  - **(i)** prescribe the organisation or organisations that may provide the courses of study or training referred to in paragraph (h)﻿(i) and provide for the monitoring of those organisations by the Licensing Authority:
 
   - **(j)** prescribing requirements and other matters relating to the making of emergency appointments under section 61:
 
@@ -32,7 +32,7 @@
 
   - **(m)** providing for any other matters contemplated by this Act, necessary for its full administration, or necessary for giving it full effect.
 
-- **(2)** Regulations made under subsection (1)(h) may—
+- **(2)** Regulations made under subsection (1)﻿(h) may—
 
   - **(a)** prescribe different requirements in relation to—
 
@@ -42,8 +42,8 @@
 
   - **(b)** exempt certain persons or classes of persons from all or part of the prescribed requirements:
 
-  - **(c)** without limiting paragraph (b), provide that a standard or other measure of competency, knowledge, and skills met within a certain period before a specified date be accepted as meeting the requirements prescribed under subsection (1)(h)(ii).
+  - **(c)** without limiting paragraph (b), provide that a standard or other measure of competency, knowledge, and skills met within a certain period before a specified date be accepted as meeting the requirements prescribed under subsection (1)﻿(h)﻿(ii).
 
 ## History
 
-- Section 114(1)(k): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 114(1)﻿(k): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).

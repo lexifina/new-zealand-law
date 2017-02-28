@@ -1,6 +1,6 @@
 # Section 102: Appeals to District Court
 
-- **(1)** The following persons have a right of appeal to a District Court against a decision of the Licensing Authority under this Act:
+- **(1)** The following persons have a right of appeal to the District Court against a decision of the Licensing Authority under this Act:
 
   - **(a)** if an application is refused (whether in whole or in part), the applicant; and
 
@@ -22,7 +22,7 @@
 
 - **(3)** The appeal—
 
-  - **(a)** must be made by way of originating application in accordance with the District Courts Rules 2009; and
+  - **(a)** must be made by way of originating application in accordance with the District Court Rules 2014; and
 
   - **(b)** must be filed in the office of the District Court nearest to the registered office of the licensee (if a company) or principal place of business of the licensee (if not a company), or to the place of employment or engagement of the certificate holder, as the case may require.
 
@@ -35,3 +35,8 @@
   - **(c)** refer the matter back to the Licensing Authority with directions to him or her to reconsider the whole or any specified part of the matter.
 
 - **(5)** Subject to any order of the court, every decision of the Licensing Authority against which an appeal is made continues in force and has effect according to its tenor pending the determination of the appeal.
+
+## History
+
+- Section 102(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 102(3)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

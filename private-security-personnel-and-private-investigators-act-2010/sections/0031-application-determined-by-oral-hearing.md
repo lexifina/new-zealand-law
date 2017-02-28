@@ -8,7 +8,7 @@
 
   - **(c)** if the Licensing Authority received a report on the application from the Complaints, Investigation, and Prosecution Unit, the chief investigator of the unit.
 
-- **(2)** If the Licensing Authority received a report requested under section 26(1)(b) and suspects on the basis of that report that there may be grounds for refusing the application, the Licensing Authority must, not later than 10 working days before the date of the hearing, provide the applicant with a statement of the reasons for this.
+- **(2)** If the Licensing Authority received a report requested under section 26(1)﻿(b) and suspects on the basis of that report that there may be grounds for refusing the application, the Licensing Authority must, not later than 10 working days before the date of the hearing, provide the applicant with a statement of the reasons for this.
 
 - **(3)** At the hearing, the applicant, every objector, and, if the Licensing Authority received a report on the application from the Complaints, Investigation, and Prosecution Unit, the chief investigator of the unit or a person authorised by the chief investigator—
 

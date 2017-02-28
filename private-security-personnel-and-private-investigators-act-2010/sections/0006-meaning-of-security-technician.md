@@ -10,4 +10,4 @@
 
   - **(b)** installing, operating, causing to be operated, or repairing, on or in, or removing from, any premises or other place not owned or occupied by himself or herself or his or her firm or any of his or her partners, any camera or similar device for the purpose of detecting the commission of any offence by any person.
 
-- **(2)** Subsection (1)(b) applies even if more than one purpose exists for the installation, operation, repair, or removal of the camera or similar device so long as one of the purposes is to detect the commission of any offence by any person.
+- **(2)** Subsection (1)﻿(b) applies even if more than one purpose exists for the installation, operation, repair, or removal of the camera or similar device so long as one of the purposes is to detect the commission of any offence by any person.

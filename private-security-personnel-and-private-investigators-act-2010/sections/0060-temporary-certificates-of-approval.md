@@ -8,7 +8,7 @@
 
   - **(b)** the prescribed fee (if any) is paid; and
 
-  - **(c)** except as provided for in subsection (3)(b), the application does not disclose any ground on which the applicant is disqualified under section 62; and
+  - **(c)** except as provided for in subsection (3)﻿(b), the application does not disclose any ground on which the applicant is disqualified under section 62; and
 
   - **(d)** there is no reason to believe that the application contains statements that are incorrect; and
 
@@ -18,7 +18,7 @@
 
   - **(a)** the time for the Police to file an objection under section 49 has not expired; or
 
-  - **(b)** the applicant has not met the requirements prescribed in regulations made under section 114(1)(h).
+  - **(b)** the applicant has not met the requirements prescribed in regulations made under section 114(1)﻿(h).
 
 - **(4)** A temporary certificate of approval issued under subsection (2) gives the holder all the rights and duties of a certificate of approval issued under section 54 to be a responsible employee of the class or classes to which the application relates.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 60(2)(a): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 60(2)﻿(a): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).

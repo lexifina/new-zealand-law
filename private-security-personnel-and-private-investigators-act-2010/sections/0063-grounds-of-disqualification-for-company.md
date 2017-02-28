@@ -24,9 +24,9 @@
 
   - **(f)** every officer of the company is disqualified under section 62(i) and (j).
 
-- **(2)** For the purposes of subsection (1)(e) and (f), section 62 must be read as if the officer were the applicant for the licence.
+- **(2)** For the purposes of subsection (1)﻿(e) and (f), section 62 must be read as if the officer were the applicant for the licence.
 
 ## History
 
-- Section 63(1)(a)(i): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
-- Section 63(1)(a)(ia): inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 63(1)﻿(a)﻿(i): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 63(1)﻿(a)﻿(ia): inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).

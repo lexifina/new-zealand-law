@@ -10,6 +10,6 @@
 
     - **(ii)** a camera or similar device; or
 
-  - **(c)** responding to any device in paragraph (b)(i) or (ii) that has been activated and that is on any part of any premises that are not owned or occupied by himself or herself or his or her firm or any of his or her partners.
+  - **(c)** responding to any device in paragraph (b)﻿(i) or (ii) that has been activated and that is on any part of any premises that are not owned or occupied by himself or herself or his or her firm or any of his or her partners.
 
 - **(2)** A person is not a property guard solely because he or she does the work described in section 8.

@@ -18,7 +18,7 @@
 
   - **(d)** if the Licensing Authority received a report from the Complaints, Investigation, and Prosecution Unit, the chief investigator of the unit.
 
-- **(4)** If the Licensing Authority is holding a hearing under subsection (1)(b), the Licensing Authority must, not later than 10 working days before the date of the hearing, provide the licensee or certificate holder with a statement of the reasons for this.
+- **(4)** If the Licensing Authority is holding a hearing under subsection (1)﻿(b), the Licensing Authority must, not later than 10 working days before the date of the hearing, provide the licensee or certificate holder with a statement of the reasons for this.
 
 - **(5)** At the hearing, the following persons are entitled to appear, be heard, call evidence, and to cross-examine and re-examine witnesses:
 

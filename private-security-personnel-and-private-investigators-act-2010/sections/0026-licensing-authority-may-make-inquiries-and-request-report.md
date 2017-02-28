@@ -6,4 +6,4 @@
 
   - **(b)** without limiting paragraph (a), may provide a copy of the application to the chief investigator of the Complaints, Investigation, and Prosecution Unit and request the chief investigator to cause a report on the application to be prepared by the unit for the Licensing Authority.
 
-- **(2)** For the purpose of preparing a report under subsection (1)(b) the chief investigator of the Complaints, Investigation, and Prosecution Unit and any person authorised by the chief investigator may make whatever inquiries he or she considers necessary in order to verify the information contained in the application.
+- **(2)** For the purpose of preparing a report under subsection (1)﻿(b) the chief investigator of the Complaints, Investigation, and Prosecution Unit and any person authorised by the chief investigator may make whatever inquiries he or she considers necessary in order to verify the information contained in the application.

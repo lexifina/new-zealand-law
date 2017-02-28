@@ -1,6 +1,6 @@
 # Section 81: Disciplinary powers of Licensing Authority in respect of holder of certificate of approval
 
-- **(1)** If, after a hearing in accordance with section 77, the Licensing Authority is satisfied that the grounds for disciplinary action in the complaint or under section 77(1)(b), as the case may be, have been proved, the Licensing Authority—
+- **(1)** If, after a hearing in accordance with section 77, the Licensing Authority is satisfied that the grounds for disciplinary action in the complaint or under section 77(1)﻿(b), as the case may be, have been proved, the Licensing Authority—
 
   - **(a)** must cancel the certificate of approval if section 82 applies:
 

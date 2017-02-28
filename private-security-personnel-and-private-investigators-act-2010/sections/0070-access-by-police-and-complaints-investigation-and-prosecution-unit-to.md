@@ -6,7 +6,7 @@
 
   - **(b)** make a copy of all or specified parts of a record or document of a kind referred to in paragraph (a) and give it to the constable or authorised person, or if that is impracticable, give the constable or authorised person the record or document or specified part of it.
 
-- **(2)** If a licensee or certificate holder or person who employs or engages any repossession employee or crowd controller employee gives a constable or authorised person a record or document, or a specified part of it, under subsection (1)(b), the constable or authorised person must—
+- **(2)** If a licensee or certificate holder or person who employs or engages any repossession employee or crowd controller employee gives a constable or authorised person a record or document, or a specified part of it, under subsection (1)﻿(b), the constable or authorised person must—
 
   - **(a)** give a receipt for the record or document or specified part of it; and
 
