@@ -10,7 +10,7 @@
 
   **associated respondent** means a person against whom a restraining order applies by virtue of a direction made under section 18
 
-  **court** means a District Court; and includes a District Court Judge
+  **court** means the District Court; and includes a District Court Judge
 
   **encourage** includes to incite, counsel, or procure
 
@@ -65,6 +65,7 @@
 ## History
 
 - Section 2(1) *child*: repealed, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *family member* paragraph (a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *family member* paragraph (c): repealed, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *partner*: repealed, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
