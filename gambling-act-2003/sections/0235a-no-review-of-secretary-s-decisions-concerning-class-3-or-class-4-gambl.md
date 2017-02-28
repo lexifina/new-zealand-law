@@ -20,10 +20,11 @@
 
 - **(3)** In this section, **apply for judicial review** means—
 
-  - **(a)** to make an application for review of the decision under Part 1 of the Judicature Amendment Act 1972; or
+  - **(a)** to make an application for review of the decision under the Judicial Review Procedure Act 2016; or
 
   - **(b)** to institute proceedings seeking any writ or order of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction, in respect of that decision.
 
 ## History
 
 - Section 235A: inserted, on 21 October 2015, by section 28 of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 235A(3)﻿(a): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).

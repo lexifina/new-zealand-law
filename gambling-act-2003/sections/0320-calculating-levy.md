@@ -4,9 +4,7 @@
 
 - **(2)** The following formula is to be used to assist in estimating the proposed levy rates payable by gambling operators:
 
-|  | levy rate = | *(((A × W1) + (B × W2)) × C) ± R* |  |
-| --- | --- | --- | --- |
-|  | D |  |  |
+> levy rate = ({[(A × W1) + (B × W2)] × C} ± R) ÷ D
 
   where—
 
