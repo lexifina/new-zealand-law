@@ -24,6 +24,10 @@ Part 25
 
 Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016
 
+Judicial Review Procedure Act 2016 (2016 No 50): section 24
+
+District Court Act 2016 (2016 No 49): section 261
+
 Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016
 
 Sale and Supply of Alcohol (Rugby World Cup 2015 Extended Trading Hours) Amendment Act 2015

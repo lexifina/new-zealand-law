@@ -16,8 +16,9 @@
 
 - **(4)** The appellant has no right of appeal against the decision of the licensing authority.
 
-- **(5)** Subsection (4) does not limit or affect the Judicature Amendment Act 1972.
+- **(5)** Subsection (4) does not limit or affect the Judicial Review Procedure Act 2016.
 
 ## History
 
 - Section 83(2): amended, on 26 March 2015, by section 5 of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
+- Section 83(5): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
