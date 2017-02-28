@@ -23,4 +23,4 @@
 ## History
 
 - Section 66(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 66(1)(a)(i): repealed, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 66(1)﻿(a)﻿(i): repealed, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

@@ -12,7 +12,7 @@
 
 - Section 229(1): amended, on 1 April 1988, by section 73(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 229(2): amended, on 1 April 1988, by section 73(2) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 229(3): amended, on 1 March 1998, by section 5(1)(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 229(3): amended, on 1 March 1998, by section 5(1)﻿(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 229(3): amended, on 1 April 1988, by section 73(3) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 229(4): amended, on 1 March 1998, by section 5(1)(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 229(4): amended, on 1 March 1998, by section 5(1)﻿(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 229(4): amended, on 1 April 1988, by section 73(4) of the Public Works Amendment Act 1988 (1988 No 43).

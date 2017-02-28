@@ -2,7 +2,7 @@
 
 - **(1)** Notwithstanding anything in this Act, the Minister may elect not to set a basic charge and a water availability charge, but instead to set 1 or more charges in substitution therefor to recover from the occupiers in the scheme their share of capital, operation, and maintenance costs on a basis appropriate to the scheme.
 
-- **(2)** The amount of any charge set under this section and the basis upon which it may subsequently be varied shall be included in the notice given under section 202(1)(a) in place of the matters specified in subparagraphs (iii) to (v) and (vii) of that paragraph.
+- **(2)** The amount of any charge set under this section and the basis upon which it may subsequently be varied shall be included in the notice given under section 202(1)﻿(a) in place of the matters specified in subparagraphs (iii) to (v) and (vii) of that paragraph.
 
 - **(3)** Any charge set under this section may be varied by the Minister at any time upon the basis specified in the notice given under the said section 202.
 

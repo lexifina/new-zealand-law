@@ -34,6 +34,6 @@
 
 - Section 191(1): amended, on 1 April 1988, by section 51(a) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 191(1): amended, on 1 April 1988, by section 51(b) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 191(7)(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 191(7)(c): substituted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 191(7)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 191(7)﻿(c): substituted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 191(9): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

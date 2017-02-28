@@ -16,7 +16,7 @@
 
   and the Governor-General may, by Order in Council amend accordingly the Order in Council constituting the irrigation district.
 
-- **(3)** No recommendation shall be made to the Governor-General under subsection (2) without the consent of the same percentage of the occupiers of the land to be excluded or included as was specified in the notice given under section 202(1)(a)(xiii) as the minimum percentage required to be in favour of the proposed irrigation scheme as a prerequisite to its construction.
+- **(3)** No recommendation shall be made to the Governor-General under subsection (2) without the consent of the same percentage of the occupiers of the land to be excluded or included as was specified in the notice given under section 202(1)﻿(a)﻿(xiii) as the minimum percentage required to be in favour of the proposed irrigation scheme as a prerequisite to its construction.
 
 ## History
 

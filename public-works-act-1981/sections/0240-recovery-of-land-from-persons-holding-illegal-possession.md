@@ -12,9 +12,10 @@
 
 - **(3)** If delivery of the land is not made pursuant to such order the court may issue a warrant authorising and requiring the bailiff of the court or any constable to give possession of the land to the plaintiff.
 
-- **(4)** The provisions of sections 99, 100, and 101 of the District Courts Act 1947 shall, so far as they are not repugnant to or inconsistent with this section, apply to any proceedings taken under this section.
+- **(4)** The provisions of sections 194 to 199 of the District Court Act 2016 shall, so far as they are not repugnant to or inconsistent with this section, apply to any proceedings taken under this section.
 
 ## History
 
 - Section 240(1): amended, on 1 April 1988, by section 82 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 240(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 240(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 240(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

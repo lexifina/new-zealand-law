@@ -42,5 +42,5 @@
 
 - Section 4(4): substituted, on 1 April 1988, by section 3(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 4(5): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 4(6)(b)(i): substituted, on 1 April 1988, by section 3(2) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 4(6)(b)(ii): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4(6)﻿(b)﻿(i): substituted, on 1 April 1988, by section 3(2) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 4(6)﻿(b)﻿(ii): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

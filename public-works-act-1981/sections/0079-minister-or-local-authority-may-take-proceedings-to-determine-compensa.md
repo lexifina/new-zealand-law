@@ -10,6 +10,6 @@
 
   - **(b)** appear and be heard on the application or claim so filed.
 
-- **(4)** Subject to the provisions of this section, the Tribunal shall proceed to hear the parties and to examine the claim (if filed), or if no claim is filed to examine the application as if it were a claim duly made by the person to whom the application relates, but if no claim has been filed in accordance with subsection (3)(a), but the person whose rights are to be determined has appeared and been heard, the applicant shall be entitled to an adjournment for a reasonable period if he or it wishes to make any further investigation of any matter arising in the claimant's evidence.
+- **(4)** Subject to the provisions of this section, the Tribunal shall proceed to hear the parties and to examine the claim (if filed), or if no claim is filed to examine the application as if it were a claim duly made by the person to whom the application relates, but if no claim has been filed in accordance with subsection (3)﻿(a), but the person whose rights are to be determined has appeared and been heard, the applicant shall be entitled to an adjournment for a reasonable period if he or it wishes to make any further investigation of any matter arising in the claimant's evidence.
 
 - **(5)** If the circumstances render it desirable to do so, the Tribunal may hear together 2 or more applications under this section.

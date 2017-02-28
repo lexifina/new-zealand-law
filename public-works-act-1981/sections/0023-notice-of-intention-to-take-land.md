@@ -12,7 +12,7 @@
 
     - **(iii)** the reasons why the taking of the land is considered reasonably necessary; and
 
-    - **(iv)** a period within which objections, other than objections by persons who are served with a copy of the notice under subsection (1)(c), may be made; and
+    - **(iv)** a period within which objections, other than objections by persons who are served with a copy of the notice under subsection (1)﻿(c), may be made; and
 
   - **(c)** serve a notice on the owner of, and persons with a registered interest in, the land of the intention to take the land in the form set out in Schedule 1.
 
@@ -33,13 +33,13 @@
 
 - **(6)** Where any such notice of intention given by the Minister or a local authority has so ceased to have effect, the notice shall not be repeated until at least 6 months after the date on which the original notice or the confirming notice, as the case may require, ceased to have effect.
 
-- **(7)** A copy of the notice under subsection (1)(b) shall be lodged with the District Land Registrar and he shall register it without fee against the certificate of title affected.
+- **(7)** A copy of the notice under subsection (1)﻿(b) shall be lodged with the District Land Registrar and he shall register it without fee against the certificate of title affected.
 
 - **(8)** Any notice under this section may be withdrawn by the Minister or local authority and, if it is withdrawn, a notice to that effect shall be lodged with the District Land Registrar who shall register it without fee against the title to the land.
 
 ## History
 
 - Section 23(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 23(1)(b)(iii): amended, on 31 March 1987, by section 7 of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 23(3): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 23(4)(c): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 23(1)﻿(b)﻿(iii): amended, on 31 March 1987, by section 7 of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 23(3): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 23(4)﻿(c): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).

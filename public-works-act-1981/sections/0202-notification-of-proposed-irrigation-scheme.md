@@ -43,8 +43,8 @@
 ## History
 
 - Section 202(1): amended, on 1 April 1988, by section 56(1) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 202(1)(a): amended, on 1 April 1988, by section 56(2) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 202(1)(a)(iii): amended, on 16 December 1983, by section 9(a) of the Public Works Amendment Act 1983 (1983 No 150).
-- Section 202(1)(a)(iii): amended, on 1 November 1982, by section 5 of the Public Works Amendment Act 1982 (1982 No 182).
-- Section 202(1)(a)(iv): amended, on 16 December 1983, by section 9(b) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 202(1)﻿(a): amended, on 1 April 1988, by section 56(2) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 202(1)﻿(a)﻿(iii): amended, on 16 December 1983, by section 9(a) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 202(1)﻿(a)﻿(iii): amended, on 1 November 1982, by section 5 of the Public Works Amendment Act 1982 (1982 No 182).
+- Section 202(1)﻿(a)﻿(iv): amended, on 16 December 1983, by section 9(b) of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 202(3): amended, on 1 April 1988, by section 56(3) of the Public Works Amendment Act 1988 (1988 No 43).

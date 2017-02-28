@@ -1,6 +1,6 @@
 # Section 214: Liability of occupier for annual charge
 
-- **(1)** Except where a water availability agreement referred to in section 216 is entered into and the annual charge payable under that agreement is greater than the annual basic charge payable in respect of any land, every occupier of land in an irrigation district shall (subject to any deferments of charges for the development period as provided for in section 202 and the recovery of the deferred charges by approximately equal amounts) pay to the Minister an annual charge for each of the seasons in the period specified in the notice under section 202(1)(a)(vi).
+- **(1)** Except where a water availability agreement referred to in section 216 is entered into and the annual charge payable under that agreement is greater than the annual basic charge payable in respect of any land, every occupier of land in an irrigation district shall (subject to any deferments of charges for the development period as provided for in section 202 and the recovery of the deferred charges by approximately equal amounts) pay to the Minister an annual charge for each of the seasons in the period specified in the notice under section 202(1)﻿(a)﻿(vi).
 
 - **(2)** The annual charge referred to in subsection (1) as the liability of an occupier shall be an amount calculated in accordance with the following formula:
 

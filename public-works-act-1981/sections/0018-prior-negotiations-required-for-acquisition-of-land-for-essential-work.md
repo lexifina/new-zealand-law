@@ -32,9 +32,9 @@
 
 - **(4)** Where any notice under subsection (1)—
 
-  - **(a)** has been withdrawn by the Minister or local authority under subsection (3)(a); or
+  - **(a)** has been withdrawn by the Minister or local authority under subsection (3)﻿(a); or
 
-  - **(b)** has been deemed to be withdrawn by virtue of subsection (3)(b)—
+  - **(b)** has been deemed to be withdrawn by virtue of subsection (3)﻿(b)—
 
   the Minister or local authority, as the case may require, shall give notice to that effect to the District Land Registrar who shall register it, without fee, against the title to the land.
 
@@ -71,5 +71,5 @@
 
 - Section 18(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 18(5): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Section 18(5)(a): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 18(5)﻿(a): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 18(8): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

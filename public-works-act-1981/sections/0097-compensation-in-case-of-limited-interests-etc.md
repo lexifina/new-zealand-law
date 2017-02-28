@@ -28,9 +28,9 @@
 
 - **(3)** Notwithstanding the provisions of subsection (1), where the person having the partial or qualified interest in the land and not entitled to sell or convey it is a local authority, the compensation money or purchase money may be paid to the local authority.
 
-- **(4)** The local authority shall record any money paid to it under subsection (3) in a separate account and shall invest it separately; and shall expend it only for the permanent improvement of other land held for the same or like uses, trusts, and purposes or for all or any of the purposes set out in subparagraphs (i) and (ii) of subsection (1)(c), so that such application of the money will benefit persons substantially in the same locality.
+- **(4)** The local authority shall record any money paid to it under subsection (3) in a separate account and shall invest it separately; and shall expend it only for the permanent improvement of other land held for the same or like uses, trusts, and purposes or for all or any of the purposes set out in subparagraphs (i) and (ii) of subsection (1)﻿(c), so that such application of the money will benefit persons substantially in the same locality.
 
 ## History
 
-- Section 97(1)(c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 97(1)(d): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 97(1)﻿(c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 97(1)﻿(d): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

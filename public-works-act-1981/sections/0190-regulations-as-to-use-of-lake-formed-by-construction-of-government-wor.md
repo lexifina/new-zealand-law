@@ -16,7 +16,7 @@
 
   - **(c)** prescribing fines, not exceeding $500 in any case, for the breach of any regulations made under this section.
 
-- **(4)** Any regulations made under subsection (3)(b) shall not permit the discharge or placing of any matter into or in the lake in contravention of any Act, regulation, or bylaw.
+- **(4)** Any regulations made under subsection (3)﻿(b) shall not permit the discharge or placing of any matter into or in the lake in contravention of any Act, regulation, or bylaw.
 
 - **(5)** Regulations under this section may be made generally in respect of all artificial lakes, or in respect of any 1 or more of such lakes.
 

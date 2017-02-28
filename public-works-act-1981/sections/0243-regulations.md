@@ -28,9 +28,9 @@
 
 ## History
 
-- Section 243(1)(b): repealed, on 16 December 1983, by section 15(1) of the Public Works Amendment Act 1983 (1983 No 150).
-- Section 243(1)(d): repealed, on 16 December 1983, by section 15(1) of the Public Works Amendment Act 1983 (1983 No 150).
-- Section 243(1)(e): substituted, on 31 March 1987, by section 14 of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 243(1)(e)(ii): substituted, on 1 April 1988, by section 83 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 243(1)(e)(iii): repealed, on 1 April 1988, by section 83 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 243(1)(f): amended, on 16 December 1983, by section 15(2) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 243(1)﻿(b): repealed, on 16 December 1983, by section 15(1) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 243(1)﻿(d): repealed, on 16 December 1983, by section 15(1) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 243(1)﻿(e): substituted, on 31 March 1987, by section 14 of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 243(1)﻿(e)﻿(ii): substituted, on 1 April 1988, by section 83 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 243(1)﻿(e)﻿(iii): repealed, on 1 April 1988, by section 83 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 243(1)﻿(f): amended, on 16 December 1983, by section 15(2) of the Public Works Amendment Act 1983 (1983 No 150).

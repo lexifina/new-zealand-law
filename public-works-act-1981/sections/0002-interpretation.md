@@ -84,7 +84,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *airport authority*: inserted, on 18 December 1986, by section 9 of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 2 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2 *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2 *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 *essential work*: repealed, on 31 March 1987, by section 2(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *Government work*: substituted, on 31 March 1987, by section 2(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *Government work*: amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -102,7 +102,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Minister*: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 *Ministry*: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 *National Roads Board*: repealed, on 1 October 1989, by section 116(4) of the Government Roading Powers Act 1989 (1989 No 75).
-- Section 2 *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2 *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 *public foreshore and seabed*: repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 *public work* and *work*: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *public work* and *work* paragraph (c): amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).

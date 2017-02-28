@@ -8,7 +8,7 @@
 
   - **(c)** unknown—
 
-  and in the absence of steps taken to appoint a person to represent that person, the Minister or the local authority may, after notifying Public Trust, apply to a District Court for an order authorising Public Trust to act as if it were the legal guardian, manager, trustee, or agent, as the case may require, of that person.
+  and in the absence of steps taken to appoint a person to represent that person, the Minister or the local authority may, after notifying Public Trust, apply to the District Court for an order authorising Public Trust to act as if it were the legal guardian, manager, trustee, or agent, as the case may require, of that person.
 
 - **(2)** On the making of such an order Public Trust shall for the purposes of this Act be deemed to be the legal guardian, manager, trustee, or agent of the person in respect of whom the order was made and, notwithstanding the provisions of any Act, rule of law, deed, or other instrument, may enter into an agreement with the Minister or local authority for the acquisition of the land under section 17 or section 18 or for the payment of the purchase price or compensation.
 
@@ -21,6 +21,7 @@
 ## History
 
 - Section 81 heading: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 81(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 81(1): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 81(2): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 81(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

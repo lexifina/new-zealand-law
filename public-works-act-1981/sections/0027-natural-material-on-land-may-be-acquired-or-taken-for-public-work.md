@@ -12,7 +12,7 @@
 
 - **(3)** Entry shall not be made under subsection (2) without the consent of the owner or occupier, if the land is within the curtilage of a dwelling or other building or is within a stockyard, orchard, vineyard, plant nursery, shelter belt, airstrip, garden, or shrubbery.
 
-- **(4)** No natural material shall be dug or removed under subsection (2)(b) within 50 metres above or below any bridge, dam, or ford without the consent of the person or authority having control over the bridge, dam, or ford.
+- **(4)** No natural material shall be dug or removed under subsection (2)﻿(b) within 50 metres above or below any bridge, dam, or ford without the consent of the person or authority having control over the bridge, dam, or ford.
 
 - **(5)** Before entering on land under subsection (2), a Minister of the Crown or some officer acting on his behalf or the local authority, as the case may be, shall (except in the case of any earthquake, flood, landslide, or other emergency requiring immediate repair to or reconstruction of the work) give to the owner and the occupier of the land not less than 10 working days' notice in writing of the intention to enter and shall include in the notice—
 
@@ -41,5 +41,5 @@
 - Section 27(2): amended, on 1 April 1988, by section 9(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 27(2): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 27(5): amended, on 1 April 1988, by section 9(2) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 27(5)(g): substituted, on 1 April 1988, by section 9(3) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 27(5)﻿(g): substituted, on 1 April 1988, by section 9(3) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 27(8): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 83(1)(a): substituted, on 1 April 1988, by section 24 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 83(1)(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 83(1)(b): amended, on 1 April 1982, pursuant to section 120(5) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
+- Section 83(1)﻿(a): substituted, on 1 April 1988, by section 24 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 83(1)﻿(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 83(1)﻿(b): amended, on 1 April 1982, pursuant to section 120(5) of the New Zealand Railways Corporation Act 1981 (1981 No 119).

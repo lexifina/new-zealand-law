@@ -8,7 +8,7 @@
 
 - **(2)** Subject to subsection (4), on the abolition of an irrigation district or the reduction in size of an irrigation district under subsection (1), the provisions of this Part shall cease to apply in respect of the abolished district or in respect of the land no longer forming part of the district, as the case may be.
 
-- **(3)** If any Order in Council is made under subsection (1)(b), the basic charge and the water availability charge shall not be increased by virtue of that fact, and any subsequent adjustment of either of those charges under section 210 or section 212 shall be calculated as if the Order in Council had not been made.
+- **(3)** If any Order in Council is made under subsection (1)﻿(b), the basic charge and the water availability charge shall not be increased by virtue of that fact, and any subsequent adjustment of either of those charges under section 210 or section 212 shall be calculated as if the Order in Council had not been made.
 
 - **(4)** The owner and occupier of any land which formed part of an irrigation district, and which is no longer within the district by virtue of an Order in Council made under this section, shall be entitled to claim—
 

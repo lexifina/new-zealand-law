@@ -26,12 +26,12 @@ General Manager of Railways:
 
 Principal Administrative Officer:
 
-> Schedule 5 heading: amended, on 16 December 1983, by section 4(9)(a) of the Public Works Amendment Act 1983 (1983 No 150).
+> Schedule 5 heading: amended, on 16 December 1983, by section 4(9)﻿(a) of the Public Works Amendment Act 1983 (1983 No 150).
 
 > Schedule 5: amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 
-> Schedule 5: amended, on 1 April 1988, by section 84(4)(a) of the Public Works Amendment Act 1988 (1988 No 43).
+> Schedule 5: amended, on 1 April 1988, by section 84(4)﻿(a) of the Public Works Amendment Act 1988 (1988 No 43).
 
-> Schedule 5: amended, on 16 December 1983, by section 4(9)(b) of the Public Works Amendment Act 1983 (1983 No 150).
+> Schedule 5: amended, on 16 December 1983, by section 4(9)﻿(b) of the Public Works Amendment Act 1983 (1983 No 150).
 
-> Schedule 5: amended, on 16 December 1983, by section 4(9)(c) of the Public Works Amendment Act 1983 (1983 No 150).
+> Schedule 5: amended, on 16 December 1983, by section 4(9)﻿(c) of the Public Works Amendment Act 1983 (1983 No 150).

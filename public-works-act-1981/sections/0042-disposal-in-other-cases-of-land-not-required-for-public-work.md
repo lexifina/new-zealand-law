@@ -43,11 +43,11 @@
 ## History
 
 - Section 42(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 42(1)(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 42(1)(d): amended, on 31 March 1987, by section 10(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 42(1)(d) proviso: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 42(1)﻿(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 42(1)﻿(d): amended, on 31 March 1987, by section 10(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 42(1)﻿(d) proviso: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 42(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 42(4)(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 42(4)﻿(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 42(5): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 42(6): substituted, on 16 December 1983, by section 2 of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 42(7): added, on 16 December 1983, by section 2 of the Public Works Amendment Act 1983 (1983 No 150).

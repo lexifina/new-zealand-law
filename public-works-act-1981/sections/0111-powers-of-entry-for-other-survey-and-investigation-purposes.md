@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 111(2)(d): substituted, on 1 April 1988, by section 29 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 111(2)﻿(d): substituted, on 1 April 1988, by section 29 of the Public Works Amendment Act 1988 (1988 No 43).

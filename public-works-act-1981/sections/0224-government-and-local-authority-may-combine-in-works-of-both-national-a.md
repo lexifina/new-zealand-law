@@ -65,9 +65,9 @@
 ## History
 
 - Section 224(1): substituted, on 1 April 1988, by section 70(1) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 224(2)(a): amended, on 1 April 1988, by section 70(2) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 224(2)(b): substituted, on 1 April 1988, by section 70(3) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 224(2)(i): amended, on 1 April 1988, by section 70(4) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 224(2)﻿(a): amended, on 1 April 1988, by section 70(2) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 224(2)﻿(b): substituted, on 1 April 1988, by section 70(3) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 224(2)﻿(i): amended, on 1 April 1988, by section 70(4) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 224(6): repealed, on 1 July 1998, by section 16(1) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
 - Section 224(8): repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 224(9): repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).

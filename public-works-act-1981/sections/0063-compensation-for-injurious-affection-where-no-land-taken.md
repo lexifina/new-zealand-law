@@ -10,7 +10,7 @@
 
   the Crown (acting through the Minister) or local authority shall compensate that person to such extent as the injurious affection warrants.
 
-- **(2)** In determining the existence of any right of action for the purposes of subsection (1)(c), the existence of any statutory authority or immunity that may be available to the Crown or local authority shall be disregarded.
+- **(2)** In determining the existence of any right of action for the purposes of subsection (1)﻿(c), the existence of any statutory authority or immunity that may be available to the Crown or local authority shall be disregarded.
 
 - **(3)** The provisions of this section shall not apply where construction of that part of the public work which causes the injurious affection has been commenced before the claimant acquired the land that is injuriously affected.
 

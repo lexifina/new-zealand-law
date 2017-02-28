@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Auctioneers Act 2013 (2013 No 148): section 27
 
 Companies Amendment Act 2013 (2013 No 111): section 14
@@ -41,7 +43,7 @@ Limitation Act 2010 (2010 No 110): section 58
 
 Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
@@ -75,9 +77,9 @@ Stamp Duty Abolition Act 1999 (1999 No 61): section 7
 
 Land Transport Act 1998 (1998 No 110): section 215(1)
 
-Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 5(1)(c)
+Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 5(1)﻿(c)
 
-Resource Management Amendment Act 1996 (1996 No 160): section 6(2)(a), (b)
+Resource Management Amendment Act 1996 (1996 No 160): section 6(2)﻿(a), (b)
 
 Local Government Amendment Act (No 3) 1996 (1996 No 83): section 16(1)
 
@@ -91,7 +93,7 @@ Copyright Act 1994 (1994 No 143): section 236(1)
 
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): section 2
 
-National Bank of New Zealand Limited Act 1994 (1994 No 3 (P)): section 5(1)(a)
+National Bank of New Zealand Limited Act 1994 (1994 No 3 (P)): section 5(1)﻿(a)
 
 Te Ture Whenua Maori Act 1993 (1993 No 4): section 362
 

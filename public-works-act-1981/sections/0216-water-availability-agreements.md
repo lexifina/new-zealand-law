@@ -8,7 +8,7 @@
 - **(3)** The Minister, for and on behalf of the Crown, may enter into a water availability agreement with the occupier of any land in the irrigation district.
   Every such agreement shall be in accordance with any allocations and conditions the Minister has determined under subsections (1) and (10).
 
-- **(4)** Every occupier of land in respect of which a water availability agreement is entered into with the Minister shall, subject to the provisions of subsection (7) and subject to any deferments of charges for the development period as provided for in section 202 and the recovery of the deferred charges, pay to the Minister an annual water availability charge for each of the seasons in the period specified in the notice under section 202(1)(a)(vi).
+- **(4)** Every occupier of land in respect of which a water availability agreement is entered into with the Minister shall, subject to the provisions of subsection (7) and subject to any deferments of charges for the development period as provided for in section 202 and the recovery of the deferred charges, pay to the Minister an annual water availability charge for each of the seasons in the period specified in the notice under section 202(1)﻿(a)﻿(vi).
 
 - **(5)** The annual water availability charge referred to in subsection (4) as the liability of an occupier shall be an amount calculated in accordance with the following formula:
 
