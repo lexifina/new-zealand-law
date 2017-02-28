@@ -1,6 +1,6 @@
 # Section 13: District Court may refer matter back to Approved Agency
 
-- **(1)** This section applies when a District Court considers an application under section 11 that arises from the subject matter of a complaint that has been received by the Approved Agency (whether or not the complaint has been assessed under section 12(1)).
+- **(1)** This section applies when the District Court considers an application under section 11 that arises from the subject matter of a complaint that has been received by the Approved Agency (whether or not the complaint has been assessed under section 12(1)).
 
 - **(2)** The court—
 
@@ -13,3 +13,7 @@
     - **(ii)** will not, in the circumstances, be in the public interest; or
 
     - **(iii)** will undermine the proceedings before the court.
+
+## History
+
+- Section 13(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -1,6 +1,6 @@
 # Section 17: Technical advisers
 
-- **(1)** A District Court or the High Court, as the case may be, may appoint a technical adviser to assist it in considering and determining an application for an order under section 19 or any appeal under section 72 of the District Courts Act 1947.
+- **(1)** The District Court or the High Court, as the case may be, may appoint a technical adviser to assist it in considering and determining an application for an order under section 19 or any appeal under section 124 of the District Court Act 2016.
 
 - **(2)** The duties of a technical adviser are—
 
@@ -29,3 +29,7 @@
   - **(f)** the person dies.
 
 - **(7)** The chief executive must pay technical advisers the remuneration and allowances determined from time to time by the Minister.
+
+## History
+
+- Section 17(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

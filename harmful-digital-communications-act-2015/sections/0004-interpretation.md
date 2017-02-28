@@ -4,7 +4,7 @@ In this Act, unless the context otherwise requires,—
 
 **applicant** means anyone who makes an application under section 11
 
-**application** means an application to a District Court under section 15
+**application** means an application to the District Court under section 15
 
 **Approved Agency** or **Agency** means a person, organisation, department, or entity appointed as an Approved Agency under section 7
 
@@ -65,3 +65,7 @@ In this Act, unless the context otherwise requires,—
 **professional leader** has the same meaning as in section 120 of the Education Act 1989
 
 **registered school** has the same meaning as in section 2(1) of the Education Act 1989.
+
+## History
+
+- Section 4 *application*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
