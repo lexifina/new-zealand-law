@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2016 (2016 No 104):
 Part 17
 
+District Court Act 2016 (2016 No 49): section 261
+
 Senior Courts Act 2016 (2016 No 48): section 183(c)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
