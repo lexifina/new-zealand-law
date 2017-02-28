@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 34(2)(b): replaced, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 34(2)﻿(b): replaced, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 34(3): repealed, on 1 February 1982, by section 51(1) of the Summary Offences Act 1981 (1981 No 113).

@@ -12,7 +12,7 @@
 
   the local authority may arrange for the destruction of the animal and the disposal of the carcass in such manner as it thinks fit.
 
-- **(2)** The local authority may not destroy an impounded animal to which subsection (1)(a)(ii) relates, unless—
+- **(2)** The local authority may not destroy an impounded animal to which subsection (1)﻿(a)﻿(ii) relates, unless—
 
   - **(a)** the local authority has given written notice to the owner of its intention to destroy the animal; and
 
