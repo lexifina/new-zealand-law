@@ -34,15 +34,15 @@
 
   **court** means—
 
-  - **(a)** the Supreme Court, the Court of Appeal, the High Court, or a District Court; or
+  - **(a)** the Supreme Court, the Court of Appeal, the High Court, or the District Court; or
 
   - **(b)** any of the following specialist courts: the Court Martial of New Zealand established by section 8 of the Court Martial Act 2007, the Court Martial Appeal Court constituted by the Court Martial Appeals Act 1953, the Employment Court, the Environment Court, the Māori Appellate Court, and the Māori Land Court
 
   **District Court** includes—
 
-  - **(a)** a Family Court and a Youth Court; and
+  - **(a)** the Family Court and the Youth Court; and
 
-  - **(b)** a District Court sitting in its admiralty jurisdiction
+  - **(b)** the District Court sitting in its admiralty jurisdiction
 
   **document** means any of the following:
 
@@ -74,7 +74,7 @@
 
     - **(iii)** the Serjeant-at-Arms; and
 
-  - **(b)** in the rest of this Act, means any officer of the House (including, without limitation, an officer referred to in paragraph (a)(i), (ii), or (iii), or a person authorised by the Clerk of the House to perform or exercise any of the Clerk’s functions or powers under the House’s Standing Orders or to be a clerk of a committee)
+  - **(b)** in the rest of this Act, means any officer of the House (including, without limitation, an officer referred to in paragraph (a)﻿(i), (ii), or (iii), or a person authorised by the Clerk of the House to perform or exercise any of the Clerk’s functions or powers under the House’s Standing Orders or to be a clerk of a committee)
 
   **proceedings in Parliament** has the meaning given to it by section 10
 
@@ -107,3 +107,8 @@
   - **(b)** may extend the operation of that provision.
 
 - **(3)** A reference in this Act or in an enactment it amends to article 9 of the Bill of Rights 1688 is a reference to the ninth article of section 1 of the Bill of Rights 1688 so far as that article is part of the laws of New Zealand under section 3(1) and Schedule 1 of the Imperial Laws Application Act 1988.
+
+## History
+
+- Section 5(1) *court* paragraph (a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 5(1) *District Court*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

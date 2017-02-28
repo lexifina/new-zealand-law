@@ -6,7 +6,7 @@
 
 - **(3)** In section 13(1) and (2), replace the House of Representatives with Parliament.
 
-- **(4)** In section 13(3)(c), replace record of the proceedings of the House of Representatives with report of proceedings in Parliament.
+- **(4)** In section 13(3)﻿(c), replace record of the proceedings of the House of Representatives with report of proceedings in Parliament.
 
 - **(5)** After section 13(3), insert:
 
