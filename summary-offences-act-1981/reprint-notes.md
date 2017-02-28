@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Summary Offences (Possession of High-power Laser Pointers) Amendment Act 2014
 
 Summary Offences Amendment Act 2013
