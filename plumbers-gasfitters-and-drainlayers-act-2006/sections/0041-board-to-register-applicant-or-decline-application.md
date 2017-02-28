@@ -14,6 +14,10 @@
 
   - **(a)** the Board’s decision; and
 
-  - **(b)** the applicant’s right of appeal to a District Court against the decision.
+  - **(b)** the applicant’s right of appeal to the District Court against the decision.
 
 - **(3)** As soon as practicable after receiving the Board’s direction under subsection (1), the Registrar must enter the details of the registration in the register.
+
+## History
+
+- Section 41(2)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

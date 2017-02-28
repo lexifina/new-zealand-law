@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Health and Safety at Work Act 2015 (2015 No 70): section 232
 
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): section 23
