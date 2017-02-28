@@ -14,4 +14,4 @@ The person complained of is a respondent to the application if the person is—
 
 ## History
 
-- Section 54(c): amended, on 1 July 2012, by section 60(8)(k) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 54(c): amended, on 1 July 2012, by section 60(8)﻿(k) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

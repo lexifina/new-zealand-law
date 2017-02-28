@@ -1,6 +1,6 @@
 # Section 39: Return of voting papers to Returning Officer
 
-- **(1)** An elector to whom a voting paper was faxed under section 35(4)(a) must, if returning the voting paper, return it by fax to the office of the Returning Officer.
+- **(1)** An elector to whom a voting paper was faxed under section 35(4)﻿(a) must, if returning the voting paper, return it by fax to the office of the Returning Officer.
 
 - **(2)** Any other elector may return the voting paper by—
 

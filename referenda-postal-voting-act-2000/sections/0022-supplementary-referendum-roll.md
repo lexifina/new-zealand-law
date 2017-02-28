@@ -8,7 +8,7 @@
 
   - **(c)** the person is qualified, at the time of making the application, to be registered as an elector of a district under the Electoral Act 1993.
 
-- **(2)** For the purposes of subsection (1)(b), an application is received before the commencement of the voting period if—
+- **(2)** For the purposes of subsection (1)﻿(b), an application is received before the commencement of the voting period if—
 
   - **(a)** the application, or the envelope in which it is contained, bears a postmark or date stamp impressed at any New Zealand Post Limited outlet or agency before the commencement of the voting period; or
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 22(3): amended, on 1 July 2012, by section 60(8)(e) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 22(3): amended, on 1 July 2012, by section 60(8)﻿(e) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

@@ -12,7 +12,7 @@
 
   - **(b)** to be registered as an elector of the district on the day on which the person becomes qualified to be registered, without making any further application.
 
-- **(3)** For the purposes of subsection (1)(b), an application is received before the commencement of the voting period if—
+- **(3)** For the purposes of subsection (1)﻿(b), an application is received before the commencement of the voting period if—
 
   - **(a)** the application, or the envelope in which it is contained, bears a postmark or date stamp impressed at any New Zealand Post Limited outlet or agency before the commencement of the voting period; or
 

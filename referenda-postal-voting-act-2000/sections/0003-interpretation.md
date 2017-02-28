@@ -106,9 +106,9 @@
 
   **voting paper**,—
 
-  - **(a)** when used in the definition of returned, and in sections 7(3)(b) and 39 to 50, means the detachable part of a voting paper in the prescribed form:
+  - **(a)** when used in the definition of returned, and in sections 7(3)﻿(b) and 39 to 50, means the detachable part of a voting paper in the prescribed form:
 
-  - **(b)** when used in sections 66, 68, 74, 77, and 80(1)(c), means—
+  - **(b)** when used in sections 66, 68, 74, 77, and 80(1)﻿(c), means—
 
     - **(i)** the detachable part of a voting paper in the prescribed form; or
 

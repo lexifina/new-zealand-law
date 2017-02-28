@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Senior Courts Act 2016 (2016 No 48): section 183(b)
+
 Electoral Amendment Act 2014 (2014 No 8): section 49
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
@@ -29,7 +31,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Electoral (Administration) Amendment Act 2011 (2011 No 57): section 60
 
-Electoral (Administration) Amendment Act 2010 (2010 No 26): section 32(2)(b)
+Electoral (Administration) Amendment Act 2010 (2010 No 26): section 32(2)﻿(b)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 

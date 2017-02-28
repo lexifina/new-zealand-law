@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 28(1): amended, on 1 July 2012, by section 60(8)(h) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 28(2): amended, on 1 July 2012, by section 60(8)(h) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 28(4)(b): amended, on 1 July 2012, by section 60(8)(h) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 28(5)(b): amended, on 1 July 2012, by section 60(8)(h) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 28(1): amended, on 1 July 2012, by section 60(8)﻿(h) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 28(2): amended, on 1 July 2012, by section 60(8)﻿(h) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 28(4)﻿(b): amended, on 1 July 2012, by section 60(8)﻿(h) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 28(5)﻿(b): amended, on 1 July 2012, by section 60(8)﻿(h) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

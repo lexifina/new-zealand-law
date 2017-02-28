@@ -9,4 +9,4 @@
 
 - **(4)** The sections of the Electoral Act 1993 described in subsection (5) of this section, as far as they are applicable and with the necessary modifications, apply to a hearing of an application for an inquiry under this Part or an incidental matter.
 
-- **(5)** The sections of the Electoral Act 1993 referred to in subsection (4) of this section are sections 232 to 234, 235, 236(1), (2), (4) to (7), 240, 241, 242, 247 to 255, 256(1)(a) and (b), and 257.
+- **(5)** The sections of the Electoral Act 1993 referred to in subsection (4) of this section are sections 232 to 234, 235, 236(1), (2), (4) to (7), 240, 241, 242, 247 to 255, 256(1)﻿(a) and (b), and 257.

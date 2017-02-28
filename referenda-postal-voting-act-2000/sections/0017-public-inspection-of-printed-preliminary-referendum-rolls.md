@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 17(3): amended, on 1 July 2012, by section 60(8)(b) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 17(3): amended, on 1 July 2012, by section 60(8)﻿(b) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

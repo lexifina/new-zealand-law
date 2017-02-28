@@ -8,9 +8,9 @@ A voting paper is invalid if the Returning Officer is satisfied that the voting 
 
 - **(c)** was posted to an elector under section 33, if—
 
-  - **(i)** a voting paper was also posted under section 34 or faxed under section 35(4)(a) to the elector; or
+  - **(i)** a voting paper was also posted under section 34 or faxed under section 35(4)﻿(a) to the elector; or
 
-  - **(ii)** the relevant parts of the voting paper were also dictated to the elector under section 35(4)(b); or
+  - **(ii)** the relevant parts of the voting paper were also dictated to the elector under section 35(4)﻿(b); or
 
 - **(d)** was marked by a person other than—
 

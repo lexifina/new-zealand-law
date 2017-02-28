@@ -26,6 +26,6 @@
 
 ## History
 
-- Section 18(2)(a): amended, on 1 July 2012, by section 60(8)(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 18(3): amended, on 1 July 2012, by section 60(8)(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 18(4): amended, on 1 July 2012, by section 60(8)(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 18(2)﻿(a): amended, on 1 July 2012, by section 60(8)﻿(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 18(3): amended, on 1 July 2012, by section 60(8)﻿(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 18(4): amended, on 1 July 2012, by section 60(8)﻿(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

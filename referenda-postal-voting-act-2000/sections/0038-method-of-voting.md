@@ -16,5 +16,5 @@
 
   - **(b)** by a person authorised by the elector, in accordance with the elector's instructions.
 
-- **(4)** An elector to whom the Returning Officer has dictated the relevant parts of the voting paper under section 35(4)(b) may, in accordance with regulations made under this Act, if any, dictate his or her vote to the Returning Officer.
+- **(4)** An elector to whom the Returning Officer has dictated the relevant parts of the voting paper under section 35(4)﻿(b) may, in accordance with regulations made under this Act, if any, dictate his or her vote to the Returning Officer.
   The Returning Officer must mark the voting paper in accordance with the elector's instructions.

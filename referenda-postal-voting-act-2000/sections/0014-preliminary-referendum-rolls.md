@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 14(2): amended, on 1 July 2012, by section 60(8)(a) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 14(4): amended, on 1 July 2012, by section 60(8)(a) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 14(2): amended, on 1 July 2012, by section 60(8)﻿(a) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 14(4): amended, on 1 July 2012, by section 60(8)﻿(a) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

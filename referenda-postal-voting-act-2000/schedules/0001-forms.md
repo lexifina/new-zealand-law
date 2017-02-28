@@ -2,7 +2,7 @@
 
 ## 1: Declaration by Returning Officer or by person employed or engaged for purposes of referendum
 
-*Made under ss 8(3), 9(3)(b)*
+*Made under ss 8(3), 9(3)﻿(b)*
 
 I, AB, [*insert residence and occupation*], solemnly and sincerely declare—
 

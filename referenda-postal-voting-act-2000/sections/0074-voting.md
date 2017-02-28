@@ -10,7 +10,7 @@
 
   - **(a)** who—
 
-    - **(i)** is authorised by a voter to mark the voting paper under section 38(3)(b); or
+    - **(i)** is authorised by a voter to mark the voting paper under section 38(3)﻿(b); or
 
     - **(ii)** is the Returning Officer or a person acting under a delegation under section 11(1) and marks a voting paper under section 38(4); and
 

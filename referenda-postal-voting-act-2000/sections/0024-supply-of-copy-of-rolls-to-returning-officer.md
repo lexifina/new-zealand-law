@@ -4,4 +4,4 @@ At the request of the Returning Officer, the Electoral Commission must supply th
 
 ## History
 
-- Section 24: amended, on 1 July 2012, by section 60(8)(f) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 24: amended, on 1 July 2012, by section 60(8)﻿(f) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

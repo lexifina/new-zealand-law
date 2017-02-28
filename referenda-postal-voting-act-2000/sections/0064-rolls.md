@@ -26,9 +26,9 @@
 
 - **(3)** Every person commits an offence and is liable on conviction to a fine not exceeding $100,000 who, except for the purposes of the referendum, knowingly copies, supplies, receives, or uses—
 
-  - **(a)** the whole or any part of an unprinted preliminary referendum roll, the referendum roll, or the supplementary referendum roll, including any mark made under any of sections 26(6), 34(3)(b), 35(5), or 42(2)(b); or
+  - **(a)** the whole or any part of an unprinted preliminary referendum roll, the referendum roll, or the supplementary referendum roll, including any mark made under any of sections 26(6), 34(3)﻿(b), 35(5), or 42(2)﻿(b); or
 
-  - **(b)** the whole or any part of any copy of an unprinted preliminary referendum roll, the referendum roll, or the supplementary referendum roll, including any mark made under any of sections 26(6), 34(3)(b), 35(5), or 42(2)(b).
+  - **(b)** the whole or any part of any copy of an unprinted preliminary referendum roll, the referendum roll, or the supplementary referendum roll, including any mark made under any of sections 26(6), 34(3)﻿(b), 35(5), or 42(2)﻿(b).
 
 ## History
 

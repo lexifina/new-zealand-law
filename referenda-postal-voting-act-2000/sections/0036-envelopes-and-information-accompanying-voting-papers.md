@@ -6,7 +6,7 @@
 
   - **(b)** an envelope addressed to the Returning Officer, if the address shown against the elector's name on the Returning Officer's copy of the roll is an address outside New Zealand.
 
-- **(2)** When the Returning Officer posts under section 33 or section 34 or faxes under section 35(4)(a) a voting paper, the Returning Officer—
+- **(2)** When the Returning Officer posts under section 33 or section 34 or faxes under section 35(4)﻿(a) a voting paper, the Returning Officer—
 
   - **(a)** must post or fax with it a copy of the referendum material, if any; and
 
