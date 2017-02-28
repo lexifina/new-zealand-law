@@ -20,7 +20,7 @@ In this Act, unless the context otherwise requires,—
 
 **court process** means a summons, warrant, order, direction, or other process of a Court or judicial officer, or of a Registrar or Deputy Registrar of a Court
 
-**criminal court process** means a court process issued through a Registrar of the High Court, or the Registrar of a District Court of criminal jurisdiction
+**criminal court process** means a court process issued through a Registrar of the High Court, or a Registrar of the District Court in its criminal jurisdiction
 
 **Deputy Commissioner** means a Deputy Commissioner of Police holding office under section 13
 
@@ -79,3 +79,7 @@ In this Act, unless the context otherwise requires,—
 - **(a)** a Police employee who holds a supervisory position in relation to that Police employee; and
 
 - **(b)** includes a Police employee who is nominated by a supervisor to be acting supervisor of that employee.
+
+## History
+
+- Section 4 *criminal court process*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
