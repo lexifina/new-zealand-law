@@ -80,7 +80,7 @@ In this Act, unless the context otherwise requires,—
 
 **probation officer** has the same meaning as in section 4(1) of the Sentencing Act 2002
 
-**registrar** means a registrar of a District Court; and includes a deputy registrar of a District Court
+**registrar** means a registrar of the District Court; and includes a deputy registrar of the District Court
 
 **rehabilitation period**, in relation to an individual, means any period of not less than 7 consecutive years after the date on which the individual was last sentenced, or a specified order was last made, in which the individual has not been convicted of an offence
 
@@ -222,5 +222,6 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *non-custodial sentence*: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 *offence*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4 *prison officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 4 *registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 4 *security officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4 *specified offence*: substituted, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
