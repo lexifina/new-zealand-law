@@ -36,30 +36,30 @@
 
     - **(i)** expended in repaying or provided to repay any mortgage, charge, or encumbrance secured over the settled property in excess of the amount which that husband and wife or either of them is obliged to pay in accordance with the terms of the mortgage, charge, or encumbrance:
 
-      provided that all sums so repaid or provided shall be taken into account if, by reason of the proviso to subsection (2)(c), the High Court accepts an application made under subsection (1) and directs a mortgage or sale of the settled property; and
+      provided that all sums so repaid or provided shall be taken into account if, by reason of the proviso to subsection (2)﻿(c), the High Court accepts an application made under subsection (1) and directs a mortgage or sale of the settled property; and
 
     - **(ii)** expended or provided in acquiring any additional, new, substituted, or different estate or interest in the settled property.
 
 - **(4)** On directing any such cancellation, mortgage, or sale the court may give also all necessary or proper consequential directions.
 
-- **(5)** In this section and in section 17(1)(c), the expression **the specified sum** means $103,000 or such greater amount as the Governor-General by Order in Council may, for the time being, prescribe as the specified sum.
+- **(5)** In this section and in section 17(1)﻿(c), the expression **the specified sum** means $103,000 or such greater amount as the Governor-General by Order in Council may, for the time being, prescribe as the specified sum.
 
 - **(6)** No Order in Council under subsection (5) shall come into force within 2 years of the coming into force of any other Order in Council made under that subsection.
 
 ## History
 
 - Section 16(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 16(1)(a) proviso: amended, on 8 November 1974, by section 9(1)(a) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 16(1)(b) proviso: amended, on 8 November 1974, by section 9(1)(b) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(1)﻿(a) proviso: amended, on 8 November 1974, by section 9(1)﻿(a) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(1)﻿(b) proviso: amended, on 8 November 1974, by section 9(1)﻿(b) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 16(2): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 16(2)(a): amended, on 8 November 1974, by section 9(1)(c) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 16(2)(b): replaced, on 8 November 1974, by section 9(3) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 16(2)(c): inserted, on 8 November 1974, by section 9(3) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 16(2)(c) proviso: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 16(3)(a): replaced, on 8 November 1974, by section 9(4) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 16(3)(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 16(3)(b): replaced, on 8 November 1974, by section 9(4) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 16(3)(b)(i) proviso: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 16(2)﻿(a): amended, on 8 November 1974, by section 9(1)﻿(c) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(2)﻿(b): replaced, on 8 November 1974, by section 9(3) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(2)﻿(c): inserted, on 8 November 1974, by section 9(3) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(2)﻿(c) proviso: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 16(3)﻿(a): replaced, on 8 November 1974, by section 9(4) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(3)﻿(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 16(3)﻿(b): replaced, on 8 November 1974, by section 9(4) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 16(3)﻿(b)﻿(i) proviso: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 16(5): inserted, on 8 November 1974, by section 9(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 16(5): amended, on 12 December 2002, pursuant to clause 3 of the Joint Family Homes (Specified Sum) Order 2002 (SR 2002/364).
 - Section 16(6): inserted, on 8 November 1974, by section 9(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).

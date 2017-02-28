@@ -20,13 +20,13 @@
 
   - **(d)** the effective date of the settlement, which shall be deemed to be the date of settlement of the previous settlement.
 
-- **(3)** All the provisions of this Act, except section 3(1)(b) and section 5(5), shall apply with respect to any application to the Registrar made under subsection (2).
+- **(3)** All the provisions of this Act, except section 3(1)﻿(b) and section 5(5), shall apply with respect to any application to the Registrar made under subsection (2).
 
 - **(4)** Subject to subsection (3), all the provisions of this Act shall apply to any memorandum entered by the Registrar pursuant to subsection (2) as if it were entered by him pursuant to section 7(1), except that—
 
   - **(a)** where the land to which the application relates is settled on the survivor of the husband and wife on whom the previous settlement was settled, the provisions of this Act shall where necessary be modified accordingly:
 
-  - **(b)** where, for the purposes of this Act, any period of time is to be calculated from the effective date of settlement of any land settled under this section, that period shall be calculated without regard to any period that may elapse between the date of the cancellation of the previous settlement and the date specified on the memorandum pursuant to subsection (2)(b).
+  - **(b)** where, for the purposes of this Act, any period of time is to be calculated from the effective date of settlement of any land settled under this section, that period shall be calculated without regard to any period that may elapse between the date of the cancellation of the previous settlement and the date specified on the memorandum pursuant to subsection (2)﻿(b).
 
 - **(5)** For the purposes of subsection (2), the relevant conditions shall be—
 
@@ -40,9 +40,9 @@
 
     - **(ii)** the share (if any) of the undischarged bankrupt's spouse (if any) in the net proceeds of disposition were dealt with as provided in paragraph (b).
 
-- **(6)** Notwithstanding anything to the contrary in the Insolvency Act 2006, no part of any net proceeds of disposition given to the Official Assignee of an undischarged bankrupt pursuant to subsection (5)(c)(i) shall, at the time when it was so given, form part of the estate of the bankrupt as administered by the Assignee, but shall be invested by the Assignee in some savings bank or banks and, at the request of the undischarged bankrupt, shall, together with any interest thereon, be applied, or a sufficient part of such net proceeds of disposition and interest shall be applied, in or towards the acquisition of the land for which the application to settle is being made.
+- **(6)** Notwithstanding anything to the contrary in the Insolvency Act 2006, no part of any net proceeds of disposition given to the Official Assignee of an undischarged bankrupt pursuant to subsection (5)﻿(c)﻿(i) shall, at the time when it was so given, form part of the estate of the bankrupt as administered by the Assignee, but shall be invested by the Assignee in some savings bank or banks and, at the request of the undischarged bankrupt, shall, together with any interest thereon, be applied, or a sufficient part of such net proceeds of disposition and interest shall be applied, in or towards the acquisition of the land for which the application to settle is being made.
 
-- **(7)** For the purposes of subsection (6), an Official Assignee shall not apply a greater amount of any net proceeds of disposition and interest towards the acquisition of any land than the amount so applied by the spouse (if any) of the undischarged bankrupt pursuant to subsection (5)(b).
+- **(7)** For the purposes of subsection (6), an Official Assignee shall not apply a greater amount of any net proceeds of disposition and interest towards the acquisition of any land than the amount so applied by the spouse (if any) of the undischarged bankrupt pursuant to subsection (5)﻿(b).
 
 - **(8)** Any net proceeds of disposition, and any interest thereon, remaining in the hands of an Official Assignee at the expiry of the period of 6 months after the date of disposition of the land to which those net proceeds relate shall form part of the estate of the undischarged bankrupt to whom those net proceeds would otherwise belong.
 

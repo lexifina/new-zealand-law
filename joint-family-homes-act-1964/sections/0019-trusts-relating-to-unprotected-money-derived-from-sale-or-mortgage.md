@@ -10,4 +10,4 @@ The money which under paragraph (d) of subsection (1) of section 17 is required 
 
 ## History
 
-- Section 19(a): amended, on 8 November 1974, by section 7(2)(b) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 19(a): amended, on 8 November 1974, by section 7(2)﻿(b) of the Joint Family Homes Amendment Act 1974 (1974 No 148).

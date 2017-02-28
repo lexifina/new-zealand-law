@@ -19,6 +19,6 @@
 - Section 4(1): replaced, on 8 November 1974, by section 2(1) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 4(1A): inserted, on 8 November 1974, by section 2(1) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 4(3): inserted, on 6 October 1965, by section 3 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
-- Section 4(3): amended, on 8 November 1974, by section 2(2)(a) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 4(3): amended, on 8 November 1974, by section 2(2)(b) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 4(3): amended, on 8 November 1974, by section 2(2)﻿(a) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 4(3): amended, on 8 November 1974, by section 2(2)﻿(b) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 4(4): inserted, on 8 November 1974, by section 2(3) of the Joint Family Homes Amendment Act 1974 (1974 No 148).

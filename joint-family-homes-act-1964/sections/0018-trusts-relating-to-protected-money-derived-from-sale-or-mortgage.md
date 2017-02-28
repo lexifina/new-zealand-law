@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 18(1)(a): amended, on 8 November 1974, by section 7(2)(a) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 18(1)﻿(a): amended, on 8 November 1974, by section 7(2)﻿(a) of the Joint Family Homes Amendment Act 1974 (1974 No 148).

@@ -27,13 +27,13 @@
 
   - **(a)** unless the Registrar has, not less than 28 days before the date of the cancellation of the settlement, given notice, by registered letter addressed to the owner or owners of the joint family home, at the said home or any other address known to him, of his intention to cancel the settlement:
 
-  - **(b)** until every summons to the Registrar under subsection (5) to attend before a District Court to show cause why the settlement should be cancelled has been finally disposed of by that court:
+  - **(b)** until every summons to the Registrar under subsection (5) to attend before the District Court to show cause why the settlement should be cancelled has been finally disposed of by that court:
 
-  - **(c)** in contravention of any order of a District Court under subsection (5).
+  - **(c)** in contravention of any order of the District Court under subsection (5).
 
 - **(4)** Where a notice is sent by post in the manner prescribed by paragraph (a) of subsection (3), it shall be deemed to have been given at the time at which the letter would have been delivered in the ordinary course of post.
 
-- **(5)** Any owner of a joint family home to whom any such notice has been given may, within 28 days after the date of the service on that owner of the said notice, summon the Registrar to attend before a District Court to show cause why the settlement should be cancelled; and the court may make such order in the premises as it considers just.
+- **(5)** Any owner of a joint family home to whom any such notice has been given may, within 28 days after the date of the service on that owner of the said notice, summon the Registrar to attend before the District Court to show cause why the settlement should be cancelled; and the court may make such order in the premises as it considers just.
 
 - **(6)** The cancellation of any settlement under this Act shall be effected—
 
@@ -55,15 +55,15 @@
 
 ## History
 
-- Section 10(1)(c): amended, on 8 November 1974, by section 6(1)(a) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 10(1)(c): amended, on 8 November 1974, by section 6(1)(b) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 10(1)﻿(c): amended, on 8 November 1974, by section 6(1)﻿(a) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 10(1)﻿(c): amended, on 8 November 1974, by section 6(1)﻿(b) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 10(2A): inserted, on 20 October 1972 (applying to any court order referred to in this subsection whether made before or after that date), by section 2(1) of the Joint Family Homes Amendment Act 1972 (1972 No 126).
 - Section 10(2A): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 10(2A): amended, on 1 January 1984, by section 12 of the Property (Relationships) Amendment Act (No 2) 1983 (1983 No 145).
 - Section 10(2B): inserted, on 20 October 1972, by section 2(1) of the Joint Family Homes Amendment Act 1972 (1972 No 126).
 - Section 10(2C): inserted, on 20 October 1972, by section 2(1) of the Joint Family Homes Amendment Act 1972 (1972 No 126).
-- Section 10(3)(b): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 10(3)(c): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 10(5): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 10(3)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 10(3)﻿(c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 10(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 10(8): inserted, on 8 November 1974, by section 6(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 10(9): inserted, on 8 November 1974, by section 6(2) of the Joint Family Homes Amendment Act 1974 (1974 No 148).

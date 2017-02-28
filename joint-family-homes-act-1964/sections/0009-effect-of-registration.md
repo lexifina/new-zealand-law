@@ -53,9 +53,9 @@
 ## History
 
 - Section 9(1): amended, on 15 November 1968, by section 2(3) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
-- Section 9(1)(a): amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
-- Section 9(1)(a): amended, on 15 November 1968, by section 2(3) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
-- Section 9(2)(d) first proviso subparagraph (iii): replaced, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 9(2)(d) second proviso: inserted, on 8 November 1974 (applying with respect to any interest that a husband and wife or either of them may have in a joint family home, whether the home is settled before or after that date), by section 5(1) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 9(2)(d) second proviso: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 9(2)(d) third proviso: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 9(1)﻿(a): amended, on 1 July 1994, by section 4 of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 9(1)﻿(a): amended, on 15 November 1968, by section 2(3) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
+- Section 9(2)﻿(d) first proviso subparagraph (iii): replaced, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 9(2)﻿(d) second proviso: inserted, on 8 November 1974 (applying with respect to any interest that a husband and wife or either of them may have in a joint family home, whether the home is settled before or after that date), by section 5(1) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 9(2)﻿(d) second proviso: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 9(2)﻿(d) third proviso: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

@@ -16,7 +16,7 @@
 
   - **(c)** any release or repayment by a joint owner of a joint family home of any money which was charged on the settled property or any part of it at the time of settlement, or any payment made by any such joint owner for the purpose of improving the joint family home, or of acquiring any additional, new, substituted, or different estate or interest in the joint family home.
 
-- **(2)** Subsection (1)(a) shall not apply to any settlement where—
+- **(2)** Subsection (1)﻿(a) shall not apply to any settlement where—
 
   - **(a)** the husband and wife on whom the property is settled have, prior to the date of the settlement, been the joint tenants under this Act of any other settled property the settlement of which has been cancelled; and
 

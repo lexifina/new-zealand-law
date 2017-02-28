@@ -23,10 +23,10 @@
 ## History
 
 - Section 7(1): amended, on 8 November 1974, by section 4(a) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 7(1)(c): amended, on 15 November 1968, by section 2(1)(a) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
-- Section 7(1)(c): amended, on 15 November 1968, by section 2(1)(b) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
+- Section 7(1)﻿(c): amended, on 15 November 1968, by section 2(1)﻿(a) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
+- Section 7(1)﻿(c): amended, on 15 November 1968, by section 2(1)﻿(b) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
 - Section 7(2): inserted (with effect on 1 April 1965), on 6 October 1965, by section 4 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
 - Section 7(2): amended, on 8 November 1974, by section 4(b) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 7(2): amended, on 8 November 1974, by section 4(c) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
-- Section 7(2)(b): amended, on 8 November 1974, by section 4(d) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 7(2)﻿(b): amended, on 8 November 1974, by section 4(d) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 7(3): inserted (with effect on 1 April 1965), on 6 October 1965, by section 4 of the Joint Family Homes Amendment Act 1965 (1965 No 42).

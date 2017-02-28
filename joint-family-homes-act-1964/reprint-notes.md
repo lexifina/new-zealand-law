@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
@@ -44,8 +46,6 @@ Public Finance Act 1989 (1989 No 44): section 83(7)
 
 Property (Relationships) Amendment Act (No 2) 1983 (1983 No 145): section 12
 
-District Courts Amendment Act 1979 (1979 No 125): section 18(2)
-
 Judicature Amendment Act 1979 (1979 No 124): section 12
 
 Joint Family Homes Amendment Act 1974 (1974 No 148)
@@ -56,6 +56,6 @@ Joint Family Homes Amendment Act 1971 (1971 No 104)
 
 Joint Family Homes Amendment Act 1968 (1968 No 22)
 
-Maori Affairs Amendment Act 1967 (1967 No 124): section 14(2)(c)
+Maori Affairs Amendment Act 1967 (1967 No 124): section 14(2)﻿(c)
 
 Joint Family Homes Amendment Act 1965 (1965 No 42)

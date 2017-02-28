@@ -2,7 +2,7 @@
 
 - **(1)** Where the husband and wife on whom property is settled under this Act are both living and the settled property is sold, transferred, or otherwise disposed of, the net proceeds (if any) arising from that sale, transfer, or other disposition shall vest in the husband and wife in equal shares.
 
-- **(2)** Where the husband and wife on whom property is settled under this Act are both living and have not previously ceased to be the legal and beneficial owners of the property, the property shall, upon the cancellation of the settlement, vest in the husband and wife as tenants in common in equal shares without transfer or conveyance, but subject to all mortgages, charges, encumbrances, estates, and interests affecting the settled property when the settlement is cancelled and, if the husband or the wife only was the settlor, to all obligations incurred pursuant to section 9(1)(c).
+- **(2)** Where the husband and wife on whom property is settled under this Act are both living and have not previously ceased to be the legal and beneficial owners of the property, the property shall, upon the cancellation of the settlement, vest in the husband and wife as tenants in common in equal shares without transfer or conveyance, but subject to all mortgages, charges, encumbrances, estates, and interests affecting the settled property when the settlement is cancelled and, if the husband or the wife only was the settlor, to all obligations incurred pursuant to section 9(1)﻿(c).
 
 - **(3)** Notwithstanding subsection (1), if,—
 

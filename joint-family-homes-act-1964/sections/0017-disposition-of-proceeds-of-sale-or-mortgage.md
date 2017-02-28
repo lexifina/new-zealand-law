@@ -23,4 +23,4 @@
 ## History
 
 - Section 17(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 17(1)(c): amended, on 8 November 1974, by section 10 of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 17(1)﻿(c): amended, on 8 November 1974, by section 10 of the Joint Family Homes Amendment Act 1974 (1974 No 148).
