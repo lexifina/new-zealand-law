@@ -10,9 +10,9 @@
 
 - **(2)** Every person commits an offence who—
 
-  - **(a)** wilfully obstructs or hinders the Commission or any member of it or any authorised person in any inspection or examination of papers, documents, records, or things pursuant to section 4C(1)(a); or
+  - **(a)** wilfully obstructs or hinders the Commission or any member of it or any authorised person in any inspection or examination of papers, documents, records, or things pursuant to section 4C(1)﻿(a); or
 
-  - **(b)** without sufficient cause, fails to comply with any requirement of the Commission or any authorised person made under section 4C(1)(b) or (c); or
+  - **(b)** without sufficient cause, fails to comply with any requirement of the Commission or any authorised person made under section 4C(1)﻿(b) or (c); or
 
   - **(c)** without sufficient cause, acts in contravention of or fails to comply with any order made by the Commission under section 4C(3) or any term or condition of the order.
 

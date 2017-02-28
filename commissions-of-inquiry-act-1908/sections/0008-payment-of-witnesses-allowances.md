@@ -8,7 +8,7 @@
 
   - **(b)** shall, on making application for the issue of a witness summons, deposit with the Commission such sums as the Commission thinks sufficient.
 
-- **(3)** Except where subsection (1) applies, the amounts of a witness's fees, allowances, and expenses shall be paid out of the sum deposited under subsection (2)(b).
+- **(3)** Except where subsection (1) applies, the amounts of a witness's fees, allowances, and expenses shall be paid out of the sum deposited under subsection (2)﻿(b).
 
 ## History
 
