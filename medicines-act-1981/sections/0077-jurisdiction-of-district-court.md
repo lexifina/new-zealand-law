@@ -1,4 +1,4 @@
-# Section 77: Jurisdiction of District Courts
+# Section 77: Jurisdiction of District Court
 
 - **(1)**
 
@@ -10,5 +10,6 @@
 
 ## History
 
+- Section 77 heading: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 77(1): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 77(2): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

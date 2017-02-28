@@ -159,7 +159,7 @@
 - [Section 75: Obstruction of officers](sections/0075-obstruction-of-officers.md)
 - [Section 76: Penalty for false statement](sections/0076-penalty-for-false-statement.md)
 - [Section 76A: Offences in relation to authorised prescribers and delegated prescribers](sections/0076a-offences-in-relation-to-authorised-prescribers-and-delegated-prescribe.md)
-- [Section 77: Jurisdiction of District Courts](sections/0077-jurisdiction-of-district-courts.md)
+- [Section 77: Jurisdiction of District Court](sections/0077-jurisdiction-of-district-court.md)
 - [Section 78: General penalty](sections/0078-general-penalty.md)
 - [Section 79: Liability of principal for acts of agents, etc](sections/0079-liability-of-principal-for-acts-of-agents-etc.md)
 - [Section 80: Strict liability](sections/0080-strict-liability.md)

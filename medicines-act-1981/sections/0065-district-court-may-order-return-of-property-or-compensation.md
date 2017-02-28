@@ -1,6 +1,6 @@
 # Section 65: District Court may order return of property or compensation
 
-- **(1)** Any person claiming an interest in any substance or article seized under section 63(2)﻿(i), may, within 7 days thereafter, apply to a District Court for an order—
+- **(1)** Any person claiming an interest in any substance or article seized under section 63(2)﻿(i), may, within 7 days thereafter, apply to the District Court for an order—
 
   - **(a)** that the seizure be disallowed and that the article be returned or otherwise made available to him:
 
@@ -26,7 +26,7 @@
 
 - **(7)** The applicant shall serve notice of his application on the respondent on or before the date on which he files it in the court.
 
-- **(8)** Except as modified by subsections (6) and (7), the rules of procedure for the time being in force under the District Courts Act 1947 shall apply with respect to every application to the court under this section.
+- **(8)** Except as modified by subsections (6) and (7), the rules of procedure for the time being in force under the District Court Act 2016 shall apply with respect to every application to the court under this section.
 
 - **(9)** Every order made by the court under this section shall be final and binding on all parties.
 
@@ -34,4 +34,6 @@
 
 ## History
 
+- Section 65(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 65(8): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 65(10): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
