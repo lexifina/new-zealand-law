@@ -21,7 +21,7 @@
 
 - **(6)** Subject to this section, every territorial authority, in hearing any objection under this section, may regulate its own procedure.
 
-- **(7)** Every objector dissatisfied with the decision of a territorial authority under this section may, within 14 days after receiving any notice under subsection (5), appeal against the decision to a District Court by way of originating application under the rules of that court.
+- **(7)** Every objector dissatisfied with the decision of a territorial authority under this section may, within 14 days after receiving any notice under subsection (5), appeal against the decision to the District Court by way of originating application under the rules of that court.
 
 - **(8)** The court, on the hearing of the appeal, may confirm or reverse the decision appealed against or make such other order as the case requires, or may refer the matter back, together with its reasons for doing so, to the territorial authority for reconsideration.
 
@@ -44,7 +44,7 @@
 - Section 10(1): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 10(1): amended, on 19 March 1990, by section 5(1) of the Litter Amendment Act 1990 (1990 No 9).
 - Section 10(3): amended, on 19 March 1990, by section 5(2) of the Litter Amendment Act 1990 (1990 No 9).
-- Section 10(7): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 10(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 10(10)﻿(a): amended, on 28 June 2006, by section 5(1) of the Litter Amendment Act 2006 (2006 No 24).
 - Section 10(10)﻿(b): amended, on 28 June 2006, by section 5(1) of the Litter Amendment Act 2006 (2006 No 24).
 - Section 10(10)﻿(b): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

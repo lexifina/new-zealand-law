@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Te Urewera Act 2014 (2014 No 51): section 138
 
 Maritime Transport Amendment Act 2013 (2013 No 84): section 90
