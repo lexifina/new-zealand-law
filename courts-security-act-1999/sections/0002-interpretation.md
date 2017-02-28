@@ -86,7 +86,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(e)** a coroner:
 
-- **(f)** the Principal Disputes Referee, or a referee, holding office under the Disputes Tribunals Act 1988:
+- **(f)** the Principal Disputes Referee, or a referee, holding office under the Disputes Tribunal Act 1988:
 
 - **(g)** the Principal Tenancy Adjudicator, or a tenancy adjudicator, holding office under the Residential Tenancies Act 1986
 
@@ -111,3 +111,4 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Judge* paragraph (m): substituted, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 2 *Judge* paragraph (n): amended, on 20 May 2004, by section 6(2) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 2 *Police officer*: amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
+- Section 2 *presiding judicial officer* paragraph (f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

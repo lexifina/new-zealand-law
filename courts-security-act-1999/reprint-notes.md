@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Corrections Amendment Act 2013 (2013 No 5): section 47
 
 Criminal Procedure Act 2011 (2011 No 81): section 413

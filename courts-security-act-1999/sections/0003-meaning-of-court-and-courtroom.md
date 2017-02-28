@@ -42,15 +42,15 @@
 
   - **(b)** the High Court:
 
-  - **(c)** every District Court:
+  - **(c)** the District Court:
 
-  - **(d)** the following divisions of District Courts:
+  - **(d)** the following divisions of the District Court:
 
-    - **(i)** every Disputes Tribunal:
+    - **(i)** the Disputes Tribunal:
 
-    - **(ii)** every Family Court:
+    - **(ii)** the Family Court:
 
-    - **(iii)** every Youth Court:
+    - **(iii)** the Youth Court:
 
   - **(e)** the Environment Court:
 
@@ -73,4 +73,6 @@
 ## History
 
 - Section 3(5)﻿(aa): inserted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
+- Section 3(5)﻿(c): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 3(5)﻿(d): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 3(5)﻿(h): substituted, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).

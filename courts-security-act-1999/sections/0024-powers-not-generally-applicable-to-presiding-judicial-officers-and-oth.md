@@ -12,7 +12,7 @@
 
   - **(e)** coroners:
 
-  - **(f)** persons holding office as referees under the Disputes Tribunals Act 1988:
+  - **(f)** persons holding office as referees under the Disputes Tribunal Act 1988:
 
   - **(g)** persons holding office as tenancy adjudicators under the Residential Tenancies Act 1986:
 
@@ -21,3 +21,7 @@
 - **(2)** A court security officer may not exercise any of the powers or duties in sections 12 to 23 in relation to a person who the court security officer is satisfied is in at least 1 of the categories in subsection (1).
 
 - **(3)** If a court security officer exercises the power in section 12(1)﻿(a), and the person satisfies the officer that the person is in at least 1 of the categories in subsection (1), the officer may not exercise either of the powers in section 12(1)﻿(b) or (c).
+
+## History
+
+- Section 24(1)﻿(f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
