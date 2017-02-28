@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 14(2)(b): amended, on 1 December 2014, by section 97.
+- Section 14(2)﻿(b): amended, on 1 December 2014, by section 97.

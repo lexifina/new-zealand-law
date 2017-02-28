@@ -8,7 +8,7 @@ Insert , the Non-bank Deposit Takers Act 2013, after of this Act.
 
 ### Section 41
 
-Subsection (1)(c): repeal and substitute:
+Subsection (1)﻿(c): repeal and substitute:
 
 - **(c)** the Insurance (Prudential Supervision) Act 2010; and
 
@@ -18,7 +18,7 @@ Subsection (2): repeal and substitute:
 
 - **(2)** The Governor has the authority, in the performance of those functions, to act in relation to all matters that are not required, by any Act referred to in subsection (1), to be dealt with by the Board.
 
-### Section 46(1)(b)
+### Section 46(1)﻿(b)
 
 Omit or of a deposit taker as defined in section 157C and substitute or of a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013.
 
@@ -28,11 +28,11 @@ Subsection (1): add or the Non-bank Deposit Takers Act 2013.
 
 Subsection (4): add or the Non-bank Deposit Takers Act 2013.
 
-### Section 49(2)(h)(iii)
+### Section 49(2)﻿(h)﻿(iii)
 
 Omit or a deposit taker as defined in section 157C and substitute or a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013.
 
-### Section 50(2)(d)(iii)
+### Section 50(2)﻿(d)﻿(iii)
 
 Omit or a deposit taker as defined in section 157C and substitute or a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013.
 
@@ -48,7 +48,7 @@ Subsection (9): add:
 
 - **(c)** the Non-bank Deposit Takers Act 2013.
 
-### Section 53(3)(f)(iii)
+### Section 53(3)﻿(f)﻿(iii)
 
 Omit or a deposit taker as defined in section 157C and substitute or a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013.
 
@@ -72,13 +72,11 @@ Repeal and substitute:
 
 ### Section 159
 
-Subsection (1)(da): repeal.
+Subsection (1)﻿(da): repeal.
 
 Subsection (1): insert after paragraph (e):
 
 - **(ea)** the Non-bank Deposit Takers Act 2013:
-
-.
 
 ### Section 162AB(1)
 

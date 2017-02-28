@@ -20,4 +20,4 @@
 
     - **(iii)** be made available in printed form on request by members of the public.
 
-- **(4)** A notification in the *Gazette* for the purpose of subsection (3)(b)(ii) does not have to include the text of the exemption.
+- **(4)** A notification in the *Gazette* for the purpose of subsection (3)﻿(b)﻿(ii) does not have to include the text of the exemption.

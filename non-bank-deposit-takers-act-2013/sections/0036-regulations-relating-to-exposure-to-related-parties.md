@@ -16,4 +16,4 @@
 
   - **(d)** require every licensed NBDT and trustee to ensure that trust deeds include a maximum limit on exposures to related parties that is fixed by agreement between the licensed NBDT and trustee (*see* section 79 for provisions that apply if there is no agreement).
 
-- **(3)** If subsection (2)(d) applies, the regulations must specify the framework (for example, covering matters as to the identification and measurement of credit exposures) in accordance with which licensed NBDTs and trustees must fix the maximum agreed limit.
+- **(3)** If subsection (2)﻿(d) applies, the regulations must specify the framework (for example, covering matters as to the identification and measurement of credit exposures) in accordance with which licensed NBDTs and trustees must fix the maximum agreed limit.

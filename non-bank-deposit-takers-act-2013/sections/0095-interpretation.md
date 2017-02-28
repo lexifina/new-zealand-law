@@ -10,7 +10,7 @@
 
   - **(a)** means a regulated offer within the meaning of section 41 of the Financial Markets Conduct Act 2013; and
 
-  - **(b)** includes an offer of debt securities that would be a regulated offer within the meaning of that section if clause 3(2)(b) and (3)(a) of Schedule 1 of that Act were not in force; and
+  - **(b)** includes an offer of debt securities that would be a regulated offer within the meaning of that section if clause 3(2)﻿(b) and (3)﻿(a) of Schedule 1 of that Act were not in force; and
 
   - **(c)** includes an offer of debt securities to the public in New Zealand to which the Securities Act 1978 applied before its repeal or to which that Act applies or applied under Schedule 4 of the Financial Markets Conduct Act 2013
 
@@ -18,7 +18,7 @@
 
   - **(a)** subpart 1 of Part 4 of the Financial Markets Conduct Act 2013 or an exemption granted under that Act:
 
-  - **(b)** a condition under section 19(1)(fa):
+  - **(b)** a condition under section 19(1)﻿(fa):
 
   - **(c)** the Securities Act 1978 or an exemption granted under that Act
 
@@ -32,8 +32,6 @@
 
     - **(iii)** the Financial Markets Supervisors Act 2011:
 
-    - **(iv)** a condition under section 19(1)(fa):
+    - **(iv)** a condition under section 19(1)﻿(fa):
 
   - **(b)** includes a trustee (as defined in the Securities Act 1978) that is required, by or under that Act or an exemption granted under it, in relation to any debt security offered by or on behalf of the NBDT
-
-  .

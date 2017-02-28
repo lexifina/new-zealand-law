@@ -8,4 +8,4 @@
 
   - **(c)** must supply any information so provided to the Bank.
 
-- **(2)** A trustee that fails to comply with subsection (1)(b) or (c) commits an offence and is liable on conviction to a level 1 penalty.
+- **(2)** A trustee that fails to comply with subsection (1)﻿(b) or (c) commits an offence and is liable on conviction to a level 1 penalty.

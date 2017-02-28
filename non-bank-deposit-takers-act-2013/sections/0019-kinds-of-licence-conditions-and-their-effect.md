@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 19(1)(fa): inserted, on 1 December 2014, by section 98.
+- Section 19(1)﻿(fa): inserted, on 1 December 2014, by section 98.

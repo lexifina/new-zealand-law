@@ -6,4 +6,4 @@
 
   - **(b)** appoint a suitably qualified person to enter and search a place under a warrant issued under section 52.
 
-- **(2)** A licensed NBDT or associated person that fails to comply with a notice given under subsection (1)(a) commits an offence and is liable on conviction to a level 3 penalty.
+- **(2)** A licensed NBDT or associated person that fails to comply with a notice given under subsection (1)﻿(a) commits an offence and is liable on conviction to a level 3 penalty.

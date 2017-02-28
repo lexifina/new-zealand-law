@@ -26,7 +26,7 @@
 
     - **(i)** the NBDT is failing or has failed to comply with this Act or the regulations; or
 
-    - **(ii)** either of the grounds in subsection (1)(a)(i) or (iii) applies.
+    - **(ii)** either of the grounds in subsection (1)﻿(a)﻿(i) or (iii) applies.
 
 - **(3)** The Bank may remove a director of an associated person of a licensed NBDT, by notice in writing to the director, if any of the following apply and it is necessary, in the opinion of the Bank, to remove or replace the director:
 
@@ -44,7 +44,7 @@
 
     - **(i)** the associated person is failing or has failed to comply with this Act or the regulations; or
 
-    - **(ii)** either of the grounds in subsection (3)(a) or (c) applies.
+    - **(ii)** either of the grounds in subsection (3)﻿(a) or (c) applies.
 
 - **(5)** Subsections (1) to (4) do not apply in respect of a director of an overseas person.
 
@@ -52,5 +52,5 @@
 
 ## History
 
-- Section 60(1)(a)(iii): amended, on 1 December 2014, by section 101.
-- Section 60(3)(c): amended, on 1 December 2014, by section 101.
+- Section 60(1)﻿(a)﻿(iii): amended, on 1 December 2014, by section 101.
+- Section 60(3)﻿(c): amended, on 1 December 2014, by section 101.

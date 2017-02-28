@@ -14,7 +14,7 @@
 
 - **(2)** The Bank may, in giving its consent,—
 
-  - **(a)** specify the level of influence (in terms of the matters referred to in subsection (1)(a)) that a person may have or acquire over a licensed NBDT without the need for further consent; and
+  - **(a)** specify the level of influence (in terms of the matters referred to in subsection (1)﻿(a)) that a person may have or acquire over a licensed NBDT without the need for further consent; and
 
   - **(b)** impose any terms and conditions on the consent that the Bank thinks fit.
 

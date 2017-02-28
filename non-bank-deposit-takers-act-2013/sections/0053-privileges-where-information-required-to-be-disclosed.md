@@ -4,7 +4,7 @@
 
   - **(a)** a request under section 49(2) to supply access to accounting and other records of a licensed NBDT or provide information relating to those records; and
 
-  - **(b)** a notice under section 51(1)(a).
+  - **(b)** a notice under section 51(1)﻿(a).
 
 - **(2)** A person who has a privilege under this section has the right—
 
@@ -22,9 +22,9 @@
 
 - **(6)** The application by subsection (1) of section 54 of the Evidence Act 2006 (which relates to the privilege for communications with legal advisers) does not prevent, limit, or affect—
 
-  - **(a)** the issue of, or the obligation to comply with, a notice under section 51(1)(a) in respect of a document to which this subsection applies; or
+  - **(a)** the issue of, or the obligation to comply with, a notice under section 51(1)﻿(a) in respect of a document to which this subsection applies; or
 
-  - **(b)** the admissibility, in a criminal proceeding under this Act, of any evidence that relates to the contents of a document obtained as a result of a notice under section 51(1)(a).
+  - **(b)** the admissibility, in a criminal proceeding under this Act, of any evidence that relates to the contents of a document obtained as a result of a notice under section 51(1)﻿(a).
 
 - **(7)** Section 65 of the Evidence Act 2006 (which relates to waiver of privilege) applies in respect of any privilege under this section.
 

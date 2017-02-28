@@ -33,19 +33,13 @@ Definition of **deposit taker** in section 4(1): repeal and substitute:
 
 **deposit taker** means an NBDT as defined in section 5 of the Non-bank Deposit Takers Act 2013
 
-.
-
 Paragraph (f) of the definition of **issuer obligation** in section 4(1): repeal and substitute:
 
 - **(f)** the Non-bank Deposit Takers Act 2013:
 
-.
-
 Paragraph (f) of the definition of **licensee obligation** in section 4(1): repeal and substitute:
 
 - **(f)** the Non-bank Deposit Takers Act 2013:
-
-.
 
 ### Part 2: Amendments to regulations
 
@@ -59,15 +53,11 @@ Definition of **Act** in regulation 3(1): repeal and substitute:
 
 **Act** means the Non-bank Deposit Takers Act 2013
 
-.
-
 Regulation 3(1): insert in their appropriate alphabetical order:
 
 **deposit taker** means a licensed NBDT as defined in the Act
 
 **holding company** means a company that has subsidiaries; and a company is another company's holding company if, but only if, that other company is its subsidiary
-
-.
 
 Definition of **asset sale with recourse** in regulation 3(1): omit member of the borrowing group in each place where it appears and substitute in each case guaranteeing subsidiary.
 
@@ -85,17 +75,17 @@ Definition of **substantial interest** in regulation 3(1): repeal.
 
 Regulation 4: repeal.
 
-Regulation 5(2)(a): omit despite regulation 4(2) and substitute despite the definition of related party.
+Regulation 5(2)﻿(a): omit despite regulation 4(2) and substitute despite the definition of related party.
 
-Regulation 6: omit section 157I(a) and substitute section 23(1)(a).
+Regulation 6: omit section 157I(a) and substitute section 23(1)﻿(a).
 
-Regulation 10(3)(e): omit member of the borrowing group's and substitute guaranteeing subsidiary's.
+Regulation 10(3)﻿(e): omit member of the borrowing group's and substitute guaranteeing subsidiary's.
 
 Regulation 14(5): omit within the meaning of section 5 of the Companies Act 1993.
 
 Regulation 16(2): omit members of the borrowing group in each place where it appears and substitute in each case guaranteeing subsidiaries.
 
-Regulation 17(2)(a)(ii): omit members of the borrowing group and substitute guaranteeing subsidiaries.
+Regulation 17(2)﻿(a)﻿(ii): omit members of the borrowing group and substitute guaranteeing subsidiaries.
 
 Regulation 19(2): omit member of the borrowing group and substitute guaranteeing subsidiary.
 
@@ -105,7 +95,7 @@ Regulation 23(2): omit section 157ZD and substitute section 79.
 
 Regulation 25(1): omit member of its borrowing group and substitute guaranteeing subsidiary.
 
-Regulation 26(1)(b): omit member of the borrowing group and substitute guaranteeing subsidiary.
+Regulation 26(1)﻿(b): omit member of the borrowing group and substitute guaranteeing subsidiary.
 
 ### Deposit Takers (Liquidity Requirements) Regulations 2010 (SR 2010/351)
 

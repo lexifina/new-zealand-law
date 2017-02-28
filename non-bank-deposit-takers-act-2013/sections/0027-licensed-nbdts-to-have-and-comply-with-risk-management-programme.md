@@ -26,6 +26,6 @@
 
   - **(e)** be appropriate to the operations of the NBDT, having regard to the factors relevant to the risks referred to in paragraph (b) (for example, the size of the NBDT, its funding structure, the market sector in which it operates, its business strategy, and its relationship with its borrowing group).
 
-- **(3)** The Bank may issue, in the manner that the Governor thinks fit, guidelines for the purpose of interpreting the risk categories referred to in subsection (2)(b) that must be covered by the risk management programme.
+- **(3)** The Bank may issue, in the manner that the Governor thinks fit, guidelines for the purpose of interpreting the risk categories referred to in subsection (2)﻿(b) that must be covered by the risk management programme.
 
 - **(4)** A licensed NBDT that breaches this section commits an offence and is liable on conviction to a level 3 penalty.

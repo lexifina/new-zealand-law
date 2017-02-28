@@ -22,7 +22,7 @@
 
   - **(b)** take any specified action to address any circumstances of financial or other difficulties of the NBDT or any associated person:
 
-  - **(c)** take, or refrain from taking, any specified action to address a failure, or potential failure, by the NBDT or any associated person to comply with the things listed in subsection (1)(b):
+  - **(c)** take, or refrain from taking, any specified action to address a failure, or potential failure, by the NBDT or any associated person to comply with the things listed in subsection (1)﻿(b):
 
   - **(d)** ensure that any senior officer or other employee of the NBDT ceases to take part in the management or conduct of the NBDT's business, except with the permission of the Bank and so far as that permission extends:
 
@@ -38,7 +38,7 @@
 
   - **(b)** take any specified action to address any circumstances of financial or other difficulties of the NBDT or the associated person:
 
-  - **(c)** take, or refrain from taking, any specified action to address a failure, or potential failure, by the NBDT or the associated person to comply with the things listed in subsection (1)(b):
+  - **(c)** take, or refrain from taking, any specified action to address a failure, or potential failure, by the NBDT or the associated person to comply with the things listed in subsection (1)﻿(b):
 
   - **(d)** ensure that any senior officer or other employee of the associated person ceases to take part in the management or conduct of its business, except with the permission of the Bank and so far as that permission extends:
 
@@ -50,4 +50,4 @@
 
 ## History
 
-- Section 56(1)(b)(ia): inserted, on 1 December 2014, by section 100.
+- Section 56(1)﻿(b)﻿(ia): inserted, on 1 December 2014, by section 100.

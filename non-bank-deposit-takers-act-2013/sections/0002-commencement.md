@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 2(1)(a): this Act (except section 91(2) and (4), and sections 94–101) brought into force, on 1 May 2014, by the Non-bank Deposit Takers Act Commencement Order 2014 (LI 2014/14).
-- Section 2(1)(a): sections 94–101 brought into force, on 1 December 2014, by the Non-bank Deposit Takers Act Commencement Order (No 2) 2014 (LI 2014/321).
+- Section 2(1)﻿(a): this Act (except section 91(2) and (4), and sections 94–101) brought into force, on 1 May 2014, by the Non-bank Deposit Takers Act Commencement Order 2014 (LI 2014/14).
+- Section 2(1)﻿(a): sections 94–101 brought into force, on 1 December 2014, by the Non-bank Deposit Takers Act Commencement Order (No 2) 2014 (LI 2014/321).

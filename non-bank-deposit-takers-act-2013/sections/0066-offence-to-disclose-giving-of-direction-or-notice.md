@@ -14,4 +14,4 @@
 
     - **(ii)** to any person who has a proper interest in knowing that the direction or notice has been given.
 
-- **(3)** Nothing in subsection (1) applies to the disclosure or publication of the fact that a direction has been given requiring the actions set out in section 56(2)(d) for the purpose of giving effect to that direction.
+- **(3)** Nothing in subsection (1) applies to the disclosure or publication of the fact that a direction has been given requiring the actions set out in section 56(2)﻿(d) for the purpose of giving effect to that direction.

@@ -36,4 +36,4 @@
 
   - **(c)** the Registrar of Companies or, in the case of a non-company NBDT or associated person whose director is being removed or appointed, whichever other registrar (if any) is appropriate.
 
-- **(4)** A notice given under subsection (3)(c) with respect to the appointment of a director is sufficient compliance with section 159 of the Companies Act 1993 (or other equivalent provision) as long as the notice is accompanied by the form of consent and certificate required under section 152 of that Act (or other equivalent required documentation).
+- **(4)** A notice given under subsection (3)﻿(c) with respect to the appointment of a director is sufficient compliance with section 159 of the Companies Act 1993 (or other equivalent provision) as long as the notice is accompanied by the form of consent and certificate required under section 152 of that Act (or other equivalent required documentation).

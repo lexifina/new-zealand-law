@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Senior Courts Act 2016 (2016 No 48): section 183(b)
+
 Non-bank Deposit Takers Act Commencement Order (No 2) 2014
 
 Non-bank Deposit Takers Act Commencement Order 2014

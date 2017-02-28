@@ -8,7 +8,7 @@
 
     - **(ii)** carries on the business of borrowing and lending money, or providing financial services, or both:
 
-  - **(b)** a person, or a member of a class of persons, that is declared by regulations made under section 73(1)(c) to be an NBDT for the purposes of this Act:
+  - **(b)** a person, or a member of a class of persons, that is declared by regulations made under section 73(1)﻿(c) to be an NBDT for the purposes of this Act:
 
   - **(c)** a person that—
 
@@ -34,10 +34,10 @@
 
   - **(e)** an entity that is in liquidation (whether under Part 16 of the Companies Act 1993 or under any other enactment):
 
-  - **(f)** a person, or a member of a class of persons, declared by regulations made under section 73(1)(d) not to be an NBDT for the purposes of this Act.
+  - **(f)** a person, or a member of a class of persons, declared by regulations made under section 73(1)﻿(d) not to be an NBDT for the purposes of this Act.
 
 ## History
 
-- Section 5(1)(a)(i): replaced, on 1 December 2014, by section 96(1).
-- Section 5(1)(c)(ii): replaced, on 1 December 2014, by section 96(2).
-- Section 5(2)(d): amended, on 1 December 2014, by section 96(3).
+- Section 5(1)﻿(a)﻿(i): replaced, on 1 December 2014, by section 96(1).
+- Section 5(1)﻿(c)﻿(ii): replaced, on 1 December 2014, by section 96(2).
+- Section 5(2)﻿(d): amended, on 1 December 2014, by section 96(3).
