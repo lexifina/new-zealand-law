@@ -22,4 +22,8 @@
 
   - **(b)** under subsection (6), as if it were a judgment of the District Court.
 
-- **(6)** A copy of a partially implemented order under section 46 or an order under section 50(3)﻿(b) may be filed without fee in an office of a District Court for the purposes of enforcement and, on being so filed, the copy of the order has the same effect as a judgment of the District Court, and may be enforced accordingly.
+- **(6)** A copy of a partially implemented order under section 46 or an order under section 50(3)﻿(b) may be filed without fee in an office of the District Court for the purposes of enforcement and, on being so filed, the copy of the order has the same effect as a judgment of the District Court, and may be enforced accordingly.
+
+## History
+
+- Section 48(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

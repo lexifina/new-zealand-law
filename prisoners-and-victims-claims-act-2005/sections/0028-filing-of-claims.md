@@ -10,7 +10,7 @@
 
     - **(i)** in respect of the conduct on which the claim is based; and
 
-    - **(ii)** in civil proceedings against the offender in a District Court or the High Court.
+    - **(ii)** in civil proceedings against the offender in the District Court or the High Court.
 
 - **(2)** The claim must be—
 
@@ -33,3 +33,7 @@
 - **(4)** The Tribunal may permit a victim’s claim to be filed within a further period it specifies if it is satisfied that the victim was prevented by factors beyond his or her control from filing the claim before the deadline.
 
 - **(5)** The Tribunal’s power under subsection (4) is exercisable on a written application for the purpose filed with the Secretary of the Tribunal before the deadline.
+
+## History
+
+- Section 28(1)﻿(c)﻿(ii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
