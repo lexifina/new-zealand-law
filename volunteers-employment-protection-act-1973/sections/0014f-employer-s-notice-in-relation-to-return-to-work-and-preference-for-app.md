@@ -8,17 +8,17 @@ Within 21 days after the beginning of an employee's leave under this Part, the e
 
   - **(ii)** in any other case, that, for the period of 26 weeks beginning with the day on which the leave under this Part ends, the employer will give the employee preference over other applicants for any position which is vacant and which is substantially similar to the position held by the employee at the beginning of the employee's leave under this Part; and
 
-- **(b)** where paragraph (a)(i) applies,—
+- **(b)** where paragraph (a)﻿(i) applies,—
 
   - **(i)** the employee's obligations under section 14N; and
 
-  - **(ii)** the employee's rights under section 14T(1)(a) and the employee's obligations under section 14T(2)(a); and
+  - **(ii)** the employee's rights under section 14T(1)﻿(a) and the employee's obligations under section 14T(2)﻿(a); and
 
   - **(iii)** the employee's rights under section 14U; and
 
-- **(c)** where paragraph (a)(ii) applies,—
+- **(c)** where paragraph (a)﻿(ii) applies,—
 
-  - **(i)** the employee's rights under section 14T(1)(b) and the employee's obligations under section 14T(2)(b); and
+  - **(i)** the employee's rights under section 14T(1)﻿(b) and the employee's obligations under section 14T(2)﻿(b); and
 
   - **(ii)** the employee's rights under section 14U.
 

@@ -1,6 +1,6 @@
 # Section 7B: Contributions to superannuation schemes
 
-Nothing in section 7A(b)(ii)—
+Nothing in section 7A(b)﻿(ii)—
 
 - **(a)** entitles an employee to have any period counted as service for the purposes of a superannuation scheme if the employee is required to pay contributions in respect of that period and has not done so; or
 

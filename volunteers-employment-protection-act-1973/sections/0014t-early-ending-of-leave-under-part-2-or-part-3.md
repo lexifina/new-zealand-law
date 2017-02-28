@@ -8,9 +8,9 @@
 
 - **(2)** Where an employee wishes,—
 
-  - **(a)** pursuant to subsection (1)(a), to return to work before the date on which the employee is required to return to work at the end of the employee's leave under Part 2 or Part 3; or
+  - **(a)** pursuant to subsection (1)﻿(a), to return to work before the date on which the employee is required to return to work at the end of the employee's leave under Part 2 or Part 3; or
 
-  - **(b)** pursuant to subsection (1)(b), to end any period of leave under Part 2 or Part 3 and begin the period of preference before the date on which the period of preference would otherwise begin,—
+  - **(b)** pursuant to subsection (1)﻿(b), to end any period of leave under Part 2 or Part 3 and begin the period of preference before the date on which the period of preference would otherwise begin,—
 
   the employee must give to the employer not less than 21 days' notice in writing of the date on which the employee wishes to return to work or begin the period of preference, as the case may be.
 

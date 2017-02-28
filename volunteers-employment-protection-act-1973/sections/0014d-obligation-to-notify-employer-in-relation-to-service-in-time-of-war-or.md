@@ -14,9 +14,9 @@
 
     - **(ii)** if the duration of the leave is not then known to the employee, a statement to the effect that the employee does not know the duration of the leave but will, as soon as practicable after the duration of the leave becomes known to the employee, give to the employer written notice of the duration of the leave.
 
-- **(4)** If a notice under subsection (1) contains a statement complying with subsection (3)(b)(ii), the employee must, as soon as practicable after the duration of the leave becomes known to the employee, give to the employee's employer written notice of the duration of the leave.
+- **(4)** If a notice under subsection (1) contains a statement complying with subsection (3)﻿(b)﻿(ii), the employee must, as soon as practicable after the duration of the leave becomes known to the employee, give to the employee's employer written notice of the duration of the leave.
 
-- **(5)** If, after an employee has given to the employee's employer a statement complying with subsection (3)(b)(i) or subsection (4), the duration of the employee's leave is extended (other than with the consent of the employee's employer), the employee must give to the employee's employer, as soon as practicable, written notice of the extension of the duration of the leave.
+- **(5)** If, after an employee has given to the employee's employer a statement complying with subsection (3)﻿(b)﻿(i) or subsection (4), the duration of the employee's leave is extended (other than with the consent of the employee's employer), the employee must give to the employee's employer, as soon as practicable, written notice of the extension of the duration of the leave.
 
 ## History
 

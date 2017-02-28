@@ -10,7 +10,7 @@
 
   - **(b)** where the employee elects to act on his or her own behalf or to appoint an agent or barrister or solicitor to act on his or her behalf, forthwith take the matter up, or arrange for that agent or barrister or solicitor, as the case may be, to take the matter up on his or her behalf, with the employer or the representative of the employer.
 
-- **(4)** Where the person notified under subsection (3)(a) considers that there is some substance in the volunteers leave complaint, that person must forthwith take the matter up with the employer or the representative of the employer.
+- **(4)** Where the person notified under subsection (3)﻿(a) considers that there is some substance in the volunteers leave complaint, that person must forthwith take the matter up with the employer or the representative of the employer.
 
 - **(5)** If the matter is not disposed of in discussion with the employer or the representative of the employer, the complaint must be reduced to writing in a statement setting out the facts relied on.
   The statement establishes the nature of the employee's complaint, and of the issues, for all subsequent consideration of the case.
