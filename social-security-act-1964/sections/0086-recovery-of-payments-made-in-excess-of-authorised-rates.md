@@ -14,7 +14,7 @@
 
   - **(d)** the debt falling within any 1 or more classes, descriptions, or kinds of debts specified in a written authorisation given jointly by the Minister and by the Minister of Finance for public finance purposes generally as debts that are to be written off.
 
-- **(1B)** Nothing in section 94B of the Judicature Act 1908 or any rule of law relating to payment by or under mistake prevents recovery of a debt under subsection (1).
+- **(1B)** Nothing in section 74B of the Property Law Act 2007 or any rule of law relating to payment by or under mistake prevents recovery of a debt under subsection (1).
 
 - **(1BA)** In performing the duty imposed by subsection (1), the chief executive—
 
@@ -94,9 +94,9 @@
 
 ### Making, notice, and review of assessment of amount under subsection (4) or (5)
 
-- **(6)** For the purpose of determining for the purposes of subsection (4) or subsection (5) the total amount paid to a beneficiary by way of benefit in excess of the amount (if any) to which he or she was by law entitled, any property that was in the possession of the beneficiary or of the spouse or partner of the beneficiary at his or her death shall, unless in proceedings for the recovery of that excess (but subject to any decision by a District Court in any application under subsection (7)) the contrary is proved, be deemed to have been in his or her possession on such date as the chief executive determines, being not earlier than the date on which the benefit was first granted.
+- **(6)** For the purpose of determining for the purposes of subsection (4) or subsection (5) the total amount paid to a beneficiary by way of benefit in excess of the amount (if any) to which he or she was by law entitled, any property that was in the possession of the beneficiary or of the spouse or partner of the beneficiary at his or her death shall, unless in proceedings for the recovery of that excess (but subject to any decision by the District Court in any application under subsection (7)) the contrary is proved, be deemed to have been in his or her possession on such date as the chief executive determines, being not earlier than the date on which the benefit was first granted.
 
-- **(7)** Notice in writing of every assessment by the chief executive under subsection (4) or subsection (5) shall be served on the executor or administrator of the estate of the deceased beneficiary or, as the case may be, of the deceased spouse or partner of the beneficiary, and the executor or administrator may, within 1 month after the service of the notice, apply to a District Court to review the assessment and any decision of the chief executive under subsection (6) in relation to that assessment.
+- **(7)** Notice in writing of every assessment by the chief executive under subsection (4) or subsection (5) shall be served on the executor or administrator of the estate of the deceased beneficiary or, as the case may be, of the deceased spouse or partner of the beneficiary, and the executor or administrator may, within 1 month after the service of the notice, apply to the District Court to review the assessment and any decision of the chief executive under subsection (6) in relation to that assessment.
 
 - **(8)** The following provisions shall apply with respect to every such application:
 
@@ -150,6 +150,7 @@
 - Section 86(1): replaced, on 7 July 2014, by section 10(1) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(1A): replaced, on 7 July 2014, by section 10(1) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(1B): replaced, on 26 September 2002, by section 22(1) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(1B): amended, on 1 March 2017, by section 9(2) of the Property Law Amendment Act 2016 (2016 No 66).
 - Section 86(1BA): inserted, on 7 July 2014, by section 10(2) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(1BB): inserted, on 7 July 2014, by section 10(2) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(1BC): inserted, on 7 July 2014, by section 10(2) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
@@ -190,12 +191,12 @@
 - Section 86(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(5): amended, on 23 June 1987, by section 2(3)﻿(c) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 86(6) heading: inserted, on 7 July 2014, by section 10(11) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 86(6): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86(6): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 86(7): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 86(7): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86(7): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 86(8)﻿(d): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(9A) heading: inserted, on 7 July 2014, by section 10(12) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(9A): replaced, on 26 September 2002, by section 22(4) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).

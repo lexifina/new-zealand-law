@@ -19,6 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Property Law Amendment Act 2016 (2016 No 66): section 9
+
+District Court Act 2016 (2016 No 49): section 261
+
+Senior Courts Act 2016 (2016 No 48): section 183(b)
+
 Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016
 
 Social Security (Long-term Residential Care) Amendment Regulations 2016
@@ -291,8 +297,6 @@ Social Security Amendment Act 1981 (1981 No 46)
 Social Security Amendment Act (No 2) 1980 (1980 No 158)
 
 Family Proceedings Act 1980 (1980 No 94): section 189(1), (2)﻿(a)
-
-District Courts Amendment Act 1979 (1979 No 125): section 18(2)
 
 Judicature Amendment Act 1979 (1979 No 124): section 12
 
