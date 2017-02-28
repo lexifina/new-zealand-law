@@ -1,6 +1,6 @@
 # Section 59: Power to make rules
 
-The power to make rules of court under section 51C of the Judicature Act 1908 shall include power to make rules—
+The power to make rules of court under section 148 of the Senior Courts Act 2016 shall include power to make rules—
 
 - **(a)** prescribing the forms of administration:
 
@@ -18,5 +18,5 @@ The power to make rules of court under section 51C of the Judicature Act 1908 sh
 
 ## History
 
-- Section 59: amended, on 1 January 1986, by section 11(2) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 59: amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 59(1)﻿(e): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
