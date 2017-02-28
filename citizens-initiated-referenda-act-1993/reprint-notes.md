@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Senior Courts Act 2016 (2016 No 48): section 183(b)
+
 Electoral Amendment Act 2014 (2014 No 8): section 48
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
