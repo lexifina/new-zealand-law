@@ -1,6 +1,6 @@
 # Schedule 1: Commonwealth countries
 
-*Made under s 2(1)(b)*
+*Made under s 2(1)﻿(b)*
 
 Antigua and Barbuda
 
@@ -124,9 +124,9 @@ Zambia
 
 > Schedule 1: amended (with effect on 29 November 2009), on 26 October 2012, by clause 3(7) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
-> Schedule 1: amended (with effect on 4 July 1997), on 26 October 2012, by clause 3(8)(a) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 4 July 1997), on 26 October 2012, by clause 3(8)﻿(a) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
-> Schedule 1: amended (with effect on 4 July 1997), on 26 October 2012, by clause 3(8)(b) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
+> Schedule 1: amended (with effect on 4 July 1997), on 26 October 2012, by clause 3(8)﻿(b) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 
 > Schedule 1: amended (with effect on 19 September 1983), on 26 October 2012, by clause 3(9) of the Commonwealth Countries (Membership) Order 2012 (SR 2012/317).
 

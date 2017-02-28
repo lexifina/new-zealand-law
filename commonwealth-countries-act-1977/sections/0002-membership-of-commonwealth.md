@@ -10,17 +10,17 @@
 
 - **(3)** An Order in Council pursuant to subsection (2) shall come into force or be deemed to have come into force on a date specified therein, whether that date is before, on, or after the date of the making of the order.
 
-- **(4)** The court or person acting judicially to which or to whom any certificate under subsection (1)(a) is produced shall take judicial notice of the signature thereon of the Secretary of Foreign Affairs and Trade.
+- **(4)** The court or person acting judicially to which or to whom any certificate under subsection (1)﻿(a) is produced shall take judicial notice of the signature thereon of the Secretary of Foreign Affairs and Trade.
 
 - **(5)** For the purposes of this section,—
 
-  **court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
+  **court** includes the Supreme Court, the Court of Appeal, the High Court, and the District Court
 
   **District Court** includes—
 
-  - **(a)** a Family Court; and
+  - **(a)** the Family Court; and
 
-  - **(b)** a Youth Court
+  - **(b)** the Youth Court
 
   **person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence
 
@@ -32,6 +32,8 @@
 
 ## History
 
-- Section 2(1)(a): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 2(1)﻿(a): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 2(4): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 2(5): substituted, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
+- Section 2(5) *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 2(5) *District Court*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
