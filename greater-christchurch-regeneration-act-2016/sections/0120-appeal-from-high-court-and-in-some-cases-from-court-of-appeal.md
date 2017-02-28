@@ -4,4 +4,8 @@
 
 - **(2)** The decision of the Court of Appeal is final in the case of any appeal referred to in section 119(1)﻿(a) to (d).
 
-- **(3)** In the case of an appeal referred to in section 119(1)﻿(e), an appeal from the Court of Appeal to the Supreme Court may be brought against a decision of the Court of Appeal on a question of law with the leave of the Supreme Court given under the Supreme Court Act 2003.
+- **(3)** In the case of an appeal referred to in section 119(1)﻿(e), an appeal from the Court of Appeal to the Supreme Court may be brought against a decision of the Court of Appeal on a question of law with the leave of the Supreme Court given under the Senior Courts Act 2016.
+
+## History
+
+- Section 120(3): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
