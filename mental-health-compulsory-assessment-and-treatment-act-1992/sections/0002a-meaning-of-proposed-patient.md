@@ -6,9 +6,9 @@ A person—
 
 - **(b)** stops being a proposed patient when a medical practitioner records a finding—
 
-  - **(i)** under section 10(1)(b)(i), in which case the person does not become a patient; or
+  - **(i)** under section 10(1)﻿(b)﻿(i), in which case the person does not become a patient; or
 
-  - **(ii)** under section 10(1)(b)(ii), in which case the person becomes a patient.
+  - **(ii)** under section 10(1)﻿(b)﻿(ii), in which case the person becomes a patient.
 
 ## History
 

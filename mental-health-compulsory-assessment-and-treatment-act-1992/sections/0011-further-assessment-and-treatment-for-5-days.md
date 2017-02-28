@@ -1,6 +1,6 @@
 # Section 11: Further assessment and treatment for 5 days
 
-- **(1)** If the medical practitioner records a finding under section 10(1)(b)(ii), the medical practitioner must require the patient to undergo further assessment and treatment throughout the first period.
+- **(1)** If the medical practitioner records a finding under section 10(1)﻿(b)﻿(ii), the medical practitioner must require the patient to undergo further assessment and treatment throughout the first period.
   The medical practitioner must give the patient written notice of this requirement.
 
 - **(2)** In the notice, the medical practitioner must—
@@ -34,7 +34,7 @@
 
 - **(6)** If, at any time during the first period, the responsible clinician considers that a patient is fit to be released from compulsory status, the clinician must give a written notice to the patient and, if necessary, to the person in charge of the hospital directing that the patient be released from that status immediately.
 
-- **(7)** At any time during the first period, the patient, or a person specified in section 10(4)(a)(ii) to (v), may apply to the court to have the patient's condition reviewed under section 16 (without limiting anything in this section).
+- **(7)** At any time during the first period, the patient, or a person specified in section 10(4)﻿(a)﻿(ii) to (v), may apply to the court to have the patient's condition reviewed under section 16 (without limiting anything in this section).
 
 ## History
 

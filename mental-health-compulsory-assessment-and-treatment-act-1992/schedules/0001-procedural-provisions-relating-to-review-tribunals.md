@@ -30,7 +30,7 @@ Where a Review Tribunal is to review the condition of any patient under any of t
 
   - **(b)** there are exceptional circumstances justifying the Tribunal making an order in the absence of the patient.
 
-- **(6)** Any other person to whom a copy of the certificate of clinical review is sent under section 76(7)(b) or section 77(3)(b) shall be entitled to be present throughout the hearing, except as the convener may otherwise order.
+- **(6)** Any other person to whom a copy of the certificate of clinical review is sent under section 76(7)﻿(b) or section 77(3)﻿(b) shall be entitled to be present throughout the hearing, except as the convener may otherwise order.
 
 ## 3: Right of patient and other persons to be heard and call evidence
 
@@ -53,7 +53,7 @@ Where a Review Tribunal is to review the condition of any patient under any of t
 - **(6)** The Tribunal may call the person making the report as a witness, either on its own initiative or on the application of any party to the proceedings.
 
 - **(7)** A Tribunal that requests a person to prepare a report must make 1 of the orders described in subclause (8).
-  A Tribunal considering whether or not to make an order under subclause (8)(a) must hear the party or parties affected.
+  A Tribunal considering whether or not to make an order under subclause (8)﻿(a) must hear the party or parties affected.
 
 - **(8)** The orders are—
 
@@ -123,9 +123,9 @@ For the purposes of any review of a patient's condition, a Review Tribunal may r
 
     - **(iv)** employees of a service or the Ministry of Health.
 
-> Schedule 1 clause 8(2)(b): replaced, on 1 April 2000, by section 75(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+> Schedule 1 clause 8(2)﻿(b): replaced, on 1 April 2000, by section 75(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
-> Schedule 1 clause 8(2)(b)(iv): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+> Schedule 1 clause 8(2)﻿(b)﻿(iv): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 ## 9: Tribunal may dispense with hearing in certain circumstances
 

@@ -19,13 +19,15 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): section 144
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Mental Health (Compulsory Assessment and Treatment) Amendment Act 2008
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Court Martial Act 2007 (2007 No 101): section 87
 
@@ -55,6 +57,6 @@ Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No�
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(3)
 
-Health Amendment Act 1993 (1993 No 24): section 38(3)(a)
+Health Amendment Act 1993 (1993 No 24): section 38(3)﻿(a)
 
 Health Sector (Transfers) Act 1993 (1993 No 23): section 32

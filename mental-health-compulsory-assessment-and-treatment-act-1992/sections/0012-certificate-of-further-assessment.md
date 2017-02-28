@@ -22,7 +22,7 @@
 
 - **(4)** If the responsible clinician considers that there remain reasonable grounds for believing that the patient is mentally disordered and that it is desirable that the patient be required to undergo further assessment and treatment, that clinician shall deal with the case in accordance with the succeeding provisions of this section and section 13.
 
-- **(5)** If the responsible clinician's finding is of the kind described in subsection (1)(b)(ii), that clinician shall forthwith give or send a copy of the certificate of further assessment to each of the following:
+- **(5)** If the responsible clinician's finding is of the kind described in subsection (1)﻿(b)﻿(ii), that clinician shall forthwith give or send a copy of the certificate of further assessment to each of the following:
 
   - **(a)** the patient:
 

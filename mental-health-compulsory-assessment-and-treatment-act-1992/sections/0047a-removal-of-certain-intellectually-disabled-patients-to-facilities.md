@@ -26,11 +26,11 @@
 
   - **(b)** if the patient is a special patient, he or she must be held as a special care recipient under that Act until the status of the person is changed in accordance with that Act or the Criminal Procedure (Mentally Impaired Persons) Act 2003; and
 
-  - **(c)** if the patient is a special patient who is, or is deemed to be, subject to an order under section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, the order is deemed to have been made under section 24(2)(b) of that Act; and
+  - **(c)** if the patient is a special patient who is, or is deemed to be, subject to an order under section 24(2)﻿(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, the order is deemed to have been made under section 24(2)﻿(b) of that Act; and
 
   - **(d)** if the patient is subject to a compulsory treatment order, that order becomes a compulsory care order (within the meaning of that Act) that is deemed to have been made on the date of the removal for a term of 6 months; and
 
-  - **(e)** if the patient is a special patient who is, or is deemed to be, subject to an order under section 34(1)(a)(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, the order is deemed to have been made under section 34(1)(a)(ii) of that Act.
+  - **(e)** if the patient is a special patient who is, or is deemed to be, subject to an order under section 34(1)﻿(a)﻿(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, the order is deemed to have been made under section 34(1)﻿(a)﻿(ii) of that Act.
 
 ## History
 

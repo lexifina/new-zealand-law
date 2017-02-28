@@ -1,6 +1,6 @@
 # Section 76: Clinical reviews of persons subject to compulsory treatment orders
 
-- **(1)** The responsible clinician shall conduct a formal review of the condition of every patient, other than a restricted patient, who is subject to a compulsory treatment order or subject to an order under section 34(1)(a)(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003—
+- **(1)** The responsible clinician shall conduct a formal review of the condition of every patient, other than a restricted patient, who is subject to a compulsory treatment order or subject to an order under section 34(1)﻿(a)﻿(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003—
 
   - **(a)** not later than 3 months after the date of the order; and
 
@@ -28,7 +28,7 @@
 
 - **(5)** If the responsible clinician is of the opinion that the patient is fit to be released from compulsory status, the patient shall be released from that status accordingly, and the compulsory treatment order shall be deemed to have been revoked.
 
-- **(6)** Despite anything in subsection (5), if the responsible clinician is of the opinion that a special patient detained in a hospital following an application made under section 45(2), or subject to an order made under section 34(1)(a)(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, is fit to be released from compulsory status, the patient must be dealt with in accordance with section 47(1), and section 47(3) and (5) applies.
+- **(6)** Despite anything in subsection (5), if the responsible clinician is of the opinion that a special patient detained in a hospital following an application made under section 45(2), or subject to an order made under section 34(1)﻿(a)﻿(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, is fit to be released from compulsory status, the patient must be dealt with in accordance with section 47(1), and section 47(3) and (5) applies.
 
 - **(6A)** Despite anything in subsection (5), if a patient or special patient is subject to a compulsory treatment order that was made following an application under section 136(2) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, he or she must be dealt with in accordance with section 47A.
 
@@ -50,7 +50,7 @@
 
     - **(vi)** an official visitor.
 
-- **(8)** To each of the persons specified in subparagraphs (i) to (iv) of subsection (7)(b) the responsible clinician shall also send a statement of the legal consequences of the finding set out in the certificate of clinical review, and of the recipient's right to apply to the Review Tribunal for a review of the patient's condition.
+- **(8)** To each of the persons specified in subparagraphs (i) to (iv) of subsection (7)﻿(b) the responsible clinician shall also send a statement of the legal consequences of the finding set out in the certificate of clinical review, and of the recipient's right to apply to the Review Tribunal for a review of the patient's condition.
 
 - **(9)** The district inspector who receives a copy of the certificate of clinical review must—
 
@@ -59,9 +59,9 @@
 
   - **(b)** decide, having regard to any view expressed by the patient, whether or not an application should be made to the Review Tribunal for a review of the patient's condition.
 
-- **(10)** If the district inspector considers that such an application should be made, the district inspector shall take whatever reasonable steps he or she thinks necessary to encourage or assist the patient, or any person specified in subparagraphs (ii) to (iv) of subsection (7)(b), to make such an application.
+- **(10)** If the district inspector considers that such an application should be made, the district inspector shall take whatever reasonable steps he or she thinks necessary to encourage or assist the patient, or any person specified in subparagraphs (ii) to (iv) of subsection (7)﻿(b), to make such an application.
 
-- **(11)** If, in any case to which subsection (9) applies, the district inspector considers that an application should be made to have the patient's condition reviewed by the Review Tribunal, but neither the patient nor any person specified in subparagraphs (ii) to (iv) of subsection (7)(b) intends to make such an application, the district inspector may report the matter to the Review Tribunal; and, in such a case, the Review Tribunal may, of its own motion, review the patient's condition under section 79 or section 80 as if an appropriate application for such a review had been made to the Review Tribunal.
+- **(11)** If, in any case to which subsection (9) applies, the district inspector considers that an application should be made to have the patient's condition reviewed by the Review Tribunal, but neither the patient nor any person specified in subparagraphs (ii) to (iv) of subsection (7)﻿(b) intends to make such an application, the district inspector may report the matter to the Review Tribunal; and, in such a case, the Review Tribunal may, of its own motion, review the patient's condition under section 79 or section 80 as if an appropriate application for such a review had been made to the Review Tribunal.
 
 - **(12)** Instead of performing personally the functions specified in subsections (9) to (11), the district inspector may in any particular case arrange for an official visitor to perform them.
 
@@ -71,5 +71,5 @@
 - Section 76(1A): inserted, on 1 April 2000, by section 40(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 76(6): replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 76(6A): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 76(7)(a): repealed, on 1 April 2000, by section 40(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 76(7)﻿(a): repealed, on 1 April 2000, by section 40(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 76(9): replaced, on 1 April 2000, by section 40(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

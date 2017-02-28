@@ -6,7 +6,7 @@
 
   **court** means—
 
-  - **(a)** a District Court; or
+  - **(a)** the District Court; or
 
   - **(b)** as the case may be, the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007 when acting under Part 10 of the Armed Forces Discipline Act 1971
 
@@ -44,7 +44,7 @@
 
   **medical officer** means a medical practitioner, other than the person in charge of a hospital, employed in a service
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **mental disorder**, in relation to any person, means an abnormal state of mind (whether of a continuous or an intermittent nature), characterised by delusions, or by disorders of mood or perception or volition or cognition, of such a degree that it—
 
@@ -56,7 +56,7 @@
 
   **Minister** means the Minister of Health
 
-  **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
+  **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
   **official visitor** means a person appointed pursuant to section 94 to be an official visitor
 
@@ -80,9 +80,9 @@
 
   **psychiatrist** means a medical practitioner whose scope of practice includes psychiatry
 
-  **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
+  **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
 
-  **Registrar** means the Registrar of a District Court
+  **Registrar** means the Registrar of the District Court
 
   **relative**, in relation to any person, includes—
 
@@ -110,19 +110,19 @@
 
   - **(a)** a person who is liable to be detained in a hospital under an order made under—
 
-    - **(i)** section 24(2)(a) or section 38(2)(c) or section 44(1) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
+    - **(i)** section 24(2)﻿(a) or section 38(2)﻿(c) or section 44(1) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
 
     - **(ii)** section 169 of the Criminal Procedure Act 2011; or
 
   - **(b)** a person who is remanded to a hospital under section 23 or section 35 of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
 
-  - **(c)** a person who is liable to be detained in a hospital under section 34(1)(a)(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, and who has not ceased, under section 48 of this Act, to be a special patient; or
+  - **(c)** a person who is liable to be detained in a hospital under section 34(1)﻿(a)﻿(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, and who has not ceased, under section 48 of this Act, to be a special patient; or
 
   - **(d)** a person who is liable to be detained in a hospital, either following an application under section 45(2) or arrangements made under section 46, and who has not ceased, under section 48, to be a special patient; or
 
-  - **(da)** a person who is liable to be detained in a hospital under section 191(2)(a) of the Armed Forces Discipline Act 1971; or
+  - **(da)** a person who is liable to be detained in a hospital under section 191(2)﻿(a) of the Armed Forces Discipline Act 1971; or
 
-  - **(e)** a person who, in accordance with section 136(5)(a) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, must be held as a special patient
+  - **(e)** a person who, in accordance with section 136(5)﻿(a) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, must be held as a special patient
 
   **welfare guardian** has the same meaning as it has in section 2 of the Protection of Personal and Property Rights Act 1988.
 
@@ -132,6 +132,7 @@
 
 - Section 2(1) *Board*: repealed, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *court*: replaced, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 2(1) *court* paragraph (a): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *Director of Area Mental Health Services*: replaced, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *duly authorised officer*: replaced, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *first period*: inserted, on 1 April 2000, by section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
@@ -146,11 +147,12 @@
 - Section 2(1) *proposed patient*: inserted, on 1 April 2000, by section 2(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 2(1) *psychiatrist*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *psychologist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *Registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *relative*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *second period*: inserted, on 1 April 2000, by section 2(4) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 2(1) *service*: replaced, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *service* paragraph (a): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) *special patient*: replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 2(1) *special patient* paragraph (a)(ii): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) *special patient* paragraph (a)﻿(ii): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *special patient* paragraph (da): inserted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(2): repealed, on 1 April 2000, by section 2(6) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

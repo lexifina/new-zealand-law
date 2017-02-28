@@ -4,7 +4,7 @@
 
 - **(2)** The powers are—
 
-  - **(a)** a power to take or retake a person, proposed patient, or patient in any of sections 32(1), 38(4)(d), 40(2), 41(4), 41(5), 41(6), 50(4), 51(3), 53, 109(1), 109(4), 110C(2), 111(2), or 113A:
+  - **(a)** a power to take or retake a person, proposed patient, or patient in any of sections 32(1), 38(4)﻿(d), 40(2), 41(4), 41(5), 41(6), 50(4), 51(3), 53, 109(1), 109(4), 110C(2), 111(2), or 113A:
 
   - **(b)** a power to detain a person, proposed patient, or patient in any of sections 41(3), 41(4), 41(5), 109(4), 110C(2), 111(2), or 113:
 

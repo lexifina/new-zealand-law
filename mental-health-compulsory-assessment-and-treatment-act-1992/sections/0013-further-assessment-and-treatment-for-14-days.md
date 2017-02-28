@@ -1,6 +1,6 @@
 # Section 13: Further assessment and treatment for 14 days
 
-- **(1)** If the responsible clinician records a finding under section 12(1)(b)(ii), the clinician must require the patient to undergo further assessment and treatment throughout the second period.
+- **(1)** If the responsible clinician records a finding under section 12(1)﻿(b)﻿(ii), the clinician must require the patient to undergo further assessment and treatment throughout the second period.
   The responsible clinician must give the patient written notice of this requirement.
 
 - **(2)** In the notice, the responsible clinician must—

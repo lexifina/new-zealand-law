@@ -12,13 +12,13 @@
 
 - **(2)** The medical practitioner must, as soon as possible,—
 
-  - **(a)** issue a certificate under section 8B(4)(b); and
+  - **(a)** issue a certificate under section 8B(4)﻿(b); and
 
   - **(b)** make an application under section 8A.
 
 - **(3)** A medical practitioner acting under this section must make every reasonable effort to get the advice and assistance of a duly authorised officer.
 
-- **(4)** A medical practitioner who needs assistance to conduct a medical examination under subsection (1)(a) may call for Police assistance under section 110C.
+- **(4)** A medical practitioner who needs assistance to conduct a medical examination under subsection (1)﻿(a) may call for Police assistance under section 110C.
 
 ## History
 

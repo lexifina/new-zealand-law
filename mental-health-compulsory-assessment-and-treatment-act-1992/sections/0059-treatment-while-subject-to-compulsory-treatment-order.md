@@ -14,6 +14,6 @@
 
   - **(b)** that the patient is unlikely to consent to that treatment,—
 
-  the responsible clinician may, notwithstanding that the period has not expired, refer the case to the psychiatrist referred to in subsection (2)(b) for consideration, so as to ensure that the opinion of that psychiatrist is available on the expiry of that period.
+  the responsible clinician may, notwithstanding that the period has not expired, refer the case to the psychiatrist referred to in subsection (2)﻿(b) for consideration, so as to ensure that the opinion of that psychiatrist is available on the expiry of that period.
 
 - **(4)** The responsible clinician shall, wherever practicable, seek to obtain the consent of the patient to any treatment even though that treatment may be authorised by or under this Act without the patient's consent.

@@ -6,9 +6,9 @@
 
   - **(b)** a medical practitioner is the applicant and wishes to issue a certificate to accompany his or her application form.
 
-- **(2)** A medical practitioner to whom subsection (1)(a) applies must not issue a certificate if he or she is related to the applicant or to the person.
+- **(2)** A medical practitioner to whom subsection (1)﻿(a) applies must not issue a certificate if he or she is related to the applicant or to the person.
 
-- **(3)** A medical practitioner to whom subsection (1)(b) applies must not issue a certificate if he or she is related to the person.
+- **(3)** A medical practitioner to whom subsection (1)﻿(b) applies must not issue a certificate if he or she is related to the person.
 
 - **(4)** The medical practitioner must—
 

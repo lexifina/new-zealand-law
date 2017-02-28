@@ -12,4 +12,4 @@
 
   - **(d)** in an emergency, a nurse or other health professional having immediate responsibility for a patient may place the patient in seclusion, but shall forthwith bring the case to the attention of the responsible clinician:
 
-  - **(e)** the duration and circumstances of each episode of seclusion shall be recorded in the register kept in accordance with section 129(1)(b).
+  - **(e)** the duration and circumstances of each episode of seclusion shall be recorded in the register kept in accordance with section 129(1)﻿(b).

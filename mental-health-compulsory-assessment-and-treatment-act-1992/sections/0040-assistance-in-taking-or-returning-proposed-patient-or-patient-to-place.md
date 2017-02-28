@@ -10,9 +10,9 @@
 
       - **(B)** an assessment to which a notice given under section 11 or section 13 relates; or
 
-      - **(C)** an examination to which a notice given under section 14A(3)(b) relates; or
+      - **(C)** an examination to which a notice given under section 14A(3)﻿(b) relates; or
 
-      - **(D)** a hearing to which a notice given under section 14A(3)(c) relates; or
+      - **(D)** a hearing to which a notice given under section 14A(3)﻿(c) relates; or
 
       - **(E)** a review to which a notice given under section 76(1A) relates; and
 
@@ -36,9 +36,9 @@
 
 - **(2)** On becoming aware of a proposed patient or patient to whom this section applies, a duly authorised officer may take all reasonable steps to—
 
-  - **(a)** take a proposed patient or patient referred to in subsection (1)(a) or (b) to the place at which he or she is required to attend:
+  - **(a)** take a proposed patient or patient referred to in subsection (1)﻿(a) or (b) to the place at which he or she is required to attend:
 
-  - **(b)** take a patient referred to in subsection (1)(c) back to the hospital.
+  - **(b)** take a patient referred to in subsection (1)﻿(c) back to the hospital.
 
 ## History
 

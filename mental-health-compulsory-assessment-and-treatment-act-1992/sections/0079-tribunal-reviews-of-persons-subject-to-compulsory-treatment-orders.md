@@ -20,7 +20,7 @@
 
 - **(6)** The Review Tribunal may—
 
-  - **(a)** extend the period specified in subsection (5)(b) by a further period not exceeding 7 days:
+  - **(a)** extend the period specified in subsection (5)﻿(b) by a further period not exceeding 7 days:
 
   - **(b)** refuse to consider an application, if—
 
@@ -70,7 +70,7 @@
 
 ## History
 
-- Section 79(2)(b): repealed, on 1 April 2000, by section 43(a) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 79(2)﻿(b): repealed, on 1 April 2000, by section 43(a) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 79(5): replaced, on 1 April 2000, by section 43(b) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 79(6): replaced, on 1 April 2000, by section 43(b) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 79(9): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

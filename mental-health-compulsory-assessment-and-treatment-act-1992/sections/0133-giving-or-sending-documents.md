@@ -14,7 +14,7 @@
 
   - **(d)** providing it to the person in a manner approved by the person.
 
-- **(4)** A document posted under subsection (3)(b) is deemed to have been delivered to the person at the time it would have been delivered in the ordinary course of post.
+- **(4)** A document posted under subsection (3)﻿(b) is deemed to have been delivered to the person at the time it would have been delivered in the ordinary course of post.
   For the purposes of proving delivery,—
 
   - **(a)** it is sufficient to prove that the document was properly addressed; and
@@ -23,7 +23,7 @@
 
 - **(5)** The receipt of an electronic message from the person posting the document stating that the message was dispatched at the same time as or after the posting of the document confers on the person to whom the message is addressed, on the date he or she receives it and within the next 7 days, the same authority as the receipt of the document.
 
-- **(6)** A document sent under subsection (3)(c) is deemed, in the absence of proof to the contrary, to have been delivered on the day after the day on which it was sent, and it is sufficient proof of sending that a correct machine-generated acknowledgement of receipt exists.
+- **(6)** A document sent under subsection (3)﻿(c) is deemed, in the absence of proof to the contrary, to have been delivered on the day after the day on which it was sent, and it is sufficient proof of sending that a correct machine-generated acknowledgement of receipt exists.
 
 ## History
 

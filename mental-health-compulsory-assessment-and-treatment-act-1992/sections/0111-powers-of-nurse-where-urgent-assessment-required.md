@@ -10,7 +10,7 @@
 
     - **(ii)** it may be desirable for the person to have an assessment examination urgently in the person's own interests or the interests of any other person,—
 
-  the nurse shall arrange as soon as practicable for a medical practitioner to examine the patient with a view to the issue of a certificate by that medical practitioner under section 8B(4)(b).
+  the nurse shall arrange as soon as practicable for a medical practitioner to examine the patient with a view to the issue of a certificate by that medical practitioner under section 8B(4)﻿(b).
 
 - **(2)** Subject to subsection (3), in any case to which subsection (1) applies, the nurse may—
 
@@ -23,5 +23,5 @@
 ## History
 
 - Section 111(1): amended, on 1 April 2000, by section 61(b) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 111(1)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 111(1)(b)(i): amended, on 1 April 2000, by section 61(a) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 111(1)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 111(1)﻿(b)﻿(i): amended, on 1 April 2000, by section 61(a) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

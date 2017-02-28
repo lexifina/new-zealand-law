@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a medical practitioner who—
 
-  - **(a)** issues, under section 110(2)(a), a certificate under section 8B(4)(b); and
+  - **(a)** issues, under section 110(2)﻿(a), a certificate under section 8B(4)﻿(b); and
 
   - **(b)** has reasonable grounds for believing that the person presents a significant danger to himself or herself or any other person; and
 

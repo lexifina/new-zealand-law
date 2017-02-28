@@ -12,17 +12,17 @@
 
 - **(4)** The following provisions apply when a responsible clinician gives such a direction:
 
-  - **(a)** when the direction is given under subsection (3)(a), the community treatment order does not cease to have effect:
+  - **(a)** when the direction is given under subsection (3)﻿(a), the community treatment order does not cease to have effect:
 
-  - **(b)** when the direction is given under subsection (3)(b),—
+  - **(b)** when the direction is given under subsection (3)﻿(b),—
 
     - **(i)** the community treatment order ceases to have effect; and
 
     - **(ii)** sections 13 to 15 and 17 to 27 apply, with any necessary modifications, to the re-assessment:
 
-  - **(c)** when the direction is given under subsection (3)(a) or (b), the patient, or a person specified in section 10(4)(a)(ii) to (v), may apply to the court to have the patient's condition reviewed under section 16.
+  - **(c)** when the direction is given under subsection (3)﻿(a) or (b), the patient, or a person specified in section 10(4)﻿(a)﻿(ii) to (v), may apply to the court to have the patient's condition reviewed under section 16.
 
-- **(5)** The responsible clinician may not give a direction under subsection (3)(a) in respect of any patient more than twice in any 6-month period.
+- **(5)** The responsible clinician may not give a direction under subsection (3)﻿(a) in respect of any patient more than twice in any 6-month period.
 
 - **(6)** As soon as practicable after giving a direction under subsection (3), the responsible clinician must notify the following:
 

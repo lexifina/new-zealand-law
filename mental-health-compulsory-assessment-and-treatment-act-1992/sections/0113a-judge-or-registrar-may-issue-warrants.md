@@ -10,9 +10,9 @@
 
       - **(B)** an assessment to which a notice given under section 11 or section 13 relates; or
 
-      - **(C)** an examination to which a notice given under section 14A(3)(b) relates; or
+      - **(C)** an examination to which a notice given under section 14A(3)﻿(b) relates; or
 
-      - **(D)** a hearing to which a notice given under section 14A(3)(c) relates; or
+      - **(D)** a hearing to which a notice given under section 14A(3)﻿(c) relates; or
 
       - **(E)** a review to which a notice given under section 76(1A) relates; and
 
@@ -57,6 +57,6 @@
 ## History
 
 - Section 113A: inserted, on 1 April 2000, by section 64 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 113A(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 113A(6): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 113A(7): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 113A(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 113A(6): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 113A(7): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

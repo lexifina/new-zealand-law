@@ -16,7 +16,7 @@
 
 - **(3A)** The medical practitioner must, as soon as possible,—
 
-  - **(a)** issue a certificate under section 8B(4)(b); and
+  - **(a)** issue a certificate under section 8B(4)﻿(b); and
 
   - **(b)** make an application under section 8A.
 
@@ -35,10 +35,10 @@
 ## History
 
 - Section 109 heading: replaced, on 1 April 2000, by section 59 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 109(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 109(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 109(3): replaced, on 1 April 2000, by section 59(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 109(3A): inserted, on 1 April 2000, by section 59(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 109(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 109(4)(a): amended, on 1 April 2000, by section 59(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 109(4)(b): amended, on 1 April 2000, by section 59(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 109(4)﻿(a): amended, on 1 April 2000, by section 59(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(4)﻿(b): amended, on 1 April 2000, by section 59(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 109(5): replaced, on 1 April 2000, by section 59(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

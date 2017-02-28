@@ -22,7 +22,7 @@
 
   - **(b)** the Director; and
 
-  - **(c)** each of the persons specified in section 76(7)(b).
+  - **(c)** each of the persons specified in section 76(7)﻿(b).
 
 - **(5)** In any case where the responsible clinician is of the opinion that the patient is fit to be released from compulsory status, the Director shall either—
 
@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 78(4)(a): repealed, on 1 April 2000, by section 42 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 78(4)﻿(a): repealed, on 1 April 2000, by section 42 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

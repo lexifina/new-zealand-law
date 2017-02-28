@@ -1,6 +1,6 @@
 # Section 63A: Rights of proposed patients
 
-In sections 64(1), 64(2)(a), 65 to 72, and 75, *patient* includes a proposed patient.
+In sections 64(1), 64(2)﻿(a), 65 to 72, and 75, *patient* includes a proposed patient.
 
 ## History
 

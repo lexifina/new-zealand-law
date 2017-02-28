@@ -2,7 +2,7 @@
 
 - **(1)** Any person to whom a copy of a certificate of clinical review is sent under section 78 may apply to the Review Tribunal for a review of the patient's condition.
 
-- **(2)** Without limiting anything in subsection (1), the Review Tribunal shall review the patient's condition on the application of the Director pursuant to subsection (5)(b) of section 78 or of the Minister of Health pursuant to subsection (6)(b)(ii) of that section.
+- **(2)** Without limiting anything in subsection (1), the Review Tribunal shall review the patient's condition on the application of the Director pursuant to subsection (5)﻿(b) of section 78 or of the Minister of Health pursuant to subsection (6)﻿(b)﻿(ii) of that section.
 
 - **(3)** The provisions of subsections (2) to (6) of section 79 shall apply in respect of every review under this section as if it were a review under that section.
 

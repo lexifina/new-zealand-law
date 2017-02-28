@@ -1,6 +1,6 @@
 # Section 50: Leave of special patients
 
-- **(1)** Subject to subsection (2), if 2 medical practitioners certify that a person who is detained in a hospital as a special patient acquitted on account of insanity or pursuant to an order made under section 45 or pursuant to section 46 of this Act or under section 34(1)(a)(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 is fit to be allowed to be absent from the hospital, the Minister may grant leave of absence from the hospital on such conditions as the Minister thinks fit, including (at the Minister's discretion) a condition that the person will return to the hospital on such date or within such period as the Minister may specify.
+- **(1)** Subject to subsection (2), if 2 medical practitioners certify that a person who is detained in a hospital as a special patient acquitted on account of insanity or pursuant to an order made under section 45 or pursuant to section 46 of this Act or under section 34(1)﻿(a)﻿(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 is fit to be allowed to be absent from the hospital, the Minister may grant leave of absence from the hospital on such conditions as the Minister thinks fit, including (at the Minister's discretion) a condition that the person will return to the hospital on such date or within such period as the Minister may specify.
 
 - **(2)** The power to grant leave under this section shall not be exercised in respect of any person who—
 
@@ -17,5 +17,5 @@
 ## History
 
 - Section 50(1): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 50(2)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 50(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 50(2)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 50(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

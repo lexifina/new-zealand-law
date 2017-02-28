@@ -1,6 +1,6 @@
 # Section 110B: Powers of medical practitioner when urgent assessment required
 
-- **(1)** Subsection (2) applies to the medical practitioner nominated to conduct the assessment examination of a proposed patient who is the subject of an application made under section 110(2)(b).
+- **(1)** Subsection (2) applies to the medical practitioner nominated to conduct the assessment examination of a proposed patient who is the subject of an application made under section 110(2)﻿(b).
 
 - **(2)** The medical practitioner must conduct the assessment examination as soon as possible.
 

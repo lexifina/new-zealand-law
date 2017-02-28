@@ -13,5 +13,5 @@
 ## History
 
 - Section 95(1): amended, on 1 April 2000, by section 49 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 95(1)(a): amended, on 1 April 2000, by section 49 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 95(1)(b): amended, on 1 April 2000, by section 49 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 95(1)﻿(a): amended, on 1 April 2000, by section 49 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 95(1)﻿(b): amended, on 1 April 2000, by section 49 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

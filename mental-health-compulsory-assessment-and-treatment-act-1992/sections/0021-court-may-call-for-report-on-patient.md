@@ -13,7 +13,7 @@
 - **(6)** The court may call the person making the report as a witness, either on its own initiative or on the application of any party to the proceedings.
 
 - **(7)** A court that requests a person to prepare a report must make 1 of the orders described in subsection (8).
-  A court considering whether or not to make an order under subsection (8)(a) must hear the party or parties affected.
+  A court considering whether or not to make an order under subsection (8)﻿(a) must hear the party or parties affected.
 
 - **(8)** The orders are—
 

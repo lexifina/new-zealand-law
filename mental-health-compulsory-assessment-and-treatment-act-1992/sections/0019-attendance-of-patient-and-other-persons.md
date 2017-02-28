@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 19(6): amended, on 1 April 2000, by section 15(2)(a) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 19(6): amended, on 1 April 2000, by section 15(2)﻿(a) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
