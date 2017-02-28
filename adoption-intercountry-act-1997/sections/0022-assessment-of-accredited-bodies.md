@@ -22,7 +22,7 @@
 
 - **(5)** Every employee of the department who carries out an assessment under this section must give reasonable notice of that person’s intention to interview the principal officer or other officer or employee of an organisation, or to examine any documents or records held by the organisation.
 
-- **(6)** The provisions of section 16(2) to (4) apply to any review under subsection (1)(b) as if it were an application.
+- **(6)** The provisions of section 16(2) to (4) apply to any review under subsection (1)﻿(b) as if it were an application.
 
 ## History
 
