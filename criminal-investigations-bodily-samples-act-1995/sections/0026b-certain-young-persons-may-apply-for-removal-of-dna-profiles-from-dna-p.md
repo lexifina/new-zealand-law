@@ -6,7 +6,7 @@
 
     - **(i)** a DNA profile of the person was taken and stored on a DNA databank under Part 2 when the person was a young person; and
 
-    - **(ii)** a Youth Court made an order in relation to the person under section 282 or 283 of the Children, Young Persons, and Their Families Act 1989 in relation to an offence but no court imposed a sentence of imprisonment for the offence; and
+    - **(ii)** the Youth Court made an order in relation to the person under section 282 or 283 of the Children, Young Persons, and Their Families Act 1989 in relation to an offence but no court imposed a sentence of imprisonment for the offence; and
 
   - **(b)** within 10 years after the date of that order, the person is not convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule.
 
@@ -15,4 +15,5 @@
 ## History
 
 - Section 26B: inserted, on 6 September 2010, by section 9 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26B(1)﻿(a)﻿(ii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 26B(1)﻿(b): amended, on 5 December 2011, by section 47 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).

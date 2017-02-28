@@ -16,7 +16,7 @@
 
   **buccal sample** means a sample of epithelial cells from inside the mouth taken by a device, or provided by other means, approved for the purpose under section 4B(1)﻿(b)
 
-  **charged**, in relation to a person, means that a charging document charging the person with an offence has been filed in a District Court (including in relation to proceedings in the Youth Court)
+  **charged**, in relation to a person, means that a charging document charging the person with an offence has been filed in the District Court (including in relation to proceedings in the Youth Court)
 
   **child** means a person of or over the age of 10 years but under the age of 14 years
 
@@ -26,7 +26,7 @@
 
   **conviction** includes—
 
-  - **(a)** a finding, by a Youth Court, that a charge against a young person is proved; and
+  - **(a)** a finding, by the Youth Court, that a charge against a young person is proved; and
 
   - **(b)** an acquittal on account of insanity; and
 
@@ -52,7 +52,7 @@
 
   **detained under a sentence of imprisonment** has the meaning given to it by section 4A
 
-  **District Court**, in sections 6(2)﻿(b)﻿(vii), 7(b)﻿(viii), 13(1), 14(1)﻿(a), 15(1), 16(1), and 18(1) and (3)﻿(b)﻿(vii), includes a Youth Court if the suspect or respondent is subject to the Youth Court's jurisdiction
+  **District Court**, in sections 6(2)﻿(b)﻿(vii), 7(b)﻿(viii), 13(1), 14(1)﻿(a), 15(1), 16(1), and 18(1) and (3)﻿(b)﻿(vii), includes the Youth Court if the suspect or respondent is subject to the Youth Court's jurisdiction
 
   **DNA profile**, in relation to any person, means information derived from an analysis of a sample of genetic material obtained from that person, being information—
 
@@ -168,8 +168,10 @@
 - Section 2(1) *bodily sample* or *sample*: inserted, on 15 April 2004, by section 5(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *buccal sample*: inserted, on 15 April 2004, by section 5(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *charged*: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) *charged*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *child*: inserted, on 15 April 2004, by section 5(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *compulsion order*: amended, on 15 April 2004, by section 5(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 2(1) *conviction* paragraph (a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *conviction* paragraph (c): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *conviction* paragraph (c): amended, on 1 September 2004, by section 50(2) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2(1) *conviction* paragraph (d): added, on 1 September 2004, by section 50(2) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -178,6 +180,7 @@
 - Section 2(1) *databank compulsion order*: repealed, on 15 April 2004, by section 5(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *detained under a sentence of imprisonment*: inserted, on 15 April 2004, by section 5(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *District Court*: inserted, on 5 December 2011, by section 32 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 2(1) *District Court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *home detention*: repealed, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 2(1) *imprisonable offence*: inserted, on 5 December 2011, by section 32 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *independent adult*: substituted, on 6 September 2010, by section 4(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
