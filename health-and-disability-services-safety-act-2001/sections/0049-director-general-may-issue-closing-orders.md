@@ -28,7 +28,7 @@
 
   - **(c)** the day on which it takes effect; and
 
-  - **(d)** that the provider may challenge it in a District Court under section 51.
+  - **(d)** that the provider may challenge it in the District Court under section 51.
 
 - **(3)** Unless the Director-General is satisfied that it is necessary in the public interest for the order to take effect earlier, the day on which it takes effect must be at least 21 days after the day on which it is served.
 
@@ -53,3 +53,4 @@
 ## History
 
 - Section 49(1)﻿(c)﻿(iii): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 49(2)﻿(d): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
