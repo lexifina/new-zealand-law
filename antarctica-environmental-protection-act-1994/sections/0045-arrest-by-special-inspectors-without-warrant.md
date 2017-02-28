@@ -28,12 +28,13 @@
 
   - **(b)** where it is not reasonably practicable to so specify at that time, specifies as soon as possible thereafter.
 
-- **(6)** Sections 31(1), 31(4), 32(1), 32(2), 37, and 38 of the Bail Act 2000 apply to every grant of bail under this section as if every reference to a constable, a Registrar, or a District Court were a reference to a special inspector, and with any other necessary modifications.
+- **(6)** Sections 31(1), 31(4), 32(1), 32(2), 37, and 38 of the Bail Act 2000 apply to every grant of bail under this section as if every reference to a constable, a Registrar, or the District Court were a reference to a special inspector, and with any other necessary modifications.
 
 ## History
 
 - Section 45(3)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 45(3)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 45(6): substituted, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 45(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 45(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 45(6): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

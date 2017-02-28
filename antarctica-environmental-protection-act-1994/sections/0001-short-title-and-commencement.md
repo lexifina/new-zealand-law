@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 1(3): section 12, Parts 3–5, sections 56, 57, and Schedule 1 brought into force, on 23 January 1998, by the Antarctica (Environmental Protection) Act Commencement Order 1998 (SR 1998/1).
+- Section 1(3): section 12, Parts 3–5, sections 56, 57, and Schedule 1 brought into force, on 23 January 1998, by clause 2 of the Antarctica (Environmental Protection) Act Commencement Order 1998 (SR 1998/1).
