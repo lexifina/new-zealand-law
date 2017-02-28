@@ -12,4 +12,8 @@ In determining an appropriate penalty under section 76, the Authority or the cou
 
 ## 76B: Chief executive or Labour Inspector may enforce payment of penalty
 
-The chief executive or a Labour Inspector may recover in a District Court as a debt due to the Crown any penalty ordered by the Authority or the court under section 76 to be paid to the Crown.
+The chief executive or a Labour Inspector may recover in the District Court as a debt due to the Crown any penalty ordered by the Authority or the court under section 76 to be paid to the Crown.
+
+## History
+
+- Section 7 new section 76B: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
