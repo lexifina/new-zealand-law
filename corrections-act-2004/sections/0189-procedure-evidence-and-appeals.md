@@ -10,4 +10,8 @@
 
   - **(b)** any notes of evidence taken in any civil proceedings arising out of that act or omission.
 
-- **(4)** There is no right of appeal against a determination of a District Court under section 185 or this section, except by way of an appeal to the High Court on a point of law.
+- **(4)** There is no right of appeal against a determination of the District Court under section 185 or this section, except by way of an appeal to the High Court on a point of law.
+
+## History
+
+- Section 189(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

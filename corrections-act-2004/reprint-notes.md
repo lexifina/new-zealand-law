@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2016 (2016 No 104):
 Part 9
 
+District Court Act 2016 (2016 No 49): section 261
+
 Corrections (Electronic Monitoring of Offenders) Amendment Act 2016
 
 Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42): sections 57, 58
