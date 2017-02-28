@@ -14,7 +14,7 @@
 
     - **(ii)** the owner of that animal or animals cannot be located.
 
-- **(2)** If this section applies, a District Court, on its own motion or on an application by a constable or an animal product officer, may make an order authorising—
+- **(2)** If this section applies, the District Court, on its own motion or on an application by a constable or an animal product officer, may make an order authorising—
 
   - **(a)** the sale of the animal or animals; or
 
@@ -61,3 +61,4 @@
 ## History
 
 - Section 91A: inserted, on 1 October 2012, by section 192 of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 91A(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

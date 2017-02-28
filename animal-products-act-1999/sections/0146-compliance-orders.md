@@ -1,6 +1,6 @@
 # Section 146: Compliance orders
 
-- **(1)** A compliance order is an order made by a District Court that may do any 1 or more of the following things:
+- **(1)** A compliance order is an order made by the District Court that may do any 1 or more of the following things:
 
   - **(a)** require a person to cease, or prohibit a person from commencing, anything done or to be done by or on behalf of that person that, in the opinion of the court, contravenes or is likely to contravene this Act or any requirement imposed by or under this Act, and thus—
 
@@ -19,3 +19,7 @@
 - **(3)** A compliance order may be made on such terms and conditions as the court thinks fit, including the provision of security or the entry into a bond for performance.
 
 - **(4)** If the court so orders, a compliance order applies to the personal representatives, successors, and assigns of the person to whom the order is addressed to the same extent that it applies to the person.
+
+## History
+
+- Section 146(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
