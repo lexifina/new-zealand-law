@@ -16,8 +16,9 @@
 
 - **(6)** No fee is payable to the High Court for filing any document in respect of an application.
 
-- **(7)** Section 51E of the Judicature Act 1908 does not apply in respect of the form and manner of any application made under this Act.
+- **(7)** Section 153 of the Senior Courts Act 2016 does not apply in respect of the form and manner of any application made under this Act.
 
 ## History
 
 - Section 7(1): amended, on 18 October 2016, by section 183(c) of the Senior Courts Act 2016 (2016 No 48).
+- Section 7(7): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).

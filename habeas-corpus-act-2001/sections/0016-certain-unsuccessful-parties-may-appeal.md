@@ -1,6 +1,6 @@
 # Section 16: Certain unsuccessful parties may appeal
 
-- **(1)** The provisions of the Judicature Act 1908 relating to appeals to the Court of Appeal against decisions of the High Court in civil cases—
+- **(1)** The provisions of the Senior Courts Act 2016 relating to appeals to the Court of Appeal against decisions of the High Court in civil cases—
 
   - **(a)** apply with respect to a determination refusing an application for the issue of a writ of habeas corpus; but
 
@@ -18,5 +18,6 @@
 
 ## History
 
+- Section 16(1): amended, on 1 March 2017, by section 183(b) of the Senior Courts Act 2016 (2016 No 48).
 - Section 16(1A): inserted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
 - Section 16(3): amended, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
