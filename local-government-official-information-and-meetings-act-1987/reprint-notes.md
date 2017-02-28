@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Judicial Review Procedure Act 2016 (2016 No 50): section 24
+
+Senior Courts Act 2016 (2016 No 48): section 183(b)
+
 Local Government Official Information and Meetings Amendment Act 2015
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 78

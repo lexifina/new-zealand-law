@@ -4,7 +4,7 @@
 
   - **(a)** an investigation by or proceedings before an Ombudsman in relation to any decision under this Act; or
 
-  - **(b)** any application under section 4(1) of the Judicature Amendment Act 1972 for the review of any decision under this Act;—
+  - **(b)** any application under section 8 of the Judicial Review Procedure Act 2016 for the review of any decision under this Act;—
 
   but not so as to give any party any information that that party would not, apart from this section, be entitled to.
 
@@ -13,3 +13,7 @@
   - **(a)** section 31; or
 
   - **(b)** section 20(1) of the Ombudsmen Act 1975.
+
+## History
+
+- Section 9(1)﻿(b): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).

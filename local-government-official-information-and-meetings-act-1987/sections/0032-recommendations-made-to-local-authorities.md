@@ -16,6 +16,11 @@
 
 - **(4)** Nothing in this section—
 
-  - **(a)** limits section 8 of the Judicature Amendment Act 1972; or
+  - **(a)** limits section 15 of the Judicial Review Procedure Act 2016; or
 
-  - **(b)** prevents effect being given to any interim order made under section 8 of the Judicature Amendment Act 1972 or to any declaration contained in any such interim order.
+  - **(b)** prevents effect being given to any interim order made under section 15 of the Judicial Review Procedure Act 2016 or to any declaration contained in any such interim order.
+
+## History
+
+- Section 32(4)﻿(a): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
+- Section 32(4)﻿(b): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
