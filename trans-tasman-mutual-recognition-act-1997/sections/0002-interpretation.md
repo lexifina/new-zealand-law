@@ -40,7 +40,7 @@
 
   **exemption period** means the period of 12 months from the date on which section 81 comes into force
 
-  **extended exemption period** means any period specified in regulations made under section 82(1)(a)
+  **extended exemption period** means any period specified in regulations made under section 82(1)﻿(a)
 
   **goods**—
 
@@ -185,6 +185,6 @@
 
 ## History
 
-- Section 2(1) *local registration authority* paragraph (b)(ii): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) *local registration authority* paragraph (b)﻿(ii): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(2): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).

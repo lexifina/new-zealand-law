@@ -10,4 +10,4 @@
 
   - **(c)** for any other purpose relating to the implementation of the Trans-Tasman mutual recognition principle in relation to occupations.
 
-- **(3)** No condition imposed under subsection (2)(c) may be more onerous than a condition that the local registration authority would impose in similar circumstances, having regard to relevant qualifications, if the registration were effected apart from this Act.
+- **(3)** No condition imposed under subsection (2)﻿(c) may be more onerous than a condition that the local registration authority would impose in similar circumstances, having regard to relevant qualifications, if the registration were effected apart from this Act.

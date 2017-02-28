@@ -8,7 +8,7 @@
 
   - **(c)** refuse, under section 22, to grant registration.
 
-- **(2)** If the local registration authority grants registration under subsection (1)(a), it must decide whether or not to impose conditions on the grant.
+- **(2)** If the local registration authority grants registration under subsection (1)﻿(a), it must decide whether or not to impose conditions on the grant.
 
 - **(3)** A local registration authority may impose conditions under subsection (2)—
 
@@ -18,7 +18,7 @@
 
   - **(c)** for any other purpose relating to the implementation of the Trans-Tasman mutual recognition principle in relation to occupations.
 
-- **(4)** No condition imposed under subsection (3)(c) may be more onerous than a condition that the local registration authority would impose in similar circumstances, having regard to relevant qualifications, if the registration were effected apart from this Act.
+- **(4)** No condition imposed under subsection (3)﻿(c) may be more onerous than a condition that the local registration authority would impose in similar circumstances, having regard to relevant qualifications, if the registration were effected apart from this Act.
 
 - **(5)** If the local registration authority does not grant, postpone, or refuse registration within the period of 1 month after a notice is given under section 19, the applicant is entitled, subject to subsection (6), to registration immediately at the end of that period.
 

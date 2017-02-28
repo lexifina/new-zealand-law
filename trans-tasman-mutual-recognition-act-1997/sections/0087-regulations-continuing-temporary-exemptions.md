@@ -6,13 +6,13 @@
 
   - **(b)** discontinuing an exemption continued or revived under this section.
 
-- **(2)** The Minister must not recommend the making of regulations under subsection (1)(a) unless the Minister is satisfied that—
+- **(2)** The Minister must not recommend the making of regulations under subsection (1)﻿(a) unless the Minister is satisfied that—
 
   - **(a)** an additional period is necessary to enable legislative or other action to be taken to implement a recommendation of a ministerial council made in relation to goods or laws that are the subject of an exemption under section 86; and
 
   - **(b)** no fewer than two-thirds of the then participating jurisdictions have endorsed the terms of the proposed regulations.
 
-- **(3)** Regulations made under subsection (1)(a) may continue or revive an exemption—
+- **(3)** Regulations made under subsection (1)﻿(a) may continue or revive an exemption—
 
   - **(a)** wholly or partly; and
 
@@ -32,4 +32,4 @@
 
     - **(ii)** provide that the exemption does not apply in relation to particular goods if certain standards or conditions are complied with in relation to the goods.
 
-- **(5)** No exemption may be continued or revived under regulations made under subsection (1)(a) for a period exceeding 12 months in total, whether the exemption is continued or revived in 1 set of regulations or in more than 1 set of regulations.
+- **(5)** No exemption may be continued or revived under regulations made under subsection (1)﻿(a) for a period exceeding 12 months in total, whether the exemption is continued or revived in 1 set of regulations or in more than 1 set of regulations.

@@ -14,9 +14,9 @@
 
     - **(ii)** that equivalence cannot be achieved by the imposition of conditions.
 
-- **(2)** In making a determination under subsection (1)(d), the local registration authority must disregard the power of the Tribunal to make a declaration on the basis of section 30(1)(b).
+- **(2)** In making a determination under subsection (1)﻿(d), the local registration authority must disregard the power of the Tribunal to make a declaration on the basis of section 30(1)﻿(b).
 
-- **(3)** A refusal to grant registration on the ground referred to in subsection (1)(d) takes effect at the end of a period that—
+- **(3)** A refusal to grant registration on the ground referred to in subsection (1)﻿(d) takes effect at the end of a period that—
 
   - **(a)** is specified in the notice given under section 23(1); and
 

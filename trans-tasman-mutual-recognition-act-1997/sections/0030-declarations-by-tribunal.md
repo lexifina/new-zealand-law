@@ -14,8 +14,8 @@
 
 - **(2)** The proper officer of the Tribunal must cause a notice setting out the terms of a declaration under this section to be published promptly in the *Gazette*.
 
-- **(3)** A declaration made on the basis of subsection (1)(b) has effect for no longer than 12 months.
+- **(3)** A declaration made on the basis of subsection (1)﻿(b) has effect for no longer than 12 months.
 
-- **(4)** The local registration authority must promptly give written notice to equivalent authorities in each other participating jurisdiction of a declaration made on the basis of subsection (1)(b).
+- **(4)** The local registration authority must promptly give written notice to equivalent authorities in each other participating jurisdiction of a declaration made on the basis of subsection (1)﻿(b).
 
 - **(5)** The local registration authority must give effect to a declaration made under subsection (1), and must from then on act in conformity with the declaration in relation to other individuals seeking registration.

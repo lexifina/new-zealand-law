@@ -36,7 +36,7 @@
 
     - **(ii)** if no such instrument exists, sufficient information to identify the applicant and the applicant's existing registration; and
 
-  - **(b)** if a document accompanies a notice under paragraph (a)(i), certify in the notice that the document is either the original or a facsimile copy of the instrument evidencing the applicant's existing registration; and
+  - **(b)** if a document accompanies a notice under paragraph (a)﻿(i), certify in the notice that the document is either the original or a facsimile copy of the instrument evidencing the applicant's existing registration; and
 
   - **(c)** verify the statements and other information in the notice by statutory declaration.
 

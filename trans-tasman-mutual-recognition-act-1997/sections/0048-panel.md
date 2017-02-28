@@ -1,6 +1,6 @@
 # Section 48: Panel
 
-- **(1)** The Minister of Justice must maintain a panel of not more than 15 individuals who may be appointed under section 46(1)(b).
+- **(1)** The Minister of Justice must maintain a panel of not more than 15 individuals who may be appointed under section 46(1)﻿(b).
 
 - **(2)** The Minister of Justice must consult the Minister before including any individual on the panel.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 48(4)(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 48(4)﻿(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

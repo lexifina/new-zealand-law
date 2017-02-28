@@ -6,8 +6,8 @@
 
   - **(b)** subject to subsection (2), 2 other individuals appointed from the panel by the Chairperson for the purposes of each review.
 
-- **(2)** Instead of making 2 appointments under subsection (1)(b), the Chairperson may, if the Chairperson considers it desirable,—
+- **(2)** Instead of making 2 appointments under subsection (1)﻿(b), the Chairperson may, if the Chairperson considers it desirable,—
 
-  - **(a)** appoint 1 member of the Tribunal under subsection (1)(b); and
+  - **(a)** appoint 1 member of the Tribunal under subsection (1)﻿(b); and
 
   - **(b)** appoint, as another member of the Tribunal, a member of the Australian Tribunal, in accordance with arrangements made from time to time between the Chairperson and the President of the Australian Tribunal.

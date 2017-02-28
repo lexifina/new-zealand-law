@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 261
+
 Trade (Safeguard Measures) Act 2014 (2014 No 66): section 31
 
 Patents Act 2013 (2013 No 68): section 249
@@ -39,7 +41,7 @@ Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions and
 
 Public Transport Management Act 2008 (2008 No 87): section 63(2)
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Evidence Act 2006 (2006 No 69): section 216
 

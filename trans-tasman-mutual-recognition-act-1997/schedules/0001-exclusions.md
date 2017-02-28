@@ -18,11 +18,11 @@ The laws specified or described below are excluded from the operation of this Ac
 
 Customs and Excise Act 1996
 
-––section 54
+—section 54
 
-––any Order in Council made or deemed to have been made under section 54 and in force
+—any Order in Council made or deemed to have been made under section 54 and in force
 
-––Schedule 1
+—Schedule 1
 
 Dumping and Countervailing Duties Act 1988
 

@@ -10,7 +10,7 @@
 
     - **(ii)** trying to obtain agreement between the parties on the resolution of those matters,—
 
-  the Chairperson may nominate a member of the Tribunal appointed under section 46(1)(b) or section 46(2)(b) to chair the conference.
+  the Chairperson may nominate a member of the Tribunal appointed under section 46(1)﻿(b) or section 46(2)﻿(b) to chair the conference.
 
 - **(2)** The conference chairperson must give written notice to the parties—
 
