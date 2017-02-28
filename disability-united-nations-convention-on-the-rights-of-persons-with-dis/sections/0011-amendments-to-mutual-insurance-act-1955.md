@@ -2,7 +2,7 @@
 
 - **(1)** This section amends the Mutual Insurance Act 1955.
 
-- **(2)** Section 30(10)(d) is amended by—
+- **(2)** Section 30(10)﻿(d) is amended by—
 
   - **(a)** omitting a mentally disordered person within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992, or becomes; and
 

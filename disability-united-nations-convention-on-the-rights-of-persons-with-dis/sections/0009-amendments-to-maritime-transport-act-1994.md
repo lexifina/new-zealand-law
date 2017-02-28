@@ -10,4 +10,4 @@
 
 ## *4A.*
 
-For the purposes of clause 4, **disability** has the meaning given by section 21(1)(h) of the Human Rights Act 1993.
+For the purposes of clause 4, **disability** has the meaning given by section 21(1)﻿(h) of the Human Rights Act 1993.

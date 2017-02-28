@@ -2,13 +2,13 @@
 
 - **(1)** This section amends the Education Act 1989.
 
-- **(2)** Section 103(1)(b) is repealed.
+- **(2)** Section 103(1)﻿(b) is repealed.
 
 - **(3)** Section 104 is amended by inserting the following subsection after subsection (1):
 
   - **(1A)** If a property order is made in respect of a trustee under section 30 of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders),—
 
-    - **(a)** subsection (1)(d) does not apply to the trustee by virtue only of the making of that order; but
+    - **(a)** subsection (1)﻿(d) does not apply to the trustee by virtue only of the making of that order; but
 
     - **(b)** while the order remains in force, the trustee is deemed to have been granted leave of absence by the Board and is not capable of acting as a trustee during that period.
 
@@ -22,8 +22,6 @@
 
     - **(ii)** capacity to make or to communicate decisions relating to any particular aspect or aspects of his or her personal care and welfare; or
 
-  .
-
 - **(5)** Section 174(3) is amended by repealing paragraph (b) and substituting the following paragraphs:
 
   - **(b)** becomes subject to a property order under the Protection of Personal and Property Rights Act 1988 (other than an order under section 30 of that Act); or
@@ -33,8 +31,6 @@
     - **(i)** competence to manage his or her own affairs in relation to his or her property; or
 
     - **(ii)** capacity to make or to communicate decisions relating to any particular aspect or aspects of his or her personal care and welfare; or
-
-  .
 
 - **(6)** Section 174 is amended by inserting the following subsections after subsection (3):
 

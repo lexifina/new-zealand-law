@@ -8,16 +8,14 @@
 
   **disability** includes visual or aural impairment
 
-  .
-
 - **(4)** Section 8(i) is repealed.
 
-- **(5)** Section 15(1)(aa) is amended by omitting physical.
+- **(5)** Section 15(1)﻿(aa) is amended by omitting physical.
 
 - **(6)** The heading to section 16AA is amended by omitting *physical*.
 
 - **(7)** Section 16AA(1) is amended by omitting physical.
 
-- **(8)** Section 22(1)(b) is amended by omitting physical.
+- **(8)** Section 22(1)﻿(b) is amended by omitting physical.
 
-- **(9)** Section 25(1)(b) is amended by omitting physical.
+- **(9)** Section 25(1)﻿(b) is amended by omitting physical.

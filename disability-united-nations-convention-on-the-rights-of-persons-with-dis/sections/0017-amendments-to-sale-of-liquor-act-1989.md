@@ -10,7 +10,7 @@
 
   - **(2)** If a property order is made in respect of a member under section 30 of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders),—
 
-    - **(a)** subsection (1)(d) does not apply to the member by virtue only of the making of that order; but
+    - **(a)** subsection (1)﻿(d) does not apply to the member by virtue only of the making of that order; but
 
     - **(b)** while the order remains in force, the member is deemed to have been granted leave of absence and is not capable of acting as a member of the licensing trust during that period.
 

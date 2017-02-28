@@ -18,6 +18,8 @@
 
   - **(b)** becomes subject to a property order made under section 31 of the Protection of Personal and Property Rights Act 1988; or
 
-  .
+- **(4)** The amendments made by subsections (2) and (3) do not limit the power of the District Court under clause 2 of Schedule 7 of the Local Government Act 2002.
 
-- **(4)** The amendments made by subsections (2) and (3) do not limit the power of a District Court under clause 2 of Schedule 7 of the Local Government Act 2002.
+## History
+
+- Section 7(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

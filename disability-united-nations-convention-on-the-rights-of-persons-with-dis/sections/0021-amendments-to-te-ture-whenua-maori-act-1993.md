@@ -8,8 +8,6 @@
 
   - **(a)** a person who is subject to a personal order or a property order made under the Protection of Personal and Property Rights Act 1988 or for whom a trustee corporation is acting as manager under section 32 or 33 of that Act; or
 
-  .
-
 - **(4)** Section 272 is amended by adding the following subsections:
 
   - **(3)** However, if a property order is made in respect of a member of a committee of management under section 30 of the Protection of Personal and Property Rights Act 1988,—

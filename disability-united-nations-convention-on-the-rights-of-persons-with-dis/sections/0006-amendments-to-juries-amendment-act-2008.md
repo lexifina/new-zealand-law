@@ -2,7 +2,7 @@
 
 - **(1)** This section amends the Juries Amendment Act 2008.
 
-- **(2)** Section 11(1) is amended by omitting physical from new section 14B(3)(b) of the Juries Act 1981.
+- **(2)** Section 11(1) is amended by omitting physical from new section 14B(3)﻿(b) of the Juries Act 1981.
 
 - **(3)** The heading to section 13 is amended by omitting *physical*.
 
