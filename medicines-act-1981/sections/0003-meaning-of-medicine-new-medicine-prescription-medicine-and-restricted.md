@@ -20,7 +20,7 @@
 
     - **(ii)** any food within the meaning of section 2 of the Food Act 1981; or
 
-    - **(iii)** any radioactive material within the meaning of section 2(1) of the Radiation Protection Act 1965; or
+    - **(iii)** any radioactive material within the meaning of section 5(1) of the Radiation Safety Act 2016; or
 
     - **(iv)** any animal food in which a medicine (within the meaning of paragraph (a) or (b)) is incorporated; or
 
@@ -91,6 +91,7 @@
 ## History
 
 - Section 3(1): replaced, on 1 July 2014, by section 5(1) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 3(1)﻿(c)﻿(iii): amended, on 7 March 2017, by section 99 of the Radiation Safety Act 2016 (2016 No 6).
 - Section 3(2): repealed, on 1 July 2014, by section 5(1) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 3(3) *pharmacy-only medicine*: substituted, on 22 October 2003, by section 4(1) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 3(3) *prescription medicine*: replaced, on 1 July 2014, by section 5(3) of the Medicines Amendment Act 2013 (2013 No 141).

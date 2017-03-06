@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of this section,—
 
-  - **(a)** the term **medical device** includes an irradiating apparatus within the meaning of section 2(1) of the Radiation Protection Act 1965:
+  - **(a)** the term **medical device** includes an irradiating apparatus within the meaning of section 5(1) of the Radiation Safety Act 2016:
 
   - **(b)** a medical device is unsafe if the use of that device may be injurious to the health of the person using it or the person in respect of whom it is used:
 
@@ -34,4 +34,5 @@
 
 ## History
 
+- Section 38(1)﻿(a): amended, on 7 March 2017, by section 99 of the Radiation Safety Act 2016 (2016 No 6).
 - Section 38(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
