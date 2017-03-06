@@ -76,7 +76,7 @@
 
   - **(a)** any hazardous substance as defined in section 2 of the Hazardous Substances and New Organisms Act 1996; and
 
-  - **(b)** any infectious or radioactive substance that may impair human, animal, or plant health
+  - **(b)** any radioactive material as defined in section 5(1) of the Radiation Safety Act 2016 or infectious substance that may impair human, animal, or plant health
 
   **hazardous substance emergency** means the release or potential accidental release of any hazardous substance from any building or other premises, or from any receptacle, container, vessel, or pipe, or from any conveyance (whether motorised or not), where the release of that hazardous substance constitutes a contaminant
 
@@ -130,7 +130,7 @@
 
   **means of escape from fire** has the meaning given by section 7 of the Building Act 2004
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **member of the Fire Service** means every employee of the Commission; and includes any person who holds office by virtue of an appointment under any of the provisions of sections 17A, 17I(3), 17M, and 17W
 
@@ -180,6 +180,7 @@
 - Section 2(1) *fire hazard*: substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 2(1) *forest*: inserted, on 2 September 1996, by section 2 of the Fire Service Amendment Act 1996 (1996 No 122).
 - Section 2(1) *hazardous substance*: substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 2(1) *hazardous substance* paragraph (b): replaced, on 7 March 2017, by section 99 of the Radiation Safety Act 2016 (2016 No 6).
 - Section 2(1) *household unit*: substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 2(1) *means of escape from fire*: substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

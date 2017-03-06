@@ -1,6 +1,6 @@
 # Section 14AB: Duty to consult Fire Authority before finalising performance evaluation
 
-In performing its function under section 14A(2)(m), the National Rural Fire Authority must, before finalising an evaluation of a Fire Authority's performance, consult with the Fire Authority by giving it—
+In performing its function under section 14A(2)﻿(m), the National Rural Fire Authority must, before finalising an evaluation of a Fire Authority's performance, consult with the Fire Authority by giving it—
 
 - **(a)** a copy of the draft evaluation; and
 

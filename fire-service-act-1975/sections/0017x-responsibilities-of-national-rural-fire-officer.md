@@ -23,4 +23,4 @@
 ## History
 
 - Section 17X: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 17X(1)(d): amended, on 17 May 2005, by section 6 of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 17X(1)﻿(d): amended, on 17 May 2005, by section 6 of the Fire Service Amendment Act 2005 (2005 No 52).

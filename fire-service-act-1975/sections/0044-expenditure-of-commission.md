@@ -32,12 +32,12 @@
 
 ## History
 
-- Section 44(1)(a): amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 44(1)(a): amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 44(1)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 44(1)(b): amended, on 19 December 2002, by section 8(1) of the Fire Service Amendment Act 2002 (2002 No 65).
-- Section 44(1)(fa): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 44(1)(h): amended, on 20 October 1978, by section 14(1) of the Fire Service Amendment Act 1978 (1978 No 49).
-- Section 44(1)(k): added, on 1 January 1991, by section 38(2) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 44(1)﻿(a): amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 44(1)﻿(a): amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Section 44(1)﻿(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 44(1)﻿(b): amended, on 19 December 2002, by section 8(1) of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 44(1)﻿(fa): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 44(1)﻿(h): amended, on 20 October 1978, by section 14(1) of the Fire Service Amendment Act 1978 (1978 No 49).
+- Section 44(1)﻿(k): added, on 1 January 1991, by section 38(2) of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 44(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 44(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

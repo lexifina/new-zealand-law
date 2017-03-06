@@ -12,7 +12,7 @@
 
   - **(d)** for the purposes of any of the matters set out in section 29 or any fire or other emergency, shall have all the powers of a Chief Fire Officer in any Fire District within that Fire Area, whether or not that Fire District has a Chief Fire Officer, and the member so exercising the powers of Chief Fire Officer shall be deemed to be the Chief Fire Officer of that district for the duration of time that those powers are exercised, and may delegate such powers to whomsoever that member in charge of the Fire Area may deem appropriate.
 
-- **(3)** The member of the Fire Service in charge of a Fire Area may, with the prior approval of the member of the Fire Service in charge of the Fire Region in which that Fire Area is located, delegate to any other member of the Fire Service with Fire Service rank such of the powers conferred by subsection (2)(c) on the member of the Fire Service in charge of that Fire Area as the member of the Fire Service in charge of that Fire Region approves.
+- **(3)** The member of the Fire Service in charge of a Fire Area may, with the prior approval of the member of the Fire Service in charge of the Fire Region in which that Fire Area is located, delegate to any other member of the Fire Service with Fire Service rank such of the powers conferred by subsection (2)﻿(c) on the member of the Fire Service in charge of that Fire Area as the member of the Fire Service in charge of that Fire Region approves.
 
 - **(4)** The fact that any member of the Fire Service in charge of a Fire Area performs any function or duty or exercises any power of a member of the Fire Service in charge of a Fire Region shall be sufficient evidence of that member's authority to do so.
 
@@ -21,4 +21,4 @@
 ## History
 
 - Section 25A: inserted, on 1 January 1991, by section 18 of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 25A(2)(d): amended, on 19 December 2002, by section 6 of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 25A(2)﻿(d): amended, on 19 December 2002, by section 6 of the Fire Service Amendment Act 2002 (2002 No 65).

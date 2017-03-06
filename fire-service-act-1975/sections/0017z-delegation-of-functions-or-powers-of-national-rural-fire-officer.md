@@ -25,6 +25,6 @@
 ## History
 
 - Section 17Z: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 17Z(4)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17Z(4)﻿(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 17Z(8): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 17Z(9): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

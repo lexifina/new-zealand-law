@@ -20,5 +20,5 @@
 - Section 47B(1) *motor vehicle*: inserted, on 1 January 1994, by section 2 of the Fire Service Amendment Act 1993 (1993 No 85).
 - Section 47B(1) *motor vehicle*: amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 47B(1) *motor vehicle*: amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 47B(2): repealed, on 1 January 1991, by section 34(2)(a) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 47B(3): repealed, on 1 January 1991, by section 34(2)(a) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 47B(2): repealed, on 1 January 1991, by section 34(2)﻿(a) of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 47B(3): repealed, on 1 January 1991, by section 34(2)﻿(a) of the Fire Service Amendment Act 1990 (1990 No 136).

@@ -28,5 +28,5 @@
 - Section 36A(2): amended, on 1 April 1990, pursuant to section 105(2) of the Defence Act 1990 (1990 No 28).
 - Section 36A(3): amended, on 2 September 1996, by section 5(2) of the Fire Service Amendment Act 1996 (1996 No 122).
 - Section 36A(3): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
-- Section 36A(5)(a): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
+- Section 36A(5)﻿(a): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
 - Section 36A(5) proviso: amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).

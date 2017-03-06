@@ -1,6 +1,6 @@
 # Section 46C: Eligibility for grant assistance
 
-- **(1)** Subject to sections 46D and 46E, the Commission may, under section 46B(1)(a), make a grant to a Fire Authority in respect of a fire if—
+- **(1)** Subject to sections 46D and 46E, the Commission may, under section 46B(1)﻿(a), make a grant to a Fire Authority in respect of a fire if—
 
   - **(a)** irrespective of cause, the fire originated in the district of the Fire Authority in an area other than—
 
@@ -18,7 +18,7 @@
 
     - **(iii)** the cause or likely cause of the fire; and
 
-  - **(ca)** at the time the fire occurred, the most recent evaluation of the Fire Authority's performance under section 14A(2)(m) was considered satisfactory by the National Rural Fire Authority; and
+  - **(ca)** at the time the fire occurred, the most recent evaluation of the Fire Authority's performance under section 14A(2)﻿(m) was considered satisfactory by the National Rural Fire Authority; and
 
   - **(d)** the Fire Authority has submitted to the National Rural Fire Officer, within 3 months after the date of the fire, a claim on the Rural Fire Fighting Fund in relation to the costs of the fire; and
 
@@ -67,7 +67,7 @@
 ## History
 
 - Section 46C: substituted (with effect from 1 October 1990), on 1 January 1991, by section 31(1) of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 46C(1)(b): repealed, on 17 May 2005, by section 10(1) of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section 46C(1)(ca): inserted, on 17 May 2005, by section 10(2) of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section 46C(1)(h)(v): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 46C(2)(c)(i): amended, on 2 September 1996, by section 6 of the Fire Service Amendment Act 1996 (1996 No 122).
+- Section 46C(1)﻿(b): repealed, on 17 May 2005, by section 10(1) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 46C(1)﻿(ca): inserted, on 17 May 2005, by section 10(2) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 46C(1)﻿(h)﻿(v): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 46C(2)﻿(c)﻿(i): amended, on 2 September 1996, by section 6 of the Fire Service Amendment Act 1996 (1996 No 122).

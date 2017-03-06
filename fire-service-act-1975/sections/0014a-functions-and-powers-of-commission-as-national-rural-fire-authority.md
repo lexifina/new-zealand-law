@@ -47,8 +47,8 @@
 ## History
 
 - Section 14A: inserted, on 1 January 1991, by section 12 of the Fire Service Amendment Act 1990 (1990 No 136).
-- Section 14A(2)(e): repealed, on 17 May 2005, by section 4(1) of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section 14A(2)(j): amended, on 17 May 2005, by section 4(2) of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section 14A(2)(k): added, on 17 May 2005, by section 4(3) of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section 14A(2)(l): added, on 17 May 2005, by section 4(3) of the Fire Service Amendment Act 2005 (2005 No 52).
-- Section 14A(2)(m): added, on 17 May 2005, by section 4(3) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 14A(2)﻿(e): repealed, on 17 May 2005, by section 4(1) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 14A(2)﻿(j): amended, on 17 May 2005, by section 4(2) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 14A(2)﻿(k): added, on 17 May 2005, by section 4(3) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 14A(2)﻿(l): added, on 17 May 2005, by section 4(3) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 14A(2)﻿(m): added, on 17 May 2005, by section 4(3) of the Fire Service Amendment Act 2005 (2005 No 52).

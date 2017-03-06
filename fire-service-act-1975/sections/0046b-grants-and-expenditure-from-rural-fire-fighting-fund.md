@@ -6,7 +6,7 @@
 
   - **(b)** shall expend money from the Rural Fire Fighting Fund to meet the cost of legal proceedings taken by the Commission or any Fire Authority against any person whom the Commission believes was responsible, by reason of arson or negligence or failure to observe permit conditions, for causing the lighting of any fire (being a fire in respect of which a grant has been paid under paragraph (a)) or for permitting or causing any such fire to become out of control.
 
-- **(2)** Where the whole or part of the costs of any legal proceedings are met by money expended from the Rural Fire Fighting Fund pursuant to subsection (1)(b), the Commission shall pay any money recovered by it in those proceedings either into the Rural Fire Fighting Fund or to a Fire Authority.
+- **(2)** Where the whole or part of the costs of any legal proceedings are met by money expended from the Rural Fire Fighting Fund pursuant to subsection (1)﻿(b), the Commission shall pay any money recovered by it in those proceedings either into the Rural Fire Fighting Fund or to a Fire Authority.
 
 - **(3)** In this section and in sections 46C, 46F, and 46G, **Fire Authority** means any fire authority within the meaning of the Forest and Rural Fires Act 1977.
 

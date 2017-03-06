@@ -10,13 +10,13 @@
 
   - **(a)** a fire that was controlled, restricted, suppressed, or extinguished at a cost of less than the amount of the deduction, prescribed or specified for the purposes of section 46E; and
 
-  - **(b)** a fire that has been notified to the National Rural Fire Officer under section 46C(1)(c) as if it were a fire to which that section applied; and
+  - **(b)** a fire that has been notified to the National Rural Fire Officer under section 46C(1)﻿(c) as if it were a fire to which that section applied; and
 
-  - **(c)** a fire in respect of which the Fire Authority has reimbursed costs within 3 months after the date of the fire as if it were a fire to which section 46C(1)(h) applied; and
+  - **(c)** a fire in respect of which the Fire Authority has reimbursed costs within 3 months after the date of the fire as if it were a fire to which section 46C(1)﻿(h) applied; and
 
   - **(d)** a fire that is not a petty fire (as defined in subsection (3)).
 
-- **(3)** A fire is a **petty fire** for the purposes of subsection (2)(c) if the total cost of controlling, restricting, suppressing, or extinguishing that fire was less than the greater of $1,000 or the sum prescribed, for the purposes of this subsection, by regulations made under this Act.
+- **(3)** A fire is a **petty fire** for the purposes of subsection (2)﻿(c) if the total cost of controlling, restricting, suppressing, or extinguishing that fire was less than the greater of $1,000 or the sum prescribed, for the purposes of this subsection, by regulations made under this Act.
 
 ## History
 

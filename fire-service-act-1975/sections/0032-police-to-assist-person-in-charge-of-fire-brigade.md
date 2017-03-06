@@ -6,7 +6,7 @@
 
 ## History
 
-- Section 32(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 32(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 32(1): amended, on 20 October 1978, by section 11 of the Fire Service Amendment Act 1978 (1978 No 49).
-- Section 32(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 32(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 32(2): amended, on 20 October 1978, by section 11 of the Fire Service Amendment Act 1978 (1978 No 49).

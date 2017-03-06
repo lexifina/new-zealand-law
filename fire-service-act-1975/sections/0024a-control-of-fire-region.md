@@ -12,7 +12,7 @@
 
   - **(d)** for the purposes of any of the matters set out in section 29 or any fire or other emergency, shall have all the powers of a Chief Fire Officer in respect of any Fire District within that Fire Region, whether or not that Fire District has a Chief Fire Officer, and the member so exercising the powers of Chief Fire Officer shall be deemed to be the Chief Fire Officer of that Fire District for the duration of time that those powers are exercised, and may delegate such powers to whomsoever that member in charge of the Fire Region considers appropriate.
 
-- **(3)** The member of the Fire Service in charge of a Fire Region may, with the prior approval of the National Commander, delegate to any member of the Fire Service in charge of any Fire Area in that Fire Region such of the powers conferred by subsection (2)(c) on the member of the Fire Service in charge of that Fire Region as the National Commander approves.
+- **(3)** The member of the Fire Service in charge of a Fire Region may, with the prior approval of the National Commander, delegate to any member of the Fire Service in charge of any Fire Area in that Fire Region such of the powers conferred by subsection (2)﻿(c) on the member of the Fire Service in charge of that Fire Region as the National Commander approves.
 
 - **(4)** The fact that any member of the Fire Service in charge of a Fire Region performs any function or duty or exercises any power of the National Commander shall be sufficient evidence of that member's authority to do so.
 
@@ -22,4 +22,4 @@
 
 - Section 24A: inserted, on 1 January 1991, by section 18 of the Fire Service Amendment Act 1990 (1990 No 136).
 - Section 24A(1): amended, on 19 December 2002, by section 5(1) of the Fire Service Amendment Act 2002 (2002 No 65).
-- Section 24A(2)(d): amended, on 19 December 2002, by section 5(2) of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 24A(2)﻿(d): amended, on 19 December 2002, by section 5(2) of the Fire Service Amendment Act 2002 (2002 No 65).

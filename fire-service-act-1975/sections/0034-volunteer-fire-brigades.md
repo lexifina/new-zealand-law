@@ -41,4 +41,4 @@
 
 ## History
 
-- Section 34(6)(b): repealed, on 20 October 1978, by section 12 of the Fire Service Amendment Act 1978 (1978 No 49).
+- Section 34(6)﻿(b): repealed, on 20 October 1978, by section 12 of the Fire Service Amendment Act 1978 (1978 No 49).

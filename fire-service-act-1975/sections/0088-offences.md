@@ -22,9 +22,9 @@
 
 ## History
 
-- Section 88(1)(a): amended, on 13 December 1979, by section 2(3) of the Fire Service Amendment Act 1979 (1979 No 89).
-- Section 88(1)(a): amended, on 20 October 1978, by section 28 of the Fire Service Amendment Act 1978 (1978 No 49).
-- Section 88(1)(g): added, on 2 September 1996, by section 7(1) of the Fire Service Amendment Act 1996 (1996 No 122).
-- Section 88(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 88(3): amended, on 2 September 1996, by section 7(2)(a) of the Fire Service Amendment Act 1996 (1996 No 122).
-- Section 88(3): amended, on 2 September 1996, by section 7(2)(b) of the Fire Service Amendment Act 1996 (1996 No 122).
+- Section 88(1)﻿(a): amended, on 13 December 1979, by section 2(3) of the Fire Service Amendment Act 1979 (1979 No 89).
+- Section 88(1)﻿(a): amended, on 20 October 1978, by section 28 of the Fire Service Amendment Act 1978 (1978 No 49).
+- Section 88(1)﻿(g): added, on 2 September 1996, by section 7(1) of the Fire Service Amendment Act 1996 (1996 No 122).
+- Section 88(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 88(3): amended, on 2 September 1996, by section 7(2)﻿(a) of the Fire Service Amendment Act 1996 (1996 No 122).
+- Section 88(3): amended, on 2 September 1996, by section 7(2)﻿(b) of the Fire Service Amendment Act 1996 (1996 No 122).
