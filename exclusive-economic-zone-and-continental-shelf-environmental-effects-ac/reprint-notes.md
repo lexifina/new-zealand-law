@@ -23,6 +23,8 @@ Senior Courts Act 2016 (2016 No 48): section 183(c)
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
 
+Radiation Safety Act 2016 (2016 No 6): section 99
+
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
 Health and Safety at Work Act 2015 (2015 No 70): section 232

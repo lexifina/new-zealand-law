@@ -180,7 +180,7 @@
 
   **publicly notifiable activity** means a discretionary activity other than emergency dumping or a non-notified activity
 
-  **radioactive waste or other radioactive matter** means any waste or other matter that contains any radioactive material within the meaning of the Radiation Protection Act 1965
+  **radioactive waste or other radioactive matter** means any waste or other matter that contains any radioactive material within the meaning of the Radiation Safety Act 2016
 
   **regional council**—
 
@@ -275,6 +275,7 @@
 - Section 4(1) *protected customary rights group*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *publicly notifiable activity*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *radioactive waste or other radioactive matter*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *radioactive waste or other radioactive matter*: amended, on 7 March 2017, by section 99 of the Radiation Safety Act 2016 (2016 No 6).
 - Section 4(1) *ship*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *structure* paragraph (b): replaced, on 31 October 2015, by section 5(5) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *toxic or hazardous waste*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
