@@ -24,6 +24,8 @@ Part 15
 
 District Court Act 2016 (2016 No 49): section 261
 
+Radiation Safety Act 2016 (2016 No 6): section 99
+
 Inquiries Act 2013 (2013 No 60): section 39
 
 Legislation Act 2012 (2012 No 119): section 77(3)
