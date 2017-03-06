@@ -22,6 +22,6 @@
 
   - **(g)** to encourage preventive measures and remedial actions for the protection of the environment.
 
-- **(2)** For the purposes of any inquiry held under subsection (1)(e), the Commissioner shall have the same powers as are conferred on commissions of inquiry by section 4 and sections 4B to 9 of the Commissions of Inquiry Act 1908; and those sections shall apply to all persons involved in any capacity in any such inquiry as if it were an inquiry conducted by a Commission under that Act.
+- **(2)** For the purposes of any inquiry held under subsection (1)﻿(e), the Commissioner shall have the same powers as are conferred on commissions of inquiry by section 4 and sections 4B to 9 of the Commissions of Inquiry Act 1908; and those sections shall apply to all persons involved in any capacity in any such inquiry as if it were an inquiry conducted by a Commission under that Act.
 
 - **(3)** The Commissioner shall have, in relation to any such inquiry, and any report on the results of the inquiry, the same immunities and privileges as are possessed by a District Court Judge in the exercise of the Judge's civil jurisdiction.

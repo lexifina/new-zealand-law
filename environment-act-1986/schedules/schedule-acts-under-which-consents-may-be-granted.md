@@ -1,6 +1,6 @@
 # Schedule: Acts under which consents may be granted
 
-*Made under ss 2, 31(c)(i)*
+*Made under ss 2, 31(c)﻿(i)*
 
 Antarctica Act 1960
 
@@ -64,7 +64,7 @@ National Parks Act 1980
 
 Public Works Act 1981
 
-Radiation Protection Act 1965
+Radiation Safety Act 2016
 
 Reserves Act 1977
 
@@ -135,6 +135,10 @@ Wildlife Act 1953
 > Schedule Petroleum Act 1937: repealed, on 1 October 1991, by section 121 of the Crown Minerals Act 1991 (1991 No 70).
 
 > Schedule Plants Act 1970: repealed, on 29 July 1998, by section 150(1) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+
+> Schedule Radiation Protection Act 1965: repealed, on 7 March 2017, by section 99 of the Radiation Safety Act 2016 (2016 No 6).
+
+> Schedule Radiation Safety Act 2016: inserted, on 7 March 2017, by section 99 of the Radiation Safety Act 2016 (2016 No 6).
 
 > Schedule Resource Management Act 1991: inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 

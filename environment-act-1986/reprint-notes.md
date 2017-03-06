@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Radiation Safety Act 2016 (2016 No 6): section 99
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): section 173
@@ -75,4 +77,4 @@ Public Finance Act 1989 (1989 No 44): section 86(1)
 
 State Sector Act 1988 (1988 No 20): sections 87, 88(2)
 
-Official Information Amendment Act 1987 (1987 No 8): section 23(2)(f)
+Official Information Amendment Act 1987 (1987 No 8): section 23(2)﻿(f)
