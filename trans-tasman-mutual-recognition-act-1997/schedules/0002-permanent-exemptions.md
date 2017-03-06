@@ -28,7 +28,7 @@ Misuse of Drugs Act 1975, Medicines Act 1981, and Dietary Supplements Regulation
 
 Protected Objects Act 1975, to the extent that it deals with any requirement described in section 10(2) applicable to the sale of any protected New Zealand object (within the meaning of the Protected Objects Act 1975)
 
-Radiation Protection Act 1965, to the extent that it deals with any requirement described in section 10(2) applicable to the sale of any radioactive material (within the meaning of the Radiation Protection Act 1965)
+Radiation Safety Act 2016, to the extent that it deals with any requirement described in section 10(2) applicable to the sale of any radioactive material (within the meaning of section 5(1) of the Radiation Safety Act 2016)
 
 Radiocommunications Regulations 2001, regulation 32, to the extent that it deals with any requirement described in section 10(2) applicable to radiocommunications equipment
 
@@ -45,6 +45,8 @@ Any law that—
 - **(b)** prohibits or restricts the capture, killing, possession, or sale of animals of that class in New Zealand or the killing, possession, or sale of plants of that class in New Zealand,—
 
 to the extent that it deals with any requirement described in section 10(2) relating to the sale of goods
+
+> Schedule 2: amended, on 7 March 2017, by section 99 of the Radiation Safety Act 2016 (2016 No 6).
 
 > Schedule 2: amended, on 30 April 2010, by regulation 3 of the Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions) Regulations 2010 (SR 2010/85).
 
