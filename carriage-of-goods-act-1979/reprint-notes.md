@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Radiation Safety Act 2016 (2016 No 6): section 99
+
 Carriage of Goods Amendment Act 2013
 
 Companies Amendment Act 2013 (2013 No 111): section 14
