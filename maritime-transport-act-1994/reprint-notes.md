@@ -23,6 +23,8 @@ Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): section 42
 
 District Court Act 2016 (2016 No 49): section 261
 
+Radiation Safety Act 2016 (2016 No 6): section 99
+
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
 Health and Safety at Work Act 2015 (2015 No 70): section 232

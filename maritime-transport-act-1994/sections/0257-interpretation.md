@@ -60,7 +60,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(c)** a company registered under the Companies Act 1993
 
-**radioactive waste or other radioactive matter** means any waste or other matter containing any radioactive material within the meaning of the Radiation Protection Act 1965
+**radioactive waste or other radioactive matter** means any waste or other matter containing any radioactive material within the meaning of section 5(1) of the Radiation Safety Act 2016
 
 **structure** includes an offshore installation, artificial island, or floating platform, but does not include a submarine pipeline
 
@@ -76,4 +76,5 @@ In this Part, unless the context otherwise requires,—
 - Section 257 *incineration*: repealed, on 9 June 1999, by section 27 of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 257 *New Zealand marine incineration facility* paragraph (c): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 257 *New Zealand structure*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 257 *radioactive waste or other radioactive matter*: amended, on 7 March 2017, by section 99 of the Radiation Safety Act 2016 (2016 No 6).
 - Section 257 *structure*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
