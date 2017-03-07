@@ -52,12 +52,21 @@ In this Act, unless the context otherwise requires,—
 
 **registration order** means an order imposed by a court under section 9
 
+**release conditions** has the meaning given in section 4 of the Parole Act 2002
+
 **relevant personal information** means the information specified in section 16(1)
 
 **reporting obligations**, in relation to a registrable offender, means the obligations imposed on the person by subpart 2 of Part 2
 
 **reporting period** means the period, as determined under sections 34 to 38, during which a registrable offender must comply with the offender’s reporting obligations
 
+**sentence expiry date** has the meaning given in section 4 of the Parole Act 2002
+
 **specified agency** has the meaning given in section 43(2)
 
 **telecommunications service** has the meaning given in section 5 of the Telecommunications Act 2001.
+
+## History
+
+- Section 4 *release conditions*: inserted (with effect on 14 October 2016), on 8 March 2017, by section 4 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Section 4 *sentence expiry date*: inserted (with effect on 14 October 2016), on 8 March 2017, by section 4 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).

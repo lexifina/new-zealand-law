@@ -1,41 +1,47 @@
 # Clause 1: Retrospective application
 
-- **(1)** This Act applies to registrable offenders who, on the date this Act comes into force, are, in respect of a qualifying offence,—
+- **(1)** This clause applies to a person who, on 14 October 2016, is, in respect of a qualifying offence,—
 
   - **(a)** serving, in custody, the sentence of imprisonment that was imposed for that offence; or
 
-  - **(b)** serving, on parole or other form of conditional release from custody, the sentence of imprisonment that was imposed for that offence; or
+  - **(b)** serving, on parole or on release from custody on release conditions, the sentence of imprisonment that was imposed for that offence; or
 
-  - **(c)** subject to an extended supervision order or an interim supervision order following that sentence; or
+  - **(c)** subject to an extended supervision order or an interim supervision order following the sentence of imprisonment that was imposed for that offence; or
 
-  - **(d)** subject to a public protection order or an interim detention order following that sentence.
+  - **(d)** subject to a public protection order or an interim detention order following the sentence of imprisonment that was imposed for that offence; or
 
-- **(2)** This Act also applies to registrable offenders who, on the date this Act comes into force,—
+  - **(e)** no longer serving the sentence of imprisonment that was imposed for that offence, but still subject to release conditions following the sentence expiry date of that sentence.
 
-  - **(a)** are residents of New Zealand or have demonstrated an intention to remain in New Zealand for 30 days or longer; and
+- **(2)** This clause applies to a person who—
 
-  - **(b)** satisfy the definition of corresponding registrable offender in section 8 (the relevant conviction for a corresponding offence being one that occurred before the date on which this Act comes into force).
+  - **(a)** was convicted before 14 October 2016 of a qualifying offence; and
 
-- **(3)** As soon as practicable after this Act comes into force, the chief executive of the Department of Corrections must cause written notice to be given to every registrable offender referred to in subclause (1)﻿(a) of—
+  - **(b)** on or after 14 October 2016, in respect of that conviction,—
 
-  - **(a)** the offender’s reporting obligations; and
+    - **(i)** was or is sentenced to imprisonment; or
 
-  - **(b)** the penalties for failing to comply with those obligations.
+    - **(ii)** was or is sentenced to a non-custodial sentence and made subject to a registration order.
 
-- **(4)** As soon as practicable after this Act comes into force, the Commissioner must cause written notice to be given to every registrable offender referred to in subclauses (1)﻿(b), (c), and (d) and (2) of—
+- **(3)** This clause applies to a person who—
 
-  - **(a)** the offender’s reporting obligations; and
+  - **(a)** was convicted before 14 October 2016 of a corresponding offence in a foreign jurisdiction; and
 
-  - **(b)** the penalties for failing to comply with those obligations.
+  - **(b)** as a consequence of that conviction, on or after 14 October 2016,—
 
-- **(5)** A registrable offender referred to in subclause (1)﻿(b), (c), and (d) or (2) must make an initial report to the Commissioner of all relevant personal information within 72 hours of receiving notice under subclause (4), or within such longer period as may be specified in the notice.
+    - **(i)** was or is sentenced to imprisonment; or
 
-- **(6)** Despite section 34, in the case of a registrable offender referred to in subclause (1)﻿(b), (c), and (d) or (2),—
+    - **(ii)** was or is required to report in that jurisdiction information about himself or herself to a person or body performing functions substantially similar to those of the Commissioner under this Act, and to keep that information current for a particular period (and would, if the person were currently in that jurisdiction, still be required to report that information); or
 
-  - **(a)** the offender’s reporting obligations begin when the offender receives notice under subclause (4); and
+    - **(iii)** was or is deported from that jurisdiction.
 
-  - **(b)** for the purpose of calculating the length of the reporting period, the offender’s reporting period is taken to have begun on the later of the following events:
+- **(4)** A person to whom this clause applies—
 
-    - **(i)** when the person was sentenced for a qualifying offence or a corresponding offence:
+  - **(a)** is a registrable offender for the purposes of section 7(1) and this schedule (if subclause (1) or (2) applies); and
 
-    - **(ii)** when the person ceased to be in custody in relation to a qualifying offence or a corresponding offence.
+  - **(b)** is a corresponding registrable offender for the purposes of section 8 and a registrable offender for the purposes of section 7(2) and this schedule (if subclause (3) applies); and
+
+  - **(c)** is subject to all other provisions of this Act with any necessary modifications.
+
+## History
+
+- Schedule 1 Part 1 clause 1: replaced (with effect on 14 October 2016), on 8 March 2017, by section 7 of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
