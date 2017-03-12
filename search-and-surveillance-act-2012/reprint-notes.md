@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Wildlife (Powers) Amendment Act 2017 (2017 No 2): section 13(2)
+
 District Court Act 2016 (2016 No 49): section 261
 
 Coroners Amendment Act 2016 (2016 No 29): section 75
