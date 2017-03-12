@@ -174,7 +174,7 @@
 
   **sale** includes barter and exchange for consideration; and also includes offering or attempting to sell, or receiving for sale, or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or allowing to be sold, offered, or exposed for sale; and **sell** has a corresponding meaning
 
-  **take**, and all references thereto, include taking, catching, or pursuing by any means or device, and also include the attempt to take
+  **take**, and all references thereto, includes taking, catching, or pursuing by any means or device, and also includes the attempt to take
 
   **threatened species** means any marine wildlife that is for the time being declared by a notice under subsection (1A) to be a threatened species
 

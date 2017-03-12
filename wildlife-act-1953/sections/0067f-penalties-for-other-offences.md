@@ -84,7 +84,7 @@
 
   - **(g)** section 66(2) (which relates to wilfully continuing an offence):
 
-  - **(h)** section 66(3) (which relates to failing to give a name, or giving a false name or address).
+  - **(h)** section 66A(3) (which relates to failing to give or produce evidence of identifying information or giving false identifying information).
 
 - **(7)** Every person who commits an offence against any of the provisions listed in subsection (8) is liable on conviction to,—
 
@@ -117,5 +117,6 @@
 - Section 67F(4)﻿(h): repealed, on 25 October 2013, by section 32(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 67F(5): inserted, on 25 October 2013, by section 32(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 67F(6): inserted, on 25 October 2013, by section 32(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(6)﻿(h): replaced, on 13 March 2017, by section 10 of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Section 67F(7): inserted, on 25 October 2013, by section 32(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 67F(8): inserted, on 25 October 2013, by section 32(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).

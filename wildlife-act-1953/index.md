@@ -103,7 +103,14 @@
 - [Section 38: Rangers](sections/0038-rangers.md)
 - [Section 38A: Fish and game rangers to be rangers under this Act](sections/0038a-fish-and-game-rangers-to-be-rangers-under-this-act.md)
 - [Section 39: Powers of rangers](sections/0039-powers-of-rangers.md)
-- [Section 40: Obstructing rangers](sections/0040-obstructing-rangers.md)
+- [Section 39A: Certain rangers to have additional powers](sections/0039a-certain-rangers-to-have-additional-powers.md)
+- [Section 39B: Power to seize evidential material](sections/0039b-power-to-seize-evidential-material.md)
+- [Section 39C: Powers to require people to stop and to stop things or articles in transit](sections/0039c-powers-to-require-people-to-stop-and-to-stop-things-or-articles-in-tra.md)
+- [Section 39D: Power to intervene to prevent offending](sections/0039d-power-to-intervene-to-prevent-offending.md)
+- [Section 39E: Certain people to have power of arrest](sections/0039e-certain-people-to-have-power-of-arrest.md)
+- [Section 39F: Power of arrest](sections/0039f-power-of-arrest.md)
+- [Section 39G: Application of Search and Surveillance Act 2012](sections/0039g-application-of-search-and-surveillance-act-2012.md)
+- [Section 40: Obstructing persons acting under this Act](sections/0040-obstructing-persons-acting-under-this-act.md)
 
 *Powers of Minister*
 
@@ -165,7 +172,8 @@
 - [Section 64: Offences in relation to wildlife sanctuaries](sections/0064-offences-in-relation-to-wildlife-sanctuaries.md)
 - [Section 65: Other offences](sections/0065-other-offences.md)
 - [Section 65A: Liability of directors and managers](sections/0065a-liability-of-directors-and-managers.md)
-- [Section 66: Offenders to give name and address to rangers, etc](sections/0066-offenders-to-give-name-and-address-to-rangers-etc.md)
+- [Section 66: Continuing offence after being required to desist](sections/0066-continuing-offence-after-being-required-to-desist.md)
+- [Section 66A: Offenders to give identifying information](sections/0066a-offenders-to-give-identifying-information.md)
 - [Section 67: Penalties for offences in respect of marine wildlife](sections/0067-penalties-for-offences-in-respect-of-marine-wildlife.md)
 - [Section 67A: Penalties for offences in respect of absolutely protected wildlife](sections/0067a-penalties-for-offences-in-respect-of-absolutely-protected-wildlife.md)
 - [Section 67B: Penalty for offence of liberating wildlife](sections/0067b-penalty-for-offence-of-liberating-wildlife.md)

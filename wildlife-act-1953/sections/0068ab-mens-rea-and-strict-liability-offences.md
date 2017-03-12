@@ -30,10 +30,14 @@
 
   - **(f)** section 65(2) (which relates to receiving wildlife):
 
-  - **(g)** section 66(2) (which relates to failing to give a name and address, or giving a false name and address).
+  - **(g)** section 66(2) (which relates to wilfully continuing an offence):
+
+  - **(h)** section 66A(3) (which relates to failing to give or produce evidence of identifying information or giving false identifying information).
 
 - **(6)** Sections 63A and 63B continue to apply as if this section had not been enacted.
 
 ## History
 
 - Section 68AB: inserted, on 15 October 2000, by section 7 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 68AB(5)﻿(g): replaced, on 13 March 2017, by section 11 of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
+- Section 68AB(5)﻿(h): inserted, on 13 March 2017, by section 11 of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).

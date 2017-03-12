@@ -10,7 +10,11 @@
 
   - **(d)** stop any vehicle, or any riding or pack animal, or any boat, launch, or other vessel, or any aircraft while on the ground or on the water, or any other device for carriage or transportation, or stop in transit any parcel, package, case, bag, luggage, or other container that is or that he reasonably believes to be in the possession of the owner or of any other person (including any carrier or forwarding agent, whether by land, sea, or air), if he has reason to believe or suspect that any breach of this Act or of any regulations under this Act has been committed by the owner or by the person in possession thereof or by any other person, and, in the presence of the owner or other person as aforesaid or of any servant of any of them, search any such vehicle, riding or pack animal, boat, launch, or other vessel, or aircraft, or other device for carriage or transportation, and in such presence as aforesaid open and search any such parcel, package, case, bag, luggage, or other container:
 
-  - **(e)** while in lawful execution of his duty, call upon any male person, not being under the age of 18 years, to aid or assist him when reasonable necessity exists for calling that assistance, and every person aiding or assisting any ranger pursuant to any such call shall while doing so be deemed to be and shall have all the powers of a ranger duly appointed under this Act:
+  - **(e)** call on any person for assistance, and the person is authorised to assist the ranger—
+
+    - **(i)** in the exercise of a search power in accordance with section 113 of the Search and Surveillance Act 2012; or
+
+    - **(ii)** in the exercise of any other power if the person acts under the direction and supervision of the ranger:
 
   - **(f)** at all times, without let or hindrance—
 
@@ -24,10 +28,11 @@
 
 - **(2)** The production by a ranger of his warrant of appointment shall be sufficient evidence of that appointment.
 
-- **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except sections 118 and 119) apply.
+- **(3)**
 
 ## History
 
+- Section 39(1)﻿(e): replaced, on 13 March 2017, by section 4(1) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Section 39(1)﻿(f) proviso: amended, on 1 October 2012, by section 309(2)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 39(1)﻿(f) proviso: amended, on 1 October 2012, by section 309(2)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 39(3): inserted, on 1 October 2012, by section 309(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 39(3): repealed, on 13 March 2017, by section 4(2) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
