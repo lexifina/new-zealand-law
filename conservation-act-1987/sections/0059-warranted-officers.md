@@ -18,7 +18,7 @@
 
 - **(8)** The Director-General shall give every warranted officer a written warrant, signed by or on behalf of the Director-General, evidencing the appointment; and the production of the warrant shall, in the absence of proof to the contrary, be conclusive evidence of the appointment.
 
-- **(9)** Every person who is a constable, or a ranger appointed under section 38(1) of the Wildlife Act 1953, section 8(1) of the Reserves Act 1977, or section 40(1) of the National Parks Act 1980, or any person who is a fishery officer or an honorary fishery officer appointed under Part 6 of the Fisheries Act 1983 to exercise powers in relation to freshwater fisheries, shall be deemed to be a warranted officer; but, where such a person has been so appointed in respect of part of New Zealand only, the person shall be deemed to have been appointed a warranted officer for that part.
+- **(9)** Every person who is a constable, or a ranger appointed under section 38(1) of the Wildlife Act 1953, section 8(1) of the Reserves Act 1977, or section 40(1) of the National Parks Act 1980, or any person who is a fishery officer or an honorary fishery officer appointed under Part 11 of the Fisheries Act 1996 to exercise powers in relation to freshwater fisheries, shall be deemed to be a warranted officer; but, where such a person has been so appointed in respect of part of New Zealand only, the person shall be deemed to have been appointed a warranted officer for that part.
 
 - **(10)** There may be paid to any warranted officer appointed under subsection (2), out of money appropriated by Parliament for the purpose, reimbursement of actual and reasonable expenses incurred in the course of acting as a warranted officer, if the Director-General has given prior authorisation and has subsequently approved the amount of the expenses.
 
@@ -27,5 +27,6 @@
 - Section 59(1): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
 - Section 59(3A): inserted, on 10 April 1990, by section 31(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 59(7): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 59(9): amended, on 13 March 2017, by section 12(2) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Section 59(9): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 59(9): amended, on 10 April 1990, by section 31(2) of the Conservation Law Reform Act 1990 (1990 No 31).
