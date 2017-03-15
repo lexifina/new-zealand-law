@@ -8,9 +8,11 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(ba)** prescribing forms for enduring powers of attorney for the purposes of Part 9:
 
+- **(bab)** prescribing a form of standard explanation for the purpose of explaining the effects and implications of an enduring power of attorney to a donor (which may include requirements for the content of the explanation and the manner in which it is to be given) under section 94A(6) and (6A):
+
 - **(bb)** prescribing forms for certificates for the purposes of the witnessing requirements in section 94A(7):
 
-- **(bc)** prescribing forms for certificates for the purposes of any medical examination or assessment under Part 9:
+- **(bc)** prescribing information required for certificates for the purposes of any medical examination or assessment under Part 9:
 
 - **(bd)** prescribing forms that may be used for the suspension and revocation of enduring powers of attorney for the purposes of Part 9:
 
@@ -23,7 +25,8 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - Section 112: substituted, on 1 July 1994, by section 12 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 112(a): amended, on 31 March 2014, by section 10 of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 112(ba): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(bab): inserted, on 16 March 2017, by section 83(1) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 112(bb): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 112(bc): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(bc): replaced on 16 March 2017, by section 83(2) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 112(bd): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 - Section 112(be): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

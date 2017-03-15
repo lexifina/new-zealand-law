@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Amendment Act 2016 (2016 No 104):
+Part 23
+
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b), (c)
@@ -30,8 +33,6 @@ Protection of Personal and Property Rights Amendment Act 2013
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-Protection of Personal and Property Rights Amendment Act 2010
 
 Māori Trustee Amendment Act 2009 (2009 No 12): section 30(1), (2)﻿(a)
 

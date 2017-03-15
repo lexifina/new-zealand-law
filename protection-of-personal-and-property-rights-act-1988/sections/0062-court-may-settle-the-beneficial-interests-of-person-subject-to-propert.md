@@ -58,7 +58,7 @@
 
   - **(a)** giving effect to the provisions of this section:
 
-  - **(b)** compelling information to be furnished respecting, and production of, testamentary dispositions, and their lodgment in court:
+  - **(b)** compelling information to be furnished respecting, and production of, testamentary dispositions, and their lodgement in court:
 
   - **(c)** making representation orders.
 
