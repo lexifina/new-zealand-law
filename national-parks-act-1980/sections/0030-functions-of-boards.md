@@ -26,7 +26,7 @@
 
   - **(a)** have regard to the spiritual, historical, and cultural significance of the Wanganui River to the Whanganui iwi; and
 
-  - **(b)** seek and have regard to the advice of the Whanganui River Maori Trust Board on any matter that involves the spiritual, historical, and cultural significance of the park to the Whanganui iwi.
+  - **(b)** seek and have regard to the advice of the trustees of Ngā Tāngata Tiaki o Whanganui (as defined by section 7 of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017) on any matter that involves the spiritual, historical, and cultural significance of the park to the Whanganui iwi.
 
 ## History
 
@@ -35,3 +35,4 @@
 - Section 30(1)﻿(e): repealed, on 10 April 1990, by section 113(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 30(1)﻿(f): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 30(2): inserted, on 10 April 1990, by section 113(3) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(2)﻿(b): amended, on 21 March 2017, by section 123(2) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).

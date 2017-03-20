@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): section 123
+
 National Parks Amendment Act 2015
 
 Te Urewera Act 2014 (2014 No 51): section 14
