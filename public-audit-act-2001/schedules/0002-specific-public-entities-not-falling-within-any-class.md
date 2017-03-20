@@ -90,6 +90,8 @@ Taratahi Training Centre (Wairarapa) Trust Board
 
 Te Mātāwai
 
+Te Pou Tupua, as defined in section 7 of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017
+
 Te Urewera Board as defined in section 7 of the Te Urewera Act 2014
 
 The board established under Part 7 of the Local Government (Auckland Council) Act 2009
@@ -149,6 +151,8 @@ Winston Churchill Memorial Trust
 > Schedule 2 Survey Board of New Zealand: repealed, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
 
 > Schedule 2 Te Mātāwai: inserted, on 30 April 2016, by section 50 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+> Schedule 2 Te Pou Tupua: inserted, on 21 March 2017, by section 124(2) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 
 > Schedule 2 Te Urewera Board: inserted, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
 
