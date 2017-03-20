@@ -1,9 +1,7 @@
 # Section 69A: Limited application of this Part to by-elections
 
-- **(1)** Sections 70A to 77A do not apply in respect of by-elections.
-
-- **(2)** If there is any inconsistency between subsection (1) and any other provision in this Part, subsection (1) prevails.
+*[repealed]*
 
 ## History
 
-- Section 69A: inserted, on 7 December 2004, by section 5 of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 69A: repealed, on 21 March 2017, by section 4 of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017
+
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
@@ -31,11 +33,7 @@ Legislation Act 2012 (2012 No 119): section 77(3)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Electoral (Administration) Amendment Act 2011 (2011 No 57): section 53
-
 Financial Reporting Amendment Act 2011 (2011 No 22): section 12
-
-Electoral (Administration) Amendment Act 2010 (2010 No 26): section 32(2)﻿(b)
 
 Broadcasting Amendment Act 2008
 
@@ -86,5 +84,3 @@ Broadcasting Amendment Act 1991 (1991 No 21)
 Broadcasting Amendment Act (No 2) 1990
 
 Commerce Amendment Act 1990 (1990 No 41): section 46
-
-Broadcasting Amendment Act 1990 (1990 No 2)

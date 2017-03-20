@@ -132,45 +132,69 @@
 - [Section 67: Exception in relation to broadcasting outside New Zealand](sections/0067-exception-in-relation-to-broadcasting-outside-new-zealand.md) *(repealed)*
 - [Section 68: Exception in respect of shareholding interests held immediately before 17 May 1989](sections/0068-exception-in-respect-of-shareholding-interests-held-immediately-before.md) *(repealed)*
 
-### Part 6: Parliamentary election programmes
+### Part 6: Electoral broadcasting
 
-> Part 6: substituted, on 28 August 1990, by section 8 of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
+> Part 6: replaced, on 21 March 2017, by section 4 of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+> Heading: inserted, on 21 March 2017, by section 4 of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+> Heading: inserted, on 21 March 2017, by section 4 of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+> Heading: inserted, on 21 March 2017, by section 4 of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 - [Section 69: Interpretation](sections/0069-interpretation.md)
-- [Section 69A: Limited application of this Part to by-elections](sections/0069a-limited-application-of-this-part-to-by-elections.md)
-- [Section 70: Prohibition on paid election programmes](sections/0070-prohibition-on-paid-election-programmes.md)
-- [Section 70A: Obligation of political parties to give notice to Electoral Commission](sections/0070a-obligation-of-political-parties-to-give-notice-to-electoral-commission.md)
-- [Section 70B: Time by which notice must be given](sections/0070b-time-by-which-notice-must-be-given.md)
-- [Section 70C: Particulars of notice](sections/0070c-particulars-of-notice.md)
+- [Section 69A: Limited application of this Part to by-elections](sections/0069a-limited-application-of-this-part-to-by-elections.md) *(repealed)*
+
+*Provisions applying to broadcasters*
+
+- [Section 70: Broadcasting election programmes](sections/0070-broadcasting-election-programmes.md)
+- [Section 70A: Obligation of political parties to give notice to Electoral Commission](sections/0070a-obligation-of-political-parties-to-give-notice-to-electoral-commission.md) *(repealed)*
+- [Section 70B: Time by which notice must be given](sections/0070b-time-by-which-notice-must-be-given.md) *(repealed)*
+- [Section 70C: Particulars of notice](sections/0070c-particulars-of-notice.md) *(repealed)*
 - [Section 70D: Persons deemed to be candidates](sections/0070d-persons-deemed-to-be-candidates.md) *(repealed)*
-- [Section 71: Opening addresses and closing addresses to be broadcast free](sections/0071-opening-addresses-and-closing-addresses-to-be-broadcast-free.md)
-- [Section 71A: Electoral Commission to ascertain time available for opening addresses and closing addresses](sections/0071a-electoral-commission-to-ascertain-time-available-for-opening-addresses.md)
-- [Section 72: Electoral Commission to refer statements to political parties](sections/0072-electoral-commission-to-refer-statements-to-political-parties.md)
+- [Section 71: Hours during which broadcast of election programmes prohibited](sections/0071-hours-during-which-broadcast-of-election-programmes-prohibited.md)
+- [Section 71A: Electoral Commission to ascertain time available for opening addresses and closing addresses](sections/0071a-electoral-commission-to-ascertain-time-available-for-opening-addresses.md) *(repealed)*
+- [Section 72: Obligation to give identical terms to each party or constituency candidate](sections/0072-obligation-to-give-identical-terms-to-each-party-or-constituency-candi.md)
 - [Section 72A: Limits on amount of time](sections/0072a-limits-on-amount-of-time.md) *(repealed)*
 - [Section 72B: Radio election programmes confined to broadcasting stations that broadcast advertising programmes](sections/0072b-radio-election-programmes-confined-to-broadcasting-stations-that-broad.md) *(repealed)*
-- [Section 73: Allocation of time to political parties](sections/0073-allocation-of-time-to-political-parties.md)
+- [Section 73: Programme standards in relation to election programmes](sections/0073-programme-standards-in-relation-to-election-programmes.md)
 - [Section 73A: Obligation of political parties to give notice to Authority](sections/0073a-obligation-of-political-parties-to-give-notice-to-authority.md) *(repealed)*
-- [Section 74: Amount of public money to be allocated to political parties](sections/0074-amount-of-public-money-to-be-allocated-to-political-parties.md)
-- [Section 74A: Allocation of money to political parties](sections/0074a-allocation-of-money-to-political-parties.md)
-- [Section 74B: Application and payment of allocation](sections/0074b-application-and-payment-of-allocation.md)
-- [Section 75: Criteria in relation to allocation of time and money to political parties](sections/0075-criteria-in-relation-to-allocation-of-time-and-money-to-political-part.md)
-- [Section 75A: Consultation with broadcasters](sections/0075a-consultation-with-broadcasters.md)
-- [Section 76: Consultation with political parties](sections/0076-consultation-with-political-parties.md)
-- [Section 76A: Power of Electoral Commission to vary allocations](sections/0076a-power-of-electoral-commission-to-vary-allocations.md)
-- [Section 76B: Recovery of money from political party](sections/0076b-recovery-of-money-from-political-party.md)
-- [Section 76C: Procedure in relation to early elections](sections/0076c-procedure-in-relation-to-early-elections.md)
-- [Section 76D: Modifications to application of this Part if section 76C applies](sections/0076d-modifications-to-application-of-this-part-if-section-76c-applies.md)
-- [Section 77: Broadcasting of opening addresses and closing addresses](sections/0077-broadcasting-of-opening-addresses-and-closing-addresses.md)
-- [Section 77A: Opening addresses and closing addresses](sections/0077a-opening-addresses-and-closing-addresses.md)
+
+*Funding for election programmes and election advertisements in relation to general election*
+
+- [Section 74: Public money to be appropriated for funding election programmes and election advertising in relation to general election](sections/0074-public-money-to-be-appropriated-for-funding-election-programmes-and-el.md)
+- [Section 74A: Allocation of money to political parties](sections/0074a-allocation-of-money-to-political-parties.md) *(repealed)*
+- [Section 74B: Application and payment of allocation](sections/0074b-application-and-payment-of-allocation.md) *(repealed)*
+- [Section 75: Electoral Commission to set date for parties to notify qualification for allocation](sections/0075-electoral-commission-to-set-date-for-parties-to-notify-qualification-f.md)
+- [Section 75A: Consultation with broadcasters](sections/0075a-consultation-with-broadcasters.md) *(repealed)*
+- [Section 76: Parties to give notice of qualification](sections/0076-parties-to-give-notice-of-qualification.md)
+- [Section 76A: Power of Electoral Commission to vary allocations](sections/0076a-power-of-electoral-commission-to-vary-allocations.md) *(repealed)*
+- [Section 76B: Recovery of money from political party](sections/0076b-recovery-of-money-from-political-party.md) *(repealed)*
+- [Section 76C: Procedure in relation to early elections](sections/0076c-procedure-in-relation-to-early-elections.md) *(repealed)*
+- [Section 76D: Modifications to application of this Part if section 76C applies](sections/0076d-modifications-to-application-of-this-part-if-section-76c-applies.md) *(repealed)*
+- [Section 77: Consultation with parties](sections/0077-consultation-with-parties.md)
+- [Section 77A: Opening addresses and closing addresses](sections/0077a-opening-addresses-and-closing-addresses.md) *(repealed)*
 - [Section 77B: Duration of television programmes](sections/0077b-duration-of-television-programmes.md) *(repealed)*
-- [Section 78: Simulcasting of free-to-air television programmes](sections/0078-simulcasting-of-free-to-air-television-programmes.md) *(repealed)*
-- [Section 79: Programme standards in relation to election programmes](sections/0079-programme-standards-in-relation-to-election-programmes.md)
-- [Section 79A: Hours during which election programmes prohibited](sections/0079a-hours-during-which-election-programmes-prohibited.md)
-- [Section 79B: Obligation to give identical terms to each political party or candidate](sections/0079b-obligation-to-give-identical-terms-to-each-political-party-or-candidat.md)
-- [Section 79C: Returns in relation to broadcasting time](sections/0079c-returns-in-relation-to-broadcasting-time.md)
-- [Section 79D: Returns to be available for public inspection](sections/0079d-returns-to-be-available-for-public-inspection.md)
-- [Section 80: Offences](sections/0080-offences.md)
-- [Section 80A: Duty to report suspected offences](sections/0080a-duty-to-report-suspected-offences.md)
+- [Section 78: Criteria for allocating money to party](sections/0078-criteria-for-allocating-money-to-party.md)
+- [Section 79: Allocation decision](sections/0079-allocation-decision.md)
+- [Section 79A: Hours during which election programmes prohibited](sections/0079a-hours-during-which-election-programmes-prohibited.md) *(repealed)*
+- [Section 79B: Obligation to give identical terms to each political party or candidate](sections/0079b-obligation-to-give-identical-terms-to-each-political-party-or-candidat.md) *(repealed)*
+- [Section 79C: Returns in relation to broadcasting time](sections/0079c-returns-in-relation-to-broadcasting-time.md) *(repealed)*
+- [Section 79D: Returns to be available for public inspection](sections/0079d-returns-to-be-available-for-public-inspection.md) *(repealed)*
+- [Section 80: Electoral Commission may vary allocation](sections/0080-electoral-commission-may-vary-allocation.md)
+- [Section 80A: How allocation may be used](sections/0080a-how-allocation-may-be-used.md)
+- [Section 80B: Payment of allocation](sections/0080b-payment-of-allocation.md)
+- [Section 80C: Apportionment of publishing costs incurred in relation to election advertisements published both before and during election period](sections/0080c-apportionment-of-publishing-costs-incurred-in-relation-to-election-adv.md)
+- [Section 80D: Cost funded from party allocation not party election expense](sections/0080d-cost-funded-from-party-allocation-not-party-election-expense.md)
+- [Section 80E: Return of party’s allocation expenses](sections/0080e-return-of-partys-allocation-expenses.md)
+- [Section 80F: Recovery of money from party](sections/0080f-recovery-of-money-from-party.md)
+- [Section 80G: Procedure in relation to early elections](sections/0080g-procedure-in-relation-to-early-elections.md)
+- [Section 80H: Modification to application of this Part if section 80G applies](sections/0080h-modification-to-application-of-this-part-if-section-80g-applies.md)
+
+*Offences*
+
+- [Section 80I: Offences relating to broadcasting](sections/0080i-offences-relating-to-broadcasting.md)
+- [Section 80J: Duty to report suspected offences](sections/0080j-duty-to-report-suspected-offences.md)
 
 ### Part 7: Miscellaneous provisions
 
