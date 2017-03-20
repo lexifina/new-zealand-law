@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Electoral Amendment Act 2017 (2017 No 9): section 114
+
 Senior Courts Act 2016 (2016 No 48): section 183(b)
 
 Electoral Amendment Act 2014 (2014 No 8): section 48
