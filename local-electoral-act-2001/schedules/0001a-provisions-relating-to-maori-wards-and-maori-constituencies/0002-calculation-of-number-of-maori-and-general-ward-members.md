@@ -2,6 +2,8 @@
 
 - **(1)** The number of members to be elected by the electors of 1 or more Māori wards of the district of a territorial authority (**Māori ward members**) is to be determined in accordance with the following formula:
 
+> nmm = mepd ÷ (mepd + gepd) × nm
+
   where—
 
   - **(nmm)** is the number of Māori ward members

@@ -108,8 +108,6 @@
 
   **regional council** has the same meaning as in section 5(1) of the Local Government Act 2002
 
-  **Registrar of Electors** means a person who is a Registrar as defined in section 3(1) of the Electoral Act 1993
-
   **roll** or **roll of electors**, in relation to any local authority, means any list or roll made in a manner provided by law that contains the names of the persons entitled to vote at an election or poll
 
   **Single Transferable Voting** means the electoral system described generally in section 5B
@@ -185,6 +183,7 @@
 - Section 5(1) *nomination day*: amended, on 29 June 2013, by section 4(3) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) *Registrar of Electors*: repealed, on 21 March 2017, by section 114 of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 5(1) *Single Transferable Voting*: inserted, on 7 July 2004, by section 3(3) of the Local Electoral Amendment Act 2004 (2004 No 62).
 - Section 5(1) ***subdivision***: amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

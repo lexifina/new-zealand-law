@@ -2,6 +2,8 @@
 
 - **(1)** The number of members to be elected by the electors of 1 or more Māori constituencies of a regional council (**Māori constituency members**) is to be determined in accordance with the following formula:
 
+> nmm = mepr ÷ (mepr + gepr) × nm
+
   where—
 
   - **(nmm)** is the number of Māori constituency members

@@ -22,7 +22,7 @@
 
   - **(c)** the address given by the elector who signed the demand is—
 
-    - **(i)** confirmed by a Registrar of Electors as the address at which the elector is registered as a parliamentary elector; and
+    - **(i)** confirmed by the Electoral Commission as the address at which the elector is registered as a parliamentary elector; and
 
     - **(ii)** within the district of the local authority; or
 
@@ -48,6 +48,7 @@
 
 - Section 30(1)﻿(b): substituted, on 25 December 2002, by section 12(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 30(2)﻿(b)﻿(i): amended, on 1 July 2012, by section 58(5) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 30(2)﻿(c)﻿(i): amended, on 21 March 2017, by section 114 of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 30(3A): inserted, on 25 December 2002, by section 12(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 30(3A): amended, on 26 March 2015, by section 6 of the Local Electoral Amendment Act 2015 (2015 No 19).
 - Section 30(4): amended, on 25 December 2002, by section 12(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
