@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence and is liable on conviction to a fine not exceeding $2,000—
 
-  - **(a)** who removes a copy of a printed preliminary referendum roll from any place where it is kept under section 17(1) or (3), except for the purpose of returning it to the Registrar for the district; or
+  - **(a)** who removes a copy of a printed preliminary referendum roll from any place where it is kept under section 17(1) or (3), except for the purpose of returning it to the Electoral Commission; or
 
   - **(b)** who fails, without reasonable excuse, to comply with section 17(5); or
 
@@ -33,5 +33,6 @@
 ## History
 
 - Section 64(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 64(1)﻿(a): amended, on 21 March 2017, by section 114 of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 64(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 64(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

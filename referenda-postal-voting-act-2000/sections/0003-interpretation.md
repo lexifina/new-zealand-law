@@ -24,7 +24,7 @@
 
   **electoral roll**, in relation to any district, and subject to sections 101 and 103 of the Electoral Act 1993,—
 
-  - **(a)** means the forms that the Registrar keeps of applications for registration of persons registered under the Electoral Act 1993 as electors of that district; and
+  - **(a)** means the forms that the Electoral Commission keeps of applications for registration of persons registered under the Electoral Act 1993 as electors of that district; and
 
   - **(b)** includes the forms deemed by sections 89C and 89F of the Electoral Act 1993 to be applications for registration as an elector
 
@@ -73,12 +73,6 @@
   **referendum material** means material that is prepared by the panel and presented to electors for the purpose of informing them about each proposal that is the subject of the referendum
 
   **referendum roll** means the list of electors described in section 21(1)
-
-  **Registrar**, in relation to any district,—
-
-  - **(a)** means the Registrar of Electors appointed for that district under section 22 of the Electoral Act 1993; and
-
-  - **(b)** includes the Registrar of Elector's deputy
 
   **Registrar of Births and Deaths** means a registrar within the meaning of the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
@@ -132,7 +126,9 @@
 
 - Section 3(1) *Chief Registrar*: repealed, on 1 July 2012, by section 60(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) *Electoral Commission*: inserted, on 1 July 2012, by section 60(3) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 3(1) *electoral roll* paragraph (a): amended, on 21 March 2017, by section 114 of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 3(1) *electoral roll* paragraph (b): amended, on 25 March 2014, by section 49 of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 3(1) *Registrar*: repealed, on 21 March 2017, by section 114 of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 3(1) *Registrar of Births and Deaths*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 3(1) *roll identifier number*: amended, on 1 July 2012, by section 60(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
