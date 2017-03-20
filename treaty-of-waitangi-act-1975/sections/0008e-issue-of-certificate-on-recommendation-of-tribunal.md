@@ -20,7 +20,7 @@
 
   - **(a)** the land or the land in which the interest in land exists is not subject to the Land Transfer Act 1952; and
 
-  - **(b)** instruments relating to the land or the interest in land are not registerable under the Deeds Registration Act 1908,—
+  - **(b)** instruments relating to the land or the interest in land are not registrable under the Deeds Registration Act 1908,—
 
   the Minister within the meaning of section 4 of the Cadastral Survey Act 2002 shall cause a copy of the certificate to be lodged in the office of the Surveyor-General, and the Surveyor-General shall note the certificate upon the proper plans and records of the district affected.
 

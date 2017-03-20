@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): section 88
+
 Rangitāne o Manawatu Claims Settlement Act 2016 (2016 No 100): section 16
 
 Taranaki Iwi Claims Settlement Act 2016 (2016 No 95): section 16

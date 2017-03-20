@@ -88,6 +88,8 @@ Te Atiawa Claims Settlement Act 2016, section 15(4) and (5)
 
 Te Aupouri Claims Settlement Act 2015, section 15(4) and (5)
 
+Te Awa Tupua (Whanganui River Claims Settlement) Act 2017, section 87(4) and (5)
+
 Te Kawerau ā Maki Claims Settlement Act 2015 section 14(4) and (5)
 
 Te Rarawa Claims Settlement Act 2015, section 15(4) and (5)
@@ -103,6 +105,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 21 March 2017, by section 88(2) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 
 > Schedule 3: amended, on 13 December 2016, by section 16(2) of the Rangitāne o Manawatu Claims Settlement Act 2016 (2016 No 100).
 

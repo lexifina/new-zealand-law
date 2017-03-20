@@ -6,7 +6,7 @@
 
   - **(b)** any land or interest in land transferred to an institution within the meaning of section 159 of the Education Act 1989 under section 207 of that Act or vested in such an institution by an Order in Council made under section 215 of that Act, whether or not the land or interest in land is still vested in that institution.
 
-- **(2)** Subject to section 8B, where a claim submitted to the Tribunal under section 6 relates in whole or in part to land or an interest in land to which this section applies, the Tribunal may—
+- **(2)** Subject to section 8B, where a claim submitted to the Tribunal under section 6 relates in whole or in part to land or an interest in land to which this section applies, the Tribunal may,—
 
   - **(a)** if it finds—
 

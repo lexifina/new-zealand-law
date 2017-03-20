@@ -20,7 +20,7 @@
 
     - **(ii)** the land or interest in land has been or was transferred to an institution within the meaning of section 159 of the Education Act 1989 under section 207 of that Act or vested in such an institution by an Order in Council made under section 215 of that Act—
 
-    as the case may be.
+    as the case may be; and
 
   - **(d)** invite any Maori who considers that he or she, or any group of Maori of which he or she is a member, has grounds for a claim under section 6 in relation to the land or interest in land, to submit that claim to the Tribunal before a date specified in the notice (which date shall be not less than 90 days after the first or only publication of the notice in the *Gazette* ); and
 
