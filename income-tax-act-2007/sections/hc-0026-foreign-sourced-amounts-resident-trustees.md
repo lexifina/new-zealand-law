@@ -54,7 +54,7 @@
 
 - **(4)**
 
-*Defined in this Act: Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, New Zealand resident, qualifying resident foreign trustee, resident foreign trustee, settlor, superannuation fund, transitional resident, trustee*
+*Defined in this Act: Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, New Zealand resident, settlor, superannuation fund, transitional resident, trustee*
 
 ## History
 

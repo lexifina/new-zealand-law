@@ -365,6 +365,8 @@
 
 #### Subpart CH: Adjustments
 
+> Heading: inserted, on 21 March 2017, by section 26(2) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
+
 
 *Matching rules: revenue account property, prepayments, and deferred payments*
 
@@ -393,6 +395,10 @@
 
 - [Section CH 9: Interest apportionment: excess debt entity](sections/ch-0009-interest-apportionment-excess-debt-entity.md)
 - [Section CH 10: Interest apportionment: reporting bank](sections/ch-0010-interest-apportionment-reporting-bank.md)
+
+*Expenditure other than for entities’ purposes*
+
+- [Section CH 11: Te Awa Tupua and Te Pou Tupua](sections/ch-0011-te-awa-tupua-and-te-pou-tupua.md)
 
 #### Subpart CO: Income from voluntary activities
 
@@ -648,6 +654,7 @@
 - [Section CW 39: Local authorities](sections/cw-0039-local-authorities.md)
 - [Section CW 40: Local and regional promotion bodies](sections/cw-0040-local-and-regional-promotion-bodies.md)
 - [Section CW 40B: Te Urewera Board](sections/cw-0040b-te-urewera-board.md)
+- [Section CW 40C: Te Pou Tupua](sections/cw-0040c-te-pou-tupua.md)
 - [Section CW 41: Charities: non-business income](sections/cw-0041-charities-non-business-income.md)
 - [Section CW 42: Charities: business income](sections/cw-0042-charities-business-income.md)
 - [Section CW 42B: Community housing trusts and companies](sections/cw-0042b-community-housing-trusts-and-companies.md)

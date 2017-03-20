@@ -6,7 +6,7 @@ A trust is a **foreign trust** at a moment in time if no settlor is resident in 
 
 - **(b)** ends with the moment in time.
 
-*Defined in this Act: distribution, foreign trust, resident in New Zealand, settlement, settlor*
+*Defined in this Act: foreign trust, resident in New Zealand, settlement, settlor*
 
 ## History
 
