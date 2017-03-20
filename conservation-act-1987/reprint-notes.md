@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): section 122
+
 Wildlife (Powers) Amendment Act 2017 (2017 No 2): section 12(2)
 
 Statutes Amendment Act 2016 (2016 No 104):

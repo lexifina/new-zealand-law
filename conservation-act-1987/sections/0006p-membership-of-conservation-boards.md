@@ -52,7 +52,7 @@
 
   - **(a)** not more than 11 persons appointed under subsection (2); and
 
-  - **(b)** 1 person appointed by the Minister on the recommendation of the Whanganui River Maori Trust Board.
+  - **(b)** 1 person appointed by the Minister on the recommendation of the trustees of Ngā Tāngata Tiaki o Whanganui (as defined by section 7 of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017).
 
 - **(7A)** The Board whose area of jurisdiction includes most of the Waikato claim area within the meaning of section 7 of the Waikato Raupatu Claims Settlement Act 1995 shall consist of not more than 12 persons, being—
 
@@ -86,6 +86,7 @@
 - Section 6P(4)﻿(d): substituted, on 7 May 1999, by section 4 of the Conservation Amendment Act 1999 (1999 No 30).
 - Section 6P(4A): inserted, on 1 August 2014, by section 163(3) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
 - Section 6P(4B): inserted, on 1 August 2014, by section 163(3) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 6P(7)﻿(b): amended, on 21 March 2017, by section 122(2) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 - Section 6P(7A): inserted, on 1 September 1996, by section 25(2) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 6P(7B): inserted, on 22 October 1998, by section 273(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 6P(7C): inserted, on 22 October 1998, by section 273(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
