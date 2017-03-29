@@ -82,6 +82,7 @@
 - [Section 24B: Records to be kept by recipient of imported services](sections/0024b-records-to-be-kept-by-recipient-of-imported-services.md)
 - [Section 25: Credit and debit notes](sections/0025-credit-and-debit-notes.md)
 - [Section 25AA: Consequences of change in contract for imported services](sections/0025aa-consequences-of-change-in-contract-for-imported-services.md)
+- [Section 25AB: Consequences of change in contract for secondhand goods](sections/0025ab-consequences-of-change-in-contract-for-secondhand-goods.md)
 - [Section 25A: Commissioner may approve use of symbols, etc, on electronically transmitted invoices and credit and debit notes](sections/0025a-commissioner-may-approve-use-of-symbols-etc-on-electronically-transmit.md)
 - [Section 26: Bad debts](sections/0026-bad-debts.md)
 - [Section 26A: Factored debts](sections/0026a-factored-debts.md)
@@ -136,7 +137,7 @@
 - [Section 53: Registered person to notify change of status](sections/0053-registered-person-to-notify-change-of-status.md)
 - [Section 54: Liabilities not affected by ceasing to be registered person](sections/0054-liabilities-not-affected-by-ceasing-to-be-registered-person.md)
 - [Section 54B: Requirements for registration for certain non-resident suppliers](sections/0054b-requirements-for-registration-for-certain-non-resident-suppliers.md)
-- [Section 54C: Cancellation of registration of certain non-resident suppliers](sections/0054c-cancellation-of-registration-of-certain-non-resident-suppliers.md)
+- [Section 54C: Cancellation of registration of certain non-residents](sections/0054c-cancellation-of-registration-of-certain-non-residents.md)
 
 ### Part 9: Special cases
 

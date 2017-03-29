@@ -82,13 +82,13 @@
 
   provided that—
 
-  - **(g)** all members of the group shall remain liable jointly and severally for any tax payable by the representative member; and
+  - **(g)** a member of the group is liable jointly and severally with all other members of the group for all tax payable by the representative member for each taxable period, or part of a taxable period, in which the member is part of the group, even if the member is no longer part of the group or a representative member ceases to exist; and
 
   - **(h)** the provisions of section 24, section 75, and Part 8 shall continue to apply to all such members of the group.
 
 - **(7B)** Subsection (7), apart from paragraphs (b) and (e) to (h), does not apply to a group of companies in relation to a supply of services that is treated by section 8(4B) as being made in New Zealand.
 
-- **(8)** Where the Commissioner is satisfied in relation to 2 or more registered persons (not each being companies) that—
+- **(8)** If the members of a group of 2 or more registered persons include a person that is not a company or is a limited partnership and the Commissioner is satisfied in relation to the members of the group that—
 
   - **(a)** one of them controls each of the others; or
 
@@ -128,7 +128,7 @@
 - Section 55(7)﻿(dc): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 110(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 55(7)﻿(dd): inserted (with effect on 1 April 2011), on 2 November 2012, by section 223(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 55(7)﻿(de): inserted (with effect on 1 April 2011), on 2 November 2012, by section 223(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 55(7)﻿(g): replaced, on 30 March 2017, by section 369(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 55(7B): inserted, on 1 January 2005, by section 164(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(8): amended (with effect on 1 July 1994), on 14 September 1994, by section 7 of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
-- Section 55(8): amended (with effect on 3 December 1985), on 8 August 1986, by section 29(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 55(8): amended, on 30 March 2017, by section 369(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 55(8)﻿(c): amended, on 1 August 1990, by section 14 of the Goods and Services Tax Amendment Act 1990 (1990 No 64).

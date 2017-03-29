@@ -58,7 +58,7 @@
 
     - **(ii)** the recipient pays tax under section 12 on the importation of the goods into New Zealand; or
 
-  - **(k)** the goods have been supplied in the course of repairing, renovating, modifying or treating goods to which section 11A(1)﻿(h) or 11A(1)﻿(i) applies and the goods supplied—
+  - **(k)** the goods have been supplied in the course of repairing, renovating, modifying or treating goods to which paragraph (i) or section 11A(1)﻿(h) or (i) applies and the goods supplied—
 
     - **(i)** are wrought into, affixed to, attached to or otherwise form part of those other goods; or
 
@@ -152,7 +152,7 @@
 
     - **(iii)** the proposed and actual date of export.
 
-- **(8)** The Commissioner may extend the 60-day period if the Commissioner is satisfied, upon the application of the supplier, that circumstances beyond the control of the supplier and the recipient have prevented, or will prevent, the export of the boat or aircraft within the period.
+- **(8)** The Commissioner may extend the 60-day period if the Commissioner is satisfied, upon the written application of the supplier, that the export of the boat or aircraft within the period is or has been prevented by circumstances that are beyond the control of the supplier and the recipient or that relate to supplies to which subsection (1)﻿(k) or section 11A(1)﻿(ib) applies.
 
 - **(8B)** Whether a supply of goods is zero-rated under subsection (1)﻿(mb) is determined at the time of settlement of the transaction relating to the supply.
 
@@ -160,21 +160,29 @@
 
 - **(8D)** For the purposes of the zero-rating of land rules,—
 
-  - **(a)** a supply that is an assignment or surrender of an interest in land, is a supply under subsection (1)﻿(mb) if it meets the requirements set out in that subsection:
+  - **(a)** a supply that is an assignment or surrender of an interest in land is a supply under subsection (1)﻿(mb) if it meets the requirements set out in that subsection and paragraph (b) does not apply:
 
-  - **(b)** the supply of an interest in land is not a supply under subsection (1)﻿(mb), despite meeting the requirements set out in that subsection if—
+  - **(ab)** a supply that is a surrender of a right to a payment under an agreement for the supply of an interest in land is a supply under subsection (1)﻿(mb) if the supply of the interest in land meets the requirements set out in that subsection:
 
-    - **(i)** the supply is made periodically; and
+  - **(b)** a supply of an interest in land that meets the requirements of subsection (1)﻿(mb), and is made under an agreement providing for periodic payments for supplies of the interest in land, is not a supply under that subsection for the purposes of a payment for the supply paid or payable under the agreement if—
 
-    - **(ii)** for an amount paid or payable under the agreement for the supply in advance of, or contemporaneously with, the supply being made, the payment—
+    - **(i)** each amount payable under the agreement that is not a regular payment is anticipated, when the agreement is entered, to be 25% or less of the consideration specified in the agreement (the *term consideration*) for all supplies of the interest in land during the period referred to in subparagraph (iv); and
 
-      - **(A)** totals 25% or less of the consideration specified in the agreement; and
+    - **(ii)** the payment, if not a regular payment, is 25% or less of the term consideration; and
 
-      - **(B)** relates to the longer of 1 year and the shortest possible fixed term of the agreement; and
+    - **(iii)** each amount that is paid or payable before the payment, and is not a regular payment, is 25% or less of the term consideration; and
 
-      - **(C)** is not itself a regular payment under the agreement:
+    - **(iv)** the term consideration is treated as being the amount of consideration calculated under the agreement for supplies anticipated to be made during a period that is the longer of 1 year and the shortest possible fixed term of the agreement:
 
-  - **(c)** a supply of an interest in land by way of a procurement by a third party of an existing lease is a supply under subsection (1)﻿(mb) if it meets the requirements set out in that subsection.
+  - **(c)** a supply by a person who is the lessee under a lease agreement is a supply under subsection (1)﻿(mb), despite paragraph (b), if—
+
+    - **(i)** the supply is to a person who is not the lessor supplying an interest in land under the lease agreement to the lessee; and
+
+    - **(ii)** the supply is made under an arrangement that involves the lessee’s surrender of the interest in land to the lessor and the supply by the lessor of the interest in land under another lease agreement to a person other than the lessee; and
+
+    - **(iii)** the supplies of the interest in land under the lease agreements meet the requirements set out in subsection (1)﻿(mb):
+
+  - **(d)** a registered person who is a non-profit body that is resident in New Zealand and acquires goods is treated, to the extent to which the person acquires the goods with an intention of using them other than for making exempt supplies, as acquiring the goods with the intention of using them for making taxable supplies.
 
 - **(9)** For the purpose of this section—
 
@@ -210,6 +218,7 @@
 - Section 11(1)﻿(eb): inserted (with effect on 17 May 2007), on 19 December 2007, by section 273(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)﻿(f): amended, on 27 March 2001 (applying on and after 10 October 2000), by section 63(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 11(1)﻿(j): substituted, on 3 April 2006 (applying for supplies made on or after 19 May 2005), by section 288(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 11(1)﻿(k): amended, on 30 March 2017, by section 352(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(1)﻿(ka): inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(1)﻿(l): substituted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(1)﻿(l): amended (with effect on 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -230,16 +239,15 @@
 - Section 11(4): amended (with effect on 17 May 2007), on 19 December 2007, by section 273(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(4): amended (with effect on 17 May 2007), on 19 December 2007, by section 273(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(5): amended, on 2 June 2016, by section 185(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 11(8): amended, on 2 June 2016, by section 185(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 11(8): replaced, on 30 March 2017, by section 352(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(8B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(8C): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(8C): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 238(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 11(8D): inserted (with effect on 1 April 2011), on 2 November 2012, by section 212 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 11(8D)﻿(a): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 188(2)﻿(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 11(8D)﻿(b): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 188(2)﻿(b) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 11(8D)﻿(b)﻿(ii): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 188(2)﻿(c) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 11(8D)﻿(b)﻿(ii)﻿(C): amended, on 30 June 2014, by section 188(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 11(8D)﻿(c): inserted, on 30 June 2014, by section 188(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 11(8D): replaced (with effect on 30 June 2014), on 30 March 2017, by section 352(5) (and see section 352(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11(8D)﻿(ab): inserted (with effect on 1 April 2011), on 30 March 2017, by section 352(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11(8D)﻿(b): replaced (with effect on 1 April 2011), on 30 March 2017, by section 352(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11(8D)﻿(c)﻿(iii): amended, on 30 March 2017, by section 352(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11(8D)﻿(d): inserted, on 30 March 2017, by section 352(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(9) *consumable stores*: inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(9) *consumable stores* paragraph (a): amended (with effect on 24 October 2001), on 19 December 2007, by section 273(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(9) *foreign-going ship*: substituted (with effect on 24 October 2001), on 19 December 2007, by section 273(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

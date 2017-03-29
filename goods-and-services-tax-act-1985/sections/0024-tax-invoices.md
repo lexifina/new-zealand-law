@@ -72,7 +72,7 @@
 
   - **(a)** the supplier is a non-resident supplier of remote services to which section 8(3)﻿(c) applies, and—
 
-    - **(i)** section 8(4) was incorrectly applied to the treatment of the supply, so that the services were treated as being supplied in New Zealand when they should have been treated as being supplied outside New Zealand; or
+    - **(i)** section 8(4D) was incorrectly applied to the treatment of the supply, so that the services were treated as being supplied in New Zealand when they should have been treated as being supplied outside New Zealand; or
 
     - **(ii)** section 11A(1)﻿(x) was incorrectly applied to the treatment of the supply, so that the supply was not zero-rated when it should have been; and
 
@@ -86,7 +86,7 @@
 
 - **(5C)** Subsection (5B) does not apply to the supply of a contract of insurance.
 
-- **(5D)** If an election is made under subsection (5B) in circumstances where section 8(4) was incorrectly applied to the treatment of the supply, the supplier and the recipient are treated as agreeing that section 8(4) will not apply to the supply.
+- **(5D)** If an election is made under subsection (5B) in circumstances where section 8(4D) was incorrectly applied to the treatment of the supply, the supplier and the recipient are treated as agreeing that section 8(4) will not apply to the supply.
 
 - **(6)** Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a tax invoice be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,—
 
@@ -146,8 +146,10 @@
 - Section 24(4) proviso: replaced, on 1 October 2016, by section 62(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24(5): replaced, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24(5B): inserted, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(5B)﻿(a)﻿(i): amended (with effect on 1 October 2016), on 30 March 2017, by section 362(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 24(5C): inserted, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24(5D): inserted, on 1 October 2016, by section 62(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(5D): amended (with effect on 1 October 2016), on 30 March 2017, by section 362(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 24(6): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(6A): inserted, on 19 December 1989, by section 11(4) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 24(7): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

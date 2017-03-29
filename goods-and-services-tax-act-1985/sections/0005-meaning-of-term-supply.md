@@ -4,7 +4,7 @@
 
 - **(2)** For the purposes of this Act, where any goods acquired (whether in terms of a hire purchase agreement or otherwise) or produced by a person (that person being referred to hereafter in this subsection as the *first person*) are sold, under a power exercisable by another person (that person being referred to hereafter in this subsection as the *second person*), in or towards the satisfaction of a debt owed by the first person, those goods shall be deemed to be supplied in the course or furtherance of a taxable activity carried on by the first person (being deemed a registered person), unless—
 
-  - **(a)** the first person has notified the second person that the supply of those goods would not be a taxable supply if those goods were sold by the first person (notwithstanding that the first person may not be the owner of those goods), and stating fully the reasons why that supply would not be a taxable supply; or
+  - **(a)** the supply of those goods would not be a taxable supply if those goods were sold by the first person (notwithstanding that the first person may not be the owner of those goods) and the first person has furnished to the second person a statement in writing stating fully and correctly the reasons why that supply would not be a taxable supply; or
 
   - **(b)** where the second person has not been notified as described in paragraph (a), that person may determine, in relation to any reasonable information held, that the supply of those goods would not have been a taxable supply if those goods had been sold by the first person (notwithstanding that the first person may not be the owner of those goods).
 
@@ -17,6 +17,8 @@
   - **(a)** any goods that are part of the assets of the taxable activity carried on by the person that are present in New Zealand at the time the person ceases to be registered are treated as supplied by the person in the course of the taxable activity at a time immediately before the person ceases to be registered:
 
   - **(b)** any services that would be performed in New Zealand as part of the taxable activity carried on by the person at the time the person ceases to be registered are treated as performed by the person in the course of the taxable activity at a time immediately before the person ceases to be registered.
+
+- **(3C)** For an asset affected by subsection (3) or (3B), if a transfer of ownership of the asset would be a financial service, the subsection deems the person to make a supply of the asset by a transfer of ownership.
 
 - **(4)** For the purposes of this Act, a credit agreement to which subpart 2 of Part 4A of the Fair Trading Act 1986 applies shall not constitute a supply of goods and services unless the purchaser has failed to exercise the right under section 36M of that Act to cancel the agreement within the period made available to the purchaser by that section.
 
@@ -142,6 +144,10 @@
   the money paid must be treated as payment for the supply of services by the holder of the casino operator's licence.
 
 - **(11C)** For the purposes of subsection (11B), the terms **casino venue**, **chip**, and **gambling** have the meanings set out in section 4(1) of the Gambling Act 2003.
+
+- **(11CB)** For the purposes of this Act, if a registered person in the course of a taxable activity receives a prize from a racing club or racing code for the performance in a race of a horse or greyhound owned by the registered person, the prize is treated as being consideration for a service provided by the registered person to the racing club or racing code in the course of the taxable activity.
+
+- **(11CC)** For the purposes of subsection (11CB), **race**, **racing club**, and **racing code** have the meaning set out in section 5(1) of the Racing Act 2003.
 
 - **(11D)** Subsections (11E) to (11I) apply to a token, stamp or voucher that gives the recipient the right to receive goods and services, other than a token, stamp or voucher issued for no consideration.
 
@@ -270,11 +276,12 @@
 
 - Section 5(2): substituted, on 19 December 1989, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 5(2): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 5(2)﻿(a): amended, on 2 June 2016, by section 183(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 5(2)﻿(a): replaced, on 30 March 2017, by section 347(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 5(2)﻿(b): amended, on 2 June 2016, by section 183(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 5(3): amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 3(3) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 5(3A): repealed, on 10 October 2000 (applying on 10 October 2000), by section 86(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(3B): inserted, on 1 April 2014, by section 121(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 5(3C): inserted (with effect on 1 October 1986), on 30 March 2017, by section 347(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 5(4): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 5(5): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 5(5)﻿(a): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
@@ -312,6 +319,8 @@
 - Section 5(11A): repealed, on 1 August 1990, by section 3(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 5(11B): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 5(11C): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(11CB): inserted (with effect on 1 April 2012), on 30 March 2017, by section 347(3) (and see section 347(4)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 5(11CC): inserted (with effect on 1 April 2012), on 30 March 2017, by section 347(3) (and see section 347(4)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 5(11D): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(11D): amended, on 27 March 2001 (applying on and after 10 October 2000), by section 62(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 5(11E): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

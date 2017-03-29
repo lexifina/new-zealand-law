@@ -8,11 +8,11 @@
 
   - **(c)** a 1-month period, if subsection (3) or (4) applies.
 
-- **(2)** A person's taxable period may be a 6-month period if—
+- **(2)** A person’s taxable period may be a 6-month period if the person applies to the Commissioner to pay on that basis and—
 
-  - **(a)** the person's taxable supplies in a 12-month period are no more, and are not likely to be more, than $500,000; and
+  - **(a)** the person’s taxable supplies in a 12-month period are no more, and are not likely to be more, than $500,000:
 
-  - **(b)** the person applies to the Commissioner to pay on this basis.
+  - **(b)** the person makes 80% or more of the person’s taxable supplies for an income year during a period of 6 months or less that ends with, or less than 1 month before, the end of the income year and has not had a 6-month period as a taxable period under this paragraph in the 24-month period before the application.
 
 - **(3)** A person's taxable period may be a 1-month period if the person applies to the Commissioner to pay on that basis.
 
@@ -38,5 +38,5 @@
 ## History
 
 - Section 15: substituted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 15(2)﻿(a): amended, on 30 March 2009, by section 25 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section 15(2): replaced, on 30 March 2017, by section 354 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 15(6): inserted, on 1 October 2016, by section 59(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

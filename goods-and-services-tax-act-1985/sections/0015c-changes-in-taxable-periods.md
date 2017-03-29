@@ -1,16 +1,14 @@
 # Section 15C: Changes in taxable periods
 
-- **(1)** A person to whom section 15(1)﻿(b) or (c) applies may apply to the Commissioner, in a way acceptable to the Commissioner, to change the person's taxable period to a 6-month period.
+- **(1)** A person to whom section 15(1)﻿(b) or (c) applies may change the person’s taxable period to a 6-month period if the person meets the requirements of section 15(2).
 
-- **(2)** The factors that the Commissioner must consider in directing a change of taxable period are—
+- **(2)** A person to whom section 15(1)﻿(a) applies, who does not meet the requirement of section 15(2)﻿(b) and fails to meet the requirement of section 15(2)﻿(a) in relation to a 12-month period, is required to change the person’s taxable period at the end of the taxable period ending on or after the end of the 12-month period, if subsection (2B) does not apply.
 
-  - **(a)** the person's history in filing returns and paying tax liabilities:
+- **(2B)** A person who fails to meet the requirement of section 15(2)﻿(a) in relation to a 12-month period is relieved from the requirement under subsection (2) to change the person’s taxable period if the person—
 
-  - **(b)** the person's financial reporting practices:
+  - **(a)** is likely to meet the requirement of section 15(2)﻿(a) in relation to the following 12-month period; and
 
-  - **(c)** the nature and volume of the person's taxable supplies:
-
-  - **(d)** the previous use of a 6-month cycle.
+  - **(b)** is not relieved by this subsection from a requirement under subsection (2) arising from a failure to meet the requirement of section 15(2)﻿(a) in relation to the preceding 12-month period.
 
 - **(3)** A person to whom section 15(1)﻿(a) applies may apply to the Commissioner, in a way acceptable to the Commissioner, to change the person's taxable period to a 2-month period.
 
@@ -29,5 +27,8 @@
 ## History
 
 - Section 15C: inserted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 15C(1): replaced, on 30 March 2017, by section 355(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 15C(2): replaced, on 30 March 2017, by section 355(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 15C(2B): inserted, on 30 March 2017, by section 355(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 15C(3B): inserted, on 1 October 2007, by section 214(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 15C(3C): inserted, on 1 October 2007, by section 214(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

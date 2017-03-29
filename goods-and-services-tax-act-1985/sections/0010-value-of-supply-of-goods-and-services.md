@@ -147,7 +147,7 @@
 
     - **(ii)** for a prize competition, by the person who conducts the prize competition:
 
-  - **((b))** **prizes** is the total amount of all prizes paid and payable in money in relation to the supply.
+  - **((b))** **prizes** is the total amount of all prizes paid and payable in money in relation to the supply, reduced by the total amount of input tax for supplies for which the prizes are treated as being consideration.
 
 - **(14B)** If a supply of services is treated as having been made under section 5(10B), the consideration for the supply is calculated using the formula—
 
@@ -252,6 +252,7 @@
 - Section 10(12A): repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 10(13): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 10(14): replaced, on 17 July 2013, by section 123 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 10(14)﻿(b): amended, on 30 March 2017 (with effect on 1 April 2012), by section 351 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 10(14B): inserted, on 1 October 2016, by section 57(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 10(14C): inserted, on 1 October 2016, by section 57(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 10(14D): inserted, on 1 October 2016, by section 57(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

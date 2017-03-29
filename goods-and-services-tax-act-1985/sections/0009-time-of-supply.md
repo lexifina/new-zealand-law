@@ -64,7 +64,11 @@
 
 - **(5)**
 
-- **(6)** Subject to subsection (2)﻿(a), where goods are supplied under an agreement, other than an agreement to hire (as defined in subsection (3)﻿(c)), and the goods or part of them are appropriated under that agreement by the recipient in circumstances where the whole of the consideration is not determined at the time they are appropriated, that supply shall be deemed to take place when and to the extent that any payment under the agreement is due or is received or an invoice relating to the supply is issued by the supplier or the recipient, whichever is the earlier.
+- **(6)** Subject to subsections (2)﻿(a) and (3), where the whole of the consideration (the *price*) for a supply under an agreement is not determined at the time of the agreement, and a supply is made under the agreement before the price is determined, the supply is deemed to take place, to the extent of a part of the price, at the earlier of when—
+
+  - **(a)** a payment of the part of the price becomes due or is received:
+
+  - **(b)** the supplier or recipient issues an invoice for the part of the price.
 
 - **(7)** Notwithstanding anything in this section, where any public authority is deemed to have supplied goods and services pursuant to section 5(6), the supply shall, to the extent that the supply is brought to charge as revenue from the Crown, be deemed to take place in the taxable period in which the bringing to charge applies.
 
@@ -113,8 +117,7 @@
 - Section 9(3)﻿(c)﻿(ii): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 9(4): repealed (with effect on 3 December 1985), on 8 August 1986, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(5): repealed (with effect on 3 December 1985), on 8 August 1986, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(6): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 8(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 9(6): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 6(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 9(6): replaced, on 30 March 2017, by section 350(1) (and see section 350(2)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 9(7): added (with effect on 1 July 1989), on 26 July 1989 (applying to supplies made on or after 1 July 1989), by section 86(1) of the Public Finance Act 1989 (1989 No 44).
 - Section 9(7): amended, on 10 April 1995, by section 4 of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 9(8): added, on 10 October 2000 (applying on and after 10 October 2000), by section 88(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

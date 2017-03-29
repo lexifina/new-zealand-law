@@ -4,11 +4,11 @@
 
   - **(a)** a person who is not otherwise a registered person but who supplies goods or services, representing that tax is charged on the supply:
 
-  - **(b)** if goods are treated by section 5(2) as being supplied by a person—
+  - **(b)** if goods are supplied by a sale to which section 5(2) applies,—
 
-    - **(i)** the person selling the goods, if subparagraph (ii) does not apply; or
+    - **(i)** the person selling the goods, if the requirements of section 5(2)﻿(a) and (b) are not met and subparagraph (ii) does not apply; or
 
-    - **(ii)** the person whose goods are sold, if the person provides a notice under section 5(2)﻿(a) to the person selling the goods and the Commissioner considers that the notice is incorrect:
+    - **(ii)** the person whose goods are sold, if the person provides to the person selling the goods a statement that does not meet the requirements of section 5(2)﻿(a):
 
   - **(c)** a person whose registration has been cancelled under section 52(5) with effect from the original date of registration:
 
@@ -37,7 +37,7 @@
 ## History
 
 - Section 51B: inserted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by section 158(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 51B(1)﻿(b)﻿(ii): replaced, on 2 June 2016, by section 192 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 51B(1)﻿(b): replaced, on 30 March 2017, by section 366 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 51B(1)﻿(d): inserted, on 1 April 2014, by section 138 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 51B(4): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51B(5): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -240,6 +240,8 @@
 
   **non-resident** means a person to the extent that the person is not resident in New Zealand
 
+  **non-taxable use**, for goods or services, means use of the goods or services for making exempt supplies or other than for making taxable supplies
+
   **notice**, for an item of information, means the form or manner in which the item is notified or communicated, as described in section 14C or 14D of the Tax Administration Act 1994, as appropriate
 
   **notify**—
@@ -342,7 +344,11 @@
 
   - **(a)** secondhand goods consisting of any fine metal; or
 
-  - **(b)** secondhand goods which are, or to the extent to which they are, manufactured or made from gold, silver, platinum, or any other substance which, if it were of the required fineness, would be fine metal; or
+  - **(b)** secondhand goods which are—
+
+    - **(i)** manufactured or made from, or to the extent to which they are manufactured or made from, gold, silver, platinum, or other substance, that would be fine metal if it were of the required fineness; and
+
+    - **(ii)** of a kind not manufactured for sale to the public; or
 
   - **(c)** livestock
 
@@ -381,6 +387,8 @@
   **taxable period**, in relation to a registered person, means a taxable period determined under sections 15 to 15E
 
   **taxable supply** means a supply of goods and services in New Zealand that is charged with tax under section 8 and includes a supply that section 11, 11A, 11AB or 11B requires to be charged at the rate of 0%
+
+  **taxable use**, for goods or services, means use of the goods or services for making taxable supplies
 
   **Taxation Review Authority** or **Authority** means a Taxation Review Authority established under the Taxation Review Authorities Act 1994
 
@@ -471,6 +479,7 @@
 - Section 2(1) *New Zealand unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 704(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *non-profit body* paragraph (b): amended (with effect on 1 July 1994), on 14 September 1994, by section 2(b) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 2(1) *non-resident*: inserted, on 25 November 2003, by section 140(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 2(1) *non-taxable use*: inserted, on 30 March 2017, by section 345(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 2(1) *notice*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *notify*: inserted, on 2 June 2016, by section 182 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) *Office of Parliament*: inserted, on 1 July 1991, by section 2(2) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
@@ -507,7 +516,7 @@
 - Section 2(1) *revenue from the Crown*: substituted (with effect on 1 July 1989), on 19 December 1989 (applying to supplies made on or after 1 July 1989), by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 2(1) *revenue from the Crown*: amended, on 10 April 1995, by section 2(2)﻿(b) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 2(1) *secondhand goods*: substituted, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 2(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 2(1) *secondhand goods* paragraph (b): amended, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 2(1) *secondhand goods* paragraph (b): replaced, on 30 March 2017, by section 345(3) (and see section 345(5) and (6)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 2(1) *secondhand goods* paragraph (c): added, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
 - Section 2(1) *service occupancy agreement*: inserted, on 19 December 1989, by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 2(1) *shortfall penalty*: inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(5) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
@@ -525,6 +534,7 @@
 - Section 2(1) *taxable period*: amended, on 1 October 2007, by section 283(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *taxable supply*: substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(8) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *taxable supply*: amended, on 1 July 2003, by section 152(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 2(1) *taxable use*: inserted, on 30 March 2017, by section 345(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 2(1) *Taxation Review Authority*: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) *telecommunications services*: inserted, on 1 July 2003, by section 152(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 2(1) *telecommunications supplier*: inserted, on 1 July 2003, by section 152(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

@@ -28,6 +28,12 @@
 
   provided that that agent may nevertheless request that that agent be issued with a tax invoice and that registered person may issue a tax invoice or a credit note or a debit note as if the supply were made to that agent.
 
+- **(2B)** Despite subsection (2), when a principal and their agent agree, and record their agreement in a document, either in relation to a particular supply or for a type of supply, that this subsection applies to a supply of goods or services, the supply by a person is treated for the purposes of the Act as 2 separate supplies, being—
+
+  - **(a)** a supply of goods and services from the person to the agent, treating the agent as if they were the principal for the purpose of the supply; and
+
+  - **(b)** a supply of those goods and services from the agent to the principal.
+
 - **(3)** Where a tax invoice or a credit note or a debit note in relation to a supply has been issued—
 
   - **(a)** by an agent pursuant to subsection (1); or
@@ -69,6 +75,7 @@
 - Section 60(1B): amended, on 2 June 2016, by section 199 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 60(1C): inserted, on 1 October 2016, by section 71(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 60(2) proviso: amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 60(2B): inserted, on 30 March 2017, by section 370 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 60(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(6): added (with effect on 3 December 1985), on 8 August 1986, by section 31(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(6): amended, on 1 July 2003, by section 161 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

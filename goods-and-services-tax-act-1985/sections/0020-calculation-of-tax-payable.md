@@ -70,7 +70,7 @@
 
     - **(ii)** supplied to a non-resident person in New Zealand who is not a registered person; and
 
-  - **(e)** any amount calculated under sections 21D(1) and (3)﻿(a), and 21F; and
+  - **(e)** any amount calculated under sections 21D(1) and (3)﻿(a), 21F, and 21FB(2); and
 
   - **(ea)**
 
@@ -120,7 +120,7 @@
 
     - **(ii)** arranging or making easier the delivery of the goods to a person in New Zealand.
 
-- **(3D)** A registered person is not required to apportion input tax in an adjustment period if they make both taxable and exempt supplies and have reasonable grounds to believe that the total value of their exempt supplies will not be more than the lesser of—
+- **(3D)** A registered person who makes both taxable and exempt supplies is not required to apportion input tax for an adjustment period between such supplies if the registered person has reasonable grounds to believe that the total value of exempt supplies will not exceed the lesser of—
 
   - **(a)** $90,000:
 
@@ -129,11 +129,21 @@
 - **(3E)** A registered person who principally makes supplies of financial services may choose to use a fair and reasonable method of apportionment, as agreed with the Commissioner, in relation to the supply for an apportionment on acquisition.
   For this purpose,—
 
-  - **(a)** the method must have regard to the tenor of subsections (3C) to (3J):
+  - **(a)** the method must have regard to the tenor of subsections (3C), (3D), and (3G) to (3M):
 
   - **(b)** the person may include a group of companies.
 
-- **(3F)** The method used to calculate the amount that may be deducted on acquisition is set out in subsections (3C) to (3J).
+- **(3EB)** A registered person may choose to use, for apportioning input tax in relation to a supply of goods and services made to the registered person, a fair and reasonable method of apportionment that—
+
+  - **(a)** has regard to the tenor of subsections (3C), (3D), and (3G) to (3M); and
+
+  - **(b)** is agreed with the Commissioner by—
+
+    - **(i)** the registered person, if the registered person reasonably expects to make supplies of goods or services with a value of more than $24,000,000 in a 12-month period that includes the month in which the registered person proposes the agreement:
+
+    - **(ii)** an industry association, if the method is intended by the Commissioner and the industry association to be available to a person such as the registered person.
+
+- **(3F)** The method used to calculate the amount that may be deducted on acquisition is set out in subsections (3C) to (3EB), and (3G) to (3M).
   The rules for calculating adjustments are set out in sections 21 to 21H.
 
 - **(3G)** In determining the extent to which goods or services are used for making taxable supplies, a person must estimate at the time of acquisition how they intend to use the goods or services, choosing a determination method that provides a fair and reasonable result.
@@ -157,7 +167,7 @@
 
     - **(ii)** determine the extent to which they intend to use the goods or services as described in subsection (3G); and
 
-    - **(iii)** account for output tax under section 20(4) for the proportion of the nominal GST component for any non-taxable use of the goods or services; and
+    - **(iii)** treat as output tax, for attribution to a taxable period under section 20(4), an amount that is the same proportion of the nominal GST component as the proportion of the use of the goods and services that is non-taxable use; and
 
   - **(b)** for later adjustment periods, make adjustments under the apportionment rules set out in sections 20G and 21 to 21H in relation to the taxable supply referred to in paragraph (a).
 
@@ -189,7 +199,7 @@
 
   - **(c)** is required to account for output tax under paragraph (a) or (b), then the recipient must, for later adjustment periods, make adjustments under the apportionment rules set out in sections 20G and 21 to 21H in relation to the taxable supply referred to in paragraph (a) or (b).
 
-- **(3K)** For the purposes of subsections (3) and (3C), and the definitions of **percentage actual use** and **percentage intended use** in section 21G(1), to the extent to which a non-profit body that is resident in New Zealand uses goods or services other than for making exempt supplies, the goods or services are treated as being used for making taxable supplies.
+- **(3K)** For the purposes of subsections (3), (3C), and (3J), and the definitions of **percentage actual use** and **percentage intended use** in section 21G(1), to the extent to which a non-profit body that is resident in New Zealand uses goods or services other than for making exempt supplies, the goods or services are treated as being used for making taxable supplies.
 
 - **(3L)** For the purposes of subsection (3), for a non-resident person who is registered under section 54B, input tax may be deducted only to the extent to which the goods or services are used for, or are available for use in, making taxable supplies, treating all the supplies made by the person as if they were made and received in New Zealand.
 
@@ -216,7 +226,7 @@
 
     - **(ii)** if the supply of goods and services is made during the taxable period by the registered person and neither of subparagraphs (i) and (ib) applies; or
 
-  - **(c)** in the case of a registered person who is required to account for tax payable under section 21D(1) and (3)﻿(b), for the relevant adjustment period.
+  - **(c)** in the case of a registered person who is required to account for tax payable under section 21D(1) and (3)﻿(b) or 21FB(4), for the relevant adjustment period.
 
 - **(4B)** A person who is treated under section 5(23) as a supplier of goods under section 11(1)﻿(mb) is denied a deduction under subsection (3) in relation to the supply.
   However, this subsection does not apply to a person required to account for tax under section 5(23) who is either a registered person or later becomes a registered person and uses the relevant goods for making taxable supplies.
@@ -279,6 +289,7 @@
 - Section 20(3)﻿(db): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 99(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 20(3)﻿(dc): inserted, on 1 October 2016, by section 60(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(3)﻿(e): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3)﻿(e): amended, on 30 March 2017, by section 356(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(3)﻿(ea): repealed, on 10 October 2000 (applying on 10 October 2000), by section 99(7) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 20(3)﻿(g): added, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 11(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 20(3)﻿(g): amended, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -295,17 +306,22 @@
 - Section 20(3C): replaced (with effect on 1 April 2011), on 2 November 2012, by section 214(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 20(3C): amended, on 1 April 2014, by section 130(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3D): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3D): amended, on 30 March 2017, by section 356(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(3E): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3E)﻿(a): amended, on 30 March 2017, by section 356(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 20(3EB): inserted, on 30 March 2017, by section 356(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(3F): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3F): amended, on 30 March 2017, by section 356(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(3G): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3H): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3I): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3J): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(3J)﻿(a)﻿(iii): amended (with effect on 1 April 2011), on 2 November 2012, by section 214(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 20(3J)﻿(a)﻿(iii): replaced, on 30 March 2017, by section 356(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(3J)﻿(b): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 130(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3JB): inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 130(4) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3JC): inserted, on 1 October 2016, by section 60(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(3K): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3K): amended, on 30 March 2017, by section 356(8) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(3K): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 190(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 20(3K): amended, on 1 April 2014, by section 130(5) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3L): inserted, on 1 April 2014, by section 130(6) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -318,6 +334,7 @@
 - Section 20(4)﻿(b)﻿(ii): substituted, on 25 November 2003, by section 154(7)﻿(b) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(4)﻿(b)﻿(ii): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(4)﻿(c): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(4)﻿(c): amended, on 30 March 2017, by section 356(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(4B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(4B): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 190(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 20(4C): inserted, on 1 October 2016, by section 60(5) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).

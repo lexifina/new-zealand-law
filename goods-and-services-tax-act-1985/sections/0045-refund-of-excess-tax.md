@@ -24,7 +24,7 @@
 
   - **(d)** the 4-year period beginning from the end of the year in which the refund was made has not ended.
 
-- **(4)** The Commissioner may refund an overpayment of tax that is referred to in subsection (2) or (3) after the end of the 4-year period referred to in the subsection, if—
+- **(4)** The Commissioner may refund an overpayment of tax that is referred to in subsection (1), (2), or (3) after the end of the 4-year period referred to in the subsection, if—
 
   - **(a)** the overpayment of tax is the result of a clear mistake or simple oversight of the person; and
 
@@ -46,3 +46,4 @@
 - Section 45(3)﻿(a): repealed (with effect on 21 December 2004), on 21 June 2005 (applying for taxable periods beginning on or after 1 April 2005), by section 159(6) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 45(3)﻿(c): substituted (with effect on 21 December 2004), on 21 June 2005 (applying for taxable periods beginning on or after 1 April 2005), by section 159(7) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 45(3)﻿(d): amended (with effect on 21 December 2004), on 21 June 2005 (applying for taxable periods beginning on or after 1 April 2005), by section 159(8) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 45(4): amended (with effect on 1 April 2005), on 30 March 2017 (applying for taxable periods beginning on or after 1 April 2005), by section 365(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

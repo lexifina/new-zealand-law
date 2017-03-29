@@ -38,7 +38,21 @@
 
   - **(i)** the services are supplied directly in connection with goods referred to in section 116 of the Customs and Excise Act 1996; or
 
-  - **(j)** the services are physically performed outside New Zealand or are the arranging of services that are physically performed outside New Zealand, other than a supply of remote services provided to a person resident in New Zealand who is not a registered person; or
+  - **(ib)** the services are supplied directly in connection with goods to which section 11(1)﻿(i) applies; or
+
+  - **(j)** the services—
+
+    - **(i)** are physically performed outside New Zealand; and
+
+    - **(ii)** are not remote services supplied to a New Zealand resident who is not a registered person; or
+
+  - **(jb)** the services are the arranging of underlying services that—
+
+    - **(i)** are physically performed outside New Zealand; and
+
+    - **(ii)** are not remote services supplied to a New Zealand resident who is not a registered person; or
+
+  - **(jc)** the services are a supply of services to which section 60(1C)﻿(a) applies, being a supply from an underlying supplier to an operator of a marketplace; or
 
   - **(k)** subject to subsection (2), the services are supplied to a person who is a non-resident and who is outside New Zealand at the time the services are performed, not being services which are—
 
@@ -126,6 +140,8 @@
 
 - **(1B)** Subsection (1)﻿(j) does not apply to a supply of services that is treated by section 8(4B) as being made in New Zealand unless the nature of the services is such that the services can be physically received at no time and place other than the time and place at which the services are physically performed.
 
+- **(1C)** For the purposes of subsection (1)﻿(jb), the services that are the arranging of the underlying services may include more than 1 supply if the supplies are made to facilitate the supply of the underlying services.
+
 - **(2)** Subsection (1)﻿(k) and (1)﻿(l) do not apply to a supply of services under an agreement that is entered into, whether directly or indirectly, with a person (person A) who is a non-resident if—
 
   - **(a)** the performance of the services is, or it is reasonably foreseeable at the time the agreement is entered into that the performance of the services will be, received in New Zealand by another person (person B), including—
@@ -159,7 +175,10 @@
 - Section 11A(1)﻿(bb): inserted, on 26 March 2003, by section 156(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 11A(1)﻿(cb): inserted, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by section 149(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(d): amended, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by section 149(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11A(1)﻿(j): amended, on 1 October 2016, by section 58(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 11A(1)﻿(ib): inserted, on 30 March 2017, by section 353(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1)﻿(j): replaced (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1)﻿(jb): inserted (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1)﻿(jc): inserted (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(k): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(l): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(m): substituted, on 25 November 2003, by section 149(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -180,6 +199,7 @@
 - Section 11A(1)﻿(w)﻿(iii): amended, on 1 October 2016, by section 58(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 11A(1)﻿(x): inserted, on 1 October 2016, by section 58(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 11A(1B): substituted, on 1 January 2005, by section 145(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 11A(1C): inserted (with effect on 1 October 2016), on 30 March 2017, by section 353(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(2): amended, on 25 November 2003, by section 149(7) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(3): amended, on 17 October 2002 (applying on and after 1 August 2002), by section 100(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 11A(3B): inserted, on 30 June 2014, by section 189(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
