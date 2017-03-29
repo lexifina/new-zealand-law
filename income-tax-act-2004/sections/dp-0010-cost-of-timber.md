@@ -18,7 +18,7 @@
 
   - **(a)** for timber harvested from the land before the time of disposal, to the income year in which the timber first becomes trading stock of the person; or
 
-  - **(b)** otherwise, by section EA 2 (Other revenue account property).
+  - **(b)** otherwise, by section EA 2 (Other revenue account property).
 
 ### Meaning of timber
 
@@ -28,7 +28,7 @@
 
   - **(b)** the grant of a licence or an easement in relation to timber:
 
-  - **(c)** the creation of a forestry right as defined in section 2 of the Forestry Rights Registration Act 1983, other than a right in favour of the proprietor in relation to establishing, maintaining, and harvesting timber.
+  - **(c)** the creation of a forestry right as defined in section 2 of the Forestry Rights Registration Act 1983, other than a right in favour of the proprietor in relation to establishing, maintaining, and harvesting timber.
 
 - **(4B)** Subsection (2) does not apply if the amount of income of the person under section CB 22 would be exempt income under section CW 1B (Treaty of Waitangi claim settlements: rights to take timber) but for section CW 1B(3).
 

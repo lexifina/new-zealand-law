@@ -92,6 +92,39 @@
 
 ### Subscriptions amount: company share capital reorganisation
 
+### When subsection (10D) applies
+
+- **(10B)** Subsection (10D) applies for a company (the *calculation company*) for which the calculation in subsection (1) is being performed if—
+
+  - **(a)** section EW 46B(1)﻿(a) or (b) (Consideration when debt forgiven within economic group) applies to a creditor and debtor that are in the same wholly-owned group of companies as the calculation company; and
+
+  - **(b)** the creditor is a non-resident company; and
+
+  - **(c)** section EW 46B(3) does not apply; and
+
+  - **(d)** the calculation company is the debtor, or the calculation company holds, before section OD 3 or OD 4 (which relate to voting interests and market value interests) is applied to the calculation company, voting interests or, if a market value exists for a company that is part of the wholly-owned group of companies, market value interests, in the debtor.
+
+### When subsection (10D) applies
+
+- **(10C)** Subsection (10D) also applies if section EW 46B(1)﻿(c) applies to a creditor or single creditor group under that section, and the company for which the calculation in subsection (1) is being performed (the *calculation company*)—
+
+  - **(a)** is the creditor’s debtor, to whom section EW 46B(1)﻿(c) applies:
+
+  - **(b)** has, before the application of section OD 3 or OD 4, either voting interests in the creditor’s debtor, to whom section EW 46B(1)﻿(c) applies or market value interests in the creditor’s debtor, to whom section EW 46B(1)﻿(c) applies, if a market value circumstance exists for the debtor.
+
+### Subscriptions amount: debt forgiven within economic group
+
+- **(10D)** For the calculation company, the subscriptions amount is treated as including the amount of debt to which section EW 46B(5) applies for the creditor, for the class of shares that the creditor has the most voting interests for, or, if the creditor is the single creditor group under section EW 46B(1)﻿(c), for the class of shares that a member of the group has the most voting interests for.
+  The maximum subscriptions amount included for an amount of debt for a calculation company is,—
+
+  - **(a)** if the calculation company is the debtor, the amount of debt:
+
+  - **(b)** if the calculation company is not the debtor, the amount of debt multiplied by 1 of the following interests, determined before the application of section OD 3 or OD 4:
+
+    - **(i)** the calculation company’s voting interests in the creditor’s debtor; or
+
+    - **(ii)** the calculation company’s market value interest in the creditor’s debtor, if there is a market value circumstance.
+
 - **(11)** Subsection (12) applies if a company receives an amount for the issue of shares in the class in the form of—
 
   - **(a)** a shareholder giving up rights of membership in the company; or
@@ -210,11 +243,18 @@
 
   - **(b)** the issue of shares was not in consideration for the acquisition, directly or indirectly, of shares in another company.
 
-*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, dividend withholding payment, dividend withholding payment credit, dividend withholding payment ratio, exempt income, fully credited, grey list, group investment fund, imputation credit, imputation ratio, Maori authority, New Zealand, on-market cancellation, pay, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income*
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, dividend withholding payment, dividend withholding payment credit, dividend withholding payment ratio, exempt income, fully credited, grey list, group investment fund, imputation credit, imputation ratio, Maori authority, market value circumstance, market value interest, New Zealand, non-resident company, on-market cancellation, pay, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income, voting interest*
 
 ## History
 
+- Section CD 32(10B): inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(1) (and see section 386(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32(10C): inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(1) (and see section 386(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32(10D): inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(1) (and see section 386(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Subsection (15) (excluding the heading) was substituted, as from 1 April 2005, by section 11(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
-- Subsection (15B) was inserted, as from 3 April 2006, by section 11(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
+- Subsection (15B) was inserted, as from 3 April 2006, by section 11(2)Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Section CD 32(26)﻿(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 12 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 32 list of defined terms *consideration*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 740 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 32 list of defined terms *market value circumstance*: inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32 list of defined terms *market value interest*: inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32 list of defined terms *non-resident company*: inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32 list of defined terms *voting interest*: inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

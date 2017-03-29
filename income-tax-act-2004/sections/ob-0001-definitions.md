@@ -284,7 +284,7 @@ annual imputation return means the return to be filed with the Commissioner by a
 
 - **(a)** for a person other than a person to whom section 39 of the Tax Administration Act 1994 applies and for a tax year, the basic rate of income tax under schedule 1 (Basic rates of income tax and specified superannuation contribution withholding tax) that is applicable to the person's taxable income for the tax year; or
 
-- **(b)** for a person and for a tax year for which the person is filing a return under section 39 of the Tax Administration Act 1994 for a period that is less than or greater than 12 months, the basic rate of income tax under schedule 1 that would apply if the person's taxable income for the tax year were an amount calculated using the formula—
+- **(b)** for a person and for a tax year for which the person is filing a return under section 39 of the Tax Administration Act 1994 for a period that is less than or greater than 12 months, the basic rate of income tax under schedule 1that would apply if the person's taxable income for the tax year were an amount calculated using the formula—
 
 where—
 
@@ -493,7 +493,7 @@ where—
 
 **calculation method**, for the calculation of FIF income or FIF loss, means any of the accounting profits method, the branch equivalent method, the comparative value method, the deemed rate of return method, the fair dividend rate method, and the cost method
 
-> calculation method: this definition was substituted, as from 1 April 2007, by section 155(5) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 155(49) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+> calculation method: this definition was substituted, as from 1 April 2007, by section 155(5) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See*section 155(49) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 
 **cancellation**, for a company and for a share, means the acquisition, redemption, or other cancellation of the whole share by the company, including on the liquidation of a company, and when a stapled debt security ceases to be a share
 
@@ -1104,7 +1104,7 @@ CFCs)
 
 - **(c)** excludes—
 
-  - **(i)** expenditure for which a deduction is allowed under a provision of this Act other than section DP 10:
+  - **(i)** expenditure for which a deduction is allowed under a provision of this Act other than section DP 10:
 
   - **(ii)** expenditure to which section DB 37 (Avoiding, remedying, or mitigating effects of discharge of contaminant) applies:
 
@@ -2305,7 +2305,7 @@ where—
 
 - **(e)** in sections EX 40 (Limits on choice of calculation methods), FG 8G (New Zealand net equity of New Zealand banking group), and LF 2 (Granting of foreign underlying tax credit) has the meaning given in section LF 2(3):
 
-- **(f)** in section FC 2B (Stapled debt securities), and the definitions of **proportional-stapling company** and **stapled debt security**, means—
+- **(f)** in section FC 2B (Stapled debt securities), and the definitions of **proportional-stapling company** and **stapled debt security**, means—
 
   - **(i)** a share described in paragraph (a):
 
@@ -3037,7 +3037,7 @@ where—
 
   - **(i)** includes expenditure incurred under the financial arrangements rules or the old financial arrangements rules; and
 
-  - **(ii)** does not include interest to which section DB 1(1)﻿(c) (Taxes, other than GST, and penalties) applies:
+  - **(ii)** does not include interest to which section DB 1(1)﻿(c)(Taxes, other than GST, and penalties) applies:
 
 - **(e)** in the definition of exempt interest, includes a redemption payment:
 
@@ -4022,7 +4022,7 @@ where—
 
   - **(iii)** has, in the current tax year, both ceased to derive income from employment and, after so ceasing, started to derive income from a taxable activity
 
-**new reporting standard** is defined in section DB 27 (Some definitions) for the purposes of section DB 26 (Research or development)
+**new reporting standard** is defined in section DB 27 (Some definitions) for the purposes of section DB 26 (Research or development)
 
 **new start grant** means a grant of money that is designated by the Minister of Agriculture as a new start grant and is paid by the Government of New Zealand to a person in respect of—
 
@@ -4127,6 +4127,8 @@ where—
 - **(b)** is defined in section MZ 6(3) (Application of excess tax for 2001-02 tax year) for the purposes of that section
 
 **Niue International Trust Fund** means the trust governed by the Deed concerning the Niue International Trust Fund dated 25 October 2006 and signed by Her Majesty the Queen in right of New Zealand and the Governments of Niue and Australia
+
+**nominal share** is defined in section EW 46B (Consideration when debt forgiven within economic group) for the purposes of that section
 
 **nominated company**, for a consolidated group, means the company for the time being nominated as agent of the group under section FD 4(2) (Formation of consolidated group) or FD 6 (Nominated companies)
 
@@ -4322,7 +4324,7 @@ where—
 
   - **(ii)** section 90
 
-**old reporting standard** is defined in section DB 27 (Some definitions) for the purposes of section DB 26 (Research or development)
+**old reporting standard** is defined in section DB 27 (Some definitions) for the purposes of section DB 26 (Research or development)
 
 **on-market cancellation** means an acquisition by a company of a share in the company if—
 
@@ -5112,6 +5114,10 @@ where—
 
 - **(e)** in the old financial arrangements rules, is defined in section EZ 45 (Definitions)
 
+**proportional debt ratio** is defined in section EW 46B (Consideration when debt forgiven within economic group) for the purposes of that section
+
+**proportional ownership ratio** is defined in section EW 46B (Consideration when debt forgiven within economic group)
+
 **proportional-stapling company** means a company if—
 
 - **(a)** each share in the company that is not a fixed-rate share (a *participating share*) is stapled to a stapled debt security; and
@@ -5270,11 +5276,11 @@ where—
 
   - **(i)** the tax obligations at the time, relating to the trustee’s income tax liability for each tax year, have been satisfied at the time; and
 
-  - **(ii)** no trustee income derived before or at the time includes an amount of non-resident withholding income, or non-residents’ foreign-sourced income, or exempt income under section HH 4(3B) (Trustee income):
+  - **(ii)** no trustee income derived before or at the time includes an amount of non-resident withholding income, or non-residents’ foreign-sourced income, or exempt income under section HH 4(3B) (Trustee income):
 
 - **(b)** that is not a superannuation fund and, for the period starting with the tax year in which a settlement was first made to, for the benefit of, or on the terms of, the trust and ending with the tax year in which the distribution is made, at the time—
 
-  - **(i)** for each tax year, the trust has met the requirements of paragraph (a) or a person has made an election under section HH 4(7B); and
+  - **(i)** for each tax year, the trust has met the requirements of paragraph (a) or a person has made an election under section HH 4(7B); and
 
   - **(ii)** the tax obligations at the time, relating to the trustee’s income tax liability for each tax year, have been satisfied:
 
@@ -6807,19 +6813,19 @@ short-term agreement for the sale and purchase of property or services means an 
 
 **timber**—
 
-- **(a)** is defined in section DP 10(4) (Cost of timber) for the purposes of that section:
+- **(a)** is defined in section DP 10(4) (Cost of timber) for the purposes of that section:
 
 - **(b)** includes standing timber in—
 
   - **(i)** section DP 10:
 
-  - **(ii)** section FB 4 (Income derived from disposal of trading stock together with other assets of business):
+  - **(ii)** section FB 4 (Income derived from disposal of trading stock together with other assets of business):
 
-  - **(iii)** section FF 7 (Disposal of timber under relationship agreement):
+  - **(iii)** section FF 7 (Disposal of timber under relationship agreement):
 
   - **(iv)** section GD 1 (Sale or other disposal of trading stock for inadequate consideration):
 
-  - **(v)** section GD 2 (Distribution of trading stock to shareholders of company):
+  - **(v)** section GD 2 (Distribution of trading stock to shareholders of company):
 
   - **(vi)** the definition of **dispose**, paragraph (b):
 
@@ -6849,7 +6855,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
   - **(ia)** section CD 24B (Distribution to member of co-operative company based on member's transactions):
 
-  - **(i)** section CD 37 (Cost of tangible property):
+  - **(i)**
 
   - **(ii)** section CH 1 (Adjustment for closing values of trading stock, livestock, and excepted financial arrangements):
 
@@ -6885,7 +6891,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
   - **(xviii)** section EZ 23 (Meaning of New Zealand-new asset):
 
-  - **(xix)** section FB 3 (Disposal of trading stock):
+  - **(xix)**
 
   - **(xx)** section FC 4 (Valuation adjustments where company acquires its shares):
 
@@ -6893,19 +6899,25 @@ short-term agreement for the sale and purchase of property or services means an 
 
   - **(xxii)** section FD 10 (Special provisions relating to dispositions of property):
 
-  - **(xxiii)** section FE 6 (Acquisition of property by amalgamated company on qualifying amalgamation):
+  - **(xxiii)**
 
-  - **(xxiv)** section FG 4 (Rules for calculating New Zealand group debt percentage):
+  - **(xxiv)**
 
   - **(xxv)** section HB 2 (Taxable income to be calculated generally as if group were single company):
 
   - **(xxvi)** section HC 1 (Special partnerships):
 
-  - **(xxvii)** section HF 1 (Profits of mutual associations in respect of transactions with members):
+  - **(xxvii)**
 
   - **(xxviii)** section HH 5 (Existing trusts becoming subject to tax):
 
   - **(xxix)** the definitions of *accrual expenditure*, *closing stock*, *cost*, *cost price*, *market value*, *produce transactions*, and *revenue account property*:
+
+- **(ab)** in sections CD 37, FB 3, FE 6, FG 4, and HF 1 (which apply to livestock) means property that is—
+
+  - **(i)** trading stock under section EB 2:
+
+  - **(ii)** livestock:
 
 - **(b)** in sections CG 6 (Receipts from insurance, indemnity, or compensation for trading stock), FF 13 (Trading stock), GD 1 (Sale of trading stock for inadequate consideration), GD 2 (Distribution of trading stock to shareholders of company), and GD 7 (Distribution of property to policyholders),—
 
@@ -7299,7 +7311,7 @@ Australian wine producer rebate) for the purposes of that section
 - eligible period: paragraph (e) of this definition was inserted, as from 1 April 2005, by section 11(4) Taxation (Working for Families) Act 2004 (2004 No 52).
 - eligible period: paragraph (e) of this definition was amended, as from 1 April 2005, by section 261(8) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting does not change for changes.
 - eligible period: paragraph (e) of this definition was amended, as from 1 April 2005, by section 155(11) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting last day; and for last day with application as from the 2005–06 income year.
-- eligible period: paragraph (e) of this definition was substituted, as from 1 October 2005, by section 87(8) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- eligible period: paragraph (e) of this definition was substituted, as from 1 October 2005, by section 87(8)Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - eligible period: paragraph (f) of this definition was inserted, as from 1 April 2005, by section 155(11) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
 - Section OB 1 *eligible period* paragraph (f): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *employee* paragraph (ab): inserted, on 2 November 2012, by section 249(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -7378,6 +7390,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *new tax rate person*: inserted, on 1 October 2007, by section 49(10) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *New Zealand unit*: inserted, on 26 September 2008, by section 66(6) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *Niue International Trust Fund*: inserted (with effect from 1 April 2005), on 19 December 2007, by section 182(28) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *nominal share*: inserted (with effect on 1 April 2006), on 30 March 2017 (applying for the 2006–07 and later income years), by section 394(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 1 *non-integral fee*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(29) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *non-refundable credit* paragraph (ab): inserted, on 1 October 2007, by section 155(30) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *NZIAS 2*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(30) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -7464,6 +7477,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *prescribed investor rate* paragraph (b)﻿(ii): amended, on 1 October 2007, by section 49(17)﻿(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *prescribed investor rate* paragraph (c)﻿(ii): substituted, on 1 October 2007, by section 49(17)﻿(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *prescribed investor rate* paragraph (c)﻿(iv): substituted, on 1 October 2007, by section 49(17)﻿(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *proportional debt ratio*: inserted (with effect on 1 April 2006), on 30 March 2017 (applying for the 2006–07 and later income years), by section 394(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 1 *proportional ownership ratio*: inserted (with effect on 1 April 2006), on 30 March 2017 (applying for the 2006–07 and later income years), by section 394(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 1 *proportional-stapling company*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 844(27) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *provisional tax rules* paragraph (a)﻿(iii): amended, on 1 October 2007, by section 191(44)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 *provisional tax rules* paragraph (a)﻿(iv): amended, on 1 October 2007, by section 191(44)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -7527,6 +7542,12 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *Tokelau International Trust Fund*: inserted (with effect from 1 April 2005), on 19 December 2007, by section 182(55) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *total taxable supplies*: inserted, on 1 October 2007, by section 191(67) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - venture investment agreement: this definition was inserted, as from 3 April 2006, by section 191(71) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *trading stock* paragraph (a)﻿(i): repealed (with effect on 1 April 2005), on 30 March 2017, by section 394(5) (and see section 394(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 1 *trading stock* paragraph (a)﻿(xix): repealed (with effect on 1 April 2005), on 30 March 2017, by section 394(5) (and see section 394(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 1 *trading stock* paragraph (a)﻿(xxiii): repealed (with effect on 1 April 2005), on 30 March 2017, by section 394(5) (and see section 394(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 1 *trading stock* paragraph (a)﻿(xxiv): repealed (with effect on 1 April 2005), on 30 March 2017, by section 394(5) (and see section 394(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 1 *trading stock* paragraph (a)﻿(xxvii): repealed (with effect on 1 April 2005), on 30 March 2017, by section 394(5) (and see section 394(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 1 *trading stock* paragraph (ab): inserted (with effect on 1 April 2005), on 30 March 2017, by section 394(6) (and see section 394(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 1 *venture investment agreement*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(56) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *work-related relocation*: inserted (with effect on 1 April 2005), on 6 October 2009, by section 844(31) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *zero-rated portfolio investor*: inserted, on 1 October 2007, by section 155(47) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

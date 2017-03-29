@@ -10,7 +10,7 @@
 
   - **(c)** they are paid a pension in consideration of their past services in the business; and
 
-  - **(d)** they or their spouse, civil union partner or de facto partner has a right to receive the pension under a deed for a fixed period or for life or, in the case of the spouse, civil union partner or de facto partner, until the spouse, civil union partner or de facto partner enters a new marriage, civil union partner or de facto relationship.
+  - **(d)** they or their spouse, civil union partner or de facto partner has a right to receive the pension under a deed for a fixed period or for life or, in the case of the spouse, civil union partner or de facto partner, until the spouse, civil union partner or de facto partnerenters a new marriage, civil union partner or de facto relationship.
 
 ### Deduction: not close company
 
@@ -30,7 +30,7 @@
 
   - **(e)** they are paid a pension in consideration of their past services in the business; and
 
-  - **(f)** they or their spouse, civil union partner or de facto partner has a right to receive the pension under a deed for a fixed period or for life or, in the case of the spouse, civil union partner or de facto partner, until the spouse, civil union partner or de facto partner enters a new marriage, civil union or de facto relationship.
+  - **(f)** they or their spouse, civil union partner or de facto partner has a right to receive the pension under a deed for a fixed period or for life or, in the case of the spouse, civil union partner or de facto partner, until the spouse, civil union partner or de facto partnerenters a new marriage, civil union or de facto relationship.
 
 ### Deduction: close company
 

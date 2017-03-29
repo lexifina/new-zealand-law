@@ -35,7 +35,7 @@
 ### Treatment of assets not available for use
 
 - **(3B)** Subsection (3)﻿(b) does not apply in relation to an amount of depreciation loss for an item that is not available for use in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
-  However, this exclusion does not apply to an amount of depreciation loss for which the person has a deduction under section EE 32.
+  However, this exclusion does not apply to an amount of depreciation loss for which the person has a deduction under section EE 32.
 
 ### Method
 

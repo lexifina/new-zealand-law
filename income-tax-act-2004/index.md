@@ -609,6 +609,7 @@
 *Exclusions and limitations*
 
 - [Section CX 17: Benefits provided instead of allowances](sections/cx-0017-benefits-provided-instead-of-allowances.md)
+- [Section CX 17B: Transport in vehicle other than motor vehicle](sections/cx-0017b-transport-in-vehicle-other-than-motor-vehicle.md)
 - [Section CX 18: Benefits to enable performance of duties](sections/cx-0018-benefits-to-enable-performance-of-duties.md)
 - [Section CX 18B: Business tools](sections/cx-0018b-business-tools.md)
 - [Section CX 19: Benefits to non-executive directors](sections/cx-0019-benefits-to-non-executive-directors.md)
@@ -1073,6 +1074,7 @@
 - [Section DV 9: Trusts](sections/dv-0009-trusts.md)
 - [Section DV 10: Building societies](sections/dv-0010-building-societies.md)
 - [Section DV 10B: Distribution to member of co-operative company, excluded from being dividend](sections/dv-0010b-distribution-to-member-of-co-operative-company-excluded-from-being-div.md)
+- [Section DV 10C: Cost base for shares when debt forgiven within economic group](sections/dv-0010c-cost-base-for-shares-when-debt-forgiven-within-economic-group.md)
 - [Section DV 11: Maori authorities: donations](sections/dv-0011-maori-authorities-donations.md)
 - [Section DV 12: Group companies](sections/dv-0012-group-companies.md)
 - [Section DV 13: Amalgamated company: expenditure on improvements for farming, horticultural, aquacultural, and forestry businesses](sections/dv-0013-amalgamated-company-expenditure-on-improvements-for-farming-horticultu.md)
@@ -1738,6 +1740,7 @@
 - [Section EW 44: Consideration treated as paid by person on distribution in kind](sections/ew-0044-consideration-treated-as-paid-by-person-on-distribution-in-kind.md) *(repealed)*
 - [Section EW 45: Consideration when debt sold at discount to associate of debtor](sections/ew-0045-consideration-when-debt-sold-at-discount-to-associate-of-debtor.md)
 - [Section EW 46: Consideration when debt forgiven for natural love and affection](sections/ew-0046-consideration-when-debt-forgiven-for-natural-love-and-affection.md)
+- [Section EW 46B: Consideration when debt forgiven within economic group](sections/ew-0046b-consideration-when-debt-forgiven-within-economic-group.md)
 - [Section EW 47: Consideration when debtor released from obligation](sections/ew-0047-consideration-when-debtor-released-from-obligation.md)
 - [Section EW 47B: Consideration when debtor released as condition of new start grant](sections/ew-0047b-consideration-when-debtor-released-as-condition-of-new-start-grant.md)
 
@@ -2436,6 +2439,7 @@
 - [Section HG 8: Liability of electing shareholder for income tax of company](sections/hg-0008-liability-of-electing-shareholder-for-income-tax-of-company.md)
 - [Section HG 9: Taxation of shareholders in qualifying companies](sections/hg-0009-taxation-of-shareholders-in-qualifying-companies.md)
 - [Section HG 10: Taxation of qualifying company](sections/hg-0010-taxation-of-qualifying-company.md)
+- [Section HG 10B: Dividends derived by qualifying companies](sections/hg-0010b-dividends-derived-by-qualifying-companies.md)
 - [Section HG 11: Taxation on election to become qualifying company](sections/hg-0011-taxation-on-election-to-become-qualifying-company.md)
 - [Section HG 12: Payment of qualifying company election tax](sections/hg-0012-payment-of-qualifying-company-election-tax.md)
 - [Section HG 13: Dividends from qualifying company](sections/hg-0013-dividends-from-qualifying-company.md)

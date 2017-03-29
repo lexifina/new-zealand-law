@@ -54,7 +54,7 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 4 June 2004, by section 15(1) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
+- Subsection (1) was substituted, as from 4 June 2004, by section 15(1)Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
 - Subsection (2) was substituted, as from 18 December 2006, by section 106(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006–07 income year.
 - Subsection (2B) was inserted, as from 4 June 2004, by section 15(2) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
 - Subsection (2B) was substituted, as from 18 December 2006, by section 106(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006–07 income year.

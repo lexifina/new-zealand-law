@@ -36,7 +36,7 @@
 
   - **(b)** the person's entitlement is unchanged during the period; and
 
-  - **(c)** a payment of interest on a debenture subject to section FC 1 (Floating rate of interest on debentures) or FC 2 (Interest on debentures issued in substitution for shares) or FC 2B (Stapled debt securities) is a distribution of income.
+  - **(c)** a payment of interest on a debenture subject to section FC 1 (Floating rate of interest on debentures) or FC 2 (Interest on debentures issued in substitution for shares) or FC 2B (Stapled debt securities) is a distribution of income.
 
 ### Meaning of company
 

@@ -27,4 +27,4 @@
 
 ## History
 
-- Sections DZ 14 to DZ 17 were inserted, as from 1 April 2005, by section 27(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See* section 27(2) of that Act for the application.
+- Sections DZ 14 to DZ 17 were inserted, as from 1 April 2005, by section 27(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See*section 27(2) of that Act for the application.

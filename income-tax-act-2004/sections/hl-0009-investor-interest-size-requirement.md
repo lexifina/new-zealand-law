@@ -44,7 +44,7 @@
 
     - **(ic)** a portfolio investor class of less than 20 persons, treating all interests held by associated persons and included by subsection (6) as being held by 1 person, if—
 
-      - **(i)** the entity has 1 or more other portfolio investor classes that meet the requirements of section HL 6(1)﻿(a); and
+      - **(i)** the entity has 1 or more other portfolio investor classes that meet the requirements of section HL 6(1)﻿(a); and
 
       - **(ii)** no investor in the class, other than the entity's manager or trustee, can control the investment decisions relating to that class; and
 

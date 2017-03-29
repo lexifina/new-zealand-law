@@ -71,4 +71,4 @@
 ## History
 
 - Sections FC 22 to FC 24 were inserted, as from 1 October 2005, by section 106(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a person who becomes a transitional resident as from 1 April 2006. *See* section 106(2) and (3) of that Act as to the application of this amendment.
-- Section FC 24 was substituted, as from 1 October 2005, by section 87(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year. *See* section 87(2) and (3) of that Act as to the application of this amendment as from the 2005–06 income year.
+- Section FC 24 was substituted, as from 1 October 2005, by section 87(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year. *See*section 87(2) and (3) of that Act as to the application of this amendment as from the 2005–06 income year.

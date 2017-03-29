@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies to income derived by a portfolio investment entity or by a life insurer, in relation to that part of the life insurer that is a portfolio investment-linked life fund, or the New Zealand Superannuation Fund from the disposal of a share if—
+- **(1)** This section applies to income derived by a portfolio investment entity or by a life insurer, in relation to that part of the life insurer that is a portfolio investment-linked life fund,or the New Zealand Superannuation Fund from the disposal of a share if—
 
   - **(a)** the share is issued by a company resident in New Zealand and not treated under a double tax agreement as not being resident in New Zealand or by a company—
 

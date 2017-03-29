@@ -16,7 +16,7 @@
 
     - **(i)** the CFC rules exemption in section EX 32 (CFC rules exemption):
 
-    - **(ii)** the grey list exemption in section EX 33 (Exemptions: direct income interests in FIF in grey list country):
+    - **(ii)** the grey list exemption in section EX 33(Exemptions: direct income interests in FIF in grey list country):
 
     - **(iib)** the exemptions limited by income years in section EX 33B (Exemptions limited by income years: shares in certain grey list companies):
 

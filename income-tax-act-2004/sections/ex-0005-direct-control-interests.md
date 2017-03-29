@@ -40,7 +40,7 @@
 
   - **(b)** the person's entitlement is unchanged during the period; and
 
-  - **(c)** a payment of interest on a debenture subject to section FC 1 (Floating rate of interest on debentures) or FC 2 (Interest on debentures issued in substitution for shares) or FC 2B (Stapled debt securities) is a distribution of income.
+  - **(c)** a payment of interest on a debenture subject to section FC 1 (Floating rate of interest on debentures) or FC 2 (Interest on debentures issued in substitution for shares) or FC 2B (Stapled debt securities) is a distribution of income.
 
 *Defined in this Act: accounting period, available subscribed capital, control interest category, direct control interest, foreign company, income, interest, payment, share, shareholder decision-making rights, slice rule*
 

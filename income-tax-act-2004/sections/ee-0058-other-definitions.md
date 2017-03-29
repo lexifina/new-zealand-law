@@ -36,7 +36,7 @@ In this Act,—
 
   - **(ii)** the number of whole calendar months during which the person owns the plant variety rights application in relation to which the rights are granted
 
-> legal life: this definition was substituted, as from 1 October 2005, by section 50(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See* section 50(2) of that Act for the application of this amendment.
+> legal life: this definition was substituted, as from 1 October 2005, by section 50(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See*section 50(2) of that Act for the application of this amendment.
 
 **petroleum-related depreciable property** means depreciable property that is—
 

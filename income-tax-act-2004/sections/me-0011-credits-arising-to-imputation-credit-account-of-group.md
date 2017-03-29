@@ -129,7 +129,7 @@
 ## History
 
 - Section ME 11(1)﻿(b): amended, on 1 October 2007, by section 147(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (1)﻿(eb) to (ed) was inserted, as from 1 July 2006, by section 147(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1)﻿(eb) to (ed) was inserted, as from 1 July 2006, by section 147(2)Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)﻿(fb) was inserted, as from 1 October 2005, by section 231(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (1)﻿(jb) was inserted, as from 1 October 2005, by section 231(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section ME 11(2)﻿(b): amended, on 1 October 2007, by section 147(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

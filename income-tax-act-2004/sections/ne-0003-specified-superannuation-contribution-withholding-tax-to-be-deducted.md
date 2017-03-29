@@ -72,10 +72,10 @@
 - Subsections (2) to (6) were inserted, as from 1 July 2007, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. See clause 2(1) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
 - Subsection (2) was substituted, as from 1 July 2007, by section 145(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (2B) was inserted, as from 1 July 2007, by section 145(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Subsection (3) was amended, as from 1 July 2007, by section 145(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting subsection (2)﻿(a) for subsection (2)﻿(b)﻿(i).
+- Subsection (3) was amended, as from 1 July 2007, by section 145(3)Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting subsection (2)﻿(a) for subsection (2)﻿(b)﻿(i).
 - Subsection (4) was amended, as from 1 July 2007, by section 145(4)﻿(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting subsection (2)﻿(b) for subsection (2)﻿(b)﻿(ii).
 - Subsection (4) was amended, as from 1 July 2007, by section 145(4)﻿(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting previous exempt KiwiSaver contributions for previous exempt contributions.
 - Subsection (5)﻿(b)﻿(ii) was amended, as from 1 July 2007, by section 145(5)﻿(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting subsection (2) or (2B) for subsection (2).
-- Subsection (5)﻿(c) was amended, as from 1 July 2007, by section 145(5)﻿(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting period: for period.
+- Subsection (5)﻿(c) was amended, as from 1 July 2007, by section 145(5)﻿(b)Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting period: for period.
 - Subsection (5)﻿(d) was inserted, as from 1 July 2007, by section 145(5)﻿(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section NE 3(6) *salary or wages*: repealed, on 1 April 2008, by section 11 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

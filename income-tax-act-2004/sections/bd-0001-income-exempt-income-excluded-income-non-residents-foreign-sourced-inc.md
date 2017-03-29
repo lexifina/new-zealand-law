@@ -40,4 +40,4 @@
 
 ## History
 
-- Subsection (5)﻿(a) and (b) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) bysubstituting the expression : for the expression ; or.
+- Subsection (5)﻿(a) and (b) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for the expression ; or.

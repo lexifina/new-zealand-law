@@ -8,13 +8,13 @@
 
     - **(i)** non-contingent fees, if the relevant method is not the IFRS method described in section EW 15C:
 
-    - **(ii)** non-integral fees, if the relevant method is the IFRS method described in section EW 15C or the equity-free fair value method in section EW 15E; and
+    - **(ii)** non-integral fees, if the relevant method is the IFRS method described in section EW 15Cor the equity-free fair value method in section EW 15E; and
 
   - **(b)** all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement, ignoring—
 
     - **(i)** non-contingent fees, if the relevant method is not the IFRS method described in section EW 15C:
 
-    - **(ii)** non-integral fees, if the relevant method is the IFRS method described in section EW 15C or the equity-free fair value method in section EW 15E; and
+    - **(ii)** non-integral fees, if the relevant method is the IFRS method described in section EW 15Cor the equity-free fair value method in section EW 15E; and
 
   - **(c)** all amounts that have been remitted, and all amounts that are to be remitted, by the person under the financial arrangement; and
 

@@ -40,6 +40,10 @@
 
 ### Amount of depreciation recovery income
 
-- **(8)** **Amount of depreciation recovery income** is the amount described in section EE 41(1).
+- **(8)** **Amount of depreciation recovery income** is the amount described in section EE 41(1)﻿(a).
 
 *Defined in this Act: adjusted tax value, amount, business, deduction, depreciation loss, depreciation recovery income, income year, own, property*
+
+## History
+
+- Section EE 42(8): amended (with effect on 1 April 2005), on 30 March 2017, by section 390(1) (and see section 390(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -108,7 +108,7 @@
 
     - **(i)** a value for specified income as directed by subsection (6)﻿(c); and
 
-    - **(ii)** the amounts of family tax credit, in-work tax credit, child tax credit, parental tax credit, family credit abatement, and minimum family tax credit given by sections KD 2, KD 2AAA, and KD 3.
+    - **(ii)** the amounts offamily tax credit, in-work tax credit, child tax credit, parental tax credit, family credit abatement, and minimum family tax credit given by sections KD 2, KD 2AAA, and KD 3.
 
 - **(7)** The amount of any interim instalment by way of credit of tax under section KD 2 or, as the case may be, sections KD 2 and KD 3, in relation to any part of any elected period, that is shown in any certificate of entitlement issued to any person under subsection (4) is the amount that, but for this subsection, would be shown in that certificate of entitlement as the whole dollars comprised in that last-mentioned amount.
 

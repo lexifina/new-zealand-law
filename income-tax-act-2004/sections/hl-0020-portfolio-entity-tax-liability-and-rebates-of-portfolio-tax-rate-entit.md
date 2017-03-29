@@ -12,7 +12,7 @@
 
 - **(2)** For the purposes of section KI 1 (Rebate for portfolio tax rate entity relating to certain investors), the amount of a rebate for a portfolio tax rate entity for a calculation period is—
 
-  - **(a)** the amount by which zero exceeds the total of the amounts calculated under subsection (3) for the calculation period and each portfolio investor class and each investor in the portfolio investor class to which the rebate relates, if the total is less than zero; or
+  - **(a)** the amount by which zero exceeds the total of the amounts calculated under subsection (3)for the calculation period and each portfolio investor class and each investor in the portfolio investor class to which the rebate relates, if the total is less than zero; or
 
   - **(b)** zero, if paragraph (a) does not apply.
 
@@ -62,7 +62,7 @@
 
   - **(a)** arises because their portfolio investor rate is lower than their prescribed investor rate; and
 
-  - **(b)** is treated as taxable income because section CX 44D does not apply.
+  - **(b)** is treated as taxable income because section CX 44D does not apply.
 
 ### Days in allocation period
 

@@ -16,7 +16,7 @@
 
     - **(i)** the CFC regime exemption in section EX 32 (CFC rules exemption):
 
-    - **(ii)** the grey list exemption in section EX 33 (Exemptions: direct income interests in FIF in grey list country):
+    - **(ii)** the grey list exemption in section EX 33(Exemptions: direct income interests in FIF in grey list country):
 
     - **(iib)** the exemptions limited by income years in section EX 33B (Exemptions limited by income years: shares in certain grey list companies):
 
@@ -94,7 +94,7 @@
 - Subsection (1)﻿(a)﻿(ii) was amended, as from 1 February 2004, by section 25(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting non-resident; and for non-resident:.
 - Subsection (1)﻿(b) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
 - Subsection (1)﻿(b) was amended, as from 1 February 2004, by section 25(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting FIFs); and for FIFs):.
-- Subsection (1)﻿(c)﻿(i) to (v) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Subsection (1)﻿(c)﻿(i) to (v) were amended, as from 21 December 2004, by section 270Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Subsection (1)﻿(c)﻿(ii) was amended, as from 1 April 2007, by section 25(3)﻿(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting (Exemptions: direct income interests in FIF in grey list country) for (Grey list exemption).
 - Subsection (1)﻿(c)﻿(iib) to (iie) was inserted, as from 1 April 2007, by section 25(3)﻿(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (1)﻿(c)﻿(iv) was substituted, as from 1 October 2005, by section 51(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year.

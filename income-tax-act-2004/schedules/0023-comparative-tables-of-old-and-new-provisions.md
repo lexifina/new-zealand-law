@@ -2836,7 +2836,7 @@ Notes
 | schedule 22 |  | schedule 20 |
 | schedule 23 |  | schedule 23 |
 
-> Schedule 23 Part A was variously amended, as from 1 April 2005, by section 269(1) and (3)Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2005–06 income year.
+> Schedule 23 Part A was variously amended, as from 1 April 2005, by section 269(1) and (3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2005–06 income year.
 
 > Schedule 23 Part A was variously amended, as from 1 April 2005, by section 93(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 
@@ -4627,7 +4627,7 @@ Notes
 | schedule 22A | new |
 | schedule 23 | schedule 23 |
 
-> Schedule 23 Part B was variously amended, as from 1 April 2005, by section 269(4)Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2005–06 income year.
+> Schedule 23 Part B was variously amended, as from 1 April 2005, by section 269(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2005–06 income year.
 
 > Schedule 23 Part B was variously amended, as from 1 April 2005, by section 93(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 

@@ -25,4 +25,4 @@
 ## History
 
 - Subsection (2) was repealed, as from 1 April 2007, by section 101(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 101(3) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
-- Subsection (4) was amended, as from 1 April 2007, by section 101(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting subsection (3) for subsection (2) or (3). *See* section 101(3) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- Subsection (4) was amended, as from 1 April 2007, by section 101(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting subsection (3) for subsection (2) or (3). *See*section 101(3) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.

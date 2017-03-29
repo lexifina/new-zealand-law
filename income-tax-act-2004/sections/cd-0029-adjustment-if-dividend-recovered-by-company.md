@@ -10,7 +10,7 @@
 
 ### Amendment of assessments
 
-- **(2)** Section 113B of the Tax Administration Act 1994 requires the Commissioner, if given notice of the recovery of the dividend from a shareholder, to amend an assessment of the company or the shareholder in relation to income tax or under the imputation rules, the NRWT rules, the RWT rules, the dividend withholding payment rules, or under section LE 2 (Credits in respect of dividends to non-resident investors), as applicable.
+- **(2)** Section 113B of the Tax Administration Act 1994 requires the Commissioner, if given notice of the recovery of the dividend from a shareholder, to amend an assessment of the company or the shareholder in relation to income tax or under the imputation rules, the NRWT rules, the RWT rules, the dividend withholding payment rules, or under section LE 2 (Credits in respect of dividends to non-resident investors), as applicable.
 
 ### Refunds
 

@@ -6,7 +6,7 @@ The following property is not *depreciable property*:
 
 - **(b)** trading stock:
 
-- **(c)** livestock to which subpart EC (Valuation of livestock) applies:
+- **(c)** livestock to which subpart EC (Valuation of livestock) applies:
 
 - **(d)** financial arrangements:
 

@@ -4,19 +4,19 @@
 
   - **(a)** a distribution is made to a holder of an attributing interest in a FIF; and
 
-  - **(b)** section CD 26 or EX 47(2) applies to the distribution; and
+  - **(b)** section CD 26 or EX 47(2) applies to the distribution; and
 
   - **(c)** an amount is deducted from the distribution because the payer has treated the distribution as resident withholding income subject to the RWT rules.
 
 - **(2)** The amount deducted is treated as—
 
-  - **(a)** RWT for the purposes of this subpart and subpart MD and section LD 3; and
+  - **(a)** RWT for the purposes of this subpart and subpart MD and section LD 3; and
 
-  - **(b)** tax paid in excess for the purposes of Part 10B of the Tax Administration Act 1994.
+  - **(b)** tax paid in excess for the purposes of Part 10B of the Tax Administration Act 1994.
 
 - **(3)** The distribution is treated as resident withholding income for the purposes of the provisions listed in subsection (2).
 
-- **(4)** Subsection (2) does not apply if the person making the distribution or the holder of the interest applies under section NF 7 for a refund in relation to the amount withheld before the next 31 March after the date on which the amount of tax was withheld.
+- **(4)** Subsection (2) does not apply if the person making the distribution or the holder of the interest applies under section NF 7 for a refund in relation to the amount withheld before the next 31 March after the date on which the amount of tax was withheld.
 
 ## History
 

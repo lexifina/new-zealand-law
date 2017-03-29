@@ -10,5 +10,5 @@ A person is entitled to continue to receive a child tax credit calculated under 
 
 ## History
 
-- Sections KD 2AAA and KD 2AAAB were inserted, as from 4 June 2004, by section 14(1) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
+- Sections KD 2AAA and KD 2AAAB were inserted, as from 4 June 2004, by section 14(1)Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
 - Section KD 2AAAB(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

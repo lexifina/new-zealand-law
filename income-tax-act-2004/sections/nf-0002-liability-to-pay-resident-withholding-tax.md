@@ -262,10 +262,10 @@
 - Subsection (1)﻿(d) item c was substituted, as from 1 April 2005, by section 180(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)﻿(f) was amended, as from 3 April 2006, by section 180(4) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words zero; and for the expression zero..
 - Subsection (1)﻿(g) was inserted, as from 3 April 2006, by section 180(4) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (1B) was inserted, as from 1 October 2005, by section 81(5) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Subsection (1B) was inserted, as from 1 October 2005, by section 81(5)Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsection (4)﻿(a) proviso was repealed, as from 3 April 2006, by section 180(5) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (4)﻿(a)﻿(ii) was substituted, as from 3 April 2006, by section 180(5) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (4)﻿(b)﻿(iv) was amended, as from 1 July 2006, by section 180(6) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words distribution; or for the expression distribution..
-- Subsection (4)﻿(b)﻿(v) was inserted, as from 1 July 2006, by section 180(6) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (4)﻿(b)﻿(v) was inserted, as from 1 July 2006, by section 180(6)Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (4B) was inserted, as from 1 April 2007, by section 180(7) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (7B) was inserted, as from 1 October 2005, by section 148(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.

@@ -10,7 +10,7 @@
 
   - **(a)** the amount of the entity's portfolio entity tax liability for the portfolio investor class; and
 
-  - **(b)** the amount of a rebate under section HL 26 or HL 27 allocated to the investor as a member of the portfolio investor class.
+  - **(b)** the amount of a rebate under section HL 26 or HL 27allocated to the investor as a member of the portfolio investor class.
 
 ### Nature of adjustment
 

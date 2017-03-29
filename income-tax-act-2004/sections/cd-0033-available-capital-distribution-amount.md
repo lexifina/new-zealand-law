@@ -75,10 +75,21 @@
 
   - **(b)** the amalgamating company's capital gain amount was available for distribution at the time and was not distributed to anyone other than the amalgamated company.
 
+### Capital gain amount: consideration when debt forgiven within economic group
+
+- **(8B)** The amount of a debt that section EW 46B (Consideration when debt forgiven within economic group) applies to does not give rise to a capital gain amount if section CD 32(10D) does not apply to it.
+
 ### Capital losses amount: when capital losses arise
 
-- **(9)** For the purposes of this section, a company incurs a capital loss if it disposes of capital property for an amount of consideration less than the cost of the property to the company.
-  The capital loss amount is the deficit.
+- **(9)** For the purposes of this section, a company incurs a capital loss if it disposes of capital property for an amount of consideration that is less than—
+
+  - **(a)** the adjusted tax value of the property at the date of disposal, if the property is an item of depreciable property; or
+
+  - **(b)** the cost of the property to the company at the date of disposal, if the property is not an item of depreciable property.
+
+### Capital loss amount
+
+- **(9B)** The capital loss amount for a disposal referred to in subsection (9) is equal to the deficit referred to in that subsection for the disposal.
 
 ### Capital losses amount: company existing before 1 April 1988
 
@@ -166,12 +177,15 @@
 
 - **(18)** In this section, **capital property** means property of the company that is not revenue account property.
 
-*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, dividend, income, liquidation, nominee, non-taxable bonus issue, ordering rule, pay, related person, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee*
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, deduction, depreciation loss, dividend, income, liquidation, nominee, non-taxable bonus issue, ordering rule, pay, related person, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee*
 
 ## History
 
 - Subsection (2)﻿(c) was amended, as from 1 April 2005, by section 12(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting capital gain amounts available for capital gain available with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (7)﻿(b) was substituted, as from 1 April 2005, by section 12(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
+- Section CD 33(8B): inserted (with effect on 1 April 2005), on 30 March 2017, by section 387(1) (and see section 387(4)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 33(9): replaced (with effect on 1 April 2005), on 30 March 2017 (applying for the 2005–06 and later income years), by section 387(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 33(9B): inserted (with effect on 1 April 2005), on 30 March 2017 (applying for the 2005–06 and later income years), by section 387(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 33(11): amended (with effect on 1 April 2005), on 7 December 2009, by section 149 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Subsection (16)﻿(a) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse or civil union partner for spouse.
 - Subsection (16)﻿(a) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
@@ -181,3 +195,5 @@
 - Subsection (16)﻿(d) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting a child of their spouse or civil union partner for their spouse's child.
 - Subsection (16)﻿(d) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner or de facto partner for spouse or civil union partner.
 - Subsection (16)﻿(d) was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting a child of their spouse, civil union partner or de facto partner for a child of their spouse or civil union partner.
+- Section CD 33 list of defined terms *deduction*: inserted (with effect on 1 April 2005), on 30 March 2017, by section 387(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 33 list of defined terms *depreciation loss*: inserted (with effect on 1 April 2005), on 30 March 2017, by section 387(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

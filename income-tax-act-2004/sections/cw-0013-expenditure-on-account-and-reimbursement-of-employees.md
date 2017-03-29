@@ -2,7 +2,7 @@
 
 ### Exempt income: expenditure on account
 
-- **(1)** Expenditure on account of an employee, being a payment to which section CE 5 (Meaning of expenditure on account of an employee) applies, that is incurred by an employer in connection with the employee's employment or service is exempt income of the employee to the extent to which the expenditure is expenditure for which the employee would be allowed a deduction if they incurred the expenditure and if the employment limitation did not exist.
+- **(1)** Expenditure on account of an employee, being a payment to which section CE 5 (Meaning of expenditure on account of an employee) applies, that is incurred by an employer in connection with the employee's employment or service is exempt income of the employee to the extent to which the expenditure is expenditure for which the employee would be allowed a deduction if they incurred the expenditure and if the employment limitation did not exist.
 
 ### Exempt income: reimbursement
 

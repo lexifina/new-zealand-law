@@ -40,7 +40,7 @@
 
 ## History
 
-- The heading to section GD 1 was amended, as from 1 October 2005, by section 207(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words Sale or other disposal for the word Sale with application as from the 2005–06 income year.
+- The heading to section GD 1 was amended, as from 1 October 2005, by section 207(1)Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words Sale or other disposal for the word Sale with application as from the 2005–06 income year.
 - Subsection (1) was amended, as from 1 July 2006, by section 112(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words subsections (1B) and (2) for the expression subsection (2).
 - Subsection (1B) was inserted, as from 1 July 2006, by section 112(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (4) was substituted, as from 1 October 2005, by section 207(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2005–06 income year.
