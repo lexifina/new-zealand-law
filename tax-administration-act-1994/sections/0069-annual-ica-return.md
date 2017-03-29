@@ -14,11 +14,7 @@
 
   - **(f)**
 
-  - **(g)** when the company is a policyholder credit account (PCA) company,—
-
-    - **(i)** the opening balance and closing balance of the company’s policyholder credit account for the tax year:
-
-    - **(ii)** the amount and source of all credits and debits to the company’s policyholder credit account for the tax year that have arisen as described in sections OA 5(7)﻿(a) and OA 6(7)﻿(a) of that Act:
+  - **(g)**
 
   - **(h)** when the company is a public unit trust or a group investment fund that derives category A income—
 
@@ -39,3 +35,4 @@
 - Section 69: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 69(1)﻿(e): repealed, on 1 July 2012 (applying for returns relating to income years beginning on or after that date), by section 145(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 69(1)﻿(f): repealed (with effect on 1 July 2011 and applying for returns relating to income years beginning on or after that date), on 7 May 2012, by section 145(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 69(1)﻿(g): repealed, on 30 March 2017, by section 316 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

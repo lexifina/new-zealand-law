@@ -16,8 +16,9 @@
 
 - **(3)** Despite sections 6, 14B(2)﻿(c), and 14C(2)﻿(a), and sections 16 and 20 of the Electronic Transactions Act 2002, when there are reasonable grounds to suppose an electronic communication will be received by a person, the consent of the person is not required in order for the Commissioner to communicate in electronic form.
 
-- **(4)** Despite subsection (1), sections 14C to 14G apply when any other Act requires the Commissioner to give notice to a person, or a person to give notice to the Commissioner.
+- **(4)** Despite subsection (1) and the references to this Act, the Income Tax Act 2007, and the Goods and Services Tax Act 1985, sections 14C to 14G apply when any other Act requires the Commissioner to give notice to a person, or a person to give notice to the Commissioner.
 
 ## History
 
 - Section 14: replaced, on 2 June 2016, by section 79 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 14(4): amended (with effect on 2 June 2016), on 30 March 2017, by section 300 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

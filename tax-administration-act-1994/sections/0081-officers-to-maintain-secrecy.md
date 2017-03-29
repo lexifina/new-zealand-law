@@ -90,7 +90,7 @@
 
     - **(ii)** the Commissioner considers is not undesirable to disclose and is essential to enable the person to carry out any duty lawfully conferred on the person relating to the determination of the problem gambling levy rate:
 
-  - **(ec)** communicating to a person who is an officer or employee of the Ministry of Business, Innovation and Employment, WorkSafe New Zealand, or an agency designated under section 28B of the Health and Safety in Employment Act 1992, information that—
+  - **(ec)** communicating to a person who is an officer or employee of the Ministry of Business, Innovation and Employment, WorkSafe New Zealand, or an agency designated under section 191 of the Health and Safety at Work Act 2015, information that—
 
     - **(i)** the person is authorised by the Ministry, WorkSafe New Zealand, or agency, as applicable, to receive under workplace legislation; and
 
@@ -321,6 +321,7 @@
 - Section 81(4)﻿(d): amended, on 15 December 1994, pursuant to section 2(7) of the Statistics Amendment Act 1994 (1994 No 159).
 - Section 81(4)﻿(eb): inserted, on 25 November 2003, by section 117(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 81(4)﻿(ec): inserted, on 2 June 2016, by section 122(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 81(4)﻿(ec): amended (with effect on 2 June 2016), on 30 March 2017, by section 325(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 81(4)﻿(f): amended (with effect on 21 December 2004), on 3 April 2006, by section 230(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 81(4)﻿(f)﻿(i): amended, on 21 December 2004, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 81(4)﻿(f)﻿(i): amended, on 21 December 2004, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

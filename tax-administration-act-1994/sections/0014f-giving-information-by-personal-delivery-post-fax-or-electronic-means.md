@@ -1,6 +1,6 @@
 # Section 14F: Giving information by personal delivery, post, fax, or electronic means
 
-- **(1)** This section applies when a provision in this Act, the Income Tax Act 2007, or the Goods and Services Tax Act 1985 requires person A to deliver information to person B.
+- **(1)** This section applies when a provision in this Act, the Income Tax Act 2007, or the Goods and Services Tax Act 1985 requires person A to communicate with person B by delivering the information in the way set out in subsections (2) to (5).
 
 - **(2)** When the Commissioner is person A, the Commissioner may communicate with person B—
 
@@ -51,3 +51,4 @@
 ## History
 
 - Section 14F: inserted, on 2 June 2016, by section 79 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 14F(1): amended (with effect on 2 June 2016), on 30 March 2017, by section 301 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

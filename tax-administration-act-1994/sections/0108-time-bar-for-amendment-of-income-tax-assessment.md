@@ -22,6 +22,18 @@
 
     - **(ii)** has not asked for an assessment to be amended under section 113, having provided a detailed research and development statement under section 68D or 68E, as applicable, within the time limit referred to in paragraph (b).
 
+- **(1C)** The Commissioner may not amend an assessment so as to increase an amount assessed when—
+
+  - **(a)** a taxpayer furnishes—
+
+    - **(i)** a return for an amount of ancillary tax for a period which, for the purposes of this section, is treated as the making of an assessment of the amount of the tax by the taxpayer:
+
+    - **(ii)** a statement in relation to approved issuer levy payable under section 86K of the Stamp and Cheque Duties Act 1971 for a period which, for the purposes of this section, is treated as the making of an assessment of the levy by the taxpayer; and
+
+  - **(b)** 4 years have passed from the end of the period in which the taxpayer furnished the return or statement, as applicable.
+
+- **(1D)** For the purposes of the time bar in subsection (1C)﻿(b), a taxpayer who furnishes a statement referred to in subsection (1C)﻿(a)﻿(ii) is treated as having met the requirements for furnishing a tax return for non-resident withholding tax.
+
 - **(2)** If the Commissioner is of the opinion that a tax return provided by a taxpayer—
 
   - **(a)** is fraudulent or wilfully misleading; or
@@ -56,6 +68,8 @@
 - Section 108(1B): replaced, on 19 December 2007 (applying for 2008–09 and 2009–10 income years), by section 232(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 108(1B)﻿(b): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 659(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 108(1B)﻿(c): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 659(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 108(1C): inserted (with effect on 3 May 2016), on 30 March 2017, by section 335 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 108(1D): inserted (with effect on 3 May 2016), on 30 March 2017, by section 335 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 108(2): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(2)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 108(2)﻿(b): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).

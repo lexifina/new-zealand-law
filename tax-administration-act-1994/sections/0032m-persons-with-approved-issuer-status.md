@@ -14,13 +14,21 @@
 
   - **(c)** paying the amount of the levy for the security under section 86I of that Act.
 
-- **(2B)** To become an approved issuer, the person must notify the Commissioner that they wish to have approved issuer status.
+- **(2B)** A person becomes an approved issuer by—
+
+  - **(a)** notifying the Commissioner that they wish to have approved issuer status; or
+
+  - **(b)** being treated as an approved issuer by the Commissioner because the person has paid interest under a security, and—
+
+    - **(i)** the security is a notional loan under section FG 2 of the Income Tax Act 2007, and NRWT was not withheld from the interest under section RF 3 of that Act; or
+
+    - **(ii)** an amount of the interest was apportioned to a New Zealand source under section YD 5(4) of the Income Tax Act 2007, and NRWT was not withheld from the amount under section RF 3 of that Act.
 
 - **(3)** The Commissioner may revoke a person’s approved issuer status at a particular time if—
 
   - **(a)** the Commissioner considers that the person has been responsible for serious default or neglect in complying with their obligations under the Inland Revenue Acts in the 2-year period leading up to that time; or
 
-  - **(b)** the person applies for revocation of the status.
+  - **(b)** subsection (2B)﻿(b) does not apply to the person, and the person asks for revocation of the status.
 
 - **(4)** The Commissioner must notify the person of a revocation under subsection (3).
 
@@ -33,7 +41,7 @@
 - Section 32M: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 32M(1): replaced (with effect on 1 August 2010), on 21 December 2010, by section 145(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(2): replaced (with effect on 1 August 2010), on 21 December 2010, by section 145(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 32M(2B): inserted (with effect on 1 August 2010), on 21 December 2010, by section 145(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 32M(3)﻿(b): amended, on 2 June 2016, by section 105 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 32M(2B): replaced, on 30 March 2017, by section 311(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 32M(3)﻿(b): replaced, on 30 March 2017, by section 311(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 32M(4B): inserted (with effect on 1 August 2010), on 21 December 2010, by section 145(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(5): amended (with effect on 1 August 2010), on 21 December 2010, by section 145(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
