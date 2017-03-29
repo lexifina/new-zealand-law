@@ -20,7 +20,7 @@
 
   - **(b)** pay the amount required by paragraph (a) no later than the 20th of the month following the month in which the $500 total is reached:
 
-  - **(c)** pay approved issuer levy payments for the rest of the year in accordance with section 86K(1)(b).
+  - **(c)** pay approved issuer levy payments for the rest of the year in accordance with section 86K(1)﻿(b).
 
 - **(5)** If a person is no longer required to pay the approved issuer levy, the person must—
 

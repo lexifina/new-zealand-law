@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 373–377
+
 Cheque Duty Repeal Act 2014 (2014 No 29): sections 3(1), 5(2), (3)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66

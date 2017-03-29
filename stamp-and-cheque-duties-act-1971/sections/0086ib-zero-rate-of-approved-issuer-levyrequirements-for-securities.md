@@ -6,7 +6,7 @@
 
   - **(b)** the issue of the security—
 
-    - **(i)** was under a regulated offer for the purposes of the Financial Markets Conduct Act 2013, an offer referred to in clause 19 of Schedule 1 of that Act, or an offer to the public for the purposes of the Securities Act 1978; and
+    - **(i)** was under a regulated offer for the purposes of the Financial Markets Conduct Act 2013, an offer referred to in clause 19 or 21(b) of Schedule 1 of that Act, or an offer to the public for the purposes of the Securities Act 1978; and
 
     - **(ii)** was not a private placement; and
 
@@ -39,5 +39,6 @@
 ## History
 
 - Section 86IB: inserted, on 7 May 2012, by section 149 of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section 86IB(1)(b)(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 86IB(1)(e)(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 86IB(1)﻿(b)﻿(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 86IB(1)﻿(b)﻿(i): amended (with effect on 1 December 2014), on 30 March 2017, by section 376 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 86IB(1)﻿(e)﻿(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

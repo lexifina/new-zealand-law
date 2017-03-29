@@ -160,9 +160,11 @@
 
 - [Section 86F: Interpretation](sections/0086f-interpretation.md)
 - [Section 86G: Application to register securities](sections/0086g-application-to-register-securities.md)
+- [Section 86GB: Treatment of approved issuer levy when prepayments or transfer pricing adjustment made](sections/0086gb-treatment-of-approved-issuer-levy-when-prepayments-or-transfer-pricing.md)
 - [Section 86H: Registration of securities by Commissioner](sections/0086h-registration-of-securities-by-commissioner.md)
 - [Section 86I: Application of approved issuer levy and zero-rating](sections/0086i-application-of-approved-issuer-levy-and-zero-rating.md)
 - [Section 86IB: Zero rate of approved issuer levy—requirements for securities](sections/0086ib-zero-rate-of-approved-issuer-levyrequirements-for-securities.md)
+- [Section 86IC: When payment of approved issuer levy compulsory](sections/0086ic-when-payment-of-approved-issuer-levy-compulsory.md)
 - [Section 86J: Approved issuer levy](sections/0086j-approved-issuer-levy.md)
 - [Section 86K: Payment of approved issuer levy](sections/0086k-payment-of-approved-issuer-levy.md)
 - [Section 86KA: Payment of approved issuer levy in instalments](sections/0086ka-payment-of-approved-issuer-levy-in-instalments.md)

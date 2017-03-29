@@ -12,7 +12,7 @@ For the purposes of the NRWT rules of the Income Tax Act 2007, an exemption unde
 
   - **(i)** showing the details prescribed by the Commissioner under section 86K(2) for a statement relating to payments of interest under such a registered security and provided to the Commissioner within the time given by subparagraph (ii); and
 
-  - **(ii)** by the time that would be required by section 86K(1)(b) for a payment of the levy in relation to the payment of interest, or by a later date for the statement if that date is set by the Commissioner in a notice given to the approved issuer.
+  - **(ii)** by the time that would be required by section 86K(1)﻿(b) for a payment of the levy in relation to the payment of interest, or by a later date for the statement if that date is set by the Commissioner in a notice given to the approved issuer.
 
 ## History
 

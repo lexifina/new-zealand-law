@@ -16,11 +16,19 @@ In this Part, unless the context otherwise requires,—
 
 **paid** and **payment** each has the meaning corresponding to paragraph (a) of the definition of pay in section YA 1 of the Income Tax Act 2007
 
-**registered security** means at any time any transaction involving money lent to an approved issuer that is—
+**registered security** means—
 
-- **(a)** registered by the Commissioner under section 86H on the application of the approved issuer; or
+- **(a)** at any time any transaction involving money lent to an approved issuer that is—
 
-- **(b)** one of a class of transactions so registered.
+  - **(i)** registered by the Commissioner under section 86H on the application of the approved issuer; or
+
+  - **(ii)** one of a class of transactions so registered; or
+
+- **(b)** a transaction involving money lent to an approved issuer that is treated by the Commissioner as a registered security because the approved issuer has paid interest under the transaction, and—
+
+  - **(i)** the transaction is a notional loan under section FG 2 of the Income Tax Act 2007, and NRWT was not withheld from the interest under section RF 3 of that Act; or
+
+  - **(ii)** an amount of the interest was apportioned to a New Zealand source under section YD 5(4) of the Income Tax Act 2007, and NRWT was not withheld from the amount under section RF 3 of that Act.
 
 ## History
 
@@ -32,3 +40,4 @@ In this Part, unless the context otherwise requires,—
 - Section 86F *paid* and *payment*: further amended (with effect on 1 April 2008), on 6 October 2009 (applying for the 2008–09 and later income years), by section 858(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 86F *paid* and *payment*: amended (with effect on 1 April 2005), on 6 October 2009 (applying for the 2005–06 and later income years), by section 858(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 86F *paid* and *payment*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 86F *registered security*: replaced, on 30 March 2017, by section 373 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
