@@ -2,7 +2,7 @@
 
 ### When this section applies: generally
 
-- **(1)** This section applies when a person who carries on a fishing business in New Zealand is allowed a deduction for expenditure incurred in making repairs or alterations required by Part 21 of the Maritime Rules made under the Maritime Transport Act 1994 to the equipment, hull, or machinery of a fishing boat used wholly for the purposes of the business.
+- **(1)** This section applies when a person who carries on a fishing business in New Zealand is allowed a deduction for expenditure incurred in making repairs or alterations required by Part 19 or 21 of the Maritime Rules made under the Maritime Transport Act 1994 to the equipment, hull, or machinery of a fishing boat used wholly for the purposes of the business.
 
 ### When subsection (3) applies
 
@@ -48,6 +48,7 @@
 
 ## History
 
+- Section EJ 2(1): amended (with effect on 1 April 2014), on 30 March 2017, by section 68 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EJ 2(1): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 39(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EJ 2(6) *fishing boat* paragraph (a): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 39(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EJ 2(6) *fishing business*: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person (the **exiting partner**) disposes of some or all of their partner’s interests in a partnership, to the extent to which those interests include trading stock that is not livestock, and, for the income year of disposal, the total turnover of the partnership, ignoring section HG 2, is $3,000,000 or less.
+- **(1)** This section applies when a person disposes of some or all of their partner’s interests in a partnership, to the extent to which those interests include trading stock that is not livestock, and, for the income year of disposal, the total turnover of the partnership, ignoring section HG 2, is $3,000,000 or less.
 
 ### Exiting partner: excluded payment
 
@@ -28,9 +28,11 @@
 
 - **(7)** Section HG 4 overrides this section.
 
-*Defined in this Act: deduction, dispose, entering partner, excluded income, income tax liability, partner, partner’s interests, partnership, small partnership, trading stock, turnover*
+*Defined in this Act: deduction, dispose, entering partner, excluded income, exiting partner, income tax liability, partner, partner’s interests, partnership, small partnership, trading stock, turnover*
 
 ## History
 
 - Section HG 6: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section HG 6(1): amended, on 30 March 2017, by section 135(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 6(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 272(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 6 list of defined terms *exiting partner*: inserted, on 30 March 2017, by section 135(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -68,7 +68,7 @@
 
   - **(c)** the amount calculated using the following formula, treating the calculation of a negative amount as zero:
 
-> amount owing − limited recourse consideration.
+> amount owing − limited recourse consideration + adjustment amount.
 
 ### Definition of items in formula
 
@@ -80,7 +80,9 @@
 
     - **(ii)** the amount owing under the financial arrangement:
 
-  - **(b)** *limited recourse consideration* is the amount of consideration paid to the person under a limited-recourse arrangement that relates to the financial arrangement.
+  - **(b)** *limited recourse consideration* is the amount of consideration paid to the person under a limited-recourse arrangement that relates to the financial arrangement:
+
+  - **(c)** *adjustment amount* is an amount allocated for the income year under section EW 15D (IFRS financial reporting method) for the limited-recourse arrangement, to the extent to which the amount arises solely because of the reduction in the value of the limited-recourse arrangement due to the financial arrangement’s relevant bad debt amount.
 
 ### Limited recourse: base price adjustment
 
@@ -146,8 +148,11 @@
 - Section DB 31(4)﻿(a): amended (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 31(4B) heading: replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DB 31(4B): replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(4B)﻿(c) formula: amended (with effect on 20 May 2013), on 30 March 2017, by section 50(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 31(4C) heading: replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DB 31(4C): replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(4C)﻿(b): amended (with effect on 20 May 2013), on 30 March 2017, by section 50(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section DB 31(4C)﻿(c): inserted (with effect on 20 May 2013), on 30 March 2017, by section 50(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 31(4D) heading: replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DB 31(4D): replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DB 31(4E) heading: repealed (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -6,8 +6,7 @@
 
 ### Inclusion
 
-- **(2)** **Expenditure on account of an employee** includes a premium that an employer pays on a life insurance policy taken out for the benefit of the employee, or their spouse, civil union partner, de facto partner, or their child.
-  This subsection is overridden by subsection (3)﻿(f) to (i).
+- **(2)**
 
 ### Exclusions
 
@@ -41,17 +40,13 @@
 
   - **(e)** an employer’s superannuation contribution:
 
-  - **(f)** a premium that an employer pays on a life insurance policy taken out for the benefit of the employee, or their spouse, civil union partner, de facto partner, or their child, if—
+  - **(f)**
 
-    - **(i)** the premium cannot be refunded to, or converted to cash by, the employee or an associated person; and
+  - **(g)**
 
-    - **(ii)** the only benefits that are payable under the policy are those payable on the death of the employee, or their spouse, civil union partner, de facto partner, or their child, or those payable because of accident, disease, or sickness of the employee, or their spouse, civil union partner, de facto partner, or their child:
+  - **(h)**
 
-  - **(g)** a premium that an employer that is a close company pays on a life insurance policy taken out for the benefit of the employee, or their spouse, civil union partner, de facto partner, or their child, to the extent to which the expenditure is treated as a dividend under subpart CD (Income from equity):
-
-  - **(h)** a premium that an employer pays on a life insurance policy taken out for the benefit of the employee, or their spouse, civil union partner, de facto partner, or their child, if the policy is, or is included in, a superannuation category 1 scheme, a superannuation category 2 scheme, or a superannuation category 3 scheme:
-
-  - **(i)** a premium that an employer pays on a life insurance policy taken out for the benefit of the employee, or their spouse, civil union partner, de facto partner, or their child, if the policy is held by or for the trustees of a superannuation category 3 scheme:
+  - **(i)**
 
   - **(j)** a premium for income protection insurance that an employer is liable to pay or make a contribution towards for the benefit of an employee.
 
@@ -60,8 +55,14 @@
 ## History
 
 - Section CE 5(1): replaced (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 11(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CE 5(2) heading: repealed, on 30 March 2017, pursuant to section 25(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CE 5(2): repealed, on 30 March 2017, by section 25(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CE 5(3)﻿(b): replaced, on 1 April 2015, by section 16(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 5(3)﻿(bb): repealed, on 1 April 2015, by section 16(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 5(3)﻿(c): replaced, on 1 April 2015, by section 16(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 5(3)﻿(f): repealed, on 30 March 2017, by section 25(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CE 5(3)﻿(g): repealed, on 30 March 2017, by section 25(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CE 5(3)﻿(h): repealed, on 30 March 2017, by section 25(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CE 5(3)﻿(i): repealed, on 30 March 2017, by section 25(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CE 5 list of defined terms *amount*: inserted, on 1 April 2015, by section 16(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 5 list of defined terms *employment*: inserted, on 1 April 2015, by section 16(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

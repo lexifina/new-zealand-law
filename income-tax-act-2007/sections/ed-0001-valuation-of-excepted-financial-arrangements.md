@@ -16,6 +16,10 @@
 
 - **(4)** For subsections (2) and (3), the amount is the value of the original share at cost, determined by applying this section to the share immediately before the share supplier’s disposal of the share under the relevant share-lending arrangement.
 
+### Valuation when disposal of shares acquired under taxable bonus issue
+
+- **(4B)** Despite subsection (1), a share that a person acquires under a taxable bonus issue is valued immediately before the person disposes of the share at an amount equal to the amount of the dividend derived by the person from the issue of the share, not including the amount of imputation credits attached to the dividend by the issuer of the share and withholding tax withheld by the issuer of the share.
+
 ### Cost-flow methods
 
 - **(5)** The person must use 1 of the following cost-flow methods to allocate costs:
@@ -112,6 +116,8 @@
 
 ## History
 
+- Section ED 1(4B) heading: inserted, on 30 March 2017 (applying for shares received under taxable bonus issues made on or after this date), by section 57(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section ED 1(4B): inserted, on 30 March 2017 (applying for shares received under taxable bonus issues made on or after this date), by section 57(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section ED 1(5B) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(5B): inserted (with effect on 1 January 2009), on 6 October 2009, pursuant to section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(5B)﻿(bb): inserted (with effect on 1 January 2009), on 7 September 2010, by section 28(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

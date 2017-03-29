@@ -70,7 +70,7 @@
 
   - **(b)** interest or a redemption payment derived from money lent outside New Zealand—
 
-    - **(i)** to a New Zealand resident, unless the money is used by them for the purposes of a business they carry on outside New Zealand through a fixed establishment outside New Zealand:
+    - **(i)** to a New Zealand resident, except to the extent to which the money is used by them for the purposes of a business they carry on outside New Zealand through a fixed establishment outside New Zealand and the interest or redemption payment is not apportioned to a New Zealand source under section YD 5(4):
 
     - **(ii)** to a non-resident, if the money is used by them for the purposes of a business they carry on in New Zealand through a fixed establishment in New Zealand:
 
@@ -117,6 +117,7 @@
 
 ## History
 
+- Section YD 4(11)﻿(b)﻿(i): replaced, on 30 March 2017, by section 294 (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YD 4(17B) heading: inserted, on 1 April 2008, by section 26(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YD 4(17B): inserted, on 1 April 2008, by section 26(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YD 4 list of defined terms *New Zealand partnership*: inserted, on 1 April 2008, by section 26(2) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

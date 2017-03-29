@@ -8,10 +8,15 @@ This subpart establishes and measures a person’s entitlement to a refund for a
 
 - **(c)** a Maori authority:
 
-- **(d)** a policyholder credit account (PCA) person:
+- **(d)**
 
 - **(e)** a qualifying company:
 
 - **(f)** certain unit trusts and group investment funds.
 
-*Defined in this Act: amount, company, foreign dividend, group investment fund, ICA company, Maori authority, pay, PCA person, qualifying company, unit trust*
+*Defined in this Act: amount, company, foreign dividend, group investment fund, ICA company, Maori authority, pay, qualifying company, unit trust*
+
+## History
+
+- Section RM 1(d): repealed, on 30 March 2017, by section 281(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RM 1 list of defined terms *PCA person*: repealed, on 30 March 2017, by section 281(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

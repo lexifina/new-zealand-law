@@ -22,13 +22,17 @@
 
     - **(ii)** the amount of child tax credit for the entitlement period calculated using the formula in section MZ 2 (Calculation of child tax credit), if the person is not entitled to the in-work tax credit for the entitlement period, and is entitled to the child tax credit for the entitlement period under section MZ 1 (Entitlement to child tax credit):
 
-  - **(c)** **parental tax credit** is the amount of parental tax credit for the entitlement period calculated using the formula in section MD 12:
+  - **(c)** *parental tax credit* is the total amount, for the entitlement period, of parental tax credit calculated using—
 
-  - **(d)** **credit abatement** is the total amount, for the entitlement period, of—
+    - **(i)** the formula in section MD 12; and
 
-    - **(i)** a family credit abatement calculated using the formula in section MD 13(2), and modified as necessary by section MD 2(3) and (4); and
+    - **(ii)** the formula in section MD 12B(2), if section MD 12B applies, and if the entitlement period includes the day described in section MD 12B(3)﻿(a)﻿(i) or (ii):
 
-    - **(ii)** a parental tax credit abatement calculated using the formula in section MD 16(2).
+  - **(d)** *credit abatement* is the total amount, for the entitlement period, of—
+
+    - **(i)** a family credit abatement calculated using the formula in section MD 13(2), and modified, if the item *parental tax credit* in paragraph (c) is greater than zero, by section MD 2(3) and (4); and
+
+    - **(ii)** an amount of parental tax credit abatement calculated using the formula in section MD 16(2), if section MD 16 applies, and if the entitlement period includes the day described in section MD 16(3)﻿(a)﻿(i) or (ii).
 
 ### Extra instalment
 
@@ -47,8 +51,8 @@
 - Section MD 1(3)﻿(b): amended, on 1 April 2008, by section 466(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 1(3)﻿(b)﻿(i): amended, on 1 April 2008, by section 466(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 1(3)﻿(b)﻿(ii): amended, on 1 April 2008, by section 466(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1(3)﻿(d): substituted, on 1 April 2008, by section 466(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1(3)﻿(d)﻿(i): replaced, on 1 April 2015 (applying for dependent children born on or after that date), by section 4(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 1(3)﻿(c): replaced (with effect on 1 April 2008), on 30 March 2017, by section 168(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section MD 1(3)﻿(d): replaced (with effect on 1 April 2015 and applying for dependent children born on or after that date), on 30 March 2017, by section 168(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section MD 1 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 466(7)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 1 list of defined terms *family support*: repealed, on 1 April 2008, by section 466(7)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 1 list of defined terms *family tax credit*: inserted, on 1 April 2008, by section 466(7)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

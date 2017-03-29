@@ -2,7 +2,7 @@
 
 ### What this section applies to
 
-- **(1)** This section applies to property transferred under section FC 1(1)﻿(a) (What this subpart does) either on a person’s death or on a distribution by an executor, administrator, or trustee of an estate, if—
+- **(1)** This section applies to property transferred under section FC 1(1)﻿(a) (Disposals to which this subpart applies) either on a person’s death or on a distribution by an executor, administrator, or trustee of an estate, if—
 
   - **(a)** the death or distribution occurred before 1 October 2005; and
 
@@ -27,3 +27,7 @@
 - **(4)** Despite subsection (3), if this Act, the Income Tax Act 2004, or Income Tax Act 1994, requires the use of a market value for an item of property, that value must be used in the return of income.
 
 *Defined in this Act: corresponding income year, exempt income, income, market value, New Zealand, property, resident in New Zealand, return of income, tax year, trustee*
+
+## History
+
+- Section FZ 6(1): amended, on 30 March 2017, by section 118 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

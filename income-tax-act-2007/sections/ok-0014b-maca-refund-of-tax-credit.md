@@ -7,9 +7,9 @@
   - **(a)** the amount of a transfer under section LA 6(2)﻿(d) (Remaining refundable credits:
     PAYE, RWT, and certain other items) to the extent to which the transfer does not lead to a refund of income tax:
 
-  - **(b)** the amount of a refund to the authority under section LA 6(2)﻿(e):
+  - **(b)** the amount of a refund to the authority under section LA 6(2)﻿(e).
 
-  - **(c)** an amount used under section LH 2(6) (Tax credits relating to expenditure on research and development) to pay an amount payable under an Inland Revenue Act to the extent to which the use does not lead to a refund of income tax.
+  - **(c)**
 
 ### Exclusion
 
@@ -26,12 +26,14 @@
 
   - **(a)** for a debit referred to in subsection (1)﻿(a), the day the amount is transferred:
 
-  - **(b)** for a debit referred to in subsection (1)﻿(b), the day the amount is refunded:
+  - **(b)** for a debit referred to in subsection (1)﻿(b), the day the amount is refunded.
 
-  - **(c)** for a debit referred to in subsection (1)﻿(c), the day the amount is applied.
+  - **(c)**
 
 *Defined in this Act: amount, FDPA company, Inland Revenue Acts, Maori authority, Maori authority debit, pay*
 
 ## History
 
 - Section OK 14B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 443(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OK 14B(1)﻿(c): repealed (with effect on 1 April 2009), on 30 March 2017, by section 224(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OK 14B(4)﻿(c): repealed (with effect on 1 April 2009), on 30 March 2017, by section 224(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

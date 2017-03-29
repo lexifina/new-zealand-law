@@ -12,7 +12,7 @@
 
 ### Reduction applying for consecutive tax years
 
-- **(2)** In relation to 2 tax years that are consecutive, the liability for further income tax at the end of the second tax year is reduced by the amount calculated using the formula—
+- **(2)** In relation to 2 tax years that are consecutive, the liability for further income tax at the end of the second tax year is reduced to the amount calculated using the formula—
 
 > debit balance at end of second year − first year adjustment.
 
@@ -22,11 +22,7 @@
 
   - **(a)** **debit balance at end of second year** is the amount of the debit balance in the company's imputation credit account at the end of the second tax year:
 
-  - **(b)** **first year adjustment** is the amount—
-
-    - **(i)** of the first year's debit balance in the company's imputation credit account less the credits made to the account during the second tax year; and
-
-    - **(ii)** that cannot be less than zero.
+  - **(b)** *first year adjustment* is the greater of zero and the amount by which the first year’s debit balance in the company’s imputation credit account exceeds the credits made to the account during the second tax year.
 
 ### Qualifying companies
 
@@ -52,6 +48,8 @@
 
 - Section OB 67(2) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to section 113(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section OB 67(2): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 113(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OB 67(2): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 206(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 67(2B) heading: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 113(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section OB 67(2B): inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 113(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OB 67(2B)﻿(b): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 206(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 67(5): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 113(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

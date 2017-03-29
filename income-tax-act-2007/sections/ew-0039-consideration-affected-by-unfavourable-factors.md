@@ -30,4 +30,14 @@
 
 - **(3)** The person is treated as having been paid the market value that the accrued entitlement had on the date of the disposal, as if the consideration had not been affected by a factor described in subsection (1)﻿(d).
 
-*Defined in this Act: accrued entitlement, associated person, business, consideration, financial arrangement, pay*
+### Consideration is market value: self remission
+
+- **(4)** The amount of self-remission for the financial arrangement is subtracted from the market value, under subsection (3), of the accrued entitlement on the date of the disposal.
+
+*Defined in this Act: accrued entitlement, associated person, business, consideration, financial arrangement, pay, self-remission*
+
+## History
+
+- Section EW 39(4) heading: inserted (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 30 March 2017, by section 74(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EW 39(4): inserted (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 30 March 2017, by section 74(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EW 39 list of defined terms *self-remission*: inserted (with effect on 1 April 2011), on 30 March 2017, by section 74(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

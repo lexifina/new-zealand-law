@@ -60,11 +60,46 @@
 
   - **(c)** in the case of shares issued on conversion of, or as consideration for the release of, a debt claim against the company, the amount of debt converted or released.
 
-### Subscriptions amount: non-taxable and exempt bonus issues
+### When subsection (6D) applies
+
+- **(6B)** Subsection (6D) applies for a company (the *calculation company*) for which the calculation in subsection (1) is being performed if—
+
+  - **(a)** section EW 46C(1)﻿(a) or (b) (Consideration when debt forgiven within economic group) applies to a creditor and debtor that are in the same wholly-owned group of companies as the calculation company; and
+
+  - **(b)** the creditor is a non-resident company; and
+
+  - **(c)** section EW 46C(3) does not apply; and
+
+  - **(d)** the calculation company is the debtor, or the calculation company holds, before section YC 4 (Look-through rule for corporate shareholders) is applied to the calculation company, voting interests or, if a market value exists for a company that is part of the wholly-owned group of companies, market value interests, in the debtor.
+
+### When subsection (6D) applies
+
+- **(6C)** Subsection (6D) also applies if section EW 46C(1)﻿(c) applies to a creditor or single creditor group under that section, and the company for which the calculation in subsection (1) is being performed (the *calculation company*)—
+
+  - **(a)** is the creditor’s debtor, to whom section EW 46C(1)﻿(c) applies:
+
+  - **(b)** has, before the application of section YC 4, either voting interests in the creditor’s debtor, to whom section EW 46C(1)﻿(c) applies, or market value interests in the creditor’s debtor, to whom section EW 46C(1)﻿(c) applies, if a market value circumstance exists for the debtor.
+
+### Subscriptions amount: debt forgiven within economic group
+
+- **(6D)** For the calculation company, the subscriptions amount is treated as including the amount of debt to which section EW 46C(5) applies for the creditor, for the class of shares that the creditor has the most voting interests for, or, if the creditor is the single creditor group under section EW 46C(1)﻿(c), for the class of shares for which a member has the most voting interests.
+  The maximum subscriptions amount included for an amount of debt for a calculation company is—
+
+  - **(a)** if the calculation company is the debtor, the amount of debt:
+
+  - **(b)** if the calculation company is not the debtor, the amount of debt multiplied by 1 of the following interests, determined before the application of section YC 4:
+
+    - **(i)** the calculation company’s voting interests in the creditor’s debtor; or
+
+    - **(ii)** the calculation company’s market value interest in the creditor’s debtor, if there is a market value circumstance.
+
+### Subscriptions amount: exclusions for bonus issues
 
 - **(7)** The subscriptions amount does not include—
 
-  - **(a)** an amount for a bonus issue if none of subsection (6)﻿(a), (ab), or (b) applies; or
+  - **(a)** an amount for a bonus issue if none of subsection (6)﻿(a), (ab), or (b) applies:
+
+  - **(ab)** an amount for an imputation credit attached to the dividend arising from a taxable bonus issue if subsection (6)﻿(b) applies:
 
   - **(b)** an amount for a taxable bonus issue made to a shareholder to whom the bonus issue was exempt income under section CW 9 (Dividend derived by company from overseas) or CW 10 (Dividend within New Zealand wholly-owned group), or under a corresponding repealed provision, except to the extent to which the taxable bonus issue is fully credited.
 
@@ -218,7 +253,7 @@
 
   - **(b)** the issue of shares was not in consideration for the acquisition, directly or indirectly, of shares in another company.
 
-*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, exempt income, FDP, FDP credit, FDP ratio, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, look-through company, Maori authority, New Zealand, non-attributing Australian CFC, on-market cancellation, pay, profit distribution plan, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income*
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, exempt income, FDP, FDP credit, FDP ratio, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, look-through company, market value circumstance, market value interest, Maori authority, New Zealand, non-attributing Australian CFC, non-resident company, on-market cancellation, pay, profit distribution plan, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income, voting interest*
 
 ## History
 
@@ -229,12 +264,25 @@
 - Section CD 43(2)﻿(d): added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 29(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43(6)﻿(ab): inserted (with effect on 1 October 2012), on 2 November 2012, by section 10(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43(6)﻿(b): amended (with effect on 1 October 2012), on 2 November 2012, by section 10(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CD 43(6B) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(6B): inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(6C) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(6C): inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(6D) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(6D): inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(1) (and see section 22(10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(7) heading: replaced, on 30 March 2017, by section 22(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(7)﻿(a): amended, on 30 March 2017, by section 22(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(7)﻿(a): amended (with effect on 1 October 2012), on 2 November 2012, by section 10(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CD 43(7)﻿(ab): inserted, on 30 March 2017, by section 22(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(8)﻿(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 20(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43(9)﻿(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 10(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 43(19) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 43(27)﻿(b): amended, on 1 April 2008, by section 316 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 43 list of defined terms *consideration*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 20(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 29(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CD 43 list of defined terms *market value circumstance*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43 list of defined terms *market value interest*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 20(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 43 list of defined terms *non-resident company*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms *profit distribution plan*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 10(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CD 43 list of defined terms *voting interest*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -6,13 +6,13 @@
 
   - **(a)** an imputation credit account:
 
-  - **(b)** an FDP account:
+  - **(b)** an FDP account.
 
   - **(c)**
 
   - **(d)**
 
-  - **(e)** a policyholder credit account.
+  - **(e)**
 
 ### Credits and debits due
 
@@ -27,13 +27,15 @@
 
 - **(4)** If the amalgamated company does not maintain a memorandum account referred to in subsection (1)﻿(b) and (e), the credit or debit is recorded in the imputation credit account of the amalgamated company. *See* sections OA 11 to OA 13.
 
-*Defined in this Act: amalgamated company, amalgamating company, FDP account, imputation credit, imputation credit account, imputation debit, memorandum account, policyholder credit account, resident’s restricted amalgamation*
+*Defined in this Act: amalgamated company, amalgamating company, FDP account, imputation credit, imputation credit account, imputation debit, memorandum account, resident’s restricted amalgamation*
 
 ## History
 
 - Section OA 10(1)﻿(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 87(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 10(1)﻿(d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 87(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 10(1)﻿(e): repealed, on 30 March 2017, by section 181(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 10(3): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 87(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 10(4): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 87(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 10 list of defined terms *branch equivalent tax account*: repealed, on 1 July 2012, by section 87(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 10 list of defined terms *CTR account*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 87(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 10 list of defined terms *policyholder credit account*: repealed, on 30 March 2017, by section 181(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

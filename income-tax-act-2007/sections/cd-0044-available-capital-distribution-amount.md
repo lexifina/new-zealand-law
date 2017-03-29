@@ -79,10 +79,21 @@
 
   - **(b)** the amalgamating company’s capital gain amount was available for distribution at the time and was not distributed to anyone other than the amalgamated company.
 
-### Capital losses amount: when capital losses arise
+### Capital gain amount: consideration when debt forgiven within economic group
 
-- **(9)** For the purposes of this section, a company incurs a capital loss if it disposes of capital property for an amount of consideration less than the cost of the property to the company.
-  The capital loss amount is the deficit.
+- **(8B)** The amount of a debt to which section EW 46C (Consideration when debt forgiven within economic group) applies does not give rise to a capital gain amount if section CD 43(6D) does not apply to it.
+
+### When capital losses arise
+
+- **(9)** For the purposes of this section, a company incurs a capital loss if it disposes of capital property for an amount of consideration that is less than—
+
+  - **(a)** the adjusted tax value of the property at the date of disposal, if the property is an item of depreciable property; or
+
+  - **(b)** the cost of the property to the company at the date of disposal, if the property is not an item of depreciable property.
+
+### Capital loss amount
+
+- **(9BA)** The capital loss amount for a disposal referred to in subsection (9) is equal to the deficit referred to in that subsection for the disposal.
 
 ### Capital losses amount: herd scheme
 
@@ -96,20 +107,39 @@
 
   - **(b)** the amount of the **capital property distributed** item, minus the amount of the **cost** item, in the formula.
 
-### Associated persons transactions
+### Company common interest transactions
 
-- **(10B)** No capital gain amount is derived or capital loss amount incurred by a company after 31 March 2010 on disposing of property under an arrangement with an associated person.
-  This subsection is overridden by subsection (10C).
+- **(10B)** An amount derived or incurred by a company (*company A*) on disposing of property (the *property*) to another company (*company B*) is not a capital gain amount or a capital loss amount if—
 
-### Close company liquidations
+  - **(a)** at the time of the disposal, a group of persons holds, for companies A and B,—
 
-- **(10C)** Subsection (10B) does not apply if—
+    - **(i)** common voting interests that add up to at least 85%; and
 
-  - **(a)** the company is a close company; and
+    - **(ii)** if a market value circumstance exists for company A or company B, common market value interests that add up to at least 85%; and
 
-  - **(b)** the associated person is not a company; and
+  - **(b)** on the liquidation of company A, the aggregate total given by applying the formula in subsection (10C) for all companies that own part of the property (*owning companies*) is 85% or more.
 
-  - **(c)** the disposal is on the liquidation of the company.
+### Formula
+
+- **(10C)** For the purposes of subsection (10B)﻿(b), for an owning company, the formula is—
+
+> commonality interest × ownership interest.
+
+### Definition of items in formula
+
+- **(10D)** In the formula in subsection (10C),—
+
+  - **(a)** *commonality interest* is, if the owning company is company A, 100%, or, if the owning company is not company A, the percentage of common holding by a group of persons, for the owning company and company A, of—
+
+    - **(i)** common voting interests; or
+
+    - **(ii)** if a market value circumstance exists for the owning company or company A, common market value interests, if they are greater than the common voting interests:
+
+  - **(b)** *ownership interest* is the percentage ownership of the property, by market value, for the owning company.
+
+### Relationship between subsections
+
+- **(10E)** Subsection (10B) is overridden by subsection (7)﻿(c).
 
 ### Related person transactions
 
@@ -137,7 +167,7 @@
 
 ### Relationship with section CZ 9B
 
-- **(14B)** For capital gain amounts derived or capital loss amounts incurred between 1 April 1988 and 31 March 2010, *see* section CZ 9B (Available capital distribution amount: 1988 to 2010).
+- **(14B)**
 
 ### Meaning of related person
 
@@ -155,29 +185,46 @@
 
 - **(18)** In this section, **capital property** means property of the company that is not revenue account property.
 
-*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, assessable income, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, dividend, income, liquidation, non-taxable bonus issue, ordering rule, pay, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee*
+*Defined in this Act: adjusted tax value, amalgamated company, amalgamating company, amalgamation, amount, assessable income, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, depreciable property, dividend, group of persons, income, liquidation, market value circumstance, market value interest, non-taxable bonus issue, ordering rule, pay, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee, voting interest*
 
 ## History
 
 - Section CD 44(7)﻿(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 4(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CD 44(7)﻿(db): inserted (with effect on 28 March 2012), on 24 February 2016, by section 75(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 44(8B) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by section 23(1) (and see section 23(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(8B): inserted (with effect on 1 April 2008), on 30 March 2017, by section 23(1) (and see section 23(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(9) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 23(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(9): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 23(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(9BA) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 23(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(9BA): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 23(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(9B) heading: inserted (with effect on 28 March 2012), on 24 February 2016, by section 75(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 44(9B): inserted (with effect on 28 March 2012), on 24 February 2016, by section 75(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section CD 44(10B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 44(10B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 44(10C) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 44(10C): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(10B) heading: replaced, on 30 March 2017, by section 23(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(10B): amended (with effect on 1 April 2010), on 30 March 2017, by section 23(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(10B): replaced, on 30 March 2017, by section 23(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(10C) heading: replaced, on 30 March 2017, by section 23(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(10C): replaced, on 30 March 2017, by section 23(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(10D) heading: inserted, on 30 March 2017, by section 23(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(10D): inserted, on 30 March 2017, by section 23(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(10E) heading: inserted, on 30 March 2017, by section 23(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(10E): inserted, on 30 March 2017, by section 23(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(11) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to section 21(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(11): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(12) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to section 21(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(12): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 44(14B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 44(14B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(14B) heading: repealed, on 30 March 2017 (applying for the 2008–09 and later income years), pursuant to section 23(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(14B): repealed, on 30 March 2017 (applying for the 2008–09 and later income years), by section 23(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(15) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(15): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(16) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(16): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(17) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(17): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44 list of defined terms *adjusted tax value*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 23(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44 list of defined terms *assessable income*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 4(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CD 44 list of defined terms *depreciable property*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 23(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44 list of defined terms *group of persons*: inserted, on 30 March 2017, by section 23(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44 list of defined terms *market value circumstance*: inserted, on 30 March 2017, by section 23(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44 list of defined terms *market value interest*: inserted, on 30 March 2017, by section 23(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44 list of defined terms *related person*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44 list of defined terms *voting interest*: inserted, on 30 March 2017, by section 23(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

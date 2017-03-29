@@ -1,10 +1,11 @@
 # Section LJ 3: Meaning of foreign income tax
 
-For the purposes of this Part, **foreign income tax** means an amount of income tax of a foreign country or territory.
+For the purposes of this Part, **foreign income tax** means—
 
-*Defined in this Act: amount, income tax*
+- **(a)** an amount of a tax of another country meeting the requirements of section YA 2(5) (Meaning of income tax varied):
+
+- **(b)** in relation to a double tax agreement providing relief from tax or double taxation, an amount of tax to which the double tax agreement applies.
 
 ## History
 
-- Section LJ 3: substituted (with effect on 1 April 2008), on 6 October 2009, by section 337 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LJ 3: amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 132(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section LJ 3: replaced, on 30 March 2017, by section 160 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

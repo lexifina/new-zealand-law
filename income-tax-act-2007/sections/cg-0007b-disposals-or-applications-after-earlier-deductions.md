@@ -16,7 +16,7 @@
 
   - **(a)** subsection (3), if the application property is disposed of for consideration, in the income year of the disposal; or
 
-  - **(b)** subsection (4), if the application property is used in the lodging of a patent application with a complete specification or a design registration application, or in obtaining the grant of a resource consent or plant variety rights, in the income year of the lodgment or grant.
+  - **(b)** subsection (4), if the application property is used in the lodging of a patent application with a complete specification or a design registration application, or in obtaining the grant of a resource consent or plant variety rights, in the income year of the lodgement or grant.
 
 ### Lesser of total deductions and consideration from disposal
 

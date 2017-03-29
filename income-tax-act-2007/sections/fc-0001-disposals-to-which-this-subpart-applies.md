@@ -2,7 +2,7 @@
 
 ### Types of distributions and gifts
 
-- **(1)** This subpart provides a value for property that is disposed of under the following transactions:
+- **(1)** This subpart provides a value for property that is disposed of under the transactions referred to in section FC 10 and under transactions that are—
 
   - **(a)** the transfer of a person’s estate to an executor or administrator on the death of the person:
 
@@ -47,6 +47,7 @@
 ## History
 
 - Section FC 1 heading: replaced (with effect on 1 April 2008), on 24 February 2016, by section 166(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FC 1(1): amended, on 30 March 2017, by section 98 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FC 1(1)﻿(c): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 166(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FC 1(2) *property*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 63(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FC 1 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 63(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

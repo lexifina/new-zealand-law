@@ -13,6 +13,8 @@
 
   - **(b)** a dividend that is the subject of an election by a co-operative company under sections OB 78 to OB 80:
 
+  - **(bb)** an amount treated as a dividend under section CB 32C (Dividend income for first year of look-through company):
+
   - **(c)** a dividend paid when the company is not an ICA company.
 
 ### Benchmark dividend
@@ -51,6 +53,7 @@
 
 ## History
 
+- Section OB 61(2)﻿(bb): inserted, on 30 March 2017, by section 205 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 61(4): amended, on 1 October 2010, by section 12 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OB 61(7) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 397(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 61(7): repealed (with effect on 1 April 2008), on 6 October 2009, by section 397(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -6,9 +6,11 @@
 
 ### Credit
 
-- **(2)** The consolidated imputation group has an imputation credit for an amount that equals the amount of the debit referred to in subsection (1), and either—
+- **(2)** The consolidated imputation group has an imputation credit for an amount that equals the amount of the debit referred to in subsection (1), and—
 
-  - **(a)** another debit arises under section OP 32 for a refund or transfer of the deposit on a debit date that is after the debit date for the debit for loss of shareholder continuity; or
+  - **(a)** another debit arises under section OP 32 for a refund of the deposit on a debit date that is after the debit date for the debit for loss of shareholder continuity; or
+
+  - **(ab)** another debit arises under section OP 33 for a transfer to another person of the entitlement to the amount of the deposit on a debit date after the debit date for the debit for the loss of shareholder continuity; or
 
   - **(b)** the deposit is taken into account under sections RP 19 and RP 20 (which relate to transfers from tax pooling accounts) in determining the balance of the company’s tax account with the Commissioner after the debit date for the debit for loss of shareholder continuity.
 
@@ -22,7 +24,9 @@
 
   - **(c)** the imputation credit in subsection (2) is referred to in table O19: imputation credits of consolidated imputation groups, row 18 (elimination of double debit):
 
-  - **(d)** the imputation debit in subsection (2)﻿(a) is referred to in table O20: imputation debits of consolidated imputation groups, row 6 (refund from tax pooling account).
+  - **(d)** the imputation debit in subsection (2)﻿(a) is referred to in table O20: imputation debits of consolidated imputation groups, row 6 (refund from tax pooling account):
+
+  - **(e)** the imputation debit in subsection (2)﻿(ab) is referred to in table O20: imputation debits of consolidated imputation group, row 7 (transfer to another taxpayer of funds in tax pooling account).
 
 ### Credit date
 
@@ -30,6 +34,16 @@
 
   - **(a)** the deposit is refunded; or
 
+  - **(ab)** the entitlement is transferred; or
+
   - **(b)** a credit arises in the company’s tax account with the Commissioner.
 
 *Defined in this Act: amount, Commissioner, company, consolidated imputation group, deposit, imputation credit, imputation credit account, imputation debit, shareholder, tax account with the Commissioner*
+
+## History
+
+- Section OP 23(2): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 234(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 23(2)﻿(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 234(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 23(2)﻿(ab): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 234(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 23(3)﻿(e): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 234(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 23(4)﻿(ab): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 234(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

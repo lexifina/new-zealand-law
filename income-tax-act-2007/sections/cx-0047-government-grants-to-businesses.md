@@ -36,7 +36,7 @@
 
 - **(4)** A person may choose that this section not apply to a payment under a grant to the extent to which—
 
-  - **(a)** the grant is made to the person for the person's business as a technology development grant or under a technology transfer voucher; and
+  - **(a)** the grant is made to the person for the person's business as a research and development growth grant; and
 
   - **(b)** the payment is withheld until the conditions of the grant are satisfied; and
 
@@ -58,4 +58,5 @@
 - Section CX 47(3): substituted (with effect on 1 October 2009), on 6 October 2009, by section 56(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CX 47(4) heading: added (with effect on 1 October 2010), on 21 December 2010, by section 35(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CX 47(4): added (with effect on 1 October 2010), on 21 December 2010, by section 35(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CX 47(4)﻿(a): amended, on 30 March 2017, by section 39 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CX 47 list of defined terms *large budget screen production grant*: repealed (with effect on 1 October 2009), on 6 October 2009, by section 52(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

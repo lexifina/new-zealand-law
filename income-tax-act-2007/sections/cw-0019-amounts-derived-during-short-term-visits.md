@@ -6,7 +6,7 @@
 
   - **(a)** the visit is for 92 or fewer days, counting the days of arrival and departure as a whole day each; and
 
-  - **(b)** the total number of days on which the person is present in New Zealand in the tax year is 92 or fewer; and
+  - **(b)** the person is present in New Zealand for 92 days or fewer in total in each 12-month period that includes the period of the visit; and
 
   - **(c)** the services are performed for or on behalf of a person who is not resident in New Zealand; and
 
@@ -25,3 +25,7 @@
   - **(b)** athletes, boxers, wrestlers, and other professional sportspersons.
 
 *Defined in this Act: amount, exempt income, income, income tax, New Zealand, non-resident, public entertainer, resident in New Zealand, tax year*
+
+## History
+
+- Section CW 19(1)﻿(b): replaced, on 30 March 2017 (applying for a person for a visit beginning on or after 1 April 2017), by section 34(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

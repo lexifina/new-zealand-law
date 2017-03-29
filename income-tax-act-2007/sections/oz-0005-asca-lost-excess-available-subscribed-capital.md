@@ -60,10 +60,12 @@
 
   - **(b)** a calculation under this section must be undertaken in a manner consistent with the preparation of financial statements and unit pricing calculations, based on an orderly realisation of assets in the ordinary course of business and demonstrable market valuations.
 
-*Defined in this Act: amount, available subscribed capital, business, category A income, company, dividend, exempt income, financial statements, foreign tax, group investment fund, imputation credit, imputation credit account, imputation ratio, liquidation, pay, public unit trust, share, shareholder, slice rule*
+*Defined in this Act: amount, available subscribed capital, business, category A income, company, dividend, exempt income, financial statements, group investment fund, imputation credit, imputation credit account, imputation ratio, liquidation, pay, public unit trust, share, shareholder, slice rule, tax credit*
 
 ## History
 
 - Section OZ 5(1)﻿(d): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 121(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section OZ 5(6)﻿(a): substituted (with effect on 30 June 2009), on 6 October 2009, by section 485(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OZ 5 list of defined terms *foreign tax*: repealed, on 30 March 2017, by section 248(a) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 5 list of defined terms *tax credit*: inserted, on 30 March 2017, by section 248(b) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 5 compare note: amended (with effect on 1 April 2008), on 29 August 2011, by section 121(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -2,11 +2,11 @@
 
 ### Reserves
 
-- **(1)** Sections EY 24 to EY 27 apply to calculate a life insurer's reserving amounts for life insurance policies, other than annuities, that have a life risk component and that are not profit participation policies.
+- **(1)** This section and sections EY 24 to EY 27 apply to calculate, a life insurer's reserving amounts for life insurance policies, other than annuities, that have a life risk component and that are not profit participation policies.
 
 ### Actuarial determination
 
-- **(2)** All reserving amounts must be actuarially determined, for each class of policies.
+- **(2)** All reserving amounts must be actuarially determined, for each class of policies that includes life insurance policies to which this section applies.
 
 ### Positive and negative amounts: shareholder base income or shareholder base allowable deduction
 
@@ -15,7 +15,7 @@
 
 ### Which reserve can be used when?
 
-- **(4)** For an income year, for a relevant class of policies, a life insurer has a reserving amount described in—
+- **(4)** For an income year and a class of policies, a life insurer has a reserving amount described in—
 
   - **(a)** section EY 24, for outstanding claims reserves (the *outstanding claims reserving amount*):
 
@@ -32,14 +32,24 @@
 
 ### Meaning of PSR period
 
-- **(6)** **PSR period** means, for a policy in the relevant class of policies, a period beginning, continuing or ending in the income year for which—
+- **(6)** **PSR period** means, for an income year and a policy in a class of policies, a period—
 
-  - **(a)** premiums payable are level or substantially level, and the period is 1 or more years; or
+  - **(a)** that is a year or more in length; and
 
-  - **(b)** there is a material mismatch between the incidence of life risk components and the timing of premiums payable, and the period is 1 or more years.
+  - **(b)** that is the income year or is a period that begins, continues, or ends in the income year and begins or ends in another income year, and
+
+  - **(c)** for which—
+
+    - **(i)** the amounts of the life risk components of premiums payable in the period are level or substantially level:
+
+    - **(ii)** there is a material mismatch between the timing of life risk and the timing of the life risk component of premiums payable in the period.
 
 *Defined in this Act: actuarially determined, amount, class of policies, deduction, income year, life insurance policy, life insurer, life risk, life risk component, premium, profit participation policy, PSR period, shareholder base allowable deduction, shareholder base income*
 
 ## History
 
 - Section EY 23: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 23(1): amended, on 30 March 2017 (applying for income years beginning after this date), by section 87(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 23(2): amended, on 30 March 2017, by section 87(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 23(4): amended, on 30 March 2017, by section 87(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 23(6): replaced, on 30 March 2017, by section 87(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

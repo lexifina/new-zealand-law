@@ -24,11 +24,12 @@
 
 ### Relationship with other provisions in this subpart
 
-- **(5)** Sections IA 5, IA 8, and IA 10 override this section.
+- **(5)** Sections IA 3B, IA 5, IA 8, and IA 10 override this section.
 
 *Defined in this Act: amount, company, corresponding income year, FDP, foreign dividend, loss balance, net income, non-complying trust, pay, shortfall penalty, tax loss, tax year, taxable distribution*
 
 ## History
 
 - Section IA 3(5) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by section 55(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 3(5): amended, on 30 March 2017, by section 147(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 3(5): amended (with effect on 1 April 2008), on 7 December 2009, by section 55(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

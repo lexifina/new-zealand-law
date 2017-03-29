@@ -12,11 +12,11 @@
 
 - **(2)** The company is 1 to which all of the following apply:
 
-  - **(a)** the company is or was recently part of a wholly-owned group of companies (the **former group**); and
+  - **(a)** the company stops being part of a group of companies (the *former group*) and becomes part of a wholly-owned group of companies (the *new group*); and
 
-  - **(b)** the company has or will soon join a different wholly-owned group of companies (the **new group**); and
+  - **(b)** if the former group is a wholly-owned group of companies, the loss balance carried forward from the previous tax year for companies in the former group is more than $1,000,000; and
 
-  - **(c)** the former group has a loss balance carried forward from an earlier tax year of more than $1,000,000 for the tax year before the income year corresponding to the tax year in which the company changes groups.
+  - **(c)** if the former group is not a wholly-owned group of companies, company A has transferred imputation credits under section OB 83 to a company in the former group.
 
 ### First liability
 
@@ -67,11 +67,12 @@
 
 - **(9)** For a liability under subsections (3) and (5), the company or another company in the new group may choose to satisfy the liability by applying an excess tax payment in discharging it.
 
-*Defined in this Act: amount, Commissioner, company, excess tax payment, ICA company, imputation additional tax, imputation credit account, imputation debit, income tax liability, income year, pay, provisional tax, tax loss, tax pooling account, tax year, wholly-owned group of companies*
+*Defined in this Act: amount, Commissioner, company, excess tax payment, group of companies, ICA company, imputation additional tax, imputation credit, imputation credit account, imputation debit, income tax liability, income year, loss balance, pay, provisional tax, tax loss, tax pooling account, tax year, wholly-owned group of companies*
 
 ## History
 
 - Section OB 72(1)﻿(a): amended (with effect on 1 March 2010), on 7 September 2010, by section 101(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(2): replaced (with effect on 1 October 2016), on 30 March 2017, by section 208(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 72(5): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72(5B) heading: inserted (with effect on 1 March 2010), on 7 September 2010, by section 101(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72(5B): inserted (with effect on 1 March 2010), on 7 September 2010, by section 101(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -79,3 +80,6 @@
 - Section OB 72(6)﻿(a)﻿(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 81 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section OB 72(6)﻿(b): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72(6)﻿(c): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72 list of defined terms *group of companies*: inserted (with effect on 1 October 2016), on 30 March 2017, by section 208(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 72 list of defined terms *imputation credit*: inserted (with effect on 1 October 2016), on 30 March 2017, by section 208(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 72 list of defined terms *loss balance*: inserted (with effect on 1 October 2016), on 30 March 2017, by section 208(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -10,7 +10,11 @@
 
 ### Release of debt
 
-- **(2)** A company provides money’s worth to a person if the person is released from an obligation to pay money to the company, either by agreement or by operation of law.
+- **(2)** A company (the *creditor*) provides money’s worth to a person (the *debtor*) if the debtor is released from an obligation to pay money to the creditor, either by agreement or by operation of law, except to the extent to which—
+
+  - **(a)** the obligation the debtor is released from is an amount of debt to which section EW 46C(3) (Consideration when debt forgiven within economic group) applies; and
+
+  - **(b)** at the time the debtor is released, the debtor is a company that is a member of the same wholly-owned group as the creditor, and the debtor is described in section EW 46C(1)﻿(a) or (b).
 
 ### When shares are cancelled
 
@@ -24,12 +28,14 @@
 
 - **(4)** Subsection (3) does not apply to the provision of services by a company that is a close company, if the provision is the benefit of expenditure of the company.
 
-*Defined in this Act: arrangement, close company, company, market value, pay, services, share, shareholder, transfer of value*
+*Defined in this Act: arrangement, close company, company, market value, pay, services, share, shareholder, transfer of value, wholly-owned group of companies*
 
 ## History
 
+- Section CD 5(2): replaced (with effect on 1 April 2008), on 30 March 2017, by section 16(1) (and see section 16(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 5(2B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 12(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 12(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5 list of defined terms *market value*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 12(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5 list of defined terms *share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 12(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5 list of defined terms *shareholder*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 12(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 5 list of defined terms *wholly-owned group of companies*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 16(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

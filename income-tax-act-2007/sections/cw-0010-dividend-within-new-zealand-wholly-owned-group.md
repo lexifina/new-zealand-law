@@ -28,7 +28,7 @@
 
 ### Exclusion: debt release dividends
 
-- **(4)** The dividend must not be the release of an obligation to repay an amount lent, treated as a dividend under section CD 5(2) (What is a transfer of value?).
+- **(4)**
 
 ### Exclusion: certain friendly society dividends
 
@@ -45,3 +45,5 @@
 - Section CW 10(1)﻿(e): amended, on 29 August 2011, by section 8(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CW 10(2) heading: repealed, on 29 August 2011, pursuant to section 8(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CW 10(2): repealed, on 29 August 2011, by section 8(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CW 10(4) heading: repealed (with effect on 1 April 2015), on 30 March 2017, pursuant to section 31 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CW 10(4): repealed (with effect on 1 April 2015), on 30 March 2017, by section 31 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

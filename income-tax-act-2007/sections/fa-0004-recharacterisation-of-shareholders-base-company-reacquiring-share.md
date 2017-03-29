@@ -14,7 +14,7 @@
 
   - **(a)** the shareholder is not regarded as having disposed of the cancelled share, except for the purpose of determining whether they have derived a dividend; and
 
-  - **(b)** the amount is added to the cost of the shareholder’s remaining shares of the same class under subsection (6).
+  - **(b)** the cost to the shareholder of the cancelled share is added to the cost of the shareholder’s remaining shares of the same class under subsection (6).
 
 ### Below market value of shares
 
@@ -57,3 +57,4 @@
 ## History
 
 - Section FA 4 heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FA 4(2)﻿(b): amended (with effect on 1 April 2008), on 30 March 2017, by section 94(1) (and see section 94(2)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

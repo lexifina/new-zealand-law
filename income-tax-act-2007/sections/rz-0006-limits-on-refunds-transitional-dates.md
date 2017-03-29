@@ -10,6 +10,12 @@
 
 ### PCA persons
 
-- **(3)** If a policyholder credit account (PCA) person has a refund of income tax, and an amount paid in excess is dealt with under section RM 31(2)﻿(c) (Treatment of amounts not refunded), the amount may be used only for a tax year commencing after the 1990–91 tax year, whether that is before or after the year of that entitlement.
+- **(3)**
 
-*Defined in this Act: amount, ICA company, income tax, Maori authority, PCA person, tax year*
+*Defined in this Act: amount, ICA company, income tax, Maori authority, tax year*
+
+## History
+
+- Section RZ 6(3) heading: repealed, on 30 March 2017, pursuant to section 286(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RZ 6(3): repealed, on 30 March 2017, by section 286(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RZ 6 list of defined terms *PCA person*: repealed, on 30 March 2017, by section 286(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

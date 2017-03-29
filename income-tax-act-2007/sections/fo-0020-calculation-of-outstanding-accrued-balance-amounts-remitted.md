@@ -2,7 +2,7 @@
 
 ### Formula
 
-- **(1)** In section FO 18(3), the outstanding accrued balance is calculated using the formula—
+- **(1)** In section FO 18(7), the outstanding accrued balance is calculated using the formula—
 
 > consideration + prior income + income accrued in year − expenditure accrued in year − consideration paid.
 
@@ -25,3 +25,7 @@
   - **(e)** **consideration paid** is the consideration paid to the party under the financial arrangement before the date of the amalgamation.
 
 *Defined in this Act: amalgamation, consideration, financial arrangement, income, income year, spreading method*
+
+## History
+
+- Section FO 20(1): amended, on 30 March 2017, by section 116 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

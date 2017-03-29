@@ -20,7 +20,7 @@
 
   - **(b)** if section EE 58 does not apply for the amalgamating company and the item, the lesser of—
 
-    - **(i)** the value given under section FO 11 or FO 15, as applicable; and
+    - **(i)** the value given under section FO 11 or FO 16 (Amortising property), as applicable; and
 
     - **(ii)** the cost of the item to the amalgamating company.
 
@@ -45,3 +45,7 @@
 - **(5)** Subsection (4) does not apply to an item of fixed life intangible property whose rate is set in section EE 33.
 
 *Defined in this Act: acquire, amalgamated company, amalgamating company, amalgamation, amount, annual rate, assessable income, business, Commissioner, depreciable intangible property, depreciation loss, depreciation method, fixed life intangible property, income, income year, property, resident’s restricted amalgamation*
+
+## History
+
+- Section EE 41(2)﻿(b)﻿(i): amended, on 30 March 2017, by section 60 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

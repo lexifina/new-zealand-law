@@ -10,7 +10,11 @@
 
   - **(a)** is salary or wages, an extra pay, a dividend, or interest; and
 
-  - **(b)** is payable to the employee without any amount of tax withheld under the PAYE rules, the RWT rules, or the NRWT rules; and
+  - **(b)** the amount payable by the company is—
+
+    - **(i)** payable without any amount of tax being withheld and paid under the PAYE rules, the RWT rules, or the NRWT rules:
+
+    - **(ii)** a fully-imputed dividend; and
 
   - **(c)** is income of the employee in the tax year in which it is applied to repay the loan, or in an earlier income year.
 
@@ -26,12 +30,13 @@
 
 - **(4)** The employee may treat the amount as derived in the earlier income year, but must notify the Commissioner of their decision within the time allowed to the employer for providing a return of income for the income year, or a longer time if the Commissioner allows.
 
-*Defined in this Act: amount, amount of tax, Commissioner, dividend, employee, employer, employment-related loan, extra pay, income, income year, interest, notify, NRWT rules, pay, PAYE rules, return of income, RWT rules, salary or wages, tax year*
+*Defined in this Act: amount, amount of tax, Commissioner, dividend, employee, employer, employment-related loan, extra pay, fully-imputed dividend, income, income year, interest, notify, NRWT rules, pay, PAYE rules, return of income, RWT rules, salary or wages, tax year*
 
 ## History
 
-- Section RD 36(2)﻿(b): substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 128(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RD 36(2)﻿(b): replaced (with effect on 1 April 2008), on 30 March 2017, by section 264(1) (and see section 264(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RD 36 list of defined terms *amount of tax*: inserted (with effect on 1 April 2008), on 21 December 2010, by section 128(2)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RD 36 list of defined terms *fully-imputed dividend*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 264(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RD 36 list of defined terms *non-resident passive income*: amended (with effect on 1 April 2008), on 21 December 2010, by section 128(2)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 36 list of defined terms *NRWT rules*: inserted (with effect on 1 April 2008), on 21 December 2010, by section 128(2)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 36 list of defined terms *resident passive income*: amended (with effect on 1 April 2008), on 21 December 2010, by section 128(2)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

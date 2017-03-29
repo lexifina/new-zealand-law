@@ -22,9 +22,9 @@
 
   - **(c)** is derived from—
 
-    - **(i)** a council-controlled organisation, other than a council-controlled organisation operating a hospital as a charitable activity on behalf of the local authority; or
+    - **(i)** a council-controlled organisation linked by ownership or control to the local authority, other than a council-controlled organisation operating a hospital as a charitable activity on behalf of the local authority; or
 
-    - **(ii)** an organisation that is a port company, a subsidiary of a port company, or an energy company and that would be a council-controlled organisation in the absence of section 6(4) of the Local Government Act 2002.
+    - **(ii)** an organisation linked by ownership or control to the local authority that is a port company, a subsidiary of a port company, or an energy company and that would be a council-controlled organisation in the absence of section 6(4) of the Local Government Act 2002.
 
 ### Exclusion: local authority as port operator
 
@@ -36,3 +36,5 @@
 
 - Section CW 39(3): amended, on 30 June 2014, by section 29 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 39(4)﻿(c)﻿(i): substituted, on 1 April 2008, by section 330 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 39(4)﻿(c)﻿(i): amended, on 30 March 2017, by section 35(a) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CW 39(4)﻿(c)﻿(ii): amended, on 30 March 2017, by section 35(b) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -10,9 +10,9 @@
 
   - **(a)** set out in any of sections OA 7, OB 4 to OB 29, and OP 7 to OP 27:
 
-  - **(b)** described in a row of table O1: imputation credits or table O19: imputation credits of consolidated imputation groups:
+  - **(b)** described in a row of table O1: imputation credits or table O19: imputation credits of consolidated imputation groups.
 
-  - **(c)** credited under section OZ 18 (Credit-back of PCA balance).
+  - **(c)**
 
 ### FDP credits
 
@@ -58,12 +58,12 @@
   - **(b)** described in a row of table O17:
     Maori authority credits.
 
-*Defined in this Act: amount, ASC credit, BETA person, branch equivalent tax credit, consolidated FDP group, consolidated group, consolidated imputation group, FDP credit, imputation credit, Maori authority credit, memorandum account, PCA company, PCA person*
+*Defined in this Act: amount, ASC credit, BETA person, branch equivalent tax credit, consolidated FDP group, consolidated group, consolidated imputation group, FDP credit, imputation credit, Maori authority credit, memorandum account*
 
 ## History
 
-- Section OA 5(2)﻿(b): amended, on 1 July 2010, by section 373(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OA 5(2)﻿(c): added, on 1 July 2010, by section 373(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 5(2)﻿(b): amended, on 30 March 2017, by section 177(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OA 5(2)﻿(c): repealed, on 30 March 2017, by section 177(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 5(4) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 82(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5(4): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 82(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5(5): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 82(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -72,4 +72,6 @@
 - Section OA 5 list of defined terms *BETA company*: repealed, on 1 July 2012, by section 82(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5 list of defined terms *consolidated BETA group*: repealed, on 1 July 2012, by section 82(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5 list of defined terms *CTR credit*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 82(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 5 list of defined terms *PCA company*: repealed, on 30 March 2017, by section 177(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OA 5 list of defined terms *PCA person*: repealed, on 30 March 2017, by section 177(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 5 list of defined terms *policyholder credit*: repealed, on 1 July 2010, by section 373(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

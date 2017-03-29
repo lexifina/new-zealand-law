@@ -42,7 +42,7 @@
 
     - **(xiv)** the annuity or pension exemption in section EX 43 (Non-resident’s pension or annuity exception):
 
-    - **(xv)** an exemption given by sections EX 50, EX 18A(2)﻿(b)﻿(i), and EX 21B (which relate to the attributable FIF income method and FIFs corresponding to non-attributing active CFCs); and
+    - **(xv)** an exemption for a non-attributing active FIF given by sections EX 50, EX 18A(2)﻿(b)﻿(i), and EX 21B (which relate to the attributable FIF income method and FIFs corresponding to non-attributing active CFCs); and
 
   - **(d)** if the person is a natural person and not acting as a trustee,—
 
@@ -104,7 +104,7 @@
 
   - **(d)** the settlor of the trust is the Accident Compensation Corporation.
 
-*Defined in this Act: accounting period, amount, associated person, attributable FIF income method, attributing interest, calculation method, CFC, FIF, FIF income, foreign company, foreign superannuation scheme, grey list, grey list company, income, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing Australian CFC, non-resident, relative, settlor, shareholder, transitional resident, trustee, unit trust*
+*Defined in this Act: accounting period, amount, associated person, attributable FIF income method, attributing interest, calculation method, CFC, FIF, FIF income, foreign company, foreign superannuation scheme, grey list, grey list company, income, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing active FIF, non-attributing Australian CFC, non-resident, relative, settlor, shareholder, transitional resident, trustee, unit trust*
 
 ## History
 
@@ -114,6 +114,7 @@
 - Section CQ 5(1)﻿(c)﻿(xiv): amended, on 24 February 2016, by section 82(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CQ 5(1)﻿(c)﻿(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 8(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5(1)﻿(c)﻿(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 8(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CQ 5(1)﻿(c)﻿(xv): amended (with effect on 1 July 2011), on 30 March 2017, by section 29(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CQ 5(1)﻿(d): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 8(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5(1)﻿(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 8(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5(1B) heading: inserted, on 1 April 2008, by section 322(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -126,5 +127,6 @@
 - Section CQ 5 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 8(5)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 8(5)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5 list of defined terms *loss*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 8(5)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CQ 5 list of defined terms *non-attributing active FIF*: inserted (with effect on 1 July 2011), on 30 March 2017, by section 29(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CQ 5 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 30(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 5 list of defined terms *settlor*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

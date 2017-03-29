@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person (the **exiting partner**) disposes of some or all of their partner’s interests (the **current interests**) in a partnership, if the amount calculated using the following formula is less than zero:
+- **(1)** This section applies when a person disposes of some or all of their partner’s interests (the **current interests**) in a partnership, if the amount calculated using the following formula is less than zero:
 
 > disposal payment + previous payments− (gross tax value − liabilities) − $50,000.
 
@@ -47,13 +47,15 @@
 
 - **(8)** Section HG 4 overrides this section.
 
-*Defined in this Act: deduction, depreciable property, dispose, entering partner, excluded income, financial arrangement, income tax liability, partner, partner’s interests, partnership, partnership share, return of income, revenue account property, year*
+*Defined in this Act: deduction, depreciable property, dispose, entering partner, excluded income, exiting partner, financial arrangement, income tax liability, partner, partner’s interests, partnership, partnership share, return of income, revenue account property, year*
 
 ## History
 
 - Section HG 5: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section HG 5(1): amended, on 30 March 2017, by section 134(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 5(2)﻿(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 271(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 5(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 271(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 5 list of defined terms *depreciable property*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 271(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 5 list of defined terms *exiting partner*: inserted, on 30 March 2017, by section 134(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 5 list of defined terms *financial arrangement*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 271(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 5 list of defined terms *revenue account property*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 271(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

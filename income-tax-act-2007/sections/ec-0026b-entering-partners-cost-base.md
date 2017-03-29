@@ -33,8 +33,10 @@
 
     - **(ii)** 5, if the partners do not acquire or dispose of any partnership interests that include any livestock after the entering partner's acquisition of the specified livestock and before the end of the income year in which that acquisition occurred.
 
-*Defined in this Act: amount, cost price, dispose, income year, national standard cost scheme, partner, partner's interest, specified livestock*
+*Defined in this Act: amount, cost price, dispose, entering partner, exiting partner, income year, national standard cost scheme, partner, partner's interest, specified livestock*
 
 ## History
 
 - Section EC 26B: inserted (with effect on 1 April 2009), on 6 October 2009, by section 114(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EC 26B list of defined terms *entering partner*: inserted, on 30 March 2017, by section 56 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EC 26B list of defined terms *exiting partner*: inserted, on 30 March 2017, by section 56 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

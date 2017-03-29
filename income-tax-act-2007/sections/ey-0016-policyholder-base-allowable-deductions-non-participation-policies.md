@@ -2,7 +2,7 @@
 
 ### What is included
 
-- **(1)** For an income year, a life insurer's deduction is included as their policyholder allowable deduction if it—
+- **(1)** For an income year, a life insurer's deduction is included as their policyholder base allowable deduction if it—
 
   - **(a)** relates to life insurance policies that are savings product policies and not profit participation policies; and
 
@@ -24,6 +24,7 @@
 
 - Section EY 16: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 16(1): replaced (with effect on 1 July 2010), on 27 February 2014, by section 59(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 16(1): amended (with effect on 1 July 2010), on 30 March 2017, by section 82 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EY 16(2): replaced (with effect on 1 July 2010), on 27 February 2014, by section 59(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 16 list of defined terms *premium loading*: repealed (with effect on 1 July 2010), on 27 February 2014, by section 59(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 16 list of defined terms *premium loading formula*: repealed (with effect on 1 July 2010), on 27 February 2014, by section 59(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

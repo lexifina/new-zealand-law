@@ -1,8 +1,8 @@
 # Section EE 47: Events for purposes of section EE 44
 
-### Events to which sections EE 48 to EE 52 apply
+### Events to which sections EE 48 to EE 51 apply
 
-- **(1)** For the purposes of section EE 44, this section describes the events to which sections EE 48 to EE 52 apply.
+- **(1)** For the purposes of section EE 44, this section describes the events to which sections EE 48 to EE 51 apply.
 
 ### Change of use or location of use
 
@@ -62,6 +62,8 @@
 
 ## History
 
+- Section EE 47(1) heading: amended, on 30 March 2017, by section 63(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 47(1): amended, on 30 March 2017, by section 63(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 47(2): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 53(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 47(4) heading: substituted (with effect on 4 September 2010), on 29 August 2011, by section 26 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 47(4): substituted (with effect on 4 September 2010), on 29 August 2011, by section 26 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

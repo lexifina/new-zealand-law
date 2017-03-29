@@ -12,9 +12,11 @@
 
 - **(3)** If a company (**company A**) derives exempt income or another company (**company B**) that is part of the same wholly-owned group of companies derives exempt income, subsection (1) applies to company A only if all the exempt income is 1 or more of the following:
 
-  - **(a)** dividends; or
+  - **(a)** dividends:
 
-  - **(b)** income exempted under section CW 58 (Disposal of companies’ own shares); or
+  - **(b)** income exempted under section CW 58 (Disposal of companies’ own shares):
+
+  - **(bb)** income exempted under section CW 59C (Life reinsurance outside New Zealand):
 
   - **(c)** income exempted under section CW 60 (Stake money) and ancillary to the company’s business of breeding.
 
@@ -47,6 +49,9 @@
 
 ## History
 
+- Section DB 7(3)﻿(a): amended (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by section 45(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section DB 7(3)﻿(b): amended (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by section 45(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section DB 7(3)﻿(bb): inserted (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by section 45(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 7(6B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 25(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 7(6B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 25(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 7(7) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 70(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

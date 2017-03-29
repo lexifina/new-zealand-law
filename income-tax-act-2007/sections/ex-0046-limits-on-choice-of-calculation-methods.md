@@ -6,7 +6,7 @@
 
   - **(a)** the interests are of different classes; and
 
-  - **(b)** this section prevents the same method being used.
+  - **(b)** the choice of method for a class is limited by this section or section EX 47, EX 48, or EX 62.
 
 ### Accounting profits method
 
@@ -136,6 +136,7 @@
 
 ## History
 
+- Section EX 46(1)﻿(b): replaced, on 30 March 2017, by section 79 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EX 46(2) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 32(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(2): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(3) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

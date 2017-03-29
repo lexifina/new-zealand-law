@@ -46,13 +46,13 @@
 
 ### Amounts remitted
 
-- **(9)** The general rules do not apply to an amount that an associated person has remitted as a condition of a new start grant under section CX 48 (Amounts remitted as condition of new start grant) or EW 46 (Consideration when debtor released as condition of new start grant).
+- **(9)**
 
 ### Net losses of multi-rate PIEs
 
 - **(10)** The general rules do not apply to a multi-rate PIE's net loss when the PIE does not calculate and pay tax using the provisional tax calculation option under section HM 44 (Provisional tax calculation option).
 
-*Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, loss balance, mineral miner, multi-rate PIE, net loss, new start grant, pay, permit area, petroleum mining company, PIE, provisional tax, ring-fenced tax loss, tax, tax loss component*
+*Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, loss balance, mineral miner, multi-rate PIE, net loss, pay, permit area, petroleum mining company, PIE, provisional tax, ring-fenced tax loss, tax, tax loss component*
 
 ## History
 
@@ -65,9 +65,13 @@
 - Section IA 7(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 7 December 2009, by section 59(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7(7): amended (with effect on 1 April 2008 and applying for the 2008–09 income year and later income years beginning before 1 April 2011), on 30 March 2017, by section 149(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section IA 7(7): amended (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 30 March 2017, by section 149(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 7(7): amended, on 1 April 2014, by section 94(1)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7(7): amended, on 1 April 2014, by section 94(1)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7(7): amended, on 1 April 2014, by section 94(1)﻿(c) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IA 7(9) heading: repealed, on 30 March 2017, pursuant to section 149(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14)..
+- Section IA 7(9): repealed, on 30 March 2017, by section 149(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 7(10) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 296(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(10): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 296(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -78,6 +82,7 @@
 - Section IA 7 list of defined terms *mining company*: repealed, on 1 April 2014, by section 94(2)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7 list of defined terms *mining permit area*: repealed, on 1 April 2014, by section 94(2)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 296(6)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IA 7 list of defined terms *new start grant*: repealed, on 30 March 2017, by section 149(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 7 list of defined terms *non-resident mining operator*: repealed, on 1 April 2014, by section 94(2)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7 list of defined terms *PIE*: inserted, on 1 April 2010, by section 296(6)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *policyholder net loss*: repealed, on 1 July 2010, by section 296(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

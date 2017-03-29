@@ -44,6 +44,10 @@
 
 - **(5)** An election that is late or does not have each person signing and dating as required by subsection (1)﻿(a) and (d) is treated as an election that has been received by the Commissioner for the income year under subsection (3) but subject to subsection (4), if all relevant persons sign and date it during the income year it may first operate, and the Commissioner decides that exceptional circumstances are the sole cause of the lateness or failure to sign and date.
 
+### Valuation transfer
+
+- **(6)** An entity that ceases to be a company upon becoming an LTC is treated as having, as an LTC, the same status, intention, purpose, and tax book values it had as a company for its assets, liabilities, and associated legal rights and obligations.
+
 *Defined in this Act: Commissioner, company, director, income year, look-through company, look-through interest, notice, qualifying company, return of income*
 
 ## History
@@ -51,3 +55,5 @@
 - Section HB 13: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HB 13(2): amended, on 2 June 2016, by section 48 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HB 13(5): amended (with effect on 1 April 2011), on 2 November 2012, by section 81 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 13(6) heading: inserted (with effect on 1 April 2011), on 30 March 2017, by section 132 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HB 13(6): inserted (with effect on 1 April 2011), on 30 March 2017, by section 132 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

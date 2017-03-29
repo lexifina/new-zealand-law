@@ -18,13 +18,15 @@
 
   - **(b)** *closing premium smoothing reserve* is the amount of the life insurer’s premium smoothing reserve calculated under the principles in subsection (3) for the class of policies, calculated at the end of the current year.
 
-### Premium smoothing reserve calculation: principles
+### Reserving amount: calculation
 
-- **(3)** A premium smoothing reserve for policies in a class of policies, during their PSR periods, is calculated using the following principles:
+- **(3)** For policies in a class of policies and for PSR periods of the policies, reserving amounts must be calculated using the principles—
 
-  - **(a)** the premium smoothing reserve must allow the calculation of a reserving amount for an income year, such that the reserving amount plus the life risk component of premiums for the policies for the income year must equal the expected life risk proportion:
+  - **(a)** for an income year, the sum of a reserving amount and the life risk component of premiums equals the expected life risk proportion; and
 
-  - **(b)** the life risk component of premiums plus reserving amount recognised for tax purposes during the policies' PSR periods must equal the total life risk component of premiums recognised for financial reporting purposes during the PSR periods.
+  - **(b)** for PSR periods, the sum of a reserving amount and the life risk component of premiums equals the total life risk component of premiums recognised for financial reporting purposes; and
+
+  - **(c)** the amount in the premium smoothing reserve does not include amounts for policies for which all obligations have ceased.
 
 ### Best estimate assumptions for PSR
 
@@ -40,11 +42,11 @@
 
 ### Meaning of expected life risk proportion
 
-- **(6)** In this section, **expected life risk proportion** means a proportion of the total life risk and life risk renewal expenses of premiums for life insurance policies in the relevant class during their PSR periods, where that proportion fairly reflects the life risk and an amount of life risk renewal expenses expected to be borne in that income year if the policies were still existing at the earlier of—
+- **(6)** In this section, **expected life risk proportion** means, for life insurance policies in a class of policies and an income year, the proportion of the premiums that fairly reflects the proportion of the life risk and the life risk renewal expenses, for the term of the policy, expected to be borne in the income year and is determined from the corresponding proportions calculated, for each PSR period that begins, continues, or ends in the income year,—
 
-  - **(a)** the end of the income year:
+  - **(a)** as at the beginning of the income year or the beginning of the PSR period, whichever is later; and
 
-  - **(b)** immediately before the end of the policies' PSR period.
+  - **(b)** assuming that the policies still exist at the end of the income year or the end of the PSR period, whichever is earlier.
 
 *Defined in this Act: amount, actuarially determined, best estimate assumptions, class of policies, expected life risk proportion, income year, life insurance policy, life insurer, life risk, life risk component, premium, PSR period*
 
@@ -52,3 +54,7 @@
 
 - Section EY 25: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 25(2)﻿(a)﻿(ii): amended (with effect on 1 July 2010), on 7 September 2010, by section 47(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 25(3)﻿(a): amended (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by section 88(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 25(3) heading: replaced, on 30 March 2017 (applying for income years beginning after this date), by section 88(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 25(3): replaced, on 30 March 2017 (applying for income years beginning after this date), by section 88(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 25(6): replaced, on 30 March 2017 (applying for income years beginning after this date), by section 88(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

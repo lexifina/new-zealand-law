@@ -48,15 +48,17 @@
 
 - **(4)** A periodic payment of a pension, allowance, or annuity made to a person or their spouse, civil union partner, de facto partner, child, or dependant in connection with the past employment of the person is included in their salary or wages.
 
-### Payments to Governor-General, members of Parliament, and judicial officers
+### Payments to Governor-General, members of Parliament, and other office holders
 
-- **(5)** The following payments made under a determination of the Remuneration Authority are included in salary or wages
+- **(5)** A payment to a person is included in salary or wages of the person if it is made as—
 
-  - **(aa)** salary made to the Governor-General:
+  - **(a)** salary to the Governor-General:
 
-  - **(a)** salary or allowances made to a member of Parliament:
+  - **(b)** salary or allowances to a member of Parliament:
 
-  - **(b)** salary and principal allowances made to a judicial officer.
+  - **(c)** salary or principal allowances to a judicial officer referred to in section 12B of the Remuneration Authority Act 1977:
+
+  - **(d)** salary or allowances to a member of the Employment Relations Authority.
 
 ### Sum payable after office of Governor-General becomes vacant
 
@@ -109,8 +111,8 @@
 - Section RD 5(1)﻿(d): repealed, on 1 April 2012, by section 8(2) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section RD 5(3B) heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 126(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 5(3B): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 126(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RD 5(5) heading: amended, on 23 November 2010, by section 24(1) of the Governor-General Act 2010 (2010 No 122).
-- Section RD 5(5)﻿(aa): inserted, on 23 November 2010, by section 24(2) of the Governor-General Act 2010 (2010 No 122).
+- Section RD 5(5) heading: replaced, on 30 March 2017, by section 262 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RD 5(5): replaced, on 30 March 2017, by section 262 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RD 5(5B) heading: inserted (with effect on 1 April 2013), on 27 February 2014, by section 123(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RD 5(5B): inserted, on 23 November 2010, by section 24(3) of the Governor-General Act 2010 (2010 No 122).
 - Section RD 5(6)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

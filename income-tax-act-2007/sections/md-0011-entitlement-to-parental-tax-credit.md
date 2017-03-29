@@ -40,21 +40,24 @@
 
 - **(6)** The parental tax credit is paid to the person either—
 
-  - **(a)** as a tax credit in an end-of-year assessment; or
+  - **(a)** in a lump sum payment, as a tax credit in an end-of-year assessment for the tax year of the birth; or
 
-  - **(b)** in the 70 days after the date on which an application is made if—
+  - **(b)** in instalment payments, in the 70 days after the date on which an application is made if—
 
     - **(i)** the person applies to receive the parental tax credit by instalment under section MF 1 (Application for payment of tax credit by instalment); and
 
     - **(ii)** at any time during the period of 70 days, the person and their spouse, civil union partner, or de facto partner do not receive a social assistance payment and do not have a suspended entitlement to an income-tested benefit.
 
-*Defined in this Act: apply, assessment, civil union partner, de facto partner, dependent child, income-tested benefit, parental entitlement period, parental tax credit, social assistance payment, spouse, tax credit*
+*Defined in this Act: apply, assessment, civil union partner, de facto partner, dependent child, income-tested benefit, parental entitlement period, parental tax credit, social assistance payment, spouse, tax credit, tax year*
 
 ## History
 
 - Section MD 11(1)﻿(b)﻿(i): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 11(1)﻿(b)﻿(ii): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MD 11(5)﻿(b): replaced, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section MD 11(6)﻿(a): replaced, on 30 March 2017, by section 170(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section MD 11(6)﻿(b): amended, on 30 March 2017, by section 170(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section MD 11(6)﻿(b): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(2) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 11(6)﻿(b)﻿(ii): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(3) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 11 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section MD 11 list of defined terms *tax year*: inserted, on 30 March 2017, by section 170(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -82,7 +82,7 @@
 
   - **(b)** capital loss amounts under section CD 44(9) that the partner would have by virtue of section HG 2 in the income year and previous income years, if the partner is treated as a company for the purposes of section CD 44(9), unless the loss is accounted for under paragraph (a):
 
-  - **(c)** deductions that the partner is allowed in previous income year in relation to assessable income described in subsection (7)﻿(c), if the deduction is not accounted for under subsection (6) or paragraphs (a) or (b) of this section.
+  - **(c)** deductions that the partner is allowed in previous income year in relation to assessable income described in subsection (7)﻿(c), if the deduction is not accounted for under paragraph (a) or (b) or subsection (6).
 
 ### Disallowed amounts
 
@@ -90,7 +90,7 @@
 
 ### Exclusion
 
-- **(10)** This section does not deny a partner (the **exiting partner**) a deduction that is equal to or less than the amount of net income that the exiting partner has for the amount paid or payable to the exiting partner for the disposal of their partner’s interests, ignoring other transactions.
+- **(10)** This section does not deny a partner a deduction that is equal to or less than the amount of net income that the exiting partner has for the amount paid or payable to the exiting partner for the disposal of their partner’s interests, ignoring other transactions.
 
 ### Relationship with subject matter
 
@@ -132,7 +132,7 @@
 
   - **(b)** the market value of the recourse property for the secured debt to the extent of the interest that the partner and the partner's associates have in it, net of higher-ranking calls whether actual, future, or contingent, divided by the total number of guarantors described in the definition of **guarantor**, paragraph (a), who have an interest in the recourse property or have a partner's associate with an interest in the recourse property.
 
-*Defined in this Act: amount, capital contribution, deduction, dividends, entering partner, FIF, FIF income, FIF loss, guarantor, income, income year, limited partnership deduction, loan, net income, net loss, partner, partner’s associate, partnership, recourse property, secured amounts*
+*Defined in this Act: amount, capital contribution, deduction, dividends, entering partner, exiting partner, FIF, FIF income, FIF loss, guarantor, income, income year, limited partnership deduction, loan, net income, net loss, partner, partner’s associate, partnership, recourse property, secured amounts*
 
 ## History
 
@@ -144,12 +144,15 @@
 - Section HG 11(7C) heading: inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(7C): inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(8)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 277 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 11(8)﻿(c): amended, on 30 March 2017, by section 139(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HG 11(10): amended, on 30 March 2017, by section 139(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 11(11): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 81(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HG 11(12) *capital contribution*: replaced (with effect on 1 April 2008), on 2 November 2012, by section 85(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(12) *guarantor*: inserted (with effect on 1 April 2012), on 2 November 2012, by section 85(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(12) *partner's associate* paragraph (a): amended (with effect on 1 April 2012), on 2 November 2012, by section 85(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(12) *resource property*: inserted (with effect on 1 April 2012), on 2 November 2012, by section 85(6) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(12) *secured amounts*: replaced (with effect on 1 April 2012), on 2 November 2012, by section 85(6) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HG 11 list of defined terms *exiting partner*: inserted, on 30 March 2017, by section 139(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 11 list of defined terms *FIF loss*: inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(7) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11 list of defined terms *guarantor*: inserted (with effect on 1 April 2012), on 2 November 2012, by section 85(8) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11 list of defined terms *loan*: inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(9) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

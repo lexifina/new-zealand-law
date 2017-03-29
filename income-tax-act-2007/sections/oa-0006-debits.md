@@ -56,7 +56,7 @@
   - **(b)** described in a row of table O18:
     Maori authority debits.
 
-*Defined in this Act: amount, ASC debit, BETA person, branch equivalent tax debit, consolidated FDP group, consolidated group, consolidated imputation group, FDP debit, imputation debit, Maori authority debit, memorandum account, PCA company, PCA person*
+*Defined in this Act: amount, ASC debit, BETA person, branch equivalent tax debit, consolidated FDP group, consolidated group, consolidated imputation group, FDP debit, imputation debit, Maori authority debit, memorandum account*
 
 ## History
 
@@ -68,4 +68,6 @@
 - Section OA 6 list of defined terms *BETA company*: repealed, on 1 July 2012, by section 83(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6 list of defined terms *consolidated BETA group*: repealed, on 1 July 2012, by section 83(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6 list of defined terms *CTR debit*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 83(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 6 list of defined terms *PCA company*: repealed, on 30 March 2017, by section 178(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OA 6 list of defined terms *PCA person*: repealed, on 30 March 2017, by section 178(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 6 list of defined terms *policyholder debit*: repealed, on 1 July 2010, by section 374(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

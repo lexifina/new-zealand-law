@@ -37,7 +37,7 @@
 
 ### Research and development agreement
 
-- **(3D)** An agreement between a person and another person (the *provider*) that the provider will provide property or services to the person in consideration for a payment to the provider by a public authority under a technology development grant, or technology transfer voucher, for the benefit of the person is an excepted financial arrangement for the person.
+- **(3D)** An agreement between a person and another person (the *provider*) that the provider will provide property or services to the person in consideration for a payment to the provider by a public authority under a research and development growth grant for the benefit of the person is an excepted financial arrangement for the person.
 
 ### Employment contract
 
@@ -183,6 +183,7 @@
 - Section EW 5(3C): inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3D) heading: inserted (with effect on 1 October 2010), on 21 December 2010, by section 56(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EW 5(3D): inserted (with effect on 1 October 2010), on 21 December 2010, by section 56(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EW 5(3D): amended, on 30 March 2017, by section 70 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EW 5(8): amended, on 1 July 2010, by section 132(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(11B) heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 56(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EW 5(11B): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 56(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

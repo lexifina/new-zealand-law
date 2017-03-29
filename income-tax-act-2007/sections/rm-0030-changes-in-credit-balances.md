@@ -1,5 +1,7 @@
 # Section RM 30: Changes in credit balances
 
-A credit balance is treated as reduced by the amount of an earlier refund paid to the person during the same tax year within the limits imposed by sections RM 28 and RM 29.
+*[repealed]*
 
-*Defined in this Act: amount, pay, tax year*
+## History
+
+- Section RM 30: repealed, on 30 March 2017, by section 285(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

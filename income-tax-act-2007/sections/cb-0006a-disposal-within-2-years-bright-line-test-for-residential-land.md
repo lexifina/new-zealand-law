@@ -50,7 +50,7 @@
 
 ### Exception: disposal of land by executor, administrator, or beneficiary
 
-- **(5)** This section does not apply to an amount that an executor or administrator described in section FC 1(1)﻿(a) (What this subpart does), or a beneficiary described in section FC 1(1)﻿(b), derives from disposing of residential land that was transferred to them on the death of a person.
+- **(5)** This section does not apply to an amount that an executor or administrator described in section FC 1(1)﻿(a) (Disposals to which this subpart applies), or a beneficiary described in section FC 1(1)﻿(b), derives from disposing of residential land that was transferred to them on the death of a person.
 
 ### Relationship with subject matter
 
@@ -85,4 +85,5 @@
 - Section CB 6A(4): amended (with effect on 1 October 2015), on 13 May 2016, by section 40(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section CB 6A(4B) heading: inserted (with effect on 1 October 2015), on 21 February 2017, by section 62(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section CB 6A(4B): inserted (with effect on 1 October 2015), on 21 February 2017, by section 62(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CB 6A(5): amended (with effect on 1 April 2008), on 30 March 2017, by section 7 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CB 6A list of defined terms *trustee*: inserted (with effect on 1 October 2015), on 21 February 2017, by section 62(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

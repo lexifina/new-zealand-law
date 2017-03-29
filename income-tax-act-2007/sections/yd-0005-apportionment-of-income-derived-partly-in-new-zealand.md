@@ -8,29 +8,112 @@
 
   - **(b)** a contract is made in New Zealand and is performed, in whole or in part, by a person outside New Zealand; or
 
-  - **(c)** a contract is made outside New Zealand and is performed, in whole or in part, by a person in New Zealand.
+  - **(c)** a contract is made outside New Zealand and is performed, in whole or in part, by a person in New Zealand; or
+
+  - **(d)** interest or a redemption payment is derived from money lent outside New Zealand to a New Zealand resident (the *borrower*) for the purposes of a business they carry on outside New Zealand through a fixed establishment outside New Zealand and through which the borrower lends money to another New Zealand resident.
 
 ### Relationship with source rules
 
 - **(1B)** This section does not apply to limit the effect of—
 
-  - **(a)** any of the source rules in section YD 4 other than those in section YD 4(2) and (3); or
+  - **(a)** any of the source rules in section YD 4 other than those in section YD 4(2), (3), and (11)﻿(b)﻿(i); or
 
-  - **(b)** the source rules in section YD 4(2) and (3) to the extent to which the income referred to is also income referred to in any source rule other than those in section YD 4(2) and (3).
+  - **(b)** the source rules in section YD 4(2), (3), and (11)﻿(b)﻿(i) to the extent to which the income referred to is also income referred to in any source rule other than those in section YD 4(2), (3), and (11)﻿(b)﻿(i).
 
 ### Apportionment
 
-- **(2)** The amount of income derived from the business or under the contract, and the amount of expenditure incurred in deriving the income, must be apportioned between New Zealand and sources outside New Zealand to the extent necessary to achieve the result in subsection (3).
+- **(2)** Subject to subsection (4), the amount of income derived from the business or under the contract, and the amount of expenditure incurred in deriving the income, must be apportioned between New Zealand and sources outside New Zealand to the extent necessary to achieve the result in subsection (3).
 
 ### Necessary effect of apportionment
 
 - **(3)** The result of the apportionment, to the extent consistent with subsection (2), must be that the person’s net income or net loss, in relation to the business or contract, is the same as a separate and independent person would have if they were carrying out only the person’s activities in New Zealand and dealing at arm’s length.
 
-*Defined in this Act: amount, business, gross, income, net loss, New Zealand*
+### First formula: Apportionment of income from interest or redemption payment
+
+- **(4)** Subject to subsections (6) and (7), interest or a redemption payment derived as described in subsection (1)﻿(d) is apportioned to a source in New Zealand using the formula—
+
+> loan ratio × amount.
+
+### Definition of items in formula
+
+- **(5)** In the formula in subsection (4),—
+
+  - **(a)** *loan ratio* is calculated by applying the formula in subsection (8) to the business described in subsection (1)﻿(d):
+
+  - **(b)** *amount* is the amount of interest or redemption payment described in subsection (1)﻿(d).
+
+### Apportionment if loan ratio 0.05 or less
+
+- **(6)** If the loan ratio calculated by applying the formula in subsection (8) to a business is 0.05 or less, then none of the interest or redemption payment is treated as having a source in New Zealand.
+
+### Apportionment if loan ratio 0.95 or more
+
+- **(7)** If the loan ratio calculated by applying the formula in subsection (8) to a business is 0.95 or more, then all of the interest or redemption payment is treated as having a source in New Zealand.
+
+### Second formula: loan ratio
+
+- **(8)** The item *loan ratio* in subsection (4) is calculated using the formula—
+
+> financial arrangements producing New Zealand income ÷ total assets.
+
+### Definition of items in formula
+
+- **(9)** In the formula in subsection (8),—
+
+  - **(a)** *financial arrangements producing New Zealand income*, for a business, means the value of the business’s assets that are financial arrangements that produce income having a source in New Zealand as at—
+
+    - **(i)** the borrower’s balance date that immediately precedes the income year; if the borrower has a balance date before the start of the income year; or
+
+    - **(ii)** the end of the day before the date on which the interest or redemption payment is paid, if subparagraph (i) does not apply:
+
+  - **(b)** *total assets*, for a business, means the value of all of the business’s assets as at—
+
+    - **(i)** the borrower’s balance date that immediately precedes the income year, if the borrower has a balance date before the start of the income year; or
+
+    - **(ii)** the end of the day before the date on which the interest or redemption payment is paid, if subparagraph (i) does not apply.
+
+> Example
+>
+> At its balance date of 31 March 2018, NZ Sub UK Branch has total borrowings from the wholesale markets of NZ$2b.
+> NZ$1.5b has been lent to NZ Bank Ltd at 4% p.a., NZ$500m lent to a UK resident at 12% p.a. and there are no other assets.
+> On 31 October 2018, the UK resident repays its loan and NZ Sub UK Branch uses the amount to repay the wholesale market lenders.
+> On 31 January 2019, NZ Sub UK Branch pays interest of NZ$60m.
+> NZ Sub UK Branch calculates the loan ratio in section YD 5(8) as NZ$1.5b ÷ NZ$2b = 0.75.
+> NZ Sub UK Branch calculates the apportionment of income from interest in section YD 5(4) as: 0.75 x NZ$60m = NZ$45m.
+> Therefore, NZ$45m of the interest payment on 31 January 2019 has a New Zealand source, so NZ Sub UK Branch pays AIL of $900,000 which is included in its AIL return for January 2019.
+
+*Defined in this Act: amount, business, gross, financial arrangement, fixed establishment, income, income year, interest, loan, money lent, net loss, New Zealand, New Zealand resident, pay, redemption payment, source in New Zealand*
 
 ## History
 
+- Section YD 5(1)﻿(c): amended, on 30 March 2017, by section 295(1) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(1)﻿(d): inserted, on 30 March 2017, by section 295(2) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YD 5(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 574(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 5(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 574(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 5(1B)﻿(a): amended, on 30 March 2017, by section 295(3) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(1B)﻿(b): amended, on 30 March 2017, by section 295(3) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(2): amended, on 30 March 2017, by section 295(4) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YD 5(3): amended (with effect on 1 April 2008), on 6 October 2009, by section 574(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 5(4) heading: inserted, on 30 March 2017, by section 295(5) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(4): inserted, on 30 March 2017, by section 295(5) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(5) heading: inserted, on 30 March 2017, by section 295(5) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(5): inserted, on 30 March 2017, by section 295(5) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(6) heading: inserted, on 30 March 2017, by section 295(5) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(6): inserted, on 30 March 2017, by section 295(5) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(7) heading: inserted, on 30 March 2017, by section 295(5) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(7): inserted, on 30 March 2017, by section 295(5) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(8) heading: inserted, on 30 March 2017, by section 295(5) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(8): inserted, on 30 March 2017, by section 295(5) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(9) heading: inserted, on 30 March 2017, by section 295(5) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(9): inserted, on 30 March 2017, by section 295(5) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YD 5 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by section 574(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 5 list of defined terms *financial arrangement*: inserted, on 30 March 2017, by section 295(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5 list of defined terms *fixed establishment*: inserted, on 30 March 2017, by section 295(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5 list of defined terms *income year*: inserted, on 30 March 2017, by section 295(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5 list of defined terms *interest*: inserted, on 30 March 2017, by section 295(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5 list of defined terms *loan*: inserted, on 30 March 2017, by section 295(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5 list of defined terms *money lent*: inserted, on 30 March 2017, by section 295(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5 list of defined terms *New Zealand resident*: inserted, on 30 March 2017, by section 295(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5 list of defined terms *pay*: inserted, on 30 March 2017, by section 295(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5 list of defined terms *redemption payment*: inserted, on 30 March 2017, by section 295(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5 list of defined terms *source in New Zealand*: inserted, on 30 March 2017, by section 295(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -18,18 +18,22 @@
 
   - **(c)**
 
-  - **(d)** section OA 13 (Policyholder credit account on resident’s restricted amalgamation) for a policyholder credit in the policyholder credit account of an amalgamating company because the amalgamated company does not maintain a policyholder credit account:
+  - **(d)**
 
   - **(e)** section OA 14 (Continuity of shareholding when group companies amalgamate) for imputation credits in the imputation credit account of a consolidated imputation group that ends its existence on the amalgamation:
 
-  - **(f)** section OA 16 (When FDP account ends on resident’s restricted amalgamation) for an FDP credit in the FDP account of a consolidated FDP group because the amalgamated company does not maintain an FDP account:
+  - **(f)** section OA 16 (When FDP account ends on resident’s restricted amalgamation) for an FDP credit in the FDP account of a consolidated FDP group because the amalgamated company does not maintain an FDP account.
 
-  - **(g)** section OA 17 (When policyholder credit account ends on resident’s restricted amalgamation) for the policyholder credits in the policyholder credit account of a consolidated group because the company does not maintain a policyholder credit account.
+  - **(g)**
 
-*Defined in this Act: amalgamated company, amalgamating company, amount, consolidated FDP group, consolidated group, consolidated imputation group, FDP account, FDP credit, ICA company, imputation credit, imputation credit account, policyholder credit, policyholder credit account, resident’s restricted amalgamation*
+*Defined in this Act: amalgamated company, amalgamating company, amount, consolidated FDP group, consolidated group, consolidated imputation group, FDP account, FDP credit, ICA company, imputation credit, imputation credit account, resident’s restricted amalgamation*
 
 ## History
 
 - Section OB 24(3)﻿(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 93(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OB 24(3)﻿(d): repealed, on 30 March 2017, by section 195(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 24(3)﻿(g): repealed, on 30 March 2017, by section 195(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 24 list of defined terms *CTR account*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 93(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 24 list of defined terms *CTR credit*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 93(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OB 24 list of defined terms *policyholder credit*: repealed, on 30 March 2017, by section 195(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 24 list of defined terms *policyholder credit account*: repealed, on 30 March 2017, by section 195(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

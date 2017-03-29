@@ -2,19 +2,15 @@
 
 ### When subsections (2) and (3) apply
 
-- **(1)** Subsections (2) and (3) apply when a consolidated group has a policyholder credit account and an FDP account.
+- **(1)**
 
 ### Credit and debit balances
 
-- **(2)** The nominated company of the consolidated group may choose to have some or all of a credit balance in the FDP account credited to its policyholder credit account by recording the credit and corresponding debit in its accounts.
+- **(2)**
 
 ### Section OC 20: life insurance credit balance
 
-- **(3)** Section OC 20 (FDPA transfer to policyholder credit account) applies in relation to a consolidated group, modified as necessary, as if—
-
-  - **(a)** a reference to a company were a reference to the consolidated group:
-
-  - **(b)** a reference to a provision of this Act applying to a company were a reference to the equivalent of sections OA 2 to OA 4, OA 7, OA 8, OC 2, OC 21, OC 23(4), OC 28(7), OC 34(3), OP 1, OP 2, and OP 51 to OP 77 (which relate to FDP accounts) applying to a consolidated group.
+- **(3)**
 
 ### Section OC 27: FDP credits
 
@@ -38,4 +34,14 @@
 
 - **(7)** Sections 30 and 68 of the Tax Administration Act 1994 apply, modified as necessary, in relation to a consolidated group as if a reference to an FDPA company were a reference to a company that is part of a consolidated group that maintains an FDP account.
 
-*Defined in this Act: amalgamated company, amalgamation, company, consolidated group, FDP account, FDP penalty tax, FDPA company, foreign dividend, further FDP, nominated company, pay, policyholder credit account, resident’s restricted amalgamation, tax*
+*Defined in this Act: amalgamated company, amalgamation, company, consolidated group, FDP account, FDP penalty tax, FDPA company, foreign dividend, further FDP, nominated company, pay, resident’s restricted amalgamation, tax*
+
+## History
+
+- Section FM 30(1) heading: repealed, on 30 March 2017, pursuant to section 112(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30(1): repealed, on 30 March 2017, by section 112(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30(2) heading: repealed, on 30 March 2017, pursuant to section 112(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30(2): repealed, on 30 March 2017, by section 112(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30(3) heading: repealed, on 30 March 2017, pursuant to section 112(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30(3): repealed, on 30 March 2017, by section 112(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30 list of defined terms *policyholder credit account*: repealed, on 30 March 2017, by section 112(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

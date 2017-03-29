@@ -6,9 +6,11 @@
 
 ### Credit
 
-- **(2)** The company has an imputation credit for an amount equal to the amount of the debit referred to in subsection (1), and either—
+- **(2)** The company has an imputation credit for an amount equal to the amount of the debit referred to in subsection (1), and—
 
   - **(a)** another debit arises under section OB 34 for a refund of the amount of the deposit on a debit date after the debit date for the debit for loss of shareholder continuity; or
+
+  - **(ab)** another debit arises under section OB 35 for a transfer to another person of the entitlement to the amount of the deposit on a debit date after the debit date for the debit for the loss of shareholder continuity; or
 
   - **(b)** the deposit is taken into account under section RP 19 (Transfers from tax pooling accounts) in determining the balance of the company’s tax account with the Commissioner after the debit date for the debit for loss of shareholder continuity.
 
@@ -22,7 +24,9 @@
 
   - **(c)** the imputation credit in subsection (2) is referred to in table O1: imputation credits, row 24 (elimination of double debit):
 
-  - **(d)** the imputation debit in subsection (2)﻿(a) is referred to in table O2: imputation debits, row 6 (refund from tax pooling account).
+  - **(d)** the imputation debit in subsection (2)﻿(a) is referred to in table O2: imputation debits, row 6 (refund from tax pooling account):
+
+  - **(e)** the imputation debit in subsection (2)﻿(ab) is referred to in table O2: imputation debits, row 7 (transfer of entitlement to another person in tax pooling account).
 
 ### Credit date
 
@@ -30,6 +34,15 @@
 
   - **(a)** the deposit is refunded; or
 
+  - **(ab)** the entitlement is transferred; or
+
   - **(b)** the credit arises in the company’s tax account with the Commissioner.
 
 *Defined in this Act: amount, Commissioner, ICA company, imputation credit, imputation credit account, imputation debit, shareholder, tax account with the Commissioner*
+
+## History
+
+- Section OB 26(2): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 196(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 26(2)﻿(ab): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 196(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 26(3)﻿(e): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 196(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 26(4)﻿(ab): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 196(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

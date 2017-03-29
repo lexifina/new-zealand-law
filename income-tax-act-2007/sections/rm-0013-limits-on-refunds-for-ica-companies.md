@@ -18,14 +18,18 @@
 
   - **(c)** the last day of a period for which the company filed an annual ICA return under section 70(3) of that Act.
 
-### Time for filing returns
+### Limits when company has extension of time for filing return
 
-- **(3)** Subsection (2) does not apply if the ICA company has an extension of time to file its annual ICA return for a tax year and files the return within the extended time allowed.
-  In that case, the total amount refunded or transferred must be no more than the credit balance of the ICA company in its imputation credit account on the last day of the tax year to which the ICA return relates.
+- **(3)** The amount of the refund or transfer must be no more than the credit balance of the ICA company in the imputation credit account on the last day of the most recent period for which the company has filed an annual ICA return if, when the ICA company becomes entitled to the refund or transfer,—
+
+  - **(a)** the ICA return for the most recent tax year that has ended (the *last tax year*) is not yet due because the company has an extension of time to file that return; and
+
+  - **(b)** the ICA company has filed an ICA return for no period that is referred to in subsection (2)﻿(a) to (c) and ends after the beginning of the last tax year.
 
 *Defined in this Act: amount, annual ICA return, ICA company, imputation credit account, income tax, tax year*
 
 ## History
 
 - Section RM 13(1)﻿(a): amended (with effect on 1 April 2013), on 17 July 2013, by section 91 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section RM 13(3): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 126(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section RM 13(3) heading: replaced, on 30 March 2017, by section 283 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RM 13(3): replaced, on 30 March 2017, by section 283 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

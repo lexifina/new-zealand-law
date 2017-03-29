@@ -18,7 +18,7 @@
 
 ### Association for purposes of research and development tax credits
 
-- **(3)** Subsection (1) does not apply in relation to the association of a company and a person, for the purposes of section LH 1(2) (Who this subpart applies to).
+- **(3)**
 
 ### Applying test to limited partnership
 
@@ -33,6 +33,8 @@
 - Section YB 14(1)﻿(a): amended, on 1 April 2010, by section 120 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YB 14(1)﻿(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 135(1)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YB 14(1)﻿(b): amended, on 1 April 2010, by section 120 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YB 14(3) heading: repealed (with effect on 1 April 2009), on 30 March 2017, pursuant to section 290 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YB 14(3): repealed (with effect on 1 April 2009), on 30 March 2017, by section 290 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YB 14(4) heading: inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by section 100(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 14(4): inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by section 100(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 14 list of defined terms *limited partnership*: inserted (with effect on 1 April 2010), on 17 July 2013, by section 100(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -29,7 +29,7 @@
 
 - **(5)** For the purposes of the item *other profit* in subsection (2), an amount is calculated, for the income year (the *current year*) for profit participation policies that are new business, using the following formula:
 
-> (premiums − premiums estimate) − (claims − claims estimate)− (closing policy liabilities − estimated closing policy liabilities).
+> (premiums − premiums estimate) − (claims − claims estimate)− (closing liabilities − estimated closing liabilities).
 
 ### Definition of items in formula
 
@@ -37,16 +37,15 @@
 
   - **(a)** *premiums* is the amount of premiums for policies for the current year, but subtracting relevant life reinsurance premiums:
 
-  - **(b)** *premiums estimate* is the amount of valuation premiums that the life insurer expected, using best estimate assumptions, to receive in the current year for policies that are in force at the start of the current year, or are first entered into in the current year, after subtracting the present value (net) of relevant life reinsurance premiums:
+  - **(b)** *premiums estimate* is the amount of valuation premiums that the life insurer expected, using best estimate assumptions, to receive in the current year for policies that are in force at the start of the current year, or are first entered into in the current year, after subtracting the value, net of tax and used in the life insurer’s financial accounts, of relevant life reinsurance premiums for the current year:
 
   - **(c)** *claims* is the amount of claims for the current year, after subtracting relevant life reinsurance claims:
 
-  - **(d)** *claims estimate* is the actuarially determined amount of claims that the life insurer expected, using best estimate assumptions, to receive in the current year for policies that are in force at the start of the current year, or are first entered into in the current year, ignoring surrenders and after subtracting the present value (net) of relevant life reinsurance claims:
+  - **(d)** *claims estimate* is the actuarially determined amount of claims that the life insurer expected, using best estimate assumptions, to receive in the current year for policies that are in force at the start of the current year, or are first entered into in the current year, ignoring surrenders and after subtracting the value, net of tax and used in the life insurer’s financial accounts, of relevant life reinsurance claims for the current year:
 
-  - **(e)** *closing policy liabilities* is the amount of policy liabilities for policies determined at the end of the current year for vested benefits after the previous year's bonus declaration:
+  - **(e)** *closing liabilities* is the total amount, determined as at the end of the current year for policies that are in force at the end of the current year, of the policy liabilities including benefits that vest by the end of the current year:
 
-  - **(f)** *estimated closing policy liabilities* is the estimated policy liabilities at the end of the current year for policies in force at the start of the current year and expected to be in force at the end of the current year, taking into account vested benefits after the previous year's bonus.
-    The estimated policy liabilities must not take into account any future bonus declarations, and must use best estimate assumptions.
+  - **(f)** *estimated closing liabilities* is the total amount, estimated as at the beginning of the current year for policies that are in force at the start of the current year and expected to be in force at the end of the current year, of the policy liabilities including benefits that vest by the end of the current year.
 
 ### Meaning of valuation premiums
 
@@ -54,23 +53,39 @@
   The valuation premiums must not include any allowance for future bonus declarations or future shareholder profits.
   The amount of the valuation premium for a policy must not change, unless significant changes to the policy justify changing the valuation premium.
 
-### Meaning of policy liabilities
+### Policy liability
 
-- **(8)** In this section, **policy liabilities** means, for a policy, an actuarially determined amount that is the present value (net) of future mortality and maturity claims, plus the present value (net) of future expenditure or loss, plus the present value (net) of future tax payments, less the present value (net) of future valuation premiums.
-  The amount of policy liabilities must not include any allowance for surrenders or the payment of surrender values and relevant life reinsurance premiums and claims must be subtracted.
-  The minimum amount of policy liabilities for a policy is the current surrender value of the policy.
+- **(8)** For the purposes of subsection (6), the policy liability for a policy is an amount that is actuarially determined for the policy using best estimate assumptions and that—
+
+  - **(a)** is the greater of the current surrender value of the policy and the amount that is the total amount of future mortality and maturity claims, future expenditure or loss, and future tax payments, reduced by the amount of future valuation premiums; and
+
+  - **(b)** is obtained using present values that are net of tax and used in the life insurer’s financial accounts and allowing for relevant life reinsurance premiums and relevant life reinsurance claims; and
+
+  - **(c)** does not include bonus declarations that vest after the current year; and
+
+  - **(d)** does not include an allowance for surrenders or the payment of surrender values.
 
 ### Basis of best estimate assumptions in actuarially determining items
 
-- **(9)** The same best estimate assumptions must be used for actuarially determining the items **premiums estimate**, **claims estimate,** and **policy liabilities** in this section.
+- **(9)** The same best estimate assumptions must be used for actuarially determining amounts under subsections (6), (7), and (8).
   The assumptions may be appropriate for the start of the year, or for the end of the year, but once the choice is made between start of the year and end of the year, the assumptions must not be changed.
 
 ### Meaning of new business
 
 - **(10)** For the purposes of this section, **new business** means, for a policy, that it is not existing business under section EY 28.
 
-*Defined in this Act: actuarially determined, amount, best estimate assumptions, claim, existing business, income year, life insurance policy, life insurer, life reinsurance, new business, premium, present value (net), profit participation policy, valuation premiums*
+*Defined in this Act: actuarially determined, amount, best estimate assumptions, claim, existing business, income year, life insurance policy, life insurer, life reinsurance, new business, premium, profit participation policy, valuation premiums*
 
 ## History
 
 - Section EY 29: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 29(5) formula: amended, on 30 March 2017 (applying for income years beginning on or after this date), by section 90(1)﻿(a) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 29(5) formula: amended, on 30 March 2017 (applying for income years beginning on or after this date), by section 90(1)﻿(b) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 29(6)﻿(b): amended, on 30 March 2017, by section 90(2) (and see section 90(9) and (10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 29(6)﻿(d): amended, on 30 March 2017, by section 90(3) (and see section 90(9) and (10)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 29(6)﻿(e): replaced, on 30 March 2017 (applying for income years beginning on or after this date), by section 90(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 29(6)﻿(f): replaced, on 30 March 2017 (applying for income years beginning on or after this date), by section 90(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 29(8) heading: replaced, on 30 March 2017 (applying for income years beginning on or after this date), by section 90(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 29(8): replaced, on 30 March 2017 (applying for income years beginning on or after this date), by section 90(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 29(9): amended, on 30 March 2017 (applying for income years beginning on or after this date), by section 90(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 29 list of defined terms *present value (net)*: repealed, on 30 March 2017, by section 90(8) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

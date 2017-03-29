@@ -18,6 +18,10 @@
 
 ### Exclusions
 
-- **(3)** Subsections (1) and (2) are overridden by the exclusions for residential land in section CB 16 and for business premises in section CB 19.
+- **(3)** Subsection (2) is overridden by the exclusion for bodies controlled by a local authority in section CB 15C and subsections (1) and (2) are overridden by the exclusions for residential land in section CB 16 and for business premises in section CB 19.
 
 *Defined in this Act: amount, associated person, business, dispose, income, land, year*
+
+## History
+
+- Section CB 9(3): amended (with effect on 1 September 2015), on 30 March 2017, by section 9 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

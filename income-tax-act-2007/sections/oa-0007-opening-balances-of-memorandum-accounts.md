@@ -33,7 +33,7 @@
 
   - **(c)** to a resident imputation subgroup associated with a trans-Tasman imputation group, for which *see* section OP 4 (Resident imputation subgroups).
 
-*Defined in this Act: ASC account, BETA person, branch equivalent tax account, company, consolidated group, consolidated imputation group, FDP account, imputation credit account, imputation group, income year, Maori authority credit account, memorandum account, PCA company, PCA person, resident imputation subgroup, tax year, trans-Tasman imputation group*
+*Defined in this Act: ASC account, BETA person, branch equivalent tax account, company, consolidated group, consolidated imputation group, FDP account, imputation credit account, imputation group, income year, Maori authority credit account, memorandum account, resident imputation subgroup, tax year, trans-Tasman imputation group*
 
 ## History
 
@@ -43,4 +43,6 @@
 - Section OA 7 list of defined terms *BETA company*: repealed, on 1 July 2012, by section 84(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7 list of defined terms *consolidated BETA account*: repealed, on 1 July 2012, by section 84(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7 list of defined terms *CTR account*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 84(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 7 list of defined terms *PCA company*: repealed, on 30 March 2017, by section 179(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OA 7 list of defined terms *PCA person*: repealed, on 30 March 2017, by section 179(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 7 list of defined terms *policyholder credit account*: repealed, on 1 July 2010, by section 375(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -28,7 +28,7 @@
 
   - **(b)** the item is depreciable property, as described in sections EE 6 to EE 8; and
 
-  - **(c)** the item is disposed of or an event of a kind described in section EE 47 occurs; and
+  - **(c)** the item is disposed of or an event of a kind described in section EE 47 or EE 52 occurs; and
 
   - **(d)** the amount of depreciation recovery income is calculated for the person, the item, and the income year under any of sections EE 22(5), EE 38(5), EE 48(1), EE 49(2), EE 51(3), EE 52(3), EZ 23B, and EZ 23BB (which relate to property, and interests in property, acquired after depreciable property was affected by the Canterbury earthquakes).
 
@@ -56,6 +56,6 @@
 
 ## History
 
-- Section EE 1(3)﻿(c): amended, on 2 November 2012, by section 34 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EE 1(3)﻿(c): amended, on 30 March 2017, by section 58 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 1(3)﻿(d): amended (with effect on 4 September 2010), on 27 February 2014, by section 48 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EE 1(3)﻿(d): amended (with effect on 4 September 2010), on 29 August 2011, by section 23 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

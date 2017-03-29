@@ -22,19 +22,17 @@
 
 ### Calculation for parental tax credit
 
-- **(3)** For the purposes of sections MD 1 and MD 16, and subsection (2)﻿(c)﻿(iii) of this section, the amount of family credit abatement corresponding to the period applied to reduce the amount of parental tax credit corresponding to the period is calculated using the formula:
+- **(3)** For the purposes of subsection (2)﻿(c)﻿(iii) and sections MD 1(3)﻿(d)﻿(i) and MD 16(3)﻿(a), the amount of family credit abatement for an entitlement period applied to reduce the amount of parental tax credit for that entitlement period is calculated using the formula—
 
-> (period abatement amount − amount used) × 365 ÷ entitlement days.
+> (entitlement period abatement amount − amount used) × 365 ÷ 70.
 
 ### Definition of items in formula
 
 - **(4)** In the formula,—
 
-  - **(a)** *period abatement amount* is the family credit abatement corresponding to the period (the *abatement period*):
+  - **(a)** *entitlement period abatement amount* is the family credit abatement for the entitlement period within the parental entitlement period calculated using the formula in section MD 13(2):
 
-  - **(b)** *amount used* is the period abatement amount that the Commissioner must apply under subsection (2)﻿(c)﻿(i) and (ii) in calculating a net contribution for the abatement period:
-
-  - **(c)** *entitlement days* is the number of days in a parental entitlement period that are in the abatement period.
+  - **(b)** *amount used* is the amount of the entitlement period abatement amount that the Commissioner must apply under subsection (2)﻿(c)﻿(i) and (ii) in calculating a net contribution for the entitlement period.
 
 *Defined in this Act: amount, child tax credit, Commissioner, family credit abatement, family tax credit, in-work tax credit, parental entitlement period, parental tax credit, tax credit*
 
@@ -45,9 +43,9 @@
 - Section MD 2(2)﻿(c)﻿(i): amended, on 1 April 2008, by section 467(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 2(2)﻿(c)﻿(ii): amended, on 1 April 2008, by section 467(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 2(3) heading: replaced, on 1 April 2015 (applying for dependent children born on or after that date), by section 5(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
-- Section MD 2(3): replaced, on 1 April 2015 (applying for dependent children born on or after that date), by section 5(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 2(3): replaced (with effect on 1 April 2015 and applying for dependent children born on or after that date), on 30 March 2017, by section 169(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section MD 2(4) heading: inserted, on 1 April 2015 (applying for dependent children born on or after that date), by section 5(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
-- Section MD 2(4): inserted, on 1 April 2015 (applying for dependent children born on or after that date), by section 5(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 2(4): replaced (with effect on 1 April 2015 and applying for dependent children born on or after that date), on 30 March 2017, by section 169(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section MD 2 list of defined terms *family support*: repealed, on 1 April 2008, by section 467(6)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 2 list of defined terms *family tax credit*: inserted, on 1 April 2008, by section 467(6)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 2 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 467(6)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

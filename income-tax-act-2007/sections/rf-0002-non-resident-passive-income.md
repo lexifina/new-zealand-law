@@ -10,7 +10,9 @@
 
   - **(c)** an investment society dividend when the non-resident is not engaged in business in New Zealand through a fixed establishment in New Zealand:
 
-  - **(d)** interest when the non-resident is not engaged in business in New Zealand through a fixed establishment in New Zealand.
+  - **(d)** interest, other than interest derived in the circumstances set out in subsection (2B):
+
+  - **(e)** non-resident financial arrangement income.
 
 ### Inclusion: Capital value increase under inflation-indexed instruments
 
@@ -31,6 +33,20 @@
 
   - **(c)** an amount of excluded income under sections CX 56B and CX 56C (which relate to attributed PIE income), as applicable.
 
+### Interest exceptions
+
+- **(2B)** Subsection (1)﻿(d) does not include interest derived from money lent by a non-resident—
+
+  - **(a)** for the purposes of a business they carry on in New Zealand through a fixed establishment in New Zealand; or
+
+  - **(b)** when the non-resident is—
+
+    - **(i)** a registered bank engaged in business in New Zealand through a fixed establishment in New Zealand; and
+
+    - **(ii)** not associated with the person to whom the money is lent; or
+
+  - **(c)** that has given rise to non-resident financial arrangement income under section RF 12E(1).
+
 ### When subsection (4) applies
 
 - **(3)** Subsection (4) applies in an income year when a person derives non-resident passive income consisting of—
@@ -41,11 +57,13 @@
 
   - **(c)** interest or a royalty derived by a life insurer from a company resident in New Zealand when the interest or royalty is treated as arising as a result of the life insurer’s election under section EY 49 (Non-resident life insurer becoming resident):
 
-  - **(d)** interest or an investment society dividend when the person paying and the person deriving the interest or dividend are not associated persons.
+  - **(d)** interest or an investment society dividend when the person paying and the person deriving the interest or dividend are not associated persons:
+
+  - **(e)** interest when the person paying the interest is a member of a New Zealand banking group.
 
 ### Final withholding
 
-- **(4)** If the person is a filing taxpayer, the schedular income tax liability for the corresponding tax year under section BC 7 (Income tax liability of person with schedular income) for schedular income that is non-resident passive income is determined by the amount of tax required to be withheld under this Part.
+- **(4)** If the person is a filing taxpayer, the schedular income tax liability for the corresponding tax year under section BC 7 (Income tax liability of person with schedular income) for non-resident passive income referred to in subsection (3) is determined by the amount of tax required to be withheld under this Part.
 
 ### Exception: minimum amount
 
@@ -61,28 +79,40 @@
 
 ### Application of financial arrangements rules
 
-- **(7)** The financial arrangements rules do not apply to the calculation of an amount of non-resident passive income.
+- **(7)** The financial arrangements rules do not apply to the calculation of an amount of non-resident passive income except to the extent to which the amount is non-resident financial arrangement income or an amount to which subpart FG (Treatment of notional loans to New Zealand branches of foreign banks) applies.
 
 ### Interest payable by Commissioner
 
 - **(8)** For interest payable under Part 7 of the Tax Administration Act 1994, NRWT withheld by the Commissioner is treated as paid on the date it is withheld.
   Section 100 and Part 9 of that Act do not apply to the Commissioner and that interest, but the other provisions of the NRWT rules do apply.
 
-*Defined in this Act: amount, amount of tax, associated person, business, Commissioner, company, dividend, excluded income, exempt income, filing taxpayer, financial arrangements rules, fixed establishment, income, income tax liability, inflation-indexed instrument, interest, investment society dividend, life insurer, New Zealand, non-resident, non-resident passive income, NRWT, NRWT rules, pay, resident in New Zealand, royalty, schedular income, schedular income tax liability, source in New Zealand, tax year*
+*Defined in this Act: amount, amount of tax, associated person, business, Commissioner, company, dividend, excluded income, exempt income, filing taxpayer, financial arrangements rules, fixed establishment, income, income tax liability, income year, inflation-indexed instrument, interest, investment society dividend, life insurer, money lent, New Zealand, New Zealand banking group, non-resident, non-resident financial arrangement income, non-resident passive income, NRWT, NRWT rules, pay, registered bank, resident in New Zealand, royalty, schedular income, schedular income tax liability, source in New Zealand, tax year*
 
 ## History
 
 - Section RF 2(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 531(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(1): amended, on 21 December 2010, by section 130(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RF 2(1)﻿(d): replaced, on 30 March 2017, by section 273(1) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 2(1)﻿(e): inserted, on 30 March 2017, by section 273(1) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2(1B) heading: inserted, on 30 June 2014, by section 143(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RF 2(1B): inserted, on 30 June 2014, by section 143(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RF 2(2)﻿(b): replaced, on 30 June 2014, by section 143(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RF 2(2)﻿(c): added (with effect on 1 April 2008), on 6 October 2009, by section 531(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(2)﻿(c): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 130(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RF 2(2)﻿(c): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 531(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 2(2B) heading: inserted, on 30 March 2017, by section 273(2) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 2(2B): inserted, on 30 March 2017, by section 273(2) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 2(3)﻿(e): inserted, on 30 March 2017, by section 273(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 2(4): amended, on 30 March 2017, by section 273(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 531(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 2(7): amended, on 30 March 2017, by section 273(5) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2(8): amended (with effect on 1 April 2008), on 24 February 2016, by section 227 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RF 2 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 130(3)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RF 2 list of defined terms *excluded income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 531(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 2 list of defined terms *income year*: inserted, on 30 March 2017, by section 273(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2 list of defined terms *inflation-indexed instrument*: inserted, on 30 June 2014, by section 143(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section RF 2 list of defined terms *money lent*: inserted, on 30 March 2017, by section 273(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 2 list of defined terms *New Zealand banking group*: inserted, on 30 March 2017, by section 273(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 2 list of defined terms *non-resident financial arrangement income*: inserted, on 30 March 2017, by section 273(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 2 list of defined terms *registered bank*: inserted, on 30 March 2017, by section 273(6) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 130(3)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

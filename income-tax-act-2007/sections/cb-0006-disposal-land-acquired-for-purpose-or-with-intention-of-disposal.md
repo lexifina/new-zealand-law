@@ -14,16 +14,11 @@
 
 ### Land partially disposed of or disposed of with other land
 
-- **(3)** This section and sections CB 7 to CB 23 apply whether the land disposed of—
-
-  - **(a)** is part only of the land to which the relevant section applies:
-
-  - **(b)** is the whole of the land to which the relevant section applies:
-
-  - **(c)** is the whole of the land to which the relevant section applies, together with other land.
+- **(3)**
 
 *Defined in this Act: amount, business, dispose, income, land*
 
 ## History
 
-- Section CB 6(3) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CB 6(3) heading: repealed (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, pursuant to section 8(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CB 6(3): repealed (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 8(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
