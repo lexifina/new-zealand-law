@@ -1,11 +1,7 @@
 # Clause 10: Change in membership of Te Pūtahi Paoho
 
-In determining whether to give consent under section 14 to a recommendation of the Minister of Māori Affairs to add the name of an organisation to the list in clause 1, or to remove a name of an organisation from that list, Te Pūtahi Paoho must—
+*[repealed]*
 
-- **(a)** make that determination by resolution—
+## History
 
-  - **(i)** moved by not less than 3 members; and
-
-  - **(ii)** approved by not less than 75% of all members; and
-
-- **(b)** be satisfied that an organisation whose name is added to the list is an organisation that has a role in promoting te reo Māori.
+- Schedule 1 clause 10: repealed, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).

@@ -14,7 +14,7 @@
 
   - **(c)** a description of the delivery standards that the board has agreed to meet; and
 
-  - **(d)** the amount to be set aside for the operating costs of Te Pūtahi Paoho under clauses 11 and 12 of Schedule 1.
+  - **(d)** the amount to be set aside for the operating costs of Te Mātāwai under clauses 11 and 12 of Schedule 1.
 
 - **(3)** The output agreement must include any other relevant information, such as the purpose for which the outputs are required, that may assist the board and the responsible Ministers to interpret and implement the output agreement.
 
@@ -22,6 +22,11 @@
 
 - **(5)** The amount specified under subsection (2)﻿(d) must be—
 
-  - **(a)** determined in consultation with the chairperson of Te Pūtahi Paoho; and
+  - **(a)** determined in consultation with the chairperson of Te Mātāwai, on behalf of Te Mātāwai; and
 
   - **(b)** sufficient to meet the costs of the matters provided for in clauses 11 and 12 of Schedule 1.
+
+## History
+
+- Section 39(2)﻿(d): amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 39(5)﻿(a): amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).

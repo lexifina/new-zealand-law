@@ -1,6 +1,6 @@
-# Section 16: Joint responsibilities of responsible Ministers and chairperson of Te Pūtahi Paoho
+# Section 16: Joint responsibilities of responsible Ministers and chairperson of Te Mātāwai
 
-- **(1)** The responsible Ministers and the chairperson of Te Pūtahi Paoho, acting jointly,—
+- **(1)** The responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, acting jointly,—
 
   - **(a)** must appoint one director to be the chairperson of the board and another director to be the deputy chairperson, in accordance with clause 5 of Schedule 2; and
 
@@ -20,10 +20,16 @@
 
   - **(g)** must perform any other functions or duties required by this Act.
 
-- **(2)** For the purpose of carrying out a review of the Service, the responsible Ministers and the chairperson of Te Pūtahi Paoho, acting jointly,—
+- **(2)** For the purpose of carrying out a review of the Service, the responsible Ministers and the chairperson of Te Mātāwai, acting jointly,—
 
   - **(a)** must give notice in writing to the Service of their intention to conduct a review; and
 
   - **(b)** may require any information from the Service relating to its operation and activities that is relevant to that review.
 
 - **(3)** Clause 29 of Schedule 2 applies to a requirement under subsection (2)﻿(b).
+
+## History
+
+- Section 16 heading: amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 16(1): amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 16(2): amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).

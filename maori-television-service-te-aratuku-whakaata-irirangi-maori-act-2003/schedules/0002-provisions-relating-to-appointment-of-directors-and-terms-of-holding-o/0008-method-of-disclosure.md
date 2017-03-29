@@ -6,7 +6,7 @@
 
     - **(i)** to the chairperson of the board; or
 
-    - **(ii)** if the director is the chairperson, to the responsible Ministers and the chairperson of Te Pūtahi Paoho; and
+    - **(ii)** if the director is the chairperson, to the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai; and
 
   - **(b)** ensure that the interest is entered in the interests register.
 
@@ -15,3 +15,4 @@
 ## History
 
 - Schedule 2 clause 8: replaced, on 28 November 2013, by section 21 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 8(1)﻿(a)﻿(ii): amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).

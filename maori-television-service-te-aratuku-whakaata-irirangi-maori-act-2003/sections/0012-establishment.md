@@ -1,7 +1,7 @@
 # Section 12: Establishment
 
-- **(1)** This section establishes Te Pūtahi Paoho.
+*[repealed]*
 
-- **(2)** The purpose of Te Pūtahi Paoho is to perform its functions under this Act.
+## History
 
-- **(3)** For the purposes of subsection (2), Te Pūtahi Paoho has full powers, rights, and privileges.
+- Section 12: repealed, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).

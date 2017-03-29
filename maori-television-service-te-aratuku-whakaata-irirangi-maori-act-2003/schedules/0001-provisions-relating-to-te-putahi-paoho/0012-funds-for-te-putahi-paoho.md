@@ -1,7 +1,7 @@
 # Clause 12: Funds for Te Pūtahi Paoho
 
-The operating costs of Te Pūtahi Paoho (including the costs incurred under clause 11 and the costs of administrative support for Te Pūtahi Paoho and the chairperson) must be met from money—
+*[repealed]*
 
-- **(a)** appropriated by Parliament for the purposes of this Act; and
+## History
 
-- **(b)** administered by the chief executive of Te Puni Kōkiri.
+- Schedule 1 clause 12: repealed, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).

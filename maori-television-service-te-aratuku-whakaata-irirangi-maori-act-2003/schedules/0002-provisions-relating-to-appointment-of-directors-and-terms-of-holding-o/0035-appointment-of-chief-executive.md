@@ -18,4 +18,8 @@
 
   - **(b)** consider any recommendations made by the State Services Commissioner about the terms and conditions of employment; and
 
-  - **(c)** if the proposed terms and conditions of employment do not comply with the recommendations of the State Services Commissioner, consult with the responsible Ministers and the chairperson of Te Pūtahi Paoho.
+  - **(c)** if the proposed terms and conditions of employment do not comply with the recommendations of the State Services Commissioner, consult with the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai.
+
+## History
+
+- Schedule 2 clause 35(4)﻿(c): amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).

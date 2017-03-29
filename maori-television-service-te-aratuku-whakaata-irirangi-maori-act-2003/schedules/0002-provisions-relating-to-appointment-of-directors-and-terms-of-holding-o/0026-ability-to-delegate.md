@@ -18,7 +18,7 @@
 
     - **(i)** 1 director appointed by the responsible Ministers; and
 
-    - **(ii)** 1 director appointed by Te Pūtahi Paoho; and
+    - **(ii)** 1 director appointed by Te Mātāwai; and
 
   - **(b)** may include any other person that the board thinks fit.
 
@@ -36,9 +36,11 @@
 
   - **(da)** any other function or power that this Act does not allow to be delegated; or
 
-  - **(e)** any other matter that the responsible Ministers and the chairperson of Te Pūtahi Paoho may stipulate by notice in writing to the board.
+  - **(e)** any other matter that the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, may stipulate by notice in writing to the board.
 
 ## History
 
 - Schedule 2 clause 26(1): replaced, on 28 November 2013, by section 29(1) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 26(2)﻿(a)﻿(ii): amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 - Schedule 2 clause 26(4)﻿(da): inserted, on 28 November 2013, by section 29(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 26(4)﻿(e): amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).

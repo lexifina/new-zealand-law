@@ -1,6 +1,6 @@
 # Clause 11: Removal from office
 
-- **(1)** A director may, at any time, be removed from office for any reason by written notice to the director by the responsible Ministers or by Te Pūtahi Paoho, as the case may be.
+- **(1)** A director may, at any time, be removed from office for any reason by written notice to the director by the responsible Ministers or by Te Mātāwai, as the case may be.
 
 - **(1A)** A copy of the notice must be provided to the Service.
 
@@ -28,10 +28,12 @@
 
 - **(3)** Despite subclause (2), a director of the Service or of a subsidiary must not be removed for a reason relating to the matters set out in section 10(1)﻿(a) to (d).
 
-- **(4)** Before removing a director from office, the responsible Ministers or Te Pūtahi Paoho, as the case may be, must give the director a reasonable opportunity to make submissions or be heard on the proposal to remove him or her.
+- **(4)** Before removing a director from office, the responsible Ministers or Te Mātāwai, as the case may be, must give the director a reasonable opportunity to make submissions or be heard on the proposal to remove him or her.
 
 - **(5)** The notice of removal must state the reasons for removal.
 
 ## History
 
 - Schedule 2 clause 11(1A): inserted, on 28 November 2013, by section 23 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 11(1): amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Schedule 2 clause 11(4): amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).

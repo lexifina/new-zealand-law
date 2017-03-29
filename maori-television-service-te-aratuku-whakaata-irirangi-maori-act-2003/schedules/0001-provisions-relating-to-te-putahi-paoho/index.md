@@ -7,33 +7,43 @@
 
 ### Part 1: Organisations that may appoint members of Te Pūtahi Paoho
 
-- [Clause 1: Organisations that may appoint members](0001-organisations-that-may-appoint-members.md)
+> Schedule 1 Part 1: repealed, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+- [Clause 1: Organisations that may appoint members](0001-organisations-that-may-appoint-members.md) *(repealed)*
 
 ### Part 2: Te Pūtahi Paoho procedures
 
-- [Clause 2: Te Pūtahi Paoho may regulate its own procedure](0002-te-putahi-paoho-may-regulate-its-own-procedure.md)
+> Heading: repealed, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+> Heading: repealed, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+> Heading: repealed, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+> Heading: repealed, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+- [Clause 2: Te Pūtahi Paoho may regulate its own procedure](0002-te-putahi-paoho-may-regulate-its-own-procedure.md) *(repealed)*
 
 *Chairperson and deputy chairperson of Te Pūtahi Paoho*
 
-- [Clause 3: Chairperson and deputy chairperson of Te Pūtahi Paoho](0003-chairperson-and-deputy-chairperson-of-te-putahi-paoho.md)
+- [Clause 3: Chairperson and deputy chairperson of Te Pūtahi Paoho](0003-chairperson-and-deputy-chairperson-of-te-putahi-paoho.md) *(repealed)*
 
 *Conduct of meetings*
 
-- [Clause 4: Meetings](0004-meetings.md)
-- [Clause 5: Teleconference meetings](0005-teleconference-meetings.md)
-- [Clause 6: Quorum](0006-quorum.md)
-- [Clause 7: Conduct of meetings](0007-conduct-of-meetings.md)
-- [Clause 8: Voting](0008-voting.md)
-- [Clause 9: Vacancies or irregularities in appointment](0009-vacancies-or-irregularities-in-appointment.md)
-- [Clause 10: Change in membership of Te Pūtahi Paoho](0010-change-in-membership-of-te-putahi-paoho.md)
+- [Clause 4: Meetings](0004-meetings.md) *(repealed)*
+- [Clause 5: Teleconference meetings](0005-teleconference-meetings.md) *(repealed)*
+- [Clause 6: Quorum](0006-quorum.md) *(repealed)*
+- [Clause 7: Conduct of meetings](0007-conduct-of-meetings.md) *(repealed)*
+- [Clause 8: Voting](0008-voting.md) *(repealed)*
+- [Clause 9: Vacancies or irregularities in appointment](0009-vacancies-or-irregularities-in-appointment.md) *(repealed)*
+- [Clause 10: Change in membership of Te Pūtahi Paoho](0010-change-in-membership-of-te-putahi-paoho.md) *(repealed)*
 
 *Remuneration for members*
 
-- [Clause 11: Remuneration for members of Te Pūtahi Paoho](0011-remuneration-for-members-of-te-putahi-paoho.md)
+- [Clause 11: Remuneration for members of Te Pūtahi Paoho](0011-remuneration-for-members-of-te-putahi-paoho.md) *(repealed)*
 
 *Funding for Te Pūtahi Paoho*
 
-- [Clause 12: Funds for Te Pūtahi Paoho](0012-funds-for-te-putahi-paoho.md)
+- [Clause 12: Funds for Te Pūtahi Paoho](0012-funds-for-te-putahi-paoho.md) *(repealed)*
 
 *Dispute resolution*
 

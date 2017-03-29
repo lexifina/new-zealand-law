@@ -1,7 +1,7 @@
 # Clause 11: Remuneration for members of Te Pūtahi Paoho
 
-The members of Te Pūtahi Paoho are entitled to receive—
+*[repealed]*
 
-- **(a)** remuneration determined by the responsible Ministers, in accordance with the fees framework for members of statutory and other bodies; and
+## History
 
-- **(b)** payment of reimbursing allowances or actual and reasonable expenses incurred in undertaking the functions of Te Pūtahi Paoho.
+- Schedule 1 clause 11: repealed, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).

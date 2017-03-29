@@ -6,7 +6,9 @@
 
 - [Section 1: Title](sections/0001-title.md)
 
-### Part 1: Preliminary provisions and provisions to establish Māori Television Service and Te Pūtahi Paoho
+### Part 1: Preliminary provisions and provisions relating to establishment of Māori Television Service and functions, etc, of Service and Te Mātāwai
+
+> Part 1 heading: replaced, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 
 #### Subpart 1: Preliminary provisions
@@ -31,19 +33,23 @@
 - [Section 10: Independence of Service](sections/0010-independence-of-service.md)
 - [Section 11: Protection of names](sections/0011-protection-of-names.md)
 
-#### Subpart 3: Te Pūtahi Paoho
+#### Subpart 3: Te Mātāwai
 
-- [Section 12: Establishment](sections/0012-establishment.md)
-- [Section 13: Membership of Te Pūtahi Paoho](sections/0013-membership-of-te-putahi-paoho.md)
-- [Section 14: Change in composition of Te Pūtahi Paoho](sections/0014-change-in-composition-of-te-putahi-paoho.md)
-- [Section 15: Functions of Te Pūtahi Paoho](sections/0015-functions-of-te-putahi-paoho.md)
-- [Section 16: Joint responsibilities of responsible Ministers and chairperson of Te Pūtahi Paoho](sections/0016-joint-responsibilities-of-responsible-ministers-and-chairperson-of-te.md)
+> Subpart 3 heading: amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+- [Section 12: Establishment](sections/0012-establishment.md) *(repealed)*
+- [Section 13: Membership of Te Pūtahi Paoho](sections/0013-membership-of-te-putahi-paoho.md) *(repealed)*
+- [Section 14: Change in composition of Te Pūtahi Paoho](sections/0014-change-in-composition-of-te-putahi-paoho.md) *(repealed)*
+- [Section 15: Functions of Te Mātāwai](sections/0015-functions-of-te-matawai.md)
+- [Section 16: Joint responsibilities of responsible Ministers and chairperson of Te Mātāwai](sections/0016-joint-responsibilities-of-responsible-ministers-and-chairperson-of-te.md)
 
 *Dispute resolution*
 
-- [Section 17: Resolution of disagreement between the responsible Ministers and the chairperson of Te Pūtahi Paoho](sections/0017-resolution-of-disagreement-between-the-responsible-ministers-and-the-c.md)
+- [Section 17: Resolution of disagreement between the responsible Ministers and the chairperson of Te Mātāwai](sections/0017-resolution-of-disagreement-between-the-responsible-ministers-and-the-c.md)
 
-### Part 2: Key provisions relating to appointment and duties of directors, transfer of UHF right, accountability of Service, and establishment of related entities
+### Part 2: Key provisions relating to appointment and duties of directors, transfer of spectrum management rights, accountability of Service, and establishment of related entities
+
+> Part 2 heading: amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 
 #### Subpart 1: Key provisions about board of directors
@@ -80,16 +86,16 @@
 
 > Subpart 2A: inserted, on 28 November 2013, by section 10 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 
-> Heading: inserted, on 28 November 2013, by section 10 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+> Heading: repealed, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 
 *Transfer of spectrum management rights to Te Pūtahi Paoho*
 
 - [Section 24A: Interpretation](sections/0024a-interpretation.md)
-- [Section 24B: Transfer of spectrum management rights](sections/0024b-transfer-of-spectrum-management-rights.md)
+- [Section 24B: Terms and conditions for exercise of spectrum management rights](sections/0024b-terms-and-conditions-for-exercise-of-spectrum-management-rights.md)
 - [Section 24C: Aggregation of management rights](sections/0024c-aggregation-of-management-rights.md)
 - [Section 24D: Management of spectrum management rights](sections/0024d-management-of-spectrum-management-rights.md)
-- [Section 24E: Resolution of disagreement between responsible Ministers and Te Pūtahi Paoho](sections/0024e-resolution-of-disagreement-between-responsible-ministers-and-te-putahi.md)
+- [Section 24E: Resolution of disagreement between responsible Ministers and Te Mātāwai](sections/0024e-resolution-of-disagreement-between-responsible-ministers-and-te-matawa.md)
 - [Section 24F: Issue of spectrum licences to Service](sections/0024f-issue-of-spectrum-licences-to-service.md)
 - [Section 24G: Issue of spectrum licences generally](sections/0024g-issue-of-spectrum-licences-generally.md)
 - [Section 24H: Use of spectrum licences and income from spectrum licences](sections/0024h-use-of-spectrum-licences-and-income-from-spectrum-licences.md)

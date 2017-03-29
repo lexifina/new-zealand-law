@@ -1,9 +1,7 @@
 # Clause 6: Quorum
 
-- **(1)** A quorum for a meeting of Te Pūtahi Paoho is—
+*[repealed]*
 
-  - **(a)** half the number of members (if Te Pūtahi Paoho has an even number of members) or a majority of the members (if Te Pūtahi Paoho has an odd number of members); but
+## History
 
-  - **(b)** in any case, not less than 6 members.
-
-- **(2)** No business may be transacted at a meeting of Te Pūtahi Paoho at any time when a quorum is not present.
+- Schedule 1 clause 6: repealed, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).

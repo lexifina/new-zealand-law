@@ -1,7 +1,7 @@
 # Clause 9: Vacancies or irregularities in appointment
 
-- **(1)** Despite a vacancy in its membership, Te Pūtahi Paoho may perform its functions, provided there is a quorum.
+*[repealed]*
 
-- **(2)** If subclause (1) applies, Te Pūtahi Paoho may, even if the quorum is not present, request an organisation listed in clause 1 that has no representative on Te Pūtahi Paoho to appoint a representative.
+## History
 
-- **(3)** The decisions and transactions of Te Pūtahi Paoho are not affected if a member's appointment is defective.
+- Schedule 1 clause 9: repealed, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).

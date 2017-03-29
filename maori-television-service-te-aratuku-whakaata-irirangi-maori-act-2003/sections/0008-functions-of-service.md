@@ -1,6 +1,6 @@
 # Section 8: Functions of Service
 
-- **(1)** The principal function of the Service is to contribute to the protection and promotion of te reo Māori me ōna tikanga through the provision, in te reo Māori and English, of a high-quality, cost-effective television service that informs, educates, and entertains viewers, and enriches New Zealand's society, culture, and heritage.
+- **(1)** The principal function of the Service is to contribute to the protection and promotion of te reo Māori me ngā tikanga Māori through the provision, in te reo Māori and English, of a high-quality, cost-effective television service that informs, educates, and entertains viewers, and enriches New Zealand's society, culture, and heritage.
 
 - **(2)** The Service must also—
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 8: replaced, on 28 November 2013, by section 7 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 8(1): amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
