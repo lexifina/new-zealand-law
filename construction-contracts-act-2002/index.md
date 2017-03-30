@@ -63,6 +63,38 @@
 - [Section 17: Amount of progress payment](sections/0017-amount-of-progress-payment.md)
 - [Section 18: Due date for payment](sections/0018-due-date-for-payment.md)
 
+#### Subpart 2A: Retention money
+
+> Subpart 2A: inserted, on 31 March 2017, by section 18 of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+> Heading: inserted, on 31 March 2017, by section 149 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+> Heading: inserted, on 31 March 2017, by section 152 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+> Heading: inserted, on 31 March 2017, by section 152 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+- [Section 18A: Interpretation](sections/0018a-interpretation.md)
+- [Section 18B: Application of this subpart](sections/0018b-application-of-this-subpart.md)
+- [Section 18C: Default arrangement: trust over retention money](sections/0018c-default-arrangement-trust-over-retention-money.md)
+- [Section 18D: Alternative arrangement: complying instrument protects payment of retention money](sections/0018d-alternative-arrangement-complying-instrument-protects-payment-of-reten.md)
+
+*Retention money: held on trust*
+
+- [Section 18E: Use of retention money](sections/0018e-use-of-retention-money.md)
+- [Section 18F: Investment of retention money](sections/0018f-investment-of-retention-money.md)
+- [Section 18FA: Protection of retention money](sections/0018fa-protection-of-retention-money.md)
+
+*Retention money: payment protected by complying instrument*
+
+- [Section 18FB: Complying instruments](sections/0018fb-complying-instruments.md)
+
+*Further provisions*
+
+- [Section 18FC: Accounting and records](sections/0018fc-accounting-and-records.md)
+- [Section 18G: Interest on late payment](sections/0018g-interest-on-late-payment.md)
+- [Section 18H: Protection of retention money](sections/0018h-protection-of-retention-money.md) *(repealed)*
+- [Section 18I: Prohibited provisions](sections/0018i-prohibited-provisions.md)
+
 #### Subpart 3: Procedure for making and responding to payment claims
 
 - [Section 19: Interpretation](sections/0019-interpretation.md)
