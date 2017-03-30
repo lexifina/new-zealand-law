@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Meaning of code company](sections/0002a-meaning-of-code-company.md)
+- [Section 2B: Transitional, savings, and related provisions](sections/0002b-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Object of this Act](sections/0004-object-of-this-act.md)
 
@@ -271,14 +272,28 @@
 
 > Part 4 heading: replaced, on 25 October 2006, by section 25 of the Takeovers Amendment Act 2006 (2006 No 48).
 
+> Heading: inserted, on 31 March 2017, by section 131 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+> Heading: inserted, on 31 March 2017, by section 132 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+
+*Exemptions and regulations*
+
 - [Section 45: Panel may grant exemptions](sections/0045-panel-may-grant-exemptions.md)
 - [Section 45A: Deferral of obligations, and variation or revocation of exemptions](sections/0045a-deferral-of-obligations-and-variation-or-revocation-of-exemptions.md)
 - [Section 46: Regulations](sections/0046-regulations.md)
-- [Section 47: Amendment to Official Information Act 1982](sections/0047-amendment-to-official-information-act-1982.md) *(repealed)*
-- [Section 48: Amendment to Public Finance Act 1989](sections/0048-amendment-to-public-finance-act-1989.md) *(repealed)*
-- [Section 49: Repeal of Companies Amendment Act 1963](sections/0049-repeal-of-companies-amendment-act-1963.md)
-- [Section 50: Amendment to Public Finance Act 1989](sections/0050-amendment-to-public-finance-act-1989.md) *(repealed)*
+
+*Reimbursement of expenses incurred in connection with offer or takeover notice*
+
+- [Section 47: Interpretation for sections 48 to 53](sections/0047-interpretation-for-sections-48-to-53.md)
+- [Section 48: Reimbursement of directors](sections/0048-reimbursement-of-directors.md)
+- [Section 49: Reimbursement of target company](sections/0049-reimbursement-of-target-company.md)
+- [Section 50: Determinations by Panel of amount to be reimbursed](sections/0050-determinations-by-panel-of-amount-to-be-reimbursed.md)
+- [Section 51: Appeals against Panel’s determination](sections/0051-appeals-against-panels-determination.md)
+- [Section 52: Enforcement of agreement of amount to be reimbursed](sections/0052-enforcement-of-agreement-of-amount-to-be-reimbursed.md)
+- [Section 53: Enforcement of Panel’s order for payment of amount to be reimbursed](sections/0053-enforcement-of-panels-order-for-payment-of-amount-to-be-reimbursed.md)
 
 ### Schedules
 
-- [Schedule : Provisions applying to Takeovers Panel](schedules/9999-provisions-applying-to-takeovers-panel.md)
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1: Provisions applying to Takeovers Panel](schedules/schedule-0001-provisions-applying-to-takeovers-panel.md)

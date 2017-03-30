@@ -1,7 +1,13 @@
 # Section 44Q: Jurisdiction of courts in New Zealand
 
-The High Court has exclusive jurisdiction to hear and determine proceedings in New Zealand under this Act, other than proceedings for offences against this Act or appeals under section 31G.
+The High Court has exclusive jurisdiction to hear and determine proceedings in New Zealand under this Act, other than the following:
+
+- **(a)** proceedings for offences against this Act:
+
+- **(b)** proceedings in relation to recovery or enforcement as referred to in sections 52 and 53:
+
+- **(c)** proceedings for appeals under section 31G.
 
 ## History
 
-- Section 44Q: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44Q: replaced, on 31 March 2017, by section 130 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

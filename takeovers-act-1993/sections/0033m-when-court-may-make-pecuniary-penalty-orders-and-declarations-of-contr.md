@@ -17,5 +17,5 @@ If the Panel applies for a pecuniary penalty order against a person under this A
 ## History
 
 - Section 33M: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 33M(c)(i): amended, on 7 July 2010, by section 14 of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 33M(c)(ii): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33M(c)﻿(i): amended, on 7 July 2010, by section 14 of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 33M(c)﻿(ii): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

@@ -8,7 +8,7 @@ In determining an appropriate pecuniary penalty, the court must have regard to a
 
 - **(c)** the likelihood, nature, and extent of any damage to the integrity or reputation of any of New Zealand's financial markets because of the contravention; and
 
-- **(d)** the nature and extent of any loss or damage suffered by a person referred to in section 33M(c)(i) because of the contravention; and
+- **(d)** the nature and extent of any loss or damage suffered by a person referred to in section 33M(c)﻿(i) because of the contravention; and
 
 - **(e)** the circumstances in which the contravention took place; and
 

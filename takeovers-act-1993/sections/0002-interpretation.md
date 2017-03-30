@@ -16,7 +16,7 @@
 
   - **(c)** in relation to a special partnership or a limited partnership, means a general partner; and
 
-  - **(d)** in relation to a body corporate or unincorporate not referred to in paragraphs (a) to (c), means a person occupying a position in the body corporate that is comparable with that of a director of a company; and
+  - **(d)** in relation to a body corporate or unincorporate not referred to in paragraphs (a) to (c), means a person occupying a position in the body corporate or unincorporate that is comparable with that of a director of a company; and
 
   - **(e)** in relation to any other person, means that person; and
 
@@ -40,7 +40,7 @@
 
     - **(iii)** a managed investment product, within the meaning of section 8 of the Financial Markets Conduct Act 2013, that carries the right to vote at any annual or general meeting of the code company; and
 
-  - **(b)** includes a financial product that is convertible, at the option of the product holder, into a financial product of the type referred to in paragraph (a)(i), (ii), or (iii)
+  - **(b)** includes a financial product that is convertible, at the option of the product holder, into a financial product of the type referred to in paragraph (a)﻿(i), (ii), or (iii)
 
   **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
@@ -58,7 +58,7 @@
 
   - **(a)** means the Takeovers Panel established under Part 1; or
 
-  - **(b)** for the purposes of determining any matter or class of matter specified in a determination under section 7A, means the division of the Panel specified in the determination in accordance with section 7C(1)(a)
+  - **(b)** for the purposes of determining any matter or class of matter specified in a determination under section 7A, means the division of the Panel specified in the determination in accordance with section 7C(1)﻿(a)
 
   **quoted**, in relation to financial products of a person, means financial products of the person that are approved for trading on a licensed market (and, to avoid doubt, financial products do not cease to be quoted merely because trading in those financial products is suspended)
 
@@ -100,6 +100,7 @@
 - Section 2(1) *company*: replaced, on 25 October 2006, by section 4(1) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(1) *court*: replaced, on 1 December 2002, by section 4(1) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) *director*: replaced, on 3 July 2014, by section 31(2) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 2(1) *director* paragraph (d): amended, on 31 March 2017, by section 126 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 2(1) *document*: replaced, on 1 December 2002, by section 4(2) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) *financial product*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

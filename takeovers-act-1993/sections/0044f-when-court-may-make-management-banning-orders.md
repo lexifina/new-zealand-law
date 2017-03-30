@@ -1,6 +1,6 @@
 # Section 44F: When court may make management banning orders
 
-The court may, on application by any person referred to in section 35(1)(a) to (g), make a management banning order against a person (*A*) if—
+The court may, on application by any person referred to in section 35(1)﻿(a) to (g), make a management banning order against a person (*A*) if—
 
 - **(a)** A has been convicted of an offence against either section 44 or section 44C or a pecuniary penalty order has been made against A under this Act for a contravention of the takeovers code; or
 
@@ -15,4 +15,4 @@ The court may, on application by any person referred to in section 35(1)(a) to (
 ## History
 
 - Section 44F: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 44F(b)(i): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 44F(b)﻿(i): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

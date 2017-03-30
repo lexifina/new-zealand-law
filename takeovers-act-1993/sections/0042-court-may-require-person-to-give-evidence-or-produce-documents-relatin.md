@@ -18,7 +18,7 @@
 
 - Section 42 heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 42(1): amended, on 25 October 2006, by section 22(1) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 42(1)(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 42(1)(a): amended, on 7 July 2010, by section 17 of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 42(1)(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 42(1)﻿(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 42(1)﻿(a): amended, on 7 July 2010, by section 17 of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 42(1)﻿(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 42(2): amended, on 25 October 2006, by section 22(2) of the Takeovers Amendment Act 2006 (2006 No 48).

@@ -12,7 +12,7 @@
 
 - **(3A)** If the Panel makes a determination under subsection (3), the Panel must, as soon as reasonably practicable, give written notice of its reasons for the determination to the person the determination concerns.
 
-- **(4)** Where the Panel makes a determination on reasonable grounds under subsection (3)(b), the Panel may, at any time before the close of the second day after the date for which the meeting was convened,—
+- **(4)** Where the Panel makes a determination on reasonable grounds under subsection (3)﻿(b), the Panel may, at any time before the close of the second day after the date for which the meeting was convened,—
 
   - **(a)** make a temporary restraining order (relating to the non-compliance with the takeovers code) that is expressed to expire with the close of such day as shall be specified in the order, not being a day that is later than 21 days after the date on which the temporary restraining order is made:
 
@@ -40,10 +40,10 @@
 
 - Section 32(2): amended, on 25 October 2006, by section 11(1) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 32(3A): inserted, on 25 October 2006, by section 11(2) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(4)(a): amended, on 25 October 2006, by section 11(3) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(4)(b): amended, on 25 October 2006, by section 11(3) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(4)(c): inserted, on 25 October 2006, by section 11(4) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(4)(d): inserted, on 25 October 2006, by section 11(4) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(4)﻿(a): amended, on 25 October 2006, by section 11(3) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(4)﻿(b): amended, on 25 October 2006, by section 11(3) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(4)﻿(c): inserted, on 25 October 2006, by section 11(4) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(4)﻿(d): inserted, on 25 October 2006, by section 11(4) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 32(4A): inserted, on 25 October 2006, by section 11(5) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 32(5): inserted, on 1 December 2002, by section 35 of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 32(5): amended, on 25 October 2006, by section 11(6) of the Takeovers Amendment Act 2006 (2006 No 48).

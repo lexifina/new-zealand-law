@@ -8,7 +8,7 @@ A person must not communicate to any other person any information acquired in th
 
 - **(c)** in accordance with the Official Information Act 1982 or the Privacy Act 1993; or
 
-- **(d)** in the course of any criminal proceedings (but subject to the limitation in section 31C(1)(b)).
+- **(d)** in the course of any criminal proceedings (but subject to the limitation in section 31C(1)﻿(b)).
 
 ## History
 
