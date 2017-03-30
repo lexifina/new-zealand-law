@@ -52,7 +52,11 @@
 
   **gas code of practice** or **code** means a gas code of practice issued pursuant to section 37
 
-  **gas distributor** means any person who supplies line function services to any gas retailer or other person by means of a distribution system and includes a gas distributor who is also a gas retailer providing line function services to itself
+  **gas distributor**—
+
+  - **(a)** means any person who supplies line function services, whether by means of a distribution system or by other means, to any gas retailer or to any other person or persons; and
+
+  - **(b)** includes a gas distributor who is also a gas retailer providing line function services to itself
 
   **gas installation** means an installation, including a gas appliance (other than a portable gas appliance that is designed to have within it, or attached to it, its own source of gas), that is connected or intended to be connected with any source (including any container) from which gas is supplied; and includes any associated fittings; but does not include any part of a distribution system
 
@@ -205,7 +209,7 @@
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)﻿(b) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) *distribution system*: substituted, on 4 May 2010, by section 6(2) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *distribution system* paragraph (a): amended, on 12 December 2012, by section 4(1) of the Gas Amendment Act 2012 (2012 No 103).
-- Section 2(1) *gas distributor*: replaced, on 12 December 2012, by section 4(2) of the Gas Amendment Act 2012 (2012 No 103).
+- Section 2(1) *gas distributor*: replaced, on 31 March 2017, by section 142 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 2(1) *gas inspector*: repealed, on 4 May 2010, by section 6(3) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *gas operator* paragraph (b): amended, on 22 October 2003, by section 3 of the Gas Amendment Act 2003 (2003 No 74).
 - Section 2(1) *gas producer*: inserted, on 12 December 2012, by section 4(3) of the Gas Amendment Act 2012 (2012 No 103).
