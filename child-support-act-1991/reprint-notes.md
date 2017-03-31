@@ -142,6 +142,9 @@ Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134): section 2(2)
 
 Child Support Amendment Act 1993
 
+Child Support Act 1991 (1991 No 142):
+Schedule 1 clause 8(4)
+
 Public Finance Act 1989 (1989 No 44): section 65R(3)
 
 Family Courts Act 1980 (1980 No 161): section 17A(c)

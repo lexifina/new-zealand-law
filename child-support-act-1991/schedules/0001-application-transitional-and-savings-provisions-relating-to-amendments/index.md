@@ -18,7 +18,7 @@
 - [Clause 5: Objections, appeals, and applications under old Parts 6 and 7](0005-objections-appeals-and-applications-under-old-parts-6-and-7.md)
 - [Clause 6: Orders made by court](0006-orders-made-by-court.md)
 - [Clause 7: Application for variation of court orders](0007-application-for-variation-of-court-orders.md)
-- [Clause 8: Transitional regulations](0008-transitional-regulations.md)
+- [Clause 8: Transitional regulations](0008-transitional-regulations.md) *(repealed)*
 
 ### Part 1A: Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016
 
