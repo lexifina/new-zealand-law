@@ -18,7 +18,7 @@
 
     - **(ii)** declaring classes of services not to be financial services for the purposes of any provision of this Act:
 
-    - **(iii)** excluding workplace savings schemes or Schedule 3 schemes (or any class of them) from being retirement schemes for the purposes of any enactment:
+    - **(iii)**
 
     - **(iv)** prescribing services for the purposes of the definition of prescribed intermediary services and applying subpart 4 or 5 of Part 6 (or both) to those services:
 
@@ -107,3 +107,7 @@
 - **(3)** Subsection (1)﻿(d)﻿(iii) is repealed on 1 April 2017 (but any regulations made under that subparagraph continue in force despite that repeal).
 
 - **(4)** Nothing in sections 543 to 547, or in any other provision that authorises regulations to be made under this Act, limits subsection (1)﻿(p).
+
+## History
+
+- Section 548(1)﻿(d)﻿(iii): repealed, on 1 April 2017, by section 548(3).
