@@ -56,3 +56,5 @@ Official Information Act 1982 (1982 No 156): section 50
 New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50)
 
 Government Superannuation Fund Amendment Act 1976 (1976 No 30): section 3(3)
+
+New Zealand Security Intelligence Service Act 1969 (1969 No 24): section 4IG
