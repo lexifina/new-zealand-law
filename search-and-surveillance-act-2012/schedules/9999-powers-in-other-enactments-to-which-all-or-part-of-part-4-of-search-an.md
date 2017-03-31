@@ -26,9 +26,9 @@
 |  |  | 118(1) |  | Person exercising power of search conferred by section 111 of Biosecurity Act 1993 may seize things |  | Subparts 1, 5, 6, 7, 9, and 10 |
 | Boxing and Wrestling Act 1981 |  | 9 |  | Constable may obtain and execute search warrant to obtain evidence of offence against Boxing and Wrestling Act 1981 |  | Subparts 1, 3, 4, 7, 9, and 10 |
 | Chemical Weapons (Prohibition) Act 1996 |  | 23 |  | Constable or appointed person may apply for search warrant |  | Subparts 3 and 4 |
-| Children, Young Persons, and Their Families Act 1989 |  | 39(1) and (3) |  | Constable or social worker may obtain and execute place of safety warrant authorising search for, and removal of, child at risk of harm |  | Sections 99, 101, and 105 |
-|  |  | 40(1) and (4) |  | On application for order that child is in need of care and protection, constable or social worker may obtain and execute search warrant authorising search for and removal of child |  | Sections 99, 101, and 105 |
-|  |  | 386(1) |  | If child or young person absconds, constable or social worker may obtain and execute search warrant authorising search for, and removal and return of, child or young person |  | Sections 99, 101, and 105 |
+| Children, Young Persons, and Their Families Act 1989 |  | 39(1) and (3) |  | Constable or chief executive may obtain and execute place of safety warrant authorising search for, and removal of, child at risk of harm |  | Sections 99, 101, and 105 |
+|  |  | 40(1) and (4) |  | On application for order that child is in need of care and protection, constable or chief executive may obtain and execute search warrant authorising search for and removal of child |  | Sections 99, 101, and 105 |
+|  |  | 386(1) |  | If child or young person absconds, constable or chief executive may obtain and execute search warrant authorising search for, and removal and return of, child or young person |  | Sections 99, 101, and 105 |
 | Civil Aviation Act 1990 |  | 24(4) |  | Authorised person may obtain and execute warrant to enter dwellinghouse or marae for purposes of exercising powers of inspection conferred on Director of Civil Aviation by Civil Aviation Act 1990 |  | Subparts 1, 3, 4, 5, 7, 9, and 10 (except that sections 118 and 119 apply to constables only) |
 | Commerce Act 1986 |  | 98A(2) |  | Authorised employee of Commerce Commission may obtain and execute warrant to search for evidence of offence against most provisions of Commerce Act 1986 |  | All (except sections 118 and 119) |
 | Commodity Levies Act 1990 |  | 19(1) |  | Constable or designated person may obtain and execute warrant to enter and search for evidence of offence against Commodity Levies Act 1990 |  | All (except that sections 118 and 119 apply to constables only) |
@@ -198,6 +198,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended, on 1 April 2017, by section 11 of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 > Schedule: amended, on 13 March 2017, by section 13(2) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 

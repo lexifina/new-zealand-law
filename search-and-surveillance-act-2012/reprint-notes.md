@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Wildlife (Powers) Amendment Act 2017 (2017 No 2): section 13(2)
 
+Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98): section 11
+
 District Court Act 2016 (2016 No 49): section 261
 
 Coroners Amendment Act 2016 (2016 No 29): section 75
