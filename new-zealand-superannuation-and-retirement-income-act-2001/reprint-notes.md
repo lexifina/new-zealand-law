@@ -19,12 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30): clauses 6, 7(2)
+
 Statutes Amendment Act 2016 (2016 No 104):
 Part 20
 
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): section 9
-
-Social Security (Rates of Benefits and Allowances) Order 2016 (LI 2016/53): clause 3
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
@@ -34,8 +34,6 @@ Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (201
 Part 2 subpart 1
 
 Social Security Amendment Act 2015 (2015 No 41): section 12
-
-Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): clause 6(2)
 
 Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): clause 6(3)
 
