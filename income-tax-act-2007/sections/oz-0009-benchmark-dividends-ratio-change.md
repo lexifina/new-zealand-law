@@ -16,7 +16,7 @@
 
 ### When ratio treated as same as ratio for benchmark dividend
 
-- **(2)** If, in the cases set out in subsection (3), the imputation ratio or FDP ratio of the later dividend is less than that of the relevant benchmark dividend, the ratio is treated as the same as that of the relevant benchmark dividend.
+- **(2)** If, in the cases set out in subsection (3), the imputation ratio of the later dividend is less than that of the relevant benchmark dividend, the ratio is treated as the same as that of the relevant benchmark dividend.
 
 ### Cases
 
@@ -26,11 +26,13 @@
 
   - **(b)** in the case of a benchmark dividend described in subsection (1)﻿(c)﻿(ii), the later dividend has a ratio of 28/72.
 
-*Defined in this Act: benchmark dividend, company, dividend, FDP ratio, imputation ratio, transitional period*
+*Defined in this Act: benchmark dividend, company, dividend, imputation ratio, transitional period*
 
 ## History
 
 - Section OZ 9: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OZ 9(1)﻿(c)﻿(ii): amended, on 1 October 2010, by section 16(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 9(2): amended, on 1 April 2017, by section 251(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 9(3)﻿(b): amended, on 1 October 2010, by section 16(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 9 list of defined terms *FDP ratio*: repealed, on 1 April 2017, by section 251(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 9 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by section 119 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

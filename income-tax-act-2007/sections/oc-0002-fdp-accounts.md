@@ -1,11 +1,7 @@
 # Section OC 2: FDP accounts
 
-### General rules apply
+*[repealed]*
 
-- **(1)** The general rules on memorandum accounts set out in sections OA 2 and OA 3 (which relate to the treatment of memorandum accounts) apply to the FDP account of an FDPA company.
+## History
 
-### Consolidated groups
-
-- **(2)** Under section OP 54 (When credits and debits arise only in consolidated FDP group accounts), certain credits and debits do not arise in the account if the company is part of a consolidated group.
-
-*Defined in this Act: consolidated group, FDP account, FDPA company, memorandum account*
+- Section OC 2: repealed, on 1 April 2017, by section 216 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

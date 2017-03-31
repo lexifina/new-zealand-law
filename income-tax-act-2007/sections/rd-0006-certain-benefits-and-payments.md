@@ -18,9 +18,11 @@
 
     - **(iv)** an annuity.
 
+  - **(d)** a benefit under section CE 2(2) and (4) (Value and timing of benefits under share purchase agreements) in relation to which the employer has made an election under section RD 7B.
+
 ### Value or amount included in salary or wages
 
-- **(2)** The value of the benefit or amount of the payment is treated as—
+- **(2)** For the purposes of subsection (1)﻿(a) to (c), the value of the benefit or amount of the payment is treated as—
 
   - **(a)** accruing from day to day; and
 
@@ -30,15 +32,31 @@
 
 - **(3)** If the employee receives the benefit otherwise than in cash, the value is treated as paid—
 
-  - **(a)** for a benefit that constitutes the only salary or wages of the employee, on the last day of the pay period; or
+  - **(a)** for a benefit referred to in subsection (1)﻿(d),—
 
-  - **(b)** for all other benefits, when the last amount of salary or wages for the pay period is paid.
+    - **(i)** for an employer described in section CE 2(10) (Value and timing of benefits under share purchase agreements), on the first day of the PAYE income payment form period in which the employee derives the benefit under section CE 2(11) (Value and timing of benefits under share purchase agreements); or
 
-*Defined in this Act: accommodation, employee, employment, pay, pay period, salary or wages*
+    - **(ii)** for employers not described in section CE 2(10), on the date the benefit vests in the employee:
+
+  - **(ab)**
+
+  - **(b)** for a benefit referred to in subsection (1)﻿(a) to (c) that constitutes the only salary or wages of the employee, on the last day of the pay period:
+
+  - **(c)** for a benefit that paragraphs (a) and (b) do not apply to, when the last amount of salary or wages for the pay period is paid.
+
+*Defined in this Act: accommodation, amount, employee, employer, employment, pay, pay period, PAYE income payment form period, salary or wages, share purchase agreement*
 
 ## History
 
-- Section RD 6(1)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 505(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 6(1)﻿(a): amended, on 1 April 2015, by section 139 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section RD 6(1)﻿(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 505(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 6(1)﻿(d): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 55(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 6(2): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 55(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 6(3)﻿(a): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by section 87(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 6(3)﻿(ab): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 55(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 6(3)﻿(ab): repealed, on 1 April 2017 (applying for the 2017–18 and later income years), by section 87(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 6(3)﻿(b): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by section 87(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 6(3)﻿(c): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 87(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 6 list of defined terms *accommodation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 505(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 6 list of defined terms *amount*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 55(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 6 list of defined terms *employer*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 55(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 6 list of defined terms *PAYE income payment form period*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 87(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 6 list of defined terms *share purchase agreement*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 55(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

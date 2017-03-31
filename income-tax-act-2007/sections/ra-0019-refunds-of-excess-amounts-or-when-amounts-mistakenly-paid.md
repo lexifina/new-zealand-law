@@ -6,7 +6,7 @@
 
   - **(a)** the payer withholds and pays to the Commissioner an excess amount of RWT or NRWT:
 
-  - **(b)** the payer pays FDP of an excess amount:
+  - **(b)**
 
   - **(c)** a PAYE intermediary pays an amount of tax for an employer through an error, or when the payment is not funded by the employer, as described in section RM 7 (Refunds to PAYE intermediaries):
 
@@ -16,4 +16,9 @@
 
 - **(2)** The Commissioner must refund the excess amount to the payer.
 
-*Defined in this Act: amount, amount of tax, Commissioner, employer, FBT, FDP, NRWT, pay, PAYE intermediary, RWT*
+*Defined in this Act: amount, amount of tax, Commissioner, employer, FBT, NRWT, pay, PAYE intermediary, RWT*
+
+## History
+
+- Section RA 19(1)﻿(b): repealed, on 1 April 2017, by section 257(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RA 19 list of defined terms *FDP*: repealed, on 1 April 2017, by section 257(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

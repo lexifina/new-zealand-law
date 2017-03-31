@@ -18,6 +18,12 @@
 
 ### Meaning of imputation credit
 
-- **(4)** In this section, **imputation credit** includes an FDP credit.
+- **(4)**
 
-*Defined in this Act: amount, credit transfer notice, dividend, FDP credit, imputation credit, original share, share-lending arrangement, share supplier, share user*
+*Defined in this Act: amount, credit transfer notice, dividend, imputation credit, original share, share-lending arrangement, share supplier, share user*
+
+## History
+
+- Section CD 17(4) heading: repealed, on 1 April 2017, pursuant to section 19(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 17(4): repealed, on 1 April 2017, by section 19(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 17 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 19(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

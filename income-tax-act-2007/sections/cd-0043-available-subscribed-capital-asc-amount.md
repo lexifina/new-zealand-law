@@ -111,7 +111,7 @@
 
     - **(i)** if the dividend was exempt income of the shareholder under section CW 9 or CW 10, or a corresponding provision of an earlier Act; and
 
-    - **(ii)** if the shareholder was not required to withhold and pay an amount of FDP from the dividend by section RG 3 (Obligation to pay FDP); and
+    - **(ii)**
 
     - **(iii)** to the extent to which the dividend is not fully credited; or
 
@@ -239,9 +239,9 @@
 
 - **(27)** In the formula in subsection (26),—
 
-  - **(a)** **dividend excluding credits** is the dividend excluding any attached imputation credit or FDP credit:
+  - **(a)** **dividend excluding credits** is the dividend excluding any attached imputation credit:
 
-  - **(b)** **actual ratio** is the total of the imputation ratio and FDP ratio of the dividend (section OZ 13 (Fully credited dividends: modifying actual ratio) may apply to modify this paragraph):
+  - **(b)** *actual ratio* is the imputation ratio of the dividend (section OZ 13 (Fully credited dividends: modifying actual ratio) may apply to modify this paragraph):
 
   - **(c)** **maximum ratio** is the maximum imputation ratio specified in section OA 18 (Calculation of maximum permitted ratios).
 
@@ -253,7 +253,7 @@
 
   - **(b)** the issue of shares was not in consideration for the acquisition, directly or indirectly, of shares in another company.
 
-*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, exempt income, FDP, FDP credit, FDP ratio, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, look-through company, market value circumstance, market value interest, Maori authority, New Zealand, non-attributing Australian CFC, non-resident company, on-market cancellation, pay, profit distribution plan, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income, voting interest*
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, exempt income, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, look-through company, market value circumstance, market value interest, Maori authority, New Zealand, non-attributing Australian CFC, non-resident company, on-market cancellation, pay, profit distribution plan, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income, voting interest*
 
 ## History
 
@@ -274,11 +274,16 @@
 - Section CD 43(7)﻿(a): amended, on 30 March 2017, by section 22(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(7)﻿(a): amended (with effect on 1 October 2012), on 2 November 2012, by section 10(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43(7)﻿(ab): inserted, on 30 March 2017, by section 22(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(8)﻿(a)﻿(ii): repealed, on 1 April 2017, by section 22(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(8)﻿(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 20(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43(9)﻿(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 10(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 43(19) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section CD 43(27)﻿(b): amended, on 1 April 2008, by section 316 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CD 43(27)﻿(a): amended, on 1 April 2017, by section 22(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(27)﻿(b): replaced, on 1 April 2017, by section 22(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms *consideration*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 20(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 43 list of defined terms *FDP*: repealed, on 1 April 2017, by section 22(8) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 22(8) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43 list of defined terms *FDP ratio*: repealed, on 1 April 2017, by section 22(8) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 29(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43 list of defined terms *market value circumstance*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms *market value interest*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 22(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

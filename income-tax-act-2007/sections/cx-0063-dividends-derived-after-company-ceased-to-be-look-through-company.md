@@ -22,14 +22,16 @@
 
   - **(b)** met all its liabilities at market value, excluding income tax payable through disposing of the property or meeting the liabilities; and
 
-  - **(c)** were liquidated, with the amount of cash remaining being distributed to its shareholders without imputation credits or FDP credits attached.
+  - **(c)** were liquidated, with the amount of cash remaining being distributed to its shareholders without imputation credits attached.
 
 ### Dividends after look-through
 
 - **(5)** *Dividends after look-through* is the total dividends paid by the company after it ceases to be a look-through company and before it pays the dividend described in subsection (1) to the person.
 
-*Defined in this Act: amount, company, dispose, dividend, excluded income, FDP credit, imputation credit, income tax, liquidation, look-through company, shareholder*
+*Defined in this Act: amount, company, dispose, dividend, excluded income, imputation credit, income tax, liquidation, look-through company, shareholder*
 
 ## History
 
 - Section CX 63: added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 36 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CX 63(4)﻿(c): amended, on 1 April 2017, by section 41(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CX 63 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 41(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

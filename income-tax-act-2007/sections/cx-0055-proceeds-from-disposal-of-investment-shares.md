@@ -32,7 +32,7 @@
 
     - **(i)** a company that, at all times in the income year, is resident in Australia and not treated as resident in a country other than Australia under an agreement between Australia and the other country, that would be a double tax agreement if negotiated between New Zealand and the other country; and
 
-    - **(ii)** a company that, at the start of the income year or at the time the shares are first acquired in the income year, is included in an approved index under the ASX Market Rules made under Chapter 7 of the Corporations Act 2001 (Aust); and
+    - **(ii)** a company that, at the start of the income year or at the time the shares are first acquired in the income year, is included on the official list of ASX Limited, a market licensee under Chapter 7 of the Corporations Act 2001 (Aust); and
 
     - **(iii)** a company that, at all times in the income year, is required under the Income Tax Assessment Act 1997 (Aust) and the Income Tax Assessment Act 1936 (Aust) to maintain a franking account.
 
@@ -53,6 +53,7 @@
 - Section CX 55(1)﻿(bb): inserted, on 23 October 2015, by section 5(1) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(1)﻿(bc): inserted, on 23 October 2015, by section 5(1) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(2)﻿(a): amended, on 23 October 2015, by section 5(2) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CX 55(3)﻿(b)﻿(ii): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 9(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CX 55(4): replaced, on 2 November 2012, by section 17(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms *available subscribed capital*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms *fixed-rate share*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

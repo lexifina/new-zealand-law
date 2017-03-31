@@ -28,8 +28,13 @@
 
   - **(a)** imputation credit account:
 
-  - **(b)** foreign dividend payment (FDP) account:
+  - **(b)**
 
   - **(c)** loss balances.
 
-*Defined in this Act: company, FDP account, imputation credit account, loss balance, public unit trust, share, shareholder, tax year, unit trust*
+*Defined in this Act: company, imputation credit account, loss balance, public unit trust, share, shareholder, tax year, unit trust*
+
+## History
+
+- Section YC 12(4)﻿(b): repealed, on 1 April 2017, by section 291(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YC 12 list of defined terms *FDP account*: repealed, on 1 April 2017, by section 291(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

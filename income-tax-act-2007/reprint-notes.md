@@ -26,6 +26,8 @@ Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): section 
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): subpart 1 of Part 1, subpart 1 of Part 2, subpart 1 of Part 3
 
+Income Tax (Minimum Family Tax Credit) Order 2016 (LI 2016/282): clause 3
+
 Taxation (Thresholds for Community Housing Entities) Regulations 2016
 
 Taxation (Transformation:
@@ -41,8 +43,6 @@ Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Mat
 Part 3
 
 Taxation (Support for Children in Hardship) Act 2015 (2015 No 118): sections 4, 5
-
-Income Tax (Minimum Family Tax Credit) Order 2015 (LI 2015/294): clause 3
 
 Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111):
 Part 1

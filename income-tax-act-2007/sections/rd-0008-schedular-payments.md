@@ -6,7 +6,7 @@
 
   - **(a)** means—
 
-    - **(i)** a payment of a class set out in schedule 4 (Rates of tax for schedular payments); and
+    - **(i)** a payment of a class set out in schedule 4 (Standard rates of tax for schedular payments); and
 
     - **(ii)** in relation to a sale, the net amount paid after subtracting from the purchase price all commission, insurance, freight, classing charges and other expenses incurred by the seller in connection with the sale; and
 
@@ -16,7 +16,7 @@
 
     - **(ii)** an extra pay; or
 
-    - **(iii)** a payment for services provided by a public authority, a local authority, a Maori authority, or a company, other than a non-resident contractor, a non-resident entertainer, or an agricultural, horticultural, or viticultural company; or
+    - **(iii)** a payment for services provided by a public authority, a local authority, a Maori authority, or a company, other than a non-resident contractor, a non-resident entertainer, a company in relation to a payment described in schedule 4, part J or part W, or an agricultural, horticultural, or viticultural company; or
 
     - **(iv)** a payment covered by an exemption certificate provided under section 24M of the Tax Administration Act 1994; or
 
@@ -36,4 +36,6 @@
 
 ## History
 
+- Section RD 8(1)﻿(a)﻿(i): amended, on 1 April 2017, by section 89(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 8(1)﻿(b)﻿(iii): amended, on 1 April 2017, by section 89(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 8(1)﻿(b)﻿(v): amended (with effect on 1 April 2008), on 6 October 2009, by section 506 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

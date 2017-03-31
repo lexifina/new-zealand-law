@@ -31,15 +31,18 @@
 
   - **(c)**
 
-  - **(d)** imputation credits, to the extent to which section LE 6 (Partners in partnerships) applies:
+  - **(d)** imputation credits, to the extent to which section LE 6 (Partners in partnerships) applies.
 
-  - **(e)** FDP credits, to the extent to which section LF 4 (Partners in partnerships) applies.
+  - **(e)**
 
-*Defined in this Act: arrangement, FDP credit, imputation credit, income, partner, partnership, partnership share, supplementary dividend, tax credit*
+*Defined in this Act: arrangement, imputation credit, income, partner, partnership, partnership share, supplementary dividend, tax credit*
 
 ## History
 
 - Section HG 2: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section HG 2(4)﻿(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 76(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section HG 2(4)﻿(d): amended, on 1 April 2017, by section 133(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HG 2(4)﻿(e): repealed, on 1 April 2017, by section 133(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 2 list of defined terms *CTR additional dividend*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HG 2 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 133(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 2 list of defined terms *rebate*: repealed (with effect on 23 November 2010), on 17 July 2013, by section 61 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

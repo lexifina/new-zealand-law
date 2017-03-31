@@ -10,7 +10,7 @@
 
   - **(c)** the FIF is a company that meets the requirements of subsection (2).
 
-### Australian listed company on approved index
+### ASX-listed Australian company
 
 - **(2)** The company must—
 
@@ -22,7 +22,7 @@
 
     - **(ii)** would be a double tax agreement if negotiated between New Zealand and that other country; and
 
-  - **(c)** have shares included in an index that is an approved index under the ASX Operating Rules—
+  - **(c)** be included on the official list of ASX Limited, a market licensee under Chapter 7 of the Corporations Act 2001 (Aust)—
 
     - **(i)** at the beginning of an income year, if subparagraphs (ii) and (iii) do not apply; or
 
@@ -40,9 +40,9 @@
 
 - Section EX 31(1) heading: inserted, on 1 April 2008, by section 385(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 31(1): substituted, on 1 April 2008, by section 385(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 31(2) heading: inserted, on 1 April 2008, by section 385(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 31(2) heading: replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by section 38(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EX 31(2): inserted, on 1 April 2008, by section 385(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 31(2)﻿(c): amended (with effect on 1 August 2010), on 2 November 2012, by section 45 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 31(2)﻿(c): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 38(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EX 31(2)﻿(c)﻿(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 168(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 31(2)﻿(c)﻿(ii): replaced, on 24 February 2016, by section 144 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 31(2)﻿(c)﻿(iii): added (with effect on 1 April 2008), on 6 October 2009, by section 168(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

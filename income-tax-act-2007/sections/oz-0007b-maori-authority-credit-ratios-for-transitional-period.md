@@ -22,7 +22,7 @@
 
     - **(vi)** a reference to an imputation ratio had been replaced by a reference to a Maori authority credit ratio:
 
-    - **(vii)** a reference to an FDP account or FDP credit or FDP ratio had been omitted:
+    - **(vii)**
 
   - **(b)** in section OZ 8(2), the reference to 30% had been replaced by a reference to 19.5%:
 
@@ -40,7 +40,7 @@
 
     - **(ii)** subsection (1)﻿(b)﻿(ii) and (iii) were omitted:
 
-    - **(iii)** in subsection (2), the reference to sections LE 8, LE 9, LF 6, and LF 7 had been replaced by a reference to section LO 3:
+    - **(iii)** in subsection (2), the reference to section LE 8 had been replaced by a reference to section LO 3:
 
     - **(iv)** in subsection (2), the reference to a ratio of 30/70 had been replaced by a reference to a ratio of 19.5/80.5:
 
@@ -54,7 +54,7 @@
 
     - **(iv)** in subsection (2), in the formula, the figure 0.28 had been replaced by the figure 17.5:
 
-    - **(v)** in subsection (3), the reference to section LE 1(1) or LF 1(1) had been replaced by a reference to section LO 1(1):
+    - **(v)** in subsection (3), the reference to section LE 1(1) had been replaced by a reference to section LO 1(1):
 
     - **(vi)** subsections (4) and (5) had been omitted:
 
@@ -69,3 +69,6 @@
 ## History
 
 - Section OZ 7B: inserted (with effect on 1 October 2010), on 21 December 2010, by section 120 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section OZ 7B(2)﻿(a)﻿(vii): repealed, on 1 April 2017, by section 249(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 7B(2)﻿(d)﻿(iii): amended, on 1 April 2017, by section 249(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 7B(2)﻿(e)﻿(v): amended, on 1 April 2017, by section 249(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

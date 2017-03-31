@@ -1,5 +1,7 @@
 # Section LF 10: Evidential requirements
 
-If a person who has a tax credit under section LF 1 does not meet the evidential requirements of section 78D of the Tax Administration Act 1994, the person’s credit may be reduced.
+*[repealed]*
 
-*Defined in this Act: tax credit*
+## History
+
+- Section LF 10: repealed, on 1 April 2017, by section 158 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

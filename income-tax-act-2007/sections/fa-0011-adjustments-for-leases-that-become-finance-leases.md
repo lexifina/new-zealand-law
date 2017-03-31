@@ -48,8 +48,17 @@
 
 - **(7)** If the adjustment is negative, the amount is a deduction of the relevant person under section DB 51B (Adjustments for leases that become finance leases).
 
-*Defined in this Act: amount, estimated useful life, finance lease, income, income year, lease, lessee, lessor, operating lease, personal property lease asset, return of income, tax year, term of the lease*
+### Payment relating to aircraft engine overhaul
+
+- **(8)** Expenditure of a person that relates to an aircraft including an unpriced aircraft engine and is deductible for the person under sections DW 5 and DW 6 (which relate to aircraft engine acquisitions and overhauls) is not included in an amount of consideration paid by the person for the aircraft, for the purposes of this section.
+
+*Defined in this Act: aircraft engine, amount, consideration, estimated useful life, finance lease, income, income year, lease, lessee, lessor, operating lease, personal property lease asset, return of income, tax year, term of the lease, unpriced aircraft engine*
 
 ## History
 
 - Section FA 11: substituted, on 1 April 2008, by section 406 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section FA 11(8) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 97(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 11(8): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 97(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 11 list of defined terms *aircraft engine*: inserted, on 1 April 2017, by section 97(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 11 list of defined terms *consideration*: inserted, on 1 April 2017, by section 97(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 11 list of defined terms *unpriced aircraft engine*: inserted, on 1 April 2017, by section 97(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

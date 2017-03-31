@@ -40,7 +40,7 @@
 
   - **(a)** is income of the person in the income year under section CH 2 (Adjustment for prepayments); and
 
-  - **(b)** is an amount for which the person is allowed a deduction in the following income year under section DB 50 (Adjustment for prepayments).
+  - **(b)** is an amount for which the person is allowed a deduction in the following income year under section DB 50 (Adjustment for prepayments), if subsection (4B) does not apply.
 
 ### Unexpired portion: expenditure on goods
 
@@ -49,6 +49,10 @@
   - **(a)** the person has not used up the goods in deriving income; and
 
   - **(b)** the goods are not destroyed or rendered useless for the purpose of deriving income.
+
+### Expenditure on goods used in aircraft engine overhaul
+
+- **(4B)** The unexpired portion of expenditure on pieces that are fitted to an aircraft engine as part of an aircraft engine overhaul is treated as being expenditure incurred in carrying out the aircraft engine overhaul for the purposes of sections DW 5 and DW 6 (which relate to the acquisition, overhaul, and leasing of aircraft engines).
 
 ### Unexpired portion: expenditure on services
 
@@ -66,13 +70,18 @@
 
 - **(8)** The Commissioner may excuse a person from complying with this section under section 91AAC of the Tax Administration Act 1994.
 
-*Defined in this Act: amount, Commissioner, deduction, employee, film, film right, goods, income, income year, land, leasehold estate, pay, revenue account property, services*
+*Defined in this Act: aircraft engine, aircraft engine overhaul, amount, Commissioner, deduction, employee, film, film right, goods, income, income year, land, leasehold estate, pay, revenue account property, services*
 
 ## History
 
 - Section EA 3(2)﻿(db): inserted (with effect on 1 April 2013), on 17 July 2013, by section 38(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EA 3(2)﻿(gb): inserted, on 1 April 2014, by section 46 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EA 3(3)﻿(b): amended, on 1 April 2017, by section 55(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EA 3(4B) heading: inserted, on 1 April 2017, by section 55(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EA 3(4B): inserted, on 1 April 2017, by section 55(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EA 3(7): amended, on 1 April 2015, by section 64 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EA 3(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 111 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EA 3 list of defined terms *aircraft engine*: inserted, on 1 April 2017, by section 55(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EA 3 list of defined terms *aircraft engine overhaul*: inserted, on 1 April 2017, by section 55(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EA 3 list of defined terms *land*: inserted (with effect on 1 April 2013), on 17 July 2013, by section 38(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EA 3 list of defined terms *leasehold estate*: inserted (with effect on 1 April 2013), on 17 July 2013, by section 38(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

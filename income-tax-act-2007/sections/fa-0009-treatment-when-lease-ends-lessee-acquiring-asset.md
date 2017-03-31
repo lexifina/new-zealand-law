@@ -20,4 +20,16 @@
 
 - **(4)** Subsection (2) does not apply if the consideration derived on the disposal is income of the lessee or an associated person under a provision of this Act other than this section.
 
-*Defined in this Act: amount, associated person, finance lease, income, income year, lessee, personal property lease asset, term of the lease*
+### Payment relating to aircraft engine overhaul
+
+- **(5)** Expenditure of a person that relates to an aircraft including an unpriced aircraft engine and is deductible under sections DW 5 and DW 6 (which relate to aircraft engine acquisitions and overhauls) is not included in an amount of consideration paid by the person for the aircraft, for the purposes of this section.
+
+*Defined in this Act: aircraft engine, amount, associated person, consideration, finance lease, income, income year, lessee, personal property lease asset, term of the lease, unpriced aircraft engine*
+
+## History
+
+- Section FA 9(5) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 95(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 9(5): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 95(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 9 list of defined terms *aircraft engine*: inserted, on 1 April 2017, by section 95(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 9 list of defined terms *consideration*: inserted, on 1 April 2017, by section 95(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 9 list of defined terms *unpriced aircraft engine*: inserted, on 1 April 2017, by section 95(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

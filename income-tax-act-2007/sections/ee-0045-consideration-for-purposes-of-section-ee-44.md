@@ -76,7 +76,11 @@
 
 - **(11)** The amount that a person derives from the event referred to in section EE 47(10) is described in section EZ 21(1) (Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995).
 
-*Defined in this Act: amount, consideration, deduction, depreciation loss, dispose, geothermal well, GST, GST charged, New Zealand, registered person, relationship agreement, services, taxable supply*
+### Item fitted to aircraft or aircraft engine in aircraft engine overhaul
+
+- **(12)** The amount that the person derives from the event referred to in section EE 47(11) is the adjusted tax value of the item before it is fitted as a replacement piece to an aircraft or aircraft engine as part of the aircraft engine overhaul.
+
+*Defined in this Act: adjusted tax value, aircraft engine, aircraft engine overhaul, amount, consideration, deduction, depreciation loss, dispose, geothermal well, GST, GST charged, New Zealand, registered person, relationship agreement, services, taxable supply*
 
 ## History
 
@@ -97,3 +101,8 @@
 - Section EE 45(9)﻿(a): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(10): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(11): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(8) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(12) heading: inserted, on 1 April 2017, by section 62(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 45(12): inserted, on 1 April 2017, by section 62(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 45 list of defined terms *adjusted tax value*: inserted, on 1 April 2017, by section 62(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 45 list of defined terms *aircraft engine*: inserted, on 1 April 2017, by section 62(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 45 list of defined terms *aircraft engine overhaul*: inserted, on 1 April 2017, by section 62(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

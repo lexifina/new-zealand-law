@@ -13,7 +13,7 @@
 
 ### Exclusion
 
-- **(2)** Despite subsection (1), a Maori authority that is an FDPA company does not have a Maori authority debit to the extent to which the amount transferred, refunded, or used is a tax credit under subpart LF (Tax credits for FDP credits).
+- **(2)**
 
 ### Table reference
 
@@ -30,10 +30,13 @@
 
   - **(c)**
 
-*Defined in this Act: amount, FDPA company, Inland Revenue Acts, Maori authority, Maori authority debit, pay*
+*Defined in this Act: amount, Inland Revenue Acts, Maori authority, Maori authority debit, pay*
 
 ## History
 
 - Section OK 14B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 443(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OK 14B(1)﻿(c): repealed (with effect on 1 April 2009), on 30 March 2017, by section 224(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OK 14B(2) heading: repealed, on 1 April 2017, pursuant to section 224(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OK 14B(2): repealed, on 1 April 2017, by section 224(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OK 14B(4)﻿(c): repealed (with effect on 1 April 2009), on 30 March 2017, by section 224(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OK 14B list of defined terms *FDPA company*: repealed, on 1 April 2017, by section 224(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

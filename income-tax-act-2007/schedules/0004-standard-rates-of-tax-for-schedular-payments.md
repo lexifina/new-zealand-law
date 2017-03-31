@@ -1,4 +1,4 @@
-# Schedule 4: Rates of tax for schedular payments
+# Schedule 4: Standard rates of tax for schedular payments
 
 *Made under ss RD 8, YA 1*
 
@@ -6,7 +6,7 @@
 
 ## 1
 
-A contract payment that relates to a non-resident contractor’s contract activity or service has a 0.15 rate of tax for each dollar of the payment, if the payment is—
+A contract payment that relates to a non-resident contractor’s contract activity or service has a standard rate of tax of 0.15 for each dollar of the payment, if the payment is—
 
 - **(a)** to the non-resident contractor:
 
@@ -14,15 +14,21 @@ A contract payment that relates to a non-resident contractor’s contract activi
 
 - **(c)** to a person acting on behalf of the non-resident contractor.
 
+> Schedule 4 part A clause 1: amended, on 1 April 2017, by section 99(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
 ### Part B: Payments of company directors’ fees, examiners’ fees, honoraria, and other payments
+
+> Schedule 4 part B heading: amended (with effect on 1 April 2008), on 7 September 2010, by section 121(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 ## 1
 
-A payment of a company director’s fee, or an examiner’s fee, or an honorarium, has a 0.33 rate of tax for each dollar of the payment.
+A payment of a company director’s fee, or an examiner’s fee, or an honorarium, has a standard rate of tax of 0.33 for each dollar of the payment.
+
+> Schedule 4 part B clause 1: amended, on 1 April 2017, by section 99(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 ## 1B
 
-A payment has a 0.33 rate of tax for each dollar of the payment, if it is for work or services performed by—
+A payment has a standard rate of tax of 0.33 for each dollar of the payment, if it is for work or services performed by—
 
 - **(a)** a local government elected representative:
 
@@ -31,6 +37,10 @@ A payment has a 0.33 rate of tax for each dollar of the payment, if it is for wo
 - **(c)** a chair or member of a committee, board, or council:
 
 - **(d)** an official, chair, or member of a body or organisation similar to one described in paragraph (b) or (c).
+
+> Schedule 4 part B clause 1B: inserted (with effect on 1 April 2008), on 7 September 2010, by section 121(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+> Schedule 4 part B clause 1B: amended, on 1 April 2017, by section 99(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 ## 2
 
@@ -44,15 +54,11 @@ In this part, **examiner’s fee** means fees or remuneration for work or servic
 
 - **(d)** examining a candidate’s practical work or performance.
 
-> Schedule 4 part B heading: amended (with effect on 1 April 2008), on 7 September 2010, by section 121(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-
-> Schedule 4 part B clause 1B: inserted (with effect on 1 April 2008), on 7 September 2010, by section 121(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-
 ### Part C: Payments for work or services relating to primary production
 
 ## 1
 
-A payment for work or services referred to in the following paragraphs has a 0.15 rate of tax for each dollar of the payment:
+A payment for work or services referred to in the following paragraphs has a standard rate of tax of 0.15 for each dollar of the payment:
 
 - **(a)** farming contract work:
 
@@ -69,6 +75,8 @@ A payment for work or services referred to in the following paragraphs has a 0.1
 - **(g)** planting or cutting flax:
 
 - **(h)** work described in section DO 1 or DO 2 that is related to land that is used or intended to be used for farming or agriculture.
+
+> Schedule 4 part C clause 1: amended, on 1 April 2017, by section 99(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 > Schedule 4 part C clause 1(b): substituted, on 1 April 2010, by section 579(1)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -116,11 +124,13 @@ In this part,—
 
 ## 1
 
-A payment for commercial cleaning or maintenance work has a 0.20 rate of tax for each dollar of the payment.
+A payment for commercial cleaning or maintenance work has a standard rate of tax of 0.20 for each dollar of the payment.
+
+> Schedule 4 part D clause 1: amended, on 1 April 2017, by section 99(6) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 ## 2
 
-A payment for work or services referred to in the following paragraphs has a 0.15 rate of tax for each dollar of the payment:
+A payment for work or services referred to in the following paragraphs has a standard rate of tax of 0.15 for each dollar of the payment:
 
 - **(a)** mail delivery or collection:
 
@@ -133,6 +143,8 @@ A payment for work or services referred to in the following paragraphs has a 0.1
 - **(e)** caretaking or acting as a guard:
 
 - **(f)** street or road cleaning.
+
+> Schedule 4 part D clause 2: amended, on 1 April 2017, by section 99(7) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 ## 3
 
@@ -162,7 +174,9 @@ In this part,—
 
 ## 1
 
-A payment for labour-only building work, or for labour-only fishing boat work, has a 0.20 rate of tax for each dollar of the payment.
+A payment for labour-only building work, or for labour-only fishing boat work, has a standard rate of tax of 0.20 for each dollar of the payment.
+
+> Schedule 4 part E clause 1: amended, on 1 April 2017, by section 99(8) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 ## 2
 
@@ -186,19 +200,25 @@ In this part,—
 
 ## 1
 
-A payment of a media contribution fee, or of a promotional appearance fee, has a 0.25 rate of tax for each dollar of the payment.
+A payment of a media contribution fee, or of a promotional appearance fee, has a standard rate of tax of 0.25 for each dollar of the payment.
+
+> Schedule 4 part F clause 1: amended, on 1 April 2017, by section 99(9) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 ## 2
 
-A payment that relates to media production work has a 0.20 rate of tax for each dollar of the payment, if part A of this schedule, and clauses 4 and 5 of this part do not apply to the payment.
+A payment that relates to media production work has a standard rate of tax of 0.20 for each dollar of the payment, if part A of this schedule, and clauses 4 and 5 of this part do not apply to the payment.
+
+> Schedule 4 part F clause 2: amended, on 1 April 2017, by section 99(10) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 ## 3
 
-A payment of a modelling fee has a 0.20 rate of tax for each dollar of the payment.
+A payment of a modelling fee has a standard rate of tax of 0.20 for each dollar of the payment.
+
+> Schedule 4 part F clause 3: amended, on 1 April 2017, by section 99(11) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 ## 4
 
-A payment for services connected with a non-resident entertainer providing or performing a Part F activity has a 0.20 rate of tax for each dollar of the payment, if the payment is—
+A payment for services connected with a non-resident entertainer providing or performing a Part F activity has a standard rate of tax of 0.20 for each dollar of the payment, if the payment is—
 
 - **(a)** to the non-resident entertainer:
 
@@ -206,11 +226,13 @@ A payment for services connected with a non-resident entertainer providing or pe
 
 - **(c)** to a person acting on behalf of the non-resident entertainer.
 
-> Schedule 2 part F clause 4: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 4 part F clause 4: amended, on 1 April 2017, by section 99(12) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+> Schedule 4 part F clause 4: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 5
 
-A payment for services connected with a New Zealand resident providing or performing a Part F activity has a 0.20 rate for each dollar of the payment, if clause 6 does not apply to the payment and it is—
+A payment for services connected with a New Zealand resident providing or performing a Part F activity has a standard rate of tax of 0.20 for each dollar of the payment, if clause 6 does not apply to the payment and it is—
 
 - **(a)** to the New Zealand resident:
 
@@ -218,11 +240,13 @@ A payment for services connected with a New Zealand resident providing or perfor
 
 - **(c)** to a person acting on behalf of the resident.
 
-> Schedule 2 part F clause 5: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 4 part F clause 5: amended, on 1 April 2017, by section 99(13) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+> Schedule 4 part F clause 5: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 6
 
-A payment for services connected with a New Zealand resident providing or performing a Part F activity has a 0.15 rate for each dollar of the payment, if the payment relates to shares of riding or driving fees and it is—
+A payment for services connected with a New Zealand resident providing or performing a Part F activity has a standard rate of tax of 0.15 for each dollar of the payment, if the payment relates to shares of riding or driving fees and it is—
 
 - **(a)** to the New Zealand resident, and the resident is an apprentice jockey or an apprentice driver:
 
@@ -230,7 +254,9 @@ A payment for services connected with a New Zealand resident providing or perfor
 
 - **(c)** to a person acting on behalf of the apprentice jockey or apprentice driver.
 
-> Schedule 2 part F clause 6: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 4 part F clause 6: amended, on 1 April 2017, by section 99(14) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+> Schedule 4 part F clause 6: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 7
 
@@ -270,25 +296,31 @@ In this part,—
 
 **promotional appearance fee** means fees or remuneration that relate to a personal attendance for exhibiting or demonstrating goods
 
-> Schedule 2 part F clause 7 *Part F activity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 579(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 4 part F clause 7 *Part F activity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 579(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 2 part F clause 7 *schedular entertainment activities*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 579(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 4 part F clause 7 *schedular entertainment activities*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 579(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ### Part G: Sales commission
 
 ## 1
 
-A payment of commission or remuneration to an insurance agent or sub-agent, or to a salesperson has a 0.20 rate of tax for each dollar of the payment.
+A payment of commission or remuneration to an insurance agent or sub-agent, or to a salesperson has a standard rate of tax of 0.20 for each dollar of the payment.
+
+> Schedule 4 part G clause 1: amended, on 1 April 2017, by section 99(15) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 ### Part H: Payments to purchase natural products
 
 ## 1
 
-A payment that relates to a purchase of schedular natural products has a 0.25 rate of tax for each dollar of the payment, if the payment is made to the seller and it is not an exempt natural products payment.
+A payment that relates to a purchase of schedular natural products has a standard rate of tax of 0.25 for each dollar of the payment, if the payment is made to the seller and it is not an exempt natural products payment.
+
+> Schedule 4 part H clause 1: amended, on 1 April 2017, by section 99(16) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 ## 2
 
-A payment that relates to a purchase of game has a 0.25 rate of tax for each dollar of the payment, if the payment is made to the seller.
+A payment that relates to a purchase of game has a standard rate of tax of 0.25 for each dollar of the payment, if the payment is made to the seller.
+
+> Schedule 4 part H clause 2: amended, on 1 April 2017, by section 99(17) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 ## 3
 
@@ -330,10 +362,42 @@ In this part,—
 
 ## 1
 
-A personal service rehabilitation payment for a person under the Accident Compensation Act 2001 has a 0.105 rate of tax for each dollar of the payment.
+A personal service rehabilitation payment for a person under the Accident Compensation Act 2001 has a standard rate of tax of 0.105 for each dollar of the payment.
 
-> Schedule 4 part 1 clause 1: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+> Schedule 4 part I clause 1: amended, on 1 April 2017, by section 99(18) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
-> Schedule 4 part I clause 1: amended, on 1 October 2010, by section 38 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 4 part I clause 1: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
-> Schedule 4 part I clause 1: amended, on 1 October 2008, by section 51 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+### Part J: Payments under labour-hire arrangements
+
+> Schedule 4 part J: inserted, on 1 April 2017, by section 99(19) (and see section 99(21)) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+## 1
+
+A payment by a person (the *payer*) to another person (the *payee*) has a standard rate of tax of 0.20 for each dollar of the payment if—
+
+- **(a)** 1 of the payer’s main activities is the business of arranging for a person or persons to perform work or services directly for clients of the payer; and
+
+- **(b)** the payment is made under an arrangement the performance of which, in whole or in part, involves the performance of work or services by the payee directly for a client of the payer, or directly for a client of another person; and
+
+- **(c)** in the case of the payer and the payee being associated persons described in section YB 2 or YB 3, the payer has chosen to apply this part to the payment.
+
+> Schedule 4 part J clause 1: inserted, on 1 April 2017, by section 99(19) (and see section 99(21)) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+### Part W: Voluntary schedular payments
+
+> Schedule 4 part W: inserted, on 1 April 2017, by section 99(20) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+## 1
+
+A payment to a person is treated as a schedular payment (a *voluntary schedular payment*) and has a standard rate of tax of 0.20 for each dollar of the payment if—
+
+- **(a)** there is no obligation to withhold an amount from the payment under this Act or under the Tax Administration Act 1994; and
+
+- **(b)** the payer and the payee have agreed that the payment is a voluntary schedular payment, and have recorded their agreement in a document.
+
+> Schedule 4 part W clause 1: inserted, on 1 April 2017, by section 99(20) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+## History
+
+- Schedule 4 heading: replaced, on 1 April 2017, by section 99(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

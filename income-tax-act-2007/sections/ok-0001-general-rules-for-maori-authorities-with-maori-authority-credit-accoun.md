@@ -16,7 +16,7 @@
 
 ### Credits
 
-- **(3)** Credits include an amount of income tax paid during a tax year, an imputation credit attached to a dividend derived by the Maori authority and, if the Maori authority is not also a foreign dividend payment account (FDPA) company, a foreign dividend payment (FDP) credit attached to a dividend derived.
+- **(3)** Credits include an amount of income tax paid during a tax year and an imputation credit attached to a dividend derived by the Maori authority.
 
 ### Debits
 
@@ -26,4 +26,10 @@
 
 - **(5)** The general rules on memorandum accounts set out in sections OA 2 and OA 3 (which relate to the treatment of memorandum accounts) apply to Maori authority credit accounts.
 
-*Defined in this Act: amount, dividend, exempt income, FDP credit, FDPA company, imputation credit, income tax, Maori authority, Maori authority credit, Maori authority credit account, Maori authority debit, member, memorandum account, pay, tax year, taxable Maori authority distribution*
+*Defined in this Act: amount, dividend, exempt income, imputation credit, income tax, Maori authority, Maori authority credit, Maori authority credit account, Maori authority debit, member, memorandum account, pay, tax year, taxable Maori authority distribution*
+
+## History
+
+- Section OK 1(3): replaced, on 1 April 2017, by section 219(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OK 1 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 219(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OK 1 list of defined terms *FDPA company*: repealed, on 1 April 2017, by section 219(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

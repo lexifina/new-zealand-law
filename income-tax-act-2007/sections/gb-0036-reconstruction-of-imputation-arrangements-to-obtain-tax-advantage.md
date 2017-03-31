@@ -6,16 +6,16 @@
 
   - **(a)** a person who would get a tax credit advantage from the arrangement is denied it:
 
-  - **(b)** a company that would get an account advantage from the arrangement has a debit to its imputation credit account or FDP account, as applicable, in the tax year in which the arrangement began.
+  - **(b)** a company that would get an account advantage from the arrangement has a debit to its imputation credit account in the tax year in which the arrangement began.
 
 ### Reconstruction of streaming arrangement
 
-- **(2)** In the case of a streaming arrangement described in section GB 35(3) in which the company is the only party, or if the Commissioner decides this subsection should apply, the company has a debit to its imputation credit account or FDP account, as applicable, in the tax year in which the arrangement began.
+- **(2)** In the case of a streaming arrangement described in section GB 35(3) in which the company is the only party, or if the Commissioner decides this subsection should apply, the company has a debit to its imputation credit account in the tax year in which the arrangement began.
   Subsection (1) does not apply to the extent to which this subsection applies to the arrangement.
 
 ### Amount of adjustment
 
-- **(3)** The amount of the credit or refund denied under subsection (1)﻿(a) and the debit arising under subsection (1)﻿(b) or (2) is in each case the amount of the imputation credit or FDP credit that the Commissioner determines is subject to the arrangement.
+- **(3)** The amount of the credit or refund denied under subsection (1)﻿(a) and the debit arising under subsection (1)﻿(b) or (2) is in each case the amount of the imputation credit that the Commissioner determines is subject to the arrangement.
 
 ### Commissioner’s powers of determination
 
@@ -25,18 +25,17 @@
 
 - **(5)** In this section and section 90AF of the Tax Administration Act 1994,—
 
-  **account advantage** means—
+  **account advantage** means a credit arising to an imputation credit account under sections OB 4 to OB 29 (which relate to credits arising to imputation credit accounts)
 
-  - **(a)** a credit arising to an imputation credit account under sections OB 4 to OB 29 (which relate to credits arising to imputation credit accounts); or
+  **tax credit advantage** means a tax credit allowed under section LE 1 (Tax credits for imputation credits).
 
-  - **(b)** a credit arising to an FDP account under sections OC 6 to OC 12 (which relate to credits arising to FDP accounts)
+*Defined in this Act: account advantage, arrangement, Commissioner, company, imputation credit, imputation credit account, notice, tax credit advantage, tax year*
 
-  **tax credit advantage** means—
+## History
 
-  - **(a)** a tax credit allowed under section LE 1 (Tax credits for imputation credits); or
-
-  - **(b)** a tax credit allowed under section LF 1 (Tax credits for FDP credits); or
-
-  - **(c)** a refund of FDP obtained under section LF 8 (Credits for persons who are non-resident or who receive exempt income).
-
-*Defined in this Act: account advantage, arrangement, Commissioner, company, FDP account, FDP credit, imputation credit, imputation credit account, notice, tax credit advantage, tax year*
+- Section GB 36(1)﻿(b): amended, on 1 April 2017, by section 120(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 36(2): amended, on 1 April 2017, by section 120(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 36(3): amended, on 1 April 2017, by section 120(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 36(5): replaced, on 1 April 2017, by section 120(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 36 list of defined terms *FDP account*: repealed, on 1 April 2017, by section 120(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 36 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 120(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

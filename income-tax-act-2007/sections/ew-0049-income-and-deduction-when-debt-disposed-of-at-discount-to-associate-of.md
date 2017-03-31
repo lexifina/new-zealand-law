@@ -31,7 +31,7 @@
 
   - **(a)** income, under section CC 3(1) (Financial arrangements), of the person associated with the debtor; and
 
-  - **(b)** a deduction that the debtor is allowed under section DB 13(1) (Repayment of debt disposed of at discount to associate of debtor).
+  - **(b)** a deduction that the debtor is allowed under section DB 13(1) (Repayment of debt in certain circumstances).
 
 *Defined in this Act: amount, associated person, deduction, income, pay*
 
@@ -41,5 +41,5 @@
 - Section EW 49(1): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EW 49(1): amended, on 1 April 2010, by section 22 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EW 49(2): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section EW 49(5)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EW 49(5)﻿(b): amended, on 1 April 2017, by section 77 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EW 49 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

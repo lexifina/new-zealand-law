@@ -49,20 +49,23 @@
 
 - **(6)**
 
-### FDP, imputation, and BETA rules
+### Imputation and BETA rules
 
 - **(7)** The term **income tax**, in relation to tax that has been paid by a person, includes provisional tax in—
 
-  - **(a)** the FDP rules:
+  - **(a)**
 
   - **(b)** the imputation rules:
 
   - **(c)** subpart OE (Branch equivalent tax accounts (BETA)).
 
-*Defined in this Act: after-income tax earnings, ancillary tax, BETA, double tax agreement, excluded ancillary tax, FDP rules, fixed-rate share, imputation rules, income tax, NRWT, PAYE, provisional tax, RWT, tax, tax avoidance, taxable income*
+*Defined in this Act: after-income tax earnings, ancillary tax, BETA, double tax agreement, excluded ancillary tax, fixed-rate share, imputation rules, income tax, NRWT, PAYE, provisional tax, RWT, tax, tax avoidance, taxable income*
 
 ## History
 
 - Section YA 2(5): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 133(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 2(6) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 558(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 2(6): repealed (with effect on 30 June 2009), on 6 October 2009, by section 558(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 2(7) heading: replaced, on 1 April 2017, by section 289(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 2(7)﻿(a): repealed, on 1 April 2017, by section 289(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 2 list of defined terms *FDP rules*: repealed, on 1 April 2017, by section 289(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

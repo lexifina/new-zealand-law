@@ -2,7 +2,7 @@
 
 ### What this section does
 
-- **(1)** This section and sections OA 15 and OA 16 apply when all the companies in a consolidated group or consolidated imputation group amalgamate on a resident’s restricted amalgamation, and the amalgamation results in—
+- **(1)** This section and section OA 15 apply when all the companies in a consolidated group or consolidated imputation group amalgamate on a resident’s restricted amalgamation, and the amalgamation results in—
 
   - **(a)** the end of the group’s existence; and
 
@@ -36,5 +36,5 @@
 
 ## History
 
-- Section OA 14(1): amended, on 30 March 2017, by section 184(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OA 14(1): amended, on 1 April 2017, by section 184(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 14(6): amended, on 1 July 2012 (applying for income years beginning on or after that date), by section 88(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

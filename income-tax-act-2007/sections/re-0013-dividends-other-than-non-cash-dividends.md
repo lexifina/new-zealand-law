@@ -4,6 +4,16 @@
 
 - **(1)** This section applies when a person makes a payment of resident passive income that consists of a dividend other than a non-cash dividend.
 
+### When this section does not apply
+
+- **(1B)** This section does not apply if,—
+
+  - **(a)** at the same time as making a payment of a dividend other than a non-cash dividend, the person also makes a payment of a non-cash dividend; and
+
+  - **(b)** they choose to apply section RE 14B; and
+
+  - **(c)** the requirements of section RE 14B are met.
+
 ### Calculation of amount of tax
 
 - **(2)** The amount of tax for the payment that the person must withhold and pay to the Commissioner is calculated using the formula—
@@ -22,13 +32,18 @@
 
     - **(i)** if the dividend is paid in relation to shares issued by an imputation credit account (ICA) company, the amount of an imputation credit attached to the dividend:
 
-    - **(ii)** if the dividend is paid in relation to shares issued by a company not resident in New Zealand, the amount of foreign withholding tax paid or payable on the amount of dividend:
+    - **(ii)** if the dividend is paid in relation to shares issued by a company not resident in New Zealand, the amount of foreign withholding tax paid or payable on the amount of dividend.
 
-    - **(iii)** if the dividend is paid in relation to shares issued by a company resident in New Zealand, the amount of an FDP credit attached to the dividend.
+    - **(iii)**
 
-*Defined in this Act: amount, amount of tax, Commissioner, company, dividend, FDP credit, foreign withholding tax, ICA company, imputation credit, non-cash dividend, pay, resident in New Zealand, resident passive income, share*
+*Defined in this Act: amount, amount of tax, Commissioner, company, dividend, foreign withholding tax, ICA company, imputation credit, non-cash dividend, pay, resident in New Zealand, resident passive income, share*
 
 ## History
 
+- Section RE 13(1B) heading: inserted, on 1 April 2017, by section 266(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 13(1B): inserted, on 1 April 2017, by section 266(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 13(3)﻿(a) *tax rate*: amended (with effect from 1 April 2008), on 29 May 2008, by section 45 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 13(3)﻿(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 13(3)﻿(c)﻿(ii): amended, on 1 April 2017, by section 266(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 13(3)﻿(c)﻿(iii): repealed, on 1 April 2017, by section 266(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 13 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 266(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

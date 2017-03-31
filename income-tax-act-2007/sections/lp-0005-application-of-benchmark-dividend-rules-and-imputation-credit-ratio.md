@@ -2,7 +2,7 @@
 
 ### Applying benchmark dividend rules
 
-- **(1)** The benchmark dividend rules in sections OB 61 and OC 28 (which relate to the allocation of imputation and FDP credits) and sections GB 35 and GB 36 (which relate to imputation arrangements to obtain a tax advantage) apply as if the company had never paid the supplementary dividend.
+- **(1)** The benchmark dividend rules in section OB 61 (ICA benchmark dividend rules) and sections GB 35 and GB 36 (which relate to imputation arrangements to obtain a tax advantage) apply as if the company had never paid the supplementary dividend.
 
 ### Increase in imputation credit
 
@@ -16,5 +16,6 @@
 
 ## History
 
+- Section LP 5(1): amended, on 1 April 2017, by section 164 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section LP 5(3) heading: inserted (with effect on 1 April 2008), on 17 July 2013, by section 72 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LP 5(3): added, on 1 April 2008, by section 451 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

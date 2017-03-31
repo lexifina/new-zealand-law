@@ -48,4 +48,28 @@
 
 > value before reduction × period employed as non-resident ÷ period employed.
 
-*Defined in this Act: amount, associated person, employee, employer, income year, non-resident, pay, share, share purchase agreement, share purchase scheme, transitional resident*
+### When subsection (11) applies
+
+- **(10)** Subsection (11) applies when an employer to whom section RD 22(2B) (Returns for amounts of tax paid to Commissioner) and section 46(1) of the Tax Administration Act 1994 apply—
+
+  - **(a)** has made an election under section RD 7B (Treatment of certain benefits under employee share agreements) to withhold and pay an amount of tax in relation to a benefit received by an employee under subsection (2) or (4); or
+
+  - **(b)** is required to furnish an employer monthly schedule under section 46(6B) of that Act in relation to a benefit received by an employee under subsection (2) or (4).
+
+### Deferral of income recognition
+
+- **(11)** The employee is treated as deriving employment income in relation to the benefit in the PAYE income payment form period after the 1 in which they receive the benefit.
+
+*Defined in this Act: amount, amount of tax, associated person, employee, employer, employment income, income year, non-resident, pay, pay period, PAYE income payment form period, share, share purchase agreement, share purchase scheme, transitional resident*
+
+## History
+
+- Section CE 2(10) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 8(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2(10): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 8(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2(11) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 8(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2(11): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 8(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2(11): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by section 66(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CE 2 list of defined terms *amount of tax*: inserted, on 1 April 2017, by section 8(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2 list of defined terms *employment income*: inserted, on 1 April 2017, by section 8(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2 list of defined terms *pay period*: inserted, on 1 April 2017, by section 8(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2 list of defined terms *PAYE income payment form period*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 66(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

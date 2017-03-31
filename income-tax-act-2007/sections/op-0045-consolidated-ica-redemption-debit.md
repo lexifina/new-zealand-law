@@ -38,7 +38,7 @@
 
 - **(5)** In the formula in subsection (4),—
 
-  - **(a)** **credits attached** is the total amount of all imputation credits and FDP credits attached to dividends derived by the group company in the income year in the circumstances set out in subsection (2):
+  - **(a)** **credits attached** is the total amount of all imputation credits attached to dividends derived by the group company in the income year in the circumstances set out in subsection (2):
 
   - **(b)** **imputation debits** is the amount of imputation debits in the income year under section OP 42 in the group’s imputation credit account.
 
@@ -52,7 +52,7 @@
 
 - **(7)** In the formula in subsection (6),—
 
-  - **(a)** **total dividends** is the total amount of all dividends derived in the circumstances set out in subsection (2), including imputation credits and FDP credits attached to the dividends:
+  - **(a)** **total dividends** is the total amount of all dividends derived in the circumstances set out in subsection (2), including imputation credits attached to the dividends:
 
   - **(b)** **taxable income** is the taxable income of the group company for the tax year corresponding to the income year in which the dividends are derived:
 
@@ -74,4 +74,10 @@
 
 - **(9)** The debit date is the day the company or the group’s nominated company files the return of income for the tax year corresponding to the income year in which the dividend is derived.
 
-*Defined in this Act: amount, Australian ICA company, company, consolidated imputation group, dividend, FDP credit, group investment fund, imputation credit, imputation credit account, imputation debit, income tax liability, income year, investor, nominated company, return of income, tax year, taxable income, trustee, unit trust*
+*Defined in this Act: amount, Australian ICA company, company, consolidated imputation group, dividend, group investment fund, imputation credit, imputation credit account, imputation debit, income tax liability, income year, investor, nominated company, return of income, tax year, taxable income, trustee, unit trust*
+
+## History
+
+- Section OP 45(5)﻿(a): amended, on 1 April 2017, by section 238(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 45(7)﻿(a): amended, on 1 April 2017, by section 238(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 45 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 238(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -18,6 +18,10 @@
 
 - **(2)** If the consideration referred to in section EE 44 is less than or equal to the cost of the item to the person, the amount of depreciation recovery income that the person has is an amount calculated using the formula in subsection (3).
 
+### No depreciation recovery income
+
+- **(2B)** Despite subsections (1) and (2), there is no depreciation recovery income under this section for a motor vehicle which is dealt with under subpart DE if the person has made an election under section DE 2B(1) (Election to use kilometre rate method or costs method) to use the kilometre rate method described in section DE 12 (Kilometre rate method) for that vehicle.
+
 ### Formula
 
 - **(3)** The formula is—
@@ -48,4 +52,6 @@
 
 ## History
 
+- Section EE 49(2B) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 80(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section EE 49(2B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 80(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section EE 49(8): amended (with effect on 1 April 2008), on 30 March 2017, by section 64(1) (and see section 64(2) and (3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

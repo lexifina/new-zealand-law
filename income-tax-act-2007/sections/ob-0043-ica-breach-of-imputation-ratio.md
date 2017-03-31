@@ -10,7 +10,7 @@
 
 - **(2)** In the formula,—
 
-  - **(a)** **net dividends** is the total amount of all dividends paid by the company during the tax year, excluding the amount of imputation credits and FDP credits attached to the dividends:
+  - **(a)** **net dividends** is the total amount of all dividends paid by the company during the tax year, excluding the amount of imputation credits attached to the dividends:
 
   - **(b)** **imputation ratio** is the maximum permitted ratio calculated under section OA 18(2) (Calculation of maximum permitted ratios) for an imputation credit or, if less, the greatest imputation ratio of dividends paid by the company for the tax year:
 
@@ -28,4 +28,9 @@
 
 - **(5)** The debit date is the last day of the tax year.
 
-*Defined in this Act: amount, benchmark dividend, dividend, FDP credit, ICA company, imputation credit, imputation debit, imputation ratio, maximum permitted ratio, tax year*
+*Defined in this Act: amount, benchmark dividend, dividend, ICA company, imputation credit, imputation debit, imputation ratio, maximum permitted ratio, tax year*
+
+## History
+
+- Section OB 43(2)﻿(a): amended, on 1 April 2017, by section 200(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 43 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 200(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

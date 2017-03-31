@@ -24,7 +24,7 @@
 
 ### Credit account continuity
 
-- **(3)** If the initial owners hold a total of 66% or more of the ownership interests in the new parent immediately after the changeover, the new parent is treated for the purposes of subparts OB, OC, and OP (which relate to imputation credit accounts and FDP credit accounts) as—
+- **(3)** If the initial owners hold a total of 66% or more of the ownership interests in the new parent immediately after the changeover, the new parent is treated for the purposes of subparts OB and OP (which relate to imputation credit accounts) as—
 
   - **(a)** holding, immediately after the changeover, the ownership interests in the subsidiary that the initial parent held immediately before the changeover; and
 
@@ -58,6 +58,7 @@
 
 ## History
 
+- Section YC 18(3): amended, on 1 April 2017, by section 293 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YC 18(6): amended (with effect on 1 January 2011), on 2 November 2012, by section 156(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YC 18(6)﻿(a): amended (with effect on 1 January 2011), on 2 November 2012, by section 156(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YC 18(6)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 569(1)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

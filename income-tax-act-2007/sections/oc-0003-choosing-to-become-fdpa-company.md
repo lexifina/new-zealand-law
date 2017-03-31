@@ -1,11 +1,7 @@
 # Section OC 3: Choosing to become FDPA company
 
-### Election
+*[repealed]*
 
-- **(1)** A company that chooses to become an FDPA company must notify the Commissioner of the election no later than 21 days after the date of the election or by a later date if the Commissioner allows.
+## History
 
-### Effect of election
-
-- **(2)** An FDPA company must maintain the FDP account referred to in section OC 1(2) from the date of election.
-
-*Defined in this Act: Commissioner, company, FDP account, FDPA company, notify*
+- Section OC 3: repealed, on 1 April 2017, by section 216 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

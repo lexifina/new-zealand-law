@@ -58,7 +58,11 @@
 
 - **(10)** The ninth event is described in section EZ 21(2) (Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995).
 
-*Defined in this Act: amount, assessable income, business, deduction, depreciation loss, geothermal energy proving period, geothermal well, improvement, income year, lessee, New Zealand, own, pay, property*
+### Item fitted to aircraft or aircraft engine in aircraft engine overhaul
+
+- **(11)** The tenth event is the fitting of an item of property to an aircraft or aircraft engine as a replacement piece as part of an aircraft engine overhaul to which section DW 5 (Aircraft operators: aircraft engines and aircraft engine overhauls) applies.
+
+*Defined in this Act: aircraft engine, aircraft engine overhaul, amount, assessable income, business, deduction, depreciation loss, geothermal energy proving period, geothermal well, improvement, income year, lessee, New Zealand, own, pay, property*
 
 ## History
 
@@ -67,3 +71,7 @@
 - Section EE 47(2): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 53(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 47(4) heading: substituted (with effect on 4 September 2010), on 29 August 2011, by section 26 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 47(4): substituted (with effect on 4 September 2010), on 29 August 2011, by section 26 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 47(11) heading: inserted, on 1 April 2017, by section 63(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 47(11): inserted, on 1 April 2017, by section 63(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 47 list of defined terms *aircraft engine*: inserted, on 1 April 2017, by section 63(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 47 list of defined terms *aircraft engine overhaul*: inserted, on 1 April 2017, by section 63(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

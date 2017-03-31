@@ -3,7 +3,7 @@
 ### Amount of credit
 
 - **(1)** A person whose assessable income for an income year includes an imputation credit has a tax credit for the tax year corresponding to the income year of an amount equal to the sum of the amount of the imputation credit and any credit carried forward from an earlier tax year.
-  Section OZ 11 (Tax credits for imputation credits and FDP credits) may apply to modify this section.
+  Section OZ 11 (Tax credits for imputation credits) may apply to modify this section.
 
 ### Multi-rate PIEs and their investors
 
@@ -40,6 +40,7 @@
 
 ## History
 
+- Section LE 1(1): amended, on 1 April 2017, by section 154 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section LE 1(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 324(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 324(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 324(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -10,7 +10,7 @@
 
   - **(a)** the arrangement is for the disposal or issue of shares; and
 
-  - **(b)** a party to the arrangement might reasonably have expected that a dividend would be paid in relation to the shares with an imputation credit or foreign dividend payment (FDP) credit attached; and
+  - **(b)** a party to the arrangement might reasonably have expected that a dividend would be paid in relation to the shares with an imputation credit attached; and
 
   - **(c)** a party might reasonably have expected that a party will, or will not, be able to obtain a tax advantage from the credit; and
 
@@ -28,28 +28,25 @@
 
     - **(i)** the payment of dividends; or
 
-    - **(ii)** the attachment of imputation credits; or
-
-    - **(iii)** the attachment of FDP credits; or
-
-    - **(iv)** the attachment of both imputation credits and FDP credits; and
+    - **(ii)** the attachment of imputation credits; and
 
   - **(c)** the streaming will give a higher credit value to a person who will obtain a tax advantage from the higher credit value than to a person who will not or may reasonably be expected to obtain a lesser benefit.
 
 ### Meaning of higher credit value
 
-- **(4)** For the purposes of subsection (3)﻿(c), a dividend has a **higher credit value** than another dividend if any of the following applies:
+- **(4)** For the purposes of subsection (3)﻿(c), a dividend has a *higher credit value* than another dividend if 1 or both of the following applies:
 
   - **(a)** the dividend has an attached imputation credit and the other dividend does not:
 
-  - **(b)** the imputation ratio of the dividend is higher than that of the other dividend:
+  - **(b)** the imputation ratio of the dividend is higher than that of the other dividend.
 
-  - **(c)** the dividend has an attached FDP credit and the other dividend does not:
+*Defined in this Act: arrangement, dividend, higher credit value, imputation credit, imputation ratio, share, tax advantage*
 
-  - **(d)** the FDP ratio of the dividend is higher than that of the other dividend:
+## History
 
-  - **(e)** the dividend has attached both an imputation credit and an FDP credit and the other dividend does not have both types of credit attached:
-
-  - **(f)** the combined imputation ratio and FDP ratio of the dividend is higher than that of the other dividend.
-
-*Defined in this Act: arrangement, combined imputation and FDP ratio, dividend, FDP credit, FDP ratio, higher credit value, imputation credit, imputation ratio, share, tax advantage*
+- Section GB 35(2)﻿(b): amended, on 1 April 2017, by section 119(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 35(3)﻿(b): replaced, on 1 April 2017, by section 119(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 35(4): replaced, on 1 April 2017, by section 119(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 35 list of defined terms *combined imputation and FDP ratio*: repealed, on 1 April 2017, by section 119(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 35 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 119(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 35 list of defined terms *FDP ratio*: repealed, on 1 April 2017, by section 119(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

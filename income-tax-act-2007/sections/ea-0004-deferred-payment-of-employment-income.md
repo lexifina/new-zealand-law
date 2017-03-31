@@ -10,6 +10,8 @@
 
     - **(i)** the 63rd day after the end of the income year; or
 
+    - **(ib)** the income year, if they choose, in a return of income, to not use paragraph (i) or (ii); or
+
     - **(ii)** the period described in subsection (3), for employment income paid to a shareholder-employee.
 
 ### Unpaid amount
@@ -72,6 +74,7 @@
 
 ## History
 
+- Section EA 4(1)﻿(b)﻿(ib): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 79(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section EA 4(4) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EA 4(4): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EA 4(4)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

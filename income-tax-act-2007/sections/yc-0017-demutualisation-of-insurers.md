@@ -102,9 +102,9 @@
 
   - **(b)** the insurer or another company that is part of the same group of companies has, at the time of the commencement of the process of demutualisation, a credit that arose before 1 April 1992 in—
 
-    - **(i)** its imputation credit account:
+    - **(i)** its imputation credit account.
 
-    - **(ii)** its FDP account.
+    - **(ii)**
 
     - **(iii)**
 
@@ -112,9 +112,11 @@
 
 - **(13)** Despite section OZ 4 (Terminating modifications to debits for loss of shareholder continuity), for the purposes of Part O (Memorandum accounts), with effect from the date on which the insurer stops being a special corporate entity on the demutualisation, the credit is treated as having first arisen in the account on 1 April 1992 and not when it actually arose.
 
-*Defined in this Act: branch equivalent tax account, community trust, company, direct market value interest, direct voting interest, FDP account, imputation credit account, insurer, life insurer, market value interest, net income, net loss, share, special corporate entity, tax year, trustee, voting interest*
+*Defined in this Act: branch equivalent tax account, community trust, company, direct market value interest, direct voting interest, imputation credit account, insurer, life insurer, market value interest, net income, net loss, share, special corporate entity, tax year, trustee, voting interest*
 
 ## History
 
-- Section YC 17(12)﻿(b)﻿(ii): amended, on 1 July 2012 (applying for income years beginning on or after that date), by section 133(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YC 17(12)﻿(b)﻿(i): amended, on 1 April 2017, by section 292(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YC 17(12)﻿(b)﻿(ii): repealed, on 1 April 2017, by section 292(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YC 17(12)﻿(b)﻿(iii): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 133(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YC 17 list of defined terms *FDP account*: repealed, on 1 April 2017, by section 292(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

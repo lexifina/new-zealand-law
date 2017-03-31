@@ -19,10 +19,12 @@
 
 ### Group companies: FDP account
 
-- **(4)** On the day before the date on which the status ends, the company’s FDP account is debited under section OC 24 (FDPA debit for loss of shareholder continuity) by the lesser of—
+- **(4)**
 
-  - **(a)** the balance of the credit account on that day after any credits are attached under section HA 15; and
+*Defined in this Act: company, dividend, imputation credit account, qualifying company, tax year*
 
-  - **(b)** the largest debit to the credit account that would have arisen before that day if section OC 24 had applied.
+## History
 
-*Defined in this Act: company, dividend, FDP account, imputation credit account, qualifying company, tax year*
+- Section HA 18(4) heading: repealed, on 1 April 2017, pursuant to section 126(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 18(4): repealed, on 1 April 2017, by section 126(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 18 list of defined terms *FDP account*: repealed, on 1 April 2017, by section 126(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

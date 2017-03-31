@@ -18,7 +18,7 @@
 - **(3B)** Subsection (2) does not apply to a qualifying company.
   But, if section HA 11(1) (When requirements no longer met) applies to the company,—
 
-  - **(a)** an adjustment must be made under section HA 18 (Treatment of dividends when qualifying company status ends) to the company's imputation credit account and FDP account, as applicable; and
+  - **(a)** an adjustment must be made under section HA 18 (Treatment of dividends when qualifying company status ends) to the company's imputation credit account; and
 
   - **(b)** the shareholder continuity requirements apply to the company from the day on which the status as a qualifying company ends.
 
@@ -37,15 +37,15 @@
 
   - **(a)** section OB 41 (ICA debit for loss of shareholder continuity):
 
-  - **(b)** section OC 24 (FDPA debit for loss of shareholder continuity):
+  - **(b)**
 
   - **(c)**
 
   - **(d)** section OK 15 (MACA debit for loss of shareholder continuity):
 
-  - **(e)** section OP 42 (Consolidated ICA debit for loss of shareholder continuity):
+  - **(e)** section OP 42 (Consolidated ICA debit for loss of shareholder continuity).
 
-  - **(f)** section OP 73 (Consolidated FDPA debit for loss of shareholder continuity).
+  - **(f)**
 
   - **(g)**
 
@@ -73,18 +73,22 @@
 
     - **(iii)** applying any relevant terminating modifications set out in section OZ 4 (Terminating modifications to debits for loss of shareholder continuity) for a credit arising before 1 April 1992.
 
-*Defined in this Act: amount, ASC account, branch equivalent tax account, company, consolidated group, FDP account, group of persons, imputation credit account, Maori authority credit account, market value circumstance, market value interest, memorandum account, minimum market value interest, minimum voting interest, shareholder, tax year, voting interest*
+*Defined in this Act: amount, ASC account, branch equivalent tax account, company, consolidated group, group of persons, imputation credit account, Maori authority credit account, market value circumstance, market value interest, memorandum account, minimum market value interest, minimum voting interest, shareholder, tax year, voting interest*
 
 ## History
 
 - Section OA 8(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 376(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 8(3B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 376(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 8(3B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 376(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 8(3B)﻿(a): amended, on 1 April 2017, by section 180(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 8(4) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 376(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 8(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 376(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 8(5) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 85(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 8(5): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 85(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 8(6)﻿(b): repealed, on 1 April 2017, by section 180(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 8(6)﻿(c): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 85(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 8(6)﻿(f): repealed, on 1 April 2017, by section 180(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 8(6)﻿(g): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 85(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 8 list of defined terms *CTR account*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 85(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 8 list of defined terms *FDP account*: repealed, on 1 April 2017, by section 180(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 8 list of defined terms *policyholder credit account*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 376(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

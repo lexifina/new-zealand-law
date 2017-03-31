@@ -20,8 +20,6 @@
 
 - **(4)** In this section,—
 
-  **imputation credit** includes an FDP credit
-
   **unit trust manager** includes—
 
   - **(a)** a person nominated by the unit trust manager; or
@@ -30,4 +28,9 @@
 
   - **(c)** a person nominated by the trustee or the manager of the group investment fund.
 
-*Defined in this Act: amount, cancellation, dividend, FDP credit, imputation credit, pay, tax, unit trust, unit trust manager*
+*Defined in this Act: amount, cancellation, dividend, imputation credit, pay, tax, unit trust, unit trust manager*
+
+## History
+
+- Section CD 16(4) *imputation credit*: repealed, on 1 April 2017, by section 18(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 16 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 18(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -24,7 +24,7 @@
 
     - **(i)** is not excluded from it if it is described in section EZ 22(2)﻿(a); and
 
-    - **(ii)** is excluded from it if it is described in section EZ 22(2)﻿(b).
+    - **(ii)** is excluded from it if it is described in section EZ 22(2)﻿(b) or EZ 23BA(2) (Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased).
 
 *Defined in this Act: amount, deduction, depreciation loss, design registration, design registration application*
 
@@ -32,5 +32,6 @@
 
 - Section EE 57(3)﻿(cb): inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 67(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 57(3)﻿(cb): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 125(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 57(3)﻿(d)﻿(ii): amended, on 1 April 2017, by section 65 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 57 list of defined terms *design registration*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 125(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 57 list of defined terms *design registration application*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 125(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

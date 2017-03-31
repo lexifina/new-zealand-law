@@ -14,7 +14,7 @@
 
   - **(cc)** section LB 6B (Tax credits for RLWT):
 
-  - **(d)** subpart LF (Tax credits for foreign dividend payment (FDP) credits):
+  - **(d)**
 
   - **(db)**
 
@@ -54,6 +54,7 @@
 
 - Section LA 6(1)﻿(cb): inserted, on 1 April 2008, by section 433(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LA 6(1)﻿(cc): inserted, on 1 July 2016, by section 43 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section LA 6(1)﻿(d): repealed, on 1 April 2017, by section 153(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section LA 6(1)﻿(db): repealed (with effect on 1 April 2009), on 30 March 2017, by section 153(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section LA 6(1)﻿(e): amended (with effect on 1 April 2008), on 6 October 2009, by section 308(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LA 6(1)﻿(f): added (with effect on 1 April 2008), on 6 October 2009, by section 308(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -23,7 +23,7 @@
 
   - **(e)** income tax paid under section LE 1 (Tax credits for imputation credits) by crediting an imputation credit; or
 
-  - **(f)** income tax paid under section LF 1 (Tax credits for FDP credits) by crediting a foreign dividend payment (FDP) credit; or
+  - **(f)**
 
   - **(fb)**
 
@@ -37,12 +37,14 @@
 
 - **(4)** The credit date is the day the tax is paid.
 
-*Defined in this Act: amount, category A income, Commissioner, company, consolidated imputation group, FDP credit, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, pay, provisional tax, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax pooling account, tax year, trustee*
+*Defined in this Act: amount, category A income, Commissioner, company, consolidated imputation group, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, pay, provisional tax, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax pooling account, tax year, trustee*
 
 ## History
 
 - Section OP 7(3)﻿(d): substituted, on 1 July 2010, by section 447(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 7(3)﻿(f): repealed, on 1 April 2017, by section 228(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 7(3)﻿(fb): repealed (with effect on 1 April 2009), on 30 March 2017, by section 228(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 7 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 228(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 7 list of defined terms *policyholder base income tax liability*: repealed, on 1 July 2010, by section 447(3)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 7 list of defined terms *schedular income tax liability*: inserted, on 1 July 2010, by section 447(3)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 7 list of defined terms *schedular policyholder base income*: inserted, on 1 July 2010, by section 447(3)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

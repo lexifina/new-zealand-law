@@ -6,7 +6,7 @@
 
 ### Credit accounts
 
-- **(2)** For the purposes of sections OB 30 to OB 59 (which relate to imputation debits) and OC 13 to OC 26 (which relate to FDP debits), if an imputation credit or an FDP credit is attached to the dividend, the amount of the credit is debited to the company’s imputation credit account or FDP account, as applicable.
+- **(2)** For the purposes of sections OB 30 to OB 59 (which relate to imputation debits), if an imputation credit is attached to the dividend, the amount of the credit is debited to the company’s imputation account.
   The debit arises on the day the company pays the dividend.
 
 ### Dividend statements
@@ -25,10 +25,13 @@
 
 - **(5)** In addition to the information required in a shareholder dividend statement, if a shareholder asks the company to include in the statement the amount of a non-cash dividend that the company has paid them in the tax year, the company must provide the information.
 
-*Defined in this Act: amount, ask, assessable income, company dividend statement, dividend, exempt income, FDP account, FDP credit, fully imputed, imputation credit, imputation credit account, non-cash dividend, pay, qualifying company, shareholder, shareholder dividend statement, tax year*
+*Defined in this Act: amount, ask, assessable income, company dividend statement, dividend, exempt income, fully imputed, imputation credit, imputation credit account, non-cash dividend, pay, qualifying company, shareholder, shareholder dividend statement, tax year*
 
 ## History
 
 - Section HA 19(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 258(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 19(2): replaced, on 1 April 2017, by section 127(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HA 19 list of defined terms *ask*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section HA 19 list of defined terms *FDP account*: repealed, on 1 April 2017, by section 127(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 19 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 127(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HA 19 list of defined terms *fully imputed*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 258(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

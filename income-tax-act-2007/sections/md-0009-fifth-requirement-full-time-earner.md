@@ -25,7 +25,7 @@
 
   - **(d)** an amount paid or benefit provided—
 
-    - **(i)** by a person (the *claimant*), who receives a personal service rehabilitation payment from which an amount of tax has been withheld at the rate specified in schedule 4, part I (Rates of tax for schedular payments) or under section RD 18 (Schedular payments without notification); and
+    - **(i)** by a person (the *claimant*), who receives a personal service rehabilitation payment from which an amount of tax has been withheld at a rate specified in section RD 10B (Amounts of tax for schedular payments); and
 
     - **(ii)** to another person for providing to the claimant a key aspect of social rehabilitation referred to in paragraph (c) of the definition of **personal service rehabilitation payment** in section YA 1 (Definitions).
 
@@ -70,6 +70,7 @@
 - Section MD 9(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 360(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)﻿(c): amended (with effect on 1 July 2008), on 6 October 2009, by section 360(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)﻿(d): added (with effect on 1 July 2008), on 6 October 2009, by section 360(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MD 9(2)﻿(d)﻿(i): replaced, on 1 April 2017, by section 84 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section MD 9(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 360(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(3)﻿(b): amended, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MD 9(3)﻿(c): amended (with effect on 5 January 2010), on 29 August 2011, by section 109 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -24,6 +24,8 @@
 
     - **(iv)** as a result of a retrospective increase in salary or wages, but only to the extent described in subsection (2); and
 
+  - **(bb)** includes a benefit under section CE 2(2) or (4) (Value and timing of benefits under share purchase agreements) in relation to which the employer has made an election under section RD 7B to withhold an amount of tax; and
+
   - **(c)** includes an amount of income that a person derives under section CE 9 (Restrictive covenants) or CE 10 (Exit inducements) if the income is derived in connection with an employment relationship between the person and the person who paid the amount; and
 
   - **(d)** does not include a payment of exempt income.
@@ -36,4 +38,9 @@
 
   - **(b)** when a week ends with a Saturday, the total of the increase for the week, and of the salary or wages for the week excluding the increase, and of any other salary or wages that the person earns for the week, is more than $4.
 
-*Defined in this Act: amount, employment, exempt income, income, pay, pay period, salary or wages*
+*Defined in this Act: amount, amount of tax, employment, exempt income, income, pay, pay period, salary or wages*
+
+## History
+
+- Section RD 7(1)﻿(bb): inserted, on 1 April 2017, by section 56(1) (and see section 56(3)) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 7 list of defined terms *amount of tax*: inserted, on 1 April 2017, by section 56(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

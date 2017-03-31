@@ -1,16 +1,7 @@
 # Section OC 11: FDPA credit transfer to company
 
-### Credit
+*[repealed]*
 
-- **(1)** An FDPA company has an FDP credit for the amount of a credit shown in a credit transfer notice given to the company.
+## History
 
-### Table reference
-
-- **(2)** The FDP credit in subsection (1) is referred to in table O3:
-  FDP credits, row 8 (credit transfer).
-
-### Credit date
-
-- **(3)** The credit date is the day the notice is given.
-
-*Defined in this Act: amount, credit transfer notice, FDP credit, FDPA company*
+- Section OC 11: repealed, on 1 April 2017, by section 216 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

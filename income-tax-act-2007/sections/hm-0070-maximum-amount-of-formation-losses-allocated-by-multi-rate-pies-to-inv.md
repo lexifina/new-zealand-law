@@ -20,12 +20,14 @@
 
     - **(iii)** RWT credits:
 
-    - **(iv)** FDP credits:
+    - **(iv)**
 
   - **(c)** *rate* is the basic rate for companies set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
-*Defined in this Act: amount, attribution period, company, FDP credit, formation loss, imputation credit, investor class, Maori authority credit, net income, RWT*
+*Defined in this Act: amount, attribution period, company, formation loss, imputation credit, investor class, Maori authority credit, net income, RWT*
 
 ## History
 
 - Section HM 70: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 70(2)﻿(b)﻿(iv): repealed, on 1 April 2017, by section 143(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HM 70 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 143(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

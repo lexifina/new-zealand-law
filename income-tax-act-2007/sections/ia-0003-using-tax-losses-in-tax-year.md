@@ -8,11 +8,11 @@
 
 - **(2)** A company that has a tax loss for a tax year may—
 
-  - **(a)** make the amount available to another company under section IC 5 (Company B using company A’s tax loss) to subtract from the other company’s net income for the tax year; or
+  - **(a)** make the amount available to another company under section IC 5 (Company B using company A’s tax loss) to subtract from the other company’s net income for the tax year.
 
-  - **(b)** use the amount under section RG 6 (Using loss balances) to satisfy a liability for a foreign dividend payment (FDP) payable in the corresponding income year; or
+  - **(b)**
 
-  - **(c)** use the amount under sections FM 26 to FM 28, or RM 21, (which relate to FDP) to obtain a refund of an overpayment of FDP made in the corresponding income year.
+  - **(c)**
 
 ### Taxable distributions
 
@@ -26,10 +26,15 @@
 
 - **(5)** Sections IA 3B, IA 5, IA 8, and IA 10 override this section.
 
-*Defined in this Act: amount, company, corresponding income year, FDP, foreign dividend, loss balance, net income, non-complying trust, pay, shortfall penalty, tax loss, tax year, taxable distribution*
+*Defined in this Act: amount, company, corresponding income year, loss balance, net income, non-complying trust, pay, shortfall penalty, tax loss, tax year, taxable distribution*
 
 ## History
 
+- Section IA 3(2)﻿(a): amended, on 1 April 2017, by section 147(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section IA 3(2)﻿(b): repealed, on 1 April 2017, by section 147(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section IA 3(2)﻿(c): repealed, on 1 April 2017, by section 147(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 3(5) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by section 55(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 3(5): amended, on 30 March 2017, by section 147(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 3(5): amended (with effect on 1 April 2008), on 7 December 2009, by section 55(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 3 list of defined terms *FDP*: repealed, on 1 April 2017, by section 147(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section IA 3 list of defined terms *foreign dividend*: repealed, on 1 April 2017, by section 147(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

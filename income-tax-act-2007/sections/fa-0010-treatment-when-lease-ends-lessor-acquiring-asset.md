@@ -40,8 +40,20 @@
 
   - **(b)** **release payment** is the amount the lessee paid to be released from their obligations under the lease.
 
+### Payment relating to aircraft engine overhaul
+
+- **(7B)** Expenditure of a person that relates to an aircraft including an unpriced aircraft engine and is deductible for the person under sections DW 5 and DW 6 (which relate to aircraft engine acquisitions and overhauls) is not included in an amount of consideration paid by the person for the aircraft, for the purposes of this section.
+
 ### Relationship with section EE 45
 
 - **(8)** Subsections (2) to (6) override section EE 45 (Consideration for purposes of section EE 44).
 
-*Defined in this Act: amount, finance lease, guaranteed residual value, income, lease, lessee, lessor, loan, notional sale price, outstanding balance, pay, personal property lease asset, term of the lease*
+*Defined in this Act: aircraft engine, amount, consideration, finance lease, guaranteed residual value, income, lease, lessee, lessor, loan, notional sale price, outstanding balance, pay, personal property lease asset, term of the lease, unpriced aircraft engine*
+
+## History
+
+- Section FA 10(7B) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 96(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 10(7B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 96(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 10 list of defined terms *aircraft engine*: inserted, on 1 April 2017, by section 96(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 10 list of defined terms *consideration*: inserted, on 1 April 2017, by section 96(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 10 list of defined terms *unpriced aircraft engine*: inserted, on 1 April 2017, by section 96(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

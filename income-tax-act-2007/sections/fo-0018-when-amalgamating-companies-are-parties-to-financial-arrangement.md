@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when amalgamating companies are parties to a financial arrangement that exists on the date of the amalgamation of the companies.
+- **(1)** This section applies when amalgamating companies are parties to a financial arrangement that exists on the date of the amalgamation of the companies and section FO 21 does not apply.
 
 ### Financial arrangement discharged
 
@@ -47,6 +47,8 @@
 
 ## History
 
+- Section FO 18(1) heading: replaced, on 1 April 2017, by section 115 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FO 18(1): replaced, on 1 April 2017, by section 115 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FO 18(2) heading: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 66(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FO 18(2): substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 66(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FO 18(3) heading: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 66(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

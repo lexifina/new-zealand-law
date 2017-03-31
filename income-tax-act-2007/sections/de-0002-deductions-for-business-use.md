@@ -6,7 +6,21 @@
 
   - **(a)** expenditure that they incur for the business use of a motor vehicle:
 
+  - **(ab)** interest on amounts used to fund, directly or indirectly, expenditure the person incurs for the business use of a motor vehicle, if the person is a close company that has chosen to apply this subpart instead of the FBT rules, in accordance with section CX 17(4B)﻿(c) (Benefits provided to employees who are shareholders or investors):
+
   - **(b)** an amount of depreciation loss for the business use of a motor vehicle.
+
+### Costs method or kilometre rate method
+
+- **(1B)** A person can choose under section DE 2B to calculate the total amount of the deduction described in subsection (1)—
+
+  - **(a)** under subsections (2) and (4) (the *costs method*) by adding together—
+
+    - **(i)** a deduction amount for expenditure, calculated under subsection (2); and
+
+    - **(ii)** a deduction amount for depreciation loss, calculated as described in subsection (4); or
+
+  - **(b)** by using the kilometre rate method described in section DE 12.
 
 ### Amount, and timing, of deduction: expenditure
 
@@ -16,7 +30,7 @@
 
 ### Definition of item in formula
 
-- **(3)** In the formula in subsection (2), **business proportion** is the proportion of business use of the motor vehicle for the income year, expressed as a decimal, calculated under sections DE 3 to DE 12.
+- **(3)** In the formula in subsection (2), **business proportion** is the proportion of business use of the motor vehicle for the income year, expressed as a decimal, calculated under sections DE 3 to DE 11.
 
 ### Amount, and timing, of deduction: depreciation loss
 
@@ -40,7 +54,7 @@
 
   - **(a)** **standard calculation** is the amount resulting from a calculation made for the motor vehicle under section EE 16 (Amount resulting from standard calculation):
 
-  - **(b)** **business proportion** is the proportion of business use of the motor vehicle for the income year (expressed as a decimal) calculated under sections DE 3 to DE 12.
+  - **(b)** **business proportion** is the proportion of business use of the motor vehicle for the income year (expressed as a decimal) calculated under sections DE 3 to DE 11.
 
 ### When subsection (8) applies
 
@@ -88,7 +102,7 @@
 
   - **(a)** **disposal depreciation loss** is the amount resulting from a calculation made for the vehicle under section EE 48(2):
 
-  - **(b)** **business proportion** is the proportion of business use of the vehicle for the income year calculated under sections DE 3 to DE 12, expressed as a decimal.
+  - **(b)** **business proportion** is the proportion of business use of the vehicle for the income year calculated under sections DE 3 to DE 11, expressed as a decimal.
 
 ### Link with subpart DA
 
@@ -96,3 +110,12 @@
   The other general limitations still apply.
 
 *Defined in this Act: adjusted tax value, amount, business use, deduction, depreciation loss, general limitation, general permission, income year, motor vehicle, own, private limitation, supplement*
+
+## History
+
+- Section DE 2(1)﻿(ab): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 73(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 2(1B) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 73(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 2(1B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 73(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 2(3): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 73(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 2(6)﻿(b): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 73(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 2(12)﻿(b): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 73(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

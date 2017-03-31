@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when an employer provides a fringe benefit to an employee who is not a shareholder-employee in a tax year if, for the preceding tax year,—
 
-  - **(a)** the gross amounts of tax for both PAYE income payments and employer's superannuation cash contributions withheld under section RA 5(1)﻿(a) and (c) (Tax obligations for employment-related taxes) for the tax year were no more than $500,000; or
+  - **(a)** the gross amounts of tax for both PAYE income payments and employer's superannuation cash contributions withheld under section RA 5(1)﻿(a) and (c) (Tax obligations for employment-related taxes) for the tax year were no more than $1,000,000; or
 
   - **(b)** the employer did not employ any employees.
 
@@ -42,8 +42,7 @@
 ## History
 
 - Section RD 61(1)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 518(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 61(1)﻿(a): amended (with effect on 1 April 2009), on 6 October 2009, by section 518(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 61(1)﻿(a): amended, on 1 April 2009, by section 19 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 61(1)﻿(a): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 94(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 61(2): amended, on 2 June 2016, by section 60(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 61(3)﻿(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 70(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 61(3)﻿(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 70(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

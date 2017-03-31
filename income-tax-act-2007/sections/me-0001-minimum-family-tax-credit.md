@@ -14,7 +14,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** **prescribed amount** is $23,764:
+  - **(a)** **prescribed amount** is $23,816:
 
   - **(b)** **net family scheme income** is the net family scheme income, calculated using the formula in section ME 3, for a relationship period containing the entitlement period, of—
 
@@ -41,7 +41,7 @@
 - Section ME 1 heading: substituted, on 1 April 2008, by section 480(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by section 480(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(2) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 113(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ME 1(3)﻿(a): the amount appearing as an item in the formula for the minimum family tax credit in that section is increased to $23,764, on 1 April 2016 (applying in respect of the 2016/17 tax year and later tax years), by clause 3(1) of the Income Tax (Minimum Family Tax Credit) Order 2015 (LI 2015/294).
+- Section ME 1(3)﻿(a): the amount appearing as an item in the formula for the minimum family tax credit in that section is increased to $23,816, on 1 April 2017 (applying in respect of the 2017/18 tax year and later tax years), by clause 3(1) of the Income Tax (Minimum Family Tax Credit) Order 2016 (LI 2016/282).
 - Section ME 1(3)﻿(b): amended, on 1 April 2008, by section 480(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms *family tax credit*: repealed, on 1 April 2008, by section 480(4)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 480(4)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

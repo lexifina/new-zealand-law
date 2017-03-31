@@ -1,11 +1,7 @@
 # Section LF 2: Trustees for minor beneficiaries
 
-### When this section applies
+*[repealed]*
 
-- **(1)** This section applies when a person who has a tax credit under section LF 1 is the trustee of a trust for a minor who derives beneficiary income from the trust.
+## History
 
-### Trustee treated as beneficiary
-
-- **(2)** To the extent to which section HC 7(2) (Trustee income) applies, the person is treated as deriving the minor’s beneficiary income as a beneficiary.
-
-*Defined in this Act: beneficiary income, minor, tax credit, trustee*
+- Section LF 2: repealed, on 1 April 2017, by section 158 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
