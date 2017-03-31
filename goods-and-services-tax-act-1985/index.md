@@ -60,6 +60,7 @@
 - [Section 20E: Determining supplies charged at 0% under section 11A(1)﻿(q) and (r) from supplies by another person](sections/0020e-determining-supplies-charged-at-0-under-section-11a-1-q-and-r-from-sup.md)
 - [Section 20F: Election that sections 11A(1)﻿(q) and (r) and 20C apply](sections/0020f-election-that-sections-11a-1-q-and-r-and-20c-apply.md)
 - [Section 20G: Treatment of supplies of certain assets](sections/0020g-treatment-of-supplies-of-certain-assets.md)
+- [Section 20H: Goods and services tax incurred in making financial services for raising funds](sections/0020h-goods-and-services-tax-incurred-in-making-financial-services-for-raisi.md)
 - [Section 21: Adjustments for apportioned supplies](sections/0021-adjustments-for-apportioned-supplies.md)
 - [Section 21A: When adjustments required](sections/0021a-when-adjustments-required.md)
 - [Section 21B: Adjustments when person or partnership becomes registered after acquiring goods and services](sections/0021b-adjustments-when-person-or-partnership-becomes-registered-after-acquir.md)

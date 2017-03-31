@@ -28,7 +28,7 @@
 
   - **(d)** the services are the insuring, or the arranging of the insurance, or the arranging of the transport of passengers or goods to which any one of paragraphs (a) to (cb) applies; or
 
-  - **(e)** the services are supplied directly in connection with land situated outside New Zealand or any improvement to the land; or
+  - **(e)** the services are supplied directly in connection with land situated outside New Zealand, or with an improvement to such land, or are supplied in connection with such land or improvement and are intended to enable or assist a change in the physical condition, or ownership or other legal status, of the land or improvement; or
 
   - **(f)** the services are supplied directly in connection with moveable personal property, other than choses in action, situated outside New Zealand when the services are performed; or
 
@@ -56,13 +56,11 @@
 
   - **(k)** subject to subsection (2), the services are supplied to a person who is a non-resident and who is outside New Zealand at the time the services are performed, not being services which are—
 
-    - **(i)** supplied directly in connection with—
+    - **(i)** supplied directly in connection with land situated in New Zealand, or with an improvement to such land, or are supplied in connection with such land or improvement and are intended to enable or assist a change in the physical condition, or ownership or other legal status, of the land or improvement; or
 
-      - **(A)** land situated in New Zealand or any improvement to the land; or
+    - **(ii)** supplied directly in connection with moveable personal property, other than choses in action or goods to which paragraph (h) or (i) applies, situated in New Zealand at the time the services are performed; or
 
-      - **(B)** moveable personal property, other than choses in action or goods to which paragraph (h) or (i) applies, situated in New Zealand at the time the services are performed; or
-
-    - **(ii)** the acceptance of an obligation to refrain from carrying on a taxable activity, to the extent that the activity would have occurred within New Zealand; or
+    - **(iii)** the acceptance of an obligation to refrain from carrying on a taxable activity, to the extent to which the activity would have occurred within New Zealand; or
 
   - **(l)** subject to subsection (2), the services are the supply of information to a person who is a non-resident and who is outside New Zealand at the time the services are performed, if the services are supplied directly in connection with moveable personal property situated in New Zealand at the time the services are performed; or
 
@@ -175,11 +173,15 @@
 - Section 11A(1)﻿(bb): inserted, on 26 March 2003, by section 156(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 11A(1)﻿(cb): inserted, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by section 149(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(d): amended, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by section 149(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)﻿(e): replaced, on 1 April 2017, by section 353(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(ib): inserted, on 30 March 2017, by section 353(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(j): replaced (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(jb): inserted (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(jc): inserted (with effect on 1 October 2016), on 30 March 2017, by section 353(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(k): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)﻿(k)﻿(i): replaced, on 1 April 2017, by section 353(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1)﻿(k)﻿(ii): replaced, on 1 April 2017, by section 353(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1)﻿(k)﻿(iii): inserted, on 1 April 2017, by section 353(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)﻿(l): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(m): substituted, on 25 November 2003, by section 149(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)﻿(m)﻿(i): amended (with effect on 17 May 2007), on 19 December 2007, by section 274 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

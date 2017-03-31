@@ -32,11 +32,10 @@
 
   - **(c)** the Governor-General, from time to time, may declare by Order in Council another amount as the limit applying to the value of a person's taxable supplies.
 
-- **(6)** Despite subsections (1) to (4), the taxable period of a non-resident supplier whose only supplies are supplies of remote services to which section 8(3)﻿(c) applies, is a 6-month period.
-  However, the supplier may apply to the Commissioner to pay on the basis of a 2-month period.
+- **(6)** Despite subsections (1) to (4), the taxable period of a non-resident supplier whose only supplies are supplies of remote services to which section 8(3)﻿(c) applies, is a 3-month period, based on a first quarter ending on 31 March.
 
 ## History
 
 - Section 15: substituted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 15(2): replaced, on 30 March 2017, by section 354 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 15(6): inserted, on 1 October 2016, by section 59(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 15(6): replaced, on 1 April 2017, by section 59(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
