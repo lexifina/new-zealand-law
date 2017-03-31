@@ -632,7 +632,7 @@
 - [Section 280J: Defined terms for sections 280K and 280L](sections/0280j-defined-terms-for-sections-280k-and-280l.md)
 - [Section 280K: Disclosure of arrival and departure information for purposes of Child Support Act 1991](sections/0280k-disclosure-of-arrival-and-departure-information-for-purposes-of-child.md)
 - [Section 280L: Direct access to arrival and departure information for purposes of Child Support Act 1991](sections/0280l-direct-access-to-arrival-and-departure-information-for-purposes-of-chi.md)
-- [Section 280M: Direct access to database information for counter-terrorism investigation purposes](sections/0280m-direct-access-to-database-information-for-counter-terrorism-investigat.md)
+- [Section 280M: Direct access to database information for purposes of counter-terrorism and national security](sections/0280m-direct-access-to-database-information-for-purposes-of-counter-terroris.md)
 - [Section 281: Disclosure of information overseas](sections/0281-disclosure-of-information-overseas.md)
 - [Section 282: Information that may be disclosed](sections/0282-information-that-may-be-disclosed.md)
 - [Section 282A: Customs may for certain purposes collect, use, or disclose certain information](sections/0282a-customs-may-for-certain-purposes-collect-use-or-disclose-certain-infor.md)
@@ -694,6 +694,7 @@
 - [Section 291: Validation of acts done pursuant to Customs Duties Suspension (Inter-Governmental Agreements) Order 1963](sections/0291-validation-of-acts-done-pursuant-to-customs-duties-suspension-inter-go.md)
 - [Section 292: Savings for proceedings and other matters](sections/0292-savings-for-proceedings-and-other-matters.md)
 - [Section 293: Savings provision in relation to Customs officers](sections/0293-savings-provision-in-relation-to-customs-officers.md)
+- [Section 293A: Saving of agreements made under section 280M before commencement of section 257 of Intelligence and Security Act 2017](sections/0293a-saving-of-agreements-made-under-section-280m-before-commencement-of-se.md)
 
 *Transitional provisions*
 

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Intelligence and Security Act 2017 (2017 No 10): sections 257, 258
+
 Companies Amendment Act 2016 (2016 No 57): section 10
 
 District Court Act 2016 (2016 No 49): section 261
@@ -37,8 +39,6 @@ Customs and Excise Amendment Act (No 2) 2015
 Customs and Excise Amendment Act 2015
 
 Customs and Excise (Objectionable Publications) Amendment Act 2015
-
-Customs and Excise Amendment Act 2014
 
 Trade (Safeguard Measures) Act 2014 (2014 No 66): section 29
 
