@@ -30,6 +30,8 @@ Ministry for Pacific Peoples
 
 Ministry for Primary Industries
 
+Ministry for Vulnerable Children, Oranga Tamariki
+
 Ministry for Women
 
 Ministry of Business, Innovation, and Employment
@@ -149,6 +151,8 @@ Treasury
 > Schedule 1 Part 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
 
 > Schedule 1 Part 1 Ministry for Primary Industries: inserted, on 30 April 2012, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
+
+> Schedule 1 Part 1 Ministry for Vulnerable Children, Oranga Tamariki: inserted, on 1 April 2017, by clause 3 of the Ombudsmen Act (Schedule 1—Ministry for Vulnerable Children, Oranga Tamariki) Order 2016 (LI 2016/178).
 
 > Schedule 1 Part 1 Ministry for Women: inserted, on 1 December 2015, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015 (LI 2015/247).
 

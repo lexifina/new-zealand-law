@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ombudsmen Act (Schedule 1—Ministry for Vulnerable Children, Oranga Tamariki) Order 2016
+
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
 
 Greater Christchurch Regeneration Act 2016 (2016 No 14): section 152(1)
