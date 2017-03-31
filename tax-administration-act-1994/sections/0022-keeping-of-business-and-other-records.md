@@ -44,7 +44,7 @@
 
   - **(ed)** is an employer to whom section RD 13B of that Act applies in relation to the treatment of a tax credit for a payroll donation:
 
-  - **(f)** is a company that is an ICA company, a FDPA company, a BETA person, a PCA company, or a PCA person:
+  - **(f)** is a company that is an ICA company, a BETA person, a PCA company, or a PCA person:
 
   - **(fb)** is a resident foreign trustee of a foreign trust in any income year:
 
@@ -128,7 +128,7 @@
 
   - **(b)** vouchers, bank statements, invoices, receipts, and such other documents as are necessary to verify the entries in the books of account referred to in paragraph (a):
 
-  - **(c)** accounts (whether contained in a manual, mechanical, or electronic format) to be maintained under the imputation rules, the FDP rules, or section OA 3 for accounts under subparts OE and OJ, of the Income Tax Act 2007, and any statement to be retained under section 31 or 71 of this Act:
+  - **(c)** accounts (whether contained in a manual, mechanical, or electronic format) to be maintained under the imputation rules, or section OA 3 for accounts under subpart OE, of the Income Tax Act 2007, and any statement to be retained under section 31 of this Act:
 
   - **(d)** in the case of a foreign trust, other than for the period for which section 59C(3) applies,—
 
@@ -207,6 +207,7 @@
 - Section 22(2)﻿(ec): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(ed): inserted (with effect on 6 January 2010), on 6 October 2009, by section 605(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 22(2)﻿(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)﻿(f): amended, on 1 April 2017, by section 302(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 22(2)﻿(f): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by section 140(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(2)﻿(fb): inserted (with effect on 1 April 2005), on 1 October 2006, by section 211(2)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)﻿(fb): amended, on 14 May 2016, by section 77(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -248,8 +249,7 @@
 - Section 22(6): amended (with effect on 1 April 2005), on 1 October 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(8)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(6)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 22(7)﻿(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 22(7)﻿(c): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by section 140(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 22(7)﻿(c): replaced, on 1 April 2017, by section 302(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 22(7)﻿(d): inserted, on 1 October 2006, by section 211(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(7)﻿(d): amended, on 21 February 2017, by section 10(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 22(7)﻿(d)﻿(i): repealed, on 21 February 2017, by section 10(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

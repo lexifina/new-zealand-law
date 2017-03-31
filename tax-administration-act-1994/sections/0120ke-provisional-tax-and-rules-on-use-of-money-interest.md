@@ -2,15 +2,15 @@
 
 - **(1)** A provisional taxpayer's residual income tax for a tax year is due and payable in 1 instalment on their terminal tax date if—
 
-  - **(a)** they are a natural person, other than in their capacity as trustee; and
+  - **(a)** they have paid all instalments under 1 of the standard methods described in section RC 5(2) or (3) of the Income Tax Act 2007 on or before the instalment dates for the tax year in accordance with sections RC 9 and RC 10 of that Act, or they have no obligation to pay provisional tax for the tax year under section RC 3(3) of that Act; and
 
-  - **(b)** their residual income tax is less than $50,000 for the tax year; and
+  - **(b)** their residual income tax is less than $60,000 for the tax year; and
 
   - **(c)** they have not estimated their residual income tax under section RC 7 of the Income Tax Act 2007 for the tax year; and
 
   - **(d)** they have not used a GST ratio under section RC 8 of that Act in the tax year to determine the amount of provisional tax payable for the tax year; and
 
-  - **(e)** they have not at any time in the tax year held an RWT exemption certificate under section 32I.
+  - **(e)** there is no provisional tax interest avoidance arrangement in relation to the person.
 
 - **(2)** When subsection (1) applies, in relation to the payment of provisional tax under section RC 9(3) or (5), or RC 21 of the Income Tax Act 2007, the provisional taxpayer—
 
@@ -53,10 +53,11 @@
 ## History
 
 - Section 120KE: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 120KE(1)﻿(b): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 23(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section 120KE(1)﻿(a): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by section 116(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 120KE(1)﻿(b): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 116(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KE(1)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(1)﻿(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 120KE(1)﻿(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 120KE(1)﻿(e): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by section 116(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KE(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(6): replaced (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by section 240(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

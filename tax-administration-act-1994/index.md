@@ -111,7 +111,7 @@
 
 > Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: repealed, on 1 April 2017, by section 318 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 
 *Commissioner's powers to obtain information*
@@ -156,7 +156,7 @@
 - [Section 24D: Tax code for parental leave payment](sections/0024d-tax-code-for-parental-leave-payment.md) *(repealed)*
 - [Section 24E: Tax code for employment as private domestic worker](sections/0024e-tax-code-for-employment-as-private-domestic-worker.md)
 - [Section 24F: Special tax codes](sections/0024f-special-tax-codes.md)
-- [Section 24G: Use of incorrect tax codes](sections/0024g-use-of-incorrect-tax-codes.md)
+- [Section 24G: Use of incorrect tax codes or tax rates](sections/0024g-use-of-incorrect-tax-codes-or-tax-rates.md)
 - [Section 24H: When entitlement to use tax code ends](sections/0024h-when-entitlement-to-use-tax-code-ends.md)
 - [Section 24I: PAYE tax code notification and certificate](sections/0024i-paye-tax-code-notification-and-certificate.md)
 - [Section 24IB: Special tax code notification](sections/0024ib-special-tax-code-notification.md)
@@ -166,6 +166,8 @@
 - [Section 24J: Proof of payment](sections/0024j-proof-of-payment.md)
 - [Section 24K: Certain information required in returns](sections/0024k-certain-information-required-in-returns.md)
 - [Section 24L: Schedular notification](sections/0024l-schedular-notification.md)
+- [Section 24LB: Schedular tax rate elected by payee](sections/0024lb-schedular-tax-rate-elected-by-payee.md)
+- [Section 24LC: Schedular tax rate prescribed by Commissioner](sections/0024lc-schedular-tax-rate-prescribed-by-commissioner.md)
 - [Section 24M: Exemption certificates for schedular payments](sections/0024m-exemption-certificates-for-schedular-payments.md)
 - [Section 24N: Special tax rate certificates for schedular payments](sections/0024n-special-tax-rate-certificates-for-schedular-payments.md)
 - [Section 24O: Certain information required from agricultural, horticultural, or viticultural employers](sections/0024o-certain-information-required-from-agricultural-horticultural-or-viticu.md) *(repealed)*
@@ -186,7 +188,7 @@
 - [Section 28C: Person advising retirement savings scheme of retirement scheme prescribed rate](sections/0028c-person-advising-retirement-savings-scheme-of-retirement-scheme-prescri.md)
 - [Section 28D: Information required from notified foreign investors](sections/0028d-information-required-from-notified-foreign-investors.md)
 - [Section 29: Shareholder dividend statement to be provided by company](sections/0029-shareholder-dividend-statement-to-be-provided-by-company.md)
-- [Section 30: Statement to shareholder when FDP credit attached to dividend](sections/0030-statement-to-shareholder-when-fdp-credit-attached-to-dividend.md)
+- [Section 30: Statement to shareholder when FDP credit attached to dividend](sections/0030-statement-to-shareholder-when-fdp-credit-attached-to-dividend.md) *(repealed)*
 - [Section 30A: Statement to shareholder when CTR credit attached to dividend](sections/0030a-statement-to-shareholder-when-ctr-credit-attached-to-dividend.md) *(repealed)*
 - [Section 30B: Statement to share supplier when share user makes replacement payment under share-lending arrangement](sections/0030b-statement-to-share-supplier-when-share-user-makes-replacement-payment.md)
 - [Section 30C: Credit transfer notice to share supplier and Commissioner when share user transfers imputation credit under share-lending arrangement](sections/0030c-credit-transfer-notice-to-share-supplier-and-commissioner-when-share-u.md)
@@ -303,7 +305,7 @@
 - [Section 65B: Information to be furnished with return by entity apportioning interest expenditure under section FE 6B](sections/0065b-information-to-be-furnished-with-return-by-entity-apportioning-interes.md)
 - [Section 66: Annual and other returns for PCA persons](sections/0066-annual-and-other-returns-for-pca-persons.md) *(repealed)*
 - [Section 67: Company dividend statement when ICA company declares dividend](sections/0067-company-dividend-statement-when-ica-company-declares-dividend.md)
-- [Section 68: Statement when FDP credit attached to dividend](sections/0068-statement-when-fdp-credit-attached-to-dividend.md)
+- [Section 68: Statement when FDP credit attached to dividend](sections/0068-statement-when-fdp-credit-attached-to-dividend.md) *(repealed)*
 - [Section 68A: Statement when CTR credit attached to dividend](sections/0068a-statement-when-ctr-credit-attached-to-dividend.md) *(repealed)*
 - [Section 68B: Distribution statement required when Maori authority makes distribution](sections/0068b-distribution-statement-required-when-maori-authority-makes-distributio.md)
 - [Section 68C: Tax credit relating to KiwiSaver and complying superannuation fund members: member credit form](sections/0068c-tax-credit-relating-to-kiwisaver-and-complying-superannuation-fund-mem.md)
@@ -315,13 +317,13 @@
 - [Section 70: Annual ICA return to be furnished if: required by Commissioner; requirement for imputation credit account ceases; or balance retrospectively reduced to debit or to less than refund](sections/0070-annual-ica-return-to-be-furnished-if-required-by-commissioner-requirem.md)
 - [Section 70B: Annual Maori authority credit account return to be furnished in particular cases](sections/0070b-annual-maori-authority-credit-account-return-to-be-furnished-in-partic.md)
 - [Section 70C: Statements in relation to R&D loss tax credits and R&D repayment tax](sections/0070c-statements-in-relation-to-r-d-loss-tax-credits-and-r-d-repayment-tax.md)
-- [Section 71: Annual FDPA return](sections/0071-annual-fdpa-return.md)
+- [Section 71: Annual FDPA return](sections/0071-annual-fdpa-return.md) *(repealed)*
 
 *Foreign dividends*
 
-- [Section 71B: Return requirements for refunds: foreign dividends](sections/0071b-return-requirements-for-refunds-foreign-dividends.md)
-- [Section 72: Annual FDPA return to be furnished where Commissioner so requires, or where company ceases to be resident in New Zealand](sections/0072-annual-fdpa-return-to-be-furnished-where-commissioner-so-requires-or-w.md)
-- [Section 73: Annual FDPA returns of consolidated groups](sections/0073-annual-fdpa-returns-of-consolidated-groups.md)
+- [Section 71B: Return requirements for refunds: foreign dividends](sections/0071b-return-requirements-for-refunds-foreign-dividends.md) *(repealed)*
+- [Section 72: Annual FDPA return to be furnished where Commissioner so requires, or where company ceases to be resident in New Zealand](sections/0072-annual-fdpa-return-to-be-furnished-where-commissioner-so-requires-or-w.md) *(repealed)*
+- [Section 73: Annual FDPA returns of consolidated groups](sections/0073-annual-fdpa-returns-of-consolidated-groups.md) *(repealed)*
 - [Section 74: Annual ICA return to be furnished in respect of consolidated imputation group](sections/0074-annual-ica-return-to-be-furnished-in-respect-of-consolidated-imputatio.md)
 - [Section 75: Notification of amalgamation to Commissioner](sections/0075-notification-of-amalgamation-to-commissioner.md)
 - [Section 76: Amalgamated company to assume rights and obligations of amalgamating company](sections/0076-amalgamated-company-to-assume-rights-and-obligations-of-amalgamating-c.md)
@@ -429,6 +431,8 @@
 - [Section 85J: Disclosure of information for administration of Australian wine producer rebate](sections/0085j-disclosure-of-information-for-administration-of-australian-wine-produc.md)
 - [Section 85K: New Zealand Police and Ministry of Justice to provide information concerning sex offences for purposes of child support exemptions](sections/0085k-new-zealand-police-and-ministry-of-justice-to-provide-information-conc.md)
 - [Section 85L: Use of information supplied under section 85K](sections/0085l-use-of-information-supplied-under-section-85k.md)
+- [Section 85M: Disclosure of information relating to some offences to the Registrar of Companies](sections/0085m-disclosure-of-information-relating-to-some-offences-to-the-registrar-o.md)
+- [Section 85N: Disclosure of information to approved credit reporting agencies](sections/0085n-disclosure-of-information-to-approved-credit-reporting-agencies.md)
 - [Section 86: Other persons to maintain secrecy](sections/0086-other-persons-to-maintain-secrecy.md)
 - [Section 87: Further secrecy requirements](sections/0087-further-secrecy-requirements.md)
 - [Section 88: Secrecy obligations not to prevent disclosure in arrangements for relief from double taxation and exchange of information](sections/0088-secrecy-obligations-not-to-prevent-disclosure-in-arrangements-for-reli.md)
@@ -707,6 +711,7 @@
 - [Section 120J: Purpose of specific provisions](sections/0120j-purpose-of-specific-provisions.md)
 - [Section 120K: Instalments of and due dates for provisional tax](sections/0120k-instalments-of-and-due-dates-for-provisional-tax.md) *(repealed)*
 - [Section 120KB: Provisional tax instalments and due dates generally](sections/0120kb-provisional-tax-instalments-and-due-dates-generally.md)
+- [Section 120KBB: Interest for most standard method and some estimation method provisional taxpayers](sections/0120kbb-interest-for-most-standard-method-and-some-estimation-method-provision.md)
 - [Section 120KC: Residual income tax of new provisional taxpayer](sections/0120kc-residual-income-tax-of-new-provisional-taxpayer.md)
 - [Section 120KD: Provisional tax instalments in transitional years](sections/0120kd-provisional-tax-instalments-in-transitional-years.md)
 - [Section 120KE: Provisional tax and rules on use of money interest](sections/0120ke-provisional-tax-and-rules-on-use-of-money-interest.md)
@@ -726,6 +731,7 @@
 - [Section 120T: Interest on deferrable tax](sections/0120t-interest-on-deferrable-tax.md)
 - [Section 120U: Bond provided for obligation to withhold or deduct amount of tax](sections/0120u-bond-provided-for-obligation-to-withhold-or-deduct-amount-of-tax.md)
 - [Section 120V: Interest on overpaid RWT](sections/0120v-interest-on-overpaid-rwt.md)
+- [Section 120VC: Interest on some provisional tax](sections/0120vc-interest-on-some-provisional-tax.md)
 - [Section 120W: Commissioner's official opinions](sections/0120w-commissioner-s-official-opinions.md)
 - [Section 121: Interest to be charged where residual income tax exceeds provisional tax](sections/0121-interest-to-be-charged-where-residual-income-tax-exceeds-provisional-t.md) *(repealed)*
 - [Section 122: Interest on tax overpaid](sections/0122-interest-on-tax-overpaid.md) *(repealed)*
@@ -946,7 +952,7 @@
 - [Section 173L: Transfer of excess tax within taxpayer's accounts](sections/0173l-transfer-of-excess-tax-within-taxpayer-s-accounts.md)
 - [Section 173M: Transfer of excess tax to another taxpayer](sections/0173m-transfer-of-excess-tax-to-another-taxpayer.md)
 - [Section 173MB: Limitation on transfer by PAYE intermediary](sections/0173mb-limitation-on-transfer-by-paye-intermediary.md)
-- [Section 173N: Transfer of excess tax—tax credits](sections/0173n-transfer-of-excess-taxtax-credits.md)
+- [Section 173N: Transfer of excess tax: tax credits](sections/0173n-transfer-of-excess-tax-tax-credits.md)
 - [Section 173O: Transfer of excess tax if no date specified by taxpayer](sections/0173o-transfer-of-excess-tax-if-no-date-specified-by-taxpayer.md)
 
 *Application of transfer rules to excess provisional tax*
@@ -1090,7 +1096,7 @@
 
 ### Part 13: Miscellaneous
 
-- [Section 224: Regulations—Inland Revenue Acts generally](sections/0224-regulationsinland-revenue-acts-generally.md)
+- [Section 224: Regulations: Inland Revenue Acts generally](sections/0224-regulations-inland-revenue-acts-generally.md)
 - [Section 225: Regulations](sections/0225-regulations.md)
 - [Section 225AA: Regulations: co-operative dairy and marketing companies](sections/0225aa-regulations-co-operative-dairy-and-marketing-companies.md)
 - [Section 225A: Power to make interim payments of WFF tax credit](sections/0225a-power-to-make-interim-payments-of-wff-tax-credit.md)

@@ -14,7 +14,7 @@
 
     - **(ii)** Schedule 12 of that Act, if the item is acquired before 1 April 2005; or
 
-  - **(b)** the Commissioner is reviewing the economic rate applicable to the item and intends to set a new economic rate equal to or more than an appropriate special rate within 6 months of the Commissioner's receiving the person's application for a special rate; or
+  - **(b)** the Commissioner is reviewing the economic rate applicable to the item and intends to set a new economic rate equal to or more than an appropriate special rate within 6 months of the Commissioner receiving the person's application for a special rate; or
 
   - **(c)** the person has supplied insufficient information to enable the Commissioner to calculate an appropriate rate.
 
@@ -28,7 +28,7 @@
 
     - **(ii)** Schedule 12 of that Act, if the item is acquired before 1 April 2005; or
 
-  - **(b)** the Commissioner is in the process of determining an economic rate applicable to the item for the income year to which the application relates and intends to set it within 6 months of the Commissioner's receiving the person's application for a provisional rate; or
+  - **(b)** the Commissioner is in the process of determining an economic rate applicable to the item for the income year to which the application relates and intends to set it within 6 months of the Commissioner receiving the person's application for a provisional rate; or
 
   - **(c)** the person has supplied insufficient information to enable the Commissioner to calculate an appropriate rate.
 

@@ -6,7 +6,7 @@
 
   - **(b)** the error was caused by a clear mistake, simple oversight, or mistaken understanding on the person's part; and
 
-  - **(c)** for a single return, the total discrepancy in the assessment that is caused by the error is $500 or less.
+  - **(c)** for a single return, the total discrepancy in the assessment that is caused by the error is $1,000 or less.
 
 - **(2)** The Commissioner may allow the person to correct the error in the next return that is due after the discovery of the error.
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 113A: inserted, on 8 December 2009, by section 140 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 113A(1)﻿(c): amended, on 1 April 2017, by section 112 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

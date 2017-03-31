@@ -58,7 +58,7 @@
 
   - **(a)** a natural person for whom the settlor has natural love and affection; or
 
-  - **(b)** an organisation or a trust whose income is exempt under section CW 41 or CW 42 of the Income Tax Act 2007 of the Income Tax Act 1994; or
+  - **(b)** an organisation or a trust whose income is exempt under section CW 41 or CW 42 of the Income Tax Act 2007; or
 
   - **(c)** a natural person that satisfies paragraph (a) and an organisation or a trust that satisfies paragraph (b)
 

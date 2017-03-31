@@ -1,6 +1,6 @@
 # Section 172: Unpaid RWT constitutes charge on payer's property
 
-- **(1)** Where a person fails wholly or in part withhold RWT in accordance with that person's obligations under the RWT rules, or is liable to pay any sum to the Commissioner under the RWT rules, an amount equal to the total for the time being unpaid to the Commissioner in respect of that tax or that sum (including any late payment penalty or shortfall penalty), and in respect of any judgment obtained for that amount or sum (including any costs, fees, or expenses included in the judgment or otherwise payable by the person to the Commissioner in respect of it) shall be a charge on all the real and personal property of the person.
+- **(1)** Where a person fails wholly or in part to withhold RWT in accordance with that person's obligations under the RWT rules, or is liable to pay any sum to the Commissioner under the RWT rules, an amount equal to the total for the time being unpaid to the Commissioner in respect of that tax or that sum (including any late payment penalty or shortfall penalty), and in respect of any judgment obtained for that amount or sum (including any costs, fees, or expenses included in the judgment or otherwise payable by the person to the Commissioner in respect of it) shall be a charge on all the real and personal property of the person.
 
 - **(2)** Subject to subsection (3), the provisions of section 169 (except subsection (10)) shall apply to every charge created by this section as if that charge were a charge created by section 169(1).
 

@@ -1,4 +1,4 @@
-# Section 173N: Transfer of excess tax—tax credits
+# Section 173N: Transfer of excess tax: tax credits
 
 Despite sections 173L and 173M, if a taxpayer makes a request to transfer a refund arising from a tax credit referred to in section 41A, the taxpayer may choose only the later of the following dates:
 

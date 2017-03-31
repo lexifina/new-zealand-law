@@ -6,7 +6,7 @@
 
   - **(b)** have completed and filed the returns of income required from them; and
 
-  - **(c)** paid the required amounts of tax due from them.
+  - **(c)** have paid the required amounts of tax due from them.
 
 - **(2)** A PAYE intermediary is a listed PAYE intermediary only for a period that is no more than the period for which they have been approved as a PAYE intermediary.
 

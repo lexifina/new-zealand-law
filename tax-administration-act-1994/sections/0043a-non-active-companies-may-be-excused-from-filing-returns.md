@@ -28,7 +28,7 @@
 
     - **(iib)**
 
-    - **(iii)** give rise to a debit in the company's imputation credit account or FDP account.
+    - **(iii)** give rise to a debit in the company's imputation credit account.
 
 - **(3)** In determining whether a company complies with the requirements of subsection (2), no account shall be taken of any—
 
@@ -48,7 +48,7 @@
 
   - **(b)** provide the Commissioner with a statement, in a form approved by the Commissioner, as to—
 
-    - **(i)** whether or not the company had any loss balance to be carried forward or set off against the net income of the company or any other person, or any credit balance in its imputation credit account or FDP account, at the start of the tax year that began its period of non-activity; and
+    - **(i)** whether or not the company had any loss balance to be carried forward or set off against the net income of the company or any other person, or any credit balance in its imputation credit account, at the start of the tax year that began its period of non-activity; and
 
     - **(ii)** whether or not there has been any change of ownership in the company since that time, whether direct or indirect; and
 
@@ -72,7 +72,7 @@
 - Section 43A(2)﻿(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(2)﻿(d)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(2)﻿(d)﻿(iib): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 26(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 43A(2)﻿(d)﻿(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 43A(2)﻿(d)﻿(iii): amended, on 1 April 2017, by section 314(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 43A(3)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(3)﻿(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, unless the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -81,7 +81,7 @@
 - Section 43A(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(5): amended (with effect on 1 April 2003), on 25 November 2003, by section 109(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 43A(6)﻿(a): amended, on 2 June 2016, by section 112(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 43A(6)﻿(b)﻿(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 43A(6)﻿(b)﻿(i): amended, on 1 April 2017, by section 314(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 43A(6)﻿(b)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(6)﻿(b)﻿(i): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(6)﻿(b)﻿(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

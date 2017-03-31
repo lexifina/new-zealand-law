@@ -1,6 +1,6 @@
 # Section 181D: Remission of late payment penalties and interest incurred due to obligation by Maori authority to pay further income tax
 
-An amount that is interest under section 120D, or a late payment penalty relating to further income tax, and that is paid or payable by a Maori authority and to which sections OK 23 and 24 of the Income Tax Act 2007 applies must be remitted by the Commissioner to the extent that the amount of further income tax charged in relation to an tax year is equal to or less than the amount of unpaid income tax.
+An amount that is interest under section 120D, or a late payment penalty relating to further income tax, and that is paid or payable by a Maori authority and to which sections OK 23 and 24 of the Income Tax Act 2007 applies must be remitted by the Commissioner to the extent that the amount of further income tax charged in relation to a tax year is equal to or less than the amount of unpaid income tax.
 
 ## History
 

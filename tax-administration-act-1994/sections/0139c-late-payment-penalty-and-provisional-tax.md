@@ -1,7 +1,7 @@
 # Section 139C: Late payment penalty and provisional tax
 
 - **(1)** A late payment penalty will only arise on provisional tax that is unpaid at the expiry of an instalment date, or a Commissioner-set instalment date, to the extent that the provisional tax payable exceeds the provisional tax paid.
-  Subsection (1B) overrides this subsection.
+  Subsection (1B) overrides this subsection and subsection (1D) modifies this subsection.
 
 - **(1B)** Subsection (1C) applies if—
 
@@ -14,6 +14,8 @@
   - **(a)** the date that is 30 days after the date on which the Commissioner gives notice of the reassessment, if the Commissioner does not set a date under paragraph (b); or
 
   - **(b)** a date set by the Commissioner that is later than the date referred to in paragraph (a).
+
+- **(1D)** Despite subsection (1), for a person that section 120KBB applies to, the only amount of unpaid tax for a failed instalment described in section 120KBB(3) is the amount of unpaid tax given by section 120KBB(3)﻿(b) for the date.
 
 - **(2)** In subsection (1)—
 
@@ -50,10 +52,11 @@
 ## History
 
 - Section 139C: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 139C(1): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 247(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(1): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by section 122(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139C(1B): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 247(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 139C(1B)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 139C(1C): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 247(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(1D): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 122(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139C(2) *provisional tax paid* paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 139C(2) *provisional tax paid* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 139C(2) *provisional tax payable* paragraph (a): replaced, on 10 October 2000 (applying to 1998–99 and subsequent income years), by section 73(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

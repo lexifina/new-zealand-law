@@ -6,7 +6,7 @@
 
   - **(b)** a determination whether a streaming arrangement as described in section GB 35(3) of that Act is subject to section GB 36(1) or (2) of that Act:
 
-  - **(c)** a determination of the amount of the imputation credit or FDP credit that is subject to the arrangement:
+  - **(c)** a determination of the amount of the imputation credit that is subject to the arrangement:
 
   - **(d)** a determination of the tax year in which the arrangement commenced, being the year in which the first reasonably identifiable step in the arrangement took place.
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 90AF: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 90AF(1)﻿(c): amended, on 1 April 2017, by section 334 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

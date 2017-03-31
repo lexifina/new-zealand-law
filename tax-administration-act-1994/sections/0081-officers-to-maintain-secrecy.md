@@ -30,7 +30,7 @@
 
   - **(a)** the Inland Revenue Acts, or another Act that is or was administered by or in Inland Revenue:
 
-  - **(b)** the Accident Compensation Act 2001, the Injury Prevention, Rehabilitation, and Compensation Act 2001, the Accident Insurance Act 1998, the Accident Rehabilitation and Compensation Insurance Act 1992, or the Accident Compensation Act 1982:
+  - **(b)** the Accident Compensation Act 2001, the Accident Insurance Act 1998, the Accident Rehabilitation and Compensation Insurance Act 1992, or the Accident Compensation Act 1982:
 
   - **(c)** the New Zealand Superannuation Act 1974:
 
@@ -90,7 +90,7 @@
 
     - **(ii)** the Commissioner considers is not undesirable to disclose and is essential to enable the person to carry out any duty lawfully conferred on the person relating to the determination of the problem gambling levy rate:
 
-  - **(ec)** communicating to a person who is an officer or employee of the Ministry of Business, Innovation and Employment, WorkSafe New Zealand, or an agency designated under section 191 of the Health and Safety at Work Act 2015, information that—
+  - **(ec)** communicating to a person who is an officer or employee of the Ministry of Business, Innovation, and Employment, WorkSafe New Zealand, or an agency designated under section 191 of the Health and Safety at Work Act 2015, information that—
 
     - **(i)** the person is authorised by the Ministry, WorkSafe New Zealand, or agency, as applicable, to receive under workplace legislation; and
 
@@ -211,6 +211,10 @@
     - **(i)** that the person is authorised by the Commissioner of Police to receive; and
 
     - **(ii)** that is communicated to that person for the purposes of section 85K:
+
+  - **(sb)** communicating, for the purpose of section 85M, information relating to some offences under the Companies Act 1993 to the Registrar of Companies:
+
+  - **(sc)** communicating, for the purpose of section 85N, information relating to a taxpayer and reportable unpaid tax to an approved credit reporting agency:
 
   - **(t)** communicating to any person who is an employee of the Treasury (as defined in section 2 of the Public Finance Act 1989), any information communicated to that person for the purposes of section LH 15 of the Income Tax Act 2007:
 
@@ -357,6 +361,8 @@
 - Section 81(4)﻿(s): inserted, on 26 September 2006, by section 51(2) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)﻿(s): amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).
 - Section 81(4)﻿(s)﻿(ii): amended (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 81(4)﻿(sb): inserted, on 1 April 2017, by section 110 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 81(4)﻿(sc): inserted, on 1 April 2017, by section 110 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 81(4)﻿(t): inserted (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)﻿(u): inserted, on 21 December 2010, by section 150 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 81(4)﻿(u): amended, on 1 April 2016, by section 255(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

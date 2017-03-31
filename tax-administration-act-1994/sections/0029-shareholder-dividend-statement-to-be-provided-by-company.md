@@ -1,6 +1,6 @@
 # Section 29: Shareholder dividend statement to be provided by company
 
-- **(1)** A company that pays to a shareholder a dividend (not being a dividend treated as interest) from which RWT has been withheld, or a dividend with an imputation credit, or an FDP credit attached or a conduit tax relief credit attached must give to the shareholder a shareholder dividend statement in a form approved by the Commissioner, showing—
+- **(1)** A company that pays to a shareholder a dividend (not being a dividend treated as interest) from which RWT has been withheld, or a dividend with an imputation credit, must give to the shareholder a shareholder dividend statement in a form approved by the Commissioner, showing—
 
   - **(a)** the name of the company:
 
@@ -18,7 +18,7 @@
 
   - **(h)** the aggregate of the amount of the dividend and the amount of any imputation credit attached to that dividend:
 
-  - **(i)** where an FDP credit is attached to the dividend, the information required to be included in the shareholder dividend statement in accordance with section 30:
+  - **(i)**
 
   - **(ia)**
 
@@ -48,12 +48,12 @@
 
 ## History
 
-- Section 29(1): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 141(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 29(1): amended, on 1 April 2017, by section 307(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 29(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1): amended, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 213(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 29(1)﻿(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1)﻿(e): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 29(1)﻿(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 29(1)﻿(i): repealed, on 1 April 2017, by section 307(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 29(1)﻿(ia): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 141(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 29(1)﻿(ib): inserted (with effect on 1 April 2007), on 19 December 2007, by section 193(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 29(1)﻿(ic): inserted (with effect on 1 April 2007), on 19 December 2007, by section 193(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

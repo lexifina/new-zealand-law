@@ -18,6 +18,8 @@
 
   **approved advisor group** is defined in section 20B(5)
 
+  **approved credit reporting agency** is defined in section 85N for the purposes of Part 4
+
   **approved organisation** is an organisation—
 
   - **(a)** whose members include natural persons—
@@ -191,6 +193,8 @@
   **Corporation** is defined in section 82(9) for the purposes of that section
 
   **correct tax position** means the correct tax position established under 1 or more tax laws
+
+  **credit report** is defined in section 85N for the purposes of Part 4
 
   **date interest starts** is defined in section 120C for the purposes of Part 7
 
@@ -402,6 +406,8 @@
 
   **instalment date**, in sections 120KB to 120KE, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
+  **interest concession provisional taxpayer** is defined in section 120KBB(4) for the purposes of Part 7
+
   **interest instalment date** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **interest liability period** is defined in section 121 for the purposes of that section
@@ -454,7 +460,7 @@
 
   - **(a)** the return of income furnished by the taxpayer or the other particulars supplied together with the return of income, being the return and the other particulars from and by reference to which the assessment has been made, is deficient or, as the case may be, are deficient or insufficient; or
 
-  - **(b)** the assessment has been made, under section 106, in the absence of the return of income or the particulars from or by reference to which, had that return of income or those particulars been furnished to the Commissioner, the assessment would have been made; or
+  - **(b)** the assessment has been made, under section 106, in the absence of the return of income or the particulars from or by reference to which, had that return of income or those particulars been furnished to the Commissioner, the assessment would have been made
 
   - **(c)**
 
@@ -474,7 +480,7 @@
 
   - **(b)** for a mode of communication, has the meaning set out in section 14C or 14D, as appropriate
 
-  **officer**, in for the purposes of sections 89C, 141F, 141G, 142C, and 147 and the definition of taxpayer in section 157(10), in relation to a corporate body, includes—
+  **officer**, for the purposes of sections 89C, 141F, 141G, 142C, and 147 and the definition of taxpayer in section 157(10), in relation to a corporate body, includes—
 
   - **(a)** a director or secretary or other statutory officer of the corporate body:
 
@@ -574,6 +580,10 @@
 
   - **(d)** what is commercially acceptable practice, for the purposes of any provision of that Act that expressly refers to commercially acceptable practice
 
+  **provisional tax associate** is defined in section 120KBB(4) for the purposes of Part 7
+
+  **provisional tax interest avoidance arrangement** is defined in section 120KBB(4) for the purposes of Part 7
+
   **provisional tax paid** is defined in section 139C
 
   **provisional tax payable** is defined in section 139C
@@ -611,6 +621,8 @@
   - **(c)** the taxpayer is a shareholder-employee, and the company satisfies paragraphs (a) and (c) of the definition of **close company** in section YA 1 of the Income Tax Act 2007
 
   **relinquishment**, in section 91, has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **reportable unpaid tax** is defined in section 85N for the purposes of Part 4
 
   **request**, for a mode of communication, has the meaning set out in section 14B
 
@@ -948,6 +960,7 @@
 - Section 3(1) *additional tax*: repealed, on 26 July 1997 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by section 3(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *apply*: inserted, on 2 June 2016, by section 76(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *approved advisor group*: inserted, on 21 June 2005, by section 120(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 3(1) *approved credit reporting agency*: inserted, on 1 April 2017, by section 101(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *approved organisation*: inserted, on 1 October 2006, by section 210(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *arrangement*: replaced, on 26 March 2003, by section 82(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *ask*: inserted, on 2 June 2016, by section 76(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -999,6 +1012,7 @@
 - Section 3(1) *contract payment*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *co-operative company*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *correct tax position*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(10) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *credit report*: inserted, on 1 April 2017, by section 101(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *date interest starts*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(10) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *day of determination of final liability*: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(11) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *day of determination of final liability* paragraph (a)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -1089,6 +1103,7 @@
 - Section 3(1) *instalment portion*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(30) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *instrument*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8 and 8A of the Tax Administration Act 1994), by section 3(31) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *instrument*, *instrument of conveyance*, and *instrument of nomination of shares*: repealed, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 3(1) *interest concession provisional taxpayer*: inserted, on 1 April 2017, by section 101(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *interest instalment date*: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *interest instalment date*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *interest paid to a taxpayer*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(32) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1154,6 +1169,8 @@
 - Section 3(1) *property*: amended, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(e) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *proposed adjustment*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *proscribed question*: inserted, on 7 September 2010, by section 126(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 3(1) *provisional tax associate*: inserted, on 1 April 2017, by section 101(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *provisional tax interest avoidance arrangement*: inserted, on 1 April 2017, by section 101(6) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *provisional tax paid*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *provisional tax payable*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *provisional taxpayer*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1172,6 +1189,7 @@
 - Section 3(1) *relative*: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 73(5) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) *relief company*: inserted, on 30 June 2014, by section 151(5) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *relinquishment*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *reportable unpaid tax*: inserted, on 1 April 2017, by section 101(7) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *request*: inserted, on 2 June 2016, by section 76(8) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *resident foreign trustee*: inserted, on 1 October 2006, by section 210(11) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *resident foreign trustee* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

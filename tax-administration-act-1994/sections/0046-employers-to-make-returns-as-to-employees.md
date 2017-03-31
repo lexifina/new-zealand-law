@@ -42,9 +42,19 @@
 
     - **(iii)** the employment of employees by any class or description of employer,—
 
-    specified by the Commissioner as not requiring to be included in a certificate under this section; or
+    specified by the Commissioner as not requiring to be included in a certificate under this section.
 
   - **(c)**
+
+- **(6B)** For the purposes of subsection (1), other emoluments—
+
+  - **(a)** includes a benefit that an employee receives under section CE 2(2) or (4) of the Income Tax Act 2007 in relation to which the employer has not made an election under section RD 7B of that Act to withhold an amount of income tax:
+
+  - **(b)** does not include—
+
+    - **(i)** a benefit under a share purchase agreement received by a former employee:
+
+    - **(ii)** a benefit arising under a share purchase scheme approved by the Commissioner on meeting the criteria set out in sections DC 13 and DC 14 of that Act.
 
 - **(7)** In this section, **employee** includes any person who receives or is entitled to receive a payment that would, but for section RD 3(2) to (4) of the Income Tax Act 2007, be a PAYE income payment.
 
@@ -63,4 +73,5 @@
 - Section 46(5B): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 46(6): amended, on 7 October 1998 (applying on and after 1 April 1999), by section 19(3)﻿(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(6)﻿(c): repealed, on 7 October 1998 (applying on and after 1 April 1999), by section 19(3)﻿(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(6B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 114(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 46(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

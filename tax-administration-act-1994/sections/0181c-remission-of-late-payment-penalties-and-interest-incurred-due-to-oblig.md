@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a company that is liable—
 
-  - **(a)** under section OB 65 of the Income Tax Act 2007 to pay an amount of tax by way of further income tax of an amount equal to a debit balance in the company's imputation credit account at the end of an tax year; and
+  - **(a)** under section OB 65 of the Income Tax Act 2007 to pay an amount of tax by way of further income tax of an amount equal to a debit balance in the company's imputation credit account at the end of a tax year; and
 
   - **(b)** under section 139B to pay a late payment penalty on unpaid income tax that relates to a payment due in the tax year.
 

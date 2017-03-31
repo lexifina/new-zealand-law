@@ -30,9 +30,9 @@
 
     - **(ii)** had, in a country or territory outside New Zealand, a business of insurance that is registered under the laws of the country or territory relating to the business of insurance; and
 
-  - **(b)** each CFC is—
+  - **(b)** each CFC—
 
-    - **(i)** controlled by a company resident in New Zealand that has a business of insurance to which section 60(1) of the Insurance (Prudential Supervision) Act 2010 applies or that is in the same group of companies as such a company; and
+    - **(i)** is controlled by a company resident in New Zealand that has a business of insurance to which section 60(1) of the Insurance (Prudential Supervision) Act 2010 applies or that is in the same group of companies as such a company; and
 
     - **(ii)** is incorporated in the same country or territory as the other CFCs; and
 
