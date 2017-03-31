@@ -28,12 +28,12 @@
 
 *Advisory panel*
 
-- [Section 15A: Advisory panel established](sections/0015a-advisory-panel-established.md)
-- [Section 15B: Function of advisory panel](sections/0015b-function-of-advisory-panel.md)
-- [Section 15C: Membership of advisory panel](sections/0015c-membership-of-advisory-panel.md)
-- [Section 15D: Remuneration of appointed members of advisory panel](sections/0015d-remuneration-of-appointed-members-of-advisory-panel.md)
-- [Section 15E: Clerical and secretarial services](sections/0015e-clerical-and-secretarial-services.md)
-- [Section 15F: Advisory panel to determine own procedure](sections/0015f-advisory-panel-to-determine-own-procedure.md)
+- [Section 15A: Advisory panel established](sections/0015a-advisory-panel-established.md) *(repealed)*
+- [Section 15B: Function of advisory panel](sections/0015b-function-of-advisory-panel.md) *(repealed)*
+- [Section 15C: Membership of advisory panel](sections/0015c-membership-of-advisory-panel.md) *(repealed)*
+- [Section 15D: Remuneration of appointed members of advisory panel](sections/0015d-remuneration-of-appointed-members-of-advisory-panel.md) *(repealed)*
+- [Section 15E: Clerical and secretarial services](sections/0015e-clerical-and-secretarial-services.md) *(repealed)*
+- [Section 15F: Advisory panel to determine own procedure](sections/0015f-advisory-panel-to-determine-own-procedure.md) *(repealed)*
 
 *Complaints*
 

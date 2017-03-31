@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Intelligence and Security Act 2017 (2017 No 10): section 242(1)
+
 Health and Safety at Work Act 2015 (2015 No 70): section 232
 
 Companies Amendment Act 2013 (2013 No 111): section 14
