@@ -8,9 +8,9 @@
 
   - **(a)** a child as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989 (because the person is a boy or girl under the age of 14 years); or
 
-  - **(b)** a young person as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989 (because the person is—
+  - **(b)** a young person as defined in paragraphs (a) and (e) of the definition of young person in section 2(1) of the Children, Young Persons, and Their Families Act 1989 (because the person is,—
 
-    - **(i)** a boy or girl of or over the age of 14 years but under 17 years; and
+    - **(i)** for the purposes of Parts 2 to 3A of that Act, a person of or over the age of 14 years but under the age of 18 years; and
 
     - **(ii)** not a person who is or has been married or in a civil union)
 
@@ -75,3 +75,7 @@
   - **(a)** DHBs; nor
 
   - **(b)** school boards.
+
+## History
+
+- Section 15(1) *child* paragraph (b): replaced, on 1 April 2017, by section 11 of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
