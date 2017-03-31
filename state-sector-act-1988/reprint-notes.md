@@ -25,6 +25,8 @@ Part 27
 Education Legislation Act 2016 (2016 No 72):
 Part 2 subpart 5
 
+State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016
+
 Greater Christchurch Regeneration Act 2016 (2016 No 14): section 152(1)
 
 State Sector (Ministry for Women) Order 2015

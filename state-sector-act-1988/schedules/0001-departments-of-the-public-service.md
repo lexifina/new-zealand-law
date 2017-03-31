@@ -26,6 +26,8 @@ Ministry for Pacific Peoples
 
 Ministry for Primary Industries
 
+Ministry for Vulnerable Children, Oranga Tamariki
+
 Ministry for Women
 
 Ministry for the Environment
@@ -109,6 +111,8 @@ The Treasury
 > Schedule 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by clause 3(2) of the State Sector (Ministry for Pacific Peoples) Order 2015 (LI 2015/244).
 
 > Schedule 1 Ministry for Primary Industries: inserted, on 30 April 2012, by clause 3(2) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
+
+> Schedule 1 Ministry for Vulnerable Children, Oranga Tamariki: inserted, on 1 April 2017, by clause 3 of the State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016 (LI 2016/177).
 
 > Schedule 1 Ministry for Women: inserted, on 1 December 2015, by clause 3(2) of the State Sector (Ministry for Women) Order 2015 (LI 2015/245).
 
