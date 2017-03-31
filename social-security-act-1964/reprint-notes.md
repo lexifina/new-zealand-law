@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30): clauses 4, 5, 7
+
 Property Law Amendment Act 2016 (2016 No 66): section 9
 
 District Court Act 2016 (2016 No 49): section 261
@@ -30,8 +32,6 @@ Social Security (Extension of Young Persons Services and Remedial Matters) Amend
 Social Security (Long-term Residential Care) Amendment Regulations 2016
 
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): sections 10, 11
-
-Social Security (Rates of Benefits and Allowances) Order 2016 (LI 2016/53): clause 4
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): section 70
 
@@ -49,8 +49,6 @@ Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (201
 Part 2 subpart 3
 
 Social Security Amendment Act 2015
-
-Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): clauses 3, 4, 6(1)
 
 Veterans' Support Act 2014 (2014 No 56): section 278
 
