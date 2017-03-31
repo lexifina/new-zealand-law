@@ -1,6 +1,6 @@
 # Section 4: Issue of passport
 
-- **(1)** Except as provided in this section and section 4A, the Minister shall issue a New Zealand passport to every New Zealand citizen who makes an application, or on whose behalf an application is made, for a New Zealand passport.
+- **(1)** Except as provided in this section and section 27GA, the Minister shall issue a New Zealand passport to every New Zealand citizen who makes an application, or on whose behalf an application is made, for a New Zealand passport.
 
 - **(2)** Every such application shall be made to the Minister in the form provided by the Secretary.
 
@@ -28,6 +28,7 @@
 
 ## History
 
+- Section 4(1): amended, on 1 April 2017, by section 285 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4(1): amended, on 21 April 2005, by section 6(1) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 4(3)﻿(b)﻿(ii): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 4(3)﻿(b)﻿(ii): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

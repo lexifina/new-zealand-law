@@ -24,7 +24,7 @@
 
 - **(3)** The Minister must issue a journey-specific emergency travel document to a person outside New Zealand if—
 
-  - **(a)** the person has been refused a passport under section 4A, or has had his or her passport or emergency travel document cancelled under section 8A or section 25A; and
+  - **(a)** the person has under section 27GA been refused a passport, or under that section has had his or her passport or emergency travel document cancelled; and
 
   - **(b)** the journey-specific emergency travel document is necessary to enable the person to return or come to New Zealand; and
 
@@ -35,3 +35,4 @@
 - Section 23(1)﻿(b)﻿(ia): inserted, on 21 April 2005, by section 17(1) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 23(2): added, on 18 June 2002, by section 8 of the Passports Amendment Act 2002 (2002 No 24).
 - Section 23(3): added, on 21 April 2005, by section 17(2) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 23(3)﻿(a): replaced, on 1 April 2017, by section 294 of the Intelligence and Security Act 2017 (2017 No 10).

@@ -19,9 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Passports Amendment Act 2015
+Intelligence and Security Act 2017 (2017 No 10): sections 284–311
 
-Passports Amendment Act 2014
+Passports Amendment Act 2015
 
 Passports Amendment Act 2013
 
@@ -44,3 +44,5 @@ Passports Amendment Act 2002
 Sentencing Act 2002 (2002 No 9): section 186
 
 Passports Amendment Act 1994
+
+Passports Act 1992 (1992 No 92): section 45(6)

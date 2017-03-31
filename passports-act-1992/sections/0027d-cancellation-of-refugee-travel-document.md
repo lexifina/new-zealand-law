@@ -20,6 +20,8 @@
 
   - **(i)** the document was issued to the holder in the mistaken belief that the holder was, at the time of issue, a refugee.
 
+- **(1AA)** The Minister may, under section 27GA, recall a New Zealand refugee travel document, and cancel it or retain possession of it.
+
 - **(1A)** The Minister may cancel a refugee travel document if the holder of the document states, in a declaration that is made in a manner approved by the Secretary, that the document has been lost or stolen.
 
 - **(2)** Subject to section 27A, where the Minister retains or cancels a refugee travel document under any of paragraphs (b) to (e) of subsection (1) or cancels the document under subsection (1A), the Minister may, on the application of the document's holder, issue another refugee travel document to replace that document.
@@ -30,6 +32,7 @@
 
 - Section 27D: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).
 - Section 27D(1)﻿(b): amended, on 30 November 2015, by section 24(1) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 27D(1AA): inserted, on 1 April 2017, by section 300 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 27D(1A): inserted, on 30 November 2015, by section 24(2) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 27D(2): amended, on 30 November 2015, by section 24(3) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 27D(3): inserted, on 30 November 2015, by section 24(4) of the Passports Amendment Act 2015 (2015 No 89).

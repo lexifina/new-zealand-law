@@ -22,8 +22,24 @@
 
 - **(4)** Nothing in this section limits section 27 of the Crown Proceedings Act 1950 or any rule of law that authorises or requires the withholding of a document or the refusal to answer a question on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest.
 
+- **(4A)** If at any time a decision is made to withdraw any classified security information,—
+
+  - **(a)** the classified security information—
+
+    - **(i)** must be kept confidential and must not be disclosed by the court; and
+
+    - **(ii)** must be returned to the relevant agency; and
+
+  - **(b)** the court must continue to make the decision or determine the proceedings—
+
+    - **(i)** without regard to that classified security information; and
+
+    - **(ii)** in the case of an appeal or a review of proceedings, as if that information had not been available in making the decision subject to the appeal or review.
+
 - **(5)** This section applies despite any enactment or rule of law to the contrary.
 
 ## History
 
 - Section 29AB: inserted, on 21 April 2005, by section 24 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 29AB(4A): inserted, on 1 April 2017, by section 309 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 29AB compare note: inserted, on 1 April 2017, by section 309 of the Intelligence and Security Act 2017 (2017 No 10).

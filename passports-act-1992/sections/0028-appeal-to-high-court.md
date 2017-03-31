@@ -16,7 +16,7 @@
 
 - **(5)** Subject to this section, the procedure in respect of any appeal under this section shall be in accordance with rules of court.
 
-- **(5A)** This section is subject to sections 29AA to 29AC in the case of an appeal against a decision of the Minister to refuse to issue a New Zealand travel document, or to cancel or retain a New Zealand travel document, on grounds of national security.
+- **(5A)** This section is subject to sections 29AA to 29AC in the case of an appeal against a decision of the Minister to refuse to issue a New Zealand travel document, or to cancel or retain a New Zealand travel document, under section 27GA.
 
 - **(6)** Except as provided in section 29, every decision of the court on an appeal under this section shall be final.
 
@@ -26,3 +26,4 @@
 - Section 28(1)﻿(a): amended, on 30 November 2015, by section 28 of the Passports Amendment Act 2015 (2015 No 89).
 - Section 28(5): amended, on 21 April 2005, by section 22(2) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 28(5A): inserted, on 21 April 2005, by section 22(3) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 28(5A): amended, on 1 April 2017, by section 305 of the Intelligence and Security Act 2017 (2017 No 10).

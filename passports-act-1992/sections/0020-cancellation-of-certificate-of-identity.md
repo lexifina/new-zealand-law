@@ -16,6 +16,8 @@
 
   - **(g)** a New Zealand passport has been issued to the person.
 
+- **(1AA)** The Minister may, under section 27GA, recall any certificate of identity issued to any person by or on behalf of the Government of New Zealand, and cancel it or retain possession of it.
+
 - **(1A)** The Minister may cancel a certificate of identity if the holder of the certificate states, in a declaration that is made in a manner approved by the Secretary, that the certificate has been lost or stolen.
 
 - **(2)** Subject to section 16, where the Minister retains or cancels a certificate of identity under any of paragraphs (b) to (e) of subsection (1) or cancels the certificate under subsection (1A), the Minister may, on the application of the holder of the certificate, issue another certificate of identity to replace that certificate.
@@ -26,6 +28,7 @@
 
 - Section 20(1)﻿(b): amended, on 30 November 2015, by section 19(1) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 20(1)﻿(g): added, on 18 June 2002, by section 7 of the Passports Amendment Act 2002 (2002 No 24).
+- Section 20(1AA): inserted, on 1 April 2017, by section 291 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 20(1A): inserted, on 30 November 2015, by section 19(2) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 20(2): amended, on 30 November 2015, by section 19(3) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 20(3): inserted, on 30 November 2015, by section 19(4) of the Passports Amendment Act 2015 (2015 No 89).

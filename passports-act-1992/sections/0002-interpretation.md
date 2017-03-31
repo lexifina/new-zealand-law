@@ -6,6 +6,10 @@ In this Act, unless the context otherwise requires,—
 
 **certificate of identity** means a document (other than a passport or an emergency travel document or a refugee travel document) issued by the Government of any country to any person for the purposes of facilitating his or her entry into or exit from any country, and purporting to establish the identity but not the nationality of that person
 
+**Chief Commissioner of Intelligence Warrants** means the Chief Commissioner of Intelligence Warrants appointed under section 112 of the Intelligence and Security Act 2017
+
+**Commissioner of Intelligence Warrants** means a Commissioner of Intelligence Warrants appointed under section 112 of the Intelligence and Security Act 2017
+
 **emergency travel document** means a document (other than a passport or a certificate of identity or a refugee travel document) issued, pursuant to section 23, by or on behalf of the Government of New Zealand to any person who may be a New Zealand citizen for the purposes of urgently facilitating his or her entry into or exit from any country, and purporting to establish the identity but not the nationality of that person
 
 **holder**, in relation to a New Zealand travel document, means the person in whose name the document has been issued
@@ -50,6 +54,8 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *applicant*: substituted, on 21 April 2005, by section 4(1) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 *certificate of identity*: amended, on 21 April 2005, by section 4(2)﻿(a) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 2 *Chief Commissioner of Intelligence Warrants*: inserted, on 1 April 2017, by section 284 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 2 *Commissioner of Intelligence Warrants*: inserted, on 1 April 2017, by section 284 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2 *conviction on indictment*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2 *emergency travel document*: amended, on 21 April 2005, by section 4(2)﻿(b) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 *holder*: substituted, on 21 April 2005, by section 4(3) of the Passports Amendment Act 2005 (2005 No 44).
