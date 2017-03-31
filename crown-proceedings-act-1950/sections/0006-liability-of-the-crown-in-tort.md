@@ -20,6 +20,8 @@
 
   - **(a)** a court may find the Crown itself liable in tort in respect of the actions or omissions of those servants; and
 
+  - **(ab)** in relation to delegates performing functions or exercising powers of the chief executive under the Children, Young Persons, and Their Families Act 1989, a court may find the Crown liable in tort for the actions or omissions of those delegates; and
+
   - **(b)** for the purpose of determining whether the Crown is so liable, the court must disregard the immunity in section 86.
 
 - **(4B)** Despite specified persons being immune from liability under section 351 of the Food Act 2014,—
@@ -37,4 +39,5 @@
 - Section 6(4): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 6(4): amended, on 18 July 2013, by section 62(3) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 6(4A): inserted, on 18 July 2013, by section 62(4) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 6(4A)﻿(ab): inserted, on 1 April 2017, by section 11 of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 6(4B): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
