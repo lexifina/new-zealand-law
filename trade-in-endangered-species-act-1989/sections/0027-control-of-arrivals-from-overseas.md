@@ -1,6 +1,6 @@
 # Section 27: Control of arrivals from overseas
 
-- **(1)** Every person shall, on arriving in New Zealand, permit an Customs officer or any other Endangered Species Officer to inspect and examine any specimen of an endangered, threatened, or exploited species in that person's possession as part of that person's personal effects or baggage, and shall afford to that officer all reasonable facilities and assistance in carrying out any such inspection and examination, and shall produce any permit or certificate granted under this Part or Part 2 in respect of that specimen.
+- **(1)** Every person shall, on arriving in New Zealand, permit a Customs officer or any other Endangered Species Officer to inspect and examine any specimen of an endangered, threatened, or exploited species in that person's possession as part of that person's personal effects or baggage, and shall afford to that officer all reasonable facilities and assistance in carrying out any such inspection and examination, and shall produce any permit or certificate granted under this Part or Part 2 in respect of that specimen.
 
 - **(2)** Subject to section 30, where any person is found to be in possession of any specimen of an endangered, threatened, or exploited species, or a specimen that an Endangered Species Officer has reasonable cause to believe or suspect may be of an endangered, threatened, or exploited species, and has not been granted a permit or certificate in respect of that specimen under this Part or Part 2, that person shall—
 
