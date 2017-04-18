@@ -20,7 +20,7 @@
 
       - **(vi)** sending it to the fax number that the person has specified as an address for service.
 
-  - **(1A)** However, if the document is to be served on a person to commence, or in the course of, court proceedings, subsection (1) does not apply if the court, whether expressly or in its rules or practices, requires a different method of service.
+  - **(1AA)** However, if the document is to be served on a person to commence, or in the course of, court proceedings, subsection (1) does not apply if the court, whether expressly or in its rules or practices, requires a different method of service.
 
 - **(2)** In section 352(4A)﻿(b), replace email address with electronic address.
 
