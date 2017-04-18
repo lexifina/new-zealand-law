@@ -72,7 +72,7 @@ The parties to an appeal before the High Court are—
 
 - **(d)** a person who gives notice of intention to appear under section 113C; and
 
-- **(e)** a person who becomes a party to an appeal under section 113E.
+- **(e)** a person who becomes a party to an appeal under section 113I.
 
 ## 113E: Dismissal of appeal
 

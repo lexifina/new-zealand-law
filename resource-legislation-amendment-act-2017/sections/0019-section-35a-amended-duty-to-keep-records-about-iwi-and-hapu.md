@@ -4,4 +4,4 @@
 
 - **(2)** After section 35A(1)﻿(c), insert:
 
-  - **(d)** any Mana Whakahono a Rohe entered into under section 58M.
+  - **(d)** any Mana Whakahono a Rohe entered into under section 58O.
