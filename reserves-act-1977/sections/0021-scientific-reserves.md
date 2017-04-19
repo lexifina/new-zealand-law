@@ -16,11 +16,11 @@
 
   - **(e)** with the consent of the Minister, the reserve, or any specified part of the reserve, may be manipulated for experimental purposes or to gain further scientific knowledge.
 
-- **(3)** For the purposes of subsection (2)(b), where access to the whole or any specified part of a scientific reserve has been prohibited except under the authority of a permit to enter the reserve or that part of the reserve, the expression enter the reserve or, as the case may be, the part of the reserve so specified shall, where the reserve or that part is an island or comprises most of an island, be deemed to include making any physical contact with the land by a boat; and for this purpose any physical contact with the land shall be deemed to include the attaching (by rope or otherwise) of a boat to the reserve or to a wharf constructed on or partly on the reserve.
+- **(3)** For the purposes of subsection (2)﻿(b), where access to the whole or any specified part of a scientific reserve has been prohibited except under the authority of a permit to enter the reserve or that part of the reserve, the expression enter the reserve or, as the case may be, the part of the reserve so specified shall, where the reserve or that part is an island or comprises most of an island, be deemed to include making any physical contact with the land by a boat; and for this purpose any physical contact with the land shall be deemed to include the attaching (by rope or otherwise) of a boat to the reserve or to a wharf constructed on or partly on the reserve.
 
-- **(4)** For the purposes of subsections (2)(b) and (3), where the foreshore of any scientific reserve which is an island or part of an island does not form part of the reserve which it adjoins, the foreshore shall be deemed to form part of the reserve.
+- **(4)** For the purposes of subsections (2)﻿(b) and (3), where the foreshore of any scientific reserve which is an island or part of an island does not form part of the reserve which it adjoins, the foreshore shall be deemed to form part of the reserve.
 
 ## History
 
-- Section 21(2)(b): amended, on 23 September 1981, by section 3(2) of the Reserves Amendment Act 1981 (1981 No 30).
-- Section 21(2)(c) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 21(2)﻿(b): amended, on 23 September 1981, by section 3(2) of the Reserves Amendment Act 1981 (1981 No 30).
+- Section 21(2)﻿(c) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

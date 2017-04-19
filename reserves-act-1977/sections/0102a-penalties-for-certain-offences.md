@@ -4,11 +4,11 @@
 
 - **(2)** The provisions are—
 
-  - **(a)** section 94(1)(a) to (k), (l), and (m), which relate to unauthorised acts on reserves:
+  - **(a)** section 94(1)﻿(a) to (k), (l), and (m), which relate to unauthorised acts on reserves:
 
-  - **(b)** section 94(2)(a), (b), (d), and (da), which relate to failure to comply with requirements relating to animals, vehicles, aircraft, or boats:
+  - **(b)** section 94(2)﻿(a), (b), (d), and (da), which relate to failure to comply with requirements relating to animals, vehicles, aircraft, or boats:
 
-  - **(c)** section 94(4)(b) and (c):
+  - **(c)** section 94(4)﻿(b) and (c):
 
   - **(d)** section 97(1), which relates to unauthorised fires:
 

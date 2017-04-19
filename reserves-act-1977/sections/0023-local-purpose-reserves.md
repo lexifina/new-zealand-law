@@ -20,6 +20,6 @@
 
 - Section 23(1): replaced, on 1 January 1980, by section 6(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 23(2): amended, on 1 January 1980, by section 6(2) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 23(2)(a) first proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
-- Section 23(2)(a) second proviso: replaced, on 1 January 1980, by section 7 of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 23(2)(a) second proviso: amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 23(2)﻿(a) first proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 23(2)﻿(a) second proviso: replaced, on 1 January 1980, by section 7 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 23(2)﻿(a) second proviso: amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

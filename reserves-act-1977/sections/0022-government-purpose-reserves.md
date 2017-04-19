@@ -20,5 +20,5 @@
 
 - Section 22(1): replaced, on 1 January 1980, by section 5 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 22(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 22(4)(a) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 22(4)﻿(a) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 22(5): amended, on 23 September 1981, by section 3(3) of the Reserves Amendment Act 1981 (1981 No 30).

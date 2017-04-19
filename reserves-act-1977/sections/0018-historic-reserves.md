@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 18(2)(b): amended, on 1 January 1980, by section 19(2) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 18(2)﻿(b): amended, on 1 January 1980, by section 19(2) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 18(2) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

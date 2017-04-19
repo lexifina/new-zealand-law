@@ -20,9 +20,9 @@
 
 - Section 58A: inserted, on 1 January 1980, by section 19(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 58A(1): replaced, on 27 December 1983, by section 7(1) of the Reserves Amendment Act 1983 (1983 No 43).
-- Section 58A(1): amended, on 1 July 1996, by section 10(1)(a) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 58A(2): amended, on 1 July 1996, by section 10(1)(b) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 58A(1): amended, on 1 July 1996, by section 10(1)﻿(a) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 58A(2): amended, on 1 July 1996, by section 10(1)﻿(b) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 58A(2): amended, on 27 December 1983, by section 7(2) of the Reserves Amendment Act 1983 (1983 No 43).
-- Section 58A(3)(a): amended, on 1 July 1996, by section 10(1)(c) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 58A(3)(b): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 58A(3)(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 58A(3)﻿(a): amended, on 1 July 1996, by section 10(1)﻿(c) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 58A(3)﻿(b): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 58A(3)﻿(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

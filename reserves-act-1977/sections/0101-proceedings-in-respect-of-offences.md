@@ -15,7 +15,7 @@
 ## History
 
 - Section 101(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 101(1)(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 101(1)(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 101(1)﻿(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 101(1)﻿(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 101(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 101(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

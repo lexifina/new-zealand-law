@@ -6,7 +6,7 @@
 
   - **(b)** for the purpose of providing, in appropriate circumstances, suitable areas which by development and the introduction of flora, whether indigenous or exotic, will become of such scenic interest or beauty that their development, protection, and preservation are desirable in the public interest.
 
-- **(2)** It is hereby further declared that every scenic reserve classified for the purposes specified in subsection (1)(a) shall be so administered and maintained under the appropriate provisions of this Act that—
+- **(2)** It is hereby further declared that every scenic reserve classified for the purposes specified in subsection (1)﻿(a) shall be so administered and maintained under the appropriate provisions of this Act that—
 
   - **(a)** except where the Minister otherwise determines, the indigenous flora and fauna, ecological associations, and natural environment and beauty shall as far as possible be preserved, and for this purpose, except where the Minister otherwise determines, exotic flora and fauna shall as far as possible be exterminated:
 
@@ -20,7 +20,7 @@
 
   - **(e)** to the extent compatible with the principal or primary purpose of the reserve, its value as a soil, water, and forest conservation area shall be maintained.
 
-- **(3)** It is hereby further declared that every scenic reserve classified for the purposes specified in subsection (1)(b) shall be so administered and maintained under the appropriate provisions of this Act that—
+- **(3)** It is hereby further declared that every scenic reserve classified for the purposes specified in subsection (1)﻿(b) shall be so administered and maintained under the appropriate provisions of this Act that—
 
   - **(a)** except where the Minister otherwise determines, the flora and fauna, ecological associations, and natural environment and beauty shall as far as possible be preserved:
 
@@ -36,5 +36,5 @@
 
 ## History
 
-- Section 19(2)(d) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
-- Section 19(3)(d) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 19(2)﻿(d) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 19(3)﻿(d) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

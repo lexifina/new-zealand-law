@@ -1,6 +1,6 @@
 # Section 95: Seizure and forfeiture of property
 
-- **(1)** Any animal or bird or the nest or egg of any bird or the body of any animal or bird, or any part thereof, or anything specified in section 94(1)(f), or any boundary mark, sign, or poster, found in the possession of any person in a reserve may be seized by any officer as defined in section 93(5), if he or she has good cause to suspect that that person in obtaining possession thereof has committed an offence against this Act.
+- **(1)** Any animal or bird or the nest or egg of any bird or the body of any animal or bird, or any part thereof, or anything specified in section 94(1)﻿(f), or any boundary mark, sign, or poster, found in the possession of any person in a reserve may be seized by any officer as defined in section 93(5), if he or she has good cause to suspect that that person in obtaining possession thereof has committed an offence against this Act.
 
 - **(2)** If no proceedings are taken in respect of that offence within 6 months after that seizure, or if in proceedings taken within that period the charge is dismissed, then, despite subpart 6 of Part 4 of the Search and Surveillance Act 2012,—
 
@@ -46,17 +46,17 @@
 
 - Section 95(1): amended, on 1 October 2012, by section 299(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 95(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 95(2): amended, on 1 October 2012, by section 299(4)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 95(2)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 95(2)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 95(2)(b)(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 95(2)(b)(i): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 95(2)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 95(2)(c): repealed, on 1 October 2012, by section 299(4)(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 95(3)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 95(3)(b)(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 95(3)(b)(i): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 95(3)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 95(4)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 95(2): amended, on 1 October 2012, by section 299(4)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 95(2)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 95(2)﻿(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 95(2)﻿(b)﻿(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 95(2)﻿(b)﻿(i): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 95(2)﻿(b)﻿(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 95(2)﻿(c): repealed, on 1 October 2012, by section 299(4)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 95(3)﻿(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 95(3)﻿(b)﻿(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 95(3)﻿(b)﻿(i): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 95(3)﻿(b)﻿(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 95(4)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 95(6): replaced, on 1 October 2012, by section 299(5) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 95(6A): inserted, on 1 October 2012, by section 299(5) of the Search and Surveillance Act 2012 (2012 No 24).

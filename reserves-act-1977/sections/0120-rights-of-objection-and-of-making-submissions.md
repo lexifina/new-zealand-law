@@ -21,5 +21,5 @@
 ## History
 
 - Section 120(1): amended, on 1 January 1980, by section 28 of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 120(1)(b): amended, on 1 January 1980, by section 29(a) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 120(1)(b) proviso: inserted, on 1 January 1980, by section 29(b) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 120(1)﻿(b): amended, on 1 January 1980, by section 29(a) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 120(1)﻿(b) proviso: inserted, on 1 January 1980, by section 29(b) of the Reserves Amendment Act 1979 (1979 No 63).

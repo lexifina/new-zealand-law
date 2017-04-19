@@ -4,7 +4,7 @@
 
   - **(a)** any recreation reserve or local purpose reserve, or any part thereof, is not for the time being required for the purpose for which it is classified; or
 
-  - **(b)** the administering body of a recreation reserve has decided under section 53(1)(a)(ii) that it is necessary or desirable to afforest the reserve or any part thereof in any development, improvement, or management programme,—
+  - **(b)** the administering body of a recreation reserve has decided under section 53(1)﻿(a)﻿(ii) that it is necessary or desirable to afforest the reserve or any part thereof in any development, improvement, or management programme,—
 
   the administering body may, with the prior consent of the Minister, afforest, or enter into a contract for the afforestation of, the reserve or that part thereof:
 

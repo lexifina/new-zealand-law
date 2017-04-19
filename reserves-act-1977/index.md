@@ -25,7 +25,8 @@
 - [Section 12: Minister's powers](sections/0012-minister-s-powers.md)
 - [Section 13: Governor-General may declare reserve to be national reserve](sections/0013-governor-general-may-declare-reserve-to-be-national-reserve.md)
 - [Section 14: Local authority may declare land vested in it to be a reserve](sections/0014-local-authority-may-declare-land-vested-in-it-to-be-a-reserve.md)
-- [Section 15: Exchange of reserves for other land](sections/0015-exchange-of-reserves-for-other-land.md)
+- [Section 15: Minister may authorise exchange of reserves for other land](sections/0015-minister-may-authorise-exchange-of-reserves-for-other-land.md)
+- [Section 15AA: Administering body may authorise exchange of recreation reserve land for other land](sections/0015aa-administering-body-may-authorise-exchange-of-recreation-reserve-land-f.md)
 
 ### Part 2A: Policy
 

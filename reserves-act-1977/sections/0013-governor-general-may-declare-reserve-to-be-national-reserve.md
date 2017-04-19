@@ -33,4 +33,4 @@
 - Section 13(1): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
 - Section 13(2): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
 - Section 13(4): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
-- Section 13(5)(a): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
+- Section 13(5)﻿(a): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).

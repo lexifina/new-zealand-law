@@ -26,7 +26,7 @@
 
   - **(b)** prohibit the public from entering or encroaching on any part so laid down, renewed, or grazed:
 
-  - **(c)** subject to any lease or licence granted pursuant to section 56(1)(b), prohibit or regulate the carrying on of any trade, business, or occupation within the reserve:
+  - **(c)** subject to any lease or licence granted pursuant to section 56(1)﻿(b), prohibit or regulate the carrying on of any trade, business, or occupation within the reserve:
 
   - **(d)** with the prior consent of the Minister and having regard to the conservation of natural vegetation and features, set apart any areas for gardens, baths, picnic grounds, camping grounds, parking places for vehicles, or mooring places for boats necessary for the convenience of the public using the reserve or for facilities and amenities necessary for the public using the reserve; and construct or develop such gardens, baths, picnic grounds, camping grounds, parking or mooring places, or other facilities and amenities; and fix reasonable charges for the use of such baths, picnic grounds, camping grounds, parking or mooring places, facilities, and amenities:
 
@@ -40,5 +40,5 @@
 
 ## History
 
-- Section 55(1)(d) first proviso: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 55(2)(f): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 55(1)﻿(d) first proviso: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 55(2)﻿(f): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

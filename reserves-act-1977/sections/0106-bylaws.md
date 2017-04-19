@@ -30,6 +30,6 @@
 
 ## History
 
-- Section 106(1)(c): replaced, on 10 April 1990, by section 104 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 106(1)(f): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 106(1)﻿(c): replaced, on 10 April 1990, by section 104 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 106(1)﻿(f): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 106(2A): inserted, on 27 December 1983, by section 13 of the Reserves Amendment Act 1983 (1983 No 43).

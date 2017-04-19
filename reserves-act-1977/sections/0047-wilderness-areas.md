@@ -46,5 +46,5 @@
 
 - Section 47: replaced, on 25 November 1994, by section 3 of the Reserves Amendment Act 1994 (1994 No 110).
 - Section 47(1): replaced, on 24 May 2013, by section 9(1) of the Reserves Amendment Act 2013 (2013 No 17).
-- Section 47(2)(a): amended, on 24 May 2013, by section 9(2) of the Reserves Amendment Act 2013 (2013 No 17).
-- Section 47(2)(a)(ii): amended, on 24 May 2013, by section 9(3) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 47(2)﻿(a): amended, on 24 May 2013, by section 9(2) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 47(2)﻿(a)﻿(ii): amended, on 24 May 2013, by section 9(3) of the Reserves Amendment Act 2013 (2013 No 17).

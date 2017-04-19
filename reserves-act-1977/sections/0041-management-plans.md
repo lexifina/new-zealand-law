@@ -57,5 +57,5 @@
 ## History
 
 - Section 41(5A): inserted, on 1 January 1980, by section 13 of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 41(6)(aa): inserted, on 1 January 1980, by section 14 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 41(6)﻿(aa): inserted, on 1 January 1980, by section 14 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 41(16): replaced, on 27 December 1983, by section 4(1) of the Reserves Amendment Act 1983 (1983 No 43).

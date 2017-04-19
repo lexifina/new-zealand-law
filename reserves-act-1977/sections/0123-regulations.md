@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 123(1)(b): amended, on 25 October 2013, by section 17(a) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 123(1)(b): amended, on 25 October 2013, by section 17(b) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 123(1)﻿(b): amended, on 25 October 2013, by section 17(a) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 123(1)﻿(b): amended, on 25 October 2013, by section 17(b) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).

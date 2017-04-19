@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Resource Legislation Amendment Act 2017 (2017 No 15):
+Part 2
+
 Reserves Amendment Act 2015
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
@@ -135,4 +138,4 @@ Fencing Act 1978 (1978 No 50): section 28(1)
 
 Local Government Amendment Act 1978 (1978 No 43): section 3(5)
 
-Forests Act 1949 (1949 No 19): section 2(2)(a)
+Forests Act 1949 (1949 No 19): section 2(2)﻿(a)

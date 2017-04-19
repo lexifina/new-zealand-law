@@ -30,7 +30,7 @@
 
 - Section 12(1) proviso: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 12(1) proviso: amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
-- Section 12(1)(b): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 12(1)﻿(b): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 12(3): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 - Section 12(5): inserted, on 26 March 2015, by section 4 of the Reserves Amendment Act 2015 (2015 No 32).
 - Section 12(6): inserted, on 26 March 2015, by section 4 of the Reserves Amendment Act 2015 (2015 No 32).

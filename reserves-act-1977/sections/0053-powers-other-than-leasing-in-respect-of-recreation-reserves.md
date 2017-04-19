@@ -20,7 +20,7 @@
 
     provided that with the prior consent of the Minister the number of days that the public shall not be entitled to have admission as aforesaid may be increased:
 
-    provided also that this paragraph shall not apply to any part of the reserve to which paragraph (h) applies or to any lease granted under the authority of section 54(1)(a) or a lease or licence granted under the authority of section 54(1)(d):
+    provided also that this paragraph shall not apply to any part of the reserve to which paragraph (h) applies or to any lease granted under the authority of section 54(1)﻿(a) or a lease or licence granted under the authority of section 54(1)﻿(d):
 
   - **(e)** grant the exclusive use of the reserve or any part thereof on any 1 or more of the days provided for in paragraph (d), but not for more than 6 days consecutively at any time, to any person, body, voluntary organisation, or society (whether incorporated or not) for the purpose of particular games, sports, or other activities or for public recreation or enjoyment, with authority for that person, body, organisation, or society to demand a fee or charge for admission on that day or those days to the reserve or part thereof so granted and also to any stand or enclosure, not exceeding the amount or amounts from time to time specified by the Minister:
 
@@ -58,7 +58,7 @@
 
   - **(m)** with the prior consent of the Minister, erect or authorise the erection of huts for the use of officers of any department of State or other persons engaged under lawful authority in the destruction or eradication of introduced flora and fauna:
 
-  - **(n)** subject to any lease or licence granted pursuant to section 54(1)(d), prohibit or regulate the carrying on of any trade, business, or occupation within the reserve:
+  - **(n)** subject to any lease or licence granted pursuant to section 54(1)﻿(d), prohibit or regulate the carrying on of any trade, business, or occupation within the reserve:
 
   - **(o)** do such other things as may be considered desirable or necessary for the proper and beneficial management, administration, and control of the reserve.
 
@@ -68,5 +68,5 @@
 
 ## History
 
-- Section 53(1)(i) proviso: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 53(1)(j): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 53(1)﻿(i) proviso: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 53(1)﻿(j): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

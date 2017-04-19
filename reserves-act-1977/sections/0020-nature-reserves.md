@@ -16,10 +16,10 @@
 
   - **(e)** to the extent compatible with the principal or primary purpose of the reserve, its value as a soil, water, and forest conservation area shall be maintained.
 
-- **(3)** For the purposes of subsection (2)(c), where the foreshore of any nature reserve which is an island or part of an island does not form part of the reserve which it adjoins, the foreshore shall be deemed to form part of the reserve.
+- **(3)** For the purposes of subsection (2)﻿(c), where the foreshore of any nature reserve which is an island or part of an island does not form part of the reserve which it adjoins, the foreshore shall be deemed to form part of the reserve.
 
 ## History
 
-- Section 20(2)(c): amended, on 27 December 1983, by section 6(2) of the Reserves Amendment Act 1983 (1983 No 43).
-- Section 20(2)(c): amended, on 23 September 1981, by section 3(1) of the Reserves Amendment Act 1981 (1981 No 30).
-- Section 20(2)(d) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 20(2)﻿(c): amended, on 27 December 1983, by section 6(2) of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 20(2)﻿(c): amended, on 23 September 1981, by section 3(1) of the Reserves Amendment Act 1981 (1981 No 30).
+- Section 20(2)﻿(d) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

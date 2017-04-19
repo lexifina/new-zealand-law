@@ -21,11 +21,11 @@
 - Section 78(1): amended, on 30 July 1988, by section 2(2) of the Reserves Amendment Act 1988 (1988 No 137).
 - Section 78(1): amended, on 1 January 1980, by section 19(3) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 78(1): amended, on 1 January 1980, by section 20(3) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 78(1)(b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
-- Section 78(1)(b): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
-- Section 78(2)(a): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
-- Section 78(2)(a): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
-- Section 78(2)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 78(2)(b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 78(1)﻿(b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 78(1)﻿(b): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 78(2)﻿(a): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 78(2)﻿(a): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 78(2)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 78(2)﻿(b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 78(3): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
 - Section 78(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

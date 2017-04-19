@@ -25,9 +25,9 @@
 - Section 24A: inserted, on 1 January 1980, by section 10 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24A heading: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 24A(1): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 24A(2)(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 24A(2)(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 24A(2)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 24A(3)(a): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 24A(3)(b): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 24A(3)(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 24A(2)﻿(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 24A(2)﻿(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 24A(2)﻿(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 24A(3)﻿(a): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 24A(3)﻿(b): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 24A(3)﻿(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

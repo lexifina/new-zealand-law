@@ -12,7 +12,7 @@
 
   - **(b)** if any such cattle, sheep, horses, or other animals are not removed within the time mentioned in the notice, the administering body or the Commissioner, as the case may be, may cause them to be destroyed, sold, or otherwise disposed of, and no liability shall attach to the administering body or the Crown or the Commissioner or any other person for any damage occasioned thereby.
 
-- **(3)** Any person convicted of an offence against section 94(1)(b) shall, in addition to any penalty for which he or she may be liable for that offence, pay any costs incurred by the administering body or the Commissioner in advertising or issuing notices calling on the owner or reputed owner of the cattle, sheep, horses, or other animals to remove them from the reserve, and the expenses of mustering, destroying, selling, or otherwise disposing of the said stock and the value of any damage done to the reserve.
+- **(3)** Any person convicted of an offence against section 94(1)﻿(b) shall, in addition to any penalty for which he or she may be liable for that offence, pay any costs incurred by the administering body or the Commissioner in advertising or issuing notices calling on the owner or reputed owner of the cattle, sheep, horses, or other animals to remove them from the reserve, and the expenses of mustering, destroying, selling, or otherwise disposing of the said stock and the value of any damage done to the reserve.
   The costs incurred or value of damage shall be assessed by a District Court Judge, and shall be recoverable in like manner as a fine.
 
 - **(4)** Nothing in this section applies to wild animals (as defined in section 2 of the Wild Animal Control Act 1977).

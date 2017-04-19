@@ -26,17 +26,17 @@
 
 ## History
 
-- Section 122(1)(a): amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
-- Section 122(1)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 122(1)(a) first proviso: amended, on 1 July 1996, by section 19(a) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 122(1)(a) first proviso: amended, on 1 July 1996, by section 19(b) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 122(1)(a) first proviso: amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
-- Section 122(1)(a) second proviso: amended, on 1 July 1996, by section 19(c) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 122(1)(a) second proviso: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 122(1)(b): amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
-- Section 122(1)(b) proviso: amended, on 1 July 1996, by section 19(d) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 122(1)(b) proviso: amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
-- Section 122(1)(c): amended, on 1 July 1996, by section 19(e) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 122(1)(c): amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
-- Section 122(1)(d): amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
+- Section 122(1)﻿(a): amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
+- Section 122(1)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 122(1)﻿(a) first proviso: amended, on 1 July 1996, by section 19(a) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 122(1)﻿(a) first proviso: amended, on 1 July 1996, by section 19(b) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 122(1)﻿(a) first proviso: amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
+- Section 122(1)﻿(a) second proviso: amended, on 1 July 1996, by section 19(c) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 122(1)﻿(a) second proviso: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 122(1)﻿(b): amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
+- Section 122(1)﻿(b) proviso: amended, on 1 July 1996, by section 19(d) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 122(1)﻿(b) proviso: amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
+- Section 122(1)﻿(c): amended, on 1 July 1996, by section 19(e) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 122(1)﻿(c): amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
+- Section 122(1)﻿(d): amended, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 - Section 122(2): amended, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

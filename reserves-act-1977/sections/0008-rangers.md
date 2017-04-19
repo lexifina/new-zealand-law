@@ -44,9 +44,9 @@
 
 - Section 8(1): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
 - Section 8(8): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
-- Section 8(9)(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 8(9)(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 8(9)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 8(10)(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 8(10)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 8(9)﻿(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 8(9)﻿(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 8(9)﻿(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 8(10)﻿(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 8(10)﻿(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 8(12): inserted, on 10 April 1990, by section 92 of the Conservation Law Reform Act 1990 (1990 No 31).

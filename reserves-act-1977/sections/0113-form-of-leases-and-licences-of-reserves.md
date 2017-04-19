@@ -16,6 +16,6 @@
 
 - Section 113(1): amended, on 1 July 1996, by section 16(1) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 113(2): replaced, on 1 July 1996, by section 16(2) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 113(5): amended, on 1 July 1996, by section 16(3)(a) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 113(5): amended, on 1 July 1996, by section 16(3)(b) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 113(5): amended, on 1 July 1996, by section 16(3)﻿(a) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 113(5): amended, on 1 July 1996, by section 16(3)﻿(b) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 113(6): amended, on 1 April 1982, pursuant to section 120(1) of the New Zealand Railways Corporation Act 1981 (1981 No 119).

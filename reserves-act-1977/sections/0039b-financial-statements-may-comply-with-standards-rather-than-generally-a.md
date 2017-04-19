@@ -2,7 +2,7 @@
 
 - **(1)** If a board is not a specified not-for-profit entity,—
 
-  - **(a)** section 154(3)(a) of the Crown Entities Act 2004 does not apply; and
+  - **(a)** section 154(3)﻿(a) of the Crown Entities Act 2004 does not apply; and
 
   - **(b)** the financial statements of the board (if any) must comply with either generally accepted accounting practice or a non-GAAP standard that applies for the purposes of this section.
 

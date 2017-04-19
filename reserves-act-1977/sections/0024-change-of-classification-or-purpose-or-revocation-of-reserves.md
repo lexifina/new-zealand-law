@@ -12,7 +12,7 @@
 
 - **(2)** Before any classification or purpose is changed or any reservation is revoked pursuant to subsection (1),—
 
-  - **(a)** where subsection (1)(a) applies and there is an administering body of the reserve, the Commissioner shall notify the administering body in writing as to the Minister's reasons for considering that a change of classification or purpose is advisable or, as the case may be, that the reservation should be revoked, and shall invite the administering body to comment thereon in writing to the Commissioner:
+  - **(a)** where subsection (1)﻿(a) applies and there is an administering body of the reserve, the Commissioner shall notify the administering body in writing as to the Minister's reasons for considering that a change of classification or purpose is advisable or, as the case may be, that the reservation should be revoked, and shall invite the administering body to comment thereon in writing to the Commissioner:
 
   - **(b)** the administering body of the reserve after consulting the Commissioner, or the Commissioner if there is no administering body, shall publicly notify the proposed change of classification or purpose or proposed revocation of reservation, as the case may be, specifying the reason or reasons for the proposal:
 
@@ -20,7 +20,7 @@
 
     provided that, where the date of the first publication of the notice of the proposal falls between the period commencing with 10 December in any year and ending with 10 January in the next succeeding year, notice of objection to the proposed change or revocation may be given at any time before 10 February next following that period:
 
-  - **(d)** where a local authority which is not the administering body initiates action under subsection (1)(b) to change the classification or purpose of or to revoke the reservation of the whole or part of the land as a reserve, the local authority shall notify the administering body in writing of the resolution of the local authority, and the reasons for it, and the administering body shall notify the Commissioner in writing of the attitude of the administering body to the proposed change of classification or purpose or to the proposed revocation:
+  - **(d)** where a local authority which is not the administering body initiates action under subsection (1)﻿(b) to change the classification or purpose of or to revoke the reservation of the whole or part of the land as a reserve, the local authority shall notify the administering body in writing of the resolution of the local authority, and the reasons for it, and the administering body shall notify the Commissioner in writing of the attitude of the administering body to the proposed change of classification or purpose or to the proposed revocation:
 
   - **(e)** the Minister shall as soon as practicable consider the proposed change of classification or purpose or revocation and all objections received thereto and, in the case of objections made to an administering body, the resolution of the administering body thereon, and, in any case where paragraph (d) applies, the attitude of the administering body to the proposal:
 
@@ -53,7 +53,7 @@
 
   - **(b)** the Minister has complied with subsection (2), with any necessary modifications.
 
-- **(11)** Subsection (10)(a) does not apply if the intended change of classification is from—
+- **(11)** Subsection (10)﻿(a) does not apply if the intended change of classification is from—
 
   - **(a)** nature reserve to scientific reserve or scenic reserve:
 
@@ -62,9 +62,9 @@
 ## History
 
 - Section 24(1): amended, on 1 January 1980, by section 3(2) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 24(2)(b): amended, on 1 January 1980, by section 8 of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 24(2)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 24(2)(c) proviso: inserted, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 24(2)﻿(b): amended, on 1 January 1980, by section 8 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 24(2)﻿(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 24(2)﻿(c) proviso: inserted, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(4): repealed, on 24 May 2013, by section 8(1) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 24(5): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 24(7): amended, on 17 December 1997, by section 362 of the Resource Management Act 1991 (1991 No 69).
