@@ -2,11 +2,7 @@
 
 - **(1)** Any Minister of the Crown may from time to time, either generally or particularly, delegate in writing to any officer of the Minister's department any of the powers conferred on the Minister by this Act, except the power of delegation conferred by this section.
 
-- **(2)** Notwithstanding the provisions of subsection (1), the Minister of Lands may not delegate—
-
-  - **(a)** the power to issue a notice of desire to acquire land under section 18(1); or
-
-  - **(b)** the power to issue a notice of intention to take land under section 23(1).
+- **(2)** Despite subsection (1), the Minister for Land Information must not delegate the power to issue a notice of intention to take land under section 23(1).
 
 - **(3)** Any delegation under this section may be made to—
 
@@ -30,4 +26,5 @@
 
 ## History
 
-- Section 4C: inserted, on 1 April 1988, by section 4 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 4C: inserted, on 1 April 1988, by section 4 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 4C(2): replaced on 19 April 2017, by section 191 of the Resource Legislation Amendment Act 2017 (2017 No 15).

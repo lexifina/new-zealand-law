@@ -22,7 +22,25 @@ In this Part and in Part 6, unless the context otherwise requires,—
 
 **notifying authority** means any person or local authority who or which has the financial responsibility for any public work in respect of which any land has been notified
 
-**owner**, in relation to any land, includes any person who is in occupation of the land under any lease, sublease, or licence, or any renewal of it, granted by the owner of the fee simple, or the lessee, of the land (other than a weekly or monthly tenancy agreement); and also includes a tenant for life of the land and a beneficial owner of the land
+**owner**, in relation to land, includes—
+
+- **(a)** a person who occupies the land under a lease, sublease, or licence, or a renewal of a lease, sublease, or licence, that—
+
+  - **(i)** is granted by the owner of the fee simple of the land or by the lessee of the land; and
+
+  - **(ii)** is not—
+
+    - **(A)** a weekly tenancy agreement; or
+
+    - **(B)** a monthly tenancy agreement; or
+
+    - **(C)** a tenancy to which the Residential Tenancies Act 1986 applies; or
+
+    - **(D)** a statutory tenancy (as defined in section 207 of the Property Law Act 2007):
+
+- **(b)** a tenant for life of the land:
+
+- **(c)** a beneficial owner of the land
 
 **respondent** means the Minister in the case of Government works and the local authority in the case of local works.
 
@@ -32,3 +50,4 @@ In this Part and in Part 6, unless the context otherwise requires,—
 - Section 59 *notified* paragraph (a): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 59 *notified* paragraph (b): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 59 *notified* paragraph (d): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 59 *owner*: replaced, on 19 April 2017, by section 193 of the Resource Legislation Amendment Act 2017 (2017 No 15).

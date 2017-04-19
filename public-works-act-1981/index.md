@@ -9,6 +9,7 @@
 *Preliminary*
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Power to declare specific public work to be essential work](sections/0003-power-to-declare-specific-public-work-to-be-essential-work.md) *(repealed)*
 - [Section 4: Service and content of notices](sections/0004-service-and-content-of-notices.md)
 - [Section 4A: Powers of Minister of Lands](sections/0004a-powers-of-minister-of-lands.md)
@@ -129,6 +130,11 @@
 *Additional compensation*
 
 - [Section 72: Additional compensation for acquisition of notified dwelling](sections/0072-additional-compensation-for-acquisition-of-notified-dwelling.md)
+- [Section 72A: Amount of compensation to be paid under section 72](sections/0072a-amount-of-compensation-to-be-paid-under-section-72.md)
+- [Section 72B: Definitions of terms used in sections 72C and 72D](sections/0072b-definitions-of-terms-used-in-sections-72c-and-72d.md)
+- [Section 72C: Additional compensation for acquisition of notified land](sections/0072c-additional-compensation-for-acquisition-of-notified-land.md)
+- [Section 72D: Circumstances in which compensation must not be paid under section 72C](sections/0072d-circumstances-in-which-compensation-must-not-be-paid-under-section-72c.md)
+- [Section 72E: Adjustment of compensation payable under section 72 or 72C](sections/0072e-adjustment-of-compensation-payable-under-section-72-or-72c.md)
 - [Section 73: Assistance to purchase dwelling](sections/0073-assistance-to-purchase-dwelling.md)
 - [Section 74: Assistance to purchase farm, commercial, or industrial property](sections/0074-assistance-to-purchase-farm-commercial-or-industrial-property.md)
 - [Section 75: Compensation for tenants of residential and business premises](sections/0075-compensation-for-tenants-of-residential-and-business-premises.md)
@@ -401,10 +407,11 @@
 - [Section 246: Requirements and designations for certain public works to be removed](sections/0246-requirements-and-designations-for-certain-public-works-to-be-removed.md) *(repealed)*
 - [Section 247: Amendments to other Acts](sections/0247-amendments-to-other-acts.md)
 - [Section 248: Repeals, revocation, and savings](sections/0248-repeals-revocation-and-savings.md)
-- [Section 249: Transitional provision](sections/0249-transitional-provision.md)
+- [Section 249: Transitional provision](sections/0249-transitional-provision.md) *(repealed)*
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Notice of intention to take land for [*description of* *public* *work*] in [*name of district*]](schedules/0001-notice-of-intention-to-take-land-for-description-of-public-work-in-nam.md)
 - [Schedule 2: Statutory declaration](schedules/0002-statutory-declaration.md)
 - [Schedule 3](schedules/0003.md)

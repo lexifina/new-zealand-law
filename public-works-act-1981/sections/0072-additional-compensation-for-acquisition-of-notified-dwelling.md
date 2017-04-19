@@ -1,6 +1,22 @@
 # Section 72: Additional compensation for acquisition of notified dwelling
 
-- **(1)** Subject to the provisions of this section, where any land that has been notified and that contains a dwelling used as a private residence is taken or acquired for the public work for which it was notified there shall be paid to the owner of the land the sum of $2,000 by way of solatium.
+- **(1)** Compensation of up to $50,000 must be paid to the owner of land if—
+
+  - **(a)** the land has been notified; and
+
+  - **(b)** the land is taken or acquired for the public work for which it was notified; and
+
+  - **(c)** the land contains a dwelling that is used as the land owner's principal place of residence; and
+
+  - **(d)** the payment of compensation is not excluded by subsection (2) or (3).
+
+- **(1A)** The amount of compensation paid under subsection (1) must be determined in accordance with section 72A.
+
+- **(1B)** The compensation paid under subsection (1) must not in total exceed $50,000 regardless of—
+
+  - **(a)** the number of owners of the land; or
+
+  - **(b)** the nature of the estate or interest that the various owners of the land may hold.
 
 - **(2)** Compensation shall not be paid under subsection (1) unless—
 
@@ -29,11 +45,14 @@
 
 - **(5)** Subject to subsection (6), if any compensation is payable under this section to a lessee or sublessee of land under a lease or sublease which, on the date on which vacant possession was given to the notifying authority, will expire less than 5 years after that date, the amount of compensation shall be reduced so that the amount to be paid bears the same proportion to the amount of compensation that would otherwise be payable as the period from the date on which vacant possession was given to the date of expiry of the lease or sublease bears to a period of 5 years.
 
-- **(6)** The amount of compensation under subsection (5) shall not be reduced under this subsection to less than the amount that the lessee or sublessee would have received under section 75 had he been a weekly or a monthly tenant.
+- **(6)** The amount of compensation under subsection (5) shall not be reduced under this subsection to less than the amount that the lessee or sublessee would have received under section 75 if the lessee or sublessee had been a tenant (as defined in section 75(4)).
 
 - **(7)** For the purposes of subsection (5), the date on which any lease or sublease containing a right of renewal will expire shall be deemed to be the date on which it would have expired if the right of renewal had been exercised.
 
 ## History
 
-- Section 72(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 72(1): replaced on 19 April 2017, by section 194(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72(1A): inserted on 19 April 2017, by section 194(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72(1B): inserted on 19 April 2017, by section 194(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 72(3)﻿(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 72(6): amended on 19 April 2017, by section 194(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).

@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Resource Legislation Amendment Act 2017 (2017 No 15):
+Part 3
+
 District Court Act 2016 (2016 No 49): section 261
 
 Auctioneers Act 2013 (2013 No 148): section 27

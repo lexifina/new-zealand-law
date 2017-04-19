@@ -4,7 +4,7 @@
 
   - **(a)** any land has been notified; and
 
-  - **(b)** the land was, on the date on which it was notified, occupied by a weekly or monthly tenant; and
+  - **(b)** the land was, on the date on which it was notified, occupied by a tenant; and
 
   - **(c)** the tenant was on that date in occupation of the land under a tenancy agreement which commenced before the land was taken or otherwise acquired by the notifying authority; and
 
@@ -27,3 +27,18 @@
   - **(a)** not less than 10 working days' notice of the proposed move has been given by the tenant to the notifying authority; and
 
   - **(b)** application for payment by the tenant is made to the notifying authority before the expiry of 2 months after the date on which the transport costs were incurred or on which the abandonment or spoiling of floor coverings or soft furnishings occurred, as the case may be.
+
+- **(4)** In this section, **tenant** means a person who has—
+
+  - **(a)** a weekly tenancy agreement; or
+
+  - **(b)** a monthly tenancy agreement; or
+
+  - **(c)** a tenancy to which the Residential Tenancies Act 1986 applies; or
+
+  - **(d)** a statutory tenancy (as defined in section 207 of the Property Law Act 2007).
+
+## History
+
+- Section 75(1)﻿(b): amended, on 19 April 2017, by section 196(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 75(4): inserted, on 19 April 2017, by section 196(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
