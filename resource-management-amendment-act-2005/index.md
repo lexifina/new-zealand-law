@@ -120,7 +120,7 @@
 - [Section 114: Date of hearing](sections/0114-date-of-hearing.md)
 - [Section 115: Scope and effect of declaration](sections/0115-scope-and-effect-of-declaration.md)
 - [Section 116: Notification of application](sections/0116-notification-of-application.md)
-- [Section 117: Decision on application](sections/0117-decision-on-application.md)
+- [Section 117: Decision on application](sections/0117-decision-on-application.md) *(repealed)*
 - [Section 118: Cancellation of abatement notice](sections/0118-cancellation-of-abatement-notice.md)
 - [Section 119: Meaning of excessive noise](sections/0119-meaning-of-excessive-noise.md)
 - [Section 120: Emergency works and power to take preventive or remedial action](sections/0120-emergency-works-and-power-to-take-preventive-or-remedial-action.md)

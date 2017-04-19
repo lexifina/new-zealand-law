@@ -12,4 +12,6 @@ This eprint is not an official version of the legislation under section 18 of th
 
 ### 3: Amendments incorporated in this eprint
 
+Resource Legislation Amendment Act 2017 (2017 No 15): section 123
+
 Judicial Review Procedure Act 2016 (2016 No 50): section 24
