@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Resource Legislation Amendment Act 2017 (2017 No 15): section 123
+
 Senior Courts Act 2016 (2016 No 48): section 183(b), (c)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
