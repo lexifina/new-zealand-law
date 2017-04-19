@@ -2,9 +2,9 @@
 
 - **(1)** Nothing in this Act shall affect the requirements of the Biosecurity Act 1993 in relation to any organism.
 
-- **(2)** Every person exercising a power or function under the Resource Management Act 1991 relating to the storage, use, disposal, or transportation of any hazardous substance shall comply with the provisions of this Act and with regulations and notices of transfer made under this Act.
+- **(2)**
 
-- **(3)** Nothing in subsection (2) shall prevent any person lawfully imposing more stringent requirements on the storage, use, disposal, or transportation of any hazardous substance than may be required by or under this Act where such requirements are considered necessary by that person for the purposes of the Resource Management Act 1991.
+- **(3)**
 
 - **(4)** Nothing in this Act shall apply to any resource consent, being—
 
@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 142(2): amended, on 24 March 2004, by section 13 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
-- Section 142(3): amended, on 24 March 2004, by section 13 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 142(2): repealed, on 19 April 2017, by section 123 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 142(3): repealed, on 19 April 2017, by section 123 of the Resource Legislation Amendment Act 2017 (2017 No 15).
