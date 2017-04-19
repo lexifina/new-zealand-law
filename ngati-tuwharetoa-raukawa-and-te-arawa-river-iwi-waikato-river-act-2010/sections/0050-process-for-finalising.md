@@ -36,11 +36,11 @@
 
   - **(c)** notifying an electronic or written agreement to extend the date by which a joint management agreement must be in force.
 
-- **(7)** If notice is given under subsection (6)(a), the notice must also specify the date on which the joint management agreement is to come into force.
+- **(7)** If notice is given under subsection (6)﻿(a), the notice must also specify the date on which the joint management agreement is to come into force.
 
-- **(8)** For Ngati Tuwharetoa, if notice is given under subsection (6)(b), the Minister and the Trust, in consultation with the local authority, must work together to resolve the issues.
+- **(8)** For Ngati Tuwharetoa, if notice is given under subsection (6)﻿(b), the Minister and the Trust, in consultation with the local authority, must work together to resolve the issues.
 
-- **(9)** For Raukawa and Te Arawa River Iwi, if notice is given under subsection (6)(b), the following process applies:
+- **(9)** For Raukawa and Te Arawa River Iwi, if notice is given under subsection (6)﻿(b), the following process applies:
 
   - **(a)** the Minister and the Trust must jointly forward the notice to the Authority:
 
@@ -52,7 +52,7 @@
 
   - **(c)** the Minister and the Trust, in consultation with the local authority, must work together to resolve the issues.
 
-- **(10)** The working together under subsection (8) or (9)(c) may continue for a period of no more than 2 months, unless the Minister and the Trust agree in writing or electronically on a longer period.
+- **(10)** The working together under subsection (8) or (9)﻿(c) may continue for a period of no more than 2 months, unless the Minister and the Trust agree in writing or electronically on a longer period.
 
 ### Agreement finalised without ministerial involvement
 
@@ -65,7 +65,7 @@
 
   - **(a)** must have particular regard to the principles set out in section 46:
 
-  - **(b)** for Raukawa and Te Arawa River Iwi, must have particular regard to any recommendations made by the Authority under subsection (9)(b)(i):
+  - **(b)** for Raukawa and Te Arawa River Iwi, must have particular regard to any recommendations made by the Authority under subsection (9)﻿(b)﻿(i):
 
   - **(c)** for Raukawa and Te Arawa River Iwi, may consult the Authority.
 
@@ -77,7 +77,7 @@
 
 - **(14)** The Minister may appoint a facilitator or take any other action that the Minister considers appropriate to promote the resolution of any issues in dispute between the local authority and the Trust.
 
-- **(15)** If notice is given under subsection (6)(c), not less than 4 months before the extended date by which a joint management agreement must be in force, the local authority and the Trust must give written or electronic notice to the Minister and the Trust—
+- **(15)** If notice is given under subsection (6)﻿(c), not less than 4 months before the extended date by which a joint management agreement must be in force, the local authority and the Trust must give written or electronic notice to the Minister and the Trust—
 
   - **(a)** confirming that—
 
@@ -87,7 +87,7 @@
 
   - **(b)** identifying the nature of issues in dispute that the parties have not been able to resolve and the position of the parties on the issues.
 
-- **(16)** If notice is given under subsection (15)(b), the Minister and the Trust, in consultation with the local authority, must work together to resolve the issue and the provisions of subsections (8) to (14) apply with any necessary modification.
+- **(16)** If notice is given under subsection (15)﻿(b), the Minister and the Trust, in consultation with the local authority, must work together to resolve the issue and the provisions of subsections (8) to (14) apply with any necessary modification.
 
 ### Agreement may come into force in stages
 

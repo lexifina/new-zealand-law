@@ -4,7 +4,7 @@
 
   - **(a)** the Minister for the Environment or another Minister nominated by the Minister for the Environment; and
 
-  - **(b)** a person nominated by the members appointed under clause 2(1)(a) to (e).
+  - **(b)** a person nominated by the members appointed under clause 2(1)﻿(a) to (e).
 
 - **(2)** The members of the Authority must provide the persons to whom the matter is referred under subclause (1) with a written statement of the matters in disagreement and the reasons for the disagreement.
 

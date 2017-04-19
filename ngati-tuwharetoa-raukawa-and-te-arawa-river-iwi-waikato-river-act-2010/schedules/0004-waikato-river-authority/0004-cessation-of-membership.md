@@ -1,6 +1,6 @@
 # Clause 4: Cessation of membership
 
-- **(1)** A member whose term of appointment has ended under clause 3(3)(a) continues to hold office until—
+- **(1)** A member whose term of appointment has ended under clause 3(3)﻿(a) continues to hold office until—
 
   - **(a)** the member is reappointed; or
 

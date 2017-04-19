@@ -8,4 +8,4 @@
 
 - **(4)** The terms of the trust are set out in Schedule 3.
 
-- **(5)** The trustee of the trust is deemed to satisfy the requirements of section CW 41(5)(a) of the Income Tax Act 2007.
+- **(5)** The trustee of the trust is deemed to satisfy the requirements of section CW 41(5)﻿(a) of the Income Tax Act 2007.

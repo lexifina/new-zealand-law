@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Resource Legislation Amendment Act 2017 (2017 No 15): section 123
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Raukawa Claims Settlement Act 2014 (2014 No 7): section 138

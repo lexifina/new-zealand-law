@@ -42,7 +42,7 @@
 
     - **(v)** as an employee of the trustee in all or any matters relating to the trust; and
 
-  - **(m)** to act on an opinion or advice or information obtained from a person referred to in subclause (l)(i); and
+  - **(m)** to act on an opinion or advice or information obtained from a person referred to in subclause (l)﻿(i); and
 
   - **(n)** to determine all questions and matters of doubt that may arise in the course of the administration, distribution, investment, liquidation, management, partition, realisation, or winding up of the trust fund or the trust in a manner conducive to the attainment of the object; and
 

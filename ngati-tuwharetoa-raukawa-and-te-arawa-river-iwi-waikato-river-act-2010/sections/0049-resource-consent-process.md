@@ -60,7 +60,7 @@
 
     - **(vii)** sections 127 and 128 (change, cancellation, or review of consent conditions).
 
-- **(3)** The criteria developed and agreed under subsection (2)(d)—
+- **(3)** The criteria developed and agreed under subsection (2)﻿(d)—
 
   - **(a)** are additional to, and must not derogate from, the criteria that the local authority must apply under the Resource Management Act 1991:
 

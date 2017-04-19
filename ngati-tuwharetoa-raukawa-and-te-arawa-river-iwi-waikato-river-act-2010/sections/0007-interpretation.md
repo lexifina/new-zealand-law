@@ -26,9 +26,9 @@
 
   - **(a)** in sections 10, 17, and 18 and Schedule 1, means the areas marked A and B on SO plan 409144:
 
-  - **(b)** in sections 36(3), 37(5), 42(4), 44(1) and (2)(a)(i), and 47, means the area marked B on SO plan 409144:
+  - **(b)** in sections 36(3), 37(5), 42(4), 44(1) and (2)﻿(a)﻿(i), and 47, means the area marked B on SO plan 409144:
 
-  - **(c)** in sections 44(2)(a)(ii) and 47, includes the area marked C on SO plan 409144 to the extent to which activities are included in a joint management agreement through the application of section 44(2)(a)(ii)
+  - **(c)** in sections 44(2)﻿(a)﻿(ii) and 47, includes the area marked C on SO plan 409144 to the extent to which activities are included in a joint management agreement through the application of section 44(2)﻿(a)﻿(ii)
 
   **commencement date** means,—
 
@@ -74,7 +74,7 @@
 
     - **(i)** means the Council and the territorial authorities whose boundaries fall within, or partly within, the area marked B on SO plan 409144; and
 
-    - **(ii)** includes the territorial authorities whose boundaries fall within, or partly within, the area marked C on SO plan 409144 to the extent to which activities are included in a joint management agreement through the application of section 44(2)(a)(ii):
+    - **(ii)** includes the territorial authorities whose boundaries fall within, or partly within, the area marked C on SO plan 409144 to the extent to which activities are included in a joint management agreement through the application of section 44(2)﻿(a)﻿(ii):
 
   - **(c)** for the purposes of any other provisions of this Act, has the meaning given to it by the Resource Management Act 1991
 
@@ -168,7 +168,7 @@
 
       - **(A)** the Waipā River is within the area marked C on SO plan 409144:
 
-      - **(B)** activities in the catchment of the Waipā River are included in a joint management agreement through the application of section 44(2)(a)(ii):
+      - **(B)** activities in the catchment of the Waipā River are included in a joint management agreement through the application of section 44(2)﻿(a)﻿(ii):
 
     - **(ii)** includes all tributaries, streams, and watercourses flowing into the part of the Waipā River described in subparagraph (i) to the extent to which they are within the area marked C on SO plan 409144:
 
@@ -184,8 +184,8 @@
 
 - Section 7(2) *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 7(2) *Te Arawa Lakes*: inserted, on 20 March 2014, by section 138(2) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
-- Section 7(2) *Waikato River* paragraph (a)(iii): inserted, on 20 March 2014, by section 138(3) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
-- Section 7(2) *Waikato River* paragraph (a)(iv): inserted, on 20 March 2014, by section 138(3) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
-- Section 7(2) *Waikato River* paragraph (a)(v): inserted, on 20 March 2014, by section 138(3) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
+- Section 7(2) *Waikato River* paragraph (a)﻿(iii): inserted, on 20 March 2014, by section 138(3) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
+- Section 7(2) *Waikato River* paragraph (a)﻿(iv): inserted, on 20 March 2014, by section 138(3) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
+- Section 7(2) *Waikato River* paragraph (a)﻿(v): inserted, on 20 March 2014, by section 138(3) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 - Section 7(2) *Waikato River* paragraph (b): replaced, on 20 March 2014, by section 138(4) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 - Section 7(2) *Waikato River* paragraph (c): replaced, on 20 March 2014, by section 138(4) of the Raukawa Claims Settlement Act 2014 (2014 No 7).

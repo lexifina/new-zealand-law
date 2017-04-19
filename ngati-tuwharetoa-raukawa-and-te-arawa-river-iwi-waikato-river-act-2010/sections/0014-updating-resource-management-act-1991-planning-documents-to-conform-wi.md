@@ -24,10 +24,10 @@
 
 - **(6)** The local authority must,—
 
-  - **(a)** as soon as practicable after the commencement of a review under subsection (3)(a) or (4)(a), convene a joint working party under section 48(2)(a); and
+  - **(a)** as soon as practicable after the commencement of a review under subsection (3)﻿(a) or (4)﻿(a), convene a joint working party under section 48(2)﻿(a); and
 
-  - **(b)** decide jointly with the Trust on the final recommendation on whether to make an amendment to a Resource Management Act 1991 planning document, as provided for in section 48(2)(b); and
+  - **(b)** decide jointly with the Trust on the final recommendation on whether to make an amendment to a Resource Management Act 1991 planning document, as provided for in section 48(2)﻿(b); and
 
-  - **(c)** decide jointly with the Trust on the final recommendation on the content of a Resource Management Act 1991 planning document to be notified under clause 5 of Schedule 1 of the Resource Management Act 1991, as provided for in section 48(2)(c); and
+  - **(c)** decide jointly with the Trust on the final recommendation on the content of a Resource Management Act 1991 planning document to be notified under clause 5 of Schedule 1 of the Resource Management Act 1991, as provided for in section 48(2)﻿(c); and
 
-  - **(d)** discuss with the Trust the potential for the Trust to participate in the decisions on a Resource Management Act 1991 planning document under clause 10 of Schedule 1 of the Resource Management Act 1991, as provided for in section 48(2)(d).
+  - **(d)** discuss with the Trust the potential for the Trust to participate in the decisions on a Resource Management Act 1991 planning document under clause 10 of Schedule 1 of the Resource Management Act 1991, as provided for in section 48(2)﻿(d).

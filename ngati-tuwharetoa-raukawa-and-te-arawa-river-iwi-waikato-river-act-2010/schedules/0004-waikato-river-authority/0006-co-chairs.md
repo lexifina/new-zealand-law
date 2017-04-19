@@ -2,9 +2,9 @@
 
 - **(1)** Two members of the Authority are to be co-chairs.
 
-- **(2)** The members appointed under clause 2(1)(a) to (e) must designate one of their number to be one of the co-chairs.
+- **(2)** The members appointed under clause 2(1)﻿(a) to (e) must designate one of their number to be one of the co-chairs.
 
-- **(3)** The appointer of members under clause 2(1)(f) to (h) must designate one of those members to be one of the co-chairs.
+- **(3)** The appointer of members under clause 2(1)﻿(f) to (h) must designate one of those members to be one of the co-chairs.
 
 - **(4)** A co-chair—
 
