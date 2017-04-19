@@ -20,13 +20,13 @@
 
   **1995 Act** means the Waikato Raupatu Claims Settlement Act 1995
 
-  **2009 deed** means the deed of settlement between the Crown and Waikato-Tainui dated 17 December 2009
-
-  **2008 deed** means the deed of settlement between the Crown and Waikato-Tainui dated 22 August 2008
+  **1992 deed** means the deed of settlement between Maori and the Crown dated 23 September 1992 in relation to Maori fishing claims
 
   **1995 deed** means the deed of settlement between the Crown and Waikato dated 22 May 1995
 
-  **1992 deed** means the deed of settlement between Maori and the Crown dated 23 September 1992 in relation to Maori fishing claims
+  **2008 deed** means the deed of settlement between the Crown and Waikato-Tainui dated 22 August 2008
+
+  **2009 deed** means the deed of settlement between the Crown and Waikato-Tainui dated 17 December 2009
 
   **appointer** means a person who appoints a member under clause 2 of Schedule 6
 

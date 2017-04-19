@@ -14,7 +14,7 @@
 
   - **(b)** affect other rights to subsurface minerals.
 
-- **(4)** In relation to the Estate and Gift Duties Act 1968, no gift duty is payable for the gift described in section 74(3), 77(2)(b), or 77(7) of this Act.
+- **(4)** In relation to the Estate and Gift Duties Act 1968, no gift duty is payable for the gift described in section 74(3), 77(2)﻿(b), or 77(7) of this Act.
 
 - **(5)** In relation to the Local Government Act 1974, the permission of a council under section 348 is not required for forming, granting, laying out, or reserving a private road, private way, or right of way required to fulfil the terms of this Act in relation to a managed property.
 

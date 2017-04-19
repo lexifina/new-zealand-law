@@ -50,9 +50,9 @@
 
   - **(c)** to do soil conservation and river control.
 
-- **(8)** The Council must consult the Trust before acting under subsection (7)(b) or (c).
+- **(8)** The Council must consult the Trust before acting under subsection (7)﻿(b) or (c).
 
-- **(9)** In relation to subsection (7)(c),—
+- **(9)** In relation to subsection (7)﻿(c),—
 
   - **(a)** the Council must have particular regard to the cultural significance of the land to Waikato-Tainui when deciding whether to propose to the trustees that it exercise the right:
 

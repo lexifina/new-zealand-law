@@ -67,7 +67,7 @@
 - [Section 28: Hearing committees](sections/0028-hearing-committees.md)
 - [Section 29: Call-ins](sections/0029-call-ins.md)
 - [Section 30: Section 100A of Resource Management Act 1991](sections/0030-section-100a-of-resource-management-act-1991.md)
-- [Section 31: Section 147(1)(c) of Resource Management Act 1991](sections/0031-section-147-1-c-of-resource-management-act-1991.md)
+- [Section 31: Section 147(1)﻿(c) of Resource Management Act 1991](sections/0031-section-147-1-c-of-resource-management-act-1991.md)
 
 *Waikato River Clean-up Trust function*
 

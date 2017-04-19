@@ -14,9 +14,9 @@
 
   - **(c)** notifying an electronic or written agreement to extend the date by which a joint management agreement must be in force.
 
-- **(5)** If notice is given under subsection (4)(a), the notice must also specify the date on which the joint management agreement is to come into force.
+- **(5)** If notice is given under subsection (4)﻿(a), the notice must also specify the date on which the joint management agreement is to come into force.
 
-- **(6)** If notice is given under subsection (4)(b), the Minister and the Trust, in consultation with the local authority, must work together to resolve the issues.
+- **(6)** If notice is given under subsection (4)﻿(b), the Minister and the Trust, in consultation with the local authority, must work together to resolve the issues.
 
 - **(7)** The working together may continue for a period of no more than 2 months, unless the Minister and the Trust agree in writing or electronically on a longer period.
 
@@ -36,7 +36,7 @@
 
 - **(11)** The Minister may appoint a facilitator or take any other action that the Minister considers appropriate to promote the resolution of any issues in dispute between the local authority and the Trust.
 
-- **(12)** If notice is given under subsection (4)(c), not less than 4 months before the extended date by which a joint management agreement must be in force, the local authority and the Trust must give written or electronic notice to the Minister—
+- **(12)** If notice is given under subsection (4)﻿(c), not less than 4 months before the extended date by which a joint management agreement must be in force, the local authority and the Trust must give written or electronic notice to the Minister—
 
   - **(a)** confirming that—
 
@@ -46,7 +46,7 @@
 
   - **(b)** identifying the nature of issues in dispute that the parties have not been able to resolve and the position of the parties on the issues.
 
-- **(13)** If notice is given under subsection (12)(b), the Minister and the Trust, in consultation with the local authority, must work together to resolve the issues and the provisions of subsections (7) to (11) apply with any necessary modification.
+- **(13)** If notice is given under subsection (12)﻿(b), the Minister and the Trust, in consultation with the local authority, must work together to resolve the issues and the provisions of subsections (7) to (11) apply with any necessary modification.
 
 - **(14)** The local authority and the Trust may agree that a joint management agreement is to come into force in stages.
 

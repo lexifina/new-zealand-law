@@ -6,13 +6,13 @@
 
   - **(a)** meet no less than twice each year to—
 
-    - **(i)** discuss and agree the priorities for the monitoring of those matters set out in section 35(2)(a) to (e) of the Resource Management Act 1991; and
+    - **(i)** discuss and agree the priorities for the monitoring of those matters set out in section 35(2)﻿(a) to (e) of the Resource Management Act 1991; and
 
-    - **(ii)** discuss and agree the methods for and extent of the monitoring of those matters set out in section 35(2)(a) to (e) of the Resource Management Act 1991; and
+    - **(ii)** discuss and agree the methods for and extent of the monitoring of those matters set out in section 35(2)﻿(a) to (e) of the Resource Management Act 1991; and
 
-    - **(iii)** discuss the potential for Waikato-Tainui to participate in the monitoring of those matters set out in section 35(2)(a) to (e) of the Resource Management Act 1991:
+    - **(iii)** discuss the potential for Waikato-Tainui to participate in the monitoring of those matters set out in section 35(2)﻿(a) to (e) of the Resource Management Act 1991:
 
-  - **(b)** meet no less than twice each year to discuss appropriate responses to address the outcomes of the monitoring of those matters set out in section 35(2)(a) to (e) of the Resource Management Act 1991, including—
+  - **(b)** meet no less than twice each year to discuss appropriate responses to address the outcomes of the monitoring of those matters set out in section 35(2)﻿(a) to (e) of the Resource Management Act 1991, including—
 
     - **(i)** the potential for review of Resource Management Act 1991 planning documents; and
 
@@ -20,7 +20,7 @@
 
   - **(c)** agree appropriate procedures for reporting back to the Trust on the enforcement action taken by the local authority:
 
-  - **(d)** discuss and agree the role of the Trust in the 5 yearly review provided for in section 35(2A) of the Resource Management Act 1991:
+  - **(d)** discuss and agree the role of the Trust in the 5-yearly review provided for in section 35(2A) of the Resource Management Act 1991:
 
   - **(e)** discuss the potential for persons nominated by the Trust to participate in enforcement action under the Resource Management Act 1991.
 

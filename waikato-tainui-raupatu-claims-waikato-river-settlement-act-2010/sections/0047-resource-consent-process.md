@@ -12,7 +12,7 @@
 
     - **(iv)** discharge a contaminant onto or into land in circumstances that will result in another contaminant emanating as a result of natural processes from the former contaminant entering the Waikato River:
 
-    - **(v)** alter, demolish, erect, extend, place, reconstruct, remove, or use a structure or part of structure in, on, under, or over the bed or banks of the Waikato River:
+    - **(v)** alter, demolish, erect, extend, place, reconstruct, remove, or use a structure or part of a structure in, on, under, or over the bed or banks of the Waikato River:
 
     - **(vi)** drill, excavate, tunnel, or otherwise disturb the bed or banks of the Waikato River:
 
@@ -72,7 +72,7 @@
 
     - **(vii)** sections 127 and 128 (change, cancellation, or review of consent conditions).
 
-- **(3)** The criteria developed and agreed under subsection (2)(d)—
+- **(3)** The criteria developed and agreed under subsection (2)﻿(d)—
 
   - **(a)** are additional to, and must not derogate from, the criteria that the local authority must apply under the Resource Management Act 1991:
 

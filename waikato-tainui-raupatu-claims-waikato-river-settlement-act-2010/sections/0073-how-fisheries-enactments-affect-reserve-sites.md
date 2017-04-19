@@ -14,7 +14,7 @@
 
 - **(2)** The person is entitled to access and use the reserve sites for the purpose for which the person holds the permit, quota, or catch entitlement, without requiring further permission from, or being liable for a charge by, the Trust.
 
-- **(3)** The access and use right of a person described in subsection (1)(b) or (c) may be exercised by—
+- **(3)** The access and use right of a person described in subsection (1)﻿(b) or (c) may be exercised by—
 
   - **(a)** the owner of the quota to which the annual catch entitlement relates; or
 

@@ -24,7 +24,7 @@
 
   - **(b)** must have regard to the members already appointed to the Authority to ensure that the membership reflects a balanced mix of knowledge and experience in relation to the Waikato River; and
 
-  - **(c)** must ensure that at least 2 of the members appointed under subclause (1)(f) to (h) are ordinarily resident in the Waikato region.
+  - **(c)** must ensure that at least 2 of the members appointed under subclause (1)﻿(f) to (h) are ordinarily resident in the Waikato region.
 
 - **(3)** In recommending a person for appointment as a member of the Authority, a local authority must be satisfied that the person has the skills, knowledge, or experience to—
 

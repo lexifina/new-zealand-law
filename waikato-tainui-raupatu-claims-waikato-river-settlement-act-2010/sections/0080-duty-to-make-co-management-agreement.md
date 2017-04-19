@@ -44,9 +44,9 @@
 
     - **(ii)** the nature of issues in dispute that the parties have not been able to resolve and the position of the parties on the issues.
 
-- **(7)** If notice is given under subsection (6)(a), the written document becomes the agreement on the day notice is given.
+- **(7)** If notice is given under subsection (6)﻿(a), the written document becomes the agreement on the day notice is given.
 
-- **(8)** If notice is given under subsection (6)(b), the Council, the Minister, and the Trust must work together to resolve the issues.
+- **(8)** If notice is given under subsection (6)﻿(b), the Council, the Minister, and the Trust must work together to resolve the issues.
 
 - **(9)** The working together may continue for a period of no more than 2 months.
 
@@ -56,7 +56,7 @@
 
   - **(a)** determine the issue; and
 
-  - **(b)** on the basis of the determination, sign a written document containing the matters referred to in subsection (6)(b)(i) and the matters determined by the Minister; and
+  - **(b)** on the basis of the determination, sign a written document containing the matters referred to in subsection (6)﻿(b)﻿(i) and the matters determined by the Minister; and
 
   - **(c)** provide copies of the signed document to the Council and the Trust.
 

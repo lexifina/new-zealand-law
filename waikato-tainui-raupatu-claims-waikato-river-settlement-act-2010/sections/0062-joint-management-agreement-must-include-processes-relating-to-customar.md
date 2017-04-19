@@ -4,11 +4,11 @@
 
 - **(2)** There must be processes for the local authority—
 
-  - **(a)** to carry out the assessment required by section 58(3)(a); and
+  - **(a)** to carry out the assessment required by section 58(3)﻿(a); and
 
-  - **(b)** to seek the Trust's views under section 58(3)(b); and
+  - **(b)** to seek the Trust's views under section 58(3)﻿(b); and
 
-  - **(c)** to decide conditions under section 58(3)(c).
+  - **(c)** to decide conditions under section 58(3)﻿(c).
 
 - **(3)** There must be a process for the parties to explore—
 

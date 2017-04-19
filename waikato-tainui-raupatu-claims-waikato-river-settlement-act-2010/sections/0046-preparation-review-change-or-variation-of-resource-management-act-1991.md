@@ -4,7 +4,7 @@
 
 - **(2)** The part of the joint management agreement on preparing, reviewing, changing, or varying a Resource Management Act 1991 planning document must provide—
 
-  - **(a)** that, before the preparation, review, change, or variation commences, the local authority and the Trust must convene a joint working party to discuss and recommend to the local authority––
+  - **(a)** that, before the preparation, review, change, or variation commences, the local authority and the Trust must convene a joint working party to discuss and recommend to the local authority—
 
     - **(i)** the process to be adopted for the preparation, review, change, or variation; and
 

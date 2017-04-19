@@ -14,7 +14,7 @@
 
   - **(b)** the same number of other persons; and
 
-  - **(c)** a chairperson appointed under section 149J(3)(b) of the Resource Management Act 1991.
+  - **(c)** a chairperson appointed under section 149J(3)﻿(b) of the Resource Management Act 1991.
 
 - **(6)** The Authority and the Minister must discuss the persons to be appointed to the board with a view to ensuring that the board contains members with an appropriate mix of skills, expertise, and experience.
 

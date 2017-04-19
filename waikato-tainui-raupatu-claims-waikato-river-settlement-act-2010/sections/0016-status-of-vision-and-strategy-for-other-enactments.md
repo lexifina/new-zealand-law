@@ -8,7 +8,7 @@
 
 - **(4)** For the purposes of the Reserves Act 1977, the vision and strategy is a statement of general policy approved under section 15A of the Act.
 
-- **(5)** For the purposes of the Wild Animal Control Act 1977, the vision and strategy is a statement of general policy approved under section 5(1)(ca) of the Act.
+- **(5)** For the purposes of the Wild Animal Control Act 1977, the vision and strategy is a statement of general policy approved under section 5(1)﻿(ca) of the Act.
 
 - **(6)** For the purposes of the Wildlife Act 1953, the vision and strategy is a statement of general policy approved under section 14C of the Act.
 

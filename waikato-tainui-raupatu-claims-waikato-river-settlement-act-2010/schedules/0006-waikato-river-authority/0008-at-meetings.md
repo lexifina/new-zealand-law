@@ -11,11 +11,11 @@
 
 - **(5)** The quorum for meetings is one of the following:
 
-  - **(a)** the co-chair appointed from among the members appointed under clause 2(1)(a) to (e), 2 other members appointed under clause 2(1)(a) to (e), and 3 members appointed under clause 2(1)(f) to (h); or
+  - **(a)** the co-chair appointed from among the members appointed under clause 2(1)﻿(a) to (e), 2 other members appointed under clause 2(1)﻿(a) to (e), and 3 members appointed under clause 2(1)﻿(f) to (h); or
 
-  - **(b)** the co-chair appointed from among the members appointed under clause 2(1)(f) to (h), 2 other members appointed under clause 2(1)(f) to (h), and 3 members appointed under clause 2(1)(a) to (e); or
+  - **(b)** the co-chair appointed from among the members appointed under clause 2(1)﻿(f) to (h), 2 other members appointed under clause 2(1)﻿(f) to (h), and 3 members appointed under clause 2(1)﻿(a) to (e); or
 
-  - **(c)** both co-chairs, 2 members appointed under clause 2(1)(f) to (h), and 2 members appointed under clause 2(1)(a) to (e).
+  - **(c)** both co-chairs, 2 members appointed under clause 2(1)﻿(f) to (h), and 2 members appointed under clause 2(1)﻿(a) to (e).
 
 - **(6)** A meeting is properly constituted if a quorum is present.
 
