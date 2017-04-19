@@ -20,10 +20,10 @@
 
 - **(3)** The EPA and the chief executive of the Ministry that employs the employee must consult the employee concerned before deciding whether to transfer an employee from the Ministry to the EPA.
 
-- **(4)** An employee transferred under subsection (1)(a) becomes an employee of the EPA on the commencement of section 23 of this Act.
+- **(4)** An employee transferred under subsection (1)﻿(a) becomes an employee of the EPA on the commencement of section 23 of this Act.
 
-- **(5)** An employee transferred under subsection (1)(b) or (2)(a) becomes an employee of the EPA on the commencement of the Climate Change Response Amendment Act 2011.
+- **(5)** An employee transferred under subsection (1)﻿(b) or (2)﻿(a) becomes an employee of the EPA on the commencement of the Climate Change Response Amendment Act 2011.
 
-- **(6)** An employee transferred under subsection (1)(c) or (2)(b) becomes an employee of the EPA on the commencement of the Imports and Exports (Restrictions) Amendment Act 2011.
+- **(6)** An employee transferred under subsection (1)﻿(c) or (2)﻿(b) becomes an employee of the EPA on the commencement of the Imports and Exports (Restrictions) Amendment Act 2011.
 
-- **(7)** An employee transferred under subsection (1)(d) or (2)(c) becomes an employee of the EPA on the commencement of the Ozone Layer Protection Amendment Act 2011.
+- **(7)** An employee transferred under subsection (1)﻿(d) or (2)﻿(c) becomes an employee of the EPA on the commencement of the Ozone Layer Protection Amendment Act 2011.

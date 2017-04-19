@@ -8,8 +8,6 @@ Insert in its appropriate alphabetical order:
 
 **EPA** means the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011
 
-.
-
 Definition of **Minister**: revoke.
 
 ### Regulation 5
@@ -36,9 +34,9 @@ Subclause (1): revoke and substitute:
 
 - **(1)** A wholesaler may apply to the EPA in the approved form for a permit to import methyl bromide for quarantine or pre-shipment applications.
 
-Subclause (2)(b): omit Minister and substitute EPA.
+Subclause (2)﻿(b): omit Minister and substitute EPA.
 
-Subclause (4)(b): omit Minister and substitute EPA.
+Subclause (4)﻿(b): omit Minister and substitute EPA.
 
 ### Regulation 8
 
@@ -74,7 +72,7 @@ Subclause (1): revoke and substitute:
 
 - **(1)** A person may apply to the EPA in the approved form for a special permit to import HCFCs.
 
-Subclause (2)(e): revoke and substitute:
+Subclause (2)﻿(e): revoke and substitute:
 
 - **(e)** evidence of adverse economic or social impacts (if any) that may occur if the EPA does not grant a special permit for HCFCs to the applicant.
 
@@ -158,9 +156,9 @@ Omit Minister in each place where it appears and substitute in each case EPA.
 
 Subclause (1): omit Every application for an exemption shall be made in writing to the Minister and shall— and substitute An application for an exemption must be made to the EPA in the approved form and must—.
 
-Subclauses (1)(d) and (2): omit Minister and substitute in each case EPA.
+Subclauses (1)﻿(d) and (2): omit Minister and substitute in each case EPA.
 
-### Regulation 34(2)(a)
+### Regulation 34(2)﻿(a)
 
 Omit Minister's and substitute EPA's.
 
@@ -180,7 +178,7 @@ Revoke and substitute:
 
 Omit Minister and substitute EPA.
 
-### Regulation 38(3)(b)
+### Regulation 38(3)﻿(b)
 
 Omit Minister and substitute EPA.
 
@@ -192,7 +190,7 @@ Omit for the Environment.
 
 Omit Minister in each place where it appears and substitute in each case EPA.
 
-Subclause (4)(b)(i): omit Minister's and substitute EPA's.
+Subclause (4)﻿(b)﻿(i): omit Minister's and substitute EPA's.
 
 ### Regulation 41(1)
 
@@ -200,7 +198,7 @@ Omit Minister and substitute EPA.
 
 ### Regulation 42
 
-Subclause (2)(a) and (b): omit Minister and substitute EPA.
+Subclause (2)﻿(a) and (b): omit Minister and substitute EPA.
 
 ### Regulation 43
 

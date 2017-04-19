@@ -22,6 +22,6 @@
 
   - **(j)** a matter or thing that would, but for this section, have been completed by ERMA may be completed by the EPA.
 
-- **(2)** The transfer of information from ERMA to the EPA under subsection (1)(c) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(2)** The transfer of information from ERMA to the EPA under subsection (1)﻿(c) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
 
 - **(3)** This section applies subject to section 32.

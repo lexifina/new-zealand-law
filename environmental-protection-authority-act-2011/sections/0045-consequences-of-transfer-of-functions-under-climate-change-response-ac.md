@@ -22,4 +22,4 @@
 
 - **(4)** On and from the commencement of the Climate Change Response Amendment Act 2011, property owned by a former agency solely or principally for the purposes of the function and identified as such by the former agency is vested in the EPA.
 
-- **(5)** The transfer of information from a former agency to the EPA under subsection (2)(a) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(5)** The transfer of information from a former agency to the EPA under subsection (2)﻿(a) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.

@@ -8,8 +8,6 @@ Insert in its appropriate alphabetical order:
 
 **Act** means the Imports and Exports (Restrictions) Act 1988
 
-.
-
 Definition of **Minister**: revoke.
 
 ### Regulation 7

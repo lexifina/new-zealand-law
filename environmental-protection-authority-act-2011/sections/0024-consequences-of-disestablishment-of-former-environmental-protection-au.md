@@ -18,6 +18,6 @@
 
   - **(h)** a matter or thing that would, but for this section, have been completed by the former EPA may be completed by the EPA.
 
-- **(2)** The transfer of information from the former EPA to the EPA under subsection (1)(a) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(2)** The transfer of information from the former EPA to the EPA under subsection (1)﻿(a) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
 
 - **(3)** On and from the commencement of section 23, property owned by the Ministry for the Environment solely or principally for the purposes of the former EPA and identified as such by the chief executive of the Ministry is vested in the EPA.

@@ -4,7 +4,7 @@
 
 ### Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87)
 
-Section 13(1)(b): omit Environmental Risk Management Authority and substitute Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011.
+Section 13(1)﻿(b): omit Environmental Risk Management Authority and substitute Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011.
 
 ### Biosecurity Act 1993 (1993 No 95)
 
@@ -12,11 +12,9 @@ Definition of **Authority** in section 2: repeal and substitute:
 
 **Authority** means the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011
 
-.
-
 ### Civil Aviation Act 1990 (1990 No 98)
 
-Section 34(1)(b)(ii): repeal and substitute:
+Section 34(1)﻿(b)﻿(ii): repeal and substitute:
 
 - **(ii)** the Environmental Protection Authority, established by section 7 of the Environmental Protection Authority Act 2011, about the contents of any rules that relate to the transportation of hazardous substances as defined in section 2(1) of the Hazardous Substances and New Organisms Act 1996.
 
@@ -63,8 +61,6 @@ Definition of **ERMA** in section 2: repeal and substitute:
 
 **EPA** means the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011
 
-.
-
 Section 20(6A): omit Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 and substitute EPA.
 
 Section 24A(b): omit ERMA and substitute the EPA.
@@ -83,7 +79,7 @@ Section 12(2A): omit shall be given to the Environmental Risk Management Authori
 
 Definition of **duly authorised military device** in section 4: omit Environmental Risk Management Authority and substitute Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011.
 
-Section 13B(3)(a): omit Environmental Risk Management Authority and substitute Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011.
+Section 13B(3)﻿(a): omit Environmental Risk Management Authority and substitute Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011.
 
 ### Transport Act 1962 (1962 No 135)
 

@@ -18,20 +18,14 @@ Definition of **Authority** in regulation 3: omit and substitute:
 
 **Authority** means the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011
 
-.
-
 ### Hazardous Substances (Emergency Management) Regulations 2001 (SR 2001/123)
 
 Definition of **Authority** in regulation 3(1): omit and substitute:
 
 **Authority** means the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011
 
-.
-
 ### Hazardous Substances (Fireworks, Safety Ammunition, and Other Explosives Transfer) Regulations 2003 (SR 2003/176)
 
 Definition of **Authority** in regulation 3: omit and substitute:
 
 **Authority** means the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011
-
-.
