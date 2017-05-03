@@ -17,6 +17,7 @@
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: Public notice](sections/0006-public-notice.md)
 - [Section 7: Telecommunications access codes](sections/0007-telecommunications-access-codes.md)
+- [Section 7A: Transitional, savings, and related provisions](sections/0007a-transitional-savings-and-related-provisions.md)
 - [Section 8: Act binds the Crown](sections/0008-act-binds-the-crown.md)
 
 #### Subpart 2: Commerce Commission
@@ -406,6 +407,7 @@
 *Requirement to produce certain information*
 
 - [Section 81: Subpart does not apply to certain liable persons](sections/0081-subpart-does-not-apply-to-certain-liable-persons.md)
+- [Section 81A: Application of subpart if non-liable person acquires assets of liable person](sections/0081a-application-of-subpart-if-non-liable-person-acquires-assets-of-liable.md)
 - [Section 82: Liable persons must produce information on qualified revenue](sections/0082-liable-persons-must-produce-information-on-qualified-revenue.md)
 
 *Net cost*
@@ -661,6 +663,48 @@
 - [Section 155M: Offence to fail to comply with District Court order](sections/0155m-offence-to-fail-to-comply-with-district-court-order.md)
 - [Section 156: Notices to be in writing](sections/0156-notices-to-be-in-writing.md) *(repealed)*
 
+#### Subpart 4: Right of access to use existing electricity works for telecommunications and deploying fibre optic cable
+
+> Subpart 4: inserted, on 3 May 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: inserted, on 3 May 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: inserted, on 3 May 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: inserted, on 3 May 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: inserted, on 3 May 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+- [Section 155ZR: Purposes](sections/0155zr-purposes.md)
+- [Section 155ZS: Interpretation](sections/0155zs-interpretation.md)
+- [Section 155ZT: Right for owners of existing works to enter land and carry out fibre optic works](sections/0155zt-right-for-owners-of-existing-works-to-enter-land-and-carry-out-fibre-o.md)
+- [Section 155ZU: Fibre optic connections that owners of existing works must provide to landowners](sections/0155zu-fibre-optic-connections-that-owners-of-existing-works-must-provide-to.md)
+
+*Third party use of existing works*
+
+- [Section 155ZV: Third party use of existing works for carrying out fibre optic works](sections/0155zv-third-party-use-of-existing-works-for-carrying-out-fibre-optic-works.md)
+- [Section 155ZW: Third party request to use existing works for carrying out fibre optic works](sections/0155zw-third-party-request-to-use-existing-works-for-carrying-out-fibre-optic.md)
+- [Section 155ZX: Owner of existing works must consider request](sections/0155zx-owner-of-existing-works-must-consider-request.md)
+- [Section 155ZY: Requirements on owner of existing works if request refused](sections/0155zy-requirements-on-owner-of-existing-works-if-request-refused.md)
+- [Section 155ZZ: Minister may intervene](sections/0155zz-minister-may-intervene.md)
+
+*Arrangements for third party to use existing works*
+
+- [Section 155ZZA: Conditions of right under section 155ZV](sections/0155zza-conditions-of-right-under-section-155zv.md)
+
+*Rights and obligations concerning exercise of rights*
+
+- [Section 155ZZB: Powers and duties of owners of existing works and landowners](sections/0155zzb-powers-and-duties-of-owners-of-existing-works-and-landowners.md)
+- [Section 155ZZC: Compensation for damage, etc](sections/0155zzc-compensation-for-damage-etc.md)
+
+*Open access obligations*
+
+- [Section 155ZZD: Services provided using rights under subpart](sections/0155zzd-services-provided-using-rights-under-subpart.md)
+- [Section 155ZZE: Power to grant relief in respect of breach of open access obligations](sections/0155zze-power-to-grant-relief-in-respect-of-breach-of-open-access-obligations.md)
+- [Section 155ZZF: Undertaking under Part 4AA overrides open access obligations under subpart](sections/0155zzf-undertaking-under-part-4aa-overrides-open-access-obligations-under-sub.md)
+- [Section 155ZZG: Right of entry does not affect existing works owner’s rights and obligations under Electricity Act 1992](sections/0155zzg-right-of-entry-does-not-affect-existing-works-owners-rights-and-obliga.md)
+- [Section 155ZZH: Regulations](sections/0155zzh-regulations.md)
+
 ### Part 4AA: Services provided using networks developed with Crown funding: Undertakings regime and Commerce Act 1986 authorisations
 
 > Part 4AA: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
@@ -817,9 +861,11 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related matters](schedules/0001aa-transitional-savings-and-related-matters/index.md)
 - [Schedule 1: Designated services and specified services](schedules/0001-designated-services-and-specified-services/index.md)
 - [Schedule 2: Telecommunications access codes](schedules/0002-telecommunications-access-codes/index.md)
 - [Schedule 3: Procedure for altering regulated services](schedules/0003-procedure-for-altering-regulated-services/index.md)
 - [Schedule 3A: Undertakings](schedules/0003a-undertakings/index.md)
 - [Schedule 3B: Annual telecommunications development levy](schedules/0003b-annual-telecommunications-development-levy.md)
+- [Schedule 3C: Dispute resolution scheme](schedules/0003c-dispute-resolution-scheme/index.md)
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)

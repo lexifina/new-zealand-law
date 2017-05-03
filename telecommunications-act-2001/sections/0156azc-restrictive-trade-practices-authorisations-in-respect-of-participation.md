@@ -12,6 +12,12 @@
 
   - **(b)** do not apply to any contract, arrangement, or understanding that is entered into more than 2 years after the date on which this section comes into force.
 
+- **(2A)** Despite subsection (2), the authorisations—
+
+  - **(a)** apply to any contract, arrangement, or understanding that is entered into in respect of UFB 2 before the date on which this subsection comes into force, as if the authorisation were in force at the time of the entry; but
+
+  - **(b)** do not apply to any contract arrangement or understanding in respect of UFB 2 that is entered into more than 2 years after the date on which this subsection comes into force.
+
 - **(3)** The authorisations must be treated as if they were authorisations granted by the Commerce Commission under section 58(1), (2), (5), and (6) of the Commerce Act 1986.
 
 - **(4)** Sections 65 and 91 to 97 of the Commerce Act 1986 do not apply to the authorisations.
@@ -21,3 +27,4 @@
 ## History
 
 - Section 156AZC: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156AZC(2A): inserted, on 3 May 2017, by section 16 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).

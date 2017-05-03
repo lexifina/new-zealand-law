@@ -82,7 +82,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes, for the purposes of subpart 2 of Part 4, any works relating to any conveyance that constitutes broadcasting under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 January 1988; but
 
-- **(c)** does not include any works that, after that date, have been altered or moved or added to in a way that substantially alters their character or location, as the case may be
+- **(c)** does not include any works that, after that date, have been altered or moved or added to in a way that substantially alters their character or location, as the case may be; and
+
+- **(d)** in subpart 4 of Part 4, has the same meaning as in section 155ZS
 
 **fibre-to-the-premises access network** has the meaning set out in section 156AB
 
@@ -276,6 +278,8 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *CPI*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *existing residential line*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *existing works*: substituted, on 17 May 2005, by section 3(1) of the Telecommunications Amendment Act 2005 (2005 No 70).
+- Section 5 *existing works* paragraph (c): amended, on 3 May 2017, by section 5(1) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 5 *existing works* paragraph (d): inserted, on 3 May 2017, by section 5(2) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 - Section 5 *fibre-to-the-premises access network*: inserted, on 1 July 2011, by section 88 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *financial year*: substituted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *KSO*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

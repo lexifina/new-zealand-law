@@ -20,6 +20,9 @@
 
   - **(b)** one of them supplies goods or services to the other.
 
+- **(4)** If any of the circumstances described in subsection (1)﻿(a) to (e) apply to 2 or more bodies corporate for part of a year, those bodies corporate must be treated as 1 person in respect of that part of the year to which the relevant circumstance applies.
+
 ## History
 
 - Section 79: substituted, on 22 December 2006, by section 36 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 79(4): inserted, on 3 May 2017, by section 7 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).

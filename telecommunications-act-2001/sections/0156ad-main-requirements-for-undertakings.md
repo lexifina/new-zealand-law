@@ -6,15 +6,15 @@
 
   - **(a)** be executed by the LFC; and
 
-  - **(b)** provide for the LFC to supply unbundled layer 1 services on all parts of its fibre-to-the-premises access network on and after 1 January 2020; and
+  - **(b)** provide for the LFC to supply unbundled layer 1 services on all parts of its fibre-to-the-premises access network on and after the specified date; and
 
   - **(c)** provide for the LFC to—
 
     - **(i)** achieve non-discrimination in relation to the supply of relevant services; and
 
-    - **(ii)** design and build the LFC fibre network in a way that enables equivalence in relation to the supply of unbundled layer 1 services to be achieved on and after 1 January 2020; and
+    - **(ii)** design and build the LFC fibre network in a way that enables equivalence in relation to the supply of unbundled layer 1 services to be achieved on and after the specified date; and
 
-    - **(iii)** achieve equivalence in relation to the supply of unbundled layer 1 services on and after 1 January 2020; and
+    - **(iii)** achieve equivalence in relation to the supply of unbundled layer 1 services on and after the specified date; and
 
   - **(d)** provide for the LFC to deal with the UFB partner on arm's-length terms (unless the UFB partner and the LFC are not separate entities); and
 
@@ -38,6 +38,26 @@
 
   - **(b)** specify the price or non-price terms of supply for any telecommunications service.
 
+- **(6)** In this section,—
+
+  **specified date** means,—
+
+  - **(a)** in relation to UFB 1 LFCs, 1 January 2020, unless paragraph (c) applies; and
+
+  - **(b)** in relation to UFB 2 LFCs, 1 January 2026; and
+
+  - **(c)** in relation to UFB 1 LFCs that win contracts for UFB 2,—
+
+    - **(i)** 1 January 2020 for the UFB 1 part of the relevant network; and
+
+    - **(ii)** 1 January 2026 for the UFB 2 part of the relevant network
+
+  **UFB 1** has the same meaning as in paragraph (a) of the definition of UFB initiative in section 156AB.
+
 ## History
 
 - Section 156AD: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156AD(2)﻿(b): amended, on 3 May 2017, by section 15(1) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 156AD(2)﻿(c)﻿(ii): amended, on 3 May 2017, by section 15(1) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 156AD(2)﻿(c)﻿(iii): amended, on 3 May 2017, by section 15(1) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 156AD(6): inserted, on 3 May 2017, by section 15(2) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
