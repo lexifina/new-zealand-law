@@ -14,6 +14,9 @@
 
   - **(b)** the carrying out of any replacement or upgrade of existing works as long as the land will not be injuriously affected as a result of the replacement or upgrade.
 
+- **(4)** Further rights of entry, which concern the use of existing works to deploy and use fibre optic cable for telecommunications purposes, are provided for in the Telecommunications Act 2001 (*see* sections 155ZR to 155ZZH of that Act).
+
 ## History
 
 - Section 23(3): added, on 8 August 2001, by section 10(1) of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 23(4): inserted, on 3 May 2017, by section 19(2) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).

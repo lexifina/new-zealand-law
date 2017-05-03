@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16): section 19
+
 District Court Act 2016 (2016 No 49): section 261
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
