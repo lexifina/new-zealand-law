@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Māori Purposes Act 2017 (2017 No 18):
+Part 2
+
 Te Ture mō Te Reo Māori 2016 (2016 No 17): section 49
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126

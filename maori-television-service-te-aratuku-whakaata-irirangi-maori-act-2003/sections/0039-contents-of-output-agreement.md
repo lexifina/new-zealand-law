@@ -12,21 +12,18 @@
 
   - **(b)** an explanation of the conditions under which the Service will be paid for its outputs; and
 
-  - **(c)** a description of the delivery standards that the board has agreed to meet; and
+  - **(c)** a description of the delivery standards that the board has agreed to meet.
 
-  - **(d)** the amount to be set aside for the operating costs of Te Mātāwai under clauses 11 and 12 of Schedule 1.
+  - **(d)**
 
 - **(3)** The output agreement must include any other relevant information, such as the purpose for which the outputs are required, that may assist the board and the responsible Ministers to interpret and implement the output agreement.
 
 - **(4)** The output agreement must be consistent with the functions of the Service.
 
-- **(5)** The amount specified under subsection (2)﻿(d) must be—
-
-  - **(a)** determined in consultation with the chairperson of Te Mātāwai, on behalf of Te Mātāwai; and
-
-  - **(b)** sufficient to meet the costs of the matters provided for in clauses 11 and 12 of Schedule 1.
+- **(5)**
 
 ## History
 
-- Section 39(2)﻿(d): amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
-- Section 39(5)﻿(a): amended, on 30 March 2017, by section 49 of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 39(2)﻿(c): amended, on 12 May 2017, by section 13(1) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 39(2)﻿(d): repealed, on 12 May 2017, by section 13(2) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 39(5): repealed, on 12 May 2017, by section 13(2) of the Māori Purposes Act 2017 (2017 No 18).
