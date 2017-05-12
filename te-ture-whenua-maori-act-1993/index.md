@@ -8,6 +8,7 @@
 - [Section 2: Interpretation of Act generally](sections/0002-interpretation-of-act-generally.md)
 - [Section 3: Interpretation of Maori terms](sections/0003-interpretation-of-maori-terms.md) *(repealed)*
 - [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 - [Section 5: Act to bind the Crown](sections/0005-act-to-bind-the-crown.md)
 
 ### Part 1: The Maori Land Court
@@ -628,5 +629,6 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)

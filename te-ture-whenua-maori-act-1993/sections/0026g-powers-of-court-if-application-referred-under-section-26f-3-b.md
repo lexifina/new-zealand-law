@@ -12,7 +12,7 @@
 
   - **(d)** request a report from Te Ohu Kai Moana Trustee Limited on any matter the court considers appropriate.
 
-- **(2)** The court may make a determination under subsection (1)﻿(a) if it is satisfied that—
+- **(2)** The court may make a determination under subsection (1A)﻿(a) if it is satisfied that—
 
   - **(a)** the applicant has taken reasonable steps to notify affected parties of the application; and
 

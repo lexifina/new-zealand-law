@@ -64,7 +64,11 @@ In this Act, unless the context otherwise requires,—
 
 **District Land Registrar** means the District Land Registrar of the land registration district under the Land Transfer Act 1952 within which any land to be dealt with or affected is situated
 
-**financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
+**financial statements**,—
+
+- **(a)** in relation to a large Maori incorporation, has the same meaning as in section 6 of the Financial Reporting Act 2013; and
+
+- **(b)** in the case of any other Maori incorporation, means financial statements that at least comply with the minimum requirements prescribed for companies under section 21C of the Tax Administration Act 1994 (regardless of whether the incorporation is exempt from those requirements)
 
 **forestry right** has the same meaning as in section 2 of the Forestry Rights Registration Act 1983
 
@@ -87,6 +91,8 @@ In this Act, unless the context otherwise requires,—
   - **(ii)** Māori freehold land that is on the seaward side of mean high water springs; but
 
 - **(b)** does not include the common marine and coastal area
+
+**large**, in relation to a Maori incorporation, has the meaning set out in section 276A(5)
 
 **lawyer** has the meaning given by section 6 of the Lawyers and Conveyancers Act 2006
 
@@ -115,8 +121,6 @@ In this Act, unless the context otherwise requires,—
 **Minister** means the Minister of Maori Affairs
 
 **Ministry** means Te Puni Kōkiri
-
-**non-GAAP standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
 
 **occupation order** means an order made under section 328
 
@@ -168,8 +172,6 @@ In this Act, unless the context otherwise requires,—
 
 **road** has the same meaning as in section 315 of the Local Government Act 1974
 
-**specified not-for-profit entity** has the same meaning as in section 46 of the Financial Reporting Act 2013
-
 **State Loan Department** means—
 
 - **(a)** Public Trust:
@@ -207,23 +209,24 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *applicable financial reporting standard*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *Chief Justice*: inserted, on 1 March 2017, by section 4 of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 4 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 4 *financial statements*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 *financial statements*: replaced, on 12 May 2017, by section 19(1) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 4 *forestry right*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *General land owned by Maori*: amended, on 1 July 2002, by section 5(3) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *generally accepted accounting practice*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *kaitiaki*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *land*: substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 4 *land* paragraph (b): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 4 *large*: inserted, on 12 May 2017, by section 19(4) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 4 *lawyer*: inserted, on 1 March 2017, by section 4 of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 4 *long-term lease*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *Maori reserve*: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 *Māori Trustee*: substituted, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 4 *non-GAAP standard*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 *non-GAAP standard*: repealed, on 12 May 2017, by section 19(2) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 4 *order*: substituted, on 11 April 2001, by section 3(2) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 4 *order* paragraph (a)﻿(iv): added, on 26 September 2004, by section 5(1) of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).
 - Section 4 *order* paragraph (a)﻿(iv): amended, on 1 January 2005, by section 5(1) of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
 - Section 4 *Registrar*: amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 4 *specified not-for-profit entity*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 *specified not-for-profit entity*: repealed, on 12 May 2017, by section 19(3) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 4 *State Loan Department* paragraph (a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 4 *State Loan Department* paragraph (b): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 4 *State Loan Department* paragraph (c): amended, on 1 July 2009, pursuant to section 30(2)﻿(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).

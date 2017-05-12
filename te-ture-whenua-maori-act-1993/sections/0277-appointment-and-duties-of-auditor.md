@@ -1,10 +1,10 @@
 # Section 277: Appointment and duties of auditor
 
-- **(1)** The shareholders of a Maori incorporation (except the Maori incorporations referred to in subsection (1A)) shall, at each annual general meeting, appoint an auditor or auditors to hold office from the conclusion of that meeting until the conclusion of the next annual general meeting.
+- **(1)** The shareholders of a large Maori incorporation shall, at each annual general meeting, appoint an auditor or auditors to hold office from the conclusion of that meeting until the conclusion of the next annual general meeting.
 
-- **(1A)** This section does not apply to a Maori incorporation that is not a specified not-for-profit entity unless the shareholders of the Maori incorporation resolve by special resolution that the financial statements of the Maori incorporation should be audited or reviewed under this section.
+- **(1A)**
 
-- **(2)** At any annual general meeting a retiring auditor, however appointed, shall be reappointed without any resolution being passed unless—
+- **(2)** At any annual general meeting of a large Maori incorporation a retiring auditor, however appointed, shall be reappointed without any resolution being passed unless—
 
   - **(a)** he or she is not qualified for reappointment; or
 
@@ -14,7 +14,7 @@
 
 - **(3)** Notwithstanding subsection (2), where notice is given of an intended resolution to appoint some person or persons in place of a retiring auditor, and by reason of the death, incapacity, or disqualification of that person or of all those persons, as the case may be, the resolution cannot be proceeded with, the retiring auditor shall not be automatically reappointed.
 
-- **(4)** No person may be appointed as auditor of a Maori incorporation unless that person is a qualified auditor (within the meaning of section 35 of the Financial Reporting Act 2013).
+- **(4)** No person may be appointed as auditor of a large Maori incorporation unless that person is a qualified auditor (within the meaning of section 35 of the Financial Reporting Act 2013).
 
 - **(5)** *See* sections 37 to 39 of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to a Maori incorporation).
 
@@ -24,7 +24,7 @@
 
   - **(b)** in carrying out the audit, comply with all applicable auditing and assurance standards.
 
-- **(6A)** If a Maori incorporation referred to in subsection (1A) has resolved that the financial statements should be reviewed, subsection (6) applies as if the references to an audit were references to a review.
+- **(6A)**
 
 - **(6B)** The auditor's report on the financial statements must—
 
@@ -38,15 +38,18 @@
 
 - **(8)**
 
-- **(9)** The auditor of a Maori incorporation shall be entitled to attend any general meeting of the shareholders, and to receive all notices of and other communications relating to any general meeting that any shareholder is entitled to receive, and to be heard at any general meeting that the auditor attends on any part of the business of the meeting that concerns him or her as an auditor.
+- **(9)** The auditor of a large Maori incorporation shall be entitled to attend any general meeting of the shareholders, and to receive all notices of and other communications relating to any general meeting that any shareholder is entitled to receive, and to be heard at any general meeting that the auditor attends on any part of the business of the meeting that concerns him or her as an auditor.
 
 ## History
 
-- Section 277(1): amended, on 1 July 2002, by section 40(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 277(1A): replaced, on 1 April 2014, by section 121(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 277(1): amended on 12 May 2017, by section 23(1) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 277(1A): repealed, on 12 May 2017, by section 23(2) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 277(2): amended on 12 May 2017, by section 23(3) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 277(4): replaced, on 1 April 2014, by section 121(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 277(4): amended on 12 May 2017, by section 23(4) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 277(5): replaced, on 1 April 2014, by section 121(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 277(6): replaced, on 1 April 2014, by section 121(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 277(6A): inserted, on 1 April 2014, by section 121(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 277(6A): repealed, on 12 May 2017, by section 23(2) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 277(6B): inserted, on 1 April 2014, by section 121(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 277(8): repealed, on 1 April 2014, by section 121(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 277(9): amended on 12 May 2017, by section 23(4) of the Māori Purposes Act 2017 (2017 No 18).
