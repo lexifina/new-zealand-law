@@ -1,3 +1,3 @@
-# Maori Purposes Act 1991: long title
+# Māori Purposes (Wi Pere Trust) Act 1991: long title
 
-An Act to amend the law relating to the Wi Pere Trust
+> Title: repealed, on 12 May 2017, by section 4 of the Māori Purposes Act 2017 (2017 No 18).
