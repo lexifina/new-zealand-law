@@ -470,6 +470,15 @@
 - [Section 230: Taxation in respect of assets and liabilities of relevant subsidiaries](sections/0230-taxation-in-respect-of-assets-and-liabilities-of-relevant-subsidiaries.md)
 - [Section 231: Election by relevant subsidiary to be Maori authority](sections/0231-election-by-relevant-subsidiary-to-be-maori-authority.md)
 
+#### Subpart 6: Te Rūnanga o Te Rarawa to become mandated iwi organisation
+
+> Subpart 6: inserted, on 12 May 2017, by section 15 of the Māori Purposes Act 2017 (2017 No 18).
+
+- [Section 232: Interpretation](sections/0232-interpretation.md)
+- [Section 233: Recognition of new mandated iwi organisation](sections/0233-recognition-of-new-mandated-iwi-organisation.md)
+- [Section 234: Certain effects of recognition of new mandated iwi organisation](sections/0234-certain-effects-of-recognition-of-new-mandated-iwi-organisation.md)
+- [Section 235: Functions of Te Ohu Kai Moana Trustee Limited](sections/0235-functions-of-te-ohu-kai-moana-trustee-limited.md)
+
 ### Schedules
 
 - [Schedule 1: Hapū](schedules/0001-hapu.md)
