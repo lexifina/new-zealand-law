@@ -1,7 +1,7 @@
 # Section 5: New section 4A inserted (Transitional, savings, and related provisions)
 
-After section 4, insert:
+*[repealed]*
 
-## 4A: Transitional, savings, and related provisions
+## History
 
-The transitional, savings, and related provisions set out in Schedule 1AA have effect according to their terms.
+- Section 5: repealed, on 15 May 2017, by section 18(2).

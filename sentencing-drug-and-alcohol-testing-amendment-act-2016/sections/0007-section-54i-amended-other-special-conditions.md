@@ -10,6 +10,8 @@
 
     - **(iii)** consuming alcohol:
 
-- **(2)** After section 54I(4), insert:
+- **(2)**
 
-  - **(4A)** However, subsection (4)﻿(c) does not prevent the court from imposing a drug or alcohol condition, which would mean that the offender may be required, under section 80ZO(2)﻿(b), to submit to continuous monitoring.
+## History
+
+- Section 7(2): repealed, on 15 May 2017, by section 18(2).

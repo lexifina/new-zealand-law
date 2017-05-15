@@ -11,7 +11,7 @@
 *Interpretation*
 
 - [Section 4: Section 4 amended (Interpretation)](sections/0004-section-4-amended-interpretation.md)
-- [Section 5: New section 4A inserted (Transitional, savings, and related provisions)](sections/0005-new-section-4a-inserted-transitional-savings-and-related-provisions.md)
+- [Section 5: New section 4A inserted (Transitional, savings, and related provisions)](sections/0005-new-section-4a-inserted-transitional-savings-and-related-provisions.md) *(repealed)*
 
 *Supervision*
 
@@ -45,9 +45,9 @@
 
 *Offence: post-imprisonment conditions*
 
-- [Section 15: Section 93 amended (Imposition of conditions on release of offender sentenced to imprisonment for short term)](sections/0015-section-93-amended-imposition-of-conditions-on-release-of-offender-sen.md)
+- [Section 15: Section 93 amended (Imposition of conditions on release of offender sentenced to imprisonment for short term)](sections/0015-section-93-amended-imposition-of-conditions-on-release-of-offender-sen.md) *(repealed)*
 - [Section 16: New section 96A inserted (Offences related to post-imprisonment conditions that are drug or alcohol conditions)](sections/0016-new-section-96a-inserted-offences-related-to-post-imprisonment-conditi.md)
-- [Section 17: Consequential amendments and transitional provisions if this Act in force before Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016](sections/0017-consequential-amendments-and-transitional-provisions-if-this-act-in-fo.md)
+- [Section 17: Consequential amendments and transitional provisions if this Act in force before Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016](sections/0017-consequential-amendments-and-transitional-provisions-if-this-act-in-fo.md) *(repealed)*
 - [Section 18: Consequential amendments and transitional provisions if Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 in force before this Act](sections/0018-consequential-amendments-and-transitional-provisions-if-sentencing-ele.md)
 
 ### Schedules
