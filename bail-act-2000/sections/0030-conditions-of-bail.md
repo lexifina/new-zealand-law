@@ -24,6 +24,8 @@
 
   - **(c)** does not commit any offence while on bail.
 
+- **(4A)** However, a Registrar must not impose a drug or alcohol condition under subsection (4) unless the defendant consents to the condition being imposed.
+
 - **(5)** Despite subsection (4), the judicial officer or Registrar must not require as a further condition of the defendant's release the deposit of any sum or the entering into of any obligation in the nature of a bond, guarantee, or surety, whether by the defendant or any other person.
 
 - **(6)** Subsection (5) does not apply if bail is granted by the High Court.
@@ -33,3 +35,4 @@
 - Section 30: replaced, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 - Section 30(2): replaced, on 4 September 2013, by section 18 of the Bail Amendment Act 2013 (2013 No 66).
 - Section 30(2A): inserted, on 4 September 2013, by section 18 of the Bail Amendment Act 2013 (2013 No 66).
+- Section 30(4A): inserted, on 15 May 2017, by section 7 of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).

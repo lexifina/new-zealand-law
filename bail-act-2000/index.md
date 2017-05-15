@@ -7,6 +7,7 @@
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Interpretation](sections/0003-interpretation.md)
+- [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 - [Section 4: Act binds the Crown](sections/0004-act-binds-the-crown.md)
 - [Section 5: Purpose](sections/0005-purpose.md)
 
@@ -63,12 +64,15 @@
 
 > Heading: inserted, on 4 September 2013, by section 19 of the Bail Amendment Act 2013 (2013 No 66).
 
+> Heading: inserted, on 15 May 2017, by section 9 of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
 > Heading: inserted, on 1 July 2013, by section 15 of the Bail Amendment Act 2011 (2011 No 82).
 
 - [Section 27: Bail on adjournment](sections/0027-bail-on-adjournment.md)
 - [Section 28: Warrant for detention of defendant remanded on bail](sections/0028-warrant-for-detention-of-defendant-remanded-on-bail.md)
 - [Section 29: Defendant, if bailable as of right, to be brought before court on request](sections/0029-defendant-if-bailable-as-of-right-to-be-brought-before-court-on-reques.md)
 - [Section 30: Conditions of bail](sections/0030-conditions-of-bail.md)
+- [Section 30AA: Imposition, and effect, of drug or alcohol condition](sections/0030aa-imposition-and-effect-of-drug-or-alcohol-condition.md)
 
 *Electronic monitoring condition*
 
@@ -91,6 +95,14 @@
 - [Section 30Q: Defendant on bail with EM condition not in custody](sections/0030q-defendant-on-bail-with-em-condition-not-in-custody.md)
 - [Section 30R: Bail with EM condition does not affect entitlements under Social Security Act 1964](sections/0030r-bail-with-em-condition-does-not-affect-entitlements-under-social-secur.md)
 - [Section 30S: Subsequent application for bail with EM condition](sections/0030s-subsequent-application-for-bail-with-em-condition.md)
+
+*Testing and monitoring of defendants on bail with drug or alcohol conditions*
+
+- [Section 30T: Defendant on bail (other than Police bail) with drug or alcohol condition may be required to undergo testing or submit to continuous monitoring](sections/0030t-defendant-on-bail-other-than-police-bail-with-drug-or-alcohol-conditio.md)
+- [Section 30U: How notice of requirement to undergo testing or to submit to continuous monitoring may be given](sections/0030u-how-notice-of-requirement-to-undergo-testing-or-to-submit-to-continuou.md)
+- [Section 30V: Where prescribed testing procedure may be carried out](sections/0030v-where-prescribed-testing-procedure-may-be-carried-out.md)
+- [Section 30W: Breach of drug or alcohol condition](sections/0030w-breach-of-drug-or-alcohol-condition.md)
+- [Section 30X: Information obtained from drug and alcohol testing or monitoring](sections/0030x-information-obtained-from-drug-and-alcohol-testing-or-monitoring.md)
 
 *Procedures after defendant granted bail*
 
@@ -180,12 +192,16 @@
 
 ### Part 5: Miscellaneous provisions
 
-- [Section 73: Rules](sections/0073-rules.md)
+- [Section 73: Rules relating to practice and procedure of courts](sections/0073-rules-relating-to-practice-and-procedure-of-courts.md)
+- [Section 73AA: Rules about drug and alcohol testing and monitoring](sections/0073aa-rules-about-drug-and-alcohol-testing-and-monitoring.md)
+- [Section 73AAB: Further provisions concerning rules about drug and alcohol testing and monitoring](sections/0073aab-further-provisions-concerning-rules-about-drug-and-alcohol-testing-and.md)
+- [Section 73AAC: Availability of rules about drug and alcohol testing and monitoring, and status under Legislation Act 2012](sections/0073aac-availability-of-rules-about-drug-and-alcohol-testing-and-monitoring-an.md)
 - [Section 73A: Authentication of documents](sections/0073a-authentication-of-documents.md)
 - [Section 74: Repeal and enactments amended](sections/0074-repeal-and-enactments-amended.md)
 - [Section 75: Savings](sections/0075-savings.md)
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Modifications of Part 3 where appeal is from District Court presided over by Community Magistrate or Community Magistrates to District Court presided over by District Court Judge](schedules/0001-modifications-of-part-3-where-appeal-is-from-district-court-presided-o.md) *(repealed)*
 - [Schedule 2: Amendments to other enactments](schedules/0002-amendments-to-other-enactments.md)
