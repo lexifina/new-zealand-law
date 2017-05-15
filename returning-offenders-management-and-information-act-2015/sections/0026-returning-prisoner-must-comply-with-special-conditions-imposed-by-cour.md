@@ -18,7 +18,9 @@
 
   - **(a)** an electronic monitoring condition, section 15A of the Parole Act applies with all necessary modifications:
 
-  - **(b)** a residential restriction, sections 33 to 36 of the Parole Act apply with all necessary modifications.
+  - **(b)** a residential restriction, sections 33 to 36 of the Parole Act apply with all necessary modifications:
+
+  - **(c)** a drug or alcohol condition, sections 16A to 16E, 71A, 72A, and 74A to 74C, and any rules made under section 74A, of the Parole Act apply with all necessary modifications.
 
 - **(6)** A court must not impose a special condition requiring the returning prisoner to take prescription medicine unless the returning prisoner—
 
@@ -27,3 +29,7 @@
   - **(b)** consents to taking the prescription medication.
 
 - **(7)** A returning prisoner does not breach his or her conditions for the purposes of section 31(1) if he or she withdraws consent to taking prescription medication.
+
+## History
+
+- Section 26(5)﻿(c): inserted, on 15 May 2017, by section 5 of the Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 87).

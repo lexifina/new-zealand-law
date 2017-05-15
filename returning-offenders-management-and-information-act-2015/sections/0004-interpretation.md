@@ -18,6 +18,8 @@
 
   **determination notice** means a notice served under section 19
 
+  **drug or alcohol condition** means a special condition under section 15(3)﻿(ba) of the Parole Act (as that provision is applied with all necessary modifications by sections 26(4), 27, and 34 of this Act)
+
   **identifying particulars** has the same meaning as in section 32(5) of the Policing Act 2008
 
   **overseas jurisdiction**—
@@ -45,3 +47,7 @@
   **standard release condition** means a condition that is set out or referred to in section 25.
 
 - **(2)** In this Act, unless the context otherwise requires, a term that is used but not defined, but that is defined in the Parole Act, has the same meaning as in that Act.
+
+## History
+
+- Section 4(1) *drug or alcohol condition*: inserted, on 15 May 2017, by section 4 of the Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 87).
