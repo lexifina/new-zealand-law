@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016
+
 Senior Courts Act 2016 (2016 No 48): section 183(c)
 
 Returning Offenders (Management and Information) Act 2015 (2015 No 112): section 36

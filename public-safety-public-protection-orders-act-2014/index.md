@@ -171,17 +171,53 @@
 
 #### Subpart 7: Protective supervision
 
+> Heading: inserted, on 15 May 2017, by section 6 of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+> Heading: inserted, on 15 May 2017, by section 6 of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+> Heading: inserted, on 15 May 2017, by section 7 of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+> Heading: inserted, on 15 May 2017, by section 8 of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+> Heading: inserted, on 15 May 2017, by section 9 of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+- [Section 92A: Interpretation](sections/0092a-interpretation.md)
 - [Section 93: Replacement of public protection order with protective supervision order](sections/0093-replacement-of-public-protection-order-with-protective-supervision-ord.md)
 - [Section 94: Requirements may be included in protective supervision order](sections/0094-requirements-may-be-included-in-protective-supervision-order.md)
 - [Section 95: Notification of requirements](sections/0095-notification-of-requirements.md)
+
+*Drug or alcohol requirements*
+
+- [Section 95A: Imposition, and effect, of drug or alcohol requirement](sections/0095a-imposition-and-effect-of-drug-or-alcohol-requirement.md)
+- [Section 95B: Person with drug or alcohol requirement may be directed to undergo testing or submit to continuous monitoring](sections/0095b-person-with-drug-or-alcohol-requirement-may-be-directed-to-undergo-tes.md)
+- [Section 95C: How notice of direction to undergo testing or to submit to continuous monitoring may be given](sections/0095c-how-notice-of-direction-to-undergo-testing-or-to-submit-to-continuous.md)
+- [Section 95D: Where prescribed testing procedure may be carried out](sections/0095d-where-prescribed-testing-procedure-may-be-carried-out.md)
+- [Section 95E: Information obtained from drug and alcohol testing or monitoring](sections/0095e-information-obtained-from-drug-and-alcohol-testing-or-monitoring.md)
+
+*Variation of requirements*
+
 - [Section 96: Court may vary requirements of protective supervision order](sections/0096-court-may-vary-requirements-of-protective-supervision-order.md)
 - [Section 97: Review panel may modify requirements to render them less restrictive](sections/0097-review-panel-may-modify-requirements-to-render-them-less-restrictive.md)
 - [Section 98: Notification of changes](sections/0098-notification-of-changes.md)
+
+*Review of order*
+
 - [Section 99: Application by chief executive for review of protective supervision order](sections/0099-application-by-chief-executive-for-review-of-protective-supervision-or.md)
 - [Section 100: Application for review by person subject to protective supervision order](sections/0100-application-for-review-by-person-subject-to-protective-supervision-ord.md)
 - [Section 101: Review of protective supervision order](sections/0101-review-of-protective-supervision-order.md)
 - [Section 102: Cancellation of protective supervision order](sections/0102-cancellation-of-protective-supervision-order.md)
+
+*Offences*
+
 - [Section 103: Offence to breach protective supervision order](sections/0103-offence-to-breach-protective-supervision-order.md)
+- [Section 103A: Offences related to drug or alcohol requirements](sections/0103a-offences-related-to-drug-or-alcohol-requirements.md)
+- [Section 103B: Offence to refuse authorised person entry to residential address](sections/0103b-offence-to-refuse-authorised-person-entry-to-residential-address.md)
+
+*Rules*
+
+- [Section 103C: Rules about testing and monitoring of persons with drug or alcohol requirements](sections/0103c-rules-about-testing-and-monitoring-of-persons-with-drug-or-alcohol-req.md)
+- [Section 103D: Further provisions concerning rules made under section 103C](sections/0103d-further-provisions-concerning-rules-made-under-section-103c.md)
+- [Section 103E: Availability of rules made under section 103C and status under Legislation Act 2012](sections/0103e-availability-of-rules-made-under-section-103c-and-status-under-legisla.md)
 
 ### Part 2: Procedural, administrative, and miscellaneous matters
 

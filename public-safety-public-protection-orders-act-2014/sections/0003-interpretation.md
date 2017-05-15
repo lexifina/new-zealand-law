@@ -12,6 +12,8 @@ In this Act, unless the context otherwise requires,—
 
 **contract residence** means a residence that is for the time being managed under a residence management contract
 
+**controlled drug** has the same meaning as in section 2(1) of the Misuse of Drugs Act 1975
+
 **corrections officer** has the same meaning as the term officer in section 3(1) of the Corrections Act 2004
 
 **court** means the High Court
@@ -62,9 +64,13 @@ In this Act, unless the context otherwise requires,—
 
 **management plan**, in relation to a resident, means the plan prepared for the resident, under section 42, as varied from time to time under this Act
 
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+
 **mentally disordered** has the same meaning as in the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
 **Minister** means the Minister of the Crown for the time being responsible for the department
+
+**precursor substance** has the same meaning as in section 2(1) of the Misuse of Drugs Act 1975
 
 **prison** has the same meaning as in section 3(1) of the Corrections Act 2004
 
@@ -78,9 +84,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any medicines (within the meaning of section 3 of the Medicines Act 1981), except for medicines prescribed for the resident under that Act:
 
-- **(c)** any controlled drugs and precursor substances (specified or described in Schedule 1, 2, 3, or 4 of the Misuse of Drugs Act 1975), except for medicines prescribed for the resident under the Medicines Act 1981:
+- **(c)** any controlled drugs and precursor substances, except for medicines prescribed for the resident under the Medicines Act 1981:
 
-- **(d)** any psychoactive substance (within the meaning of section 9 of the Psychoactive Substances Act 2013):
+- **(d)** any psychoactive substance:
 
 - **(e)** any alcohol:
 
@@ -107,6 +113,8 @@ In this Act, unless the context otherwise requires,—
 - **(p)** any other article or substance that the resident is not permitted to possess under rules made under section 119
 
 **protective supervision order** means an order made under section 93
+
+**psychoactive substance** has the same meaning as in section 9 of the Psychoactive Substances Act 2013
 
 **public protection order** means an order made under section 13
 
@@ -157,3 +165,12 @@ In this Act, unless the context otherwise requires,—
 - **(b)** who has asked for notice or advice of matters or decisions or directions, and copies of orders and conditions, and has given his or her current address, under section 31 of the Victims' Rights Act 2002
 
 **x-ray search** has the same meaning as in section 92 of the Corrections Act 2004.
+
+## History
+
+- Section 3 *controlled drug*: inserted, on 15 May 2017, by section 4(1) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 3 *medical practitioner*: inserted, on 15 May 2017, by section 4(1) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 3 *precursor substance*: inserted, on 15 May 2017, by section 4(1) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 3 *prohibited item* paragraph (c): replaced, on 15 May 2017, by section 4(2) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 3 *prohibited item* paragraph (d): replaced, on 15 May 2017, by section 4(2) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 3 *psychoactive substance*: inserted, on 15 May 2017, by section 4(1) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
