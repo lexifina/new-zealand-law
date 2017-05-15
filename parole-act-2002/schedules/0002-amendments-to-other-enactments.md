@@ -1,4 +1,4 @@
-# Schedule : Amendments to other enactments
+# Schedule 2: Amendments to other enactments
 
 *Made under s 125*
 

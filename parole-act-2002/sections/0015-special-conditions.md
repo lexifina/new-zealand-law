@@ -20,6 +20,14 @@
 
   - **(b)** conditions requiring the offender to participate in a programme (as defined in section 16) to reduce the risk of further offending by the offender through the rehabilitation and reintegration of the offender:
 
+  - **(ba)** conditions prohibiting the offender from doing 1 or more of the following:
+
+    - **(i)** using (as defined in section 4(1)) a controlled drug:
+
+    - **(ii)** using a psychoactive substance:
+
+    - **(iii)** consuming alcohol:
+
   - **(c)** conditions that the offender not associate with any person, persons, or class of persons:
 
   - **(d)** conditions requiring the offender to take prescription medication:
@@ -51,6 +59,7 @@
 - Section 15(2)﻿(d): inserted, on 12 December 2014, by section 5(1) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 15(3): amended, on 22 December 2016, by section 4(1) of the Parole (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 46).
 - Section 15(3)﻿(ab): inserted, on 1 October 2007, by section 11(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15(3)﻿(ba): inserted, on 15 May 2017, by section 6 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 15(3)﻿(e): added, on 7 July 2004, by section 5 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 15(3)﻿(f): replaced, on 22 December 2016, by section 4(2) of the Parole (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 46).
 - Section 15(3)﻿(g): inserted, on 12 December 2014, by section 5(2) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).

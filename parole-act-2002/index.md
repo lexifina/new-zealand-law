@@ -14,11 +14,16 @@
 
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 - [Section 5: Act binds the Crown](sections/0005-act-binds-the-crown.md)
 
 #### Subpart 2: Release
 
+> Heading: inserted, on 15 May 2017, by section 7 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+
 > Heading: substituted, on 1 October 2007, by section 20(1) of the Parole Amendment Act 2007 (2007 No 28).
+
+> Heading: inserted, on 15 May 2017, by section 10 of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 
 
 *General provisions*
@@ -44,6 +49,14 @@
 - [Section 15: Special conditions](sections/0015-special-conditions.md)
 - [Section 15A: Electronic monitoring](sections/0015a-electronic-monitoring.md)
 - [Section 16: Programmes](sections/0016-programmes.md)
+
+*Drug or alcohol conditions*
+
+- [Section 16A: Imposition, and effect, of drug or alcohol condition](sections/0016a-imposition-and-effect-of-drug-or-alcohol-condition.md)
+- [Section 16B: Offender with drug or alcohol condition may be required to undergo testing or submit to continuous monitoring](sections/0016b-offender-with-drug-or-alcohol-condition-may-be-required-to-undergo-tes.md)
+- [Section 16C: How notice of requirement to undergo testing or to submit to continuous monitoring may be given](sections/0016c-how-notice-of-requirement-to-undergo-testing-or-to-submit-to-continuou.md)
+- [Section 16D: Where prescribed testing procedure may be carried out](sections/0016d-where-prescribed-testing-procedure-may-be-carried-out.md)
+- [Section 16E: Information obtained from drug and alcohol testing or monitoring](sections/0016e-information-obtained-from-drug-and-alcohol-testing-or-monitoring.md)
 
 *Release at statutory release date*
 
@@ -146,7 +159,9 @@
 *Offences*
 
 - [Section 71: Offence to breach conditions](sections/0071-offence-to-breach-conditions.md)
+- [Section 71A: Offences related to drug or alcohol conditions](sections/0071a-offences-related-to-drug-or-alcohol-conditions.md)
 - [Section 72: Offence to refuse entry to residence specified under residential restrictions](sections/0072-offence-to-refuse-entry-to-residence-specified-under-residential-restr.md)
+- [Section 72A: Offence to refuse authorised person entry for certain purposes related to continuous monitoring](sections/0072a-offence-to-refuse-authorised-person-entry-for-certain-purposes-related.md)
 
 *Arrest of offenders*
 
@@ -156,6 +171,12 @@
 *Regulations*
 
 - [Section 74: Regulations](sections/0074-regulations.md)
+
+*Rules*
+
+- [Section 74A: Rules about drug and alcohol testing and monitoring](sections/0074a-rules-about-drug-and-alcohol-testing-and-monitoring.md)
+- [Section 74B: Further provisions concerning rules about drug and alcohol testing and monitoring](sections/0074b-further-provisions-concerning-rules-about-drug-and-alcohol-testing-and.md)
+- [Section 74C: Availability of rules about drug and alcohol testing and monitoring, and status under Legislation Act 2012](sections/0074c-availability-of-rules-about-drug-and-alcohol-testing-and-monitoring-an.md)
 
 #### Subpart 3: Sentence calculation
 
@@ -289,6 +310,7 @@
 *Miscellaneous provisions*
 
 - [Section 107T: Offence to breach extended supervision order](sections/0107t-offence-to-breach-extended-supervision-order.md)
+- [Section 107TA: Offences related to drug or alcohol conditions](sections/0107ta-offences-related-to-drug-or-alcohol-conditions.md)
 - [Section 107U: Rules about court practice and procedure](sections/0107u-rules-about-court-practice-and-procedure.md)
 - [Section 107V: Additional victim notification](sections/0107v-additional-victim-notification.md)
 - [Section 107W: Information about victims not to be disclosed](sections/0107w-information-about-victims-not-to-be-disclosed.md)
@@ -355,4 +377,5 @@
 
 ### Schedules
 
-- [Schedule : Amendments to other enactments](schedules/9999-amendments-to-other-enactments.md)
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
+- [Schedule 2: Amendments to other enactments](schedules/0002-amendments-to-other-enactments.md)
