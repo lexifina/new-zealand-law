@@ -6,7 +6,7 @@
 
   - **(b)** establish, or authorise the establishment of, any special class, clinic, or service, either as a separate unit or in connection with any State primary school, secondary school, technical institute, community college or integrated school, or in connection with any public institution approved for the purpose by him:
 
-  - **(c)** make provision for special educational facilities to be provided by any correspondence school established under section 105:
+  - **(c)**
 
   provided that any special school established under paragraph (a) may be placed under the control of the education board of the district and shall, where so placed, be deemed to be a State primary school, save that it may, on the recommendation of the education board and with the approval of the Minister, be placed under the control of any person or persons appointed by the education board for the purpose instead of a school's board.
 
@@ -18,4 +18,5 @@
 
 - Section 98(1)﻿(b): amended, on 16 August 1976, by section 83(9) of the Private Schools Conditional Integration Act 1975 (1975 No 129).
 - Section 98(1)﻿(b): amended, on 8 November 1974, by section 14(2) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 98(1)﻿(c): repealed, on 19 May 2017, by section 161(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 98(1) proviso: amended, on 18 May 1989, pursuant to section 22(3)﻿(b) of the School Trustees Act 1989 (1989 No 3).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (Update) Amendment Act 2017 (2017 No 20): section 161(1)
+
 Education Legislation Act 2016 (2016 No 72): section 109(1)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
@@ -58,8 +60,6 @@ Education Amendment Act (No 2) 1987 (1987 No 177)
 Constitution Act 1986 (1986 No 114): section 29(2)
 
 Education Amendment Act 1983 (1983 No 57)
-
-Education Amendment Act (No 2) 1982 (1982 No 155)
 
 Education Amendment Act 1981 (1981 No 124)
 

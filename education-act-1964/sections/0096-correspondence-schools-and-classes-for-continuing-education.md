@@ -1,7 +1,7 @@
 # Section 96: Correspondence schools and classes for continuing education
 
-Having regard to the provision of continuing education, the Minister may establish any school or classes to provide instruction by correspondence for that purpose; and any school or class so established shall be controlled in such manner, and shall charge such fees for the instruction provided, as the Minister may determine.
+*[repealed]*
 
 ## History
 
-- Section 96: substituted, on 8 November 1974, by section 19(1) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 96: repealed, on 19 May 2017, by section 161(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
