@@ -1,5 +1,7 @@
 # Section 77: Validation in respect of change of proprietor of integrated school
 
-- **(1)** For the purposes of the Education Act 1989, actions done under that Act or under the Private Schools Conditional Integration Act 1975 before the commencement of this Act are not invalid solely because of a defect or error in the processes relating to a change of proprietor of an integrated school.
+*[repealed]*
 
-- **(2)** In this section, **integrated school** and **proprietor** have the same meanings as in section 2(1) of the Private Schools Conditional Integration Act 1975.
+## History
+
+- Section 77: repealed, on 19 May 2017, by section 161(1) of the Education (Update) Amendment Act 2017 (2017 No 20).

@@ -8,4 +8,4 @@ The following section is inserted after section 112:
 
 - **(2)** A board that is designated under subsection (1) is to be treated, for the purposes of section 98, as if it were the board of a newly established school.
 
-- **(3)** This section overrides section 112(3)(b) and (4)(a).
+- **(3)** This section overrides section 112(3)﻿(b) and (4)﻿(a).

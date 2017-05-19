@@ -9,5 +9,3 @@
     - **(i)** assessment of an impairment:
 
     - **(ii)** assistance with an impairment:
-
-  .

@@ -8,13 +8,9 @@
 
   **domestic student** has the same meaning as in section 2(1)
 
-  .
-
 - **(4)** Section 60 is amended by repealing the definition of **foreign student** and substituting the following definition:
 
   **foreign student** has the same meaning as in section 2(1)
-
-  .
 
 - **(5)** Section 60 is amended by inserting the following definitions in their appropriate alphabetical order:
 
@@ -27,5 +23,3 @@
   - **(b)** an employee of the school on whom a satisfactory Police vet has been conducted within the last 3 years:
 
   - **(c)** a parent of the student
-
-  .

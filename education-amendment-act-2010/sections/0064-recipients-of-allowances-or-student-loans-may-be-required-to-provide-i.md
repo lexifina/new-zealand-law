@@ -18,8 +18,6 @@
 
   - **(b)** does not include a person acting in his or her capacity as an officer of a court
 
-  .
-
 - **(4)** Section 307(5) is amended by omitting person (whether or not a recipient) and substituting recipient or non-recipient.
 
 - **(5)** Section 307 is amended by repealing subsections (6) to (7) and substituting the following subsection:

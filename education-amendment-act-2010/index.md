@@ -92,7 +92,7 @@
 *Validations*
 
 - [Section 76: Validation in respect of Part 20](sections/0076-validation-in-respect-of-part-20.md)
-- [Section 77: Validation in respect of change of proprietor of integrated school](sections/0077-validation-in-respect-of-change-of-proprietor-of-integrated-school.md)
+- [Section 77: Validation in respect of change of proprietor of integrated school](sections/0077-validation-in-respect-of-change-of-proprietor-of-integrated-school.md) *(repealed)*
 
 *Consequential amendments to Privacy Act 1993*
 

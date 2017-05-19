@@ -7,5 +7,3 @@ Section 139AT(2) is amended by repealing paragraph (c) and substituting the foll
   - **(i)** assessment of an impairment:
 
   - **(ii)** assistance with an impairment:
-
-.
