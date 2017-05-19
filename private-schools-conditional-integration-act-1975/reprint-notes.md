@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (Update) Amendment Act 2017 (2017 No 20): section 159
+
 Education Legislation Act 2016 (2016 No 72):
 Part 2 subpart 4
 
