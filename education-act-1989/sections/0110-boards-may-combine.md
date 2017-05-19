@@ -1,20 +1,32 @@
 # Section 110: Boards may combine
 
-- **(1)** Subject to section 111, if satisfied that—
+- **(1)** The Minister may, by notice in the *Gazette*, establish a single board (a **combined board**) to administer a number of schools or institutions, with effect from a date specified in the notice.
 
-  - **(a)** each of the boards concerned has made reasonable efforts to consult the parents of students (other than adult students) enrolled full-time at its school or schools (or institution or institutions) about combining with the other boards; and
+- **(1A)** The Minister may establish a combined board if the restrictions in section 111 are met and the Minister—
 
-  - **(b)** the consultation that has in fact taken place has been adequate in all the circumstances; and
+  - **(a)** is satisfied of the matters in subsection (1B); or
 
-  - **(ba)**
+  - **(b)** has reasonable cause to believe the circumstances in subsection (1C) exist and has consulted—
 
-  - **(c)**
+    - **(i)** the boards concerned; and
 
-  - **(d)**
+    - **(ii)** in the case of a State integrated school, the proprietor of that school.
 
-  - **(e)** the proposed combined board is appropriate in all the circumstances,—
+- **(1B)** For the purposes of subsection (1A)﻿(a), the matters are that—
 
-  the Minister may, by notice in the *Gazette*, establish a single board (called a **combined board**) to administer all the schools or institutions concerned, with effect on a date specified in the notice.
+  - **(a)** each of the boards concerned has made reasonable efforts to consult the parents of students (other than adult students) enrolled full-time at its schools or institutions about combining with the other boards; and
+
+  - **(b)** the consultation that has taken place has been adequate in all the circumstances; and
+
+  - **(c)** the proposed combined board is appropriate in all the circumstances.
+
+- **(1C)** For the purposes of subsection (1A)﻿(b), the circumstances are that the Minister must have reasonable cause to believe that—
+
+  - **(a)** there are serious problems with the governance of 1 or more of the schools or institutions concerned; and
+
+  - **(b)** those problems could be addressed by the combined board.
+
+- **(1D)** When establishing a combined board for 4 or more schools, the Minister may require the combined board to have an alternative constitution.
 
 - **(2)** Subject to subsection (3), this Act shall apply to a combined board as if—
 
@@ -32,9 +44,10 @@
 
 ## History
 
-- Section 110(1): amended, on 17 May 2006, by section 16(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 110(1)﻿(ba): repealed, on 13 June 2013, by section 22 of the Education Amendment Act 2013 (2013 No 34).
-- Section 110(1)﻿(c): repealed, on 19 December 1998, by section 30 of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 110(1)﻿(d): repealed, on 19 December 1998, by section 30 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 110(1): replaced, on 19 May 2017, by section 90 of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 110(1A): inserted, on 19 May 2017, by section 90 of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 110(1B): inserted, on 19 May 2017, by section 90 of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 110(1C): inserted, on 19 May 2017, by section 90 of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 110(1D): inserted, on 19 May 2017, by section 90 of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 110(3)﻿(b): amended, on 17 May 2006, by section 16(2) of the Education Amendment Act 2006 (2006 No 19).
 - Section 110(4): amended, on 17 May 2006, by section 16(2) of the Education Amendment Act 2006 (2006 No 19).

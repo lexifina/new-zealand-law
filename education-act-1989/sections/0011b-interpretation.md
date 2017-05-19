@@ -9,7 +9,7 @@ The meaning may vary as between different schools depending on such matters as�
 
 - **(a)** whether the school is a single sex or co-educational school:
 
-- **(b)** whether the school is an ordinary State school, a Kura Kaupapa Maori, a designated character school, an integrated school, or a special school:
+- **(b)** whether the school is an ordinary State school, a Kura Kaupapa Maori, a designated character school, a State integrated school, or a special school:
 
 - **(c)** whether the school is a primary, intermediate, secondary, composite, or area school
 
@@ -34,3 +34,4 @@ The meaning may vary as between different schools depending on such matters as�
 ## History
 
 - Section 11B: replaced, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
+- Section 11B *reasonably convenient school* paragraph (b): amended, on 19 May 2017, by section 12 of the Education (Update) Amendment Act 2017 (2017 No 20).

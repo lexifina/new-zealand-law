@@ -8,8 +8,6 @@
 
   **correspondence school** means a school for the time being designated under section 152(1) as a correspondence school
 
-  **integrated school** means a school for the time being established as an integrated school under the Private Schools Conditional Integration Act 1975
-
   **intermediate department** means a department established under section 149
 
   **intermediate school** means a school established under section 146 as an intermediate school
@@ -25,6 +23,8 @@
   **Secretary** means the chief executive of the Ministry
 
   **single sex school** means a school maintained wholly or principally for students of one sex; and includes a school declared by notice under section 146A to be a boys' school or a girls' school
+
+  **State integrated school** has the same meaning as in section 2(1)
 
   **State school** means a school that is a primary, composite, or secondary school
 
@@ -57,7 +57,9 @@
 - Section 145: inserted, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
 - Section 145(1) *community education convener*: repealed, on 20 June 1991, by section 11(3) of the Education Amendment Act 1991 (1991 No 43).
 - Section 145(1) *correspondence school*: inserted, on 19 December 1998, by section 33 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 145(1) *integrated school*: repealed, on 19 May 2017, by section 100(2) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 145(1) *Minister*: replaced, on 1 January 1992, by section 2(5) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 145(1) *Ministry*: replaced, on 1 January 1992, by section 2(5) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 145(1) *single sex school*: inserted, on 25 October 2001, by section 40 of the Education Standards Act 2001 (2001 No 88).
+- Section 145(1) *State integrated school*: inserted, on 19 May 2017, by section 100(3) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 145(2)﻿(aa): inserted, on 20 June 1991, by section 9(3) of the Education Amendment Act 1991 (1991 No 43).

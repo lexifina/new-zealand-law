@@ -6,7 +6,7 @@
 
   - **(b)** each of those co-opted trustees holds office until the end of the interim period (unless replaced earlier); and
 
-  - **(c)** section 94C (which limits the co-option and appointment of trustees) does not apply to trustees co-opted for an interim period.
+  - **(c)** section 100 (which limits the co-option and appointment of trustees) does not apply to trustees co-opted for an interim period.
 
 - **(2)** If the notice under section 156A(4) provides that the board of the continuing school is to be an appointed board,—
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 156AB: inserted, on 13 June 2013, by section 30 of the Education Amendment Act 2013 (2013 No 34).
+- Section 156AB(1)﻿(c): amended, on 19 May 2017, by section 117 of the Education (Update) Amendment Act 2017 (2017 No 20).

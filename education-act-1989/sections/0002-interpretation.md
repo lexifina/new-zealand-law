@@ -28,7 +28,7 @@
 
   - **(c)** a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not international students
 
-  **enrolment scheme** means a scheme adopted (and not since abandoned) under section 11H; and includes any amendments to the scheme that have been adopted under section 11M
+  **enrolment scheme** means a scheme adopted (and not since abandoned) under section 11H or developed under section 11IA; and includes any amendments to the scheme that have been adopted under section 11M
 
   **government training establishment** has the same meaning as it has in section 159
 
@@ -37,6 +37,8 @@
   **industry training organisation** has the same meaning as in section 2 of the Industry Training and Apprenticeships Act 1992
 
   **institution** has the same meaning as it has in section 159
+
+  **integration** means the conditions and procedures on and by which a private school may become established as part of the State system of education. and remain part of that system, on a basis that preserves and safeguards the special character of the education that the school provides, and **integrated** has a corresponding meaning
 
   **intermediate school** has the same meaning as in section 145(1)
 
@@ -82,7 +84,7 @@
 
   **registered establishment** has the same meaning as it has in section 159
 
-  **registered school** means a school that is a State school, a partnership school kura hourua, or a school registered under section 35A
+  **registered school** means a school that is a State school, a State integrated school, a partnership school kura hourua, or a school registered under section 35A
 
   **review officer** has the same meaning as it has in section 323
 
@@ -99,6 +101,12 @@
   **special education** means education or help from a special school, special class, special clinic, or special service
 
   **sponsor** means a body approved by the Minister under section 158B to operate a partnership school kura hourua
+
+  **State integrated school** means a school that—
+
+  - **(a)** provides education with a special character; and
+
+  - **(b)** has been established as a State integrated school under section 421
 
   **State school** means a school that is a primary school, a composite school, a secondary school, or a special school
 
@@ -159,6 +167,7 @@
 - Section 2(1) *domestic student*: replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) *domestic student* paragraph (c): amended, on 30 August 2011, by section 4(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) *enrolment scheme*: replaced, on 19 December 1998, by section 2 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 2(1) *enrolment scheme*: amended, on 19 May 2017, by section 5(2) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 2(1) *enrolment scheme*: amended, on 8 July 2000, by section 26(1) of the Education Amendment Act 2000 (2000 No 21).
 - Section 2(1) *exempt student*: repealed, on 30 August 2011, by section 4(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) *foreign student*: repealed, on 30 August 2011, by section 4(1) of the Education Amendment Act 2011 (2011 No 66).
@@ -167,6 +176,7 @@
 - Section 2(1) *industry training organisation*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *industry training organisation*: amended, on 23 April 2014, by section 23 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 - Section 2(1) *institution*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 2(1) *integration*: inserted, on 19 May 2017, by section 5(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 2(1) *intermediate school*: inserted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *international student*: inserted, on 30 August 2011, by section 4(3) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) *lead provider*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
@@ -183,12 +193,14 @@
 - Section 2(1) *provider group*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *registered establishment*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *registered school*: replaced, on 13 June 2013, by section 4(3) of the Education Amendment Act 2013 (2013 No 34).
+- Section 2(1) *registered school*: amended, on 19 May 2017, by section 5(3) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 2(1) *review officer*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *secondary component*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *secondary school*: replaced, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *secondary-tertiary programme*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *serious criminal activity*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *sponsor*: inserted, on 13 June 2013, by section 4(1) of the Education Amendment Act 2013 (2013 No 34).
+- Section 2(1) *State integrated school*: inserted, on 19 May 2017, by section 5(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 2(1) *State school*: amended, on 20 May 2010, by section 4(1) of the Education Amendment Act 2010 (2010 No 25).
 - Section 2(1) *tertiary component*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *tertiary component*: amended, on 23 April 2014, by section 23 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).

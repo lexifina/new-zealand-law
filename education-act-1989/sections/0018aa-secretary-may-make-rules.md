@@ -24,11 +24,12 @@
 
   - **(c)** consult such persons and groups as the Secretary considers appropriate.
 
-- **(3)** If there is any conflict between rules made under this section and the provisions of clause 8 of Schedule 6, the rules override clause 8.
+- **(3)** If there is any conflict between rules made under this section and the provisions of clause 40 of Schedule 6, the rules override clause 40.
 
 - **(4)** Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
 - Section 18AA: inserted, on 19 December 1998, by section 8 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 18AA(3): amended, on 19 May 2017, by section 24 of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 18AA(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

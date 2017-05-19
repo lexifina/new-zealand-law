@@ -1,6 +1,6 @@
 # Section 11J: Information about school's enrolment scheme
 
-- **(1)** When the board of a State school adopts an enrolment scheme, it must give notice of the fact that it has adopted an enrolment scheme, and the notice must include—
+- **(1)** When the board of a State school adopts an enrolment scheme or implements an enrolment scheme developed under section 11IA, it must give notice of the fact that it has adopted an enrolment scheme, and the notice must include—
 
   - **(a)** a general description of the school's home zone; and
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 11J: replaced, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
+- Section 11J(1): amended, on 19 May 2017, by section 15 of the Education (Update) Amendment Act 2017 (2017 No 20).

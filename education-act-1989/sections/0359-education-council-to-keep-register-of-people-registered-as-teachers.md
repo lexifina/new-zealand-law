@@ -8,10 +8,14 @@
 
   - **(a)** an interim suspension under section 402(2); or
 
-  - **(b)** an action by a disciplinary body under section 401, 404, or 412.
+  - **(b)** an action by a disciplinary body under section 401 or 404; or
+
+  - **(c)** an action by the Competence Authority under section 412.
 
 - **(4)** In the case where the register is annotated following an interim suspension, the annotation must be removed or corrected as soon as practicable after the matter is concluded (as specified in section 403(6)).
 
 ## History
 
 - Section 359: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 359(3)﻿(b): replaced, on 19 May 2017, by section 144 of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 359(3)﻿(c): inserted, on 19 May 2017, by section 144 of the Education (Update) Amendment Act 2017 (2017 No 20).

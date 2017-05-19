@@ -4,7 +4,7 @@
 
 - **(1A)** A request under subsection (1) must be made in writing, and at least 24 hours before the start of the tuition.
 
-- **(1B)** This section applies only to students enrolled at a State school that is not an integrated school.
+- **(1B)** This section applies only to students enrolled at a State school that is not a State integrated school.
 
 - **(2)** Unless satisfied that—
 
@@ -32,5 +32,6 @@
 - Section 25A(1): replaced, on 25 October 2001, by section 10(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 25A(1A): inserted, on 25 October 2001, by section 10(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 25A(1B): inserted, on 25 October 2001, by section 10(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 25A(1B): amended, on 19 May 2017, by section 31 of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 25A(2)﻿(a): amended, on 25 October 2001, by section 10(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 25A(3): replaced, on 25 October 2001, by section 10(3) of the Education Standards Act 2001 (2001 No 88).

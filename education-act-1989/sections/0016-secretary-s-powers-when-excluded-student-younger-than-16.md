@@ -4,7 +4,7 @@
 
   - **(a)** if satisfied that it is not inappropriate for the student to return to the school from which the student has been excluded, lift the exclusion; or
 
-  - **(b)** arrange for and, if necessary, direct the board of any other State school (that is not an integrated school) to enrol the student at the other school; or
+  - **(b)** arrange for and, if necessary, direct the board of any other State school (that is not a State integrated school) to enrol the student at the other school; or
 
   - **(ba)** arrange for and, if necessary, direct the sponsor of a partnership school kura hourua to enrol the student at the partnership school kura hourua; or
 
@@ -27,6 +27,7 @@
 ## History
 
 - Section 16: replaced, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 16(1)﻿(b): amended, on 19 May 2017, by section 20(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 16(1)﻿(ba): inserted, on 13 June 2013, by section 7(1) of the Education Amendment Act 2013 (2013 No 34).
 - Section 16(2A): inserted, on 13 June 2013, by section 7(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 16(5): inserted, on 13 June 2013, by section 7(3) of the Education Amendment Act 2013 (2013 No 34).

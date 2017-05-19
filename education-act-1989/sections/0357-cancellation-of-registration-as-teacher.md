@@ -6,7 +6,9 @@
 
   - **(b)** the Education Council is satisfied on reasonable grounds that the registration was effected by mistake or obtained by fraud; or
 
-  - **(c)** the Disciplinary Tribunal has ordered, under section 404(1)﻿(g), that the registration be cancelled.
+  - **(c)** the Disciplinary Tribunal has ordered, under section 404(1)﻿(g), that the registration be cancelled; or
+
+  - **(d)** the Competence Authority has ordered, under section 412(b), that the registration be cancelled.
 
 - **(2)** The Education Council may not cancel a person's registration under subsection (1)﻿(a) or (b) without first—
 
@@ -21,3 +23,5 @@
 ## History
 
 - Section 357: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 357(1)﻿(c): amended, on 19 May 2017, by section 143(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 357(1)﻿(d): inserted, on 19 May 2017, by section 143(2) of the Education (Update) Amendment Act 2017 (2017 No 20).

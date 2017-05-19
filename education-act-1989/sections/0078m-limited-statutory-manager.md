@@ -30,7 +30,7 @@
 
   - **(c)** any conditions specified in the notice apply.
 
-- **(5)** The board must pay the fees and expenses of a limited statutory manager appointed for it.
+- **(5)** The board must pay the fees and expenses of a limited statutory manager appointed for it, unless the Secretary determines otherwise.
 
 - **(6)** The Minister may at any time, by notice in the *Gazette*, amend a notice under subsection (1), and the amendment takes effect on and from the date given in the notice.
 
@@ -40,3 +40,4 @@
 
 - Section 78M: inserted, on 25 October 2001, by section 20 of the Education Standards Act 2001 (2001 No 88).
 - Section 78M(3A): inserted, on 20 May 2010, by section 22 of the Education Amendment Act 2010 (2010 No 25).
+- Section 78M(5): amended, on 19 May 2017, by section 62 of the Education (Update) Amendment Act 2017 (2017 No 20).

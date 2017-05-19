@@ -14,6 +14,8 @@
 
 - **(3)** The Education Council may investigate any matters that relate to teacher competence of its own motion as it sees fit.
 
+- **(3A)** The Education Council may, after any investigation it decides to make, refer to the Competence Authority a complaint or other matter that relates to competence for a decision as to whether the required level of competence has been attained.
+
 - **(4)** A complaint under this section by an employer or former employer must include a description of the competence issues leading to the complaint and the actions (if any) that the employer or former employer has undertaken in relation to them.
 
 - **(5)** If the Education Council considers that a complaint under this section should first have been sent to the teacher's employer, it must refer it to the employer; and, in any other case, it must notify the employer (if the teacher is currently employed by an employer) that—
@@ -31,3 +33,4 @@
 ## History
 
 - Section 410: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 410(3A): inserted, on 19 May 2017, by section 152 of the Education (Update) Amendment Act 2017 (2017 No 20).

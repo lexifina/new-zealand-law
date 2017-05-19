@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (Update) Amendment Act 2017
+
 Education Legislation Act 2016 (2016 No 72):
 Part 1
 
@@ -153,8 +155,6 @@ Employment Services and Income Support (Integrated Administration) Act 1998 (199
 Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90)
 
 Education Amendment Act 1998
-
-Education Amendment Act 1996
 
 Survey Amendment Act 1996 (1996 No 55): section 5
 

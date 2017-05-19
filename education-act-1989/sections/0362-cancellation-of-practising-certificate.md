@@ -8,7 +8,7 @@
 
   - **(c)** the Disciplinary Tribunal has ordered, under section 404(1)﻿(g), that the practising certificate be cancelled; or
 
-  - **(d)** the Education Council has determined, under section 412, that the practising certificate be cancelled.
+  - **(d)** the Competence Authority has ordered, under section 412(b), that the practising certificate be cancelled.
 
 - **(2)** The Education Council may not cancel a person's practising certificate under subsection (1)﻿(a) or (b) without first—
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 362: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 362(1)﻿(d): amended, on 19 May 2017, by section 145 of the Education (Update) Amendment Act 2017 (2017 No 20).

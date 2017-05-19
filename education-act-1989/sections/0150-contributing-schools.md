@@ -1,6 +1,6 @@
 # Section 150: Contributing schools
 
-- **(1)** Subject to section 157, and to section 33 of the Private Schools Conditional Integration Act 1975, the Minister shall from time to time determine which primary schools are to be contributing schools.
+- **(1)** Subject to section 157, and to Part 33, the Minister shall from time to time determine which primary schools are to be contributing schools.
 
 - **(2)** Where the Minister determines that a primary school is to be or cease to be a contributing school, the Minister shall give the board of the primary school written notice of the determination.
 
@@ -21,6 +21,7 @@
 ## History
 
 - Section 150: inserted, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
+- Section 150(1): amended, on 19 May 2017, by section 105 of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 150(1): amended, on 20 June 1991, by section 10(1)﻿(a) of the Education Amendment Act 1991 (1991 No 43).
 - Section 150(2): amended, on 20 June 1991, by section 10(1)﻿(b) of the Education Amendment Act 1991 (1991 No 43).
 - Section 150(6): inserted, on 19 December 1998, by section 36 of the Education Amendment Act (No 2) 1998 (1998 No 118).

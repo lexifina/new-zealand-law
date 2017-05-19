@@ -6,6 +6,8 @@
 
   **authority** means a limited authority to teach granted under Part 31
 
+  **Competence Authority** means the Competence Authority established by rules made under section 388
+
   **Complaints Assessment Committee** means the Complaints Assessment Committee established by rules
 
   **disciplinary body** means either or both of the Complaints Assessment Committee and the Disciplinary Tribunal
@@ -41,3 +43,4 @@
 ## History
 
 - Section 378: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+- Section 378(1) *Competence Authority*: inserted, on 19 May 2017, by section 148 of the Education (Update) Amendment Act 2017 (2017 No 20).

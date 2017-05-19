@@ -1,6 +1,6 @@
 # Schedule 5A: Application of Crown Entities Act 2004 to school boards of trustees
 
-*Made under s 65H*
+*Made under Schedule 6 cl 26*
 
 | *Section* |  | *Brief description* |
 | --- | --- | --- |
@@ -40,4 +40,4 @@
 ## History
 
 - Schedule 5A: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 5A heading: amended, on 20 May 2010, by section 71(1) of the Education Amendment Act 2010 (2010 No 25).
+- Section 5A heading: amended, on 19 May 2017, by section 157 of the Education (Update) Amendment Act 2017 (2017 No 20).

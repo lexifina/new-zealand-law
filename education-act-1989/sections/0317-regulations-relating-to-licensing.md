@@ -8,7 +8,7 @@
 
 - **(2)** Regulations made under subsection (1) may (without limitation) do all or any of the following:
 
-  - **(a)** prescribe minimum standards relating to premises, facilities, programmes of education, practices in relation to children's learning and development, staffing and parental or caregiver participation (including adult:child ratios), health and safety, implementation of the curriculum framework, communication and consultation with parents, the operation or administration of those services, or any of them, to be complied with to ensure the health, comfort, care, education, and safety of children attending licensed early childhood services:
+  - **(a)** prescribe minimum standards relating to premises, facilities, programmes of education, practices in relation to children's learning and development, staffing and parental or caregiver participation (including adult:child ratios), health and safety, practices in relation to behaviour management and limits on the use of physical restraint, implementation of the curriculum framework, communication and consultation with parents, the operation or administration of those services, or any of them, to be complied with to ensure the health, comfort, care, education, and safety of children attending licensed early childhood services:
 
   - **(b)** authorise the Minister, after consultation with those organisations that appear to the Minister to be representative of persons likely to be substantially affected by these regulations, to prescribe criteria to be used by the Secretary to assess compliance with the minimum standards imposed by these regulations:
 
@@ -55,5 +55,6 @@
 ## History
 
 - Section 317: replaced, on 17 May 2006, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 317(2)﻿(a): amended, on 19 May 2017, by section 137 of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 317(2)﻿(j): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 317(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

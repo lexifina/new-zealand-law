@@ -4,7 +4,7 @@
 
   - **(a)** if satisfied that it is appropriate for the student to return to the school from which the student has been excluded, lift the exclusion; or
 
-  - **(b)** arrange for and, if necessary, direct the board of a State school (that is not an integrated school) to enrol the student at the State school; or
+  - **(b)** arrange for and, if necessary, direct the board of a State school (that is not a State integrated school) to enrol the student at the State school; or
 
   - **(c)** arrange for and, if necessary, direct a sponsor of another partnership school kura hourua to enrol the student at the other school; or
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 158R: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+- Section 158R(1)﻿(b): amended, on 19 May 2017, by section 122(1) of the Education (Update) Amendment Act 2017 (2017 No 20).

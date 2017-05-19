@@ -14,7 +14,7 @@
 
   - **(a)** arrange for the student to be enrolled at some other reasonably convenient registered school that the student can attend; or
 
-  - **(b)** direct the board of a State school that is not an integrated school to enrol the student at the school; and, in that case, the board must do so; or
+  - **(b)** direct the board of a State school that is not a State integrated school to enrol the student at the school; and, in that case, the board must do so; or
 
   - **(c)** direct a parent of the student to have the student enrolled at a correspondence school.
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 35Q: inserted, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 35Q(2)﻿(b): amended, on 19 May 2017, by section 36(1) of the Education (Update) Amendment Act 2017 (2017 No 20).

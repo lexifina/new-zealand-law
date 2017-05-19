@@ -20,10 +20,11 @@
 
   - **(b)** the board of a designated character school must consult with those persons and organisations that the board believes have an interest in fostering the aims, purposes, and objectives that constitute the school's different character:
 
-  - **(c)** the board of an integrated school must consult with the school's proprietors.
+  - **(c)** the board of a State integrated school must consult with the school's proprietors.
 
 - **(5)** If the Secretary approves a proposed enrolment scheme for a State school, the school's board must pass a resolution adopting the scheme as soon as practicable.
 
 ## History
 
 - Section 11H: replaced, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
+- Section 11H(4)﻿(c): amended, on 19 May 2017, by section 13 of the Education (Update) Amendment Act 2017 (2017 No 20).

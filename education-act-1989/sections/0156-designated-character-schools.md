@@ -1,46 +1,53 @@
 # Section 156: Designated character schools
 
-- **(1)** Subject to subsection (2), the Minister may, by notice in the *Gazette* when establishing the school, designate a State school as a designated character school.
+- **(1)** When establishing a State school, the Minister may designate the school as a designated character school.
 
-- **(2)** The Minister shall not establish a school as a designated character school unless satisfied that—
+- **(2)** The Minister must do so in accordance with this section and section 156AA.
 
-  - **(a)** the parents of at least 21 people who would, if the school were established, be entitled to free enrolment there, want the school to be established; and
+- **(3)** The Minister may in the Minister’s absolute discretion refuse to establish a designated character school.
 
-  - **(b)** the parents want the school to have a character that is in some specific way or ways different from the character of ordinary State schools; and
+- **(4)** The Minister may not establish a school as a designated character school unless satisfied that, if the school is established,—
 
-  - **(c)** the parents have given the Minister a clear written description and explanation (expressed in the form of aims, purposes, and objectives for the school) of the way or ways; and
+  - **(a)** for a school that will also be designated a Kura Kaupapa Māori under section 155,—
 
-  - **(d)** students at a school with such a character would get an education of a kind that—
+    - **(i)** te reo Māori will be the principal language of instruction at the school; and
 
-    - **(i)** differs significantly from the education they would get at an ordinary State school; and
+    - **(ii)** the school will operate in accordance with Te Aho Matua (as defined in section 155A):
 
-    - **(ii)** is not available at any other State school that children of the parents concerned can conveniently attend; and
+  - **(b)** for any other type of designated character school, the school will have a character that is in some specific way or ways different from the character of ordinary State schools (its **different character**):
 
-  - **(e)** it is desirable for students whose parents want them to do so to get such an education.
+  - **(c)** for any designated character school, it is desirable for students whose parents want them to do so to get such an education:
 
-- **(3)** The Minister may in the Minister's absolute discretion refuse to establish a designated character school.
+  - **(d)** for any designated character school, students at the school will get an education of a kind that differs significantly from the education they would get at an ordinary State school.
 
-- **(4)** The notice establishing a designated character school shall specify the aims, purposes, and objectives that constitute its designated character; and every charter and proposed charter for the school shall be deemed to contain them.
+- **(5)** The Minister may not also designate a designated character school as a Kura Kaupapa Māori unless he or she has first consulted te kaitiaki o Te Aho Matua on the ability of the school to operate in accordance with Te Aho Matua.
 
-- **(5)** The notice shall also specify the constitution of the school's board.
+- **(6)** The board of a designated character school must ensure,—
 
-- **(6)** The Minister may from time to time, after consultation with the board of a designated character school, by notice in the *Gazette* amend—
+  - **(a)** for a Kura Kaupapa Māori, that—
 
-  - **(a)** the aims, purposes, and objectives that constitute the school's designated character; or
+    - **(i)** te reo Māori is the principal language of instruction at the school; and
 
-  - **(b)** the constitution of its board.
+    - **(ii)** the school operates in accordance with Te Aho Matua:
 
-- **(7)** The Secretary must from time to time, by written notice to the designated character school, fix a maximum roll of the school, and—
+  - **(b)** for any other type of designated character school, that—
 
-  - **(a)** the board must ensure that the number of students enrolled at the school is not more than the maximum roll; and
+    - **(i)** the aims, purposes, and objectives of the school’s different character are set out in the school’s strategic plan under Schedule 6; and
 
-  - **(b)** the board may refuse the enrolments of people whose parents do not accept the aims, purposes, and objectives that constitute the school's designated character.
+    - **(ii)** the school operates consistently with its different character.
 
-- **(8)** Except as provided in this section and section 11PB, this Act and the Education Act 1964 shall apply to every designated character school as if it is not a designated character school.
+- **(7)** A designated character school that is a Kura Kaupapa Māori may have other special characteristics that give it a particular character (its **special characteristics**).
+
+- **(8)** The Secretary must from time to time, by written notice to a designated character school, fix a maximum roll of the school, and the board must ensure that the number of students enrolled at the school is not more than the maximum roll.
+
+- **(9)** A board of a designated character school may refuse to enrol students whose parents do not accept,—
+
+  - **(a)** for a Kura Kaupapa Māori, that the school operates in accordance with Te Aho Matua:
+
+  - **(b)** for any other type of designated character school, that the school operates consistently with its different character.
+
+- **(10)** Except as provided in this section and section 11PB, this Act and the Education Act 1964 apply to every designated character school as if it were not a designated character school.
 
 ## History
 
-- Section 156: inserted, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
-- Section 156(7): replaced, on 19 December 1998, by section 6(3)﻿(a) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 156(8): amended, on 8 July 2000, by section 26(5) of the Education Amendment Act 2000 (2000 No 21).
-- Section 156(8): amended, on 19 December 1998, by section 6(3)﻿(b) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 156: replaced, on 19 May 2017, by section 115 of the Education (Update) Amendment Act 2017 (2017 No 20).

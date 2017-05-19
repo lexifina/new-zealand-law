@@ -28,7 +28,7 @@
 
   the second trustee's office becomes vacant.
 
-- **(4)** When the board of an integrated school receives a written notice from the school's proprietors dismissing any trustee appointed by them, the trustee's office becomes vacant.
+- **(4)** When the board of a State integrated school receives a written notice from the school's proprietors dismissing any trustee appointed by them, the trustee's office becomes vacant.
 
 - **(5)** When a trustee elected by students ceases to be enrolled full-time at the school or institution, the trustee's office becomes vacant.
 
@@ -43,4 +43,5 @@
 ## History
 
 - Section 104(1A): inserted, on 10 September 2008, by section 4(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 104(4): amended, on 19 May 2017, by section 88 of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 104(6): amended, on 19 December 1998, by section 28 of the Education Amendment Act (No 2) 1998 (1998 No 118).

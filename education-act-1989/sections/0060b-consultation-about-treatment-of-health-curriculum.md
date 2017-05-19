@@ -6,7 +6,7 @@
 
   **school community** means,—
 
-  - **(a)** in the case of an integrated school, the parents of students enrolled at the school, and the school's proprietors:
+  - **(a)** in the case of a State integrated school, the parents of students enrolled at the school, and the school's proprietors:
 
   - **(b)** in the case of any other State school, the parents of students enrolled at the school:
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 60B: inserted, on 25 October 2001, by section 13(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 60B *school community* paragraph (a): amended, on 19 May 2017, by section 42 of the Education (Update) Amendment Act 2017 (2017 No 20).

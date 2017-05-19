@@ -48,7 +48,7 @@
 
   - **(d)** in relation to a trustee of a combined board that administers special institutions, means those institutions or any of them
 
-  **integrated**, in relation to a school, or a school of a particular class, means for the time being established as an integrated school, or integrated school of that class, under the Private Schools Conditional Integration Act 1975
+  **integrated** has the same meaning as in section 2(1)
 
   **intermediate school** has the same meaning as in section 145(1)
 
@@ -119,6 +119,7 @@
 - Section 92(1) *correspondence school*: replaced, on 1 January 1990, by section 15(3) of the Education Amendment Act 1989 (1989 No 156).
 - Section 92(1) *immediate caregiver* paragraph (a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 92(1) *immediate caregiver* paragraph (b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 92(1) *integrated*: replaced, on 19 May 2017, by section 72(5) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 92(1) *intermediate school*: replaced, on 1 January 1990, by section 15(3) of the Education Amendment Act 1989 (1989 No 156).
 - Section 92(1) *Minister*: replaced, on 1 January 1992, by section 2(4) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 92(1) *Ministry*: inserted, on 1 January 1992, by section 2(4) of the Education Amendment Act (No 4) 1991 (1991 No 136).

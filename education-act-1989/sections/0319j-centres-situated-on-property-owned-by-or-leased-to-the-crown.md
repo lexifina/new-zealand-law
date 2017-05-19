@@ -4,7 +4,7 @@
 
   - **(a)** a lease or tenancy or licence between the Crown and the service provider who operates the centre under section 45 of the Public Works Act 1981; or
 
-  - **(b)** a lease or licence between a board and the service provider under section 70B of the Education Act 1989; or
+  - **(b)** a lease or licence between a board and the service provider under clause 36 of Schedule 6; or
 
   - **(c)** a lease between a third party (to whom a lease has been granted by the Crown) and the service provider; or
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 319J: replaced, on 13 June 2013, by section 34 of the Education Amendment Act 2013 (2013 No 34).
+- Section 319J(1)﻿(b): amended, on 19 May 2017, by section 139 of the Education (Update) Amendment Act 2017 (2017 No 20).

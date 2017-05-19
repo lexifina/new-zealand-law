@@ -4,7 +4,7 @@
 
 - **(2)** Subject to sections 16(1)﻿(b) and 158R(1)﻿(b), the board of a State school may refuse to enrol a student who is for the time being excluded or expelled (whether under section 15 or 17) from another State school or a partnership school kura hourua.
 
-- **(3)** The Secretary may, in the case of a student who has turned 16, direct the board of another State school (that is not an integrated school) to enrol a student at the school if—
+- **(3)** The Secretary may, in the case of a student who has turned 16, direct the board of another State school (that is not a State integrated school) to enrol a student at the school if—
 
   - **(a)** the student has been expelled from a State school under section 17; and
 
@@ -26,6 +26,7 @@
 
 - Sections 17D: inserted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 17D(2): replaced, on 13 June 2013, by section 8(1) of the Education Amendment Act 2013 (2013 No 34).
+- Section 17D(3): amended, on 19 May 2017, by section 23 of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 17D(3)﻿(a): amended, on 13 June 2013, by section 8(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 17D(3A): inserted, on 13 June 2013, by section 8(3) of the Education Amendment Act 2013 (2013 No 34).
 - Section 17D(5): inserted, on 13 June 2013, by section 8(4) of the Education Amendment Act 2013 (2013 No 34).
