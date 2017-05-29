@@ -15,6 +15,8 @@
 
 ### Part 2: Excluding price increases from required CPI indexation of, or related to, social assistance
 
+> Heading: repealed (with effect on 30 May 2016), on 29 May 2017, pursuant to section 24 of the Taxation (Budget Measures: Family Incomes Package) Act 2017 (2017 No 22).
+
 
 *Amendment to Children, Young Persons, and Their Families Act 1989*
 
@@ -26,7 +28,7 @@
 
 *Application of Income Tax Act 2007*
 
-- [Section 8: Application of section MF 7 (Orders in Council)](sections/0008-application-of-section-mf-7-orders-in-council.md)
+- [Section 8: Application of section MF 7 (Orders in Council)](sections/0008-application-of-section-mf-7-orders-in-council.md) *(repealed)*
 
 *Amendment to New Zealand Superannuation and Retirement Income Act 2001*
 
