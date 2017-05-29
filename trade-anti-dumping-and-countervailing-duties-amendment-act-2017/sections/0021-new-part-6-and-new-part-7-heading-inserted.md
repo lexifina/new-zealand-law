@@ -194,7 +194,7 @@ The purpose of a limited review is to investigate, in relation to an anti-dumpin
 
 - **(1)** If the chief executive starts a limited review under section 17M, the chief executive must investigate, in relation to an anti-dumping or a countervailing duty, 1 or more of the matters referred to in section 17L.
 
-- **(2)** However, if the matters in section 17L(1)﻿(c) and (d) are both to be investigated, the chief executive must not start a limited review and must instead start a full review under subpart 1.
+- **(2)** However, if the matters in section 17L(c) and (d) are both to be investigated, the chief executive must not start a limited review and must instead start a full review under subpart 1.
 
 - **(3)** The chief executive must, within 150 days after starting a limited review, give the notified parties written advice of the essential facts and conclusions that are likely to form the basis for a determination to be made by the Minister under section 17O(1).
 
