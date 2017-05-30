@@ -9,6 +9,7 @@
 ### Part 1: Preliminary
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Registrar of Building Societies](sections/0003-registrar-of-building-societies.md)
 - [Section 4: Deputy Registrars of Building Societies](sections/0004-deputy-registrars-of-building-societies.md)
 - [Section 5: Official seal](sections/0005-official-seal.md) *(repealed)*
@@ -254,7 +255,7 @@
 *Annual return*
 
 - [Section 103: Duty to make annual return](sections/0103-duty-to-make-annual-return.md)
-- [Section 104: Annual return to disclose loans or other investments to certain officers or companies](sections/0104-annual-return-to-disclose-loans-or-other-investments-to-certain-office.md)
+- [Section 104: Annual return to disclose loans or other investments to certain officers or companies](sections/0104-annual-return-to-disclose-loans-or-other-investments-to-certain-office.md) *(repealed)*
 - [Section 105: Additional annual return of certain transactions](sections/0105-additional-annual-return-of-certain-transactions.md) *(repealed)*
 - [Section 106: Auditors' report on annual return](sections/0106-auditors-report-on-annual-return.md)
 
@@ -347,6 +348,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Standard rules for meetings](schedules/0001-standard-rules-for-meetings.md) *(repealed)*
 - [Schedule 2: Requirements relating to founders' and directors' shares](schedules/0002-requirements-relating-to-founders-and-directors-shares.md)
 - [Schedule 3: Requirements relating to advertising](schedules/0003-requirements-relating-to-advertising.md) *(repealed)*
