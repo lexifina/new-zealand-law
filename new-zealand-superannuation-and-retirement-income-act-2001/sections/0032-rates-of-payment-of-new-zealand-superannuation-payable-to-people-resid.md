@@ -6,8 +6,7 @@
 
   - **(b)** in the case of a person who has resided in New Zealand for 10 or more years but fewer than 20 years since turning 20 years, an amount calculated using the following formula:
 
-| *a × b*20 |
-| --- |
+> a × b ÷ 20
 
     - **(where—)**
 

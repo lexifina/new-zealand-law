@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12):
+Part 1 subpart 11
+
 Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30): clauses 6, 7(2)
 
 Statutes Amendment Act 2016 (2016 No 104):
