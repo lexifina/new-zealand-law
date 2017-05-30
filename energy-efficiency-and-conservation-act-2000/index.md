@@ -61,7 +61,7 @@
 *Regulations*
 
 - [Section 36: Regulations](sections/0036-regulations.md)
-- [Section 37: Incorporation of material by reference](sections/0037-incorporation-of-material-by-reference.md)
+- [Section 37: Incorporation of material by reference](sections/0037-incorporation-of-material-by-reference.md) *(repealed)*
 - [Section 38: Confidentiality of information](sections/0038-confidentiality-of-information.md)
 - [Section 39: Offence](sections/0039-offence.md)
 
