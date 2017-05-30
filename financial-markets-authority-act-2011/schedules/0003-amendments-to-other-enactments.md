@@ -6,7 +6,7 @@
 
 ### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
 
-Section 130(1)(b): omit Securities Commission and substitute Financial Markets Authority.
+Section 130(1)﻿(b): omit Securities Commission and substitute Financial Markets Authority.
 
 Section 137(4) and (5): repeal and substitute:
 
@@ -18,17 +18,13 @@ Section 140(2): insert after paragraph (d):
 
 - **(da)** the Financial Markets Authority Act 2011:
 
-.
-
 ### Building Societies Act 1965 (1965 No 22)
 
 Section 2(1): insert in its appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
-Section 9C(2)(c): omit Registrar and substitute FMA.
+Section 9C(2)﻿(c): omit Registrar and substitute FMA.
 
 Section 28(2): omit Registrar and substitute FMA.
 
@@ -44,9 +40,9 @@ Section 76(4): repeal and substitute:
 
 Section 76(5): omit Registrar and substitute FMA.
 
-Section 100(7)(a): omit Registrar and substitute FMA.
+Section 100(7)﻿(a): omit Registrar and substitute FMA.
 
-Section 118(3)(c): omit Registrar and substitute FMA.
+Section 118(3)﻿(c): omit Registrar and substitute FMA.
 
 Section 118(5): omit Registrar and substitute FMA.
 
@@ -86,11 +82,9 @@ Section 2(1): insert in their appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
 Section 239L(1): insert the FMA (if the company is a financial markets participant), after liquidation),.
 
-Section 239R(1)(a): insert the FMA (if the company is a financial markets participant), after liquidation),.
+Section 239R(1)﻿(a): insert the FMA (if the company is a financial markets participant), after liquidation),.
 
 Section 239ACJ(2): insert the FMA (if the company is a financial markets participant), after liquidation),.
 
@@ -100,13 +94,9 @@ Section 239ACX(2): insert after paragraph (b):
 
 - **(ba)** the FMA (if the company is a financial markets participant); or
 
-.
-
 Section 239ADO(4): insert after paragraph (d):
 
 - **(da)** the FMA (if the company is a financial markets participant); or
-
-.
 
 Section 239ADP(1): repeal and substitute:
 
@@ -116,21 +106,15 @@ Section 239ADU(2): insert after paragraph (b):
 
 - **(ba)** if the company is a financial markets participant, the FMA; or
 
-.
-
-Section 241(2)(c): insert after subparagraph (v):
+Section 241(2)﻿(c): insert after subparagraph (v):
 
 - **(va)** if the company is a financial markets participant, the FMA; or
 
-.
-
-Section 241(2)(c)(vii): omit in the case of and substitute if the company is.
+Section 241(2)﻿(c)﻿(vii): omit in the case of and substitute if the company is.
 
 Section 250(2): insert after paragraph (e):
 
 - **(ea)** if the company is a financial markets participant, the FMA; or
-
-.
 
 New section 258B: insert after section 258A:
 
@@ -162,7 +146,7 @@ New section 371A: insert after section 371:
 
 - **(5)** Nothing in this section limits the Privacy Act 1993.
 
-Section 373(4)(i): insert or the FMA after Registrar.
+Section 373(4)﻿(i): insert or the FMA after Registrar.
 
 Section 383(3): repeal and substitute:
 
@@ -202,8 +186,6 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
 Section 5(2): omit Securities Commission and substitute FMA.
 
 Heading to section 7: insert *or FMA* after *Registrar*.
@@ -212,7 +194,7 @@ Section 7: insert or the FMA, after Registrar,.
 
 Section 8(3): omit Securities Commission and substitute FMA.
 
-Section 23(1)(a)(i), (2)(e), (3), (4)(b), and (5)(a): insert or the FMA after Registrar in each place where it appears.
+Section 23(1)﻿(a)﻿(i), (2)﻿(e), (3), (4)﻿(b), and (5)﻿(a): insert or the FMA after Registrar in each place where it appears.
 
 Section 23(2): insert nor the FMA after Neither the Registrar.
 
@@ -266,9 +248,9 @@ If the Registrar or the FMA gives a notice to a corporation under section 30, or
 
 Section 34(2): add: or the FMA (as the case may be).
 
-Section 36(2)(b): insert or the FMA (as the case may be) after Registrar.
+Section 36(2)﻿(b): insert or the FMA (as the case may be) after Registrar.
 
-Section 36(2)(c): insert or the FMA (as the case may be) after Registrar.
+Section 36(2)﻿(c): insert or the FMA (as the case may be) after Registrar.
 
 Section 37(2): add or the FMA (as the case may be).
 
@@ -323,15 +305,13 @@ Section 5: insert in its appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
 Section 26: repeal.
 
-Section 59(1)(e): repeal and substitute:
+Section 59(1)﻿(e): repeal and substitute:
 
 - **(e)** has failed to pay a fee as required by this Act or the regulations or a levy as required by section 68 of the Financial Markets Authority Act 2011 or regulations made under that section.
 
-Section 75D(1)(e): repeal and substitute:
+Section 75D(1)﻿(e): repeal and substitute:
 
 - **(e)** the QFE or any partner entity of the QFE has failed to pay a fee as required by this Act or the regulations or a levy as required by section 68 of the Financial Markets Authority Act 2011 or regulations made under that section.
 
@@ -355,15 +335,11 @@ Section 137C: insert after paragraph (b):
 
 - **(ba)** the person has been convicted of an offence against section 51 or 61 of the Financial Markets Authority Act 2011; or
 
-.
-
-Section 137F(1)(a): repeal and substitute:
+Section 137F(1)﻿(a): repeal and substitute:
 
 - **(a)** an investigation is being carried out under the Financial Markets Authority Act 2011 in relation to an act or omission by a person, being an act or omission that constitutes or may constitute a contravention of this Act; or
 
-.
-
-Section 137O(1)(c) and (d): repeal and substitute:
+Section 137O(1)﻿(c) and (d): repeal and substitute:
 
 - **(c)** gives the person or the person's representative an opportunity to make written submissions and to be heard on the matter within that notice period.
 
@@ -385,9 +361,7 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
-Section 4(1)(a)(i): omit exemption granted by the Securities Commission pursuant to section 5 of the Securities Act 1978 and substitute exemption granted by the FMA or the Securities Commission under the Securities Act 1978.
+Section 4(1)﻿(a)﻿(i): omit exemption granted by the Securities Commission pursuant to section 5 of the Securities Act 1978 and substitute exemption granted by the FMA or the Securities Commission under the Securities Act 1978.
 
 Section 4B(1) to (3): omit Securities Commission in each place where it appears and substitute in each case FMA.
 
@@ -445,7 +419,7 @@ Every exemption granted under section 35A (as in force before the commencement o
 
   - **(c)** made available in printed form for purchase on request by members of the public.
 
-- **(4)** A notification in the *Gazette* for the purpose of subsection (3)(b) does not have to include the text of the exemption.
+- **(4)** A notification in the *Gazette* for the purpose of subsection (3)﻿(b) does not have to include the text of the exemption.
 
 - **(5)** The FMA's reasons for granting an exemption under section 35A (including why the exemption is appropriate) must be published together with the exemption.
 
@@ -507,19 +481,17 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 - **(b)** a person whom the Authority considers to have an equivalent professional qualification
 
-.
-
 Section 15E(6): omit Government Actuary and substitute Authority, after receiving advice from an actuary,.
 
 Section 33(1A): omit Government Actuary and substitute Authority, after receiving advice from an actuary,.
 
-Section 43(5)(b): omit Government Actuary and substitute Authority, after receiving advice from an actuary,.
+Section 43(5)﻿(b): omit Government Actuary and substitute Authority, after receiving advice from an actuary,.
 
-Section 52A(5)(b): omit Government Actuary and substitute Authority, after receiving advice from an actuary,.
+Section 52A(5)﻿(b): omit Government Actuary and substitute Authority, after receiving advice from an actuary,.
 
 Section 71R(5): omit Government Actuary and substitute Authority, after receiving advice from an actuary,.
 
-Section 81UA(8)(b): omit Government Actuary and substitute Authority, after receiving advice from an actuary,.
+Section 81UA(8)﻿(b): omit Government Actuary and substitute Authority, after receiving advice from an actuary,.
 
 Section 94(1) to (3): repeal and substitute:
 
@@ -551,11 +523,9 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 - **(b)** a person whom the Commission or the Complaints Division, as the case may be, considers to have an equivalent professional qualification
 
-.
+Section 48(2)﻿(b): omit the Government Actuary and substitute an actuary.
 
-Section 48(2)(b): omit the Government Actuary and substitute an actuary.
-
-Section 70(6)(b): omit the Government Actuary and substitute an actuary.
+Section 70(6)﻿(b): omit the Government Actuary and substitute an actuary.
 
 ### Income Tax Act 2007 (2007 No 97)
 
@@ -565,15 +535,13 @@ Section EY 11(3): omit by the Government Actuary.
 
 Section EY 11(13): omit Government Actuary's decision can object and substitute FMA's decision may appeal against the decision.
 
-Section EZ 29(4)(b): omit the Government Actuary or any other actuary and substitute an actuary.
+Section EZ 29(4)﻿(b): omit the Government Actuary or any other actuary and substitute an actuary.
 
-Section HM 18(1)(c): insert or the FMA after Securities Commission.
+Section HM 18(1)﻿(c): insert or the FMA after Securities Commission.
 
 Section YA 1: insert in its appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
-
-.
 
 Definition of **complying superannuation fund** in section YA 1: omit by the Government Actuary.
 
@@ -583,7 +551,7 @@ Section 16(a) and (c): insert , the Financial Markets Authority, after Registrar
 
 ### Judicature Act 1908 (1908 No 89)
 
-Section 24B(1)(e): omit Securities Commission and substitute Financial Markets Authority,.
+Section 24B(1)﻿(e): omit Securities Commission and substitute Financial Markets Authority,.
 
 ### KiwiSaver Act 2006 (2006 No 40)
 
@@ -593,11 +561,9 @@ Section 4(1): insert in its appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
 Section 30(1): omit Government Actuary and substitute FMA.
 
-Section 30(1)(a): omit he or she and substitute the FMA.
+Section 30(1)﻿(a): omit he or she and substitute the FMA.
 
 Section 30(2): omit Government Actuary and substitute FMA.
 
@@ -611,7 +577,7 @@ Section 101I(7): omit Government Actuary's and substitute FMA's.
 
 Section 134(1): omit Government Actuary in each place where it appears and substitute in each case FMA.
 
-Section 134(1)(a): omit he or she and substitute the FMA.
+Section 134(1)﻿(a): omit he or she and substitute the FMA.
 
 Section 134(2): omit Government Actuary and substitute FMA.
 
@@ -619,9 +585,9 @@ Heading to section 137: omit *Government Actuary* and substitute *FMA*.
 
 Section 137(1): omit Government Actuary in each place where it appears and substitute in each case FMA.
 
-Section 137(1)(a): omit he or she and substitute the FMA.
+Section 137(1)﻿(a): omit he or she and substitute the FMA.
 
-Section 141(2)(a): omit he or she and substitute the FMA.
+Section 141(2)﻿(a): omit he or she and substitute the FMA.
 
 Section 177: add:
 
@@ -713,11 +679,11 @@ Section 190: repeal.
 
 Section 193: repeal.
 
-Section 210(1)(c) and (d): repeal and substitute:
+Section 210(1)﻿(c) and (d): repeal and substitute:
 
 - **(c)** section 43D, 43F, 43G, 43I, or 43K of the Securities Act 1978 (which relate to various restrictions on the allotment of securities).
 
-Section 210(2)(a): omit 38F(9)(b), 38F(13), 44(6)(b), or 44(7) and substitute 43F(2)(b), 43G(3)(b) or (4)(b).
+Section 210(2)﻿(a): omit 38F(9)﻿(b), 38F(13), 44(6)﻿(b), or 44(7) and substitute 43F(2)﻿(b), 43G(3)﻿(b) or (4)﻿(b).
 
 Section 228(t): omit or the Securities Regulations 1983 and substitute or any regulations made under that Act.
 
@@ -737,7 +703,7 @@ Section 22: repeal and substitute:
 
 - **(3)** The Minister may publish, in the *Gazette*, any report that he or she receives under this section.
 
-Section 40A(3)(b): omit Government Actuary and substitute chief executive of the Ministry of Economic Development to the Minister.
+Section 40A(3)﻿(b): omit Government Actuary and substitute chief executive of the Ministry of Economic Development to the Minister.
 
 Section 40H(2): omit the Government Actuary,.
 
@@ -761,8 +727,6 @@ Section 2: insert in its appropriate alphabetical order:
 
 - **(b)** a person whom the Board considers to have an equivalent professional qualification
 
-.
-
 Section 44(4): omit and (in the case of the Minister) taking advice from the Government Actuary,.
 
 ### National Provident Fund Restructuring Amendment Act 1991 (1991 No 114)
@@ -777,8 +741,6 @@ Schedule 1: insert in its appropriate alphabetical order:
 
 Financial Markets Authority
 
-.
-
 Item relating to Securities Commission in Schedule 1: omit.
 
 ### Ombudsmen Act 1975 (1975 No 9)
@@ -786,8 +748,6 @@ Item relating to Securities Commission in Schedule 1: omit.
 Part 2 of Schedule 1: insert in its appropriate alphabetical order:
 
 Financial Markets Authority
-
-.
 
 Item relating to Securities Commission in Part 2 of Schedule 1: omit.
 
@@ -806,8 +766,6 @@ Schedule 4: insert after the item relating to the Employment Relations Authority
 
 The members and associate members of the Financial Markets Authority
 
-.
-
 Item relating to Securities Commission in Schedule 4: omit.
 
 ### Reserve Bank of New Zealand Act 1989 (1989 No 157)
@@ -816,9 +774,7 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
-Section 81A(1)(a)(i): omit Securities Commission and substitute FMA.
+Section 81A(1)﻿(a)﻿(i): omit Securities Commission and substitute FMA.
 
 Section 156L: repeal and substitute:
 
@@ -832,9 +788,9 @@ For the purposes of this Part, the FMA may exercise its powers under subpart 1 o
 
 Definition of **Commission** in section 156M(1): repeal.
 
-Section 157E(1)(a): omit Securities Commission and substitute FMA.
+Section 157E(1)﻿(a): omit Securities Commission and substitute FMA.
 
-Section 157ZO(2)(e): omit Securities Commission and substitute FMA.
+Section 157ZO(2)﻿(e): omit Securities Commission and substitute FMA.
 
 ### Securities Markets Act 1988 (1988 No 234)
 
@@ -844,8 +800,6 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
 Section 36ZO(4): repeal and substitute:
 
 - **(4)** The direction is subject to appeal only in accordance with section 47A.
@@ -854,9 +808,7 @@ Section 36ZT(b): repeal and substitute:
 
 - **(b)** must, after the direction is given, give each of those persons or the person's representative an opportunity to make written submissions and to be heard on the matter; and
 
-.
-
-Section 42F(1)(d) to (f): repeal and substitute:
+Section 42F(1)﻿(d) to (f): repeal and substitute:
 
 - **(d)** gives each person to whom notice of the order must be given or the person's representative an opportunity to make written submissions and to be heard on the matter within that notice period.
 
@@ -887,8 +839,6 @@ Definition of **Government Actuary** in section 2(1): repeal.
 Section 2(1): insert in its appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
-
-.
 
 Section 6(1): omit Government Actuary shall and substitute FMA must.
 
@@ -950,8 +900,6 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
 Sections 15A and 15B: repeal and substitute:
 
 ## 15A: Sharing of information and documents with FMA
@@ -982,13 +930,11 @@ Sections 15A and 15B: repeal and substitute:
 
 - **(4)** Nothing in this section limits the Privacy Act 1993.
 
-Section 31C(1)(a): repeal and substitute:
+Section 31C(1)﻿(a): repeal and substitute:
 
 - **(a)** this Act, the Financial Markets Authority Act 2011, or any of the Acts listed in Schedule 1 of that Act:
 
-.
-
-Section 31C(1)(b): omit other Act and substitute enactments other than those referred to in paragraph (a).
+Section 31C(1)﻿(b): omit other Act and substitute enactments other than those referred to in paragraph (a).
 
 Section 31C(4): omit section 69N of the Securities Act 1978 and substitute section 44 of the Financial Markets Authority Act 2011.
 
@@ -996,17 +942,13 @@ Section 31E(b): repeal and substitute:
 
 - **(b)** for the purposes of this Act, the Financial Markets Authority Act 2011, or any of the Acts listed in Schedule 1 of that Act; or
 
-.
-
 ### Tax Administration Act 1994 (1994 No 166)
 
 Section 3(1): insert in its appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
-Section 81(4)(r): repeal and substitute:
+Section 81(4)﻿(r): repeal and substitute:
 
 - **(r)** communicating to the FMA the following information, provided that the Commissioner considers it not undesirable to disclose the information and the information is reasonably necessary to enable the FMA to perform its duties or functions or exercise its powers:
 
@@ -1016,8 +958,6 @@ Section 81(4)(r): repeal and substitute:
 
   - **(iii)** information arising from the performance of the Commissioner's duties or functions, or the exercise of the Commissioner's powers, in relation to the KiwiSaver Act 2006 or a provision of an Inland Revenue Act that is relevant to the KiwiSaver Act 2006:
 
-.
-
 Sections 85GB and 85GC: repeal.
 
 ### Unit Trusts Act 1960 (1960 No 99)
@@ -1026,15 +966,13 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
 Section 4(2): omit Minister and substitute FMA.
 
 Section 4(5): omit Registrar of Companies and substitute FMA.
 
 Section 19(1): omit Minister and substitute FMA.
 
-Section 21(1)(a): repeal.
+Section 21(1)﻿(a): repeal.
 
 Section 21(2): omit report of every such inspector who is appointed by the Minister shall be made to the Minister; and the.
 
@@ -1062,7 +1000,7 @@ Definition of *dealer* in regulation 2(1): revoke and substitute:
 
 **dealer**—
 
-- **(a)** means a person who is authorised under section 38(1)(a) of the Act, or approved under section 38(1)(b) of the Act, to carry on the business of dealing in futures contracts; but
+- **(a)** means a person who is authorised under section 38(1)﻿(a) of the Act, or approved under section 38(1)﻿(b) of the Act, to carry on the business of dealing in futures contracts; but
 
 - **(b)** does not include—
 
@@ -1070,17 +1008,15 @@ Definition of *dealer* in regulation 2(1): revoke and substitute:
 
   - **(ii)** a recognised clearing house
 
-.
-
-Regulation 21(6)(c): omit Chairman of the Securities Commission and substitute chairperson of the board of the FMA.
+Regulation 21(6)﻿(c): omit Chairman of the Securities Commission and substitute chairperson of the board of the FMA.
 
 Form 5 of the Schedule: omit Securities Commission and substitute Financial Markets Authority.
 
 ### Government Superannuation Fund (Ceasing Contributions) Regulations 1995 (SR 1995/172)
 
-Regulation 36(4)(a): omit Government Actuary and substitute the Authority.
+Regulation 36(4)﻿(a): omit Government Actuary and substitute the Authority.
 
-Regulation 38(4)(a): omit Government Actuary and substitute the Authority.
+Regulation 38(4)﻿(a): omit Government Actuary and substitute the Authority.
 
 ### Government Superannuation Fund Regulations 1995 (SR 1995/173)
 
@@ -1102,9 +1038,9 @@ Regulation 15: revoke and substitute:
 
 ## 15: Exercise of FMA's powers under Securities Act 1978
 
-- **(1)** If the FMA makes an order under section 44B(2)(a) or (b) of the Act, the Registrar must, upon receiving a copy of that order, place the order on the register of documents maintained under regulation 8.
+- **(1)** If the FMA makes an order under section 44B(2)﻿(a) or (b) of the Act, the Registrar must, upon receiving a copy of that order, place the order on the register of documents maintained under regulation 8.
 
-- **(2)** If the FMA makes an order under section 44B(2)(c) of the Act that the broker cease to act as a broker in respect of all contributory mortgages previously allotted, the Registrar must, upon receiving a copy of that order, place the order on the register of documents maintained under regulation 8, and the registration of the broker named in the order is cancelled for the period specified in the order.
+- **(2)** If the FMA makes an order under section 44B(2)﻿(c) of the Act that the broker cease to act as a broker in respect of all contributory mortgages previously allotted, the Registrar must, upon receiving a copy of that order, place the order on the register of documents maintained under regulation 8, and the registration of the broker named in the order is cancelled for the period specified in the order.
 
 - **(3)** If a broker fails to comply with the requirements of regulation 12 or 14, the Registrar may notify the FMA of the failure.
 
@@ -1114,9 +1050,9 @@ Heading to regulation 3: omit *Commission* and substitute *Financial Markets Aut
 
 Regulation 3(1): omit Commission in each place where it appears and substitute in each case FMA.
 
-Regulation 3(2)(a): omit section 5(5) and substitute section 70B.
+Regulation 3(2)﻿(a): omit section 5(5) and substitute section 70B.
 
-Regulation 3(2)(c) and (d): revoke.
+Regulation 3(2)﻿(c) and (d): revoke.
 
 Regulation 4: revoke and substitute:
 
@@ -1142,7 +1078,7 @@ Regulation 4: revoke and substitute:
 
   - **(a)** an application by A for an exemption under section 36E of the Act:
 
-  - **(b)** an application by A for an exemption under section 37C(1)(c) of the Act.
+  - **(b)** an application by A for an exemption under section 37C(1)﻿(c) of the Act.
 
 - **(2)** A person must pay the fees set out in regulation 6 and the costs set out in regulations 7 and 8 for the following matters:
 
@@ -1186,13 +1122,9 @@ Definition of *Registrar* in regulation 4(1): revoke and substitute:
 
 **Registrar** has the same meaning as in section 2(1) of the Act
 
-.
-
 Regulation 4(1): insert in its appropriate alphabetical order:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
-
-.
 
 Regulation 14(2): omit section 5(5) of the Act and substitute section 70B of the Act.
 
@@ -1200,12 +1132,10 @@ Regulation 14(2): omit section 5(5) of the Act and substitute section 70B of the
 
 Regulation 31: insert after paragraph (a):
 
-- **(ab)** in respect of a document, information, or other matter required to be made publicly available under section 54C of the Act that is an advertisement only by reason of section 2A(2)(c) of the Act:
-
-.
+- **(ab)** in respect of a document, information, or other matter required to be made publicly available under section 54C of the Act that is an advertisement only by reason of section 2A(2)﻿(c) of the Act:
 
 ### Takeovers (Fees) Regulations 2001 (SR 2001/160)
 
-Regulation 4(1)(b)(ii): omit or of the Securities Commission.
+Regulation 4(1)﻿(b)﻿(ii): omit or of the Securities Commission.
 
-Regulation 5(1)(b)(ii): omit or of the Securities Commission.
+Regulation 5(1)﻿(b)﻿(ii): omit or of the Securities Commission.

@@ -6,4 +6,4 @@
 
 - **(3)** To avoid doubt, if a person ceased to be a financial markets participant before the commencement of this section, the person must still be treated as being a person who has been a financial markets participant as referred to in section 34.
 
-- **(4)** The FMA may exercise the power to take over specified proceedings under section 34(1)(b) regardless of whether those proceedings were commenced before or after the commencement of this section.
+- **(4)** The FMA may exercise the power to take over specified proceedings under section 34(1)﻿(b) regardless of whether those proceedings were commenced before or after the commencement of this section.

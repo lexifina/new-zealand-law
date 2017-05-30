@@ -6,9 +6,9 @@
 
   - **(b)** an undertaking to pay to the FMA an amount in lieu of a pecuniary penalty.
 
-- **(2)** The FMA must ensure that each amount paid under subsection (1)(b) is paid into a Crown Bank Account (after deducting the FMA's actual costs incurred in connection with the matter).
+- **(2)** The FMA must ensure that each amount paid under subsection (1)﻿(b) is paid into a Crown Bank Account (after deducting the FMA's actual costs incurred in connection with the matter).
 
-- **(3)** If an undertaking referred to in subsection (1)(b) is given, the FMA must give notice of that undertaking on its Internet site (whether or not it gives notification of other undertakings given in relation to the same matter).
+- **(3)** If an undertaking referred to in subsection (1)﻿(b) is given, the FMA must give notice of that undertaking on its Internet site (whether or not it gives notification of other undertakings given in relation to the same matter).
 
 - **(4)** The notice under subsection (3) must include—
 

@@ -2,13 +2,13 @@
 
 - **(1)** The FMA may, with the leave of the High Court,—
 
-  - **(a)** commence proceedings under section 34(1)(a) if person A objects under section 35(1)(c)(ii); or
+  - **(a)** commence proceedings under section 34(1)﻿(a) if person A objects under section 35(1)﻿(c)﻿(ii); or
 
-  - **(b)** take over proceedings under section 34(1)(b) if proceedings have been commenced by person A.
+  - **(b)** take over proceedings under section 34(1)﻿(b) if proceedings have been commenced by person A.
 
 - **(2)** The High Court must give leave if it is satisfied that it is in the public interest for—
 
-  - **(a)** the FMA to exercise a power under section 34(1)(a) or (b) (as the case may be); and
+  - **(a)** the FMA to exercise a power under section 34(1)﻿(a) or (b) (as the case may be); and
 
   - **(b)** the FMA, rather than person A, to control the conduct of the proceedings.
 

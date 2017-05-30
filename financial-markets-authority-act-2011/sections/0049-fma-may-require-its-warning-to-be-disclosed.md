@@ -58,9 +58,9 @@
 
 ## History
 
-- Section 49(1)(b): replaced, on 1 April 2014, by section 70(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 49(1)(c): amended, on 1 December 2014, by section 70(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 49(7)(a)(ii): amended, on 1 December 2014, by section 70(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 49(7)(b): replaced, on 1 April 2014, by section 70(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 49(7)(c): amended, on 1 December 2014, by section 70(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 49(7)(d): replaced, on 1 April 2014, by section 70(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(1)﻿(b): replaced, on 1 April 2014, by section 70(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(1)﻿(c): amended, on 1 December 2014, by section 70(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(7)﻿(a)﻿(ii): amended, on 1 December 2014, by section 70(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(7)﻿(b): replaced, on 1 April 2014, by section 70(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(7)﻿(c): amended, on 1 December 2014, by section 70(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(7)﻿(d): replaced, on 1 April 2014, by section 70(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

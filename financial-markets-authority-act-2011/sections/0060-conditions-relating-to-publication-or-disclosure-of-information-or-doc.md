@@ -1,6 +1,6 @@
 # Section 60: Conditions relating to publication or disclosure of information or documents
 
-- **(1)** The FMA may, by written notice to a person to whom any information or document is published or disclosed under section 59(3)(c), (f), or (g), impose any conditions in relation to the publication, disclosure, or use of the information or document by the person.
+- **(1)** The FMA may, by written notice to a person to whom any information or document is published or disclosed under section 59(3)﻿(c), (f), or (g), impose any conditions in relation to the publication, disclosure, or use of the information or document by the person.
 
 - **(2)** The FMA must, in considering what conditions to impose, have regard to whether conditions are necessary or desirable in order to protect the privacy of any individual.
 

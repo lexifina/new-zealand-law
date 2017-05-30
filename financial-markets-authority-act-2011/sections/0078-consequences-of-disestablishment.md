@@ -20,7 +20,7 @@
 
   - **(d)** the completion of a matter or thing that would, but for this section, have been completed by the Government Actuary may be completed by the chief executive of the department.
 
-- **(3)** The transfer of information from the Government Actuary to the FMA under subsection (1)(a), or from the Government Actuary to the department under subsection (2)(a), does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(3)** The transfer of information from the Government Actuary to the FMA under subsection (1)﻿(a), or from the Government Actuary to the department under subsection (2)﻿(a), does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
 
 - **(4)** The disestablishment of the office of the Government Actuary does not, by itself, affect any of the following matters:
 

@@ -12,7 +12,7 @@
 
 - **(2)** The FMA may also exercise its powers under subsection (1) for the purposes of complying with the request of an overseas regulator under section 31 or otherwise co-operating with an overseas regulator.
 
-- **(3)** Information supplied in response to a notice under subsection (1)(a) must be—
+- **(3)** Information supplied in response to a notice under subsection (1)﻿(a) must be—
 
   - **(a)** given in writing; and
 

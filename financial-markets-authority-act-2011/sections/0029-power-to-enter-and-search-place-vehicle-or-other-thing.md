@@ -31,11 +31,11 @@
 ## History
 
 - Section 29(1): amended, on 1 April 2014, by section 65(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 29(1)(a): amended, on 1 April 2014, by section 65(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 29(3): amended, on 1 October 2012, by section 245(3)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 29(3): amended, on 1 October 2012, by section 245(3)(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 29(3)(a): amended, on 1 April 2014, by section 65(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 29(3)(b): amended, on 1 October 2012, by section 245(4) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 29(1)﻿(a): amended, on 1 April 2014, by section 65(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 29(3): amended, on 1 October 2012, by section 245(3)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 29(3): amended, on 1 October 2012, by section 245(3)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 29(3)﻿(a): amended, on 1 April 2014, by section 65(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 29(3)﻿(b): amended, on 1 October 2012, by section 245(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 29(4): amended, on 1 October 2012, by section 245(5) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 29(4) *evidential material*: repealed, on 1 October 2012, by section 245(6) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 29(4) *thing*: repealed, on 1 October 2012, by section 245(6) of the Search and Surveillance Act 2012 (2012 No 24).

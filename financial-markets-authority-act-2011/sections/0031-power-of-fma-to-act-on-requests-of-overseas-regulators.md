@@ -4,7 +4,7 @@
 
 - **(2)** The FMA may obtain information, documents, or evidence that, in the FMA's opinion, is likely to assist the FMA in complying with that request by—
 
-  - **(a)** exercising its powers under section 25 or authorising a person under section 52 to exercise powers under section 25(1)(a) to (c); or
+  - **(a)** exercising its powers under section 25 or authorising a person under section 52 to exercise powers under section 25(1)﻿(a) to (c); or
 
   - **(b)** exercising its powers to receive evidence.
 

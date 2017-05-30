@@ -32,7 +32,7 @@
 
     - **(ii)** overseas regulators (including under section 30 or 31).
 
-- **(2)** Subsection (1)(b) and (c) do not limit the functions, powers, and duties conferred or imposed on any other person in respect of financial markets legislation.
+- **(2)** Subsection (1)﻿(b) and (c) do not limit the functions, powers, and duties conferred or imposed on any other person in respect of financial markets legislation.
 
 - **(3)** The fact that some other person has functions, powers, and duties in respect of financial markets legislation does not limit or restrict the FMA's functions, powers, and duties in respect of that legislation.
 
@@ -44,5 +44,5 @@
 
 ## History
 
-- Section 9(1)(a)(v): inserted, on 1 April 2014, by section 64(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 9(1)(c): amended, on 1 April 2014, by section 64(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 9(1)﻿(a)﻿(v): inserted, on 1 April 2014, by section 64(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 9(1)﻿(c): amended, on 1 April 2014, by section 64(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

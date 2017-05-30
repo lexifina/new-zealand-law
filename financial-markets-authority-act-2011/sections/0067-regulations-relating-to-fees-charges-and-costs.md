@@ -10,7 +10,7 @@
 
   - **(b)** prescribing the amounts of those fees and charges or the manner in which those fees and charges are to be calculated:
 
-  - **(c)** authorising the FMA to require payment of any costs incurred by the FMA in connection with an application or a request referred to in paragraph (a)(ii).
+  - **(c)** authorising the FMA to require payment of any costs incurred by the FMA in connection with an application or a request referred to in paragraph (a)﻿(ii).
 
 - **(2)** Any Order in Council made under subsection (1) may authorise the FMA to refund or waive, in whole or in part and on any conditions as may be prescribed, payment of any fee, charge, or cost payable in relation to any person or class of persons.
 

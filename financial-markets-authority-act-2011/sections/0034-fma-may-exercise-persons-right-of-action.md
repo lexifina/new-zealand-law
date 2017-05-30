@@ -38,6 +38,6 @@
 
 ## History
 
-- Section 34(2)(b): amended, on 1 April 2014, by section 66(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 34(3)(c): replaced, on 1 December 2014, by section 66(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 34(2)﻿(b): amended, on 1 April 2014, by section 66(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 34(3)﻿(c): replaced, on 1 December 2014, by section 66(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 34(4): repealed, on 1 December 2014, by section 66(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

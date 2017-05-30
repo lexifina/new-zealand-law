@@ -44,7 +44,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** a director or senior manager of a person referred to in paragraph (a) or (b) (within the meaning of those terms in section 4 of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 but applied even if the person referred to in those paragraphs is not a financial service provider); or
 
-  - **(iii)** a person who was previously a person referred to in any of paragraphs (a), (b), or (c)(i) or (ii), in respect of any action, event, or circumstance while the person was such a person; but
+  - **(iii)** a person who was previously a person referred to in any of paragraphs (a), (b), or (c)﻿(i) or (ii), in respect of any action, event, or circumstance while the person was such a person; but
 
 - **(d)** does not include any class or classes of persons declared by the Governor-General by Order in Council not to be financial markets participants
 
@@ -56,7 +56,7 @@ In this Act, unless the context otherwise requires,—
 
 **involved in a contravention** has the same meaning as in section 533 of the Financial Markets Conduct Act 2013
 
-**issuer** has the same meaning as in section 11(1)(b) of the Financial Markets Conduct Act 2013
+**issuer** has the same meaning as in section 11(1)﻿(b) of the Financial Markets Conduct Act 2013
 
 **law enforcement or regulatory agency** means any of the following:
 
@@ -101,12 +101,12 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *dealing*: inserted, on 1 December 2014, by section 63(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *dealings in securities*: repealed, on 1 December 2014, by section 63(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *financial markets participant* paragraph (a): amended, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
-- Section 4 *financial markets participant* paragraph (b)(i): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 *financial markets participant* paragraph (b)(ii): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 *financial markets participant* paragraph (b)(iii): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 *financial markets participant* paragraph (b)(iiia): inserted, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4 *financial markets participant* paragraph (b)(iv): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 4 *financial markets participant* paragraph (c)(i): replaced, on 1 December 2014, by section 63(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *financial markets participant* paragraph (b)﻿(i): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *financial markets participant* paragraph (b)﻿(ii): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *financial markets participant* paragraph (b)﻿(iii): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *financial markets participant* paragraph (b)﻿(iiia): inserted, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *financial markets participant* paragraph (b)﻿(iv): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 *financial markets participant* paragraph (c)﻿(i): replaced, on 1 December 2014, by section 63(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *financial products*: inserted, on 1 December 2014, by section 63(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *involved in a contravention*: inserted, on 1 December 2014, by section 63(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *issuer*: inserted, on 1 December 2014, by section 63(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

@@ -10,7 +10,7 @@
 
   - **(d)** directing that any amount ordered to be paid by a defendant in the proceedings must be applied first to pay, in whole or in part, the FMA's actual costs in commencing or taking over the proceedings under this subpart and in conducting those proceedings:
 
-  - **(e)** subject to paragraph (d), directing that any amount ordered to be paid by a defendant in the proceedings must be paid, in whole or part, to any persons referred to in section 34(3)(b) or (c) instead of to person A.
+  - **(e)** subject to paragraph (d), directing that any amount ordered to be paid by a defendant in the proceedings must be paid, in whole or part, to any persons referred to in section 34(3)﻿(b) or (c) instead of to person A.
 
 - **(2)** If the FMA proposes to exercise a power under this subpart, the High Court may grant interim relief on the application of the FMA, whether or not the FMA has given the required notice, obtained leave, or satisfied any other requirements for its exercise of a power under this subpart.
 

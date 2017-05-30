@@ -24,4 +24,4 @@ In this subpart, unless the context otherwise requires,—
 
 - **(a)** immediately before the commencement date, is employed by the Commission; and
 
-- **(b)** is transferred to the FMA under section 72(1)(f).
+- **(b)** is transferred to the FMA under section 72(1)﻿(f).
