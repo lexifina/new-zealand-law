@@ -4,9 +4,9 @@
 
   - **(a)** at a general meeting of which notice, specifying the intention to propose that resolution, has been duly given in accordance with the rules of the society or branch; and
 
-  - **(b)** by not less than 75% of those members of the society for the time being entitled under the society's rules to vote who vote either in person or by proxy at the meeting or, in the case of a meeting of delegates appointed by members, by not less than 75% of the votes of the delegates who vote at the meeting.
+  - **(b)** by not less than 75% of those members of the society for the time being entitled under the society's rules to vote who vote on the matter or, in the case of a meeting of delegates appointed by members, by not less than 75% of the votes of the delegates who vote on the matter.
 
-- **(2)** Notwithstanding anything to the contrary in the rules of a registered society, at any general meeting referred to in this section other than a meeting of delegates, proxy voting shall be permitted on any resolution which, if passed as mentioned in subsection (1) would be a special resolution, and the procedure adopted by a registered society for proxy voting on any such resolution shall comply with such requirements as may from time to time be imposed by the Registrar; but no proxy need be a member of the society in order to cast a valid vote under this section.
+- **(2)**
 
 - **(3)** A copy of every special resolution signed by the chairman of the meeting and countersigned by the secretary, shall be sent to the Registrar and, subject to subsection (4), shall forthwith be registered; but until that copy is so registered the special resolution shall not take effect.
 
@@ -20,4 +20,7 @@
 
 ## History
 
+- Section 82(1)﻿(b): amended, on 30 May 2017, by section 105(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 82(1)﻿(b): amended, on 30 May 2017, by section 105(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 82(2): repealed, on 30 May 2017, by section 105(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 82(4)﻿(b): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

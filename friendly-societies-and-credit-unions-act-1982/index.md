@@ -253,6 +253,8 @@
 ### Part 4: Miscellaneous provisions
 
 - [Section 147: Changes of name](sections/0147-changes-of-name.md)
+- [Section 147A: Meetings may be held using audio, audio and visual, or electronic communication](sections/0147a-meetings-may-be-held-using-audio-audio-and-visual-or-electronic-commun.md)
+- [Section 147B: Postal, electronic, and proxy voting](sections/0147b-postal-electronic-and-proxy-voting.md)
 - [Section 148: Exemptions from Customs duty](sections/0148-exemptions-from-customs-duty.md)
 - [Section 149: Recovery of costs, etc, awarded by Registrar](sections/0149-recovery-of-costs-etc-awarded-by-registrar.md)
 - [Section 150: Certain persons prohibited from managing societies or credit unions](sections/0150-certain-persons-prohibited-from-managing-societies-or-credit-unions.md)
