@@ -1,6 +1,6 @@
 # Section 55: Application for determination
 
-- **(1)** Section 177(2)(c) and (d) are amended by omitting code compliance certificate and substituting in each case consent completion certificate.
+- **(1)** Section 177(2)﻿(c) and (d) are amended by omitting code compliance certificate and substituting in each case consent completion certificate.
 
 - **(2)** Section 177(2) is amended by adding the following paragraph:
 

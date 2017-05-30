@@ -1,14 +1,12 @@
 # Section 57: Territorial authority must keep information about buildings
 
-- **(1)** Section 216(2)(b)(iva) is amended by omitting memoranda and substituting records of work and certificates of work.
+- **(1)** Section 216(2)﻿(b)﻿(iva) is amended by omitting memoranda and substituting records of work and certificates of work.
 
-- **(2)** Section 216(2)(b) is amended by inserting the following paragraphs after paragraph (iva):
+- **(2)** Section 216(2)﻿(b) is amended by inserting the following paragraphs after paragraph (iva):
 
   - **(ivb)** statutory declarations provided by owner-builders:
 
   - **(ivc)** if applicable, the specified intended life of the building:
-
-  .
 
 - **(3)** Section 216 is amended by inserting the following subsection after subsection (2):
 

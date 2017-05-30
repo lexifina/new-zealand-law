@@ -60,11 +60,11 @@ There are 4 types of building consent—
 
   - **(d)** the building to which the building work relates is not a building that is required to be licensed under the Hazardous Substances and New Organisms Act 1996.
 
-- **(3)** In subsection (1)(b), **authorised person** means a person who is authorised under the Plumbers, Gasfitters, and Drainlayers Act 2006 to do the work, except for a person who is authorised under section 15, 16, 19, or 25 of that Act.
+- **(3)** In subsection (1)﻿(b), **authorised person** means a person who is authorised under the Plumbers, Gasfitters, and Drainlayers Act 2006 to do the work, except for a person who is authorised under section 15, 16, 19, or 25 of that Act.
 
 ## 43: Meaning of urgent building work
 
-In section 42(1)(c), **urgent building work** means building work that has to be carried out urgently—
+In section 42(1)﻿(c), **urgent building work** means building work that has to be carried out urgently—
 
 - **(a)** for the purpose of saving or protecting life or health or preventing serious damage to property; or
 
@@ -72,7 +72,7 @@ In section 42(1)(c), **urgent building work** means building work that has to be
 
 ## 44: Owner must apply for certificate of acceptance if building work carried out urgently
 
-- **(1)** If, in reliance on section 42(1)(c), building work is carried out without a building consent having been obtained in respect of that work, the owner must, as soon as practicable after completion of the building work, apply for a certificate of acceptance under section 96.
+- **(1)** If, in reliance on section 42(1)﻿(c), building work is carried out without a building consent having been obtained in respect of that work, the owner must, as soon as practicable after completion of the building work, apply for a certificate of acceptance under section 96.
 
 - **(2)** A person commits an offence if the person fails to apply for a certificate of acceptance in accordance with subsection (1).
 
@@ -236,7 +236,7 @@ If a building consent authority refuses an application for a building consent, t
 
   - **(b)** permit the construction, alteration, demolition, or removal of the building or proposed building if that construction, alteration, demolition, or removal would be in breach of any other Act.
 
-- **(3)** If a building consent authority does not, within the time limit for granting the building consent, receive from the territorial authority any document or information required for compliance with subsection (1)(b) or (c), the building consent authority may grant the building consent despite that subsection.
+- **(3)** If a building consent authority does not, within the time limit for granting the building consent, receive from the territorial authority any document or information required for compliance with subsection (1)﻿(b) or (c), the building consent authority may grant the building consent despite that subsection.
 
 - **(4)** However, the building consent authority must, on receiving the document or the information referred to in subsection (3), provide the owner with the document or information.
 
@@ -262,7 +262,7 @@ If a building consent authority refuses an application for a building consent, t
 
   - **(a)** the changes are permitted under the terms of the national multiple-use approval; or
 
-  - **(b)** the changes are minor customisations permitted by regulations made under section 402(1)(kc).
+  - **(b)** the changes are minor customisations permitted by regulations made under section 402(1)﻿(kc).
 
 - **(2)** If any other changes are made to the plans and specifications referred to in subsection (1), the national multiple-use approval does not apply.
 
@@ -290,7 +290,7 @@ A building consent lapses and is of no effect if the building work to which it r
 
   - **(a)** issue a notice to fix under section 164 in respect of building work already done:
 
-  - **(b)** issue a certificate of acceptance under section 96(1)(e).
+  - **(b)** issue a certificate of acceptance under section 96(1)﻿(e).
 
 ### Low-risk building consent
 
@@ -346,7 +346,7 @@ An application for a simple residential building consent must comply with the re
 
 - **(2)** In considering an application for a simple residential building consent, a building consent authority is required to consider the building work only in the prescribed aspects and is not required to consider any other aspects.
 
-- **(3)** Subsections (1)(b)(ii) and (2) do not limit the power of the building consent authority to refuse to grant the consent if the authority considers that any aspect of the work (whether a prescribed aspect or not) will result in significant non-compliance with the building code.
+- **(3)** Subsections (1)﻿(b)﻿(ii) and (2) do not limit the power of the building consent authority to refuse to grant the consent if the authority considers that any aspect of the work (whether a prescribed aspect or not) will result in significant non-compliance with the building code.
 
 ## 52L: Responsibility of building consent authority in relation to building work carried out under simple residential building consent
 
@@ -450,11 +450,11 @@ A building consent authority must grant a commercial building consent if—
 
 - **(2)** The building consent authority may make an amendment—
 
-  - **(a)** under subsection (1)(a) if the authority is no longer satisfied that the grounds for approving the risk profile under section 52P(2) are met:
+  - **(a)** under subsection (1)﻿(a) if the authority is no longer satisfied that the grounds for approving the risk profile under section 52P(2) are met:
 
-  - **(b)** under subsection (1)(b) if the authority is no longer satisfied that the grounds for approving the risk profile under section 52P(2) and the approved quality assurance system under section 52Q(2) are met:
+  - **(b)** under subsection (1)﻿(b) if the authority is no longer satisfied that the grounds for approving the risk profile under section 52P(2) and the approved quality assurance system under section 52Q(2) are met:
 
-  - **(c)** under subsection (1)(c) if the authority is no longer satisfied that the grounds for approving the quality assurance system under section 52Q(2) are met.
+  - **(c)** under subsection (1)﻿(c) if the authority is no longer satisfied that the grounds for approving the quality assurance system under section 52Q(2) are met.
 
 - **(3)** An approved risk profile or approved quality assurance system that is amended under this section takes effect as if it were the approved risk profile or approved quality assurance system that accompanied the application for the building consent.
 

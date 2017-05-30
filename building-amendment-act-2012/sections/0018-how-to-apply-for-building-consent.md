@@ -11,5 +11,3 @@
 - **(2)** Section 45(1) is amended by repealing paragraph (d) and substituting the following paragraph:
 
   - **(d)** be accompanied by any fees and charges imposed by the building consent authority under section 240; and
-
-  .

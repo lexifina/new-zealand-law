@@ -20,11 +20,11 @@ The purpose of this subpart is to enable homeowners to build and alter their own
 
   - **(d)** has not, under the owner-builder exemption, carried out restricted building work in relation to a different household unit within the previous 3 years.
 
-- **(2)** For the purposes of subsection (1)(b), **reside** includes temporarily reside.
+- **(2)** For the purposes of subsection (1)﻿(b), **reside** includes temporarily reside.
 
 ## 90C: Meaning of relevant interest
 
-For the purposes of section 90B(1)(a), **relevant interest**, in relation to the land or the building on which restricted building work is carried out, means a legal or equitable interest in the land or building; and includes—
+For the purposes of section 90B(1)﻿(a), **relevant interest**, in relation to the land or the building on which restricted building work is carried out, means a legal or equitable interest in the land or building; and includes—
 
 - **(a)** a right of occupancy of the land or building or part of the building; or
 

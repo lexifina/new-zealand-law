@@ -4,7 +4,7 @@
 
 ### 1A: Requirements for application for low-risk building consent
 
-*Made under ss 48(a), 52G, 52H, 317(1)(da)(i)*
+*Made under ss 48(a), 52G, 52H, 317(1)﻿(da)﻿(i)*
 
 - **(1)** An application for a low-risk building consent (the *application*) must—
 
@@ -68,7 +68,7 @@
 
 ### 1B: Requirements for application for simple residential building consent
 
-*Made under ss 48(b), 52J, 52K, 317(1)(da)(i)*
+*Made under ss 48(b), 52J, 52K, 317(1)﻿(da)﻿(i)*
 
 - **(1)** An application for a simple residential building consent (the *application*) must—
 
@@ -132,7 +132,7 @@
 
 ### 1C: Requirements for application for standard building consent
 
-*Made under ss 48(c), 52M, 52N, 87A, 317(1)(da)(i)*
+*Made under ss 48(c), 52M, 52N, 87A, 317(1)﻿(da)﻿(i)*
 
 - **(1)** An application for a standard building consent (the *application*) must—
 
@@ -202,7 +202,7 @@
 
 ### 1D: Requirements for application for commercial building consent
 
-*Made under ss 48(d), 52R, 52S, 317(1)(da)(i)*
+*Made under ss 48(d), 52R, 52S, 317(1)﻿(da)﻿(i)*
 
 - **(1)** An application for a commercial building consent must—
 
@@ -278,7 +278,7 @@
 
 ### 1E: Requirements for application for consent completion certificate: Low-risk building consent
 
-*Made under ss 92(3)(a), 317(1)(f)*
+*Made under ss 92(3)﻿(a), 317(1)﻿(f)*
 
 - **(1)** An application for a consent completion certificate in respect of building work carried out under a low-risk building consent must—
 
@@ -300,7 +300,7 @@
 
 ### 1F: Requirements for application for consent completion certificate: Simple residential building consent
 
-*Made under ss 92(3)(b), 317(1)(f)*
+*Made under ss 92(3)﻿(b), 317(1)﻿(f)*
 
 - **(1)** An application for a consent completion certificate in respect of building work carried out under a simple residential building consent must—
 
@@ -322,7 +322,7 @@
 
 ### 1G: Requirements for application for consent completion certificate: Standard building consent
 
-*Made under s 92(3)(c)*
+*Made under s 92(3)﻿(c)*
 
 - **(1)** An application for a consent completion certificate in respect of building work carried out under a standard building consent must—
 
@@ -338,7 +338,7 @@
 
 ### 1H: Requirements for application for consent completion certificate: Commercial building consent
 
-*Made under s 92(3)(d)*
+*Made under s 92(3)﻿(d)*
 
 - **(1)** An application for a consent completion certificate in respect of building work carried out under a commercial building consent must—
 

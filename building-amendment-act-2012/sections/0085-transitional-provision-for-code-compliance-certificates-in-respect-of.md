@@ -2,4 +2,4 @@
 
 - **(1)** The heading to section 436 is amended by omitting *code compliance certificates* and substituting *consent completion certificates*.
 
-- **(2)** Section 436(2) and (3)(b)(i) are amended by omitting code compliance certificate and substituting in each case consent completion certificate.
+- **(2)** Section 436(2) and (3)﻿(b)﻿(i) are amended by omitting code compliance certificate and substituting in each case consent completion certificate.

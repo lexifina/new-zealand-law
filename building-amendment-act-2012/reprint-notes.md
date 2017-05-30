@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11): section 7
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Building Amendment Act 2013 (2013 No 100): section 74

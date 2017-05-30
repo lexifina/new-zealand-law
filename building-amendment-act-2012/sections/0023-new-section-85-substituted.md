@@ -12,6 +12,6 @@ Section 85 is repealed and the following section substituted:
 
   - **(b)** supervises restricted building work and is not licensed to carry out or supervise the carrying out of restricted building work of that kind.
 
-- **(3)** Subsection (1) and (2)(a) do not apply to a person to whom the owner-builder exemption applies in respect of the restricted building work in question.
+- **(3)** Subsection (1) and (2)﻿(a) do not apply to a person to whom the owner-builder exemption applies in respect of the restricted building work in question.
 
 - **(4)** A person who commits an offence under this section is liable to a fine not exceeding $20,000.

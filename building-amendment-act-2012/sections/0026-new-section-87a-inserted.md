@@ -18,7 +18,7 @@ The following section is inserted after section 87:
 
   - **(a)** be in the prescribed form; and
 
-  - **(b)** if it is a notice required under subsection (2) or (3)(a), be accompanied by a statutory declaration as to owner-builder status; and
+  - **(b)** if it is a notice required under subsection (2) or (3)﻿(a), be accompanied by a statutory declaration as to owner-builder status; and
 
   - **(c)** be given—
 

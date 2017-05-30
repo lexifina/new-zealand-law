@@ -4,6 +4,4 @@
 
   - **(da)** for different types of building consent:
 
-  .
-
-- **(2)** Section 15(1)(i) is amended by omitting code compliance certificate and substituting consent completion certificate.
+- **(2)** Section 15(1)﻿(i) is amended by omitting code compliance certificate and substituting consent completion certificate.

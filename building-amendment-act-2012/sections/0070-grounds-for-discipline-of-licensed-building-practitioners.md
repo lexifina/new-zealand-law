@@ -1,18 +1,18 @@
 # Section 70: Grounds for discipline of licensed building practitioners
 
-- **(1)** Section 317(1)(c) is amended by inserting (other than as an owner-builder) after carried out.
+- **(1)** Section 317(1)﻿(c) is amended by inserting (other than as an owner-builder) after carried out.
 
-- **(2)** Section 317(1)(da) is amended by inserting (other than as an owner-builder) after—
+- **(2)** Section 317(1)﻿(da) is amended by inserting (other than as an owner-builder) after—
 
   - **(a)** carry out; and
 
   - **(b)** carried out.
 
-- **(3)** Section 317(1)(da)(i) is amended by omitting memorandum, in accordance with section 45(2)(b), and substituting certificate of work.
+- **(3)** Section 317(1)﻿(da)﻿(i) is amended by omitting memorandum, in accordance with section 45(2)﻿(b), and substituting certificate of work.
 
-- **(4)** Section 317(1)(da)(ii) is amended by omitting memorandum and substituting record of work.
+- **(4)** Section 317(1)﻿(da)﻿(ii) is amended by omitting memorandum and substituting record of work.
 
-- **(5)** Section 317(1)(e)(iii) is amended by omitting genuine. and substituting genuine; or.
+- **(5)** Section 317(1)﻿(e)﻿(iii) is amended by omitting genuine. and substituting genuine; or.
 
 - **(6)** Section 317(1) is amended by adding the following paragraphs:
 

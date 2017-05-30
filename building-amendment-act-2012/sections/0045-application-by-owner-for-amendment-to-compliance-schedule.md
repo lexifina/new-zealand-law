@@ -12,7 +12,7 @@
 
       - **(ii)** contains information that is no longer required under this Act or any regulations made under it.
 
-  - **(2A)** An application under subsection (2)(b) must be made before the next anniversary of the issue of the compliance schedule following the amendment of the Act or regulation that results in the compliance schedule becoming non-compliant or containing information that is no longer required.
+  - **(2A)** An application under subsection (2)﻿(b) must be made before the next anniversary of the issue of the compliance schedule following the amendment of the Act or regulation that results in the compliance schedule becoming non-compliant or containing information that is no longer required.
 
 - **(2)** Section 106(3) is amended by repealing paragraph (c) and substituting the following paragraph:
 
