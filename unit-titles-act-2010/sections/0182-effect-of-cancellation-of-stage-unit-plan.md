@@ -10,6 +10,10 @@
 
   - **(b)** as to 1 undivided share in all the persons who were the owners of the units (other than future development units) immediately before the cancellation of the plan.
 
-- **(4)** A share referred to in subsection (3)﻿(a) is to be in the proportion that the total of all the proposed ownership interests of the proposed principal units and proposed accessory units in the future development unit, assessed as required by section 177(7), bears to the total ownership interests of the balance of the development.
+- **(4)** A share referred to in subsection (3)﻿(a) is to be in the proportion that the total of all the proposed ownership interests of the proposed principal units and proposed accessory units in the future development unit (as reassessed if section 177(7)﻿(a) applies) bears to the total ownership interests of the balance of the development.
 
 - **(5)** As between themselves, the persons who are entitled to 1 undivided share in the relevant estates under subsection (3)﻿(b) are entitled in shares proportional to what was, immediately before the cancellation of the plan, their ownership interest.
+
+## History
+
+- Section 182(4): amended, on 30 May 2017, by section 43 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

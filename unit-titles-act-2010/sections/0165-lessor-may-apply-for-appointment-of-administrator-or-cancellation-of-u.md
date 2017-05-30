@@ -16,7 +16,7 @@
 
   - **(a)** the lessor may, within 6 months after the date of the declaration, apply to the Registrar for the cancellation of the plan; and
 
-  - **(b)** section 189 applies with any necessary modifications.
+  - **(b)** section 189 (other than subsection (2)) applies with any necessary modifications.
 
 - **(4)** No application may be made under subsection (2)﻿(a) or (b) in respect of a failure described in subsection (1)﻿(b) unless—
 
@@ -33,3 +33,7 @@
 - **(6)** If the body corporate applies for relief under subsection (5), the High Court, having regard to the conduct of the parties and to all the circumstances of the case, may grant or refuse relief, as it thinks fit.
 
 - **(7)** If the High Court grants relief it may grant it on such terms (if any) as to costs, expenses, damages, compensation, penalty, or otherwise, including the granting of an injunction to restrain any like breach in the future, as the High Court in the circumstances of each case thinks fit.
+
+## History
+
+- Section 165(3)﻿(b): amended, on 30 May 2017, by section 38 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

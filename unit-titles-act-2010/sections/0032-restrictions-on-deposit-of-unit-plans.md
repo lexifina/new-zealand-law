@@ -18,12 +18,17 @@
 
     - **(ii)** every principal unit shown on the plan conforms to the definition of principal unit in section 7:
 
-  - **(b)** unless a certificate in the prescribed form has been given in writing by a registered valuer showing the ownership interest or proposed ownership interest fixed under section 38 for each of the units on the plan:
+  - **(b)** unless a certificate in the prescribed form has been given in writing by a registered valuer showing the ownership interest or proposed ownership interest assessed under section 38(2) for each of the units on the plan:
 
   - **(c)** until it has been approved in accordance with section 9 of the Cadastral Survey Act 2002.
 
 - **(3)** In addition to the restrictions in subsection (2), a unit plan for the subdivision of a principal unit must not be deposited—
 
-  - **(a)** unless the registered owner of any mortgage, encumbrance, or charge affecting the principal unit and every caveator whose caveat against the principal unit was lodged with the Registrar before deposit of the plan, have consented in writing to its being deposited:
+  - **(a)** unless the registered owner of any mortgage, encumbrance, or charge affecting the principal unit and every caveator whose caveat against the principal unit was lodged with the Registrar before deposit of the plan, have consented in writing to its being deposited.
 
-  - **(b)** unless a certificate in the prescribed form has been given in writing by a registered valuer assessing the ownership interest of the principal unit being subdivided to create the subsidiary unit title development.
+  - **(b)**
+
+## History
+
+- Section 32(2)﻿(b): amended, on 30 May 2017, by section 15(1) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 32(3)﻿(b): repealed, on 30 May 2017, by section 15(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

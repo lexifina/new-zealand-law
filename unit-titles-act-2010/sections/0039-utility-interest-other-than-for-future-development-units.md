@@ -1,12 +1,14 @@
 # Section 39: Utility interest (other than for future development units)
 
-- **(1)** Before a unit plan is deposited under section 17(1), 21(1), or 24(2)﻿(a), every principal unit and every accessory unit must be assigned a utility interest.
+- **(1)** Before a unit plan is deposited under section 17(1), 21(1), or 24(2)﻿(a), the registered proprietor or owner (as the case may be) must assign a utility interest to every principal unit and every accessory unit.
 
-- **(2)** The utility interest for a principal unit or accessory unit is the same as the ownership interest fixed under section 38(2), unless the utility interest—
+- **(2)** The utility interest assigned to a unit is the same as the ownership interest assessed for the unit under section 38(2).
 
-  - **(a)** is fair and equitable, having regard to the relevant benefits and the costs to units, and is shown on documentation required to be lodged with the unit plan deposited under section 17(1), 21(1), or 24(2)﻿(a); or
+- **(2A)** Alternatively, the registered proprietor or owner may assign to a unit a different utility interest if that different utility interest is—
 
-  - **(b)** has been reassessed under section 41.
+  - **(a)** fair and equitable, in the view of the registered proprietor or owner, having regard to the relevant benefits and the costs to units; and
+
+  - **(b)** shown on the documentation lodged with the unit plan.
 
 - **(3)** The utility interest is used to determine a range of matters including, but not limited to,—
 
@@ -16,4 +18,6 @@
 
 ## History
 
-- Section 39(2): replaced, on 5 December 2013, by section 6 of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 39(1): replaced, on 30 May 2017, by section 17 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 39(2): replaced, on 30 May 2017, by section 17 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 39(2A): inserted, on 30 May 2017, by section 17 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

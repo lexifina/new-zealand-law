@@ -16,6 +16,8 @@
 - [Section 7: Meaning of principal unit](sections/0007-meaning-of-principal-unit.md)
 - [Section 8: Meaning of redevelopment](sections/0008-meaning-of-redevelopment.md)
 - [Section 9: Meaning of certain expressions in relation to layered unit title developments](sections/0009-meaning-of-certain-expressions-in-relation-to-layered-unit-title-devel.md)
+- [Section 9A: Status of examples](sections/0009a-status-of-examples.md)
+- [Section 9B: Transitional, savings, and related provisions](sections/0009b-transitional-savings-and-related-provisions.md)
 - [Section 10: Act binds the Crown](sections/0010-act-binds-the-crown.md)
 - [Section 11: Application of Act to retirement villages](sections/0011-application-of-act-to-retirement-villages.md)
 - [Section 12: Application of Act to timeshare resorts](sections/0012-application-of-act-to-timeshare-resorts.md)
@@ -68,9 +70,14 @@
 
 #### Subpart 5: Ownership interest and utility interest
 
+> Heading: inserted, on 30 May 2017, by section 19 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
 - [Section 38: Ownership interest](sections/0038-ownership-interest.md)
 - [Section 39: Utility interest (other than for future development units)](sections/0039-utility-interest-other-than-for-future-development-units.md)
 - [Section 40: Utility interest for future development unit](sections/0040-utility-interest-for-future-development-unit.md)
+
+*Reassessment*
+
 - [Section 41: Reassessment of ownership interest and utility interest](sections/0041-reassessment-of-ownership-interest-and-utility-interest.md)
 - [Section 42: Registrar to be notified of reassessment](sections/0042-registrar-to-be-notified-of-reassessment.md)
 
@@ -171,6 +178,7 @@
 
 - [Section 88: Meetings](sections/0088-meetings.md)
 - [Section 89: Requirement for annual general meeting](sections/0089-requirement-for-annual-general-meeting.md)
+- [Section 89A: Requirement for extraordinary general meeting: request by unit owners of not less than 25% of principal units](sections/0089a-requirement-for-extraordinary-general-meeting-request-by-unit-owners-o.md)
 - [Section 90: Who may call general meetings](sections/0090-who-may-call-general-meetings.md)
 - [Section 91: General meetings of parent body corporate or parent body corporate committee](sections/0091-general-meetings-of-parent-body-corporate-or-parent-body-corporate-com.md)
 - [Section 92: Representation of body corporate](sections/0092-representation-of-body-corporate.md)
@@ -299,7 +307,7 @@
 - [Section 164: Exclusion of powers of forfeiture, re-entry, and distress](sections/0164-exclusion-of-powers-of-forfeiture-re-entry-and-distress.md)
 - [Section 165: Lessor may apply for appointment of administrator or cancellation of unit plan](sections/0165-lessor-may-apply-for-appointment-of-administrator-or-cancellation-of-u.md)
 - [Section 166: Expiry of lease](sections/0166-expiry-of-lease.md)
-- [Section 167: Renewal or expiry of lease and purchase of reversionary interest](sections/0167-renewal-or-expiry-of-lease-and-purchase-of-reversionary-interest.md)
+- [Section 167: Variation of lease, renewal or expiry of lease, or purchase of reversionary interest](sections/0167-variation-of-lease-renewal-or-expiry-of-lease-or-purchase-of-reversion.md)
 - [Section 168: Entitlement of lessee to buildings, fixtures, etc](sections/0168-entitlement-of-lessee-to-buildings-fixtures-etc.md)
 - [Section 169: Merger](sections/0169-merger.md)
 - [Section 170: Owner of future development unit member of body corporate for purpose of this Part](sections/0170-owner-of-future-development-unit-member-of-body-corporate-for-purpose.md)
@@ -405,6 +413,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Illustrative examples of unit title developments](schedules/0001-illustrative-examples-of-unit-title-developments.md)
 - [Schedule 2: Modifications to this Act applicable to timeshare resorts](schedules/0002-modifications-to-this-act-applicable-to-timeshare-resorts.md)
 - [Schedule 3: Consequential amendments to other enactments](schedules/0003-consequential-amendments-to-other-enactments.md)

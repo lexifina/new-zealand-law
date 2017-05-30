@@ -8,6 +8,10 @@
 
   - **(b)** section 41 (which provides for the reassessment of ownership interests and utility interests):
 
-  - **(c)** section 105(3) (which requires the body corporate to comply with the body corporate operational rules):
+  - **(c)** section 105(4) (which requires the body corporate to comply with the body corporate operational rules):
 
   - **(d)** section 136(4) (which relates to the application of insurance monies in or towards reinstatement of the development).
+
+## History
+
+- Section 108(2)﻿(c): amended, on 30 May 2017, by section 36 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

@@ -1,16 +1,16 @@
 # Section 38: Ownership interest
 
-- **(1)** Before a unit plan is deposited under section 17(1), 21(1), or 24(2)﻿(a),—
+- **(1)** Before a unit plan is deposited under section 17(1), 21(1), or 24(2)﻿(a), the registered proprietor or owner (as the case may be) must assign—
 
-  - **(a)** every principal unit and every accessory unit must be assigned an ownership interest; and
+  - **(a)** an ownership interest to every principal unit and every accessory unit; and
 
-  - **(b)** every proposed principal unit and every proposed accessory unit must be assigned a proposed ownership interest.
+  - **(b)** a proposed ownership interest to every proposed principal unit and every proposed accessory unit.
 
-- **(2)** The ownership interest or proposed ownership interest is fixed as follows:
+- **(2)** The ownership interest or proposed ownership interest assigned to a unit is that assessed by a registered valuer on the basis of the value of the unit relative to each other unit and shown on the documentation required to be lodged—
 
-  - **(a)** in the case of a unit plan deposited under section 17(1) or 21(1), the ownership interest is that fixed by a registered valuer on the basis of the relative value of the unit in relation to each of the other units and shown on any documentation required to be lodged with the unit plan:
+  - **(a)** with the unit plan (in the case of a unit plan deposited under section 17(1) or 21(1)); or
 
-  - **(b)** in the case of a stage unit plan or complete unit plan deposited under section 24(2), the ownership interest is that fixed by a registered valuer on the basis of the relative value of the unit in relation to each of the other units and shown on any documentation required to be lodged with the proposed unit development plan.
+  - **(b)** with the proposed unit development plan (in the case of a stage unit plan or complete unit plan deposited under section 24(2)).
 
 - **(3)** The ownership interest is used to determine a range of matters, including, but not limited to,—
 
@@ -34,4 +34,10 @@
 
 - **(5)** The proposed ownership interest is used to determine the same range of matters described in subsection (3) in so far as they apply to an owner of a future development unit.
 
-- **(6)** Subject to sections 41 and 69(3), no change may be made in the ownership interest of any unit after the unit plan is deposited.
+- **(6)** After a unit plan is deposited, the ownership interest or proposed ownership interest of a unit may be reassessed, and the new interest assigned to the unit, as set out in this Act.
+
+## History
+
+- Section 38(1): replaced, on 30 May 2017, by section 16(1) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 38(2): replaced, on 30 May 2017, by section 16(1) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 38(6): replaced, on 30 May 2017, by section 16(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

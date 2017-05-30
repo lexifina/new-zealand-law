@@ -2,12 +2,11 @@
 
 - **(1)** An annual general meeting must be called by the chairperson in accordance with the regulations.
 
-- **(2)** An extraordinary general meeting of a body corporate—
+- **(2)** An extraordinary general meeting of a body corporate required by section 89A must be called by the chairperson in accordance with the regulations.
 
-  - **(a)** must be called by the chairperson in accordance with the regulations if a notice asking for an extraordinary general meeting to consider and decide motions proposed in the notice is—
+- **(3)** An extraordinary general meeting of a body corporate may be called at any other time by the chairperson or the body corporate committee in accordance with the regulations.
 
-    - **(i)** signed by or for the unit owners of not less than 25% of the principal units; and
+## History
 
-    - **(ii)** given to the chairperson; or
-
-  - **(b)** may be called at any other time by the chairperson or the body corporate committee in accordance with the regulations.
+- Section 90(2): replaced, on 30 May 2017, by section 33 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 90(3): inserted, on 30 May 2017, by section 33 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

@@ -42,7 +42,7 @@
 
   **body corporate committee** means a committee established by a body corporate under section 112
 
-  **body corporate operational rules**, in relation to a particular body corporate, means the rules prescribed under section 217(i) as altered under section 105(1) on the deposit of the unit plan or amended from time to time by the body corporate under section 105(2)
+  **body corporate operational rules**, in relation to a particular body corporate, means the rules that apply to that body corporate under section 105(2) as altered from time to time by the body corporate under section 105(3)
 
   **building elements** includes the external and internal components of any part of a building or land on a unit plan that are necessary to the structural integrity of the building, the exterior aesthetics of the building, or the health and safety of persons who occupy or use the building and including, without limitation, the roof, balconies, decks, cladding systems, foundations systems (including all horizontal slab structures between adjoining units or underneath the lowest level of the building), retaining walls, and any other walls or other features for the support of the building
 
@@ -106,7 +106,7 @@
 
   - **(b)** in sections 105, 124, 126, 127, and 163, includes a person in actual occupation of a unit under a binding and unconditional agreement for sale and purchase
 
-  **ownership interest** and **proposed ownership interest** means the interest assigned to a unit in accordance with section 38
+  **ownership interest**, in relation to a particular unit, means the ownership interest assigned to that unit (*see*, for example, section 38)
 
   **parent body corporate** means the body corporate of a parent unit title development
 
@@ -118,7 +118,7 @@
 
   **proposed accessory unit** means a unit that is marked as an accessory unit in a future development unit on a stage unit plan
 
-  **proposed ownership interest** means the interest assigned to a proposed principal unit or proposed accessory unit in accordance with section 38
+  **proposed ownership interest**, in relation to a particular proposed principal unit or proposed accessory unit, means the proposed ownership interest assigned to that unit (*see*, for example, section 38)
 
   **proposed principal unit** is a unit that is marked as a principal unit in a future development unit on a stage unit plan
 
@@ -172,7 +172,7 @@
 
   **unit title development** means the individual units and the common property comprising a stratum estate
 
-  **utility interest** means the interest assigned to a unit under sections 39 and 40.
+  **utility interest**, in relation to a particular unit, means the utility interest assigned to that unit (*see*, for example, section 39).
 
 - **(2)** In this Act,—
 
@@ -183,3 +183,8 @@
 ## History
 
 - Section 5(1) *access lot*: replaced, on 5 December 2013, by section 4 of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 5(1) *body corporate operational rules*: replaced, on 30 May 2017, by section 10(1) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 5(1) *ownership interest*: inserted, on 30 May 2017, by section 10(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 5(1) *ownership interest* and *proposed ownership interest*: repealed, on 30 May 2017, by section 10(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 5(1) *proposed ownership interest*: replaced, on 30 May 2017, by section 10(3) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 5(1) *utility interest*: replaced, on 30 May 2017, by section 10(4) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

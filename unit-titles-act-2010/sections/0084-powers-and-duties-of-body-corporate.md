@@ -2,7 +2,7 @@
 
 - **(1)** The body corporate has the powers and duties set out in—
 
-  - **(a)** sections 38 to 42 (which relate to the fixing and reassessment of the ownership interest and the utility interest):
+  - **(a)** sections 40 to 42 (which relate to the assignment and reassessment of ownership interests and utility interests):
 
   - **(b)** section 81 (which permits the body corporate to act as an agent for the unit owners who lease or licence their principal unit and are absent for the purpose of enforcing the body corporate operational rules):
 
@@ -14,7 +14,7 @@
 
   - **(f)** section 90 (which relates to the calling of general meetings):
 
-  - **(g)** section 105(3) (which requires the body corporate to comply with the body corporate operational rules):
+  - **(g)** section 105(4) (which requires the body corporate to comply with the body corporate operational rules):
 
   - **(h)** section 108 (which is the general power of delegation):
 
@@ -39,3 +39,8 @@
   - **(r)** any other provisions of this Act, any other Act, or the regulations that confer powers or duties on the body corporate and subject to any limitations to those powers and duties in this Act, any other Act, or the regulations.
 
 - **(2)** Except as expressly provided in this Act, the body corporate does not have any duties in respect of a future development unit that comprises part of the unit title development.
+
+## History
+
+- Section 84(1)﻿(a): replaced, on 30 May 2017, by section 31(1) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 84(1)﻿(g): amended, on 30 May 2017, by section 31(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

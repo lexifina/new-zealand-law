@@ -6,7 +6,7 @@
 
   - **(b)** a certificate from a registered valuer—
 
-    - **(i)** determining the ownership interest of any enlarged or reduced unit; and
+    - **(i)** showing the ownership interest assessed for any enlarged or reduced unit; and
 
     - **(ii)** stating that the amendment to the unit plan does not affect the ownership interest of any unit the boundary of which is not being adjusted.
 
@@ -19,3 +19,7 @@
   - **(b)** create separate computer registers in accordance with the amendment to the unit plan for the units affected by the amended boundaries; and
 
   - **(c)** enter a reference to the amended unit plan on the supplementary record sheet.
+
+## History
+
+- Section 67(1)﻿(b)﻿(i): amended, on 30 May 2017, by section 28 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

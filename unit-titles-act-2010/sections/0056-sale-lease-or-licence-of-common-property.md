@@ -18,7 +18,7 @@
 
 - **(6)** Unless the body corporate resolves otherwise, any proceeds obtained by the body corporate as a result of any sale, lease, or licence of or over the common property must be distributed to the unit owners.
 
-- **(7)** Proceeds distributed to the unit owners under subsection (6) must be distributed in shares proportional to what was, at the time of the sale, lease, or licence, their ownership interest (including any proposed ownership interest).
+- **(7)** Proceeds distributed to the unit owners under subsection (6) must be distributed in shares proportional to their ownership interest (including any proposed ownership interest) as at the date that the payment giving rise to the proceeds fell due under the terms of the sale, lease, or licence.
 
 - **(8)** Without limiting subsection (6), the body corporate may, with the consent of the owner of a principal unit, offset the payment to that owner against current or future levies payable in respect of that owner’s principal unit.
 
@@ -29,3 +29,4 @@
 - Section 56(1): amended, on 5 December 2013, by section 8(1) of the Unit Titles Amendment Act 2013 (2013 No 140).
 - Section 56(2): amended, on 5 December 2013, by section 8(1) of the Unit Titles Amendment Act 2013 (2013 No 140).
 - Section 56(3): amended, on 5 December 2013, by section 8(2) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 56(7): replaced, on 30 May 2017, by section 23 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

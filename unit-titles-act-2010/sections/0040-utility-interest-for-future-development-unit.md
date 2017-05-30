@@ -1,11 +1,15 @@
 # Section 40: Utility interest for future development unit
 
-- **(1)** As soon as a future development unit is in use as a place of residence or business or otherwise it must be assigned a deemed utility interest.
+- **(1)** As soon as a future development unit is in use as a place of residence or business or otherwise, the registered proprietor, owner, or body corporate (as the case may be) must assign a deemed utility interest to that unit.
 
-- **(2)** The deemed utility interest is—
+- **(2)** The deemed utility interest assigned to the future development unit is the total of all the proposed ownership interests assigned to the proposed principal units and proposed accessory units in the future development unit under section 38.
 
-  - **(a)** the total of all the proposed ownership interests of the proposed principal units and proposed accessory units in the future development unit assigned under section 38; or
-
-  - **(b)** an amount fixed by the body corporate by special resolution at a general meeting under section 41.
+- **(2A)** Alternatively, the body corporate (if any) may assess and assign the first deemed utility interest for a future development unit by special resolution at a general meeting under section 41 (with all necessary modifications).
 
 - **(3)** The deemed utility interest is used to determine the extent of the future development unit’s owner’s obligations in respect of contributions relating to the funds levied by the body corporate under section 121.
+
+## History
+
+- Section 40(1): replaced, on 30 May 2017, by section 18 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 40(2): replaced, on 30 May 2017, by section 18 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 40(2A): inserted, on 30 May 2017, by section 18 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

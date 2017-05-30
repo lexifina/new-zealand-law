@@ -8,7 +8,7 @@
 
     - **(i)** number of principal units owned by the original owner or an associate or associates of the original owner; or
 
-    - **(ii)** share of the total ownership interest of all units as fixed under section 38(1) that is held by the original owner or an associate or associates of the original owner:
+    - **(ii)** share of the total ownership interest of all units as assigned under section 38(1) that is held by the original owner or an associate or associates of the original owner:
 
   - **(b)** the—
 
@@ -27,3 +27,7 @@
   - **(a)** a reference to **proxies to vote** includes proxies to vote in all votes at any meeting or in respect of particular votes only; and
 
   - **(b)** a reference to a **contractual obligation to vote in a particular way** includes an obligation to vote in a particular way in all votes at any meeting or in respect of particular issues only.
+
+## History
+
+- Section 6(2)﻿(a)﻿(ii): amended, on 30 May 2017, by section 11 of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

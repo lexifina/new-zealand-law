@@ -18,8 +18,6 @@ Subsection (1): insert in their appropriate alphabetical order:
 
 ### Section 65
 
-Subsection (1)﻿(b): omit The owners of the units and substitute At least 75% of the timeshare owners of the timeshare units.
-
 Subsection (2): omit The owners of the units and substitute At least 75% of the timeshare owners of the timeshare units.
 
 Subsection (4): omit the unit owners and substitute at least 75% of the timeshare owners of the timeshare units.
@@ -48,27 +46,21 @@ In addition to the powers and duties set out in section 84, the body corporate o
 
   - **(ii)** any part of the timeshare units or their contents.
 
-### Section 90
+### Section 89A
 
-Omit this section and substitute the following section:
+Omit and substitute:
 
-## 90: Who may call general meetings
+## 89A: When extraordinary general meeting is required
 
-- **(1)** An annual general meeting of a body corporate must be called by the chairperson in accordance with the regulations.
+An extraordinary general meeting must be held in accordance with the regulations if the chairperson receives a notice that—
 
-- **(2)** An extraordinary general meeting of a body corporate—
+- **(a)** asks for an extraordinary general meeting to consider and decide motions proposed in the notice; and
 
-  - **(a)** must be called by the chairperson in accordance with the regulations if a notice asking for an extraordinary general meeting to consider and decide motions proposed in the notice is,—
+- **(b)** in the case of—
 
-    - **(i)** in the case of—
+  - **(i)** a timeshare resort comprising both timeshare units and principal units that are not timeshare units, is signed by or for not less than 20% of the timeshare owners and by or for the unit owners of not less than 20% of the non-timeshare units; or
 
-      - **(A)** a timeshare resort comprising both timeshare units and principal units that are not timeshare units, signed by or for not less than 20% of the timeshare owners and signed by or for the unit owners of not less than 20% of the non-timeshare units; or
-
-      - **(B)** a timeshare resort comprising timeshare units only, signed by or for the timeshare unit owners of not less than 20% of the timeshare units; and
-
-    - **(ii)** given to the chairperson; or
-
-  - **(b)** may be called at any other time by the chairperson or the body corporate committee in accordance with the regulations.
+  - **(ii)** a timeshare resort comprising timeshare units only, is signed by or for the timeshare unit owners of not less than 20% of the timeshare units.
 
 ### Section 95
 
@@ -165,3 +157,9 @@ Omit and substitute:
 ## 119: Capital improvement fund
 
 A body corporate of a timeshare resort must establish a capital improvement fund to provide for costs referred to in section 84A(c).
+
+> Schedule 2: amended, on 30 May 2017, by section 48(1) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+> Schedule 2: amended, on 30 May 2017, by section 48(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+> Schedule 2: amended, on 30 May 2017, by section 48(3) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).

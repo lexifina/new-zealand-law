@@ -20,6 +20,16 @@ For the purposes of this subpart, **designated resolution** means a resolution r
 
 - **(i)** application of insurance money for purposes other than reinstatement of the unit title development under section 136(4):
 
-- **(j)** purchases of reversionary interests in leasehold land under section 167(3):
+- **(ia)** variations of leases under section 167(1)﻿(a):
 
-- **(k)** cancellation of unit plans under section 177.
+- **(j)** purchases of reversionary interests in leasehold land under section 167(1)﻿(c):
+
+- **(k)** cancellation of unit plans under section 177:
+
+- **(l)** not reassessing the ownership interests and proposed ownership interests (if any) before applying, under section 177, for cancellation of a unit plan (*see* section 177(3)﻿(b)﻿(ii)).
+
+## History
+
+- Section 212(ia): inserted, on 30 May 2017, by section 46(1) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 212(j): amended, on 30 May 2017, by section 46(2) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 212(l): inserted, on 30 May 2017, by section 46(3) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
