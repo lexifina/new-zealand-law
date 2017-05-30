@@ -18,7 +18,7 @@
 
   - **(b)** any export taxes, duties, or other charges levied on the export of the goods to New Zealand that are specifically intended to offset the subsidy.
 
-- **(4)** For the purposes of subsection (2)(d), adequate remuneration shall be determined in relation to prevailing market conditions in the country concerned for the goods or services, taking into account price, quality, availability, marketability, transportation, and other conditions of the provision or purchase.
+- **(4)** For the purposes of subsection (2)﻿(d), adequate remuneration shall be determined in relation to prevailing market conditions in the country concerned for the goods or services, taking into account price, quality, availability, marketability, transportation, and other conditions of the provision or purchase.
 
 - **(5)** Where the Secretary is satisfied that sufficient information has not been furnished or is not available to enable the amount of the subsidy to be ascertained for the purposes of this Act, the amount of the subsidy shall be such amount as is determined by the Secretary having regard to all available information that the Secretary considers to be reliable.
 

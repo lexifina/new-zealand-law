@@ -8,7 +8,7 @@
 
 - **(2)** Anti-dumping duty or countervailing duty, as the case may be, imposed under subsection (1), shall be collected and paid on the demand of the Customs on and from the day after the date on which the notice under subsection (1) is published in the *Gazette*.
 
-- **(3)** Notwithstanding subsection (1)(b), no countervailing duty may be imposed under this section if to do so would be inconsistent with New Zealand's obligations as a party to the WTO Agreement.
+- **(3)** Notwithstanding subsection (1)﻿(b), no countervailing duty may be imposed under this section if to do so would be inconsistent with New Zealand's obligations as a party to the WTO Agreement.
 
 - **(4)** The anti-dumping duty or countervailing duty in the case of goods to which this section applies shall be a rate or amount determined by the Minister,—
 

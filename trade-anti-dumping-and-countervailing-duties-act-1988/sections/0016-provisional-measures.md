@@ -12,7 +12,7 @@
 
   the Minister may, by notice, give a provisional direction that payment of duty in respect of the goods shall be secured in accordance with sections 156 and 157 of the Customs and Excise Act 1996, except that the rate or amount of duty to be secured shall not exceed the difference between the export price of the goods and their normal value, or the amount of the subsidy, as the case may be.
 
-- **(2)** Notwithstanding subsection (1), at any time after the Secretary has initiated an investigation under section 11(3)(b), the Minister may, by notice, give a provisional direction that payment of duty in respect of the goods the subject of the investigation shall be secured in accordance with sections 156 and 157 of the Customs and Excise Act 1996.
+- **(2)** Notwithstanding subsection (1), at any time after the Secretary has initiated an investigation under section 11(3)﻿(b), the Minister may, by notice, give a provisional direction that payment of duty in respect of the goods the subject of the investigation shall be secured in accordance with sections 156 and 157 of the Customs and Excise Act 1996.
 
 - **(3)** A provisional direction given under subsection (1) or subsection (2) shall in all cases cease to have effect following the final determination made by the Minister pursuant to section 13.
 

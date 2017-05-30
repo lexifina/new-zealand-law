@@ -28,8 +28,8 @@
 
 ## History
 
-- Section 4(1)(a): amended, on 1 January 1995, by section 4(1) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
-- Section 4(1)(b): substituted, on 1 January 1995, by section 4(2) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
-- Section 4(1)(c): added, on 1 January 1995, by section 4(2) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
-- Section 4(2): amended, on 1 January 1995, by section 4(3)(b) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
-- Section 4(2)(b): amended, on 1 January 1995, by section 4(3)(a) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 4(1)﻿(a): amended, on 1 January 1995, by section 4(1) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 4(1)﻿(b): substituted, on 1 January 1995, by section 4(2) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 4(1)﻿(c): added, on 1 January 1995, by section 4(2) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 4(2): amended, on 1 January 1995, by section 4(3)﻿(b) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 4(2)﻿(b): amended, on 1 January 1995, by section 4(3)﻿(a) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).

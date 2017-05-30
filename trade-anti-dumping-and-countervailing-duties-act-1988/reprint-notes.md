@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017
+
 Dumping and Countervailing Duties Amendment Act 2014
 
 Dumping and Countervailing Duties Amendment Act 2012

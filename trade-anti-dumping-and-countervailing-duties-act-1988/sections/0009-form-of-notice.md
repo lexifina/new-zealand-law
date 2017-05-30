@@ -19,5 +19,5 @@ For the purposes of this Act, reference to a notice means a notice—
 ## History
 
 - Section 9(a): substituted, on 1 July 1990, by section 6 of the Dumping and Countervailing Duties Amendment Act 1990 (1990 No 43).
-- Section 9(b)(iii): amended, on 1 January 1995, by section 9(a) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
-- Section 9(b)(iv): amended, on 1 January 1995, by section 9(b) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 9(b)﻿(iii): amended, on 1 January 1995, by section 9(a) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 9(b)﻿(iv): amended, on 1 January 1995, by section 9(b) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).

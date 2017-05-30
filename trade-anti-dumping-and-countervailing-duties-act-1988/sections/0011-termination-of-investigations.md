@@ -18,7 +18,7 @@
 
   - **(g)** give notice of such termination.
 
-- **(2)** For the purposes of subsection (1)(a), evidence of dumping or subsidisation shall be insufficient where,—
+- **(2)** For the purposes of subsection (1)﻿(a), evidence of dumping or subsidisation shall be insufficient where,—
 
   - **(a)** in the case of dumping, the margin of dumping is,—
 
@@ -30,7 +30,7 @@
 
   - **(c)** in the case of either dumping or subsidisation, the volume of imports of dumped or subsidised goods, expressed as a percentage of total imports of like goods into New Zealand, is negligible, having regard to New Zealand's obligations as a party to the WTO Agreement.
 
-- **(2A)** For the purposes of subsection (2)(c), in applying Article 5.8 of the Agreement on the Implementation of Article VI of the General Agreement on Tariffs and Trade 1994, annexed to the WTO Agreement, in relation to goods of Singaporean origin,—
+- **(2A)** For the purposes of subsection (2)﻿(c), in applying Article 5.8 of the Agreement on the Implementation of Article VI of the General Agreement on Tariffs and Trade 1994, annexed to the WTO Agreement, in relation to goods of Singaporean origin,—
 
   - **(a)** the first reference in Article 5.8 to 3 per cent must be read as a reference to 5 per cent; and
 
@@ -49,5 +49,5 @@
 ## History
 
 - Section 11: substituted, on 1 January 1995, by section 12 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
-- Section 11(2)(a): substituted, on 1 January 2001, by section 5(1) of the New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95).
+- Section 11(2)﻿(a): substituted, on 1 January 2001, by section 5(1) of the New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95).
 - Section 11(2A): inserted, on 1 January 2001, by section 5(2) of the New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95).

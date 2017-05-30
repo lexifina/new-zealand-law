@@ -132,7 +132,7 @@
 
   - **(d)** such other matters as the Secretary considers relevant,—
 
-  that the importer, whether directly or through a related person, sells those goods in New Zealand (whether in the condition in which they were imported or otherwise) at a loss, the Secretary may treat the sale of those goods as indicating that the importer or a related person will, directly or indirectly, be reimbursed, be compensated, or otherwise receive a benefit for, or in respect of, the whole or any part of the price for the purposes of subsection (2)(c).
+  that the importer, whether directly or through a related person, sells those goods in New Zealand (whether in the condition in which they were imported or otherwise) at a loss, the Secretary may treat the sale of those goods as indicating that the importer or a related person will, directly or indirectly, be reimbursed, be compensated, or otherwise receive a benefit for, or in respect of, the whole or any part of the price for the purposes of subsection (2)﻿(c).
 
 - **(4)** For the purposes of this Act, a person shall be deemed to be related to another person if—
 
