@@ -6,13 +6,15 @@
 
 - **(3)** A person need not be a member of a dispute resolution scheme if—
 
-  - **(a)** the person is a member of a class of industry participants identified in regulations made under section 43S(1) as a class that need not be a member; or
+  - **(a)** the person is a member of a class of industry participants identified in regulations made under subsection (3A) as a class that need not be a member; or
 
   - **(b)** the Minister of Consumer Affairs exempts the person by issuing an individual exemption notice in the *Gazette* that—
 
     - **(i)** identifies the person that is exempt from the obligation to be a member; and
 
     - **(ii)** gives reasons for the exemption.
+
+- **(3A)** The Governor-General may, on the recommendation of the Minister of Consumer Affairs made after consultation with the Minister of Energy and Resources, make regulations exempting, on any terms and conditions, any class of industry participants identified in regulations as a class that need not be a member of the dispute resolution scheme.
 
 - **(4)** The Minister of Consumer Affairs may grant an individual exemption to a person only if he or she is satisfied that membership of the dispute resolution scheme by the person is not necessary in order to meet the purpose of the dispute resolution scheme because complaints are unlikely to be made against the person or because complaints should be made in another forum, and the person is unlikely to be involved in indemnity disputes.
 
@@ -30,4 +32,6 @@
 
 - Section 43EA: inserted, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
 - Section 43EA(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43EA(3)﻿(a): amended, on 30 May 2017, by section 143(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 43EA(3A): inserted, on 30 May 2017, by section 143(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 43EA(4): amended, on 17 June 2014, by section 16 of the Consumer Guarantees Amendment Act 2013 (2013 No 144).

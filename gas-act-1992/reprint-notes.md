@@ -19,7 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): section 142
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12):
+Part 3 subpart 2
 
 District Court Act 2016 (2016 No 49): section 261
 

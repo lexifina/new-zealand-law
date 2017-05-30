@@ -14,7 +14,7 @@
 
   - **(f)** exempt or provide for exemptions (including provide for the revocation of exemptions), on any terms and conditions, of any person or class of persons from all or any of the requirements in regulations or rules made under this subpart:
 
-  - **(fa)** exempt or provide for exemptions (including provide for the revocation of exemptions), on any terms and conditions, of any class of persons from all or any of the requirements in sections 43EA to 43EC (which relate to dispute resolution):
+  - **(fa)**
 
   - **(g)** provide for the supply of information for the purpose of administration and enforcement of this Act, and regulations and rules made under this Act:
 
@@ -29,4 +29,4 @@
 ## History
 
 - Section 43S: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
-- Section 43S(1)﻿(fa): inserted, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
+- Section 43S(1)﻿(fa): repealed, on 30 May 2017, by section 144 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
