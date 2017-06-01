@@ -45,6 +45,8 @@ Sentencing Amendment Act 2007 (2007 No 27): section 58
 
 Misuse of Drugs Amendment Act 2005 (2005 No 81): section 23
 
+Crimes Amendment Act 2005 (2005 No 41): section 10 (as amended by Adoption Amendment Act 2011 (2011 No 60))
+
 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2): section 34(2)
 
 Mercenary Activities (Prohibition) Act 2004 (2004 No 69): section 22

@@ -209,6 +209,7 @@
 - [Section 101: Provision relating to surrender of New Zealand citizens](sections/0101-provision-relating-to-surrender-of-new-zealand-citizens.md)
 - [Section 101A: Treaties deemed to incorporate crimes](sections/0101a-treaties-deemed-to-incorporate-crimes.md)
 - [Section 101B: Certain crimes with transnational aspects deemed to be included in extradition treaties](sections/0101b-certain-crimes-with-transnational-aspects-deemed-to-be-included-in-ext.md)
+- [Section 101C: Certain offences involving trading in children or child prostitution deemed to be included in extradition treaties](sections/0101c-certain-offences-involving-trading-in-children-or-child-prostitution-d.md)
 
 *Regulations*
 
