@@ -10,9 +10,9 @@
 - [Clause 1: Interpretation](0001-interpretation.md)
 - [Clause 2: Civil Defence Emergency Management Groups](0002-civil-defence-emergency-management-groups.md)
 - [Clause 3: Recovery Co-ordinators](0003-recovery-co-ordinators.md)
-- [Clause 4: Appointment of persons to give notice of local transition period](0004-appointment-of-persons-to-give-notice-of-local-transition-period.md)
-- [Clause 5: Appointment of Group Recovery Managers](0005-appointment-of-group-recovery-managers.md)
-- [Clause 6: Form of certain notices](0006-form-of-certain-notices.md)
+- [Clause 4: Appointment of persons to give notice of local transition period](0004-appointment-of-persons-to-give-notice-of-local-transition-period.md) *(repealed)*
+- [Clause 5: Appointment of Group Recovery Managers](0005-appointment-of-group-recovery-managers.md) *(repealed)*
+- [Clause 6: Form of certain notices](0006-form-of-certain-notices.md) *(repealed)*
 - [Clause 7: Repeals](0007-repeals.md)
 
 ## History
