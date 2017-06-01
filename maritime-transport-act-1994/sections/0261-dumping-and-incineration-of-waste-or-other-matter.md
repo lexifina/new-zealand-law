@@ -28,7 +28,7 @@
 
   - **(a)** a resource consent granted under the Resource Management Act 1991; or
 
-  - **(b)** a marine consent granted under section 87F of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
+  - **(b)** a marine consent granted under the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 
   - **(c)** a permit granted under section 262.
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 261: replaced, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 261(5)﻿(b): amended on 1 June 2017, by section 286(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
