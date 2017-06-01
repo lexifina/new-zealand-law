@@ -43,7 +43,7 @@
 *Māori Advisory Committee*
 
 - [Section 18: Māori Advisory Committee established](sections/0018-maori-advisory-committee-established.md)
-- [Section 19: Function of Māori Advisory Committee](sections/0019-function-of-maori-advisory-committee.md)
+- [Section 19: Functions of Māori Advisory Committee](sections/0019-functions-of-maori-advisory-committee.md)
 - [Section 20: Terms of reference of Māori Advisory Committee](sections/0020-terms-of-reference-of-maori-advisory-committee.md)
 - [Section 21: Remuneration of Māori Advisory Committee](sections/0021-remuneration-of-maori-advisory-committee.md)
 
