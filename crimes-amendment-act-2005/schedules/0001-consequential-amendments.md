@@ -12,8 +12,6 @@ Repeal section 10(2)﻿(a) and substitute:
 
 - **(a)** section 128B (sexual violation):
 
-.
-
 ### Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55)
 
 Omit from Part 1 of the Schedule the items relating to sections 128 to 142 of the Crimes Act 1961 and substitute:

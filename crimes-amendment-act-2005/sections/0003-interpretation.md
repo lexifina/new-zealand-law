@@ -24,8 +24,6 @@
 
   - **(c)** the continuation of connection of a kind described in paragraph (a) or paragraph (b)
 
-  .
-
 - **(2)** Section 2 of the principal Act is amended by inserting, after subsection (1), the following subsections:
 
   - **(1A)** For the purposes of paragraph (a) of the definition in subsection (1) of *sexual connection*, introduction to the slightest degree is enough to effect a connection.

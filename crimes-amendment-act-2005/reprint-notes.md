@@ -1,29 +1,21 @@
 # Crimes Amendment Act 2005: reprint notes
 
-### Contents
-
-- **(1)** General
-
-- **(2)** About this eprint
-
-- **(3)** List of amendments incorporated in this eprint (most recent first)
-
-### Notes
+### Eprint notes
 
 ### 1: General
 
-This is an eprint of the Crimes Amendment Act 2005.
-It incorporates all the amendments to the Crimes Amendment Act 2005 as at 17 August 2011.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Crimes Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: About this eprint
 
-This eprint has not been officialised.
-For more information about officialisation, please see Making online legislation official under Status of legislation on this site in the About section of this website.
+This eprint is not an official version of the legislation under section 18 of the Legislation Act 2012.
 
-### 3: List of amendments incorporated in this eprint(most recent first)
+### 3: Amendments incorporated in this eprint
+
+Crimes Amendment Act 2005 Commencement Order 2017
 
 Adoption Amendment Act 2011 (2011 No 60): section 8
 
 Crimes Amendment Act (No 2) 2008 (2008 No 37): section 18(2)
+
+Crimes Amendment Act Commencement Order 2006
