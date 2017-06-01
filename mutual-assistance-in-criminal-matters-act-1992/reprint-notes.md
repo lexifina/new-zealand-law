@@ -27,8 +27,6 @@ Search and Surveillance Act 2012 (2012 No 24): section 335
 
 Mutual Assistance in Criminal Matters Amendment Act 2012
 
-Adoption Amendment Act 2011 (2011 No 60): section 9
-
 Immigration Act 2009 (2009 No 51): section 406(1)
 
 Mutual Assistance in Criminal Matters Amendment Act 2009
@@ -43,7 +41,7 @@ Evidence Act 2006 (2006 No 69): section 216
 
 Misuse of Drugs Amendment Act 2005 (2005 No 81): section 23
 
-Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2): section 45
+Crimes Amendment Act 2005 (2005 No 41): section 10
 
 Mercenary Activities (Prohibition) Act 2004 (2004 No 69): section 23
 
