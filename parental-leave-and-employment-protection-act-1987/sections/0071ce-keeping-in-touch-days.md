@@ -12,10 +12,11 @@
 
   - **(a)** performs paid work for his or her employer within 28 days after the date of birth of the child; or
 
-  - **(b)** performs more than a total of 40 hours of paid work for his or her employer during a period of parental leave.
+  - **(b)** performs more than a total of 40 hours of paid work for his or her employer during a period of paid parental leave.
 
 - **(4)** Subsections (2)﻿(b) and (3)﻿(a) do not apply to an employee if the parental leave payment the employee receives is in respect of a child born before the end of the 36th week of gestation.
 
 ## History
 
 - Section 71CE: inserted, on 1 April 2016, by section 57 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 71CE(3)﻿(b): amended, on 1 June 2017, by section 8 of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
