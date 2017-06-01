@@ -14,8 +14,9 @@
 
   - **(a)** wilfully obstructs, hinders, resists, or deceives any person in the execution of a power conferred on that person by or under this Act; or
 
-  - **(b)** contravenes or permits a contravention of a summons or order to give evidence issued or made under section 55.
+  - **(b)** contravenes or permits a contravention of a summons or order to give evidence issued or made under a provision of the Commissions of Inquiry Act 1908 as applied by clause 4 of Schedule 2, clause 5 of Schedule 3, or clause 9 of Schedule 4.
 
 ## History
 
 - Section 134G: inserted, on 31 October 2015, by section 39 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 134G(2)﻿(b): amended, on 1 June 2017, by section 269 of the Resource Legislation Amendment Act 2017 (2017 No 15).

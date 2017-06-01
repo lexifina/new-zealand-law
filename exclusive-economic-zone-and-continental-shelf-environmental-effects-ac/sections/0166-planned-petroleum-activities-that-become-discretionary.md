@@ -10,7 +10,7 @@
 
   - **(b)** provide the impact assessment to the EPA.
 
-- **(4)** Section 41 applies to the impact assessment as if it were an application for a marine consent.
+- **(4)** Section 43 applies to the impact assessment as if it were an application for a marine consent.
 
 - **(5)** If the person intending to undertake the activity complies with subsection (3), the activity may continue without a marine consent after the date on which this Act comes into force—
 
@@ -24,9 +24,9 @@
 
     - **(i)** is decided under section 62 and any appeals are determined; or
 
-    - **(ii)** is returned as incomplete by the EPA under section 41 and any objections or appeals are determined.
+    - **(ii)** is returned as incomplete by the EPA under section 43 and any objections or appeals are determined.
 
-- **(6)** If the application for a marine consent described in subsection (5)﻿(b) was returned by the EPA under section 41, subsection (5) applies to any new application that replaces the returned application.
+- **(6)** If the application for a marine consent described in subsection (5)﻿(b) was returned by the EPA under section 43, subsection (5) applies to any new application that replaces the returned application.
 
 - **(7)** Subsections (2) and (5) override section 20.
 
@@ -38,4 +38,7 @@
 
 ## History
 
+- Section 166(4): amended, on 1 June 2017, by section 281(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 166(5)﻿(b)﻿(ii): amended, on 1 June 2017, by section 281(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 166(6): amended, on 1 June 2017, by section 281(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 166(8)﻿(a): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).

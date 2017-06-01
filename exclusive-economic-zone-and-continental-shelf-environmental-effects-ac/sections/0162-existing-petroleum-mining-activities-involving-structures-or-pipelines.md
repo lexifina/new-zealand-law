@@ -6,7 +6,7 @@
 
   - **(b)** is associated with mining for petroleum authorised by a petroleum mining permit granted under section 25 of the Crown Minerals Act 1991 before the date on which this Act comes into force or authorised by an existing privilege preserved under clause 12 of Schedule 1 of that Act.
 
-- **(2)** However, despite subsection (1), this section does not apply to any of the activities described in subsection (3) unless the Environmental Protection Authority provides a ruling to the effect that the adverse effects on the environment or existing interests of an activity are likely to be minor or less than minor.
+- **(2)** However, despite subsection (1), this section does not apply to any of the activities described in subsection (3) where the activity has adverse effects on the environment or existing interests unless the Environmental Protection Authority provides a ruling to the effect that the adverse effects are likely to be minor or less than minor.
 
 - **(3)** The activities referred to in subsection (2) are—
 
@@ -27,6 +27,8 @@
 ## History
 
 - Section 162(1)﻿(b): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 162(2): amended, on 1 June 2017, by section 277(a) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 162(2): amended, on 1 June 2017, by section 277(b) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 162(5): replaced, on 26 June 2015, by section 4 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015 (2015 No 62).
 - Section 162(6): inserted, on 26 June 2015, by section 4 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015 (2015 No 62).
 - Section 162(7): inserted, on 26 June 2015, by section 4 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015 (2015 No 62).

@@ -2,7 +2,7 @@
 
 - **(1)** The Environmental Protection Authority must take all reasonable steps to recover so much of the direct and indirect costs incurred in performing its functions and providing services under this Act as are not provided for by money appropriated by Parliament for the purpose.
 
-- **(2)** The functions and services include those performed in relation to—
+- **(2)** The functions and services include (but are not limited to) those performed in relation to—
 
   - **(a)** assisting a person in the preparation of an application for a marine consent, whether or not the application is made:
 
@@ -42,4 +42,5 @@
 
 ## History
 
+- Section 143(2): amended, on 1 June 2017, by section 273 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 143(2)﻿(c): amended, on 31 October 2015, by section 42 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

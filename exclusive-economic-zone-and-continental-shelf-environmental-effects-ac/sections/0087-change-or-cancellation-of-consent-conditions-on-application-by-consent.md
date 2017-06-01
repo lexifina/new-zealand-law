@@ -10,7 +10,7 @@
 
 - **(3)** However, if the EPA considers that the requested change or cancellation is likely—
 
-  - **(a)** to affect the existing interests of only some of the persons described in subsection (4), it may notify those persons and may, but need not, give public notice of the request under section 45; or
+  - **(a)** to affect the existing interests of only some of the persons described in subsection (4), it may notify those persons and may, but need not, give public notice of the request under section 46; or
 
   - **(b)** to be limited to minor matters, it may deal with the request under section 83.
 
@@ -23,3 +23,7 @@
 - **(5)** If the EPA decides, under subsection (3)﻿(a), not to give public notice of the request, the EPA may, but need not, give public notice of its decision under section 70.
 
 - **(6)** The consent holder may object, under section 101, if the EPA refuses to change or cancel the condition as requested by the consent holder.
+
+## History
+
+- Section 87(3)﻿(a): amended, on 1 June 2017, by section 248 of the Resource Legislation Amendment Act 2017 (2017 No 15).

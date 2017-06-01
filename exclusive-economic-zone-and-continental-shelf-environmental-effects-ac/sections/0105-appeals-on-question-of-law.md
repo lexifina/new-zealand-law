@@ -4,7 +4,7 @@
 
   - **(a)** grant an application for a consent; or
 
-  - **(b)** decline an application; or
+  - **(b)** refuse an application; or
 
   - **(c)** impose any conditions on a consent.
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 105(1)﻿(b): amended, on 1 June 2017, by section 266 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 105(2)﻿(c): amended, on 28 February 2014, by section 38 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

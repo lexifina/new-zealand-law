@@ -8,4 +8,10 @@ The following persons are not liable for any loss or damage caused or any expens
 
 - **(c)** the Environmental Protection Authority:
 
-- **(d)** an enforcement officer.
+- **(d)** an enforcement officer:
+
+- **(e)** a board of inquiry appointed under section 52, 99, or 99A.
+
+## History
+
+- Section 142(e): inserted, on 1 June 2017, by section 272 of the Resource Legislation Amendment Act 2017 (2017 No 15).

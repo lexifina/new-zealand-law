@@ -8,15 +8,17 @@
 
   - **(c)** a vessel in the waters above the continental shelf that is beyond the exclusive economic zone.
 
-- **(2)** The inspection power authorises the person exercising it to—
+- **(2)** The power to enter and inspect allows the person to—
 
   - **(a)** inspect any item found in a place, vehicle, vessel, or structure entered in accordance with subsection (1):
 
   - **(b)** take a sample of any substance:
 
-  - **(c)** conduct examinations, tests, inquiries, and demonstrations:
+  - **(c)** seize anything that may be lawfully seized:
 
-  - **(d)** require the production of, and copy, any document or part of a document.
+  - **(d)** conduct examinations, tests, inquiries, and demonstrations:
+
+  - **(e)** require the production of, and copy, any document or part of a document.
 
 - **(3)** The purpose for which the power to enter and inspect may be exercised is to determine whether the following are being complied with:
 
@@ -37,3 +39,7 @@
   **enter**, in relation to a vessel, means board
 
   **foreign vessel** means a vessel that is not a New Zealand ship within the meaning of that term in the Ship Registration Act 1992.
+
+## History
+
+- Section 141(2): replaced, on 1 June 2017, by section 271 of the Resource Legislation Amendment Act 2017 (2017 No 15).

@@ -8,6 +8,8 @@
 
   - **(b)** the construction, placement, alteration, extension, removal, or demolition of a submarine pipeline on or under the seabed:
 
+  - **(ba)** the abandonment of a submarine pipeline that is on or under the seabed:
+
   - **(c)** the placement, alteration, extension, or removal of a submarine cable on or from the seabed:
 
   - **(d)** the removal of non-living natural material from the seabed or subsoil:
@@ -39,3 +41,4 @@
 ## History
 
 - Section 20: replaced, on 31 October 2015, by section 11 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 20(2)﻿(ba): inserted, on 1 June 2017, by section 218 of the Resource Legislation Amendment Act 2017 (2017 No 15).

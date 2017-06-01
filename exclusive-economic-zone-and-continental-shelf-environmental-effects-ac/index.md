@@ -17,6 +17,8 @@
 - [Section 5: Successors](sections/0005-successors.md)
 - [Section 6: Meaning of effect](sections/0006-meaning-of-effect.md)
 - [Section 7: Meaning of marine management regime](sections/0007-meaning-of-marine-management-regime.md)
+- [Section 7A: Meaning of public notice](sections/0007a-meaning-of-public-notice.md)
+- [Section 7B: Transitional, savings, and related provisions](sections/0007b-transitional-savings-and-related-provisions.md)
 - [Section 8: Act binds the Crown](sections/0008-act-binds-the-crown.md)
 - [Section 9: Application to ships and aircraft of New Zealand Defence Force and foreign States](sections/0009-application-to-ships-and-aircraft-of-new-zealand-defence-force-and-for.md)
 
@@ -107,16 +109,24 @@
 - [Section 25: Duty of persons operating in exclusive economic zone or on continental shelf](sections/0025-duty-of-persons-operating-in-exclusive-economic-zone-or-on-continental.md)
 - [Section 26: Relationship with other legal requirements](sections/0026-relationship-with-other-legal-requirements.md)
 
-### Part 3: Requirements and consents
+### Part 3: Regulations
+
+> Part 3 heading: replaced, on 1 June 2017, by section 222 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 
 #### Subpart 1: Regulations
+
+> Subpart 1 heading: repealed, on 1 June 2017, by section 222 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 > Heading: amended, on 31 October 2015, by section 12 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 > Heading: inserted, on 28 February 2014, by section 15 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 > Heading: inserted, on 28 February 2014, by section 15 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+> Heading: inserted, on 1 June 2017, by section 223 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: repealed, on 1 June 2017, by section 226 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 
 *Regulation of certain activities and areas*
@@ -135,6 +145,10 @@
 
 - [Section 29D: Non-notified activities](sections/0029d-non-notified-activities.md)
 
+*Decommissioning plans*
+
+- [Section 29E: Decommissioning plans](sections/0029e-decommissioning-plans.md)
+
 *Regulations generally*
 
 - [Section 30: Regulations](sections/0030-regulations.md)
@@ -147,63 +161,134 @@
 - [Section 34: Information principles](sections/0034-information-principles.md)
 - [Section 34A: Matters to be considered for regulations relating to discharges and dumping](sections/0034a-matters-to-be-considered-for-regulations-relating-to-discharges-and-du.md)
 
+*Types of activities*
+
+
+### Part 3A: Activities and consents
+
+> Part 3A heading: inserted, on 1 June 2017, by section 226 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+
+#### Subpart 1: Activities
+
+> Subpart 1 heading: inserted, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: inserted, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+
 *Types of activity*
 
 - [Section 35: Permitted activities](sections/0035-permitted-activities.md)
 - [Section 36: Discretionary activities](sections/0036-discretionary-activities.md)
 - [Section 37: Prohibited activities](sections/0037-prohibited-activities.md)
 
-#### Subpart 2: Marine consents
+#### Subpart 2: EEZ policy statements
 
-> Heading: inserted, on 28 February 2014, by section 27 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+> Subpart 2 heading: replaced, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
-> Heading: inserted, on 28 February 2014, by section 27 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+> Heading: inserted, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
-- [Section 37A: Application of this subpart](sections/0037a-application-of-this-subpart.md)
+
+*EEZ policy statements*
+
+- [Section 37A: Purpose and scope of EEZ policy statements](sections/0037a-purpose-and-scope-of-eez-policy-statements.md)
+- [Section 37B: Notification of, and consultation on, proposed EEZ policy statement](sections/0037b-notification-of-and-consultation-on-proposed-eez-policy-statement.md)
+- [Section 37C: Matters to be considered by Minister when determining whether to issue EEZ policy statement](sections/0037c-matters-to-be-considered-by-minister-when-determining-whether-to-issue.md)
+- [Section 37D: Revision, withdrawal, and approval of proposed EEZ policy statements](sections/0037d-revision-withdrawal-and-approval-of-proposed-eez-policy-statements.md)
+- [Section 37E: Changes to, or review or revocation of, EEZ policy statements](sections/0037e-changes-to-or-review-or-revocation-of-eez-policy-statements.md)
+- [Section 37F: Incorporation of material by reference in EEZ policy statements](sections/0037f-incorporation-of-material-by-reference-in-eez-policy-statements.md)
+- [Section 37G: EEZ policy statement is disallowable instrument](sections/0037g-eez-policy-statement-is-disallowable-instrument.md)
+
+#### Subpart 2A: Applying for marine consents
+
+> Subpart 2A heading: inserted, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: repealed, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: repealed, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: repealed, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
 
 *Application for marine consent*
 
 - [Section 38: Application for marine consent](sections/0038-application-for-marine-consent.md)
 - [Section 39: Impact assessment](sections/0039-impact-assessment.md)
-- [Section 40: Obligation to deal with application promptly](sections/0040-obligation-to-deal-with-application-promptly.md)
-- [Section 41: Environmental Protection Authority may return incomplete application](sections/0041-environmental-protection-authority-may-return-incomplete-application.md)
-- [Section 42: Request for further information](sections/0042-request-for-further-information.md)
-- [Section 42A: Joint processing and decision making on related applications](sections/0042a-joint-processing-and-decision-making-on-related-applications.md)
-- [Section 43: Response to request](sections/0043-response-to-request.md)
-- [Section 44: Environmental Protection Authority may obtain advice or information](sections/0044-environmental-protection-authority-may-obtain-advice-or-information.md)
+- [Section 40: Environmental Protection Authority must determine if application complete](sections/0040-environmental-protection-authority-must-determine-if-application-compl.md)
+- [Section 41: Environmental Protection Authority may commission independent review of impact assessment](sections/0041-environmental-protection-authority-may-commission-independent-review-o.md)
+- [Section 42: Environmental Protection Authority may ask applicant to complete incomplete application](sections/0042-environmental-protection-authority-may-ask-applicant-to-complete-incom.md)
+- [Section 42A: Joint processing and decision making on related applications](sections/0042a-joint-processing-and-decision-making-on-related-applications.md) *(repealed)*
+- [Section 43: Environmental Protection Authority must return incomplete application](sections/0043-environmental-protection-authority-must-return-incomplete-application.md)
+- [Section 44: Joint processing and decision making on related applications](sections/0044-joint-processing-and-decision-making-on-related-applications.md)
 
 *Disclosure and hearings of applications for marine consents for non-notified activities*
 
-- [Section 44A: Copy of consent applications for non-notified activities](sections/0044a-copy-of-consent-applications-for-non-notified-activities.md)
-- [Section 44B: Hearings in respect of consent applications for non-notified applications](sections/0044b-hearings-in-respect-of-consent-applications-for-non-notified-applicati.md)
+- [Section 44A: Copy of consent applications for non-notified activities](sections/0044a-copy-of-consent-applications-for-non-notified-activities.md) *(repealed)*
+- [Section 44B: Hearings in respect of consent applications for non-notified applications](sections/0044b-hearings-in-respect-of-consent-applications-for-non-notified-applicati.md) *(repealed)*
 
 *Public notification and hearings of applications for marine consents for publicly notifiable activities*
 
-- [Section 44C: Application of sections 45 to 58](sections/0044c-application-of-sections-45-to-58.md)
-- [Section 45: Public notice of consent applications](sections/0045-public-notice-of-consent-applications.md)
+- [Section 44C: Application of sections 45 to 58](sections/0044c-application-of-sections-45-to-58.md) *(repealed)*
+
+#### Subpart 2B: Disclosure and notification
+
+> Subpart 2B heading: inserted, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: repealed, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+- [Section 45: Copy of application for non-notified activity](sections/0045-copy-of-application-for-non-notified-activity.md)
 
 *Submissions*
 
-- [Section 46: Making of submissions](sections/0046-making-of-submissions.md)
-- [Section 47: Time limit for submissions](sections/0047-time-limit-for-submissions.md)
-- [Section 48: Advice of submissions to applicant](sections/0048-advice-of-submissions-to-applicant.md)
-- [Section 49: Meetings and mediation to resolve matters before decision](sections/0049-meetings-and-mediation-to-resolve-matters-before-decision.md)
+- [Section 46: Copy of application for publicly notified activity](sections/0046-copy-of-application-for-publicly-notified-activity.md)
+- [Section 47: Making of submissions](sections/0047-making-of-submissions.md)
+- [Section 48: Time limit for submissions](sections/0048-time-limit-for-submissions.md)
+- [Section 49: Advising applicants of submissions](sections/0049-advising-applicants-of-submissions.md)
 
-*Hearings*
+#### Subpart 2C: Considering applications
 
-- [Section 50: Obligation to hold hearing](sections/0050-obligation-to-hold-hearing.md)
-- [Section 51: Hearing date and notice](sections/0051-hearing-date-and-notice.md)
-- [Section 52: Time limit for hearing](sections/0052-time-limit-for-hearing.md)
-- [Section 53: Hearings to be public and without unnecessary formality](sections/0053-hearings-to-be-public-and-without-unnecessary-formality.md)
-- [Section 54: Persons who may be heard at hearings](sections/0054-persons-who-may-be-heard-at-hearings.md)
-- [Section 55: Provisions relating to hearings](sections/0055-provisions-relating-to-hearings.md)
-- [Section 56: Control of hearings](sections/0056-control-of-hearings.md)
-- [Section 57: Directions to provide evidence within time limits](sections/0057-directions-to-provide-evidence-within-time-limits.md)
-- [Section 58: Directions before or at hearings](sections/0058-directions-before-or-at-hearings.md)
+> Subpart 2C heading: inserted, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: replaced, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: inserted, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: inserted, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: inserted, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+
+*Non-notified activities*
+
+- [Section 50: Hearings in respect of applications for non-notified activities](sections/0050-hearings-in-respect-of-applications-for-non-notified-activities.md)
+
+*Publicly notifiable activities other than section 20 activities*
+
+- [Section 51: Hearings in respect of applications for publicly notifiable activities other than section 20 activities](sections/0051-hearings-in-respect-of-applications-for-publicly-notifiable-activities.md)
+
+*Publicly notifiable section 20 activities*
+
+- [Section 52: Minister must appoint boards of inquiry for applications for publicly notifiable section 20 activities](sections/0052-minister-must-appoint-boards-of-inquiry-for-applications-for-publicly.md)
+
+*Provisions that apply to all applications*
+
+- [Section 53: Obligation to deal with application promptly](sections/0053-obligation-to-deal-with-application-promptly.md)
+- [Section 54: Request for further information](sections/0054-request-for-further-information.md)
+- [Section 55: Response to request](sections/0055-response-to-request.md)
+- [Section 56: Marine consent authority may obtain advice or information](sections/0056-marine-consent-authority-may-obtain-advice-or-information.md)
+- [Section 57: Meetings and mediation to resolve matters before decision](sections/0057-meetings-and-mediation-to-resolve-matters-before-decision.md)
+- [Section 58: Directions before or at hearings](sections/0058-directions-before-or-at-hearings.md) *(repealed)*
+
+#### Subpart 2D: Decisions
+
+> Subpart 2D heading: inserted, on 1 June 2017, by section 228 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: repealed, on 1 June 2017, by section 228 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
 
 *Decisions*
 
-- [Section 59: Environmental Protection Authority’s consideration of application](sections/0059-environmental-protection-authoritys-consideration-of-application.md)
+- [Section 59: Marine consent authority’s consideration of application](sections/0059-marine-consent-authoritys-consideration-of-application.md)
 - [Section 60: Matters to be considered in deciding extent of adverse effects on existing interests](sections/0060-matters-to-be-considered-in-deciding-extent-of-adverse-effects-on-exis.md)
 - [Section 61: Information principles](sections/0061-information-principles.md)
 - [Section 62: Decisions on applications for marine consents](sections/0062-decisions-on-applications-for-marine-consents.md)
@@ -213,8 +298,17 @@
 - [Section 66: Monitoring conditions](sections/0066-monitoring-conditions.md)
 - [Section 67: Observers](sections/0067-observers.md)
 - [Section 68: Time limits for Environmental Protection Authority's decision](sections/0068-time-limits-for-environmental-protection-authority-s-decision.md)
-- [Section 69: Decision of Environmental Protection Authority to be in writing](sections/0069-decision-of-environmental-protection-authority-to-be-in-writing.md)
-- [Section 70: Notification of Environmental Protection Authority's decision](sections/0070-notification-of-environmental-protection-authority-s-decision.md)
+- [Section 69: Decision of marine consent authority to be in writing](sections/0069-decision-of-marine-consent-authority-to-be-in-writing.md)
+- [Section 70: Notification of marine consent authority’s decision](sections/0070-notification-of-marine-consent-authoritys-decision.md)
+
+#### Subpart 2E: Consents
+
+> Subpart 2E heading: inserted, on 1 June 2017, by section 239 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: inserted, on 1 June 2017, by section 242 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: inserted, on 1 June 2017, by section 246 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
 - [Section 71: When marine consent commences](sections/0071-when-marine-consent-commences.md)
 
 *Nature of consent*
@@ -230,6 +324,10 @@
 
 - [Section 75: Transfer of consents](sections/0075-transfer-of-consents.md)
 
+*EPA responsibility for marine consents granted by board of inquiry*
+
+- [Section 75A: Residual powers of EPA](sections/0075a-residual-powers-of-epa.md)
+
 *Review of duration and conditions of marine consent*
 
 - [Section 76: Environmental Protection Authority may review duration and conditions](sections/0076-environmental-protection-authority-may-review-duration-and-conditions.md)
@@ -241,6 +339,9 @@
 - [Section 81: Decisions on review of consent conditions](sections/0081-decisions-on-review-of-consent-conditions.md)
 - [Section 82: Decision on review of duration of consent](sections/0082-decision-on-review-of-duration-of-consent.md)
 - [Section 83: Process for minor changes to consent conditions](sections/0083-process-for-minor-changes-to-consent-conditions.md)
+
+*Minor corrections of marine consents*
+
 - [Section 84: Minor corrections of marine consents](sections/0084-minor-corrections-of-marine-consents.md)
 
 *Cancellation of marine consents*
@@ -251,18 +352,18 @@
 
 #### Subpart 2A: Marine discharge consents and marine dumping consents
 
-> Subpart 2A: inserted, on 31 October 2015, by section 33 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+> Subpart 2A: repealed, on 1 June 2017, by section 249 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
-- [Section 87A: Application](sections/0087a-application.md)
-- [Section 87B: Application for marine discharge consent or marine dumping consent](sections/0087b-application-for-marine-discharge-consent-or-marine-dumping-consent.md)
-- [Section 87C: Process before Environmental Protection Authority makes decision](sections/0087c-process-before-environmental-protection-authority-makes-decision.md)
-- [Section 87D: Environmental Protection Authority's consideration of application](sections/0087d-environmental-protection-authority-s-consideration-of-application.md)
-- [Section 87E: Information principles relating to discharges and dumping](sections/0087e-information-principles-relating-to-discharges-and-dumping.md)
-- [Section 87F: Decision on application for marine discharge consent or marine dumping consent](sections/0087f-decision-on-application-for-marine-discharge-consent-or-marine-dumping.md)
-- [Section 87G: Conditions and decision-making process](sections/0087g-conditions-and-decision-making-process.md)
-- [Section 87H: Duration of marine discharge consents and marine dumping consents](sections/0087h-duration-of-marine-discharge-consents-and-marine-dumping-consents.md)
-- [Section 87I: Exercise of consents, transfer, review, and minor changes](sections/0087i-exercise-of-consents-transfer-review-and-minor-changes.md)
-- [Section 87J: Change or cancellation of marine dumping consent or marine discharge consent on application by consent holder](sections/0087j-change-or-cancellation-of-marine-dumping-consent-or-marine-discharge-c.md)
+- [Section 87A: Application](sections/0087a-application.md) *(repealed)*
+- [Section 87B: Application for marine discharge consent or marine dumping consent](sections/0087b-application-for-marine-discharge-consent-or-marine-dumping-consent.md) *(repealed)*
+- [Section 87C: Process before Environmental Protection Authority makes decision](sections/0087c-process-before-environmental-protection-authority-makes-decision.md) *(repealed)*
+- [Section 87D: Environmental Protection Authority's consideration of application](sections/0087d-environmental-protection-authority-s-consideration-of-application.md) *(repealed)*
+- [Section 87E: Information principles relating to discharges and dumping](sections/0087e-information-principles-relating-to-discharges-and-dumping.md) *(repealed)*
+- [Section 87F: Decision on application for marine discharge consent or marine dumping consent](sections/0087f-decision-on-application-for-marine-discharge-consent-or-marine-dumping.md) *(repealed)*
+- [Section 87G: Conditions and decision-making process](sections/0087g-conditions-and-decision-making-process.md) *(repealed)*
+- [Section 87H: Duration of marine discharge consents and marine dumping consents](sections/0087h-duration-of-marine-discharge-consents-and-marine-dumping-consents.md) *(repealed)*
+- [Section 87I: Exercise of consents, transfer, review, and minor changes](sections/0087i-exercise-of-consents-transfer-review-and-minor-changes.md) *(repealed)*
+- [Section 87J: Change or cancellation of marine dumping consent or marine discharge consent on application by consent holder](sections/0087j-change-or-cancellation-of-marine-dumping-consent-or-marine-discharge-c.md) *(repealed)*
 
 #### Subpart 3: Marine consents for cross-boundary activities
 
@@ -275,7 +376,8 @@
 - [Section 91: Joint application for consent for cross-boundary activity](sections/0091-joint-application-for-consent-for-cross-boundary-activity.md)
 - [Section 92: Separate applications for consents for cross-boundary activity](sections/0092-separate-applications-for-consents-for-cross-boundary-activity.md)
 - [Section 93: Environmental Protection Authority may require joint application](sections/0093-environmental-protection-authority-may-require-joint-application.md)
-- [Section 94: Decision to separate joint application for consent](sections/0094-decision-to-separate-joint-application-for-consent.md)
+- [Section 94: Joint processing must cease when application for resource consent referred to Environment Court](sections/0094-joint-processing-must-cease-when-application-for-resource-consent-refe.md)
+- [Section 94A: Environmental Protection Authority may decide to separate joint application](sections/0094a-environmental-protection-authority-may-decide-to-separate-joint-applic.md)
 
 *Processing of joint application*
 
@@ -287,12 +389,24 @@
 *Nationally significant cross-boundary activities*
 
 - [Section 99: Application for consent for nationally significant cross-boundary activity referred to board of inquiry](sections/0099-application-for-consent-for-nationally-significant-cross-boundary-acti.md)
+- [Section 99A: Joint applications for section 20 activity and for nationally significant activity to be referred to board of inquiry](sections/0099a-joint-applications-for-section-20-activity-and-for-nationally-signific.md)
 - [Section 100: EPA must provide board of inquiry with necessary information](sections/0100-epa-must-provide-board-of-inquiry-with-necessary-information.md)
+
+#### Subpart 4: Decommissioning plans
+
+> Subpart 4: inserted, on 1 June 2017, by section 260 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+- [Section 100A: Submitting decommissioning plan for acceptance](sections/0100a-submitting-decommissioning-plan-for-acceptance.md)
+- [Section 100B: Assessment and acceptance of decommissioning plan](sections/0100b-assessment-and-acceptance-of-decommissioning-plan.md)
+- [Section 100C: Amendment of accepted decommissioning plan](sections/0100c-amendment-of-accepted-decommissioning-plan.md)
+- [Section 100D: Requirement for public consultation](sections/0100d-requirement-for-public-consultation.md)
 
 ### Part 4: Objections, appeals, and enforcement
 
 
-#### Subpart 1: Objections and appeals
+#### Subpart 1: Objections to decisions of marine consent authority
+
+> Subpart 1 heading: replaced, on 1 June 2017, by section 261 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 
 *Objections*
@@ -302,13 +416,18 @@
 - [Section 103: Decision on objection](sections/0103-decision-on-objection.md)
 - [Section 104: Appeals against decisions on objections](sections/0104-appeals-against-decisions-on-objections.md)
 
+#### Subpart 1A: Appeals against Environmental Protection Authority decisions
+
+> Subpart 1A heading: inserted, on 1 June 2017, by section 265 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+
 *Appeal to High Court on question of law*
 
 - [Section 105: Appeals on question of law](sections/0105-appeals-on-question-of-law.md)
 - [Section 106: Notice of appeal](sections/0106-notice-of-appeal.md)
 - [Section 107: Right to appear and be heard on appeal](sections/0107-right-to-appear-and-be-heard-on-appeal.md)
 - [Section 108: Parties to appeal](sections/0108-parties-to-appeal.md)
-- [Section 109: Representation at proceedings](sections/0109-representation-at-proceedings.md)
+- [Section 109: Representation at proceedings](sections/0109-representation-at-proceedings.md) *(repealed)*
 - [Section 110: Dismissal of appeal](sections/0110-dismissal-of-appeal.md)
 - [Section 111: Date of hearing](sections/0111-date-of-hearing.md)
 - [Section 112: Application of High Court Rules 2016](sections/0112-application-of-high-court-rules-2016.md)
@@ -316,6 +435,35 @@
 *Appeal to Court of Appeal*
 
 - [Section 113: Appeal to Court of Appeal](sections/0113-appeal-to-court-of-appeal.md)
+
+#### Subpart 1B: Appeals against decisions of boards of inquiry
+
+> Subpart 1B: inserted, on 1 June 2017, by section 268 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: inserted, on 1 June 2017, by section 268 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+> Heading: inserted, on 1 June 2017, by section 268 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+
+*Appeal to High Court on question of law*
+
+- [Section 113A: Appeals on question of law](sections/0113a-appeals-on-question-of-law.md)
+- [Section 113B: Notice of appeal](sections/0113b-notice-of-appeal.md)
+- [Section 113C: Right to appear and be heard on appeal](sections/0113c-right-to-appear-and-be-heard-on-appeal.md)
+- [Section 113D: Parties to appeal](sections/0113d-parties-to-appeal.md)
+- [Section 113E: Dismissal of appeal](sections/0113e-dismissal-of-appeal.md)
+- [Section 113F: Date of hearing](sections/0113f-date-of-hearing.md)
+- [Section 113G: Application of High Court Rules 2016](sections/0113g-application-of-high-court-rules-2016.md)
+
+*Appeal to Supreme Court*
+
+- [Section 113H: Appeal to Supreme Court](sections/0113h-appeal-to-supreme-court.md)
+
+#### Subpart 1C: Proceedings generally
+
+> Subpart 1C: inserted, on 1 June 2017, by section 268 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+- [Section 113I: Representation at proceedings](sections/0113i-representation-at-proceedings.md)
 
 #### Subpart 2: Enforcement
 
@@ -435,6 +583,7 @@
 - [Section 158: Protection of sensitive information](sections/0158-protection-of-sensitive-information.md)
 - [Section 158A: EPA and Maritime New Zealand to share information](sections/0158a-epa-and-maritime-new-zealand-to-share-information.md)
 - [Section 158B: EPA may provide information to other regulatory agencies for purposes of this Act](sections/0158b-epa-may-provide-information-to-other-regulatory-agencies-for-purposes.md)
+- [Section 158BA: EPA and WorkSafe to share information](sections/0158ba-epa-and-worksafe-to-share-information.md)
 
 *Waivers and extension of time limits*
 
@@ -516,4 +665,7 @@
 
 ### Schedules
 
-- [Schedule : Hearings of applications for marine consents for non-notified activities](schedules/9999-hearings-of-applications-for-marine-consents-for-non-notified-activiti/index.md)
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
+- [Schedule 2: Hearings of applications for marine consents for non-notified activities](schedules/0002-hearings-of-applications-for-marine-consents-for-non-notified-activiti/index.md)
+- [Schedule 3: EPA hearings for publicly notifiable activities other than section 20 activities](schedules/0003-epa-hearings-for-publicly-notifiable-activities-other-than-section-20/index.md)
+- [Schedule 4: Boards of inquiry for publicly notifiable section 20 activities](schedules/0004-boards-of-inquiry-for-publicly-notifiable-section-20-activities/index.md)

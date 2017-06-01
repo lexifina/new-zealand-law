@@ -49,33 +49,37 @@
 
 ### Part 3
 
-- **(6)** Subpart 1 provides for the making of regulations—
+- **(6)** Part 3 provides for the making of regulations for the purposes of this Act.
 
-  - **(a)** prescribing standards for activities, the effects of activities, and the environment; and
+### Part 3A
 
-  - **(b)** classifying areas of the exclusive economic zone and continental shelf; and
+- **(7)** Subpart 1 provides for activities to be permitted, discretionary, or prohibited activities.
 
-  - **(c)** classifying activities as permitted, discretionary, or prohibited; and
+- **(8)** Subpart 2 provides for the Minister to make EEZ policy statements that state objectives and policies to support decision-making on applications for marine consents.
 
-  - **(d)** prescribing administrative requirements.
+- **(8A)** Subparts 2A to 2D set out the processes for—
 
-- **(7)** Subpart 1 also provides for—
+  - **(a)** applying for marine consents; and
 
-  - **(a)** a process for developing regulations; and
+  - **(b)** disclosure and notification of applications for marine consents and the making of submissions; and
 
-  - **(b)** matters that the Minister must take into account in developing regulations; and
+  - **(c)** consideration of applications for marine consents, including the appointment of boards of inquiry for applications relating to publicly notifiable section 20 activities; and
 
-  - **(c)** information principles that apply to the Minister in developing regulations.
+  - **(d)** deciding applications for marine consents, including the matters that must be considered by the marine consent authority deciding the application.
 
-- **(8)** Subpart 2 sets out the standard process for applying for a marine consent for a non-notified activity, the standard process for applying for a marine consent for a publicly notifiable activity, and matters that the EPA must consider in deciding whether to grant or refuse to grant a consent, and provides for the review of the conditions and duration of consents.
-
-- **(8A)** Subpart 3 adapts the standard process for obtaining a marine consent for marine discharge consents and marine dumping consents.
+- **(8B)** Subpart 2E sets out matters relating to marine consents, including their nature, when they commence, their duration, and their review, correction, and cancellation.
 
 - **(9)** Subpart 3 sets out the process for applying for consent for an activity that straddles the boundary between the territorial sea and the exclusive economic zone, including a cross-boundary activity that includes a matter of national significance.
 
+- **(9A)** Subpart 4 sets out the processes for acceptance of decommissioning plans and for amendment of accepted plans.
+
 ### Part 4
 
-- **(10)** Subpart 1 provides for objections to the EPA and appeals to the High Court on a question of law.
+- **(10)** Subpart 1 provides for objections to decisions of marine consent authorities.
+
+- **(10A)** Subparts 1A and 1B provide for appeals to the High Court on questions of law against decisions of the EPA and of boards of inquiry.
+
+- **(10B)** Subpart 1C provides for representation at proceedings before the High Court.
 
 - **(11)** Subpart 2 provides for enforcement of the Act by providing for—
 
@@ -113,7 +117,15 @@
 - Section 3(5A): inserted, on 31 October 2015, by section 4(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 3(5B): inserted, on 31 October 2015, by section 4(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 3(5C): inserted, on 31 October 2015, by section 4(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 3(8): amended, on 28 February 2014, by section 4(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 3(8A): inserted, on 31 October 2015, by section 4(3) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(6): replaced, on 1 June 2017, by section 209(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(7) heading: inserted, on 1 June 2017, by section 209(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(7): replaced, on 1 June 2017, by section 209(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(8): replaced, on 1 June 2017, by section 209(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(8A): replaced, on 1 June 2017, by section 209(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(8B): inserted, on 1 June 2017, by section 209(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(9A): inserted, on 1 June 2017, by section 209(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(10): replaced, on 1 June 2017, by section 209(3) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(10A): inserted, on 1 June 2017, by section 209(3) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(10B): inserted, on 1 June 2017, by section 209(3) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 3(11)﻿(c): amended, on 31 October 2015, by section 4(4) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 3(14): amended, on 31 October 2015, by section 4(5) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

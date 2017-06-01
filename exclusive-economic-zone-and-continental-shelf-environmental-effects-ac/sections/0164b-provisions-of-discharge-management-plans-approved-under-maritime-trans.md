@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a discharge management plan for an offshore installation approved before the commencement of this section by the Director of Maritime New Zealand in accordance with rule 200.7 of Part 200 of the Marine Protection Rules.
 
-- **(2)** The provisions of the discharge management plan that specify the following matters must be treated as if they were a marine discharge consent granted under section 87F for a term that is the same as the remaining duration of the discharge management plan:
+- **(2)** The provisions of the discharge management plan that specify the following matters must be treated as if they were a marine discharge consent granted under this Act for a term that is the same as the remaining duration of the discharge management plan:
 
   - **(a)** harmful substances that may be discharged in accordance with the discharge management plan:
 
@@ -53,3 +53,4 @@
 ## History
 
 - Section 164B: inserted, on 31 October 2015, by section 44 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 164B(2): amended, on 1 June 2017, by section 280 of the Resource Legislation Amendment Act 2017 (2017 No 15).

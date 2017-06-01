@@ -22,7 +22,7 @@
 
   - **(b)** regulations made under sections 29A and 29C:
 
-  - **(c)** subpart 2A of Part 3:
+  - **(c)** subparts 2A to 2E of Part 3A, to the extent that they relate to marine dumping consents and marine discharge consents:
 
   - **(d)** sections 134 to 134M.
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 9(1A): inserted, on 31 October 2015, by section 6 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 9(1A)﻿(c): replaced, on 1 June 2017, by section 212 of the Resource Legislation Amendment Act 2017 (2017 No 15).

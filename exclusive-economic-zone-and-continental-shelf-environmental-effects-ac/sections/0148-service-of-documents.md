@@ -1,20 +1,24 @@
 # Section 148: Service of documents
 
-- **(1)** If a notice or other document is to be served on a person under this Act or regulations, it may be served by—
+- **(1)** If a notice or other document is to be served on a person for the purposes of this Act,—
 
-  - **(a)** delivering it personally to the person (other than a Minister of the Crown); or
+  - **(a)** it must, if the person has specified an electronic address as an address for service for the matter to which the document relates, be served by sending it to the electronic address; and
 
-  - **(b)** delivering it at the usual or last known place of residence or business of the person; or
+  - **(b)** it may, if paragraph (a) does not apply, be served by any of the following methods:
 
-  - **(c)** sending it by pre-paid post addressed to the person at the usual or last known place of residence or business of the person; or
+    - **(i)** delivering it personally to the person, except if the person is a Minister of the Crown:
 
-  - **(d)** posting it to the post office box address that the person has specified as an address for service; or
+    - **(ii)** delivering it at the usual or last known place of residence or business of the person:
 
-  - **(e)** leaving it at a document exchange for direction to the document exchange box number that the person has specified as an address for service; or
+    - **(iii)** sending it by pre-paid post addressed to the person at the usual or last known place of residence or business of the person:
 
-  - **(f)** sending it to the fax number that the person has specified as an address for service; or
+    - **(iv)** sending it to the usual or last known electronic address of the person:
 
-  - **(g)** sending it to the email address that the person has specified as an address for service.
+    - **(v)** posting it to the post office box address that the person has specified as an address for service:
+
+    - **(vi)** leaving it at a document exchange for direction to the document exchange box number that the person has specified as an address for service:
+
+    - **(vii)** sending it to the fax number that the person has specified as an address for service.
 
 - **(2)** However, subsection (1) does not apply in relation to proceedings before a court.
 
@@ -35,3 +39,7 @@
   - **(c)** by a method agreed between the organisation and the person serving the notice or document.
 
 - **(8)** If a notice or document is sent by post under subsection (1)﻿(c) or (d), it is presumed to be received by the person at the time at which the notice or document would have been delivered in the ordinary course of the post.
+
+## History
+
+- Section 148(1): replaced, on 1 June 2017, by section 274 of the Resource Legislation Amendment Act 2017 (2017 No 15).

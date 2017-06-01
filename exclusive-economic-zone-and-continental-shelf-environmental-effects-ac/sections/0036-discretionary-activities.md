@@ -1,6 +1,6 @@
 # Section 36: Discretionary activities
 
-- **(1)** An activity is a discretionary activity if this Act or regulations—
+- **(1)** An activity is a **discretionary activity** if regulations—
 
   - **(a)** describe the activity as discretionary; or
 
@@ -14,5 +14,4 @@
 
 ## History
 
-- Section 36(1): amended, on 31 October 2015, by section 21(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 36(3): amended, on 31 October 2015, by section 21(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 36: replaced, on 1 June 2017, by section 227 of the Resource Legislation Amendment Act 2017 (2017 No 15).

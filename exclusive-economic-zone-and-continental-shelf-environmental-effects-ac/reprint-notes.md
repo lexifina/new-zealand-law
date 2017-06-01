@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Resource Legislation Amendment Act 2017 (2017 No 15):
+Part 5
+
 Senior Courts Act 2016 (2016 No 48): section 183(c)
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50

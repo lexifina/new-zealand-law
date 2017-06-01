@@ -20,8 +20,13 @@
 
     - **(i)** is decided under section 62 and any appeals are determined; or
 
-    - **(ii)** is returned as incomplete under section 41 and any objections or appeals are determined.
+    - **(ii)** is returned as incomplete under section 43 and any objections or appeals are determined.
 
-- **(4)** If the application for a marine consent described in subsection (3)﻿(b) was returned by the EPA under section 41, subsection (3) applies to any new application that replaces the returned application.
+- **(4)** If the application for a marine consent described in subsection (3)﻿(b) was returned by the EPA under section 43, subsection (3) applies to any new application that replaces the returned application.
 
 - **(5)** Subsection (3) overrides section 20.
+
+## History
+
+- Section 163(3)﻿(b)﻿(ii): amended, on 1 June 2017, by section 278 of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 163(4): amended, on 1 June 2017, by section 278 of the Resource Legislation Amendment Act 2017 (2017 No 15).
