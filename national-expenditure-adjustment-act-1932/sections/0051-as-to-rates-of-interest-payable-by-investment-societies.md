@@ -15,6 +15,6 @@
 ## History
 
 - Section 51 heading: amended, on 1 January 1966, pursuant to section 139(1) of the Building Societies Act 1965 (1965 No 22).
-- Section 51(1)(a): repealed, on 1 January 1966, by section 139(1) of the Building Societies Act 1965 (1965 No 22).
-- Section 51(1)(b): amended, on 9 December 1932, by section 11 of the National Expenditure Adjustment Amendment Act 1932 (1932 No 18).
+- Section 51(1)﻿(a): repealed, on 1 January 1966, by section 139(1) of the Building Societies Act 1965 (1965 No 22).
+- Section 51(1)﻿(b): amended, on 9 December 1932, by section 11 of the National Expenditure Adjustment Amendment Act 1932 (1932 No 18).
 - Section 51(1) proviso: repealed, on 31 July 1934, by section 16(1) of the Finance Act 1934 (1934 No 2).

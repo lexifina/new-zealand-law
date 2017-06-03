@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 38(1)(b): amended, on 27 November 1947, pursuant to section 9(1)(b) of the Maori Purposes Act 1947 (1947 No 59).
-- Section 38(1)(b): amended, on 22 December 1933, by section 51 of the Finance Act 1933 (No 2) (1933 No 41).
+- Section 38(1)﻿(b): amended, on 27 November 1947, pursuant to section 9(1)﻿(b) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 38(1)﻿(b): amended, on 22 December 1933, by section 51 of the Finance Act 1933 (No 2) (1933 No 41).

@@ -4,4 +4,4 @@ Subject to the provisions of this Part, rates of interest payable under mortgage
 
 ## History
 
-- Section 31: amended, on 1 October 1936, by section 84(1)(a) of the Mortgagors and Lessees Rehabilitation Act 1936 (1936 No 33).
+- Section 31: amended, on 1 October 1936, by section 84(1)﻿(a) of the Mortgagors and Lessees Rehabilitation Act 1936 (1936 No 33).

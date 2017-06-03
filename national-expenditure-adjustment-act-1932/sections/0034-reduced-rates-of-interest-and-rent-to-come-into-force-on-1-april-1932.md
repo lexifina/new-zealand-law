@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 34(1): amended, on 1 October 1936, by section 84(1)(b) of the Mortgagors and Lessees Rehabilitation Act 1936 (1936 No 33).
+- Section 34(1): amended, on 1 October 1936, by section 84(1)﻿(b) of the Mortgagors and Lessees Rehabilitation Act 1936 (1936 No 33).

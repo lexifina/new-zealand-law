@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 42(3)(a): amended, on 22 December 1933, by section 5(3)(a) of the Finance Act 1933 (1933 No 33).
-- Section 42(3)(b): amended, on 22 December 1933, by section 5(3)(a) of the Finance Act 1933 (1933 No 33).
-- Section 42(3)(c): amended, on 22 December 1933, by section 5(3)(a) of the Finance Act 1933 (1933 No 33).
-- Section 42(3)(d): inserted, on 22 December 1933, by section 5(3)(b) of the Finance Act 1933 (1933 No 33).
+- Section 42(3)﻿(a): amended, on 22 December 1933, by section 5(3)﻿(a) of the Finance Act 1933 (1933 No 33).
+- Section 42(3)﻿(b): amended, on 22 December 1933, by section 5(3)﻿(a) of the Finance Act 1933 (1933 No 33).
+- Section 42(3)﻿(c): amended, on 22 December 1933, by section 5(3)﻿(a) of the Finance Act 1933 (1933 No 33).
+- Section 42(3)﻿(d): inserted, on 22 December 1933, by section 5(3)﻿(b) of the Finance Act 1933 (1933 No 33).
