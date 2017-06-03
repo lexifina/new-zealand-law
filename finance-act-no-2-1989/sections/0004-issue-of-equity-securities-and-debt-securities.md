@@ -12,10 +12,10 @@
 
   - **(b)** the date on which the equity securities and debt securities shall be issued.
 
-- **(2)** On the date specified in each Order in Council pursuant to subsection (1)(b) Radio New Zealand Limited or Television New Zealand Limited, as the case may require, shall issue to the Ministers in equal proportions—
+- **(2)** On the date specified in each Order in Council pursuant to subsection (1)﻿(b) Radio New Zealand Limited or Television New Zealand Limited, as the case may require, shall issue to the Ministers in equal proportions—
 
   - **(a)** fully paid up equity securities of such kind, number, nominal value, and terms as are specified in the order:
 
   - **(b)** debt securities of such kind, number, nominal value, and terms as are specified in the order.
 
-- **(3)** Nothing in subsections (1)(b) and (2) of section 60 of the Companies Act 1955 shall apply in respect of equity securities issued pursuant to subsection (2).
+- **(3)** Nothing in subsections (1)﻿(b) and (2) of section 60 of the Companies Act 1955 shall apply in respect of equity securities issued pursuant to subsection (2).

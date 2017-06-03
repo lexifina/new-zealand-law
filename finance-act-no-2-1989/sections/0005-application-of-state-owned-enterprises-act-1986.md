@@ -6,4 +6,4 @@
 
   - **(b)** the terms and conditions under which the assets and liabilities were vested were agreed between the Ministers and the State enterprise in which they were vested.
 
-- **(2)** For the purpose of section 23(2) and (5)(c) of the State-Owned Enterprises Act 1986, every Order in Council made under section 3(3) shall be deemed to be a contract entered into pursuant to section 23(1) of that Act.
+- **(2)** For the purpose of section 23(2) and (5)﻿(c) of the State-Owned Enterprises Act 1986, every Order in Council made under section 3(3) shall be deemed to be a contract entered into pursuant to section 23(1) of that Act.

@@ -17,13 +17,13 @@
 
 ### Part 2: Miscellaneous provisions
 
-> Part 2: repealed, on 31 August 1990, by section 9(1)(b) of the Finance Act (No 3) 1990 (1990 No 115).
+> Part 2: repealed, on 31 August 1990, by section 9(1)﻿(b) of the Finance Act (No 3) 1990 (1990 No 115).
 
-> Heading: repealed, on 31 August 1990, by section 9(1)(b) of the Finance Act (No 3) 1990 (1990 No 115).
+> Heading: repealed, on 31 August 1990, by section 9(1)﻿(b) of the Finance Act (No 3) 1990 (1990 No 115).
 
 > Heading: repealed, on 19 December 1989, pursuant to section 5(2) of the Subordinate Legislation (Confirmation and Validation) Act 1989 (1989 No 149).
 
-> Heading: repealed, on 31 August 1990, by section 9(1)(b) of the Finance Act (No 3) 1990 (1990 No 115).
+> Heading: repealed, on 31 August 1990, by section 9(1)﻿(b) of the Finance Act (No 3) 1990 (1990 No 115).
 
 
 *National Roads Fund*
