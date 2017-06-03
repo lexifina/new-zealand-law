@@ -10,7 +10,8 @@
 
 ## History
 
-- In subsection (1) the words Commonwealth ships were substituted for the words British ships wherever they occur, the words binding on Her Majesty's Government of New Zealand were substituted for the words entered into by His Majesty, and the words Commonwealth country were substituted for the words British possession, by section 14 Shipping and Seamen Act 1952.
-- Subsection (2) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the word Customs for the words Collector of Customs.
-- In subsection (3) the reference to the Minister of Transport was substituted for a reference to the Minister of Marine by section 6(2)(a) Ministry of Transport Amendment Act 1972, and the reference to the Consolidated Account was substituted for a reference to the Consolidated Revenue Account (as substituted by section 4(4) Public Revenues Amendment Act 1963) by section 114(6) Public Finance Act 1977. The terms Public Account and Consolidated Account were abolished by section 83(1) Public Finance Act 1989 and should be read as references to the Crown Bank Account.
-- Subsection (4) was inserted by section 514 Shipping and Seamen Act 1952.
+- Section 204(1): amended, by section 14 of the Shipping and Seamen Act 1952 (1952 No 49).
+- Section 204(2): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 204(3): amended, by section 6(2)﻿(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+- Section 204(3): amended, by section 114(6) of the Public Finance Act 1977 (1977 No 65).
+- Section 204(4): inserted, by section 514 of the Shipping and Seamen Act 1952 (1952 No 49).

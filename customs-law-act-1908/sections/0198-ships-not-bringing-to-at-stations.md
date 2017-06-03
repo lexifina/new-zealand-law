@@ -1,0 +1,7 @@
+# Section 198: Ships not bringing-to at stations
+
+*[repealed]*
+
+## History
+
+- Section 198: repealed, on 1 April 1914, by section 320(1) of the Customs Act 1913 (1913 No 63).
