@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Repeal Act 2017 (2017 No 23): section 3(1)
+
 Finance Act 1991 Commencement Order 2015
 
 Finance Act 1991 Commencement Order 2011
