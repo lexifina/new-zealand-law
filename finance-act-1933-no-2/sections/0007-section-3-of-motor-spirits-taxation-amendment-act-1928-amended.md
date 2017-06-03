@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 7: repealed, on 29 September 1939, by section 6(10)(v) of the Customs Acts Amendment Act 1939 (1939 No 30).
+- Section 7: repealed, on 29 September 1939, by section 6(10)﻿(v) of the Customs Acts Amendment Act 1939 (1939 No 30).

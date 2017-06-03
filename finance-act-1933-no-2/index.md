@@ -48,7 +48,7 @@
 > Part 3: repealed, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).
 
 - [Section 33: This Part to be read with Public Works Act 1928](sections/0033-this-part-to-be-read-with-public-works-act-1928.md) *(repealed)*
-- [Section 34: Interpretation](sections/0034-interpretation.md)
+- [Section 34: Interpretation](sections/0034-interpretation.md) *(repealed)*
 - [Section 35: Registration of irrigation agreement against whole property of which irrigated land forms part](sections/0035-registration-of-irrigation-agreement-against-whole-property-of-which-i.md) *(repealed)*
 - [Section 36: Moneys payable under irrigation agreement to be a charge on the land and the produce thereof](sections/0036-moneys-payable-under-irrigation-agreement-to-be-a-charge-on-the-land-a.md) *(repealed)*
 - [Section 37: Consequential amendments of sections 278 and 280 of principal Act](sections/0037-consequential-amendments-of-sections-278-and-280-of-principal-act.md) *(repealed)*
