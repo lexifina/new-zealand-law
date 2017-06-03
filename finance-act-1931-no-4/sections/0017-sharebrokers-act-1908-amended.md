@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 17(1)(a): repealed, on 1 July 1994, by section 2(2) of the Sharebrokers Amendment Act 1994 (1994 No 62).
+- Section 17(1)﻿(a): repealed, on 1 July 1994, by section 2(2) of the Sharebrokers Amendment Act 1994 (1994 No 62).
 - Section 17(3): repealed, on 22 October 1952, by section 2(3) of the Sharebrokers Amendment Act 1952 (1952 No 21).

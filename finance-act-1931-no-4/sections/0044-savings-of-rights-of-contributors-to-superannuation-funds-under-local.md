@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 44: repealed, on 25 October 1956, by section 8(1)(f)) of the Finance Act 1956 (1956 No 51).
+- Section 44: repealed, on 25 October 1956, by section 8(1)﻿(f)) of the Finance Act 1956 (1956 No 51).
