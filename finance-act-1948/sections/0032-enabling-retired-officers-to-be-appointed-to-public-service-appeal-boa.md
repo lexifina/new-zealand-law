@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 32: repealed, on 23 October 1959, by section 2(4)(c) of the Public Service Amendment Act 1959 (1959 No 103).
+- Section 32: repealed, on 23 October 1959, by section 2(4)﻿(c) of the Public Service Amendment Act 1959 (1959 No 103).

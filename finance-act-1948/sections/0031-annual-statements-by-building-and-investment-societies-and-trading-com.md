@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 31: repealed, on 6 December 1951, by section 36(2)(b) of the Finance Act 1951 (1951 No 78).
+- Section 31: repealed, on 6 December 1951, by section 36(2)﻿(b) of the Finance Act 1951 (1951 No 78).
