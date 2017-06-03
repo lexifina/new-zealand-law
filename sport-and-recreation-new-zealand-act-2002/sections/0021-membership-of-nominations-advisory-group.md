@@ -1,5 +1,7 @@
 # Section 21: Membership of nominations advisory group
 
-- **(1)** The Minister may, at any time, appoint or discharge a member of the nominations advisory group and, if the Minister thinks fit, appoint another member in a discharged member’s place.
+*[repealed]*
 
-- **(2)** A member of the nominations advisory group may resign office by notice in writing to the Minister.
+## History
+
+- Section 21: repealed, on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

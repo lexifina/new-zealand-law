@@ -1,7 +1,7 @@
 # Section 19: Functions of nominations advisory group
 
-The functions of the nominations advisory group are to—
+*[repealed]*
 
-- **(a)** recommend to the Minister persons to be appointed as members of the board; and
+## History
 
-- **(b)** advise the Minister concerning the membership of the board.
+- Section 19: repealed, on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

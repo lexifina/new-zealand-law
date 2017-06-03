@@ -1,3 +1,7 @@
 # Section 54: Assets and liabilities vest in Agency
 
-All rights, assets, liabilities, and debts that the Hillary Commission had immediately before the commencement of this Act are deemed to be the rights, assets, liabilities, and debts of the Agency on that commencement.
+*[repealed]*
+
+## History
+
+- Section 54: repealed, on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

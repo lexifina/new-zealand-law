@@ -16,6 +16,8 @@
 
 ### Part 2: Sport and Recreation New Zealand
 
+> Heading: repealed, on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).
+
 > Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 > Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
@@ -44,11 +46,11 @@
 
 *Nominations advisory group*
 
-- [Section 18: Nominations advisory group](sections/0018-nominations-advisory-group.md)
-- [Section 19: Functions of nominations advisory group](sections/0019-functions-of-nominations-advisory-group.md)
-- [Section 20: Nominations advisory group’s recommendations and advice](sections/0020-nominations-advisory-groups-recommendations-and-advice.md)
-- [Section 21: Membership of nominations advisory group](sections/0021-membership-of-nominations-advisory-group.md)
-- [Section 22: Nominations advisory group to regulate own procedure](sections/0022-nominations-advisory-group-to-regulate-own-procedure.md)
+- [Section 18: Nominations advisory group](sections/0018-nominations-advisory-group.md) *(repealed)*
+- [Section 19: Functions of nominations advisory group](sections/0019-functions-of-nominations-advisory-group.md) *(repealed)*
+- [Section 20: Nominations advisory group’s recommendations and advice](sections/0020-nominations-advisory-groups-recommendations-and-advice.md) *(repealed)*
+- [Section 21: Membership of nominations advisory group](sections/0021-membership-of-nominations-advisory-group.md) *(repealed)*
+- [Section 22: Nominations advisory group to regulate own procedure](sections/0022-nominations-advisory-group-to-regulate-own-procedure.md) *(repealed)*
 
 *Delegation by board*
 
@@ -104,20 +106,24 @@
 - [Section 51: Annual report](sections/0051-annual-report.md) *(repealed)*
 - [Section 52: Agency and trust exempt from tax](sections/0052-agency-and-trust-exempt-from-tax.md)
 
-### Part 3: Dissolution of Hillary Commission, consequential amendments, and repeal
+### Part 3: Consequential amendments and repeal
+
+> Part 3 heading: replaced, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
+
+> Heading: repealed, on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).
 
 
 *Dissolution of Hillary Commission*
 
-- [Section 53: Hillary Commission dissolved](sections/0053-hillary-commission-dissolved.md)
-- [Section 54: Assets and liabilities vest in Agency](sections/0054-assets-and-liabilities-vest-in-agency.md)
-- [Section 55: Transfer of employees](sections/0055-transfer-of-employees.md)
-- [Section 56: Terms and conditions of employment of transferred employees](sections/0056-terms-and-conditions-of-employment-of-transferred-employees.md)
-- [Section 57: Continuity of employment](sections/0057-continuity-of-employment.md)
-- [Section 58: Restriction of compensation for technical redundancy](sections/0058-restriction-of-compensation-for-technical-redundancy.md)
-- [Section 59: Final report and accounts](sections/0059-final-report-and-accounts.md)
-- [Section 60: References to Hillary Commission](sections/0060-references-to-hillary-commission.md)
-- [Section 61: Proceedings of Hillary Commission](sections/0061-proceedings-of-hillary-commission.md)
+- [Section 53: Hillary Commission dissolved](sections/0053-hillary-commission-dissolved.md) *(repealed)*
+- [Section 54: Assets and liabilities vest in Agency](sections/0054-assets-and-liabilities-vest-in-agency.md) *(repealed)*
+- [Section 55: Transfer of employees](sections/0055-transfer-of-employees.md) *(repealed)*
+- [Section 56: Terms and conditions of employment of transferred employees](sections/0056-terms-and-conditions-of-employment-of-transferred-employees.md) *(repealed)*
+- [Section 57: Continuity of employment](sections/0057-continuity-of-employment.md) *(repealed)*
+- [Section 58: Restriction of compensation for technical redundancy](sections/0058-restriction-of-compensation-for-technical-redundancy.md) *(repealed)*
+- [Section 59: Final report and accounts](sections/0059-final-report-and-accounts.md) *(repealed)*
+- [Section 60: References to Hillary Commission](sections/0060-references-to-hillary-commission.md) *(repealed)*
+- [Section 61: Proceedings of Hillary Commission](sections/0061-proceedings-of-hillary-commission.md) *(repealed)*
 
 *Consequential amendments*
 

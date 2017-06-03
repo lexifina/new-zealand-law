@@ -1,3 +1,7 @@
 # Section 60: References to Hillary Commission
 
-Unless the context otherwise requires, in any enactment, agreement, deed, instrument, application, notice, or in any other document in force immediately before the commencement of this Act, every reference to the Hillary Commission is, on and after that commencement, to be read as a reference to the Agency.
+*[repealed]*
+
+## History
+
+- Section 60: repealed, on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).
