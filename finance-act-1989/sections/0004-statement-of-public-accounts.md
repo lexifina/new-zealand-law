@@ -14,10 +14,10 @@
 
   - **(e)** such other information and statements as would be required, by sections 46, 56, and 86 and any other provision of the Public Finance Act 1977 or any other provision of any other Act, to be included in the statement of the public accounts for the transitional quarter if that statement were a statement of the public accounts for a financial year.
 
-- **(3)** The statement specified in subsection (2)(a) shall include all payments made, and money received, by imprestees that can be incorporated in the books of the Treasury for the transitional quarter.
+- **(3)** The statement specified in subsection (2)﻿(a) shall include all payments made, and money received, by imprestees that can be incorporated in the books of the Treasury for the transitional quarter.
   Imprests that are unaccounted for at the end of the transitional quarter shall be shown as imprests outstanding.
 
-- **(4)** The payments referred to in subsection (2)(a) shall not include the investment of any money under section 41(3) or section 50 of the Public Finance Act 1977.
+- **(4)** The payments referred to in subsection (2)﻿(a) shall not include the investment of any money under section 41(3) or section 50 of the Public Finance Act 1977.
   The total of such investments outstanding at the end of the transitional quarter shall be shown in the public accounts for the transitional quarter in such manner as the Minister of Finance directs.
 
 - **(5)** Nothing in section 65 of the Public Finance Act 1977 shall apply in respect of the statement of the public accounts for the transitional quarter.

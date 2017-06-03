@@ -13,4 +13,4 @@
 ## History
 
 - Section 25(1): repealed, on 28 July 1989, by section 4(2) of the Customs Amendment Act 1989 (1989 No 47).
-- Section 25(2)(a): repealed (with effect on 25 July 1990), on 8 August 1990, by section 3(5) of the Tariff Amendment Act 1990 (1990 No 88).
+- Section 25(2)﻿(a): repealed (with effect on 25 July 1990), on 8 August 1990, by section 3(5) of the Tariff Amendment Act 1990 (1990 No 88).
