@@ -8,5 +8,5 @@ The Institute may, in accordance with its rules and subject to the provisions of
 
 ## History
 
-- Section 3(a): amended, on 24 October 1957, by section 2(1)(a) of the Royal New Zealand Institute of Horticulture Amendment Act 1957 (1957 No 70).
-- Section 3(b): amended, on 24 October 1957, by section 2(1)(b) of the Royal New Zealand Institute of Horticulture Amendment Act 1957 (1957 No 70).
+- Section 3(a): amended, on 24 October 1957, by section 2(1)﻿(a) of the Royal New Zealand Institute of Horticulture Amendment Act 1957 (1957 No 70).
+- Section 3(b): amended, on 24 October 1957, by section 2(1)﻿(b) of the Royal New Zealand Institute of Horticulture Amendment Act 1957 (1957 No 70).
