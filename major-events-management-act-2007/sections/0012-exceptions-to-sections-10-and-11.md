@@ -16,7 +16,7 @@
 
     - **(iii)** is for the purposes of reporting news, information, criticism, or a review (including promoting that news, information, criticism, or review) in a newspaper or magazine, or by means of television, radio, film, the Internet, or other means of reporting; or
 
-    - **(iv)** in the case of a word or emblem (provided that the word or emblem is not being used in combination with other words or emblems with the intention of suggesting an association that breaches section 10), comprises the whole or part of—
+    - **(iv)** in the case of a word or emblem (provided that the word or emblem is not being used in combination with other words or emblems with the intention of suggesting an association that breaches section 10), comprises the whole or part of—
 
       - **(A)** the proper name of any town or road or other place in New Zealand; or
 

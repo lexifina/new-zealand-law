@@ -8,11 +8,11 @@ Five Ring Olympic symbol with a Fern Leaf
 
 International Olympic Committee
 
+National Olympic Committee
+
 New Zealand Commonwealth Games Team
 
 New Zealand Commonwealth Youth Games Team
-
-National Olympic Committee
 
 New Zealand Olympic and Commonwealth Games Association Incorporated
 

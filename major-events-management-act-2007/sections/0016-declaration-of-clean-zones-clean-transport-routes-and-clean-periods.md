@@ -1,12 +1,12 @@
 # Section 16: Declaration of clean zones, clean transport routes, and clean periods
 
-- **(1)** By notice in the *Gazette*, the Economic Development Minister may declare, in relation to a major event, either or both of the following:
+- **(1)** By notice in the *Gazette*, the Minister may declare, in relation to a major event, either or both of the following:
 
   - **(a)** clean zones, and the clean periods that relate to those clean zones:
 
   - **(b)** clean transport routes, and the clean periods that relate to those clean transport routes.
 
-- **(2)** Before issuing a notice, the Economic Development Minister must take into account the extent to which, in relation to the major event, clean zones or clean transport routes, and clean periods, are required in order to—
+- **(2)** Before issuing a notice, the Minister must take into account the extent to which, in relation to the major event, clean zones or clean transport routes, and clean periods, are required in order to—
 
   - **(a)** obtain maximum benefits for New Zealanders:
 
@@ -61,7 +61,7 @@
 > The Police and the Christchurch City Council have decided, in the particular circumstances of this major event activity, that in order to host safely the final game of the Football World Cup, it is necessary to close Stevens Street, Talfourd Place, and Lismore Street to vehicles from 12.01 am to 11.59 pm on Saturday, 9 June 2007.
 > Falsgrove Street (between Lismore Street and Stevens Street) will also be closed for parts of that day.
 >
-> After taking into account the matters set out in section 16(2) and looking at the requirements of the particular event, the Economic Development Minister decides to declare a clean zone and a clean period for the final game of the Football World Cup in accordance with section 16(1).
+> After taking into account the matters set out in section 16(2) and looking at the requirements of the particular event, the Minister decides to declare a clean zone and a clean period for the final game of the Football World Cup in accordance with section 16(1).
 >
 > The Minister declares the clean zone to be the area bordered by, and including, the footpaths on the north side of Stevens Street, the west side of Wilsons Road North (between Stevens Street and Lismore Street), the south side of Lismore Street (between Wilsons Road North and Falsgrove Street), and the west side of Falsgrove Street (between Lismore Street and Stevens Street).
 >
@@ -73,7 +73,7 @@
 > *Example 2:
 > Clean transport routes and clean periods*
 >
-> In accordance with section 16(1), the Economic Development Minister also decides to declare 2 clean transport routes and a clean period for the final game of the Football World Cup.
+> In accordance with section 16(1), the Minister also decides to declare 2 clean transport routes and a clean period for the final game of the Football World Cup.
 >
 > State Highway 73 and the Christchurch Southern Motorway 73 are declared to be a clean transport route from the point on the Christchurch Southern Motorway that is 5 km in a straight line (in a south-westerly direction) from the corner of Falsgrove and Lismore Street, to the point on State Highway 73 that is 5 km in a straight line (in a south-easterly direction) from the corner of Lismore Street and Wilsons Road North.
 >
@@ -88,4 +88,8 @@
 
 ## History
 
+- Section 16(1): amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 16(2): amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 16(4)﻿(b)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 16 example 1: amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 16 example 2: amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).

@@ -24,8 +24,6 @@ In this Act, unless the context otherwise requires,—
 
 **court** means the High Court
 
-**Economic Development Minister** means the Minister responsible for the administration of the Ministry of Economic Development Act 2000
-
 **emblem** means an identifying device, seal, indicium, image, mark, trade mark, badge, symbol, design, logotype, or sign; and includes any printed or other visual representation of the emblem—
 
 - **(a)** on a flag, banner, sign, or other printed or written material; or
@@ -45,6 +43,8 @@ In this Act, unless the context otherwise requires,—
 **major event sponsor** means a person who has the written authorisation of the major event organiser to make a representation suggesting an association between the major event and that person, or goods or services provided by that person
 
 **major event word** means any word that has been declared by Order in Council under section 8(1) to be a major event word for a major event
+
+**Minister** means the Minister of the Crown for the time being responsible for the administration of this Act
 
 **proper name**, in relation to any town or road or other place, means the name assigned or approved in respect of that place by the New Zealand Geographic Board or the Surveyor-General or a territorial authority under any Act
 
@@ -78,4 +78,6 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *Economic Development Minister*: repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 4 *Minister*: inserted, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 4 *registering authority* paragraph (a): amended, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
