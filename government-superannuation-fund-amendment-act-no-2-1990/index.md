@@ -15,7 +15,7 @@
 - [Section 9](sections/0009.md)
 - [Section 10](sections/0010.md)
 - [Section 11: Annual subsidies up to 1 July 1991 from Government and from funds or accounts out of which contributors' salaries are paid](sections/0011-annual-subsidies-up-to-1-july-1991-from-government-and-from-funds-or-a.md)
-- [Section 12: Annual subsidies after 1 July 1991 from Government and from funds or accounts out of which contributors' salaries are paid](sections/0012-annual-subsidies-after-1-july-1991-from-government-and-from-funds-or-a.md)
+- [Section 12: Annual subsidies after 1 July 1991 from Government and from funds or accounts out of which contributors' salaries are paid](sections/0012-annual-subsidies-after-1-july-1991-from-government-and-from-funds-or-a.md) *(repealed)*
 - [Section 13: Regulations](sections/0013-regulations.md) *(repealed)*
 - [Section 14: Amendments to Government Superannuation Fund Amendment Act 1976](sections/0014-amendments-to-government-superannuation-fund-amendment-act-1976.md)
 - [Section 15: Amendments to Government Superannuation Fund Amendment Act 1990](sections/0015-amendments-to-government-superannuation-fund-amendment-act-1990.md)
