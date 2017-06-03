@@ -46,5 +46,5 @@ Section 2.
 
 ## History
 
-- Schedule 2 Quantity Surveyors Amendment Act 1988: repealed, on 1 April 1993, by section 6(1)(h) of the Quantity Surveyors Act Repeal Act 1992 (1992 No 129).
+- Schedule 2 Quantity Surveyors Amendment Act 1988: repealed, on 1 April 1993, by section 6(1)﻿(h) of the Quantity Surveyors Act Repeal Act 1992 (1992 No 129).
 - Schedule 2 State-Owned Enterprises Amendment Act 1987: repealed, on 1 December 1988, by section 84(2) of the Broadcasting Act 1989 (1989 No 25).
