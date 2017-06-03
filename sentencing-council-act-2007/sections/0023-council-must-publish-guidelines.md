@@ -6,7 +6,7 @@
 
   - **(b)** the guideline or guidelines were not disapplied.
 
-- **(2)** The Council must, as soon as practicable after the date referred to in subsection (1)(a) and before the guidelines come into force under section 21,—
+- **(2)** The Council must, as soon as practicable after the date referred to in subsection (1)﻿(a) and before the guidelines come into force under section 21,—
 
   - **(a)** arrange for the publication in the *Gazette* of a notice showing the titles of the guidelines, the date on which the guidelines were produced by the Council, the date on which they will come into force, and where copies of the guidelines are available for inspection and purchase; and
 

@@ -4,7 +4,7 @@
 
 ## 1: Criteria for recommendation by House of Representatives
 
-It is considered desirable that any person put forward for appointment under section 10(1)(e) should have the appropriate knowledge, skills, and experience to assist the Council to achieve its purposes and perform its functions, including expertise in 1 or more of the following areas:
+It is considered desirable that any person put forward for appointment under section 10(1)﻿(e) should have the appropriate knowledge, skills, and experience to assist the Council to achieve its purposes and perform its functions, including expertise in 1 or more of the following areas:
 
 - **(a)** criminal justice matters:
 
@@ -60,13 +60,13 @@ A judicial member may be removed as a member at any time under the general law t
 
 ## 7: Replacement of judicial members
 
-- **(1)** A member appointed under section 10(1)(a), (b), or (c) may be replaced as a member before the expiry of his or her term,—
+- **(1)** A member appointed under section 10(1)﻿(a), (b), or (c) may be replaced as a member before the expiry of his or her term,—
 
-  - **(a)** in the case of a member appointed under section 10(1)(a), by the President of the Court of Appeal in consultation with the Chief Justice; and
+  - **(a)** in the case of a member appointed under section 10(1)﻿(a), by the President of the Court of Appeal in consultation with the Chief Justice; and
 
-  - **(b)** in the case of a member appointed under section 10(1)(b), by the Chief High Court Judge in consultation with the Chief Justice; and
+  - **(b)** in the case of a member appointed under section 10(1)﻿(b), by the Chief High Court Judge in consultation with the Chief Justice; and
 
-  - **(c)** in the case of a member appointed under section 10(1)(c), by the Chief District Court Judge in consultation with the Chief Justice.
+  - **(c)** in the case of a member appointed under section 10(1)﻿(c), by the Chief District Court Judge in consultation with the Chief Justice.
 
 - **(2)** The replacement must be made by written notice to the member (with a copy to the Council).
 
@@ -88,19 +88,19 @@ A member of the Council is not entitled to compensation or other payment or bene
 
 - **(1)** A member of the Council may resign from office by written notice to—
 
-  - **(a)** in the case of a member appointed under section 10(1)(a), the President of the Court of Appeal; and
+  - **(a)** in the case of a member appointed under section 10(1)﻿(a), the President of the Court of Appeal; and
 
-  - **(b)** in the case of a member appointed under section 10(1)(b), the Chief High Court Judge; and
+  - **(b)** in the case of a member appointed under section 10(1)﻿(b), the Chief High Court Judge; and
 
-  - **(c)** in the case of a member appointed under section 10(1)(c), the Chief District Court Judge; and
+  - **(c)** in the case of a member appointed under section 10(1)﻿(c), the Chief District Court Judge; and
 
-  - **(d)** in the case of a member appointed under section 10(1)(e), the Minister.
+  - **(d)** in the case of a member appointed under section 10(1)﻿(e), the Minister.
 
 - **(2)** The notice under subclause (1) must be signed by the member and the member must provide a copy of it to the Council.
 
 - **(3)** The resignation is effective on receipt, by the appropriate person as provided by subclause (1), of the notice or at any later time specified in the notice.
 
-- **(4)** In relation to a resignation under subclause (1)(d), the Minister must table a copy of the notice of resignation in the House of Representatives.
+- **(4)** In relation to a resignation under subclause (1)﻿(d), the Minister must table a copy of the notice of resignation in the House of Representatives.
 
 ## 11: Members ceasing to hold office
 
@@ -142,7 +142,7 @@ A member of the Council is not entitled to compensation or other payment or bene
 
 - **(2)** The Council's governing body must not delegate—
 
-  - **(a)** the power to produce sentencing and parole guidelines under section 9(1)(a) and (b):
+  - **(a)** the power to produce sentencing and parole guidelines under section 9(1)﻿(a) and (b):
 
   - **(b)** the general power of delegation.
 
@@ -198,4 +198,4 @@ The chief executives of the Ministry of Justice and the Department of Correction
 
 - **(1)** For the purposes of the application of the provisions of the Crown Entities Act 2004 listed in sections 45M and 45N and Schedule 4 of the Public Finance Act 1989, the responsible Minister is the Minister of Justice.
 
-- **(2)** A request for information under section 133 of the Crown Entities Act 2004 may not be refused under section 134(1)(b) of that Act (which relates to the refusal to supply information relating to the carrying out of statutorily independent functions) if the request for information by the responsible Minister relates to the operations and performance of the Council.
+- **(2)** A request for information under section 133 of the Crown Entities Act 2004 may not be refused under section 134(1)﻿(b) of that Act (which relates to the refusal to supply information relating to the carrying out of statutorily independent functions) if the request for information by the responsible Minister relates to the operations and performance of the Council.

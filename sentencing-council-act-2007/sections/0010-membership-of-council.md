@@ -12,9 +12,9 @@
 
   - **(e)** 5 members who are not Judges, appointed by the Governor-General on the recommendation of the House of Representatives.
 
-- **(2)** The Chief Justice must appoint one of the Judges appointed under subsection (1)(a), (b), or (c) as the chairperson of the Council.
+- **(2)** The Chief Justice must appoint one of the Judges appointed under subsection (1)﻿(a), (b), or (c) as the chairperson of the Council.
 
-- **(3)** The Governor-General must, on the recommendation of the House of Representatives, appoint one of the members appointed under subsection (1)(e) as the deputy chairperson of the Council.
+- **(3)** The Governor-General must, on the recommendation of the House of Representatives, appoint one of the members appointed under subsection (1)﻿(e) as the deputy chairperson of the Council.
 
 - **(4)** The Chairperson may delegate any of his or her functions, either generally or specifically, to the deputy chairperson.
 
