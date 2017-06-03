@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 6(2)(b): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
+- Section 6(2)﻿(b): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).

@@ -1,6 +1,6 @@
 # Section 14: Protection of emblem
 
-- **(1)** Despite the revocation of the Health Camps Federation Emblem Order 1954 (by section 45(2)(a) of the Children's Health Camps Act 1972), the emblem of the King George the Fifth Memorial Children's Health Camps Federation is to be the emblem of the Foundation.
+- **(1)** Despite the revocation of the Health Camps Federation Emblem Order 1954 (by section 45(2)﻿(a) of the Children's Health Camps Act 1972), the emblem of the King George the Fifth Memorial Children's Health Camps Federation is to be the emblem of the Foundation.
 
 - **(2)** No person may,—
 
