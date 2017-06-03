@@ -36,4 +36,4 @@ Be it therefore enacted as follows:
 
 ## History
 
-- Section 2(1)(a): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 2(1)﻿(a): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
