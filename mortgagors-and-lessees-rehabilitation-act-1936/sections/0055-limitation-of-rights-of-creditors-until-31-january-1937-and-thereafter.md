@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 55(3)(e): amended, on 31 October 1936, by section 56 of the Statutes Amendment Act 1936 (1936 No 58).
+- Section 55(3)﻿(e): amended, on 31 October 1936, by section 56 of the Statutes Amendment Act 1936 (1936 No 58).
