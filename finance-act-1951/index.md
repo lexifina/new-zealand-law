@@ -62,4 +62,4 @@
 
 ### Schedules
 
-- [Schedule : Railway authorized](schedules/9999-railway-authorized.md)
+- [Schedule : Railway authorized](schedules/9999-railway-authorized.md) *(repealed)*
