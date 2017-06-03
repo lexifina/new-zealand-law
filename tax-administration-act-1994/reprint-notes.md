@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Repeal Act 2017 (2017 No 23): section 4(2)
+
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 298–343
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3):

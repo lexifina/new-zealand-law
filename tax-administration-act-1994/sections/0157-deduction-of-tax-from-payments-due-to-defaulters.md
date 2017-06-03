@@ -86,9 +86,9 @@
 
   - **(e)**
 
-  - **(f)** a Farm Ownership Account within the meaning of the Farm Ownership Savings Act 1974; or
+  - **(f)**
 
-  - **(g)** a Fishing Vessel Ownership Account within the meaning of the Fishing Vessel Ownership Savings Act 1977
+  - **(g)**
 
   **bank** means—
 
@@ -147,6 +147,8 @@
 - Section 157(10) *amount payable* paragraph (c): amended, on 29 August 2011, by section 186 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 157(10) *amount payable* paragraph (cb): inserted, on 29 August 2011, by section 186 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 157(10) *amount payable* paragraph (e): repealed, on 2 June 2016, by section 172(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 157(10) *amount payable* paragraph (f): repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 157(10) *amount payable* paragraph (g): repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 157(10) *income tax* paragraph (a): replaced (with effect on 1 April 1995), on 23 September 1997, by section 99(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(10) *income tax* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) *income tax* paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
