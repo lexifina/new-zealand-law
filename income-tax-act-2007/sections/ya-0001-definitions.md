@@ -1623,9 +1623,9 @@ GST) the sum of the following amounts, as applicable:
 
 - **(a)** the person is engaged as a Deputy Returning Officer, poll clerk, interpreter, or usher, or for any other purpose, for—
 
-  - **(i)** an election or poll held under the provisions of the Electoral Act 1993 or the Local Electoral Act 2001 or the Local Restoration Polls Act 1990; or
+  - **(i)** an election or poll held under the provisions of the Electoral Act 1993 or the Local Electoral Act 2001; or
 
-  - **(ii)** an election or poll to which any of the provisions of the Electoral Act 1993 or the Local Electoral Act 2001 or the Local Restoration Polls Act 1990 applies; or
+  - **(ii)** an election or poll to which any of the provisions of the Electoral Act 1993 or the Local Electoral Act 2001 applies; or
 
   - **(iii)** an election or poll held simultaneously with and in the same premises as an election or poll referred to in subparagraph (i) or (ii); and
 
@@ -7312,6 +7312,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *early life regime application day*: inserted, on 1 July 2010, by section 557(46) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *effective look-through interest*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(12) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *election commencement year*: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 154(8) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 *election day worker* paragraph (a)﻿(i): amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section YA 1 *election day worker* paragraph (a)﻿(ii): amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section YA 1 *elective attributing CFC*: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 154(8) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *elective attributing FIF*: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 154(8) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *eligible hedge*: inserted, on 17 July 2013, by section 98(16) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

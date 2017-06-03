@@ -38,11 +38,11 @@ Solid Energy of New Zealand Limited
 
 Television New Zealand Limited
 
-Terralink NZ Limited
-
 Transpower New Zealand Limited
 
 Works and Development Services Corporation (NZ)
+
+> Schedule 36 Part A: amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 
 > Schedule 36 Part A: amended, on 1 December 2015, by section 26 of the Finance Act 1991 (1991 No 93).
 
