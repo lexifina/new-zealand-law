@@ -10,7 +10,7 @@
 
     - **(ii)** a serious prejudicial effect on the proper conduct of the Rugby World Cup 2011.
 
-- **(2)** If the Authority considers it necessary or desirable to avoid, mitigate, or remedy an effect of a kind described in subsection (1)(b), an interim injunctive order may be made—
+- **(2)** If the Authority considers it necessary or desirable to avoid, mitigate, or remedy an effect of a kind described in subsection (1)﻿(b), an interim injunctive order may be made—
 
   - **(a)** without requiring service of the application on the person against whom the order is sought; and
 

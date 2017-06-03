@@ -4,6 +4,6 @@
 
 - **(2)** The Authority must give notice of its decision not later than 5 working days after receiving—
 
-  - **(a)** the application from the administrative secretariat under section 17(4)(b); or
+  - **(a)** the application from the administrative secretariat under section 17(4)﻿(b); or
 
   - **(b)** any further information requested under section 25(2).

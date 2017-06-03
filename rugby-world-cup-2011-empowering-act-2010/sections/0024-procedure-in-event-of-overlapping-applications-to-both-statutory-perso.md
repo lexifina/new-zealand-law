@@ -40,4 +40,4 @@
 
   - **(a)** it must treat the decision and reasons of the Authority as irrelevant for the purposes of the decision on the application; but
 
-  - **(b)** it may have regard to any other relevant information that is transferred under subsection (6)(a).
+  - **(b)** it may have regard to any other relevant information that is transferred under subsection (6)﻿(a).

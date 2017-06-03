@@ -2,7 +2,7 @@
 
 ### 
 
-- **(1)** If an application is publicly notified under section 28, the Authority must, not later than 5 working days after the closing date for submissions notified under section 29(1)(f), give written notice to the persons with a right to be heard as to—
+- **(1)** If an application is publicly notified under section 28, the Authority must, not later than 5 working days after the closing date for submissions notified under section 29(1)﻿(f), give written notice to the persons with a right to be heard as to—
 
   - **(a)** whether the Authority is to conduct a hearing; and
 

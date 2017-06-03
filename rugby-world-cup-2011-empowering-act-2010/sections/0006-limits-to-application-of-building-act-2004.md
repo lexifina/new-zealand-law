@@ -14,7 +14,7 @@
 
     - **(ii)** ensures that a smoke alarm is at all times installed in the household unit and is in good working order.
 
-- **(2)** Despite section 5(2)(a), if a household unit is used during the nominated period for transient accommodation, that use is not to be treated as a change of use for the purposes of sections 114 and 115 of the Building Act 2004 and regulations made under that Act.
+- **(2)** Despite section 5(2)﻿(a), if a household unit is used during the nominated period for transient accommodation, that use is not to be treated as a change of use for the purposes of sections 114 and 115 of the Building Act 2004 and regulations made under that Act.
 
 - **(3)** In this section,—
 

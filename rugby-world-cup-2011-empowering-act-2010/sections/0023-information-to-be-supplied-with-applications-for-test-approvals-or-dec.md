@@ -14,4 +14,4 @@ An application made under section 20 must include—
 
 - **(d)** any other information relevant to the test event for which the test approval or declaration is required; and
 
-- **(e)** in the case of an application to change the conditions of a test approval or declaration, the information required under section 22(2)(d).
+- **(e)** in the case of an application to change the conditions of a test approval or declaration, the information required under section 22(2)﻿(d).

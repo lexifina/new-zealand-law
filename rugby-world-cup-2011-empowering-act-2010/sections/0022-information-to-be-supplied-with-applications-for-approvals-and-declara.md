@@ -52,4 +52,4 @@
 
     - **(iv)** include an assessment of how the change or cancellation of a condition or provision of a new condition is likely to promote the matters set out in section 11(2); and
 
-    - **(v)** include the information required by subsections (1) and (2)(c)(iv) and (vii).
+    - **(v)** include the information required by subsections (1) and (2)﻿(c)﻿(iv) and (vii).

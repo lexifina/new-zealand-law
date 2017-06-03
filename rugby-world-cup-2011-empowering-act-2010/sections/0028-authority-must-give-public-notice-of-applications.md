@@ -12,7 +12,7 @@
 
     - **(iii)** on the New Zealand Fire Service.
 
-- **(2)** However, subsection (1)(a) does not apply if the enactment or statutory planning instrument that would apply, but for this Act, makes no provision for public notice to be given of an application made under that enactment or statutory planning instrument.
+- **(2)** However, subsection (1)﻿(a) does not apply if the enactment or statutory planning instrument that would apply, but for this Act, makes no provision for public notice to be given of an application made under that enactment or statutory planning instrument.
 
 - **(3)** Despite subsection (2), the Authority may give public notice of an application to which that subsection applies if it considers that there are special circumstances that warrant public notice being given.
 

@@ -6,9 +6,9 @@
 
   - **(a)** the Authority, in the case of an appeal under section 48(1) or 94; and
 
-  - **(b)** the Authority and on every person who had a right to be heard by the Authority under section 32(2) and who exercised that right, in the case of an appeal under section 48(2)(a) or (b); and
+  - **(b)** the Authority and on every person who had a right to be heard by the Authority under section 32(2) and who exercised that right, in the case of an appeal under section 48(2)﻿(a) or (b); and
 
-  - **(c)** the Authority, the statutory person or body that applied for the order, the person against whom the order is made, and any other party to the proceedings before the Authority, in the case of an appeal under section 48(2)(c) or 58(2).
+  - **(c)** the Authority, the statutory person or body that applied for the order, the person against whom the order is made, and any other party to the proceedings before the Authority, in the case of an appeal under section 48(2)﻿(c) or 58(2).
 
 - **(3)** Every notice of appeal must specify—
 

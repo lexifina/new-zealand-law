@@ -10,7 +10,7 @@
 
     - **(ii)** a Rugby World Cup liquor licence under Part 5.
 
-- **(2)** Despite section 5(2)(c), the following persons or bodies may apply to the Minister to declare by notice in the *Gazette* that an activity or a facility to which subsection (1) applies is a major maritime event for the purposes of sections 200A and 200B of the Maritime Transport Act 1994:
+- **(2)** Despite section 5(2)﻿(c), the following persons or bodies may apply to the Minister to declare by notice in the *Gazette* that an activity or a facility to which subsection (1) applies is a major maritime event for the purposes of sections 200A and 200B of the Maritime Transport Act 1994:
 
   - **(a)** the regional council that has jurisdiction over the area for which a declaration is sought:
 
@@ -18,7 +18,7 @@
 
 - **(3)** If the Minister makes a declaration under subsection (2), sections 200A and 200B of the Maritime Transport Act 1994 apply, except to the extent that this section provides otherwise.
 
-- **(4)** If a notice given under subsection (2) provides for the regional council to make a determination of the kind provided for by section 200A(2)(e) of the Maritime Transport Act 1994, the regional council must first consult the Commissioner of Police, if the Police are not the applicant.
+- **(4)** If a notice given under subsection (2) provides for the regional council to make a determination of the kind provided for by section 200A(2)﻿(e) of the Maritime Transport Act 1994, the regional council must first consult the Commissioner of Police, if the Police are not the applicant.
 
 - **(5)** Section 200A(6) of the Maritime Transport Act 1994 does not apply to any application made under this section.
 
