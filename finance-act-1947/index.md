@@ -8,7 +8,7 @@
 
 ### Part 1: Public revenues
 
-> Heading: repealed, on 27 November 1953, pursuant to section 18(11)(e) of the Land and Income Tax Amendment Act (No 2) 1953 (1953 No 113).
+> Heading: repealed, on 27 November 1953, pursuant to section 18(11)﻿(e) of the Land and Income Tax Amendment Act (No 2) 1953 (1953 No 113).
 
 > Heading: repealed, on 24 October 1957, pursuant to section 5(3) of the Income Tax Assessment Act 1957 (1957 No 93).
 
