@@ -52,7 +52,7 @@
 
 - Section 9(1) *New Zealand controlling authority* paragraph (a): amended, on 1 April 1988, pursuant to section 88(2) of the State Sector Act 1988 (1988 No 20).
 - Section 9(1) *New Zealand controlling authority* paragraph (a): amended, on 1 April 1988, pursuant to section 110(1) of the State Sector Act 1988 (1988 No 20).
-- Section 9(1) *New Zealand controlling authority* paragraph (b): amended, on 1 October 1989, pursuant to section 144(2)(a) of the Education Act 1989 (1989 No 80).
+- Section 9(1) *New Zealand controlling authority* paragraph (b): amended, on 1 October 1989, pursuant to section 144(2)﻿(a) of the Education Act 1989 (1989 No 80).
 - Section 9(1) *New Zealand controlling authority* paragraph (b): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 9(1) *New Zealand Government Service* or *New Zealand Service*: amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 9(5): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
