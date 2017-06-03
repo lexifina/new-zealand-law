@@ -30,7 +30,7 @@ The object of this Part is to establish the shared responsibility of the Commiss
 
 ## 48: Responsibilities of Public Service chief executives
 
-- **(1)** Each chief executive of a Department of the Public Service is responsible for developing senior leadership and management capability in his or her Department and in doing so must have regard to any guidance by the Commissioner under section 47(1)(b).
+- **(1)** Each chief executive of a Department of the Public Service is responsible for developing senior leadership and management capability in his or her Department and in doing so must have regard to any guidance by the Commissioner under section 47(1)﻿(b).
 
 - **(2)** Each chief executive of a Department of the Public Service must, in relation to the executive leadership programme,—
 
@@ -42,14 +42,14 @@ The object of this Part is to establish the shared responsibility of the Commiss
 
 ## 49: Secondments
 
-- **(1)** The Commissioner may arrange for the secondment of any employee selected for the executive leadership programme to a Department of the Public Service or another organisation in the State services, subject to the agreement of the employee and the chief executives concerned, for the purpose of giving effect to any part of the development programme for that employee referred to in section 47(2)(c).
+- **(1)** The Commissioner may arrange for the secondment of any employee selected for the executive leadership programme to a Department of the Public Service or another organisation in the State services, subject to the agreement of the employee and the chief executives concerned, for the purpose of giving effect to any part of the development programme for that employee referred to in section 47(2)﻿(c).
 
 - **(2)** Sections 60, 61, and 65 do not apply to the secondment.
 
 ## 50: Other organisations in State services
 
-- **(1)** The Commissioner may promote the strategy for the development of senior leaders and managers developed for the Public Service under section 47(1)(a) to organisations in the State services that are not part of the Public Service.
+- **(1)** The Commissioner may promote the strategy for the development of senior leaders and managers developed for the Public Service under section 47(1)﻿(a) to organisations in the State services that are not part of the Public Service.
 
-- **(2)** The Commissioner may issue to organisations in the State services that are not part of the Public Service any guidance he or she has issued to chief executives of Departments of the Public Service under section 47(1)(b).
+- **(2)** The Commissioner may issue to organisations in the State services that are not part of the Public Service any guidance he or she has issued to chief executives of Departments of the Public Service under section 47(1)﻿(b).
 
 - **(3)** The Commissioner may, in consultation with the employee's chief executive, invite any employee in an organisation in the State services that is not part of the Public Service to participate in training and development activities provided for employees of Public Service Departments.

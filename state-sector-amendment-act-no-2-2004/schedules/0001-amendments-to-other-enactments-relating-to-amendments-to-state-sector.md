@@ -70,9 +70,9 @@ Omit from section 33(5) the words (who shall be a member of the senior executive
 
 ### Foreign Affairs Act 1988 (1988 No 159)
 
-Repeal section 6(1)(a).
+Repeal section 6(1)﻿(a).
 
-Omit from section 6(1)(b) the word other.
+Omit from section 6(1)﻿(b) the word other.
 
 ### Parental Leave and Employment Protection Act 1987 (1987 No 129)
 
@@ -80,4 +80,4 @@ Omit from section 71ZA(3) the words or to a member of the senior executive servi
 
 ### Reserve Bank of New Zealand Act 1989 (1989 No 157
 
-Omit from section 46(1)(d) the words , or a member of the senior executive service,.
+Omit from section 46(1)﻿(d) the words , or a member of the senior executive service,.

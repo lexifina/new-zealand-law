@@ -26,7 +26,7 @@
 
   .
 
-- **(4)** Section 2 of the principal Act is amended by repealing paragraph (c)(vi) of the definition of *State services*, and substituting the following paragraph:
+- **(4)** Section 2 of the principal Act is amended by repealing paragraph (c)﻿(vi) of the definition of *State services*, and substituting the following paragraph:
 
   - **(vi)** any tertiary education institution
 
