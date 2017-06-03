@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Repeal Act 2017 (2017 No 23): section 3(1)
+
 Finance Act (No 2) 1988 Commencement Order 2015
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section 11
