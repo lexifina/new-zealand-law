@@ -1,4 +1,4 @@
-# Schedule 2: Provisions applying to trustee banks and successor companies
+# Schedule 2: Provisions applying to trustee banks and successor companies
 
 *Made under s 6*
 
