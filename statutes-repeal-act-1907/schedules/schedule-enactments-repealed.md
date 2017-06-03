@@ -82,10 +82,10 @@
 |  |
 | --- |
 
-| This Schedule is reprinted only to the extent that it affects Provincial Acts and Ordinances. |  |  |
-| --- | --- | --- |
-| Parts of the balance have been omitted by the following enactments: |  |  |
-| 1942 No 13 | The Reserves and Other Lands Disposal Act 1942 | s 19 |
-| 1962 No 49 | The Reserves and Other Lands Disposal Act 1962 | s 14(1) |
-| 1985 No 2(P) | The National Bank of New Zealand Act 1985(P) | s 8(b) |
-| 1987 No 7(L) | The Auckland Domain Act 1987 | s 15 |
+| This Schedule is reprinted only to the extent that it affects Provincial Acts and Ordinances. |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Parts of the balance have been omitted by the following enactments: |  |  |  |  |
+| 1942 No 13 |  | The Reserves and Other Lands Disposal Act 1942 |  | s 19 |
+| 1962 No 49 |  | The Reserves and Other Lands Disposal Act 1962 |  | s 14(1) |
+| 1985 No 2(P) |  | The National Bank of New Zealand Act 1985(P) |  | s 8(b) |
+| 1987 No 7(L) |  | The Auckland Domain Act 1987 |  | s 15 |
