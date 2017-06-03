@@ -16,4 +16,4 @@
 
 - **(2)** All proceedings in respect of offences committed or alleged to be committed, whether before or after the commencement of this Act, against any enactment hereby repealed may be instituted or continued as if this Act had not been passed.
 
-- **(3)** Where, pursuant to section 29(2)(b) of the Sales Tax Act 1974, any wholesaler or manufacturing retailer has an accounting period longer than 1 calendar month, the last day of any accounting period that would, apart from this subsection, be on or after 1 October 1986 shall be 30 September 1986.
+- **(3)** Where, pursuant to section 29(2)﻿(b) of the Sales Tax Act 1974, any wholesaler or manufacturing retailer has an accounting period longer than 1 calendar month, the last day of any accounting period that would, apart from this subsection, be on or after 1 October 1986 shall be 30 September 1986.
