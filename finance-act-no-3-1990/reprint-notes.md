@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Repeal Act 2017 (2017 No 23): section 3(1)
+
 Dairy Industry Restructuring Act 2001 (2001 No 51): section 165(4)
 
 Subordinate Legislation (Confirmation and Validation) Act 1991 (1991 No 147): section 7(a)
