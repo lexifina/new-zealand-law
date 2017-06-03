@@ -41,7 +41,7 @@
 
 ### Part 4: Unclaimed Moneys amendment
 
-> Part 4: repealed (with effect on 1 June 1971), on 16 October 1971, by section 15(1)(b) of the Unclaimed Money Act 1971 (1971 No 28).
+> Part 4: repealed (with effect on 1 June 1971), on 16 October 1971, by section 15(1)﻿(b) of the Unclaimed Money Act 1971 (1971 No 28).
 
 - [Section 24: This Part to be read with Unclaimed Moneys Act 1908](sections/0024-this-part-to-be-read-with-unclaimed-moneys-act-1908.md) *(repealed)*
 - [Section 25: Section 2 of principal Act amended](sections/0025-section-2-of-principal-act-amended.md) *(repealed)*
