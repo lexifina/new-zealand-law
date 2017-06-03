@@ -10,11 +10,11 @@
 
     - **(ii)** pursuant to and on a date specified in a notice in the *Gazette* given for the purposes of this section by the shareholding Ministers or by a person authorised in writing by those Ministers.
 
-- **(2)** Every notice given under subsection (1)(b)(ii) may be given on such terms and conditions as the shareholding Ministers or a person authorised in writing by those Ministers, as the case may be, thinks fit, and shall have effect according to its tenor.
+- **(2)** Every notice given under subsection (1)﻿(b)﻿(ii) may be given on such terms and conditions as the shareholding Ministers or a person authorised in writing by those Ministers, as the case may be, thinks fit, and shall have effect according to its tenor.
 
-- **(3)** Notwithstanding any other provision of this Act, no land that is subject to a lease or licence pursuant to section 66 or section 66AA of the Land Act 1948 shall be transferred to the company pursuant to section 16(1)(a).
+- **(3)** Notwithstanding any other provision of this Act, no land that is subject to a lease or licence pursuant to section 66 or section 66AA of the Land Act 1948 shall be transferred to the company pursuant to section 16(1)﻿(a).
 
-- **(4)** Subject to subsection (5), but notwithstanding any other provision of this Act, no land for the time being held, managed, or administered under the Conservation Act 1987 or under any enactment specified in Schedule 1 of that Act shall be transferred to the company pursuant to section 16(1)(a).
+- **(4)** Subject to subsection (5), but notwithstanding any other provision of this Act, no land for the time being held, managed, or administered under the Conservation Act 1987 or under any enactment specified in Schedule 1 of that Act shall be transferred to the company pursuant to section 16(1)﻿(a).
 
 - **(5)** Nothing in subsection (4) prevents the granting, to the company, of a licence to occupy any land to which that subsection applies if the Minister of Conservation consents to the granting of that licence.
 

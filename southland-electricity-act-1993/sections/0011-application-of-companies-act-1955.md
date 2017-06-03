@@ -4,7 +4,7 @@ In the application of the Companies Act 1955 to the company, the following provi
 
 - **(a)** section 41, as to carrying on business when the number of members is reduced below the legal minimum:
 
-- **(b)** section 211(4)(c), as to the appointment of a liquidator by the court when the number of members is reduced below the legal minimum.
+- **(b)** section 211(4)﻿(c), as to the appointment of a liquidator by the court when the number of members is reduced below the legal minimum.
 
 ## History
 

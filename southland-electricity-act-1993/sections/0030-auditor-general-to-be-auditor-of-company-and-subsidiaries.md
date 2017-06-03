@@ -12,14 +12,14 @@
 
   - **(b)** the directors of the company and of every subsidiary of the company shall appoint an auditor or auditors of the company and of every subsidiary of the company, and every such appointment shall be deemed to have been made by the directors to fill a casual vacancy in the office of auditor under section 163(5) of the Companies Act 1955.
 
-- **(5)** Notwithstanding anything in subsection (4)(a), where, in respect of the company and its subsidiaries (if any), consolidated financial accounts have been submitted to the Auditor-General for audit, the Auditor-General shall continue to be the auditor of the company and every subsidiary of the company until that audit has been completed.
+- **(5)** Notwithstanding anything in subsection (4)﻿(a), where, in respect of the company and its subsidiaries (if any), consolidated financial accounts have been submitted to the Auditor-General for audit, the Auditor-General shall continue to be the auditor of the company and every subsidiary of the company until that audit has been completed.
 
 ## History
 
 - Section 30 heading: amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
 - Section 30(1): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
-- Section 30(1): amended, on 1 July 2001, pursuant to section 54(1)(a) of the Public Audit Act 2001 (2001 No 10).
+- Section 30(1): amended, on 1 July 2001, pursuant to section 54(1)﻿(a) of the Public Audit Act 2001 (2001 No 10).
 - Section 30(2): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
 - Section 30(3): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
-- Section 30(4)(a): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
+- Section 30(4)﻿(a): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
 - Section 30(5): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).

@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 20(3)(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 20(3)﻿(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
