@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 4(1) number: inserted, on 13 January 1981, by section 2(1) of the Public Service Investment Society Management (No 2) Amendment Act 1980 (1980 No 91).
-- Section 4(2): added, on 13 January 1981, by section 2(2) of the Public Service Investment Society Management (No 2) Amendment Act 1980 (1980 No 91).
+- Section 4(1) number: inserted, on 13 January 1981, by section 2(1) of the Public Service Investment Society Management (No 2) Amendment Act 1980 (1980 No 91).
+- Section 4(2): added, on 13 January 1981, by section 2(2) of the Public Service Investment Society Management (No 2) Amendment Act 1980 (1980 No 91).

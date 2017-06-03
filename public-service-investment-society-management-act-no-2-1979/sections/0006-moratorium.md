@@ -26,6 +26,6 @@
 
 ## History
 
-- Section 6(1)(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 6(1)(e): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 6(1)(e): amended, on 13 January 1981, by section 3 of the Public Service Investment Society Management (No 2) Amendment Act 1980 (1980 No 91).
+- Section 6(1)﻿(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 6(1)﻿(e): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 6(1)﻿(e): amended, on 13 January 1981, by section 3 of the Public Service Investment Society Management (No 2) Amendment Act 1980 (1980 No 91).

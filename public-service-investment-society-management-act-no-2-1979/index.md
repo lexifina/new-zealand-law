@@ -1,4 +1,4 @@
-# Public Service Investment Society Management Act (No 2) 1979
+# Public Service Investment Society Management Act (No 2) 1979
 
 - Act 1979 No 9
 

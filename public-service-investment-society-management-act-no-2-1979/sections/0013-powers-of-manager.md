@@ -8,7 +8,7 @@
 
   and, notwithstanding the provisions of the rules of the Society or the articles of the company, may exercise alone all such powers.
 
-- **(2)** Notwithstanding section 6(1)(c), the statutory manager of any body corporate to which this Act applies may petition for the winding up of that body corporate.
+- **(2)** Notwithstanding section 6(1)﻿(c), the statutory manager of any body corporate to which this Act applies may petition for the winding up of that body corporate.
 
 - **(3)** In addition to the powers conferred by subsections (1) and (2), any such manager shall have—
 
@@ -50,9 +50,9 @@
 
 ## History
 
-- Section 13(3)(a): amended, on 23 November 1979, by section 2(1) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
-- Section 13(4)(c): substituted, on 23 November 1979, by section 2(2) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
-- Section 13(4)(d): substituted, on 23 November 1979, by section 2(2) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
-- Section 13(4)(e): substituted, on 23 November 1979, by section 2(2) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
-- Section 13(4)(f): repealed, on 23 November 1979, by section 2(2) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
-- Section 13(7): substituted, on 23 November 1979, by section 2(3) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
+- Section 13(3)﻿(a): amended, on 23 November 1979, by section 2(1) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
+- Section 13(4)﻿(c): substituted, on 23 November 1979, by section 2(2) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
+- Section 13(4)﻿(d): substituted, on 23 November 1979, by section 2(2) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
+- Section 13(4)﻿(e): substituted, on 23 November 1979, by section 2(2) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
+- Section 13(4)﻿(f): repealed, on 23 November 1979, by section 2(2) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
+- Section 13(7): substituted, on 23 November 1979, by section 2(3) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).

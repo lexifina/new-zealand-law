@@ -14,9 +14,9 @@
 
 ## History
 
-- Section 20(1): amended, on 23 November 1979, by section 3(1) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
-- Section 20(3): amended, on 23 November 1979, by section 3(2) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
-- Section 20(4): substituted, on 23 November 1979, by section 3(3) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
-- Section 20(4): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 20(4): amended, on 1 October 1997, pursuant to section 6(2) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 20(5): amended, on 23 November 1979, by section 3(4) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
+- Section 20(1): amended, on 23 November 1979, by section 3(1) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
+- Section 20(3): amended, on 23 November 1979, by section 3(2) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
+- Section 20(4): substituted, on 23 November 1979, by section 3(3) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
+- Section 20(4): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 20(4): amended, on 1 October 1997, pursuant to section 6(2) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 20(5): amended, on 23 November 1979, by section 3(4) of the Public Service Investment Society Management (No 2) Amendment Act 1979 (1979 No 50).
