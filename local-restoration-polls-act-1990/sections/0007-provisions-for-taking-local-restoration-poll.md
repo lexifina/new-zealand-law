@@ -16,4 +16,4 @@ The local restoration poll shall be taken as follows:
 
 ## History
 
-- Section 7(a): amended, on 1 October 2010, by section 32(2)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 7(a): amended, on 1 October 2010, by section 32(2)﻿(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
