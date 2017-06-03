@@ -15,7 +15,6 @@
 | Fisheries Act 1996 |  | ss 181, 221 |
 | Forest and Rural Fires Act 1977 |  | ss 59, 64A |
 | Gambling Act 2003 |  | s 225 |
-| Hawke's Bay Earthquake Act 1931 |  | s 43 |
 | Hazardous Substances and New Organisms Act 1996 |  | ss 3, 61 |
 | Health Act 1956 |  | s 124 |
 | Health and Safety in Employment Act 1992 |  | s 27 |
@@ -32,7 +31,6 @@
 | Maori Reserved Land Act 1955 |  | s 74 |
 | Maritime Transport Act 1994 |  | ss 58, 235, 246E, 246F, and cl 10 of Schedule 2 |
 | Mental Health (Compulsory Assessment and Treatment) Act 1992 |  | ss 95, 104 |
-| Mortgagors and Lessees Rehabilitation Act 1936 |  | s 24 |
 | New Zealand Public Health and Disability Act 2000 |  | s 71 |
 | Niue Act 1966 |  | s 75 |
 | Petroleum Demand Restraint Act 1981 |  | s 4 |
@@ -60,3 +58,5 @@
 | Treaty of Waitangi Act 1975 |  | cl 8 of Schedule 2 |
 | Veterinarians Act 2005 |  | s 48 |
 | War Pensions Act 1954 |  | s 13 |
+
+> Schedule 1: amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
