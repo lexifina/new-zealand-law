@@ -30,7 +30,7 @@ The principal Act is hereby amended by inserting, after section 68, the followin
 
   as the case may be.
 
-- **(9)** A memorial under subsection (8)(a) of this section may sufficiently describe the contract as a supply contract under the Forests Act 1949.
+- **(9)** A memorial under subsection (8)﻿(a) of this section may sufficiently describe the contract as a supply contract under the Forests Act 1949.
 
 ## 68B: Effect of registration of supply contract
 
