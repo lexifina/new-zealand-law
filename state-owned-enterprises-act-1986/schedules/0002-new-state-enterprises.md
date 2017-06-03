@@ -26,8 +26,6 @@ Quotable Value Limited
 
 Solid Energy New Zealand Limited
 
-Terralink NZ Limited
-
 Transpower New Zealand Limited
 
 > Schedule 2 AgriQuality Limited: repealed, on 29 November 2007, by clause 3(1) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
@@ -102,7 +100,7 @@ Transpower New Zealand Limited
 
 > Schedule 2 Television New Zealand Limited: repealed, on 28 February 2003, by section 30 of the Television New Zealand Act 2003 (2003 No 1).
 
-> Schedule 2 Terralink NZ Limited: inserted, on 1 July 1996, by clause 2 of the State-Owned Enterprises Order 1996 (SR 1996/165).
+> Schedule 2 Terralink NZ Limited: repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 
 > Schedule 2 Timberlands West Coast Limited: repealed, on 1 May 2011, by section 23(3) of the Finance Act 1991 (1991 No 93).
 

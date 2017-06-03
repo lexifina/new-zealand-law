@@ -20,8 +20,6 @@ For the purposes of section 27C, section 23(1)﻿(b) of the Public Works Act 198
 
 - **(ii)** a statement that the land is to be resumed under section 27C of the State-Owned Enterprises Act 1986 pursuant to a recommendation of the Waitangi Tribunal; and
 
-.
-
 ## 3
 
 For the purposes of section 27C, section 26 of the Public Works Act 1981 shall have effect as if, for subsection (1), there were substituted the following subsection:

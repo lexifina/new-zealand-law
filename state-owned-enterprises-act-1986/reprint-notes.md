@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Repeal Act 2017 (2017 No 23): section 4(2)
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
@@ -72,8 +74,6 @@ State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/2
 State-Owned Enterprises Amendment Act 1996
 
 Survey Amendment Act 1996 (1996 No 55): section 5
-
-State-Owned Enterprises Order 1996 (SR 1996/165): clause 2
 
 State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122): clause 2
 
