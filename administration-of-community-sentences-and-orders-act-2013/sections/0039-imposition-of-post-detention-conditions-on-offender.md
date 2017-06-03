@@ -1,6 +1,6 @@
 # Section 39: Imposition of post-detention conditions on offender
 
-- **(1)** Section 80N(2)(a) is amended by omitting and 80U and substituting 80U, and 80ZG.
+- **(1)** Section 80N(2)﻿(a) is amended by omitting and 80U and substituting 80U, and 80ZG.
 
 - **(2)** Section 80N is amended by adding the following subsection:
 

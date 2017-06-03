@@ -10,7 +10,7 @@ The following section is inserted after section 80F:
 
   - **(b)** an alternative address is suitable; and
 
-  - **(c)** every relevant occupant (as defined in section 26A(4)(a)) at the alternative address has given their informed consent to the offender remaining at that address while serving his or her home detention sentence; and
+  - **(c)** every relevant occupant (as defined in section 26A(4)﻿(a)) at the alternative address has given their informed consent to the offender remaining at that address while serving his or her home detention sentence; and
 
   - **(d)** the alternative address is in an area in which a home detention scheme is administered by the Department of Corrections; and
 
@@ -24,8 +24,8 @@ The following section is inserted after section 80F:
 
   - **(b)** the probation officer must apply to the court for an order under section 80F(4) at the earliest opportunity and the offender must, unless the probation officer directs otherwise, remain at the provisional home detention address approved under subsection (2) pending the decision of the court.
 
-- **(4)** If the chief executive does not vary a home detention address within 10 days after the probation officer has approved a provisional home detention address under subsection (3)(a),—
+- **(4)** If the chief executive does not vary a home detention address within 10 days after the probation officer has approved a provisional home detention address under subsection (3)﻿(a),—
 
   - **(a)** the probation officer must apply to the court for an order under section 80F(4) at the earliest opportunity; and
 
-  - **(b)** the offender must, unless the probation officer directs otherwise, remain at the provisional home detention address approved under subsection (3)(a) pending the decision of the court.
+  - **(b)** the offender must, unless the probation officer directs otherwise, remain at the provisional home detention address approved under subsection (3)﻿(a) pending the decision of the court.

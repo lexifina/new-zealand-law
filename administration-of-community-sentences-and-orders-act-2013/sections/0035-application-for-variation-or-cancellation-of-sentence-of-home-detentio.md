@@ -2,7 +2,7 @@
 
 Section 80F is amended by inserting the following subsection after subsection (4):
 
-- **(4A)** When an application is made under this section for variation of conditions on the ground specified in subsection (1)(c) and there is no suitable alternative residence available, the court may do either or both of the following things:
+- **(4A)** When an application is made under this section for variation of conditions on the ground specified in subsection (1)﻿(c) and there is no suitable alternative residence available, the court may do either or both of the following things:
 
   - **(a)** issue to a constable a warrant for the offender's arrest:
 

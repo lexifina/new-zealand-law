@@ -20,10 +20,10 @@ The following section is inserted after section 59:
 
   - **(a)** whether the home detention residence is still available and suitable; and
 
-  - **(b)** whether every relevant occupant (as defined in section 26A(4)(a) of the Sentencing Act 2002) of the home detention residence consents, in accordance with section 26A(3)(d) of the Sentencing Act 2002, to the appellant resuming the sentence at the home detention residence.
+  - **(b)** whether every relevant occupant (as defined in section 26A(4)﻿(a) of the Sentencing Act 2002) of the home detention residence consents, in accordance with section 26A(3)﻿(d) of the Sentencing Act 2002, to the appellant resuming the sentence at the home detention residence.
 
 - **(4)** If a District Court Judge orders that the appellant resume serving the sentence of home detention,—
 
-  - **(a)** the appellant must go to and remain at the home detention residence unless absent in accordance with section 80C(3)(a) or (b) of the Sentencing Act 2002; and
+  - **(a)** the appellant must go to and remain at the home detention residence unless absent in accordance with section 80C(3)﻿(a) or (b) of the Sentencing Act 2002; and
 
   - **(b)** the sentence of home detention resumes when the appellant has arrived at the home detention residence under paragraph (a).
