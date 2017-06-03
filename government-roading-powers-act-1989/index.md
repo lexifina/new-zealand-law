@@ -220,6 +220,9 @@
 - [Section 85: Motorway deemed to be road](sections/0085-motorway-deemed-to-be-road.md)
 - [Section 86: Application of Impounding Act 1955](sections/0086-application-of-impounding-act-1955.md)
 - [Section 87: Offences and penalties](sections/0087-offences-and-penalties.md)
+- [Section 87A: Auckland Harbour Bridge](sections/0087a-auckland-harbour-bridge.md)
+- [Section 87B: Auckland Harbour Bridge to be properly lighted](sections/0087b-auckland-harbour-bridge-to-be-properly-lighted.md)
+- [Section 87C: Installation of services on Auckland Harbour Bridge](sections/0087c-installation-of-services-on-auckland-harbour-bridge.md)
 
 *Limited access roads*
 

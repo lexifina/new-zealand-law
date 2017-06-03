@@ -4,6 +4,12 @@
 
   **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
+  **Auckland Harbour Bridge** means the bridge structure across the Waitemata Harbour, Auckland, between Birkenhead and Westhaven, that carries the road between the State Highway route positions 01N-0414/09.02 and 01N-0414/10.82, and includes all associated road approaches and on-ramps and off-ramps, but does not include—
+
+  - **(a)** any land or water over which the bridge passes on a structure where there is air space between the land or water and the structure:
+
+  - **(b)** any building, structure, or other work not forming part of the bridge (which includes any building, structure, or work exclusively used for purposes other than the carriage of motor vehicles) or not forming part of such road approaches, on-ramps, or off-ramps
+
   **Commissioner** means the Commissioner of Police
 
   **council-controlled organisation** means a council-controlled organisation within the meaning of the Local Government Act 2002
@@ -23,6 +29,8 @@
   **Minister** means the Minister of Transport
 
   **Ministry** means the Ministry of Transport
+
+  **motor vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
   **motorway**—
 
@@ -67,6 +75,7 @@
 - Section 2(1) *Agency*: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *approved*: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *approved safety (administration) programme*: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 2(1) *Auckland Harbour Bridge*: inserted, on 3 June 2017, by section 4(1) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *Board*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *capital project*: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
@@ -84,6 +93,7 @@
 - Section 2(1) *Land Transport Safety Authority*: repealed, on 1 December 2004, by section 19(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *local authority trading enterprise*: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *motor vehicle*: inserted, on 3 June 2017, by section 4(1) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 2(1) *national land transport strategy* or *strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *national roading programme*: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *National Roads Account* or *Account*: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
