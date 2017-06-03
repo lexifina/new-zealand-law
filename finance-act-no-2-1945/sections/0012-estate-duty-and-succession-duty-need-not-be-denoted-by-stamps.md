@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 12: repealed, on 1 January 1954, by section 16(2)(a) of the Death Duties Amendment Act 1953 (1953 No 55).
+- Section 12: repealed, on 1 January 1954, by section 16(2)﻿(a) of the Death Duties Amendment Act 1953 (1953 No 55).
