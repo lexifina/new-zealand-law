@@ -58,4 +58,4 @@
 
 ## History
 
-- Section 3(4)(g): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 3(4)﻿(g): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
