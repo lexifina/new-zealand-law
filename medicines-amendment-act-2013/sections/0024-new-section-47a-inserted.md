@@ -4,7 +4,7 @@ The following section is inserted after section 47:
 
 ## 47A: Effect of grant of delegated prescribing rights
 
-If regulations made under sections 105(1)(qaa) and 105D grant delegated prescribing rights to a class of registered health professional,—
+If regulations made under sections 105(1)﻿(qaa) and 105D grant delegated prescribing rights to a class of registered health professional,—
 
 - **(a)** an authorised prescriber who is not a designated prescriber may, in accordance with the regulations, issue a delegated prescribing order to a specified person belonging to that class of registered health professional; and
 

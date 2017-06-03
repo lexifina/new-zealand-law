@@ -1,5 +1,7 @@
 # Section 19: Exemptions in respect of importation by the Crown
 
-- **(1)** Section 32A(4) is amended by omitting 24 and substituting 23D.
+*[repealed]*
 
-- **(2)** Section 32A(5) is amended by omitting 24 and substituting 23D.
+## History
+
+- Section 19: repealed (without coming into force), on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

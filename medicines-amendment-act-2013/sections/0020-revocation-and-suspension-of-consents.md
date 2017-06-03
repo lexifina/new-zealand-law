@@ -1,5 +1,7 @@
 # Section 20: Revocation and suspension of consents
 
-- **(1)** Section 35(1) is amended by omitting section 20 or section 23 and substituting section 20, 23, or 24AA.
+*[repealed]*
 
-- **(2)** Section 35(1)(a) is amended by omitting , or in a notice deposited under section 24.
+## History
+
+- Section 20: repealed (without coming into force), on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

@@ -8,7 +8,7 @@ Section 2(1) is amended by inserting the following definitions in their appropri
 
 - **(b)** for whom the Nursing Council has authorised a scope of practice that includes prescribing medicines
 
-**Nursing Council** means the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003
+**Nursing Council** means the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003
 
 **optometrist** means a person—
 
@@ -16,6 +16,4 @@ Section 2(1) is amended by inserting the following definitions in their appropri
 
 - **(b)** for whom the Optometrists and Dispensing Opticians Board has authorised a scope of practice that includes prescribing medicines
 
-**Optometrists and Dispensing Opticians Board** means the Optometrists and Dispensing Opticians Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003
-
-.
+**Optometrists and Dispensing Opticians Board** means the Optometrists and Dispensing Opticians Board continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003

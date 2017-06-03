@@ -5,5 +5,3 @@ Section 49A(3) is amended by repealing paragraphs (f) to (gb) and substituting t
 - **(f)** authorised prescribers:
 
 - **(g)** delegated prescribers:
-
-.

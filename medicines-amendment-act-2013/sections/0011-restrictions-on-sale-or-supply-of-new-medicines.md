@@ -1,5 +1,7 @@
 # Section 11: Restrictions on sale or supply of new medicines
 
-- **(1)** Section 20(1) is amended by omitting applies and substituting and sections 20A to 23AAB apply.
+*[repealed]*
 
-- **(2)** Section 20(2) is amended by inserting , given in accordance with sections 20A to 23AAB, after the medicine.
+## History
+
+- Section 11: repealed (without coming into force), on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

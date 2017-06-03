@@ -4,7 +4,7 @@ The following sections are inserted after section 105C:
 
 ## 105D: Regulations relating to delegated prescribers
 
-Without limiting the generality of section 105(1)(d) or (qaa), regulations may be made under section 105(1)(qaa)—
+Without limiting the generality of section 105(1)﻿(d) or (qaa), regulations may be made under section 105(1)﻿(qaa)—
 
 - **(a)** granting delegated prescribing rights to any class of registered health professional:
 

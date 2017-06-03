@@ -2,7 +2,7 @@
 
 - **(1)** Section 51 is amended by inserting the following subsection after subsection (1):
 
-  - **(1A)** In determining, under subsection (1)(b), whether an applicant is a fit and proper person or of good repute (as the case requires), the licensing authority may take into account, among other things,—
+  - **(1A)** In determining, under subsection (1)﻿(b), whether an applicant is a fit and proper person or of good repute (as the case requires), the licensing authority may take into account, among other things,—
 
     - **(a)** any conviction of the applicant for—
 
@@ -26,7 +26,7 @@
 
       - **(ii)** any conditions specified in regulations.
 
-  - **(4A)** The licensing authority may, by written notice to the holder of a licence, revoke or amend any condition imposed under subsection (4)(b)(i) or add any new condition.
+  - **(4A)** The licensing authority may, by written notice to the holder of a licence, revoke or amend any condition imposed under subsection (4)﻿(b)﻿(i) or add any new condition.
 
 - **(3)** Section 51 is amended by repealing subsection (6) and substituting the following subsections:
 

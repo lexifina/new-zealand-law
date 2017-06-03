@@ -1,3 +1,7 @@
 # Section 21: Control of established medicines
 
-Section 36(1) is amended by omitting subsection (5) of section 24 and substituting section 24AA(2).
+*[repealed]*
+
+## History
+
+- Section 21: repealed (without coming into force), on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

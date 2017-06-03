@@ -30,7 +30,7 @@
 
       - **(vi)** any substance or article of a kind or belonging to a class that is declared by regulations not to be a medicine for the purposes of this Act.
 
-- **(2)** Paragraph (d) of the definition of **new medicine** in section 3(3) is amended by omitting 24(5) and substituting 24AA(2).
+- **(2)**
 
 - **(3)** Section 3(3) is amended by repealing the definition of **prescription medicine** and substituting the following definition:
 
@@ -50,4 +50,6 @@
 
     - **(ii)** a standing order
 
-  .
+## History
+
+- Section 5(2): repealed (without coming into force), on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

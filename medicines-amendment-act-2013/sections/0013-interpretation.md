@@ -1,5 +1,7 @@
 # Section 13: Interpretation
 
-- **(1)** Paragraph (a)(i)(A) of the definition of **protected period** in section 23A is amended by omitting section 20 and substituting section 22(4)(b).
+*[repealed]*
 
-- **(2)** Paragraph (b)(i)(A) of the definition of **protected period** in section 23A is amended by omitting section 20 and substituting section 22(4)(b).
+## History
+
+- Section 13: repealed (without coming into force), on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

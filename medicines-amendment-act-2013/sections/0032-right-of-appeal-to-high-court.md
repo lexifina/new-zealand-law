@@ -1,3 +1,7 @@
 # Section 32: Right of appeal to High Court
 
-Section 89(1)(a) is amended by omitting 20, 23, 24, and 35 and substituting 20, 22, 23, 23AAB, 24AA, and 35.
+*[repealed]*
+
+## History
+
+- Section 32: repealed (without coming into force), on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

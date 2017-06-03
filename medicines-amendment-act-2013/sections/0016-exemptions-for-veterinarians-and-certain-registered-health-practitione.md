@@ -2,4 +2,4 @@
 
 - **(1)** Section 27(b) is repealed.
 
-- **(2)** Section 27(c)(ii) is repealed.
+- **(2)** Section 27(c)﻿(ii) is repealed.

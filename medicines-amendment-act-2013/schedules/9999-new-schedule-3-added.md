@@ -34,13 +34,13 @@
 
   - **(b)** must, if paragraph (a) applies, give notice in the *Gazette* stating that the proposed material is available in other ways and giving details of where or how it can be accessed or obtained.
 
-- **(3)** The Director-General may comply with subclause (1)(c) (if applicable) by providing a hypertext link from an Internet site maintained by or on behalf of the Ministry of Health to a copy of the proposed material that is available, free of charge, on an Internet site that is maintained by or on behalf of someone else.
+- **(3)** The Director-General may comply with subclause (1)﻿(c) (if applicable) by providing a hypertext link from an Internet site maintained by or on behalf of the Ministry of Health to a copy of the proposed material that is available, free of charge, on an Internet site that is maintained by or on behalf of someone else.
 
 - **(4)** The references in this clause to material include, if the material is not in an official New Zealand language, as well as the material itself, an accurate translation of the material in an official New Zealand language.
 
 - **(5)** A failure to comply with this clause does not invalidate regulations that incorporate material by reference in reliance on section 105F.
 
-- **(6)** For the purposes of subclause (1)(c), the Director-General may not rely on section 66 of the Copyright Act 1994 as authority to make the proposed material available on an Internet site.
+- **(6)** For the purposes of subclause (1)﻿(c), the Director-General may not rely on section 66 of the Copyright Act 1994 as authority to make the proposed material available on an Internet site.
 
 ## 2: Access to material incorporated by reference
 
@@ -70,7 +70,7 @@
 
   - **(b)** must, if paragraph (a) applies, give notice in the *Gazette* stating that the incorporated material is available in other ways and giving details of where or how it can be accessed or obtained.
 
-- **(4)** The Director-General may comply with subclause (2)(c) (if applicable) by providing a hypertext link from an Internet site maintained by or on behalf of the Ministry of Health to a copy of the incorporated material that is available, free of charge, on an Internet site that is maintained by or on behalf of someone else.
+- **(4)** The Director-General may comply with subclause (2)﻿(c) (if applicable) by providing a hypertext link from an Internet site maintained by or on behalf of the Ministry of Health to a copy of the incorporated material that is available, free of charge, on an Internet site that is maintained by or on behalf of someone else.
 
 - **(5)** The references in this clause to material are to—
 
@@ -80,7 +80,7 @@
 
 - **(6)** A failure to comply with this clause does not invalidate regulations that incorporate material by reference.
 
-- **(7)** For the purposes of subclause (2)(c), the Director-General may not rely on section 66 of the Copyright Act 1994 as authority to make the incorporated material available on an Internet site.
+- **(7)** For the purposes of subclause (2)﻿(c), the Director-General may not rely on section 66 of the Copyright Act 1994 as authority to make the incorporated material available on an Internet site.
 
 ## 3: Effect of material incorporated by reference
 

@@ -5,5 +5,3 @@ Section 20(3) is amended by inserting the following paragraphs after paragraph (
 - **(fc)** nurse practitioners:
 
 - **(fd)** optometrists:
-
-.

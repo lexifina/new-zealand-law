@@ -1,6 +1,6 @@
 # Section 35: Regulations
 
-- **(1)** Section 105(1)(a) is amended by omitting , and the manner of making applications under this Act.
+- **(1)** Section 105(1)﻿(a) is amended by omitting , and the manner of making applications under this Act.
 
 - **(2)** Section 105(1) is amended by inserting the following paragraph after paragraph (a):
 
@@ -14,15 +14,11 @@
 
     - **(iv)** any matters that the decision-maker must take into account when determining the application:
 
-  .
-
 - **(3)** Section 105(1) is amended by repealing paragraph (i) and substituting the following paragraph:
 
   - **(i)** specifying, by name or description, substances or articles, or kinds or classes of substances or articles, that are, or are not, medicines or medical devices for the purposes of this Act:
 
-  .
-
-- **(4)** Section 105(1)(q) is amended by omitting practitioners, veterinarians, registered midwives, and designated prescribers of prescriptions for the supply of any medicine and substituting authorised prescribers, veterinarians, and delegated prescribers of prescriptions for the supply of any medicine, including the transmission and storage of prescriptions.
+- **(4)** Section 105(1)﻿(q) is amended by omitting practitioners, veterinarians, registered midwives, and designated prescribers of prescriptions for the supply of any medicine and substituting authorised prescribers, veterinarians, and delegated prescribers of prescriptions for the supply of any medicine, including the transmission and storage of prescriptions.
 
 - **(5)** Section 105(1) is amended by repealing paragraph (qa) and substituting the following paragraphs:
 
@@ -30,11 +26,9 @@
 
   - **(qaa)** granting and regulating delegated prescribing rights:
 
-  .
-
 - **(6)** Section 105 is amended by inserting the following subsections after subsection (5):
 
-  - **(5A)** For the purposes of subsection (1)(qa),—
+  - **(5A)** For the purposes of subsection (1)﻿(qa),—
 
     - **(a)** **specified prescription medicines** means prescription medicines specified by the Director-General by notice in the *Gazette*; and
 
