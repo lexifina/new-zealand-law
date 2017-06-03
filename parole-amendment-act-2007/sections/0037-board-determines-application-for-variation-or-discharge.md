@@ -2,4 +2,4 @@
 
 - **(1)** Section 58(1) is amended by omitting or detention condition.
 
-- **(2)** Section 58(2)(b) is amended by omitting or detention.
+- **(2)** Section 58(2)﻿(b) is amended by omitting or detention.

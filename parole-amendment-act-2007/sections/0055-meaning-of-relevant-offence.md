@@ -4,6 +4,4 @@
 
   - **(oa)** section 135 (indecent assault), but only if the victim of the offence was under the age of 16 at the time of the offence:
 
-  .
-
-- **(2)** Section 107B(2)(v) is repealed.
+- **(2)** Section 107B(2)﻿(v) is repealed.

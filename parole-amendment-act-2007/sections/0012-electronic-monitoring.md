@@ -1,8 +1,8 @@
 # Section 12: Electronic monitoring
 
-- **(1)** Section 15A(1) is amended by omitting (whether imposed as a special condition under section 15 or as a standard detention condition under section 36) and substituting imposed under section 15(3)(f).
+- **(1)** Section 15A(1) is amended by omitting (whether imposed as a special condition under section 15 or as a standard detention condition under section 36) and substituting imposed under section 15(3)﻿(f).
 
-- **(2)** Section 15A(2)(a) is amended by omitting , detention conditions,.
+- **(2)** Section 15A(2)﻿(a) is amended by omitting , detention conditions,.
 
 - **(3)** Section 15A(2) is amended by adding the following paragraph:
 

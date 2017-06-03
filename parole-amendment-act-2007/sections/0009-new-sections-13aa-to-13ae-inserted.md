@@ -36,7 +36,7 @@ The following sections are inserted after section 13:
 
   - **(c)** require the members of the Board involved in considering and determining the current matter to receive the information in the absence of any person other than—
 
-    - **(i)** any officials who are permitted access to the information under paragraph (a)(ii) and whose presence the members consider necessary; and
+    - **(i)** any officials who are permitted access to the information under paragraph (a)﻿(ii) and whose presence the members consider necessary; and
 
     - **(ii)** if the members receive the oral evidence of the person who is the source of the information, that person.
 

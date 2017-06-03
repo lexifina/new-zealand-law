@@ -5,5 +5,3 @@
 - **(2)** Section 15(3) is amended by inserting the following paragraph after paragraph (a):
 
   - **(ab)** residential restrictions:
-
-  .

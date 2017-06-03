@@ -19,7 +19,7 @@
 - [Section 13: Release at statutory release date](sections/0013-release-at-statutory-release-date.md)
 - [Section 14: Conditions applying to release at statutory release date](sections/0014-conditions-applying-to-release-at-statutory-release-date.md)
 - [Section 15: New section 23 substituted](sections/0015-new-section-23-substituted.md)
-- [Section 16: Early referral and consideration for parole](sections/0016-early-referral-and-consideration-for-parole.md)
+- [Section 16: Early referral and consideration for parole](sections/0016-early-referral-and-consideration-for-parole.md) *(repealed)*
 - [Section 17: Direction for release on parole](sections/0017-direction-for-release-on-parole.md)
 - [Section 18: New section 29 substituted](sections/0018-new-section-29-substituted.md)
 - [Section 19: New sections 29A and 29B inserted](sections/0019-new-sections-29a-and-29b-inserted.md)
@@ -51,8 +51,8 @@
 - [Section 45: Offence to breach conditions](sections/0045-offence-to-breach-conditions.md)
 - [Section 46: New section 72 substituted](sections/0046-new-section-72-substituted.md)
 - [Section 47: Arrest without warrant](sections/0047-arrest-without-warrant.md)
-- [Section 48: Non-parole periods](sections/0048-non-parole-periods.md)
-- [Section 49: New section 86 substituted](sections/0049-new-section-86-substituted.md)
+- [Section 48: Non-parole periods](sections/0048-non-parole-periods.md) *(repealed)*
+- [Section 49: New section 86 substituted](sections/0049-new-section-86-substituted.md) *(repealed)*
 - [Section 50: Meaning of pre-sentence detention](sections/0050-meaning-of-pre-sentence-detention.md)
 - [Section 51: Time ceases to run in certain circumstances](sections/0051-time-ceases-to-run-in-certain-circumstances.md)
 - [Section 52: Application of this Part to offenders subject to pre-cd sentences](sections/0052-application-of-this-part-to-offenders-subject-to-pre-cd-sentences.md)
@@ -70,7 +70,7 @@
 - [Section 64: Suspension of conditions of extended supervision order](sections/0064-suspension-of-conditions-of-extended-supervision-order.md)
 - [Section 65: Effect of new sentence on offender subject to extended supervision order](sections/0065-effect-of-new-sentence-on-offender-subject-to-extended-supervision-ord.md)
 - [Section 66: Functions of Board](sections/0066-functions-of-board.md)
-- [Section 67: New sections 109A and 109B inserted](sections/0067-new-sections-109a-and-109b-inserted.md)
+- [Section 67: New sections 109A and 109B inserted](sections/0067-new-sections-109a-and-109b-inserted.md) *(repealed)*
 - [Section 68: Panel conveners](sections/0068-panel-conveners.md)
 - [Section 69: Decisions of Board](sections/0069-decisions-of-board.md)
 - [Section 70: Information before Board](sections/0070-information-before-board.md)

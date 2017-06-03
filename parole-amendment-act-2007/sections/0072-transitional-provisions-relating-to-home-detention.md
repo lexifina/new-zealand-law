@@ -28,4 +28,4 @@
 
   - **(b)** the exercise of any powers in respect of that home detention (including, without limitation, powers to impose, vary, or discharge conditions, and to release the offender on parole).
 
-- **(4)** To avoid doubt, nothing in this section prevents the application, in respect of a specified application or a specified offender, of sections 7(2)(b), 13(5A), 13AA to 13AE, 60(2A), 61(c), 67(2), 117(3), and 118A to 118D of the principal Act as amended or inserted by this Act.
+- **(4)** To avoid doubt, nothing in this section prevents the application, in respect of a specified application or a specified offender, of sections 7(2)﻿(b), 13(5A), 13AA to 13AE, 60(2A), 61(c), 67(2), 117(3), and 118A to 118D of the principal Act as amended or inserted by this Act.

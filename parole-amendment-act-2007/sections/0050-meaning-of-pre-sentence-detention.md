@@ -4,11 +4,9 @@
 
   - **(a)** under legal custody in accordance with the Corrections Act 2004 and serving a sentence of imprisonment; or
 
-  .
-
 - **(2)** Section 91 is amended by repealing subsection (6) and substituting the following subsection:
 
-  - **(6)** In subsection (5)(a), serving a sentence of imprisonment includes time spent in a prison following an application for a recall order, but only if—
+  - **(6)** In subsection (5)﻿(a), serving a sentence of imprisonment includes time spent in a prison following an application for a recall order, but only if—
 
     - **(a)** a final recall order is made following that application; and
 

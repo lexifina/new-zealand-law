@@ -30,7 +30,7 @@ The following heading and sections are inserted after section 118:
 
 - **(2)** The summons must be served at least 10 days before the day on which the witness is required to attend.
 
-- **(3)** A summons served under subsection (1)(c) must be treated as having been served at the time when the letter would be delivered in the ordinary course of post.
+- **(3)** A summons served under subsection (1)﻿(c) must be treated as having been served at the time when the letter would be delivered in the ordinary course of post.
 
 ## 118C: Protection of witnesses
 
@@ -47,5 +47,3 @@ Every witness giving evidence before the Board has the same privileges and immun
   - **(c)** fails to produce any such book, paper, document, record, or thing.
 
 - **(2)** Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $10,000.
-
-.

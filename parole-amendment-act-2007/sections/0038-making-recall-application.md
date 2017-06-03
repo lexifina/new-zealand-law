@@ -1,6 +1,6 @@
 # Section 38: Making recall application
 
-- **(1)** Section 60(2)(c) is amended by omitting , home detention,.
+- **(1)** Section 60(2)﻿(c) is amended by omitting , home detention,.
 
 - **(2)** Section 60 is amended by inserting the following subsection after subsection (2):
 

@@ -2,7 +2,7 @@
 
 - **(1)** Section 53(1) is amended by omitting or from home detention.
 
-- **(2)** Section 53(1)(a) is amended by omitting (if any).
+- **(2)** Section 53(1)﻿(a) is amended by omitting (if any).
 
 - **(3)** Section 53 is amended by repealing subsection (3) and substituting the following subsection:
 

@@ -1,6 +1,6 @@
 # Section 63: Commencement and expiry of extended supervision order
 
-- **(1)** Section 107L(1)(a) is amended by inserting under a sentence of imprisonment after detained.
+- **(1)** Section 107L(1)﻿(a) is amended by inserting under a sentence of imprisonment after detained.
 
 - **(2)** Section 107L is amended by repealing subsection (2) and substituting the following subsections:
 

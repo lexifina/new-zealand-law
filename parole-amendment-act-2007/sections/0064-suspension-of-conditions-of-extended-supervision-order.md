@@ -8,4 +8,4 @@
 
     - **(b)** any subsequent period following the offender's release (if applicable) until the offender's statutory release date.
 
-- **(2)** Section 107P(2)(a) is amended by inserting and in place of any other release conditions that would otherwise apply after statutory release date.
+- **(2)** Section 107P(2)﻿(a) is amended by inserting and in place of any other release conditions that would otherwise apply after statutory release date.

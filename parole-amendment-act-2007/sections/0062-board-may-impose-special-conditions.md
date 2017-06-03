@@ -12,4 +12,4 @@ Section 107K is amended by repealing subsections (1) to (3) and substituting the
 
   - **(b)** any residential restrictions may apply only within the first 12 months of the term of the order; and
 
-  - **(c)** if the Board considers that any special conditions imposed on the offender are incompatible with all or any of the standard extended supervision conditions, the Board may (despite section 107J(1)(a)) suspend those incompatible standard extended supervision conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
+  - **(c)** if the Board considers that any special conditions imposed on the offender are incompatible with all or any of the standard extended supervision conditions, the Board may (despite section 107J(1)﻿(a)) suspend those incompatible standard extended supervision conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.

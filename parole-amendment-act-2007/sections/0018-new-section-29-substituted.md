@@ -10,7 +10,7 @@ Section 29 is repealed and the following section substituted:
 
   - **(b)** may impose any special conditions on that offender that the Board specifies.
 
-- **(2)** Despite subsection (1)(a), if the Board imposes any special conditions on the offender that the Board considers incompatible with all or any of the standard release conditions, the Board may suspend the incompatible standard release conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
+- **(2)** Despite subsection (1)﻿(a), if the Board imposes any special conditions on the offender that the Board considers incompatible with all or any of the standard release conditions, the Board may suspend the incompatible standard release conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
 
 - **(3)** The standard release conditions imposed on an offender are in force—
 
@@ -18,7 +18,7 @@ Section 29 is repealed and the following section substituted:
 
   - **(b)** in the case of an offender who is subject to an indeterminate sentence, for the rest of the offender's life.
 
-- **(4)** The period that the Board specifies under subsection (3)(a) may not be less than 6 months and may not extend for more than 6 months after the offender's statutory release date.
+- **(4)** The period that the Board specifies under subsection (3)﻿(a) may not be less than 6 months and may not extend for more than 6 months after the offender's statutory release date.
 
 - **(5)** If the Board imposes special conditions on an offender, the special conditions are in force for the period that the Board specifies for the conditions.
 

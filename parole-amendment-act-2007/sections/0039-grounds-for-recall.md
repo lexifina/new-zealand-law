@@ -13,5 +13,3 @@
     - **(ii)** a suitable residence in an area in which a residential restriction scheme is operated by the chief executive is no longer available; or
 
     - **(iii)** the offender no longer wishes to be subject to residential restrictions; or
-
-  .
