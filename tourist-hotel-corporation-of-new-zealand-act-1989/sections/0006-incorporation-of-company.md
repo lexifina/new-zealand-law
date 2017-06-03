@@ -20,6 +20,6 @@
 
   - **(b)** section 217(d), as to winding up by the court when the number of members is reduced below the legal minimum:
 
-  - **(c)** section 219(1)(a)(i), as to the presentation of a winding-up petition by a contributory when the number of members is reduced below the legal minimum.
+  - **(c)** section 219(1)﻿(a)﻿(i), as to the presentation of a winding-up petition by a contributory when the number of members is reduced below the legal minimum.
 
 - **(7)** Nothing in this section prevents the name of the company being changed in accordance with the provisions of the Companies Act 1955.
