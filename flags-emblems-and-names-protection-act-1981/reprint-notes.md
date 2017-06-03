@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Repeal Act 2017 (2017 No 23): section 4(1), (2)
+
 Standards and Accreditation Act 2015 (2015 No 91): section 45(2)
 
 Flags, Emblems, and Names Protection Amendment Act 2013

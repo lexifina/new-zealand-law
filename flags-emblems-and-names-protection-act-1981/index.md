@@ -34,6 +34,7 @@
 - [Section 18A: Unauthorised use of words and emblems relating to 28th Māori Battalion](sections/0018a-unauthorised-use-of-words-and-emblems-relating-to-28th-maori-battalion.md)
 - [Section 19: Protection of names, uniforms, etc, of Girl Guides Association and Toc H, Incorporated](sections/0019-protection-of-names-uniforms-etc-of-girl-guides-association-and-toc-h.md)
 - [Section 20: Unauthorised use of certain commercial names](sections/0020-unauthorised-use-of-certain-commercial-names.md)
+- [Section 20AAA: Unauthorised use of King George the Fifth Memorial Children’s Health Camps Federation emblem](sections/0020aaa-unauthorised-use-of-king-george-the-fifth-memorial-childrens-health-ca.md)
 - [Section 20A: Unauthorised use of emblems, words, and names relating to Olympic Games and Commonwealth Games](sections/0020a-unauthorised-use-of-emblems-words-and-names-relating-to-olympic-games.md) *(repealed)*
 - [Section 20AA: Defence](sections/0020aa-defence.md) *(repealed)*
 - [Section 20B: Injunction for breach of section 20A](sections/0020b-injunction-for-breach-of-section-20a.md) *(repealed)*

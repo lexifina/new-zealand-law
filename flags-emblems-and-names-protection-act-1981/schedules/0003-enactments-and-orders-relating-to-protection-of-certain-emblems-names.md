@@ -5,7 +5,6 @@
 | *Enactment or order* |  | *Emblem, name, or words protected* |
 | --- | --- | --- |
 | Broadcasting Act 1976: section 15 |  | Broadcasting Corporation of New Zealand |
-| Children’s Health Camps Board Dissolution Act 1999: section 14 |  | Emblem of the King George the Fifth Memorial Children’s Health Camps Federation |
 | Commonwealth Games Symbol Protection Act 1974 |  | The Xth British Commonwealth Games symbol |
 | Cultural Property (Protection in Armed Conflict) Act 2012: section 36 |  | Distinctive emblem of the Convention for the Protection of Cultural Property in the Event of Armed Conflict |
 | Gambling Act 2003: section 267 |  | New Zealand Lotteries Commission |
@@ -16,7 +15,6 @@
 | Museum of New Zealand Te Papa Tongarewa Act 1992: section 23 |  | Museum of New Zealand, Te Papa Tongarewa, National Art Gallery, National Museum |
 | National War Memorial Act 1992: section 15 |  | National War Memorial, War Memorial, Carillon, and Hall of Memories |
 | New Zealand Antarctic Institute Act 1996: section 11 |  | New Zealand Antarctic Institute, Ross Dependency Research Committee, New Zealand Antarctic Programme |
-| New Zealand Export-Import Corporation Act 1974: section 30 |  | New Zealand Export-Import Corporation |
 | New Zealand Film Commission Act 1978: section 34 |  | New Zealand Film Commission |
 | New Zealand International Convention Centre Act 2013: section 15 |  | New Zealand International Convention Centre, NZICC |
 | Prohibited Marks Order 1957 (SR 1957/179) |  | Green Cross for Safety symbol |
@@ -32,7 +30,7 @@
 
 > Schedule 3 Children’s Health Camps Act 1972: section 39: repealed, on 1 April 2000, by section 8 of the Children’s Health Camps Board Dissolution Act 1999 (1999 No 141).
 
-> Schedule 3 Children’s Health Camps Board Dissolution Act 1999: section 14: inserted, on 1 April 2000, by section 8 of the Children’s Health Camps Board Dissolution Act 1999 (1999 No 141).
+> Schedule 3 Children’s Health Camps Board Dissolution Act 1999: section 14: repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 
 > Schedule 3 Consumer Council Act 1966: section 35: repealed, on 1 January 1989, by section 9 of the Consumer Council Act Repeal Act 1988 (1988 No 144).
 
@@ -59,6 +57,8 @@
 > Schedule 3 National War Memorial Act 1992: section 15: inserted, on 1 July 1992, by section 16 of the National War Memorial Act 1992 (1992 No 20).
 
 > Schedule 3 New Zealand Antarctic Institute Act 1996: section 11: inserted, on 1 July 1996, by section 18 of the New Zealand Antarctic Institute Act 1996 (1996 No 38).
+
+> Schedule 3 New Zealand Export-Import Corporation Act 1974: section 30: repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 
 > Schedule 3 New Zealand International Convention Centre Act 2013: section 15: inserted, on 19 November 2013, by section 19 of the New Zealand International Convention Centre Act 2013 (2013 No 92).
 
