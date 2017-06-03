@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 2 was repealed, as from 29 August 1925, by section 2(2) Rent Restriction Continuance Act 1925 (1925 No 9).
+- Section 2: repealed, on 29 August 1925, by section 2(2) of the Rent Restriction Continuance Act 1925 (1925 No 9).
