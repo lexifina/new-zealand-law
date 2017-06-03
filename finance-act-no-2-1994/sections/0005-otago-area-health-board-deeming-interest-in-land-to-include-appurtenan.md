@@ -14,10 +14,10 @@
 
   - **(d)** the easements over the land described in subsection (6) taken by the declaration published in the *Gazette* on 22 October 1970 at page 1919.
 
-- **(4)** The land referred to in subsection (3)(b) is all that parcel of land containing 35.2 perches, situated in Block III, Waikouaiti Survey District, being part Lots 5 and 6 on Deposited Plan 2084, being part Section 2 as delineated on Plan SO 15930, taken for a mental hospital by *Gazette* notice 341208 (Otago Registry).
+- **(4)** The land referred to in subsection (3)﻿(b) is all that parcel of land containing 35.2 perches, situated in Block III, Waikouaiti Survey District, being part Lots 5 and 6 on Deposited Plan 2084, being part Section 2 as delineated on Plan SO 15930, taken for a mental hospital by *Gazette* notice 341208 (Otago Registry).
 
-- **(5)** The land referred to in subsection (3)(c) is all that piece of land containing 1 acre 1 rood 0.7 perches, situated in Block XII, Waikouaiti Survey District, Otago RD, being part Sections 67A, 67B, 67C, 67D, 68, 69, and 70; as the same is more particularly delineated on the plan marked M.O.W. 23032 (SO 15929) deposited in the office of the Minister of Works in Wellington, and thereon coloured yellow.
+- **(5)** The land referred to in subsection (3)﻿(c) is all that piece of land containing 1 acre 1 rood 0.7 perches, situated in Block XII, Waikouaiti Survey District, Otago RD, being part Sections 67A, 67B, 67C, 67D, 68, 69, and 70; as the same is more particularly delineated on the plan marked M.O.W. 23032 (SO 15929) deposited in the office of the Minister of Works in Wellington, and thereon coloured yellow.
 
-- **(6)** The land referred to in subsection (3)(d) is all that piece of land containing 23.3 perches, situated in Block III, Waikouaiti Survey District, Otago RD, being part Sections 49A and 50; as the same is more particularly delineated on the plan marked M.O.W. 23033 (SO 15930) deposited in the office of the Minister of Works in Wellington, and thereon coloured yellow.
+- **(6)** The land referred to in subsection (3)﻿(d) is all that piece of land containing 23.3 perches, situated in Block III, Waikouaiti Survey District, Otago RD, being part Sections 49A and 50; as the same is more particularly delineated on the plan marked M.O.W. 23033 (SO 15930) deposited in the office of the Minister of Works in Wellington, and thereon coloured yellow.
 
 - **(7)** The District Land Registrar of the Otago Land Registration District shall do all things, and make all entries in the registers, necessary to give effect to subsection (1).
