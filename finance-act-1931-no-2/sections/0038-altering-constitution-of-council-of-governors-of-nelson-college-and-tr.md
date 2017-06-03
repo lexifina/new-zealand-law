@@ -53,6 +53,6 @@ Be it therefore enacted as follows:
 ## History
 
 - Section 38(1): amended, on 9 September 1954, by section 2 of the Nelson College Amendment Act 1954 (1954 No 7).
-- Section 38(1): amended, on 1 June 1952, by section 19(2)(a) of the Statutes Amendment Act 1951 (1951 No 81).
-- Section 38(1): amended, on 1 June 1952, by section 19(2)(b) of the Statutes Amendment Act 1951 (1951 No 81).
-- Section 38(1): amended, on 1 June 1952, by section 19(2)(c) of the Statutes Amendment Act 1951 (1951 No 81).
+- Section 38(1): amended, on 1 June 1952, by section 19(2)﻿(a) of the Statutes Amendment Act 1951 (1951 No 81).
+- Section 38(1): amended, on 1 June 1952, by section 19(2)﻿(b) of the Statutes Amendment Act 1951 (1951 No 81).
+- Section 38(1): amended, on 1 June 1952, by section 19(2)﻿(c) of the Statutes Amendment Act 1951 (1951 No 81).

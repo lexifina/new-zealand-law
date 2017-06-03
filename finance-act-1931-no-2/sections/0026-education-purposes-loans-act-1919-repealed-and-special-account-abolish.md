@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 26(3)(a): repealed, on 1 April 1975, by section 109 of the Children and Young Persons Act 1974 (1974 No 72).
-- Section 26(3)(b): repealed, on 1 January 1954, by section 73(1) of the New Zealand Loans Act 1953 (1953 No 74).
+- Section 26(3)﻿(a): repealed, on 1 April 1975, by section 109 of the Children and Young Persons Act 1974 (1974 No 72).
+- Section 26(3)﻿(b): repealed, on 1 January 1954, by section 73(1) of the New Zealand Loans Act 1953 (1953 No 74).
