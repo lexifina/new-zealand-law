@@ -13,4 +13,4 @@
 ## History
 
 - Section 9(1): repealed, on 1 April 1993, by section 173(1) of the Electricity Act 1992 (1992 No 122).
-- Section 9(3): repealed, on 1 April 1998, by section 62(2)(c) of the Postal Services Act 1998 (1998 No 2).
+- Section 9(3): repealed, on 1 April 1998, by section 62(2)﻿(c) of the Postal Services Act 1998 (1998 No 2).
