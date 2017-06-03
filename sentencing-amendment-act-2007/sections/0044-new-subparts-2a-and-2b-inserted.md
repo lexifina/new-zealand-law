@@ -114,7 +114,7 @@ The following subparts are inserted after section 80:
 
   - **(c)** the imposition of special conditions would reduce the likelihood of further offending by the offender through the rehabilitation and reintegration of the offender.
 
-- **(3)** A court may only impose a condition of the kind described in subsection (4)(d) (which relates to judicial monitoring) if it is also satisfied that, because of the special circumstances of the offender, this is necessary to assist the offender's compliance with the sentence.
+- **(3)** A court may only impose a condition of the kind described in subsection (4)﻿(d) (which relates to judicial monitoring) if it is also satisfied that, because of the special circumstances of the offender, this is necessary to assist the offender's compliance with the sentence.
 
 - **(4)** The special conditions referred to in subsection (1) or (2) are—
 
@@ -176,7 +176,7 @@ The following subparts are inserted after section 80:
 
 - **(2)** A probation officer may apply for an order under subsection (4) if an offender, who is subject to a sentence of home detention, is convicted of an offence punishable by imprisonment.
 
-- **(3)** If an offender is subject to special detention conditions in relation to 2 or more sentences of home detention at the same time, a probation officer must apply for an order under subsection (4)(a) if he or she is satisfied that—
+- **(3)** If an offender is subject to special detention conditions in relation to 2 or more sentences of home detention at the same time, a probation officer must apply for an order under subsection (4)﻿(a) if he or she is satisfied that—
 
   - **(a)** any of the special conditions are incompatible with each other; or
 
@@ -198,11 +198,11 @@ The following subparts are inserted after section 80:
 
 ## 80G: Matters relating to orders under section 80F
 
-- **(1)** If the court cancels a sentence of home detention under section 80F(4)(d), the court may at the same time cancel any sentence of community work that the offender is serving concurrently with the sentence of home detention.
+- **(1)** If the court cancels a sentence of home detention under section 80F(4)﻿(d), the court may at the same time cancel any sentence of community work that the offender is serving concurrently with the sentence of home detention.
 
-- **(2)** When determining a substitute sentence under section 80F(4)(d), the court must take into account the portion of the original sentence that remains unserved at the time of the order.
+- **(2)** When determining a substitute sentence under section 80F(4)﻿(d), the court must take into account the portion of the original sentence that remains unserved at the time of the order.
 
-- **(3)** If the court varies a special condition or imposes a new special condition under section 80F(4)(a), section 80D applies.
+- **(3)** If the court varies a special condition or imposes a new special condition under section 80F(4)﻿(a), section 80D applies.
 
 - **(4)** If the court cancels the sentence, the sentence expires on the date that the order is made or on any other date that the court may specify.
 
@@ -210,7 +210,7 @@ The following subparts are inserted after section 80:
 
 ## 80H: Alternative residence pending determination of application under section 80F
 
-- **(1)** This section applies if a probation officer or an offender who is subject to a sentence of home detention intends to apply, or has applied, for a variation of conditions under section 80F on the ground in section 80F(1)(c) (which relates to the offender's home detention residence).
+- **(1)** This section applies if a probation officer or an offender who is subject to a sentence of home detention intends to apply, or has applied, for a variation of conditions under section 80F on the ground in section 80F(1)﻿(c) (which relates to the offender's home detention residence).
 
 - **(2)** A probation officer may approve an alternative residence in which the sentence of home detention must be served pending the determination of an application.
 
@@ -406,7 +406,7 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 
 - **(1)** An offender commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,500, who breaches, without reasonable excuse, any post-detention conditions imposed under section 80N or 80R.
 
-- **(2)** In the case of a condition of the kind referred to in section 80P(2)(b) (which involves prescription medication), an offender does not breach his or her conditions for the purposes of this section if he or she withdraws consent to taking prescription medication.
+- **(2)** In the case of a condition of the kind referred to in section 80P(2)﻿(b) (which involves prescription medication), an offender does not breach his or her conditions for the purposes of this section if he or she withdraws consent to taking prescription medication.
 
 ## 80V: Arrest without warrant for breach of detention or post-detention conditions
 
@@ -560,7 +560,7 @@ When an offender performs any service or does any work or attends any assessment
 
 - **(2)** If this section applies, the sentence of home detention is suspended until the earlier of the following events—
 
-  - **(a)** it resumes under subsection (4)(b); or
+  - **(a)** it resumes under subsection (4)﻿(b); or
 
   - **(b)** it is cancelled under subsection (6).
 
@@ -574,7 +574,7 @@ When an offender performs any service or does any work or attends any assessment
 
 - **(5)** The Registrar of the court in which the sentence or sentences of imprisonment are quashed must notify the chief executive of the Department of Corrections.
 
-- **(6)** If the sentence of home detention never resumes under subsection (4)(b), it is cancelled when the offender ceases to be detained under the sentence of imprisonment.
+- **(6)** If the sentence of home detention never resumes under subsection (4)﻿(b), it is cancelled when the offender ceases to be detained under the sentence of imprisonment.
 
 ## 80ZH: Application of section 80F during epidemic
 
@@ -586,9 +586,9 @@ When an offender performs any service or does any work or attends any assessment
 
   - **(c)** a probation officer may vary or suspend any standard conditions of a sentence of home detention.
 
-- **(2)** A variation under subsection (1)(a) or (b) has effect until the application concerned has been heard and disposed of.
+- **(2)** A variation under subsection (1)﻿(a) or (b) has effect until the application concerned has been heard and disposed of.
 
-- **(3)** Any variation or suspension of a standard condition under subsection (1)(c) has effect until the earlier of—
+- **(3)** Any variation or suspension of a standard condition under subsection (1)﻿(c) has effect until the earlier of—
 
   - **(a)** the revocation of the epidemic management notice; or
 

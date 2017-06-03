@@ -4,33 +4,27 @@
 
 ### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
-Section 207D(1)(f)(ii): omit ; and and substitute ; or.
+Section 207D(1)﻿(f)﻿(ii): omit ; and and substitute ; or.
 
-Section 207D(1)(f): add:
-
-- **(iii)** a sentence of home detention imposed under section 80A of the Sentencing Act 2002; and
-
-.
-
-Section 207K(1)(e)(ii): omit ; and and substitute ; or.
-
-Section 207K(1)(e): add:
+Section 207D(1)﻿(f): add:
 
 - **(iii)** a sentence of home detention imposed under section 80A of the Sentencing Act 2002; and
 
-.
+Section 207K(1)﻿(e)﻿(ii): omit ; and and substitute ; or.
 
-Section 207Q(1)(c)(ii): omit ; and and substitute ; or.
-
-Section 207Q(1)(c): add
+Section 207K(1)﻿(e): add:
 
 - **(iii)** a sentence of home detention imposed under section 80A of the Sentencing Act 2002; and
 
-.
+Section 207Q(1)﻿(c)﻿(ii): omit ; and and substitute ; or.
 
-Section 248(1)(b): omit Sentencing Act 2002, and substitute Sentencing Act 2002), or to a sentence of home detention imposed under section 80A of the Sentencing Act 2002,.
+Section 207Q(1)﻿(c): add
 
-Section 251(1)(j): repeal and substitute:
+- **(iii)** a sentence of home detention imposed under section 80A of the Sentencing Act 2002; and
+
+Section 248(1)﻿(b): omit Sentencing Act 2002, and substitute Sentencing Act 2002), or to a sentence of home detention imposed under section 80A of the Sentencing Act 2002,.
+
+Section 251(1)﻿(j): repeal and substitute:
 
 - **(j)** if the young person is subject to a community-based sentence (as that term is defined in section 4(1) of the Sentencing Act 2002) or a sentence of home detention imposed under section 80A of the Sentencing Act 2002,—
 
@@ -40,17 +34,13 @@ Section 251(1)(j): repeal and substitute:
 
   - **(iii)** in the case of a young person who is subject to a sentence of supervision, intensive supervision, or a sentence of home detention (within the meaning of that Act), any person or agency, or a representative of any person or agency, that provides any course or conducts any programme that the young person is required to undertake as a condition of the sentence or to undergo under the sentence:
 
-.
-
 Section 285(5): insert after paragraph (b):
 
 - **(ba)** any sentence of home detention imposed under section 80A of the Sentencing Act 2002; or
 
-.
+Section 285(6)﻿(a): omit paragraph (b) or paragraph (c) and substitute paragraph (b), (ba), or (c).
 
-Section 285(6)(a): omit paragraph (b) or paragraph (c) and substitute paragraph (b), (ba), or (c).
-
-Section 290(1)(b): insert or a sentence of home detention under section 80A of the Sentencing Act 2002 after (within the meaning of section 4(1) of the Sentencing Act 2002).
+Section 290(1)﻿(b): insert or a sentence of home detention under section 80A of the Sentencing Act 2002 after (within the meaning of section 4(1) of the Sentencing Act 2002).
 
 Section 293(b): insert or a sentence of community detention or home detention after liable to imprisonment.
 
@@ -72,37 +62,29 @@ Definition of *person under control or supervision* in section 3(1): insert the 
 
 - **(e)** a person who is subject to conditions under the Parole Act 2002 or under section 80N or 93 of the Sentencing Act 2002
 
-.
+Section 5(1)﻿(a): insert sentences, sentences of home detention. after community-based.
 
-Section 5(1)(a): insert sentences, sentences of home detention. after community-based.
-
-Section 8(1)(c): repeal and substitute:
+Section 8(1)﻿(c): repeal and substitute:
 
 - **(c)** ensuring the welfare of offenders serving a sentence of imprisonment on home detention, or subject to community-based sentences or sentences of home detention or conditions imposed under the Parole Act 2002 or Sentencing Act 2002, during periods while, in the presence of any employee of the department, those offenders carry out their sentences or undergo any supervision forming part of the conditions to which they are subject:
 
-.
-
 Heading above section 24: repeal and substitute: *Persons with powers and functions in relation to administration of community-based sentences, sentences of home detention, conditions of release, parole, or sentences of imprisonment served on home detention*.
 
-Section 25(1)(a): repeal and substitute:
+Section 25(1)﻿(a): repeal and substitute:
 
 - **(a)** to supervise all persons placed under the officer's supervision under a sentence of supervision or intensive supervision or community detention or home detention, or while serving a sentence of imprisonment on home detention, and to ensure that the conditions of the sentence or of the release are complied with:
 
-.
-
-Section 25(1)(b): repeal and substitute:
+Section 25(1)﻿(b): repeal and substitute:
 
 - **(b)** to arrange and administer community-based sentences and sentences of home detention imposed under section 80A of the Sentencing Act 2002 referred to the officer for that administration, and to ensure that the sentences are carried out:
 
-.
-
-Section 25(1)(c): insert or sentence of home detention imposed under section 80A of the Sentencing Act 2002 after community-based sentence.
+Section 25(1)﻿(c): insert or sentence of home detention imposed under section 80A of the Sentencing Act 2002 after community-based sentence.
 
 Section 27(2): insert or sentences of home detention imposed under section 80A of the Sentencing Act 2002 after community-based sentences.
 
 Section 34(1): insert serving a sentence of imprisonment after (other than a person who is.
 
-Section 156(2)(b)(ii): repeal and substitute:
+Section 156(2)﻿(b)﻿(ii): repeal and substitute:
 
 - **(ii)** the monitoring of a complainant while the complainant is or was—
 
@@ -114,33 +96,27 @@ Section 156(2)(b)(ii): repeal and substitute:
 
   - **(D)** on parole subject to residential restrictions imposed under section 15 of the Parole Act 2002; or
 
-.
-
 Section 157(1): omit or from which home detention is or was monitored and substitute or from which his or her sentence or any condition of that sentence is or was monitored.
 
 Section 181(2): insert after paragraph (a):
 
 - **(ab)** if the chief executive is authorised by regulations made under this Act to do so, supply to the chief executive of the Department of Labour the information specified in subsection (3) in respect of persons who have received a sentence of home detention:
 
-.
+Section 182(1)﻿(b): insert (when serving a sentence of imprisonment on home detention) after on home detention.
 
-Section 182(1)(b): insert (when serving a sentence of imprisonment on home detention) after on home detention.
-
-Section 182(3)(b): insert serving a sentence of imprisonment after in the case of a highest-risk offender who is.
+Section 182(3)﻿(b): insert serving a sentence of imprisonment after in the case of a highest-risk offender who is.
 
 Section 182(4): insert (when serving a sentence of imprisonment on home detention) after on home detention.
 
-Section 182A(3)(a): repeal and substitute:
+Section 182A(3)﻿(a): repeal and substitute:
 
 - **(a)** to monitor compliance by the child sex offender with his or her release conditions (including conditions imposed under section 93 of the Sentencing Act 2002), detention conditions (if the offender is serving a sentence of imprisonment on home detention), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under section 80A of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, or conditions of an extended supervision order:
 
-.
-
-Section 182B(1)(c): repeal and substitute:
+Section 182B(1)﻿(c): repeal and substitute:
 
 - **(c)** who is subject to release conditions (including conditions imposed under section 93 of the Sentencing Act 2002), detention conditions (if the offender is serving a sentence of imprisonment on home detention), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under section 80A of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, or conditions of an extended supervision order.
 
-Section 182B(2)(a): insert or post-detention after release.
+Section 182B(2)﻿(a): insert or post-detention after release.
 
 ### Crimes Act 1961 (1961 No 43)
 
@@ -160,7 +136,7 @@ Section 19DA(7): insert , community detention, or home detention after community
 
 Section 399(3): insert intensive supervision, community detention, or home detention, after supervision,.
 
-Section 399(4)(c): omit of supervision.
+Section 399(4)﻿(c): omit of supervision.
 
 ### Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55)
 
@@ -170,23 +146,21 @@ Section 4A(3): insert after paragraph (a):
 
 - **(ab)** subject to residential restrictions imposed under section 15 of the Parole Act 2002
 
-.
-
 Section 24A(4): omit a sentence by way of home detention and substitute a sentence of imprisonment by way of home detention or a sentence of home detention imposed under section 80A of the Sentencing Act 2002 or is on parole subject to residential restrictions imposed under section 15 of the Parole Act 2002.
 
-Section 24A(4)(a): insert or is required to remain after is detained.
+Section 24A(4)﻿(a): insert or is required to remain after is detained.
 
 Section 24A(5): repeal and substitute:
 
-- **(5)** Despite subsection (4)(a), a Judge may include a condition in a suspect compulsion order or juvenile compulsion order that a respondent give a sample at a place other than the residence at which the person is detained or is required to remain, if the Judge is of the view that it is necessary to do so on account of the respondent's state of health.
+- **(5)** Despite subsection (4)﻿(a), a Judge may include a condition in a suspect compulsion order or juvenile compulsion order that a respondent give a sample at a place other than the residence at which the person is detained or is required to remain, if the Judge is of the view that it is necessary to do so on account of the respondent's state of health.
 
 Section 39A(3): omit a sentence by way of home detention and substitute a sentence of imprisonment by way of home detention or a sentence of home detention imposed under section 80A of the Sentencing Act 2002, or is on parole subject to residential restrictions imposed under section 15 of the Parole Act 2002.
 
-Section 39A(3)(b)(i): insert or is required to remain after the person is detained.
+Section 39A(3)﻿(b)﻿(i): insert or is required to remain after the person is detained.
 
 Section 39A(4): repeal and substitute:
 
-- **(4)** Despite subsection (3)(b)(i), a commissioned officer of the police may state in a databank compulsion notice that a person may give a bodily sample at a place other than the residence at which the person is detained or is required to remain, if the commissioned officer of the police issuing the notice is of the view that it is necessary to do so on account of the person's health.
+- **(4)** Despite subsection (3)﻿(b)﻿(i), a commissioned officer of the police may state in a databank compulsion notice that a person may give a bodily sample at a place other than the residence at which the person is detained or is required to remain, if the commissioned officer of the police issuing the notice is of the view that it is necessary to do so on account of the person's health.
 
 Section 39C(2): repeal and substitute:
 
@@ -196,7 +170,7 @@ Section 46A: repeal and substitute:
 
 ## 46A: Person detained or required to remain at residence to attend to give bodily sample
 
-- **(1)** An agreement reached, under section 24A(4)(b) or section 39A(3)(b)(ii), between a person serving a sentence of imprisonment by way of home detention or a sentence of home detention imposed under section 80A of the Sentencing Act 2002, or on parole subject to residential restrictions imposed under section 15 of the Parole Act 2002, and a member of the police to vary the date on which a bodily sample is to be taken, pursuant to a compulsion order or databank compulsion notice, is of no effect unless it has been approved by the probation officer supervising that person.
+- **(1)** An agreement reached, under section 24A(4)﻿(b) or section 39A(3)﻿(b)﻿(ii), between a person serving a sentence of imprisonment by way of home detention or a sentence of home detention imposed under section 80A of the Sentencing Act 2002, or on parole subject to residential restrictions imposed under section 15 of the Parole Act 2002, and a member of the police to vary the date on which a bodily sample is to be taken, pursuant to a compulsion order or databank compulsion notice, is of no effect unless it has been approved by the probation officer supervising that person.
 
 - **(2)** Subsection (3) applies if—
 
@@ -220,11 +194,9 @@ Section 2(4): insert after paragraph (b):
 
 - **(ba)** subject to a sentence of home detention imposed under section 80A of the Sentencing Act 2002; or
 
-.
-
 ### Fire Service Act 1975 (1975 No 42)
 
-Section 21A(1)(h): omit (not being persons subject to home detention) and substitute (not being persons serving a sentence of home detention, or community detention, or serving a sentence of imprisonment on home detention, or on parole subject to residential restrictions imposed under section 15 of the Parole Act 2002).
+Section 21A(1)﻿(h): omit (not being persons subject to home detention) and substitute (not being persons serving a sentence of home detention, or community detention, or serving a sentence of imprisonment on home detention, or on parole subject to residential restrictions imposed under section 15 of the Parole Act 2002).
 
 ### International Crimes and International Criminal Court Act 2000 (2000 No 26)
 
@@ -232,15 +204,11 @@ Section 4(2): insert after paragraph (b):
 
 - **(ba)** subject to a sentence of home detention imposed under section 80A of the Sentencing Act 2002; or
 
-.
-
 ### International War Crimes Tribunals Act 1995 (1995 No 27)
 
-Section 31(1)(b): insert after subparagraph (ii):
+Section 31(1)﻿(b): insert after subparagraph (ii):
 
 - **(iia)** subject to a sentence of home detention imposed under section 80A of the Sentencing Act 2002; or
-
-.
 
 ### Land Transport Act 1998 (1998 No 110)
 
@@ -252,17 +220,13 @@ Section 38(1): insert after paragraph (b):
 
 - **(ba)** subject to a sentence of home detention imposed under section 80A of the Sentencing Act 2002; or
 
-.
-
 ### Passports Act 1992 (1992 No 92)
 
-Section 4(3)(b)(ii): insert , or a sentence of home detention under subpart 2A of Part 2 of the Sentencing Act 2002, after subpart 2 of Part 2 of the Sentencing Act 2002.
+Section 4(3)﻿(b)﻿(ii): insert , or a sentence of home detention under subpart 2A of Part 2 of the Sentencing Act 2002, after subpart 2 of Part 2 of the Sentencing Act 2002.
 
-Section 27A(2)(d): add:
+Section 27A(2)﻿(d): add:
 
 - **(iv)** subject to a sentence of home detention under the Sentencing Act 2002
-
-.
 
 ### Prisoners' and Victims' Claims Act 2005 (2005 No 74)
 
@@ -292,8 +256,6 @@ Definition of *person under control or supervision* in section 4: repeal and sub
 
 - **(g)** a service detainee or a service prisoner
 
-.
-
 ### Privacy Act 1993 (1993 No 28)
 
 Item relating to community-based sentences and conditions of release under the heading Department of Corrections Records in Schedule 5: omit supervision or community work and substitute supervision, intensive supervision, community work, community detention, or home detention.
@@ -305,8 +267,6 @@ Paragraph (a) of the item relating to Protection orders under the heading Police
 Paragraph (b) of the item relating to Protection orders under the heading Police Records in Schedule 5: repeal and substitute:
 
 - **(b)** a sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; or
-
-.
 
 Paragraph (c) of the item relating to Protection orders under the heading Police Records in Schedule 5: omit order. and substitute order; or.
 
@@ -322,8 +282,6 @@ Paragraph (b) of the item relating to Restraining orders under the heading Polic
 
 - **(b)** a sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; or
 
-.
-
 Item relating to Restraining orders under the heading Police Records in Schedule 5: add:
 
 - **(d)** a sentence of home detention (including while subject to post-detention conditions).
@@ -332,23 +290,17 @@ Item relating to Restraining orders under the heading Police Records in Schedule
 
 ### Social Security Act 1964 (1964 No 136)
 
-Section 27B(1)(e)(ii): repeal and substitute:
+Section 27B(1)﻿(e)﻿(ii): repeal and substitute:
 
 - **(ii)** subject to release conditions (as that term is defined in section 4(1) of the Parole Act 2002) that prevent him or her undertaking employment:
 
-.
-
-Section 27B(1)(e): add:
+Section 27B(1)﻿(e): add:
 
 - **(iii)** serving the sentence on home detention, subject to detention conditions that prevent him or her undertaking employment:
-
-.
 
 Section 27B(1): insert the following paragraph after paragraph (e):
 
 - **(ea)** a woman who is the mother of 1 or more dependent children and who has lost the regular support of her spouse or partner because he or she is subject to a sentence of supervision, intensive supervision, or home detention and is subject to conditions (including post-detention conditions of a sentence of home detention) that prevent him or her from undertaking employment:
-
-.
 
 ### Summary Proceedings Act 1957 (1957 No 87)
 
@@ -358,19 +310,15 @@ Section 9C(2): insert after paragraph (i):
 
 - **(ib)** impose under section 69B of that Act a sentence of community detention on the offender:
 
-.
-
 Section 88(3): insert after paragraph (b):
 
 - **(ba)** subject to sections 80A to 80ZM of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to a sentence of home detention; or
 
 - **(bb)** subject to sections 69B to 69M and sections 70 to 80 of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to a sentence of community detention; or
 
-.
-
 Section 88: insert after subsection (3AAA):
 
-- **(3AAB)** No Community Magistrate may sentence a defendant to a sentence of home detention under subsection (3)(ba); but in any case where a Community Magistrate considers such a sentence to be appropriate, the Community Magistrate must refer the matter to a District Court Judge, in which case sections 45 to 59, so far as they are applicable and with the necessary modifications, apply.
+- **(3AAB)** No Community Magistrate may sentence a defendant to a sentence of home detention under subsection (3)﻿(ba); but in any case where a Community Magistrate considers such a sentence to be appropriate, the Community Magistrate must refer the matter to a District Court Judge, in which case sections 45 to 59, so far as they are applicable and with the necessary modifications, apply.
 
 Section 88(3AA): insert or sentence of home detention after period of imprisonment.
 
@@ -382,7 +330,7 @@ Section 91(3): insert , community detention, or home detention after community w
 
 Heading to section 106E: omit and substitute *Restrictions on alternative sentences*.
 
-Section 106E(1)(c): insert a sentence of community detention or home detention, or after , other than.
+Section 106E(1)﻿(c): insert a sentence of community detention or home detention, or after , other than.
 
 Section 106E: insert after subsection (1):
 
@@ -408,7 +356,7 @@ Section 106E: insert after subsection (1):
 
   - **(d)** a pre-sentence report has been provided in accordance with section 26A of the Sentencing Act 2002; and
 
-  - **(e)** the Judge is satisfied of the matters in section 80A(2)(a) of the Sentencing Act 2002; and
+  - **(e)** the Judge is satisfied of the matters in section 80A(2)﻿(a) of the Sentencing Act 2002; and
 
   - **(f)** the Judge is satisfied that all other methods of enforcing the fine, other than the issue of a warrant of commitment, have been considered or tried and that they are inappropriate or unsuccessful; and
 
@@ -420,11 +368,11 @@ Section 106E(7): omit subsection (1) or subsection (2) and substitute subsection
 
 Section 124(3): insert intensive supervision, community detention, or home detention, after supervision,.
 
-Section 137(1)(a): omit supervision or community work and substitute supervision, intensive supervision, community work, community detention, or home detention.
+Section 137(1)﻿(a): omit supervision or community work and substitute supervision, intensive supervision, community work, community detention, or home detention.
 
-Section 137(2)(a): omit supervision or community work and substitute supervision, intensive supervision, community work, community detention, or home detention.
+Section 137(2)﻿(a): omit supervision or community work and substitute supervision, intensive supervision, community work, community detention, or home detention.
 
-Section 137(3)(a): omit supervision or community work and substitute supervision, intensive supervision, community work, community detention, or home detention.
+Section 137(3)﻿(a): omit supervision or community work and substitute supervision, intensive supervision, community work, community detention, or home detention.
 
 ### Victims' Rights Act 2002 (2002 No 39)
 

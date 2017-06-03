@@ -4,8 +4,6 @@
 
   - **(ba)** conditions requiring the offender to undertake training in basic work and living skills:
 
-  .
-
 - **(2)** Section 52 is amended by inserting the following subsection after subsection (3):
 
   - **(3A)** No court may impose a condition under this section that the offender submit to electronic monitoring.

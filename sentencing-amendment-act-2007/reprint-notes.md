@@ -12,6 +12,8 @@ This eprint is not an official version of the legislation under section 18 of th
 
 ### 3: Amendments incorporated in this eprint
 
+Statutes Repeal Act 2017 (2017 No 23): section 3(2)
+
 Administration of Community Sentences and Orders Act 2013 (2013 No 88): section 59
 
 Sentencing Amendment Act 2007 Commencement Order 2007 (SR 2007/254)

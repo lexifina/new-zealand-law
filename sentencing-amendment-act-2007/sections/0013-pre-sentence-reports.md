@@ -4,11 +4,9 @@
 
   - **(e)** in the case of a proposed sentence of supervision, intensive supervision, or home detention, recommendations on the appropriate conditions of that sentence:
 
-  .
+- **(2)** Section 26(2)﻿(f) is amended by inserting , intensive supervision, or home detention after sentence of supervision.
 
-- **(2)** Section 26(2)(f) is amended by inserting , intensive supervision, or home detention after sentence of supervision.
-
-- **(3)** Section 26(2)(g) is amended by inserting , intensive supervision, or home detention after sentence of supervision.
+- **(3)** Section 26(2)﻿(g) is amended by inserting , intensive supervision, or home detention after sentence of supervision.
 
 - **(4)** Section 26(2) is amended by repealing paragraph (h) and substituting the following paragraph:
 

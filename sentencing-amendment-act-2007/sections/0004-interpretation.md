@@ -6,8 +6,6 @@
 
   **probation area** means an area designated by the chief executive of the Department of Corrections for the administration of release conditions, community-based sentences, sentences of home detention, or orders
 
-  .
-
 - **(3)** Section 4(1) is amended by inserting the following definitions in their appropriate alphabetical order:
 
   **curfew address** means the address, specified by a court, where an offender must remain during the curfew period
@@ -30,18 +28,12 @@
 
   **short-term sentence** has the same meaning as in section 4(1) of the Parole Act 2002
 
-  .
-
 - **(4)** Section 4(2) is amended by inserting the following paragraph after paragraph (a):
 
   - **(ab)** an offender is subject to a sentence of home detention from the date the sentence commences in accordance with section 80W, 80X, or 80Y until the sentence ends in accordance with section 80Z, except when the sentence is suspended under section 80ZG(2):
 
-  .
-
-- **(5)** Section 4(2)(b) is amended by omitting section 75 or section 76 until the date that it expires in accordance with section 75 and substituting section 75, 75A, or 76 until the date that it expires in accordance with section 75A.
+- **(5)** Section 4(2)﻿(b) is amended by omitting section 75 or section 76 until the date that it expires in accordance with section 75 and substituting section 75, 75A, or 76 until the date that it expires in accordance with section 75A.
 
 - **(6)** Section 4(2) is amended by inserting the following paragraph after paragraph (b):
 
   - **(ba)** except as provided in paragraph (c), an offender is subject to a sentence of community detention from the date that the sentence commences in accordance with section 75, 75B, or 76 until the date that it expires:
-
-  .

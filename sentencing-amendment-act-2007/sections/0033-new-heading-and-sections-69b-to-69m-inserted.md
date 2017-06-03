@@ -30,7 +30,7 @@ The following heading and sections are inserted after section 69A:
 
     - **(i)** would reduce the likelihood of further offending by restricting the offender's movements during specified periods, including, but not limited to, offending of a particular type or at a particular time; or
 
-    - **(ii)** would achieve 1 or more of the purposes set out in section 7(1)(a), (b), (e), or (f); and
+    - **(ii)** would achieve 1 or more of the purposes set out in section 7(1)﻿(a), (b), (e), or (f); and
 
   - **(b)** that an electronically monitored curfew is appropriate, taking into account the nature and the seriousness of the offence and the circumstances and the background of the offender.
 
@@ -96,13 +96,13 @@ The following heading and sections are inserted after section 69A:
 
   - **(d)** with the approval of a probation officer and subject to any conditions imposed by the probation officer, on humanitarian grounds.
 
-- **(3)** A probation officer may only give an approval under subsection (2)(c) if the offender is serving a sentence of supervision or intensive supervision together with the sentence of community detention.
+- **(3)** A probation officer may only give an approval under subsection (2)﻿(c) if the offender is serving a sentence of supervision or intensive supervision together with the sentence of community detention.
 
 - **(4)** A probation officer may approve an alternative curfew address under section 69K, pending determination of an application to vary the curfew address under section 69I.
 
 ## 69F: Electronic monitoring
 
-- **(1)** The purpose of an electronic monitoring condition imposed as a condition under section 69E(1)(e) is to deter the offender from breaching the condition that the offender remain at the curfew address during the curfew period and to monitor compliance with that condition.
+- **(1)** The purpose of an electronic monitoring condition imposed as a condition under section 69E(1)﻿(e) is to deter the offender from breaching the condition that the offender remain at the curfew address during the curfew period and to monitor compliance with that condition.
 
 - **(2)** Information about an offender that is obtained through electronic monitoring, may be used only for the purposes referred to in subsection (1) and for the following purposes:
 
@@ -114,7 +114,7 @@ The following heading and sections are inserted after section 69A:
 
   - **(d)** to verify that the offender has not tampered or otherwise interfered with the ability of the electronic monitoring equipment to operate effectively and accurately.
 
-- **(3)** Information may be collected during the whole of the sentence term but may be used only if it was collected for 1 or more of the purposes set out in this section and, except for information collected for the purpose in subsection (2)(d), was collected during the curfew period.
+- **(3)** Information may be collected during the whole of the sentence term but may be used only if it was collected for 1 or more of the purposes set out in this section and, except for information collected for the purpose in subsection (2)﻿(d), was collected during the curfew period.
 
 - **(4)** Any information obtained by electronic monitoring outside the curfew period must be destroyed as soon as practicable.
 
@@ -166,7 +166,7 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 
   - **(d)** cancel the sentence and substitute any other sentence (including another sentence of community detention) that could have been imposed on the offender at the time that the offender was convicted of the offence for which the sentence was imposed.
 
-- **(4)** When determining a substitute sentence to be imposed under subsection (3)(d), the court must take into account the portion of the original sentence that remains unserved at the time of the order.
+- **(4)** When determining a substitute sentence to be imposed under subsection (3)﻿(d), the court must take into account the portion of the original sentence that remains unserved at the time of the order.
 
 - **(5)** If the court cancels the sentence, the sentence expires on the date that the order is made or on any other date that the court may specify.
 
@@ -182,9 +182,9 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 
   - **(c)** a probation officer may vary or suspend any conditions of a sentence of community detention.
 
-- **(2)** A variation under subsection (1)(a) or (b) has effect until the application concerned has been heard or disposed of.
+- **(2)** A variation under subsection (1)﻿(a) or (b) has effect until the application concerned has been heard or disposed of.
 
-- **(3)** Any variation or suspension of a condition under subsection (1)(c) has effect until the earlier of—
+- **(3)** Any variation or suspension of a condition under subsection (1)﻿(c) has effect until the earlier of—
 
   - **(a)** the revocation of the epidemic management notice; or
 
@@ -192,7 +192,7 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 
 ## 69K: Alternative curfew address pending determination of application under section 69I
 
-- **(1)** This section applies if a probation officer or an offender who is subject to a sentence of community detention intends to apply, or has applied, for a variation of conditions under section 69I on the ground specified in section 69I(1)(b) (which relates to the offender's curfew address).
+- **(1)** This section applies if a probation officer or an offender who is subject to a sentence of community detention intends to apply, or has applied, for a variation of conditions under section 69I on the ground specified in section 69I(1)﻿(b) (which relates to the offender's curfew address).
 
 - **(2)** A probation officer may approve an alternative curfew address at which the offender must remain during the curfew period pending the determination of an application.
 

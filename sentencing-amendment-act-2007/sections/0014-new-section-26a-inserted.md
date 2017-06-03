@@ -40,6 +40,6 @@ The following section is inserted after section 26:
 
   - **(b)** in relation to an address that the probation officer is considering as a curfew address,—
 
-    - **(i)** if the address is a residence, every person referred to in paragraph (a)(i) and (ii); and
+    - **(i)** if the address is a residence, every person referred to in paragraph (a)﻿(i) and (ii); and
 
     - **(ii)** in the case of any other place, the person or persons whom the probation officer identifies as being authorised to give consent for the purposes of subsection (3).

@@ -8,17 +8,17 @@
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Principal Act amended](sections/0003-principal-act-amended.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
-- [Section 5: New section 6A inserted](sections/0005-new-section-6a-inserted.md)
+- [Section 5: New section 6A inserted](sections/0005-new-section-6a-inserted.md) *(repealed)*
 - [Section 6: Principles of sentencing or otherwise dealing with offenders](sections/0006-principles-of-sentencing-or-otherwise-dealing-with-offenders.md)
 - [Section 7: New heading and section 10A inserted](sections/0007-new-heading-and-section-10a-inserted.md)
 - [Section 8: Heading amended](sections/0008-heading-amended.md)
 - [Section 9: Discharge or order to come up for sentence if called on](sections/0009-discharge-or-order-to-come-up-for-sentence-if-called-on.md)
 - [Section 10: New sections 15A and 15B inserted](sections/0010-new-sections-15a-and-15b-inserted.md)
 - [Section 11: New sections 19 and 20 substituted](sections/0011-new-sections-19-and-20-substituted.md)
-- [Section 12: New heading and section 21A inserted](sections/0012-new-heading-and-section-21a-inserted.md)
+- [Section 12: New heading and section 21A inserted](sections/0012-new-heading-and-section-21a-inserted.md) *(repealed)*
 - [Section 13: Pre-sentence reports](sections/0013-pre-sentence-reports.md)
 - [Section 14: New section 26A inserted](sections/0014-new-section-26a-inserted.md)
-- [Section 15: General requirement to give reasons](sections/0015-general-requirement-to-give-reasons.md)
+- [Section 15: General requirement to give reasons](sections/0015-general-requirement-to-give-reasons.md) *(repealed)*
 - [Section 16: Power to impose fine instead of imprisonment or community-based sentence](sections/0016-power-to-impose-fine-instead-of-imprisonment-or-community-based-senten.md)
 - [Section 17: Community-based sentences](sections/0017-community-based-sentences.md)
 - [Section 18: Sentence of supervision](sections/0018-sentence-of-supervision.md)
@@ -48,16 +48,16 @@
 - [Section 42: Period of suspension not counted towards sentence](sections/0042-period-of-suspension-not-counted-towards-sentence.md)
 - [Section 43: Resumption of community-based sentence if sentence of imprisonment quashed](sections/0043-resumption-of-community-based-sentence-if-sentence-of-imprisonment-qua.md)
 - [Section 44: New subparts 2A and 2B inserted](sections/0044-new-subparts-2a-and-2b-inserted.md)
-- [Section 45: New section 81A inserted](sections/0045-new-section-81a-inserted.md)
-- [Section 46: Imposition of minimum period of imprisonment in relation to determinate sentence of imprisonment](sections/0046-imposition-of-minimum-period-of-imprisonment-in-relation-to-determinat.md)
+- [Section 45: New section 81A inserted](sections/0045-new-section-81a-inserted.md) *(repealed)*
+- [Section 46: Imposition of minimum period of imprisonment in relation to determinate sentence of imprisonment](sections/0046-imposition-of-minimum-period-of-imprisonment-in-relation-to-determinat.md) *(repealed)*
 - [Section 47: Offender must be notified that sentence of preventive detention will be considered, and reports must be obtained](sections/0047-offender-must-be-notified-that-sentence-of-preventive-detention-will-b.md)
 - [Section 48: Warrant of commitment for sentence of imprisonment](sections/0048-warrant-of-commitment-for-sentence-of-imprisonment.md)
 - [Section 49: Imposition of conditions on release of offender sentenced to imprisonment for short term](sections/0049-imposition-of-conditions-on-release-of-offender-sentenced-to-imprisonm.md)
 - [Section 50: Heading and sections 97 to 99 repealed](sections/0050-heading-and-sections-97-to-99-repealed.md)
 - [Section 51: Court may defer start date of sentence of imprisonment](sections/0051-court-may-defer-start-date-of-sentence-of-imprisonment.md)
-- [Section 52: Non-association order](sections/0052-non-association-order.md)
-- [Section 53: Cumulative orders and sentences](sections/0053-cumulative-orders-and-sentences.md)
-- [Section 54: Effect of subsequent sentences on non-association order](sections/0054-effect-of-subsequent-sentences-on-non-association-order.md)
+- [Section 52: Non-association order](sections/0052-non-association-order.md) *(repealed)*
+- [Section 53: Cumulative orders and sentences](sections/0053-cumulative-orders-and-sentences.md) *(repealed)*
+- [Section 54: Effect of subsequent sentences on non-association order](sections/0054-effect-of-subsequent-sentences-on-non-association-order.md) *(repealed)*
 
 ### Part : Transitional provisions
 

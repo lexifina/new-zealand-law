@@ -2,7 +2,7 @@
 
 Section 49 is amended by repealing subsection (2) and substituting the following subsection:
 
-- **(2)** The conditions in subsection (1)(c) to (f) do not apply to the extent that they are inconsistent with—
+- **(2)** The conditions in subsection (1)﻿(c) to (f) do not apply to the extent that they are inconsistent with—
 
   - **(a)** any special conditions imposed by the court; or
 

@@ -1,3 +1,7 @@
 # Section 54: Effect of subsequent sentences on non-association order
 
-Section 119 is amended by omitting 24 months in each place where it appears and substituting in each case 12 months.
+*[repealed]*
+
+## History
+
+- Section 54: repealed, on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

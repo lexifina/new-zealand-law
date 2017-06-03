@@ -68,7 +68,7 @@ An offender who is sentenced to intensive supervision is subject to—
 
   - **(j)** the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
 
-- **(2)** The conditions in subsection (1)(d) to (g) do not apply if, and to the extent that, they are inconsistent with—
+- **(2)** The conditions in subsection (1)﻿(d) to (g) do not apply if, and to the extent that, they are inconsistent with—
 
   - **(a)** any special condition imposed by the court; or
 
@@ -114,7 +114,7 @@ For the purposes of section 54G, programme means any of the following (whether r
 
   - **(c)** the imposition of special conditions would reduce the likelihood of further offending by the offender through the rehabilitation and reintegration of the offender.
 
-- **(2)** A court may only impose a condition of the kind described in subsection (3)(d) (which relates to judicial monitoring) if it is also satisfied that, because of the special circumstances of the offender, this is necessary to assist the offender's compliance with the sentence.
+- **(2)** A court may only impose a condition of the kind described in subsection (3)﻿(d) (which relates to judicial monitoring) if it is also satisfied that, because of the special circumstances of the offender, this is necessary to assist the offender's compliance with the sentence.
 
 - **(3)** The conditions referred to in subsections (1) and (2) comprise—
 
@@ -172,9 +172,9 @@ An offender who is subject to a sentence of intensive supervision is under the s
 
   - **(c)** cancel the sentence and substitute any other sentence (including another sentence of intensive supervision) that could have been imposed on the offender at the time when the offender was convicted of the offence for which the sentence was imposed.
 
-- **(4)** If the court varies a special condition or imposes an additional special condition under subsection (3)(a), section 54I applies.
+- **(4)** If the court varies a special condition or imposes an additional special condition under subsection (3)﻿(a), section 54I applies.
 
-- **(5)** When determining a substitute sentence under subsection (3)(c), the court must take into account the portion of the original sentence that remains unserved at the time of the order.
+- **(5)** When determining a substitute sentence under subsection (3)﻿(c), the court must take into account the portion of the original sentence that remains unserved at the time of the order.
 
 - **(6)** If the court cancels a sentence, the sentence expires on the date that the order is made or on any other date that the court may specify.
 
@@ -190,9 +190,9 @@ An offender who is subject to a sentence of intensive supervision is under the s
 
   - **(c)** a probation officer may vary or suspend any standard conditions of a sentence of intensive supervision.
 
-- **(2)** A variation under subsection (1)(a) or (b) has effect until the application concerned has been heard or disposed of.
+- **(2)** A variation under subsection (1)﻿(a) or (b) has effect until the application concerned has been heard or disposed of.
 
-- **(3)** Any variation or suspension of a standard condition under subsection (1)(c) has effect until the earlier of—
+- **(3)** Any variation or suspension of a standard condition under subsection (1)﻿(c) has effect until the earlier of—
 
   - **(a)** the revocation of the epidemic management notice; or
 
