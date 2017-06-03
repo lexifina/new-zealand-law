@@ -22,9 +22,9 @@
 
   - **(g)** is not made in a contract.
 
-- **(2)** A statement complies with subsection (1)(b) and (c) if the statement includes the following words:
+- **(2)** A statement complies with subsection (1)﻿(b) and (c) if the statement includes the following words:
 
   This statement is a Year 2000 information disclosure statement for the purposes of the Year 2000 Information Disclosure Act 1999.
   A person may be protected by that Act from civil liability for this statement in certain circumstances.
 
-- **(3)** Subsection (2) does not prevent other words being used to comply with subsection (1)(b) and (c).
+- **(3)** Subsection (2) does not prevent other words being used to comply with subsection (1)﻿(b) and (c).

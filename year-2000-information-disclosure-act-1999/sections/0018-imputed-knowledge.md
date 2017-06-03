@@ -1,6 +1,6 @@
 # Section 18: Imputed knowledge
 
-- **(1)** To establish in civil proceedings for the purposes of section 10 the matter in paragraph (b)(i) or (ii) of that section, it is sufficient to show the circumstances in subsection (2) or subsection (3), as the case may require.
+- **(1)** To establish in civil proceedings for the purposes of section 10 the matter in paragraph (b)﻿(i) or (ii) of that section, it is sufficient to show the circumstances in subsection (2) or subsection (3), as the case may require.
 
 - **(2)** In the case of a company, the circumstances are—
 
