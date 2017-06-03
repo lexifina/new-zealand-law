@@ -1,4 +1,4 @@
-# Section 6: Superintendent may take soil etc from lands described in Schedule 4
+# Section 6: Superintendent may take soil etc from lands described in Schedule 4
 
 *[repealed]*
 

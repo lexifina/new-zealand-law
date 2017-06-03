@@ -1,4 +1,4 @@
-# Section 7: Repeal of section 6 of The Wellington City Reserves Act, 1871, and fresh provisions in lieu thereof
+# Section 7: Repeal of section 6 of the Wellington City Reserves Act, 1871, and fresh provisions in lieu thereof
 
 *[repealed]*
 
