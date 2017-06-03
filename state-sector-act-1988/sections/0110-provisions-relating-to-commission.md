@@ -4,6 +4,11 @@
 
 - **(2)** Every reference to the State Services Commission in any enactment passed or document made before or after the passing of this Act shall, unless the context otherwise requires, be read as a reference to the State Services Commission continued by this Act.
 
-- **(3)** Every person who, immediately before the commencement of this Act, held office as a member of the Commission shall be deemed to have been appointed under section 12.
+- **(3)**
 
-- **(4)** The person who, immediately before the commencement of this Act, held office as the Chairman of the Commission shall be deemed to have been appointed as Chief Commissioner under section 12(2).
+- **(4)**
+
+## History
+
+- Section 110(3): repealed, on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 110(4): repealed, on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

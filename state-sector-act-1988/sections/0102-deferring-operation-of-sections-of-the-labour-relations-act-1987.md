@@ -1,3 +1,7 @@
 # Section 102: Deferring operation of sections of the Labour Relations Act 1987
 
-Sections 49 and 52 of the Labour Relations Act 1987 shall not, until 1 April 1989, apply in respect of any organisation that has been deemed to be a union by section 100.
+*[repealed]*
+
+## History
+
+- Section 102: repealed, on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

@@ -1,11 +1,7 @@
 # Section 103: Union membership
 
-- **(1)** Where, at the commencement of this Act, any determination contains a membership clause, that clause shall continue to have effect according to its tenor notwithstanding—
+*[repealed]*
 
-  - **(a)** the repeal of the provisions under which it was made; and
+## History
 
-  - **(b)** the provisions of the Labour Relations Act 1987 relating to the insertion of union membership clauses in awards or agreements.
-
-- **(2)** The provisions of the Labour Relations Act 1987 relating to union membership clauses shall apply in respect of the insertion of any union membership clause in any award or agreement after the commencement of this Act, including the replacement of any membership clause to which subsection (1) applies.
-
-- **(3)** Every service organisation that is deemed to be a union by section 100 shall, for a period of 12 months beginning on 1 April 1988, have exclusive and unchangeable coverage of the persons in respect of whom it was recognised under the State Services Conditions of Employment Act 1977 immediately before the commencement of this Act.
+- Section 103: repealed, on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

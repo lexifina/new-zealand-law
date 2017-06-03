@@ -1,3 +1,7 @@
 # Section 105: Rights of employees of Public Service
 
-Notwithstanding the repeal of the State Services Act 1962, the provisions of sections 45 to 47, 55 to 59, and 70A and of Part 4 (other than the provisions of section 64(1)﻿(a)) of that Act shall, until the close of 30 June 1988, continue to apply to employees in the Public Service as if this Act had not been passed.
+*[repealed]*
+
+## History
+
+- Section 105: repealed, on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).

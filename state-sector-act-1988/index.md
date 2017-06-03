@@ -236,23 +236,23 @@
 - [Section 93: Transitional provisions in respect of appointments to Public Service](sections/0093-transitional-provisions-in-respect-of-appointments-to-public-service.md)
 - [Section 94: Identical conditions of employment in respect of State services](sections/0094-identical-conditions-of-employment-in-respect-of-state-services.md)
 - [Section 95: Awards and agreements](sections/0095-awards-and-agreements.md)
-- [Section 96: Determinations and orders](sections/0096-determinations-and-orders.md)
-- [Section 97: Clauses relating to disputes of rights and personal grievances](sections/0097-clauses-relating-to-disputes-of-rights-and-personal-grievances.md)
-- [Section 98: Expiry date of determinations and orders](sections/0098-expiry-date-of-determinations-and-orders.md)
-- [Section 99: Mandatory registration](sections/0099-mandatory-registration.md)
-- [Section 100: Recognition of service organisations as unions](sections/0100-recognition-of-service-organisations-as-unions.md)
-- [Section 101: Union rules](sections/0101-union-rules.md)
-- [Section 102: Deferring operation of sections of the Labour Relations Act 1987](sections/0102-deferring-operation-of-sections-of-the-labour-relations-act-1987.md)
-- [Section 103: Union membership](sections/0103-union-membership.md)
-- [Section 104: Causes of action](sections/0104-causes-of-action.md)
-- [Section 105: Rights of employees of Public Service](sections/0105-rights-of-employees-of-public-service.md)
+- [Section 96: Determinations and orders](sections/0096-determinations-and-orders.md) *(repealed)*
+- [Section 97: Clauses relating to disputes of rights and personal grievances](sections/0097-clauses-relating-to-disputes-of-rights-and-personal-grievances.md) *(repealed)*
+- [Section 98: Expiry date of determinations and orders](sections/0098-expiry-date-of-determinations-and-orders.md) *(repealed)*
+- [Section 99: Mandatory registration](sections/0099-mandatory-registration.md) *(repealed)*
+- [Section 100: Recognition of service organisations as unions](sections/0100-recognition-of-service-organisations-as-unions.md) *(repealed)*
+- [Section 101: Union rules](sections/0101-union-rules.md) *(repealed)*
+- [Section 102: Deferring operation of sections of the Labour Relations Act 1987](sections/0102-deferring-operation-of-sections-of-the-labour-relations-act-1987.md) *(repealed)*
+- [Section 103: Union membership](sections/0103-union-membership.md) *(repealed)*
+- [Section 104: Causes of action](sections/0104-causes-of-action.md) *(repealed)*
+- [Section 105: Rights of employees of Public Service](sections/0105-rights-of-employees-of-public-service.md) *(repealed)*
 - [Section 106: Application of repealed provisions](sections/0106-application-of-repealed-provisions.md)
-- [Section 107: Grading reviews of employees of Public Service](sections/0107-grading-reviews-of-employees-of-public-service.md)
-- [Section 108: Appeal rights of employees of Public Service](sections/0108-appeal-rights-of-employees-of-public-service.md)
-- [Section 109: Apprenticeships preserved](sections/0109-apprenticeships-preserved.md)
+- [Section 107: Grading reviews of employees of Public Service](sections/0107-grading-reviews-of-employees-of-public-service.md) *(repealed)*
+- [Section 108: Appeal rights of employees of Public Service](sections/0108-appeal-rights-of-employees-of-public-service.md) *(repealed)*
+- [Section 109: Apprenticeships preserved](sections/0109-apprenticeships-preserved.md) *(repealed)*
 - [Section 110: Provisions relating to Commission](sections/0110-provisions-relating-to-commission.md)
 - [Section 111: General liabilities of Commission](sections/0111-general-liabilities-of-commission.md)
-- [Section 112: Savings](sections/0112-savings.md)
+- [Section 112: Savings](sections/0112-savings.md) *(repealed)*
 
 ### Schedules
 
