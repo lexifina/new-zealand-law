@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 25: repealed, on 9 December 1977, by section 4(2)(c) of the Finance Act 1977 (1977 No 75).
+- Section 25: repealed, on 9 December 1977, by section 4(2)﻿(c) of the Finance Act 1977 (1977 No 75).
