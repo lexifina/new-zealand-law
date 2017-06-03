@@ -19,7 +19,7 @@
 ## History
 
 - Section 14M: inserted, on 25 November 1976, by section 9(1) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
-- Section 14M(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 14M(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 14M(2): amended, on 1 June 2002, pursuant to section 38(2) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 14M(3): amended, on 1 June 2002, pursuant to section 38(2) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 14M(5): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

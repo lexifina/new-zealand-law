@@ -16,5 +16,5 @@
 
 - Section 6(2): amended, on 1 January 1982, by section 5(1) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
 - Section 6(3): replaced, on 1  January 1982, by section 5(2) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Section 6(5): amended, on 25 November 1976, by section 3(2)(a) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
+- Section 6(5): amended, on 25 November 1976, by section 3(2)﻿(a) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
 - Section 6(6): inserted, on 1 January 1982, by section 5(3) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).

@@ -32,13 +32,9 @@
 
   **Minister** means the Minister of Housing
 
-  **Ordinary Farm Ownership Account** means an Ordinary Farm Ownership Savings Account as defined in section 2(1) of the Farm Ownership Savings Act 1974
-
-  **Ordinary Fishing Vessel Ownership Account** means an Ordinary Fishing Vessel Ownership Account as defined in section 2 of the Fishing Vessel Ownership Savings Act 1977
-
   **Ordinary Home Ownership Account** means a savings account under that name with an authorised savings institution
 
-  **purchase grant** means a grant payable under section 6 and includes any additional purchase grant payable under section 7A
+  **purchase grant** means a grant payable under section 6 and includes any additional purchase grant payable under section 7A
 
   **qualifying date**, in relation to the Home Ownership Account of any depositor, means—
 
@@ -51,10 +47,6 @@
   - **(b)** where the account is opened on or after 1 January 1982, the date on which the account is opened
 
   **qualifying year**, in relation to the Home Ownership Account of any depositor, means a period of 12 months ending on the first, second, third, fourth, or fifth anniversary of the qualifying date in respect of that account
-
-  **Special Farm Ownership Account** means a Special Farm Ownership Account as defined in section 2(1) of the Farm Ownership Savings Act 1974
-
-  **Special Fishing Vessel Ownership Account** means a Special Fishing Vessel Ownership Account as defined in section 2 of the Fishing Vessel Ownership Savings Act 1977
 
   **Special Home Ownership Account** means a savings account under that name with an authorised savings institution
 
@@ -91,21 +83,21 @@
 - Section 2(1) *authorised savings institution* paragraph (c): replaced, on 1 September 1987, by section 41(3) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 2(1) *authorised savings institution* paragraph (d): repealed, on 22 May 1998, by section 22(1) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
 - Section 2(1) *Commissioner*: inserted, on 25 November 1976, by section 2(1) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
-- Section 2(1) *Commissioner*: amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 2(1) *Commissioner*: amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
 - Section 2(1) *Corporation*: amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 2(1) *dwelling*: amended, on 1 January 1982, by section 2(1)(b) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
+- Section 2(1) *dwelling*: amended, on 1 January 1982, by section 2(1)﻿(b) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
 - Section 2(1) *Farm Ownership Account*: repealed, on 25 November 1976, by section 2(4) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
 - Section 2(1) *Home Ownership Account*: replaced, on 25 November 1976, by section 2(2) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
 - Section 2(1) *home ownership requirements*: inserted, on 25 November 1976, by section 2(1) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
 - Section 2(1) *housing purposes*: inserted, on 25 November 1976, by section 2(1) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
-- Section 2(1) *housing purposes*: amended, on 1 January 1982, by section 2(1)(c) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Section 2(1) *Ordinary Farm Ownership Account*: inserted, on 25 November 1976, by section 2(1) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
-- Section 2(1) *Ordinary Fishing Vessel Ownership Account*: inserted, on 25 November 1977, by section 29 of the Fishing Vessel Ownership Savings Act 1977 (1977 No 62).
+- Section 2(1) *housing purposes*: amended, on 1 January 1982, by section 2(1)﻿(c) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
+- Section 2(1) *Ordinary Farm Ownership Account*: repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 2(1) *Ordinary Fishing Vessel Ownership Account*: repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 2(1) *Ordinary Home Ownership Account*: inserted, on 25 November 1976, by section 2(1) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
 - Section 2(1) *purchase grant*: amended, on 25 November 1976, by section 2(3) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
 - Section 2(1) *qualifying date*: replaced, on 1 January 1982, by section 2(2) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Section 2(1) *Special Farm Ownership Account*: inserted, on 25 November 1976, by section 2(1) Home Ownership Savings Amendment Act 1976 (1976 No 50).
-- Section 2(1) *Special Fishing Vessel Ownership Account*: inserted, on 25 November 1977, by section 29 of the Fishing Vessel Ownership Savings Act 1977 (1977 No 62).
+- Section 2(1) *Special Farm Ownership Account*: repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 2(1) *Special Fishing Vessel Ownership Account*: repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 2(1) *Special Home Ownership Account*: inserted, on 25 November 1976, by section 2(1) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
 - Section 2(1) *terminating date*: amended, on 1 January 1982, by section 2(3) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
 - Section 2(1) *withdrawal certificate*: inserted, on 25 November 1976, by section 2(1) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).

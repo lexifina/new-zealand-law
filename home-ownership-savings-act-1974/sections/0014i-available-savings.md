@@ -25,4 +25,4 @@
 ## History
 
 - Section 14I: inserted, on 25 November 1976, by section 9(1) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
-- Section 14I(1)(b): amended, on 26 November 1982, by clause 2 of the Home Ownership Savings (Increased Amount) Order 1982 (SR 1982/250).
+- Section 14I(1)﻿(b): amended, on 26 November 1982, by clause 2 of the Home Ownership Savings (Increased Amount) Order 1982 (SR 1982/250).

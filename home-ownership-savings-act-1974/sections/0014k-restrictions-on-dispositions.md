@@ -27,8 +27,8 @@
 ## History
 
 - Section 14K: inserted, on 25 November 1976, by section 9(1) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
-- Section 14K(1)(a): amended, on 1 January 1982, by section 15(1) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Section 14K(1)(b) proviso: inserted, on 1 January 1982, by section 15(2) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Section 14K(2): amended, on 1 January 1982, by section 15(3)(a) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Section 14K(2): amended, on 1 January 1982, by section 15(3)(b) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Section 14K(2) proviso paragraph (a): amended, on 1 July 1994, pursuant to section 5(1)(a) of the National Bank of New Zealand Limited Act 1994 (1994 No 3 (P)).
+- Section 14K(1)﻿(a): amended, on 1 January 1982, by section 15(1) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
+- Section 14K(1)﻿(b) proviso: inserted, on 1 January 1982, by section 15(2) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
+- Section 14K(2): amended, on 1 January 1982, by section 15(3)﻿(a) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
+- Section 14K(2): amended, on 1 January 1982, by section 15(3)﻿(b) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
+- Section 14K(2) proviso paragraph (a): amended, on 1 July 1994, pursuant to section 5(1)﻿(a) of the National Bank of New Zealand Limited Act 1994 (1994 No 3 (P)).

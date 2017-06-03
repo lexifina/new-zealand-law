@@ -30,8 +30,8 @@
 
 - Section 14J: inserted, on 25 November 1976, by section 9(1) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
 - Section 14J(1): replaced, on 1 January 1982, by section 14(1) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Section 14J(2): amended, on 1 January 1982, by section 14(2)(a) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Section 14J(2) proviso: amended, on 1 January 1982, by section 14(2)(a) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Section 14J(3)(a): amended, on 1 January 1982, by section 14(2)(b) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Section 14J(4)(a): amended, on 1 January 1982, by section 14(2)(c) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Section 14J(5): amended, on 1 January 1982, by section 14(2)(d) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
+- Section 14J(2): amended, on 1 January 1982, by section 14(2)﻿(a) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
+- Section 14J(2) proviso: amended, on 1 January 1982, by section 14(2)﻿(a) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
+- Section 14J(3)﻿(a): amended, on 1 January 1982, by section 14(2)﻿(b) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
+- Section 14J(4)﻿(a): amended, on 1 January 1982, by section 14(2)﻿(c) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
+- Section 14J(5): amended, on 1 January 1982, by section 14(2)﻿(d) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).

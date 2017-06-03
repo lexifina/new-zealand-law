@@ -1,6 +1,6 @@
 # Section 14D: Withdrawal and transfers from Special Home Ownership Account
 
-- **(1)** Subject to this section and section 14C and section 14C of the Farm Ownership Savings Act 1974 or section 17 of the Fishing Vessel Ownership Savings Act 1977, no money shall be withdrawn or transferred from a Special Home Ownership Account.
+- **(1)** Subject to this section, no money shall be withdrawn or transferred from a Special Home Ownership Account.
 
 - **(2)** A depositor may at any time withdraw or transfer any amount from his Special Home Ownership Account if, after the amount is withdrawn or transferred, the balance of the account is not reduced to an amount less than the closing balance of the account at 31 March immediately preceding the date of that withdrawal or transfer.
 
@@ -27,6 +27,6 @@
 ## History
 
 - Section 14D: inserted, on 25 November 1976, by section 8 of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
-- Section 14D(1): amended, on 25 November 1977, by section 29 of the Fishing Vessel Ownership Savings 1977 (1977 No 62).
+- Section 14D(1): amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 14D(5): inserted, on 1 January 1982, by section 12 of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Section 14D(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 14D(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

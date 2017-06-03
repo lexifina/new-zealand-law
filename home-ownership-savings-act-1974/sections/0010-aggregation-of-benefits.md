@@ -4,4 +4,4 @@ The benefits payable under this Act may be aggregated when 2 depositors who have
 
 ## History
 
-- Section 10: amended, on 25 November 1976, by section 3(2)(a) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
+- Section 10: amended, on 25 November 1976, by section 3(2)﻿(a) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
