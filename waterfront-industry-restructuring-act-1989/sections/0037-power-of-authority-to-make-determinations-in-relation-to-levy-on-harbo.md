@@ -10,7 +10,7 @@
 
 - **(2)** In making a determination under any provision of subsection (1), the Authority shall have regard in each case to the Authority's estimated expenditure and estimated income from sources other than levies under section 33.
 
-- **(3)** In making any determination under subsection (1)(a), the Authority—
+- **(3)** In making any determination under subsection (1)﻿(a), the Authority—
 
   - **(a)** may determine different percentages in respect of different pieces of harbour board land (whether or not related to the same harbour), or that no amount by way of levy shall be payable in respect of any land; and
 

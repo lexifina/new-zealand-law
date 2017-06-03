@@ -4,7 +4,7 @@
 
   - **(a)** the liability for payment of the levy shall remain with the local authority disposing of the shares or undertaking; and
 
-  - **(b)** notwithstanding any determination made under section 26(1)(a) before the date of the transfer, the Authority may, by notice to the local authority, require immediate payment of the amount of the levy or vary the basis for instalment payment of the levy.
+  - **(b)** notwithstanding any determination made under section 26(1)﻿(a) before the date of the transfer, the Authority may, by notice to the local authority, require immediate payment of the amount of the levy or vary the basis for instalment payment of the levy.
 
 - **(2)** Where—
 

@@ -92,7 +92,7 @@ Any money which belongs to the Authority and which is not immediately required f
 
   - **(b)** all the powers it has under the Public Audit Finance Act 1977 in respect of public money and stores, and the audit of local authorities' accounts.
 
-> Schedule 2 clause 10(2)(a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+> Schedule 2 clause 10(2)﻿(a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 ## 11: Seal
 
