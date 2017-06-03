@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Repeal Act 2017 (2017 No 23): section 3(1)
+
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Income Tax Act 2004 (2004 No 35): section YA 2
