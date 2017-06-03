@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 40: repealed, on 19 October 1978, by section 3(2)(b) of the Meat Export Control Amendment Act 1978 (1978 No 110).
+- Section 40: repealed, on 19 October 1978, by section 3(2)﻿(b) of the Meat Export Control Amendment Act 1978 (1978 No 110).
