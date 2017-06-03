@@ -12,5 +12,5 @@
 
 - Section 57 heading: amended, on 19 October 1965, pursuant to section 45(1) of the State Advances Corporation Act 1965 (1965 No 47).
 - Section 57(1): repealed, on 19 October 1965, by section 45(1) of the State Advances Corporation Act 1965 (1965 No 47).
-- Section 57(2)(a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 57(2)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 57(2)﻿(a): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 57(2)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
