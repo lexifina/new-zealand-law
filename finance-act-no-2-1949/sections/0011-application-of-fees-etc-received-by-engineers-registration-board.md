@@ -32,6 +32,6 @@
 
 ## History
 
-- Section 11(5)(c): repealed, on 1 April 1952, by section 10(1) of the Fees and Travelling Allowances Act 1951 (1951 No 79).
+- Section 11(5)﻿(c): repealed, on 1 April 1952, by section 10(1) of the Fees and Travelling Allowances Act 1951 (1951 No 79).
 - Section 11(7): replaced, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
 - Section 11(8): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
