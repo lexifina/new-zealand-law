@@ -2,7 +2,7 @@
 
 - **(1)** No commercial fisher shall return to or abandon in the sea or any other waters any fish, aquatic life, or seaweed of legal size, or for which no legal size is set, that is subject to the quota management system.
 
-- **(2)** Subsection (1) does not apply if the stock is listed in Schedule 6 and the commercial fisher complies with the requirements set out in that schedule.
+- **(2)** Subsection (1) does not apply if the stock is listed in Schedule 6 and the commercial fisher complies with the requirements set out in that schedule.
 
 - **(3)** Any commercial fisher who takes any fish, aquatic life, or seaweed subject to the quota management system that is not of legal size shall immediately return that fish, aquatic life, or seaweed, whether alive or dead, to the sea or waters from which the fish, aquatic life, or seaweed was taken.
 

@@ -6,7 +6,7 @@
 
     - **(i)** stocks that are subject to the quota management system; and
 
-    - **(ii)** stocks or species that are neither subject to the quota management system nor listed in Schedule 4C; and
+    - **(ii)** stocks or species that are neither subject to the quota management system nor listed in Schedule 4C; and
 
   - **(b)** list those stocks or species listed in Schedule 4C that the fishing permit holder, following application by that permit holder, is authorised to take.
 

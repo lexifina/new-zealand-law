@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Statutes Repeal Act 2017 (2017 No 23): section 3(2)
+
 Statutes Amendment Act 2016 (2016 No 104):
 Part 12
 
@@ -84,7 +86,7 @@ Fisheries Amendment Act (No 2) 2008
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
-Fisheries (Schedule 6) Order (No 2) 2008
+Fisheries (Schedule 6) Order (No 2) 2008
 
 Fisheries Amendment Act 2008
 

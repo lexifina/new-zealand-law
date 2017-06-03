@@ -2,11 +2,11 @@
 
 - **(1)** The following provisions of the Fisheries Act 1983 are hereby repealed:
 
-  - **(a)** section 2 (the interpretation section):
+  - **(a)**
 
-  - **(b)** section 2A (as inserted by section 3 of the Fisheries Amendment Act 1986) (which provides that the Act binds the Crown):
+  - **(b)**
 
-  - **(c)** section 3 (which relates to the application of the Act to the exclusive economic zone):
+  - **(c)**
 
   - **((d)–(zo))** *Amendment(s) incorporated in the Act(s)*.
 
@@ -76,6 +76,8 @@
 
 ## History
 
-- Section 314(1)﻿(a), (b), (c): not yet in force.
+- Section 314(1)﻿(a): repealed (without coming into force), on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 314(1)﻿(b): repealed (without coming into force), on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 314(1)﻿(c): repealed (without coming into force), on 3 June 2017, by section 3(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 314(1)﻿(x): repealed (without coming into force), on 1 January 2005, by section 19(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
 - Section 314(4): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).

@@ -928,7 +928,7 @@
 - [Section 335: Savings relating to quota appeals](sections/0335-savings-relating-to-quota-appeals.md) *(repealed)*
 - [Section 336: Savings relating to quota appeals after commencement of section 66](sections/0336-savings-relating-to-quota-appeals-after-commencement-of-section-66.md) *(repealed)*
 - [Section 337: Transitional provisions relating to decisions of Catch History Review Committee](sections/0337-transitional-provisions-relating-to-decisions-of-catch-history-review.md) *(repealed)*
-- [Section 338: Transitional fishing year for packhorse rock lobster](sections/0338-transitional-fishing-year-for-packhorse-rock-lobster.md)
+- [Section 338: Transitional fishing year for packhorse rock lobster](sections/0338-transitional-fishing-year-for-packhorse-rock-lobster.md) *(repealed)*
 - [Section 339: Transitional provisions relating to monthly and opening balances](sections/0339-transitional-provisions-relating-to-monthly-and-opening-balances.md) *(repealed)*
 - [Section 340: Transitional provisions relating to allocation of annual catch entitlement](sections/0340-transitional-provisions-relating-to-allocation-of-annual-catch-entitle.md) *(repealed)*
 - [Section 340AA: Exceptions to minimum holdings of annual catch entitlement for certain paua stocks](sections/0340aa-exceptions-to-minimum-holdings-of-annual-catch-entitlement-for-certain.md) *(repealed)*

@@ -6,7 +6,7 @@
 
   - **(b)** revoke Schedule 1A, and substitute a new schedule setting out, in an up-to-date form, the text of the Fish Stocks Agreement.
 
-- **(2)** An order made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(2)** An order made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 

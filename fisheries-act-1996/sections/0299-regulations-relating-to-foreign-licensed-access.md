@@ -18,7 +18,7 @@
 
   - **(e)** prescribing the amount of the fees, charges, and royalties payable to the Crown under Part 5 or the method by which they are to be assessed, including different fees, royalties, or charges for different classes of foreign fishing vessels (whether by reference to size, catch, method of fishing, function, or otherwise), and their method of payment; and prescribing the circumstances in which any such fee, charge, or royalty, or any part of any fee, charge, or royalty may be refunded:
 
-  - **(f)** prescribing particular types of highly migratory stock, and regulating, in a manner not inconsistent with Part 5, fishing for that stock within the zone:
+  - **(f)** prescribing particular types of highly migratory stock, and regulating, in a manner not inconsistent with Part 5, fishing for that stock within the zone:
 
   - **(g)** creating offences for breaches of any such regulations; and imposing in respect of such offences—
 
@@ -26,7 +26,7 @@
 
     - **(ii)** in the case of a licensee or master of a foreign fishing vessel, fines not exceeding $250,000:
 
-  - **(h)** prescribing the forms of notices and the procedures (including procedures and approval methods for the service of notices) to be followed for the purposes of Part 5.
+  - **(h)** prescribing the forms of notices and the procedures (including procedures and approval methods for the service of notices) to be followed for the purposes of Part 5.
 
 - **(2)** Regulations made under this section may make different provision for different parts of the exclusive economic zone and for different stocks.
 

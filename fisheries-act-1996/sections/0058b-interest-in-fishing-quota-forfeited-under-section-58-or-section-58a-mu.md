@@ -1,6 +1,6 @@
 # Section 58B: Interest in fishing quota forfeited under section 58 or section 58A must be dealt with in accordance with section 62
 
-An interest in fishing quota that is forfeited under section 58 or section 58A must be dealt with in accordance with section 62.
+An interest in fishing quota that is forfeited under section 58 or section 58A must be dealt with in accordance with section 62.
 
 ## History
 

@@ -60,7 +60,7 @@
 
   - **(c)** any person who is a relative of the person as defined in paragraph (c) of the definition of that term, as it was before the enactment of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in section YA 1 of the Income Tax Act 2007:
 
-  - **(d)** any person who would be an associated person under subpart YB of the Income Tax Act 2007 as it was before the enactment of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009, to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions, with the exception that paragraph (e) of the definition of market value circumstance in section YA 1 of that Act does not apply.
+  - **(d)** any person who would be an associated person under subpart YB of the Income Tax Act 2007 as it was before the enactment of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009, to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions, with the exception that paragraph (e) of the definition of market value circumstance in section YA 1 of that Act does not apply.
 
   - **(e)** any beneficiary or trustee of any trust of which the person is a trustee or beneficiary.
 

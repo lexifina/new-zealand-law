@@ -18,7 +18,7 @@
 
   **aquaculture activities** has the same meaning as in the Resource Management Act 1991
 
-  **aquaculture decision** has the meaning given to it by section 186C
+  **aquaculture decision** has the meaning given to it by section 186C
 
   **aquatic ecosystem** means any system of interacting aquatic life within its natural and physical environment
 
@@ -34,7 +34,7 @@
 
   - **(b)** includes seabirds (whether or not in the aquatic environment)
 
-  **asset-holding company** has the meaning given to it in section 5 of the Maori Fisheries Act 2004
+  **asset-holding company** has the meaning given to it in section 5 of the Maori Fisheries Act 2004
 
   **associated or dependent species** means any non-harvested species taken or otherwise affected by the taking of any harvested species
 
@@ -180,7 +180,7 @@
 
   - **(b)** includes amendments to the Fish Stocks Agreement made in accordance with Article 45 of the Agreement that are, or will become, binding on New Zealand from time to time
 
-  **Fisheries Dispute Commissioner**, or **Commissioner**, means a Fisheries Dispute Commissioner appointed under section 117(1)
+  **Fisheries Dispute Commissioner**, or **Commissioner**, means a Fisheries Dispute Commissioner appointed under section 117(1)
 
   **fisheries resources** means any 1 or more stocks or species of fish, aquatic life, or seaweed
 
@@ -260,7 +260,7 @@
 
   **high seas fishery inspector** means a person who is a high seas fishery inspector under section 113Q
 
-  **high seas fishing permit** means a permit issued under section 113H
+  **high seas fishing permit** means a permit issued under section 113H
 
   **High Seas Permit Register** means the High Seas Permit Register kept under section 98(1)﻿(c)
 
@@ -298,7 +298,7 @@
 
   **international fisheries organisation** means an organisation or arrangement that is defined as a global, regional, or sub-regional fisheries organisation or arrangement under section 113B
 
-  **international fisheries organisation management measure** means a measure that is within the definition of international conservation and management measures in section 113B
+  **international fisheries organisation management measure** means a measure that is within the definition of international conservation and management measures in section 113B
 
   **kaitiakitanga** means the exercise of guardianship; and, in relation to any fisheries resources, includes the ethic of stewardship based on the nature of the resources, as exercised by the appropriate tangata whenua in accordance with tikanga Maori
 
@@ -384,7 +384,7 @@
 
   - **(b)** in relation to any quota or annual catch entitlement, means the person shown as the owner in the appropriate register kept under Part 8
 
-  **Permit Register** means the Permit Register kept under section 98
+  **Permit Register** means the Permit Register kept under section 98
 
   **planning document** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
@@ -510,7 +510,7 @@
 
   **southern scallop fishery** means those New Zealand fisheries waters defined as SCA7 in Schedule 1
 
-  **spat catching permit** means a permit issued under section 67Q of the Fisheries Act 1983
+  **spat catching permit** means a permit issued under section 67Q of the Fisheries Act 1983
 
   **special permit** means a special permit issued under section 97
 
@@ -560,7 +560,7 @@
 
   **total allowable catch**, in relation to any quota management stock, means a total allowable catch as set or varied for that stock by notice in the *Gazette* under section 13 or section 14
 
-  **total allowable commercial catch**, in relation to any quota management stock, means a total allowable commercial catch specified for that stock by notice in the *Gazette* under section 20, and includes any total allowable commercial catch set by or under the Fisheries Act 1983
+  **total allowable commercial catch**, in relation to any quota management stock, means a total allowable commercial catch specified for that stock by notice in the *Gazette* under section 20, and includes any total allowable commercial catch set by or under the Fisheries Act 1983
 
   **transaction** means,—
 

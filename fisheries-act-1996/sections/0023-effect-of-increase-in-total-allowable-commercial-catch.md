@@ -2,6 +2,8 @@
 
 - **(1)** If the total allowable commercial catch for any stock has been increased under section 20 and any person (in this section called an **eligible person**) holds preferential allocation rights for that stock, the chief executive shall deduct from every person owning quota for that stock as at the date the increase takes effect the number of quota shares calculated in accordance with the following formula:
 
+> a × {1 − [b ÷ (b + c)]} = d
+
   where—
 
   - **(a)** is the number of quota shares for the stock owned by any person immediately before the increase in the total allowable commercial catch takes effect; and
@@ -43,6 +45,8 @@
   - **(b)** is personal to the eligible person who holds the right and is not transferable in any circumstances.
 
 - **(4)** The amount of an eligible person's preferential allocation right must be reduced in accordance with the following formula:
+
+> (a ÷ b) × c = d
 
   where—
 

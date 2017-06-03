@@ -140,7 +140,7 @@
 
   - **(u)** setting out conditions and other provisions that apply to approvals given under section 296 for the electronic transmission of accounts, records, returns, transactions, information, notices, objections, requests, applications, or other documents:
 
-  - **(v)** prescribing circumstances in which, and times and places at which, a commercial fisher or a person authorised to fish in New Zealand fisheries waters under Part 5 is to notify the Ministry that the commercial fisher or person is intending to land any fish, aquatic life, or seaweed:
+  - **(v)** prescribing circumstances in which, and times and places at which, a commercial fisher or a person authorised to fish in New Zealand fisheries waters under Part 5 is to notify the Ministry that the commercial fisher or person is intending to land any fish, aquatic life, or seaweed:
 
   - **(w)** closing an area or areas to commercial fishing, or prohibiting a method or methods of commercial fishing within an area or areas, for the purpose of better providing for recreational fishing for a stock under section 311:
 

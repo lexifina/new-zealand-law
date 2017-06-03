@@ -12,7 +12,7 @@
 
 - **(4)** Any quota forfeit to the Crown under subsection (3) shall be dealt with in accordance with section 62.
 
-- **(5)** In this section, **person** has the same meaning as in section 59(10) and (11).
+- **(5)** In this section, **person** has the same meaning as in section 59(10) and (11).
 
 ## History
 

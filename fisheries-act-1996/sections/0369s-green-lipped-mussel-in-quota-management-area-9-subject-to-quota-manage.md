@@ -6,7 +6,7 @@
 
 - **(3)** The total allowable commercial catch and annual catch entitlement for green-lipped mussel in quota management area 9 are to be expressed in greenweight.
 
-- **(4)** In this section, the reference to quota management area 9 is a reference to the fishery management area 9 described in Part 1 of Schedule 1.
+- **(4)** In this section, the reference to quota management area 9 is a reference to the fishery management area 9 described in Part 1 of Schedule 1.
 
 - **(5)** Each person named in the first column of Schedule 15 is allocated the amount of quota shares for green-lipped mussel in quota management area 9 set out in the third column of that schedule opposite that person's name.
 
