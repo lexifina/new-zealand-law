@@ -6,6 +6,6 @@
 
   - **(a)** the need for the Commission and its business to be wound up in an orderly manner; and
 
-  - **(b)** the plan prepared by the liquidator under section 10(b)(i); and
+  - **(b)** the plan prepared by the liquidator under section 10(b)﻿(i); and
 
-  - **(c)** any advice given by the liquidator under section 10(b)(ii).
+  - **(c)** any advice given by the liquidator under section 10(b)﻿(ii).

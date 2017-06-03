@@ -1,3 +1,3 @@
 # Section 37: Consequential amendment
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Acts.*
