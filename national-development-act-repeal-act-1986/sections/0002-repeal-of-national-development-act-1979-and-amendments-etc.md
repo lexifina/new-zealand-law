@@ -24,11 +24,11 @@
 
   - **(b)** by omitting from section 17(2) the word either:
 
-  - **(c)** by repealing section 5(2)(a), section 11(b)(ii), section 17(2)(a), section 17(4) to (7), and section 18.
+  - **(c)** by repealing section 5(2)﻿(a), section 11(b)﻿(ii), section 17(2)﻿(a), section 17(4) to (7), and section 18.
 
 - **(3)** Without limiting the Acts Interpretation Act 1924, it is hereby declared that the repeal of the National Development Act 1979 shall not affect the amendment made by section 19(1) and (2) of that Act to section 116 of the Town and Country Planning Act 1977.
 
 ## History
 
-- Section 2(1)(d): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
-- Section 2(1)(e): repealed, on 1 April 1993, by section 84(6)(b) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 2(1)﻿(d): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 2(1)﻿(e): repealed, on 1 April 1993, by section 84(6)﻿(b) of the Public Works Amendment Act 1988 (1988 No 43).
