@@ -1,3 +1,3 @@
-# Finance Act 1930 (No 2): long title
+# Finance Act (No 2) 1930: long title
 
 An Act to make provision with respect to public finance and other matters
