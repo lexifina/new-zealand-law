@@ -24,9 +24,9 @@
 
   - **(e)** a Home Ownership Account within the meaning of the Home Ownership Savings Act 1974; or
 
-  - **(f)** a Farm Ownership Account within the meaning of the Farm Ownership Savings Act 1974; or
+  - **(f)**
 
-  - **(g)** a Fishing Vessel Ownership Account within the meaning of the Fishing Vessel Ownership Savings Act 1977
+  - **(g)**
 
   **bank** means—
 
@@ -104,6 +104,8 @@
 
 ## History
 
+- Section 43(1) *amount payable* paragraph (f): repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section 43(1) *amount payable* paragraph (g): repealed, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section 43(1) *bank* paragraph (a): repealed (with effect on 1 July 1994), on 14 September 1994, by section 6 of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 43(1) *bank* paragraph (b): repealed (with effect on 1 July 1994), on 14 September 1994, by section 6 of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 43(1) *bank* paragraph (c): repealed (with effect on 1 July 1994), on 14 September 1994, by section 6 of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
