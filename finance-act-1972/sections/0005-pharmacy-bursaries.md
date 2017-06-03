@@ -8,4 +8,4 @@ And whereas it is desired to validate and authorise all payments made before the
 
 Be it therefore enacted as follows:
 
-All payments, not exceeding $387,070 in total, set out in Schedule 3 made by way of bursaries to students of pharmacy and paid to each student at the rates set out in that schedule shall be deemed to have been validlv made, and always to have been validly made, in every way as if those payments had been made in accordance with regulations authorising them to be made.
+All payments, not exceeding $387,070 in total, set out in Schedule 3 made by way of bursaries to students of pharmacy and paid to each student at the rates set out in that schedule shall be deemed to have been validly made, and always to have been validly made, in every way as if those payments had been made in accordance with regulations authorising them to be made.
