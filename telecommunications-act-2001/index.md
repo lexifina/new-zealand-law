@@ -624,43 +624,128 @@
 - [Section 154: Compensation](sections/0154-compensation.md)
 - [Section 155: Protection of existing works](sections/0155-protection-of-existing-works.md)
 
-#### Subpart 3: Access to multi-unit complexes to which fibre-to-the-premises is to be deployed
+#### Subpart 3: Access to property, involving rights of multiple parties, to deploy fibre optic media and other technology
 
-> Subpart 3: added, on 1 July 2011, by section 23 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+> Subpart 3: replaced, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 
-> Heading: inserted, on 1 July 2011, by section 23 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+> Heading: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 
-> Heading: inserted, on 1 July 2011, by section 23 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+> Heading: repealed, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 
-> Heading: inserted, on 1 July 2011, by section 23 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+> Heading: repealed, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 
-> Heading: inserted, on 1 July 2011, by section 23 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+> Heading: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 
-- [Section 155A: Overview](sections/0155a-overview.md)
-- [Section 155B: Interpretation](sections/0155b-interpretation.md)
+> Heading: repealed, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: repealed, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+> Heading: inserted, on 9 June 2017, by section 13 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+
+*Preliminary*
+
+- [Section 155A: Purpose](sections/0155a-purpose.md)
+- [Section 155B: Overview](sections/0155b-overview.md)
 
 *Statutory right of access to multi-unit complexes*
 
-- [Section 155C: Nature of statutory right of access to multi-unit complexes](sections/0155c-nature-of-statutory-right-of-access-to-multi-unit-complexes.md)
-- [Section 155D: Preconditions before statutory right of access to multi-unit complexes may be exercised](sections/0155d-preconditions-before-statutory-right-of-access-to-multi-unit-complexes.md)
-- [Section 155E: How statutory right of access to multi-unit complex must be exercised](sections/0155e-how-statutory-right-of-access-to-multi-unit-complex-must-be-exercised.md)
+- [Section 155C: Status of examples](sections/0155c-status-of-examples.md)
+- [Section 155D: Interpretation](sections/0155d-interpretation.md)
+- [Section 155E: References to fibre optic media, etc, include other prescribed technology](sections/0155e-references-to-fibre-optic-media-etc-include-other-prescribed-technolog.md)
 
 *Process*
 
-- [Section 155F: Requirements in respect of preliminary notice](sections/0155f-requirements-in-respect-of-preliminary-notice.md)
-- [Section 155G: Opting out of providing access under subpart](sections/0155g-opting-out-of-providing-access-under-subpart.md)
-- [Section 155H: Requirements in respect of second notice](sections/0155h-requirements-in-respect-of-second-notice.md)
-- [Section 155I: Access orders from District Court](sections/0155i-access-orders-from-district-court.md)
+- [Section 155F: Relationship with other statutory rights of access](sections/0155f-relationship-with-other-statutory-rights-of-access.md)
+- [Section 155G: Notices under this subpart](sections/0155g-notices-under-this-subpart.md)
+
+*Nature and application of statutory rights of access under subpart*
+
+- [Section 155H: How long statutory rights of access apply for](sections/0155h-how-long-statutory-rights-of-access-apply-for.md)
+- [Section 155I: Nature of statutory rights of access](sections/0155i-nature-of-statutory-rights-of-access.md)
 
 *Code*
 
-- [Section 155J: Preparation of Code](sections/0155j-preparation-of-code.md)
-- [Section 155K: Approval and status of Code](sections/0155k-approval-and-status-of-code.md)
+- [Section 155J: General preconditions for statutory rights of access to apply](sections/0155j-general-preconditions-for-statutory-rights-of-access-to-apply.md)
+
+*Particular preconditions for category 1 and category 2 installations (in properties other than body corporate administered properties)*
+
+- [Section 155K: Particular preconditions before exercising statutory right of access to carry out category 1 installation](sections/0155k-particular-preconditions-before-exercising-statutory-right-of-access-t.md)
 
 *Consumer complaints system*
 
-- [Section 155L: Compliance with rules and binding settlements](sections/0155l-compliance-with-rules-and-binding-settlements.md)
-- [Section 155M: Offence to fail to comply with District Court order](sections/0155m-offence-to-fail-to-comply-with-district-court-order.md)
+- [Section 155L: Particular preconditions before exercising statutory right of access to carry out category 2 installation](sections/0155l-particular-preconditions-before-exercising-statutory-right-of-access-t.md)
+- [Section 155M: Requirements in respect of preliminary notice and design plan for category 2 installations](sections/0155m-requirements-in-respect-of-preliminary-notice-and-design-plan-for-cate.md)
+
+*Objections to exercise of statutory right of access to carry out category 2 installations*
+
+- [Section 155N: Grounds and time for objecting to exercise of statutory right of access to carry out category 2 installation](sections/0155n-grounds-and-time-for-objecting-to-exercise-of-statutory-right-of-acces.md)
+- [Section 155O: Effect of objection to exercise of statutory right of access for category 2 installation](sections/0155o-effect-of-objection-to-exercise-of-statutory-right-of-access-for-categ.md)
+- [Section 155P: Deemed consent to category 2 installation](sections/0155p-deemed-consent-to-category-2-installation.md)
+
+*Statutory rights of access to body corporate administered properties*
+
+- [Section 155Q: Statutory right of access to common areas of body corporate administered properties for designing installations](sections/0155q-statutory-right-of-access-to-common-areas-of-body-corporate-administer.md)
+- [Section 155R: Particular preconditions before exercising statutory right of access to body corporate administered property for carrying out category 1 and 2 installations](sections/0155r-particular-preconditions-before-exercising-statutory-right-of-access-t.md)
+- [Section 155S: Requirements in respect of preliminary notice and design plan given to body corporate](sections/0155s-requirements-in-respect-of-preliminary-notice-and-design-plan-given-to.md)
+- [Section 155T: Grounds and time for body corporate objecting to statutory right of access to carry out category 1 or category 2 installation](sections/0155t-grounds-and-time-for-body-corporate-objecting-to-statutory-right-of-ac.md)
+- [Section 155U: FTTP service provider or network operator may extend time for body corporate objections](sections/0155u-fttp-service-provider-or-network-operator-may-extend-time-for-body-cor.md)
+- [Section 155V: Effect of body corporate objections](sections/0155v-effect-of-body-corporate-objections.md)
+- [Section 155W: Requirement for governing bodies to give unit owners reasons for objections](sections/0155w-requirement-for-governing-bodies-to-give-unit-owners-reasons-for-objec.md)
+- [Section 155X: Deemed consent of body corporate to category 1 or category 2 installation](sections/0155x-deemed-consent-of-body-corporate-to-category-1-or-category-2-installat.md)
+
+*Exercising statutory rights of access for category 1 and category 2 installations*
+
+- [Section 155Y: Application of sections 155Z to 155ZB](sections/0155y-application-of-sections-155z-to-155zb.md)
+- [Section 155Z: How statutory rights of access must be exercised](sections/0155z-how-statutory-rights-of-access-must-be-exercised.md)
+- [Section 155ZA: Restrictions on use of access areas during installations, reinstatements, etc](sections/0155za-restrictions-on-use-of-access-areas-during-installations-reinstatement.md)
+- [Section 155ZB: Obligation to reinstate property](sections/0155zb-obligation-to-reinstate-property.md)
+
+*Non-prescribed installations*
+
+- [Section 155ZC: Non-prescribed installations](sections/0155zc-non-prescribed-installations.md)
+
+*Ongoing rights of access to installed fibre infrastructure*
+
+- [Section 155ZD: Ongoing rights of access](sections/0155zd-ongoing-rights-of-access.md)
+- [Section 155ZE: Conditions of ongoing rights](sections/0155ze-conditions-of-ongoing-rights.md)
+
+*Protection of interests in installations*
+
+- [Section 155ZF: Protection of interests in installations](sections/0155zf-protection-of-interests-in-installations.md)
+
+*Dispute resolution process*
+
+- [Section 155ZG: Dispute resolution scheme](sections/0155zg-dispute-resolution-scheme.md)
+- [Section 155ZH: FTTP service providers and network operators exercising statutory access rights must be members of dispute resolution scheme](sections/0155zh-fttp-service-providers-and-network-operators-exercising-statutory-acce.md)
+- [Section 155ZI: Disputes may be referred to dispute resolution scheme](sections/0155zi-disputes-may-be-referred-to-dispute-resolution-scheme.md)
+- [Section 155ZJ: Determinations binding on members and certain other parties](sections/0155zj-determinations-binding-on-members-and-certain-other-parties.md)
+- [Section 155ZK: Appeals against determinations](sections/0155zk-appeals-against-determinations.md)
+- [Section 155ZL: Procedure on appeal](sections/0155zl-procedure-on-appeal.md)
+- [Section 155ZM: Compliance with rules, binding settlements, and determinations](sections/0155zm-compliance-with-rules-binding-settlements-and-determinations.md)
+- [Section 155ZN: Levy for regulated dispute resolution scheme](sections/0155zn-levy-for-regulated-dispute-resolution-scheme.md)
+
+*Regulations and exemption*
+
+- [Section 155ZO: Regulations](sections/0155zo-regulations.md)
+- [Section 155ZP: Exemption from body corporate duties of repair and maintenance](sections/0155zp-exemption-from-body-corporate-duties-of-repair-and-maintenance.md)
+- [Section 155ZQ: Relationship to other enactments](sections/0155zq-relationship-to-other-enactments.md)
 - [Section 156: Notices to be in writing](sections/0156-notices-to-be-in-writing.md) *(repealed)*
 
 #### Subpart 4: Right of access to use existing electricity works for telecommunications and deploying fibre optic cable
