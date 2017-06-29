@@ -87,3 +87,4 @@
 ## History
 
 - Section 85N: inserted, on 1 April 2017, by section 111 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 85N(2)﻿(d)﻿(i): $150,000 is the prescribed amount for the purposes of section 85N(2)﻿(d)﻿(i), on 29 June 2017, by regulation 3 of the Taxation (Disclosure of Information to Approved Credit Reporting Agencies) Regulations 2017 (LI 2017/112).
