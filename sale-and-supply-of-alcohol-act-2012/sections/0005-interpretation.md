@@ -156,8 +156,6 @@
 
     - **(ii)** enters the premises to deal with an emergency occurring at that time
 
-  **fire service** means the New Zealand Fire Service established by section 3 of the Fire Service Act 1975
-
   **former licensing Act** means an enactment—
 
   - **(a)** that is the Sale of Liquor Act 1989; or
@@ -377,6 +375,7 @@
 ## History
 
 - Section 5(1) ***approved financial reporting standard***: repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 5(1) *fire service*: repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 5(1) ***generally accepted accounting practice***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5(1) *permitted trading hours* paragraph (b): amended, on 14 April 2016, by section 4(2) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) *permitted trading hours* paragraph (c): inserted, on 14 April 2016, by section 4(2) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).

@@ -4,7 +4,7 @@
 
   - **(a)** an objection to the application has been duly filed and has not been withdrawn; or
 
-  - **(b)** a report has been submitted by the Police or an inspector or a member of the fire service or a Medical Officer of Health recommending that the application be refused.
+  - **(b)** a report has been submitted by the Police or an inspector or an employee, volunteer, or contractor of Fire and Emergency New Zealand or a Medical Officer of Health recommending that the application be refused.
 
 - **(2)** A decision to which this section applies has no effect during the period allowed for filing an appeal against the decision and, if an appeal is filed against the decision, also has no effect while the appeal is pending.
 
@@ -15,3 +15,7 @@
 - **(5)** No appeal may be brought against a refusal to make an order under subsection (3).
 
 - **(6)** In this section and in section 153, *appellate tribunal* means the licensing authority or the court that hears and determines an appeal under this Act.
+
+## History
+
+- Section 152(1)﻿(b): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).

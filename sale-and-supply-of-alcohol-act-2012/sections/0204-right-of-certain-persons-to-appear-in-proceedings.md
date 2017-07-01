@@ -16,7 +16,7 @@
 
 - **(2)** With the leave of the chairperson of the licensing committee or the licensing authority (as the case may be), any of the following persons may appear and be heard, whether personally or by counsel, in any proceedings stated in subsection (1):
 
-  - **(a)** a member of the fire service authorised to undertake fire safety inspections:
+  - **(a)** an employee, volunteer, or contractor of Fire and Emergency New Zealand authorised to undertake fire safety inspections:
 
   - **(b)** a person authorised in that behalf by any territorial authority:
 
@@ -33,3 +33,7 @@
   - **(d)** a constable:
 
   - **(e)** a Medical Officer of Health.
+
+## History
+
+- Section 204(2)﻿(a): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).

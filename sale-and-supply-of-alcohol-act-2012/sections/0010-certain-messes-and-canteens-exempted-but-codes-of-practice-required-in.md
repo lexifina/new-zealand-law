@@ -8,7 +8,7 @@
 
   - **(c)** a police canteen established with the authority of the Commissioner of Police:
 
-  - **(d)** a canteen established with the authority of the New Zealand Fire Service Commission constituted by section 4(1) of the Fire Service Act 1975.
+  - **(d)** a canteen established with the authority of Fire and Emergency New Zealand.
 
 - **(2)** The competent authority must put in place and (so far as is reasonably practicable) ensure that there is implemented on premises of a kind described in subsection (1) a code of practice, following as closely as is reasonably possible the requirements of this Act relating to the sale, supply, or keeping for sale or supply, of alcohol on premises for which a club licence is held.
 
@@ -20,4 +20,9 @@
 
   - **(c)** for a police canteen established with the authority of the Commissioner of Police, means the Commissioner of Police:
 
-  - **(d)** for a canteen established with the authority of the New Zealand Fire Service Commission constituted by section 4(1) of the Fire Service Act 1975, means the chief executive appointed under section 17A or section 17I(3) of that Act.
+  - **(d)** for a canteen established with the authority of the board of Fire and Emergency New Zealand, means that board.
+
+## History
+
+- Section 10(1)﻿(d): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 10(3)﻿(d): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).

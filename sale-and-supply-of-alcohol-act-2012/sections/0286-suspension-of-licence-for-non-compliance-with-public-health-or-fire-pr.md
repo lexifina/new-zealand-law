@@ -1,8 +1,8 @@
 # Section 286: Suspension of licence for non-compliance with public health or fire precaution requirements
 
-- **(1)** A Medical Officer of Health or any member of the fire service authorised to enter buildings under section 21F or 29 of the Fire Service Act 1975 may apply to the licensing committee for the suspension of the licence if he or she has reason to believe that, because of the failure of the holder of any on-licence or club licence to comply with any requirements described in subsection (2), the health of persons using the premises is likely to be injured or their safety is likely to be endangered.
+- **(1)** A Medical Officer of Health or any person appointed as a FENZ inspector under section 166 of the Fire and Emergency New Zealand Act 2017 may apply to the licensing committee for the suspension of the licence if he or she has reason to believe that, because of the failure of the holder of any on-licence or club licence to comply with any requirements described in subsection (2), the health of persons using the premises is likely to be injured or their safety is likely to be endangered.
 
-- **(2)** The requirements are those relating to public health or to the escape of people in the event of fire (whether in accordance with an evacuation scheme for public safety which meets the requirements of section 21B of the Fire Service Act 1975 or by other means) other than requirements under the Building Act 2004.
+- **(2)** The requirements are those relating to public health or to the escape of people in the event of fire (whether in accordance with an evacuation scheme for public safety which meets the requirements of section 76 of the Fire and Emergency New Zealand Act 2017 or by other means) other than requirements under the Building Act 2004.
 
 - **(3)** The licensing committee must give notice in writing to the licensee calling upon the licensee to appear before the committee at a time and place to be specified in the notice, being not earlier than 7 working days after the giving of the notice, to show cause why the licence should not be suspended.
 
@@ -19,3 +19,8 @@
 - **(7)** If the work is not completed to the satisfaction of the committee within any period as the committee may allow, the committee must suspend the licence under subsection (4).
 
 - **(8)** While any licence is suspended the premises must be treated as not being licensed premises.
+
+## History
+
+- Section 286(1): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 286(2): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
