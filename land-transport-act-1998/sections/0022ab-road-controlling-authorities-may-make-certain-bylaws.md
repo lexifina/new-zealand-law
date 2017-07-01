@@ -70,7 +70,7 @@
 
   - **(q)** prohibiting, subject to the erection of the prescribed signs, vehicles on a roadway turning from facing or travelling in 1 direction to facing or travelling in the opposite direction, or prohibiting vehicles on a road, other than vehicles of a specified class, from turning to the right or to the left:
 
-  - **(r)** prescribing, subject to the marking of lanes on the roadway, that on any road any traffic lane may be used or any turning movement may be made only by buses, taxis, or vehicles of other specified classes or vehicles carrying specified classes of loads or no fewer than a specified number of occupants:
+  - **(r)** prescribing, subject to the marking of lanes on the roadway, that on any road any traffic lane may be used or any turning movement may be made only by vehicles of specified classes or vehicles carrying specified classes of loads or no fewer than a specified number of occupants:
 
 ### Livestock
 
@@ -200,7 +200,7 @@
 - Section 22AB(1)﻿(p) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(p): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(q): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)﻿(r): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(r): replaced, on 1 July 2017, by section 18 of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 22AB(1)﻿(s) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(s): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(t): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

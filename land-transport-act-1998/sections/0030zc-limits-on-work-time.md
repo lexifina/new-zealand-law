@@ -16,8 +16,9 @@
 
 - **(4)** To avoid doubt, the rules may extend the limits for a cumulative work day or period for a specified activity or service.
 
-- **(5)** This section does not apply to a driver of an ambulance service, a fire brigade, or a rural fire party who is proceeding to or returning from an incident attended in response to a priority call specified in the rules.
+- **(5)** This section does not apply to a driver of an ambulance service or a fire brigade who is proceeding to or returning from an incident attended in response to a priority call specified in the rules.
 
 ## History
 
 - Section 30ZC: substituted, on 7 August 2011, by section 17 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 30ZC(5): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).

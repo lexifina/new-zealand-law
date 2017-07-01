@@ -152,11 +152,11 @@
 
   **fire brigade** includes—
 
-  - **(a)** a volunteer fire brigade, a defence fire brigade, and an industrial fire brigade (as those terms are defined in section 2 of the Fire Service Act 1975); and
+  - **(a)** a defence fire brigade and an industry brigade (as those terms are defined in section 6 of the Fire and Emergency New Zealand Act 2017); and
 
-  - **(b)** an airport fire brigade; and
+  - **(b)** employed firefighters or other members of a defence fire brigade or an industry brigade; and
 
-  - **(c)** the employed firefighters or other members of any fire brigade referred to in this definition
+  - **(c)** employees, volunteers, and contractors of Fire and Emergency New Zealand who are operational personnel delivering designated services (as those terms are defined in section 6 of the Fire and Emergency New Zealand Act 2017)
 
   **former enactment** means a provision of the Transport Act 1962, or of Part 2 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or of the Land Transport Act 1993, repealed by this Act
 
@@ -908,6 +908,7 @@
 - Section 2(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *enforcement officer* paragraph (b): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *financial year*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *fire brigade*: replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) *goods service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *goods service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *goods service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
