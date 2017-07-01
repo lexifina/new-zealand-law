@@ -61,11 +61,11 @@
 
   - **(h)** the Council of Lincoln University:
 
-  - **(i)** any Fire Board:
+  - **(i)**
 
-  - **(j)** any Fire Committee:
+  - **(j)**
 
-  - **(k)** any Fire Brigade Committee—
+  - **(k)**
 
   shall be entitled to take part in the discussion before that body, or any committee thereof, of any matter that directly or indirectly affects his salary or allowances, but shall not be entitled to vote thereon.
 
@@ -92,6 +92,6 @@
 - Section 6(4): amended, on 1 July 2001, by section 52 of the Public Audit Act 2001 (2001 No 10).
 - Section 6(6)﻿(gg): repealed (without coming into force), on 23 July 1990, by section 50(5) of the Education Amendment Act 1990 (1990 No 60).
 - Section 6(6)﻿(h): amended, on 1 February 1982, by section 248(1) of the Public Works Act 1981 (1981 No 35).
-- Section 6(6)﻿(i): added, on 26 October 1971, by section 6 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
-- Section 6(6)﻿(j): added, on 26 October 1971, by section 6 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
-- Section 6(6)﻿(k): added, on 26 October 1971, by section 6 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
+- Section 6(6)﻿(i): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 6(6)﻿(j): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 6(6)﻿(k): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
