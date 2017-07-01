@@ -42,11 +42,11 @@
 
 - **(4)** Every person commits an offence who, without reasonable excuse, takes any water from a fire hydrant, unless—
 
-  - **(a)** that person is a firefighter (as defined in section 2 of the Fire Service Act 1975); or
+  - **(a)** that person is an employee, volunteer, or contractor of Fire and Emergency New Zealand and is carrying out an operational activity; or
 
-  - **(b)** that person is a member of a volunteer fire brigade (as defined in section 2 of the Fire Service Act 1975); or
+  - **(b)**
 
-  - **(c)** that person takes the water for the purposes of firefighting; or
+  - **(c)**
 
   - **(d)** that person—
 
@@ -59,3 +59,6 @@
 - Section 69ZZR: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Section 69ZZR(1)﻿(d): amended, on 5 December 2013, by section 14 of the Health Amendment Act 2013 (2013 No 119).
 - Section 69ZZR(1)﻿(e): amended, on 5 December 2013, by section 14 of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZZR(4)﻿(a): replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 69ZZR(4)﻿(b): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 69ZZR(4)﻿(c): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
