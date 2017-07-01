@@ -46,7 +46,7 @@
 
 - **(6A)** For the purposes of this Act, any registration fee paid pursuant to section 243(1)﻿(b)﻿(i) of the Land Transport Act 1998 and any licence fees paid pursuant to section 244(2) of that Act are deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
-- **(6AB)** For the purposes of this Act, a levy that is paid to the New Zealand Fire Service Commission under section 48 of the Fire Service Act 1975 and is not a penalty surcharge or interest payable under that Act is treated as being consideration for a supply of services to the insured person in the course or furtherance of a taxable activity carried on by the Commission.
+- **(6AB)** For the purposes of this Act, a levy that is paid to Fire and Emergency New Zealand under subpart 2 of Part 3 of the Fire and Emergency New Zealand Act 2017 and is not a shortfall penalty (within the meaning of that Act) or interest payable under that Act is treated as being consideration for a supply of services to the levy payer or policyholder in the course or furtherance of a taxable activity carried on by the Commission.
 
 - **(6AC)** For the purposes of this Act, a levy that is paid under the Waste Minimisation Act 2008 is treated as being consideration for a supply of services in the course or furtherance of a taxable activity.
   For the purposes of this subsection, the payment of the levy includes, and is for, the following transactions:
@@ -291,6 +291,7 @@
 - Section 5(6AA): inserted, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 5(6A): substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(6AB): inserted (with effect on 1 October 1986), on 21 June 2005, by section 155 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 5(6AB): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 5(6AC): inserted (with effect on 1 July 2009), on 8 December 2009, by section 147 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 5(6B): replaced, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 5(6C): substituted, on 28 February 2002, by section 102(1) of the Electoral Amendment Act 2002 (2002 No 1).

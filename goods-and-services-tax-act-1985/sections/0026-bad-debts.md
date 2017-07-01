@@ -18,7 +18,7 @@
 
 - **(1A)** Where a registered person has, in respect of the supply by that registered person of any contract of insurance (being a supply charged with tax pursuant to section 8(1)),—
 
-  - **(a)** paid any amount to the Earthquake and War Damage Commission pursuant to the Earthquake and War Damage Act 1944 or to the Fire Service Commission pursuant to the Fire Service Act 1975; and
+  - **(a)** paid any amount to the Earthquake and War Damage Commission pursuant to the Earthquake and War Damage Act 1944 or to the Fire Service Commission pursuant to the Fire Service Act 1975 or to Fire and Emergency New Zealand pursuant to the Fire and Emergency New Zealand Act 2017; and
 
   - **(b)** sought to recover that amount, together with the consideration for that supply, from the recipient of that supply; and
 
@@ -40,5 +40,6 @@
 - Section 26(1AA): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 103(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 26(1AB): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 103(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 26(1A): inserted (with effect on 3 December 1985), on 8 August 1986, by section 21(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 26(1A)﻿(a): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 26(3): inserted, on 17 July 2013, by section 135 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 26(4): inserted, on 30 March 2017, by section 364 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
