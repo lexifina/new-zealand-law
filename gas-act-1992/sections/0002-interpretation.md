@@ -36,8 +36,6 @@
 
   **existing fittings** means any fittings installed before 1 January 1993; and includes any fittings that were partly installed, or work on the installation of which commenced, before 1 January 1993
 
-  **fire brigade** has the same meaning as in section 2 of the Fire Service Act 1975; and includes a defence fire brigade and an industrial fire brigade within the meaning of that Act
-
   **fittings** means everything used, or designed or intended for use, in or in connection with the supply, distribution, compression, or use of gas
 
   **gas** means any fuel that is supplied through pipes or in containers and is a gas at a temperature of 15°C and an absolute pressure of 101.325 kilopascals; and includes—
@@ -209,6 +207,7 @@
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)﻿(b) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) *distribution system*: substituted, on 4 May 2010, by section 6(2) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *distribution system* paragraph (a): amended, on 12 December 2012, by section 4(1) of the Gas Amendment Act 2012 (2012 No 103).
+- Section 2(1) *fire brigade*: repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) *gas distributor*: replaced, on 31 March 2017, by section 142 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 2(1) *gas inspector*: repealed, on 4 May 2010, by section 6(3) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *gas operator* paragraph (b): amended, on 22 October 2003, by section 3 of the Gas Amendment Act 2003 (2003 No 74).
