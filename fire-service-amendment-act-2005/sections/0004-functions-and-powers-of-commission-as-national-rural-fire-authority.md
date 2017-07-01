@@ -1,8 +1,8 @@
 # Section 4: Functions and powers of Commission as National Rural Fire Authority
 
-- **(1)** Section 14A(2)(e) of the principal Act is repealed.
+- **(1)** Section 14A(2)﻿(e) of the principal Act is repealed.
 
-- **(2)** Section 14A(2)(j) of the principal Act is amended by omitting the words for the purpose of approval of rural fire plans prepared by Fire Authorities.
+- **(2)** Section 14A(2)﻿(j) of the principal Act is amended by omitting the words for the purpose of approval of rural fire plans prepared by Fire Authorities.
 
 - **(3)** Section 14A(2) of the principal Act is amended by adding the following paragraphs:
 

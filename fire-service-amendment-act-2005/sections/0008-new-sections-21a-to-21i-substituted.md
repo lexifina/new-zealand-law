@@ -38,7 +38,7 @@ The principal Act is amended by repealing section 21A, and substituting the foll
 
 - **(2)** However, the owner of a relevant building is not required to provide and maintain an evacuation scheme for the building if—
 
-  - **(a)** the building is used for a purpose specified in section 21A(1)(b) or (c); and
+  - **(a)** the building is used for a purpose specified in section 21A(1)﻿(b) or (c); and
 
   - **(b)** the building has an automatic sprinkler system.
 
@@ -46,9 +46,9 @@ The principal Act is amended by repealing section 21A, and substituting the foll
 
 - **(4)** In this section,—
 
-  **automatic sprinkler system** means an automatic sprinkler system that satisfies the minimum standard required by regulations made under section 92(2)(ne)
+  **automatic sprinkler system** means an automatic sprinkler system that satisfies the minimum standard required by regulations made under section 92(2)﻿(ne)
 
-  **evacuation scheme** means an evacuation scheme that complies with regulations made under section 92(2)(nd)
+  **evacuation scheme** means an evacuation scheme that complies with regulations made under section 92(2)﻿(nd)
 
   **owner**, in relation to a building for which a unit plan within the meaning of section 2 of the Unit Titles Act 1972 has been deposited, means the body corporate.
 

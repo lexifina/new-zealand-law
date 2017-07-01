@@ -14,6 +14,4 @@
 
     - **(ii)** notifications under section 21E:
 
-  .
-
 - **(2)** Section 92(3) of the principal Act is repealed.
