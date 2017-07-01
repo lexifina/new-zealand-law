@@ -10,7 +10,7 @@
 
   - **(b)** the costs that are associated with the Whirinaki agreement referred to in section 127, and any costs incurred by the Crown that are associated with the Whirinaki generating plant after the Whirinaki agreement is terminated; and
 
-  - **(c)** a portion of the costs of the Energy Efficiency and Conservation Authority in performing its functions and exercising its powers and duties under the Energy Efficiency and Conservation Act 2000 in relation to the encouragement, promotion, and support of electricity efficiency, where the size of the portion to be met by levies under this Act is determined by the Minister; and
+  - **(c)** a portion of the costs of the Energy Efficiency and Conservation Authority in performing its functions and exercising its powers and duties under the Energy Efficiency and Conservation Act 2000 where the size of the portion to be met by levies under this Act is determined by the Minister; and
 
   - **(d)** the costs incurred by the Crown before 1 May 2014 in promoting to customers the benefits of comparing and switching retailers, subject to both of the following limits:
 
@@ -34,6 +34,8 @@
 
   - **(a)** specify the amount of the levy or method of calculating or ascertaining the amount of the levy:
 
+  - **(aa)** include, in the method of calculating or ascertaining the amount of the levy, provisions related to any shortfall in recovering, or over-recovery of, the actual costs from a previous year:
+
   - **(b)** include or provide for including in the levy any shortfall in recovering the actual costs:
 
   - **(c)** refund or provide for refunds of any over-recovery of those actual costs:
@@ -53,3 +55,8 @@
 - **(7)** The amount of any unpaid levy is recoverable in any court of competent jurisdiction as a debt due to the Authority on behalf of the Crown.
 
 - **(8)** The Authority must pay into a Crown Bank Account, and separately account for, each levy payment.
+
+## History
+
+- Section 128(3)﻿(c): amended, on 1 July 2017, by section 4(1) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 128(5)﻿(aa): inserted, on 1 July 2017, by section 4(2) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).

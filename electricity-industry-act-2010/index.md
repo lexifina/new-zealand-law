@@ -259,7 +259,8 @@
 *Levy of industry participants*
 
 - [Section 128: Levies](sections/0128-levies.md)
-- [Section 129: Consultation about request for appropriation](sections/0129-consultation-about-request-for-appropriation.md)
+- [Section 129: Authority consultation about request for appropriation](sections/0129-authority-consultation-about-request-for-appropriation.md)
+- [Section 129A: Energy Efficiency and Conservation Authority consultation about request for appropriation](sections/0129a-energy-efficiency-and-conservation-authority-consultation-about-reques.md)
 
 *Specific authorisations for purposes of Commerce Act 1986*
 
@@ -268,6 +269,12 @@
 *Distributors' and grid owners' exemption from liability*
 
 - [Section 131: Distributors and grid owners exempt from liability for certain outages](sections/0131-distributors-and-grid-owners-exempt-from-liability-for-certain-outages.md)
+
+#### Subpart 2A: Secondary networks
+
+> Subpart 2A: inserted, on 1 July 2017, by section 7 of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+
+- [Section 131A: Application of electricity industry legislation to secondary networks](sections/0131a-application-of-electricity-industry-legislation-to-secondary-networks.md)
 
 #### Subpart 3: Transitional and consequential provisions
 
