@@ -294,8 +294,6 @@ Building Practitioners Board
 
 Callaghan Innovation
 
-Careers New Zealand
-
 Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council
 
 Children's Commissioner
@@ -343,6 +341,8 @@ External Reporting Board
 Families Commission
 
 Financial Markets Authority
+
+Fire and Emergency New Zealand
 
 Gambling Commission
 
@@ -425,8 +425,6 @@ New Zealand Blood Service
 New Zealand Conservation Authority
 
 New Zealand Film Commission
-
-New Zealand Fire Service Commission
 
 New Zealand Fish and Game Council
 
@@ -614,7 +612,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Career Services: repealed, on 30 August 2011, by section 49(3) of the Education Amendment Act 2011 (2011 No 66).
 
-> Schedule 1 Part 2 Careers New Zealand: inserted, on 30 August 2011, by section 49(3) of the Education Amendment Act 2011 (2011 No 66).
+> Schedule 1 Part 2 Careers New Zealand: repealed, on 1 July 2017, by section 161(2) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 > Schedule 1 Part 2 Careers Service: repealed, on 1 August 2000, by clause 4(1) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 
@@ -711,6 +709,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Families Commission: inserted, on 1 July 2004, by section 62 of the Families Commission Act 2003 (2003 No 128).
 
 > Schedule 1 Part 2 Financial Markets Authority: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+
+> Schedule 1 Part 2 Fire and Emergency New Zealand: inserted, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 > Schedule 1 Part 2 Fire Service Commission: repealed, on 1 April 1987, by section 24(3)﻿(c) of the Official Information Amendment Act 1987 (1987 No 8).
 
@@ -890,7 +890,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 New Zealand Film Commission: inserted, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
 
-> Schedule 1 Part 2 New Zealand Fire Service Commission: inserted, on 1 April 1987, by section 24(4) of the Official Information Amendment Act 1987 (1987 No 8).
+> Schedule 1 Part 2 New Zealand Fire Service Commission: repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 > Schedule 1 Part 2 New Zealand Fish and Game Council: inserted, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).
 
@@ -1186,8 +1186,6 @@ Domain Boards
 
 Dunedin Drainage and Sewerage Board
 
-Fire boards
-
 Fish and Game Councils
 
 Greytown Trust Lands Trustees
@@ -1307,6 +1305,8 @@ Wellington Regional Water Board
 > Schedule 1 Part 3 Education boards: repealed, on 1 October 1989, pursuant to section 143(1) of the Education Act 1989 (1989 No 80).
 
 > Schedule 1 Part 3 Electric power boards: repealed, on 7 October 1994, by section 96(1) of the Energy Companies Act 1992 (1992 No 56).
+
+> Schedule 1 Part 3 Fire boards: repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 > Schedule 1 Part 3 Fish and Game Councils: inserted, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).
 

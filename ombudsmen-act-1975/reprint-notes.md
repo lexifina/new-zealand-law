@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (Update) Amendment Act 2017 (2017 No 20): section 161(2)
+
+Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
+
 Ombudsmen Act (Schedule 1—Ministry for Vulnerable Children, Oranga Tamariki) Order 2016
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
@@ -477,7 +481,7 @@ Gaming and Lotteries Amendment Act 1987 (1987 No 76): section 12
 
 Sport, Fitness, and Leisure Act 1987 (1987 No 13): section 40(1)﻿(f)
 
-Official Information Amendment Act 1987 (1987 No 8): section 24(1)–(4)
+Official Information Amendment Act 1987 (1987 No 8): section 24(1)–(3)
 
 Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4): section 5(3)
 
