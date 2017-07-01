@@ -18,6 +18,10 @@
 
   - **(b)** an enforcement officer; or
 
-  - **(c)** the chief executive of the New Zealand Fire Service; or
+  - **(c)** a person approved by the board of Fire and Emergency New Zealand; or
 
   - **(d)** a person approved by the Director.
+
+## History
+
+- Section 34(2)﻿(c): replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).

@@ -6,13 +6,13 @@
 
   - **(b)** a state of emergency is not in force under the Civil Defence Emergency Management Act 2002; and
 
-  - **(c)** the radiation danger is not being dealt with under the Fire Service Act 1975; and
+  - **(c)** the radiation danger is not being dealt with under the Fire and Emergency New Zealand Act 2017; and
 
   - **(d)** the Police are not exercising any emergency management powers in response to the radiation danger.
 
 - **(2)** Despite subsection (1),—
 
-  - **(a)** subsection (1)﻿(c) does not apply if the fire officer in control of the emergency and an enforcement officer jointly decide that the provision does not apply:
+  - **(a)** subsection (1)﻿(c) does not apply if the employee, volunteer, or contractor of Fire and Emergency New Zealand who is in control of the emergency and an enforcement officer jointly decide that the provision does not apply:
 
   - **(b)** subsection (1)﻿(d) does not apply if the member of the Police in control of the emergency and an enforcement officer jointly decide that the provision does not apply.
 
@@ -35,3 +35,8 @@
 - **(7)** A declaration of a radiation emergency under this section has effect over the area specified under subsection (3).
 
 - **(8)** Despite subsections (4) and (5), a declaration of a radiation emergency under this section ceases when a state of emergency is declared under the Civil Defence Emergency Management Act 2002.
+
+## History
+
+- Section 54(1)﻿(c): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 54(2)﻿(a): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).

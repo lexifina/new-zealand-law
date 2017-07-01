@@ -52,4 +52,8 @@
 
 - **(5)** Every person who is required by an enforcement officer, under subsection (1), to take any action, or not to take any action, must comply with that requirement.
 
-- **(6)** In subsection (1)﻿(f), **person** includes the New Zealand Defence Force or New Zealand Fire Service.
+- **(6)** In subsection (1)﻿(f), **person** includes the New Zealand Defence Force or Fire and Emergency New Zealand.
+
+## History
+
+- Section 57(6): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
