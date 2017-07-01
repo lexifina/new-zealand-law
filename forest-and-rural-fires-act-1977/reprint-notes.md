@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Fire and Emergency New Zealand Act 2017 (2017 No 17): section 195(b)
+
 District Court Act 2016 (2016 No 49): section 261
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
