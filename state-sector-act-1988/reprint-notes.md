@@ -23,6 +23,8 @@ Statutes Repeal Act 2017 (2017 No 23): sections 3(2), 4(1)
 
 Education (Update) Amendment Act 2017 (2017 No 20): section 161(1)
 
+State Sector (Social Investment Agency) Order 2017 (LI 2017/67): clause 3
+
 Statutes Amendment Act 2016 (2016 No 104):
 Part 27
 
@@ -30,8 +32,6 @@ Education Legislation Act 2016 (2016 No 72):
 Part 2 subpart 5
 
 State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016
-
-Greater Christchurch Regeneration Act 2016 (2016 No 14): section 152(1)
 
 State Sector (Ministry for Women) Order 2015
 
