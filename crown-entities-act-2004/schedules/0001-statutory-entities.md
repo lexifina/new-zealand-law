@@ -12,13 +12,13 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
 | Accident Compensation Corporation |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Callaghan Innovation |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
-| Careers New Zealand |  |  |  |  |  |  |  |
 | Civil Aviation Authority of New Zealand |  |  |  |  |  |  | ✓ |
 | District Health Boards |  |  |  |  |  |  |  |
 | Earthquake Commission |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Education New Zealand |  |  |  |  |  |  |  |
 | Energy Efficiency and Conservation Authority |  |  |  |  |  |  |  |
 | Environmental Protection Authority |  |  |  |  |  |  |  |
+| Fire and Emergency New Zealand |  |  |  |  |  |  | ✓ |
 | Health Promotion Agency |  |  |  |  |  |  |  |
 | Health Quality and Safety Commission |  |  |  |  |  |  |  |
 | Health Research Council of New Zealand |  |  |  |  |  |  |  |
@@ -26,7 +26,6 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Maritime New Zealand |  |  |  |  |  |  | ✓ |
 | New Zealand Antarctic Institute |  |  |  |  |  |  |  |
 | New Zealand Blood Service |  |  |  |  |  |  |  |
-| New Zealand Fire Service Commission |  |  |  |  |  |  | ✓ |
 | New Zealand Qualifications Authority |  |  |  |  |  |  | ✓ |
 | New Zealand Tourism Board |  |  |  |  |  |  |  |
 | New Zealand Trade and Enterprise |  |  |  |  |  |  |  |
@@ -45,7 +44,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 1 Career Services: repealed, on 30 August 2011, by section 47(2) of the Education Amendment Act 2011 (2011 No 66).
 
-> Schedule 1 Part 1 Careers New Zealand: inserted, on 30 August 2011, by section 47(2) of the Education Amendment Act 2011 (2011 No 66).
+> Schedule 1 Part 1 Careers New Zealand: repealed, on 1 July 2017, by section 161(2) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 > Schedule 1 Part 1 Crown Health Financing Agency: repealed, on 1 July 2012, by section 34 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
@@ -54,6 +53,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 1 Electricity Commission: repealed, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
 
 > Schedule 1 Part 1 Environmental Protection Authority: inserted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+> Schedule 1 Part 1 Fire and Emergency New Zealand: inserted, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 > Schedule 1 Part 1 Foundation for Research, Science, and Technology: repealed, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 
@@ -68,6 +69,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 1 Legal Services Agency: repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 
 > Schedule 1 Part 1 Maritime New Zealand: amended, on 1 July 2005, pursuant to section 11(1)﻿(a) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+
+> Schedule 1 Part 1 New Zealand Fire Service Commission: repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 > Schedule 1 Part 1 New Zealand Transport Agency: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
