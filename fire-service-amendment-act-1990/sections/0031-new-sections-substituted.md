@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 1 July 1998, by section 3(2)(b) Fire Service Amendment Act 1998 (1998 No 13).
+- Subsection (1) was repealed, as from 1 July 1998, by section 3(2)﻿(b) Fire Service Amendment Act 1998 (1998 No 13).

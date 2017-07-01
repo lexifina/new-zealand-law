@@ -4,7 +4,7 @@
 
 - **(2)** The following enactments are hereby consequentially repealed:
 
-  - **(a)** Section 47A(1)(c) of the principal Act (as inserted by section 6 of the Fire Service Amendment Act 1986):
+  - **(a)** Section 47A(1)﻿(c) of the principal Act (as inserted by section 6 of the Fire Service Amendment Act 1986):
 
   - **(b)** Section 5 of the Fire Service Amendment Act 1986:
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 1 July 1998, by section 3(2)(b) Fire Service Amendment Act 1998 (1998 No 13).
+- Subsection (1) was repealed, as from 1 July 1998, by section 3(2)﻿(b) Fire Service Amendment Act 1998 (1998 No 13).
