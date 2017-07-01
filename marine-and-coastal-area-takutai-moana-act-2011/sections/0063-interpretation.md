@@ -74,7 +74,7 @@ In this section and in sections 64 and 65,—
 
   - **(iv)** a marine oil spill response under the Maritime Transport Act 1994; or
 
-  - **(v)** an emergency within the meaning of section 2(1) of the Fire Service Act 1975; or
+  - **(v)** an emergency within the meaning of section 6 of the Fire and Emergency New Zealand Act 2017; or
 
   - **(vi)** emergency works described in section 330 of the Resource Management Act 1991
 
@@ -83,3 +83,4 @@ In this section and in sections 64 and 65,—
 ## History
 
 - Section 63 *accommodated infrastructure* paragraph (b)﻿(vi): replaced, on 23 October 2013, by section 90 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 63 *emergency activity* paragraph (c)﻿(v): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
