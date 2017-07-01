@@ -75,6 +75,7 @@
 *Exemptions by Order in Council*
 
 - [Section 37: Exemption of light electric RUC vehicles by Order in Council](sections/0037-exemption-of-light-electric-ruc-vehicles-by-order-in-council.md)
+- [Section 37A: Exemption of heavy electric RUC vehicles by Order in Council](sections/0037a-exemption-of-heavy-electric-ruc-vehicles-by-order-in-council.md)
 - [Section 38: Exemption of RUC vehicles unsuitable for regular road use by Order in Council](sections/0038-exemption-of-ruc-vehicles-unsuitable-for-regular-road-use-by-order-in.md)
 - [Section 38A: Exemption of RUC vehicles not required to be registered](sections/0038a-exemption-of-ruc-vehicles-not-required-to-be-registered.md)
 

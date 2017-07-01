@@ -64,6 +64,8 @@
 
     - **(i)** light electric RUC vehicles exempted by an Order in Council made under section 37:
 
+    - **(ia)** heavy electric RUC vehicles exempted by an Order in Council made under section 37A:
+
     - **(ii)** any 1 or more classes of RUC vehicles specified by an Order in Council made under section 38:
 
     - **(iii)** a particular RUC vehicle exempted by the RUC collector by notice in the *Gazette* under section 39:
@@ -81,6 +83,12 @@
   **gross vehicle mass**, in relation to a RUC vehicle, has the same meaning as in Part 2 of the VDAM Rule 2002
 
   **GST** means goods and services tax payable under the Goods and Services Tax Act 1985
+
+  **heavy electric RUC vehicle** means a RUC vehicle with—
+
+  - **(a)** a gross vehicle mass of more than 3 500 kilograms; and
+
+  - **(b)** motive power wholly or partly derived from an external source of electricity
 
   **heavy RUC vehicle** means a motor vehicle or trailer with a gross vehicle mass of more than 3 500 kilograms
 
@@ -243,4 +251,6 @@
 
 ## History
 
+- Section 5(1) *exempt vehicle* paragraph (b)﻿(ia): inserted, on 1 July 2017, by section 21(1) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 5(1) *heavy electric RUC vehicle*: inserted, on 1 July 2017, by section 21(2) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 5(1) *permit*: amended, on 5 December 2013, by section 4 of the Road User Charges Amendment Act 2013 (2013 No 130).
