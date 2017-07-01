@@ -75,6 +75,11 @@
 |  |  | 109A(1) and 109B |  | Constable or inspector may obtain and execute search warrant to search for evidence of offences against section 126 or 131A of Films, Videos, and Publications Classification Act 1993 |  | All (except sections 118 and 119) |
 | Financial Markets Authority Act 2011 |  | 29(1) and (3) |  | Specified person may enter and search place, vehicle, or other thing by consent or with warrant to ascertain if person is contravening financial markets legislation |  | All (except sections 118 and 119) |
 | Financial Transactions Reporting Act 1996 |  | 44 |  | Constable may obtain and execute search warrant to search for evidence of offence against Financial Transactions Reporting Act 1996 or any regulations made under that Act |  | All |
+| Fire and Emergency New Zealand Act 2017 |  | 170(1) |  | FENZ inspector may enter and inspect land and buildings for the purposes specified in section 170(2) of the Fire and Emergency New Zealand Act 2017 |  | All (except subpart 3 and sections 118 and 119) |
+|  |  | 171(1) |  | FENZ inspector may enter homes and marae with the consent of an occupier or pursuant to a warrant |  | All (except sections 118 and 119) |
+|  |  | 172(2) |  | FENZ inspector who has entered land or a building may seize, destroy, suppress, or take a sample of a material, substance, structure, or thing that the inspector reasonably believes is likely to imminently cause an emergency |  | All (except subpart 3 and sections 118 and 119) |
+|  |  | 173(1) |  | FENZ inspector who has entered land or a building may, if the inspector believes on reasonable grounds that it is necessary, take or remove a sample of any material, substance, or thing for analysis, or seize and retain any material, substance, or thing for the purpose of assessing compliance with the requirements under fire safety legislation |  | All (except subpart 3 and sections 118 and 119) |
+|  |  | 174(1) |  | FENZ may authorise a specified person to enter and search any land, building, vehicle, or other thing, with consent or pursuant to a warrant, if FENZ is satisfied that there are reasonable grounds to believe an offence has been committed under fire safety legislation and that the search will find evidential material |  | All (except sections 118 and 119) |
 | Fisheries Act 1996 |  | 199(1) |  | Fishery officer may examine any vessel, vehicle, premises, or other place in the course of enforcement and administration of Fisheries Act 1996 |  | All (except subparts 2, 3, and 8 and section 119) |
 |  |  | 199A |  | Fishery officer may enter, examine, and search any thing that relates to suspected offence against Fisheries Act 1996 |  | All (except subparts 3 and 8) |
 |  |  | 200(1) |  | Fishery officer may enter dwellinghouse or surrounds or Māori reservation (under power conferred elsewhere in Fisheries Act 1996) if authorised to do so by issuing officer |  | Subparts 1, 3, 7, 9, and 10 |
@@ -198,6 +203,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 > Schedule: amended, on 1 April 2017, by section 11 of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 

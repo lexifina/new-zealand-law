@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
+
 Wildlife (Powers) Amendment Act 2017 (2017 No 2): section 13(2)
 
 Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98): section 11
