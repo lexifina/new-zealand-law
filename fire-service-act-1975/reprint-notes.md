@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Fire and Emergency New Zealand Act 2017 (2017 No 17): section 195(a)
+
 Radiation Safety Act 2016 (2016 No 6): section 99
 
 Legislation Act 2012 (2012 No 119): section 77(3)
