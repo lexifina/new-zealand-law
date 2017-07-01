@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
+
 Civil Defence Emergency Management Amendment Act 2016
 
 Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016

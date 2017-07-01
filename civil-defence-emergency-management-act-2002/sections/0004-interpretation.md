@@ -64,7 +64,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** cannot be dealt with by emergency services, or otherwise requires a significant and co-ordinated response under this Act
 
-**emergency services** means the New Zealand Police, New Zealand Fire Service, National Rural Fire Authority, rural fire authorities, and providers of health and disability services
+**emergency services** means the New Zealand Police, Fire and Emergency New Zealand, and providers of health and disability services
 
 **Group Controller** means a person appointed as a Group Controller under section 26
 
@@ -188,6 +188,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *civil defence emergency management* paragraph (a)﻿(ii): amended, at 9.59 pm on 29 November 2016, by section 4(3) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *constable*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *emergency services*: amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 4 *emergency services*: amended, at 9.59 pm on 29 November 2016, by section 4(4) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *Group Recovery Manager*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 *health and disability services*: inserted, at 9.59 pm on 29 November 2016, by section 4(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
