@@ -12,7 +12,7 @@
 
     - **(iv)** relevant to the enforcement of the Proceeds of Crime Act 1991 or the Criminal Proceeds (Recovery) Act 2009; or
 
-    - **(v)** relevant to the investigation or prosecution of a serious offence within the meaning of section 243(1) of the Crimes Act 1961; and
+    - **(v)** relevant to the investigation or prosecution of an offence within the meaning of section 243(1) of the Crimes Act 1961; and
 
   - **(b)** setting out any circumstances in which a suspicious transaction report relating to such a transaction may be made orally in accordance with section 41(2), and the procedures for making such an oral report.
 
@@ -21,3 +21,7 @@
 - **(3)** The Commissioner may issue an amendment or revocation of any suspicious transaction guidelines.
 
 - **(4)** Without limiting subsection (1), suspicious transaction guidelines issued under this section may relate to 1 or more kinds of reporting entities, and such guidelines may make different provision for different kinds of reporting entities and different kinds of transactions.
+
+## History
+
+- Section 145(1)﻿(a)﻿(v): amended, on 1 July 2017, by section 24 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).

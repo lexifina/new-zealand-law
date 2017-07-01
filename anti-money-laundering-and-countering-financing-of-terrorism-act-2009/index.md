@@ -83,6 +83,14 @@
 - [Section 47: Disclosure of information in proceedings](sections/0047-disclosure-of-information-in-proceedings.md)
 - [Section 48: Disclosure of personal information relating to employees or senior managers](sections/0048-disclosure-of-personal-information-relating-to-employees-or-senior-man.md)
 
+#### Subpart 2A: Prescribed transaction reports
+
+> Subpart 2A: inserted, on 1 July 2017, by section 9 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+
+- [Section 48A: Reporting entities to report certain prescribed transactions](sections/0048a-reporting-entities-to-report-certain-prescribed-transactions.md)
+- [Section 48B: Prescribed transaction reports](sections/0048b-prescribed-transaction-reports.md)
+- [Section 48C: Sections 43 to 48 apply to prescribed transactions](sections/0048c-sections-43-to-48-apply-to-prescribed-transactions.md)
+
 #### Subpart 3: Record keeping
 
 - [Section 49: Obligation to keep transaction records](sections/0049-obligation-to-keep-transaction-records.md)
@@ -169,21 +177,23 @@
 
 #### Subpart 3: Offences
 
+> Heading: replaced, on 1 July 2017, by section 13 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+
 
 *Offence and penalties relating to civil liability act*
 
 - [Section 91: Offence and penalties for civil liability act](sections/0091-offence-and-penalties-for-civil-liability-act.md)
 
-*Offences relating to suspicious transaction reports*
+*Offences relating to suspicious transaction reports and prescribed transaction reports*
 
 - [Section 92: Failing to report suspicious transaction](sections/0092-failing-to-report-suspicious-transaction.md)
-- [Section 93: Providing false or misleading information in connection with suspicious transaction report](sections/0093-providing-false-or-misleading-information-in-connection-with-suspiciou.md)
-- [Section 94: Unlawful disclosure of suspicious transaction report](sections/0094-unlawful-disclosure-of-suspicious-transaction-report.md)
-- [Section 95: Failure to keep or retain adequate records relating to suspicious transaction](sections/0095-failure-to-keep-or-retain-adequate-records-relating-to-suspicious-tran.md)
-- [Section 96: Obstruction of investigation relating to suspicious transaction report](sections/0096-obstruction-of-investigation-relating-to-suspicious-transaction-report.md)
-- [Section 97: Contravention of section 47(1)](sections/0097-contravention-of-section-47-1.md)
+- [Section 93: Providing false or misleading information in connection with suspicious transaction reports or prescribed transaction reports](sections/0093-providing-false-or-misleading-information-in-connection-with-suspiciou.md)
+- [Section 94: Unlawful disclosure of suspicious transaction reports or prescribed transaction reports](sections/0094-unlawful-disclosure-of-suspicious-transaction-reports-or-prescribed-tr.md)
+- [Section 95: Failure to keep or retain adequate records relating to suspicious transactions or prescribed transactions](sections/0095-failure-to-keep-or-retain-adequate-records-relating-to-suspicious-tran.md)
+- [Section 96: Obstruction of investigation relating to suspicious transaction reports or prescribed transaction reports](sections/0096-obstruction-of-investigation-relating-to-suspicious-transaction-report.md)
+- [Section 97: Contravention of section 47(1) or 48A(1)](sections/0097-contravention-of-section-47-1-or-48a-1.md)
 - [Section 98: Defence](sections/0098-defence.md)
-- [Section 99: Time limit for prosecution of offences relating to civil liability act and suspicious transaction reports](sections/0099-time-limit-for-prosecution-of-offences-relating-to-civil-liability-act.md)
+- [Section 99: Time limit for prosecution of offences relating to civil liability act and suspicious transaction reports or prescribed transaction reports](sections/0099-time-limit-for-prosecution-of-offences-relating-to-civil-liability-act.md)
 - [Section 100: Penalties](sections/0100-penalties.md)
 
 *Other offences relating to non-compliance with AML/CFT requirements*

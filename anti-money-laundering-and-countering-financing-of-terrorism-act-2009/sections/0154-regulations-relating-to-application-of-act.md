@@ -8,6 +8,8 @@
 
   - **(c)** exempting a reporting entity from its obligation to obtain some or all of the information set out in section 27(1) in relation to a specified transfer or transaction:
 
+  - **(ca)** exempting a reporting entity or a class of reporting entity from the obligation to report under section 48A in relation to international wire transfers:
+
   - **(d)** exempting certain movements of cash from the application of subpart 6 of Part 2:
 
   - **(e)** prescribing threshold values for the purposes of sections 68 and 69 and the person or class of persons, transaction or class of transactions, financial activity or class of financial activities to which that threshold value applies:
@@ -56,4 +58,5 @@
 
 ## History
 
+- Section 154(1)﻿(ca): inserted, on 1 July 2017, by section 25 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 154(1)﻿(k): amended, on 12 December 2012, by section 8 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).

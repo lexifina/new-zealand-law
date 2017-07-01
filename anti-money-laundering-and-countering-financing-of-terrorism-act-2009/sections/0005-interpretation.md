@@ -114,6 +114,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(e)** each member of the group satisfies any conditions that may be prescribed by regulations and that apply to that member
 
+**domestic physical cash transaction** means a transaction in New Zealand involving the use of physical currency
+
 **domestic wire transfer** has the meaning set out in section 27(7)
 
 **existing customer**, in relation to a reporting entity, means a person who was in a business relationship with the reporting entity immediately before the commencement of Part 2
@@ -210,6 +212,24 @@ In this Act, unless the context otherwise requires,—
 
 **intermediary institution**, in relation to a wire transfer, is a person that participates in a transfer of funds that takes place through more than 1 institution but is not an ordering institution or a beneficiary institution
 
+**international wire transfer** means a wire transfer where—
+
+- **(a)** at least 1 of the following institutions is in New Zealand:
+
+  - **(i)** the ordering institution:
+
+  - **(ii)** the intermediary institution:
+
+  - **(iii)** the beneficiary institution; and
+
+- **(b)** at least 1 of the following institutions is outside New Zealand:
+
+  - **(i)** the ordering institution:
+
+  - **(ii)** the intermediary institution:
+
+  - **(iii)** the beneficiary institution
+
 **KiwiSaver scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
 **law enforcement purposes** means—
@@ -224,7 +244,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** any offence under section 143B of the Tax Administration Act 1994; or
 
-  - **(iv)** any serious offence (within the meaning of section 243(1) of the Crimes Act 1961):
+  - **(iv)** an offence within the meaning of section 243(1) of the Crimes Act 1961:
 
 - **(c)** the enforcement of the Proceeds of Crime Act 1991 or the Criminal Proceeds (Recovery) Act 2009:
 
@@ -307,6 +327,14 @@ In this Act, unless the context otherwise requires,—
   - **(i)** any individual who is known to have joint beneficial ownership of a legal entity or legal arrangement, or any other close relationship, with a person referred to in paragraph (a); or
 
   - **(ii)** any individual who has sole beneficial ownership of a legal entity or legal arrangement that is known to exist for the benefit of a person described in paragraph (a)
+
+**prescribed transaction**, in relation to a reporting entity, means a transaction conducted through the reporting entity in respect of—
+
+- **(a)** an international wire transfer of a value greater than the applicable threshold value; or
+
+- **(b)** a domestic physical cash transaction of a value greater than the applicable threshold value
+
+**prescribed transaction report** means a report made under section 48A
 
 **registered bank** has the same meaning as in section 2(1) of the Reserve Bank of New Zealand Act 1989
 
@@ -393,11 +421,16 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 5 *designated business group* paragraph (d)﻿(v): amended, on 12 December 2012, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+- Section 5 *domestic physical cash transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5 *facility* paragraph (b)﻿(ii): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *facility holder* paragraph (c): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *financial institution* paragraph (a)﻿(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 5 *government agency* paragraph (d): replaced, on 5 December 2013, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+- Section 5 *international wire transfer*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5 *KiwiSaver scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *law enforcement purposes* paragraph (b)﻿(iv): replaced, on 1 July 2017, by section 5(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5 *life insurance policy*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5 *prescribed transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 5 *prescribed transaction report*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5 *superannuation scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *workplace savings scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

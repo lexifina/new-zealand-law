@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015
+
 Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150

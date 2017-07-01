@@ -22,6 +22,8 @@ A reporting entity’s AML/CFT programme must be based on the risk assessment un
 
 - **(d)** reporting suspicious transactions; and
 
+- **(da)** reporting prescribed transactions; and
+
 - **(e)** record keeping; and
 
 - **(f)** setting out what the reporting entity needs to do, or continue to do, to manage and mitigate the risks of money laundering and the financing of terrorism; and
@@ -43,3 +45,7 @@ A reporting entity’s AML/CFT programme must be based on the risk assessment un
 - **(k)** providing when a person who is not the reporting entity may, and setting out the procedures for the person to, conduct the relevant customer due diligence on behalf of the reporting entity; and
 
 - **(l)** monitoring and managing compliance with, and the internal communication of and training in, those procedures, policies, and controls.
+
+## History
+
+- Section 57(da): inserted, on 1 July 2017, by section 10 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).

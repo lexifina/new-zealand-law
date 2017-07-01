@@ -1,6 +1,6 @@
 # Section 42: Privileged communication defined
 
-- **(1)** For the purposes of section 40(3), a communication is a **privileged communication** only if—
+- **(1)** For the purposes of sections 40(3) and 48A(2), a communication is a **privileged communication** only if—
 
   - **(a)** it is a confidential communication, whether oral or written, passing between—
 
@@ -17,3 +17,7 @@
 - **(2)** However, where the information consists wholly or partly of, or relates wholly or partly to, the receipts, payments, income, expenditure, or financial transactions of a specified person (whether a lawyer, his or her client, or any other person), it is not a privileged communication if it is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared or kept by the lawyer in connection with a trust account of the lawyer within the meaning of section 6 of the Lawyers and Conveyancers Act 2006.
 
 - **(3)** For the purposes of this section, references to a lawyer include a firm in which he or she is a partner or is held out to be a partner.
+
+## History
+
+- Section 42(1): amended, on 1 July 2017, by section 7 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).

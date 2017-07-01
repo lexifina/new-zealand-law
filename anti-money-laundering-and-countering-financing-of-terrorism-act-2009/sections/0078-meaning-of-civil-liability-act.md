@@ -10,8 +10,14 @@ In this Part, a **civil liability act** occurs when a reporting entity fails to 
 
 - **(d)** enters into or continues a correspondent banking relationship with a shell bank:
 
+- **(da)** fails to report transactions in accordance with subpart 2A of Part 2:
+
 - **(e)** fails to keep records in accordance with the requirements of subpart 3 of Part 2:
 
 - **(f)** fails to establish, implement, or maintain an AML/CFT programme:
 
 - **(g)** fails to ensure that its branches and subsidiaries comply with the relevant AML/CFT requirements.
+
+## History
+
+- Section 78(da): inserted, on 1 July 2017, by section 11 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).

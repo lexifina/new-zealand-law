@@ -10,6 +10,10 @@
 
   - **(d)** relevant to the enforcement of the Proceeds of Crime Act 1991 or the Criminal Proceeds (Recovery) Act 2009; or
 
-  - **(e)** relevant to the investigation or prosecution of a serious offence within the meaning of section 243(1) of the Crimes Act 1961.
+  - **(e)** relevant to the investigation or prosecution of an offence within the meaning of section 243(1) of the Crimes Act 1961.
 
 - **(2)** A person may report a transaction referred to in subsection (1) to the Commissioner.
+
+## History
+
+- Section 43(1)﻿(e): amended, on 1 July 2017, by section 8 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
