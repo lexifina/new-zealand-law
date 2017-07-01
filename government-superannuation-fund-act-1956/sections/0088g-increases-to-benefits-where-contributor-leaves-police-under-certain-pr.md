@@ -4,9 +4,7 @@
 
 - **(2)** The refund payable under subsection (1) to any person who has 5 or more years' service in the Police and who was a contributor to the Fund under Part 2 of the Government Superannuation Fund Amendment Act 1962 shall be further increased in accordance with the following formula:
 
-|  | ﴾ | A | + | C | + | E | + | G | ﴿ | × | I |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| B | D | F | H |  |  |  |  |  |  |  |  |  |
+> [(A ÷ B) + (C ÷ D) + (E ÷ F) + (G ÷ H)] × I
 
   where—
 
@@ -36,9 +34,7 @@
 
 - **(3)** The refund payable under subsection (1) to any person who has 5 or more years' service in the Police and all the contributor's contributory service as a member of the Police is on or after 1 May 1985 shall be further increased in accordance with the following formula:
 
-| J | × I |
-| --- | --- |
-| K |  |
+> (J ÷ K) × I
 
   where—
 

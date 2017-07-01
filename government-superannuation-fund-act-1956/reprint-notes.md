@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (Update) Amendment Act 2017 (2017 No 20): section 161(2)
+
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
@@ -36,8 +38,6 @@ Crown Entities Amendment Act 2013 (2013 No 51): section 72
 Public Finance Amendment Act 2013 (2013 No 50): section 57
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-Education Amendment Act 2011 (2011 No 66): section 48
 
 Financial Reporting Amendment Act 2011 (2011 No 22): section 12
 

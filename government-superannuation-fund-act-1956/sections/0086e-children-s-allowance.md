@@ -34,9 +34,7 @@
 
 - **(8)** The rate of the allowance payable each year to or on behalf of any child under this section shall be—
 
-|  | $1,000 × | A |  |
-| --- | --- | --- | --- |
-|  | B |  |  |
+> $1,000 × (A ÷ B)
 
   where—
 

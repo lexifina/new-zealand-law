@@ -42,7 +42,7 @@
 
   - **(ca)** a contributor employed by the New Zealand Qualifications Authority established under Part 20 of the Education Act 1989, means the chief executive of that Authority:
 
-  - **(cb)** a contributor employed by Careers New Zealand established under Part 22 of the Education Act 1989 means the general manager of that Service:
+  - **(cb)**
 
   - **(cc)** a contributor employed by the Tertiary Education Commission established under Part 13A of the Education Act 1989 means the chief executive of the Commission:
 
@@ -161,8 +161,7 @@
 - Section 2(1) *controlling authority* paragraph (b): replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *controlling authority* paragraph (c): repealed, on 19 December 1989, by section 31(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 2(1) *controlling authority* paragraph (ca): inserted, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 2(1) *controlling authority* paragraph (cb): replaced, on 1 January 2003, by section 59 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 2(1) *controlling authority* paragraph (cb): amended, on 30 August 2011, by section 48(2) of the Education Amendment Act 2011 (2011 No 66).
+- Section 2(1) *controlling authority* paragraph (cb): repealed, on 1 July 2017, by section 161(2) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 2(1) *controlling authority* paragraph (cc): inserted, on 1 January 2003, by section 59 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 2(1) *controlling authority* paragraph (d): repealed, on 9 June 1995, by section 2(3) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 2(1) *controlling authority* paragraph (ea): inserted, on 1 August 1990, by section 2 of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).

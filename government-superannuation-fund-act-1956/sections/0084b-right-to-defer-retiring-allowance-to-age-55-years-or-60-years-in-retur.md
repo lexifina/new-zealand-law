@@ -22,9 +22,7 @@
 
 - **(5)** In any case where the person ceases to be a member on or after 1 April 1990, the formula for the purposes of subsection (4) is—
 
-|  | C |  |
-| --- | --- | --- |
-|  | 1 + (0.02 × n) |  |
+> C ÷ [1 + (0.02 × n)]
 
   where—
 

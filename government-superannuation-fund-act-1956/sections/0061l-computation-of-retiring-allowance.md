@@ -46,9 +46,7 @@
 
   - **(a)** the final average earnings of a contributor computed in accordance with the following formula:
 
-| FAE = [(E1 × | *P5* | ) + (E2 × | *P5* | ) + (E3 × | *P5* | ) + (E4 × | *P5* | ) + E5] ÷ 5 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P1 | P2 | P3 | P4 |  |  |  |  |  |
+> FAE = {[E1 × (P5 ÷ P1)] + [E2 × (P5 ÷ P2)] + [E3 × (P5 ÷ P3)] + [E4 × (P5 ÷ P4)] + E5} ÷ 5
 
     where—
 
