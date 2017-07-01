@@ -10,8 +10,9 @@ In this Part, unless the context otherwise requires,—
 
   arising from a hazardous substance or new organism
 
-**enforcement officer** includes any constable, and any Chief Fire Officer or person exercising the powers of a Chief Fire Officer under section 28 or section 28A or section 29 of the Fire Service Act 1975.
+**enforcement officer** includes any constable, and any employee, volunteer, or contractor of Fire and Emergency New Zealand exercising powers under the Fire and Emergency New Zealand Act 2017.
 
 ## History
 
+- Section 135 *enforcement officer*: amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 135 *enforcement officer*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

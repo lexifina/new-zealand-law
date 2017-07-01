@@ -8,7 +8,7 @@
 
     - **(i)** no state of emergency has been declared under the Civil Defence Emergency Management Act 2002; or
 
-    - **(ii)** the emergency is not being dealt with under the Fire Service Act 1975; or
+    - **(ii)** the emergency is not being dealt with under the Fire and Emergency New Zealand Act 2017; or
 
     - **(iii)** no emergency has been declared under section 144 of the Biosecurity Act 1993; or
 
@@ -48,7 +48,7 @@
 
   - **(b)** when a state of emergency is declared under the Civil Defence Emergency Management Act 2002; or
 
-  - **(c)** when the emergency is treated by a Chief Fire Officer as an emergency under the Fire Service Act 1975; or
+  - **(c)** when the emergency is treated by Fire and Emergency New Zealand as an emergency under the Fire and Emergency New Zealand Act 2017; or
 
   - **(d)** when an emergency is declared under section 144 of the Biosecurity Act 1993,—
 
@@ -61,4 +61,6 @@
 ## History
 
 - Section 136(1)﻿(b)﻿(i): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 136(1)﻿(b)﻿(ii): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 136(4)﻿(b): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 136(4)﻿(c): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).

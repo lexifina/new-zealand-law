@@ -6,7 +6,7 @@
 
   - **(b)** a state of emergency declared under the Civil Defence Emergency Management Act 2002; or
 
-  - **(c)** an emergency as defined in section 2 of the Fire Service Act 1975; or
+  - **(c)** an emergency as defined in section 6 of the Fire and Emergency New Zealand Act 2017; or
 
   - **(d)** an emergency declared under Part 9; or
 
@@ -18,3 +18,4 @@
 
 - Section 46(1)﻿(a): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 46(1)﻿(b): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 46(1)﻿(c): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).

@@ -44,7 +44,7 @@
 
   - **(l)** falsely informs a person that an emergency exists where that person knows the information to be false; or
 
-  - **(m)** knowingly labels any package or container in such a manner that the label could in an emergency wrongly indicate the presence of hazardous substances to an enforcement officer, fire services officer, or constable.
+  - **(m)** knowingly labels any package or container in such a manner that the label could in an emergency wrongly indicate the presence of hazardous substances to an enforcement officer, an employee, volunteer, or contractor of Fire and Emergency New Zealand, or constable.
 
 - **(2)**
 
@@ -55,5 +55,6 @@
 - Section 109(1)﻿(da): inserted, on 5 September 2015, by section 43(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 109(1)﻿(ea): inserted, on 24 March 2004, by section 7 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
 - Section 109(1)﻿(eb): inserted, on 22 December 2005, by section 29 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 109(1)﻿(m): amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 109(1)﻿(m): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 109(2): repealed, on 20 April 2010, by section 27 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

@@ -58,7 +58,7 @@
 
   - **(b)** a person specified in section 97:
 
-  - **(ba)** the chief executive of the New Zealand Fire Service:
+  - **(ba)** the board of Fire and Emergency New Zealand:
 
   - **(c)** an enforcement officer.
 
@@ -69,4 +69,4 @@
 - Section 82A(3)﻿(g): added, on 20 April 2010, by section 20(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 82A(4)﻿(c)﻿(iv): amended, on 20 April 2010, by section 20(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 82A(4)﻿(c)﻿(v): added, on 20 April 2010, by section 20(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82A(5)﻿(ba): inserted, on 20 April 2010, by section 20(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82A(5)﻿(ba): replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
