@@ -4,7 +4,7 @@
 
   - **(1)** Every Fire Authority must promote and carry out fire control measures in its district.
 
-  - **(1A)** Every Fire Authority must comply with the standards set by the National Rural Fire Authority under section 14A(2)(k) of the Fire Service Act 1975.
+  - **(1A)** Every Fire Authority must comply with the standards set by the National Rural Fire Authority under section 14A(2)﻿(k) of the Fire Service Act 1975.
 
 - **(2)** Section 12 of the principal Act is amended by repealing subsection (4), and substituting the following subsections:
 

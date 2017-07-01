@@ -22,8 +22,6 @@
 
   - **(f)** in relation to an area in respect of which a territorial authority exercises the powers of a Fire Authority under section 9(b), means the territorial authority to the extent provided by the agreement between the New Zealand Fire Service Commission, the National Rural Fire Authority, and the territorial authority
 
-  .
-
 - **(2)** Section 2(1) of the principal Act is amended by repealing the definition of *fire safety margin*, and substituting the following definition:
 
   **fire safety margin**,—
@@ -40,19 +38,15 @@
 
   - **(c)** does not include any land being the whole or part of a defence area within the meaning of the Defence Act 1990
 
-  .
-
 - **(3)** The definition of *State area* in section 2(1) of the principal Act is amended by—
 
-  - **(a)** omitting from paragraph (a)(vi) the word and, and substituting the word but ; and
+  - **(a)** omitting from paragraph (a)﻿(vi) the word and, and substituting the word but ; and
 
   - **(b)** repealing paragraph (b).
 
 - **(4)** The definition of *State area* in section 2(1) of the principal Act is amended by adding to paragraph (c) the following subparagraph:
 
   - **(x)** any fire safety margin attached to a State area by operation of this Act
-
-  .
 
 - **(5)** Section 2(1) of the principal Act is amended by repealing the definition of *territorial area*, and substituting the following definition:
 
@@ -65,5 +59,3 @@
   - **(c)** a State area; or
 
   - **(d)** a fire safety margin attached to a State area
-
-  .

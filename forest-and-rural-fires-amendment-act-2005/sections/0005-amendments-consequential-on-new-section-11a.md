@@ -2,13 +2,13 @@
 
 - **(1)** Section 23 of the principal Act is amended by—
 
-  - **(a)** omitting from subsection (1)(a)(iii) the word of in the first place where it occurs, and substituting the words attached to ; and
+  - **(a)** omitting from subsection (1)﻿(a)﻿(iii) the word of in the first place where it occurs, and substituting the words attached to ; and
 
-  - **(b)** omitting from subsection (1)(b)(i) the word of in the first place where it occurs, and substituting the words attached to.
+  - **(b)** omitting from subsection (1)﻿(b)﻿(i) the word of in the first place where it occurs, and substituting the words attached to.
 
-- **(2)** Section 25(2)(a) of the principal Act is amended by omitting the word thereof, and substituting the words attached to a State area.
+- **(2)** Section 25(2)﻿(a) of the principal Act is amended by omitting the word thereof, and substituting the words attached to a State area.
 
-- **(3)** Section 35(1)(a) of the principal Act is amended by omitting the words external fire safety margin of any, and substituting the words fire safety margin attached to a.
+- **(3)** Section 35(1)﻿(a) of the principal Act is amended by omitting the words external fire safety margin of any, and substituting the words fire safety margin attached to a.
 
 - **(4)** The heading to section 46A of the principal Act is amended by omitting the word of in the second place where it occurs, and substituting the words attached to.
 
