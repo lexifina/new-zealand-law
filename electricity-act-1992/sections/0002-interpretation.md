@@ -78,8 +78,6 @@
 
   - **(b)** in relation to works owned by any other person, means any works constructed before 1 January 1993; and includes any works that were wholly or partly in existence, or work on the construction of which commenced, before 1 January 1993
 
-  **fire brigade** has the same meaning as in section 2 of the Fire Service Act 1975; and includes a defence fire brigade and an industrial fire brigade within the meaning of that Act
-
   **fittings** means everything used, or designed or intended for use, in or in connection with the generation, conversion, transformation, conveyance, or use of electricity
 
   **infringement fee**, in relation to an infringement offence, means the amount prescribed by regulations made under section 169 as the infringement fee for the offence
@@ -333,6 +331,7 @@
 - Section 2(1) *electricity operator*: substituted, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
 - Section 2(1) *electricity operator* paragraph (b): amended, on 22 October 2003, by section 3 of the Electricity Amendment Act 2003 (2003 No 72).
 - Section 2(1) *employer licence*: substituted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) *fire brigade*: repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) *GPS objectives and outcomes*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *industry participant*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *infringement fee*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
