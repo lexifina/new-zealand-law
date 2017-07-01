@@ -24,7 +24,7 @@
 
   - **(d)** contain or be accompanied by any other information that the building consent authority reasonably requires; and
 
-  - **(e)** be accompanied by any fees and charges imposed by the building consent authority under section 240; and
+  - **(e)** be accompanied by any fees and charges imposed by the building consent authority under section 219 or 240 (as applicable); and
 
   - **(f)** if the work is required to be carried out by a licensed building practitioner, state the name of each licensed building practitioner who will be involved in carrying out or supervising the building work; and
 
@@ -88,7 +88,7 @@
 
   - **(d)** contain or be accompanied by any other information that the building consent authority reasonably requires; and
 
-  - **(e)** be accompanied by any fees and charges imposed by the building consent authority under section 240; and
+  - **(e)** be accompanied by any fees and charges imposed by the building consent authority under section 219 or 240 (as applicable); and
 
   - **(f)** state the name of each licensed building practitioner who, as far as the applicant is aware at the time the application is made, will be involved in carrying out or supervising the building work; and
 
@@ -152,7 +152,7 @@
 
   - **(d)** contain or be accompanied by any other information that the building consent authority reasonably requires; and
 
-  - **(e)** be accompanied by any fees and charges imposed by the building consent authority under section 240; and
+  - **(e)** be accompanied by any fees and charges imposed by the building consent authority under section 219 or 240 (as applicable); and
 
   - **(f)** state the name of each licensed building practitioner who, as far as the applicant is aware at the time the application is made, will be involved in carrying out or supervising the restricted building work; and
 
@@ -224,7 +224,7 @@
 
   - **(e)** contain or be accompanied by any other information that the building consent authority reasonably requires; and
 
-  - **(f)** be accompanied by any fees and charges imposed by the building consent authority under section 240; and
+  - **(f)** be accompanied by any fees and charges imposed by the building consent authority under section 219 or 240 (as applicable); and
 
   - **(g)** in the case of an application for a commercial building consent that relates to restricted building work, state the name of each licensed building practitioner who, as far as the applicant is aware at the time the application is made, will be involved in carrying out or supervising the restricted building work that is the subject of the application; and
 
@@ -359,3 +359,11 @@
 - **(2)** If any of the building work was restricted building work, the owner must include with the application any records of work provided by licensed building practitioners under section 88(1).
 
 - **(3)** If the building work comprises or includes energy work in respect of which a building consent has been granted, the owner must also include with the application any energy work certificate that relates to the energy work.
+
+> New Schedule 1A clause 1(e): amended, on 1 July 2017, by section 42(2)﻿(a) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+> New Schedule 1B clause 1(e): amended, on 1 July 2017, by section 42(2)﻿(b) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+> New Schedule 1C clause 1(e): amended, on 1 July 2017, by section 42(2)﻿(c) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+
+> New Schedule 1D clause 1(f): amended, on 1 July 2017, by section 42(2)﻿(d) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
