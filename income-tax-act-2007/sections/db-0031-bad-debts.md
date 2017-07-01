@@ -22,6 +22,8 @@
 
   - **(b)** the amount is attributable to the income; and
 
+  - **(bb)** the person is not associated with the debtor, or is associated with the debtor but the debtor has no deductions for the financial arrangement; and
+
   - **(c)** subsection (5) does not limit the deduction.
 
 ### Deduction: financial arrangement debt: dealers and holders
@@ -140,6 +142,7 @@
 
 - Section DB 31(1)﻿(a): replaced (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 31(2)﻿(a): amended (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 31(2)﻿(bb): inserted, on 1 July 2017, by section 50(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 31(3) heading: replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DB 31(3): replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DB 31(3B) heading: inserted (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

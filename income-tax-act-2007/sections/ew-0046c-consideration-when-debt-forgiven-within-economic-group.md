@@ -24,6 +24,8 @@
 
   - **(a)** the means by which an amount of debt is forgiven is immaterial:
 
+  - **(ab)** the debt includes an amount accrued and unpaid at the time of the forgiveness:
+
   - **(b)** a group of natural persons (the *single creditor group*) who are creditors or who have interests in the debtor are treated as one creditor holding the total debts and interests of the single creditor group, if each person has natural love and affection for the others.
     However, a trust may join the single creditor group if—
 
@@ -78,3 +80,4 @@
 ## History
 
 - Section EW 46C: inserted (with effect on 1 April 2008), on 30 March 2017, by section 75(1) (and see section 75(2)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EW 46C(2)﻿(ab): inserted, on 1 July 2017, by section 76 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
