@@ -19,9 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Rates Rebate (Specified Amounts) Order 2016
-
-Rates Rebate (Specified Amounts) Order 2015
+Rates Rebate (Specified Amounts) Order 2017
 
 Veterans' Support Act 2014 (2014 No 56): section 278
 
