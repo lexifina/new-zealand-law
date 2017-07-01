@@ -1464,15 +1464,13 @@
 
 ### Part 22: Careers New Zealand
 
-> Part 22: inserted, on 23 July 1990, by section 44 of the Education Amendment Act 1990 (1990 No 60).
+> Part 22: repealed, on 1 July 2017, by section 136 of the Education (Update) Amendment Act 2017 (2017 No 20).
 
-> Part 22 heading: replaced, on 30 August 2011, by section 40 of the Education Amendment Act 2011 (2011 No 66).
-
-- [Section 278: Interpretation](sections/0278-interpretation.md)
-- [Section 279: Careers New Zealand is service for purposes of this Part](sections/0279-careers-new-zealand-is-service-for-purposes-of-this-part.md)
-- [Section 280: Functions of Service](sections/0280-functions-of-service.md)
-- [Section 281: Continuation of Board](sections/0281-continuation-of-board.md)
-- [Section 282: Duties of Board](sections/0282-duties-of-board.md)
+- [Section 278: Interpretation](sections/0278-interpretation.md) *(repealed)*
+- [Section 279: Careers New Zealand is service for purposes of this Part](sections/0279-careers-new-zealand-is-service-for-purposes-of-this-part.md) *(repealed)*
+- [Section 280: Functions of Service](sections/0280-functions-of-service.md) *(repealed)*
+- [Section 281: Continuation of Board](sections/0281-continuation-of-board.md) *(repealed)*
+- [Section 282: Duties of Board](sections/0282-duties-of-board.md) *(repealed)*
 - [Section 283: Charter of Service](sections/0283-charter-of-service.md) *(repealed)*
 - [Section 283A: Minister may require Board to negotiate document of accountability](sections/0283a-minister-may-require-board-to-negotiate-document-of-accountability.md) *(repealed)*
 - [Section 283B: Minister may prepare document where no agreement reached](sections/0283b-minister-may-prepare-document-where-no-agreement-reached.md) *(repealed)*
@@ -1481,18 +1479,18 @@
 - [Section 283E: Revocation of documents](sections/0283e-revocation-of-documents.md) *(repealed)*
 - [Section 283F: Board to comply with document of accountability](sections/0283f-board-to-comply-with-document-of-accountability.md) *(repealed)*
 - [Section 283G: Non-compliance with document](sections/0283g-non-compliance-with-document.md) *(repealed)*
-- [Section 283H: Minister may dismiss Board where non-compliance not rectified](sections/0283h-minister-may-dismiss-board-where-non-compliance-not-rectified.md)
+- [Section 283H: Minister may dismiss Board where non-compliance not rectified](sections/0283h-minister-may-dismiss-board-where-non-compliance-not-rectified.md) *(repealed)*
 - [Section 283I: Minister to publish certain documents and directions](sections/0283i-minister-to-publish-certain-documents-and-directions.md) *(repealed)*
 - [Section 284: Communication of government policy to the Board](sections/0284-communication-of-government-policy-to-the-board.md) *(repealed)*
 - [Section 285: Power of Secretary to obtain information](sections/0285-power-of-secretary-to-obtain-information.md) *(repealed)*
-- [Section 286: Powers of Board](sections/0286-powers-of-board.md)
-- [Section 286A: Child care allowances](sections/0286a-child-care-allowances.md)
-- [Section 286B: Chief executive](sections/0286b-chief-executive.md)
-- [Section 286C: Membership of Government Superannuation Fund](sections/0286c-membership-of-government-superannuation-fund.md)
-- [Section 286D: Employees transferring from Ministry and education boards](sections/0286d-employees-transferring-from-ministry-and-education-boards.md)
-- [Section 286E: Board may not delegate power to appoint general manager](sections/0286e-board-may-not-delegate-power-to-appoint-general-manager.md)
-- [Section 286F: Delegations to general manager](sections/0286f-delegations-to-general-manager.md)
-- [Section 286G: Taxation](sections/0286g-taxation.md)
+- [Section 286: Powers of Board](sections/0286-powers-of-board.md) *(repealed)*
+- [Section 286A: Child care allowances](sections/0286a-child-care-allowances.md) *(repealed)*
+- [Section 286B: Chief executive](sections/0286b-chief-executive.md) *(repealed)*
+- [Section 286C: Membership of Government Superannuation Fund](sections/0286c-membership-of-government-superannuation-fund.md) *(repealed)*
+- [Section 286D: Employees transferring from Ministry and education boards](sections/0286d-employees-transferring-from-ministry-and-education-boards.md) *(repealed)*
+- [Section 286E: Board may not delegate power to appoint general manager](sections/0286e-board-may-not-delegate-power-to-appoint-general-manager.md) *(repealed)*
+- [Section 286F: Delegations to general manager](sections/0286f-delegations-to-general-manager.md) *(repealed)*
+- [Section 286G: Taxation](sections/0286g-taxation.md) *(repealed)*
 
 ### Part 23: Tertiary Research Board
 

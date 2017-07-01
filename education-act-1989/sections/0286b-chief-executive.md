@@ -1,9 +1,7 @@
 # Section 286B: Chief executive
 
-- **(1)** The Board must from time to time appoint a chief executive of the Board, on terms and conditions agreed by the Board and the person appointed.
-
-- **(2)** Section 117 of the Crown Entities Act 2004 also applies.
+*[repealed]*
 
 ## History
 
-- Section 286B: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 286B: repealed, on 1 July 2017, by section 136 of the Education (Update) Amendment Act 2017 (2017 No 20).

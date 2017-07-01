@@ -178,8 +178,6 @@ Education Amendment Act (No 4) 1991
 
 Education Amendment Act (No 2) 1991
 
-Judicature Amendment Act 1991 (1991 No 60): section 3(4)
-
 Education Amendment Act 1991
 
 Education Amendment Act 1990

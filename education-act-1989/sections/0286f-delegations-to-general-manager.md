@@ -1,11 +1,7 @@
 # Section 286F: Delegations to general manager
 
-A delegation to the member who is the general manager continues to have effect,—
-
-- **(a)** as if made to the general manager for the time being (subject to paragraph (b)), if the general manager to whom it was made ceases to hold office; and
-
-- **(b)** as if made to the person for the time being acting in place of the general manager, if there is no general manager for the time being, or if the general manager is absent from duty.
+*[repealed]*
 
 ## History
 
-- Section 286F: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 286F: repealed, on 1 July 2017, by section 136 of the Education (Update) Amendment Act 2017 (2017 No 20).

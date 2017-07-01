@@ -26,6 +26,24 @@
 
   - **(bb)** to implement funding mechanisms; and
 
+  - **(bc)** to establish and maintain a database of information about occupations and about post-compulsory education and training:
+
+  - **(bd)** to make that information available to the public and to institutions, private training establishments, students, and other interested bodies and persons:
+
+  - **(be)** to provide—
+
+    - **(i)** training and assistance to persons who advise about occupations; and
+
+    - **(ii)** career advice and associated counselling relating to post-compulsory education and training:
+
+  - **(bf)** to liaise with, and monitor the needs of, institutions, private training establishments, students and other bodies and persons with respect to—
+
+    - **(i)** information, training, and advice relating to occupations; and
+
+    - **(ii)** career advice and associated counselling relating to post-compulsory education and training:
+
+  - **(bg)** to provide support services for the purpose of promoting transition education that prepares students for employment, or further education and training, or both:
+
   - **(c)** to provide advice to the Minister on the implementation of policy and on the operational implications of new policy initiatives; and
 
   - **(d)** to monitor the performance of organisations that receive funding from the Commission including by measuring performance against specified outcomes; and
@@ -47,6 +65,11 @@
 - Section 159F(1)﻿(b): replaced, on 21 December 2010, by section 30(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 159F(1)﻿(ba): inserted, on 1 January 2008, by section 14(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)﻿(bb): inserted, on 1 January 2008, by section 14(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159F(1)﻿(bc): inserted, on 1 July 2017, by section 129(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159F(1)﻿(bd): inserted, on 1 July 2017, by section 129(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159F(1)﻿(be): inserted, on 1 July 2017, by section 129(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159F(1)﻿(bf): inserted, on 1 July 2017, by section 129(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159F(1)﻿(bg): inserted, on 1 July 2017, by section 129(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 159F(1)﻿(c): replaced, on 21 December 2010, by section 30(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 159F(1)﻿(d): replaced, on 1 January 2008, by section 14(4) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)﻿(da): inserted, on 1 January 2008, by section 14(4) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
