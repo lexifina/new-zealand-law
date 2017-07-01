@@ -18,5 +18,5 @@
 
 ## History
 
-- Subsections (1) to (4) were repealed, as from 1 January 1991, by section 2(2)(c) Fire Service Amendment Act 1990 (1990 No 136).
+- Subsections (1) to (4) were repealed, as from 1 January 1991, by section 2(2)﻿(c) Fire Service Amendment Act 1990 (1990 No 136).
 - Subsection (7) was repealed, as from 1 January 1991, by section 29(2) Fire Service Amendment Act 1990.
