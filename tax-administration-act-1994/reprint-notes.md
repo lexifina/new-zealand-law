@@ -33,8 +33,7 @@ District Court Act 2016 (2016 No 49): section 261
 Senior Courts Act 2016 (2016 No 48): section 183(c)
 
 Taxation (Transformation:
-First Phase Simplification and Other Measures) Act 2016 (2016 No 27):
-Part 2
+First Phase Simplification and Other Measures) Act 2016 (2016 No 27): section 74, Part 2
 
 Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21):
 Part 4

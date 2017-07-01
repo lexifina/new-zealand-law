@@ -1,6 +1,6 @@
-# Section 185J: Obligations related to foreign account information-sharing agreements: information for third parties
+# Section 185J: Obligations related to FATCA agreement: information for third parties
 
-- **(1)** A person, as described in a foreign account information-sharing agreement (the **agreement**), must obtain and provide information to a foreign competent authority if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and it is validly requested from the person by the foreign competent authority.
+- **(1)** A person, as described in the FATCA agreement (the **agreement**), must obtain and provide information to a foreign competent authority if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and it is validly requested from the person by the foreign competent authority.
 
 - **(2)** A person, as described in the agreement, must obtain and provide information to a third party if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and the person is authorised to obtain and provide it to the third party (*for example:* an agreement may contemplate a choice to provide certain information to a third party.
   If the person chooses to provide that information, section 185F applies to authorise that choice.
@@ -15,3 +15,5 @@
 ## History
 
 - Section 185J: inserted, on 1 July 2014, by section 182 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 185J heading: amended, on 1 July 2017, by section 26(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185J(1): amended, on 1 July 2017, by section 26(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

@@ -1,7 +1,16 @@
 # Section 185E: Purpose
 
-The purpose of this Part is to give effect to and implement foreign account information-sharing agreements.
+- **(1)** The purpose of this Part is to give effect to and implement foreign account information-sharing agreements.
+
+- **(2)** Sections 185F to 185M impose requirements on a person relating to information that is the subject of the FATCA agreement.
+
+- **(3)** Sections 185N and 185O impose requirements on a person relating to information that is the subject of the CRS applied standard.
+
+- **(4)** Sections 185P to 185R impose requirements on a person relating to either of the FATCA agreement and the CRS applied standard.
 
 ## History
 
 - Section 185E: inserted, on 1 July 2014, by section 182 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 185E(2): inserted, on 1 July 2017, by section 20 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185E(3): inserted, on 1 July 2017, by section 20 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185E(4): inserted, on 1 July 2017, by section 20 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

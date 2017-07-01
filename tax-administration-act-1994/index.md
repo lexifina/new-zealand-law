@@ -641,6 +641,7 @@
 - [Section 94: Assessment of qualifying company election tax and additional tax](sections/0094-assessment-of-qualifying-company-election-tax-and-additional-tax.md)
 - [Section 94A: Assessment of shortfall penalties](sections/0094a-assessment-of-shortfall-penalties.md)
 - [Section 94B: Liability of wholly-owned group and other bodies to pay shortfall penalties](sections/0094b-liability-of-wholly-owned-group-and-other-bodies-to-pay-shortfall-pena.md)
+- [Section 94C: Assessment of penalties under sections 142H and 142I](sections/0094c-assessment-of-penalties-under-sections-142h-and-142i.md)
 - [Section 95: Assessment of withdrawal tax](sections/0095-assessment-of-withdrawal-tax.md) *(repealed)*
 - [Section 96: Assessment of New Zealand superannuitant surcharge](sections/0096-assessment-of-new-zealand-superannuitant-surcharge.md) *(repealed)*
 - [Section 97: Assessment of imputation penalty tax](sections/0097-assessment-of-imputation-penalty-tax.md)
@@ -848,6 +849,8 @@
 - [Section 142E: Due dates for payment of imputation penalty tax](sections/0142e-due-dates-for-payment-of-imputation-penalty-tax.md)
 - [Section 142F: Due date for payment of deferrable tax](sections/0142f-due-date-for-payment-of-deferrable-tax.md)
 - [Section 142G: Due date for payment of non-electronic filing penalty](sections/0142g-due-date-for-payment-of-non-electronic-filing-penalty.md)
+- [Section 142H: Failures of financial institutions to meet requirements under Part 11B and CRS applied standard](sections/0142h-failures-of-financial-institutions-to-meet-requirements-under-part-11b.md)
+- [Section 142I: Failures to meet requirements under Part 11B to provide information, including self-certifications](sections/0142i-failures-to-meet-requirements-under-part-11b-to-provide-information-in.md)
 
 *Criminal penalties*
 
@@ -1016,15 +1019,35 @@
 
 > Part 11B: inserted, on 1 July 2014, by section 182 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
+> Heading: inserted, on 1 July 2017, by section 21 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+> Heading: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by section 28(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+> Heading: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by section 28(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
 - [Section 185E: Purpose](sections/0185e-purpose.md)
-- [Section 185F: Permitted choices in relation to foreign account information-sharing agreements](sections/0185f-permitted-choices-in-relation-to-foreign-account-information-sharing-a.md)
-- [Section 185G: Obligations related to foreign account information-sharing agreements: registration](sections/0185g-obligations-related-to-foreign-account-information-sharing-agreements.md)
-- [Section 185H: Obligations related to foreign account information-sharing agreements: due diligence](sections/0185h-obligations-related-to-foreign-account-information-sharing-agreements.md)
-- [Section 185I: Obligations related to foreign account information-sharing agreements: information for NZ competent authority](sections/0185i-obligations-related-to-foreign-account-information-sharing-agreements.md)
-- [Section 185J: Obligations related to foreign account information-sharing agreements: information for third parties](sections/0185j-obligations-related-to-foreign-account-information-sharing-agreements.md)
+
+*FATCA agreement*
+
+- [Section 185F: Permitted choices in relation to FATCA agreement](sections/0185f-permitted-choices-in-relation-to-fatca-agreement.md)
+- [Section 185G: Obligations related to FATCA agreement: registration](sections/0185g-obligations-related-to-fatca-agreement-registration.md)
+- [Section 185H: Obligations related to FATCA agreement: due diligence](sections/0185h-obligations-related-to-fatca-agreement-due-diligence.md)
+- [Section 185I: Obligations related to FATCA agreement: information for NZ competent authority](sections/0185i-obligations-related-to-fatca-agreement-information-for-nz-competent-au.md)
+- [Section 185J: Obligations related to FATCA agreement: information for third parties](sections/0185j-obligations-related-to-fatca-agreement-information-for-third-parties.md)
 - [Section 185K: Information provided in form prescribed by Commissioner](sections/0185k-information-provided-in-form-prescribed-by-commissioner.md)
-- [Section 185L: Foreign account information-sharing agreements: anti-avoidance](sections/0185l-foreign-account-information-sharing-agreements-anti-avoidance.md)
+- [Section 185L: Foreign account information-sharing agreements: anti-avoidance](sections/0185l-foreign-account-information-sharing-agreements-anti-avoidance.md) *(repealed)*
 - [Section 185M: Timeframes not specified](sections/0185m-timeframes-not-specified.md)
+
+*CRS standard*
+
+- [Section 185N: Requirements for financial institution](sections/0185n-requirements-for-financial-institution.md)
+- [Section 185O: Application of Common Reporting Standard](sections/0185o-application-of-common-reporting-standard.md)
+
+*Foreign account information-sharing agreements generally*
+
+- [Section 185P: Requirements for persons to provide information to financial institution](sections/0185p-requirements-for-persons-to-provide-information-to-financial-instituti.md)
+- [Section 185Q: Requirements and penalties for entities that are not persons](sections/0185q-requirements-and-penalties-for-entities-that-are-not-persons.md)
+- [Section 185R: Foreign account information-sharing agreements: anti-avoidance](sections/0185r-foreign-account-information-sharing-agreements-anti-avoidance.md)
 
 ### Part 12: Offences and penalties
 
@@ -1119,4 +1142,5 @@
 
 ### Schedules
 
-- [Schedule : Inland Revenue Acts](schedules/9999-inland-revenue-acts.md)
+- [Schedule 1: Inland Revenue Acts](schedules/0001-inland-revenue-acts.md)
+- [Schedule 2: Application of CRS standard](schedules/0002-application-of-crs-standard.md)

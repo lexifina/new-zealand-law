@@ -82,7 +82,7 @@
 
   but does not include money deposited in any account that is—
 
-  - **(d)** a Home Lay-by Account within the meaning of the Post Office Act 1959; or
+  - **(d)** a Home Lay-by Account within the meaning of the Post Office Act 1959
 
   - **(e)**
 

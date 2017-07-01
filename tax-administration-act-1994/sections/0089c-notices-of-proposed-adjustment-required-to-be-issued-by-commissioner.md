@@ -36,6 +36,8 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 
 - **(l)** the assessment results from an income statement under Part 3A; or
 
+- **(lba)** the assessment is of a penalty under section 142H or 142I; or
+
 - **(lb)** the assessment extinguishes all or part of a taxpayer's tax loss in accordance with section 177C(5); or
 
 - **(m)** the assessment includes a calculation by the Commissioner of a tax credit identified in subparts MA to MF and MZ of the Income Tax Act 2007.
@@ -56,6 +58,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(ka): inserted, on 1 April 2011, by section 152 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 89C(l): inserted, on 7 October 1998 (applying to assessments made or deemed to be made on and after 1 April 1999), by section 25(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 89C(l): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 202(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 89C(lba): inserted, on 1 July 2017, by section 13 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 89C(lb): inserted, on 29 August 2011, by section 166 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89C(m): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 202(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(m): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

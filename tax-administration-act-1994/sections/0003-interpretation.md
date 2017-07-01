@@ -144,6 +144,8 @@
 
   - **(cb)** a promoter penalty; or
 
+  - **(cc)** a penalty under section 142H or 142I; or
+
   - **(d)** a non-electronic filing penalty; or
 
   - **(e)** a civil penalty under section 215 of the KiwiSaver Act 2006
@@ -195,6 +197,18 @@
   **correct tax position** means the correct tax position established under 1 or more tax laws
 
   **credit report** is defined in section 85N for the purposes of Part 4
+
+  **CRS applied standard** means the CRS standard as modified by section 185O for the determination of requirements under this Act
+
+  **CRS publication** means the *Standard for Automatic Exchange of Financial Account Information in Tax Matters*, published by the Organisation for Economic Co-operation and Development
+
+  **CRS standard** means the *Common Standard on Reporting and Due Diligence for Financial Account Information*, as amended from time to time, which is a standard—
+
+  - **(a)** developed by the Organisation for Economic Co-operation and Development and the Group of Twenty countries; and
+
+  - **(b)** agreed by the Council for the Organisation for Economic Co-operation and Development on 15 July 2014; and
+
+  - **(c)** contained in Part IIB of the CRS publication
 
   **date interest starts** is defined in section 120C for the purposes of Part 7
 
@@ -340,6 +354,8 @@
 
   **family trust** is defined in section 173M(5) for the purpose of that section
 
+  **FATCA agreement** means the *Agreement between the Government of New Zealand and the Government of the United States of America to Improve International Tax Compliance and to Implement FATCA*, commonly known as the intergovernmental agreement, which was brought into force for New Zealand by the Double Tax Agreements (United States of America—FATCA) Order 2014 (LI 2014/209), as amended from time to time
+
   **first payment period**, in section 47 and 173, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
@@ -394,13 +410,15 @@
 
   **inform**, for a mode of communication, has the meaning set out in section 14B
 
+  **information**, for the purpose of Part 11B, includes a self-certification
+
   **information holder** is defined in section 20B(1) for the purposes of sections 20B to 20F
 
   **information requisition** is defined in section 21(8) for the purposes of that section
 
   **initial late payment penalty** means a late payment penalty imposed under section 139B(2)﻿(a)
 
-  **Inland Revenue Acts** means the Acts specified in the Schedule of this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 of the Inland Revenue Department Act 1974
+  **Inland Revenue Acts** means the Acts specified in Schedule 1 of this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 of the Inland Revenue Department Act 1974
 
   **Inland Revenue officer** is defined in section 81(8) for the purposes of section 81
 
@@ -447,6 +465,16 @@
   **legal practitioner** is defined in section 20 for the purposes of that section
 
   **life insurer**, in section 112, has the same meaning as in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007
+
+  **maintain**, for a financial institution to which the CRS applied standard or the FATCA agreement applies in relation to a financial account, includes,—
+
+  - **(a)** if the financial account is a custodial account, holding custody over the assets in the financial account, including by holding assets in street name for an account holder in the financial institution:
+
+  - **(b)** if the financial account is a depository account, having an obligation to make payments with respect to the financial account, other than as agent for another financial institution:
+
+  - **(c)** if the financial account is an equity or debt interest, being the financial institution in which the interest is held:
+
+  - **(d)** if the account is a cash value insurance contract or an annuity contract, having an obligation to make payments with respect to the contract
 
   **Maori authority distribution penalty tax** means tax payable under section 140CB
 
@@ -511,6 +539,28 @@
   - **(b)** if the Commissioner sets a new due date for performing the tax obligation, on or before the new due date
 
   **outstanding tax**, in sections 139BA, 176, 177, 177A, 177B and 177C, means tax that is payable before or after a due date
+
+  **passive income**, in the application of the CRS applied standard to a person or entity for a period, means an amount that is not income from a transaction entered into in the ordinary course of the business of a dealer in financial assets and that is—
+
+  - **(a)** a dividend:
+
+  - **(b)** interest:
+
+  - **(c)** income equivalent to interest:
+
+  - **(d)** rent or a royalty, other than rent or a royalty derived in the active conduct of a business conducted, partly or wholly, by employees of the person or entity:
+
+  - **(e)** an annuity:
+
+  - **(f)** for financial assets that give rise to amounts included under paragraphs (a) to (e), the amount by which gains from the sales or exchanges of the financial assets in the period exceed losses from the sales or exchanges:
+
+  - **(g)** the amount by which gains from the transactions in financial assets in the period exceed losses from the transactions:
+
+  - **(h)** the amount by which gains from the foreign currency transactions in the period exceed losses from the transactions:
+
+  - **(i)** the amount by which gains from the swaps in the period exceed losses from the swaps:
+
+  - **(j)** an amount received under a cash value insurance contract
 
   **PAYE period** means **first payment period** or **second payment period**, as applicable
 
@@ -990,6 +1040,7 @@
 - Section 3(1) *civil penalty*: replaced (with effect on 1 April 1997), on 23 September 1997, by section 68(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) *civil penalty* paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *civil penalty* paragraph (cb): inserted, on 26 March 2003, by section 82(6) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 3(1) *civil penalty* paragraph (cc): inserted, on 1 July 2017, by section 9(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *civil penalty* paragraph (d): replaced, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) *civil penalty* paragraph (e): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) *civil penalty* paragraph (e): amended, on 1 April 2009, by section 15 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -1012,6 +1063,9 @@
 - Section 3(1) *contract payment*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *co-operative company*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *correct tax position*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(10) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *CRS applied standard*: inserted, on 1 July 2017, by section 9(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *CRS publication*: inserted, on 1 July 2017, by section 9(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) *CRS standard*: inserted, on 1 July 2017, by section 9(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *credit report*: inserted, on 1 April 2017, by section 101(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *date interest starts*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(10) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *day of determination of final liability*: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(11) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1061,6 +1115,7 @@
 - Section 3(1) *family support credit of tax*: repealed, on 1 July 1996, by section 2 of the Tax Administration Amendment Act 1996 (1996 No 19).
 - Section 3(1) *family tax credit*: repealed, on 24 May 1999 (applying on and after 1 October 1999), by section 15 of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
 - Section 3(1) *family trust*: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 73(3) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 3(1) *FATCA agreement*: inserted, on 1 July 2017, by section 9(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *first instalment date*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(22) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *first PAYE period*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *first payment period*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1094,6 +1149,7 @@
 - Section 3(1) *incremental tax*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(27) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *inflation-indexed instrument*: inserted, on 30 June 2014, by section 151(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *inform*: inserted, on 2 June 2016, by section 76(6) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) *information*: inserted, on 1 July 2017, by section 9(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *information holder*: inserted, on 21 June 2005, by section 120(3) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) *initial late payment penalty*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(28) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *initial late payment penalty*: amended, on 19 December 2007, by section 188(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -1121,6 +1177,7 @@
 - Section 3(1) *late payment penalty* paragraph (b)﻿(iv): repealed, on 21 December 2010, by section 143(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3(1) *late payment penalty* paragraph (b)﻿(viii): amended, on 21 December 2004, by section 88(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *life insurer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *maintain*: inserted, on 1 July 2017, by section 9(6) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *Maori*: repealed, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 82(8) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *Maori authority distribution penalty tax*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *new provisional taxpayer*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1141,6 +1198,7 @@
 - Section 3(1) *other income*: repealed, on 20 August 1997 (applying to tax on taxable income for 1998–99 and subsequent income years), by section 12 of the Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59).
 - Section 3(1) *outstanding tax*: inserted, on 17 October 2002 (applying on and after 1 December 2002), by section 73(4) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) *paid*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(39) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *passive income*: inserted, on 1 July 2017, by section 9(7) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *PAYE period*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *payment*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *payment*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(40) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

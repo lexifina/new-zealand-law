@@ -1,6 +1,6 @@
-# Section 185F: Permitted choices in relation to foreign account information-sharing agreements
+# Section 185F: Permitted choices in relation to FATCA agreement
 
-- **(1)** This section applies for a person, as described in a foreign account information-sharing agreement (the **agreement**), if—
+- **(1)** This section applies for a person, as described in the FATCA agreement (the **agreement**), if—
 
   - **(a)** the agreement describes or contemplates a choice or a course of action or inaction (a **permitted choice**) in relation to them:
 
@@ -29,3 +29,5 @@
 ## History
 
 - Section 185F: inserted, on 1 July 2014, by section 182 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 185F heading: amended, on 1 July 2017, by section 22(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185F(1): amended, on 1 July 2017, by section 22(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

@@ -48,7 +48,13 @@
 
   - **(fb)** is a resident foreign trustee of a foreign trust in any income year:
 
-  - **(fc)** is a borrower under section 4(1) of the Student Loan Scheme Act 2011 who has adjusted net income as defined in section 73 of that Act,—
+  - **(fc)** is a borrower under section 4(1) of the Student Loan Scheme Act 2011 who has adjusted net income as defined in section 73 of that Act:
+
+  - **(fd)** must meet requirements under Part 11B, including requirements expressed as being imposed on an entity other than a person, of—
+
+    - **(i)** a financial institution, as defined in the FATCA agreement:
+
+    - **(ii)** a financial institution, as defined in the CRS applied standard,—
 
   shall keep sufficient records to enable the ascertainment readily by the Commissioner, or any officer authorised by the Commissioner in that behalf, of—
 
@@ -79,6 +85,10 @@
   - **(lb)** every retirement scheme contribution, and the taxable value of that contribution, made by the person to any retirement savings scheme, those records to include, without limiting the generality of the preceding provisions of this paragraph, details of the recipient of the retirement scheme contribution and the occasion of making it; and
 
   - **(lc)** the person’s compliance with Part 11B; and
+
+  - **(ld)** a failure by the person to obtain a self-certification as required by the CRS applied standard; and
+
+  - **(le)** steps taken by the person and evidence relied upon by the person in performing obligations under Part 11B relating to the CRS applied standard; and
 
   - **(m)** the financial position of the foreign trust; and
 
@@ -212,6 +222,8 @@
 - Section 22(2)﻿(fb): inserted (with effect on 1 April 2005), on 1 October 2006, by section 211(2)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)﻿(fb): amended, on 14 May 2016, by section 77(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)﻿(fc): inserted, on 14 May 2016, by section 77(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 22(2)﻿(fc): amended, on 1 July 2017, by section 10(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 22(2)﻿(fd): inserted, on 1 July 2017, by section 10(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 22(2)﻿(g): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)﻿(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)﻿(h): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -228,6 +240,8 @@
 - Section 22(2)﻿(l): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)﻿(lb): inserted (with effect on 1 April 2007), on 19 December 2007 (applying for 2008–09 and later income years), by section 189(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(lc): inserted, on 1 July 2014, by section 152 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 22(2)﻿(ld): inserted, on 1 July 2017, by section 10(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 22(2)﻿(le): inserted, on 1 July 2017, by section 10(3) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 22(2)﻿(m): inserted (with effect on 1 April 2005), on 1 October 2006, by section 211(2)﻿(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)﻿(m): amended, on 14 May 2016, by section 77(3) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)﻿(n): inserted, on 14 May 2016, by section 77(4) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
