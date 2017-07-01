@@ -21,4 +21,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
 
+Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
+
 Senior Courts Act 2016 (2016 No 48): section 183(c)

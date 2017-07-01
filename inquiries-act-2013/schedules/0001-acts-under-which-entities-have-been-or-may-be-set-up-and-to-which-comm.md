@@ -11,9 +11,7 @@
 | Engineering Associates Act 1961 |  | s 25 |
 | Environment Act 1986 |  | s 16 |
 | Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 |  | s 55 |
-| Fire Service Act 1975 |  | s 86 |
 | Fisheries Act 1996 |  | ss 181, 221 |
-| Forest and Rural Fires Act 1977 |  | ss 59, 64A |
 | Gambling Act 2003 |  | s 225 |
 | Hazardous Substances and New Organisms Act 1996 |  | ss 3, 61 |
 | Health Act 1956 |  | s 124 |
@@ -58,5 +56,7 @@
 | Treaty of Waitangi Act 1975 |  | cl 8 of Schedule 2 |
 | Veterinarians Act 2005 |  | s 48 |
 | War Pensions Act 1954 |  | s 13 |
+
+> Schedule 1: amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 > Schedule 1: amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
