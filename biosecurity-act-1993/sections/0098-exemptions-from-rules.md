@@ -8,11 +8,11 @@
 
   - **(c)** the New Zealand Police:
 
-  - **(d)** the New Zealand Fire Service:
+  - **(d)** Fire and Emergency New Zealand:
 
-  - **(e)** the National Rural Fire Authority:
+  - **(e)**
 
-  - **(f)** rural fire authorities:
+  - **(f)**
 
   - **(g)** DHBs, as defined in section 6 of the New Zealand Public Health and Disability Act 2000.
 
@@ -85,3 +85,6 @@
 ## History
 
 - Section 98: replaced, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 98(1)﻿(d): replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 98(1)﻿(e): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 98(1)﻿(f): repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
