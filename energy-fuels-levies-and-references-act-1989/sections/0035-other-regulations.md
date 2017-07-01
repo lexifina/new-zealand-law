@@ -40,6 +40,8 @@
 
   - **(f)** prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $10,000:
 
+  - **(faa)** prescribing any matter that section 23(3) provides is to be prescribed:
+
   - **(fa)** prescribing, in respect of the levy that is payable under section 24, the types of petroleum or engine fuels for which the levy is payable:
 
   - **(g)** providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
@@ -76,6 +78,7 @@
 - Section 35(1)﻿(eg): inserted, on 1 October 2008, by section 10(3) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)﻿(eh): inserted, on 1 October 2008, by section 10(3) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)﻿(f): amended, on 28 July 1997, by section 2 of the Ministry of Energy (Abolition) Amendment Act 1997 (1997 No 50).
+- Section 35(1)﻿(faa): inserted, on 1 July 2017, by section 15 of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 35(1)﻿(fa): inserted, on 24 February 2015, by section 10(2) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
 - Section 35(1A): repealed, on 23 December 2008, by section 5(3) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 35(2): added, on 7 May 1999, by section 2 of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).

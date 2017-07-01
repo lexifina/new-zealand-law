@@ -1,23 +1,23 @@
 # Section 23: Gas levies
 
-- **(1)** In this section, unless the context otherwise requires, expressions defined in the Gas Act 1992 shall have the meanings so defined.
+- **(1)** A gas retailer who sells piped gas must, not later than 30 days after the last day of March, June, September, and December in each year,—
 
-- **(2)** Nothing in this section shall apply to gas sold for use as a feedstock or for the generation of electricity or to liquefied petroleum gas.
+  - **(a)** supply the Secretary with a return of the energy content of all piped gas sold by the retailer during the preceding 3-month period ending with the last day of March, June, September, and December, respectively; and
 
-- **(3)** Not later than 30 days after the last days of March, June, September, and December in each year—
+  - **(b)** pay to the Secretary the levy for the relevant 3-month period calculated in accordance with this section and with regulations made under section 33.
 
-  - **(a)** every person or body who or which sells piped gas to a gas retailer (whether or not that gas retailer is also a gas wholesaler); and
+- **(2)** The levy for the relevant 3-month period is payable, for each complete gigajoule of piped gas sold, at the rate or amount calculated or ascertained in accordance with this section and with regulations made under section 33.
 
-  - **(b)** every gas retailer who sells piped gas which is not subject to a levy pursuant to paragraph (a)—
+- **(3)** However, the levy is not payable on, and a return is not required to include,—
 
-  shall supply the Secretary with true and accurate returns of the energy content of all such gas that has been so sold during the immediately preceding period of 3 months ended with the said last days of March, June, September, and December, respectively, together with the levy calculated in accordance with this section.
+  - **(a)** piped gas of a prescribed type; or
 
-- **(4)** Notwithstanding anything in subsection (3), any person or body who or which has sold, during any period referred to in that subsection in respect of which a levy would, apart from this subsection, be payable under this section by that person or body, less than 10 000 gigajoules of gas need not supply a return, nor pay any levy, in respect of that period.
+  - **(b)** piped gas that is to be used for a prescribed purpose.
 
-- **(5)** The levy payable on all piped gas that has been so sold during the said periods of 3 months shall be 2 cents for each complete gigajoule or such lesser amount for each complete gigajoule as may be prescribed.
+- **(4)** All gas measurements made for the purpose of supplying a return and calculating the levy payable under this section must be made by the use of methods approved by the Secretary.
 
-- **(6)** All gas measurements made for the purpose of supplying a return and calculating the levy payable under this section shall be made by the use of methods approved by the Secretary.
+- **(5)** In this section, unless the context otherwise requires, expressions defined in the Gas Act 1992 have the meanings so defined.
 
 ## History
 
-- Section 23: substituted, on 1 April 1993, by section 58(2) of the Gas Act 1992 (1992 No 124).
+- Section 23: replaced, on 1 July 2017, by section 13 of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).

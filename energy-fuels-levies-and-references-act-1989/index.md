@@ -5,6 +5,7 @@
 ## Contents
 
 - [Section 1: Title and commencement](sections/0001-title-and-commencement.md)
+- [Section 1AAA: Transitional, savings, and related provisions](sections/0001aaa-transitional-savings-and-related-provisions.md)
 - [Section 1A: Act binds the Crown](sections/0001a-act-binds-the-crown.md)
 - [Section 1B: Interpretation](sections/0001b-interpretation.md)
 
@@ -34,6 +35,7 @@
 ### Part 3: Levies
 
 - [Section 14: Purpose of levies](sections/0014-purpose-of-levies.md)
+- [Section 14A: Energy Efficiency and Conservation Authority consultation about request for appropriation](sections/0014a-energy-efficiency-and-conservation-authority-consultation-about-reques.md)
 - [Section 15: Levies payable by owners of coal mines](sections/0015-levies-payable-by-owners-of-coal-mines.md) *(repealed)*
 - [Section 16: Levies payable by owners of mineral mines](sections/0016-levies-payable-by-owners-of-mineral-mines.md) *(repealed)*
 - [Section 17: Levy payable by holders of prospecting licences](sections/0017-levy-payable-by-holders-of-prospecting-licences.md) *(repealed)*
@@ -134,6 +136,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
 - [Schedule 2: Repeals](schedules/0002-repeals.md)
 - [Schedule 3: Consequential amendments to regulations](schedules/0003-consequential-amendments-to-regulations.md)

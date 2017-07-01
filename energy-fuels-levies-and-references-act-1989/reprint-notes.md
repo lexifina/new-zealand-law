@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27):
+Part 2
+
 District Court Act 2016 (2016 No 49): section 261
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
@@ -48,8 +51,6 @@ Ministry of Energy (Abolition) Amendment Act 1999
 Ministry of Energy (Abolition) Amendment Act 1998
 
 Ministry of Energy (Abolition) Amendment Act 1997
-
-Gas Act 1992 (1992 No 124): section 58(2)
 
 Electricity Act 1992 (1992 No 122): section 173(2)
 
