@@ -16,4 +16,4 @@ The principal Act is amended by repealing section 87, and substituting the follo
 
 - **(3)** If a notice or other document is to be served on a partnership, service on any 1 of the partners in accordance with subsection (1) or subsection (2) is service on the partnership.
 
-- **(4)** If a notice or other document is sent by post to a person in accordance with subsection (1)(c), it must be treated as having been received by the person at the time at which the letter would have been delivered in the ordinary course of post.
+- **(4)** If a notice or other document is sent by post to a person in accordance with subsection (1)﻿(c), it must be treated as having been received by the person at the time at which the letter would have been delivered in the ordinary course of post.
