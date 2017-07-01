@@ -36,7 +36,7 @@
 
   - **(b)** as an ambulance service vehicle:
 
-  - **(c)** as a fire service vehicle.
+  - **(c)** as a vehicle for the delivery of designated services (as defined in section 6 of the Fire and Emergency New Zealand Act 2017) by an employee, volunteer, or contractor of Fire and Emergency New Zealand.
 
 ## History
 
@@ -48,3 +48,4 @@
 - Section 52(3B): inserted, on 13 June 2013, by section 46(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 52(5): replaced, on 13 June 2013, by section 46(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 52(6): inserted, on 13 June 2013, by section 46(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 52(6)﻿(c): replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
