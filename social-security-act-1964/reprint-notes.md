@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017
+
 Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30): clauses 4, 5, 7
 
 Property Law Amendment Act 2016 (2016 No 66): section 9
@@ -28,8 +30,6 @@ District Court Act 2016 (2016 No 49): section 261
 Senior Courts Act 2016 (2016 No 48): section 183(b)
 
 Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016
-
-Social Security (Long-term Residential Care) Amendment Regulations 2016
 
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): sections 10, 11
 
