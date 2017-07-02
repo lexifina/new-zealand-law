@@ -54,7 +54,7 @@ The Auckland Council must store the Forum's records and make them available when
 
 Paragraph (b) of the definition of **council-controlled organisation** in section YA 1: omit the Auckland Regional Transport Authority (as established by section 7 of the Local Government (Auckland) Amendment Act 2004) and substitute Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009).
 
-Paragraph (b)﻿(vii) of the definition of **local authority** in section YA 1: repeal and substitute:
+Paragraph (b)﻿(vii) of the definition of **local authority** in section YA 1: repeal and substitute:
 
 - **(vii)** Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009):
 

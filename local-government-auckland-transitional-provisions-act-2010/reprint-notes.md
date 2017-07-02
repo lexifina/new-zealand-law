@@ -43,6 +43,6 @@ Local Government Act 2002 Amendment Act 2010 (2010 No 124): section 50
 
 Local Government (Tamaki Makaurau Reorganisation) Terminating Organisations Order 2010
 
-Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): sections 5(2), 27(4), 96(6)
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): sections 5(2), (7), 27(4), 96(6)
 
 Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13): section 43(2)

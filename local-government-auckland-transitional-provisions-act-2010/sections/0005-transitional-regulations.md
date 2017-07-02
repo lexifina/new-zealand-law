@@ -6,13 +6,7 @@
 
 - **(3)** Any regulations made under subsection (1) that are in force on 31 October 2013 expire at the close of that day.
 
-- **(4)** The Governor-General may, by Order in Council made on the recommendation of the Minister for the Environment, make regulations to—
-
-  - **(a)** prescribe matters in respect of the preparation of the first Auckland combined plan that may be in addition to or in place of the provisions of Part 4:
-
-  - **(b)** provide that, subject to any conditions specified in the regulations, during a specified period or in specified circumstances, specified provisions of Part 4, or of the Resource Management Act 1991, do not apply, or apply with modifications, to the preparation of the first Auckland combined plan:
-
-  - **(c)** make provision for a situation in respect of the preparation of the first Auckland combined plan for which no or insufficient provision is made by Part 4.
+- **(4)**
 
 - **(5)** The Minister for the Environment must not recommend the making of regulations under subsection (4) unless he or she is satisfied that the regulations—
 
@@ -35,7 +29,7 @@
 - Section 5(1): expired, on 1 November 2013, by section 5(2).
 - Section 5(2): amended, on 4 September 2013, by section 5(2) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 - Section 5(3): amended, on 4 September 2013, by section 5(3) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
-- Section 5(4): inserted, on 4 September 2013, by section 5(4) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 5(4): repealed, on the close of 1 July 2017, by section 5(7)﻿(a).
 - Section 5(5): inserted, on 4 September 2013, by section 5(4) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 - Section 5(6): inserted, on 4 September 2013, by section 5(4) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 - Section 5(7): inserted, on 4 September 2013, by section 5(4) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
