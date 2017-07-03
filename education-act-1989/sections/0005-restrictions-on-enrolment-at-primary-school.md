@@ -1,22 +1,25 @@
 # Section 5: Restrictions on enrolment at primary school
 
-- **(1)** No person under 5 shall be or continue to be enrolled at a primary school, or in a class below form 3 at a composite school.
+- **(1)** The following persons must not be enrolled or continue to be enrolled at a primary school or in a class below form 3 at a composite school:
 
-- **(2)** No person who turned 14 in any year shall be or continue to be enrolled at a primary school, or in a class below form 3 at a composite school, in the next year.
+  - **(a)** a child under 5, unless subsection (2) applies:
 
-- **(3)** No person who, in the opinion of the Secretary,—
+  - **(b)** a child who turned 14 in a previous year:
 
-  - **(a)** has completed the work of form 3; or
+  - **(c)** a child who, in the opinion of the Secretary,—
 
-  - **(b)** has completed work equivalent to the work of form 2,—
+    - **(i)** has completed the work of form 2; or
 
-  shall in any year be or continue to be enrolled at a primary school, or in a class below form 3 at a composite school.
+    - **(ii)** has completed the work equivalent to form 2.
 
-- **(4)** Notwithstanding subsection (1), at any time before 1 January 1993, this Act shall apply to children attending pre-school classes at any school specified in section 3(2) of the Education Amendment Act 1990 as if they are enrolled at the school; but on that day, all those classes shall be deemed to have been disestablished.
+- **(2)** A child under 5 may be enrolled or continue to be enrolled at a primary school or in a class below form 3 at a composite school if—
 
-- **(5)** Nothing in subsection (4) limits or affects section 308(4).
+  - **(a)** the school has adopted a cohort entry policy; and
+
+  - **(b)** the child is enrolled or continues to be enrolled according to that policy.
+
+- **(3)** A child under 5 who is enrolled under subsection (2) is entitled to free enrolment and free education in accordance with section 3.
 
 ## History
 
-- Section 5(4): inserted, on 23 July 1990, by section 3(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 5(5): inserted, on 23 July 1990, by section 3(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 5: replaced, on 3 July 2017, by section 9 of the Education (Update) Amendment Act 2017 (2017 No 20).

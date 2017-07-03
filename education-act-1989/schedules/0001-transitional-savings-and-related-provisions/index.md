@@ -29,6 +29,12 @@
 - [Clause 9: References to Careers New Zealand](0009-references-to-careers-new-zealand.md)
 - [Clause 10: Repeal of clauses 6 to 9 and this clause](0010-repeal-of-clauses-6-to-9-and-this-clause.md)
 
+### Part 5: Provision relating to cohort entry
+
+> Schedule 1 Part 5: inserted, on 3 July 2017, by section 156(3) of the Education (Update) Amendment Act 2017 (2017 No 20).
+
+- [Clause 11: Determining mid-term dates under cohort entry policy for 2018](0011-determining-mid-term-dates-under-cohort-entry-policy-for-2018.md)
+
 ## History
 
 - Schedule 1: replaced, on 19 May 2017, by section 156(1) of the Education (Update) Amendment Act 2017 (2017 No 20).

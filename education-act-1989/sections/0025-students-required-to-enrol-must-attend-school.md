@@ -1,6 +1,10 @@
 # Section 25: Students required to enrol must attend school
 
-- **(1)** Except as provided in this Act, every student of a registered school (other than a correspondence school) who is required by section 20 to be enrolled at a registered school shall attend the school whenever it is open.
+- **(1)** Except as provided in this Act, every student of a registered school who fits into either or both of the following categories is required to attend the school whenever it is open:
+
+  - **(a)** a student who is required by section 20 to be enrolled at a registered school:
+
+  - **(b)** a student who is aged 4 or 5 and is enrolled at a registered school.
 
 - **(2)** Every board and every sponsor of a partnership school kura hourua shall take all reasonable steps to ensure that students who are required by subsection (1) to attend the school whenever it is open do so.
 
@@ -9,6 +13,12 @@
   - **(a)** it has been open for instruction for 4 hours or more; and
 
   - **(b)** the student has been present for 4 hours or more when it was open for instruction.
+
+- **(3A)** Despite subsections (1) to (3), if a child is aged 4 or 5 and is enrolled at a registered school,—
+
+  - **(a)** the child’s parents, the principal, and the Secretary may agree a plan to help the transition of the child to school, depending on the particular needs of the child; and
+
+  - **(b)** the child is required to attend school in accordance with the plan.
 
 - **(4)** Nothing in subsections (1) to (3) applies to a participating student who is enrolled at a registered school for the purposes of the secondary component of his or her secondary-tertiary programme, but he or she must attend the school for any portion of the programme as notified by the provider group or lead provider under section 31J.
 
@@ -26,7 +36,9 @@
 
 ## History
 
+- Section 25(1): replaced, on 3 July 2017, by section 30(1) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 25(2): amended, on 13 June 2013, by section 9(1) of the Education Amendment Act 2013 (2013 No 34).
+- Section 25(3A): inserted, on 3 July 2017, by section 30(3) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 25(4): replaced, on 21 December 2010, by section 7 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 25(5): inserted, on 13 June 2013, by section 9(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 25(6): inserted, on 13 June 2013, by section 9(2) of the Education Amendment Act 2013 (2013 No 34).
