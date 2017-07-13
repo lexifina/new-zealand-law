@@ -94,7 +94,7 @@ A child welfare and protection agency or an independent person that holds inform
 
   - **(d)** the privacy safeguards relating to the use of the combined datasets.
 
-## 66E: Application of sections 66G to 66J
+## 66E: Application of sections 66F to 66J
 
 Sections 66F to 66J do not apply until a Code for information sharing approved by the Minister under section 66N(1) comes into force.
 
