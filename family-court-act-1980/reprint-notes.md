@@ -4,7 +4,7 @@
 
 ### 1: General
 
-This is a reprint of the Family Courts Act 1980 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Family Court Act 1980 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -18,6 +18,8 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Family Courts Amendment Act 2016
 
@@ -51,6 +53,6 @@ Child Support Act 1991 (1991 No 142): section 247
 
 Family Courts Amendment Act 1991 (1991 No 66): section 2(1)
 
-Children, Young Persons, and Their Families Act 1989 (1989 No 24): section 449
+Children, Young Persons, and Their Families Act 1989 (1989 No 24): section 449
 
 State Sector Act 1988 (1988 No 20): section 88(2)

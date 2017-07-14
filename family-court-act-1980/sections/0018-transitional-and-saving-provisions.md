@@ -2,6 +2,6 @@
 
 - **(1)** Subject to subsections (2) and (3), all matters and proceedings commenced under any enactment before the commencement of section 11 and required by virtue of that section to be heard and determined in a Family Court, shall be continued in a Family Court.
 
-- **(2)** All matters and proceedings commenced in the High Court under the Matrimonial Proceedings Act 1963 or the Guardianship Act 1968 before the commencement of section 11 and required by virtue of that section to be heard and determined in a Family Court, shall, notwithstanding that section, be continued in the High Court.
+- **(2)** All matters and proceedings commenced in the High Court under the Matrimonial Proceedings Act 1963 or the Guardianship Act 1968 before the commencement of section 11 and required by virtue of that section to be heard and determined in a Family Court, shall, notwithstanding that section, be continued in the High Court.
 
 - **(3)** Where the hearing of any matter or proceeding referred to in subsection (1) has commenced in a District Court before the commencement of this Act, the matter or proceeding shall be continued in a District Court as if this Act had not been passed.

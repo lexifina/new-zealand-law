@@ -38,5 +38,5 @@
 
 ## History
 
-- Section 11A: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11A: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).
 - Section 11A(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

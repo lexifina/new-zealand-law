@@ -14,7 +14,7 @@
 
   - **(c)** Child Support Act 1991:
 
-  - **(d)** Children, Young Persons, and Their Families Act 1989:
+  - **(d)** Oranga Tamariki Act 1989:
 
   - **(e)** Domestic Violence Act 1995:
 
@@ -32,7 +32,7 @@
 
   - **(c)** the District Court acting under section 15:
 
-  - **(d)** the District Court hearing a proceeding under section 151 of the Children, Young Persons, and Their Families Act 1989:
+  - **(d)** the District Court hearing a proceeding under section 151 of the Oranga Tamariki Act 1989:
 
   - **(e)** any other court hearing a proceeding that is—
 
@@ -48,4 +48,6 @@
 ## History
 
 - Section 12A: inserted, on 31 March 2014, by section 5 of the Family Courts Amendment Act 2013 (2013 No 78).
+- Section 12A(2)﻿(d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 12A(3): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 12A(3)﻿(d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

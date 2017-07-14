@@ -10,7 +10,7 @@
 
     - **(ii)** section 226 of the Child Support Act 1991:
 
-    - **(iii)** section 159 of the Children, Young Persons, and Their Families Act 1989:
+    - **(iii)** section 159 of the Oranga Tamariki Act 1989:
 
     - **(iv)** section 81(1)﻿(b) of the Domestic Violence Act 1995:
 
@@ -24,7 +24,7 @@
 
     - **(ii)** section 226A of the Child Support Act 1991:
 
-    - **(iii)** section 160 of the Children, Young Persons, and Their Families Act 1989:
+    - **(iii)** section 160 of the Oranga Tamariki Act 1989:
 
     - **(iv)** section 81(1)﻿(a) of the Domestic Violence Act 1995:
 
@@ -123,3 +123,5 @@
 ## History
 
 - Section 16D: inserted, on 31 March 2014, by section 7 of the Family Courts Amendment Act 2013 (2013 No 78).
+- Section 16D(1)﻿(a)﻿(iii): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 16D(1)﻿(b)﻿(iii): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

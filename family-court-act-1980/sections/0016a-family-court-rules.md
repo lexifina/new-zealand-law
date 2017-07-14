@@ -32,7 +32,7 @@
 
   - **(c)** the Child Support Act 1991:
 
-  - **(d)** the Children, Young Persons, and Their Families Act 1989:
+  - **(d)** the Oranga Tamariki Act 1989:
 
   - **(da)** the Civil Union Act 2004:
 
@@ -56,14 +56,15 @@
 
 ## History
 
-- Section 16A: inserted, on 13 September 2002, by section 5 of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 16A: inserted, on 13 September 2002, by section 5 of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 16A heading: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 16A(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 16A(2)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 16A(2)﻿(b): repealed, on 18 May 2009, by section 8 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 16A(2)﻿(b): repealed, on 18 May 2009, by section 8 of the Family Courts Amendment Act 2008 (2008 No 78).
 - Section 16A(2)﻿(g): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 16A(2)﻿(i): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
-- Section 16A(4)﻿(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 16A(4)﻿(da): inserted, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
-- Section 16A(4)﻿(i): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
-- Section 16A(4)﻿(l): amended, on 13 September 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 16A(4)﻿(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 16A(4)﻿(d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 16A(4)﻿(da): inserted, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
+- Section 16A(4)﻿(i): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 16A(4)﻿(l): amended, on 13 September 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).

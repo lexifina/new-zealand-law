@@ -38,7 +38,7 @@
 
       - **(C)** any parties or applicants in the proceedings where subsubparagraph (A) or (B) applies:
 
-      - **(D)** any school that a person who is the subject of proceedings under the Children, Young Persons, and Their Families Act 1989 is or was attending, or any other particulars likely to lead to the identification of that school:
+      - **(D)** any school that a person who is the subject of proceedings under the Oranga Tamariki Act 1989 is or was attending, or any other particulars likely to lead to the identification of that school:
 
   - **(b)** a publication of statistical information relating to the proceedings.
 
@@ -56,7 +56,8 @@
 
 ## History
 
-- Section 11B: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11B: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).
 - Section 11B(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 11B(3): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 11B(4)﻿(a)﻿(ii)﻿(D): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 11B(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

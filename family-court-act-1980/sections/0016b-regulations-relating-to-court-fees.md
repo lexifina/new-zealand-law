@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 16B: inserted, on 18 May 2009, by section 9 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 16B: inserted, on 18 May 2009, by section 9 of the Family Courts Amendment Act 2008 (2008 No 78).
 - Section 16B heading: amended, on 31 March 2014, by section 6(1) of the Family Courts Amendment Act 2013 (2013 No 78).
 - Section 16B(1)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 16B(1)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
