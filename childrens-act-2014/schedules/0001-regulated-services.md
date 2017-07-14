@@ -6,25 +6,25 @@ The following are regulated services for the purposes of Part 3:
 
 ### Welfare, support, and justice services
 
-- **(1)** services provided (including the performance or exercise of functions and powers) under the Children, Young Persons, and Their Families Act 1989 by the department responsible for the administration of that Act, or by any care and protection co-ordinator or youth justice co-ordinator:
+- **(1)** services provided (including the performance or exercise of functions and powers) under the Oranga Tamariki Act 1989 by the department responsible for the administration of that Act, or by any care and protection co-ordinator or youth justice co-ordinator:
 
-- **(2)** services provided at, or in relation to the operation of, any residence within the meaning of section 2(1) or 364 of the Children, Young Persons, and Their Families Act 1989 (excluding, for the avoidance of doubt, services provided by an individual with whom a child is placed under section 362 of that Act):
+- **(2)** services provided at, or in relation to the operation of, any residence within the meaning of section 2(1) or 364 of the Oranga Tamariki Act 1989 (excluding, for the avoidance of doubt, services provided by an individual with whom a child is placed under section 362 of that Act):
 
-- **(3)** services provided by any person, organisation, or body approved under section 396 or 403 of the Children, Young Persons, and Their Families Act 1989:
+- **(3)** services provided by any person, organisation, or body approved under section 396 or 403 of the Oranga Tamariki Act 1989:
 
-- **(4)** services provided (including the performance or exercise of functions and powers) under any order, direction, or recommendation of a court made under the Children, Young Persons, and Their Families Act 1989, the Care of Children Act 2004, or the Adoption Act 1955 by—
+- **(4)** services provided (including the performance or exercise of functions and powers) under any order, direction, or recommendation of a court made under the Oranga Tamariki Act 1989, the Care of Children Act 2004, or the Adoption Act 1955 by—
 
-  - **(i)** the department responsible for the administration of the Children, Young Persons, and Their Families Act 1989; or
+  - **(i)** the department responsible for the administration of the Oranga Tamariki Act 1989; or
 
   - **(ii)** any other person, organisation, or body:
 
-- **(5)** services provided by any person, body, or organisation pursuant to any decision, recommendation, or plan made by a family group conference under the Children, Young Persons, and Their Families Act 1989:
+- **(5)** services provided by any person, body, or organisation pursuant to any decision, recommendation, or plan made by a family group conference under the Oranga Tamariki Act 1989:
 
 - **(6)** services provided at prisons, secured facilities, and children's health camps:
 
 - **(7)** services provided as part of a condition of bail made under the Bail Act 2000:
 
-- **(8)** services and facilities of the kind referred to in sections 4(a) and 7(2)﻿(b)﻿(i) of the Children, Young Persons, and Their Families Act 1989:
+- **(8)** services and facilities of the kind referred to in sections 4(1)﻿(a) and 7(2)﻿(b)﻿(i) of the Oranga Tamariki Act 1989:
 
 - **(9)** social or support services, including (but not limited to) victim support services, drug and alcohol rehabilitation services, and childcare services:
 
@@ -36,7 +36,7 @@ The following are regulated services for the purposes of Part 3:
 
 - **(13)** moderating an electronic interactive communication service that is likely to be used wholly or mainly by children (but a person does not moderate a public electronic interactive communication service unless he or she has access to the content of the matter or contact with users of the service):
 
-- **(14)** services provided to escort, track, or transport children for the purposes of the Children, Young Persons, and Their Families Act 1989:
+- **(14)** services provided to escort, track, or transport children for the purposes of the Oranga Tamariki Act 1989:
 
 - **(15)** out-of-school care and recreational services:
 
@@ -95,6 +95,24 @@ The following are regulated services for the purposes of Part 3:
 - **(37)** services provided in public environments, including (but not limited to) surf and beach patrols, skate park guardians, and road safety co-ordinators.
 
 > Schedule 1 heading: inserted, on 1 September 2016, by regulation 6 of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
+
+> Schedule 1 item 1: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+> Schedule 1 item 2: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+> Schedule 1 item 3: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+> Schedule 1 item 4: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+> Schedule 1 item 4(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+> Schedule 1 item 5: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+> Schedule 1 item 8: amended, on 14 July 2017, by section 9 of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+
+> Schedule 1 item 8: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+> Schedule 1 item 14: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 > Schedule 1 item 34: inserted, on 1 September 2016, by regulation 6 of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
 

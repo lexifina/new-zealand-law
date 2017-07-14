@@ -4,15 +4,7 @@
 
   **board**, in relation to a publicly-owned health and disability organisation that is a DHB, means the members of the board of that organisation (who number not less than the required quorum) acting together as a board
 
-  **child** means a person who is—
-
-  - **(a)** a child as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989 (because the person is a boy or girl under the age of 14 years); or
-
-  - **(b)** a young person as defined in paragraphs (a) and (e) of the definition of young person in section 2(1) of the Children, Young Persons, and Their Families Act 1989 (because the person is,—
-
-    - **(i)** for the purposes of Parts 2 to 3A of that Act, a person of or over the age of 14 years but under the age of 18 years; and
-
-    - **(ii)** not a person who is or has been married or in a civil union)
+  **child** means a person who is under the age of 18 years
 
   **children's services** means services that are any of the following:
 
@@ -78,4 +70,4 @@
 
 ## History
 
-- Section 15(1) *child* paragraph (b): replaced, on 1 April 2017, by section 11 of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 15(1) *child*: replaced, on 14 July 2017, by section 7 of the Vulnerable Children Amendment Act 2017 (2017 No 32).

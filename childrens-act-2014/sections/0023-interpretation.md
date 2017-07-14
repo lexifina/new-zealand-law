@@ -16,7 +16,7 @@
 
   - **(b)** is the children's worker who has primary responsibility for, or authority over, the child or children present
 
-  **key agency**means any of the following:
+  **key agency** means any of the following:
 
   - **(a)** the Ministry of Social Development:
 
@@ -24,7 +24,9 @@
 
   - **(c)** the Ministry of Education:
 
-  - **(d)** the Ministry of Justice
+  - **(d)** the Ministry of Justice:
+
+  - **(e)** the department responsible for the administration of the Oranga Tamariki Act 1989
 
   **local authority** means a local authority, as defined in section 2(1) of the Local Government Official Information and Meetings Act 1987, to which Parts 1 to 6 of that Act apply
 
@@ -67,3 +69,7 @@
     - **(ii)** oral communication, whether in person or by telephone:
 
     - **(iii)** communication through any electronic medium, including by way of writing or visual images.
+
+## History
+
+- Section 23(1) *key agency* paragraph (e): inserted, on 14 July 2017, by section 8 of the Vulnerable Children Amendment Act 2017 (2017 No 32).

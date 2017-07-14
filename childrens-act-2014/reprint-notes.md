@@ -19,10 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Vulnerable Children Amendment Act 2017
+
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
+
 Statutes Amendment Act 2016 (2016 No 104):
 Part 28
-
-Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98): section 11
 
 Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164): regulation 6
 

@@ -10,7 +10,7 @@
 
   **children’s agencies** mean those departments of State or instruments of the Crown that are, with the authority of the Prime Minister, for the time being responsible (alone, or with 1 or more other departments or instruments) for the administration of all or any provisions of 1 or more of the following Acts:
 
-  - **(a)** Children, Young Persons, and Their Families Act 1989:
+  - **(a)** Oranga Tamariki Act 1989:
 
   - **(b)** Education Act 1989:
 
@@ -35,3 +35,7 @@
   **vulnerable children’s plan** means the plan prepared, approved, published, and from time to time amended or replaced, under this Part.
 
 - **(2)** The Governor-General may, by Order in Council, prescribe any other Act or Acts for the purposes of paragraph (f) of the definition of children's agencies in subsection (1).
+
+## History
+
+- Section 5 *children’s agencies* paragraph (a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

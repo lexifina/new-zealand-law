@@ -94,6 +94,10 @@
 
 - **(4)** A conspiracy to commit any offence referred to in clause 1 or 2 is a specified offence.
 
+- **(4A)** An accessory after the fact to any offence referred to in clause 1 or 2 is a specified offence.
+
+> Schedule 2 clause 4A: inserted, on 14 July 2017, by section 10 of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+
 - **(5)** An offence against any of the following sections of the Films, Videos, and Publications Classification Act 1993 is a specified offence for the purpose of Part 3:
 
   - **(a)** section 124 (offences relating to objectionable publications, involving knowledge):

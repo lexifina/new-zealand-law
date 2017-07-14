@@ -1,6 +1,6 @@
 # Section 8: Preparation of vulnerable children’s plan
 
-- **(1)** The chief executives of the children’s agencies must after priorities are set or changed under section 7 work together to do both of the following no later than a date specified (under this subsection and, if applicable, section 12(1)﻿(b)) by the responsible Minister:
+- **(1)** The chief executives of the children’s agencies must after priorities are set or changed under section 7 work together, under the co-ordination of the chief executive of the department responsible for the administration of the Oranga Tamariki Act 1989, to do both of the following no later than a date specified (under this subsection and, if applicable, section 12(1)﻿(b)) by the responsible Minister:
 
   - **(a)** develop a draft vulnerable children’s plan; and
 
@@ -19,3 +19,7 @@
   - **(a)** in the *Gazette*; or
 
   - **(b)** by 1 or more other means of publication (for example, on Internet sites maintained by or on behalf of children's agencies) each of which has been approved by the responsible Minister and notified in the *Gazette*.
+
+## History
+
+- Section 8(1): amended, on 14 July 2017, by section 4 of the Vulnerable Children Amendment Act 2017 (2017 No 32).
