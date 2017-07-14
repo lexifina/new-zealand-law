@@ -26,7 +26,7 @@
 
 - **(4)** The chief executive must—
 
-  - **(a)** consult the chief executive of the department responsible for administering the Children, Young Persons, and Their Families Act 1989 before deciding whether to approve a child’s placement; and
+  - **(a)** consult the chief executive of the department responsible for administering the Oranga Tamariki Act 1989 before deciding whether to approve a child’s placement; and
 
   - **(b)** seek the advice of a child development specialist before deciding whether to approve or end a child’s placement, unless it is clear from the circumstances that it is not necessary to seek that advice.
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 81A: inserted, on 19 September 2011, by section 5 of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).
+- Section 81A(4)﻿(a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

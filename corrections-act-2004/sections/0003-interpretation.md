@@ -14,7 +14,7 @@
 
   - **(e)** any person acting as a court or tribunal having the power to hold a judicial proceeding:
 
-  - **(f)** any family group conference within the meaning of section 2(1) of the Children, Young Persons, and Their Families Act 1989:
+  - **(f)** any family group conference within the meaning of section 2(1) of the Oranga Tamariki Act 1989:
 
   - **(g)**
 
@@ -122,7 +122,7 @@
 
     - **(ii)** to or from any place at which their attendance is or has been required for judicial purposes; or
 
-    - **(iii)** to or from a residence (within the meaning of the Children, Young Persons, and Their Families Act 1989); or
+    - **(iii)** to or from a residence (within the meaning of the Oranga Tamariki Act 1989); or
 
     - **(iv)** in connection with any temporary removal from custody under section 62; or
 
@@ -423,6 +423,7 @@
 ## History
 
 - Section 3(1): amended, on 15 December 2005, by section 3 of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 3(1) *attendance for judicial purposes* paragraph (f): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) *attendance for judicial purposes* paragraph (g): repealed, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) *authorised property*: replaced, on 4 June 2013, by section 4(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *authorised property*: amended, on 17 December 2016, by section 28(1) of the Statutes Amendment Act 2016 (2016 No 104).
@@ -430,6 +431,7 @@
 - Section 3(1) *contractor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *electronic communication device*: inserted, on 3 April 2009, by section 4(1) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 3(1) *escort duty* paragraph (a)﻿(iii): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) *family* paragraph (b): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(1) *health centre manager*: inserted, on 4 June 2013, by section 4(5) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *Independent Police Conduct Authority*: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
