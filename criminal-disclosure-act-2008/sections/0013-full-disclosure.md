@@ -46,10 +46,11 @@
 
   - **(b)** requesting a hearing in accordance with section 21(6) of the Summary Proceedings Act 1957 (unless the request is accompanied by an admission of liability); or
 
-  - **(c)** denying the charge during any appearance before the Youth Court under Part 4 of the Children, Young Persons, and Their Families Act 1989.
+  - **(c)** denying the charge during any appearance before the Youth Court under Part 4 of the Oranga Tamariki Act 1989.
 
 ## History
 
 - Section 13(1): replaced, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 13(7)﻿(a): repealed, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 13(7)﻿(b): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 13(7)﻿(c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

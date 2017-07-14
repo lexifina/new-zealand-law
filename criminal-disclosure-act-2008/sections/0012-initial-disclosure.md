@@ -12,7 +12,7 @@
 
   - **(d)** a list of the defendant's previous convictions that are known to the prosecutor; and
 
-  - **(e)** a list of any previous offences proved to have been committed by the defendant and of a kind to which section 284(1)﻿(g) of the Children, Young Persons, and Their Families Act 1989 applies, that are known to the prosecutor.
+  - **(e)** a list of any previous offences proved to have been committed by the defendant and of a kind to which section 284(1)﻿(g) of the Oranga Tamariki Act 1989 applies, that are known to the prosecutor.
 
 - **(2)** At any time after criminal proceedings are commenced or, in the case of a child or young person who appears in the Youth Court in relation to the commission or possible commission of an offence, at any time after that person's first appearance in the Youth Court, the prosecutor must, if requested by the defendant in writing, as soon as is reasonably practicable disclose the following information to the defendant:
 
@@ -56,6 +56,7 @@
 
 - Section 12(1)﻿(aa): inserted, on 1 July 2013, by section 4 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 12(1)﻿(b): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 12(1)﻿(e): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 12(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 12(3): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 12(4)﻿(a): amended, on 1 July 2013, by section 8 of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
