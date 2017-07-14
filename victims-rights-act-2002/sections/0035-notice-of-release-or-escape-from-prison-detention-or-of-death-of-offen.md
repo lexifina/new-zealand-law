@@ -38,10 +38,11 @@
 
   - **(c)** does not include—
 
-    - **(i)** detention of a child or young person in Police custody, or in the custody of the chief executive, an Iwi Social Service, or a Cultural Social Service, and pending hearing, under section 238(1)﻿(d) or (e) of the Children, Young Persons, and Their Families Act 1989; and
+    - **(i)** detention of a child or young person in Police custody, or in the custody of the chief executive, an Iwi Social Service, or a Cultural Social Service, and pending hearing, under section 238(1)﻿(d) or (e) of the Oranga Tamariki Act 1989; and
 
     - **(ii)** detention of a kind referred to in section 37(1)﻿(a) or (b) of this Act.
 
 ## History
 
 - Section 35: replaced, on 6 December 2014, by section 19 of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 35(2)﻿(c)﻿(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

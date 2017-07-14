@@ -76,7 +76,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(ba)** a person whom the victim nominates by notice in writing as his or her support person (not being a person accused of the offence, or the offender):
 
-- **(c)** a Social Worker (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989) if—
+- **(c)** a Social Worker (as defined in section 2(1) of the Oranga Tamariki Act 1989) if—
 
   - **(i)** the victim is a child or young person who is in the custody or under the guardianship or in the care of the chief executive or another person under that Act; or
 
@@ -135,6 +135,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *specified offence*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *support person* paragraph (a): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 *support person* paragraph (ba): inserted, on 6 December 2014, by section 4(3) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 *support person* paragraph (c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4 *support person* paragraph (c)﻿(ii): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
 - Section 4 *support person* paragraph (c)﻿(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 *victim* paragraph (b)﻿(iii): inserted, on 6 December 2014, by section 4(4) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
