@@ -4,7 +4,7 @@
 
   - **(a)** in the custody of the Police; or
 
-  - **(b)** in the custody of the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989; or
+  - **(b)** in the custody of the chief executive of the department for the time being responsible for the administration of the Oranga Tamariki Act 1989; or
 
   - **(c)** in custody in any prison; or
 
@@ -33,6 +33,7 @@
 ## History
 
 - Section 46: substituted, on 15 April 2004, by section 24(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 46(1)﻿(b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 46(1)﻿(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 46(1)﻿(d): amended, on 1 September 2004, by section 50(4) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 46(1)﻿(e): added, on 1 September 2004, by section 50(4) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

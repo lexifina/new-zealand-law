@@ -8,9 +8,9 @@
 
   - **(b)** any of the following applies:
 
-    - **(i)** the Youth Court made an order under 1 or more of paragraphs (a) to (n) of section 283 of the Children, Young Persons, and Their Families Act 1989; or
+    - **(i)** the Youth Court made an order under 1 or more of paragraphs (a) to (n) of section 283 of the Oranga Tamariki Act 1989; or
 
-    - **(ii)** the Youth Court made an order under section 283(o) of the Children, Young Persons, and Their Families Act 1989 but no court imposed a sentence of imprisonment for the offence; or
+    - **(ii)** the Youth Court made an order under section 283(o) of the Oranga Tamariki Act 1989 but no court imposed a sentence of imprisonment for the offence; or
 
     - **(iii)** the District Court (rather than the Youth Court) convicted the person of the offence but did not impose a sentence of imprisonment.
 
@@ -18,7 +18,7 @@
 
   - **(a)** the person was a young person on the date of the offence; and
 
-  - **(b)** the Youth Court made an order under section 282 of the Children, Young Persons, and Their Families Act 1989 discharging the charge relating to the offence after finding that the offence was proved.
+  - **(b)** the Youth Court made an order under section 282 of the Oranga Tamariki Act 1989 discharging the charge relating to the offence after finding that the offence was proved.
 
 - **(4)** The retention periods and effect of certain subsequent offences are as follows:
 
@@ -62,9 +62,12 @@
 ## History
 
 - Section 26A: inserted, on 6 September 2010, by section 9 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26A(2)﻿(b)﻿(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 26A(2)﻿(b)﻿(i): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 26A(2)﻿(b)﻿(ii): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 26A(2)﻿(b)﻿(ii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 26A(2)﻿(b)﻿(iii): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 26A(3)﻿(b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 26A(3)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 26A(3)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 26A(4): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

@@ -14,7 +14,7 @@
 
   - **(b)** any lawyer representing a person referred to in paragraph (a):
 
-  - **(c)** a lay advocate of the person to whom the databank compulsion notice relates, if any has been appointed under section 326 of the Children, Young Persons, and Their Families Act 1989:
+  - **(c)** a lay advocate of the person to whom the databank compulsion notice relates, if any has been appointed under section 326 of the Oranga Tamariki Act 1989:
 
   - **(d)** with the leave of the Judge, any other person.
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 41C: inserted, on 15 April 2004, by section 23 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 41C(2)﻿(c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

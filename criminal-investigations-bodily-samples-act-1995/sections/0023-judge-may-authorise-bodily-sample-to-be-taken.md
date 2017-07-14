@@ -16,7 +16,7 @@
 
     - **(iii)** an offence (other than murder or manslaughter)—
 
-      - **(A)** that is alleged to have been committed when the respondent was aged 12 or 13 years, and was for the purposes of section 272(1)﻿(c) of the Children, Young Persons, and Their Families Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
+      - **(A)** that is alleged to have been committed when the respondent was aged 12 or 13 years, and was for the purposes of section 272(1)﻿(c) of the Oranga Tamariki Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
 
       - **(B)** for which the maximum penalty available is or includes imprisonment for at least 10 years but less than 14 years); and
 
@@ -76,6 +76,7 @@
 - Section 23(1): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 23(1)﻿(a): amended, on 5 December 2011, by section 41 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 23(1)﻿(b): substituted, on 1 October 2010, by section 55(4) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 23(1)﻿(b)﻿(iii)﻿(A): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 23(1)﻿(c): amended, on 15 April 2004, by section 16(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 23(1)﻿(c)﻿(ii): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 23(1)﻿(d): substituted, on 15 April 2004, by section 16(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

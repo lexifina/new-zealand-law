@@ -14,6 +14,10 @@
 
   - **(a)** pursuant to subsection (1), a Judge is required to appoint a lawyer to represent a respondent in any proceedings; and
 
-  - **(b)** a lawyer has been appointed, pursuant to section 323 of the Children, Young Persons, and Their Families Act 1989, to represent the respondent in any proceedings,—
+  - **(b)** a lawyer has been appointed, pursuant to section 323 of the Oranga Tamariki Act 1989, to represent the respondent in any proceedings,—
 
   the Judge shall, where possible, appoint that lawyer under this section to represent the respondent.
+
+## History
+
+- Section 21(3)﻿(b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

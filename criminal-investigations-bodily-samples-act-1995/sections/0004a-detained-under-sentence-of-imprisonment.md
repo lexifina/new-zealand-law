@@ -4,7 +4,7 @@
 
   - **(a)** in a prison; or
 
-  - **(b)** in a residence administered by the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989; or
+  - **(b)** in a residence administered by the department for the time being responsible for the administration of the Oranga Tamariki Act 1989; or
 
   - **(c)** in, or on leave from, a hospital—
 
@@ -43,6 +43,7 @@
 - Section 4A: inserted, on 15 April 2004, by section 8 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 4A(1): amended, on 5 December 2013, by section 4(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).
 - Section 4A(1)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 4A(1)﻿(b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4A(1)﻿(c): substituted, on 1 September 2004, by section 50(3) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 4A(1)﻿(d): added, on 1 September 2004, by section 50(3) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 4A(2)﻿(a): amended, on 5 December 2013, by section 4(2)﻿(a) of the Criminal Investigations (Bodily Samples) Amendment Act 2013 (2013 No 112).

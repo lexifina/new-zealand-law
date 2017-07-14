@@ -16,7 +16,7 @@
 
     - **(iii)** an offence (other than murder or manslaughter)—
 
-      - **(A)** that is alleged to have been committed when the suspect was aged 12 or 13 years, and was for the purposes of section 272(1)﻿(c) of the Children, Young Persons, and Their Families Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
+      - **(A)** that is alleged to have been committed when the suspect was aged 12 or 13 years, and was for the purposes of section 272(1)﻿(c) of the Oranga Tamariki Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
 
       - **(B)** for which the maximum penalty available is or includes imprisonment for at least 10 years but less than 14 years); and
 
@@ -42,7 +42,7 @@
 
     - **(ii)** a parent or other person having the care of the respondent; and
 
-    - **(iii)** where a lay advocate is for the time being appointed in respect of the respondent under section 326 of the Children, Young Persons, and Their Families Act 1989, that lay advocate; and
+    - **(iii)** where a lay advocate is for the time being appointed in respect of the respondent under section 326 of the Oranga Tamariki Act 1989, that lay advocate; and
 
   - **(b)** the following persons are entitled to appear and to adduce evidence at the hearing of the application:
 
@@ -69,10 +69,12 @@
 - Section 18(1): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(1)﻿(a): amended, on 5 December 2011, by section 40(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 18(1)﻿(b): substituted, on 1 October 2010, by section 55(3) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 18(1)﻿(b)﻿(iii)﻿(A): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18(1)﻿(c): amended, on 15 April 2004, by section 15(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(1)﻿(c)﻿(ii): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(2): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
 - Section 18(2)﻿(a): amended, on 5 December 2011, by section 40(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 18(2)﻿(b): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 18(2)﻿(c): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 18(3)﻿(a)﻿(iii): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18(3)﻿(b)﻿(vii): amended, on 5 December 2011, by section 40(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
