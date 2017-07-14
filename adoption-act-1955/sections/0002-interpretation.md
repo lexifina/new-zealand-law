@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 **court** means the Family Court or the District Court in its civil jurisdiction; and includes the High Court acting in its jurisdiction on appeal under this Act
 
-**department** means the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989
+**department** means the department for the time being responsible for the administration of the Oranga Tamariki Act 1989
 
 **interim order** means an interim order made under this Act
 
@@ -59,6 +59,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *court*: replaced, on 1 October 1981, by section 17(1) of the Family Courts Act 1980 (1980 No 161).
 - Section 2 *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2 *department*: inserted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 *department*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2 *Director-General*: repealed, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *father*: repealed, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
 - Section 2 *Maori*: amended, on 23 March 1995, by section 2(1) of the Adoption Amendment Act 1995 (1995 No 4).
