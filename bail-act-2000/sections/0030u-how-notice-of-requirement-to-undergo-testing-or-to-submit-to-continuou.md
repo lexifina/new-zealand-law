@@ -6,7 +6,7 @@
 
   - **(b)** by giving the notice personally and orally to the defendant, then, unless the notice requires the defendant only to undergo breath screening, as soon as practicable recording it in writing and giving a copy to the defendant:
 
-  - **(c)** if the notice is given under section 30T(1)﻿(a), by giving the notice by telephone or other means of electronic communication (as defined in section 5 of the Electronic Transactions Act 2002) to the defendant, then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the defendant.
+  - **(c)** if the notice is given under section 30T(1)﻿(a), by giving the notice by telephone or other means of electronic communication (as defined in section 209 of the Contract and Commercial Law Act 2017) to the defendant, then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the defendant.
 
 - **(2)** An automated system must, in response to a defendant contacting it as required by a notice given under section 30T(1)﻿(c) and subsection (1), give the defendant a spoken or written response notice specifying whether the defendant is required to undergo testing.
 

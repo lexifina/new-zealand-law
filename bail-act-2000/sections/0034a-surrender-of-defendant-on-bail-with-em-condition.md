@@ -8,8 +8,9 @@
 
 - **(2)** The Police must bring a defendant on bail with an EM condition who surrenders himself or herself to Police custody before a judicial officer at the earliest opportunity.
 
-- **(3)** If a defendant on bail with an EM condition who is under the age of 17 years surrenders himself or herself to Police custody, sections 234(c), 235, and 236 of the Children, Young Persons, and Their Families Act 1989 apply with any necessary modifications.
+- **(3)** If a defendant on bail with an EM condition who is under the age of 17 years surrenders himself or herself to Police custody, sections 234(c), 235, and 236 of the Oranga Tamariki Act 1989 apply with any necessary modifications.
 
 ## History
 
 - Section 34A: inserted, on 4 September 2013, by section 24 of the Bail Amendment Act 2013 (2013 No 66).
+- Section 34A(3): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
