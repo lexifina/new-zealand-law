@@ -24,9 +24,9 @@
 
   - **(a)** proceedings under the Marriage Act 1955, the Adoption Act 1955, the Domestic Actions Act 1975, the Property (Relationships) Act 1976, the Family Proceedings Act 1980, the Domestic Violence Act 1995, the Care of Children Act 2004, or subparts 5, 7, 8, and 9 of Part 1 of the Weathertight Homes Resolution Services Act 2006; and
 
-  - **(b)** proceedings under the Children, Young Persons, and Their Families Act 1989, other than proceedings in respect of an offence; and
+  - **(b)** proceedings under the Oranga Tamariki Act 1989, other than proceedings in respect of an offence; and
 
-  - **(c)** despite paragraph (b), proceedings under Part 2 of the Children, Young Persons, and Their Families Act 1989 on the ground specified in section 14(1)﻿(e) of that Act
+  - **(c)** despite paragraph (b), proceedings under Part 2 of the Oranga Tamariki Act 1989 on the ground specified in section 14(1)﻿(e) of that Act
 
   **Commissioner** means the Legal Services Commissioner appointed under section 70
 
@@ -164,7 +164,7 @@
 
     - **(ii)** a person who has applied for an order described in subparagraph (i) to appeal, or respond to an appeal, against the determination of the person's application; or
 
-  - **(g)** in respect of a proceeding under Part 2 or 3A of the Children, Young Persons, and Their Families Act 1989; or
+  - **(g)** in respect of a proceeding under Part 2 or 3A of the Oranga Tamariki Act 1989; or
 
   - **(h)** in respect of a proceeding that is specified in section 7(1)﻿(j) to (n) and that involves, or is connected with, the recognition of a person as a refugee or protected person
 
@@ -204,9 +204,12 @@
 
 ## History
 
+- Section 4(1) *civil proceedings* paragraph (b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 4(1) *civil proceedings* paragraph (c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) *criminal proceedings* paragraph (b): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 4(1) *criminal proceedings* paragraph (c): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 4(1) *prescribed repayment amount*: amended, on 2 September 2013, by section 4(1) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) *specified application*: inserted, on 2 September 2013, by section 4(2) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) *specified application* paragraph (ca): inserted, on 12 December 2014, by section 142(2) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+- Section 4(1) *specified application* paragraph (g): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) *user charge*: inserted, on 2 September 2013, by section 4(2) of the Legal Services Amendment Act 2013 (2013 No 43).

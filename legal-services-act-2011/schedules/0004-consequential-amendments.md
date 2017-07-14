@@ -34,8 +34,6 @@ Definition of *community law centre* in section 6: repeal and substitute:
 
 **community law centre** means a community law centre within the meaning of section 93 of the Legal Services Act 2011 that is providing community legal services under a contract entered into by the Secretary for Justice pursuant to section 94 of that Act
 
-.
-
 Section 9(1)﻿(e): omit Legal Services Agency and substitute Ministry of Justice.
 
 Section 31(4): omit Legal Services Agency and substitute Secretary for Justice.
@@ -53,8 +51,6 @@ Section 307(4)﻿(a), (b), and (c): repeal and substitute:
 - **(b)** acts as an employee of the Ministry of Justice; or
 
 - **(c)** provides to the public legal services within the meaning of the Legal Services Act 2011; or
-
-.
 
 ### Ombudsmen Act 1975 (1975 No 9)
 
