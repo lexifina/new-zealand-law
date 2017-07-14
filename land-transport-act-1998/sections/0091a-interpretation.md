@@ -2,7 +2,7 @@
 
 In this section and in sections 91C to 91H, unless the context otherwise requires,—
 
-**defendant** means the person who is required to pay a traffic fine, and includes a young person within the meaning of the Children, Young Persons, and Their Families Act 1989
+**defendant** means the person who is required to pay a traffic fine, and includes a young person within the meaning of the Oranga Tamariki Act 1989
 
 **resolved**, in relation to a defendant's obligation to pay a traffic fine, has the same meaning as in section 79 of the Summary Proceedings Act 1957
 
@@ -27,4 +27,5 @@ In this section and in sections 91C to 91H, unless the context otherwise require
 ## History
 
 - Section 91A: inserted, on 1 November 2013, by section 7 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 91A *defendant*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 91A *traffic offence* paragraph (a): amended, on 26 March 2015, by section 6 of the Land Transport Amendment Act 2015 (2015 No 17).
