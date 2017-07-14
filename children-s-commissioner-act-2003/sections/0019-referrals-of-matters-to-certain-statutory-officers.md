@@ -10,7 +10,7 @@
 
   - **(a)** the Chief Commissioner under the Human Rights Act 1993:
 
-  - **(b)** the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989:
+  - **(b)** the chief executive of the department for the time being responsible for the administration of the Oranga Tamariki Act 1989:
 
   - **(c)** the Commissioner of Police:
 
@@ -24,4 +24,5 @@
 
 ## History
 
-- Section 19(4)(f): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 19(4)﻿(b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 19(4)﻿(f): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

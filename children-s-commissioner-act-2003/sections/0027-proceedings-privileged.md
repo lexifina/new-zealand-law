@@ -14,7 +14,7 @@
 
   - **(c)** the offence of attempting to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961.
 
-- **(5)** Nothing in subsection (3) applies to any report made by the Commissioner to a court under section 12(1)(g).
+- **(5)** Nothing in subsection (3) applies to any report made by the Commissioner to a court under section 12(1)﻿(g).
 
 - **(5A)** Sections 122 to 126 of the Crown Entities Act 2004 apply as if the conduct for which a person may be indemnified or insured under those sections were conduct that is covered by the protection from liability in this section.
 

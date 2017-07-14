@@ -10,7 +10,7 @@
 
   - **(c)** information privacy principle 6 of the Privacy Act 1993.
 
-- **(3)** The power conferred by subsection (2)(a) does not extend to—
+- **(3)** The power conferred by subsection (2)﻿(a) does not extend to—
 
   - **(a)** any matter that might prejudice—
 
@@ -24,4 +24,4 @@
 
   - **(c)** any information, answer, document, paper, or thing obtained by the Commissioner by reason only of compliance with a requirement made under section 20(1).
 
-- **(4)** The power conferred by subsection (2)(c) is subject to sections 27 to 29 of the Privacy Act 1993.
+- **(4)** The power conferred by subsection (2)﻿(c) is subject to sections 27 to 29 of the Privacy Act 1993.

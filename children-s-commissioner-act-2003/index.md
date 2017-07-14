@@ -28,7 +28,7 @@
 
 - [Section 11: Matters to which Commissioner must have regard in exercising functions or powers](sections/0011-matters-to-which-commissioner-must-have-regard-in-exercising-functions.md)
 - [Section 12: General functions of Commissioner](sections/0012-general-functions-of-commissioner.md)
-- [Section 13: Functions in relation to Children, Young Persons, and Their Families Act 1989](sections/0013-functions-in-relation-to-children-young-persons-and-their-families-act.md)
+- [Section 13: Functions in relation to Oranga Tamariki Act 1989](sections/0013-functions-in-relation-to-oranga-tamariki-act-1989.md)
 - [Section 14: Commissioner to develop means of consulting with children](sections/0014-commissioner-to-develop-means-of-consulting-with-children.md)
 - [Section 15: Capacity and powers](sections/0015-capacity-and-powers.md) *(repealed)*
 - [Section 16: Duties](sections/0016-duties.md) *(repealed)*
@@ -59,7 +59,7 @@
 ### Part 3: Transitional and miscellaneous provisions
 
 - [Section 31: Continuation of office, appointment of Commissioner, and employment of employees](sections/0031-continuation-of-office-appointment-of-commissioner-and-employment-of-e.md)
-- [Section 32: Application of Act to matters commenced under Children, Young Persons, and Their Families Act 1989](sections/0032-application-of-act-to-matters-commenced-under-children-young-persons-a.md)
+- [Section 32: Application of Act to matters commenced under Oranga Tamariki Act 1989](sections/0032-application-of-act-to-matters-commenced-under-oranga-tamariki-act-1989.md)
 - [Section 33: Review of Commissioner's operations and performance](sections/0033-review-of-commissioner-s-operations-and-performance.md) *(repealed)*
 - [Section 34: Power to request information in connection with review](sections/0034-power-to-request-information-in-connection-with-review.md) *(repealed)*
 - [Section 35: Good reasons for refusing to supply requested information](sections/0035-good-reasons-for-refusing-to-supply-requested-information.md) *(repealed)*

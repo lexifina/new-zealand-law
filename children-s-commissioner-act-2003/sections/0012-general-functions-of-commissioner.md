@@ -2,7 +2,7 @@
 
 - **(1)** The general functions of the Commissioner are—
 
-  - **(a)** to investigate any decision or recommendation made, or any act done or omitted (other than a decision, recommendation, or act to which section 13(1)(a) applies), in respect of any child in that child's personal capacity:
+  - **(a)** to investigate any decision or recommendation made, or any act done or omitted (other than a decision, recommendation, or act to which section 13(1)﻿(a) applies), in respect of any child in that child's personal capacity:
 
   - **(b)** to promote the establishment of accessible and effective complaints mechanisms for children and to monitor the nature and level of complaints:
 

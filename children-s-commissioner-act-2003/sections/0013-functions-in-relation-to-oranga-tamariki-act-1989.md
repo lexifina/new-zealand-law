@@ -1,6 +1,6 @@
-# Section 13: Functions in relation to Children, Young Persons, and Their Families Act 1989
+# Section 13: Functions in relation to Oranga Tamariki Act 1989
 
-- **(1)** The Commissioner has the following functions in relation to the Children, Young Persons, and Their Families Act 1989:
+- **(1)** The Commissioner has the following functions in relation to the Oranga Tamariki Act 1989:
 
   - **(a)** to investigate any decision or recommendation made, or any act done or omitted, under that Act in respect of any child or young person in that child's or young person's personal capacity:
 
@@ -16,4 +16,10 @@
 
   - **(e)** to keep under review, and make recommendations on, the working of that Act.
 
-- **(2)** In this section, **child** has the same meaning as in section 2(1) of the Children, Young Persons, and Their Families Act 1989.
+- **(2)** In this section, **child** has the same meaning as in section 2(1) of the Oranga Tamariki Act 1989.
+
+## History
+
+- Section 13 heading: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 13(1): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 13(2): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

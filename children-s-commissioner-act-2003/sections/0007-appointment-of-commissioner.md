@@ -4,7 +4,7 @@
 
 - **(2)**
 
-- **(3)** Before recommending the appointment of a Commissioner under section 28(1)(b) of the Crown Entities Act 2004, the Minister must—
+- **(3)** Before recommending the appointment of a Commissioner under section 28(1)﻿(b) of the Crown Entities Act 2004, the Minister must—
 
   - **(a)** notify the vacancy or prospective vacancy in a manner sufficient to enable suitably qualified individuals to apply for appointment; and
 
