@@ -8,7 +8,7 @@ In this Act, unless the context otherwise requires,—
 
 **Convention** means the Convention on Protection of Children and Co-operation in Respect of Intercountry Adoption signed at The Hague on 29 May 1993, a copy of the English text of which is set out in the Schedule
 
-**department** means the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989
+**department** means the department for the time being responsible for the administration of the Oranga Tamariki Act 1989
 
 **New Zealand accredited body** means an organisation approved as an accredited body under Part 2 and the Convention
 
@@ -20,4 +20,5 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *chief executive*: inserted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *department*: inserted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 *department*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2 *Director-General*: repealed, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).

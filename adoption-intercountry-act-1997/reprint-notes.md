@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
+
 District Court Act 2016 (2016 No 49): section 261
 
 Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113): section 12
