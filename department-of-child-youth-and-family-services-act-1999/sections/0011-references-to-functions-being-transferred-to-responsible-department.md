@@ -4,7 +4,7 @@
 
 - **(2)** Every reference to the Director-General of Social Welfare (or the chief executive of the Department of Social Welfare), when used in relation to 1 or more of the designated units, is a reference to the chief executive of the responsible department.
 
-- **(3)** Every reference to the Director-General of Social Welfare (or the chief executive of the Department of Social Welfare), when used in relation to his or her functions, duties, or powers under the Children, Young Persons, and Their Families Act 1989, is a reference to the chief executive of the responsible department.
+- **(3)** Every reference to the Director-General of Social Welfare (or the chief executive of the Department of Social Welfare), when used in relation to his or her functions, duties, or powers under the Oranga Tamariki Act 1989, is a reference to the chief executive of the responsible department.
 
 - **(4)** Every reference to any designated unit, where the unit is referred to in its own right and the reference does not apply to other units of the Department of Social Welfare, is a reference to the responsible department.
 
@@ -16,7 +16,7 @@
 
   - **(c)** the Adult Adoption Information Act 1985:
 
-  - **(d)** the Children, Young Persons, and Their Families Act 1989:
+  - **(d)** the Oranga Tamariki Act 1989:
 
   - **(e)** the Adoption (Intercountry) Act 1997.
 
@@ -24,4 +24,6 @@
 
 ## History
 
-- Section 11(5)(b): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 11(3): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 11(5)﻿(b): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 11(5)﻿(d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

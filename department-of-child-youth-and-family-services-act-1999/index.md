@@ -5,7 +5,7 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
-- [Section 2: Maori name of Department of Child, Youth and Family Services](sections/0002-maori-name-of-department-of-child-youth-and-family-services.md)
+- [Section 2: Maori name of Department of Child, Youth and Family Services](sections/0002-maori-name-of-department-of-child-youth-and-family-services.md) *(repealed)*
 
 ### Part 1: Preliminary provisions and transfer of employees
 

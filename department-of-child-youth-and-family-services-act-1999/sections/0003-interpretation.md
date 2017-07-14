@@ -2,13 +2,13 @@
 
 In this Act, unless the context otherwise requires,—
 
-**chief executive** means, subject to any enactment, the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989
+**chief executive** means, subject to any enactment, the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Oranga Tamariki Act 1989
 
 **contract** includes a licence
 
 **designated party** means any of the following:
 
-- **(a)** a Minister of the Crown, in his or her capacity as the Minister responsible for the administration of the Children, Young Persons, and Their Families Act 1989:
+- **(a)** a Minister of the Crown, in his or her capacity as the Minister responsible for the administration of the Oranga Tamariki Act 1989:
 
 - **(b)** the Director-General of Social Welfare, in his or her capacity as a person with functions under, or connected with the administration of,—
 
@@ -22,7 +22,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(v)** the Protection of Personal and Property Rights Act 1988; or
 
-  - **(vi)** the Children, Young Persons, and Their Families Act 1989; or
+  - **(vi)** the Oranga Tamariki Act 1989; or
 
   - **(vii)** the Adoption (Intercountry) Act 1997:
 
@@ -36,7 +36,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** the Protection of Personal and Property Rights Act 1988; or
 
-  - **(v)** the Children, Young Persons, and Their Families Act 1989
+  - **(v)** the Oranga Tamariki Act 1989
 
 **designated successor** means,—
 
@@ -56,9 +56,9 @@ In this Act, unless the context otherwise requires,—
 
 **premises** includes land
 
-**responsible department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989
+**responsible department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Oranga Tamariki Act 1989
 
-**responsible Minister** means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989
+**responsible Minister** means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the Oranga Tamariki Act 1989
 
 **specified right of appeal** means any of the following:
 
@@ -66,7 +66,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a right of appeal under section 143 or section 145 of the Care of Children Act 2004; or
 
-- **(c)** a right of appeal under section 341 or section 342 or section 347 of the Children, Young Persons, and Their Families Act 1989; or
+- **(c)** a right of appeal under section 341 or section 342 or section 347 of the Oranga Tamariki Act 1989; or
 
 - **(d)** a right of appeal under section 20 of the Adoption (Intercountry) Act 1997
 
@@ -74,8 +74,15 @@ In this Act, unless the context otherwise requires,—
 
 **transferred employee** means any employee of the Department of Social Welfare who transfers (in circumstances to which section 61A of the State Sector Act 1988 applies) to the responsible department.
 
-> Section 3 *designated party* paragraph (b)(ii): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+## History
 
-> Section 3 *designated party* paragraph (c)(ii): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
-
-> Section 3 *specified right of appeal* paragraph (b): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 3 *chief executive*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 3 *designated party* paragraph (a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 3 *designated party* paragraph (b)﻿(ii): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 3 *designated party* paragraph (b)﻿(vi): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 3 *designated party* paragraph (c)﻿(ii): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 3 *designated party* paragraph (c)﻿(v): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 3 *responsible department*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 3 *responsible Minister*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 3 *specified right of appeal* paragraph (b): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 3 *specified right of appeal* paragraph (c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

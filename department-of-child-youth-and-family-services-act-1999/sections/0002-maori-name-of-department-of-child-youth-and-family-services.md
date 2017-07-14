@@ -1,3 +1,7 @@
 # Section 2: Maori name of Department of Child, Youth and Family Services
 
-The name of the Department of Child, Youth and Family Services is, in the Maori language, Te Tari Awhina i te Tamaiti, te Rangatahi, tae atu ki te Whanau.
+*[repealed]*
+
+## History
+
+- Section 2: repealed, on 14 July 2017, by section 150(1) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
