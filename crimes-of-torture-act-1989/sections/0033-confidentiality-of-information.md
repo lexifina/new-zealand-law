@@ -8,7 +8,7 @@
 
   - **(b)** giving effect to this Act.
 
-- **(3)** Nothing in this Act prevents a National Preventive Mechanism or the Central National Preventive Mechanism from making public statements in relation to any matter contained in a report presented to the House of Representatives under section 27(c)(i) or section 36(1) that the National Preventive Mechanism or the Central National Preventive Mechanism considers is in the public interest.
+- **(3)** Nothing in this Act prevents a National Preventive Mechanism or the Central National Preventive Mechanism from making public statements in relation to any matter contained in a report presented to the House of Representatives under section 27(c)﻿(i) or section 36(1) that the National Preventive Mechanism or the Central National Preventive Mechanism considers is in the public interest.
 
 - **(4)** No information disclosed under subsection (2) or public statement made under subsection (3) may include information about an identifiable individual without that individual's consent.
 
