@@ -22,7 +22,7 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the Department
 
-**Department** means the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989
+**Department** means the department for the time being responsible for the administration of the Oranga Tamariki Act 1989
 
 **identifying information**, in relation to any person, means that person's name or address; and includes any information that is likely to enable any other person to ascertain that person's name or address
 
@@ -37,6 +37,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *adoption order*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *chief executive*: inserted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *Department*: substituted, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 *Department*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2 *Director-General*: repealed, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 *original birth certificate*: substituted, on 1 September 1995, by section 95 of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
 - Section 2 *original birth certificate*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

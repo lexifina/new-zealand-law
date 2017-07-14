@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of this section,—
 
-  **doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **medical** includes psychiatric
 
@@ -35,5 +35,5 @@
 - Section 11(1) *doctor*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 11(2): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 11(3): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 11(4)(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 11(4)(a): amended, on 1 September 1995, by section 95 of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
+- Section 11(4)﻿(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 11(4)﻿(a): amended, on 1 September 1995, by section 95 of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).

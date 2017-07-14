@@ -1,6 +1,6 @@
 # Section 12A: Fees
 
-- **(1)** Regulations made under section 13(1)(a) may prescribe fees for—
+- **(1)** Regulations made under section 13(1)﻿(a) may prescribe fees for—
 
   - **(a)** the making of any application or request under this Act to the Registrar-General, the chief executive, or a social worker; or
 
@@ -35,9 +35,9 @@
 ## History
 
 - Section 12A: inserted, on 8 August 1991, by section 2(1) of the Adult Adoption Information Amendment Act 1991 (1991 No 94).
-- Section 12A(1)(a): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 12A(1)(c): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 12A(1)﻿(a): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 12A(1)﻿(c): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 12A(2): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 12A(3)(b): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 12A(3)(b)(i): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 12A(3)(b)(ii): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 12A(3)﻿(b): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 12A(3)﻿(b)﻿(i): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 12A(3)﻿(b)﻿(ii): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).

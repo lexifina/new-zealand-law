@@ -1,6 +1,6 @@
 # Section 6: Certificates for persons adopted after commencement of Act
 
-Notwithstanding section 63 of the Births, Deaths, Marriages, and Relationships Registration Act 1995, the following provisions shall apply to every application under section 4(1) by an applicant to whom this section is applied by section 4(1)(d):
+Notwithstanding section 63 of the Births, Deaths, Marriages, and Relationships Registration Act 1995, the following provisions shall apply to every application under section 4(1) by an applicant to whom this section is applied by section 4(1)﻿(d):
 
 - **(a)** the Registrar-General shall notify the applicant in writing—
 
