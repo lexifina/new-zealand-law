@@ -38,7 +38,7 @@
 
   **CYPFA guardian**, of a person, means any other person—
 
-  - **(a)** appointed by an order under section 110(1)﻿(a) to (d) of the Children, Young Persons, and Their Families Act 1989 as the sole guardian, or as a guardian of the person in addition to any other guardians (whether or not guardians by virtue of that Act), of the person; or
+  - **(a)** appointed by an order under section 110(1)﻿(a) to (d) of the Oranga Tamariki Act 1989 as the sole guardian, or as a guardian of the person in addition to any other guardians (whether or not guardians by virtue of that Act), of the person; or
 
   - **(b)** whose sole guardianship of the person arises under section 119 of that Act (about the death of a guardian appointed under section 110(1)﻿(e) of that Act who, on his or her death, was the person's sole guardian)
 
@@ -290,6 +290,7 @@
 - Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *CYPFA guardian*: inserted, on 1 July 2014, by section 4(2) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
+- Section 4(1) *CYPFA guardian* paragraph (a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) *deduction rate*: substituted, on 1 April 2008, by section 27(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *default investment product*: amended, on 1 December 2014, by section 75(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *default KiwiSaver provider*: amended, on 1 December 2014, by section 75(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
