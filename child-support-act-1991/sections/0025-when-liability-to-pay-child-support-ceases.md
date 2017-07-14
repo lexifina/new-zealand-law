@@ -34,7 +34,7 @@
 
   - **(c)** the day before the date on which the receiving carer starts to live, or resumes living, with the liable parent of the child in a marriage, civil union, or de facto relationship:
 
-  - **(d)** in any case to which section 8(2) applies, the day before the date on which the carer ceases to be under a duty to make payments under section 363 of the Children, Young Persons, and Their Families Act 1989 in respect of the child:
+  - **(d)** in any case to which section 8(2) applies, the day before the date on which the carer ceases to be under a duty to make payments under section 363 of the Oranga Tamariki Act 1989 in respect of the child:
 
   - **(e)**
 
@@ -51,6 +51,7 @@
 ## History
 
 - Section 25: replaced, on 1 April 2015, by section 11 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 25(3)﻿(d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 25(3)﻿(e): repealed, on 25 February 2016, by section 10(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 25(4): inserted, on 25 February 2016, by section 10(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 25(5): inserted, on 25 February 2016, by section 10(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -8,8 +8,9 @@
 
   - **(b)** if 1 of the people is a parent of the child, that person must be treated as the carer.
 
-- **(3)** The parents of a qualifying child in respect of whom payments are being made under section 363 of the Children, Young Persons, and Their Families Act 1989 are deemed to provide no ongoing daily care to the child.
+- **(3)** The parents of a qualifying child in respect of whom payments are being made under section 363 of the Oranga Tamariki Act 1989 are deemed to provide no ongoing daily care to the child.
 
 ## History
 
 - Section 14: replaced, on 1 April 2015, by section 10 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 14(3): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
