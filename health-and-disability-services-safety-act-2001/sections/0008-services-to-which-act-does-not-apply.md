@@ -4,7 +4,7 @@
 
   - **(a)** a prison within the meaning of section 3(1) of the Corrections Act 2004; or
 
-  - **(b)** a residence established under section 364 of the Children, Young Persons, and Their Families Act 1989; or
+  - **(b)** a residence established under section 364 of the Oranga Tamariki Act 1989; or
 
   - **(c)** a children's health camp operated by Children's Health Camps—The New Zealand Foundation for Child and Family Health and Development.
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 8(1)﻿(a): substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 8(1)﻿(b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
