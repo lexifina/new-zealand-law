@@ -154,7 +154,7 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 
 - **(3)** the Family Court established under the Family Court Act 1980:
 
-- **(4)** the Youth Court established under the Children, Young Persons, and Their Families Act 1989:
+- **(4)** the Youth Court established under the Oranga Tamariki Act 1989:
 
 - **(5)** the Disputes Tribunal established under the Disputes Tribunal Act 1988:
 
@@ -219,6 +219,8 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 > Schedule Part 4 item (3): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 
 > Schedule Part 4 item (4): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+
+> Schedule Part 4 item (4): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 > Schedule Part 4 item (5): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 
