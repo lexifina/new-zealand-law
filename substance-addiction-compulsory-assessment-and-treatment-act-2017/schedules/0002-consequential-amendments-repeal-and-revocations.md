@@ -66,7 +66,7 @@ Replace section 20(3)﻿(d) with:
 
 - **(d)** managers of treatment centres within the meaning of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017:
 
-Replace section 24(9)﻿(a) with:
+Replace section 24(2)﻿(a) with:
 
 - **(a)** the treatment of a patient, within the meaning of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017, while the patient is in a treatment centre, within the meaning of that Act:
 
@@ -98,7 +98,7 @@ Repeal section 49(2).
 
 ### Alcoholism and Drug Addiction Institutions Order 1978 (SR 1978/106)
 
-### Alcoholism and Drug Addiction Institutions Order (No 2) 1982 (SR 1982/242)
+### Alcoholism and Drug Addiction Institutions Order (No 2) 1982 (SR 1982/242)
 
 ### Alcoholism and Drug Addiction Institutions Order 1986 (SR 1986/122)
 

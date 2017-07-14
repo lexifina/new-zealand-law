@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 **brain injury** means an acquired, enduring neurocognitive impairment
 
-**chief executive** means the chief executive of the department responsible for the administration of the Children, Young Persons, and Their Families Act 1989
+**chief executive** means the chief executive of the department responsible for the administration of the Oranga Tamariki Act 1989
 
 **child or young person** means a person under 18 years of age
 
@@ -113,3 +113,7 @@ In this Act, unless the context otherwise requires,—
 **volatile substance** means any plastic solvent, adhesive cement, cleaning agent, glue, nail polish remover, lighter fluid, petrol or petroleum-based product, paint thinner, lacquer thinner, aerosol propellant, or anaesthetic gas
 
 **welfare guardian** has the same meaning as in section 2 of the Protection of Personal and Property Rights Act 1988.
+
+## History
+
+- Section 4 *chief executive*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

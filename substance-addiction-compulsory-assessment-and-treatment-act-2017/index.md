@@ -142,7 +142,7 @@
 - [Section 82: Power of court to call witnesses](sections/0082-power-of-court-to-call-witnesses.md)
 - [Section 83: Court may dispense with hearing in certain circumstances](sections/0083-court-may-dispense-with-hearing-in-certain-circumstances.md)
 - [Section 84: Interpreters to be provided](sections/0084-interpreters-to-be-provided.md)
-- [Section 85: Appeals from decisions of Family Courts](sections/0085-appeals-from-decisions-of-family-courts.md)
+- [Section 85: Appeals from decisions of Family Court](sections/0085-appeals-from-decisions-of-family-court.md)
 
 #### Subpart 7: Administration and public assistance
 

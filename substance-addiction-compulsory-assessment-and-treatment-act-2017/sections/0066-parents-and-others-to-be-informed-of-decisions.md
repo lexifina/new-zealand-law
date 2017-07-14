@@ -18,4 +18,8 @@
 
   - **(b)** where practicable, in a manner and in language that the person understands.
 
-- **(4)** If, at the time the child or young person became subject to compulsory status, the child or young person was in the custody or under the guardianship or in the care of the chief executive or any other person under the Children, Young Persons, and Their Families Act 1989, the information described in subsection (1) must also be given, in writing, to the chief executive or to that other person.
+- **(4)** If, at the time the child or young person became subject to compulsory status, the child or young person was in the custody or under the guardianship or in the care of the chief executive or any other person under the Oranga Tamariki Act 1989, the information described in subsection (1) must also be given, in writing, to the chief executive or to that other person.
+
+## History
+
+- Section 66(4): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
