@@ -136,7 +136,7 @@ In this Part, unless the context otherwise requires,—
 
 **minor drinking-water supply** means a drinking-water supply that is used to supply drinking water to between 501 and 5 000 people (inclusive) for at least 60 days per year
 
-**neighborhood drinking-water supply** means a drinking-water supply that is used to supply drinking water to—
+**neighbourhood drinking-water supply** means a drinking-water supply that is used to supply drinking water to—
 
 - **(a)** between 25 and 100 people (inclusive) for at least 60 days per year; or
 
