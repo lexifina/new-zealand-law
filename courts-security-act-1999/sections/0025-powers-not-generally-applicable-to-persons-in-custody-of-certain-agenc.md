@@ -8,7 +8,7 @@
 
   - **(c)** persons who—
 
-    - **(i)** have been placed in a residence established under section 364 of the Children, Young Persons, and Their Families Act 1989; and
+    - **(i)** have been placed in a residence established under section 364 of the Oranga Tamariki Act 1989; and
 
     - **(ii)** have travelled from the residence to a court in the custody of one of the following custodians:
 
@@ -30,3 +30,4 @@
 
 - Section 25(1)﻿(b): amended, on 4 June 2013, by section 47 of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 25(1)﻿(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 25(1)﻿(c)﻿(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
