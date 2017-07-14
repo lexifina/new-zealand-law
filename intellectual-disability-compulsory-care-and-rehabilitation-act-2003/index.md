@@ -288,7 +288,7 @@
 
 - [Section 136: Application to mentally disordered persons](sections/0136-application-to-mentally-disordered-persons.md)
 - [Section 137: Orders under Protection of Personal and Property Rights Act 1988](sections/0137-orders-under-protection-of-personal-and-property-rights-act-1988.md)
-- [Section 138: Orders under Children, Young Persons, and Their Families Act 1989](sections/0138-orders-under-children-young-persons-and-their-families-act-1989.md)
+- [Section 138: Orders under Oranga Tamariki Act 1989](sections/0138-orders-under-oranga-tamariki-act-1989.md)
 - [Section 139: Certain orders under Criminal Procedure (Mentally Impaired Persons) Act 2003 prevail over orders under this Act](sections/0139-certain-orders-under-criminal-procedure-mentally-impaired-persons-act.md)
 
 ### Part 11: Administration

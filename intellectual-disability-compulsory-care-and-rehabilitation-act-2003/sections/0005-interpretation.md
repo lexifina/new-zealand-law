@@ -18,7 +18,7 @@
 
   **care recipient no longer subject to the criminal justice system** has the meaning given to it by section 6(3)
 
-  **child** has the same meaning as in section 2(1) of the Children, Young Persons, and Their Families Act 1989
+  **child** has the same meaning as in section 2(1) of the Oranga Tamariki Act 1989
 
   **Code of Rights** means the Code of Health and Disability Services Consumers' Rights for the time being in force under the Health and Disability Commissioner Act 1994
 
@@ -86,7 +86,7 @@
 
   **without notice**, in relation to an application, has the same meaning as *ex parte*
 
-  **young person** has the same meaning as in section 2(1) of the Children, Young Persons, and Their Families Act 1989.
+  **young person** has the same meaning as in section 2(1) of the Oranga Tamariki Act 1989.
 
 - **(2)** If this section comes into force before the commencement of section 114(1) of the Health Practitioners Competence Assurance Act 2003, then, until that commencement, subsection (1) must be read as if, for the definitions of *medical practitioner* and *psychologist*, there were substituted the following definitions:
 
@@ -96,7 +96,9 @@
 
 ## History
 
+- Section 5(1) *child*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 5(1) *inmate*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 5(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 5(1) *prison*: substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 5(1) *prisoner*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 5(1) *young person*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
