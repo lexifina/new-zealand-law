@@ -14,7 +14,7 @@
 
   - **(ea)** in the case of an offender currently detained in, or on leave from, a secure facility, a report from the compulsory care co-ordinator concerning the offender and the care and rehabilitation plan that has been, or is to be, put in place for the offender; and
 
-  - **(f)** in the case of an offender currently detained in a social welfare residence (as described in section 11), a report from the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989.
+  - **(f)** in the case of an offender currently detained in a social welfare residence (as described in section 11), a report from the chief executive of the department for the time being responsible for the administration of the Oranga Tamariki Act 1989.
 
 - **(2)** The Board must take all reasonable steps to give notice to the following people that a hearing is pending:
 
@@ -49,6 +49,7 @@
 - Section 43(1)﻿(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 43(1)﻿(d): repealed, on 1 October 2007, by section 23(1) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 43(1)﻿(ea): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 43(1)﻿(f): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 43(2)﻿(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 43(2)﻿(d): repealed, on 1 October 2007, by section 23(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 43(2)﻿(e): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

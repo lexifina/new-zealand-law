@@ -12,7 +12,7 @@
 
   - **(a)** in a prison (or in a Police station in accordance with section 35 of the Corrections Act 2004):
 
-  - **(b)** in a residence established under section 364 of the Children, Young Persons, and Their Families Act 1989, or detention in Police custody under section 238(1)﻿(e) of that Act:
+  - **(b)** in a residence established under section 364 of the Oranga Tamariki Act 1989, or detention in Police custody under section 238(1)﻿(e) of that Act:
 
   - **(c)** in a hospital or secure facility under any of sections 23, 35, 38(2), and 44(1) of the Criminal Procedure (Mentally Impaired Persons) Act 2003:
 
@@ -50,6 +50,7 @@
 
 - Section 91(2): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 91(2)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 91(2)﻿(b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 91(2)﻿(c): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 91(2)﻿(d): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 91(2)﻿(ea): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
