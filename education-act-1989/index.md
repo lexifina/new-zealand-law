@@ -111,7 +111,7 @@
 - [Section 20: New Zealand citizens and residents between 6 and 16 to go to school](sections/0020-new-zealand-citizens-and-residents-between-6-and-16-to-go-to-school.md)
 - [Section 21: Long term exemptions from enrolment](sections/0021-long-term-exemptions-from-enrolment.md)
 - [Section 22: Secretary may exempt from enrolment](sections/0022-secretary-may-exempt-from-enrolment.md)
-- [Section 22A: Secretary may exempt from enrolment persons placed in residence or programme under Children, Young Persons, and Their Families Act 1989](sections/0022a-secretary-may-exempt-from-enrolment-persons-placed-in-residence-or-pro.md)
+- [Section 22A: Secretary may exempt from enrolment persons placed in residence or programme under Oranga Tamariki Act 1989](sections/0022a-secretary-may-exempt-from-enrolment-persons-placed-in-residence-or-pro.md)
 - [Section 23: Effect of exemption](sections/0023-effect-of-exemption.md)
 - [Section 24: Penalty for failure to enrol](sections/0024-penalty-for-failure-to-enrol.md)
 - [Section 25: Students required to enrol must attend school](sections/0025-students-required-to-enrol-must-attend-school.md)

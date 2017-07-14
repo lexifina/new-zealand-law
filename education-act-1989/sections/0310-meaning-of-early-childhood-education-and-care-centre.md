@@ -12,7 +12,7 @@
 
   - **(b)** hostels (within the meaning of section 2(1)):
 
-  - **(c)** residences (within the meaning of section 2(1) of the Children, Young Persons, and Their Families Act 1989):
+  - **(c)** residences (within the meaning of section 2(1) of the Oranga Tamariki Act 1989):
 
   - **(d)** institutions under the control of the Ministry of Health or a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000:
 
@@ -51,6 +51,7 @@
 ## History
 
 - Section 310: replaced, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 310(2)﻿(c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 310(2)﻿(ha): inserted, on 21 December 2010, by section 34(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 310(3)﻿(a): amended, on 21 December 2010, by section 34(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 310(3)﻿(b)﻿(i): amended, on 21 December 2010, by section 34(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
