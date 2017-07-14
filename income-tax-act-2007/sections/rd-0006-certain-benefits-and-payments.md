@@ -16,7 +16,7 @@
 
     - **(iii)** a retiring or other allowance:
 
-    - **(iv)** an annuity.
+    - **(iv)** an annuity; or
 
   - **(d)** a benefit under section CE 2(2) and (4) (Value and timing of benefits under share purchase agreements) in relation to which the employer has made an election under section RD 7B.
 

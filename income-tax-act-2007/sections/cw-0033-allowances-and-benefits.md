@@ -18,6 +18,8 @@
 
     - **(v)** a childcare payment:
 
+  - **(ba)** a payment under section 363 of the Oranga Tamariki Act 1989:
+
   - **(c)** a participation allowance under regulations made under the Social Security Act 1964:
 
   - **(d)** a disabled workshop payment:
@@ -35,3 +37,4 @@
 ## History
 
 - Section CW 33(1)﻿(b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CW 33(1)﻿(ba): inserted, on 14 July 2017, by section 146 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

@@ -12,7 +12,7 @@
 
     - **(ii)** the spouse, civil union partner, or de facto partner of a person eligible to be a transitional resident who has not made an election under section HR 8(4) (Transitional residents):
 
-    - **(iii)** a person who is the proprietor of, or employed in, a residence established under the Children, Young Persons, and Their Families Act 1989, or a residential disability care institution as defined in section 58(4) of the Health and Disability Services (Safety) Act 2001, or another institution in which a child is cared for.
+    - **(iii)** a person who is the proprietor of, or employed in, a residence established under the Oranga Tamariki Act 1989, or a residential disability care institution as defined in section 58(4) of the Health and Disability Services (Safety) Act 2001, or another institution in which a child is cared for.
 
 ### Meaning for abating WFF tax credit, family tax credit, child tax credit
 
@@ -56,6 +56,7 @@
 
 ## History
 
+- Section MC 10(1)﻿(b)﻿(iii): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section MC 10(2) heading: amended, on 1 April 2008, by section 464(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 10(2): amended, on 1 April 2008, by section 464(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 10(3) heading: amended, on 1 April 2008, by section 464(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

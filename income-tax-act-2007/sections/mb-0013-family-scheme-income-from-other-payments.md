@@ -56,7 +56,7 @@
 
   - **(k)** lump sum compensation under the Accident Compensation Act 2001:
 
-  - **(kb)** a payment of a foster care allowance under section 363 of the Children, Young Persons, and Their Families Act 1989:
+  - **(kb)** a payment of a foster care allowance under section 363 of the Oranga Tamariki Act 1989:
 
   - **(l)** a monetary benefit under the Social Security Act 1964 that is exempt income:
 
@@ -93,6 +93,7 @@
 - Section MB 13(2)﻿(f): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 24 February 2016, by section 210(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 13(2)﻿(g): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section MB 13(2)﻿(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by section 123 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MB 13(2)﻿(kb): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section MB 13(2)﻿(m): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section MB 13(2)﻿(q): amended (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section MB 13(2)﻿(r): added (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).

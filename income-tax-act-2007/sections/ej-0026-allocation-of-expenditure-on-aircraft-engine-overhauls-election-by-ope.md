@@ -26,7 +26,7 @@
 
   - **(c)** before the person notifies the Commissioner, when or before making a return based on an approach other than the elected approach, that the election is revoked.
 
-*Defined in this Act: aircraft engine, associated person, business, blood relationship, business, deduction, income year, notice, notify, return, unpriced aircraft engine*
+*Defined in this Act: aircraft engine, associated person, business, deduction, income year, notice, notify, return, unpriced aircraft engine*
 
 ## History
 

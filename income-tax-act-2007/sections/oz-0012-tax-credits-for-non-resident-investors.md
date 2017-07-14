@@ -24,7 +24,7 @@
 
 ### Benchmark calculations
 
-- **(4)** In the application of sections GB 35, GB 36, OA 18, OB 60, OB 61 (which relate to imputation credit ratios) under section LP 5 (Application of benchmark dividend rules and imputation credit ratio), the provisions apply using the ratio 30/70 and the old company tax rates.
+- **(4)** In the application of sections GB 35, GB 36, OA 18, OB 60, and OB 61 (which relate to imputation credit ratios) under section LP 5 (Application of benchmark dividend rules and imputation credit ratio), the provisions apply using the ratio 30/70 and the old company tax rates.
 
 ### Relationship with exempt income rules
 

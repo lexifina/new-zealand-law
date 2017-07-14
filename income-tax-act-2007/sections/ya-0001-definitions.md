@@ -1347,11 +1347,11 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** does not include a child in relation to whom—
 
-  - **(i)** a payment is made under section 363 of the Children, Young Persons, and Their Families Act 1989:
+  - **(i)** a payment is made under section 363 of the Oranga Tamariki Act 1989:
 
   - **(ii)** a benefit is being paid under section 28 or 29 of the Social Security Act 1964:
 
-- **(c)** despite paragraph (b)﻿(i), includes a child or a young person, as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989,—
+- **(c)** despite paragraph (b)﻿(i), includes a child or a young person, as defined in section 2(1) of the Oranga Tamariki Act 1989,—
 
   - **(i)** of whom the person is a parent within the meaning of that Act; and
 
@@ -7278,6 +7278,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *deductible output tax* paragraph (a)﻿(iv): inserted (with effect on 1 April 2011), on 2 November 2012, by section 154(6) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *defined benefit fund*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 *dependent child*: substituted, on 24 August 2010 (applying for the 2008–09 and later income years), by section 7(1) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
+- Section YA 1 *dependent child* paragraph (b)﻿(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section YA 1 *dependent child* paragraph (c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section YA 1 *derivative instrument*: substituted (with effect on 30 June 2009), on 6 October 2009, by section 557(41) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *derived from New Zealand*: repealed, on 21 December 2010, by section 132(10) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *descendant*: inserted (with effect on 28 March 2012), on 17 July 2013, by section 98(13) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

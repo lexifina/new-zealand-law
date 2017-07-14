@@ -45,7 +45,7 @@
 
   **guardian** has the meaning set out in section 15 of the Care of Children Act 2004, and persons are connected by guardianship if 1 is the guardian of the other, but guardian does not include a guardian appointed under—
 
-  - **(a)** section 110(1)﻿(a) to (d) of the Children, Young Persons, and their Families Act 1989; or
+  - **(a)** section 110(1)﻿(a) to (d) of the Oranga Tamariki Act 1989; or
 
   - **(b)** section 31 of the Care of Children Act 2004; or
 
@@ -60,4 +60,5 @@
 ## History
 
 - Section HC 36(5) *associated person* or *person associated*: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 267(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 36(5) *guardian* paragraph (a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section HC 36(5) *relative*: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 267(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

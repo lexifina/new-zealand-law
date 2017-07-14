@@ -16,7 +16,7 @@
 
 - **(4)** If the person leases an aircraft engine, or an aircraft including an unpriced aircraft engine, under a lease that ends before the end of the scheduled overhaul period relating to the preceding acquisition or aircraft engine overhaul of the aircraft engine, the person must allocate to the income year in which the lease ends the part of the deduction for the preceding acquisition or aircraft engine overhaul that would otherwise be allocated under subsection (2) to a later income year.
 
-*Defined in this Act: aircraft engine, aircraft engine overhaul, associated person, blood relationship, business, deduction, income year, lease, scheduled overhaul period, unpriced aircraft engine*
+*Defined in this Act: aircraft engine, aircraft engine overhaul, associated person, business, deduction, income year, lease, scheduled overhaul period, unpriced aircraft engine*
 
 ## History
 

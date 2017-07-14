@@ -24,7 +24,7 @@
 
   - **(b)** a deduction that the debtor is allowed under section DB 13(1) (Repayment of debt in certain circumstances).
 
-*Defined in this Act: amount, associated person, base price adjustment, deduction, income*
+*Defined in this Act: amount, associated person, deduction, income*
 
 ## History
 
