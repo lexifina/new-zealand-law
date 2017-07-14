@@ -46,8 +46,8 @@
 
 - Section 8 heading: amended, on 25 March 2014, by section 7(1) of the Families Commission Amendment Act 2014 (2014 No 9).
 - Section 8(1): amended, on 25 March 2014, by section 7(2) of the Families Commission Amendment Act 2014 (2014 No 9).
-- Section 8(1)(b)(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 8(1)(ba): inserted, on 25 March 2014, by section 7(3) of the Families Commission Amendment Act 2014 (2014 No 9).
-- Section 8(1)(g): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 8(1)﻿(b)﻿(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 8(1)﻿(ba): inserted, on 25 March 2014, by section 7(3) of the Families Commission Amendment Act 2014 (2014 No 9).
+- Section 8(1)﻿(g): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 8(2): inserted, on 25 March 2014, by section 7(4) of the Families Commission Amendment Act 2014 (2014 No 9).
 - Section 8(3): inserted, on 25 March 2014, by section 7(4) of the Families Commission Amendment Act 2014 (2014 No 9).

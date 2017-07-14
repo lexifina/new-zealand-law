@@ -24,4 +24,4 @@
 - Section 18(2): repealed, on 25 March 2014, by section 12(1) of the Families Commission Amendment Act 2014 (2014 No 9).
 - Section 18(3): repealed, on 25 March 2014, by section 12(1) of the Families Commission Amendment Act 2014 (2014 No 9).
 - Section 18(4): repealed, on 25 March 2014, by section 12(1) of the Families Commission Amendment Act 2014 (2014 No 9).
-- Section 18(5)(b): amended, on 25 March 2014, by section 12(2) of the Families Commission Amendment Act 2014 (2014 No 9).
+- Section 18(5)﻿(b): amended, on 25 March 2014, by section 12(2) of the Families Commission Amendment Act 2014 (2014 No 9).
