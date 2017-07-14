@@ -26,9 +26,6 @@
 |  |  | 118(1) |  | Person exercising power of search conferred by section 111 of Biosecurity Act 1993 may seize things |  | Subparts 1, 5, 6, 7, 9, and 10 |
 | Boxing and Wrestling Act 1981 |  | 9 |  | Constable may obtain and execute search warrant to obtain evidence of offence against Boxing and Wrestling Act 1981 |  | Subparts 1, 3, 4, 7, 9, and 10 |
 | Chemical Weapons (Prohibition) Act 1996 |  | 23 |  | Constable or appointed person may apply for search warrant |  | Subparts 3 and 4 |
-| Children, Young Persons, and Their Families Act 1989 |  | 39(1) and (3) |  | Constable or chief executive may obtain and execute place of safety warrant authorising search for, and removal of, child at risk of harm |  | Sections 99, 101, and 105 |
-|  |  | 40(1) and (4) |  | On application for order that child is in need of care and protection, constable or chief executive may obtain and execute search warrant authorising search for and removal of child |  | Sections 99, 101, and 105 |
-|  |  | 386(1) |  | If child or young person absconds, constable or chief executive may obtain and execute search warrant authorising search for, and removal and return of, child or young person |  | Sections 99, 101, and 105 |
 | Civil Aviation Act 1990 |  | 24(4) |  | Authorised person may obtain and execute warrant to enter dwellinghouse or marae for purposes of exercising powers of inspection conferred on Director of Civil Aviation by Civil Aviation Act 1990 |  | Subparts 1, 3, 4, 5, 7, 9, and 10 (except that sections 118 and 119 apply to constables only) |
 | Commerce Act 1986 |  | 98A(2) |  | Authorised employee of Commerce Commission may obtain and execute warrant to search for evidence of offence against most provisions of Commerce Act 1986 |  | All (except sections 118 and 119) |
 | Commodity Levies Act 1990 |  | 19(1) |  | Constable or designated person may obtain and execute warrant to enter and search for evidence of offence against Commodity Levies Act 1990 |  | All (except that sections 118 and 119 apply to constables only) |
@@ -165,6 +162,9 @@
 |  |  | 65(1) |  | Ranger may stop and search boats or vehicles, or certain animals, or aircraft, and search premises and possessions, in national park if he or she has reasonable cause to believe offence has been committed against National Parks Act 1980 or any bylaws under that Act and that evidence will be found in course of search |  | All (except subpart 3 and sections 118 and 119) |
 |  |  | 66(1) |  | Authorised person may stop and search boat outside national park if he or she has reasonable cause to believe offence has been committed against National Parks Act 1980 or any bylaws under that Act and that evidence is on boat |  | All (except subpart 3) |
 | Non-bank Deposit Takers Act 2013 |  | 52(1) |  | Appointed person may enter and search any place by consent or with warrant for purpose of investigating whether offence committed |  | All (except sections 118 and 119) |
+| Oranga Tamariki Act 1989 |  | 39(1) and (3) |  | Constable or chief executive may obtain and execute place of safety warrant authorising search for, and removal of, child at risk of harm |  | Sections 99, 101, and 105 |
+|  |  | 40(1) and (4) |  | On application for order that child is in need of care and protection, constable or chief executive may obtain and execute search warrant authorising search for and removal of child |  | Sections 99, 101, and 105 |
+|  |  | 386(1) |  | If child or young person absconds, constable or chief executive may obtain and execute search warrant authorising search for, and removal and return of, child or young person |  | Sections 99, 101, and 105 |
 | Overseas Investment Act 2005 |  | 56(3) |  | Regulator may obtain search warrant to search place or thing if there are reasonable grounds to believe offence under Overseas Investment Act 2005 has been, or is being, committed at place or thing or there is on, under, or over place or thing evidence of offence against that Act |  | All (except sections 118 and 119) |
 | Ozone Layer Protection Act 1996 |  | 23(1) |  | Constable may obtain and execute search warrant to search for evidence of offence against Ozone Layer Protection Act 1996 |  | All (except sections 118 and 119) |
 |  |  | 25 |  | If any constable or officer seizes any substance or goods under Ozone Layer Protection Act 1996, subparts 1, 6, 7, 9, and 10 of Part 4 of Search and Surveillance Act 2012 apply |  | Subparts 1, 6, 7, 9, and 10 |
@@ -203,6 +203,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 > Schedule: amended, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 

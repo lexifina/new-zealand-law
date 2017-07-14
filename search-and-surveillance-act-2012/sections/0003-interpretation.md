@@ -184,7 +184,7 @@
 
   - **(f)** a care recipient or special care recipient within the meaning of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 who has escaped or failed to return on the expiry or cancellation of a period of leave:
 
-  - **(g)** a young person within the meaning of the Children, Young Persons, and Their Families Act 1989 who is subject to an order made under section 311(1) of that Act and who is absconding from the custody of the chief executive (as defined in that Act)
+  - **(g)** a young person within the meaning of the Oranga Tamariki Act 1989 who is subject to an order made under section 311(1) of that Act and who is absconding from the custody of the chief executive (as defined in that Act)
 
   **vehicle** means any conveyance that is capable of being moved under a person's control, whether or not the conveyance is used for the carriage of persons or goods, and includes a motor vehicle, aircraft, train, ship, or bicycle
 
@@ -207,3 +207,4 @@
 ## History
 
 - Section 3(1) *District Court Judge*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 3(1) *unlawfully at large* paragraph (g): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
