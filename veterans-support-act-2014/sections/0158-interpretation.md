@@ -10,7 +10,7 @@
 
   - **(c)** who is financially dependent on that person; and
 
-  - **(d)** who is not a child in respect of whom payments are being made under section 363 of the Children, Young Persons, and Their Families Act 1989
+  - **(d)** who is not a child in respect of whom payments are being made under section 363 of the Oranga Tamariki Act 1989
 
   **employment income**—
 
@@ -67,3 +67,7 @@
   - **(a)** any word or expression used in this Part but not defined in this Part has the same meaning as it has in section 7 of this Act; and
 
   - **(b)** any word or expression used in this Part but not defined in this Part or in section 7 of this Act has the meaning given to it in section 3(1) of the Social Security Act 1964.
+
+## History
+
+- Section 158(1) *dependent child* paragraph (d): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
