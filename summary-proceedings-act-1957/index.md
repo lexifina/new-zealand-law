@@ -256,7 +256,7 @@
 *Written cautions in case of certain traffic fines*
 
 - [Section 93: Written caution to person holding interest in motor vehicle](sections/0093-written-caution-to-person-holding-interest-in-motor-vehicle.md)
-- [Section 93A: Seizure and disposal of motor vehicles: application of sections 100A to 100Y instead of sections 94 to 100](sections/0093a-seizure-and-disposal-of-motor-vehicles-application-of-sections-100a-to.md)
+- [Section 93A: Seizure and disposal of motor vehicles: application of sections 100A to 100Y instead of sections 94 to 100](sections/0093a-seizure-and-disposal-of-motor-vehicles-application-of-sections-100a-to.md) *(repealed)*
 - [Section 94: Review of written caution](sections/0094-review-of-written-caution.md)
 - [Section 94A: Personal property securities register to be checked](sections/0094a-personal-property-securities-register-to-be-checked.md) *(repealed)*
 - [Section 94B: Immobilisation of motor vehicles](sections/0094b-immobilisation-of-motor-vehicles.md) *(repealed)*

@@ -32,7 +32,7 @@
 
 - **(4)** Despite subsection (1), a period of imprisonment or a sentence of home detention must not be imposed on the defendant for a fine if—
 
-  - **(a)** the fine was imposed for a traffic offence (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989) not punishable by imprisonment; and
+  - **(a)** the fine was imposed for a traffic offence (as defined in section 2(1) of the Oranga Tamariki Act 1989) not punishable by imprisonment; and
 
   - **(b)** at the date of the commission of the offence, the defendant was a young person within the meaning of that Act.
 
@@ -46,3 +46,4 @@
 - Section 88AE heading: amended, on 26 March 2015, by section 7(1) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 88AE(1): amended, on 26 March 2015, by section 7(2) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 88AE(3): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 88AE(4)﻿(a): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
