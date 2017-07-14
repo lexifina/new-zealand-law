@@ -14,7 +14,7 @@
 
   - **(c)** he or she has ceased to be subject to—
 
-    - **(i)** an agreement under section 140 of the Children, Young Persons, and Their Families Act 1989; or
+    - **(i)** an agreement under section 140 of the Oranga Tamariki Act 1989; or
 
     - **(ii)** an order under section 78, 101, or 283(n) of that Act; or
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 159: inserted, on 20 August 2012, by section 24 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 159(2)﻿(c)﻿(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

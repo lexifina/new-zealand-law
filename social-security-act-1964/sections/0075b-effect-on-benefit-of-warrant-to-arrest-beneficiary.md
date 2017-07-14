@@ -12,7 +12,7 @@
 
   - **(a)** for the purposes of subsections (3) to (6), a beneficiary who is—
 
-    - **(i)** a young person (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989); or
+    - **(i)** a young person (as defined in section 2(1) of the Oranga Tamariki Act 1989); or
 
     - **(ii)** a beneficiary who is not receiving a main benefit under this Act, New Zealand superannuation, or a veteran’s pension; or
 
@@ -20,7 +20,7 @@
 
   - **(b)** for the purposes of subsections (7) and (8), a beneficiary who is—
 
-    - **(i)** a young person (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989); or
+    - **(i)** a young person (as defined in section 2(1) of the Oranga Tamariki Act 1989); or
 
     - **(ii)** a beneficiary who falls within a class, description, or kind of beneficiary excluded from the operation of all of the provisions of this section by regulations made under section 132L.
 
@@ -73,3 +73,5 @@
 ## History
 
 - Section 75B: inserted, on 15 July 2013, by section 32 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 75B(2)﻿(a)﻿(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 75B(2)﻿(b)﻿(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).

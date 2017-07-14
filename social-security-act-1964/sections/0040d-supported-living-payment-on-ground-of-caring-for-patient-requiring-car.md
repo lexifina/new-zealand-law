@@ -4,7 +4,7 @@
 
   - **(a)** hospital care, rest home care, or residential disability care, within the meaning of the Health and Disability Services (Safety) Act 2001; or
 
-  - **(b)** care of the kind referred to in section 141 of the Children, Young Persons, and Their Families Act 1989 (which is a section relating to care of severely disabled children and young persons).
+  - **(b)** care of the kind referred to in section 141 of the Oranga Tamariki Act 1989 (which is a section relating to care of severely disabled children and young persons).
 
 - **(2)** An applicant must not be granted a supported living payment under this section unless,—
 
@@ -19,4 +19,5 @@
 ## History
 
 - Section 40D: inserted, on 15 July 2013, by section 17 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40D(1)﻿(b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 40D(2)﻿(b): amended, on 25 October 2016, by section 12 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).

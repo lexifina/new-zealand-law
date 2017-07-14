@@ -112,9 +112,9 @@
 
     - **(iii)** who is financially dependent on that person:
 
-  - **(b)** does not include a child in respect of whom payments are being made under section 363 of the Children, Young Persons, and Their Families Act 1989:
+  - **(b)** does not include a child in respect of whom payments are being made under section 363 of the Oranga Tamariki Act 1989:
 
-  - **(c)** despite paragraph (b), includes a child or a young person (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989)—
+  - **(c)** despite paragraph (b), includes a child or a young person (as defined in section 2(1) of the Oranga Tamariki Act 1989)—
 
     - **(i)** of whom the person is a parent within the meaning of that Act; and
 
@@ -268,7 +268,7 @@
 
     - **(xii)** any debt insurance payment or any health or disability insurance payment:
 
-    - **(xiii)** any money received under the Children, Young Persons, and Their Families Act 1989 in respect of the care of a child or young person (as those terms are defined in that Act):
+    - **(xiii)** any money received under the Oranga Tamariki Act 1989 in respect of the care of a child or young person (as those terms are defined in that Act):
 
     - **(xiv)** any lump sum payment received by the person—
 
@@ -478,7 +478,7 @@
 
   - **(b)** any person who is the proprietor of, or employed in,—
 
-    - **(i)** a residence established under the Children, Young Persons, and Their Families Act 1989; or
+    - **(i)** a residence established under the Oranga Tamariki Act 1989; or
 
     - **(ii)**
 
@@ -750,6 +750,8 @@
 - Section 3(1) *dentist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *department*: replaced, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *dependent child*: replaced, on 24 August 2010, by section 4(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) *dependent child* paragraph (b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 3(1) *dependent child* paragraph (c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) *dependent child* paragraph (d): amended, on 15 July 2013, by section 81(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *dependent child* paragraph (d): amended, on 20 August 2012, by section 5(3) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *dependent child* paragraph (e): inserted, on 20 August 2012, by section 5(4) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
@@ -808,6 +810,7 @@
 - Section 3(1) *income* paragraph (f)﻿(ix): amended, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 3(1) *income* paragraph (f)﻿(ix): amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 3(1) *income* paragraph (f)﻿(xiii): inserted, on 17 September 1997, by section 2(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 3(1) *income* paragraph (f)﻿(xiii): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) *income* paragraph (f)﻿(xiv): inserted, on 17 September 1997, by section 2(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 3(1) *income* paragraph (f)﻿(xiv)﻿(A): replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *income* paragraph (f)﻿(xiv)﻿(A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -893,6 +896,7 @@
 - Section 3(1) *physiotherapist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *principal caregiver*: inserted, on 25 July 1990, by section 2(1) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
 - Section 3(1) *principal caregiver*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 3(1) *principal caregiver* paragraph (b)﻿(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) *principal caregiver* paragraph (b)﻿(ii): repealed, on 1 October 2004, by section 59(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 3(1) *psychologist*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) *purchaser*: repealed, on 15 November 2000, by section 3(2) of the Social Security Amendment Act 2000 (2000 No 81).

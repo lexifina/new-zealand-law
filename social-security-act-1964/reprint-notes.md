@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
+
 Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017
 
 Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30): clauses 4, 5, 7

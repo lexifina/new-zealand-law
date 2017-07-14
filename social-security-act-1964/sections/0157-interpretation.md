@@ -18,7 +18,7 @@ In this Part and in Schedule 26,—
 
 - **(c)** does not include—
 
-  - **(i)** the chief executive of the department responsible for administering the Children, Young Persons, and Their Families Act 1989 in his or her official capacity; or
+  - **(i)** the chief executive of the department responsible for administering the Oranga Tamariki Act 1989 in his or her official capacity; or
 
   - **(ii)** any body or organisation approved under section 396 of that Act
 
@@ -44,6 +44,7 @@ In this Part and in Schedule 26,—
 
 - Section 157: inserted, on 20 August 2012, by section 24 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 157 *NCEA level 2*: repealed, on 8 July 2016, by section 25(1) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 157 *parents* paragraph (c)﻿(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 157 *specified beneficiary* paragraph (a): repealed, on 15 July 2013, by section 93(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 *specified beneficiary* paragraph (b): amended, on 8 July 2016, by section 25(2) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 157 *specified beneficiary* paragraph (b): amended, on 15 July 2013, by section 93(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
