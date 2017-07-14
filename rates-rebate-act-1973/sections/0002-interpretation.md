@@ -14,7 +14,7 @@
 
     - **(iii)** who is financially dependent on the ratepayer or his or her spouse or partner; and
 
-    - **(iv)** who is not a person in respect of whom payments were being made under section 363 of the Children, Young Persons, and Their Families Act 1989; or
+    - **(iv)** who is not a person in respect of whom payments were being made under section 363 of the Oranga Tamariki Act 1989; or
 
   - **(b)** a relative of the ratepayer (other than a child to whom paragraph (a) applies or the spouse or partner of the ratepayer) by blood, marriage, by or through a civil union or de facto relationship, or by adoption who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable and who, at the commencement of that year, receives a social security benefit under the Social Security Act 1964
 
@@ -86,6 +86,7 @@
 - Section 2(1) *dependant*: replaced, on 1 July 1994, by section 2(1) of the Rates Rebate Amendment Act 1994 (1994 No 58).
 - Section 2(1) *dependant* paragraph (a)﻿(i): amended, on 1 July 2006, by section 5(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *dependant* paragraph (a)﻿(iii): amended, on 1 July 2006, by section 5(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) *dependant* paragraph (a)﻿(iv): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) *dependant* paragraph (b): amended, on 1 July 2006, by section 5(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *dependant* paragraph (b): amended, on 1 July 2006, by section 5(3) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *dependant* paragraph (b): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
