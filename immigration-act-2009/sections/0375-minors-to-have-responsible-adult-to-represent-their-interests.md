@@ -32,7 +32,7 @@
 
     - **(iii)** any other person having responsibility for the minor or who is otherwise suitable to represent the minor’s interests; or
 
-    - **(iv)** if no appropriate person is otherwise available under this subsection, a person designated by the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989; and
+    - **(iv)** if no appropriate person is otherwise available under this subsection, a person designated by the chief executive of the department for the time being responsible for the administration of the Oranga Tamariki Act 1989; and
 
   - **(d)** except in the case of a parent or guardian of the minor, the person agrees in writing to be nominated as a responsible adult.
 
@@ -45,3 +45,7 @@
   - **(b)** finishes when the minor leaves New Zealand or the matter or proceedings concerned are completed, as the case may be.
 
 - **(7)** A responsible adult who is representing the interests of a minor in any matter of a kind referred to in subsection (2) must supply to an immigration officer, a refugee and protection officer, or the Tribunal, as the case may require, an address in New Zealand at which any communication relating to the minor may be notified to that adult.
+
+## History
+
+- Section 375(4)﻿(c)﻿(iv): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
