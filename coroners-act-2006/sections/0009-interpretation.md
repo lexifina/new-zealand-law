@@ -46,11 +46,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** a patient who is required to be detained in an institution pursuant to an order under section 9 of the Alcoholism and Drug Addiction Act 1966 (whether or not the death occurred in the institution):
 
-- **(b)** a child or young person who has been placed in a residence within the meaning of section 2(1) or 364 of the Children, Young Persons, and Their Families Act 1989 (whether or not the death occurred in the residence):
+- **(b)** a child or young person who has been placed in a residence within the meaning of section 2(1) or 364 of the Oranga Tamariki Act 1989 (whether or not the death occurred in the residence):
 
 - **(c)** a child or young person who—
 
-  - **(i)** is in the custody or care of an iwi social service, a cultural social service, a residential disability care operator, or the director of a child and family support service pursuant to section 43, 78, 101, 102, 110, 139, 140, 141, 142, 234, 238, or 345 of the Children, Young Persons, and Their Families Act 1989; or
+  - **(i)** is in the custody or care of an iwi social service, a cultural social service, a residential disability care operator, or the director of a child and family support service pursuant to section 43, 78, 101, 102, 110, 139, 140, 141, 142, 234, 238, or 345 of the Oranga Tamariki Act 1989; or
 
   - **(ii)** is in the charge of any person or organisation pursuant to section 362 of that Act:
 
@@ -212,6 +212,8 @@ In this Act, unless the context otherwise requires,—
 - Section 9 *chief coroner*: replaced, on 21 July 2016, by section 7(1) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *death*: amended, on 21 July 2016, by section 7(2) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *death in official custody or care*: replaced, on 21 July 2016, by section 7(3) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *death in official custody or care* paragraph (b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 9 *death in official custody or care* paragraph (c)﻿(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 9 *dentist*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *designated coroner*: replaced, on 21 July 2016, by section 7(4) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *expert*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
