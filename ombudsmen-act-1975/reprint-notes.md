@@ -157,6 +157,8 @@ Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): section 185
 
 Crimes of Torture Amendment Act 2006 (2006 No 68): section 13
 
+Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60): section 64(2)
+
 Sports Anti-Doping Act 2006 (2006 No 58): section 61
 
 Ombudsmen Act (Schedule 1) Order (No 3) 2006

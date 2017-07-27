@@ -348,6 +348,8 @@ Gambling Commission
 
 Game Animal Council
 
+Geographical indications committees established under the Geographical Indications (Wine and Spirits) Registration Act 2006
+
 Government Superannuation Appeals Board
 
 Government Superannuation Fund Authority and any subsidiary of that authority
@@ -727,6 +729,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Genesis Energy Limited: repealed, on 7 March 2014, by section 6(2) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 > Schedule 1 Part 2 Genesis Power Limited: repealed, on 21 November 2013, by clause 4 of the State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435).
+
+> Schedule 1 Part 2 Geographical indications committees established under the Geographical Indications (Wine and Spirits) Registration Act 2006: inserted, on 27 July 2017, by section 64(2) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 
 > Schedule 1 Part 2 Government Life Insurance Corporation: repealed, on 20 August 1990, by section 31(3) of the Tower Corporation Act 1990 (1990 No 2 (P)).
 
