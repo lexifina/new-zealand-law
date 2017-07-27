@@ -47,6 +47,8 @@ Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Evidence Act 2006 (2006 No 69): section 216
 
+Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60): section 64(3)
+
 Insolvency Act 2006 (2006 No 55): section 445
 
 Protected Objects Amendment Act 2006 (2006 No 37): section 35

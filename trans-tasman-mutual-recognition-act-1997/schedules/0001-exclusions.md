@@ -52,7 +52,7 @@ Flags, Emblems, and Names Protection Act 1981
 
 Geneva Conventions Act 1958
 
-Geographical Indications Act 1994
+Geographical Indications (Wine and Spirits) Registration Act 2006
 
 Layout Designs Act 1994
 
@@ -93,6 +93,8 @@ Gaming Duties Act 1971
 Goods and Services Tax Act 1985
 
 Stamp and Cheque Duties Act 1971
+
+> Schedule 1: amended, on 27 July 2017, by section 64(3) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 
 > Schedule 1: amended, on 12 November 2014, by section 31 of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 
