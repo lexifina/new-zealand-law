@@ -1,3 +1,7 @@
 # Section 12: Duty to gather information, monitor, and keep records
 
-Nothing in this subpart limits or affects a local authority’s duties under section 35 of the RMA.
+*[repealed]*
+
+## History
+
+- Section 12: repealed, on 31 July 2017, by section 14(1).

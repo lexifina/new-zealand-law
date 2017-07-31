@@ -24,12 +24,14 @@
 
 #### Subpart 2: Emergency activities undertaken by certain rural landowners and occupiers
 
-- [Section 9: Application of this subpart](sections/0009-application-of-this-subpart.md)
-- [Section 10: Owner or occupier of rural land may take emergency preventive or remedial actions](sections/0010-owner-or-occupier-of-rural-land-may-take-emergency-preventive-or-remed.md)
-- [Section 11: Requirement for owner or occupier to give notice](sections/0011-requirement-for-owner-or-occupier-to-give-notice.md)
-- [Section 12: Duty to gather information, monitor, and keep records](sections/0012-duty-to-gather-information-monitor-and-keep-records.md)
-- [Section 13: Enforcement proceedings](sections/0013-enforcement-proceedings.md)
-- [Section 14: Repeal of subpart and its effect](sections/0014-repeal-of-subpart-and-its-effect.md)
+> Subpart 2: repealed, on 31 July 2017, by section 14(1).
+
+- [Section 9: Application of this subpart](sections/0009-application-of-this-subpart.md) *(repealed)*
+- [Section 10: Owner or occupier of rural land may take emergency preventive or remedial actions](sections/0010-owner-or-occupier-of-rural-land-may-take-emergency-preventive-or-remed.md) *(repealed)*
+- [Section 11: Requirement for owner or occupier to give notice](sections/0011-requirement-for-owner-or-occupier-to-give-notice.md) *(repealed)*
+- [Section 12: Duty to gather information, monitor, and keep records](sections/0012-duty-to-gather-information-monitor-and-keep-records.md) *(repealed)*
+- [Section 13: Enforcement proceedings](sections/0013-enforcement-proceedings.md) *(repealed)*
+- [Section 14: Repeal of subpart and its effect](sections/0014-repeal-of-subpart-and-its-effect.md) *(repealed)*
 
 #### Subpart 3: Rehabilitation of Kaikōura harbour
 
