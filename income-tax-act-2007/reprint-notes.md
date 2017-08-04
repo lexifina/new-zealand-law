@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017 (LI 2017/178): clause 2
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): sections 146, 149
 
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
