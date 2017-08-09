@@ -21,7 +21,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Financial Transactions Reporting Amendment Act 2015
 
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150 (as amended by section 98 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12))
 
 Search and Surveillance Act 2012 (2012 No 24): section 246
 
