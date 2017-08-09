@@ -21,3 +21,7 @@
 - **(6)** However, any provision of subpart 7 of Part 1 that is not already in force on the first anniversary of the date of Royal assent comes into force then.
 
 - **(7)** Section 10 comes into force on 1 July 2019.
+
+## History
+
+- Section 2(5): Subpart 7 of Part 1 (except for sections 75, 76, 77, 79, 84, 85 and 88) brought into force, on 9 August 2017, by the Regulatory Systems (Commercial Matters) Amendment Act 2017 Commencement Order 2017 (LI 2017/182).
