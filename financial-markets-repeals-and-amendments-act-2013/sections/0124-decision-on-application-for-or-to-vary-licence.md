@@ -12,18 +12,12 @@
 
   - **(c)** in the case of an applicant for a licence that covers supervision of a debt security or a registered scheme, the applicant is, or will be, registered under the Financial Service Providers (Registration and Dispute Resolution) Act 2008 on and from commencing to perform the functions of a supervisor:
 
-  .
+- **(3)** Section 16(2)﻿(d) is amended by inserting supervision of after covers.
 
-- **(3)** Section 16(2)(d) is amended by inserting supervision of after covers.
-
-- **(4)** Section 16(3)(e) is amended by repealing subparagraph (i) and substituting the following subparagraph:
+- **(4)** Section 16(3)﻿(e) is amended by repealing subparagraph (i) and substituting the following subparagraph:
 
   - **(i)** in the case of a licence relating to debt securities or registered schemes, issuers of those debt securities or of managed investment products in those schemes comply with the issuer obligations; and
-
-  .
 
 - **(5)** Section 16(3) is amended by repealing paragraph (i) and substituting the following paragraph:
 
   - **(i)** other prescribed matters that relate to the applicant, to debt securities, registered schemes, or retirement villages the supervision of which is covered by the licence, and to issuers or operators covered by the licence:
-
-  .

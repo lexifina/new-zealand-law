@@ -34,7 +34,7 @@ Section 228 is repealed and the following section substituted:
 
   - **(k)** prescribing circumstances in which the purchase of an estate in land enables a withdrawal under clause 8 of the KiwiSaver scheme rules:
 
-  - **(l)** prescribing circumstances for the purposes of clause 8(3)(a) of the KiwiSaver scheme rules or prescribing who is a qualifying person for the purpose of clause 8(3)(c)(ii) of the KiwiSaver scheme rules:
+  - **(l)** prescribing circumstances for the purposes of clause 8(3)﻿(a) of the KiwiSaver scheme rules or prescribing who is a qualifying person for the purpose of clause 8(3)﻿(c)﻿(ii) of the KiwiSaver scheme rules:
 
   - **(m)** prescribing matters that may be regarded as matters from which significant financial difficulties have arisen for the purposes of clause 11 of the KiwiSaver scheme rules:
 
@@ -44,7 +44,7 @@ Section 228 is repealed and the following section substituted:
 
 - **(2)** Regulations may be made under this section for the purpose of a matter dealt with in Part 4 only on the recommendation of the Minister.
 
-- **(3)** A provision prescribed for the purposes of subsection (1)(c) may, without limitation, do any of the following (including to supplement, or to add to, duties and powers prescribed by this Act):
+- **(3)** A provision prescribed for the purposes of subsection (1)﻿(c) may, without limitation, do any of the following (including to supplement, or to add to, duties and powers prescribed by this Act):
 
   - **(a)** specify the duties and powers of the supervisor of the scheme:
 

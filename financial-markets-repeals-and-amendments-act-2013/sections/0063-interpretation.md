@@ -4,15 +4,13 @@
 
   **dealing**, in relation to financial products, has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-  .
-
 - **(2)** Section 4 is amended by inserting the following definitions in their appropriate alphabetical order:
 
   **financial products** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013
 
   **involved in a contravention** has the same meaning as in section 533 of the Financial Markets Conduct Act 2013
 
-  **issuer** has the same meaning as in section 11(1)(b) of the Financial Markets Conduct Act 2013
+  **issuer** has the same meaning as in section 11(1)﻿(b) of the Financial Markets Conduct Act 2013
 
   **offeror** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
@@ -21,8 +19,6 @@
   **regulated offer** has the same meaning as in section 41(1) of the Financial Markets Conduct Act 2013
 
   **regulated product** has the same meaning as in section 41(2) of the Financial Markets Conduct Act 2013
-
-  .
 
 - **(3)** Paragraph (b) of the definition of **financial markets participant** in section 4 is amended by repealing subparagraphs (i) to (iii) and substituting the following subparagraphs:
 
@@ -34,12 +30,8 @@
 
   - **(iiia)** a listed issuer (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013):
 
-  .
-
 - **(4)** Paragraph (c) of the definition of **financial markets participant** in section 4 is amended by repealing subparagraph (i) and substituting the following subparagraph:
 
   - **(i)** a body corporate that is related to a person referred to in paragraph (a) or (b) (within the meaning of section 12(2) of the Financial Markets Conduct Act 2013); or
-
-  .
 
 - **(5)** Section 4 is amended by repealing the definition of **securities**.

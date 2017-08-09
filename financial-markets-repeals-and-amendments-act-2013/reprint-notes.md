@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): section 98
+
 Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325): clause 3
 
 Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51): clause 3

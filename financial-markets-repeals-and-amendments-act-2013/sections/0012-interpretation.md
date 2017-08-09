@@ -52,7 +52,7 @@
 
   **investment authority** has the meaning set out in section 12(3)
 
-  **issuer** has the same meaning as in section 11(1)(b) of the Financial Markets Conduct Act 2013
+  **issuer** has the same meaning as in section 11(1)﻿(b) of the Financial Markets Conduct Act 2013
 
   **licensed market** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
@@ -68,8 +68,6 @@
 
   **related**, in relation to a body corporate, has the same meaning as in section 12(2) of the Financial Markets Conduct Act 2013
 
-  .
-
 - **(3)** Section 5 is amended by repealing the definition of **category 1 product** and substituting the following definition:
 
   **category 1 product** means—
@@ -84,22 +82,14 @@
 
   - **(e)** a renewal or variation of the terms or conditions of an existing category 1 product
 
-  .
-
 - **(4)** The definition of **category 2 product** in section 5 is amended by inserting the following paragraph after paragraph (j):
 
   - **(ja)** a DIMS facility, if the investment authority covers only category 2 products; or
-
-  .
 
 - **(5)** Paragraph (a) of the definition of **product provider** in section 5 is repealed and the following paragraph substituted:
 
   - **(a)** the issuer, in the case of an FMCA financial product:
 
-  .
-
 - **(6)** The definition of **product provider** in section 5 is amended by inserting the following paragraph after paragraph (c):
 
   - **(ca)** the person to whom the investment authority is granted, in the case of a DIMS facility:
-
-  .

@@ -30,7 +30,7 @@
 
   - **(b)** any vested employer contributions in respect of the member; and
 
-  - **(c)** any fee subsidies paid in respect of the member under regulations made under section 228(1)(n) or (o) before the revocation of those regulations; and
+  - **(c)** any fee subsidies paid in respect of the member under regulations made under section 228(1)﻿(n) or (o) before the revocation of those regulations; and
 
   - **(d)** the Crown contribution paid in respect of the member
 
@@ -72,8 +72,8 @@
 
 - **(6)** Paragraph (a) of the definition of *defined benefit scheme member* in section 4(1) is amended by omitting registered superannuation scheme and substituting superannuation scheme.
 
-- **(7)** Paragraph (a)(i) of the definition of *defined benefit scheme member* in section 4(1) is amended by inserting , section 119G of this Act, or section 179(2)(b) of the Financial Markets Conduct Act 2013 after section 9BAA of the Superannuation Schemes Act 1989.
+- **(7)** Paragraph (a)﻿(i) of the definition of *defined benefit scheme member* in section 4(1) is amended by inserting , section 119G of this Act, or section 179(2)﻿(b) of the Financial Markets Conduct Act 2013 after section 9BAA of the Superannuation Schemes Act 1989.
 
-- **(8)** Paragraph (d) of the definition of *fee* in section 4(1) is amended by omitting referred to in section 200 or charged under regulations made under section 228(c) and substituting referred to in section 67 of the Financial Markets Authority Act 2011 or charged under regulations made under section 228(1)(a).
+- **(8)** Paragraph (d) of the definition of *fee* in section 4(1) is amended by omitting referred to in section 200 or charged under regulations made under section 228(c) and substituting referred to in section 67 of the Financial Markets Authority Act 2011 or charged under regulations made under section 228(1)﻿(a).
 
 - **(9)** The definition of *KiwiSaver scheme rules* in section 4(1) is amended by omitting section 126 and substituting section 116.

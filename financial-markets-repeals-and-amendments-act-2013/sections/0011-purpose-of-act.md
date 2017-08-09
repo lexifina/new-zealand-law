@@ -6,8 +6,6 @@
 
 - **(2)** Section 3(2) is amended by omitting To this end, the Act— and substituting To those ends, this Act (without limitation)—.
 
-- **(3)** Section 3(2)(b) is amended by inserting the following subparagraph after subparagraph (ii):
+- **(3)** Section 3(2)﻿(b) is amended by inserting the following subparagraph after subparagraph (ii):
 
   - **(iia)** ensures that appropriate governance arrangements apply to services to allow for effective monitoring and reduce governance risks; and
-
-  .

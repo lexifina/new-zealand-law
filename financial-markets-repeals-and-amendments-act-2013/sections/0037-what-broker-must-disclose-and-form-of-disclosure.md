@@ -3,5 +3,3 @@
 Section 77F(1) is amended by repealing paragraph (g) and substituting the following paragraph:
 
 - **(g)** information relating to the broking service provided:
-
-.

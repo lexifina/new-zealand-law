@@ -4,7 +4,7 @@
 
 - **(2)** Section 77R(2) is amended by omitting retail.
 
-- **(3)** Section 77R(2)(c) is amended by omitting where and substituting when.
+- **(3)** Section 77R(2)﻿(c) is amended by omitting where and substituting when.
 
 - **(4)** Section 77R is amended by inserting the following subsection after subsection (2):
 

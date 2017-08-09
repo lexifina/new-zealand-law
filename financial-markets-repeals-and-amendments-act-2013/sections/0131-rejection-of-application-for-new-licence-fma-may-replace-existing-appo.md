@@ -20,21 +20,21 @@
 
   - **(2)** The FMA may,—
 
-    - **(a)** in the case of subsection (1)(a) or (b), remove an existing appointee as supervisor in respect of the debt security or registered scheme, or as statutory supervisor in respect of the retirement village, by written notice to the existing appointee; and
+    - **(a)** in the case of subsection (1)﻿(a) or (b), remove an existing appointee as supervisor in respect of the debt security or registered scheme, or as statutory supervisor in respect of the retirement village, by written notice to the existing appointee; and
 
     - **(b)** in any case, appoint a person (the **FMA appointee**) to the position of supervisor of the debt security, registered scheme, or retirement village for a period of 6 months; and
 
     - **(c)** if the FMA considers it necessary or desirable in the circumstances, reappoint the FMA appointee (as an FMA appointee) to the position of supervisor of the debt security, registered scheme, or retirement village for a further period that the FMA thinks fit (and a reappointment under this paragraph may be made on 1 or more occasions).
 
-- **(3)** Section 22(3) is amended by omitting (2)(b) and substituting (2)(b) or (c).
+- **(3)** Section 22(3) is amended by omitting (2)﻿(b) and substituting (2)﻿(b) or (c).
 
 - **(4)** Section 22 is amended by inserting the following subsection after subsection (3):
 
-  - **(3A)** The FMA's ability to set preconditions on requests to it under subsection (1)(b) includes (without limitation) a discretion to set preconditions that satisfy the FMA that—
+  - **(3A)** The FMA's ability to set preconditions on requests to it under subsection (1)﻿(b) includes (without limitation) a discretion to set preconditions that satisfy the FMA that—
 
     - **(a)** it is appropriate for the replacement of the existing appointee to be done under this section rather than by means of another power or process; and
 
-    - **(b)** the FMA appointee’s costs and charges (including for any appointment on a continuing basis referred to in subsection (9)(b)), and any costs of the FMA in connection with the appointment, will be met by the issuer or operator, under subsection (5), or by the existing appointee; and
+    - **(b)** the FMA appointee’s costs and charges (including for any appointment on a continuing basis referred to in subsection (9)﻿(b)), and any costs of the FMA in connection with the appointment, will be met by the issuer or operator, under subsection (5), or by the existing appointee; and
 
     - **(c)** a suitable bond has been, or will be, paid to secure—
 
@@ -56,9 +56,9 @@
 
 - **(7)** Section 22(6) is amended by omitting under which the existing appointee was appointed and substituting relating to the debt security, registered scheme, or retirement village.
 
-- **(8)** Section 22(7)(b) is amended by omitting of the security and substituting of the debt security or managed investment product.
+- **(8)** Section 22(7)﻿(b) is amended by omitting of the security and substituting of the debt security or managed investment product.
 
-- **(9)** Section 22(9) is amended by omitting Before the end of the 6-month appointment and substituting Before the appointment of the FMA appointee under subsection (2) finally comes to an end (taking into account any reappointment under subsection (2)(c)).
+- **(9)** Section 22(9) is amended by omitting Before the end of the 6-month appointment and substituting Before the appointment of the FMA appointee under subsection (2) finally comes to an end (taking into account any reappointment under subsection (2)﻿(c)).
 
 - **(10)** Section 22(9) is amended by repealing paragraph (b) and substituting the following paragraph:
 

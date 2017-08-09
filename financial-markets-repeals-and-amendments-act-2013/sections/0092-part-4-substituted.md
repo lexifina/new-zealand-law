@@ -66,7 +66,7 @@ In considering whether a fee is unreasonable in relation to the provision of a K
 
 ## 119: Powers of High Court in relation to unreasonable fees
 
-- **(1)** If the High Court is satisfied, on the application of a member of a scheme or the FMA, that any of the persons referred to in section 117(1)(a) or (b) has charged a fee that is unreasonable, it may order that the fee be annulled or reduced.
+- **(1)** If the High Court is satisfied, on the application of a member of a scheme or the FMA, that any of the persons referred to in section 117(1)﻿(a) or (b) has charged a fee that is unreasonable, it may order that the fee be annulled or reduced.
 
 - **(2)** The High Court may make any other order it thinks fit for the purpose of giving effect to an order under subsection (1).
 
@@ -239,7 +239,7 @@ In considering whether a fee is unreasonable in relation to the provision of a K
 
     - **(i)** who has given notice under section 35(2) or 54(2) of the Financial Markets Conduct Act 2013; or
 
-    - **(ii)** to whom money would have had to have been repaid under section 80(1)(a) or 85(3)(a) of that Act, but for subsection (2) of this section; or
+    - **(ii)** to whom money would have had to have been repaid under section 80(1)﻿(a) or 85(3)﻿(a) of that Act, but for subsection (2) of this section; or
 
     - **(iii)** who has not confirmed that he or she still wants to acquire the financial products under section 80(2) or 85(4) of that Act; and
 
@@ -438,7 +438,7 @@ If a person is appointed as a provider of a default KiwiSaver scheme under an in
 
   - **(h)** show other information required by the Commissioner.
 
-- **(5)** If the employer does not pay the liable amount in the period specified in subsection (4)(c) and the employer has not appealed against the FMA's decision under subsection (1) within the time allowed under section 156, the FMA must immediately—
+- **(5)** If the employer does not pay the liable amount in the period specified in subsection (4)﻿(c) and the employer has not appealed against the FMA's decision under subsection (1) within the time allowed under section 156, the FMA must immediately—
 
   - **(a)** give to the Commissioner a notice showing the information described in subsection (6); and
 
@@ -501,7 +501,7 @@ The relevant amount of compulsory employer contributions remaining unpaid for th
 
   - **(c)** the fund must have rules that meet all the requirements set out in Schedule 28 of the Income Tax Act 2007 (requirements for complying fund rules) and do not detract from those requirements.
 
-- **(3)** The FMA must not exercise a power under subsection (1)(a), or refuse an application for a revocation made by a manager of a scheme, unless—
+- **(3)** The FMA must not exercise a power under subsection (1)﻿(a), or refuse an application for a revocation made by a manager of a scheme, unless—
 
   - **(a)** the FMA gives the manager of the scheme no less than 10 working days' written notice of the following matters before it exercises the power:
 
@@ -539,7 +539,7 @@ The relevant amount of compulsory employer contributions remaining unpaid for th
 
   - **(a)** does not prevent an employee of an exempt employer from opting in under subpart 1 of Part 2; and
 
-  - **(b)** does not prevent a person who is already a member of a KiwiSaver scheme from becoming liable for automatic deduction of contributions from the salary or wages paid in respect of employment with an exempt employer under section 15(1)(a)(ii) or 36(1)(a)(ii).
+  - **(b)** does not prevent a person who is already a member of a KiwiSaver scheme from becoming liable for automatic deduction of contributions from the salary or wages paid in respect of employment with an exempt employer under section 15(1)﻿(a)﻿(ii) or 36(1)﻿(a)﻿(ii).
 
 - **(3)** This subpart contains rules relating to exempt employers (as approved under section 30 before its repeal by the Financial Markets Conduct Act 2013) as follows:
 
@@ -563,11 +563,11 @@ The relevant amount of compulsory employer contributions remaining unpaid for th
 
   - **(c)** the trust deed of the scheme must provide for an amount equal to at least 4% of annual gross base salary or wages to be contributed to, or otherwise credited within, the scheme in respect of each person who becomes a permanent employee of that employer and a member of the scheme.
 
-- **(2)** However, subsection (1)(c) does not apply—
+- **(2)** However, subsection (1)﻿(c) does not apply—
 
   - **(a)** to the extent that an employee is, in accordance with the terms of the scheme, temporarily relieved from contributions at that rate (for example, in the event of financial hardship); or
 
-  - **(b)** if the scheme is a defined benefit scheme of a type that does not satisfy the 4% minimum amount rule in subsection (1)(c), and if the actuary of the scheme certifies, to the satisfaction of the FMA, that the value of each employee’s accrued benefits to be provided by the scheme is, as a matter of fact, increasing, during each membership period, by an amount at least equivalent to such minimum amount that would otherwise be required by this section and section 148.
+  - **(b)** if the scheme is a defined benefit scheme of a type that does not satisfy the 4% minimum amount rule in subsection (1)﻿(c), and if the actuary of the scheme certifies, to the satisfaction of the FMA, that the value of each employee’s accrued benefits to be provided by the scheme is, as a matter of fact, increasing, during each membership period, by an amount at least equivalent to such minimum amount that would otherwise be required by this section and section 148.
 
 - **(3)** In this section,—
 
@@ -581,9 +581,9 @@ The relevant amount of compulsory employer contributions remaining unpaid for th
 
 ## 148: How 4% minimum amount may be calculated for exempt employer defined contribution schemes
 
-- **(1)** For the purposes of section 147(1)(c),—
+- **(1)** For the purposes of section 147(1)﻿(c),—
 
-  - **(a)** the minimum amount required by section 147(1)(c) may be made up—
+  - **(a)** the minimum amount required by section 147(1)﻿(c) may be made up—
 
     - **(i)** entirely of contributions by the employee; or
 
@@ -591,21 +591,21 @@ The relevant amount of compulsory employer contributions remaining unpaid for th
 
     - **(iii)** partially of contributions by the employee and partially of contributions by an employer; and
 
-  - **(b)** the minimum amount required by section 147(1)(c) must be treated as satisfied if the sum of the following amounts is equal to at least 4% of annual gross base salary or wages:
+  - **(b)** the minimum amount required by section 147(1)﻿(c) must be treated as satisfied if the sum of the following amounts is equal to at least 4% of annual gross base salary or wages:
 
     - **(i)** the minimum prescribed amount that the employee must contribute:
 
     - **(ii)** the maximum prescribed amount that the employer would be required to contribute if the member were to contribute the maximum prescribed amount:
 
-  - **(c)** any amount contributed to the scheme by an employer in respect of an employee does not count towards the minimum amount required by section 147(1)(c) unless—
+  - **(c)** any amount contributed to the scheme by an employer in respect of an employee does not count towards the minimum amount required by section 147(1)﻿(c) unless—
 
     - **(i)** the employee is legally entitled to require the employer to contribute that amount on his or her behalf; and
 
-    - **(ii)** the trust deed of the scheme provides for the minimum amount required by section 147(1)(c) to vest completely in the employee no later than the time when the employee begins his or her sixth year as a member of the scheme; and
+    - **(ii)** the trust deed of the scheme provides for the minimum amount required by section 147(1)﻿(c) to vest completely in the employee no later than the time when the employee begins his or her sixth year as a member of the scheme; and
 
-  - **(d)** any amount contributed to the scheme by an employer in respect of an employee must be calculated, for the purposes of the minimum amount required by section 147(1)(c), before any ESCT payable under the ESCT rules is deducted.
+  - **(d)** any amount contributed to the scheme by an employer in respect of an employee must be calculated, for the purposes of the minimum amount required by section 147(1)﻿(c), before any ESCT payable under the ESCT rules is deducted.
 
-- **(2)** Subsection (1)(b) does not limit subsection (1)(c) or (d).
+- **(2)** Subsection (1)﻿(b) does not limit subsection (1)﻿(c) or (d).
 
 > Example
 >
@@ -670,7 +670,7 @@ An employer who provides access to a superannuation scheme or workplace savings 
 
   - **(b)** the employer makes an application for revocation.
 
-- **(2)** The FMA must not exercise a power under subsection (1)(a), or refuse an application for a revocation made by an employer, unless—
+- **(2)** The FMA must not exercise a power under subsection (1)﻿(a), or refuse an application for a revocation made by an employer, unless—
 
   - **(a)** the FMA gives the employer no less than 10 working days' written notice of the following matters before it exercises the power:
 
@@ -774,5 +774,3 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 - **(d)** acts only as an intermediary who transmits information about a KiwiSaver scheme; or
 
 - **(e)** otherwise exercises or carries out a function, duty, or power under this Act.
-
-.

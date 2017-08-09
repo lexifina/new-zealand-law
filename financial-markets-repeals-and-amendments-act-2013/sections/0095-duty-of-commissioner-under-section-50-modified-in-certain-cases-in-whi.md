@@ -2,4 +2,4 @@
 
 - **(1)** The heading to section 211 is amended by omitting *section 210* and substituting *section 131*.
 
-- **(2)** Section 211(1)(a) is amended by omitting section 210(2) and substituting section 131(1).
+- **(2)** Section 211(1)﻿(a) is amended by omitting section 210(2) and substituting section 131(1).

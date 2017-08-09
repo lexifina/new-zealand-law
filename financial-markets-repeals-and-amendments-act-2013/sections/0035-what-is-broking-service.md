@@ -22,8 +22,6 @@
 
     - **(b)** the property is received from, or on account of, the client by a person (*A*) (and not on A's own account)
 
-    **custodial service** means the type of broking service referred to in subsection (1)(b).
+    **custodial service** means the type of broking service referred to in subsection (1)﻿(b).
 
 - **(2)** Section 77B is amended by adding the following:
-
-  .

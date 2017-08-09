@@ -20,4 +20,4 @@
 
 - **(3)** Section 35A(5) of the Financial Reporting Act 1993 is repealed.
 
-- **(4)** To avoid doubt, the reference to section 48(1)(c) in section 164(7) of the Financial Advisers Act 2008 must be treated as having been omitted on 1 May 2011.
+- **(4)** To avoid doubt, the reference to section 48(1)﻿(c) in section 164(7) of the Financial Advisers Act 2008 must be treated as having been omitted on 1 May 2011.

@@ -8,6 +8,4 @@
 
   - **(ca)** in the case of retirement villages, the retirement village or villages the supervision of which is covered by the licence:
 
-  .
-
 - **(2)** Section 13(d) is amended by inserting by the FMA under section 11 after licence.

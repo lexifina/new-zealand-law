@@ -1,6 +1,6 @@
 # Section 61: General regulations
 
-- **(1)** Section 154(1)(b) is amended by omitting a security and substituting an FMCA financial product.
+- **(1)** Section 154(1)﻿(b) is amended by omitting a security and substituting an FMCA financial product.
 
 - **(2)** Section 154(1) is amended by inserting the following paragraphs after paragraph (g):
 
@@ -12,11 +12,9 @@
 
   - **(gd)** prescribing eligibility criteria for authorisation for a service (including any preconditions or requirements that apply, or could be imposed by regulations, in relation to an application for a licence under subpart 2 of Part 6 of the Financial Markets Conduct Act 2013 if the service was a market service):
 
-  .
+- **(3)** Section 154(1)﻿(h) is amended by adding and, for the purposes of section 55(1A), limits on the scope of discretionary investment management services (whether by funds under management, number of clients, nature of services, or other matters) that may be authorised under this Act.
 
-- **(3)** Section 154(1)(h) is amended by adding and, for the purposes of section 55(1A), limits on the scope of discretionary investment management services (whether by funds under management, number of clients, nature of services, or other matters) that may be authorised under this Act.
-
-- **(4)** Section 154(1)(l) is amended by repealing subparagraphs (i) and (ii) and substituting the following subparagraphs:
+- **(4)** Section 154(1)﻿(l) is amended by repealing subparagraphs (i) and (ii) and substituting the following subparagraphs:
 
   - **(i)** that any or all of sections 77P to 77T to apply to wholesale clients and the extent to which and the circumstances in which they so apply:
 
@@ -24,21 +22,17 @@
 
   - **(ii)** provisions regulating the keeping, retention, reconciliation, inspection, and audit or review of trust account records and other records and procedures of brokers:
 
-  .
+- **(5)** Section 154(1)﻿(l)﻿(iii) is amended by adding (including prescribing what confirmation information must be made available and to whom, when, where, and how it must be provided, and any other matters for the purposes of section 77RA).
 
-- **(5)** Section 154(1)(l)(iii) is amended by adding (including prescribing what confirmation information must be made available and to whom, when, where, and how it must be provided, and any other matters for the purposes of section 77RA).
-
-- **(6)** Section 154(1)(l) is amended by adding the following subparagraph:
+- **(6)** Section 154(1)﻿(l) is amended by adding the following subparagraph:
 
   - **(iv)** provisions regulating the delivery of client money or client property to the person on whose behalf they are held, and other steps to be taken or provisions to apply, in connection with the termination of any broking service:
 
-  .
+- **(7)** Section 154(5) is amended by adding or (gc) after (1)﻿(a).
 
-- **(7)** Section 154(5) is amended by adding or (gc) after (1)(a).
+- **(8)** Section 154(5)﻿(a) is amended by omitting exemption is and substituting regulations are.
 
-- **(8)** Section 154(5)(a) is amended by omitting exemption is and substituting regulations are.
-
-- **(9)** Section 154(5)(b) is amended by omitting exemption relates and substituting regulations relate.
+- **(9)** Section 154(5)﻿(b) is amended by omitting exemption relates and substituting regulations relate.
 
 - **(10)** Section 154(5) is amended by repealing paragraph (c) and substituting the following paragraph:
 

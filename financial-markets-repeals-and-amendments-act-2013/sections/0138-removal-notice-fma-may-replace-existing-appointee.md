@@ -22,7 +22,7 @@
 
   - **(5)** The FMA appointee is bound by the terms of the governing document under which the existing appointee was appointed (subject to subsection (6)).
 
-- **(6)** Section 37(6)(b) is amended by omitting security and substituting debt security or managed investment products.
+- **(6)** Section 37(6)﻿(b) is amended by omitting security and substituting debt security or managed investment products.
 
 - **(7)** Section 37(8) is amended by omitting Before the end of the 6-month appointment and substituting Before the appointment of the FMA appointee under this section finally comes to an end (taking into account any reappointment under subsection (1A)).
 

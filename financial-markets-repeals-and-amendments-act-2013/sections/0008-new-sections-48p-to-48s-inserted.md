@@ -18,7 +18,7 @@ The following sections are inserted after section 48O:
 
   - **(a)** the purposes of the Financial Markets Conduct Act 2013 specified in sections 3 and 4 of that Act:
 
-  - **(b)** any warning, report, or guideline issued, or comment or statement made, under section 9(1)(a)(ii) or (v) of the Financial Markets Authority Act 2011:
+  - **(b)** any warning, report, or guideline issued, or comment or statement made, under section 9(1)﻿(a)﻿(ii) or (v) of the Financial Markets Authority Act 2011:
 
   - **(c)** any undertaking accepted under section 46 of the Financial Markets Authority Act 2011:
 
@@ -36,7 +36,7 @@ The following sections are inserted after section 48O:
 
   - **(a)** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013; and
 
-  - **(b)** includes, in relation to any provision of sections 9 to 13, any class or classes of financial product declared by regulations made under section 548(1)(a) of that Act to be a financial product for the purposes of the provision of Part 2 of that Act that corresponds to that provision of this Act
+  - **(b)** includes, in relation to any provision of sections 9 to 13, any class or classes of financial product declared by regulations made under section 548(1)﻿(a) of that Act to be a financial product for the purposes of the provision of Part 2 of that Act that corresponds to that provision of this Act
 
   **financial service** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013.
 
@@ -44,7 +44,7 @@ The following sections are inserted after section 48O:
 
 - **(1)** A person cannot be ordered to pay a pecuniary penalty, or be liable for a fine, under the Financial Markets Conduct Act 2013 and be liable for a fine under this Act for the same conduct.
 
-- **(2)** A person that has, in respect of certain conduct, paid an amount in lieu of a pecuniary penalty under section 46A(1)(b) of the Financial Markets Authority Act 2011 is not liable for a fine under this Act for the same conduct.
+- **(2)** A person that has, in respect of certain conduct, paid an amount in lieu of a pecuniary penalty under section 46A(1)﻿(b) of the Financial Markets Authority Act 2011 is not liable for a fine under this Act for the same conduct.
 
 ## 48R: Unsubstantiated representations prohibition does not apply to financial markets disclosure
 

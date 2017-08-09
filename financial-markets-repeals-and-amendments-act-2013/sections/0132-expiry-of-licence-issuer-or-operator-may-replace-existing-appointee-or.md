@@ -10,13 +10,13 @@
 
     - **(b)** the existing appointee will, on the expiry of the licence, no longer hold a licence that covers supervision of the debt security, registered scheme, or retirement village.
 
-  - **(2)** For the purposes of subsection (1)(a), a licence is due to expire if—
+  - **(2)** For the purposes of subsection (1)﻿(a), a licence is due to expire if—
 
-    - **(a)** the licensee has given notice in accordance with section 21(1)(b) (notice that the licensee does not intend to apply for a new licence that covers supervision of the debt security, registered scheme, or retirement village); or
+    - **(a)** the licensee has given notice in accordance with section 21(1)﻿(b) (notice that the licensee does not intend to apply for a new licence that covers supervision of the debt security, registered scheme, or retirement village); or
 
-    - **(b)** the FMA has given notice in accordance with section 18(3)(b) (notice that the FMA will not be issuing a new licence as proposed in the application).
+    - **(b)** the FMA has given notice in accordance with section 18(3)﻿(b) (notice that the FMA will not be issuing a new licence as proposed in the application).
 
-- **(3)** Section 23(3) is amended by omitting 22(2)(b) and substituting 22(2)(b) or (c).
+- **(3)** Section 23(3) is amended by omitting 22(2)﻿(b) and substituting 22(2)﻿(b) or (c).
 
 - **(4)** Section 23 is amended by repealing subsection (4) and substituting the following subsection:
 

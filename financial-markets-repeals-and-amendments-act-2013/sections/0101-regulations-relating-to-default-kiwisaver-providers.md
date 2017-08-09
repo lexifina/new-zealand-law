@@ -1,8 +1,8 @@
 # Section 101: Regulations relating to default KiwiSaver providers
 
-- **(1)** Section 230(1)(a) is amended by omitting section 184(2) and substituting section 137(2).
+- **(1)** Section 230(1)﻿(a) is amended by omitting section 184(2) and substituting section 137(2).
 
-- **(2)** Section 230(1)(b)(iii) is amended by omitting section 184(2) and substituting section 137(2).
+- **(2)** Section 230(1)﻿(b)﻿(iii) is amended by omitting section 184(2) and substituting section 137(2).
 
 - **(3)** Section 230(1) is amended by inserting the following paragraph after paragraph (b):
 
@@ -12,13 +12,11 @@
 
     - **(ii)** requiring the reallocation and transfer to be carried out in accordance with that method, those terms, and those procedures:
 
-  .
+- **(4)** Section 230(1)﻿(ba) (as inserted by subsection (3)) is amended by omitting section 185, and substituting section 138.
 
-- **(4)** Section 230(1)(ba) (as inserted by subsection (3)) is amended by omitting section 185, and substituting section 138.
+- **(5)** Section 230(1)﻿(c) and (d) are amended by omitting section 185 and substituting in each case section 138.
 
-- **(5)** Section 230(1)(c) and (d) are amended by omitting section 185 and substituting in each case section 138.
-
-- **(6)** Section 230(1)(c)(iii) is amended by adding , regulations made under paragraph (ba), or the Financial Markets Conduct Act 2013.
+- **(6)** Section 230(1)﻿(c)﻿(iii) is amended by adding , regulations made under paragraph (ba), or the Financial Markets Conduct Act 2013.
 
 - **(7)** Section 230 is amended by inserting the following subsection after subsection (1):
 

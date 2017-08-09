@@ -14,6 +14,6 @@
 
 - **(4)** Section 77P is amended by inserting the following subsection after subsection (1):
 
-  - **(1A)** A broker must ensure that the client money and client property are held separate from money or property held by or for the broker, or other person referred to in subsection (1)(b)(i) or (ii), on its own account.
+  - **(1A)** A broker must ensure that the client money and client property are held separate from money or property held by or for the broker, or other person referred to in subsection (1)﻿(b)﻿(i) or (ii), on its own account.
 
   - **(1B)** A broker must comply with any prescribed duties and other requirements in relation to the client money and client property held on trust under this section.

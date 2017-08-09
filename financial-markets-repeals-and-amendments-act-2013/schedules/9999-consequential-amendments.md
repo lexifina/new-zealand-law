@@ -6,13 +6,11 @@
 
 ### Accident Compensation Act 2001 (2001 No 49)
 
-Section 11(1)(g): repeal and substitute:
+Section 11(1)﻿(g): repeal and substitute:
 
 - **(g)** any pension from a superannuation scheme, or pension fund, that is not a retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) nor a superannuation scheme registered under the Superannuation Schemes Act 1989; or
 
-.
-
-Section 321(5)(b): omit registered superannuation scheme and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
+Section 321(5)﻿(b): omit registered superannuation scheme and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 ### Airport Authorities Act 1966 (1966 No 51)
 
@@ -21,8 +19,6 @@ Definitions of **debt security** and **equity security** in section 2: repeal an
 **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
 **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
-
-.
 
 ### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
 
@@ -34,55 +30,43 @@ Section 5: insert in their appropriate alphabetical order:
 
 **workplace savings scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
-Paragraph (b)(ii) of the definition of *facility* in section 5: repeal and substitute:
+Paragraph (b)﻿(ii) of the definition of *facility* in section 5: repeal and substitute:
 
 - **(ii)** membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme:
-
-.
 
 Paragraph (c) of the definition of **facility holder** in section 5: repeal and substitute:
 
 - **(c)** if that facility consists of membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme, means the product holder of the managed investment product in the scheme (within the meanings of product holder and managed investment product in section 6(1) of the Financial Markets Conduct Act 2013)
 
-.
-
-Section 18(2)(a): repeal and substitute:
+Section 18(2)﻿(a): repeal and substitute:
 
 - **(a)** a listed issuer (within the meaning of the Financial Markets Conduct Act 2013) that is the issuer of quoted voting products (within the meaning of that Act):
 
-.
-
-Section 48(b)(vi) and (vii): repeal and substitute:
+Section 48(b)﻿(vi) and (vii): repeal and substitute:
 
 - **(vi)** the Financial Markets Conduct Act 2013.
 
-Section 130(1)(b): repeal and substitute:
+Section 130(1)﻿(b): repeal and substitute:
 
 - **(b)** for persons referred to in subsection (1A) (other than banks, life insurers, and non-bank deposit takers), the Financial Markets Authority is the relevant AML/CFT supervisor:
 
-.
-
 Section 130: insert after subsection (1):
 
-- **(1A)** For the purposes of subsection (1)(b), the persons are any of the following:
+- **(1A)** For the purposes of subsection (1)﻿(b), the persons are any of the following:
 
   - **(a)** persons registered, or required to be registered, under the Financial Service Providers (Registration and Dispute Resolution) Act 2008 by virtue of providing any of the services referred to in—
 
-    - **(i)** section 5(1)(a), (ab), (d), or (i) to (id) of that Act; or
+    - **(i)** section 5(1)﻿(a), (ab), (d), or (i) to (id) of that Act; or
 
-    - **(ii)** section 5(1)(k) of that Act (but only to the extent that it relates to the service of trading in financial products on behalf of other persons):
+    - **(ii)** section 5(1)﻿(k) of that Act (but only to the extent that it relates to the service of trading in financial products on behalf of other persons):
 
   - **(b)** statutory supervisors within the meaning of section 5 of the Retirement Villages Act 2003.
 
 Section 137(4) and (5): omit Securities Act 1978, the Securities Markets Act 1988 and substitute in each case Financial Markets Conduct Act 2013.
 
-Section 140(2)(k) and (l): repeal and substitute:
+Section 140(2)﻿(k) and (l): repeal and substitute:
 
 - **(k)** the Financial Markets Conduct Act 2013:
-
-.
 
 ### Armed Forces Canteens Act 1948 (1948 No 51)
 
@@ -112,17 +96,17 @@ Insert after section 9:
 
 The Financial Markets Conduct Act 2013 applies to the Association as follows:
 
-- **(a)** the Association must be treated as if it were a trust established and governed by a trust deed that is interpreted and administered in accordance with New Zealand law for the purposes of section 129(1)(a) and as a defined benefit scheme for the purposes of section 129(1)(e) and otherwise for that Act; and
+- **(a)** the Association must be treated as if it were a trust established and governed by a trust deed that is interpreted and administered in accordance with New Zealand law for the purposes of section 129(1)﻿(a) and as a defined benefit scheme for the purposes of section 129(1)﻿(e) and otherwise for that Act; and
 
 - **(b)** this Act and the rules of the Association must be treated as if they were the trust deed of the scheme; and
 
 - **(c)** the members of the Board of Management of the Association must be treated as if they were the trustees of the scheme; and
 
-- **(d)** accordingly, to avoid doubt, on and after its registration under clause 22 of Schedule 4 as a restricted scheme, the Association may be the custodian of the scheme under section 156(2)(a).
+- **(d)** accordingly, to avoid doubt, on and after its registration under clause 22 of Schedule 4 as a restricted scheme, the Association may be the custodian of the scheme under section 156(2)﻿(a).
 
 ### Building Act 2004 (2004 No 72)
 
-Clause 2(2)(b) of Schedule 3: omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
+Clause 2(2)﻿(b) of Schedule 3: omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
 ### Building Societies Act 1965 (1965 No 22)
 
@@ -130,17 +114,15 @@ Definition of **debt security** in section 2(1): repeal and substitute:
 
 **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **participatory security** in section 2(1): repeal.
 
 Section 113I(1) and (2): omit debt or participatory securities and substitute in each case debt securities.
 
-Section 113J(1), (2), and (3)(b): omit debt or participatory securities in each place where it appears and substitute in each case debt securities.
+Section 113J(1), (2), and (3)﻿(b): omit debt or participatory securities in each place where it appears and substitute in each case debt securities.
 
 ### Charities Act 2005 (2005 No 39)
 
-Section 16(2)(d): omit Securities Act 1978, the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
+Section 16(2)﻿(d): omit Securities Act 1978, the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
 ### Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17)
 
@@ -172,13 +154,11 @@ Section 2(1): insert in their appropriate alphabetical order:
 
 - **(b)** a financial product market that is authorised to operate in an overseas jurisdiction in accordance with the laws of that jurisdiction
 
-.
-
 Section 40: omit securities and substitute financial products.
 
 Section 46: omit securities and substitute financial products.
 
-Section 47(8)(a): omit securities and substitute financial products.
+Section 47(8)﻿(a): omit securities and substitute financial products.
 
 Heading to section 49: omit *securities* and substitute *financial products*.
 
@@ -208,11 +188,9 @@ Section 95(2): omit authorised or approved under the Securities Transfer Act 19
 
 Section 95(6A): omit section 54 of the Securities Act 1978 and substitute section 100 of the Financial Markets Conduct Act 2013.
 
-Section 147(1)(b): repeal and substitute:
+Section 147(1)﻿(b): repeal and substitute:
 
 - **(b)** that person is authorised to undertake trading activities on a licensed market and has the relevant interest by reason only of acting for another person to acquire or dispose of that share on behalf of the other person in the ordinary course of business of carrying out those trading activities; or
-
-.
 
 Section 149(1), (2), (4), and (5): omit securities in each place where it appears and substitute in each case financial products.
 
@@ -222,41 +200,37 @@ Section 149(6): repeal and substitute:
 
 - **(6)** Nothing in this section applies to financial products that are quoted on a licensed market.
 
-Section 151(2)(ea): omit Securities Act 1978 or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
+Section 151(2)﻿(ea): omit Securities Act 1978 or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
 Section 225A(3): omit security in each place where it appears and substitute in each case financial product.
 
 Section 225A(4): repeal.
 
-Section 237(1)(b): omit securities and substitute financial products.
+Section 237(1)﻿(b): omit securities and substitute financial products.
 
-Section 239AI(1)(b)(ii) and (iii): repeal and substitute:
+Section 239AI(1)﻿(b)﻿(ii) and (iii): repeal and substitute:
 
 - **(ii)** the Financial Markets Conduct Act 2013:
-
-.
 
 Definition of **promoter** in section 239AM(3): repeal.
 
 Definition of **promoter** in section 245A(3): repeal.
 
-Section 258A(1)(b) and (c): repeal and substitute:
+Section 258A(1)﻿(b) and (c): repeal and substitute:
 
 - **(b)** the Financial Markets Conduct Act 2013:
 
-.
-
 Section 266(4): omit section 60A of the Securities Act 1978, section 43F of the Securities Markets Act 1988 and substitute subpart 6 of Part 8 of the Financial Markets Conduct Act 2013.
 
-Section 280(1)(ka): omit Securities Act 1978, or the Securities Markets Act 1988, and substitute Financial Markets Conduct Act 2013.
+Section 280(1)﻿(ka): omit Securities Act 1978, or the Securities Markets Act 1988, and substitute Financial Markets Conduct Act 2013.
 
 Section 371A(3): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
 
-Section 373(1)(3): omit securities and substitute financial products.
+Section 373(1)﻿(3): omit securities and substitute financial products.
 
-Section 374(2)(7): omit securities and substitute financial products.
+Section 374(2)﻿(7): omit securities and substitute financial products.
 
-Section 383(1)(c)(i): omit or the Companies Act 1955, the Securities Act 1978, the Securities Markets Act 1988 and substitute , the Financial Markets Conduct Act 2013.
+Section 383(1)﻿(c)﻿(i): omit or the Companies Act 1955, the Securities Act 1978, the Securities Markets Act 1988 and substitute , the Financial Markets Conduct Act 2013.
 
 Section 383(1): omit for such period not exceeding 10 years as may be specified in the order and substitute permanently or for a period specified in the order.
 
@@ -280,13 +254,11 @@ Schedule 4: insert after paragraph (j):
 
 - **(jb)** a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products for which a disclosure document was required to be provided under clause 26 of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, the exclusion under that schedule that the offeror relied on:
 
-- **(jc)** a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products and has knowingly relied on an exclusion under clause 3(2)(b) or (3), 4(3), 8, 10, 11, 12, 15, 16, or 19 of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, which of those exclusions the offeror relied on:
-
-.
+- **(jc)** a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products and has knowingly relied on an exclusion under clause 3(2)﻿(b) or (3), 4(3), 8, 10, 11, 12, 15, 16, or 19 of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, which of those exclusions the offeror relied on:
 
 ### Construction Contracts Act 2002 (2002 No 46)
 
-Section 7(1)(a)(ii): omit section 5B(2) of the Securities Markets Act 1988 and substitute section 12(2) of the Financial Markets Conduct Act 2013.
+Section 7(1)﻿(a)﻿(ii): omit section 5B(2) of the Securities Markets Act 1988 and substitute section 12(2) of the Financial Markets Conduct Act 2013.
 
 Definition of *control right* in section 7(2): omit voting security and substitute voting product.
 
@@ -318,23 +290,19 @@ Section 29A: repeal.
 
 Section 242(1): omit , whether in any prospectus, account, or otherwise,.
 
-Section 242(1)(a): repeal and substitute:
+Section 242(1)﻿(a): repeal and substitute:
 
 - **(a)** to induce any person, whether ascertained or not, to acquire any financial product within the meaning of the Financial Markets Conduct Act 2013; or
-
-.
 
 ### Crown Entities Act 2004 (2004 No 115)
 
 Section 12(3): omit securities, borrowing, derivatives and substitute financial products, borrowing.
 
-Paragraph (b)(i) and (ii) of the definition of **natural person act** in section 24: repeal and substitute:
+Paragraph (b)﻿(i) and (ii) of the definition of **natural person act** in section 24: repeal and substitute:
 
 - **(i)** acquisition of financial products or borrowing:
 
-.
-
-Section 30(2)(b): omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
+Section 30(2)﻿(b): omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
 Definitions of **debt security**, **derivative transaction**, and **security** in section 136(1): repeal.
 
@@ -358,8 +326,6 @@ Section 136(1): insert in their appropriate alphabetical order:
 
 - **(d)** a derivative
 
-.
-
 Heading above section 159: omit *securities, borrowing, guarantees, indemnities, and derivative transactions* and substitute *financial products, borrowing, guarantees, indemnities, and derivatives*.
 
 Heading to section 159: omit *securities, borrowing, guarantees, indemnities, and derivative transactions* and substitute *financial products, borrowing, guarantees, indemnities, and derivatives*.
@@ -382,15 +348,13 @@ Section 164: repeal and substitute:
 
 A Crown entity must not enter into an agreement constituting a derivative, or amend the terms of that agreement, other than as provided in section 160.
 
-Section 173(1)(c): repeal and substitute:
+Section 173(1)﻿(c): repeal and substitute:
 
 - **(c)** prescribing the nature and extent of the acquisition of financial products that may be undertaken by Crown entities, the financial products that Crown entities may acquire, the persons with whom a Crown entity may enter into agreements that constitute financial products, and any other matters relating to the acquisition of financial products or entering into those agreements:
 
-.
+Section 173(1)﻿(f): repeal.
 
-Section 173(1)(f): repeal.
-
-Section 173(1)(i): omit securities and substitute financial products.
+Section 173(1)﻿(i): omit securities and substitute financial products.
 
 Column headings in Schedule 1 and Schedule 2: omit *securities* in each place where it appears and substitute in each case *financial products*.
 
@@ -410,8 +374,6 @@ Definition of **debt security** in section 3: repeal and substitute:
 
 **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 ### Dairy Industry Restructuring Act 2001 (2001 No 51)
 
 Definition of *listed* in section 5(1): repeal.
@@ -422,13 +384,9 @@ Section 5(1): insert in their appropriate alphabetical order:
 
 **quoted** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **market maker in co-operative shares** in section 5(1): repeal and substitute:
 
 **market maker in co-operative shares** means a person who is continuously active in making bids and offers on co-operative shares on the licensed market on which those shares are quoted during the periods that the licensed market is in operation
-
-.
 
 Definition of *registered market* in section 5(1): repeal.
 
@@ -436,15 +394,11 @@ Definition of *relevant interest* in section 5(1): repeal and substitute:
 
 **relevant interest** has the same meaning as in sections 235 to 238 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of *trade* in section 5(1): repeal and substitute:
 
 **trade** has the same meaning as in section 241(3) of the Financial Markets Conduct Act 2013, and for the avoidance of doubt includes exchange
 
-.
-
-Section 5(2)(b): omit voting securities and substitute voting products (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
+Section 5(2)﻿(b): omit voting securities and substitute voting products (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 Section 72(5A): omit registered market and there is established a fund (the new co-op fund) the securities of which are listed on a registered market and substitute licensed market and there is established a fund (the new co-op fund) the securities of which are quoted on a licensed market.
 
@@ -462,21 +416,21 @@ Section 106(2) and (3): repeal and substitute:
 
 - **(3)** In this section, **financial products** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013.
 
-Section 109D(1)(a): omit listed on a registered market and substitute quoted on a licensed market.
+Section 109D(1)﻿(a): omit listed on a registered market and substitute quoted on a licensed market.
 
-Section 109D(1)(b)(i)(A): omit listed on a registered market and substitute quoted on a licensed market.
+Section 109D(1)﻿(b)﻿(i)﻿(A): omit listed on a registered market and substitute quoted on a licensed market.
 
-Section 109D(2)(a): omit registered exchange and substitute licensed market operator.
+Section 109D(2)﻿(a): omit registered exchange and substitute licensed market operator.
 
-Section 109F(1)(a): omit registered market and substitute licensed market.
+Section 109F(1)﻿(a): omit registered market and substitute licensed market.
 
-Section 109F(1)(b): omit listed on a registered market and substitute quoted on a licensed market.
+Section 109F(1)﻿(b): omit listed on a registered market and substitute quoted on a licensed market.
 
-Section 109I(2)(a): omit registered market and substitute licensed market.
+Section 109I(2)﻿(a): omit registered market and substitute licensed market.
 
-Section 109I(2)(b): omit listed on a registered market and substitute quoted on a licensed market.
+Section 109I(2)﻿(b): omit listed on a registered market and substitute quoted on a licensed market.
 
-Section 109J(1)(a) and (b): omit listed on a registered market and substitute quoted on a licensed market.
+Section 109J(1)﻿(a) and (b): omit listed on a registered market and substitute quoted on a licensed market.
 
 Section 109L(1): omit registered market on which the co-operative shares are listed and substitute licensed market on which the co-operative shares are quoted.
 
@@ -486,15 +440,13 @@ Section 116(2): repeal and substitute:
 
 Section 161B(6): omit registered market on which co-operative shares are listed and substitute licensed market on which co-operative shares are quoted.
 
-Section 161B(8)(n): repeal and substitute:
+Section 161B(8)﻿(n): repeal and substitute:
 
 - **(n)** the reference in section 65(2) to each stock exchange on which the shares of the company are listed were a reference to each licensed market on which co-operative shares are quoted and each licensed market on which new co-op fund securities are quoted:
 
-.
+Section 161B(8)﻿(q): omit registered market and substitute licensed market.
 
-Section 161B(8)(q): omit registered market and substitute licensed market.
-
-Section 161D(1)(a)(i): omit registered market and substitute licensed market.
+Section 161D(1)﻿(a)﻿(i): omit registered market and substitute licensed market.
 
 ### Defence Act 1990 (1990 No 28)
 
@@ -506,17 +458,15 @@ Section 73C(a): repeal.
 
 Section 67B(2): omit a derivative transaction, or amend the terms of that transaction, and substitute an agreement constituting a derivative, or amend the terms of that agreement,.
 
-Section 103(1)(d): omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
+Section 103(1)﻿(d): omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
 Paragraph (d) of the definition of *assets* in section 216(1): omit securities within the meaning of the Securities Act 1978 and substitute financial products within the meaning of the Financial Markets Conduct Act 2013.
 
 Paragraph (b) of the definition of *liabilities* in section 216(1): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
 
-Paragraph (b)(i) and (ii) of the definition of **natural person act** in clause 1C(2) of Schedule 6: repeal and substitute:
+Paragraph (b)﻿(i) and (ii) of the definition of **natural person act** in clause 1C(2) of Schedule 6: repeal and substitute:
 
 - **(i)** acquisition of financial products (within the meaning of section 7 of the Financial Markets Conduct Act 2013) or borrowing of money; or
-
-.
 
 ### Electoral Act 1993 (1993 No 87)
 
@@ -524,11 +474,9 @@ Clause 4(1) of Schedule 1: omit superannuation scheme that is registered under t
 
 ### Electricity Industry Act 2010 (2010 No 116)
 
-Clause 4(1)(c) of Schedule 2: repeal and substitute:
+Clause 4(1)﻿(c) of Schedule 2: repeal and substitute:
 
 - **(c)** that person is authorised to undertake trading activities on a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) and has the involvement by reason only of acting for another person to acquire or dispose of a financial product on behalf of the other person in the ordinary course of business of carrying out those trading activities; or
-
-.
 
 Clause 5(1) of Schedule 2: omit voting security and substitute voting product.
 
@@ -542,7 +490,7 @@ Clause 5(2) of Schedule 2: repeal and substitute:
 
 - **(3)** In subclause (2), **financial product** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013.
 
-Clause 8(1)(a)(ii) of Schedule 2: omit section 5B(2) of the Securities Markets Act 1988 and substitute section 12(2) of the Financial Markets Conduct Act 2013.
+Clause 8(1)﻿(a)﻿(ii) of Schedule 2: omit section 5B(2) of the Securities Markets Act 1988 and substitute section 12(2) of the Financial Markets Conduct Act 2013.
 
 ### Energy Companies Act 1992 (1992 No 56)
 
@@ -550,13 +498,9 @@ Definition of **debt security** in section 2(1): repeal and substitute:
 
 **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **equity security** in section 2(1): repeal and substitute:
 
 **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
-
-.
 
 ### Estate and Gift Duties Act 1968 (1968 No 35)
 
@@ -567,8 +511,6 @@ Paragraph (c) of the definition of **group superannuation scheme** in section 2(
   - **(i)** is a superannuation scheme, workplace savings scheme, or KiwiSaver scheme within the meaning of section 6(1) of the Financial Markets Conduct Act 2013; and
 
   - **(ii)** is established for the benefit of contributors to the scheme otherwise than as employees of any employer
-
-.
 
 ### Films, Videos, and Publications Classification Act 1993 (1993 No 94)
 
@@ -590,8 +532,6 @@ Definition of **director** in section 4: repeal and substitute:
 
 **director** has the meaning given by section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 Section 5(ab): add (including a custodial service).
 
 Section 5(i) and (ia): repeal and substitute:
@@ -612,13 +552,9 @@ Section 5(i) and (ia): repeal and substitute:
 
 - **(id)** operating a financial product market:
 
-.
-
 Section 5(k): repeal and substitute:
 
 - **(k)** trading financial products or foreign exchange on behalf of other persons:
-
-.
 
 Section 5: add as subsections (2) and (3):
 
@@ -630,23 +566,21 @@ Section 5: add as subsections (2) and (3):
 
   - **(b)** an offer of financial products referred to in clause 19 or 21 of Schedule 1 of that Act.
 
-Section 7(2)(d): add (other than Public Trust).
+Section 7(2)﻿(d): add (other than Public Trust).
 
-Section 7(2)(j): repeal and substitute:
+Section 7(2)﻿(j): repeal and substitute:
 
 - **(j)** an employer while providing services to enable employees of the employer to obtain rights or benefits under a retirement scheme (as defined in section 6(1) of the Financial Markets Conduct Act 2013), being a scheme in which that employer participates for the benefit of its employees:
-
-.
 
 Section 8A: add ; or and also add the following paragraph:
 
 - **(c)** is required to be registered under this Act by any other enactment.
 
-Section 14(2)(b) and (c): omit Securities Act 1978, the Securities Markets Act 1988 and substitute in each case Financial Markets Conduct Act 2013.
+Section 14(2)﻿(b) and (c): omit Securities Act 1978, the Securities Markets Act 1988 and substitute in each case Financial Markets Conduct Act 2013.
 
 Section 14(2): insert after paragraph (c):
 
-- **(ca)** a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a country, State, or territory outside New Zealand that is prescribed for the purposes of section 151(2)(eb) of the Companies Act 1993:
+- **(ca)** a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a country, State, or territory outside New Zealand that is prescribed for the purposes of section 151(2)﻿(eb) of the Companies Act 1993:
 
   - **(i)** being a director of a body corporate incorporated outside New Zealand (an **overseas company**):
 
@@ -654,23 +588,21 @@ Section 14(2): insert after paragraph (c):
 
   - **(iii)** being concerned in or taking part in the management of an overseas company:
 
-.
-
-Section 44(1)(a): omit 5(n) and substitute 5(1)(n).
+Section 44(1)﻿(a): omit 5(n) and substitute 5(1)﻿(n).
 
 Section 48(3): repeal and substitute:
 
 - **(3)** However, this obligation does not apply to—
 
-  - **(a)** a financial service provider in relation to providing a financial service referred to in section 5(1)(i) or (ia)(i) if providing that service is not the provider's only or principal business; or
+  - **(a)** a financial service provider in relation to providing a financial service referred to in section 5(1)﻿(i) or (ia)﻿(i) if providing that service is not the provider's only or principal business; or
 
   - **(b)** a financial service provider in relation to the financial service of operating a financial product market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013); or
 
   - **(c)** a financial service provider (whether generally or in respect of a particular financial service or class of financial service) if it is exempted from the obligation by or under any other Act or by regulations made under section 79.
 
-Section 49(2)(b): repeal.
+Section 49(2)﻿(b): repeal.
 
-Section 49(2)(d) to (f): repeal and substitute:
+Section 49(2)﻿(d) to (f): repeal and substitute:
 
 - **(d)** a related body corporate (within the meaning of section 12(2) of the Financial Markets Conduct Act 2013) of an entity to which paragraph (c) applies:
 
@@ -681,8 +613,6 @@ Section 49(2)(d) to (f): repeal and substitute:
 - **(fa)** a person who is, in relation to an offer of financial products, a close business associate of the offeror (within the meaning of clause 4 of Schedule 1 of the Financial Markets Conduct Act 2013), if the service relates to that offer or to financial products that have been acquired by that person under that offer:
 
 - **(fb)** a person who is, in relation to an offer of financial products, a relative of the offeror or of a director of the offeror (within the meaning of clause 5 of Schedule 1 of the Financial Markets Conduct Act 2013), if the service relates to that offer or to financial products that have been acquired by that person under that offer:
-
-.
 
 Definition of **private offer of securities** in section 49(4): repeal.
 
@@ -704,45 +634,31 @@ Section 2(1): insert in their appropriate alphabetical order:
 
 **workplace savings scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
-Paragraph (b)(ii) of the definition of *facility* in section 2(1): repeal and substitute:
+Paragraph (b)﻿(ii) of the definition of *facility* in section 2(1): repeal and substitute:
 
 - **(ii)** membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme:
-
-.
 
 Paragraph (d) of the definition of **facility holder** in section 2(1): repeal and substitute:
 
 - **(d)** if that facility consists of membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme, means the product holder of the managed investment product in the scheme (within the meanings of product holder and managed investment product in section 6(1) of the Financial Markets Conduct Act 2013)
 
-.
-
 Definition of **superannuation scheme** in section 2(1): repeal and substitute:
 
 **superannuation scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
-Section 3(1)(h) to (i): repeal and substitute:
-
-- **(h)** a supervisor or a manager of a registered scheme (within the meanings of those terms in section 6(1) of the Financial Markets Conduct Act 2013):
-
-.
+Section 3(1)﻿(h) to (i): repeal.
 
 Section 55A: repeal.
 
 ### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
 
-Section 78(2)(a) and (b): repeal and substitute:
+Section 78(2)﻿(a) and (b): repeal and substitute:
 
 - **(a)** a member, or a person claiming through a member (unless that member or person is a supervisor appointed for the purposes of subpart 1 of Part 4 of the Financial Markets Conduct Act 2013) or under the rules of a registered society or branch, and the society or branch or an officer of the society or branch; or
 
 - **(b)** any person aggrieved who has ceased to be a member of a registered society or branch, or any person claiming through such person aggrieved (unless that person aggrieved or other person claiming through that person is a supervisor appointed for the purposes of subpart 1 of Part 4 of the Financial Markets Conduct Act 2013), and the society or branch or an officer of the society or branch; or
 
-.
-
-Section 99(1)(d): repeal.
+Section 99(1)﻿(d): repeal.
 
 Section 107A(5): repeal and substitute:
 
@@ -762,9 +678,9 @@ Section 112(1A): repeal and substitute:
 
 ### Goods and Services Tax Act 1985 (1985 No 141)
 
-Section 3(1)(j): omit superannuation scheme in each place where it appears and substitute in each case retirement scheme.
+Section 3(1)﻿(j): omit superannuation scheme in each place where it appears and substitute in each case retirement scheme.
 
-Section 3(1)(ka): omit superannuation scheme and substitute retirement scheme.
+Section 3(1)﻿(ka): omit superannuation scheme and substitute retirement scheme.
 
 Section 3(2): insert in its appropriate alphabetical order:
 
@@ -778,21 +694,17 @@ Section 3(2): insert in its appropriate alphabetical order:
 
 - **(b)** does not include a scheme or arrangement described in paragraph (a) that has 5 or fewer investors, provided that neither the manager of the scheme nor any associated person of the manager is the manager of another such scheme or arrangement
 
-.
-
 Definition of **participatory security** in section 3(2): omit (as defined in section 2 of the Securities Act 1978); and includes an interest in a unit trust within the meaning of the Unit Trusts Act 1960; and substitute ; and includes an interest in a unit trust (within the meaning of section YA 1 of the Income Tax Act 2007);.
 
 Definition of **superannuation scheme** in section 3(2): repeal and substitute:
 
 **retirement scheme** has the meaning given in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
-Section 3(3)(d): omit superannuation scheme and substitute retirement scheme.
+Section 3(3)﻿(d): omit superannuation scheme and substitute retirement scheme.
 
 ### Government Superannuation Fund Act 1956 (1956 No 47)
 
-Section 15C(1)(c): repeal and substitute:
+Section 15C(1)﻿(c): repeal and substitute:
 
 - **(c)** enter into an agreement constituting a derivative (within the meaning of section 8 of the Financial Markets Conduct Act 2013) or amend the terms of that agreement.
 
@@ -802,11 +714,11 @@ Section 19H: repeal and substitute:
 
 Each of the schemes must be treated for the purposes of this Act and any other Act as if it is registered on the register of managed investment schemes under the Financial Markets Conduct Act 2013 as a superannuation scheme, but Part 4 of that Act otherwise does not apply to it.
 
-Section 61S(1)(c): omit superannuation scheme nominated by the contributor that is approved by the Authority and is registered under the Superannuation Schemes Act 1989 and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) that is nominated by the contributor and approved by the Authority.
+Section 61S(1)﻿(c): omit superannuation scheme nominated by the contributor that is approved by the Authority and is registered under the Superannuation Schemes Act 1989 and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) that is nominated by the contributor and approved by the Authority.
 
 Section 71K(3): omit superannuation scheme nominated by the contributor that is approved by the Authority and is registered under the Superannuation Schemes Act 1989 and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) that is nominated by the contributor and approved by the Authority.
 
-Section 81P(1)(b): omit superannuation scheme nominated by him or her that is approved by the Authority and is approved under the Superannuation Schemes Act 1976 and classified under that Act as an employee pension superannuation scheme or a personal pension superannuation scheme or is registered under the Superannuation Schemes Act 1989 and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) that is nominated by him or her and approved by the Authority.
+Section 81P(1)﻿(b): omit superannuation scheme nominated by him or her that is approved by the Authority and is approved under the Superannuation Schemes Act 1976 and classified under that Act as an employee pension superannuation scheme or a personal pension superannuation scheme or is registered under the Superannuation Schemes Act 1989 and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) that is nominated by him or her and approved by the Authority.
 
 ### Health and Disability Commissioner Act 1994 (1994 No 88)
 
@@ -828,7 +740,7 @@ Paragraph (b) of the definition of **liabilities** in section 2(1): omit Securit
 
 Section 70(5): insert , the supervisor, or the manager after the trustees in each place where it appears.
 
-Section 70(5)(d): omit section 9C of the Superannuation Schemes Act 1989 and substitute section 183 of the Financial Markets Conduct Act 2013.
+Section 70(5)﻿(d): omit section 9C of the Superannuation Schemes Act 1989 and substitute section 183 of the Financial Markets Conduct Act 2013.
 
 Section 72: insert , or the manager of the scheme with the supervisor's consent, after the trustees of the scheme.
 
@@ -856,33 +768,27 @@ Heading above section EY 11(13) and section EY 11(13): repeal and substitute:
 
 - **(13A)** A decision against which an appeal is lodged under subsection (13) continues in force unless the High Court orders otherwise.
 
-Section HM 18(1)(c): omit prospectus and substitute product disclosure statement.
+Section HM 18(1)﻿(c): omit prospectus and substitute product disclosure statement.
 
-Section HM 19B(2)(a): omit to which the Unit Trusts Act 1960 applies.
+Section HM 19B(2)﻿(a): omit to which the Unit Trusts Act 1960 applies.
 
-Section RH 3(2)(b)(iv): omit under the KiwiSaver Act 2006.
+Section RH 3(2)﻿(b)﻿(iv): omit under the KiwiSaver Act 2006.
 
 Definition of **complying superannuation fund** in section YA 1: repeal and substitute:
 
 **complying superannuation fund** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **defined benefit fund** in section YA 1: repeal and substitute:
 
 **defined benefit fund** means a superannuation scheme or workplace savings scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) that operates on the principle of unallocated funding
-
-.
 
 Definition of **KiwiSaver scheme** in section YA 1: repeal and substitute:
 
 **KiwiSaver scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 Paragraph (a) of the definition of **public unit trust** in section YA 1: omit that offers securities to the public under the Securities Act 1978 and substitute in respect of which regulated offers are made under the Financial Markets Conduct Act 2013.
 
-Paragraph (b)(vi) and (vii) of the definition of **public unit trust** in section YA 1: omit if the unit trust offers securities to the public under the Securities Act 1978 and substitute in each case if regulated offers in respect of the unit trust are made under the Financial Markets Conduct Act 2013.
+Paragraph (b)﻿(vi) and (vii) of the definition of **public unit trust** in section YA 1: omit if the unit trust offers securities to the public under the Securities Act 1978 and substitute in each case if regulated offers in respect of the unit trust are made under the Financial Markets Conduct Act 2013.
 
 Paragraph (c) of the definition of **relative** in section YA 1: repeal.
 
@@ -894,8 +800,6 @@ Definition of **superannuation fund** in section YA 1: repeal and substitute:
 
 - **(b)** for a retirement scheme that is a trust, the trustees of the retirement scheme
 
-.
-
 Clause 1(a) of Schedule 28: omit 196 and substitute 127.
 
 Clause 1(b) of Schedule 28: insert 4(6), after 4(1) to (4),.
@@ -906,7 +810,7 @@ Section 11: omit superannuation scheme that is registered under the Superannuati
 
 ### Insolvency Act 2006 (2006 No 55)
 
-Paragraph (w)(v) of Schedule 1: repeal and substitute:
+Paragraph (w)﻿(v) of Schedule 1: repeal and substitute:
 
 - **(v)** financial products (within the meaning of section 7 of the Financial Markets Conduct Act 2013) if sold on a stock exchange (within the meaning of section 2(1) of the Companies Act 1993).
 
@@ -928,11 +832,9 @@ Section 6(1): insert in its appropriate alphabetical order:
 
   - **(ii)** is a forward, swap, future, option, or other derivative on 1 or more rates, currencies, commodities, equity securities or other equity instruments, debt securities or other debt instruments, economic indices or measures of economic risk or value, environmental or climatic variables, or other benchmarks against which payments or deliveries are to be made
 
-.
+Section 7(3)﻿(a): omit (within the meaning of section 136(1) of the Crown Entities Act 2004).
 
-Section 7(3)(a): omit (within the meaning of section 136(1) of the Crown Entities Act 2004).
-
-Section 7(3)(e): omit superannuation scheme (within the meaning of section 2A of the Superannuation Schemes Act 1989) or a KiwiSaver scheme (within the meaning of section 4(1) of the KiwiSaver Act 2006) and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
+Section 7(3)﻿(e): omit superannuation scheme (within the meaning of section 2A of the Superannuation Schemes Act 1989) or a KiwiSaver scheme (within the meaning of section 4(1) of the KiwiSaver Act 2006) and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 Section 99(8): repeal and substitute:
 
@@ -944,13 +846,13 @@ Section 99(8): repeal and substitute:
 
 ### Judicature Act 1908 (1908 No 89)
 
-Section 24B(1)(e): omit Securities Act 1978 or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
+Section 24B(1)﻿(e): omit Securities Act 1978 or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
 Section 26G: omit registered superannuation scheme and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 ### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
-Section 322(5)(d): omit body that is a party to a listing agreement with a stock exchange and substitute listed issuer.
+Section 322(5)﻿(d): omit body that is a party to a listing agreement with a stock exchange and substitute listed issuer.
 
 Paragraph (c) of the definition of **company** in section 322(6): omit party to a listing agreement with a stock exchange and substitute listed issuer.
 
@@ -966,8 +868,6 @@ Definition of **equity security** in section 5(1): repeal and substitute:
 
 **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 Section 71A(1): omit listed on a stock exchange and substitute quoted on a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 Section 122: repeal and substitute:
@@ -982,11 +882,11 @@ Section 122: repeal and substitute:
 
 - **(4)** Subsection (3) does not apply in relation to liability for any sum of a kind described in section 49 of the Public Finance Act 1989.
 
-Clause 21(5)(c)(ii)(D) of Schedule 7: omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
+Clause 21(5)﻿(c)﻿(ii)﻿(D) of Schedule 7: omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
 
 ### Local Government (Auckland Council) Act 2009 (2009 No 32)
 
-Clause 5(2)(c) of Schedule 2: omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
+Clause 5(2)﻿(c) of Schedule 2: omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
 ### Local Government Borrowing Act 2011 (2011 No 77)
 
@@ -1008,31 +908,27 @@ Section 7: add:
 
 - **(4)** In this section, **quoted**, **financial products**, *listed issuer*, and **licensed market** have the same meanings as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 ### Māori Language Act 1987 (1987 No 176)
 
 Clause 10(1) of Schedule 2: omit superannuation scheme that is registered under the Superannuation Schemes Act 1989 and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 ### Maori Reserved Land Amendment Act 1997 (1997 No 101)
 
-Section 8(1) to (3) and (5)(d): omit voting securities and substitute in each case voting products.
+Section 8(1) to (3) and (5)﻿(d): omit voting securities and substitute in each case voting products.
 
-Section 8(5)(a): repeal and substitute:
+Section 8(5)﻿(a): repeal and substitute:
 
 - **(a)** **company** includes any body corporate with voting products; but does not include a company that is a listed issuer (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013):
 
-.
+Section 8(5)﻿(c): omit sections 5 to 5B of the Securities Markets Act 1988 and substitute sections 235 to 238 of the Financial Markets Conduct Act 2013.
 
-Section 8(5)(c): omit sections 5 to 5B of the Securities Markets Act 1988 and substitute sections 235 to 238 of the Financial Markets Conduct Act 2013.
-
-Section 8(5)(e): repeal and substitute:
+Section 8(5)﻿(e): repeal and substitute:
 
 - **(e)** **voting product** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013.
 
 ### Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21)
 
-Clause 2(2)(b) of Schedule 2: omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
+Clause 2(2)﻿(b) of Schedule 2: omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
 ### Masterton Trust Lands Act 2003 (2003 No 1 (L))
 
@@ -1040,9 +936,9 @@ Clause 8(1) of Schedule 2: omit superannuation scheme which is registered under 
 
 ### Methodist Charitable and Educational Trusts Act 1911 (1911 No 1 (L))
 
-Section 30(1)(e): omit company that is party to a listing agreement with a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988) and substitute listed issuer.
+Section 30(1)﻿(e): omit company that is party to a listing agreement with a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988) and substitute listed issuer.
 
-Section 30(1)(f): omit the securities of any company whether incorporated in New Zealand or elsewhere, which are listed on a registered exchange's securities market (within the meaning of section 2(1) of the Securities Markets Act 1988) and substitute quoted financial products of any listed issuer that is a company whether incorporated in New Zealand or elsewhere.
+Section 30(1)﻿(f): omit the securities of any company whether incorporated in New Zealand or elsewhere, which are listed on a registered exchange's securities market (within the meaning of section 2(1) of the Securities Markets Act 1988) and substitute quoted financial products of any listed issuer that is a company whether incorporated in New Zealand or elsewhere.
 
 Section 30(2) and (6): omit securities and substitute in each case financial products.
 
@@ -1054,7 +950,7 @@ Section 30: add:
 
 Section 24(i): omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
-Section 68(1)(c)(i): omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
+Section 68(1)﻿(c)﻿(i): omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
 ### Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19)
 
@@ -1076,21 +972,15 @@ Definition of **debt security** in section 2: repeal and substitute:
 
 **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **equity security** in section 2: repeal and substitute:
 
 **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
-
-.
 
 Section 2: insert in their appropriate alphabetical order:
 
 **managed investment product** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
 **registered scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
-
-.
 
 Paragraph (b) of the definition of **market value** in section 2: omit under section 14 of the Superannuation Schemes Act 1989.
 
@@ -1102,13 +992,11 @@ Section 24(3): add ; and and also add the following paragraph:
 
 - **(c)** to avoid doubt, are managed investment products on and after the global asset trust is treated as a registered scheme under section 59A.
 
-Section 25(1)(a): repeal and substitute:
+Section 25(1)﻿(a): repeal and substitute:
 
 - **(a)** be treated as a registered scheme under section 59A; and
 
-.
-
-Section 41(2)(c): repeal.
+Section 41(2)﻿(c): repeal.
 
 Section 42(2): omit Notwithstanding section 9B of the Superannuation Schemes Act 1989 and substitute Despite sections 178 to 182 of the Financial Markets Conduct Act 2013.
 
@@ -1120,7 +1008,7 @@ Section 53(1) and (2): omit participatory securities and substitute in each case
 
 Section 53(4): omit section 8 of the Superannuation Schemes Act 1989 or.
 
-Section 57(1)(a): repeal.
+Section 57(1)﻿(a): repeal.
 
 Section 57(2): repeal.
 
@@ -1142,7 +1030,7 @@ Part 4: insert after section 59:
 
     - **(i)** section 133, but only in respect of the requirement under section 127 that its governing document comply with the provisions of sections 135 to 137 that apply to it:
 
-    - **(ii)** sections 135 (other than subsection (1)(a), (d), (g), (j), and (k)) to 141 (governing documents), except that the documents referred to in section 141 must be lodged with the FMA rather than the Registrar:
+    - **(ii)** sections 135 (other than subsection (1)﻿(a), (d), (g), (j), and (k)) to 141 (governing documents), except that the documents referred to in section 141 must be lodged with the FMA rather than the Registrar:
 
     - **(iii)** sections 142 to 147, and 151 (manager functions and duties), but subject to paragraphs (e) and (f):
 
@@ -1160,7 +1048,7 @@ Part 4: insert after section 59:
 
     - **(x)** section 228, in respect of the provisions of Part 4 that apply to it.
 
-  - **(e)** the duty on the manager under section 143(1)(b) of that Act applies only after taking account of the Crown's interest as guarantor of the benefits and liabilities under the existing scheme and investment arrangements; and
+  - **(e)** the duty on the manager under section 143(1)﻿(b) of that Act applies only after taking account of the Crown's interest as guarantor of the benefits and liabilities under the existing scheme and investment arrangements; and
 
   - **(f)** the duty under section 144 of that Act is subject to section 53 of this Act.
 
@@ -1178,7 +1066,7 @@ Part 4: insert after section 59:
 
 Section 17(3): repeal.
 
-Section 20(4)(b): repeal.
+Section 20(4)﻿(b): repeal.
 
 Section 27(3): omit the Superannuation Schemes Act 1989 or any other and substitute any.
 
@@ -1230,7 +1118,7 @@ Section 12: omit scheme that is registered under the Superannuation Schemes Act�
 
 Definition of **futures contract** in section 16(1): repeal.
 
-Paragraph (a)(i) of the definition of **investment security** in section 16(1): omit futures contract and substitute derivative (within the meaning of section 8 of the Financial Markets Conduct Act 2013).
+Paragraph (a)﻿(i) of the definition of **investment security** in section 16(1): omit futures contract and substitute derivative (within the meaning of section 8 of the Financial Markets Conduct Act 2013).
 
 Section 17A(b): omit security (as defined in section 2D of the Securities Act 1978) and substitute financial product (within the meaning of section 7 of the Financial Markets Conduct Act 2013).
 
@@ -1240,13 +1128,9 @@ Definition of **debt security** in section 2(1): repeal and substitute:
 
 **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **equity security** in section 2(1): repeal and substitute:
 
 **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
-
-.
 
 Section 13: omit listing of the shares of a port company on a registered exchange's securities market (within the meaning of section 2(1) of the Securities Markets Act 1988) and substitute quotation of the shares of a port company on a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
@@ -1263,7 +1147,7 @@ Items relating to the Securities Act 1978 in Part 1 of Schedule 2: repeal.
 
 ### Property Law Act 2007 (2007 No 91)
 
-Section 167(1)(b)(ii): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
+Section 167(1)﻿(b)﻿(ii): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
 
 ### Property (Relationships) Act 1976 (1976 No 166)
 
@@ -1271,7 +1155,7 @@ Section 44D(4): omit section 2 of the Securities Act 1978 and substitute sectio
 
 ### Public Finance Act 1989 (1989 No 44)
 
-Section 1A(2)(f)(iii): omit derivative transactions and substitute derivatives.
+Section 1A(2)﻿(f)﻿(iii): omit derivative transactions and substitute derivatives.
 
 Definition of **derivative transaction** in section 2(1): repeal and substitute:
 
@@ -1281,19 +1165,15 @@ Definition of **derivative transaction** in section 2(1): repeal and substitute:
 
 - **(b)** includes a foreign exchange transaction
 
-.
-
 Definitions of **relevant interest** and **security** in section 45P(2): repeal and substitute:
 
 **relevant interest** has the meaning given to it by sections 235 to 238 of the Financial Markets Conduct Act 2013
 
 **security** means a financial product within the meaning of section 7 of the Financial Markets Conduct Act 2013
 
-.
+Section 45U(1)﻿(a)﻿(ii): omit section 31(1)﻿(b) of the Securities Markets Act 1988 and substitute section 285(1)﻿(b) of the Financial Markets Conduct Act 2013.
 
-Section 45U(1)(a)(ii): omit section 31(1)(b) of the Securities Markets Act 1988 and substitute section 285(1)(b) of the Financial Markets Conduct Act 2013.
-
-Section 45U(1)(b): omit section 5B of the Securities Markets Act 1988 and substitute section 237 of the Financial Markets Conduct Act 2013.
+Section 45U(1)﻿(b): omit section 5B of the Securities Markets Act 1988 and substitute section 237 of the Financial Markets Conduct Act 2013.
 
 Heading to Part 6: omit *derivative transactions* and substitute *derivatives*.
 
@@ -1325,8 +1205,6 @@ Section 71(2): insert after paragraph (b):
 
 - **(ba)** a product disclosure statement in relation to the investment of that money in the fund has been lodged in accordance with the requirements of Part 3 of the Financial Markets Conduct Act 2013 and regulations made under that Act; or
 
-.
-
 New section 72C: insert after section 72B:
 
 ## 72C: Public Trust may not make regulated offer of managed investment products in certain group investment funds
@@ -1347,17 +1225,17 @@ Clause 7(1) of Schedule 3: omit superannuation scheme that is registered under t
 
 ### Real Estate Agents Act 2008 (2008 No 66)
 
-Section 37(1)(g): omit Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
+Section 37(1)﻿(g): omit Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
-Section 137(2)(i): repeal and substitute:
+Section 137(2)﻿(i): repeal and substitute:
 
 - **(i)** an entity that has an interest in the licensee or an entity in which the licensee has an interest (except where either interest is in quoted financial products within the meaning given for those terms in section 6(1) of the Financial Markets Conduct Act 2013).
 
 ### Receiverships Act 1993 (1993 No 122)
 
-Section 5(1)(k): omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
+Section 5(1)﻿(k): omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
-Section 28(1)(b): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
+Section 28(1)﻿(b): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
 
 Section 28: insert after subsection (1A):
 
@@ -1375,15 +1253,15 @@ Section 2: insert in its appropriate alphabetical order:
 
 **retirement scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013.
 
-Section 12(2A)(a) and (b) and (2B): omit registered superannuation scheme and substitute in each case retirement scheme.
+Section 12(2A)﻿(a) and (b) and (2B): omit registered superannuation scheme and substitute in each case retirement scheme.
 
 Section 12(2C): repeal.
 
-Section 12AA(1)(a) and (b) and (6)(c): omit registered superannuation scheme and substitute in each case retirement scheme.
+Section 12AA(1)﻿(a) and (b) and (6)﻿(c): omit registered superannuation scheme and substitute in each case retirement scheme.
 
 Section 12AA(7): repeal.
 
-Section 12B(3)(a) and (b) and (7): omit registered superannuation scheme and substitute in each case retirement scheme.
+Section 12B(3)﻿(a) and (b) and (7): omit registered superannuation scheme and substitute in each case retirement scheme.
 
 Section 12B(8): repeal.
 
@@ -1397,31 +1275,29 @@ Section 2(1): insert in their appropriate alphabetical order:
 
 **managed investment scheme** has the same meaning as in section 9 of the Financial Markets Conduct Act 2013
 
-.
-
 Paragraph (e) of the definition of **foreign exchange** in section 2(1): omit security and substitute debt security.
 
 Definition of **security** in section 2(1): repeal.
 
-Section 2(3)(a) and (b): omit securities and substitute in each case financial products.
+Section 2(3)﻿(a) and (b): omit securities and substitute in each case financial products.
 
 Heading to section 35: omit *Securities* and substitute *Financial products*.
 
 Section 35(1): omit securities in each place where it appears and substitute in each case financial products.
 
-Section 35(1)(c): omit security and substitute financial product.
+Section 35(1)﻿(c): omit security and substitute financial product.
 
 Section 35(2): omit Securities and substitute Financial products.
 
 Section 39(b): omit securities and substitute financial products.
 
-Section 46(1)(j): omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
+Section 46(1)﻿(j): omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
 Section 58(h): omit Securities Act 1978, or the Securities Markets Act 1988 and substitute Financial Markets Conduct Act 2013.
 
 Section 64(3): omit unit trust of which the registered bank is a trustee or a manager within the meaning of the Unit Trusts Act 1960 and substitute managed investment scheme of which the registered bank is a supervisor or a manager within the meaning of section 6(1) of the Financial Markets Conduct Act 2013.
 
-Section 65(1)(e): omit unit trust of which the registered bank or the associated person is a trustee or manager within the meaning of the Unit Trusts Act 1960 and substitute managed investment scheme of which the registered bank or the associated person is a supervisor or a manager within the meaning of section 6(1) of the Financial Markets Conduct Act 2013.
+Section 65(1)﻿(e): omit unit trust of which the registered bank or the associated person is a trustee or manager within the meaning of the Unit Trusts Act 1960 and substitute managed investment scheme of which the registered bank or the associated person is a supervisor or a manager within the meaning of section 6(1) of the Financial Markets Conduct Act 2013.
 
 Section 156K(2): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
 
@@ -1429,15 +1305,13 @@ Definition of **Minister responsible for the Securities Act 1978** in section 1
 
 **Minister responsible for the Financial Markets Conduct Act 2013** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Financial Markets Conduct Act 2013
 
-.
-
 Section 156N(1): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
 
-Section 156P(1)(g): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
+Section 156P(1)﻿(g): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
 
-Section 156Y(3)(d): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
+Section 156Y(3)﻿(d): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
 
-Section 156ZA(1)(a): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
+Section 156ZA(1)﻿(a): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
 
 Section 156ZD: omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
 
@@ -1455,19 +1329,15 @@ Section 5: insert in its appropriate alphabetical order:
 
 **financial product** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **security interest** in section 5: repeal and substitute:
 
 **security interest**, in relation to a retirement village, means an interest that a person has in all or any part of the retirement village as a consequence of a mortgage (within the meaning of the Property Law Act 2007) over that part of the retirement village
-
-.
 
 Section 38(1): omit Securities Trustees and Statutory Supervisors Act 2011 that covers and substitute Financial Markets Supervisors Act 2011 that covers supervision of.
 
 Section 39(3): omit Securities Trustees and Statutory Supervisors Act 2011 and substitute Financial Markets Supervisors Act 2011.
 
-Section 43(1)(c): repeal and substitute:
+Section 43(1)﻿(c): repeal and substitute:
 
 - **(c)** apply to the court for an order under section 43A.
 
@@ -1475,7 +1345,7 @@ New section 43A: insert after section 43:
 
 ## 43A: Court may make orders
 
-- **(1)** The court may, on application by a statutory supervisor under section 43(1)(c) and after giving the operator and any other person that the court thinks fit the opportunity to be heard, make 1 or more of the orders listed in subsection (2).
+- **(1)** The court may, on application by a statutory supervisor under section 43(1)﻿(c) and after giving the operator and any other person that the court thinks fit the opportunity to be heard, make 1 or more of the orders listed in subsection (2).
 
 - **(2)** The orders may—
 
@@ -1513,7 +1383,7 @@ Section 107(2): repeal and substitute:
 
 - **(2)** Subsection (1) does not exempt any person from the application of any provision of Parts 3 and 4 of the Financial Markets Conduct Act 2013—
 
-  - **(a)** in relation to the offer of any financial products (other than a financial product arising out of a matter referred to in subsection (1)(a))—
+  - **(a)** in relation to the offer of any financial products (other than a financial product arising out of a matter referred to in subsection (1)﻿(a))—
 
     - **(i)** in the retirement village; or
 
@@ -1533,13 +1403,13 @@ Section 69: insert after subsection (6):
 
 ### Social Security Act 1964 (1964 No 136)
 
-Section 3(3)(c): omit superannuation scheme registered under the Superannuation Schemes Act 1989 and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
+Section 3(3)﻿(c): omit superannuation scheme registered under the Superannuation Schemes Act 1989 and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 Paragraphs (a) and (ab) of the definition of **cash assets** in section 61E(1): omit the KiwiSaver Act 2006 and substitute in each case subpart 2 of Part 4 of the Financial Markets Conduct Act 2013.
 
 Paragraph (ea) of the definition of **exempt assets** in clause 4 of Schedule 27: omit the KiwiSaver Act 2006 and substitute subpart 2 of Part 4 of the Financial Markets Conduct Act 2013.
 
-Paragraph (ea)(ii) of the definition of **exempt assets** in clause 4 of Schedule 27: omit that Act and substitute the KiwiSaver Act 2006.
+Paragraph (ea)﻿(ii) of the definition of **exempt assets** in clause 4 of Schedule 27: omit that Act and substitute the KiwiSaver Act 2006.
 
 ### Sports Anti-Doping Act 2006 (2006 No 58)
 
@@ -1547,17 +1417,13 @@ Section 11(1): omit superannuation scheme that is registered under the Superannu
 
 ### Stamp and Cheque Duties Act 1971 (1971 No 51)
 
-Section 86IB(1)(b)(i): repeal and substitute:
+Section 86IB(1)﻿(b)﻿(i): repeal and substitute:
 
 - **(i)** was under a regulated offer for the purposes of the Financial Markets Conduct Act 2013, an offer referred to in clause 19 of Schedule 1 of that Act, or an offer to the public for the purposes of the Securities Act 1978; and
 
-.
-
-Section 86IB(1)(e)(i): repeal and substitute:
+Section 86IB(1)﻿(e)﻿(i): repeal and substitute:
 
 - **(i)** is quoted on a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013):
-
-.
 
 ### State Sector Act 1988 (1988 No 20)
 
@@ -1573,13 +1439,13 @@ Section 3: omit superannuation scheme which is registered under the Superannuati
 
 ### St John's College Trusts Act 1972 (1972 No 6 (P))
 
-Section 11(1)(c): omit securities of any company, whether incorporated in New Zealand or elsewhere, which is officially listed on a registered exchange's securities market (within the meaning of section 2(1) of the Securities Markets Act 1988) and substitute financial products of a company, whether incorporated in New Zealand or elsewhere, that is a listed issuer (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
+Section 11(1)﻿(c): omit securities of any company, whether incorporated in New Zealand or elsewhere, which is officially listed on a registered exchange's securities market (within the meaning of section 2(1) of the Securities Markets Act 1988) and substitute financial products of a company, whether incorporated in New Zealand or elsewhere, that is a listed issuer (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
-Section 11(1)(c): omit made in the securities and substitute made in the financial products.
+Section 11(1)﻿(c): omit made in the securities and substitute made in the financial products.
 
 ### State-Owned Enterprises Act 1986 (1986 No 124)
 
-Section 12(2)(c): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
+Section 12(2)﻿(c): omit Securities Act 1978 and substitute Financial Markets Conduct Act 2013.
 
 Section 18(4) and (5): omit Securities Markets Act 1988 and substitute in each case Financial Markets Conduct Act 2013.
 
@@ -1592,8 +1458,6 @@ Paragraph (b) of the definition of *liabilities* in section 29(1): omit Securiti
 Definition of **infringement notice** in section 2(1): insert after paragraph (b):
 
 - **(baa)** section 514 of the Financial Markets Conduct Act 2013; or
-
-.
 
 ### Takeovers Act 1993 (1993 No 107)
 
@@ -1611,7 +1475,7 @@ Section 2(1): insert in their appropriate alphabetical order:
 
   - **(iii)** a managed investment product, within the meaning of section 8 of the Financial Markets Conduct Act 2013, that carries the right to vote at any annual or general meeting of the code company; and
 
-- **(b)** includes a financial product that is convertible, at the option of the product holder, into a financial product of the type referred to in paragraph (a)(i), (ii), or (iii)
+- **(b)** includes a financial product that is convertible, at the option of the product holder, into a financial product of the type referred to in paragraph (a)﻿(i), (ii), or (iii)
 
 **licensed market** has the meaning set out in section 6(1) of the Financial Markets Conduct Act 2013
 
@@ -1621,15 +1485,11 @@ Section 2(1): insert in their appropriate alphabetical order:
 
 **quoted**, in relation to financial products of a person, means financial products of the person that are approved for trading on a licensed market (and, to avoid doubt, financial products do not cease to be quoted merely because trading in those financial products is suspended)
 
-.
-
 Paragraphs (a) and (b) of the definition of **voting right** in section 2(1): omit security and substitute in each case financial product.
 
-Section 2A(1)(a): repeal and substitute:
+Section 2A(1)﻿(a): repeal and substitute:
 
 - **(a)** is a listed issuer that has financial products that confer voting rights quoted on a licensed market; or
-
-.
 
 Section 2A(3): omit security and substitute financial product.
 
@@ -1649,7 +1509,7 @@ New section 15C: insert after section 15B:
 
 - **(4)** Nothing in this section limits the Privacy Act 1993.
 
-Section 20(1)(c) and (e): omit securities and substitute in each case financial products.
+Section 20(1)﻿(c) and (e): omit securities and substitute in each case financial products.
 
 Section 21(b), (c), and (f): omit security in each place where it appears and substitute in each case financial product.
 
@@ -1663,45 +1523,41 @@ Section 23(a) and (b): omit securities and substitute in each case financial pro
 
 Section 33(a) to (c) and (e) to (g): omit securities in each place where it appears and substitute in each case financial products.
 
-Section 33C(1)(a)(ii): omit , the Securities Act 1978, or the Securities Markets Act 1988 and substitute or the Financial Markets Conduct Act 2013.
+Section 33C(1)﻿(a)﻿(ii): omit , the Securities Act 1978, or the Securities Markets Act 1988 and substitute or the Financial Markets Conduct Act 2013.
 
 Section 33J(a) to (h): omit securities in each place where it appears and substitute in each case financial products.
 
 Section 33J(e): omit public.
 
-Section 33M(c)(ii): omit securities and substitute financial.
+Section 33M(c)﻿(ii): omit securities and substitute financial.
 
 Section 33Q(c): omit securities and substitute financial.
 
-Section 35(1)(b): repeal and substitute:
+Section 35(1)﻿(b): repeal and substitute:
 
 - **(b)** if the code company's financial products are, or were at any material time, quoted on a licensed market, the licensed market operator:
 
-.
+Section 35(1)﻿(d) and (e): omit security and substitute in each case financial product.
 
-Section 35(1)(d) and (e): omit security and substitute in each case financial product.
+Section 35(1)﻿(f): omit securities and substitute financial products.
 
-Section 35(1)(f): omit securities and substitute financial products.
-
-Section 35(3)(a): repeal and substitute:
+Section 35(3)﻿(a): repeal and substitute:
 
 - **(a)** if the code company's financial products are, or were at any material time, quoted on a licensed market, the licensed market operator:
 
-.
+Section 35(3)﻿(c) and (d): omit security and substitute in each case financial product.
 
-Section 35(3)(c) and (d): omit security and substitute in each case financial product.
-
-Section 35(3)(e): omit securities and substitute financial products.
+Section 35(3)﻿(e): omit securities and substitute financial products.
 
 Heading to section 42: omit *securities* and substitute *financial products*.
 
-Section 42(1)(a) and (b): omit security and substitute in each case financial product.
+Section 42(1)﻿(a) and (b): omit security and substitute in each case financial product.
 
 Example in section 43: omit securities in each place where it appears and substitute in each case financial products.
 
-Section 44B(1)(b)(i) and (ii) and (2): omit securities and substitute in each case financial products.
+Section 44B(1)﻿(b)﻿(i) and (ii) and (2): omit securities and substitute in each case financial products.
 
-Section 44F(b)(i): omit the Securities Markets Act 1988, the Securities Act 1978, the Securities Trustees and Statutory Supervisors Act 2011, and substitute the Financial Markets Conduct Act 2013, the Financial Markets Supervisors Act 2011,.
+Section 44F(b)﻿(i): omit the Securities Markets Act 1988, the Securities Act 1978, the Securities Trustees and Statutory Supervisors Act 2011, and substitute the Financial Markets Conduct Act 2013, the Financial Markets Supervisors Act 2011,.
 
 Section 44G: omit for a period stated in the order of 10 years or less and substitute permanently or for a period specified in the order.
 
@@ -1717,17 +1573,13 @@ Definition of **associated persons** in section 44L(3): repeal and substitute:
 
 **associated person** has the same meaning as in section 12(1) of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **liable** in section 44L(3): omit securities and substitute financial products.
 
-Section 44M(1)(a), (c), (e), and (f): omit securities in each place where it appears and substitute in each case financial products.
+Section 44M(1)﻿(a), (c), (e), and (f): omit securities in each place where it appears and substitute in each case financial products.
 
 Section 44V(c): repeal and substitute:
 
 - **(c)** if the code company's financial products are, or were at any material time, quoted on a licensed market, the licensed market operator:
-
-.
 
 Section 44V(f): omit security and substitute financial product.
 
@@ -1739,7 +1591,7 @@ Section 10(3): omit Securities Act 1978 and substitute Financial Markets Conduc
 
 ### Tax Administration Act 1994 (1994 No 166)
 
-Section 81(4)(r)(i): omit section 4(1) of the KiwiSaver Act 2006 and substitute section 6(1) of the Financial Markets Conduct Act 2013.
+Section 81(4)﻿(r)﻿(i): omit section 4(1) of the KiwiSaver Act 2006 and substitute section 6(1) of the Financial Markets Conduct Act 2013.
 
 ### Trustee Act 1956 (1956 No 61)
 
@@ -1753,13 +1605,11 @@ Section 46(4) to (7): repeal and substitute:
 
 ### Trustee Companies Act 1967 (1967 No 35)
 
-Section 7(2)(m): omit Securities Trustees and Statutory Supervisors Act 2011 and substitute Financial Markets Supervisors Act 2011.
+Section 7(2)﻿(m): omit Securities Trustees and Statutory Supervisors Act 2011 and substitute Financial Markets Supervisors Act 2011.
 
-Section 7(2)(p): repeal and substitute:
+Section 7(2)﻿(p): repeal and substitute:
 
 - **(p)** supervisor (as defined in section 4(1) of the Financial Markets Supervisors Act 2011) in respect of a financial product or scheme the supervision of which is covered by the trustee company's licence under that Act:
-
-.
 
 Section 31: add:
 
@@ -1768,8 +1618,6 @@ Section 31: add:
 Section 32A(2): insert after paragraph (b):
 
 - **(ba)** a product disclosure statement in relation to the investment of that money in the fund has been lodged in accordance with the requirements of Part 3 of the Financial Markets Conduct Act 2013 and regulations made under that Act; or
-
-.
 
 New section 33C: insert after section 33B:
 
@@ -1787,7 +1635,7 @@ Clause 22 of Schedule 1: omit superannuation scheme that is registered under the
 
 ### Wellington Methodist Charitable and Educational Trusts Act 1916 (1916 No 13 (L))
 
-Section 31(1)(b): omit securities of any company, whether incorporated in New Zealand or elsewhere, which are officially listed on a registered exchange's securities market (within the meaning of section 2(1) of the Securities Markets Act 1988) and substitute financial products of any company, whether incorporated in New Zealand or elsewhere, that is a listed issuer.
+Section 31(1)﻿(b): omit securities of any company, whether incorporated in New Zealand or elsewhere, which are officially listed on a registered exchange's securities market (within the meaning of section 2(1) of the Securities Markets Act 1988) and substitute financial products of any company, whether incorporated in New Zealand or elsewhere, that is a listed issuer.
 
 Section 31(2) and (6): omit securities and substitute in each case financial products.
 
@@ -1798,6 +1646,8 @@ Section 31: add:
 ### Winston Churchill Memorial Trust Act 1965 (1965 No 39)
 
 Section 27(3): omit superannuation scheme which is registered under the Superannuation Schemes Act 1989 and substitute retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
+
+> Schedule Part 1 Financial Transactions Reporting Act 1996: amended, on 9 August 2017, by section 98(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 > Schedule Part 1 Reserve Bank of New Zealand Act 1989: amended, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
@@ -1817,19 +1667,15 @@ Definition of **equity security** in regulation 17(1): revoke and substitute:
 
 **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **security** in regulation 17(1): revoke and substitute:
 
 **security** means any financial product within the meaning of section 7 of the Financial Markets Conduct Act 2013
 
-.
-
-Regulation 31(b)(v): omit other bodies corporate that are parties to listing agreements with a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988) and substitute listed issuers (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
+Regulation 31(b)﻿(v): omit other bodies corporate that are parties to listing agreements with a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988) and substitute listed issuers (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 ### Climate Change (Unit Register) Regulations 2008 (SR 2008/357)
 
-Paragraph (c)(ii)(F) of the definition of **qualified person** in regulation 3: omit Securities Act 1978, the Securities Markets Act 1988, and substitute Financial Markets Conduct Act 2013.
+Paragraph (c)﻿(ii)﻿(F) of the definition of **qualified person** in regulation 3: omit Securities Act 1978, the Securities Markets Act 1988, and substitute Financial Markets Conduct Act 2013.
 
 ### Deer Industry New Zealand Regulations 2004 (SR 2004/323)
 
@@ -1841,21 +1687,17 @@ Definition of **equity security** in regulation 2(1): revoke and substitute:
 
 **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 ### Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011 (SR 2011/50)
 
 Regulation 4(3): revoke and substitute:
 
 - **(3)** Unless the context otherwise requires, any term or expression that is defined in the Financial Markets Conduct Act 2013 or the regulations made under that Act and used, but not defined, in this regulation has the same meaning as in that Act or those regulations.
 
-Regulation 6(2)(a) and (b): revoke and substitute:
+Regulation 6(2)﻿(a) and (b): revoke and substitute:
 
 - **(a)** associated persons within the meaning of section 12(1) of the Financial Markets Conduct Act 2013 (whether or not that Act otherwise applies to those persons); or
 
 - **(b)** related bodies corporate within the meaning of section 12(2) of the Financial Markets Conduct Act 2013 (whether or not that Act otherwise applies to those bodies corporate); or
-
-.
 
 Regulation 7: revoke.
 
@@ -1873,8 +1715,6 @@ Definition of **equity security** in regulation 2(1): revoke and substitute:
 
 **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of **security** in regulation 2(1): revoke and substitute:
 
 **security** means any of the following within the meanings given in section 8 of the Financial Markets Conduct Act 2013:
@@ -1885,15 +1725,11 @@ Definition of **security** in regulation 2(1): revoke and substitute:
 
 - **(c)** a managed investment product
 
-.
-
 ### Gas (Statistics) Regulations 1997 (SR 1997/128)
 
 Definition of **equity security** in regulation 2(1): revoke and substitute:
 
 **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
-
-.
 
 ### Government Superannuation Fund (Ceasing Contributions) Regulations 1995 (SR 1995/172)
 
@@ -1911,19 +1747,15 @@ Rule 3.1: insert in its appropriate alphabetical order:
 
 **listed issuer** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-.
-
 ### Overseas Investment Regulations 2005 (SR 2005/220)
 
-Regulation 33(1)(l): omit trustee of a superannuation scheme registered under the Superannuation Schemes Act 1989 and substitute supervisor or manager of a retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
+Regulation 33(1)﻿(l): omit trustee of a superannuation scheme registered under the Superannuation Schemes Act 1989 and substitute supervisor or manager of a retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 ### Public Trust Regulations 2002 (SR 2002/198)
 
 Paragraph (a) of the definition of **continuing investment** in regulation 13(2): insert after subparagraph (i):
 
 - **(ia)** a product disclosure statement has been lodged in accordance with the requirements of Part 3 of the Financial Markets Conduct Act 2013 and regulations made under that Act; or
-
-.
 
 Regulation 15: revoke and substitute:
 
@@ -1965,9 +1797,7 @@ Clause 1 of the Schedule: insert in its appropriate alphabetical order:
 
 **security** means a financial product to which subpart 9 of Part 5 of the Financial Markets Conduct Act 2013 applies
 
-.
-
-Clause 2(o)(iii) of the Schedule: omit conduct rules of an exchange registered under Part 2B of the Securities Markets Act 1988 and substitute market rules of a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
+Clause 2(o)﻿(iii) of the Schedule: omit conduct rules of an exchange registered under Part 2B of the Securities Markets Act 1988 and substitute market rules of a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 ### Securities Transfer (Approval of FASTER System) Order 2001 (SR 2001/238)
 
@@ -1995,29 +1825,21 @@ Definition of **non-KiwiSaver scheme** in regulation 32: revoke and substitute:
 
 **non-KiwiSaver scheme** means a scheme that is registered as a superannuation scheme under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of *scheme* in regulation 32: revoke and substitute:
 
 **scheme** means a retirement scheme within the meaning of section 6(1) of the Financial Markets Conduct Act 2013 (for example, a KiwiSaver scheme or a non-KiwiSaver scheme)
 
-.
-
 ### Social Security (Long-term Residential Care) Regulations 2005 (SR 2005/183)
 
-Regulation 10(1D): omit subclause (1)(i) and substitute this subclause and in subclause (1)(i).
+Regulation 10(1D): omit subclause (1)﻿(i) and substitute this subclause and in subclause (1)﻿(i).
 
 Regulation 10(1D): insert in its appropriate alphabetical order:
 
 **benefit** means any lump sum, annuity, pension, allowance, refund, or other payment arising from membership of a superannuation scheme
 
-.
-
 Paragraph (a) of the definition of **specified non-KiwiSaver scheme** or **scheme** in regulation 10(1D): revoke and substitute:
 
 - **(a)** is registered as a superannuation scheme under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013; and
-
-.
 
 Paragraph (a) of the definition of *withdrawal* in regulation 10(1D): omit (as defined in section 2(1) of the Superannuation Schemes Act 1989).
 
@@ -2027,21 +1849,15 @@ Definition of **non-KiwiSaver scheme** in regulation 8B(5): revoke and substitut
 
 **non-KiwiSaver scheme** means a scheme that is registered as a superannuation scheme under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013
 
-.
-
 Definition of *scheme* in regulation 8B(5): revoke and substitute:
 
 **scheme** means a retirement scheme within the meaning of section 6(1) of the Financial Markets Conduct Act 2013 (for example, a KiwiSaver scheme or a non-KiwiSaver scheme)
-
-.
 
 ### Trustee Companies (Group Investment Funds: Disclosure of Expenses and Management Fees) Regulations 2003 (SR 2003/121)
 
 Paragraph (a) of the definition of **continuing investment** in regulation 13(2): insert after subparagraph (i):
 
 - **(ia)** a product disclosure statement has been lodged in accordance with the requirements of Part 3 of the Financial Markets Conduct Act 2013 and regulations made under that Act; or
-
-.
 
 Regulation 15: revoke and substitute:
 
@@ -2054,5 +1870,3 @@ The trustee company is not required to make ongoing disclosure in respect of a q
 - **(b)** sections 33 and 37A of the Securities Act 1978 and regulations made under that Act, an investment statement was issued.
 
 > Schedule: amended, on 1 April 2014, by section 62 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-
-.

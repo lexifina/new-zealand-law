@@ -20,10 +20,6 @@
 
   Sections 45U and 45V of the Public Finance Act 1989
 
-  .
-
 - **(2)** Part 2 of Schedule 1 is amended by inserting the following item in its appropriate alphabetical order:
 
   Trustee Companies Management Act 1975
-
-  .

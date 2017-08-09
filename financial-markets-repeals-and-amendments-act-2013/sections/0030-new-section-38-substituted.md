@@ -13,5 +13,3 @@ Section 38 is repealed and the following section substituted:
   - **(c)** A knows or ought to know that, when the FMCA financial products were or are offered, the offer contravened or contravenes any financial markets legislation.
 
 - **(2)** A person who contravenes subsection (1) commits an offence (*see* section 121).
-
-.

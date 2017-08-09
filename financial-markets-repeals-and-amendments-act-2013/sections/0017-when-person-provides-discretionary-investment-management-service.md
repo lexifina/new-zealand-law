@@ -4,4 +4,4 @@
 
 - **(2)** Section 12 is amended by adding the following subsection:
 
-  - **(3)** For the purposes of this Act, the authority referred to in subsection (1)(b) is the **investment authority**.
+  - **(3)** For the purposes of this Act, the authority referred to in subsection (1)﻿(b) is the **investment authority**.

@@ -14,11 +14,11 @@
 
 - **(7)** Clause 7(1) of Schedule 1 is amended by omitting them and substituting the manager.
 
-- **(8)** Clause 8(7)(b) of Schedule 1 is amended by omitting trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) and substituting manager.
+- **(8)** Clause 8(7)﻿(b) of Schedule 1 is amended by omitting trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) and substituting manager.
 
-- **(9)** Clause 8(7)(b)(ii) of Schedule 1 is amended by omitting trustees or the manager (as the case may be) make and substituting manager makes.
+- **(9)** Clause 8(7)﻿(b)﻿(ii) of Schedule 1 is amended by omitting trustees or the manager (as the case may be) make and substituting manager makes.
 
-- **(10)** Clause 8(7)(b)(iii) of Schedule 1 is amended by omitting trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) and substituting manager.
+- **(10)** Clause 8(7)﻿(b)﻿(iii) of Schedule 1 is amended by omitting trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) and substituting manager.
 
 - **(11)** Clause 9 of Schedule 1 is amended by omitting trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) and substituting manager.
 
@@ -30,7 +30,7 @@
 
 - **(14)** Clause 10(3) of Schedule 1 is amended by omitting trustees and substituting manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme).
 
-- **(15)** Clause 10(3)(b) of Schedule 1 is amended by omitting trustees' opinion and substituting opinion of the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme).
+- **(15)** Clause 10(3)﻿(b) of Schedule 1 is amended by omitting trustees' opinion and substituting opinion of the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme).
 
 - **(16)** Clause 12(1) of Schedule 1 is amended by omitting trustees are and substituting manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme) is.
 
@@ -48,7 +48,7 @@
 
 - **(23)** Clause 14(3) of Schedule 1 is amended by omitting trustees or manager (as the case may be) and substituting manager.
 
-- **(24)** Clause 14(3)(b) of Schedule 1 is amended by omitting trustees or manager (as the case may be) and substituting manager.
+- **(24)** Clause 14(3)﻿(b) of Schedule 1 is amended by omitting trustees or manager (as the case may be) and substituting manager.
 
 - **(25)** Clause 14(4) of Schedule 1 is amended by omitting trustees or manager (as the case may be) and substituting manager.
 
@@ -60,7 +60,7 @@
 
 - **(29)** Clause 14B(4) of Schedule 1 is amended by omitting trustees or the manager (as the case may be) and substituting manager.
 
-- **(30)** Clause 14B(4)(b) of Schedule 1 is amended by omitting trustees or the manager (as the case may be) and substituting manager.
+- **(30)** Clause 14B(4)﻿(b) of Schedule 1 is amended by omitting trustees or the manager (as the case may be) and substituting manager.
 
 - **(31)** Clause 14B(5) of Schedule 1 is amended by omitting trustees or the manager (as the case may be) and substituting manager.
 

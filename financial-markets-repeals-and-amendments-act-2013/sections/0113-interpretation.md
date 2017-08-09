@@ -72,14 +72,10 @@
 
   - **(b)** in relation to a retirement village, a statutory supervisor as defined in section 5 of the Retirement Villages Act 2003
 
-  .
-
 - **(3)** Paragraph (a) of the definition of **material change of circumstances** in section 4(1) is amended by omitting trustee or statutory supervisor in respect of a security and substituting supervisor in respect of a debt security or registered scheme.
 
 - **(4)** The definition of **supervised interest** in section 4(1) is amended by repealing paragraph (a) and substituting the following paragraph:
 
   - **(a)** in relation to a supervisor of a debt security or registered scheme (**S**), a debt security or scheme in respect of which S is the supervisor:
-
-  .
 
 - **(5)** Section 4(2) is amended by omitting Securities Act 1978 (in relation to securities) and substituting Financial Markets Conduct Act 2013 (in relation to financial products).

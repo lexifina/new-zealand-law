@@ -12,10 +12,6 @@
 
   - **(b)** the operator of an affected retirement village
 
-  .
-
 - **(3)** Section 33(5) is amended by repealing the definition of **affected security** and inserting in its appropriate alphabetical order the following definition:
 
   **affected debt security or scheme** means a debt security or registered scheme to which a removal notice applies
-
-  .
