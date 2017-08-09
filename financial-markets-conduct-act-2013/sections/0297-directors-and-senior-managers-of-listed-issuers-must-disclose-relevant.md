@@ -26,10 +26,14 @@
 
 - **(3)** This section does not apply to specified derivatives.
 
-- **(4)** This section is subject to sections 299 to 303.
+- **(4)** This section is subject to sections 299 to 303A.
 
 - **(5)** In this section,—
 
   **dividend reinvestment plan** means a plan of the kind referred to in clause 10 of Schedule 1
 
   **share top-up plan** means a plan established by an issuer under which previously issued shares of the issuer are offered, whether by the issuer or another person, only to some or all existing holders of the same class of shares, and those shares are sold in consideration for a direction made to the issuer to apply amounts that are payable to each existing holder from dividends declared by the issuer to the purchase of the shares.
+
+## History
+
+- Section 297(4): amended, on 9 August 2017, by section 67 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

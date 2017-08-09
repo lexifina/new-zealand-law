@@ -17,6 +17,7 @@
 - [Clause 8: This Act and 1978 Act are (on transitional basis) alternative means of compliance](0008-this-act-and-1978-act-are-on-transitional-basis-alternative-means-of-c.md)
 - [Clause 9: All offers and allotments under old law must cease after scheme registered](0009-all-offers-and-allotments-under-old-law-must-cease-after-scheme-regist.md)
 - [Clause 10: All offers and allotments under old law must cease within 2 years of commencement](0010-all-offers-and-allotments-under-old-law-must-cease-within-2-years-of-c.md)
+- [Clause 10A: Banks’ regulatory capital](0010a-banks-regulatory-capital.md)
 - [Clause 11: FMA may continue to perform and exercise functions, duties, and powers](0011-fma-may-continue-to-perform-and-exercise-functions-duties-and-powers.md)
 - [Clause 12: Part does not prevent PDS from being lodged](0012-part-does-not-prevent-pds-from-being-lodged.md)
 - [Clause 13: Part 2 applies even if former enactments apply to offer](0013-part-2-applies-even-if-former-enactments-apply-to-offer.md)
@@ -132,3 +133,21 @@
 *Amendment to section 46 of Trustee Act 1956*
 
 - [Clause 62: Amendment to section 46 of Trustee Act 1956 does not affect existing proceedings](0062-amendment-to-section-46-of-trustee-act-1956-does-not-affect-existing-p.md)
+
+### Part 4: Transitional provisions relating to Regulatory Systems (Commercial Matters) Amendment Act 2017
+
+> Schedule 4 Part 4: inserted, on 9 August 2017, by section 97(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+- [Clause 63: Financial reporting for registered schemes and funds](0063-financial-reporting-for-registered-schemes-and-funds.md)
+
+### Part 5: Transitional provisions relating to Financial Markets Conduct Regulations 2014
+
+> Schedule 4 Part 5: inserted, on 9 August 2017, by section 97(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+- [Clause 64: Definition](0064-definition.md)
+- [Clause 65: Certification as to eligible investors under Financial Advisers Act 2008](0065-certification-as-to-eligible-investors-under-financial-advisers-act-20.md)
+- [Clause 66: Service disclosure statement and investment proposal for existing DIMS](0066-service-disclosure-statement-and-investment-proposal-for-existing-dims.md)
+- [Clause 67: Existing licences continue and cover supervision](0067-existing-licences-continue-and-cover-supervision.md)
+- [Clause 68: Extension of licences to cover substantially the same matters under new law](0068-extension-of-licences-to-cover-substantially-the-same-matters-under-ne.md)
+- [Clause 69: Governance requirements for PIE call fund units, PIE term fund units, and bank notice products that are specified units](0069-governance-requirements-for-pie-call-fund-units-pie-term-fund-units-an.md)
+- [Clause 70: Certain superannuation schemes that elect to be treated as registered](0070-certain-superannuation-schemes-that-elect-to-be-treated-as-registered.md)

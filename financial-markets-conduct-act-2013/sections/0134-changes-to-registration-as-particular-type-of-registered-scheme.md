@@ -4,7 +4,7 @@
 
   - **(a)** if the FMA is satisfied that the scheme does not meet the registration requirements for that type of scheme that apply to it under sections 128 to 132; or
 
-  - **(b)** on the written request of the manager of the scheme, if the supervisor certifies, or the trustees of a restricted scheme certify, that—
+  - **(b)** on the written request of the manager of the scheme, if the supervisor certifies or, if there is no supervisor, the manager certifies that—
 
     - **(i)** the removal has been approved by a special resolution of the scheme participants (subject to any restrictions in the governing document); or
 
@@ -29,3 +29,7 @@
   - **(a)** the FMA must notify the manager and the supervisor of the registered scheme of the direction; and
 
   - **(b)** as soon as practicable after being notified of the direction, the manager must notify the scheme participants of the direction.
+
+## History
+
+- Section 134(1)﻿(b): amended, on 9 August 2017, by section 54 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

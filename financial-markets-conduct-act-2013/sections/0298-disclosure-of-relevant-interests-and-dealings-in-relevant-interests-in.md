@@ -14,4 +14,8 @@
 
   - **(b)** a derivative that is treated as being a quoted financial product of the listed issuer under section 233.
 
-- **(4)** This section is subject to sections 299 to 303.
+- **(4)** This section is subject to sections 299 to 303A.
+
+## History
+
+- Section 298(4): amended, on 9 August 2017, by section 68 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

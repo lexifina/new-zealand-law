@@ -28,7 +28,7 @@
 
   - **(k)** clauses 13 and 17 of Schedule 1 (restrictions on advertising for small offers and small schemes):
 
-  - **(l)** clause 26 of Schedule 1 (offeror must comply with disclosure and other requirements):
+  - **(l)** any provision of regulations made for the purposes of clause 26 of Schedule 1 that is prescribed by the regulations to be a Part 3 offer provision and stated to give rise to civil liability under this subsection:
 
   - **(m)** clause 27 of Schedule 1 (false or misleading statements and omissions).
 
@@ -48,4 +48,12 @@
 
   - **(g)** section 88 (offering financial products in entity that does not exist):
 
-  - **(h)** clause 28 of Schedule 1 (certain persons must inform offeror about deficiencies in disclosure document under clause 26).
+  - **(ga)** any provision of regulations made for the purposes of clause 26 of Schedule 1 that is prescribed by the regulations to be a Part 3 offer provision and stated to give rise to civil liability under this subsection:
+
+  - **(h)** clause 28 of Schedule 1 (certain persons must inform offeror about disclosure deficiencies).
+
+## History
+
+- Section 101(3)﻿(l): replaced, on 9 August 2017, by section 52(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 101(4)﻿(ga): inserted, on 9 August 2017, by section 52(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 101(4)﻿(h): amended, on 9 August 2017, by section 52(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

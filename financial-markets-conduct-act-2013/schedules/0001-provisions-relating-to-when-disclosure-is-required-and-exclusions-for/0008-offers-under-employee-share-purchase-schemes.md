@@ -6,7 +6,7 @@
 
   - **(b)** raising funds for the issuer is not the primary purpose of the offer to the eligible person; and
 
-  - **(c)** the total number of specified financial products issued or transferred under all of the issuer's employee share purchase schemes to eligible persons in any 12-month period does not exceed,—
+  - **(c)** the total number of specified financial products issued or transferred under all of the issuer's employee share purchase schemes in any 12-month period does not exceed,—
 
     - **(i)** in the case of an offer of voting products or options over voting products, 10% of the voting products of the issuer as at the start of the 12-month period:
 
@@ -26,10 +26,16 @@
 
   - **(b)** prescribed financial products.
 
-- **(3)** In calculating the total number of specified financial products issued or transferred under all of the issuer's employee share purchase schemes to eligible persons for the purposes of subclause (1)﻿(c), an issue or a sale to a person must be disregarded if the issue or sale results from an offer that—
+- **(3)** In calculating the total number of specified financial products issued or transferred under all of the issuer's employee share purchase schemes for the purposes of subclause (1)﻿(c), an issue or a sale to a person must be disregarded if the issue or sale results from an offer that—
 
-  - **(a)** does not require disclosure under Part 3 of this Act because of any other exclusion under this schedule; or
+  - **(a)** does not require disclosure under Part 3 of this Act for any reason other than as a result of the application of this clause; or
 
   - **(b)** is not received in New Zealand; or
 
   - **(c)** is a regulated offer that is separate from the offer under the employee share purchase scheme.
+
+## History
+
+- Schedule 1 clause 8(1)﻿(c): amended, on 9 August 2017, by section 95(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 8(3): amended, on 9 August 2017, by section 95(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 8(3)﻿(a): replaced, on 9 August 2017, by section 95(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

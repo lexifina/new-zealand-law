@@ -1,6 +1,6 @@
 # Section 213: Winding-up report
 
-- **(1)** The person who was the supervisor of the relevant registered scheme or, in the case of a restricted scheme, the persons who were the trustees immediately before the scheme was wound up—
+- **(1)** The person who was the supervisor of the relevant registered scheme or, if there was no supervisor, the person who was the manager of the relevant registered scheme immediately before the scheme was wound up—
 
   - **(a)** must, within 4 months after the date on which the winding up takes effect, ensure that final financial statements of the scheme, showing the financial position of the scheme as at the date on which the winding up takes effect, are prepared in accordance with generally accepted accounting practice and audited; and
 
@@ -27,3 +27,7 @@
 - **(4)** A person that commits an offence under subsection (3) is liable on conviction to a fine not exceeding $50,000.
 
 - **(5)** Each offence in subsection (3) is an infringement offence (*see* subpart 5 of Part 8).
+
+## History
+
+- Section 213(1): amended, on 9 August 2017, by section 63 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

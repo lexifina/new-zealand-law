@@ -183,7 +183,7 @@
 
 *Disclosure to particular persons*
 
-- [Section 96: Information to be made available to investors or other prescribed persons](sections/0096-information-to-be-made-available-to-investors-or-other-prescribed-pers.md)
+- [Section 96: Information to be made available to investors, FMA, Registrar, or other prescribed persons](sections/0096-information-to-be-made-available-to-investors-fma-registrar-or-other-p.md)
 
 *Public disclosure*
 
@@ -463,7 +463,7 @@
 
 - [Section 245: Exception for trading required by enactment or rule of law](sections/0245-exception-for-trading-required-by-enactment-or-rule-of-law.md)
 - [Section 246: Exception for disclosure required by enactment or rule of law or by FMA](sections/0246-exception-for-disclosure-required-by-enactment-or-rule-of-law-or-by-fm.md)
-- [Section 247: Exception for disclosure in connection with preparing PDS or disclosure document](sections/0247-exception-for-disclosure-in-connection-with-preparing-pds-or-disclosur.md)
+- [Section 247: Exception for disclosure in connection with preparing PDS or limited disclosure document](sections/0247-exception-for-disclosure-in-connection-with-preparing-pds-or-limited-d.md)
 - [Section 248: Exceptions in respect of underwriting agreements](sections/0248-exceptions-in-respect-of-underwriting-agreements.md)
 - [Section 249: Exceptions in case of knowledge of person's own intentions or activities](sections/0249-exceptions-in-case-of-knowledge-of-person-s-own-intentions-or-activiti.md)
 - [Section 250: Exceptions in case of knowledge in relation to derivatives](sections/0250-exceptions-in-case-of-knowledge-in-relation-to-derivatives.md)
@@ -544,6 +544,7 @@
 - [Section 301: Disclosure obligation applies for 6 months after ceasing to hold office](sections/0301-disclosure-obligation-applies-for-6-months-after-ceasing-to-hold-offic.md)
 - [Section 302: Exemption for directors or senior managers who disclose substantial holdings](sections/0302-exemption-for-directors-or-senior-managers-who-disclose-substantial-ho.md)
 - [Section 303: Exemption for overseas listed issuers](sections/0303-exemption-for-overseas-listed-issuers.md)
+- [Section 303A: Extended time for disclosure for trustees, executors, and administrators](sections/0303a-extended-time-for-disclosure-for-trustees-executors-and-administrators.md)
 - [Section 304: Listed issuer must keep interests register](sections/0304-listed-issuer-must-keep-interests-register.md)
 - [Section 305: Public inspection of interests register](sections/0305-public-inspection-of-interests-register.md)
 - [Section 306: Copies of documents](sections/0306-copies-of-documents.md)
@@ -865,7 +866,7 @@
 *FMC reporting entities with higher level of public accountability*
 
 - [Section 461J: External Reporting Board must have regard to indication of level of public accountability](sections/0461j-external-reporting-board-must-have-regard-to-indication-of-level-of-pu.md)
-- [Section 461K: FMA reporting entities considered to have higher level of public accountability](sections/0461k-fma-reporting-entities-considered-to-have-higher-level-of-public-accou.md)
+- [Section 461K: FMC reporting entities considered to have higher level of public accountability](sections/0461k-fmc-reporting-entities-considered-to-have-higher-level-of-public-accou.md)
 - [Section 461L: FMA may issue notice relating to level of public accountability](sections/0461l-fma-may-issue-notice-relating-to-level-of-public-accountability.md)
 
 #### Subpart 4: Civil liability for certain contraventions of this Part
@@ -970,6 +971,7 @@
 - [Section 499: General defences for person in contravention](sections/0499-general-defences-for-person-in-contravention.md)
 - [Section 500: Disclosure defences for person in contravention](sections/0500-disclosure-defences-for-person-in-contravention.md)
 - [Section 501: Additional disclosure or financial reporting defence for directors who are treated as contravening](sections/0501-additional-disclosure-or-financial-reporting-defence-for-directors-who.md)
+- [Section 501A: Additional defence for licensees who are treated as contravening](sections/0501a-additional-defence-for-licensees-who-are-treated-as-contravening.md)
 - [Section 502: Conduct still contravenes even if defence is available](sections/0502-conduct-still-contravenes-even-if-defence-is-available.md)
 
 *Defences for person involved in contravention of civil liability provisions*

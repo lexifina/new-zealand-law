@@ -2,13 +2,13 @@
 
 - **(1)** This section applies to every manager of a registered scheme.
 
-- **(2)** If the liabilities of the manager and the scheme are not limited to a particular group of assets (a **separate fund**), the manager must ensure that, within 4 months after the balance date of the manager, financial statements that comply with generally accepted accounting practice are—
+- **(2)** If the liabilities of the manager and the scheme are not limited to a particular group of assets (a **separate fund**), the manager must ensure that, within 4 months after the balance date of the scheme, financial statements that comply with generally accepted accounting practice are—
 
   - **(a)** completed in relation to the scheme and that balance date; and
 
   - **(b)** dated and signed on behalf of the manager by 2 directors of the manager or, if the manager has only 1 director, by that director.
 
-- **(3)** If the liabilities of the manager or the scheme are limited to a separate fund, the manager must ensure that, within 4 months after the balance date of the manager, financial statements that comply with generally accepted accounting practice are—
+- **(3)** If the liabilities of the manager or the scheme are limited to a separate fund, the manager must ensure that, within 4 months after the balance date of the scheme, financial statements that comply with generally accepted accounting practice are—
 
   - **(a)** completed in relation to the scheme and that balance date; and
 
@@ -25,3 +25,5 @@
 ## History
 
 - Section 461A: inserted, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 461A(2): amended, on 9 August 2017, by section 80 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 461A(3): amended, on 9 August 2017, by section 80 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

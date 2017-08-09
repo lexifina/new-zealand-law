@@ -6,6 +6,15 @@
 
   - **(b)** Part 2 provides for the former law to continue to apply to securities allotted under the Securities Act 1978 until an effective date, at which point ongoing requirements of this Act may apply:
 
-  - **(c)** Part 3 provides for miscellaneous transitional provisions relating to the enactment of this Act (for example, provisions relating to the licensing of financial product markets).
+  - **(c)** Part 3 provides for miscellaneous transitional provisions relating to the enactment of this Act (for example, provisions relating to the licensing of financial product markets):
+
+  - **(d)** Part 4 provides for a transitional provision relating to the Regulatory Systems (Commercial Matters) Amendment Act 2017:
+
+  - **(e)** Part 5 provides for transitional provisions relating to the Financial Markets Conduct Regulations 2014.
 
 - **(2)** Subclause (1) is only a guide to the general scheme and effect of this schedule.
+
+## History
+
+- Schedule 4 clause 1(1)﻿(d): inserted, on 9 August 2017, by section 97(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 4 clause 1(1)﻿(e): inserted, on 9 August 2017, by section 97(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

@@ -6,7 +6,7 @@
 
   - **(b)** if the FMA has reasonable cause to believe that the scheme has no scheme participants; or
 
-  - **(c)** on the written request of the manager of the scheme (subject to subsection (4)), if the supervisor certifies, or the trustees of a restricted scheme certify, that—
+  - **(c)** on the written request of the manager of the scheme (subject to subsection (4)), if the supervisor certifies or, if there is no supervisor, the manager certifies that—
 
     - **(i)** the cancellation has been approved by a special resolution of the scheme participants (subject to any restriction in the governing document); or
 
@@ -31,3 +31,7 @@
   - **(b)** as soon as practicable after being notified of the direction, the manager must notify the scheme participants of the direction.
 
 - **(4)** The FMA may, instead of cancelling a scheme's registration on the request of the manager under this section, exercise its rights to apply for an order winding up the scheme under section 211 (power to order winding up).
+
+## History
+
+- Section 195(1)﻿(c): amended, on 9 August 2017, by section 61 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

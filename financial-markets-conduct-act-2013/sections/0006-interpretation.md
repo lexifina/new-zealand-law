@@ -156,7 +156,7 @@
 
   - **(a)** a PDS:
 
-  - **(b)** a disclosure document under clause 26 of Schedule 1:
+  - **(b)** a limited disclosure document under clause 26 of Schedule 1:
 
   - **(c)** information made available under subpart 4 of Part 3:
 
@@ -360,6 +360,8 @@
 
   - **(b)** for which a person holds a licence under Part 6 (whether or not required to do so)
 
+  **limited disclosure document** or **LDD**, in relation to an offer referred to in clause 26(1) of Schedule 1, means a limited disclosure document for the offer required by regulations made for the purposes of that clause
+
   **listed issuer** means—
 
   - **(a)** a person that is a party to a listing agreement with a licensed market operator in relation to a licensed market (and includes a licensed market operator that has financial products quoted on its own licensed market):
@@ -506,7 +508,11 @@
 
   **redeemable** has the meaning set out in subsection (5)
 
-  **register entry**, in relation to a regulated offer, means the entry for the offer in the register of offers of financial products
+  **register entry**,—
+
+  - **(a)** in relation to a regulated offer, means the entry for the offer in the register of offers of financial products:
+
+  - **(b)** in relation to an offer referred to in clause 26(1) of Schedule 1, means the entry for the offer in the register of offers of financial products that is required by regulations made for the purposes of that clause
 
   **register of managed investment schemes** means the register of managed investment schemes kept under Schedule 2
 
@@ -727,6 +733,7 @@
 - Section 6(1) *applicable financial reporting standard*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *balance date*: replaced, on 1 April 2014, by section 46(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *chartered accountant*: repealed, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 6(1) *disclosure document* paragraph (b): amended, on 9 August 2017, by section 47(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 6(1) *financial statements*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *FMC reporting entity*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -734,8 +741,10 @@
 - Section 6(1) *group financial statements*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *issuer obligation* paragraph (f): replaced, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) *licensed insurer*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *limited disclosure document*: inserted, on 9 August 2017, by section 47(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 6(1) *NBDT*: inserted, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) *Part 7 financial reporting provision*: replaced, on 1 April 2014, by section 46(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *qualified auditor*: replaced, on 1 April 2014, by section 46(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *qualified statutory accountant*: inserted, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 6(1) *register entry*: replaced, on 9 August 2017, by section 47(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 6(1) *subsidiary*: replaced, on 1 April 2014, by section 46(5) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

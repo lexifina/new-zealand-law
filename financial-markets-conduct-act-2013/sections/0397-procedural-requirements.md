@@ -10,6 +10,8 @@
 
   - **(d)** consult all prescribed persons or classes of prescribed persons (if any).
 
+- **(1A)** The FMA must make a decision under section 396 in the prescribed manner (if any).
+
 - **(2)** The FMA must not refuse to issue a licence, or include limits or restrictions under section 403(3)﻿(a) that are materially more restrictive than those requested in the application, unless—
 
   - **(a)** the FMA gives the applicant no less than 10 working days' written notice of the following matters before it exercises the power:
@@ -21,3 +23,7 @@
   - **(b)** the FMA gives the applicant or the applicant's representative an opportunity to make written submissions on the matter within that notice period.
 
 - **(3)** In this section, **member of a QFE group** has the same meaning as in section 5 of the Financial Advisers Act 2008.
+
+## History
+
+- Section 397(1A): inserted, on 9 August 2017, by section 73 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

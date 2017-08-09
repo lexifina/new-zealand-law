@@ -72,6 +72,8 @@
 
     - **(vi)** particulars for the purposes of section 217(1)﻿(f):
 
+    - **(via)** circumstances in which information specified in a paragraph in section 217(1) is not required to be contained in a register:
+
     - **(vii)** circumstances for the purposes of section 217(2):
 
     - **(viii)** requirements for the purposes of section 218, including when an audit or a review must be carried out, the prescribed manner in which the audit or review must be carried out, and the required scope or extent of the audit or review:
@@ -92,4 +94,9 @@
 
   - **(b)** specify the duties of the issuer of the debt security or the manager of the scheme.
 
-- **(3)** Subsection (1)﻿(k), (o), (r), (s), and (v)﻿(iii), (iv), and (ix) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
+- **(3)** Subsection (1)﻿(k), (o), (r), (s), and (v)﻿(iii), (iv), (via), and (ix) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
+
+## History
+
+- Section 544(1)﻿(v)﻿(via): inserted, on 9 August 2017, by section 91(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 544(3): amended, on 9 August 2017, by section 91(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

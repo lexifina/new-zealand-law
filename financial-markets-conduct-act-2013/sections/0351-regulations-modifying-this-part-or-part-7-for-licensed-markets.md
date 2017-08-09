@@ -10,7 +10,11 @@
 
   - **(c)** stating which provisions of the regulations (if any) are Part 5 market provisions for the purposes of this Act and, if so, whether the provisions give rise to civil liability under section 385(3) or (4) (*see* Part 8, in which Part 5 market provisions are specified to be civil liability provisions), including which provisions are alternative disclosure obligations for the purposes of section 314:
 
-  - **(d)** providing that a financial product market must not be treated as a licensed market for the purposes of any provision or provisions of this Act or any other specified enactment.
+  - **(d)** providing that a financial product market must not be treated as a licensed market for the purposes of any provision or provisions of this Act or any other specified enactment:
+
+  - **(e)** providing that issuers of a specified class must not be treated as listed issuers for the purposes of any provision or provisions of this Act or any other specified enactment:
+
+  - **(f)** providing that, in specified circumstances, financial products must not be treated as quoted financial products for the purposes of any provision or provisions of this Act or any other specified enactment.
 
 - **(2)** Any regulations made under subsection (1) must specify the licensed market or class of licensed market to which they apply.
 
@@ -18,9 +22,15 @@
 
   - **(a)** have regard to the matters set out in section 308; and
 
-  - **(b)** be satisfied, in relation to any recommendation relating to subsection (1)﻿(a) or (d), that the extent to which the regulations disapply any enactment to a licensed market is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+  - **(b)** be satisfied, in relation to any recommendation relating to subsection (1)﻿(a) or (d), that the extent to which the regulations disapply any enactment to a licensed market is not broader than is reasonably necessary to address the matters that gave rise to the regulations; and
+
+  - **(c)** be satisfied, in relation to any recommendation relating to subsection (1)﻿(e) or (f), that the extent to which the regulations disapply any enactment to issuers or financial products is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
 
 ## History
 
 - Section 351 heading: amended, on 1 April 2014, by section 47(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 351(1)﻿(ab): inserted, on 1 April 2014, by section 47(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 351(1)﻿(e): inserted, on 9 August 2017, by section 71(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 351(1)﻿(f): inserted, on 9 August 2017, by section 71(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 351(3)﻿(b): amended, on 9 August 2017, by section 71(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 351(3)﻿(c): inserted, on 9 August 2017, by section 71(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

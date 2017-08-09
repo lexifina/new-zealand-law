@@ -10,7 +10,7 @@
 
   - **(ca)** an FMC reporting entity has contravened any of sections 460 to 461B, 461D, and 461H (financial reporting obligations); or
 
-  - **(d)** an entity that provided a disclosure document under clause 26 of Schedule 1 has contravened clause 27 of that schedule (defective disclosure document).
+  - **(d)** an entity that provided a limited disclosure document under clause 26 of Schedule 1 has contravened clause 27 of that schedule (defective disclosure).
 
 - **(2)** However, this section does not apply in the prescribed circumstances.
 
@@ -26,6 +26,7 @@
 
 - Section 534 heading: amended, on 1 April 2014, by section 53(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 534(1)﻿(ca): inserted, on 1 April 2014, by section 53(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 534(1)﻿(d): replaced, on 9 August 2017, by section 89 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 534(3): amended, on 1 April 2014, by section 53(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 534(3): amended, on 1 April 2014, by section 53(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 534(5): amended, on 1 April 2014, by section 53(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

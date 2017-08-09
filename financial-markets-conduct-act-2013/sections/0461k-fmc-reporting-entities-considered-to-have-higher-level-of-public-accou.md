@@ -1,4 +1,4 @@
-# Section 461K: FMA reporting entities considered to have higher level of public accountability
+# Section 461K: FMC reporting entities considered to have higher level of public accountability
 
 - **(1)** The following FMC reporting entities are considered to have a higher level of public accountability than other FMC reporting entities:
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 461K: inserted, on 1 April 2014, by section 48 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 461K heading: amended, on 9 August 2017, by section 82 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

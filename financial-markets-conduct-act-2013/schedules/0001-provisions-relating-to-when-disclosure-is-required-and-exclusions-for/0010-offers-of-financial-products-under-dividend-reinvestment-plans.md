@@ -16,9 +16,9 @@
 
     - **(iii)** every product holder to whom the right is offered is given a reasonable opportunity to accept it; and
 
-    - **(iv)** the specified financial products issued to a product holder are issued on the terms disclosed to the holder; and
+    - **(iv)** the specified financial products issued or transferred to a product holder are issued on the terms disclosed to the holder; and
 
-    - **(v)** the specified financial products issued to a product holder are subject to the same rights as the financial products issued to all holders of financial products of the same class who agree to receive the financial products.
+    - **(v)** the specified financial products issued or transferred to a product holder are subject to the same rights as the financial products issued to all holders of financial products of the same class who agree to receive the financial products.
 
 - **(2)** In this clause,—
 
@@ -35,3 +35,8 @@
   - **(a)** equity securities in a company:
 
   - **(b)** managed investment products.
+
+## History
+
+- Schedule 1 clause 10(1)﻿(b)﻿(iv): amended, on 9 August 2017, by section 95(4) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Schedule 1 clause 10(1)﻿(b)﻿(v): amended, on 9 August 2017, by section 95(4) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

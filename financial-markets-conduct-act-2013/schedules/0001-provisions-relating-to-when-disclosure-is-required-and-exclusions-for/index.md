@@ -86,7 +86,8 @@
 - [Clause 26: Disclosure and other requirements](0026-disclosure-and-other-requirements.md)
 - [Clause 27: False or misleading statements and omissions](0027-false-or-misleading-statements-and-omissions.md)
 - [Clause 27A: Offeror is FMC reporting entity in prescribed circumstances](0027a-offeror-is-fmc-reporting-entity-in-prescribed-circumstances.md)
-- [Clause 28: Persons who must inform offeror about deficiencies in disclosure document under clause 26](0028-persons-who-must-inform-offeror-about-deficiencies-in-disclosure-docum.md)
+- [Clause 28: Persons who must inform offeror about deficiencies in limited disclosure document](0028-persons-who-must-inform-offeror-about-deficiencies-in-limited-disclosu.md)
+- [Clause 28A: Failure to lodge or give information to Registrar or FMA](0028a-failure-to-lodge-or-give-information-to-registrar-or-fma.md)
 - [Clause 29: Regulations may prevent exclusions from applying in inappropriate circumstances](0029-regulations-may-prevent-exclusions-from-applying-in-inappropriate-circ.md)
 
 ### Part 2: Which offers of financial products for sale require disclosure

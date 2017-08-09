@@ -19,16 +19,19 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12):
+Part 1 subpart 7
+
 Financial Markets Legislation (Phase 3) Commencement Order 2015
 
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
 
-Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325): clause 2
+Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325): clause 2
 
-Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51): clause 2
+Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51): clause 2
 
 Non-bank Deposit Takers Act 2013 (2013 No 104): section 102
 
-Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): sections 46–61
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): sections 46–61
 
 Financial Markets Conduct Act 2013 (2013 No 69): section 548(3), Schedule 4 clauses 27(5), 28(5)

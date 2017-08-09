@@ -50,6 +50,12 @@
 
   - **(k)** prohibiting or restricting the combining of disclosure statements:
 
+  - **(ka)** prescribing the information that must be made available under section 426A, the times or events referred to in that section, the persons who may make a request, the persons to whom information must be made available, and the manner of making the information available (including prescribing the manner in which the information is to be presented, calculated, or prepared):
+
+  - **(kb)** prescribing circumstances for the purposes of section 427(3)﻿(a):
+
+  - **(kc)** prescribing conditions for the purposes of section 427(3)﻿(b) (for example, requiring a corrective statement or a warning notice to be provided to an investor or requiring some other specified action to be taken to avoid or mitigate any actual or potential adverse effects of making the defective disclosure as referred to in section 427(1)):
+
 ### Client agreements
 
   - **(l)** prescribing the matters that must be contained in a client agreement required for the purposes of subpart 5 of Part 6:
@@ -75,3 +81,9 @@
 - **(2)** Subsection (1)﻿(b), (c), and (o) is subject to section 550 (which provides for certain procedural requirements relating to regulations made under that paragraph).
 
 - **(3)** A provision prescribed for the purposes of subsection (1)﻿(m) may, without limitation, specify the duties of the licensee or authorised body under the client agreement (including to supplement, or to add to, any duties prescribed by this Act).
+
+## History
+
+- Section 546(1)﻿(ka): inserted, on 9 August 2017, by section 92 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 546(1)﻿(kb): inserted, on 9 August 2017, by section 92 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 546(1)﻿(kc): inserted, on 9 August 2017, by section 92 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

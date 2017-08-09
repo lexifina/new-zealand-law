@@ -14,7 +14,7 @@
 
   - **(b)** the transaction or transactions are approved by, or contingent on approval by, a special resolution of the class of scheme participants affected, or potentially affected, by the transaction or transactions.
 
-- **(4)** However, in the case of a restricted scheme, subsection (1) does not apply to a transaction or series of transactions if 1 of the following applies and the manager certifies to that effect:
+- **(4)** However, if the registered scheme does not have a supervisor, subsection (1) does not apply to a transaction or series of transactions if 1 of the following applies and the manager certifies to that effect:
 
   - **(a)** the transaction or transactions are in the best interests of the scheme participants; or
 
@@ -27,3 +27,7 @@
 - **(6)** However, a failure to comply with this section does not affect the validity of any transaction (subject to any court order under Part 8).
 
 - **(7)** *See* also section 126 of the KiwiSaver Act 2006 for an additional prohibition on loans and financial assistance to members of KiwiSaver schemes that have fewer than 20 members.
+
+## History
+
+- Section 173(4): amended, on 9 August 2017, by section 59 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

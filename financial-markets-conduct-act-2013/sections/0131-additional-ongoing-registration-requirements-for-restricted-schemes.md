@@ -6,7 +6,7 @@
 
     - **(i)** a KiwiSaver scheme; or
 
-    - **(ii)** a superannuation scheme or workplace scheme or both (in respect of all sections of the scheme); and
+    - **(ii)** a superannuation scheme or workplace savings scheme or both (in respect of all sections of the scheme); and
 
   - **(b)** it must—
 
@@ -55,3 +55,7 @@
   - **(f)** is not a representative in any capacity of an organisation that represents the interests of 1 or more employer contributors to the scheme; and
 
   - **(g)** is not a corporate trustee if none of its directors are independent under this definition.
+
+## History
+
+- Section 131(1)﻿(a)﻿(ii): amended, on 9 August 2017, by section 53 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

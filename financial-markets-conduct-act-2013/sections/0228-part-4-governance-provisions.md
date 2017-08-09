@@ -62,4 +62,10 @@
 
   - **(w)** section 206(2) (FMA’s directions to supervisor):
 
+  - **(wa)** section 219 (auditor must advise if auditor considers that subpart is not being complied with):
+
   - **(x)** section 225 (restriction on use of information in registers).
+
+## History
+
+- Section 228(4)﻿(wa): inserted, on 9 August 2017, by section 65 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

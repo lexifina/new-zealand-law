@@ -2,7 +2,7 @@
 
 - **(1)** The FMA may make a stop order if it is satisfied that—
 
-  - **(a)** a PDS, a register entry, or a disclosure document under clause 26 of Schedule 1 for an offer of financial products—
+  - **(a)** a PDS, a register entry, or a limited disclosure document for an offer of financial products—
 
     - **(i)** is false or misleading, or is likely to mislead or confuse, in a material particular; or
 
@@ -46,4 +46,5 @@
 
 ## History
 
+- Section 462(1)﻿(a): amended, on 9 August 2017, by section 83 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 462(1)﻿(ga): inserted, on 1 April 2014, by section 49 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

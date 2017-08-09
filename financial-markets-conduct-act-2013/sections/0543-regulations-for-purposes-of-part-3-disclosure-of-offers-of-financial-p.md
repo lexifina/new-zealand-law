@@ -34,23 +34,35 @@
 
   - **(c)** providing for the matters referred to in clause 26 of Schedule 1, including prescribing—
 
-    - **(i)** the circumstances in which a disclosure document is required:
+    - **(i)** the circumstances in which a limited disclosure document is required:
 
-    - **(ii)** the information to be contained in, or to accompany, a disclosure document, who must prepare the disclosure document, and requirements as to the layout or method of presentation of a disclosure document:
+    - **(ii)** the information to be contained in, or to accompany, a limited disclosure document, who must prepare the disclosure document, and requirements as to the layout or method of presentation of a disclosure document:
 
-    - **(iii)** the period within which the disclosure document must be provided, the person or persons to whom it must be provided, and other matters relating to the manner in which it is provided:
+    - **(iii)** the period within which the limited disclosure document must be provided, the person or persons to whom it must be provided, and other matters relating to the manner in which it is provided:
+
+    - **(iiia)** requirements relating to an entry for the offer in the register of offers of financial products:
+
+    - **(iiib)** information that must be provided, the person or persons to whom it must be provided, and other matters relating to the manner in which it is provided:
+
+    - **(iiic)** limits or restrictions that apply in connection with an offer, financial products, or investors:
 
     - **(iv)** requirements and other matters relating to certificates, acknowledgements, consents, approvals, and governance:
 
     - **(v)** other conditions that must be complied with:
 
-    - **(vi)** the circumstances in which the requirements, conditions, and other matters referred to in subparagraphs (iv) and (v) apply:
+    - **(vi)** the circumstances in which the requirements, conditions, and other matters referred to in subparagraphs (iiia) to (v) apply:
+
+    - **(vii)** matters for the purposes of clause 26(6) of Schedule 1 (including requirements, conditions, or other matters that an issuer must comply with or ensure are met):
+
+    - **(viii)** which provisions of the regulations made for the purposes of clause 26 of Schedule 1 (if any) are Part 3 offer provisions for the purposes of this Act and, if a provision is so prescribed, stating whether the provision gives rise to civil liability under section 101(3) or (4) (*see* Part 8, in which Part 3 offer provisions are specified to be civil liability provisions):
 
 ### Ongoing disclosure and updating of registers
 
-  - **(d)** prescribing changes that must be notified under section 95:
+  - **(d)** prescribing changes that must be notified under section 95 and a period or periods within which those changes must be notified:
 
-  - **(e)** prescribing the information that must be made available under section 96 or 97, the times or events referred to in either of those sections, the persons who may make a request under section 96, the persons to whom information must be made available under section 96, and the manner of making the information available (including prescribing the manner in which the information is to be presented, calculated, or prepared):
+  - **(e)** prescribing the information that must be made available under section 96 or 97, the times or events referred to in either of those sections, and the manner of making the information available (including prescribing the manner in which the information is to be presented, calculated, or prepared):
+
+  - **(ea)** prescribing the persons who may make a request under section 96 and the persons to whom information must be made available under section 96 (for example, investors, a supervisor, the FMA, or the Registrar):
 
   - **(f)** prescribing circumstances for the purposes of section 98(2)﻿(b):
 
@@ -80,7 +92,22 @@
 
 - **(2)** Subsection (1)﻿(a)﻿(v) and (x) and (f) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those provisions).
 
+- **(3)** A time or an event prescribed under subsection (1)﻿(e) in respect of regulated products may be any time, or any event that occurs, on or after the time at which the products are first offered under a regulated offer or otherwise become regulated products (regardless of whether or not the products have been issued).
+
 ## History
 
+- Section 543(1)﻿(c)﻿(i): amended, on 9 August 2017, by section 90(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)﻿(c)﻿(ii): amended, on 9 August 2017, by section 90(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)﻿(c)﻿(iii): amended, on 9 August 2017, by section 90(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)﻿(c)﻿(iiia): inserted, on 9 August 2017, by section 90(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)﻿(c)﻿(iiib): inserted, on 9 August 2017, by section 90(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)﻿(c)﻿(iiic): inserted, on 9 August 2017, by section 90(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)﻿(c)﻿(vi): amended, on 9 August 2017, by section 90(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)﻿(c)﻿(vii): inserted, on 9 August 2017, by section 90(4) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)﻿(c)﻿(viii): inserted, on 9 August 2017, by section 90(4) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)﻿(d): amended, on 9 August 2017, by section 90(5) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)﻿(e): amended, on 9 August 2017, by section 90(6) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 543(1)﻿(ea): inserted, on 9 August 2017, by section 90(7) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 543(1)﻿(la): inserted, on 1 April 2014, by section 54 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 543(1)﻿(lb): inserted, on 1 April 2014, by section 54 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 543(3): inserted, on 9 August 2017, by section 90(8) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
