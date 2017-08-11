@@ -6,7 +6,7 @@
 
   - **(a)** ensure that the business relationship and the transactions relating to that business relationship are consistent with the reporting entity’s knowledge about the customer and the customer’s business and risk profile; and
 
-  - **(b)** identify any grounds for reporting a suspicious transaction under section 40(1)﻿(b).
+  - **(b)** identify any grounds for reporting a suspicious activity under paragraph (b) of the definition of that term in section 39A.
 
 - **(3)** When conducting ongoing customer due diligence and undertaking account monitoring, the reporting entity must have regard to—
 
@@ -21,3 +21,7 @@
   - **(b)** regularly review any customer information obtained under sections 15, 17, 19, 21, 23, 25, 26, 27, 29, and 30, or, in relation to an existing customer, any customer information the reporting entity holds about the customer; and
 
   - **(c)** anything prescribed by regulations.
+
+## History
+
+- Section 31(2)﻿(b): amended, on 11 August 2017, by section 20 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

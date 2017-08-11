@@ -21,3 +21,9 @@
 - **(4)** A reporting entity that is required to conduct customer due diligence in the circumstances described in sections 14, 18, and 22 is not required to obtain or verify any documents, data, or information that it has previously obtained and verified for the purposes of carrying out customer due diligence in accordance with this Act, unless there are reasonable grounds for the reporting entity to doubt the adequacy or veracity of the documents, data, or information previously obtained.
 
 - **(5)** Nothing in subsection (4) affects the obligation to conduct ongoing customer due diligence in accordance with section 31.
+
+- **(6)** Subsections (1) and (3) and sections 14 to 31 do not apply in relation to the provision of services by a reporting entity to a customer that, in relation to that reporting entity, are not, under section 6(4), activities to which this Act applies.
+
+## History
+
+- Section 11(6): inserted, on 11 August 2017, by section 9 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

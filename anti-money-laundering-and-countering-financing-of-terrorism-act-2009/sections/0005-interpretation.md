@@ -1,436 +1,695 @@
 # Section 5: Interpretation
 
-In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-**AML/CFT** means anti-money laundering and countering the financing of terrorism
+  **accounting practice** means—
 
-**AML/CFT programme** means a compliance programme established under section 56(1)
+  - **(a)** an accountant in public practice on his or her own account in sole practice:
 
-**AML/CFT requirements** means the requirements set out in Part 2
+  - **(b)** in relation to 2 or more accountants in public practice, and practising in partnership, the partnership:
 
-**AML/CFT supervisor**, in relation to a reporting entity, means the person referred to in section 130(1) that is responsible for supervising the reporting entity under Parts 3 and 4
+  - **(c)** an incorporated accounting practice
 
-**applicable threshold value** means the threshold value that—
+  **AML/CFT** means anti-money laundering and countering the financing of terrorism
 
-- **(a)** is prescribed in regulations; and
+  **AML/CFT programme** means a compliance programme established under section 56(1)
 
-- **(b)** applies to a particular person, class of persons, transaction, class of transactions, financial activity, or class of financial activities prescribed in regulations
+  **AML/CFT requirements** means the requirements set out in Part 2
 
-**bearer-negotiable instrument** means—
+  **AML/CFT supervisor**, in relation to a reporting entity, means the person referred to in section 130(1) that is responsible for supervising the reporting entity under Parts 3 and 4
 
-- **(a)** a bill of exchange; or
+  **applicable threshold value** means the threshold value that—
 
-- **(b)** a cheque; or
+  - **(a)** is prescribed in regulations; and
 
-- **(c)** a promissory note; or
+  - **(b)** applies to a particular person, class of persons, transaction, class of transactions, financial activity, or class of financial activities prescribed in regulations
 
-- **(d)** a bearer bond; or
+  **approved entity** means an entity—
 
-- **(e)** a traveller’s cheque; or
+  - **(a)** that is prescribed by regulations as an approved entity; or
 
-- **(f)** a money order, postal order, or similar order; or
+  - **(b)** that comes within a class of entities prescribed by regulations as a class of approved entities
 
-- **(g)** any other instrument prescribed by regulations
+  **bearer-negotiable instrument** means—
 
-**beneficial owner** means the individual who—
+  - **(a)** a bill of exchange; or
 
-- **(a)** has effective control of a customer or person on whose behalf a transaction is conducted; or
+  - **(b)** a cheque; or
 
-- **(b)** owns a prescribed threshold of the customer or person on whose behalf a transaction is conducted
+  - **(c)** a promissory note; or
 
-**beneficiary institution**, in relation to a wire transfer from an ordering institution, means any person who receives those funds and then makes those funds available to a person (the **payee**) by—
+  - **(d)** a bearer bond; or
 
-- **(a)** crediting it to an account held by the payee; or
+  - **(e)** a traveller’s cheque; or
 
-- **(b)** paying it to the payee
+  - **(f)** a money order, postal order, or similar order; or
 
-**business relationship** means a business, professional, or commercial relationship between a reporting entity and a customer that has an element of duration or that is expected by the reporting entity, at the time when contact is established, to have an element of duration
+  - **(g)** any other instrument prescribed by regulations
 
-**cash** means—
+  **beneficial owner** means the individual who—
 
-- **(a)** physical currency:
+  - **(a)** has effective control of a customer or person on whose behalf a transaction is conducted; or
 
-- **(b)** bearer-negotiable instruments
+  - **(b)** owns a prescribed threshold of the customer or person on whose behalf a transaction is conducted
 
-**cash report** means a report made under subpart 6 of Part 2
+  **beneficiary institution**, in relation to a wire transfer from an ordering institution, means any person who receives those funds and then makes those funds available to a person (the **payee**) by—
 
-**casino** means the holder of a casino operator’s licence under the Gambling Act 2003
+  - **(a)** crediting it to an account held by the payee; or
 
-**chief executive** means the chief executive of the Ministry
+  - **(b)** paying it to the payee
 
-**civil liability act** has the meaning set out in section 78
+  **business relationship** means a business, professional, or commercial relationship between a reporting entity and a customer that has an element of duration or that is expected by the reporting entity, at the time when contact is established, to have an element of duration
 
-**code of practice** and **proposed code of practice** have the meanings set out in section 62
+  **cash** means—
 
-**Commissioner** means the Commissioner of Police
+  - **(a)** physical currency:
 
-**constable** has the same meaning as in section 4 of the Policing Act 2008
+  - **(b)** bearer-negotiable instruments
 
-**correspondent banking relationship** has the meaning set out in section 29(3)
+  **cash report** means a report made under subpart 6 of Part 2
 
-**country** includes any State, territory, province, or other part of a country
+  **casino** means the holder of a casino operator’s licence under the Gambling Act 2003
 
-**customer**—
+  **chief executive** means the chief executive of the Ministry
 
-- **(a)** means a new customer or an existing customer; and
+  **civil liability act** has the meaning set out in section 78
 
-- **(b)** includes—
+  **code of practice** and **proposed code of practice** have the meanings set out in section 62
 
-  - **(i)** a facility holder:
+  **Commissioner** means the Commissioner of Police
 
-  - **(ii)** a person conducting or seeking to conduct an occasional transaction through a reporting entity:
+  **constable** has the same meaning as in section 4 of the Policing Act 2008
 
-  - **(iii)** a junket organiser as defined in section 4(1) of the Gambling Act 2003:
+  **conveyancing practitioner** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
-  - **(iv)** a person or class of persons declared by regulations to be a customer for the purposes of this Act; but
+  **correspondent banking relationship** has the meaning set out in section 29(3)
 
-- **(c)** excludes a person or class of persons that is declared by regulations not to be a customer for the purposes of this Act
+  **country** includes any State, territory, province, or other part of a country
 
-**Customs officer** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+  **customer**—
 
-**designated business group** means a group of 2 or more persons where—
+  - **(a)** means a new customer or an existing customer; and
 
-- **(a)** each member of the group has elected, in writing, to be a member of the group and the election is in force; and
+  - **(b)** includes—
 
-- **(b)** each election was made in accordance with regulations (if any); and
+    - **(i)** a facility holder:
 
-- **(c)** no member of the group is a member of another designated business group; and
+    - **(ii)** a person conducting or seeking to conduct an occasional transaction or activity through a reporting entity:
 
-- **(d)** each member of the group is—
+    - **(iii)** a junket organiser as defined in section 4(1) of the Gambling Act 2003:
 
-  - **(i)** related to each other member of the group within the meaning of section 2(3) of the Companies Act 1993 and is—
+    - **(iv)** a person or class of persons declared by regulations to be a customer for the purposes of this Act; but
 
-    - **(A)** a reporting entity resident in New Zealand; or
+  - **(c)** excludes a person or class of persons that is declared by regulations not to be a customer for the purposes of this Act
 
-    - **(B)** a person that is resident in another country with sufficient anti-money laundering and countering the financing of terrorism systems and is supervised or regulated for anti-money laundering and countering the financing of terrorism purposes; or
+  **Customs officer** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
 
-  - **(ii)** providing a service under a joint venture agreement, to which each member of the group is a party; or
+  **designated business group** means a group of 2 or more persons in which—
 
-  - **(iii)** a government department named in Schedule 1 of the State Sector Act 1988, a State enterprise under the State-Owned Enterprises Act 1986, or a Crown entity under section 7 of the Crown Entities Act 2004; or
+  - **(a)** each member of the group has elected, in writing, to be a member of the group and the election is in force; and
 
-  - **(iv)** related to 1 or more of the entities in subparagraph (iii) through the provision of common products or services; or
+  - **(b)** each election was made in accordance with regulations (if any); and
 
-  - **(v)** an entity or class of entities prescribed by regulations; and
+  - **(c)** no member of the group is a member of another designated business group; and
 
-- **(e)** each member of the group satisfies any conditions that may be prescribed by regulations and that apply to that member
+  - **(d)** each member of the group is—
 
-**domestic physical cash transaction** means a transaction in New Zealand involving the use of physical currency
+    - **(i)** related to each other member of the group within the meaning of section 2(3) of the Companies Act 1993 and is—
 
-**domestic wire transfer** has the meaning set out in section 27(7)
+      - **(A)** a reporting entity resident in New Zealand; or
 
-**existing customer**, in relation to a reporting entity, means a person who was in a business relationship with the reporting entity immediately before the commencement of Part 2
+      - **(B)** a person that is resident in a country that has sufficient AML/CFT systems and is supervised or regulated for AML/CFT purposes; or
 
-**facility**—
+    - **(ii)** providing a service under a joint venture agreement to which each member of the group is a party; or
 
-- **(a)** means any account or arrangement—
+    - **(iii)** a government department named in Schedule 1 of the State Sector Act 1988, a State enterprise under the State-Owned Enterprises Act 1986, or a Crown entity under section 7 of the Crown Entities Act 2004; or
 
-  - **(i)** that is provided by a reporting entity; and
+    - **(iv)** related to 1 or more of the entities referred to in subparagraph (iii) through the provision of common products or services; or
 
-  - **(ii)** through which a facility holder may conduct 2 or more transactions; and
+    - **(v)** a body corporate that is—
 
-- **(b)** without limiting paragraph (a), includes—
+      - **(A)** either a company (within the meaning of section 2(1) of the Companies Act 1993) or an overseas company within the meaning of that section; and
 
-  - **(i)** a life insurance policy:
+      - **(B)** related (within the meaning of section 12(2) of the Financial Markets Conduct Act 2013) to every body corporate in the designated business group or proposed designated business group; and
 
-  - **(ii)** membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme:
+      - **(C)** either a reporting entity resident in New Zealand or a person who is resident in a country that has sufficient AML/CFT systems and that is supervised or regulated for AML/CFT purposes; or
 
-  - **(iii)** the provision, by a reporting entity, of facilities for safe custody, including (without limitation) a safety deposit box:
+    - **(vi)** a related law firm, or a subsidiary of a law firm, that is a reporting entity in New Zealand (or the equivalent body in another country that has sufficient AML/CFT systems and that is supervised or regulated for AML/CFT purposes); or
 
-  - **(iv)** an account or arrangement declared by regulations to be a facility for the purposes of this Act; but
+    - **(vii)** a related conveyancer, or a subsidiary of a conveyancer, that is a reporting entity in New Zealand (or the equivalent body in another country that has sufficient AML/CFT systems and that is supervised or regulated for AML/CFT purposes); or
 
-- **(c)** excludes an account or arrangement declared by regulations not to be a facility for the purposes of this Act
+    - **(viii)** a related accounting practice, or a subsidiary of an accounting practice, that is a reporting entity in New Zealand (or the equivalent body in another country that has sufficient AML/CFT systems and that is supervised or regulated for AML/CFT purposes); or
 
-**facility holder**, in relation to a facility,—
+    - **(ix)** a related trust and company service provider, or a subsidiary of a trust and company service provider, that is a reporting entity in New Zealand (or the equivalent body in another country that has sufficient AML/CFT systems and that is supervised or regulated for AML/CFT purposes); or
 
-- **(a)** means the person in whose name the facility is established; or
+    - **(x)** a related real estate agent, or a subsidiary of a real estate agent, that is a reporting entity in New Zealand (or the equivalent in another country that has sufficient AML/CFT systems and that is supervised or regulated for AML/CFT purposes); or
 
-- **(b)** if that facility is a life insurance policy, means any person who for the time being is the legal holder of that policy; or
+    - **(xi)** a related high-value dealer, or a subsidiary of a high-value dealer, that is a reporting entity in New Zealand (or an equivalent person resident outside New Zealand in a country that has sufficient AML/CFT systems and that is supervised or regulated for AML/CFT purposes); or
 
-- **(c)** if that facility consists of membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme, means the product holder of the managed investment product in the scheme (within the meanings of product holder and managed investment product in section 6(1) of the Financial Markets Conduct Act 2013)
+    - **(xii)** a group of reporting entities, if the entities are each money transfer agents or sub-agents and each entity is related to every other entity in the designated business group or proposed designated business group in either of the following ways:
 
-**financial institution**—
+      - **(A)** one of those entities is a money transfer agent and the other entities are the sub-agents of those agents:
 
-- **(a)** means a person who, in the ordinary course of business, carries on 1 or more of the following financial activities:
+      - **(B)** those entities are each sub-agents of the same money transfer agent; or
 
-  - **(i)** accepting deposits or other repayable funds from the public:
+    - **(xiii)** an entity or a class of entities prescribed by regulations; and
 
-  - **(ii)** lending to or for a customer, including consumer credit, mortgage credit, factoring (with or without recourse), and financing of commercial transactions (including forfeiting):
+  - **(e)** each member of the group satisfies any conditions in subsection (3) that apply to that member
 
-  - **(iii)** financial leasing (excluding financial leasing arrangements in relation to consumer products):
+  **designated non-financial business or profession** means—
 
-  - **(iv)** transferring money or value for, or on behalf of, a customer:
+  - **(a)** a law firm, a conveyancing practitioner, an incorporated conveyancing firm, an accounting practice, a real estate agent, or a trust and company service provider, who, in the ordinary course of business, carries out 1 or more of the following activities:
 
-  - **(v)** issuing or managing the means of payment (for example, credit or debit cards, cheques, traveller’s cheques, money orders, bankers’ drafts, or electronic money):
+    - **(i)** acting as a formation agent of legal persons or legal arrangements:
 
-  - **(vi)** undertaking financial guarantees and commitments:
+    - **(ii)** acting as, or arranging for a person to act as, a nominee director or nominee shareholder or trustee in relation to legal persons or legal arrangements:
 
-  - **(vii)** trading for the person's own account or for the accounts of customers in any of the following:
+    - **(iii)** providing a registered office or a business address, a correspondence address, or an administrative address for a company, or a partnership, or for any other legal person or arrangement, unless the office or address is provided solely as an ancillary service to the provision of other services (being services that do not constitute an activity listed in this subparagraph or subparagraphs (i), (ii), and (iv) to (vi)):
 
-    - **(A)** money market instruments (for example, cheques, bills, certificates of deposit, or derivatives):
+    - **(iv)** managing client funds (other than sums paid as fees for professional services), accounts, securities, or other assets:
 
-    - **(B)** foreign exchange:
+    - **(v)** providing real estate agency work (within the meaning of section 4(1) of the Real Estate Agents Act 2008) to effect a transaction (within the meaning of section 4(1) of the Real Estate Agents Act 2008):
 
-    - **(C)** exchange, interest rate, or index instruments:
+    - **(vi)** engaging in or giving instructions on behalf of a customer to another person for—
 
-    - **(D)** transferable securities:
+      - **(A)** any conveyancing (within the meaning of section 6 of the Lawyers and Conveyancers Act 2006) to effect a transaction (within the meaning of section 4(1) of the Real Estate Agents Act 2008), namely,—
 
-    - **(E)** commodity futures trading:
+        the sale, the purchase, or any other disposal or acquisition of a freehold estate or interest in land:
 
-  - **(viii)** participating in securities issues and the provision of financial services related to those issues:
+        the grant, sale, or purchase or any other disposal or acquisition of a leasehold estate or interest in land (other than a tenancy to which the Residential Tenancies Act 1986 applies):
 
-  - **(ix)** managing individual or collective portfolios:
+        the grant, sale, or purchase or any other disposal or acquisition of a licence that is registrable under the Land Transfer Act 1952:
 
-  - **(x)** safe keeping or administering of cash or liquid securities on behalf of other persons:
+        the grant, sale, or purchase or any other disposal or acquisition of an occupation right agreement within the meaning of section 5 of the Retirement Villages Act 2003:
 
-  - **(xi)** investing, administering, or managing funds or money on behalf of other persons:
+      - **(B)** a transaction (within the meaning of section 4(1) of the Real Estate Agents Act 2008); or
 
-  - **(xii)** issuing, or undertaking liability under, life insurance policies as an insurer:
+      - **(C)** the transfer of a beneficial interest in land or other real property; or
 
-  - **(xiii)** money or currency changing; and
+      - **(D)** a transaction on behalf of any person in relation to the buying, transferring, or selling of a business or legal person (for example, a company) and any other legal arrangement; or
 
-- **(b)** includes a person or class of persons declared by regulations to be a financial institution for the purposes of this Act; but
+      - **(E)** a transaction on behalf of a customer in relation to creating, operating, and managing a legal person (for example, a company) and any other legal arrangement; and
 
-- **(c)** excludes a person or class of persons declared by regulations not to be a financial institution for the purposes of this Act
+  - **(b)** includes a person or class of persons declared by regulations to be a designated non-financial business or profession for the purposes of this Act; but
 
-**financing of terrorism** has the same meaning as in section 4(1) of the Terrorism Suppression Act 2002
+  - **(c)** excludes a person or class of persons declared by regulations not to be a designated non-financial business or profession for the purposes of this Act
 
-**gambling inspector** has the same meaning as in section 4(1) of the Gambling Act 2003
+  **domestic physical cash transaction** means a transaction in New Zealand involving the use of physical currency
 
-**government agency** means—
+  **domestic wire transfer** has the meaning set out in section 27(7)
 
-- **(a)** a government department named in Schedule 1 of the State Sector Act 1988; or
+  **existing customer**, in relation to a reporting entity, means a person who was in a business relationship with the reporting entity immediately before any provisions of this Act began to apply to the reporting entity
 
-- **(b)** a Crown entity under section 7 of the Crown Entities Act 2004; or
+  **facility**—
 
-- **(c)** the Reserve Bank, the Parliamentary Counsel Office, the New Zealand Police, and the New Zealand Security Intelligence Service; or
+  - **(a)** means any account or arrangement—
 
-- **(d)** any overseas country's counterpart of any of the entities in paragraphs (a) to (c)
+    - **(i)** that is provided by a reporting entity; and
 
-**identity information** means information obtained under sections 15, 19, 23, and 27(1) and (2) and any other information relating to identity prescribed by sections 29(2)﻿(g) and 30(b)
+    - **(ii)** through which a facility holder may conduct 2 or more transactions; and
 
-**individual** means a natural person, other than a deceased natural person
+  - **(b)** without limiting paragraph (a), includes—
 
-**intermediary institution**, in relation to a wire transfer, is a person that participates in a transfer of funds that takes place through more than 1 institution but is not an ordering institution or a beneficiary institution
+    - **(i)** a life insurance policy:
 
-**international wire transfer** means a wire transfer where—
+    - **(ii)** membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme:
 
-- **(a)** at least 1 of the following institutions is in New Zealand:
+    - **(iii)** the provision, by a reporting entity, of facilities for safe custody, including (without limitation) a safety deposit box:
 
-  - **(i)** the ordering institution:
+    - **(iv)** an account or arrangement declared by regulations to be a facility for the purposes of this Act; but
 
-  - **(ii)** the intermediary institution:
+  - **(c)** excludes an account or arrangement declared by regulations not to be a facility for the purposes of this Act
 
-  - **(iii)** the beneficiary institution; and
+  **facility holder**, in relation to a facility,—
 
-- **(b)** at least 1 of the following institutions is outside New Zealand:
+  - **(a)** means the person in whose name the facility is established; or
 
-  - **(i)** the ordering institution:
+  - **(b)** if that facility is a life insurance policy, means any person who for the time being is the legal holder of that policy; or
 
-  - **(ii)** the intermediary institution:
+  - **(c)** if that facility consists of membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme, means the product holder of the managed investment product in the scheme (within the meanings of product holder and managed investment product in section 6(1) of the Financial Markets Conduct Act 2013)
 
-  - **(iii)** the beneficiary institution
+  **financial institution**—
 
-**KiwiSaver scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+  - **(a)** means a person who, in the ordinary course of business, carries on 1 or more of the following financial activities:
 
-**law enforcement purposes** means—
+    - **(i)** accepting deposits or other repayable funds from the public:
 
-- **(a)** the administration of this Act:
+    - **(ii)** lending to or for a customer, including consumer credit, mortgage credit, factoring (with or without recourse), and financing of commercial transactions (including forfeiting):
 
-- **(b)** the detection, investigation, and prosecution of—
+    - **(iii)** financial leasing (excluding financial leasing arrangements in relation to consumer products):
 
-  - **(i)** any offence under this Act; or
+    - **(iv)** transferring money or value for, or on behalf of, a customer:
 
-  - **(ii)** a money laundering offence; or
+    - **(v)** issuing or managing the means of payment (for example, credit or debit cards, cheques, traveller’s cheques, money orders, bankers’ drafts, or electronic money):
 
-  - **(iii)** any offence under section 143B of the Tax Administration Act 1994; or
+    - **(vi)** undertaking financial guarantees and commitments:
 
-  - **(iv)** an offence within the meaning of section 243(1) of the Crimes Act 1961:
+    - **(vii)** trading for, or on behalf of, a customer in any of the following using the person’s account or the customer’s account:
 
-- **(c)** the enforcement of the Proceeds of Crime Act 1991 or the Criminal Proceeds (Recovery) Act 2009:
+      - **(A)** money market instruments (for example, cheques, bills, certificates of deposit, or derivatives):
 
-- **(d)** the enforcement of the Misuse of Drugs Act 1975:
+      - **(B)** foreign exchange:
 
-- **(e)** the enforcement of the Terrorism Suppression Act 2002:
+      - **(C)** exchange, interest rate, or index instruments:
 
-- **(f)** the administration of the Mutual Assistance in Criminal Matters Act 1992:
+      - **(D)** transferable securities:
 
-- **(g)** the investigation of matters relating to security under the New Zealand Security Intelligence Service Act 1969:
+      - **(E)** commodity futures trading:
 
-- **(h)** any action referred to in paragraphs (a) to (g) taken in respect of legislation of an overseas jurisdiction that is broadly equivalent to the enactments listed in those paragraphs
+    - **(viii)** participating in securities issues and the provision of financial services related to those issues:
 
-**life insurance policy** means a life policy within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010
+    - **(ix)** managing individual or collective portfolios:
 
-**Minister** means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
+    - **(x)** safe keeping or administering of cash or liquid securities on behalf of other persons:
 
-**Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+    - **(xi)** investing, administering, or managing funds or money on behalf of other persons:
 
-**money laundering offence** means an offence against section 243 of the Crimes Act 1961 or section 12B of the Misuse of Drugs Act 1975 or any act committed overseas that, if committed in New Zealand, would be an offence under those sections of those Acts
+    - **(xii)** issuing, or undertaking liability under, life insurance policies as an insurer:
 
-**occasional transaction**—
+    - **(xiii)** money or currency changing; and
 
-- **(a)** means a cash transaction that occurs outside of a business relationship and is over the applicable threshold value (whether the transaction is carried out in a single operation or several operations that appear to be linked); and
+  - **(b)** includes a person or class of persons declared by regulations to be a financial institution for the purposes of this Act; but
 
-- **(b)** includes a transaction or class of transactions declared by regulations to be an occasional transaction for the purposes of this Act; but
+  - **(c)** excludes a person or class of persons declared by regulations not to be a financial institution for the purposes of this Act
 
-- **(c)** excludes—
+  **financing of terrorism** has the same meaning as in section 4(1) of the Terrorism Suppression Act 2002
 
-  - **(i)** cheque deposits; and
+  **gambling inspector** has the same meaning as in section 4(1) of the Gambling Act 2003
 
-  - **(ii)** a transaction or class of transactions declared by regulations not to be an occasional transaction for the purposes of this Act
+  **government agency** means—
 
-**ordering institution**—
+  - **(a)** a government department named in Schedule 1 of the State Sector Act 1988; or
 
-- **(a)** means any person who has been instructed by a person (the **payer**) to electronically transfer funds controlled by the payer to a person (the **payee**) who may or may not be the payer on the basis that the transferred funds will be made available to the payee by a beneficiary institution; and
+  - **(b)** a Crown entity under section 7 of the Crown Entities Act 2004; or
 
-- **(b)** includes a person declared by regulations to be an ordering institution for the purposes of this Act; but
+  - **(c)** the Reserve Bank, the Parliamentary Counsel Office, the New Zealand Police, and the New Zealand Security Intelligence Service; or
 
-- **(c)** excludes a person or class of persons declared by regulations not to be an ordering institution for the purposes of this Act
+  - **(d)** any overseas country's counterpart of any of the entities in paragraphs (a) to (c)
 
-**physical currency** means the coin and printed money (whether of New Zealand or of a foreign country) that—
+  **high-value dealer**—
 
-- **(a)** is designated as legal tender; and
+  - **(a)** means a person who is in trade and in the ordinary course of business, buys or sells all or any of the following articles by way of a cash transaction or a series of related cash transactions, if the total value of that transaction or those transactions is equal to or above the applicable threshold value:
 
-- **(b)** circulates as, and is customarily used and accepted as, a medium of exchange in the country of issue
+    - **(i)** jewellery:
 
-**Police employee** has the same meaning as in section 4 of the Policing Act 2008
+    - **(ii)** watches:
 
-**politically exposed person** means—
+    - **(iii)** gold, silver, or other precious metals:
 
-- **(a)** an individual who holds, or has held at any time in the preceding 12 months, in any overseas country the prominent public function of—
+    - **(iv)** diamonds, sapphires, or other precious stones:
 
-  - **(i)** Head of State or head of a country or government; or
+    - **(v)** paintings:
 
-  - **(ii)** government minister or equivalent senior politician; or
+    - **(vi)** prints:
 
-  - **(iii)** Supreme Court Judge or equivalent senior Judge; or
+    - **(vii)** protected foreign objects (within the meaning of section 2(1) of the Protected Objects Act 1975):
 
-  - **(iv)** governor of a central bank or any other position that has comparable influence to the Governor of the Reserve Bank of New Zealand; or
+    - **(viii)** protected New Zealand objects (within the meaning of section 2(1) of the Protected Objects Act 1975):
 
-  - **(v)** senior foreign representative, ambassador, or high commissioner; or
+    - **(ix)** sculptures:
 
-  - **(vi)** high-ranking member of the armed forces; or
+    - **(x)** photographs:
 
-  - **(vii)** board chair, chief executive, or chief financial officer of, or any other position that has comparable influence in, any State enterprise; and
+    - **(xi)** carvings in any medium:
 
-- **(b)** an immediate family member of a person referred to in paragraph (a), including—
+    - **(xii)** other artistic or cultural artefacts:
 
-  - **(i)** a spouse; or
+    - **(xiii)** motor vehicles (within the meaning of section 6(1) of the Motor Vehicle Sales Act 2003):
 
-  - **(ii)** a partner, being a person who is considered by the relevant national law as equivalent to a spouse; or
+    - **(xiv)** ships (within the meaning of section 2(1) of the Maritime Transport Act 1994); and
 
-  - **(iii)** a child and a child's spouse or partner; or
+  - **(b)** includes any person who carries out the activities referred to in paragraph (a) as a registered auctioneer (within the meaning of section 4(1) of the Auctioneers Act 2013); but
 
-  - **(iv)** a parent; and
+  - **(c)** does not include any person, to the extent that the person is engaged in providing services other than the buying or selling of articles referred to in paragraph (a), including the following services:
 
-- **(c)** having regard to information that is public or readily available,—
+    - **(i)** mining precious metals or precious stones:
 
-  - **(i)** any individual who is known to have joint beneficial ownership of a legal entity or legal arrangement, or any other close relationship, with a person referred to in paragraph (a); or
+    - **(ii)** manufacturing jewellery:
 
-  - **(ii)** any individual who has sole beneficial ownership of a legal entity or legal arrangement that is known to exist for the benefit of a person described in paragraph (a)
+    - **(iii)** crafting or polishing precious stones; and
 
-**prescribed transaction**, in relation to a reporting entity, means a transaction conducted through the reporting entity in respect of—
+  - **(d)** does not include any person to the extent that the person is engaged in the buying or selling of precious metals or precious stones for industrial purposes
 
-- **(a)** an international wire transfer of a value greater than the applicable threshold value; or
+  **identity information** means information obtained under sections 15, 19, 23, and 27(1) and (2) and any other information relating to identity prescribed by sections 29(2)﻿(g) and 30(b)
 
-- **(b)** a domestic physical cash transaction of a value greater than the applicable threshold value
+  **incorporated conveyancing firm** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
-**prescribed transaction report** means a report made under section 48A
+  **incorporated law firm** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
-**registered bank** has the same meaning as in section 2(1) of the Reserve Bank of New Zealand Act 1989
+  **individual** means a natural person, other than a deceased natural person
 
-**regulations** means regulations made under this Act
+  **intermediary institution**, in relation to a wire transfer, is a person that participates in a transfer of funds that takes place through more than 1 institution but is not an ordering institution or a beneficiary institution
 
-**reporting entity**—
+  **international wire transfer** means a wire transfer where—
 
-- **(a)** means—
+  - **(a)** at least 1 of the following institutions is in New Zealand:
 
-  - **(i)** a financial institution; and
+    - **(i)** the ordering institution:
 
-  - **(ii)** a casino; and
+    - **(ii)** the intermediary institution:
 
-- **(b)** includes—
+    - **(iii)** the beneficiary institution; and
 
-  - **(i)** a person or class of persons declared by regulations to be a reporting entity for the purposes of this Act; and
+  - **(b)** at least 1 of the following institutions is outside New Zealand:
 
-  - **(ii)** any other person that is required by any enactment to comply with this Act as if it were a reporting entity; but
+    - **(i)** the ordering institution:
 
-- **(c)** excludes a person or class of persons declared by regulations not to be a reporting entity for the purposes of this Act
+    - **(ii)** the intermediary institution:
 
-**security** has the same meaning as in section 2(1) of the New Zealand Security Intelligence Service Act 1969
+    - **(iii)** the beneficiary institution
 
-**senior manager** (and **senior management** correspondingly) means,—
+  **KiwiSaver scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-- **(a)** in relation to a reporting entity that is a company, a director within the meaning of section 126 of the Companies Act 1993; and
+  **law enforcement purposes** means—
 
-- **(b)** in relation to a reporting entity that is not a company, a person who occupies a position comparable to that of a director (for example, a trustee or partner); and
+  - **(a)** the prevention, disruption, detection, investigation, and prosecution of—
 
-- **(c)** any other person who occupies a position within a reporting entity that allows that person to exercise an influence over the management or administration of the reporting entity (for example, a chief executive or a chief financial officer)
+    - **(i)** any offence under this Act; or
 
-**shell bank** has the meaning set out in section 39(2)
+    - **(ii)** a money laundering offence; or
 
-**superannuation scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+    - **(iii)** any offence within the meaning of that term in section 243(1) of the Crimes Act 1961; or
 
-**suspicious property report** has the same meaning as in section 4(1) of the Terrorism Suppression Act 2002
+    - **(iv)** an offence under the Terrorism Suppression Act 2002:
 
-**suspicious transaction report** means a report made under section 40
+  - **(b)** the enforcement and administration of—
 
-**transaction**—
+    - **(i)** this Act:
 
-- **(a)** means any deposit, withdrawal, exchange, or transfer of funds (in any denominated currency), whether—
+    - **(ii)** the Criminal Proceeds (Recovery) Act 2009:
 
-  - **(i)** in cash; or
+    - **(iii)** the Misuse of Drugs Act 1975:
 
-  - **(ii)** by cheque, payment order, or other instrument; or
+    - **(iv)** the Terrorism Suppression Act 2002:
 
-  - **(iii)** by electronic or other non-physical means; and
+    - **(v)** the Mutual Assistance in Criminal Matters Act 1992:
 
-- **(b)** without limiting paragraph (a), includes—
+    - **(vi)** the Customs and Excise Act 1996:
 
-  - **(i)** any payment made in satisfaction, in whole or in part, of any contractual or other legal obligation; and
+  - **(c)** the performance by the New Zealand Security Intelligence Service or the Government Communications Security Bureau of its functions under the Intelligence and Security Act 2017:
 
-  - **(ii)** a transaction or class of transactions declared by regulations to be a transaction for the purposes of this Act; but
+  - **(d)** the detection and prevention of the harms specified in section 58(2) of the Intelligence and Security Act 2017:
 
-- **(c)** excludes the following:
+  - **(e)** any purpose or action referred to in paragraphs (a) to (d) relating to, or taken in respect of, legislation of an overseas jurisdiction that is broadly equivalent to the enactments referred to in those paragraphs
 
-  - **(i)** the placing of any bet:
+  **law firm** means—
 
-  - **(ii)** participation in gambling as defined in section 4(1) of the Gambling Act 2003:
+  - **(a)** a barrister or a barrister and solicitor who is practising on the barrister’s or barrister and solicitor’s own account in sole practice:
 
-  - **(iii)** a transaction or class of transactions declared by regulations not to be a transaction for the purposes of this Act
+  - **(b)** in relation to 2 or more barristers and solicitors practising law in partnership, the partnership:
 
-**trustee** has the same meaning as in section 2(1) of the Trustee Act 1956
+  - **(c)** an incorporated law firm
 
-**verification information** means information obtained under sections 16, 20, 24, and 28
+  **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
-**wire transfer**—
+  **legal arrangement** means—
 
-- **(a)** means a transaction carried out on behalf of a person (the **originator**) through a reporting entity by electronic means with a view to making an amount of money available to a beneficiary (who may also be the originator) at another financial institution; and
+  - **(a)** a trust:
 
-- **(b)** includes a transfer or transaction, or class of transfers or transactions, declared by regulations to be a wire transfer for the purposes of this Act; but
+  - **(b)** a partnership:
 
-- **(c)** excludes—
+  - **(c)** a charitable entity (within the meaning of section 4(1) of the Charities Act 2005):
 
-  - **(i)** transfers and settlements between financial institutions if both the originator and the beneficiary are financial institutions acting on their own behalf; and
+  - **(d)** any other prescribed arrangement (being an arrangement that involves a risk of money laundering or the financing of terrorism)
 
-  - **(ii)** credit and debit card transactions if the credit or debit card number accompanies the transaction; and
+  **life insurance policy** means a life policy within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
-  - **(iii)** any other transfer or transaction or class of transfers or transactions declared by regulations not to be a wire transfer for the purposes of this Act.
+  **Minister** means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
-**workplace savings scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+  **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+  **money laundering offence** means an offence against section 243 of the Crimes Act 1961 or section 12B of the Misuse of Drugs Act 1975 or any act committed overseas that, if committed in New Zealand, would be an offence under those sections of those Acts
+
+  **non-bank deposit taker** has the meaning given to NBDT by section 5 of the Non-bank Deposit Takers Act 2013
+
+  **occasional activity**—
+
+  - **(a)** means an activity—
+
+    - **(i)** that is specified in section 6(4) in relation to a reporting entity (other than an occasional transaction); and
+
+    - **(ii)** that does not involve a business relationship between the reporting entity and the reporting entity’s customer; and
+
+  - **(b)** includes an activity or a class of activities declared by regulations to be an occasional activity for the purposes of this Act; but
+
+  - **(c)** excludes an activity or a class of activities declared by regulations not to be an occasional activity for the purposes of this Act
+
+  **occasional transaction**—
+
+  - **(a)** means a cash transaction that occurs outside of a business relationship and is equal to or above the applicable threshold value (whether the transaction is carried out in a single operation or several operations that appear to be linked); and
+
+  - **(b)** includes a transaction or class of transactions declared by regulations to be an occasional transaction for the purposes of this Act; but
+
+  - **(c)** excludes—
+
+    - **(i)** cheque deposits; and
+
+    - **(ii)** a transaction or class of transactions declared by regulations not to be an occasional transaction for the purposes of this Act
+
+  **occasional transaction or activity** means—
+
+  - **(a)** an occasional transaction:
+
+  - **(b)** an occasional activity
+
+  **ordering institution**—
+
+  - **(a)** means any person who has been instructed by a person (the **payer**) to electronically transfer funds controlled by the payer to a person (the **payee**) who may or may not be the payer on the basis that the transferred funds will be made available to the payee by a beneficiary institution; and
+
+  - **(b)** includes a person declared by regulations to be an ordering institution for the purposes of this Act; but
+
+  - **(c)** excludes a person or class of persons declared by regulations not to be an ordering institution for the purposes of this Act
+
+  **physical currency** means the coin and printed money (whether of New Zealand or of a foreign country) that—
+
+  - **(a)** is designated as legal tender; and
+
+  - **(b)** circulates as, and is customarily used and accepted as, a medium of exchange in the country of issue
+
+  **Police employee** has the same meaning as in section 4 of the Policing Act 2008
+
+  **politically exposed person** means—
+
+  - **(a)** an individual who holds, or has held at any time in the preceding 12 months, in any overseas country the prominent public function of—
+
+    - **(i)** Head of State or head of a country or government; or
+
+    - **(ii)** government minister or equivalent senior politician; or
+
+    - **(iii)** Supreme Court Judge or equivalent senior Judge; or
+
+    - **(iv)** governor of a central bank or any other position that has comparable influence to the Governor of the Reserve Bank of New Zealand; or
+
+    - **(v)** senior foreign representative, ambassador, or high commissioner; or
+
+    - **(vi)** high-ranking member of the armed forces; or
+
+    - **(vii)** board chair, chief executive, or chief financial officer of, or any other position that has comparable influence in, any State enterprise; and
+
+  - **(b)** an immediate family member of a person referred to in paragraph (a), including—
+
+    - **(i)** a spouse; or
+
+    - **(ii)** a partner, being a person who is considered by the relevant national law as equivalent to a spouse; or
+
+    - **(iii)** a child and a child's spouse or partner; or
+
+    - **(iv)** a parent; and
+
+  - **(c)** having regard to information that is public or readily available,—
+
+    - **(i)** any individual who is known to have joint beneficial ownership of a legal entity or legal arrangement, or any other close relationship, with a person referred to in paragraph (a); or
+
+    - **(ii)** any individual who has sole beneficial ownership of a legal entity or legal arrangement that is known to exist for the benefit of a person described in paragraph (a)
+
+  **prescribed transaction**, in relation to a reporting entity, means a transaction conducted through the reporting entity in respect of—
+
+  - **(a)** an international wire transfer of a value equal to or above the applicable threshold value; or
+
+  - **(b)** a domestic physical cash transaction of a value equal to or above the applicable threshold value
+
+  **prescribed transaction report** means a report made under section 48A
+
+  **privileged communication** has the meaning set out in section 42
+
+  **real estate agency work** has the same meaning as in the definition of that term in section 4(1) of the Real Estate Agents Act 2008
+
+  **real estate agent** has the same meaning as the definition of agent in section 4(1) of the Real Estate Agents Act 2008
+
+  **registered bank** has the same meaning as in section 2(1) of the Reserve Bank of New Zealand Act 1989
+
+  **regulations** means regulations made under this Act
+
+  **regulator**—
+
+  - **(a)** means a professional body responsible under any New Zealand enactment for enforcing the regulatory obligations of a particular industry or profession whose members are subject to this Act; and
+
+  - **(b)** includes any other body prescribed in regulations
+
+  **reporting entity**—
+
+  - **(a)** means—
+
+    - **(i)** a casino:
+
+    - **(ii)** a designated non-financial business or profession:
+
+    - **(iii)** a financial institution:
+
+    - **(iv)** a high-value dealer:
+
+    - **(v)** the New Zealand Racing Board; and
+
+  - **(b)** includes—
+
+    - **(i)** a person or class of persons declared by regulations to be a reporting entity for the purposes of this Act; and
+
+    - **(ii)** any other person that is required by any enactment to comply with this Act as if it were a reporting entity; but
+
+  - **(c)** excludes a person or class of persons declared by regulations not to be a reporting entity for the purposes of this Act
+
+  **search warrant** means a warrant issued under section 117
+
+  **security** has the same meaning as in section 2(1) of the New Zealand Security Intelligence Service Act 1969
+
+  **senior manager** (and **senior management** correspondingly) means,—
+
+  - **(a)** in relation to a reporting entity that is a company, a director within the meaning of section 126 of the Companies Act 1993; and
+
+  - **(b)** in relation to a reporting entity that is not a company, a person who occupies a position comparable to that of a director (for example, a trustee or partner); and
+
+  - **(c)** any other person who occupies a position within a reporting entity that allows that person to exercise an influence over the management or administration of the reporting entity (for example, a chief executive or a chief financial officer)
+
+  **shell bank** has the meaning set out in section 39(2)
+
+  **superannuation scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
+  **suspicious activity report**—
+
+  - **(a)** means a report made under section 40:
+
+  - **(b)** includes—
+
+    - **(i)** a suspicious transaction report made under this Act; and
+
+    - **(ii)** a suspicious transaction report made under the Financial Transactions Reporting Act 1996
+
+  **suspicious property report** has the same meaning as in section 4(1) of the Terrorism Suppression Act 2002
+
+  **transaction**—
+
+  - **(a)** means any deposit, withdrawal, exchange, or transfer of funds (in any denominated currency), whether—
+
+    - **(i)** in cash; or
+
+    - **(ii)** by cheque, payment order, or other instrument; or
+
+    - **(iii)** by electronic or other non-physical means; and
+
+  - **(b)** without limiting paragraph (a), includes—
+
+    - **(i)** any payment made in satisfaction, in whole or in part, of any contractual or other legal obligation; and
+
+    - **(ii)** a transaction or class of transactions declared by regulations to be a transaction for the purposes of this Act; but
+
+  - **(c)** excludes the following:
+
+    - **(i)** the placing of any bet unless authorised under the Racing Act 2003:
+
+    - **(ii)** participation in gambling (as defined in section 4(1) of the Gambling Act 2003) unless authorised under the Racing Act 2003:
+
+    - **(iii)** a transaction or class of transactions declared by regulations not to be a transaction for the purposes of this Act
+
+  **trust and company service provider** means a person (other than a law firm, a conveyancing practitioner, an incorporated conveyancing firm, an accounting practice, or a real estate agent) who carries out any of the activities described in paragraphs (a)﻿(i) to (vi) of the definition of designated non-financial business or profession
+
+  **trustee** has the same meaning as in section 2(1) of the Trustee Act 1956
+
+  **verification information** means information obtained under sections 16, 20, 24, and 28
+
+  **wire transfer**—
+
+  - **(a)** means a transaction carried out on behalf of a person (the **originator**) through a reporting entity by electronic means with a view to making an amount of money available to a beneficiary (who may also be the originator) at another reporting entity; and
+
+  - **(b)** includes a transfer or transaction, or class of transfers or transactions, declared by regulations to be a wire transfer for the purposes of this Act; but
+
+  - **(c)** excludes—
+
+    - **(i)** transfers and settlements between financial institutions or other reporting entities if both the originator and the beneficiary are financial institutions or other reporting entities acting on their own behalf; and
+
+    - **(ii)** credit and debit card transactions if the credit or debit card number accompanies the transaction; and
+
+    - **(iii)** any other transfer or transaction or class of transfers or transactions declared by regulations not to be a wire transfer for the purposes of this Act.
+
+  **workplace savings scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
+- **(2)** For the purposes of paragraph (d)﻿(xii) of the definition of **designated business group** in subsection (1),—
+
+  **money transfer agent**, in relation to a money transfer provider, means a reporting entity that has a representation agreement with a money transfer provider
+
+  **money transfer provider** means a person who, under a representation agreement, authorises a money transfer agent to carry on money transfer services on behalf of the money transfer provider and to engage sub-agents for the purpose of carrying on those services in New Zealand
+
+  **money transfer services** means the provision of remittance services that are carried on, otherwise than by a bank, under a single brand, trade mark, or business name
+
+  **representation agreement** means a written agreement between a money transfer provider and a money transfer agent, or between a money transfer agent and a sub-agent, that states the terms on which the money transfer agent, or the sub-agent, carries on money transactions for customers relating to creating, operating, and managing companies
+
+  **sub-agent** means a reporting entity that has a representation agreement with a money transfer agent.
+
+- **(3)** For the purposes of paragraph (e) of the definition of **designated business group** in subsection (1), a condition of membership is that the contact person of a designated business group must notify the relevant AML/CFT supervisor, in writing within 30 days, of any of the following:
+
+  - **(a)** the withdrawal of a member from the designated business group:
+
+  - **(b)** the termination of the designated business group:
+
+  - **(c)** any other change in the details previously notified to any AML/CFT supervisor in respect of the designated business group.
+
+- **(4)** For the purpose of applying the definitions of **designated non-financial business or profession** and **designated business group**, a reporting entity must take into account guidance (if any) on the application of those definitions issued by the relevant AML/CFT supervisor.
 
 ## History
 
-- Section 5 *designated business group* paragraph (d)﻿(v): amended, on 12 December 2012, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
-- Section 5 *domestic physical cash transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
-- Section 5 *facility* paragraph (b)﻿(ii): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5 *facility holder* paragraph (c): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5 *financial institution* paragraph (a)﻿(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 5 *government agency* paragraph (d): replaced, on 5 December 2013, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
-- Section 5 *international wire transfer*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
-- Section 5 *KiwiSaver scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5 *law enforcement purposes* paragraph (b)﻿(iv): replaced, on 1 July 2017, by section 5(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
-- Section 5 *life insurance policy*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 5 *prescribed transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
-- Section 5 *prescribed transaction report*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
-- Section 5 *superannuation scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5 *workplace savings scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) *accounting practice*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *approved entity*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *conveyancing practitioner*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *customer* paragraph (b)﻿(ii): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *designated business group*: replaced, on 11 August 2017, by section 5(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *designated non-financial business or profession*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *domestic physical cash transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 5(1) *facility* paragraph (b)﻿(ii): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) *existing customer*: replaced, on 11 August 2017, by section 5(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *facility holder* paragraph (c): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) *financial institution* paragraph (a)﻿(vii): amended, on 11 August 2017, by section 5(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *financial institution* paragraph (a)﻿(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5(1) *government agency* paragraph (d): replaced, on 5 December 2013, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+- Section 5(1) *high-value dealer*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *incorporated conveyancing firm*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *incorporated law firm*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *international wire transfer*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 5(1) *KiwiSaver scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) *law enforcement purposes*: replaced, on 11 August 2017, by section 5(5) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *law firm*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *lawyer*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *legal arrangement*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *life insurance policy*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5(1) *non-bank deposit taker*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *occasional activity*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *occasional transaction* paragraph (a): amended, on 11 August 2017, by section 5(6) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *occasional transaction or activity*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *prescribed transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 5(1) *prescribed transaction* paragraph (a): amended, on 11 August 2017, by section 5(7) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *prescribed transaction* paragraph (b): amended, on 11 August 2017, by section 5(7) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *prescribed transaction report*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 5(1) *privileged communication*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *real estate agency work*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *real estate agent*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *regulator*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *reporting entity* paragraph (a): replaced, on 11 August 2017, by section 5(8) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *search warrant*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *superannuation scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) *suspicious activity report*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *suspicious transaction report*: repealed, on 11 August 2017, by section 5(9) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *transaction* paragraph (c): replaced, on 11 August 2017, by section 5(10) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *trust and company service provider*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *wire transfer*: replaced, on 11 August 2017, by section 5(11) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *workplace savings scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(2): inserted, on 11 August 2017, by section 5(12) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(3): inserted, on 11 August 2017, by section 5(12) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(4): inserted, on 11 August 2017, by section 5(12) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

@@ -12,10 +12,15 @@
 
   - **(a)** in the case of records relating to the identity and verification of the identity of a person in relation to establishing a business relationship, a period of at least 5 years after the end of that business relationship; or
 
-  - **(b)** in the case of records relating to the identity and verification of the identity of a person in relation to conducting an occasional transaction, a period of at least 5 years after the completion of that occasional transaction; or
+  - **(b)** in the case of records relating to the identity and verification of the identity of a person in relation to conducting an occasional transaction or activity, a period of at least 5 years after the completion of that occasional transaction or activity; or
 
   - **(c)** in the case of records relating to the identity and verification of the identity of an originator in relation to a wire transfer,—
 
     - **(i)** if the wire transfer is conducted by a customer with whom the reporting entity has a business relationship, a period of at least 5 years after the end of that business relationship; or
 
-    - **(ii)** if the wire transfer is an occasional transaction, a period of at least 5 years after the completion of the wire transfer.
+    - **(ii)** if the wire transfer is an occasional transaction or activity, a period of at least 5 years after the completion of the wire transfer.
+
+## History
+
+- Section 50(3)﻿(b): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 50(3)﻿(c)﻿(ii): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

@@ -1,6 +1,6 @@
 # Section 132: Powers
 
-- **(1)** An AML/CFT supervisor has all the powers necessary to carry out its functions under this Act.
+- **(1)** An AML/CFT supervisor has all the powers necessary to carry out its functions under this Act or regulations.
 
 - **(2)** Without limiting the power conferred by subsection (1), an AML/CFT supervisor may,—
 
@@ -25,3 +25,10 @@
   - **(f)** approve the formation of, and addition of members to, designated business groups.
 
 - **(3)** An AML/CFT supervisor may only use the powers conferred on it under this Act and regulations for the purposes of this Act.
+
+- **(4)** Nothing in this section requires any person to disclose any privileged communication.
+
+## History
+
+- Section 132(1): amended, on 11 August 2017, by section 47(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 132(4): inserted, on 11 August 2017, by section 47(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

@@ -22,7 +22,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - **(c)** prescribing the forms of, and the information to be included in, applications, warrants, reports, and other documents required under this Act:
 
-- **(d)** prescribing amounts or thresholds that are required to be prescribed for the purposes of this Act:
+- **(d)** prescribing amounts or thresholds that are required to be prescribed for the purposes of this Act or regulations (and 1 or more amounts or thresholds may be prescribed for the purposes of different provisions of this Act or regulations):
 
 - **(e)** prescribing the information to be included in records and the manner in which records are to be kept by reporting entities, or any specified class or classes of reporting entities:
 
@@ -35,3 +35,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - **(i)** specifying Acts for which disclosure of personal information may be made by an AML/CFT supervisor for the purposes of the detection, investigation, and prosecution of offences under the specified Act:
 
 - **(j)** providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
+
+## History
+
+- Section 153(d): replaced, on 11 August 2017, by section 60 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

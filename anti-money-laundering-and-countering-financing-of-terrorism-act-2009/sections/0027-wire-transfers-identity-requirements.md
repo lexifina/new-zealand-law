@@ -1,6 +1,6 @@
 # Section 27: Wire transfers: identity requirements
 
-- **(1)** A reporting entity that is an ordering institution must identify the originator of a wire transfer that is over the applicable threshold value by obtaining the following information:
+- **(1)** A reporting entity that is an ordering institution must identify the originator of a wire transfer that is equal to or above the applicable threshold value by obtaining the following information:
 
   - **(a)** the originator's full name; and
 
@@ -16,7 +16,7 @@
 
     - **(iv)** the originator's place and date of birth; and
 
-  - **(d)** any information prescribed by regulations.
+  - **(d)** any information prescribed by section 27A or regulations.
 
 - **(2)** However, if the wire transfer is a domestic wire transfer, a reporting entity that is an ordering institution may identify the originator by obtaining the originator's account number or other identifying information that may be prescribed and allows the transaction to be traced back to the originator if the reporting entity that is the ordering institution is able to provide the information specified in subsection (1)﻿(a), (c), and (d) within 3 working days of a request being made by the beneficiary institution.
 
@@ -28,7 +28,7 @@
 
   - **(a)** use effective risk-based procedures for handling wire transfers that are not accompanied by all the information specified in subsection (1); and
 
-  - **(b)** consider whether the wire transfers constitute a suspicious transaction.
+  - **(b)** consider whether the wire transfers constitute a suspicious activity.
 
 - **(6)** Any information about the originator obtained by a reporting entity that is an intermediary institution must be provided by that reporting entity to the beneficiary institution as soon as practicable.
 
@@ -36,4 +36,7 @@
 
 ## History
 
+- Section 27(1): amended, on 11 August 2017, by section 17(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 27(1)﻿(d): amended, on 11 August 2017, by section 17(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 27(5)﻿(b): amended, on 11 August 2017, by section 17(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 27(6): replaced, on 5 December 2013, by section 7 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).

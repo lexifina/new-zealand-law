@@ -1,39 +1,58 @@
 # Section 140: Power to use and disclose information supplied or obtained under other enactments for AML/CFT purposes
 
-- **(1)** A government agency or an AML/CFT supervisor may disclose to any other AML/CFT supervisor or government agency any information supplied or obtained under an enactment listed in subsection (2) if the disclosure of that information is necessary or desirable for the purpose of ensuring compliance with this Act and regulations.
+- **(1)** A government agency or an AML/CFT supervisor may disclose to any other AML/CFT supervisor or government agency any information supplied or obtained under an enactment listed in subsection (2) if the disclosing entity has reasonable grounds to believe that the disclosure of that information is necessary or desirable for the purpose of ensuring compliance with this Act and regulations.
 
 - **(2)** The enactments referred to in subsection (1) are—
 
-  - **(a)** the Companies Act 1993:
+  - **(a)** the Charities Act 2005:
 
-  - **(b)** the Criminal Proceeds (Recovery) Act 2009:
+  - **(b)** the Companies Act 1993:
 
-  - **(c)** the Customs and Excise Act 1996:
+  - **(c)** the Criminal Proceeds (Recovery) Act 2009:
 
-  - **(d)** the Financial Advisers Act 2008:
+  - **(d)** the Customs and Excise Act 1996:
 
-  - **(da)** the Financial Markets Authority Act 2011:
+  - **(e)** the Financial Advisers Act 2008:
 
-  - **(e)** the Financial Service Providers (Registration and Dispute Resolution) Act 2008:
+  - **(f)** the Financial Markets Authority Act 2011:
 
-  - **(f)** the Financial Transactions Reporting Act 1996:
+  - **(g)** the Financial Markets Conduct Act 2013:
 
-  - **(g)** the Gambling Act 2003:
+  - **(h)** the Financial Service Providers (Registration and Dispute Resolution) Act 2008:
 
-  - **(h)** the New Zealand Security Intelligence Service Act 1969:
+  - **(i)** the Financial Transactions Reporting Act 1996:
 
-  - **(i)** the Proceeds of Crime Act 1991:
+  - **(j)** the Gambling Act 2003:
 
-  - **(j)** the Reserve Bank of New Zealand Act 1989:
+  - **(k)** the Goods and Services Tax Act 1985:
 
-  - **(k)** the Financial Markets Conduct Act 2013:
+  - **(l)** the Income Tax Act 2007:
 
-  - **(l)**
+  - **(m)** the Insurance (Prudential Supervision) Act 2010:
 
-  - **(m)** the Terrorism Suppression Act 2002.
+  - **(n)** the Lawyers and Conveyancers Act 2006:
+
+  - **(o)** the New Zealand Institute of Chartered Accountants Act 1996:
+
+  - **(p)** the Non-bank Deposit Takers Act 2013:
+
+  - **(q)** the Proceeds of Crime Act 1991:
+
+  - **(r)** the Racing Act 2003:
+
+  - **(s)** the Real Estate Agents Act 2008:
+
+  - **(t)** the Reserve Bank of New Zealand Act 1989:
+
+  - **(u)** the Secondhand Dealers and Pawnbrokers Act 2004:
+
+  - **(v)** the Tax Administration Act 1994:
+
+  - **(w)** the Terrorism Suppression Act 2002:
+
+  - **(x)** any other Act prescribed by regulations.
 
 ## History
 
-- Section 140(2)﻿(da): inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 140(2)﻿(k): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 140(2)﻿(l): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 140(1): amended, on 11 August 2017, by section 52(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 140(2): replaced, on 11 August 2017, by section 52(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

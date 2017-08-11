@@ -8,4 +8,8 @@
 
 - **(4)** Before an AML/CFT supervisor requires a person to answer a question, the person must be informed of the right specified in subsection (3).
 
-- **(5)** Nothing in this section requires any lawyer to disclose any privileged communication (as defined in section 42).
+- **(5)** Nothing in this section requires any person to disclose any privileged communication (as defined in section 42).
+
+## History
+
+- Section 133(5): amended, on 11 August 2017, by section 48 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017
+
 Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015
 
 Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013
@@ -38,5 +40,3 @@ Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Ord
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 241(2)
-
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10

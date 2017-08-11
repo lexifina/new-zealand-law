@@ -14,6 +14,11 @@
 
 - **(5)** A reporting entity may use or disclose information to which this section applies only as follows:
 
-  - **(a)** it may use identity and verification information received for the purposes of section 32(1)﻿(a) in a suspicious transactions report:
+  - **(a)** it may use identity and verification information received for the purposes of section 32(1)﻿(a) in a suspicious activity report:
 
-  - **(b)** it may disclose information for the purposes of section 32(1)﻿(b) to another member of the designated business group unless such disclosure is likely to result in a suspicious transaction report being filed in an overseas jurisdiction by the member to whom the information is disclosed.
+  - **(b)** it may disclose information for the purposes of section 32(1)﻿(b) to another member of the designated business group unless such disclosure is likely to result in a suspicious activity report being filed in an overseas jurisdiction by the member to whom the information is disclosed.
+
+## History
+
+- Section 36(5)﻿(a): amended, on 11 August 2017, by section 23(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 36(5)﻿(b): amended, on 11 August 2017, by section 23(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

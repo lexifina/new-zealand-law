@@ -10,16 +10,18 @@
 
   - **(d)** verify any other information prescribed by regulations.
 
-- **(2)** Except as provided in subsection (3), a reporting entity must carry out verification of identity before establishing a business relationship or conducting an occasional transaction.
+- **(2)** Except as provided in subsection (3), a reporting entity must carry out verification of identity before establishing a business relationship or conducting an occasional transaction or activity.
 
 - **(3)** Verification of identity may be completed after the business relationship has been established if—
 
   - **(a)** it is essential not to interrupt normal business practice; and
 
-  - **(b)** money laundering and financing of terrorism risks are effectively managed through procedures of transaction limitations and account monitoring; and
+  - **(b)** money laundering and financing of terrorism risks are effectively managed through procedures of transaction limitations and account monitoring or (if the reporting entity is not a financial institution) through other appropriate risk management procedures; and
 
   - **(c)** verification of identity is completed as soon as is practicable once the business relationship has been established.
 
 ## History
 
 - Section 16(1)﻿(a): amended, on 5 December 2013, by section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+- Section 16(2): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 16(3)﻿(b): amended, on 11 August 2017, by section 11 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

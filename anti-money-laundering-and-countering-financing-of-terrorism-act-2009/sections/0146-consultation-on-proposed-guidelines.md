@@ -1,6 +1,6 @@
 # Section 146: Consultation on proposed guidelines
 
-- **(1)** The Commissioner must, before issuing any suspicious transaction guidelines,—
+- **(1)** The Commissioner must, before issuing any suspicious transaction or other activity guidelines,—
 
   - **(a)** consult with, and invite representations from, the Privacy Commissioner under the Privacy Act 1993, and must have regard to any such representations; and
 
@@ -12,6 +12,12 @@
 
   - **(c)** consult with, and invite representations from, those reporting entities and industry organisations who express such an interest, and must have regard to any such representations.
 
-- **(2)** Nothing in subsection (1) prevents the Commissioner from adopting any additional means of publicising the proposal to issue any suspicious transaction guidelines or of consulting with interested parties in relation to such a proposal.
+- **(2)** Nothing in subsection (1) prevents the Commissioner from adopting any additional means of publicising the proposal to issue any suspicious transaction or other activity guidelines or of consulting with interested parties in relation to such a proposal.
 
-- **(3)** This section applies to any amendment or revocation of any suspicious transaction guidelines.
+- **(3)** This section applies to any amendment or revocation of any suspicious transaction or other activity guidelines.
+
+## History
+
+- Section 146(1): amended, on 11 August 2017, by section 57(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 146(2): amended, on 11 August 2017, by section 57(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 146(3): amended, on 11 August 2017, by section 57(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

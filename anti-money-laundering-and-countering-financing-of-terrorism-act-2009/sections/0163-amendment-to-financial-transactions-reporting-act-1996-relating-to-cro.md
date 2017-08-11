@@ -1,3 +1,7 @@
 # Section 163: Amendment to Financial Transactions Reporting Act 1996 relating to cross-border transportation of cash
 
-The Financial Transactions Reporting Act 1996 is amended by repealing Part 5.
+*[repealed]*
+
+## History
+
+- Section 163: repealed, on 11 August 2017, by section 66 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

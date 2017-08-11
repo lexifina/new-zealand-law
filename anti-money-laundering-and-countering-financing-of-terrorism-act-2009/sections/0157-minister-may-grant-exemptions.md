@@ -1,10 +1,16 @@
 # Section 157: Minister may grant exemptions
 
-- **(1)** The Minister may, in the prescribed form, exempt any of the following from the requirements of all or any of the provisions of this Act:
+- **(1)** The Minister may exempt either or both of the following from the requirements of all or any of the provisions of this Act:
 
-  - **(a)** a reporting entity or class of reporting entities; or
+  - **(a)** a reporting entity or class of reporting entities:
 
   - **(b)** a transaction or class of transactions.
+
+- **(1A)** The Minister may grant an exemption—
+
+  - **(a)** to an individual reporting entity on application by that entity in a manner and form approved by the chief executive (if any):
+
+  - **(b)** to a class of reporting entities on the Minister’s own motion or on application by 1 or more reporting entities made in a manner or form approved by the chief executive (if any).
 
 - **(2)** The Minister may grant the exemption—
 
@@ -14,7 +20,7 @@
 
 - **(3)** Before deciding to grant an exemption and whether to attach any conditions to the exemption, the Minister must have regard to the following:
 
-  - **(a)** the intent and purposes of the Financial Transactions Reporting Act 1996:
+  - **(a)**
 
   - **(b)** the intent and purpose of this Act and any regulations:
 
@@ -28,9 +34,9 @@
 
   - **(g)** the overall impact that the exemption would have on the integrity of, and compliance with, the AML/CFT regulatory regime.
 
-- **(4)** An exemption under this section is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** An exemption under this section is a disallowable instrument but not a legislative instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-- **(5)** A class exemption under this section must be published under section 6 of the Legislation Act 2012 and, for this purpose, **class exemption**—
+- **(5)** A class exemption under this section is a legislative instrument and must be published under section 6 of the Legislation Act 2012 and, for this purpose, **class exemption**—
 
   - **(a)** means an exemption of general application that applies to a class of reporting entities or transactions; but
 
@@ -48,7 +54,13 @@
 
 ## History
 
+- Section 157(1): amended, on 11 August 2017, by section 63(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 157(1)﻿(a): amended, on 11 August 2017, by section 63(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 157(1A): inserted, on 11 August 2017, by section 63(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 157(3)﻿(a): repealed, on 11 August 2017, by section 63(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 157(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 157(4): amended, on 11 August 2017, by section 63(5) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 157(5): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 157(5): amended, on 11 August 2017, by section 63(6) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 157(6): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 157(7): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

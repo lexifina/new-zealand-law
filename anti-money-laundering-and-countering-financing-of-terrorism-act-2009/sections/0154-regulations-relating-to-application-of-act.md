@@ -4,6 +4,10 @@
 
   - **(a)** exempting or providing for the exemption of any transaction, product, or service or class of transactions, products, or services from all or any of the provisions of this Act:
 
+  - **(ab)** exempting or providing for the exemption of any financial activity or class of financial activities described in the definition of financial institution in section 5 from all or any of the provisions of this Act:
+
+  - **(ac)** declaring an entity or a class of entities to be an approved entity or approved class of entities for the purposes of section 33(3A):
+
   - **(b)** excluding certain relationships or banking services from the application of section 29 (which relates to correspondent banking relationships):
 
   - **(c)** exempting a reporting entity from its obligation to obtain some or all of the information set out in section 27(1) in relation to a specified transfer or transaction:
@@ -18,7 +22,11 @@
 
   - **(g)** declaring a person or class of persons to be, or not to be, a reporting entity and the circumstances and conditions in which a person or class of persons is to be, or not to be, a reporting entity for the purposes of this Act:
 
+  - **(ga)** declaring an activity or a class of activities to be, or not to be, an occasional activity and the circumstances and conditions in which an activity or a class of activities is to be, or not to be, an occasional activity for the purposes of the Act:
+
   - **(h)** declaring a transaction or class of transactions to be, or not to be, an occasional transaction and the circumstances and conditions in which a transaction or class of transactions is to be, or not to be, an occasional transaction for the purposes of this Act:
+
+  - **(ha)** declaring an activity or a class of activities to be, or not to be, an occasional activity for the purposes of this Act:
 
   - **(i)** declaring a transfer or transaction or a class of transfers or transactions not to be a wire transfer and the circumstances and conditions in which a transfer or transaction or class of transfers or transactions is not a wire transfer for the purposes of this Act:
 
@@ -30,7 +38,7 @@
 
 - **(2)** The Minister must, before making any recommendation, have regard to—
 
-  - **(a)** the purposes of this Act and the Financial Transactions Reporting Act 1996; and
+  - **(a)** the purposes of this Act; and
 
   - **(b)** the risk of money laundering and the financing of terrorism; and
 
@@ -48,15 +56,22 @@
 
   - **(b)** give such persons or their representatives a reasonable opportunity to consider the recommendation and to make submissions on it to the Minister, and the Minister must consider those submissions; and
 
-  - **(c)** give notice in the *Gazette*, not less than 28 days before making the recommendation, of the Minister's intention to make the recommendation and state in the notice the matters to which the recommendation relates; and
+  - **(c)**
 
   - **(d)** make copies of the recommendation available for inspection by any person who so requests before any regulations are made in accordance with the recommendation.
 
 - **(4)** Failure to comply with subsection (3) does not affect the validity of any regulations made under this section.
 
-- **(5)** Any regulations made under this section expire on the day that is 5 years after the date on which regulations come into force.
+- **(5)**
 
 ## History
 
+- Section 154(1)﻿(ab): inserted, on 11 August 2017, by section 61(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 154(1)﻿(ac): inserted, on 11 August 2017, by section 61(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 154(1)﻿(ca): inserted, on 1 July 2017, by section 25 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 154(1)﻿(ga): inserted, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 154(1)﻿(ha): inserted, on 11 August 2017, by section 61(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 154(1)﻿(k): amended, on 12 December 2012, by section 8 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+- Section 154(2)﻿(a): amended, on 11 August 2017, by section 61(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 154(3)﻿(c): repealed, on 11 August 2017, by section 61(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 154(5): repealed, on 11 August 2017, by section 61(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

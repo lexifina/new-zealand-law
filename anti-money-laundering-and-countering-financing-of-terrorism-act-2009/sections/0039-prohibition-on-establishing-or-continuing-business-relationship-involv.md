@@ -1,6 +1,6 @@
 # Section 39: Prohibition on establishing or continuing business relationship involving shell bank
 
-- **(1)** A reporting entity must not establish or continue a business relationship with, or allow an occasional transaction to be conducted through it by,—
+- **(1)** A reporting entity must not establish or continue a business relationship with, or allow an occasional transaction or activity to be conducted through it by,—
 
   - **(a)** a shell bank; or
 
@@ -37,3 +37,7 @@
   - **(a)** the corporation carries on banking business at a place in that country; and
 
   - **(b)** banking operations of the corporation are managed and conducted from that place.
+
+## History
+
+- Section 39(1): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

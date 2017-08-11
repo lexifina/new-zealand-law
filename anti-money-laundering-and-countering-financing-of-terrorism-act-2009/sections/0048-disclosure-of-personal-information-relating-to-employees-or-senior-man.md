@@ -16,11 +16,8 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 
   - **(v)** the Reserve Bank of New Zealand Act 1989:
 
-  - **(vi)** the Financial Markets Conduct Act 2013.
-
-  - **(vii)**
+  - **(vi)** the Financial Markets Conduct Act 2013.
 
 ## History
 
-- Section 48(b)﻿(vi): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 48(b)﻿(vii): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 48: replaced, on 11 August 2017, by section 25 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

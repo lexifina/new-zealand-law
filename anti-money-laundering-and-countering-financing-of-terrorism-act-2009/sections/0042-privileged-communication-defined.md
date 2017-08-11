@@ -1,23 +1,37 @@
 # Section 42: Privileged communication defined
 
-- **(1)** For the purposes of sections 40(3) and 48A(2), a communication is a **privileged communication** only if—
+- **(1)** A communication is a **privileged communication** if—
 
-  - **(a)** it is a confidential communication, whether oral or written, passing between—
+  - **(a)** it is a confidential communication (oral or written) (including any information or opinion)—
 
-    - **(i)** a lawyer in his or her professional capacity and another lawyer in that capacity:
+    - **(i)** that passes between—
 
-    - **(ii)** a lawyer in his or her professional capacity and his or her client:
+      - **(A)** a lawyer and another lawyer in their professional capacity; or
 
-    - **(iii)** any person described in subparagraph (i) or (ii) and the agent of the other person described in that subparagraph, or between the agents of both the persons described, either directly or indirectly; and
+      - **(B)** a lawyer in his or her professional capacity and his or her client; or
 
-  - **(b)** it is made or brought into existence for the purpose of obtaining or giving legal advice or assistance; and
+      - **(C)** any person described in subsubparagraph (A) or (B) and the agent of the other person described in that subsubparagraph (or between the agents of both the persons described) either directly or indirectly; and
 
-  - **(c)** it is not made or brought into existence for the purpose of committing or furthering the commission of some illegal or wrongful act.
+    - **(ii)** that is made or brought into existence for the purpose of obtaining or giving legal advice or assistance; or
 
-- **(2)** However, where the information consists wholly or partly of, or relates wholly or partly to, the receipts, payments, income, expenditure, or financial transactions of a specified person (whether a lawyer, his or her client, or any other person), it is not a privileged communication if it is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared or kept by the lawyer in connection with a trust account of the lawyer within the meaning of section 6 of the Lawyers and Conveyancers Act 2006.
+  - **(b)** it is a communication (including any information or opinion) that—
 
-- **(3)** For the purposes of this section, references to a lawyer include a firm in which he or she is a partner or is held out to be a partner.
+    - **(i)** is subject to the general law governing legal professional privilege; or
+
+    - **(ii)** is specified in section 53, 54, 55, 56, or 57 of the Evidence Act 2006.
+
+- **(2)** However, a communication is not a privileged communication—
+
+  - **(a)** if there is a prima facie case that the communication or information is made or received, or compiled or prepared,—
+
+    - **(i)** for a dishonest purpose; or
+
+    - **(ii)** to enable or aid the commission of an offence; or
+
+  - **(b)** if, where the information wholly or partly consists of, or relates to, the receipts, payments, income, expenditure, or financial transactions of any specified person, it is contained in (or comprises the whole or a part of) any book, account, statement, or other record prepared or kept by the lawyer in connection with a trust account of the lawyer within the meaning of section 6 of the Lawyers and Conveyancers Act 2006.
+
+- **(3)** For the purposes of this section, references to a **lawyer** include a firm in which the lawyer is a partner or is held out to be a partner.
 
 ## History
 
-- Section 42(1): amended, on 1 July 2017, by section 7 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 42: replaced, on 11 August 2017, by section 25 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
