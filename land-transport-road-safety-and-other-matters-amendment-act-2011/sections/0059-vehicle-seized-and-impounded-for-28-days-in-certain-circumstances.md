@@ -6,6 +6,6 @@
 
   .
 
-- **(2)** Section 96(1)(d) is amended by repealing subparagraph (ii) and substituting the following subparagraph:
+- **(2)** Section 96(1)﻿(d) is amended by repealing subparagraph (ii) and substituting the following subparagraph:
 
   - **(ii)** had received convictions for 2 or more previous offences against any of sections 56(1) or (2), 57, 57AA, 57A, 58(1), 60(1), or 61(1) or (2) within the last 4 years.

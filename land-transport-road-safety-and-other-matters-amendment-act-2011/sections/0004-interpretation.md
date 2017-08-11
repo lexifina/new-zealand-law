@@ -30,7 +30,7 @@
 
 - **(7)** The definition of *parking warden* in section 2(1) is amended by omitting section 7(1) of the Transport Act 1962 and substituting section 128D.
 
-- **(8)** Paragraph (b)(iii) of the definition of *passenger service* in section 2(1) is amended by omitting made and substituting made; or.
+- **(8)** Paragraph (b)﻿(iii) of the definition of *passenger service* in section 2(1) is amended by omitting made and substituting made; or.
 
 - **(9)** Section 2(1) is amended by repealing the definition of *positive evidential breath test* and substituting the following definition:
 
@@ -46,9 +46,9 @@
 
 - **(10)** The definition of **qualifying bylaw** in section 2(1) is amended by—
 
-  - **(a)** omitting section 22AB(1)(b) and substituting section 22AB(1)(a); and
+  - **(a)** omitting section 22AB(1)﻿(b) and substituting section 22AB(1)﻿(a); and
 
-  - **(b)** omitting , section 72(1)(d) of the Transport Act 1962, section 684(1)(13) of the Local Government Act 1974,.
+  - **(b)** omitting , section 72(1)﻿(d) of the Transport Act 1962, section 684(1)﻿(13) of the Local Government Act 1974,.
 
 - **(11)** Paragraph (e) of the definition of *road* in section 2(1) is amended by omitting paragraph (d): and substituting paragraph (d); and.
 
@@ -152,7 +152,7 @@
 
     - **(i)** any Act or regulation; or
 
-    - **(ii)** any bylaw made under section 22AB(1)(m) to (o):
+    - **(ii)** any bylaw made under section 22AB(1)﻿(m) to (o):
 
   - **(b)** any offence specified as a stationary vehicle offence in regulations made under this Act
 

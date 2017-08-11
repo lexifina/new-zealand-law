@@ -12,10 +12,10 @@ The following section is inserted after section 55:
 
   - **(b)** the person who tampered with, or attempted to tamper with, the alcohol interlock device or used the alcohol interlock device in contravention of an order made under section 65A(2) commits an offence.
 
-- **(3)** It is a defence to proceedings for an offence against subsection (2)(a) if the person who holds an alcohol interlock licence establishes that the person—
+- **(3)** It is a defence to proceedings for an offence against subsection (2)﻿(a) if the person who holds an alcohol interlock licence establishes that the person—
 
   - **(a)** did not tamper with, or attempt to tamper with, the alcohol interlock device or use the alcohol interlock device in contravention of an order made under section 65A(2); and
 
-  - **(b)** was not involved in the commission of the offence against subsection (2)(b).
+  - **(b)** was not involved in the commission of the offence against subsection (2)﻿(b).
 
-- **(4)** The maximum penalty on conviction for an offence against subsection (2)(a) or (b) is a fine not exceeding $3,000.
+- **(4)** The maximum penalty on conviction for an offence against subsection (2)﻿(a) or (b) is a fine not exceeding $3,000.

@@ -2,7 +2,7 @@
 
 - **(1)** The heading to section 84 is amended by omitting *or endorsement*.
 
-- **(2)** Section 84(1)(a) is amended by omitting section 83(1) and substituting section 82A or 83(1).
+- **(2)** Section 84(1)﻿(a) is amended by omitting section 83(1) and substituting section 82A or 83(1).
 
 - **(3)** Section 84 is amended by repealing subsection (2) and substituting the following subsection:
 

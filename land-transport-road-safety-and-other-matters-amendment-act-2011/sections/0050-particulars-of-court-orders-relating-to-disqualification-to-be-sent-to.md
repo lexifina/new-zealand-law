@@ -8,7 +8,7 @@
 
     - **(a)** an order disqualifying a person from holding or obtaining a driver licence:
 
-    - **(b)** an order under section 65A(2)(b)(i) (authorising the person to apply for an alcohol interlock licence):
+    - **(b)** an order under section 65A(2)﻿(b)﻿(i) (authorising the person to apply for an alcohol interlock licence):
 
     - **(c)** an order under section 65B(2) (authorising the person to apply for a zero alcohol licence):
 

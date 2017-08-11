@@ -2,7 +2,7 @@
 
 Section 64 is amended by repealing subsection (3) and substituting the following subsection:
 
-- **(3)** In any proceedings against any person for an offence against section 52(1)(c) arising out of circumstances in which an enforcement officer exercised powers under section 121(2) and in respect of which a breath screening test or an evidential breath test or a blood test was undergone by the person, it is no defence that—
+- **(3)** In any proceedings against any person for an offence against section 52(1)﻿(c) arising out of circumstances in which an enforcement officer exercised powers under section 121(2) and in respect of which a breath screening test or an evidential breath test or a blood test was undergone by the person, it is no defence that—
 
   - **(a)** the breath screening test or evidential breath test indicated that,—
 

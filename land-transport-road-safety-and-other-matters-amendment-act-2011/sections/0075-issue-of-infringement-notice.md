@@ -8,4 +8,4 @@ Section 139 is amended by adding the following subsections:
 
   - **(b)** the parking warden may issue an infringement notice in respect of the alleged offence.
 
-- **(7)** For the purposes of any proceedings in respect of an infringement offence that is an offence against a bylaw made under section 9(1)(e) or (g) of the Airport Authorities Act 1966, **enforcement officer** includes officers appointed by an airport authority.
+- **(7)** For the purposes of any proceedings in respect of an infringement offence that is an offence against a bylaw made under section 9(1)﻿(e) or (g) of the Airport Authorities Act 1966, **enforcement officer** includes officers appointed by an airport authority.

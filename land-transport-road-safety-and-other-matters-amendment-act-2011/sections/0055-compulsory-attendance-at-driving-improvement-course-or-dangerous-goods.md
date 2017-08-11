@@ -10,7 +10,7 @@ Section 92 is amended by repealing subsection (4) and substituting the following
 
   - **(c)** if the person has successfully completed the course, provide the court with evidence that verifies that the person has successfully completed the course.
 
-- **(5)** Despite subsection (4)(b), if a person is unable to complete an appropriate driving improvement course approved by the Agency owing to factors beyond the person's control, the court may—
+- **(5)** Despite subsection (4)﻿(b), if a person is unable to complete an appropriate driving improvement course approved by the Agency owing to factors beyond the person's control, the court may—
 
   - **(a)** grant an extension as the court considers appropriate in the circumstances; or
 

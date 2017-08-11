@@ -28,12 +28,12 @@
 
   .
 
-- **(3)** Section 75(4)(b) is amended by omitting both parts of the specimen (or both specimens) to a specified approved analyst and substituting the specimen to a specified approved laboratory.
+- **(3)** Section 75(4)﻿(b) is amended by omitting both parts of the specimen (or both specimens) to a specified approved analyst and substituting the specimen to a specified approved laboratory.
 
 - **(4)** Section 75(4) is amended by repealing paragraph (c) and substituting the following paragraph:
 
   - **(c)** that, if at the time the blood specimen was taken more than 1 approved laboratory exists, the practitioner or medical officer has notified the Commissioner in writing of the approved laboratory to which the specimen was delivered or posted.
 
-- **(5)** Section 75(5)(a) is amended by omitting bottle and substituting container.
+- **(5)** Section 75(5)﻿(a) is amended by omitting bottle and substituting container.
 
 - **(6)** Section 75(6) is amended by omitting a part of.

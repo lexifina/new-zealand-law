@@ -10,7 +10,7 @@ Paragraph (a) of the item relating to Class 1L in clause 15: omit 15 and substit
 
 Paragraph (a) of the item relating to Class 6L in clause 15: omit 15 and substitute 16.
 
-Clause 16(1)(d)(ii)(B): omit clause 48(5) and substitute clause 48.
+Clause 16(1)﻿(d)﻿(ii)﻿(B): omit clause 48(5) and substitute clause 48.
 
 Paragraph (a) of the item relating to Class 1R in clause 17: omit holds, and substitute is 16 years and 6 months of age or over on the date of application.
 
@@ -44,13 +44,13 @@ Paragraph (a) of the item relating to Class 6 in clause 19: revoke and substitut
 
 .
 
-Clause 23(1)(d): omit clause 48(1) and substitute clause 48.
+Clause 23(1)﻿(d): omit clause 48(1) and substitute clause 48.
 
-Clause 27(1)(c): omit subclause (1) of.
+Clause 27(1)﻿(c): omit subclause (1) of.
 
 Clause 31(ba): omit clause 48(1) and substitute clause 48.
 
-Clause 34(1)(c): omit subclause (1) of.
+Clause 34(1)﻿(c): omit subclause (1) of.
 
 Clause 48: revoke and substitute:
 
@@ -84,9 +84,9 @@ Clause 57: omit clause 48(5) and substitute clause 48.
 
 Clause 58(b): omit clause 48(5) and substitute clause 48.
 
-Clause 67(2)(f)(ii): omit clause 48(3), (4), (5), or (5A) and substitute clause 48.
+Clause 67(2)﻿(f)﻿(ii): omit clause 48(3), (4), (5), or (5A) and substitute clause 48.
 
-Clause 67A(2)(g)(ii): omit clause 48(3), (4), (5), or (5A) and substitute clause 48.
+Clause 67A(2)﻿(g)﻿(ii): omit clause 48(3), (4), (5), or (5A) and substitute clause 48.
 
 Clause 89A: insert after subclause (2):
 

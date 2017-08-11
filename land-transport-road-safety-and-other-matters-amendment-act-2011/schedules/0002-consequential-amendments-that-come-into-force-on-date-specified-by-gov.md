@@ -12,9 +12,9 @@ Section 126: insert after paragraph (j):
 
 .
 
-Section 128(2)(a)(ii): insert 36AA, after 36(1)(a),.
+Section 128(2)﻿(a)﻿(ii): insert 36AA, after 36(1)﻿(a),.
 
-Section 129(1)(a): insert 36AA, after 36(1),.
+Section 129(1)﻿(a): insert 36AA, after 36(1),.
 
 ### Summary Proceedings Act 1957 (1957 No 87)
 
@@ -33,7 +33,7 @@ Part 2 of Schedule 1: insert after the item relating to section 56(4) of the Lan
 
 ### Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999 (SR 1999/93)
 
-Regulation 3(2)(b): omit limited licence and substitute alcohol interlock licence, zero alcohol licence, or limited licence.
+Regulation 3(2)﻿(b): omit limited licence and substitute alcohol interlock licence, zero alcohol licence, or limited licence.
 
 Regulation 7: revoke and substitute:
 
@@ -55,9 +55,9 @@ Item 1 in Part 7 of Schedule: omit and substitute:
 
 ### Land Transport (Offences and Penalties) Regulations 1999 (SR 1999/99)
 
-Schedule 1: insert after the item relating to section 31(1)(c) of the Land Transport Act 1998 (as inserted by section 100(3) and Schedule 3):
+Schedule 1: insert after the item relating to section 31(1)﻿(c) of the Land Transport Act 1998 (as inserted by section 100(3) and Schedule 3):
 
-| 31(1)(c) | Person fails to produce zero alcohol licence | – | – | 400 | – |
+| 31(1)﻿(c) | Person fails to produce zero alcohol licence | – | – | 400 | – |
 | --- | --- | --- | --- | --- | --- |
 
 Schedule 1: insert after the item relating to section 53(1) of the Land Transport Act 1998 (as inserted by section 100(3) and Schedule 3):
@@ -65,9 +65,9 @@ Schedule 1: insert after the item relating to section 53(1) of the Land Transpor
 | 55A(2) |  | Person who tampers with, or attempts to tamper with, an alcohol interlock device, or uses an alcohol interlock device in contravention of an order made under section 65A of the Act | – | – | 1,000 | – |
 | --- | --- | --- | --- | --- | --- | --- |
 
-Schedule 2: insert after the item relating to section 31(1)(b) of the Land Transport Act 1998:
+Schedule 2: insert after the item relating to section 31(1)﻿(b) of the Land Transport Act 1998:
 
-| 31(1)(c) | Person fails to produce zero alcohol licence | 25 |
+| 31(1)﻿(c) | Person fails to produce zero alcohol licence | 25 |
 | --- | --- | --- |
 
 Schedule 2: insert before the item relating to section 59(1) of the Land Transport Act 1998:
@@ -79,7 +79,7 @@ Schedule 2: insert before the item relating to section 59(1) of the Land Transpo
 
 ### Land Transport (Driver Licensing) Rule 1999 (SR 1999/100)
 
-Clause 62(b)(iv): omit a limited licence and substitute a limited licence, an alcohol interlock licence, or a zero alcohol licence.
+Clause 62(b)﻿(iv): omit a limited licence and substitute a limited licence, an alcohol interlock licence, or a zero alcohol licence.
 
 Clause 62: insert after paragraph (f):
 

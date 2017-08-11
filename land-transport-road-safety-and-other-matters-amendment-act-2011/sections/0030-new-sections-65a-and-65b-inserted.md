@@ -6,7 +6,7 @@ The following sections are inserted after section 65:
 
 - **(1)** This section applies if—
 
-  - **(a)** a court convicts a person of an offence involving the use of alcohol against any of sections 56(1), 56(2), 57(1), 57(2), 58(1)(a), 60(1)(a) to (c), 61(1), 61(2), and 62(1)(a); and
+  - **(a)** a court convicts a person of an offence involving the use of alcohol against any of sections 56(1), 56(2), 57(1), 57(2), 58(1)﻿(a), 60(1)﻿(a) to (c), 61(1), 61(2), and 62(1)﻿(a); and
 
   - **(b)** either—
 
@@ -50,7 +50,7 @@ The following sections are inserted after section 65:
 
 - **(1)** This section applies if—
 
-  - **(a)** a court convicts a person of an offence against any of sections 56(1), 56(2), 57(1), 57(2), 57AA, 58(1)(a), 60(1)(a) to (c), 61(1), 61(2), and 62(1)(a); and
+  - **(a)** a court convicts a person of an offence against any of sections 56(1), 56(2), 57(1), 57(2), 57AA, 58(1)﻿(a), 60(1)﻿(a) to (c), 61(1), 61(2), and 62(1)﻿(a); and
 
   - **(b)** the person convicted has previously been convicted of such an offence committed within 5 years of the date of the commission of the offence being dealt with by the court.
 
@@ -60,6 +60,6 @@ The following sections are inserted after section 65:
 
   - **(a)** in the case of a person who is subject to 1 or more orders of disqualification, no earlier than the day after the end of the last period of disqualification to which the person is subject; or
 
-  - **(b)** in the case of a person who is subject to an order made under section 65A(2)(b), when the Agency makes an order under section 100A(1).
+  - **(b)** in the case of a person who is subject to an order made under section 65A(2)﻿(b), when the Agency makes an order under section 100A(1).
 
 - **(4)** A person who is subject to an order under subsection (2) and does not apply for a zero alcohol licence is to be treated as a person with a licence of no effect under section 29(1).

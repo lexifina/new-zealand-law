@@ -16,7 +16,7 @@ The following section is inserted after section 133:
 
   - **(c)** the person who, at the time of the alleged offence, was lawfully entitled to possession of the vehicle involved in the offence (whether or not jointly with any other person).
 
-- **(2)** Subject to subsection (4), in any proceedings taken against a person under subsection (1)(b) or (c), in the absence of proof to the contrary, it must be presumed that—
+- **(2)** Subject to subsection (4), in any proceedings taken against a person under subsection (1)﻿(b) or (c), in the absence of proof to the contrary, it must be presumed that—
 
   - **(a)** the person was the driver, person in charge, and user of the vehicle at the time of the alleged offence (whether or not the person is an individual); and
 
@@ -24,7 +24,7 @@ The following section is inserted after section 133:
 
 - **(3)** It is a defence to proceedings taken against a person for a stationary vehicle offence if the person proves that another person has, by virtue of an order under the Summary Proceedings Act 1957, become liable to pay a fine or costs, or both, in respect of the offence.
 
-- **(4)** It is a defence to proceedings taken against a person under subsection (1)(b) or (c) if—
+- **(4)** It is a defence to proceedings taken against a person under subsection (1)﻿(b) or (c) if—
 
   - **(a)** the person proves that, at the time the alleged offence was committed,—
 

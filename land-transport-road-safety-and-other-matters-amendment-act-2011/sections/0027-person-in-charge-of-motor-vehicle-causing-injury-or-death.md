@@ -8,7 +8,7 @@
 
     - **(ii)** the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken under section 72 or 73, contains evidence of the use of a qualifying drug.
 
-- **(2)** Section 61(2A) is amended by inserting or (2)(c) after subsection (2)(b).
+- **(2)** Section 61(2A) is amended by inserting or (2)﻿(c) after subsection (2)﻿(b).
 
 - **(3)** Section 61(3) is amended by omitting or subsection (2) and substituting or (2) that causes bodily injury to another person.
 

@@ -12,7 +12,7 @@ Definition of *trade plate* in section 6(1): omit section 22 of the Transport Ac
 
 Section 9(7): repeal and substitute:
 
-- **(7)** For the purposes of the Land Transport Act 1998, any bylaw made under subsection (1)(e) or (g) is to be treated as being made by the authority under section 22AB of the Land Transport Act 1998.
+- **(7)** For the purposes of the Land Transport Act 1998, any bylaw made under subsection (1)﻿(e) or (g) is to be treated as being made by the authority under section 22AB of the Land Transport Act 1998.
 
 ### Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153)
 
@@ -47,15 +47,15 @@ Item relating to section 36 of the Land Transport Act 1998 in Part 3 of Schedule
 
 ### Gas Act 1992 (1992 No 124)
 
-Section 3(2)(a)(iii): omit the Transport Act 1962 or.
+Section 3(2)﻿(a)﻿(iii): omit the Transport Act 1962 or.
 
 ### Government Roading Powers Act 1989 (1989 No 75)
 
 Section 61(2B): omit under regulations made under the Transport Act 1962, or.
 
-Section 79(5)(a): omit the Transport Act 1962 and.
+Section 79(5)﻿(a): omit the Transport Act 1962 and.
 
-Section 79(5)(b): omit and of section 52 of the Transport Act 1962.
+Section 79(5)﻿(b): omit and of section 52 of the Transport Act 1962.
 
 ### Human Tissue Act 2008 (2008 No 28)
 
@@ -63,7 +63,7 @@ Section 87(6): omit adding the following subsections and substitute inserting th
 
 ### Income Tax Act 2007 (2007 No 97)
 
-Paragraph (b)(iii) of the definition of *car* in section YA 1: omit taxicab and substitute taxi.
+Paragraph (b)﻿(iii) of the definition of *car* in section YA 1: omit taxicab and substitute taxi.
 
 Definition of *taxicab* in section YA 1: repeal.
 
@@ -125,9 +125,9 @@ Clause 11C(a) of Schedule 10: repeal.
 
 ### Local Government (Auckland Council) Act 2009 (2009 No 32)
 
-Section 46(1)(a): omit Transport Act 1962 and substitute Land Transport Act 1998.
+Section 46(1)﻿(a): omit Transport Act 1962 and substitute Land Transport Act 1998.
 
-Section 46(1)(b): omit section 72 of the Transport Act 1962 and substitute the Land Transport Act 1998.
+Section 46(1)﻿(b): omit section 72 of the Transport Act 1962 and substitute the Land Transport Act 1998.
 
 Section 46(3): omit Transport Act 1962 and substitute Land Transport Act 1998.
 
@@ -143,13 +143,13 @@ Third column of the item relating to Bruce Bay site (No 3) in Schedule 111: omit
 
 ### Petroleum Demand Restraint Act 1981 (1981 No 12)
 
-Section 8(1)(c): repeal.
+Section 8(1)﻿(c): repeal.
 
 Definition of *proceedings* in section 22(1): omit under section 42A of the Transport Act 1962 or.
 
 Section 22(8): omit section 42A of the Transport Act 1962 and.
 
-Section 22(9)(a): repeal.
+Section 22(9)﻿(a): repeal.
 
 ### Policing Act 2008 (2008 No 72)
 
@@ -193,7 +193,7 @@ Section 23(6): repeal and substitute:
 
 - **(6)** Any offence against this Act that is specified in Schedule 4 as an excess weight offence or a distance recorder offence or as an infringement offence under the Land Transport Act 1998 may be proceeded with as an infringement offence in accordance with the Land Transport Act 1998.
 
-Section 23A(1)(b): repeal and substitute:
+Section 23A(1)﻿(b): repeal and substitute:
 
 - **(b)** in any proceedings for an offence against this Act or the Land Transport Act 1998 or any regulations made under either of those Acts:
 
@@ -224,14 +224,14 @@ New Schedule 4: add:
 | more than 11 000 kg but not more than 12 000 kg | 6,500 |
 | more than 12 000 kg but not more than 13 000 kg | 8,000 |
 | more than 13 000 kg | 10,000 |
-| *If the infringement offence notice is issued in respect of an offence against section 23(1)(a) (being an offence of operating a motor vehicle in excess of the maximum weight specified in a distance licence or a supplementary licence or a time licence), the infringement fee may not exceed $3,000 or any lesser applicable amount that is specified in this table. |  |
+| *If the infringement offence notice is issued in respect of an offence against section 23(1)﻿(a) (being an offence of operating a motor vehicle in excess of the maximum weight specified in a distance licence or a supplementary licence or a time licence), the infringement fee may not exceed $3,000 or any lesser applicable amount that is specified in this table. |  |
 
 ### Part 2: Distance recorder offences
 
 | *Distance recorder offence* |  | *Infringement fee ($)** |
 | --- | --- | --- |
 | Subject to section 23(3A), operating a motor vehicle, or being the owner of a motor vehicle on a road, when the reading of a distance recorder exceeds the maximum reading specified in the licence carried in the vehicle at the time of the offence (being an offence against section 23(1) or (2)). |  | An amount calculated at 3 times the road user charges payable for the particular vehicle type number as specified in Part 1 of Schedule 3. For the purposes of this calculation, the road user charges must be determined on the difference between the reading on the distance recorder and the maximum reading specified in the licence, in integral multiples of 1 000 kilometres. |
-| *If the infringement offence notice is issued in respect of an offence against section 23(1)(a) (being an offence of operating a motor vehicle where the reading on the distance recorder exceeds the maximum reading specified in the distance licence), the infringement fee may not exceed $3,000. |  |  |
+| *If the infringement offence notice is issued in respect of an offence against section 23(1)﻿(a) (being an offence of operating a motor vehicle where the reading on the distance recorder exceeds the maximum reading specified in the distance licence), the infringement fee may not exceed $3,000. |  |  |
 
 ### Sentencing Act 2002 (2002 No 9)
 
@@ -241,11 +241,11 @@ Section 124(1): omit the Transport Act 1962 or.
 
 Paragraph (a) of the definition of *infringement notice* in section 2(1): repeal.
 
-Section 20A(12)(a): omit the Transport Act 1962 or the Land Transport Act 1998, any summary offence under either of those Acts and substitute the Land Transport Act 1998, a summary offence under that Act.
+Section 20A(12)﻿(a): omit the Transport Act 1962 or the Land Transport Act 1998, any summary offence under either of those Acts and substitute the Land Transport Act 1998, a summary offence under that Act.
 
-Section 24(1)(d): omit the Transport Act 1962,.
+Section 24(1)﻿(d): omit the Transport Act 1962,.
 
-Section 25(1)(d): omit section 68B(1) of the Transport Act 1962 or.
+Section 25(1)﻿(d): omit section 68B(1) of the Transport Act 1962 or.
 
 Part 2 of Schedule 1: insert after the item relating to section 36(1) of the Land Transport Act 1998:
 
@@ -346,7 +346,7 @@ Form D of Schedule 1: omit the Schedule 2 of the Transport Act 1962 and substitu
 
 Part 1 of Schedule: add:
 
-| 6. |  | 3(1)(a) |  | Fee to reinstate a licence | 66.40 |
+| 6. |  | 3(1)﻿(a) |  | Fee to reinstate a licence | 66.40 |
 | --- | --- | --- | --- | --- | --- |
 
 ### Land Transport (Driver Licensing) Rule 1999 (SR 1999/100)
@@ -388,38 +388,38 @@ Regulation 3(2): omit Transport Act 1962 and substitute Land Transport Act 1998.
 
 ### Land Transport (Offences and Penalties) Regulations 1999 (SR 1999/99)
 
-Regulation 4(7): omit or section 68BA(2)(b) of the Transport Act 1962.
+Regulation 4(7): omit or section 68BA(2)﻿(b) of the Transport Act 1962.
 
 New regulation 10: insert after regulation 9:
 
 ## 10: Offences parking wardens may enforce
 
-For the purposes of sections 128E(1)(b)(iii) and 167(1)(i) of the Act, the offences set out in Schedule 7 are offences that a parking warden may enforce.
+For the purposes of sections 128E(1)﻿(b)﻿(iii) and 167(1)﻿(i) of the Act, the offences set out in Schedule 7 are offences that a parking warden may enforce.
 
 Schedule 1: heading and items relating to Land Transport Act 1998: omit and substitute:
 
 | *Government Roading Powers Act 1989:* |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| 87(1)(a) | Acts in contravention of or fails to comply in any respect with any provision of section 82 of the Government Roading Powers Act 1989 (restrictions on use of motorways) | – | – | 250 | – |
+| 87(1)﻿(a) | Acts in contravention of or fails to comply in any respect with any provision of section 82 of the Government Roading Powers Act 1989 (restrictions on use of motorways) | – | – | 250 | – |
 | *Land Transport Act 1998:* |  |  |  |  |  |
 | 16B(a) | Using equipment in a motor vehicle that interferes with operation of speed measuring device | – | – | 50 | – |
 | 16B(b) | Possessing equipment in a motor vehicle that is designed to interfere with operation of speed measuring device | – | – | 50 | – |
 | 22A(3A) | Contravention, without reasonable excuse, of a bylaw made under section 22AB or 22AC | 1,000 | – | 150 | – |
-| 31(1)(a) | Driving without appropriate current driver licence | – | – | 400 | – |
-| 31(1)(b) | Driving contrary to conditions of driver licence | – | – | 400 | – |
-| 31(1)(c) | Failing to produce driver licence | – | – | 55 | – |
-| 34(1)(b) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is a heavy motor vehicle or is used in a transport service | – | – | 600 | – |
-| 34(1)(b) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is not a heavy motor vehicle or is not used in a transport service | – | – | 200 | – |
-| 36A(1)(b) | Without reasonable excuse, intentionally pouring on, placing on, or allowing to spill onto a road any petrol, oil, or diesel fuel, etc | – | – | 600 | – |
+| 31(1)﻿(a) | Driving without appropriate current driver licence | – | – | 400 | – |
+| 31(1)﻿(b) | Driving contrary to conditions of driver licence | – | – | 400 | – |
+| 31(1)﻿(c) | Failing to produce driver licence | – | – | 55 | – |
+| 34(1)﻿(b) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is a heavy motor vehicle or is used in a transport service | – | – | 600 | – |
+| 34(1)﻿(b) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is not a heavy motor vehicle or is not used in a transport service | – | – | 200 | – |
+| 36A(1)﻿(b) | Without reasonable excuse, intentionally pouring on, placing on, or allowing to spill onto a road any petrol, oil, or diesel fuel, etc | – | – | 600 | – |
 | 42(1) | Failing to secure load | – | – | 600 | – |
 | 44(1) | Making a false or misleading statutory declaration, etc | – | – | 750 | – |
 | 46(1) | Contravening requirements, conditions, or directions about traffic surveys | – | – | 500 | – |
 | 47(3) | Failing to report damage to other vehicles or property | – | – | 370 | – |
 | 50(1) | Failing to release vehicle towed away, in certain circumstances | – | – | 280 | – |
-| 52(1)(a) | Removing, obscuring, or rendering indistinguishable a notice directing that vehicle not be driven on road | – | – | 600 | – |
-| 52(1)(b) | Driving vehicle contrary to notice under section 115 | – | – | 600 | – |
-| 52(1)(c) or (d) | Failing to comply with direction or requirement concerning off-loading of heavy motor vehicle or securing of load on heavy motor vehicle | – | – | 750 | – |
-| 52(1)(c) | Failing to comply with direction to stop heavy motor vehicle or to drive heavy motor vehicle to weighing device | – | – | 1,000 | – |
+| 52(1)﻿(a) | Removing, obscuring, or rendering indistinguishable a notice directing that vehicle not be driven on road | – | – | 600 | – |
+| 52(1)﻿(b) | Driving vehicle contrary to notice under section 115 | – | – | 600 | – |
+| 52(1)﻿(c) or (d) | Failing to comply with direction or requirement concerning off-loading of heavy motor vehicle or securing of load on heavy motor vehicle | – | – | 750 | – |
+| 52(1)﻿(c) | Failing to comply with direction to stop heavy motor vehicle or to drive heavy motor vehicle to weighing device | – | – | 1,000 | – |
 | 53(1) | Obstruction, etc, in relation to inspection of vehicle required to have evidence of vehicle inspection or certificate of loading | – | – | 370 | – |
 | 79M | Failure to pay passenger service fares | – | – | 150 | – |
 | 79R | Person produces logbook with 1 to 5 omissions | – | – | 150 | – |
@@ -473,9 +473,9 @@ Part 1 of Schedule 1B: omit and substitute:
 | 7 | Parking on a clearway |  | $60 |
 | 8 | Parking on a bus-only lane |  | $60 |
 | 9 | All other parking offences |  | $40 |
-| *Towage fee*: If expenses are incurred by an enforcement authority in respect of the movement or proposed movement under section 113(2)(c) or 128E of the Act of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of the amount specified above in respect of the offence and the amount of the appropriate towage fee (including any goods and services tax payable in respect of the towage fee). |  |  |  |
+| *Towage fee*: If expenses are incurred by an enforcement authority in respect of the movement or proposed movement under section 113(2)﻿(c) or 128E of the Act of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of the amount specified above in respect of the offence and the amount of the appropriate towage fee (including any goods and services tax payable in respect of the towage fee). |  |  |  |
 
-Schedule 2: insert the following items before the item relating to section 31(1)(b) of the Land Transport Act 1998:
+Schedule 2: insert the following items before the item relating to section 31(1)﻿(b) of the Land Transport Act 1998:
 
 | 16B(a) |  | Using in a motor vehicle equipment that interferes with operation of speed measuring device | 25 |
 | --- | --- | --- | --- |
@@ -487,15 +487,15 @@ Clause 1(f) of Part 1 of Schedule 3: insert 57A, after sections 56(1) or (2),.
 
 Clause 2A of Part 1 of Schedule 3: insert 57A, after sections 56(1) or (2),.
 
-Clause 2(b)(v) of Part 2 of Schedule 3: insert 57A, after sections 56(1) or (2),.
+Clause 2(b)﻿(v) of Part 2 of Schedule 3: insert 57A, after sections 56(1) or (2),.
 
-Clause 2(b)(vi) of Part 2 of Schedule 3: insert 57A, after sections 56(1) or (2),.
+Clause 2(b)﻿(vi) of Part 2 of Schedule 3: insert 57A, after sections 56(1) or (2),.
 
 Paragraph (d) of Part 1 of Schedule 4A: insert 57, 57A, 57AA, after sections 56(1) or (2),.
 
 Paragraph (e) of Part 1 of Schedule 4A: insert 57, 57A, 57AA, after sections 56(1) or (2),.
 
-Clause 4(b)(iv)(B) of Part 2 of Schedule 4A: insert 57, 57A, 57AA, after sections 56(1) or (2),.
+Clause 4(b)﻿(iv)﻿(B) of Part 2 of Schedule 4A: insert 57, 57A, 57AA, after sections 56(1) or (2),.
 
 New Schedule 7: add:
 
@@ -505,7 +505,7 @@ New Schedule 7: add:
 
 | *Provision* |  | *Brief description of offence* |
 | --- | --- | --- |
-| Section 34(1)(b) of the Land Transport Act 1998 |  | Operating motor vehicle without displaying current evidence of vehicle inspection |
+| Section 34(1)﻿(b) of the Land Transport Act 1998 |  | Operating motor vehicle without displaying current evidence of vehicle inspection |
 | Section 5 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 |  | Using or permitting on road unlicensed motor vehicle or motor vehicle that does not have registration plates affixed in prescribed manner |
 | Section 17 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 |  | Using or permitting on road motor vehicle that has unauthorised, deceptive, or obscured registration plates, or unauthorised licence |
 | Clause 8.7(2) of Land Transport (Road User) Rule 2004 |  | Failure to display light on parked goods-service vehicle |
@@ -605,7 +605,7 @@ Definition of *Transport service* in Part 2: revoke and substitute:
 
 ### Land Transport Rule: Operator Licensing 2007
 
-Clause 9.3(1)(b)(v): omit the *Transport Act 1962*,.
+Clause 9.3(1)﻿(b)﻿(v): omit the *Transport Act 1962*,.
 
 Definition of *Parking warden* in Part 2: omit *section 7* of the *Transport Act 1962* and substitute *section 128D* of the *Land Transport Act 1998*.
 

@@ -24,7 +24,7 @@
 - [Section 15: Interpretation](sections/0015-interpretation.md)
 - [Section 16: Agency may grant exemptions or approve alternative fatigue management schemes](sections/0016-agency-may-grant-exemptions-or-approve-alternative-fatigue-management.md)
 - [Section 17: New sections 30ZB and 30ZC substituted](sections/0017-new-sections-30zb-and-30zc-substituted.md)
-- [Section 18: Contravention of section 5(1)(c)](sections/0018-contravention-of-section-5-1-c.md)
+- [Section 18: Contravention of section 5(1)﻿(c)](sections/0018-contravention-of-section-5-1-c.md)
 - [Section 19: Contravention of section 7 or 22 involving injury or death](sections/0019-contravention-of-section-7-or-22-involving-injury-or-death.md)
 - [Section 20: New section 36AA inserted](sections/0020-new-section-36aa-inserted.md)
 - [Section 21: Contravention of section 22A](sections/0021-contravention-of-section-22a.md)

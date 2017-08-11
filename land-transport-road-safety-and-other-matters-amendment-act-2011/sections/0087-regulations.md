@@ -16,8 +16,8 @@
 
     - **(ii)** a person with an alcohol interlock licence must meet to apply for the removal of an alcohol interlock device from the person's vehicle:
 
-  - **(ib)** specifying the circumstances in which the Agency may authorise the removal of an alcohol interlock device, whether or not the relevant person has met any criteria specified under paragraph (ia)(ii):
+  - **(ib)** specifying the circumstances in which the Agency may authorise the removal of an alcohol interlock device, whether or not the relevant person has met any criteria specified under paragraph (ia)﻿(ii):
 
   .
 
-- **(2)** Section 167(2)(a)(iv) is amended by inserting or contrary to an alcohol interlock licence or a zero alcohol licence after limited licence.
+- **(2)** Section 167(2)﻿(a)﻿(iv) is amended by inserting or contrary to an alcohol interlock licence or a zero alcohol licence after limited licence.

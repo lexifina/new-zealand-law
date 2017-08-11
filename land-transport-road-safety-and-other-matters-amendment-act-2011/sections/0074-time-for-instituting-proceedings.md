@@ -10,7 +10,7 @@
 
   .
 
-- **(2)** Section 136(3)(b) is amended by inserting the following subparagraph after subparagraph (ii):
+- **(2)** Section 136(3)﻿(b) is amended by inserting the following subparagraph after subparagraph (ii):
 
   - **(iia)** the chain of responsibility under Part 6C; or
 
