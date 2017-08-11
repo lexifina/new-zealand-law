@@ -80,7 +80,7 @@
 
   **former Act** means the Road User Charges Act 1977
 
-  **gross vehicle mass**, in relation to a RUC vehicle, has the same meaning as in Part 2 of the VDAM Rule 2002
+  **gross vehicle mass**, in relation to a RUC vehicle, has the same meaning as in section 2(1) of the Land Transport Act 1998
 
   **GST** means goods and services tax payable under the Goods and Services Tax Act 1985
 
@@ -252,5 +252,6 @@
 ## History
 
 - Section 5(1) *exempt vehicle* paragraph (b)﻿(ia): inserted, on 1 July 2017, by section 21(1) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 5(1) *gross vehicle mass*: amended, on 11 August 2017, by section 110(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 5(1) *heavy electric RUC vehicle*: inserted, on 1 July 2017, by section 21(2) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 5(1) *permit*: amended, on 5 December 2013, by section 4 of the Road User Charges Amendment Act 2013 (2013 No 130).

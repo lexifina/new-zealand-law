@@ -14,8 +14,17 @@
 
 - **(4)** Regulations made under subsection (1) may—
 
+  - **(aaa)** provide for the fixing of fees (including a means by which they may be calculated and ascertained, or a rate at which they may be calculated or ascertained):
+
+  - **(aab)** provide for the imposition by the person to whom the fees are payable of reasonable charges in connection with the administration of any payment:
+
   - **(a)** authorise the RUC collector to refund or waive administration fees in any particular case or class of case:
 
   - **(b)** prescribe the recipient to whom administration fees are payable under this Act.
 
 - **(5)** However, if there is no prescribed recipient to whom administration fees are to be paid, administration fees must be paid into a Crown bank account.
+
+## History
+
+- Section 88(4)﻿(aaa): inserted, on 11 August 2017, by section 104(2) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 88(4)﻿(aab): inserted, on 11 August 2017, by section 104(2) of the Land Transport Amendment Act 2017 (2017 No 34).

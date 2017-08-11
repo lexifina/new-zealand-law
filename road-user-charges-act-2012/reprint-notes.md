@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport Amendment Act 2017 (2017 No 34): sections 104, 110(2)
+
 Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27):
 Part 4
 
