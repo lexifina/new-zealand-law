@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport Amendment Act 2017 (2017 No 34): section 102
+
 Statutes Repeal Act 2017 (2017 No 23): section 4(1)
 
 Statutes Amendment Act 2016 (2016 No 104):
