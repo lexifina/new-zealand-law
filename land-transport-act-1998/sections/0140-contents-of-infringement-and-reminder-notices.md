@@ -18,6 +18,8 @@
 
   - **(h)** in the case of an alleged infringement offence that is a moving vehicle offence, a summary of the provisions of section 133 of this Act; and
 
+  - **(ha)** in the case of an alleged infringement offence that is a stationary vehicle offence, an outline of the process under section 133A for transferring liability in relation to the alleged offence; and
+
   - **(i)** a statement of the right of the person served with the notice to request a hearing; and
 
   - **(j)** a statement of the consequences if the person served with the notice does not pay the infringement fee and does not make a request for a hearing; and
@@ -39,5 +41,6 @@
 ## History
 
 - Section 140: replaced, on 1 August 2012, by section 16 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 140(1)﻿(ha): inserted, on 11 August 2017, by section 97 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 140(2)﻿(c): amended, on 26 March 2015, by section 7(1) of the Land Transport Amendment Act 2015 (2015 No 17).
 - Section 140(2)﻿(d): inserted, on 26 March 2015, by section 7(2) of the Land Transport Amendment Act 2015 (2015 No 17).

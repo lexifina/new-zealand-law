@@ -34,7 +34,7 @@
 
   - **(b)** without reasonable excuse, operated the vehicle on a road in a manner that caused the vehicle to undergo sustained loss of traction in contravention of section 22A(3).
 
-- **(1AB)** An enforcement officer may seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that a person driving the vehicle has failed to stop as signalled, requested, or required under section 114(1) or (2).
+- **(1AB)** An enforcement officer may seize and impound, or seize and authorise the impoundment of, a motor vehicle for 28 days if the officer believes on reasonable grounds that a person driving the vehicle has failed to stop (or remain stopped) as signalled, requested, or required under section 114.
 
 - **(1B)** An enforcement officer who seizes and impounds (or authorises the impoundment of) a motor vehicle under subsection (1A) must, by means of a notice in the form approved for the purposes of section 115(1), direct that the vehicle is not to be driven on a road.
 
@@ -114,7 +114,15 @@
 
 - **(6)** A vehicle to which a notice under this section relates must be released to the owner if—
 
-  - **(a)** the Police have decided finally that proceedings will not be taken against the person who drove the vehicle in circumstances referred to in subsection (1) or operated the vehicle in circumstances referred to in subsection (1A) or (1AA) or failed to stop in the circumstances referred to in subsection (1AB), or such proceedings have been taken and the person is acquitted; and
+  - **(a)** the Police have decided not to take any of the following proceedings (or if proceedings have been taken and the person is acquitted):
+
+    - **(i)** proceedings against a person who drove the vehicle in circumstances referred to in subsection (1):
+
+    - **(ii)** proceedings against a person who operated the vehicle in circumstances referred to in subsection (1AA) or (1A):
+
+    - **(iii)** in relation to a vehicle driven by a person who failed to stop (or remain stopped) in the circumstances referred to in subsection (1AB), proceedings against that person:
+
+    - **(iv)** in relation to a vehicle driven by a person who failed to stop (or remain stopped) in the circumstances referred to in subsection (1AB), proceedings against a person (if any) who has not provided the information requested under section 118(4); and
 
   - **(b)** the vehicle has not been—
 
@@ -129,6 +137,12 @@
   - **(a)** the blood test shows that he or she had a blood alcohol concentration of, or less than, 80 milligrams of alcohol per 100 millilitres of blood; and
 
   - **(b)** the vehicle has not already been released.
+
+- **(6B)** A vehicle to which subsection (1AB) applies may be released to the owner if the owner—
+
+  - **(a)** was not the person driving the vehicle when the vehicle failed to stop (or remain stopped); and
+
+  - **(b)** has provided the information requested under section 118(4).
 
 - **(7)** Nothing in this section authorises the seizure or impoundment of a trailer or any other vehicle without motive power that is being towed by or is attached to a motor vehicle.
 
@@ -155,6 +169,8 @@
 - Section 96(1A): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1A): amended, on 1 December 2009, by section 22(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(1AB): inserted, on 1 December 2009, by section 22(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96(1AB): amended, on 11 August 2017, by section 42(1)﻿(a) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 96(1AB): amended, on 11 August 2017, by section 42(1)﻿(b) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 96(1B): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1C): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 96(1D): inserted, on 2 May 2003, by section 8(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
@@ -165,10 +181,10 @@
 - Section 96(2A): inserted, on 1 December 2009, by section 22(5) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(4): substituted, on 1 December 2009, by section 22(6) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(4A): inserted, on 1 December 2009, by section 22(6) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 96(6)﻿(a): amended, on 1 December 2009, by section 22(7) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 96(6)﻿(a): amended, on 2 May 2003, by section 8(4) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(6)﻿(a): replaced, on 11 August 2017, by section 42(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 96(6)﻿(b): substituted, on 23 July 2011, by section 8 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 96(6A): inserted, on 16 January 2006, by section 50(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 96(6B): inserted, on 11 August 2017, by section 42(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 96(8)﻿(a): amended, on 16 January 2006, by section 50(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)﻿(b): amended, on 16 January 2006, by section 50(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)﻿(b)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

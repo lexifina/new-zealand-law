@@ -14,10 +14,16 @@
 
   - **(a)** more than 5 km; or
 
-  - **(b)** more than 20 km, if the officer has good cause to suspect that the driver has detoured from the normal route for the purpose of avoiding being required to have the weight of the vehicle or on any axle of the vehicle measured.
+  - **(b)** more than 10 km, if the site where the vehicle has been brought to a stop is unsuitable for weighing the vehicle because—
 
-- **(4)** The driver of a heavy motor vehicle or goods service vehicle must, whenever directed by a sign displaying the words ALL TRUCKS STOP or by an enforcement officer, stop the vehicle and keep it stopped so that an enforcement officer may determine whether or not to take any action under subsection (1) or to complete the exercise of any other power conferred on an enforcement officer by this Act.
+    - **(i)** doing so may pose a safety risk to other road users or to the enforcement officer; or
+
+    - **(ii)** the site is not level enough for accurate weighing.
+
+- **(4)** The driver of a heavy motor vehicle or goods service vehicle must, whenever directed by a sign specifying that that particular vehicle or vehicles of that vehicle’s class must stop or by an enforcement officer, stop the vehicle and keep it stopped so that an enforcement officer may determine whether or not to take any action under subsection (1) or to complete the exercise of any other power conferred on an enforcement officer by this Act.
 
 ## History
 
 - Section 125(1)﻿(c): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
+- Section 125(3)﻿(b): replaced, on 11 August 2017, by section 53(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 125(4): amended, on 11 August 2017, by section 53(2) of the Land Transport Amendment Act 2017 (2017 No 34).

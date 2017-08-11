@@ -16,6 +16,10 @@
 
   - **(a)** specify the persons by whom, and to whom, any fees or charges, or both, are payable:
 
+  - **(aa)** prescribe fees and charges payable, or provide for their fixing (including a means by which they may be calculated and ascertained, or a rate at which they may be calculated or ascertained):
+
+  - **(ab)** provide for the imposition by the person to whom the fees are payable of reasonable charges in connection with the administration of any payment:
+
   - **(b)** prescribe, or provide for the fixing of, additional fees or charges, or both, for services or work carried out outside normal working hours, at weekends, or on statutory holidays:
 
   - **(c)** prescribe, or provide for the fixing of, charges for reimbursement of travelling time, accommodation, and other expenses:
@@ -45,5 +49,7 @@
 - Section 168(1)﻿(c): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 168(1)﻿(c): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 168(2): amended, on 1 October 2007, by section 79(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 168(4)﻿(aa): inserted, on 11 August 2017, by section 99 of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 168(4)﻿(ab): inserted, on 11 August 2017, by section 99 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 168(5): repealed, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 168(6): repealed, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).

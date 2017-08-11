@@ -8,7 +8,7 @@
 
     - **(ii)** prescribing the period of time that must elapse between each time a driver drives on a specified section of road for the driver to avoid being regarded as cruising:
 
-  - **(b)** prescribing fines, not exceeding $500, for the breach of any bylaw made under this section.
+  - **(b)** prescribing fines, not exceeding $1,000, for the breach of any bylaw made under this section.
 
 ### Vehicle and road use
 
@@ -181,6 +181,7 @@
 ## History
 
 - Section 22AB: inserted, on 1 December 2009, by section 8 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 22AB(1)﻿(b): amended, on 11 August 2017, by section 90 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 22AB(1)﻿(c) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(c): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)﻿(d): replaced, on 22 July 2015, by section 11 of the Land Transport (Speed Limits Validation and Other Matters) Act 2015 (2015 No 64).

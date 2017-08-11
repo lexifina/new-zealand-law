@@ -22,9 +22,9 @@
 
     - **(iii)**
 
-    - **(iv)** in the case of an overloading offence, may not exceed $10,000:
+    - **(iv)** in the case of an overloading or over-dimension offence, may not exceed $15,000:
 
-  - **(f)** setting the penalty for each overloading infringement offence against section 43:
+  - **(f)** setting the penalty for each overloading or over-dimension infringement offence against section 43:
 
   - **(fa)** setting the infringement fee for a toll offence:
 
@@ -102,6 +102,9 @@
 
 - Section 167(1)﻿(e)﻿(iii): repealed, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
 - Section 167(1)﻿(e)﻿(iv): added, on 22 June 2005, by section 78(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 167(1)﻿(e)﻿(iv): amended, on 11 August 2017, by section 60(1)﻿(a) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 167(1)﻿(e)﻿(iv): amended, on 11 August 2017, by section 60(1)﻿(b) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 167(1)﻿(f): amended, on 11 August 2017, by section 60(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 167(1)﻿(fa): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 167(1)﻿(i): substituted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)﻿(ia): inserted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

@@ -34,9 +34,9 @@
 
   - **(a)** be in a form prescribed by regulations made under this Act or in a form to the same effect; and
 
-  - **(b)** tell the person to whom it is given that his or her driver licence is suspended for 28 days; and
+  - **(b)** tell the person to whom it is given that the person is suspended from holding or obtaining a driver licence for 28 days; and
 
-  - **(c)** require the person to immediately surrender his or her driver licence to the enforcement officer; and
+  - **(c)** require the person to immediately surrender any driver licence that the person has to the enforcement officer; and
 
   - **(d)** outline the person's rights of appeal under sections 101 and 109.
 
@@ -77,6 +77,8 @@
 - Section 95(1A): inserted, on 29 December 2001, by section 10(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(1A): amended, on 16 January 2006, by section 49(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1A)﻿(b): amended, on 16 January 2006, by section 49(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(2)﻿(b): amended, on 11 August 2017, by section 92(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 95(2)﻿(c): amended, on 11 August 2017, by section 92(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 95(6)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 95(8): added, on 29 December 2001, by section 10(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(8)﻿(a): amended, on 16 January 2006, by section 49(5) of the Land Transport Amendment Act 2005 (2005 No 77).

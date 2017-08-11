@@ -38,7 +38,7 @@
 
   **approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister of Police, by notice in the *Gazette*
 
-  **assessment centre** means an establishment for the time being approved as an assessment centre for the purposes of this Act by the chief executive of the Ministry of Health
+  **assessment centre** means an establishment or individual for the time being approved as an assessment centre for the purposes of this Act by the chief executive of the Ministry of Health
 
   **axle** means 1 or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway; and, except as the provisions of this Act or of the rules otherwise provide, the following provisions apply for the purposes of this Act and the regulations and rules:
 
@@ -164,9 +164,9 @@
 
   **goods service**—
 
-  - **(a)** means the carriage of goods on any road, whether or not for hire or reward, by means of a motor vehicle whose gross laden weight is 6 000 kg or more; and
+  - **(a)** means the carriage of goods on any road, whether or not for hire or reward, by means of a motor vehicle whose gross vehicle mass is 6 000 kg or more; and
 
-  - **(b)** includes the letting on hire of a motor vehicle whose gross laden weight is 6 000 kg or more by a person who drives the vehicle or provides a driver for the vehicle, where the motor vehicle is used for the carriage of goods; but
+  - **(b)** includes the letting on hire of a motor vehicle whose gross vehicle mass is 6 000 kg or more by a person who drives the vehicle or provides a driver for the vehicle, where the motor vehicle is used for the carriage of goods; but
 
   - **(c)** does not include—
 
@@ -192,25 +192,23 @@
 
   - **(b)** does not include a vehicle specified as an exempt goods service vehicle in the regulations or the rules
 
-  **gross laden weight**, in relation to a motor vehicle, means—
+  **gross vehicle mass** means the maximum safe operating mass for a vehicle (including the mass of any accessories, crew, passengers, or load) that is derived from the design, capabilities, and capacities of the vehicle’s construction, systems, and components, and that—
 
-  - **(a)** the greatest of the following weights:
+  - **(a)** is determined by—
 
-    - **(i)** a weight specified (subsequent to the latest modification specified, if any) as the gross laden weight of the vehicle by the manufacturer of the vehicle:
+    - **(i)** the Agency; or
 
-    - **(ii)** a weight specified as the gross laden weight of the vehicle, or of a vehicle of that kind, by or under the regulations or the rules:
+    - **(ii)** the manufacturer of the vehicle; or
 
-    - **(iii)** the weight of the vehicle, together with the load that the vehicle is for the time being carrying, including equipment and accessories:
+    - **(iii)** if the vehicle is modified after manufacture, a certifier approved by the Agency; and
 
-  - **(b)** if evidence is adduced in respect of any but not all of the 3 weights referred to in paragraph (a), the greater of the weights, or (as the case may be) the only weight, in respect of which evidence is adduced:
-
-  - **(c)** if evidence is not adduced in respect of any of the weights referred to in paragraph (a), the total of the unladen weight of the vehicle and the weight of the maximum load that the vehicle may safely carry
+  - **(b)** may be recorded in kilograms on the register of motor vehicles
 
   **gross weight**, in relation to a vehicle or combination of vehicles, means the weight of the vehicle or of the vehicles comprising the combination, together with the load that the vehicle or (as the case may be) the vehicles are for the time being carrying, including equipment and accessories; and, for the purposes of this Act and of the regulations and the rules, and without limiting the methods by which the gross weight of a vehicle may be determined, the gross weight of a vehicle may be determined by adding the weight on its axles or groups of axles
 
   **health practitioner** has the same meaning as in section 5 of the Health Practitioners Competence Assurance Act 2003
 
-  **heavy motor vehicle** means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) having a gross laden weight exceeding 3 500 kg
+  **heavy motor vehicle** means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) having a gross vehicle mass exceeding 3 500 kg
 
   **heavy traffic** means—
 
@@ -228,7 +226,7 @@
 
   - **(ab)** a stationary vehicle offence:
 
-  - **(b)** an overloading offence:
+  - **(b)** an overloading or over-dimension offence:
 
   - **(ba)** an offence against this Act concerning logbooks that is committed by a transport service driver:
 
@@ -262,7 +260,7 @@
 
   **light rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
 
-  **light rental service vehicle** means a rental service vehicle having a gross laden weight of not more than 3 500 kg
+  **light rental service vehicle** means a rental service vehicle having a gross vehicle mass of not more than 3 500 kg
 
   **load**—
 
@@ -310,25 +308,17 @@
 
   - **(b)** a vehicle that the Agency has declared under section 168A(1) to be a mobility device
 
-  **moped**—
+  **moped** means a motor vehicle (other than a power-assisted pedal cycle) that has—
 
-  - **(a)** means a motor vehicle (other than a power-assisted pedal cycle) that has—
+  - **(a)** 2 or 3 wheels; and
 
-    - **(i)** 2 wheels; and
+  - **(b)** a maximum speed not exceeding 50 kilometres per hour; and
 
-    - **(ii)** a maximum speed not exceeding 50 kilometres per hour; and
+  - **(c)** either—
 
-    - **(iii)** either—
+    - **(i)** an engine cylinder capacity not exceeding 50 cc; or
 
-      - **(A)** an engine cylinder capacity not exceeding 50 cc; or
-
-      - **(B)** a power source other than a piston engine; and
-
-  - **(b)** includes a motor vehicle running on 3 wheels if the vehicle—
-
-    - **(i)** was registered before paragraph (a) came into force; and
-
-    - **(ii)** falls within the definition of moped in section 2(1) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+    - **(ii)** a power source other than a piston engine
 
   **motor vehicle**—
 
@@ -366,7 +356,7 @@
 
   - **(a)** a speeding offence; or
 
-  - **(b)** an offence in respect of the failure to comply with the directions given by a traffic signal; or
+  - **(b)** an offence in respect of the failure to comply with the directions given by a traffic signal or a traffic sign that is a variable traffic or lane control sign; or
 
   - **(c)** any offence against regulations made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986 that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this definition; or
 
@@ -390,6 +380,8 @@
 
   **outputs** means the goods and services that are produced by the Agency
 
+  **over-dimension offence** means an offence against any enactment that is specified as an over-dimension offence by the regulations
+
   **overloading offence** means an offence against any enactment that is specified as an overloading offence by the regulations
 
   **owner**, in relation to a motor vehicle, means the person lawfully entitled to possession of the vehicle, except where—
@@ -409,8 +401,6 @@
   **parking offence** means an offence described in paragraph (a) of the definition of stationary vehicle offence
 
   **parking warden** means a person appointed to hold the office of parking warden under section 128D
-
-  **parking warden** means a parking warden appointed under section 128D
 
   **participant**, in relation to the land transport system, means a person who does anything for which a land transport document is required
 
@@ -590,7 +580,7 @@
 
   - **(a)** the letting of a motor vehicle under a hire purchase agreement or a bailment that is for a period exceeding 6 months; or
 
-  - **(b)** the hiring of trailers with a gross laden weight not exceeding 3 500 kg; or
+  - **(b)** the hiring of trailers with a gross vehicle mass not exceeding 3 500 kg; or
 
   - **(c)** any service specified as an exempt rental service in the regulations or the rules
 
@@ -880,6 +870,7 @@
 - Section 2(1) *approved provider*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *approved taxi organisation*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *approved taxi organisation*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *assessment centre*: amended, on 11 August 2017, by section 89(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *blood specimen collecting instrument*: inserted, on 5 November 2011, by section 4(18) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *blood specimen collecting procedure*: inserted, on 5 November 2011, by section 4(18) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -910,12 +901,18 @@
 - Section 2(1) *financial year*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *fire brigade*: replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) *goods service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *goods service* paragraph (a): amended, on 11 August 2017, by section 46(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *goods service* paragraph (b): amended, on 11 August 2017, by section 46(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *goods service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *goods service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *gross laden weight*: repealed, on 11 August 2017, by section 46(2) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *gross vehicle mass*: inserted, on 11 August 2017, by section 46(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *health practitioner*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *heavy motor vehicle*: amended, on 11 August 2017, by section 46(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *heavy traffic*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *hospital*: substituted, on 10 May 2011, by section 4(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *infringement offence* paragraph (ab): inserted, on 10 May 2011, by section 4(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *infringement offence* paragraph (b): amended, on 11 August 2017, by section 46(5) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *infringement offence* paragraph (ba): inserted, on 1 October 2007, by section 4(6) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *infringement offence* paragraph (c): amended, on 10 May 2011, by section 4(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *infringement offence* paragraph (ca): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
@@ -930,6 +927,7 @@
 - Section 2(1) *large passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *licensed* paragraph (b): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *light rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *light rental service vehicle*: amended, on 11 August 2017, by section 46(6) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *logbook*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *logbook*: amended, on 1 October 2007, by section 4(8) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -943,13 +941,14 @@
 - Section 2(1) *Minister*: substituted, on 1 December 2004, by section 3(2) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *mobility device*: inserted, on 22 June 2005, by section 4(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *mobility device* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2(1) *moped*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *moped*: replaced, on 11 August 2017, by section 89(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *motor vehicle* paragraph (c)﻿(ii): repealed, on 22 June 2005, by section 4(9) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *motor vehicle* paragraph (c)﻿(vi): amended, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *motor vehicle* paragraph (c)﻿(vii): added, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *motor vehicle* paragraph (c)﻿(vii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *motor vehicle* paragraph (c)﻿(viii): added, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *motorcycle*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *moving vehicle offence* paragraph (b): amended, on 11 August 2017, by section 89(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *moving vehicle offence* paragraph (c): amended, on 10 May 2011, by section 4(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *moving vehicle offence* paragraph (c): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *moving vehicle offence* paragraph (d): added, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
@@ -958,11 +957,12 @@
 - Section 2(1) *optometrist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *organised criminal activity*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *outputs*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *over-dimension offence*: inserted, on 11 August 2017, by section 46(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *parking*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *parking offence*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *parking warden*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *parking warden*: amended, on 10 May 2011, by section 4(7) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) *parking warden* second definition: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *parking warden* second definition: repealed, on 11 August 2017, by section 89(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *passenger service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *passenger service* paragraph (b)﻿(iii): amended, on 10 May 2011, by section 4(8) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *passenger service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -994,6 +994,7 @@
 - Section 2(1) *Registrar*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *Registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *rental service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *rental service* paragraph (b): amended, on 11 August 2017, by section 46(8) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *rental service licence*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rental service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rest time*: inserted, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).

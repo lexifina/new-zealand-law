@@ -1,10 +1,10 @@
-# Section 123: Enforcement officer may seize and impound vehicle for up to 7 days where serious accident or hit and run offence or for failure to stop
+# Section 123: Enforcement officer may seize and impound vehicle for up to 7 days in relation to certain offences
 
 - **(1)** An enforcement officer may seize and impound a motor vehicle for such period (which may not exceed 7 days) as is necessary to preserve evidence (or to enable a scientific examination of evidence) or to establish the cause of a serious traffic accident, if the officer believes on reasonable grounds that—
 
   - **(a)** the vehicle has been involved in a serious traffic accident or a hit and run offence; or
 
-  - **(b)** the driver has failed to stop in contravention of a signal or request made under section 114(1) or (2).
+  - **(b)** a driver has failed to stop (or remain stopped) as signalled, requested, or required under section 114.
 
 - **(2)** Section 96(4) and section 97 (other than subsections (2) to (4)) (which set out requirements and rights relating to the seizure and impoundment of vehicles) apply, with any necessary modifications, to the seizure and impoundment of a vehicle under this section as if the vehicle were being seized under section 96.
 
@@ -18,5 +18,7 @@
 
 ## History
 
+- Section 123 heading: amended, on 11 August 2017, by section 45(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 123(1)﻿(b): replaced, on 11 August 2017, by section 45(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 123(3): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 123(3): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).

@@ -9,6 +9,7 @@
 ### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
 ### Part 2: Primary responsibilities of participants in land transport system
@@ -45,8 +46,8 @@
 
 - [Section 14: False or misleading information not to be given](sections/0014-false-or-misleading-information-not-to-be-given.md)
 - [Section 15: Persons not to impersonate enforcement officers](sections/0015-persons-not-to-impersonate-enforcement-officers.md)
-- [Section 16: Heavy motor vehicles not to be overloaded](sections/0016-heavy-motor-vehicles-not-to-be-overloaded.md)
-- [Section 16A: Restriction of heavy traffic on roads](sections/0016a-restriction-of-heavy-traffic-on-roads.md)
+- [Section 16: Heavy motor vehicles not to be overloaded or in breach of dimension requirements](sections/0016-heavy-motor-vehicles-not-to-be-overloaded-or-in-breach-of-dimension-re.md)
+- [Section 16A: Temporary restriction of heavy traffic on roads](sections/0016a-temporary-restriction-of-heavy-traffic-on-roads.md)
 - [Section 16B: Interference with operation of speed measuring devices](sections/0016b-interference-with-operation-of-speed-measuring-devices.md)
 - [Section 17: Distance recorders not to be altered](sections/0017-distance-recorders-not-to-be-altered.md)
 - [Section 18: Doctors and optometrists to give Agency medical reports of persons unfit to drive](sections/0018-doctors-and-optometrists-to-give-agency-medical-reports-of-persons-unf.md)
@@ -196,7 +197,7 @@
 - [Section 36: Contravention of section 7 or section 22 involving injury](sections/0036-contravention-of-section-7-or-section-22-involving-injury.md)
 - [Section 36AA: Contravention of section 7 by causing death of another person](sections/0036aa-contravention-of-section-7-by-causing-death-of-another-person.md)
 - [Section 36A: Contravention of section 22A](sections/0036a-contravention-of-section-22a.md)
-- [Section 36AB: Contravention of sections 7 and 114](sections/0036ab-contravention-of-sections-7-and-114.md)
+- [Section 36AB: Contravention of sections 7 and 114](sections/0036ab-contravention-of-sections-7-and-114.md) *(repealed)*
 - [Section 36B: Contravention of section 22B or section 22C](sections/0036b-contravention-of-section-22b-or-section-22c.md)
 - [Section 37: Contravention of section 8](sections/0037-contravention-of-section-8.md)
 - [Section 38: Contravention of section 8 causing injury or death](sections/0038-contravention-of-section-8-causing-injury-or-death.md)
@@ -210,7 +211,7 @@
 *Loading offences*
 
 - [Section 42: Failure to secure load](sections/0042-failure-to-secure-load.md)
-- [Section 43: Overloading offences](sections/0043-overloading-offences.md)
+- [Section 43: Overloading and over-dimension offences](sections/0043-overloading-and-over-dimension-offences.md)
 - [Section 43A: Courts may impose appropriate fines for infringement offences that are not overloading offences](sections/0043a-courts-may-impose-appropriate-fines-for-infringement-offences-that-are.md)
 
 *Other offences*
@@ -224,6 +225,7 @@
 - [Section 50: Contravention of section 117(2)](sections/0050-contravention-of-section-117-2.md)
 - [Section 51: Contravention of section 198(4)](sections/0051-contravention-of-section-198-4.md)
 - [Section 52: Contravening notices, requirements, etc, given or imposed by enforcement officers](sections/0052-contravening-notices-requirements-etc-given-or-imposed-by-enforcement.md)
+- [Section 52A: Contravention of section 114](sections/0052a-contravention-of-section-114.md)
 - [Section 53: Obstruction of enforcement officer or dangerous goods enforcement officer](sections/0053-obstruction-of-enforcement-officer-or-dangerous-goods-enforcement-offi.md)
 - [Section 54: Personation of enforcement officer](sections/0054-personation-of-enforcement-officer.md)
 - [Section 55: Tampering with vehicle surveillance equipment](sections/0055-tampering-with-vehicle-surveillance-equipment.md)
@@ -305,7 +307,7 @@
 - [Section 79J: Liability of employers and principal](sections/0079j-liability-of-employers-and-principal.md)
 - [Section 79K: Liability of directors of bodies corporate](sections/0079k-liability-of-directors-of-bodies-corporate.md)
 - [Section 79L: Court may require convicted transport service licence holder to sit examination](sections/0079l-court-may-require-convicted-transport-service-licence-holder-to-sit-ex.md)
-- [Section 79M: Penalties for failure to pay passenger service fares](sections/0079m-penalties-for-failure-to-pay-passenger-service-fares.md)
+- [Section 79M: Penalties for failure to pay service fares, etc](sections/0079m-penalties-for-failure-to-pay-service-fares-etc.md)
 
 ### Part 6B: Offences relating to work time and logbooks
 
@@ -468,7 +470,7 @@
 - [Section 115: Enforcement officers may give directions prohibiting driving of vehicles](sections/0115-enforcement-officers-may-give-directions-prohibiting-driving-of-vehicl.md)
 - [Section 116: Enforcement of directions](sections/0116-enforcement-of-directions.md)
 - [Section 117: Moved vehicle not to be damaged and to be returned to person entitled to possession](sections/0117-moved-vehicle-not-to-be-damaged-and-to-be-returned-to-person-entitled.md)
-- [Section 118: Owner or hirer or licence holder to give information as to identity of driver or passenger](sections/0118-owner-or-hirer-or-licence-holder-to-give-information-as-to-identity-of.md)
+- [Section 118: Requirement to give information as to identity of driver or passenger](sections/0118-requirement-to-give-information-as-to-identity-of-driver-or-passenger.md)
 
 *Powers of entry, arrest, immobilisation, and impoundment*
 
@@ -477,13 +479,13 @@
 - [Section 121: Enforcement officer may immobilise vehicle, etc, in specified circumstances](sections/0121-enforcement-officer-may-immobilise-vehicle-etc-in-specified-circumstan.md)
 - [Section 121A: Enforcement officer may give directions or immobilise vehicle if driver breaches certain licence conditions](sections/0121a-enforcement-officer-may-give-directions-or-immobilise-vehicle-if-drive.md)
 - [Section 122: Enforcement officer may seize and impound vehicle for up to 12 hours in emergency](sections/0122-enforcement-officer-may-seize-and-impound-vehicle-for-up-to-12-hours-i.md)
-- [Section 123: Enforcement officer may seize and impound vehicle for up to 7 days where serious accident or hit and run offence or for failure to stop](sections/0123-enforcement-officer-may-seize-and-impound-vehicle-for-up-to-7-days-whe.md)
+- [Section 123: Enforcement officer may seize and impound vehicle for up to 7 days in relation to certain offences](sections/0123-enforcement-officer-may-seize-and-impound-vehicle-for-up-to-7-days-in.md)
 
 *Enforcement powers for offences involving certain vehicles*
 
 - [Section 124: Inspection of vehicles required to have evidence of vehicle inspection and certificate of loading](sections/0124-inspection-of-vehicles-required-to-have-evidence-of-vehicle-inspection.md)
 - [Section 125: Stopping, inspection, and weighing of heavy vehicles and certain transport service vehicles](sections/0125-stopping-inspection-and-weighing-of-heavy-vehicles-and-certain-transpo.md)
-- [Section 126: Off-loading of overweight vehicle](sections/0126-off-loading-of-overweight-vehicle.md)
+- [Section 126: Off-loading of overloaded vehicle](sections/0126-off-loading-of-overloaded-vehicle.md)
 - [Section 127: Protection against claims resulting from action under section 125 or section 126](sections/0127-protection-against-claims-resulting-from-action-under-section-125-or-s.md)
 - [Section 128: Enforcement officer to order heavy vehicle to stop until load secured](sections/0128-enforcement-officer-to-order-heavy-vehicle-to-stop-until-load-secured.md)
 - [Section 128A: Enforcement officer's powers in respect of non-complying small passenger service vehicles](sections/0128a-enforcement-officer-s-powers-in-respect-of-non-complying-small-passeng.md)
@@ -491,6 +493,7 @@
 - [Section 128C: Enforcement officer's powers in respect of certain motor vehicles subject to service inspection and certification requirements](sections/0128c-enforcement-officer-s-powers-in-respect-of-certain-motor-vehicles-subj.md)
 - [Section 128D: Appointment of parking wardens](sections/0128d-appointment-of-parking-wardens.md)
 - [Section 128E: Powers of parking wardens](sections/0128e-powers-of-parking-wardens.md)
+- [Section 128F: Powers of enforcement officers in relation to public transport service fares](sections/0128f-powers-of-enforcement-officers-in-relation-to-public-transport-service.md)
 
 *Dangerous goods*
 
@@ -531,6 +534,7 @@
 - [Section 145A: Evidence and proof](sections/0145a-evidence-and-proof.md)
 - [Section 146: Evidence of testing and accuracy of speed-measuring devices, etc](sections/0146-evidence-of-testing-and-accuracy-of-speed-measuring-devices-etc.md)
 - [Section 147: Evidence of accuracy of weighing devices and sites](sections/0147-evidence-of-accuracy-of-weighing-devices-and-sites.md)
+- [Section 147A: Certification of accuracy of alternative weighing technology](sections/0147a-certification-of-accuracy-of-alternative-weighing-technology.md)
 - [Section 148: Presumptions relating to axle weights and dangerous goods](sections/0148-presumptions-relating-to-axle-weights-and-dangerous-goods.md)
 - [Section 149: Admissibility of certain statements by drivers of certain vehicles](sections/0149-admissibility-of-certain-statements-by-drivers-of-certain-vehicles.md)
 - [Section 150: Evidence of certain documents](sections/0150-evidence-of-certain-documents.md)
@@ -560,6 +564,7 @@
 - [Section 164: Matters to have regard to when making or recommending rules](sections/0164-matters-to-have-regard-to-when-making-or-recommending-rules.md)
 - [Section 165: Incorporation by reference](sections/0165-incorporation-by-reference.md)
 - [Section 166: Agency may grant exemptions](sections/0166-agency-may-grant-exemptions.md)
+- [Section 166A: Agency may grant exemptions to New Zealand Defence Force](sections/0166a-agency-may-grant-exemptions-to-new-zealand-defence-force.md)
 
 *Regulations*
 
@@ -799,6 +804,7 @@
 
 ### Schedules
 
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Provisions concerning Land Transport Safety Authority of New Zealand](schedules/0001-provisions-concerning-land-transport-safety-authority-of-new-zealand.md) *(repealed)*
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)

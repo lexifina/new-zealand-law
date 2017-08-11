@@ -6,6 +6,8 @@ The Minister may make rules (**ordinary rules**) for all or any of the following
 
 - **(b)** assisting land transport safety and security, including (but not limited to) personal security:
 
+- **(ba)** providing for the appropriate management of infrastructure:
+
 - **(c)** assisting economic development:
 
 - **(d)** improving access and mobility:
@@ -29,4 +31,5 @@ The Minister may make rules (**ordinary rules**) for all or any of the following
 ## History
 
 - Section 152: substituted, on 1 December 2004, by section 4 of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 152(ba): inserted, on 11 August 2017, by section 57 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 152(g): substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

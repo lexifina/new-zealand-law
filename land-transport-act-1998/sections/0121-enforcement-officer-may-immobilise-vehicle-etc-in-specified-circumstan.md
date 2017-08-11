@@ -4,13 +4,13 @@
 
   - **(a)** either—
 
-    - **(i)** a person who is for the time being in charge of a motor vehicle, because of his or her physical or mental condition (however arising),—
+    - **(i)** a person who is for the time being in charge of a motor vehicle,—
 
-      - **(A)** is incapable of having proper control of the vehicle; or
+      - **(A)** because of his or her physical or mental condition (however arising), is incapable of having proper control of the vehicle; or
 
-      - **(B)** does not complete a compulsory impairment test in a manner satisfactory to an enforcement officer, who is trained to give the test, when required to do so by an enforcement officer under section 71A; or
+      - **(B)** has not completed a compulsory impairment test in a manner satisfactory to an enforcement officer, who is trained to give the test, when required to do so by an enforcement officer under section 71A; or
 
-      - **(C)** fails or refuses to undergo a compulsory impairment test when required to do so under section 71A; or
+      - **(C)** has failed or refused to undergo a compulsory impairment test when required to do so under section 71A; or
 
     - **(ii)** the requirements of any enactment concerning work time or rest time are not being complied with; and
 
@@ -33,6 +33,6 @@
 ## History
 
 - Section 121 heading: amended, on 10 May 2011, by section 70 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 121(1)﻿(a)﻿(i): substituted, on 1 November 2009, by section 23 of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 121(1)﻿(a)﻿(i): replaced, on 11 August 2017, by section 93 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 121(1)﻿(a)﻿(ii): amended, on 1 October 2007, by section 68 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 121(3): amended, on 1 December 2014, by section 14 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).

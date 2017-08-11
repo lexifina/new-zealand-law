@@ -8,13 +8,15 @@
 
   - **(b)** by delivering it, or a copy of it, personally to the person who appears to have committed the infringement offence; or
 
-  - **(c)** by sending it, or a copy of it, by post addressed to him or her at his or her last known place of residence or business or postal address; or
+  - **(ba)** by delivering it, or a copy of it, personally to the person who appears to be in charge of the vehicle to which the notice relates; or
+
+  - **(c)** by sending it, or a copy of it, by post addressed to the person who appears to have committed the infringement offence at the person’s last known place of residence or business or postal address; or
 
   - **(d)** if the person is a holder of a land transport document, by serving it, or a copy of it, by post on that person at his or her last address for service provided for the purposes of that document.
 
 - **(3)** An infringement notice that—
 
-  - **(a)** is attached to a vehicle under subsection (2)﻿(a) must be treated as having been served when it is attached to the vehicle:
+  - **(a)** is attached to a vehicle under subsection (2)﻿(a) or personally delivered under subsection (2)﻿(ba) must be treated as having been served on every person liable in respect of the alleged offence when it is attached to the vehicle or personally delivered:
 
   - **(b)** is sent to a person by post under subsection (2)﻿(c) or (d) must be treated as having been served on the person when it would have been delivered in the ordinary course of post.
 
@@ -32,7 +34,10 @@
 
 ## History
 
+- Section 139(2)﻿(ba): inserted, on 11 August 2017, by section 96(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 139(2)﻿(c): amended, on 11 August 2017, by section 96(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 139(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 139(3)﻿(a): replaced, on 11 August 2017, by section 96(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 139(4): repealed, on 1 August 2012, by section 15 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(5): repealed, on 1 August 2012, by section 15 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(6): added, on 10 May 2011, by section 75 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
