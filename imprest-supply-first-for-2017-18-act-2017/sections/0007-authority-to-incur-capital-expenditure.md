@@ -1,5 +1,7 @@
 # Section 7: Authority to incur capital expenditure
 
-- **(1)** Capital expenditure may, during the 2017/18 year, be incurred in advance of appropriation in relation to any Vote.
+*[repealed]*
 
-- **(2)** Capital expenditure incurred under subsection (1) must not exceed in the aggregate the sum of $1,700 million.
+## History
+
+- Section 7: repealed, on 11 August 2017, by section 3(1).
