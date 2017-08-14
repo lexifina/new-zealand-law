@@ -1,0 +1,8 @@
+# Schedule 3: Ngā pae maunga: properties jointly vested in fee simple to be administered as reserves
+
+*Made under ss 65, 71, 72, 73*
+
+| *Name of property* |  | *Description* |  | *Interests* |
+| --- | --- | --- | --- | --- |
+| Ōtanewainuku |  | *South Auckland Land District—Western Bay of Plenty*123.8969 hectares, more or less, being Section 1 SO 468244. Part *Gazette* 1947, p 481, 1920, p 2119, 1879, p 781, and 1884, p 238. |  | Scenic reserve subject to section 19(1)﻿(a) of the Reserves Act 1977.Subject to the right of way easement in gross referred to in section 67(6).Subject to an unregistered guiding permit with concession number BP-23723-GUI to Golden Fern Trust.Subject to an unregistered guiding permit with concession number NM-34405-GUI to Black Sheep Touring Company Limited. |
+| Pūwhenua |  | *South Auckland Land District—Western Bay of Plenty*66.6000 hectares, more or less, being Section 1 SO 466075. Part record of title SA68A/371 and part *Gazette* 1940, p 1059. |  | Scenic reserve subject to section 19(1)﻿(a) of the Reserves Act 1977.Together with a right of way easement created by easement instrument 9415471.1.Together with a right of way easement created by easement instrument 9415486.1.Together with a right of way easement created by easement instrument 9418923.1.Together with a right of way easement created by easement instrument 9419109.1.Together with a right of way easement created by easement instrument 9420594.1.Together with a right of way easement created by easement instrument 9420663.1.Together with a right of way easement created by easement instrument 9505068.1. |
