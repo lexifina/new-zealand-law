@@ -48,6 +48,8 @@ Ngāti Pāhauwera Treaty Claims Settlement Act 2012, section 14(4) and (5)
 
 Ngati Porou Claims Settlement Act 2012, section 13(4) and (5)
 
+Ngāti Pūkenga Claims Settlement Act 2017, section 15(4) and (5)
+
 Ngāti Rangiteaorere Claims Settlement Act 2014, section 16(4) and (5)
 
 Ngāti Rangiwewehi Claims Settlement Act 2014, section 16(4) and (5)
@@ -73,6 +75,8 @@ Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement A
 Pouakani Claims Settlement Act 2000, section 12(3) and (4)
 
 Rangitāne o Manawatu Claims Settlement Act 2016, section 15(4) and (5)
+
+Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017, section 15(4) and (5)
 
 Raukawa Claims Settlement Act 2014, section 15(8) and (9)
 
@@ -105,6 +109,10 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 15 August 2017, by section 16(2) of the Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39).
+
+> Schedule 3: amended, on 15 August 2017, by section 16(2) of the Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017 (2017 No 38).
 
 > Schedule 3: amended, on 21 March 2017, by section 88(2) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 
