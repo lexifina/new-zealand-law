@@ -885,6 +885,13 @@
 - [Section 156AZC: Restrictive trade practices authorisations in respect of participation in Ultra-fast Broadband Initiative](sections/0156azc-restrictive-trade-practices-authorisations-in-respect-of-participation.md)
 - [Section 156AZD: Business acquisition authorisations in respect of participation in Ultra-fast Broadband Initiative](sections/0156azd-business-acquisition-authorisations-in-respect-of-participation-in-ult.md)
 
+#### Subpart 7: Commerce Act 1986 authorisations in respect of Rural Broadband Initiative 2 and Mobile Black Spot Fund
+
+> Subpart 7: inserted, on 18 August 2017, by section 18 of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+
+- [Section 156AZE: Interpretation for this subpart](sections/0156aze-interpretation-for-this-subpart.md)
+- [Section 156AZF: Restrictive trade practices authorisations in respect of transactional arrangements for RBI2 and MBSF](sections/0156azf-restrictive-trade-practices-authorisations-in-respect-of-transactional.md)
+
 ### Part 4A: Enforcement
 
 > Part 4A: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
