@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Telecommunications (Property Access and Other Matters) Amendment Act 2017 Commencement Order (No 2) 2017
+
 Telecommunications (Property Access and Other Matters) Amendment Act 2017 Commencement Order 2017
