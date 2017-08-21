@@ -1,8 +1,8 @@
-# Section 65: New subpart 2C of Part 2 inserted
+# Section 65: New subpart 2BA of Part 2 inserted
 
 After section 80ZM, insert:
 
-### 2C: Biometric information
+### 2BA: Biometric information
 
 ## 80ZMA: Purpose of collecting biometric information
 

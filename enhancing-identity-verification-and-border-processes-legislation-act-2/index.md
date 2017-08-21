@@ -104,7 +104,7 @@
 - [Section 62: Section 71 amended (Offences relating to breach of sentence of community work)](sections/0062-section-71-amended-offences-relating-to-breach-of-sentence-of-communit.md)
 - [Section 63: Section 80C amended (Detention conditions applying to offender sentenced to home detention)](sections/0063-section-80c-amended-detention-conditions-applying-to-offender-sentence.md)
 - [Section 64: Section 80O amended (Standard post-detention conditions)](sections/0064-section-80o-amended-standard-post-detention-conditions.md)
-- [Section 65: New subpart 2C of Part 2 inserted](sections/0065-new-subpart-2c-of-part-2-inserted.md)
+- [Section 65: New subpart 2BA of Part 2 inserted](sections/0065-new-subpart-2ba-of-part-2-inserted.md)
 - [Section 66: Sentencing Regulations 2002 amended](sections/0066-sentencing-regulations-2002-amended.md)
 
 #### Subpart 11: Amendments to Victims’ Rights Act 2002
