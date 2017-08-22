@@ -6,6 +6,12 @@ Replace section 200(1) with:
 
 - **(1A)** Subsection (1) is subject to—
 
-  - **(a)** subsections (2) and (2A):
+  - **(a)** subsections (2), (3), and (4):
 
-  - **(b)** section 141 of the Intelligence and Security Act 2017.
+  - **(b)** section 141 of the Intelligence and Security Act 2017:
+
+  - **(c)** Part 10A of the Privacy Act 1993.
+
+## History
+
+- Section 282: amended, on 22 August 2017, by section 38 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).

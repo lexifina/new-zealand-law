@@ -16,7 +16,7 @@ In section 5, definition of **law enforcement purposes**, replace paragraph (g) 
 
 In section 5, repeal the definition of **security**.
 
-Repeal section 18(2)﻿(e).
+Repeal section 18(2)﻿(g).
 
 Replace section 140(2)﻿(h) with:
 
