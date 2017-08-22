@@ -169,7 +169,7 @@
 > Subpart 1: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
 
 - [Section 96A: Purpose of Part](sections/0096a-purpose-of-part.md)
-- [Section 96B: Relationship between this Part and other law relating to information sharing](sections/0096b-relationship-between-this-part-and-other-law-relating-to-information-s.md)
+- [Section 96B: Relationship between Part 9A and other law relating to information disclosure](sections/0096b-relationship-between-part-9a-and-other-law-relating-to-information-dis.md)
 - [Section 96C: Interpretation](sections/0096c-interpretation.md)
 
 #### Subpart 2: Information sharing agreements
@@ -271,6 +271,7 @@
 *Interpretation*
 
 - [Section 97: Interpretation](sections/0097-interpretation.md)
+- [Section 97A: Relationship between Part 10 and other law relating to information disclosure](sections/0097a-relationship-between-part-10-and-other-law-relating-to-information-dis.md)
 
 *Information matching guidelines*
 
@@ -293,9 +294,22 @@
 - [Section 108: Avoidance of controls on information matching through use of exceptions to information privacy principles](sections/0108-avoidance-of-controls-on-information-matching-through-use-of-exception.md)
 - [Section 109: Avoidance of controls on information matching through use of official information statutes](sections/0109-avoidance-of-controls-on-information-matching-through-use-of-official.md)
 
+### Part 10A: Identity information
+
+> Part 10A: inserted, on 22 August 2017, by section 7 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
+- [Section 109A: Purpose of Part](sections/0109a-purpose-of-part.md)
+- [Section 109B: Relationship between Part 10A and other law relating to information disclosure](sections/0109b-relationship-between-part-10a-and-other-law-relating-to-information-di.md)
+- [Section 109C: Interpretation](sections/0109c-interpretation.md)
+- [Section 109D: Access by agencies to identity information](sections/0109d-access-by-agencies-to-identity-information.md)
+- [Section 109E: Manner and form of access](sections/0109e-manner-and-form-of-access.md)
+- [Section 109F: Annual reporting requirement](sections/0109f-annual-reporting-requirement.md)
+- [Section 109G: Amendment of Schedule 4A](sections/0109g-amendment-of-schedule-4a.md)
+
 ### Part 11: Law enforcement information
 
 - [Section 110: Interpretation](sections/0110-interpretation.md)
+- [Section 110A: Relationship between Part 11 and other law relating to information disclosure](sections/0110a-relationship-between-part-11-and-other-law-relating-to-information-dis.md)
 - [Section 111: Access by accessing agencies to law enforcement information](sections/0111-access-by-accessing-agencies-to-law-enforcement-information.md)
 - [Section 112: Local authorities may be authorised to have access to law enforcement information](sections/0112-local-authorities-may-be-authorised-to-have-access-to-law-enforcement.md)
 - [Section 113: Amendment of Schedule 5](sections/0113-amendment-of-schedule-5.md) *(repealed)*
@@ -366,6 +380,7 @@
 - [Schedule 2A: Approved information sharing agreements](schedules/0002a-approved-information-sharing-agreements.md)
 - [Schedule 3: Information matching provisions](schedules/0003-information-matching-provisions.md)
 - [Schedule 4: Information matching rules](schedules/0004-information-matching-rules/index.md)
+- [Schedule 4A: Identity information](schedules/0004a-identity-information.md)
 - [Schedule 5: Law enforcement information](schedules/0005-law-enforcement-information.md)
 - [Schedule 5A: Basic principles of national application set out in Part Two of the OECD Guidelines](schedules/0005a-basic-principles-of-national-application-set-out-in-part-two-of-the-oe.md)
 - [Schedule 6: Enactments amended](schedules/0006-enactments-amended.md)

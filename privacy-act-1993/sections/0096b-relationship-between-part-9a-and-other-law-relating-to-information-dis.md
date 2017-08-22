@@ -1,4 +1,4 @@
-# Section 96B: Relationship between this Part and other law relating to information sharing
+# Section 96B: Relationship between Part 9A and other law relating to information disclosure
 
 - **(1)** To avoid doubt, nothing in this Part—
 
@@ -14,7 +14,7 @@
 
   - **(a)** this Part does not limit section 7, 54 or 57; and
 
-  - **(b)** this Part and Parts 10 and 11 do not limit one another.
+  - **(b)** this Part does not limit Part 10, 10A, or 11.
 
 - **(3)** An information sharing agreement may—
 
@@ -53,3 +53,5 @@
 ## History
 
 - Section 96B: inserted, on 27 February 2013, by section 8 of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 96B heading: replaced, on 22 August 2017, by section 4(1) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 96B(2)﻿(b): replaced, on 22 August 2017, by section 4(2) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
