@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **biometric information** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+
   **care and rehabilitation plan**, in relation to a care recipient, means the care and rehabilitation plan prepared for the care recipient, under section 24, as varied from time to time under this Act
 
   **care manager** means a person designated under section 141
@@ -96,6 +98,7 @@
 
 ## History
 
+- Section 5(1) *biometric information*: inserted, on 22 August 2017, by section 32 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 5(1) *child*: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 5(1) *inmate*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 5(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).

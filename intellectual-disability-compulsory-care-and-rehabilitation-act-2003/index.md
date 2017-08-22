@@ -120,6 +120,7 @@
 - [Section 60: Seclusion](sections/0060-seclusion.md)
 - [Section 61: Restraint of care recipients](sections/0061-restraint-of-care-recipients.md)
 - [Section 62: Enforced medical treatment](sections/0062-enforced-medical-treatment.md)
+- [Section 62A: Collection of biometric information from special care recipients](sections/0062a-collection-of-biometric-information-from-special-care-recipients.md)
 
 #### Subpart 3: Requirement to stay in designated facilities or places
 
@@ -137,6 +138,7 @@
 
 - [Section 66: Minister may authorise leave for special care recipients](sections/0066-minister-may-authorise-leave-for-special-care-recipients.md)
 - [Section 67: Director-General may authorise short-term leave](sections/0067-director-general-may-authorise-short-term-leave.md)
+- [Section 67A: Special care recipients not to leave secure facility or depart from New Zealand without permission](sections/0067a-special-care-recipients-not-to-leave-secure-facility-or-depart-from-ne.md)
 
 #### Subpart 4: Status of special care recipients subject to sentences
 
