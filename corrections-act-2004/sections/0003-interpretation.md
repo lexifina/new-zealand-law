@@ -22,6 +22,8 @@
 
   **authorised property** means property that is declared by rules made under section 45A as property that prisoners may be issued with or allowed to keep
 
+  **biometric information** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+
   **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
   **complainant** means a person who makes a complaint under subpart 6 of Part 2
@@ -427,6 +429,7 @@
 - Section 3(1) *attendance for judicial purposes* paragraph (g): repealed, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) *authorised property*: replaced, on 4 June 2013, by section 4(1) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) *authorised property*: amended, on 17 December 2016, by section 28(1) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 3(1) *biometric information*: inserted, on 22 August 2017, by section 15 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 3(1) *contract prison*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *contractor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) *electronic communication device*: inserted, on 3 April 2009, by section 4(1) of the Corrections Amendment Act 2009 (2009 No 3).

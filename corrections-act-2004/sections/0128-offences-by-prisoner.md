@@ -26,7 +26,15 @@
 
   - **(l)** escapes from any prison or from lawful custody:
 
-  - **(m)** contrary to a direction given under section 41, refuses to submit to being photographed or to having his or her measurements or fingerprints taken, or to undergo a prescribed identification procedure:
+  - **(m)** contrary to a direction given under section 41, refuses to submit to—
+
+    - **(i)** photographs being taken of the prisoner:
+
+    - **(ii)** biometric information being collected from the prisoner:
+
+    - **(iii)** measurements being taken from the prisoner:
+
+    - **(iv)** any other prescribed procedure designed to create a record to enable the subsequent identification of the prisoner.
 
   - **(n)** being a prisoner who is temporarily removed from prison under section 62, is in breach of any condition imposed under section 64.
 
@@ -49,3 +57,4 @@
 ## History
 
 - Section 128(1)﻿(d): amended, on 3 April 2009, by section 21 of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 128(1)﻿(m): replaced, on 22 August 2017, by section 17 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).

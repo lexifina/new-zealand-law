@@ -82,7 +82,7 @@
 - [Section 38: Legal custody of prisoners](sections/0038-legal-custody-of-prisoners.md)
 - [Section 39: Duty of prisoner to return if control or supervision ceases](sections/0039-duty-of-prisoner-to-return-if-control-or-supervision-ceases.md)
 - [Section 40: Prisoners must obey lawful orders](sections/0040-prisoners-must-obey-lawful-orders.md)
-- [Section 41: Photographing and measuring of prisoner](sections/0041-photographing-and-measuring-of-prisoner.md)
+- [Section 41: Collection of biometric information, etc, from prisoner](sections/0041-collection-of-biometric-information-etc-from-prisoner.md)
 - [Section 42: Certain information to be given to recently received prisoners](sections/0042-certain-information-to-be-given-to-recently-received-prisoners.md)
 
 *Prisoners' property*

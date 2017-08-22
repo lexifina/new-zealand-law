@@ -12,7 +12,15 @@ Regulations made under section 200(1)﻿(c) may include (without limitation) pro
 
 - **(b)** regulating communication with, and the visual recording of, prisoners:
 
-- **(c)** regulating the photographing of prisoners and the taking of measurements and fingerprints, and prescribing other identification procedures:
+- **(c)** regulating—
+
+  - **(i)** the photographing of prisoners:
+
+  - **(ii)** the collection of biometric information from prisoners:
+
+  - **(iii)** the taking of measurements from prisoners:
+
+- **(ca)** prescribing procedures to enable the identification of prisoners other than those that may be regulated under paragraph (c):
 
 - **(d)** regulating the holding of prisoners' property in prisons generally and, in particular, liability in respect of the loss of, damage to, or destruction of such property, and the seizure, disposal, or return of—
 
@@ -62,4 +70,6 @@ Regulations made under section 200(1)﻿(c) may include (without limitation) pro
 
 ## History
 
+- Section 202(c): replaced, on 22 August 2017, by section 18 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 202(ca): inserted, on 22 August 2017, by section 18 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 202(ma): inserted, on 5 March 2013, by section 46 of the Corrections Amendment Act 2013 (2013 No 5).
