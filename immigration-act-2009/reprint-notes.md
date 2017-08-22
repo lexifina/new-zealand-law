@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): section 30
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Judicial Review Procedure Act 2016 (2016 No 50): section 24

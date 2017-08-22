@@ -32,17 +32,17 @@ In this Act, unless the context otherwise requires,—
 
 **arrival hall** means a place licensed under section 12 of the Customs and Excise Act 1996 for the processing of persons arriving in New Zealand
 
-**biometric information**, in relation to a person,—
+**biometric information**, in relation to a person, means information that comprises—
 
-- **(a)** means any or all of—
+- **(a)** 1 or more of the following kinds of personal information:
 
-  - **(i)** a photograph of all or part of the person's head and shoulders:
+  - **(i)** a photograph of all or any part of the person’s head and shoulders:
 
-  - **(ii)** the person’s fingerprints:
+  - **(ii)** impressions of the person’s fingerprints:
 
-  - **(iii)** an iris scan; and
+  - **(iii)** a scan of the person’s irises; and
 
-- **(b)** includes a record, whether physical or electronic, of any of the above things
+- **(b)** a record, whether physical or electronic, of the personal information that is capable of being used for biometric matching
 
 **border requirement** means a requirement, responsibility, or obligation under any of sections 103 to 106, 119, and 120
 
@@ -447,6 +447,7 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *address for service*: inserted, on 7 May 2015, by section 4(8) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *biometric information*: replaced, on 22 August 2017, by section 30 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4 *chief executive* paragraph (b): amended, on 7 May 2015, by section 4(1) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *compulsory education* paragraph (a): amended, on 13 June 2013, by section 45(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 4 *contact address*: inserted, on 7 May 2015, by section 4(8) of the Immigration Amendment Act 2015 (2015 No 48).
