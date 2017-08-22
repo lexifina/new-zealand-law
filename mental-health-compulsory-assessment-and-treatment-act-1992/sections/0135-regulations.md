@@ -12,7 +12,7 @@
 
   - **(e)** regulating the conduct of psychiatric security institutions:
 
-  - **(f)** regulating the photographing of special patients contained in psychiatric security institutions:
+  - **(f)** restricting or otherwise regulating the collection under section 43A of biometric information from special patients and restricted patients:
 
   - **(g)** prescribing fees for any of the purposes of this Act:
 
@@ -25,3 +25,7 @@
 - **(2)** Any regulations made under this section may apply generally, or may apply or be applied from time to time by the Minister, by notice in the *Gazette*, in respect of any particular hospital or other place or any particular class of patient; and any such notice may be revoked or varied at any time in like manner.
 
 - **(3)** The operation of any regulations made under this section may, if so provided in the regulations, be wholly suspended until they are applied by the Minister by notice pursuant to subsection (2).
+
+## History
+
+- Section 135(1)﻿(f): replaced, on 22 August 2017, by section 48 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).

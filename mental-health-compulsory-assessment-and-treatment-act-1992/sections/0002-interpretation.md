@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **biometric information** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+
   **clinician** means a person who holds a professional qualification relevant to the assessment, treatment, and care of patients with mental disorder
 
   **court** means—
@@ -130,6 +132,7 @@
 
 ## History
 
+- Section 2(1) *biometric information*: inserted, on 22 August 2017, by section 43 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2(1) *Board*: repealed, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *court*: replaced, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 2(1) *court* paragraph (a): replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

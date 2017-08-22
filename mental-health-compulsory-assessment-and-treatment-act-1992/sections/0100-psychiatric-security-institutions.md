@@ -6,4 +6,8 @@
 
 - **(3)** No patient shall be transferred to or from any psychiatric security institution otherwise than at the direction or with the authority of the Director.
 
-- **(4)** Subject to any regulations made under this Act, any patient in a psychiatric security institution shall, if so required by the Director, be photographed.
+- **(4)**
+
+## History
+
+- Section 100(4): repealed, on 22 August 2017, by section 47 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).

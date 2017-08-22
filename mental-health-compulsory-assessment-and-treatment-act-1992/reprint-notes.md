@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
+Part 2 subpart 8
+
 District Court Act 2016 (2016 No 49): section 261
 
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): section 144

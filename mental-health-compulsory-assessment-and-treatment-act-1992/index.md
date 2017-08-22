@@ -64,11 +64,17 @@
 
 ### Part 4: Special patients and restricted patients
 
+> Heading: inserted, on 22 August 2017, by section 44 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
 
 *Notice of admission, discharge, and transfer of special patients and restricted patients*
 
 - [Section 42: Notice of admission](sections/0042-notice-of-admission.md)
 - [Section 43: Notice of events concerning patient](sections/0043-notice-of-events-concerning-patient.md)
+
+*Collection of biometric information*
+
+- [Section 43A: Collection of biometric information](sections/0043a-collection-of-biometric-information.md)
 
 *Special patients*
 
@@ -82,6 +88,7 @@
 - [Section 50: Leave of special patients](sections/0050-leave-of-special-patients.md)
 - [Section 51: Power to direct temporary return to hospital of special patients](sections/0051-power-to-direct-temporary-return-to-hospital-of-special-patients.md)
 - [Section 52: Director may grant short-term leave](sections/0052-director-may-grant-short-term-leave.md)
+- [Section 52A: Special patients not to leave hospital or depart from New Zealand without permission](sections/0052a-special-patients-not-to-leave-hospital-or-depart-from-new-zealand-with.md)
 - [Section 53: Escape and absence without leave](sections/0053-escape-and-absence-without-leave.md)
 
 *Restricted patients*
