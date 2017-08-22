@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
+Part 2 subpart 7
+
 Land Transport Amendment Act 2017
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
@@ -76,8 +79,6 @@ Land Transport Amendment Act 2009
 Public Transport Management Act 2008 (2008 No 87): section 63(2)
 
 Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), (vii), (b), (d), 124, 130(1)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1), clause 40(2) Schedule 2
 
