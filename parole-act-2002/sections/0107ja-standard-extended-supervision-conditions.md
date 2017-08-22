@@ -12,6 +12,10 @@
 
   - **(e)** the offender must not reside at any address at which a probation officer has directed the offender not to reside:
 
+  - **(ea)** the offender must not leave or attempt to leave New Zealand without the prior written consent of a probation officer:
+
+  - **(eb)** the offender must, if a probation officer directs, allow the collection of biometric information:
+
   - **(f)** the offender must obtain the prior written consent of a probation officer before changing his or her employment:
 
   - **(g)** the offender must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed the offender not to engage or continue to engage:
@@ -39,5 +43,7 @@
 ## History
 
 - Section 107JA: inserted, on 1 October 2007, by section 61 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107JA(1)﻿(ea): inserted, on 22 August 2017, by section 53 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 107JA(1)﻿(eb): inserted, on 22 August 2017, by section 53 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 107JA(1)﻿(i): replaced, on 12 December 2014, by section 17(1) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107JA(3): inserted, on 12 December 2014, by section 17(2) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).

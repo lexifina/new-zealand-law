@@ -46,6 +46,7 @@
 *Conditions*
 
 - [Section 14: Standard release conditions](sections/0014-standard-release-conditions.md)
+- [Section 14A: Purpose of collecting biometric information under section 14(1)﻿(fb)](sections/0014a-purpose-of-collecting-biometric-information-under-section-14-1-fb.md)
 - [Section 15: Special conditions](sections/0015-special-conditions.md)
 - [Section 15A: Electronic monitoring](sections/0015a-electronic-monitoring.md)
 - [Section 16: Programmes](sections/0016-programmes.md)
@@ -289,6 +290,7 @@
 
 - [Section 107J: Conditions of extended supervision order](sections/0107j-conditions-of-extended-supervision-order.md)
 - [Section 107JA: Standard extended supervision conditions](sections/0107ja-standard-extended-supervision-conditions.md)
+- [Section 107JB: Purpose of collecting biometric information under section 107JA(1)﻿(eb)](sections/0107jb-purpose-of-collecting-biometric-information-under-section-107ja-1-eb.md)
 - [Section 107K: Board may impose special conditions](sections/0107k-board-may-impose-special-conditions.md)
 - [Section 107L: Commencement and expiry of extended supervision order](sections/0107l-commencement-and-expiry-of-extended-supervision-order.md)
 

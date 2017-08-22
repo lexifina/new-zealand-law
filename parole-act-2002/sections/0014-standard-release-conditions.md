@@ -14,6 +14,10 @@
 
   - **(f)** the offender must not reside at any address at which a probation officer has directed the offender not to reside:
 
+  - **(fa)** the offender must not leave or attempt to leave New Zealand without the prior written consent of a probation officer:
+
+  - **(fb)** the offender must, if a probation officer directs, allow the collection of biometric information:
+
   - **(g)** the offender must not engage, or continue to engage, in any employment or occupation in which the probation officer has directed the offender not to engage or continue to engage:
 
   - **(h)** the offender must not associate with any specified person, or with persons of any specified class, with whom the probation officer has, in writing, directed the offender not to associate:
@@ -28,6 +32,8 @@
 
 ## History
 
+- Section 14(1)﻿(fa): inserted, on 22 August 2017, by section 51 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 14(1)﻿(fb): inserted, on 22 August 2017, by section 51 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 14(2): repealed, on 1 October 2007, by section 10(1) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 14(3): amended, on 1 October 2007, by section 10(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 14(4): inserted, on 2 September 2015, by section 6 of the Parole Amendment Act 2015 (2015 No 4).

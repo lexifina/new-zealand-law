@@ -6,7 +6,7 @@
 
   - **(b)** by giving the notice personally and orally to the offender, then, unless the notice requires the offender only to undergo breath screening, as soon as practicable recording it in writing and giving a copy to the offender:
 
-  - **(c)** if the notice is given under section 16B(2)﻿(a), by giving the notice to the offender by telephone or other means of electronic communication (as defined in section 5 of the Electronic Transactions Act 2002), then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the offender.
+  - **(c)** if the notice is given under section 16B(2)﻿(a), by giving the notice to the offender by telephone or other means of electronic communication (as defined in section 209 of the Contract and Commercial Law Act 2017), then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the offender.
 
 - **(2)** An automated system must, in response to an offender contacting it as required by a notice given under section 16B(2)﻿(c) and subsection (1), give the offender a spoken or written response notice specifying whether the offender is required to undergo testing.
 
