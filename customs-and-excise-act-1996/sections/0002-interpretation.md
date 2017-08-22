@@ -26,6 +26,18 @@
 
   **biofuel blend** means a product that results from blending biofuel with petrol, diesel, or other substances
 
+  **biometric information**, in relation to a person, means information that comprises—
+
+  - **(a)** 1 or more of the following kinds of information:
+
+    - **(i)** a photograph of all or any part of the person’s head and shoulders:
+
+    - **(ii)** impressions of the person’s fingerprints:
+
+    - **(iii)** a scan of the person’s irises; and
+
+  - **(b)** an electronic record of the information that is capable of being used for biometric matching
+
   **boat** means a vessel other than a ship
 
   **cargo aggregator** means a person who, for reward, aggregates cargo (being cargo to be carried for different people) for carriage together on a craft—
@@ -328,6 +340,8 @@
 
   **package** includes any means used or capable of being used to pack, cover, enclose, contain, or encase goods for carriage, a bulk cargo container, a pallet, or a similar device
 
+  **personal information** means information about an identifiable person (including, without limitation, biometric information)
+
   **prescribed** means,—
 
   - **(a)** in respect of the matters described in section 288, prescribed by the chief executive; and
@@ -400,6 +414,7 @@
 - Section 2(1) *authorised person*: amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *biofuel*: inserted, on 6 April 2012, by section 4 of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 2(1) *biofuel blend*: inserted, on 6 April 2012, by section 4 of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 2(1) *biometric information*: inserted, on 22 August 2017, by section 20 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2(1) *cargo aggregator*: inserted, on 24 June 2014, by section 4(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 2(1) *computer system*: inserted, on 24 June 2014, by section 4(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 2(1) *Customs-approved area for storing exports* or *CASE*: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
@@ -436,6 +451,7 @@
 - Section 2(1) *New Zealand* paragraph (b)﻿(ii): amended (with effect on 9 October 2002), on 2 July 2004, by section 47(1)﻿(a) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) *New Zealand* paragraph (b)﻿(iii): amended (with effect on 9 October 2002), on 2 July 2004, by section 47(1)﻿(b) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) *New Zealand* paragraph (b)﻿(iv): amended, on 2 July 2004, by section 3(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *personal information*: inserted, on 22 August 2017, by section 20 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2(1) *prohibited exports*: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2(1) *prohibited exports*: amended, on 6 March 2007, by section 4(4) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 2(1) *prohibited imports*: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

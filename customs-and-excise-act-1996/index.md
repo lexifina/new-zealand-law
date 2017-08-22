@@ -60,6 +60,8 @@
 
 > Heading: inserted, on 6 March 2007, by section 6 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 
+> Heading: inserted, on 22 August 2017, by section 21 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+
 - [Section 20: Goods subject to control of Customs](sections/0020-goods-subject-to-control-of-customs.md)
 
 *Arrival of craft into New Zealand*
@@ -89,6 +91,12 @@
 - [Section 32A: Use of electronic communication devices prohibited in certain places](sections/0032a-use-of-electronic-communication-devices-prohibited-in-certain-places.md)
 - [Section 32B: Completion of processing under Immigration Act 2009 and Biosecurity Act 1993](sections/0032b-completion-of-processing-under-immigration-act-2009-and-biosecurity-ac.md)
 - [Section 32C: Cases requiring investigation for public health or law enforcement purposes](sections/0032c-cases-requiring-investigation-for-public-health-or-law-enforcement-pur.md)
+
+*Information*
+
+- [Section 32D: Arrival and departure information](sections/0032d-arrival-and-departure-information.md)
+- [Section 32E: Verification of identity using biometric information](sections/0032e-verification-of-identity-using-biometric-information.md)
+- [Section 32F: Detention of persons failing to comply with a direction under section 32E](sections/0032f-detention-of-persons-failing-to-comply-with-a-direction-under-section.md)
 
 *Departure of craft*
 
@@ -618,7 +626,7 @@
 - [Section 276: Application of Act to postal articles](sections/0276-application-of-act-to-postal-articles.md)
 - [Section 277: Declarations under this Act](sections/0277-declarations-under-this-act.md)
 - [Section 278: Power of chief executive to determine seals, etc](sections/0278-power-of-chief-executive-to-determine-seals-etc.md)
-- [Section 279: Arrival and departure information](sections/0279-arrival-and-departure-information.md)
+- [Section 279: Arrival and departure information](sections/0279-arrival-and-departure-information.md) *(repealed)*
 - [Section 280: Supply of arrival and departure information for benefit and benefit debt recovery purposes](sections/0280-supply-of-arrival-and-departure-information-for-benefit-and-benefit-de.md)
 - [Section 280A: Interpretation](sections/0280a-interpretation.md)
 - [Section 280B: Disclosure of arrival and departure information for purposes of mutual assistance provision contained in social security agreement](sections/0280b-disclosure-of-arrival-and-departure-information-for-purposes-of-mutual.md)

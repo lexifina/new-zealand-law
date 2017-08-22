@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
+Part 2 subpart 3
+
 Intelligence and Security Act 2017 (2017 No 10): sections 257, 258
 
 Companies Amendment Act 2016 (2016 No 57): section 10

@@ -26,7 +26,7 @@ In sections 280D and 280E, unless the context otherwise requires,—
 
 **fines enforcement action** includes the execution of a warrant to arrest a person in respect of the non-payment of the whole, or of any part, of any fine
 
-**identifying information** means personal information that identifies an individual, which may include the individual's passport number
+**identifying information** means information that identifies, or relates to the identity of, a person, but does not include biometric information
 
 **serious default**, in relation to a person, means that—
 
@@ -47,4 +47,5 @@ In sections 280D and 280E, unless the context otherwise requires,—
 - Section 280C *authorised officer* paragraph (b): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 280C *fine*: replaced, on 13 February 2012, by section 4(1) of the Customs and Excise Amendment Act 2011 (2011 No 36).
 - Section 280C *fine* paragraph (d): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 280C *identifying information*: replaced, on 22 August 2017, by section 25 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 280C *reparation*: repealed, on 13 February 2012, by section 4(2) of the Customs and Excise Amendment Act 2011 (2011 No 36).

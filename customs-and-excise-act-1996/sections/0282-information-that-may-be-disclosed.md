@@ -20,7 +20,7 @@
 
   - **(i)** details of mail interceptions:
 
-  - **(j)** personal identification details (which may include photographs, distinguishing features, and details of identity or travel documents):
+  - **(j)** personal information:
 
   - **(k)** names and details of Customs personnel, freight forwarding and transport personnel, and personnel in the trade and travel business:
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 282: substituted, on 2 July 2004, by section 43 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 282(1)﻿(j): replaced, on 22 August 2017, by section 28 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).

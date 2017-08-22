@@ -16,6 +16,8 @@
 
   - **(e)** the protection of public revenue.
 
+- **(1A)** Despite subsection (1), the chief executive may not disclose biometric information relating to any person to an overseas agency, body, or person for the purpose of assisting the overseas agency, body, or person to perform the function specified in subsection (1)﻿(d).
+
 - **(2)** The disclosure of information under subsection (1) must be—
 
   - **(a)** in accordance with an agreement between the chief executive and the agency, body, or person concerned that complies with subsections (3) and (4); or
@@ -98,3 +100,4 @@
 ## History
 
 - Section 281: substituted, on 2 July 2004, by section 43 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 281(1A): inserted, on 22 August 2017, by section 27 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
