@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ngatikahu ki Whangaroa Claims Settlement Act 2017 (2017 No 41): section 16
+
 Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39): section 16
 
 Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017 (2017 No 38): section 16
