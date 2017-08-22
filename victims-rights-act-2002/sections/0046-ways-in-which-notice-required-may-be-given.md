@@ -10,7 +10,7 @@
 
   - **(d)** by sending it by email to the victim at the email address he or she gave as part of his or her address.
 
-- **(2)** If, as required by section 41(b), information is to be given to the representative of a victim, it is sufficient compliance with that requirement to give the information by any of the means set out in subsection (1)﻿(a) to (d) and all references in those paragraphs to the victim are to be read as references to the representative.
+- **(2)** If, as required by section 41(1)﻿(b), information is to be given to the representative of a victim, it is sufficient compliance with that requirement to give the information by any of the means set out in subsection (1)﻿(a) to (d) and all references in those paragraphs to the victim are to be read as references to the representative.
 
 - **(3)** Nothing in subsection (1) or (2) prevents notice from being given by any other means.
 

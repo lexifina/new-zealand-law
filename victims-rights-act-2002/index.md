@@ -103,6 +103,7 @@
 - [Section 34: Notice of release on bail of accused or offender](sections/0034-notice-of-release-on-bail-of-accused-or-offender.md)
 - [Section 35: Notice of release or escape from prison detention, or of death, of offender](sections/0035-notice-of-release-or-escape-from-prison-detention-or-of-death-of-offen.md)
 - [Section 35A: Notice of cessation of, or absconding from, or death during, home detention of offender](sections/0035a-notice-of-cessation-of-or-absconding-from-or-death-during-home-detenti.md)
+- [Section 35B: Notice of offender on temporary release escaping from lawful custody](sections/0035b-notice-of-offender-on-temporary-release-escaping-from-lawful-custody.md)
 - [Section 36: Notice of convictions and sentences for breaching release or detention conditions](sections/0036-notice-of-convictions-and-sentences-for-breaching-release-or-detention.md)
 - [Section 36A: Notice of decisions on recall orders](sections/0036a-notice-of-decisions-on-recall-orders.md)
 - [Section 37: Notice of discharge, leave of absence, or escape or death of accused or offender who is compulsorily detained in hospital or facility](sections/0037-notice-of-discharge-leave-of-absence-or-escape-or-death-of-accused-or.md)
