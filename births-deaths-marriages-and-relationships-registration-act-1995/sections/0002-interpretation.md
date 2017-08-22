@@ -6,6 +6,8 @@ In this Act, unless the context otherwise requires,—
 
 **adoption information** means information relating to an adoption; and, in relation to any adoption, means information relating to that adoption
 
+**approved information sharing agreement** and **information sharing agreement** have the meanings given to them by section 96C of the Privacy Act 1993
+
 **birth** includes a still-birth; but does not include a miscarriage
 
 **birth certificate** means a document—
@@ -124,6 +126,8 @@ and, in relation to any marriage, means a marriage certificate containing regist
 
 **New Zealand** includes the Ross Dependency
 
+**non-disclosure direction** means a direction made by the Registrar-General on a request under section 75A(2)﻿(b) that a person's birth information, marriage information, civil union information, or name change information not be disclosed to the public
+
 **occupier**, in relation to any premises, means the person for the time being in charge of them
 
 **prescribed fee** includes a fee calculated or ascertained in accordance with regulations made under this Act
@@ -170,6 +174,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 
 ## History
 
+- Section 2 *approved information sharing agreement* and *information sharing agreement*: inserted, on 22 August 2017, by section 11 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2 *celebrant*: substituted, on 26 April 2005, by section 38(1) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 *Chief Archivist*: amended, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
 - Section 2 *civil union certificate*: inserted, on 26 April 2005, by section 38(2) of the Civil Union Act 2004 (2004 No 102).
@@ -189,6 +194,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 - Section 2 *midwife*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 *name change certificate*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *name change information*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *non-disclosure direction*: inserted, on 22 August 2017, by section 11 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2 *Privacy Commissioner*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *record*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *register*: substituted, on 24 January 2009, by section 7(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
