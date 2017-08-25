@@ -20,6 +20,8 @@ Porirua City Council
 
 Queenstown–Lakes District Council
 
+Rotorua District Council
+
 Selwyn District Council
 
 Tasman District Council
@@ -34,7 +36,9 @@ Wellington City Council
 
 Western Bay of Plenty District Council
 
-> Schedule 1: amended, on 8 January 2015, by clause 3 of the Housing Accords and Special Housing Areas (Schedule 1) Order (No 2) 2014 (LI 2014/388).
+> Schedule 1: amended, on 25 August 2017, by clause 3 of the Housing Accords and Special Housing Areas (Schedule 1) Order 2017 (LI 2017/257).
+
+> Schedule 1: amended, on 8 January 2015, by clause 3 of the Housing Accords and Special Housing Areas (Schedule 1) Order (No 2) 2014 (LI 2014/388).
 
 > Schedule 1: amended, on 17 July 2014, by clause 3 of the Housing Accords and Special Housing Areas (Schedule 1) Order 2014 (LI 2014/190).
 
