@@ -19,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 380–381
+Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 379–381
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): sections 131–133
 

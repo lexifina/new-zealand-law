@@ -1,36 +1,12 @@
 # Section 207: Disclosure of information between authorised persons
 
-- **(1)** No obligation as to secrecy or other restriction imposed by an enactment or otherwise on the disclosure of information prevents—
+- **(1)** No obligation as to secrecy or other restriction imposed by an enactment or otherwise on the disclosure of information prevents an authorised person from disclosing to another authorised person any information for the purpose of verifying any declaration made by an applicant for a student loan as to any unpaid amounts owed by the applicant where the declaration is a condition of obtaining the loan.
 
-  - **(a)** an authorised person from disclosing to another authorised person information required for the purpose of enabling the Commissioner to confirm the identity of a person who applies for a student loan; or
+- **(2)**
 
-  - **(b)** an authorised person from disclosing to another authorised person information required for the purpose of enabling the Commissioner to correctly identify a borrower who has received or been charged with a loan advance; or
+- **(3)**
 
-  - **(ba)** an authorised person from disclosing to another authorised person any information for the purpose of verifying any declaration made by an applicant for a student loan as to any unpaid amounts owed by the applicant where the declaration is a condition of obtaining the loan; or
-
-  - **(c)** the Commissioner from disclosing to the chief executive information that is necessary to investigate circumstances in which an authorised person considers—
-
-    - **(i)** a student loan may have been improperly obtained; or
-
-    - **(ii)** an attempt has been made to obtain a student loan by improper means.
-
-- **(2)** For the purposes of subsection (1)﻿(c), the information that the Commissioner may disclose includes the following:
-
-  - **(a)** particulars of loan repayments made:
-
-  - **(b)** the consolidated loan balance:
-
-  - **(c)** particulars the Commissioner may possess as to the location of a borrower:
-
-  - **(d)** whether a person specified by the chief executive is a taxpayer:
-
-  - **(e)** for an address specified by the chief executive, the number of borrowers recorded as resident at that address:
-
-  - **(f)** any other particulars that the Commissioner considers relevant to the purposes of subsection (1)﻿(c).
-
-- **(3)** Information obtained under subsection (1) must not be disclosed except to an authorised person and for the purposes of that subsection.
-
-- **(4)** Despite subsection (3), no obligation as to secrecy or other restriction imposed by an enactment or otherwise on the disclosure of information prevents the persons specified in paragraphs (a), (c), and (e) of the definition of authorised person in subsection (5) from receiving information disclosed by an authorised person to another authorised person in accordance with subsection (1) for any purpose that relates to the administration of the student loan scheme.
+- **(4)** No obligation as to secrecy or other restriction imposed by an enactment or otherwise on the disclosure of information prevents the persons specified in paragraphs (a), (c), and (e) of the definition of authorised person in subsection (5) from receiving information disclosed by an authorised person to another authorised person in accordance with subsection (1) for any purpose that relates to the administration of the student loan scheme.
 
 - **(5)** In this section,—
 
@@ -50,4 +26,7 @@
 
 ## History
 
-- Section 207(1)﻿(ba): inserted, on 8 March 2014, by section 12 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+- Section 207(1): replaced, on 31 August 2017, by section 379(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2007 No 14).
+- Section 207(2): repealed, on 31 August 2017, by section 379(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2007 No 14).
+- Section 207(3): repealed, on 31 August 2017, by section 379(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2007 No 14).
+- Section 207(4): amended, on 31 August 2017, by section 379(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2007 No 14).
