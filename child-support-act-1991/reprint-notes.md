@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): section 383
+
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
@@ -139,8 +141,6 @@ Income Tax Act 1994 (1994 No 164): section YB 1
 Statistics Amendment Act 1994 (1994 No 159): section 2(7)
 
 Child Support Amendment Act 1994
-
-Inland Revenue Department Amendment Act (No 2) 1993 (1993 No 134): section 2(2)
 
 Child Support Amendment Act 1993
 
