@@ -1,44 +1,7 @@
 # Section 85: Disclosure of address information in relation to debtors
 
-- **(1)** The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the responsible department for the purpose of assisting the responsible department to recover money owed by debtors to the responsible department, acting in the name of the Crown.
-
-- **(2)** For the purpose of this section, any officer or employee or agent of the responsible department authorised in that behalf by the chief executive of that department may from time to time supply to the Commissioner any debtor information held by that department.
-
-- **(3)** Where, in relation to any debtor, information is supplied by any authorised officer of the responsible department to the Commissioner, the Commissioner may compare that information with any information held by the Commissioner which relates to the debtor.
-
-- **(4)** For the purpose of subsection (3), where the Commissioner has information relating to the debtor, the Commissioner may supply to an authorised officer of the department for the time being responsible for the administration of the Social Security Act 1964 all or any of the following information that is held by the Commissioner in relation to that debtor:
-
-  - **(a)** the street address of the debtor; and
-
-  - **(b)** the name and street address of the last known employer of the debtor.
-
-- **(5)** The provisions of this section shall apply notwithstanding any other provision of this Act.
-
-- **(6)** In this section, unless the context otherwise requires,—
-
-  **authorised officer**, in relation to the responsible department, means any officer, employee, or agent of that department who is authorised by the chief executive of that department to receive information supplied by the Commissioner under this section
-
-  **debtor** means—
-
-  - **(a)** any person in respect of whom liable parent contributions assessed under the Social Security Act 1964 remain unpaid; or
-
-  - **(b)** any person who is not currently receiving a benefit and from whom any amount of money may be recovered under section 86 or section 125 of that Act; or
-
-  - **(c)** any person liable to pay any maintenance under the Family Proceedings Act 1980 that remains unpaid and that may be enforced against the person pursuant to section 259 of the Child Support Act 1991:
-
-  - **(d)** a person who is not currently receiving a student allowance and from whom a debt relating to an allowance (as defined in section 302 of the Education Act 1989) is recoverable under section 307B of that Act
-
-  **debtor information** means information that identifies the debtor, which may include the debtor's tax file number.
+*[repealed]*
 
 ## History
 
-- Section 85(1): replaced, on 21 December 2004, by section 93(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 85(2): amended, on 21 December 2004, by section 93(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 85(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 85(3): amended, on 21 December 2004, by section 93(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 85(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 85(6) *authorised officer*: amended, on 21 December 2004, by section 93(4)﻿(a) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 85(6) *authorised officer*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 85(6) *debtor* paragraph (b): amended, on 17 September 1997, by section 2(a) of the Tax Administration Amendment Act 1997 (1997 No 70).
-- Section 85(6) *debtor* paragraph (c): inserted, on 17 September 1997, by section 2(b) of the Tax Administration Amendment Act 1997 (1997 No 70).
-- Section 85(6) *debtor* paragraph (d): inserted, on 21 December 2004, by section 93(4)﻿(b) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 85: repealed, on 31 August 2017, by section 331 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

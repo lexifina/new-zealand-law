@@ -178,14 +178,10 @@ Tax Administration Amendment Act 2005
 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111):
 Part 2
 
-Taxation (Working for Families) Act 2004 (2004 No 52): section 27
-
 Income Tax Act 2004 (2004 No 35): section YA 2
 
 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122):
 Part 2
-
-State Sector Amendment Act 2003 (2003 No 41): section 14
 
 Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5):
 Part 2
@@ -246,8 +242,6 @@ Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): 
 
 Taxation (Remedial Provisions) Act 1997 (1997 No 74):
 Part 2, sections 143, 144
-
-Tax Administration Amendment Act 1997
 
 Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59):
 Part 2

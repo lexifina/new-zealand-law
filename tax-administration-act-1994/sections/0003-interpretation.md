@@ -60,11 +60,11 @@
 
   - **(a)** is defined in section 82(9) for the purposes of that section:
 
-  - **(b)** is defined in section 83(7) for the purposes of that section:
+  - **(b)**
 
-  - **(c)** is defined in section 84(6) for the purposes of that section:
+  - **(c)**
 
-  - **(d)** is defined in section 85(6) for the purposes of that section:
+  - **(d)**
 
   - **(e)** is defined in section 81(8)﻿(aa) for the purposes of section 81(4)﻿(y):
 
@@ -84,23 +84,9 @@
 
   **basis of exemption**, in section 208(1)﻿(f), is the basis of exemption referred to in section 32E(2)
 
-  **beneficiary**—
+  **beneficiary** is defined in section 82(9) for the purposes of that section
 
-  - **(a)** is defined in section 82(9) for the purposes of that section:
-
-  - **(b)** is defined in section 84(6) for the purposes of that section
-
-  **beneficiary information**—
-
-  - **(a)** is defined in section 82(9) for the purposes of that section:
-
-  - **(b)** is defined in section 84(6) for the purposes of that section
-
-  **benefit**, in sections 82, 82A, 84, and 85, has the same meaning as in section 3(1) of the Social Security Act 1964; and includes—
-
-  - **(a)** a lump sum payable under section 61DB or section 61DC or section 61DD of that Act:
-
-  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under paragraph (d) or paragraph (da) of section 124(1) of that Act
+  **beneficiary information** is defined in section 82(9) for the purposes of that section
 
   **bill of exchange**, in section 144, means a bill of exchange within the meaning of the Bills of Exchange Act 1908; and includes a promissory note within the meaning of that Act, other than a bank note
 
@@ -117,10 +103,6 @@
   **business** is defined in section 152(18) for the purposes of that section
 
   **business group amnesty** means an amnesty declared by the Commissioner under section 226B
-
-  **cardholder** is defined in section 83(7) for the purposes of that section
-
-  **cardholder information** is defined in section 83(7) for the purposes of that section
 
   **challenge** means—
 
@@ -248,10 +230,6 @@
 
     - **(v)** to the extent the Commissioner concedes a challenge, the day on which the Commissioner notifies the disputant of the concession
 
-  **debtor** is defined in section 85(6) for the purposes of that section
-
-  **debtor information** is defined in section 85(6) for the purposes of that section
-
   **decision**, for the purposes of the definition of disputable decision, includes the making, giving, or exercising of a discretion, judgment, direction, opinion, approval, consent, or determination by the Commissioner
 
   **deferrable tax**, for a person who is a taxpayer or disputant, means—
@@ -333,8 +311,6 @@
   **employer**, in section 47, has the same meaning as in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007
 
   **encumbrance**, in respect of an estate or interest in land, means any trust, contract, easement, condition, or contingency affecting the same, and any restriction, however imposed, on the owner's power of user, alienation, or disposition
-
-  **entitlement card** is defined in section 83(7) for the purposes of that section
 
   **exceptional circumstance**—
 
@@ -640,8 +616,6 @@
 
   **provisional taxpayer** means a person who is liable to pay provisional tax under section RC 3 of the Income Tax Act 2007
 
-  **qualifying person** is defined in sections 83(7), 84(6), and 85G(6) for the purposes of those sections
-
   **ratio instalment date** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **reconciliation statement** means a reconciliation statement under section 49
@@ -689,16 +663,6 @@
   - **(b)** for the purposes of any other provision of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **response period** is defined in section 89AB
-
-  **responsible department**—
-
-  - **(a)** in sections 81(4)﻿(f) and (o), 82, and 85, means—
-
-    - **(i)** in relation to a benefit that is not a student allowance, the department for the time being responsible for the administration of the Social Security Act 1964:
-
-    - **(ii)** in relation to a student allowance, the department for the time being responsible for the administration of Part 25 of the Education Act 1989:
-
-  - **(b)** in sections 24F and 24IB, means the department for the time being responsible for the administration of the Social Security Act 1964
 
   **restricted information**, in sections 87 and 205, means any information that the Commissioner has obtained under the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the department, or arising out of such other functions as may from time to time have been lawfully conferred on the Commissioner
 
@@ -1017,6 +981,9 @@
 - Section 3(1) *assessment*: inserted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by section 82(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *assessment* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *assessment* paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *authorised officer* paragraph (b): repealed, on 31 August 2017, by section 299(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) *authorised officer* paragraph (c): repealed, on 31 August 2017, by section 299(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) *authorised officer* paragraph (d): repealed, on 31 August 2017, by section 299(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *authorised officer* paragraph (e): inserted, on 13 May 2016, by section 41 of the New Zealand Business Number Act 2016 (2016 No 16).
 - Section 3(1) *authorised officer* paragraph (f): inserted, on 13 May 2016, by section 41 of the New Zealand Business Number Act 2016 (2016 No 16).
 - Section 3(1) *authorised savings institution*: repealed, on 2 June 2016, by section 76(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -1024,14 +991,18 @@
 - Section 3(1) *base amount*: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *base amount*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *basis of exemption*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *benefit*: amended, on 7 October 1998 (applying on and after 1 April 1999), by section 3(1)﻿(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 3(1) *benefit* paragraph (b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 3(1) *beneficiary*: replaced, on 31 August 2017, by section 299(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) *beneficiary information*: replaced, on 31 August 2017, by section 299(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) *benefit*: repealed, on 31 August 2017, by section 299(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) *benefit*: amended, on 31 August 2017, by section 299(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *bill of exchange*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(4) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *binding ruling*: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) *binding ruling* paragraph (d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(a) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *book and document* and *book or document*: repealed, on 29 August 2011, by section 142(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) *business*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(5) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *business group amnesty*: inserted, on 19 December 2007, by section 188(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) *cardholder*: repealed, on 31 August 2017, by section 299(8) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) *cardholder information*: repealed, on 31 August 2017, by section 299(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *certificate of exemption*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *challenge*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(6) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *challenge* paragraph (ab): inserted, on 29 August 2011, by section 142(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -1074,6 +1045,8 @@
 - Section 3(1) *day of determination of final liability* paragraph (b)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *day of determination of final liability* paragraph (b)﻿(ii): repealed, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by section 142(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) *decision*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(12) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *debtor*: repealed, on 31 August 2017, by section 299(10) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) *debtor information*: repealed, on 31 August 2017, by section 299(11) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *deferrable tax*: replaced, on 24 February 2016, by section 245(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) *deficient tax*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(14) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *Deputy Commissioner of Inland Revenue* or *Deputy Commissioner*: repealed, on 10 April 1995, by section 3(3) of the Tax Administration Amendment Act 1995 (1995 No 24).
@@ -1105,6 +1078,7 @@
 - Section 3(1) *employer*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *employer*: amended, on 25 September 2000 (applying on and after 1 April 2001, for an employer who pays fringe benefit tax on an annual basis and to 2001–2002 and subsequent income years, for an employer who pays fringe benefit tax on an income year basis), by section 34(1) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 3(1) *encumbrance*: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) *entitlement card*: repealed, on 31 August 2017, by section 299(12) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *exceptional circumstance*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(20) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *excess tax*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(21) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *exploratory well*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1232,7 +1206,7 @@
 - Section 3(1) *provisional tax paid*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *provisional tax payable*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(47) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *provisional taxpayer*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *qualifying person*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *qualifying person*: repealed, on 31 August 2017, by section 299(13) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *qualifying resident foreign trustee*: repealed, on 21 February 2017, by section 9(8) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *qualifying tax in dispute*: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(48) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *ratio instalment date*: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(10) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -1256,7 +1230,8 @@
 - Section 3(1) *residual income tax* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *residual income tax* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *response period*: replaced (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 6 October 2009, by section 596(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 3(1) *responsible department*: replaced, on 2 June 2016, by section 76(9) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) *responsible department*: repealed, on 31 August 2017, by section 299(15) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) *responsible department*: amended, on 31 August 2017, by section 299(14) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *return date*: repealed (with effect on 1 April 2005), on 18 December 2006, by section 169(3)﻿(c) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) *return period*: replaced, on 20 May 1999 (applying on and after 1 April 1999), by section 62(1)﻿(f) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *RWT exemption certificate*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

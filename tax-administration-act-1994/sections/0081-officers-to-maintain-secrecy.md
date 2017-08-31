@@ -96,11 +96,11 @@
 
     - **(ii)** the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable the person to carry out a function, duty, or power conferred on the person under or in relation to workplace legislation:
 
-  - **(f)** communicating to any person, being an officer, employee, or agent of the responsible department or of the Accident Compensation Corporation or of the Ministry of Justice, any information, being information—
+  - **(f)** communicating to any person, being an officer, employee, or agent of the Accident Compensation Corporation or of the Ministry of Justice, any information, being information—
 
-    - **(i)** which the person is authorised by the chief executive of Social Welfare or the Managing Director or chief executive of the Accident Compensation Corporation or the chief executive of the Ministry of Justice to receive; and
+    - **(i)** which the person is authorised by the Managing Director or chief executive of the Accident Compensation Corporation or the chief executive of the Ministry of Justice to receive; and
 
-    - **(ii)** which is communicated to that person for the purposes of section 82 or section 83 or section 84 or section 85 or section 85A or section 85K:
+    - **(ii)** which is communicated to that person for the purposes of section 82 or section 85A or section 85K:
 
   - **(fa)** communicating to any person, being an officer, employee, or agent of the Regulator for the purposes of the Accident Insurance Act 1998 any information, being information—
 
@@ -122,7 +122,7 @@
 
     - **(iii)** the Commissioner considers is not undesirable to disclose and is reasonably necessary for the purposes specified in sections 280K and 280L of the Customs and Excise Act 1996:
 
-  - **(g)** communicating to an authorised person under section 207 of the Student Loan Scheme Act 2011 any information specified in subsection (1) or (2) of that section in accordance with subsection (1) of that section:
+  - **(g)** communicating to an authorised person under section 207 of the Student Loan Scheme Act 2011 any information specified in subsection (1) of that section in accordance with subsection (1) of that section:
 
   - **(gb)** communicating to the chief executive of the New Zealand Customs Service under section 208 of the Student Loan Scheme Act 2011 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
 
@@ -190,7 +190,7 @@
 
     - **(v)** the Minister of Revenue has been notified by the Commissioner that such information will be communicated to the public sector agency:
 
-  - **(o)** communicating, for the purpose of section 82A, information to a person who is an officer, employee, or agent of the responsible department and who is authorised to receive the information by the chief executive of that department:
+  - **(o)**
 
   - **(ob)** communicating to a relevant professional body appropriate details of a failure by 1 of its members to satisfy, as agent, a person’s liability to pay RLWT in accordance with the RLWT rules:
 
@@ -326,14 +326,14 @@
 - Section 81(4)﻿(eb): inserted, on 25 November 2003, by section 117(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 81(4)﻿(ec): inserted, on 2 June 2016, by section 122(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(4)﻿(ec): amended (with effect on 2 June 2016), on 30 March 2017, by section 325(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 81(4)﻿(f): amended (with effect on 21 December 2004), on 3 April 2006, by section 230(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 81(4)﻿(f)﻿(i): amended, on 21 December 2004, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 81(4)﻿(f)﻿(i): amended, on 21 December 2004, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 81(4)﻿(f)﻿(ii): amended, on 26 September 2006, by section 51(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 81(4)﻿(f): replaced, on 31 August 2017, by section 325(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 81(4)﻿(f)﻿(i): amended, on 31 August 2017, by section 325(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 81(4)﻿(f)﻿(ii): amended, on 31 August 2017, by section 325(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 81(4)﻿(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(4)﻿(fb): replaced, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 81(4)﻿(fc): inserted, on 8 August 2008, by section 220(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 81(4)﻿(g): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 81(4)﻿(g): amended, on 31 August 2017, by section 325(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 81(4)﻿(gb): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(4)﻿(gba): inserted (with effect on 1 April 2012), on 12 April 2012, pursuant to section 58 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 81(4)﻿(gbb): inserted, on 14 May 2016, by section 81(1) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -351,8 +351,7 @@
 - Section 81(4)﻿(mc): inserted, on 1 April 2007, by section 189 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 81(4)﻿(n): inserted, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 81(4)﻿(nb): inserted, on 2 June 2016, by section 122(6) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 81(4)﻿(o): inserted, on 25 November 2003, by section 117(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 81(4)﻿(o): amended, on 21 December 2004, by section 91(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(4)﻿(o): repealed, on 31 August 2017, by section 325(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 81(4)﻿(ob): inserted, on 1 July 2016, by section 81(2) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 81(4)﻿(p): replaced, on 6 October 2009, by section 638(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)﻿(q): inserted, on 21 June 2005, by section 133 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

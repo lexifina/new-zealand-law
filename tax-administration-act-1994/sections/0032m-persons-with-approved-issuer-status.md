@@ -20,7 +20,7 @@
 
   - **(b)** being treated as an approved issuer by the Commissioner because the person has paid interest under a security, and—
 
-    - **(i)** the security is a notional loan under section FG 2 of the Income Tax Act 2007, and NRWT was not withheld from the interest under section RF 3 of that Act; or
+    - **(i)** the security is a notional loan under section FG 2 of the Income Tax Act 2007, and NRWT was not withheld from the interest under section RF 3 of that Act; or
 
     - **(ii)** an amount of the interest was apportioned to a New Zealand source under section YD 5(4) of the Income Tax Act 2007, and NRWT was not withheld from the amount under section RF 3 of that Act.
 

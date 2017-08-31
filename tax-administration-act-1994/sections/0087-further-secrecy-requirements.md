@@ -4,7 +4,11 @@
 
   - **(a)** before he or she acquires or has access to or is given any restricted information, certify in the manner prescribed in subsection (3) that he or she has been shown, has read, and has understood the provisions of this section; and
 
-  - **(b)** subsequently be bound to maintain and aid in maintaining the secrecy of all restricted information that comes to his or her knowledge, and shall not at any time communicate such information to any person, except for any purpose for which, and to the extent to which, the Commissioner authorises such disclosure.
+  - **(b)** subsequently be bound to maintain and aid in maintaining the secrecy of all restricted information that comes to his or her knowledge, and shall not at any time communicate such information to any person, except—
+
+    - **(i)** for any purpose for which, and to the extent to which, the Commissioner authorises such disclosure; or
+
+    - **(ii)** in circumstances described in an information sharing agreement referred to in section 81A.
 
 - **(2)** Without limiting the generality of subsection (1), no person shall be required to produce in any court or tribunal any document, or to divulge or communicate to any court or tribunal any restricted information.
 
@@ -14,7 +18,7 @@
 
   - **(a)** where it is given by any person referred to in section 81(4)﻿(d), be kept by Statistics New Zealand as a permanent record:
 
-  - **(b)** where it is given by any person referred to in section 81(4)﻿(f) who is an officer or employee or agent of the department for the time being responsible for the administration of the Social Security Act 1964, be kept by that department as a permanent record:
+  - **(b)**
 
   - **(c)** where it is given by any person referred to in section 81(4)﻿(f) who is an officer or employee or agent of the Accident Rehabilitation and Compensation Insurance Corporation or the Accident Compensation Corporation, be kept by that Corporation as a permanent record:
 
@@ -23,6 +27,8 @@
   - **(db)** where it is given by any person referred to in section 81(4)﻿(gb), be kept by the New Zealand Customs Service as a permanent record:
 
   - **(dc)** where it is given to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009), be kept by the Commissioner as a permanent record:
+
+  - **(dd)** where it is given by any person or agency referred to in an information sharing agreement, be kept by that person or agency as a permanent record:
 
   - **(e)** in any other case be kept by the Inland Revenue Department as a permanent record.
 
@@ -33,6 +39,8 @@
     - **(i)** through the agency of the Commissioner under any of paragraphs (d), (e), (eb), (f), (g), (gb), (gc), (h), (i) and (q) of section 81(4); or
 
     - **(ii)** by virtue of the person's access to the information processing and storage systems of the department; or
+
+    - **(iii)** under an information sharing agreement referred to in section 81A; or
 
   - **(ab)** being a person, other than an Inland Revenue officer, who is employed by, or provides services to, a government agency and is required by the agency to perform their duties in a place, and with facilities, shared with Inland Revenue officers who are expected by the Commissioner to perform their duties in the place and with the facilities; or
 
@@ -46,16 +54,19 @@
 
 ## History
 
+- Section 87(1)﻿(b): replaced, on 31 August 2017, by section 333(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 87(2): amended, on 29 August 2011, by section 165 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 87(4)﻿(a): amended, on 15 December 1994, pursuant to section 2(7) of the Statistics Amendment Act 1994 (1994 No 159).
-- Section 87(4)﻿(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 87(4)﻿(b): repealed, on 31 August 2017, by section 333(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 87(4)﻿(c): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 87(4)﻿(db): inserted, on 28 March 2007, by section 44(5) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 87(4)﻿(dc): inserted, on 1 December 2009, by section 217(1) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 87(4)﻿(dd): inserted, on 31 August 2017, by section 333(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 87(5)﻿(a)﻿(i): amended, on 1 December 2009, by section 217(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 87(5)﻿(a)﻿(i): amended, on 28 March 2007, by section 44(6) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 87(5)﻿(a)﻿(i): amended, on 21 June 2005, by section 136 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 87(5)﻿(a)﻿(i): amended, on 21 December 2004 (applying for secrecy certificates that are signed on or after 21 December 2004), by section 94(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 87(5)﻿(a)﻿(iii): inserted, on 31 August 2017, by section 333(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 87(5)﻿(ab): inserted, on 2 June 2016, by section 127 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 87(5)﻿(b): amended, on 26 March 2003, by section 107(a) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 87(5)﻿(c): inserted, on 26 March 2003, by section 107(b) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

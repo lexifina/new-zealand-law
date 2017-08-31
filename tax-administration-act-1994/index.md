@@ -413,17 +413,17 @@
 - [Section 81B: Disclosure of information concerning tax advisor or person acting as tax agent](sections/0081b-disclosure-of-information-concerning-tax-advisor-or-person-acting-as-t.md)
 - [Section 82: Disclosure of information for matching purposes](sections/0082-disclosure-of-information-for-matching-purposes.md)
 - [Section 82AA: Disclosure to ensure correct information included in New Zealand Business Number Register](sections/0082aa-disclosure-to-ensure-correct-information-included-in-new-zealand-busin.md)
-- [Section 82A: Disclosure of information to prevent cessation of benefit payments](sections/0082a-disclosure-of-information-to-prevent-cessation-of-benefit-payments.md)
-- [Section 83: Disclosure of information for purposes of entitlement card](sections/0083-disclosure-of-information-for-purposes-of-entitlement-card.md)
-- [Section 84: Disclosure of information for WFF tax credit double payment identification](sections/0084-disclosure-of-information-for-wff-tax-credit-double-payment-identifica.md)
-- [Section 85: Disclosure of address information in relation to debtors](sections/0085-disclosure-of-address-information-in-relation-to-debtors.md)
+- [Section 82A: Disclosure of information to prevent cessation of benefit payments](sections/0082a-disclosure-of-information-to-prevent-cessation-of-benefit-payments.md) *(repealed)*
+- [Section 83: Disclosure of information for purposes of entitlement card](sections/0083-disclosure-of-information-for-purposes-of-entitlement-card.md) *(repealed)*
+- [Section 84: Disclosure of information for WFF tax credit double payment identification](sections/0084-disclosure-of-information-for-wff-tax-credit-double-payment-identifica.md) *(repealed)*
+- [Section 85: Disclosure of address information in relation to debtors](sections/0085-disclosure-of-address-information-in-relation-to-debtors.md) *(repealed)*
 - [Section 85A: Disclosure of certain information in relation to fines defaulters](sections/0085a-disclosure-of-certain-information-in-relation-to-fines-defaulters.md)
 - [Section 85B: Disclosure of information for purposes of mutual assistance provision contained in social security agreement](sections/0085b-disclosure-of-information-for-purposes-of-mutual-assistance-provision.md)
 - [Section 85C: Use and supply of information supplied for purposes of section 85B](sections/0085c-use-and-supply-of-information-supplied-for-purposes-of-section-85b.md)
 - [Section 85D: Ministry of Education to provide information as to study status of student loan borrowers](sections/0085d-ministry-of-education-to-provide-information-as-to-study-status-of-stu.md) *(repealed)*
 - [Section 85E: Disclosure of information for assessment of levies](sections/0085e-disclosure-of-information-for-assessment-of-levies.md)
 - [Section 85F: Disclosure of information for verification of government screen production payment entitlement](sections/0085f-disclosure-of-information-for-verification-of-government-screen-produc.md)
-- [Section 85G: Disclosure of information in relation to Working for Families tax credits](sections/0085g-disclosure-of-information-in-relation-to-working-for-families-tax-cred.md)
+- [Section 85G: Disclosure of information in relation to Working for Families tax credits](sections/0085g-disclosure-of-information-in-relation-to-working-for-families-tax-cred.md) *(repealed)*
 - [Section 85GB: Government Actuary to provide information to Commissioner for purpose of administration of KiwiSaver Act 2006](sections/0085gb-government-actuary-to-provide-information-to-commissioner-for-purpose.md) *(repealed)*
 - [Section 85GC: Use of information supplied under section 85GB](sections/0085gc-use-of-information-supplied-under-section-85gb.md) *(repealed)*
 - [Section 85H: Disclosure of information for purposes of Parental Leave and Employment Protection Act 1987](sections/0085h-disclosure-of-information-for-purposes-of-parental-leave-and-employmen.md)

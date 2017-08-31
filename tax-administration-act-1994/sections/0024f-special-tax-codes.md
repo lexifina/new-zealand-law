@@ -12,7 +12,7 @@
 
 - **(1B)** When a special tax code is issued for an employee under subsection (1), the Commissioner must—
 
-  - **(a)** notify the responsible department under section 24IB, if the employee asks under subsection (1AB)﻿(a) for the special tax code to apply to their New Zealand superannuation income or veteran’s pension income; or
+  - **(a)** notify the department that is for the time being responsible for administration of the Social Security Act 1964 (the *responsible department*) under section 24IB, if the employee asks under subsection (1AB)﻿(a) for the special tax code to apply to their New Zealand superannuation income or veteran’s pension income; or
 
   - **(b)** give the employee a special tax code certificate that includes the information required under section 24F(2) and (3), if the employee asks under subsection (1AB)﻿(b) for the special tax code to apply to their other employment income from 1 or more employers.
 
@@ -55,6 +55,7 @@
 - Section 24F(1): amended, on 2 June 2016, by section 89(3) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(1): amended, on 2 June 2016, by section 89(4) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(1B): inserted, on 2 June 2016, by section 89(5) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(1B)﻿(a): amended, on 31 August 2017, by section 304 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 24F(2)﻿(a): amended, on 2 June 2016, by section 89(6) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(3): amended, on 2 June 2016, by section 89(7) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(4): replaced, on 2 June 2016, by section 89(8) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
