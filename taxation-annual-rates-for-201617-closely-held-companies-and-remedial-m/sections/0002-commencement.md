@@ -73,3 +73,7 @@
 - **(36)** Sections 299, 304, 305, 323, 324, 325(2) to (6), 327, 328, 329, 330, 331, 332, 333, 379, 383, 396, and 397 come into force on the date appointed by the Governor-General by Order in Council.
 
 - **(37)** One or more Orders in Council may be made under subsection (36) appointing different dates for different provisions.
+
+## History
+
+- Section 2(36): sections 299, 304, 305, 323, 324, 325(2) to (6), 327, 328, 329, 330, 331, 332, 333, 379, 383, 396, and 397 brought into force, on 31 August 2017, by the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act Commencement Order 2017 (LI 2017/177).
