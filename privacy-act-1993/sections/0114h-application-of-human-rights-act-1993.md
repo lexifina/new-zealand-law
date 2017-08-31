@@ -4,4 +4,4 @@ Section 87 and Part 4 of the Human Rights Act 1993 apply, with all necessary mod
 
 ## History
 
-- Section 114H: inserted, on 8 September 2010, by section 8 of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).
+- Section 114H: inserted, on 8 September 2010, by section 8 of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).

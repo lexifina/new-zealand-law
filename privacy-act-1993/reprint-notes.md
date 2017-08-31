@@ -22,9 +22,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
 Part 1
 
+Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017 (LI 2017/176): clause 15
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
-Privacy (Information Sharing Agreement Between Ministry of Justice and Statistics New Zealand) Order 2017 (LI 2017/51): clause 12
+Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 396, 397
+
+Privacy (Information Sharing Agreement Between Ministry of Justice and Statistics New Zealand) Order 2017 (LI 2017/51): clause 12
 
 Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): section 8
 
@@ -112,7 +116,7 @@ Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137):
 
 Private Security Personnel and Private Investigators Act 2010 (2010 No 115): section 121(1)
 
-Privacy (Cross-border Information) Amendment Act 2010
+Privacy (Cross-border Information) Amendment Act 2010
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 241(2)
 
@@ -200,7 +204,7 @@ Building Act 2004 (2004 No 72): section 414
 
 Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70): section 89
 
-Taxation (Working for Families) Act 2004 (2004 No 52): sections 24(2)–(4), 25(1)
+Taxation (Working for Families) Act 2004 (2004 No 52): section 25(1)
 
 Corrections Act 2004 (2004 No 50): sections 205(2)﻿(a), (3), 206
 
@@ -212,7 +216,7 @@ Supreme Court Act 2003 (2003 No 53): section 48(1)
 
 Gambling Act 2003 (2003 No 51): section 374
 
-Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 
 State Sector Amendment Act 2003 (2003 No 41): sections 12(3), 14(1)
 
