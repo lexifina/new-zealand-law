@@ -10,8 +10,6 @@ In section 2, insert in their appropriate alphabetical order:
 
 **Tūhoe Charitable Trust** has the meaning given in section 88 of the Tūhoe Claims Settlement Act 2014
 
-.
-
 Replace section 14 with:
 
 ## 14: Rent and other money payable
@@ -24,8 +22,8 @@ Replace section 14 with:
 
 - **(2)** The rent and other money referred to in subsection (1) constitute assets,—
 
-  - **(a)** in the case of the money paid under subsection (1)(a), of the Tūhoe Charitable Trust Board; and
+  - **(a)** in the case of the money paid under subsection (1)﻿(a), of the Tūhoe Charitable Trust Board; and
 
-  - **(b)** in the case of the money paid under subsection (1)(b), of the Wairoa-Waikaremoana Maori Trust Board, for the purposes of section 24 of the Maori Trust Boards Act 1955.
+  - **(b)** in the case of the money paid under subsection (1)﻿(b), of the Wairoa-Waikaremoana Maori Trust Board, for the purposes of section 24 of the Maori Trust Boards Act 1955.
 
 - **(3)** Any necessary expenses incurred in negotiating the lease and carrying out the requirements of this Act may be met from the rent payable under the lease before it is paid to the Tūhoe Charitable Trust Board as trustee of the Tūhoe Charitable Trust and the Wairoa-Waikaremoana Maori Trust Board respectively.

@@ -6,9 +6,9 @@
 
   - **(b)** section 52, 105(1), 106, 114(3), 117(7), or 119 of the Public Works Act 1981; or
 
-  - **(c)** section 117(3)(a) of the Public Works Act 1981; or
+  - **(c)** section 117(3)﻿(a) of the Public Works Act 1981; or
 
-  - **(d)** section 117(3)(b) of the Public Works Act 1981, if the land is disposed of to the owner of adjoining land; or
+  - **(d)** section 117(3)﻿(b) of the Public Works Act 1981, if the land is disposed of to the owner of adjoining land; or
 
   - **(e)** section 23(1) or (4), 24(4), or 26 of the New Zealand Railways Corporation Restructuring Act 1990.
 

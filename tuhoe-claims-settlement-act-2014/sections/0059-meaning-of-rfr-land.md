@@ -12,7 +12,7 @@
 
   - **(b)** the land described in part 3.2 of the attachments that, on the settlement date, is vested in or held in fee simple by the New Zealand Railways Corporation; and
 
-  - **(c)** any land obtained in exchange for a disposal of RFR land under section 72(1)(c) or 73.
+  - **(c)** any land obtained in exchange for a disposal of RFR land under section 72(1)﻿(c) or 73.
 
 - **(2)** Land ceases to be RFR land if—
 

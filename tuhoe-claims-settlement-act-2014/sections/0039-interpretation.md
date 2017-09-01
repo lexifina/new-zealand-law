@@ -10,7 +10,7 @@ In this subpart,—
 
   - **(ii)** the taonga tūturu protocol; and
 
-- **(b)** includes any amendments made under section 40(1)(b)
+- **(b)** includes any amendments made under section 40(1)﻿(b)
 
 **responsible Minister** means,—
 

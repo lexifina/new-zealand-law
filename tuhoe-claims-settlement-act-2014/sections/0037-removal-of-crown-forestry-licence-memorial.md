@@ -8,4 +8,4 @@
 
 - **(2)** The Registrar-General must remove the Crown forestry licence memorial from the computer freehold register for the property.
 
-- **(3)** In subsection (1)(a), **return date** has the meaning given in the relevant Crown forestry licence.
+- **(3)** In subsection (1)﻿(a), **return date** has the meaning given in the relevant Crown forestry licence.

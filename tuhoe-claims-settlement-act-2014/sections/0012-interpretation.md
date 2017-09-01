@@ -56,7 +56,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
-**member of Tūhoe** means an individual referred to in section 13(1)(a)
+**member of Tūhoe** means an individual referred to in section 13(1)﻿(a)
 
 **property redress schedule** means the property redress schedule of the deed of settlement
 
@@ -70,11 +70,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any person (including any trustee) acting for or on behalf of—
 
-  - **(i)** the collective group referred to in section 13(1)(a); or
+  - **(i)** the collective group referred to in section 13(1)﻿(a); or
 
   - **(ii)** 1 or more members of Tūhoe; or
 
-  - **(iii)** 1 or more of the whānau, hapū, or groups referred to in section 13(1)(c)
+  - **(iii)** 1 or more of the whānau, hapū, or groups referred to in section 13(1)﻿(c)
 
 **reserve** has the meaning given in section 2(1) of the Reserves Act 1977
 
