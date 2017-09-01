@@ -57,7 +57,7 @@
 
 > Heading: inserted, on 6 April 2012, by section 4 of the Biosecurity Amendment Act 2012 (2012 No 26).
 
-> Heading: inserted, on 6 April 2012, by section 4 of the Biosecurity Amendment Act 2012 (2012 No 26).
+> Heading: repealed, on 1 September 2017, by section 41GAA(3).
 
 > Heading: inserted, on 6 April 2012, by section 4 of the Biosecurity Amendment Act 2012 (2012 No 26).
 
@@ -140,11 +140,11 @@
 
 *Interim arrangements for information sharing*
 
-- [Section 41B: Purpose of sections 41C to 41E](sections/0041b-purpose-of-sections-41c-to-41e.md)
-- [Section 41C: Interim collection of border information](sections/0041c-interim-collection-of-border-information.md)
-- [Section 41D: Requirement by or under this Act to supply border information is complied with if information is supplied to Customs or other agency](sections/0041d-requirement-by-or-under-this-act-to-supply-border-information-is-compl.md)
-- [Section 41E: Interim access to border information](sections/0041e-interim-access-to-border-information.md)
-- [Section 41F: Expiry of sections 41B to 41E and agreements made under section 41E](sections/0041f-expiry-of-sections-41b-to-41e-and-agreements-made-under-section-41e.md)
+- [Section 41B: Purpose of sections 41C to 41E](sections/0041b-purpose-of-sections-41c-to-41e.md) *(repealed)*
+- [Section 41C: Interim collection of border information](sections/0041c-interim-collection-of-border-information.md) *(repealed)*
+- [Section 41D: Requirement by or under this Act to supply border information is complied with if information is supplied to Customs or other agency](sections/0041d-requirement-by-or-under-this-act-to-supply-border-information-is-compl.md) *(repealed)*
+- [Section 41E: Interim access to border information](sections/0041e-interim-access-to-border-information.md) *(repealed)*
+- [Section 41F: Expiry of sections 41B to 41E and agreements made under section 41E](sections/0041f-expiry-of-sections-41b-to-41e-and-agreements-made-under-section-41e.md) *(repealed)*
 
 *Information sharing for joint border management*
 

@@ -109,3 +109,5 @@ Chatham Islands Council Act 1995 (1995 No 41): section 36
 Biosecurity Amendment Act 1994
 
 Biosecurity Amendment Act 1993 (1993 No 129)
+
+Biosecurity Act 1993 (1993 No 95): section 41GAA(3)
