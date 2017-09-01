@@ -9,5 +9,3 @@ Section 2(1) of the principal Act is amended by repealing the definition of the 
 - **(b)** emblements, growing crops, and things attached to or forming part of the land that are agreed to be severed before sale or under the contract of sale; and
 
 - **(c)** to avoid doubt, computer software
-
-.
