@@ -30,12 +30,14 @@
 
 - **(4)** If party A exercises the right conferred by subsection (1), the exercise of that right does not—
 
-  - **(a)** affect any rights that would otherwise have been available to party A under the Contractual Remedies Act 1979; or
+  - **(a)** affect any rights that would otherwise have been available to party A under subpart 3 of Part 2 of the Contract and Commercial Law Act 2017; or
 
-  - **(b)** enable party B to exercise any rights that may otherwise have been available to party B under that Act as a direct consequence of party A exercising the right conferred by subsection (1).
+  - **(b)** enable party B to exercise any rights that may otherwise have been available to party B under that subpart as a direct consequence of party A exercising the right conferred by subsection (1).
 
 - **(5)** The right to suspend work under a construction contract ceases when party B pays the amount in full or complies with the adjudicator's determination.
 
 ## History
 
 - Section 24A: inserted, on 1 December 2015, by section 25 of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 24A(4)﻿(a): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 24A(4)﻿(b): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
