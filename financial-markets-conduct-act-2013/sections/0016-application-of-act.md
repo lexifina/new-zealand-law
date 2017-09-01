@@ -8,4 +8,8 @@
 
   - **(b)** taken to have notice of any agreement, document, or matter not specifically referred to in the relevant disclosure document (if any).
 
-- **(3)** Nothing in this section or in any other provision of this Act or the regulations limits the Illegal Contracts Act 1970.
+- **(3)** Nothing in this section or in any other provision of this Act or the regulations limits subpart 5 of Part 2 of the Contract and Commercial Law Act 2017 (which relates to illegal contracts).
+
+## History
+
+- Section 16(3): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
