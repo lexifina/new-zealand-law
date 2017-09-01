@@ -36,7 +36,7 @@ The Governor-General may, by Order in Council, make rules of procedure for all o
 
 - **(q)** specifying any matter referred to in section 87A(1) in relation to the suspension of orders for compensation; and providing for the retention of deductions from pay made pursuant to any order for compensation while the order is suspended:
 
-- **(r)** specifying any matter referred to in section 87A(1) in relation to the suspension of orders for restitution and the suspension in certain cases of the provisions of section 26(1) of the Sale of Goods Act 1908; and providing for the retention and safe custody of any property to which any order for restitution or those provisions apply while the order or the operation of those provisions is suspended:
+- **(r)** specifying any matter referred to in section 87A(1) in relation to the suspension of orders for restitution and the suspension in certain cases of the provisions of section 152(1) of the Contract and Commercial Law Act 2017; and providing for the retention and safe custody of any property to which any order for restitution or those provisions apply while the order or the operation of those provisions is suspended:
 
 - **(s)**
 
@@ -46,4 +46,5 @@ The Governor-General may, by Order in Council, make rules of procedure for all o
 
 - Section 150: substituted, on 1 July 2009, by section 43 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 150(k): substituted, on 7 July 2010, by section 9(1) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
+- Section 150(r): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 150(s): repealed, on 7 July 2010, by section 9(2) of the Armed Forces Discipline Amendment Act 2010 (2010 No 48).
