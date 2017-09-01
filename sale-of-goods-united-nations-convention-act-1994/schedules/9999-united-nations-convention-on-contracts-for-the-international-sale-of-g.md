@@ -124,7 +124,7 @@
 | Art 92 | Exclusion of Part II or Part III |  |
 | Art 93 | Federal States |  |
 | Art 94 | States with same legal rules |  |
-| Art 95 | Declaration as to art 1(1)(b) |  |
+| Art 95 | Declaration as to art 1(1)﻿(b) |  |
 | Art 96 | Declaration as to written form |  |
 | Art 97 | Effects of declaration |  |
 | Art 98 | Authorised reservations |  |
