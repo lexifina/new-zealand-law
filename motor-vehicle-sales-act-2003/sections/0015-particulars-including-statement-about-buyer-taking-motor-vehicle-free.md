@@ -19,8 +19,6 @@ A buyer or lessee of a motor vehicle who acquires the motor vehicle for value ta
 
   - **(ii)** in any other case, disclosed in writing to the buyer or lessee.
 
-    :
-
   - **(b)** particulars (if any) that are contained in a consumer information standard prescribed by regulations made under section 27 of the Fair Trading Act 1986:
 
   - **(c)** any other prescribed particulars.

@@ -2,25 +2,23 @@
 
 - **(1)** A Disputes Tribunal has jurisdiction, on the application of any party, to—
 
-  - **(a)** inquire into and determine any application or claim, as the case may be, under any of the following Acts if that application or claim is in respect of the sale of any motor vehicle:
+  - **(a)** inquire into and determine any application or claim, as the case may be, under any of the following if that application or claim is in respect of the sale of any motor vehicle:
 
-    - **(i)** the Sale of Goods Act 1908:
+    - **(i)** the Fair Trading Act 1986:
 
-    - **(ii)** the Fair Trading Act 1986:
+    - **(ii)** the Consumer Guarantees Act 1993:
 
-    - **(iii)** the Consumer Guarantees Act 1993:
-
-    - **(iv)** the Contractual Remedies Act 1979; and
+    - **(iii)** subpart 3 of Part 2 or Part 3 of the Contract and Commercial Law Act 2017; and
 
   - **(b)** make any order that a court or a Disputes Tribunal constituted under the Disputes Tribunals Act 1988 may make under,—
 
-    - **(i)** in the case of proceedings under the Sale of Goods Act 1908, section 53 of that Act; or
+    - **(i)**
 
     - **(ii)** in the case of proceedings under the Fair Trading Act 1986, section 43(2) of that Act; or
 
     - **(iii)** in the case of proceedings under the Consumer Guarantees Act 1993, section 39 or 47 of that Act; or
 
-    - **(iv)** in the case of proceedings under the Contractual Remedies Act 1979, section 9 of that Act.
+    - **(iv)** in the case of proceedings under subpart 3 of Part 2 or Part 3 of the Contract and Commercial Law Act 2017, sections 43 to 48 or section 194 of that Act.
 
 - **(2)** A Disputes Tribunal may order that the rights and obligations of the buyer of a motor vehicle under a collateral credit agreement vest in a motor vehicle trader if—
 
@@ -42,8 +40,10 @@
 
 ## History
 
+- Section 89(1)﻿(a): replaced, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 89(1)﻿(a)﻿(iii): substituted, on 1 October 2010, by section 16(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 89(1)﻿(a)﻿(iv): added, on 1 October 2010, by section 16(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)﻿(b)﻿(i): repealed, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 89(1)﻿(b)﻿(iii): substituted, on 1 October 2010, by section 16(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
-- Section 89(1)﻿(b)﻿(iv): added, on 1 October 2010, by section 16(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 89(1)﻿(b)﻿(iv): replaced, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 89(5): added, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
