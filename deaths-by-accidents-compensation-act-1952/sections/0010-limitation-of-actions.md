@@ -15,4 +15,4 @@
 ## History
 
 - Section 10: replaced, on 11 November 1964, by section 2 of the Deaths by Accidents Compensation Amendment Act 1964 (1964 No 40).
-- Section 10(3)(b): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 10(3)﻿(b): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
