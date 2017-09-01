@@ -10,10 +10,14 @@
 
 - **(2)** The acquisition of a beneficial interest in a trust in contravention of subsection (1) is void.
 
-- **(3)** An acquisition that is void under subsection (2) is not illegal and no contract is, by reason of the fact that it provides for such an acquisition, an illegal contract within the meaning of section 3 of the Illegal Contracts Act 1970.
+- **(3)** An acquisition that is void under subsection (2) is not illegal and no contract is, by reason of the fact that it provides for such an acquisition, an illegal contract within the meaning of section 71 of the Contract and Commercial Law Act 2017.
 
 - **(4)** In this section,—
 
   - **(a)** **Preferred alienee** means a person that comes within the preferred classes of alienees under Te Ture Whenua Maori Act 1993:
 
   - **(b)** **Specified assignee** has the same meaning as in clause 2 of Schedule 1.
+
+## History
+
+- Section 9(3): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).

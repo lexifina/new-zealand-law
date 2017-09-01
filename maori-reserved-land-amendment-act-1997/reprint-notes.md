@@ -12,6 +12,8 @@ This eprint is not an official version of the legislation under section 18 of th
 
 ### 3: Amendments incorporated in this eprint
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)

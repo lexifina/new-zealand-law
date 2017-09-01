@@ -24,13 +24,13 @@
 
   - **(b)** To file in the appropriate office of the District Court, in accordance with section 21 of the Land Valuation Proceedings Act 1948, an application to have the lessor's compensation determined by the Land Valuation Tribunal in accordance with section 15.
 
-- **(5)** Where the lessor files an application under subsection (4)(b), the lessor must, within 3 working days after the day on which that notice is filed, give a copy of that application to the chief executive of Te Puni Kokiri, who is to be a party to the proceedings before the Land Valuation Tribunal.
+- **(5)** Where the lessor files an application under subsection (4)﻿(b), the lessor must, within 3 working days after the day on which that notice is filed, give a copy of that application to the chief executive of Te Puni Kokiri, who is to be a party to the proceedings before the Land Valuation Tribunal.
 
-- **(6)** Where the lessor files an application under subsection (4)(b), the lessor is not entitled, in respect of the lease to which the application relates, to compensation under section 13 or a solatium payment under section 25.
+- **(6)** Where the lessor files an application under subsection (4)﻿(b), the lessor is not entitled, in respect of the lease to which the application relates, to compensation under section 13 or a solatium payment under section 25.
 
-- **(7)** Where the chief executive of Te Puni Kokiri receives from the lessor a notice under subsection (4)(a), the chief executive must, within 3 months after the day on which he or she receives that notice, pay to the lessor the amounts specified in the notice given to the lessor under subsection (1).
+- **(7)** Where the chief executive of Te Puni Kokiri receives from the lessor a notice under subsection (4)﻿(a), the chief executive must, within 3 months after the day on which he or she receives that notice, pay to the lessor the amounts specified in the notice given to the lessor under subsection (1).
 
-- **(8)** Where the lessor does not, within the period allowed by subsection (4), take either of the steps permitted by that subsection, the lessor is deemed to have given to the chief executive on the last day of that period a notice under subsection (4)(a).
+- **(8)** Where the lessor does not, within the period allowed by subsection (4), take either of the steps permitted by that subsection, the lessor is deemed to have given to the chief executive on the last day of that period a notice under subsection (4)﻿(a).
 
 - **(9)** In this section,—
 

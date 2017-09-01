@@ -118,7 +118,7 @@
 
   - **(c)** In relation to a person that does not come within paragraph (a) or paragraph (b), existing at the commencement of the Maori Reserved Land Amendment Act 1997.
 
-> Schedule 1 clause 2(1)(i)(ii): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+> Schedule 1 clause 2(1)﻿(i)﻿(ii): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 
 ### Review of annual rent
 

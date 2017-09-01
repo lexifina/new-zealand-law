@@ -1,6 +1,6 @@
 # Section 15: Determination of compensation by Land Valuation Tribunal
 
-- **(1)** Where a lessor files an application under section 14(4)(b), the Land Valuation Tribunal has jurisdiction to determine, in accordance with this section, the amount to be paid to the lessor by the Crown as compensation—
+- **(1)** Where a lessor files an application under section 14(4)﻿(b), the Land Valuation Tribunal has jurisdiction to determine, in accordance with this section, the amount to be paid to the lessor by the Crown as compensation—
 
   - **(a)** For the delay, as from the commencement of 1 January 1998,—
 
@@ -12,7 +12,7 @@
 
 - **(2)** The Land Valuation Tribunal must, as soon as practicable, determine the amount of that compensation.
 
-- **(3)** Every application made under section 14(4)(b) must, subject to this section, be dealt with by the Land Valuation Tribunal in accordance with the provisions of the Land Valuation Proceedings Act 1948, which is to apply with all necessary modifications.
+- **(3)** Every application made under section 14(4)﻿(b) must, subject to this section, be dealt with by the Land Valuation Tribunal in accordance with the provisions of the Land Valuation Proceedings Act 1948, which is to apply with all necessary modifications.
 
 - **(4)** In this section,—
 

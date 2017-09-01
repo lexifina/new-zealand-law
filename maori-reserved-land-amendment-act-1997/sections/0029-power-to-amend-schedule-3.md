@@ -8,4 +8,4 @@
 
   - **(c)** Adding, on or before 30 June 1998, the details of any lease to which the principal Act applies and which have been omitted in error from that schedule.
 
-- **(2)** An Order in Council may be made under subsection (1)(c) only on the recommendation of the Minister of Maori Affairs, after consultation by that Minister with such persons, including the lessor and lessee of the lease to which the order relates, as that Minister thinks fit.
+- **(2)** An Order in Council may be made under subsection (1)﻿(c) only on the recommendation of the Minister of Maori Affairs, after consultation by that Minister with such persons, including the lessor and lessee of the lease to which the order relates, as that Minister thinks fit.

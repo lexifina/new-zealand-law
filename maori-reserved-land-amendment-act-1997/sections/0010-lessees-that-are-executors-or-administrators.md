@@ -12,7 +12,7 @@
 
   - **(b)** The High Court has made an order extending the period within which the lessee must comply with subsection (1).
 
-- **(3)** The High Court may make an order under subsection (2)(b) on the grounds that any legal proceedings that have been commenced within 1 year after the testator's or intestate's death, being—
+- **(3)** The High Court may make an order under subsection (2)﻿(b) on the grounds that any legal proceedings that have been commenced within 1 year after the testator's or intestate's death, being—
 
   - **(a)** Proceedings touching the validity of the will of the testator; or
 
@@ -22,4 +22,4 @@
 
   are unlikely to be disposed of within that year.
 
-- **(4)** The High Court may make an order under subsection (2)(b) on such terms and conditions as the High Court thinks fit.
+- **(4)** The High Court may make an order under subsection (2)﻿(b) on such terms and conditions as the High Court thinks fit.

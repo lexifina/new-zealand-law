@@ -36,4 +36,4 @@
 
 ## History
 
-- Subsection (1)(f)(ii) was amended, as from 16 March 1998, by section 6 Maori Reserved Land Amendment Act 1998 (1998 No 1) by substituting the expression section 4 of the Maori Reserved Land Amendment Act 1988 for the expression section 18.
+- Subsection (1)﻿(f)﻿(ii) was amended, as from 16 March 1998, by section 6 Maori Reserved Land Amendment Act 1998 (1998 No 1) by substituting the expression section 4 of the Maori Reserved Land Amendment Act 1988 for the expression section 18.

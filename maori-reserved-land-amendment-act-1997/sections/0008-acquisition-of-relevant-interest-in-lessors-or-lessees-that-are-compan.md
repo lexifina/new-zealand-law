@@ -14,7 +14,7 @@
 
 - **(3)** The acquisition of a relevant interest in the voting products of a company in contravention of this section is void.
 
-- **(4)** An acquisition that is void under subsection (3) is not illegal and no contract is, by reason of the fact that it provides for such an acquisition, an illegal contract within the meaning of section 3 of the Illegal Contracts Act 1970.
+- **(4)** An acquisition that is void under subsection (3) is not illegal and no contract is, by reason of the fact that it provides for such an acquisition, an illegal contract within the meaning of section 71 of the Contract and Commercial Law Act 2017.
 
 - **(5)** In this section,—
 
@@ -33,7 +33,8 @@
 - Section 8(1): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 8(2): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 8(3): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 8(5)(a): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 8(5)(c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 8(5)(d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 8(5)(e): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 8(4): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 8(5)﻿(a): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 8(5)﻿(c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 8(5)﻿(d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 8(5)﻿(e): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
