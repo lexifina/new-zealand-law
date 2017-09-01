@@ -20,8 +20,9 @@
 
 - **(5)** Every deduction notice is subject to sections 148 to 155.
 
-- **(6)** A notice under this section may be given by electronic means in accordance with Part 2 of the Electronic Transactions Act 2002.
+- **(6)** A notice under this section may be given by electronic means in accordance with subpart 2 of Part 4 of the Contract and Commercial Law Act 2017.
 
 ## History
 
 - Section 147: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 147(6): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).

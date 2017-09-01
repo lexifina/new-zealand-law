@@ -98,7 +98,7 @@
 
   **HNZ housing** means premises (whether owned by the Crown, HNZ, or any other person) let or to be let by or on behalf of HNZ for occupation by any person as a place of residence
 
-  **income-related purpose** has the same meaning as in section 3(1) of the Social Security Act 1964
+  **income-related purpose** has the same meaning as in section 3(1) of the Social Security Act 1964
 
   **income-related rent**,—
 
@@ -180,7 +180,7 @@
 
   **State housing liabilities** means all liabilities of the Crown relating to State housing land within the meaning of section 2(1) of the Housing Act 1955
 
-  **statement of corporate intent** means the current statement of corporate intent for the company prepared pursuant to section 15
+  **statement of corporate intent** means the current statement of corporate intent for the company prepared pursuant to section 15
 
   **study grant** means a basic grant or independent circumstances grant under regulations under section 303 of the Education Act 1989 (or an allowance, award, bursary, grant, or scholarship that the agency considers to have been established under that section in place of a basic grant or independent circumstances grant)
 

@@ -12,8 +12,9 @@
 
 - **(4)** A social housing provider is entitled to rely on a notification given under this section.
 
-- **(5)** A notification under this section may be given by electronic means in accordance with Part 2 of the Electronic Transactions Act 2002.
+- **(5)** A notification under this section may be given by electronic means in accordance with subpart 2 of Part 4 of the Contract and Commercial Law Act 2017.
 
 ## History
 
 - Section 106: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 106(5): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).

@@ -20,8 +20,9 @@
 
 - **(2)** If any such notice is sent to any person by post, then, in the absence of evidence to the contrary, the notice is deemed to have been received by that person on the fourth day after the day on which it is posted, and, in proving the delivery, it is sufficient to prove the letter was properly addressed and posted.
 
-- **(3)** A notice to a person under any of sections 146 to 154 may be given by electronic means in accordance with Part 2 of the Electronic Transactions Act 2002.
+- **(3)** A notice to a person under any of sections 146 to 154 may be given by electronic means in accordance with subpart 2 of Part 4 of the Contract and Commercial Law Act 2017.
 
 ## History
 
 - Section 155: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 155(3): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
