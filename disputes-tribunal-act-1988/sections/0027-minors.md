@@ -10,7 +10,7 @@
 
 - **(3)** A person empowered by or under this section to control the conduct of the case of a minor may do all such things in the proceedings as that person could do if that person were a party to the proceedings in place of that minor.
 
-- **(4)** Nothing in this section shall restrict the application of section 12 of the Minors' Contracts Act 1969 to—
+- **(4)** Nothing in this section shall restrict the application of sections 103 to 110 of the Contract and Commercial Law Act 2017 to—
 
   - **(a)** any settlement agreed to by, or on behalf of, a minor; or
 
@@ -32,6 +32,7 @@
 
 - Section 27(1): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 27(2): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 27(4): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 27(4): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 27(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 27(5)﻿(a): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

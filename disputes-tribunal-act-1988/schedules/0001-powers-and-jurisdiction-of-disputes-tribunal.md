@@ -4,17 +4,9 @@
 
 ### Part 1: Enactments under which Disputes Tribunal may exercise powers
 
-> Schedule 1 Part 1 heading: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No  49).
+> Schedule 1 Part 1: replaced, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 
-Contracts (Privity) Act 1982
-
-Contractual Mistakes Act 1977
-
-Contractual Remedies Act 1979
-
-Frustrated Contracts Act 1944
-
-Illegal Contracts Act 1970
+Subparts 1, 2, 3, 4, and 5 of Part 2 of the Contract and Commercial Law Act 2017
 
 ### Part 2: Enactments that confer jurisdiction on Disputes Tribunal
 
@@ -30,9 +22,11 @@ Fencing Act 1978
 
 Friendly Societies and Credit Unions Act 1982
 
-Minors' Contracts Act 1969
-
 Motor Vehicle Securities Act 1989
+
+Subpart 6 of Part 2 of the Contract and Commercial Law Act 2017
+
+> Schedule 1 Part 2: amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 > Schedule 1 Part 2: amended, on 6 June 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 
