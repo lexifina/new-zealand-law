@@ -8,7 +8,7 @@
 
   - **(b)** the contract is not a hire purchase agreement and the item is not a hire purchase asset that is the subject of a hire purchase agreement; and
 
-  - **(c)** the contract is subject to the Sale of Goods Act 1908; and
+  - **(c)** the contract is subject to Part 3, subparts 1 to 6 of the Contract and Commercial Law Act 2017; and
 
   - **(d)** title to the item does not pass until the purchase price is paid in full; and
 
@@ -31,3 +31,7 @@
   - **(b)** the seller repossesses the item.
 
 *Defined in this Act: depreciable property, hire purchase agreement, hire purchase asset, own*
+
+## History
+
+- Section EE 3(1)﻿(c): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).

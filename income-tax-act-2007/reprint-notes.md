@@ -30,6 +30,8 @@ Part 2
 
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): section 26
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): subpart 1 of Part 1, subpart 1 of Part 2, subpart 1 of Part 3
 
 Income Tax (Minimum Family Tax Credit) Order 2016 (LI 2016/282): clause 3
