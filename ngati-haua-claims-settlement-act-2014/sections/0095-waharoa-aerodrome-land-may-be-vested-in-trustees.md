@@ -8,4 +8,4 @@
 
 - **(2)** The Minister must not give notice in the *Gazette*revoking the reservation of the Waharoa Aerodrome land (or part of it) as a reserve until the expiry of 1 month after notice has been given under section 97.
 
-- **(3)** On revocation of the reserve status under subsection (1)(b), that part of the Waharoa Aerodrome land vests in the trustees.
+- **(3)** On revocation of the reserve status under subsection (1)﻿(b), that part of the Waharoa Aerodrome land vests in the trustees.

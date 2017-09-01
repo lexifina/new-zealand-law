@@ -10,4 +10,4 @@
 
   - **(b)** every person who would be entitled to enforce the restriction, encumbrance, lien, or interest if it were valid.
 
-- **(4)** If it is impracticable to give notice to every person under subsection (3)(b), that subsection may be complied with by publishing a notice in a daily newspaper circulating in the district of the Matamata–Piako District Council in relation to the matter.
+- **(4)** If it is impracticable to give notice to every person under subsection (3)﻿(b), that subsection may be complied with by publishing a notice in a daily newspaper circulating in the district of the Matamata–Piako District Council in relation to the matter.

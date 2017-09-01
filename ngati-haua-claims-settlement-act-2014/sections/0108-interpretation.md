@@ -48,7 +48,7 @@ In this subpart and Schedule 5,—
 
   - **(v)** vest and gift back Te Tapui Scenic Reserve under subpart 5 of Part 2
 
-**expiry date**, in relation to an offer, means its expiry date under sections 111(2)(a) and 112
+**expiry date**, in relation to an offer, means its expiry date under sections 111(2)﻿(a) and 112
 
 **notice** means a notice given under this subpart
 

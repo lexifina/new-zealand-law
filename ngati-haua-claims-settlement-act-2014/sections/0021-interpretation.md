@@ -4,9 +4,9 @@ In this subpart,—
 
 **protocol**—
 
-- **(a)** means the taonga tūturu protocol issued under section 23(1)(a); and
+- **(a)** means the taonga tūturu protocol issued under section 23(1)﻿(a); and
 
-- **(b)** includes any amendments to the taonga tūturu protocol made under section 23(1)(b)
+- **(b)** includes any amendments to the taonga tūturu protocol made under section 23(1)﻿(b)
 
 **responsible Minister** means the Minister for Arts, Culture and Heritage
 

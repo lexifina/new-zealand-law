@@ -44,7 +44,7 @@
 
   - **(b)** Raupatu claims as defined in section 88(2) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010; or
 
-  - **(c)** a claim that a member of Ngāti Hauā, or a whānau, hapū, or group referred to in section 13(1)(c), had or may have that is founded on a right arising by virtue of being descended from an ancestor who is not an ancestor of Ngāti Hauā; or
+  - **(c)** a claim that a member of Ngāti Hauā, or a whānau, hapū, or group referred to in section 13(1)﻿(c), had or may have that is founded on a right arising by virtue of being descended from an ancestor who is not an ancestor of Ngāti Hauā; or
 
   - **(d)** a claim that a representative entity had or may have that is based on a claim referred to in paragraph (c).
 
