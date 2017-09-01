@@ -16,7 +16,7 @@
 
   - **(c)** as an amount for each gaming machine.
 
-- **(4)** A contract or other arrangement or obligation entered into by a corporate society, whether before or after the enactment of this Act, that does not comply with limits set under subsection (1) is an illegal contract for the purposes of the Illegal Contracts Act 1970.
+- **(4)** A contract or other arrangement or obligation entered into by a corporate society, whether before or after the enactment of this Act, that does not comply with limits set under subsection (1) is an illegal contract for the purposes of subpart 5 of Part 2 of the Contract and Commercial Law Act 2017.
 
 - **(5)** A notice given under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 116: replaced, on 3 October 2016, by section 25 of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 116(4): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).

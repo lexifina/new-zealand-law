@@ -19,13 +19,15 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 Judicial Review Procedure Act 2016 (2016 No 50): section 24
 
 District Court Act 2016 (2016 No 49): section 261
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
-Gambling Amendment Act (No 2) 2015
+Gambling Amendment Act (No 2) 2015
 
 Gambling Amendment Act 2015
 
@@ -59,7 +61,7 @@ Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 
 Gambling (Class 4 Banking) Regulations 2006 (SR 2006/40): regulation 4
 
-Gambling Amendment Act (No 2) 2005
+Gambling Amendment Act (No 2) 2005
 
 Public Records Act 2005 (2005 No 40): section 67(1)
 

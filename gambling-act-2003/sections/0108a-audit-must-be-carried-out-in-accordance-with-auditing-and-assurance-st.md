@@ -4,7 +4,7 @@
 
 - **(2)** The auditor's report on the information contained in the annual report must comply with the requirements of all applicable auditing and assurance standards.
 
-- **(3)** This section does not apply to a corporate society that is a public entity under the Public Audit Act 2001.
+- **(3)** This section does not apply to a corporate society that is a public entity under the Public Audit Act 2001.
 
 - **(4)** In this section, **applicable auditing and assurance standard** has the same meaning as in section 5 of the Financial Reporting Act 2013.
 
