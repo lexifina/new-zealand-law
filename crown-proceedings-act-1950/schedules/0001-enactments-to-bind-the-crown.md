@@ -24,15 +24,11 @@ Part 2
 
 Parts 1 and 7
 
-### Mercantile Law Act 1908 (1908 No 117) (Reprint of Statutes, Vol V, p 823)
-
-Part 2
-
-### Sale of Goods Act 1908 (1908 No 168) (Reprint of Statutes, Vol VIII, p 93)
-
 ### Sea Carriage of Goods Act 1940 (1940 No 31)
 
 ### Senior Courts Act 2016 (2016 No 48)
+
+> Schedule 1: amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 > Schedule 1: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 
