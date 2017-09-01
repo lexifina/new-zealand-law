@@ -23,3 +23,5 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 
 Māori Purposes Act 2017 (2017 No 18):
 Part 3
+
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
