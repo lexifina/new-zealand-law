@@ -174,12 +174,12 @@
 ### Schedules
 
 - [Schedule 1: Enactments consolidated](schedules/0001-enactments-consolidated.md)
-- [Schedule 2](schedules/0002.md)
-- [Schedule 3](schedules/0003.md)
-- [Schedule 4](schedules/0004.md)
-- [Schedule 5](schedules/0005.md)
-- [Schedule 6: Statement respecting the valuation of the liabilities under life policies and annuities of the______, to be made by the actuary](schedules/0006-statement-respecting-the-valuation-of-the-liabilities-under-life-polic.md)
-- [Schedule 7: Statement of the life assurance and annuity business of the______, on the______, 19______](schedules/0007-statement-of-the-life-assurance-and-annuity-business-of-the-on-the-19.md)
+- [Schedule 2](schedules/0002.md) *(repealed)*
+- [Schedule 3](schedules/0003.md) *(repealed)*
+- [Schedule 4](schedules/0004.md) *(repealed)*
+- [Schedule 5](schedules/0005.md) *(repealed)*
+- [Schedule 6: Statement respecting the valuation of the liabilities under life policies and annuities of the______, to be made by the actuary](schedules/0006-statement-respecting-the-valuation-of-the-liabilities-under-life-polic.md) *(repealed)*
+- [Schedule 7: Statement of the life assurance and annuity business of the______, on the______, 19______](schedules/0007-statement-of-the-life-assurance-and-annuity-business-of-the-on-the-19.md) *(repealed)*
 - [Schedule 8: Ordinary transfer*](schedules/0008-ordinary-transfer.md)
 - [Schedule 9: Memorandum of registration of assignment](schedules/0009-memorandum-of-registration-of-assignment.md)
 - [Schedule 10: Assignment by way of a surrender to the company liable under the policy](schedules/0010-assignment-by-way-of-a-surrender-to-the-company-liable-under-the-polic.md)
@@ -192,8 +192,8 @@
 - [Schedule 17: Memorandum of registration of discharge of mortgage on a policy](schedules/0017-memorandum-of-registration-of-discharge-of-mortgage-on-a-policy.md)
 - [Schedule 18: Memorandum of registration of discharge of mortgage on mortgage](schedules/0018-memorandum-of-registration-of-discharge-of-mortgage-on-mortgage.md)
 - [Schedule 19: Memorandum of registration on policy of title otherwise than by way of assignment](schedules/0019-memorandum-of-registration-on-policy-of-title-otherwise-than-by-way-of.md)
-- [Schedule 20: Statement of policies of [*Name of company*] as at year ended 19______](schedules/0020-statement-of-policies-of-name-of-company-as-at-year-ended-19.md)
+- [Schedule 20: Statement of policies of [*Name of company*] as at year ended 19______](schedules/0020-statement-of-policies-of-name-of-company-as-at-year-ended-19.md) *(repealed)*
 - [Schedule 21: Memorandum of assignment of policy otherwise than by way of ordinary transfer to be endorsed on policy](schedules/0021-memorandum-of-assignment-of-policy-otherwise-than-by-way-of-ordinary-t.md)
 - [Schedule 22: Memorandum of mortgage of policy to be endorsed on policy](schedules/0022-memorandum-of-mortgage-of-policy-to-be-endorsed-on-policy.md)
 - [Schedule 23: Memorandum of discharge of mortgage or policy to be endorsed on policy](schedules/0023-memorandum-of-discharge-of-mortgage-or-policy-to-be-endorsed-on-policy.md)
-- [Schedule 24: Table of deposits required of companies carrying on business in New Zealand on 26 July 1974](schedules/0024-table-of-deposits-required-of-companies-carrying-on-business-in-new-ze.md)
+- [Schedule 24: Table of deposits required of companies carrying on business in New Zealand on 26 July 1974](schedules/0024-table-of-deposits-required-of-companies-carrying-on-business-in-new-ze.md) *(repealed)*

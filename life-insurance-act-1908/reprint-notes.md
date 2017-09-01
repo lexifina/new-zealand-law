@@ -12,6 +12,8 @@ This eprint is not an official version of the legislation under section 18 of th
 
 ### 3: Amendments incorporated in this eprint
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 District Court Act 2016 (2016 No 49): section 261
 
 Criminal Procedure Act 2011 (2011 No 81): section 413

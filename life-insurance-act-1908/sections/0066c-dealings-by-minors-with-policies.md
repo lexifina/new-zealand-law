@@ -24,7 +24,7 @@
 
   - **(b)** enters into a contract in relation to any policy to which subsection (1) applies—
 
-  section 5(2) of the Minors' Contracts Act 1969 shall apply to the surrender or discharge and to every contract so entered into.
+  section 93 of the Contract and Commercial Law Act 2017 shall apply to the surrender or discharge and to every contract so entered into.
 
 - **(5)**
 
@@ -33,4 +33,5 @@
 - Sections 66A to 66D were inserted, as from 1 April 1986, by section 9 Insurance Law Reform Act 1985 (1985 No 117).
 - Section 66C(1)﻿(a)﻿(iii): substituted, on 1 November 2007, by section 41 of the Wills Act 2007 (2007 No 36).
 - Section 66C(1)﻿(b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 66C(4): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Subsection (5) was repealed, as from 26 April 2005, by section 4(2) Minors' Contracts Amendment Act 2005.
