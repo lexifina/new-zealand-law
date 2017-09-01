@@ -1,3 +1,7 @@
 # Section 5: Pledge for antecedent debt
 
-Where a mercantile agent pledges goods as security for a debt or liability due from the pledgor to the pledgee before the time of the pledge, the pledgee shall acquire no further right to the goods than could have been enforced by the pledgor at the time of the pledge.
+*[repealed]*
+
+## History
+
+- Section 5: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).

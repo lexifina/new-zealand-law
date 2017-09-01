@@ -1,3 +1,7 @@
 # Section 10: Mode of transferring documents
 
-For the purposes of this Part the transfer of a document may be by endorsement, or where the document is by custom or by its express terms transferable by delivery, or makes the goods deliverable to the bearer, then by delivery.
+*[repealed]*
+
+## History
+
+- Section 10: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).

@@ -1,3 +1,7 @@
 # Section 14: Right of stoppage *in transitu*, or claims for freight, not affected
 
-Nothing herein shall prejudice or affect any right of stoppage *in transitu*, or any right to claim freight against the original shipper or owner, or any liability of the consignee or endorsee by reason or in consequence of his or her being such consignee or endorsee, or of his or her receipt of the goods by reason or in consequence of such consignment or endorsement.
+*[repealed]*
+
+## History
+
+- Section 14: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).

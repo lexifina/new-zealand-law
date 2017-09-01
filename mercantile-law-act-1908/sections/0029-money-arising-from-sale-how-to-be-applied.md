@@ -1,15 +1,7 @@
 # Section 29: Money arising from sale, how to be applied
 
-In every case of any such sale as aforesaid the wharf or warehouse owner shall apply the money received from the sale in the following order:
+*[repealed]*
 
-- **(a)** if the goods are sold for home use, in payment of any Customs or excise duties owing in respect thereof;
+## History
 
-- **(b)** in payment of the expenses of the sale;
-
-- **(c)** in the absence of any agreement between the wharf or warehouse owner and the shipowner concerning the priority of their respective charges, in payment of the rent, rates, and other charges due to the wharf or warehouse owner in respect of the said goods;
-
-- **(d)** in payment of the amount claimed by the shipowner as due for freight or other charges in respect of the said goods;
-
-- **(e)** but in the case of any agreement between the wharf or warehouse owner and the shipowner concerning the priority of their respective charges, then such charges shall have priority according to the terms of such agreement; and
-
-- **(f)** the surplus, if any, shall be paid to the owner of the goods.
+- Section 29: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).

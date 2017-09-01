@@ -19,18 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 345(2)
+
 Fair Trading Amendment Act 2013 (2013 No 143): section 41(2)
-
-Telecommunications Act 2001 (2001 No 103): section 158
-
-Personal Property Securities Act 1999 (1999 No 126): section 191(1)
-
-Arbitration Act 1996 (1996 No 99): section 17
-
-Mercantile Law Amendment Act 1994 (1994 No 106)
 
 Constitution Act 1986 (1986 No 114): section 29(2)
 
 Carriers Act 1948 (1948 No 66): section 11
-
-Mercantile Law Amendment Act 1922

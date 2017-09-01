@@ -1,3 +1,7 @@
 # Section 24: Lien to be discharged on deposit with warehouse owner
 
-The owner of the goods may deposit with the wharf or warehouse owner a sum of money equal in amount to the sum so claimed as aforesaid by the shipowner, and thereupon the lien shall be discharged, but without prejudice to any other remedy which the shipowner may have for the recovery of the freight.
+*[repealed]*
+
+## History
+
+- Section 24: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).

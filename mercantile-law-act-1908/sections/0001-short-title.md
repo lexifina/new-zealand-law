@@ -10,18 +10,12 @@
 
 ### Application of Parts 2, 3, and 4
 
-- **(4)** In order to remove any doubt as to the applicability of the provisions of Parts 2, 3, and 4 to and in respect of navigable lakes and inland navigable waters of New Zealand, it is hereby declared that those provisions extend and apply to all parts of New Zealand so far as the same are applicable.
+- **(4)**
 
-- **(5)** This Act is divided into Parts, as follows:
+- **(5)**
 
-  Part 1—Mercantile agents (sections 2 to 12)
+## History
 
-  Part 2—Bills of lading (sections 13 to 16)
-
-  Part 3—Carriers (sections 17 to 20)
-
-  Part 4—Delivery of goods, and lien for freight (sections 21 to 31)
-
-  Part 5—Unpaid vendors of warehoused goods (sections 32 to 43)
-
-  Part 6—Book purchasers protection (section 44).
+- Section 1(4) heading: repealed, on 1 September 2017, pursuant to section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 1(4): repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 1(5): repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).

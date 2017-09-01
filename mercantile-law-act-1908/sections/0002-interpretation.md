@@ -1,13 +1,7 @@
 # Section 2: Interpretation
 
-- **(1)** In this Part, if not inconsistent with the context,—
+*[repealed]*
 
-  **document of title** includes any bill of lading, dock warrant, warehouse keeper's certificate, and warrant or order for the delivery of goods, and any other document used in the ordinary course of business as proof of the possession or control of goods, or authorising or purporting to authorise, either by endorsement or by delivery, the possessor of the document to transfer or receive goods thereby represented
+## History
 
-  **goods** includes wares and merchandise
-
-  **mercantile agent** means an agent having in the customary course of his or her business as such agent authority either to sell goods, or to consign goods for the purpose of sale, or to buy goods, or to raise money on the security of goods
-
-  **pledge** includes any contract pledging or giving a lien or security on goods, whether in consideration of an original advance, or of any further or continuing advance, or of any pecuniary liability.
-
-- **(2)** A person shall be deemed to be in possession of goods, or of the documents of title to goods, where the goods or documents are in his or her actual custody, or are held by any other person subject to his or her control or for him or her or on his or her behalf.
+- Section 2: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).

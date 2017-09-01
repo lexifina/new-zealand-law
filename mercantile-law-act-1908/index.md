@@ -8,33 +8,41 @@
 
 ### Part 1: Mercantile agents
 
-- [Section 2: Interpretation](sections/0002-interpretation.md)
+> Part 1: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+> Heading: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+> Heading: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+- [Section 2: Interpretation](sections/0002-interpretation.md) *(repealed)*
 
 *Dispositions by mercantile agents*
 
-- [Section 3: Powers of mercantile agent with respect to disposition of goods](sections/0003-powers-of-mercantile-agent-with-respect-to-disposition-of-goods.md)
-- [Section 4: Effect of pledges of documents of title](sections/0004-effect-of-pledges-of-documents-of-title.md)
-- [Section 5: Pledge for antecedent debt](sections/0005-pledge-for-antecedent-debt.md)
-- [Section 6: Rights acquired by exchange of goods or documents](sections/0006-rights-acquired-by-exchange-of-goods-or-documents.md)
-- [Section 7: Agreements through clerks, etc](sections/0007-agreements-through-clerks-etc.md)
-- [Section 8: Provisions as to consignors and consignees](sections/0008-provisions-as-to-consignors-and-consignees.md)
-- [Section 9: Effect of transfer of document of title to goods on vendor's lien, and right of stoppage *in transitu*](sections/0009-effect-of-transfer-of-document-of-title-to-goods-on-vendor-s-lien-and.md)
+- [Section 3: Powers of mercantile agent with respect to disposition of goods](sections/0003-powers-of-mercantile-agent-with-respect-to-disposition-of-goods.md) *(repealed)*
+- [Section 4: Effect of pledges of documents of title](sections/0004-effect-of-pledges-of-documents-of-title.md) *(repealed)*
+- [Section 5: Pledge for antecedent debt](sections/0005-pledge-for-antecedent-debt.md) *(repealed)*
+- [Section 6: Rights acquired by exchange of goods or documents](sections/0006-rights-acquired-by-exchange-of-goods-or-documents.md) *(repealed)*
+- [Section 7: Agreements through clerks, etc](sections/0007-agreements-through-clerks-etc.md) *(repealed)*
+- [Section 8: Provisions as to consignors and consignees](sections/0008-provisions-as-to-consignors-and-consignees.md) *(repealed)*
+- [Section 9: Effect of transfer of document of title to goods on vendor's lien, and right of stoppage *in transitu*](sections/0009-effect-of-transfer-of-document-of-title-to-goods-on-vendor-s-lien-and.md) *(repealed)*
 
 *Miscellaneous*
 
-- [Section 10: Mode of transferring documents](sections/0010-mode-of-transferring-documents.md)
-- [Section 11: Saving of rights of true owner](sections/0011-saving-of-rights-of-true-owner.md)
-- [Section 12: Saving for common-law powers of mercantile agent](sections/0012-saving-for-common-law-powers-of-mercantile-agent.md)
+- [Section 10: Mode of transferring documents](sections/0010-mode-of-transferring-documents.md) *(repealed)*
+- [Section 11: Saving of rights of true owner](sections/0011-saving-of-rights-of-true-owner.md) *(repealed)*
+- [Section 12: Saving for common-law powers of mercantile agent](sections/0012-saving-for-common-law-powers-of-mercantile-agent.md) *(repealed)*
 
 ### Part 2: Bills of lading
 
-- [Section 13: Interpretation](sections/0013-interpretation.md)
-- [Section 13A: Application of this Part](sections/0013a-application-of-this-part.md)
-- [Section 13B: Rights under shipping documents](sections/0013b-rights-under-shipping-documents.md)
-- [Section 13C: Liabilities under shipping documents](sections/0013c-liabilities-under-shipping-documents.md)
-- [Section 14: Right of stoppage *in transitu*, or claims for freight, not affected](sections/0014-right-of-stoppage-in-transitu-or-claims-for-freight-not-affected.md)
-- [Section 15: Bill of lading in hands of consignee, etc, conclusive evidence as against master, etc](sections/0015-bill-of-lading-in-hands-of-consignee-etc-conclusive-evidence-as-agains.md)
-- [Section 16: When master may be exonerated from liability](sections/0016-when-master-may-be-exonerated-from-liability.md)
+> Part 2: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+- [Section 13: Interpretation](sections/0013-interpretation.md) *(repealed)*
+- [Section 13A: Application of this Part](sections/0013a-application-of-this-part.md) *(repealed)*
+- [Section 13B: Rights under shipping documents](sections/0013b-rights-under-shipping-documents.md) *(repealed)*
+- [Section 13C: Liabilities under shipping documents](sections/0013c-liabilities-under-shipping-documents.md) *(repealed)*
+- [Section 14: Right of stoppage *in transitu*, or claims for freight, not affected](sections/0014-right-of-stoppage-in-transitu-or-claims-for-freight-not-affected.md) *(repealed)*
+- [Section 15: Bill of lading in hands of consignee, etc, conclusive evidence as against master, etc](sections/0015-bill-of-lading-in-hands-of-consignee-etc-conclusive-evidence-as-agains.md) *(repealed)*
+- [Section 16: When master may be exonerated from liability](sections/0016-when-master-may-be-exonerated-from-liability.md) *(repealed)*
 
 ### Part 3: Carriers
 
@@ -47,17 +55,19 @@
 
 ### Part 4: Delivery of goods, and lien for freight
 
-- [Section 21: Interpretation](sections/0021-interpretation.md)
-- [Section 22: Power to shipowner to enter and land goods in default of entry and landing by owner of goods](sections/0022-power-to-shipowner-to-enter-and-land-goods-in-default-of-entry-and-lan.md)
-- [Section 23: If when goods are landed the shipowner gives notice for that purpose the lien for freight is to continue](sections/0023-if-when-goods-are-landed-the-shipowner-gives-notice-for-that-purpose-t.md)
-- [Section 24: Lien to be discharged on deposit with warehouse owner](sections/0024-lien-to-be-discharged-on-deposit-with-warehouse-owner.md)
-- [Section 25: Warehouse owner may at the end of 15 days, if no notice is given, pay deposit to shipowner](sections/0025-warehouse-owner-may-at-the-end-of-15-days-if-no-notice-is-given-pay-de.md)
-- [Section 26: Course to be taken if notice to retain is given](sections/0026-course-to-be-taken-if-notice-to-retain-is-given.md)
-- [Section 27: After 90 days warehouse owner may sell goods by public auction](sections/0027-after-90-days-warehouse-owner-may-sell-goods-by-public-auction.md)
-- [Section 28: Notices of sale to be given](sections/0028-notices-of-sale-to-be-given.md)
-- [Section 29: Money arising from sale, how to be applied](sections/0029-money-arising-from-sale-how-to-be-applied.md)
-- [Section 30: Warehouse owner's rent and expenses](sections/0030-warehouse-owner-s-rent-and-expenses.md)
-- [Section 31: Warehouse owner's protection](sections/0031-warehouse-owner-s-protection.md)
+> Part 4: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+- [Section 21: Interpretation](sections/0021-interpretation.md) *(repealed)*
+- [Section 22: Power to shipowner to enter and land goods in default of entry and landing by owner of goods](sections/0022-power-to-shipowner-to-enter-and-land-goods-in-default-of-entry-and-lan.md) *(repealed)*
+- [Section 23: If when goods are landed the shipowner gives notice for that purpose the lien for freight is to continue](sections/0023-if-when-goods-are-landed-the-shipowner-gives-notice-for-that-purpose-t.md) *(repealed)*
+- [Section 24: Lien to be discharged on deposit with warehouse owner](sections/0024-lien-to-be-discharged-on-deposit-with-warehouse-owner.md) *(repealed)*
+- [Section 25: Warehouse owner may at the end of 15 days, if no notice is given, pay deposit to shipowner](sections/0025-warehouse-owner-may-at-the-end-of-15-days-if-no-notice-is-given-pay-de.md) *(repealed)*
+- [Section 26: Course to be taken if notice to retain is given](sections/0026-course-to-be-taken-if-notice-to-retain-is-given.md) *(repealed)*
+- [Section 27: After 90 days warehouse owner may sell goods by public auction](sections/0027-after-90-days-warehouse-owner-may-sell-goods-by-public-auction.md) *(repealed)*
+- [Section 28: Notices of sale to be given](sections/0028-notices-of-sale-to-be-given.md) *(repealed)*
+- [Section 29: Money arising from sale, how to be applied](sections/0029-money-arising-from-sale-how-to-be-applied.md) *(repealed)*
+- [Section 30: Warehouse owner's rent and expenses](sections/0030-warehouse-owner-s-rent-and-expenses.md) *(repealed)*
+- [Section 31: Warehouse owner's protection](sections/0031-warehouse-owner-s-protection.md) *(repealed)*
 
 ### Part 5: Unpaid vendors of warehoused goods
 

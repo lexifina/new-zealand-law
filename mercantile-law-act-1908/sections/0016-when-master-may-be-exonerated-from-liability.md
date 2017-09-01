@@ -1,3 +1,7 @@
 # Section 16: When master may be exonerated from liability
 
-The master or other person so signing any bill of lading may exonerate himself or herself in respect of such misrepresentation by showing that it was caused without any default on his or her part, and wholly by the fraud of the shipper or of the holder, or some person under whom the holder claims.
+*[repealed]*
+
+## History
+
+- Section 16: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).

@@ -1,7 +1,7 @@
 # Section 23: If when goods are landed the shipowner gives notice for that purpose the lien for freight is to continue
 
-- **(1)** If at any time when any goods are landed from any ship and placed in the custody of any person as a wharf or warehouse owner the shipowner gives to the wharf or warehouse owner notice in writing that the goods are to remain subject to a lien for freight or other charges payable to the shipowner to an amount to be mentioned in such notice, the goods so landed shall in the hands of the wharf or warehouse owner continue liable to the same lien, if any, for such charges as they were subject to before the landing thereof.
+*[repealed]*
 
-- **(2)** The wharf or warehouse owner receiving such goods shall retain them until the lien is discharged as hereinafter mentioned, and if he or she fails so to do shall make good to the shipowner any loss thereby occasioned to him or her.
+## History
 
-- **(3)** On production to the wharf or warehouse owner of a receipt for the amount claimed as due, and delivery to the wharf or warehouse owner of a copy thereof or of a release of freight from the shipowner, the said lien shall be discharged.
+- Section 23: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).

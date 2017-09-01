@@ -1,3 +1,7 @@
 # Section 30: Warehouse owner's rent and expenses
 
-Where goods are placed in the custody of a wharf or warehouse owner under the authority of this Part, the said owner shall be entitled to rent in respect of the same, and shall also have power from time to time at the expense of the owner of the goods to do all such reasonable acts as in the judgment of the said wharf or warehouse owner are necessary for the proper custody and preservation of such goods, and shall have a lien thereon for the said rent and expenses.
+*[repealed]*
+
+## History
+
+- Section 30: repealed, on 1 September 2017, by section 345(2) of the Contract and Commercial Law Act 2017 (2017 No 5).
