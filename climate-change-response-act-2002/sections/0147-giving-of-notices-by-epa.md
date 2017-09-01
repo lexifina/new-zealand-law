@@ -16,7 +16,7 @@
 
     - **(ii)** personal delivery to a person that is a body corporate, if the personal delivery is made to the person’s office during working hours:
 
-    - **(iii)** an electronic means of communication to the person, if the EPA complies with the Electronic Transactions Act 2002:
+    - **(iii)** an electronic means of communication to the person, if the EPA complies with Part 4 of the Contract and Commercial Law Act 2017:
 
     - **(iv)** post to—
 
@@ -34,5 +34,6 @@
 - Section 147 heading: amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 147(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 147(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 147(2)﻿(b)﻿(iii): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 147(2)﻿(b)﻿(iii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 147(2)﻿(b)﻿(iv)﻿(C): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
