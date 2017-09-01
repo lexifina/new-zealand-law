@@ -36,7 +36,7 @@
 
 - **(6)** If any such application is not accompanied by the required consent, it shall be accompanied by a statement of the reasons as to why consent has not or cannot be obtained.
 
-- **(7)** The enlistment of any person pursuant to this section shall be binding on that person notwithstanding anything to the contrary in the Minors’ Contracts Act 1969 or any other enactment.
+- **(7)** The enlistment of any person pursuant to this section shall be binding on that person notwithstanding anything to the contrary in subpart 6 of Part 2 of the Contract and Commercial Law Act 2017 or any other enactment.
 
 - **(8)** For the purposes of this section, a person shall be deemed to be under a disability if, by reason of his or her mental condition, that person is unable to understand the nature of any objection or, as the case may be, any consent made or given for the purposes of this section.
 
@@ -51,3 +51,4 @@
 - Section 36(4)﻿(a)﻿(vii): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 - Section 36(4)﻿(a)﻿(vii): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
 - Section 36(4)﻿(b): substituted, on 27 September 2001, by section 4 of the Defence Amendment Act 2001 (2001 No 62).
+- Section 36(7): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).

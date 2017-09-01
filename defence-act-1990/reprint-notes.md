@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 Veterans’ Support Act 2014 (2014 No 56): section 278
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
