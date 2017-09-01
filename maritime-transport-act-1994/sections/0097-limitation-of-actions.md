@@ -26,11 +26,12 @@
 
 - **(6)** Subsection (3) shall not apply to any ships of the Crown.
 
-- **(7)** This section shall not limit or affect section 110, or anything in the Injury Prevention, Rehabilitation, and Compensation Act 2001 or Parts 18 to 26A of this Act or the Carriage of Goods Act 1979.
+- **(7)** This section shall not limit or affect section 110, or anything in the Injury Prevention, Rehabilitation, and Compensation Act 2001 or Parts 18 to 26A of this Act or subpart 1 of Part 5 of the Contract and Commercial Law Act 2017.
 
 ## History
 
 - Section 97(1): substituted, on 16 October 2003, by section 11(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 97(7): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 97(7): amended, on 23 October 2013, by section 31 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 97(7): amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 97(7): amended, on 9 June 1999, by section 11(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).

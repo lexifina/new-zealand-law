@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Resource Legislation Amendment Act 2017 (2017 No 15): section 286
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): section 42
 
 District Court Act 2016 (2016 No 49): section 261

@@ -48,7 +48,7 @@
 
   **foreign port** means a port in a country other than New Zealand
 
-  **goods** has the same meaning as in section 2 of the Carriage of Goods Act 1979
+  **goods** has the same meaning as in section 246 of the Contract and Commercial Law Act 2017
 
   **international cargo**, in relation to any ship, means—
 
@@ -79,5 +79,6 @@
 - Section 198(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 198(6) *coastal cargo*: replaced, on 23 October 2013, by section 37(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 198(6) *continuous*: inserted, on 23 October 2013, by section 37(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 198(6) *goods*: amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 198(6) *international cargo*: inserted, on 23 October 2013, by section 37(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 198(6) *New Zealand port*: inserted, on 23 October 2013, by section 37(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).
