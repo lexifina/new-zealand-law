@@ -18,6 +18,7 @@
 | Climate Change Response Act 2002 |  | 162(1) |
 | Climate Change Response Act 2002 |  | 202(1) |
 | Commodity Levies Act 1990 |  | 4 (apart from, or with, section 305 of the Fisheries Act 1996, or section 111 of the Wine Act 2003) |
+| Contract and Commercial Law Act 2017 |  | 239(2)—restriction: only if the order makes an addition to Schedule 5 |
 | Criminal Procedure Act 2011 |  | 387(1)﻿(i) |
 | Criminal Procedure Act 2011 |  | 387(1)﻿(j) |
 | Customs and Excise Act 1996 |  | 54(2) |
@@ -28,7 +29,6 @@
 | Customs and Excise Act 1996 |  | 286A |
 | Education Act 1989 |  | 2(4) |
 | Education Act 1989 |  | 159(4) |
-| Electronic Transactions Act 2002 |  | 14(3)—restriction: only if the order makes an addition to the Schedule |
 | Energy (Fuels, Levies, and References) Act 1989 |  | 33(1) |
 | Energy Resources Levy Act 1976 |  | 5(1) |
 | Fisheries Act 1996 |  | 74(7) |
@@ -51,8 +51,8 @@
 | Primary Products Marketing Act 1953 |  | 3(1) |
 | Reserve Bank of New Zealand Act 1989 |  | 152 and 173—restriction: only if the regulations confer on the Bank, or a statutory manager of a registered bank, ancillary or additional powers necessary or desirable for the purposes of Part 5 |
 | Road User Charges Act 2012 |  | 85(1) |
-| Social Security Act 1964 |  | 61H(1) (apart from, or with, cl 3(6) of Schedule 32) |
-| Social Security Act 1964 |  | 61HA(2) (apart from, or with, cl 3(6) of Schedule 32) |
+| Social Security Act 1964 |  | 61H(1) (apart from, or with, cl 3(6) of Schedule 32) |
+| Social Security Act 1964 |  | 61HA(2) (apart from, or with, cl 3(6) of Schedule 32) |
 | Social Security Act 1964 |  | 61I(1) |
 | Tariff Act 1988 |  | 9 |
 | Tax Administration Act 1994 |  | 225B(1)﻿(a) |
@@ -60,6 +60,8 @@
 | Veterans' Support Act 2014 |  | 190(2) |
 | Waste Minimisation Act 2008 |  | 41(1)﻿(e) |
 | Wine Act 2003 |  | 89 |
+
+> Schedule 2: amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 ## History
 

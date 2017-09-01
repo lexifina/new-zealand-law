@@ -716,7 +716,7 @@ Section 40(7): repeal and substitute:
 
 - **(7)** An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-### Finance Act (No 2) 1990 (1990 No 73)
+### Finance Act (No 2) 1990 (1990 No 73)
 
 Section 4: insert published in the *Gazette* after Order in Council.
 
