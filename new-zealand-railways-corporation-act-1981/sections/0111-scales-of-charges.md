@@ -22,7 +22,7 @@
 
   - **(j)** the receipt or delivery of goods from or to any vessel lying at or adjacent to any such wharf, pier, jetty, berthage, or mooring; or
 
-  - **(k)** insurance (in addition to any other charges payable) in respect of goods carried or to be carried pursuant to a contract for carriage at declared value risk (within the meaning of the Carriage of Goods Act 1979).
+  - **(k)** insurance (in addition to any other charges payable) in respect of goods carried or to be carried pursuant to a contract for carriage at declared value risk (within the meaning of subpart 1 of Part 5 of the Contract and Commercial Law Act 2017).
 
 - **(2)** Notwithstanding anything in subsection (1), the Corporation, or any employee duly authorised by it, may from time to time fix special charges to be paid in lieu of the ordinary ones upon special occasions, or for such times as it thinks fit; and it shall not be necessary to publish these special charges in the *Gazette*.
 
@@ -61,3 +61,7 @@
 - **(8)** Where any scale is fixed by reference to distance, the distance between any 2 named stations shall, unless it is otherwise specially provided in any case in the notice fixing the scale, be deemed and taken to be the distance as shown on the Corporation's or Department's, as the case may be, record when the section or sections of railway affected were first opened for traffic, notwithstanding that the distance may have been increased or reduced by subsequent alterations of the railway.
 
 - **(9)** The power to fix scales of charges conferred on the Corporation by this section shall include, and shall be deemed always to have included, the power to fix scales of charges for sorting goods brought on to the railway and sorted by the Corporation in any shed on the railway or on any other part of the railway, whether the goods are, or are intended to be, carried on the railway or not, and notwithstanding that the goods may be brought on to the railway in pursuance of any agreement or arrangement entered into or made by the Corporation with respect to the working by the Corporation of any wharf or jetty.
+
+## History
+
+- Section 111(1)﻿(k): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
