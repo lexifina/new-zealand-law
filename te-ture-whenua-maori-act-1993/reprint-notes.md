@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Māori Purposes Act 2017 (2017 No 18):
 Part 5
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 Te Ture Whenua Maori Amendment Act 2016
 
 District Court Act 2016 (2016 No 49): section 261

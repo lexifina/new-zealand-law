@@ -54,7 +54,7 @@
 - [Section 22A: Power of court to grant specific performance of leases of Maori freehold land](sections/0022a-power-of-court-to-grant-specific-performance-of-leases-of-maori-freeho.md)
 - [Section 23: Power of court to authorise entry for erecting or repairing buildings, etc](sections/0023-power-of-court-to-authorise-entry-for-erecting-or-repairing-buildings.md)
 - [Section 24: Power of court to grant relief if building is on wrong land or encroachment exists](sections/0024-power-of-court-to-grant-relief-if-building-is-on-wrong-land-or-encroac.md)
-- [Section 24A: Powers of court under Contracts (Privity) Act 1982 and Contractual Remedies Act 1979](sections/0024a-powers-of-court-under-contracts-privity-act-1982-and-contractual-remed.md)
+- [Section 24A: Powers of court relating to contracts privity and contractual remedies](sections/0024a-powers-of-court-relating-to-contracts-privity-and-contractual-remedies.md)
 - [Section 24B: Power to award interest on debt or damages](sections/0024b-power-to-award-interest-on-debt-or-damages.md)
 - [Section 25: Power of court to make order to restore effect of lost instruments of alienation](sections/0025-power-of-court-to-make-order-to-restore-effect-of-lost-instruments-of.md)
 - [Section 26: Jurisdiction of court under Fencing Act 1978](sections/0026-jurisdiction-of-court-under-fencing-act-1978.md)
