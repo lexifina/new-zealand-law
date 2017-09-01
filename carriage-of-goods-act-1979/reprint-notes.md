@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 345(1)﻿(a)
+
 Radiation Safety Act 2016 (2016 No 6): section 99
 
 Carriage of Goods Amendment Act 2013
