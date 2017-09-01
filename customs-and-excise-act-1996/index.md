@@ -607,7 +607,7 @@
 
 > Heading: inserted, on 6 April 2012, by section 26 of the Customs and Excise Amendment Act 2012 (2012 No 25).
 
-> Heading: inserted, on 6 April 2012, by section 26 of the Customs and Excise Amendment Act 2012 (2012 No 25).
+> Heading: repealed, on 1 September 2017, by section 282JAA(3).
 
 > Heading: inserted, on 6 April 2012, by section 26 of the Customs and Excise Amendment Act 2012 (2012 No 25).
 
@@ -653,10 +653,10 @@
 
 *Interim arrangements for information sharing*
 
-- [Section 282E: Purpose of sections 282F to 282H](sections/0282e-purpose-of-sections-282f-to-282h.md)
-- [Section 282F: Interim collection of border information](sections/0282f-interim-collection-of-border-information.md)
-- [Section 282G: Requirement by or under this Act to supply border information is complied with if information is supplied to Ministry or other agency](sections/0282g-requirement-by-or-under-this-act-to-supply-border-information-is-compl.md)
-- [Section 282H: Interim access to border information](sections/0282h-interim-access-to-border-information.md)
+- [Section 282E: Purpose of sections 282F to 282H](sections/0282e-purpose-of-sections-282f-to-282h.md) *(repealed)*
+- [Section 282F: Interim collection of border information](sections/0282f-interim-collection-of-border-information.md) *(repealed)*
+- [Section 282G: Requirement by or under this Act to supply border information is complied with if information is supplied to Ministry or other agency](sections/0282g-requirement-by-or-under-this-act-to-supply-border-information-is-compl.md) *(repealed)*
+- [Section 282H: Interim access to border information](sections/0282h-interim-access-to-border-information.md) *(repealed)*
 - [Section 282I: Expiry of sections 282E to 282H and agreements made under section 282H](sections/0282i-expiry-of-sections-282e-to-282h-and-agreements-made-under-section-282h.md)
 
 *Information sharing for joint border management*

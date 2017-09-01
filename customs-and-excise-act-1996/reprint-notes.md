@@ -171,4 +171,6 @@ Customs and Excise Act Commencement Order 1996
 
 Customs and Excise Amendment Act 1996 (1996 No 80)
 
+Customs and Excise Act 1996 (1996 No 27): section 282JAA(3)
+
 Public Finance Act 1989 (1989 No 44): section 65R(3)
