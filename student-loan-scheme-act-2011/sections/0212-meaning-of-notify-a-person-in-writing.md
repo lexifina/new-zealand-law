@@ -4,7 +4,7 @@
 
   - **(a)** that is printed, typewritten, or otherwise visibly represented, copied, or reproduced on paper and is given by personal delivery, post, or fax; or
 
-  - **(b)** by an electronic means (except a fax), if the person complies with the Electronic Transactions Act 2002, including by email or the Internet; or
+  - **(b)** by an electronic means (except a fax), if the person complies with Part 4 of the Contract and Commercial Law Act 2017, including by email or the Internet; or
 
   - **(c)** in any other manner acceptable to the Commissioner.
 
@@ -12,4 +12,9 @@
 
 - **(3)** A notification in writing that is given by post is treated as having been given at the time the notification would have been delivered in the ordinary course of the post.
 
-- **(4)** Despite subsection (1)﻿(b) of this section, section 6 of the Tax Administration Act 1994, and sections 16 and 20 of the Electronic Transactions Act 2002, the consent of a person is not required in order for information to be communicated in an electronic form.
+- **(4)** Despite subsection (1)﻿(b) of this section, section 6 of the Tax Administration Act 1994, and sections 220 and 224 of the Contract and Commercial Law Act 2017, the consent of a person is not required in order for information to be communicated in an electronic form.
+
+## History
+
+- Section 212(1)﻿(b): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 212(4): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).

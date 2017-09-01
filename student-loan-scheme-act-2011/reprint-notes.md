@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 379–381
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): sections 131–133
 
 District Court Act 2016 (2016 No 49): section 261

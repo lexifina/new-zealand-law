@@ -8,7 +8,7 @@
 
   - **(c)** made orally in person in a manner acceptable to the Commissioner; or
 
-  - **(d)** by an electronic means (except a fax), if the person complies with the Electronic Transactions Act 2002, including by email or the Internet; or
+  - **(d)** by an electronic means (except a fax), if the person complies with Part 4 of the Contract and Commercial Law Act 2017, including by email or the Internet; or
 
   - **(e)** in any other manner acceptable to the Commissioner.
 
@@ -16,4 +16,9 @@
 
 - **(3)** A notification that is given by post is treated as having been given at the time the notification would have been delivered in the ordinary course of the post.
 
-- **(4)** Despite subsection (1)﻿(d) of this section, section 6 of the Tax Administration Act 1994, and sections 16 and 20 of the Electronic Transactions Act 2002, the consent of a person is not required in order for information to be communicated in an electronic form.
+- **(4)** Despite subsection (1)﻿(d) of this section, section 6 of the Tax Administration Act 1994, and sections 220 and 224 of the Contract and Commercial Law Act 2017, the consent of a person is not required in order for information to be communicated in an electronic form.
+
+## History
+
+- Section 211(1)﻿(d): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 211(4): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
