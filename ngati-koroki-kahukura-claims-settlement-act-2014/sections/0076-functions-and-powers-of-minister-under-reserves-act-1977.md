@@ -10,4 +10,4 @@
 
   - **(c)** vest the reserve in other persons under section 26 of that Act.
 
-- **(3)** Despite subsection (2)(a), the Minister may authorise an exchange of land comprising part of the reserve in accordance with section 78.
+- **(3)** Despite subsection (2)﻿(a), the Minister may authorise an exchange of land comprising part of the reserve in accordance with section 78.

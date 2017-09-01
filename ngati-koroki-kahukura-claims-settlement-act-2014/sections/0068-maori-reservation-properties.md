@@ -22,9 +22,9 @@
 
   - **(a)** the Maori Land Court has jurisdiction under section 338(8) of Te Ture Whenua Maori Act 1993 to amend the terms of the trust of a Maori reservation on application from the trustees, but must not amend or derogate from the terms in subsection (4); and
 
-  - **(b)** on the recommendation of the Maori Land Court, the chief executive of Te Puni Kōkiri, by notice in the *Gazette*, may exclude from the Maori reservation any part of the land in the reservation or cancel the reservation in accordance with section 338(5)(a) or (b) of that Act.
+  - **(b)** on the recommendation of the Maori Land Court, the chief executive of Te Puni Kōkiri, by notice in the *Gazette*, may exclude from the Maori reservation any part of the land in the reservation or cancel the reservation in accordance with section 338(5)﻿(a) or (b) of that Act.
 
-- **(6)** Sections 18(1)(c), 18(1)(d), 19(1)(a), 20, 24, 26, 194, and 342 of Te Ture Whenua Maori Act 1993 apply to the Māori reservation properties as if the properties were Maori freehold land.
+- **(6)** Sections 18(1)﻿(c), 18(1)﻿(d), 19(1)﻿(a), 20, 24, 26, 194, and 342 of Te Ture Whenua Maori Act 1993 apply to the Māori reservation properties as if the properties were Maori freehold land.
 
 - **(7)** Section 108(9) of the Resource Management Act 1991 applies to the Māori reservation properties as if those properties were Maori land within the meaning of Te Ture Whenua Maori Act 1993.
 

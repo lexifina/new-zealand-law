@@ -2,9 +2,9 @@
 
 - **(1)** Ngāti Koroki Kahukura may formulate iwi objectives for the Waikato River for the purposes of—
 
-  - **(a)** section 20(2)(a)(iv) of the Waikato-Tainui Act; and
+  - **(a)** section 20(2)﻿(a)﻿(iv) of the Waikato-Tainui Act; and
 
-  - **(b)** section 21(2)(a)(ii) of the 2010 Act.
+  - **(b)** section 21(2)﻿(a)﻿(ii) of the 2010 Act.
 
 - **(2)** If Ngāti Koroki Kahukura formulates iwi objectives, it must do so in accordance with this section.
 

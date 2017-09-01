@@ -20,7 +20,7 @@
 
     - **(v)** that the land is subject to section 11 of the Crown Minerals Act 1991.
 
-- **(4)** The notification under subsection (3)(b)(iii) that the land is subject to Part 4A of the Conservation Act 1987 is to be treated as having been made in compliance with section 24D(1) of that Act.
+- **(4)** The notification under subsection (3)﻿(b)﻿(iii) that the land is subject to Part 4A of the Conservation Act 1987 is to be treated as having been made in compliance with section 24D(1) of that Act.
 
 - **(5)** Subsection (3) is subject to the completion of any survey necessary to create a computer freehold register.
 

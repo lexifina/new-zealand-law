@@ -20,7 +20,7 @@
 
   - **(e)** the mayor of the Waipa District Council.
 
-- **(4)** If at any time any of the entities listed in subsection (3)(a) to (d) has more than 1 chairperson, only 1 of them may act as an authorised representative for that entity.
+- **(4)** If at any time any of the entities listed in subsection (3)﻿(a) to (d) has more than 1 chairperson, only 1 of them may act as an authorised representative for that entity.
 
 - **(5)** A deed, contract, or other instrument is to be taken as executed by the authorised representatives on behalf of Te Hapori o Maungatautari if—
 

@@ -40,6 +40,6 @@
 
     - **(i)** Koroki (through Hape) or Kahukura; or
 
-    - **(ii)** any other recognised ancestor of a group referred to in subsection (1)(c); and
+    - **(ii)** any other recognised ancestor of a group referred to in subsection (1)﻿(c); and
 
   - **(b)** exercised the customary rights predominantly in relation to the area of interest at any time after 6 February 1840.

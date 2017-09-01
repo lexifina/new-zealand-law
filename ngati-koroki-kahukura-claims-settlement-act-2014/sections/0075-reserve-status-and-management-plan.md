@@ -1,6 +1,6 @@
 # Section 75: Reserve status and management plan
 
-- **(1)** Maungatautari Mountain Scenic Reserve is a scenic reserve for the purposes of section 19(1)(a) of the Reserves Act 1977.
+- **(1)** Maungatautari Mountain Scenic Reserve is a scenic reserve for the purposes of section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(2)** Subject to section 78(5), the reservation of Maungatautari Mountain Scenic Reserve as a reserve under the Reserves Act 1977 must not be revoked.
 

@@ -20,8 +20,8 @@
 
   - **(b)** exercise the power or carry out the function in a manner that—
 
-    - **(i)** is not inconsistent with the matters specified in paragraph (a)(i) to (iv); and
+    - **(i)** is not inconsistent with the matters specified in paragraph (a)﻿(i) to (iv); and
 
     - **(ii)** does not compromise a known archaeological site, wāhi tapu, or wāhi tupuna or cause it to be destroyed, damaged, or modified.
 
-- **(5)** A person to whom this subsection applies must, having exercised a power or carried out a function, make a written statement describing how the matters specified in subsection (4)(a)(i) to (iv) are reflected in the manner that the power was exercised or the function was carried out.
+- **(5)** A person to whom this subsection applies must, having exercised a power or carried out a function, make a written statement describing how the matters specified in subsection (4)﻿(a)﻿(i) to (iv) are reflected in the manner that the power was exercised or the function was carried out.

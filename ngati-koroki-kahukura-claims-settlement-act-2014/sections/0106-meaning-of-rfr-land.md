@@ -10,7 +10,7 @@
 
     - **(iii)** a reserve vested in an administering body that derived title to the reserve from the Crown and that would, on the application of section 25 or 27 of the Reserves Act 1977, revest in the Crown; and
 
-  - **(b)** any land obtained in exchange for a disposal of RFR land under section 119(1)(c) or 120.
+  - **(b)** any land obtained in exchange for a disposal of RFR land under section 119(1)﻿(c) or 120.
 
 - **(2)** RFR land does not include a commercial redress property.
 

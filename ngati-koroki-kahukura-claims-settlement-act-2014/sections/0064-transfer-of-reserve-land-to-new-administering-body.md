@@ -34,7 +34,7 @@
 
   - **(b)** holds the reserve land for the same reserve purposes as those for which it was held by the administering body immediately before the transfer.
 
-- **(8)** If a new joint management body becomes the administering body, then section 62 (except for section 62(8)(a)) applies as if the reference in that section to the trustees is a reference to the new owners.
+- **(8)** If a new joint management body becomes the administering body, then section 62 (except for section 62(8)﻿(a)) applies as if the reference in that section to the trustees is a reference to the new owners.
 
 - **(9)** If the Waipa District Council becomes the administering body, the Reserves Act 1977 applies to the reserve land as if the reserve land were vested in the council under section 26 of that Act.
 
