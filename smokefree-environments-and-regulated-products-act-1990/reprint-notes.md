@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 Health and Safety at Work Act 2015 (2015 No 70): section 232
 
 Companies Amendment Act 2013 (2013 No 111): section 14

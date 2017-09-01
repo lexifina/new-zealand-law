@@ -10,8 +10,9 @@
 
 - **(3)** Subsection (2) does not limit subsection (1).
 
-- **(4)** A person who is, or is claiming through or under, a party to the arrangement may (regardless of whether it is a contract) seek relief under the Illegal Contracts Act 1970 (which applies with the necessary modifications) as if compliance with the term were performance, in a way that gives rise to illegality, of a provision of a contract.
+- **(4)** A person who is, or is claiming through or under, a party to the arrangement may (regardless of whether it is a contract) seek relief under subpart 5 of Part 2 of the Contract and Commercial Law Act 2017 (which applies with the necessary modifications) as if compliance with the term were performance, in a way that gives rise to illegality, of a provision of a contract.
 
 ## History
 
 - Section 28A: inserted, on 23 July 2011, by section 11 of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 28A(4): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
