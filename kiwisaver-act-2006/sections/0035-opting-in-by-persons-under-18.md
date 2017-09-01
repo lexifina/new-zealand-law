@@ -7,7 +7,7 @@
 
   - **(a)** contracting directly with the provider; and
 
-  - **(b)** 18 years for the purposes of the Minors' Contracts Act 1969; and
+  - **(b)** 18 years for the purposes of subpart 6 of Part 2 of the Contract and Commercial Law Act 2017; and
 
   - **(c)** opting in under section 34(1)﻿(a).
 
@@ -16,14 +16,14 @@
 
   - **(a)** contracting directly with the provider; and
 
-  - **(b)** 18 years for the purposes of the Minors' Contracts Act 1969; and
+  - **(b)** 18 years for the purposes of subpart 6 of Part 2 of the Contract and Commercial Law Act 2017; and
 
   - **(c)** opting in under section 34(1)﻿(a).
 
 - **(4)** A person who is 16 or 17 years old with no guardian may opt in if the person contracts directly with a provider.
   If the provider accepts the person, then the person is treated as—
 
-  - **(a)** 18 years for the purposes of the Minors' Contracts Act 1969:
+  - **(a)** 18 years for the purposes of subpart 6 of Part 2 of the Contract and Commercial Law Act 2017:
 
   - **(b)** opting in under section 34(1)﻿(a).
 
@@ -32,7 +32,7 @@
 
   - **(a)** contracting directly with the provider; and
 
-  - **(b)** 18 years for the purposes of the Minors' Contracts Act 1969; and
+  - **(b)** 18 years for the purposes of subpart 6 of Part 2 of the Contract and Commercial Law Act 2017; and
 
   - **(c)** opting in under section 34(1)﻿(a).
 
@@ -42,10 +42,14 @@
 
 - Section 35(1): substituted, on 7 September 2010, by section 182 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(2): substituted, on 7 September 2010, by section 182 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 35(2)﻿(b): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 35(3): added, on 7 September 2010, by section 182 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(3): amended, on 1 July 2014, by section 5(1)﻿(a) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 35(3): amended, on 1 July 2014, by section 5(1)﻿(b) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
+- Section 35(3)﻿(b): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 35(4): added, on 7 September 2010, by section 182 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 35(4)﻿(a): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 35(5): inserted, on 1 July 2014, by section 5(2) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
+- Section 35(5)﻿(b): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 35(6): inserted, on 1 July 2014, by section 5(2) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 35 compare note: repealed, on 7 September 2010, by section 182 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

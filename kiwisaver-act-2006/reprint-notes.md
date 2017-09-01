@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 Taxation (Transformation:
 First Phase Simplification and Other Measures) Act 2016 (2016 No 27): sections 209–218
 
