@@ -14,7 +14,7 @@
 
   - **(b)** orally in person in a manner acceptable to the Commissioner; or
 
-  - **(c)** by electronic means, if person A complies with the provisions of the Electronic Transactions Act 2002, for an item of information delivered in a way referred to in section 14F; or
+  - **(c)** by electronic means, if person A complies with the provisions of Part 4 of the Contract and Commercial Law Act 2017, for an item of information delivered in a way referred to in section 14F; or
 
   - **(d)** in print and delivered in a way referred to in section 14F, whether the document is handwritten, typewritten, or otherwise visibly represented, and whether copied or reproduced on paper; or
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 14B: replaced, on 2 June 2016, by section 79 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 14B(2)﻿(c): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
