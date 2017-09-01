@@ -30,6 +30,8 @@ Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matte
 
 Privacy (Information Sharing Agreement Between Ministry of Justice and Statistics New Zealand) Order 2017 (LI 2017/51): clause 12
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): section 8
 
 Judicial Review Procedure Act 2016 (2016 No 50): section 24
