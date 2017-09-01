@@ -189,7 +189,7 @@
 
 - [Section 91: Application of Commerce Act 1986](sections/0091-application-of-commerce-act-1986.md)
 - [Section 92: Not interconnected under Commerce Act 1986](sections/0092-not-interconnected-under-commerce-act-1986.md)
-- [Section 93: Illegal Contracts Act 1970](sections/0093-illegal-contracts-act-1970.md)
+- [Section 93: Illegal contracts](sections/0093-illegal-contracts.md)
 - [Section 94: Substance matters, not form](sections/0094-substance-matters-not-form.md)
 
 ### Part 4: Industry participants and consumers
