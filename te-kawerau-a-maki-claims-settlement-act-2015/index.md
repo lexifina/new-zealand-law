@@ -1,4 +1,4 @@
-# Te Kawerau ā Maki Claims Settlement Act 2015
+# Te Kawerau ā Maki Claims Settlement Act 2015
 
 - Act 2015 No 75
 
