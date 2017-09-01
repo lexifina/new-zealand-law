@@ -2,7 +2,7 @@
 
 - **(1)** Where, in the case of a promise to which section 4 applies or of an obligation imposed by that section,—
 
-  - **(a)** the variation or discharge of that promise or obligation is precluded by section 5(1)(a); or
+  - **(a)** the variation or discharge of that promise or obligation is precluded by section 5(1)﻿(a); or
 
   - **(b)** it is uncertain whether the variation or discharge of that promise is so precluded,—
 
