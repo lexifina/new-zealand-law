@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 345(1)﻿(c)
+
 Property Law Amendment Act 2016 (2016 No 66): section 7(2)
 
 Property Law Act 2007 (2007 No 91): section 364(1)
