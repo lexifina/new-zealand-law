@@ -8,9 +8,7 @@
 
     - **(i)** it has on its register of iwi members no fewer than the minimum number of persons specified in column 4 of Schedule 3, in the proportion that the amount attributed to the withdrawing group under section 20(3)﻿(a) represents of the notional iwi population specified in column 2 of Schedule 3, calculated in accordance with the formula—
 
-|  | a |  | × c |  |
-| --- | --- | --- | --- | --- |
-|  | b |  |  |  |
+> (a ÷ b) × c
 
       where—
 
@@ -22,4 +20,4 @@
 
     - **(ii)** it has an asset-holding company, as required by section 12(1)﻿(d).
 
-- **(2)** Despite subsection (1), if a group has withdrawn from a joint mandated iwi organisation as provided for under section 20, settlement assets must be distributed under section 36(1)﻿(f)﻿(ii), allocated and transferred under section 43 or Part 3, or payments must be made under section 84(1)﻿(g) or section 96(1)﻿(g), as the case may be, to the relevant joint mandated iwi organisation as if no group had withdrawn from that joint mandated iwi organisation.
+- **(2)** Despite subsection (1), if a group has withdrawn from a joint mandated iwi organisation as provided for under section 20, settlement assets must be distributed under section 36(1)﻿(f)﻿(ii), allocated and transferred under section 43 or Part 3, or payments must be made under section 84(1)﻿(g) or section 96(1)﻿(g), as the case may be, to the relevant joint mandated iwi organisation as if no group had withdrawn from that joint mandated iwi organisation.

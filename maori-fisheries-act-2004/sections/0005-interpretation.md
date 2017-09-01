@@ -12,7 +12,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** the transfer of those assets by Te Ohu Kai Moana Trustee Limited; or
 
-  - **(ii)** distributions made under section 83(b) or section 95(b); or
+  - **(ii)** distributions made under section 83(b) or section 95(b); or
 
   - **(iii)** grants of assistance made under section 35(1)﻿(h)
 
@@ -52,7 +52,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** the settlement quota identified in Schedule 1 as DW; and
 
-- **(b)** the quota of any new quota management stocks brought into the quota management system under section 18 of the Fisheries Act 1996 that Te Ohu Kai Moana Trustee Limited determines to be deepwater quota under section 7
+- **(b)** the quota of any new quota management stocks brought into the quota management system under section 18 of the Fisheries Act 1996 that Te Ohu Kai Moana Trustee Limited determines to be deepwater quota under section 7
 
 **earnings** means interest and dividends
 
@@ -106,7 +106,7 @@ In this Act, unless the context otherwise requires,—
 
 **individual transferable quota** has the meaning given to it in section 2(1) of the Fisheries Act 1996
 
-**Inland Revenue Acts** has the meaning given to it in section 3(1) of the Tax Administration Act 1994
+**Inland Revenue Acts** has the meaning given to it in section 3(1) of the Tax Administration Act 1994
 
 **inshore quota** means—
 
@@ -140,7 +140,7 @@ In this Act, unless the context otherwise requires,—
 
 **Maori** has the meaning given to it in section 4 of Te Ture Whenua Maori Act 1993
 
-**member of an iwi** means a person who affiliates to the iwi through descent from a primary ancestor of the iwi, or a person granted that status in accordance with kaupapa 6 of Schedule 7
+**member of an iwi** means a person who affiliates to the iwi through descent from a primary ancestor of the iwi, or a person granted that status in accordance with kaupapa 6 of Schedule 7
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 

@@ -1,6 +1,6 @@
 # Section 112: Procedure for auditor and entity audited
 
-- **(1)** As soon as practicable after conducting an audit under section 105 or section 106, the auditor must—
+- **(1)** As soon as practicable after conducting an audit under section 105 or section 106, the auditor must—
 
   - **(a)** prepare a written audit report that includes—
 

@@ -28,7 +28,7 @@ Te Ohu Kai Moana Trustee Limited must administer the settlement assets in accord
 
 - **(k)** where the lack of a mandated iwi organisation for an iwi prevents the mandated iwi organisation of another iwi from making its coastline claims under clause 3 of Schedule 6, Te Ohu Kai Moana Trustee Limited must give priority to assisting the iwi that does not have a mandated iwi organisation, as provided for in paragraph (j); and
 
-- **(l)** to the extent that they relate to matters provided for by or under this Act, to approve constitutional documents under section 17 and any changes made under section 18 or required under section 25; and
+- **(l)** to the extent that they relate to matters provided for by or under this Act, to approve constitutional documents under section 17 and any changes made under section 18 or required under section 25; and
 
 - **(m)** to appoint the directors of Aotearoa Fisheries Limited; and
 

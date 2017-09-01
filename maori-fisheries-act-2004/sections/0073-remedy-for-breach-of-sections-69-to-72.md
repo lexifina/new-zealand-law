@@ -30,4 +30,8 @@
 
     - **(ii)** Te Ohu Kai Moana Trustee Limited.
 
-- **(3)** In the case of a breach of section 67(2) or sections 69 to 72, the Illegal Contracts Act 1970 does not apply.
+- **(3)** In the case of a breach of section 67(2) or sections 69 to 72, subpart 5 of Part 2 of the Contract and Commercial Law Act 2017 does not apply.
+
+## History
+
+- Section 73(3): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).

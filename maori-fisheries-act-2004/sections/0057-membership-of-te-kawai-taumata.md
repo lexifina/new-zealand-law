@@ -4,7 +4,7 @@
 
 - **(2)** One member of Te Kawai Taumata, and an alternate for that member, may be appointed, in accordance with clauses 1 to 3 of Schedule 8, by—
 
-  - **(a)** each of the groups of iwi set out in column 1 of Schedule 3; and
+  - **(a)** each of the groups of iwi set out in column 1 of Schedule 3; and
 
   - **(b)** the group of representative Maori organisations listed in Schedule 5.
 

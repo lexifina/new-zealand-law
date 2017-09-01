@@ -4,7 +4,7 @@
 
   - **(a)** the review report; and
 
-  - **(b)** any plan prepared under section 126(1) by the entity under review; and
+  - **(b)** any plan prepared under section 126(1) by the entity under review; and
 
   - **(c)** any comments from mandated iwi organisations on the review report or on any plan; and
 

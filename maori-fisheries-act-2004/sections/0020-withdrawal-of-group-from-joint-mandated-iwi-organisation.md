@@ -36,4 +36,4 @@
 
 - **(4)** In determining the amount of the notional iwi population to be attributed to a withdrawing group under subsection (3)﻿(a) and the proportion of the settlement assets that a withdrawing group must receive under subsection (3)﻿(b), a joint mandated iwi organisation and a withdrawing group may use any relevant information, including the relevant data from the census of 2001 or 2006 (but no other census data).
 
-- **(5)** If a withdrawing group chooses to withdraw from its joint mandated iwi organisation, it must commence the process of withdrawal, in accordance with the process provided for under subsection (2)﻿(a), not later than 5 years after the recognition of the relevant joint mandated iwi organisation under section 13(1).
+- **(5)** If a withdrawing group chooses to withdraw from its joint mandated iwi organisation, it must commence the process of withdrawal, in accordance with the process provided for under subsection (2)﻿(a), not later than 5 years after the recognition of the relevant joint mandated iwi organisation under section 13(1).

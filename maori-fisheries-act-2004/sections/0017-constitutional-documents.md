@@ -28,7 +28,7 @@
 
   - **(b)** provide documentation to Te Ohu Kai Moana Trustee Limited, supported by a statutory declaration if Te Ohu Kai Moana Trustee Limited so requests, as may be necessary to establish that the constitutional documents of its asset-holding company, and any subsidiary of the asset-holding company, comply with the requirements of subsection (2)﻿(a)﻿(ii) and (b)﻿(ii), and, in the case of amendments to a constitutional document, with the requirements of section 18.
 
-- **(5)** This section does not apply to an iwi governance entity recognised by Te Ohu Kai Moana Trustee Limited as a mandated iwi organisation because it meets the criteria set out in section 15.
+- **(5)** This section does not apply to an iwi governance entity recognised by Te Ohu Kai Moana Trustee Limited as a mandated iwi organisation because it meets the criteria set out in section 15.
 
 - **(6)** However, this section does apply to—
 

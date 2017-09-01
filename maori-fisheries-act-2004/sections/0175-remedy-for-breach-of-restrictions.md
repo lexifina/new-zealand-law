@@ -20,4 +20,8 @@
 
   - **(d)** an entity within Te Ohu Kai Moana Group.
 
-- **(3)** In the case of a breach of section 173 or rules made under section 176, the Illegal Contracts Act 1970 does not apply.
+- **(3)** In the case of a breach of section 173 or rules made under section 176, subpart 5 of Part 2 of the Contract and Commercial Law Act 2017 does not apply.
+
+## History
+
+- Section 175(3): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).

@@ -16,7 +16,7 @@
 
   - **(b)** assets described in section 137(1); or
 
-  - **(c)** any entities in which Te Ohu Kai Moana Trustee Limited has a controlling interest that hold any of the quota listed in Schedule l; or
+  - **(c)** any entities in which Te Ohu Kai Moana Trustee Limited has a controlling interest that hold any of the quota listed in Schedule 1; or
 
   - **(d)** shares in a subsidiary of, or a trust controlled by, Te Ohu Kai Moana Trustee Limited that owns any of the quota shares listed in Schedule 1; or
 

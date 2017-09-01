@@ -2,7 +2,7 @@
 
 - **(1)** To enable Te Ohu Kai Moana Trustee Limited to make a determination of the coastline entitlements of an iwi as required by section 11, the mandated iwi organisation of that iwi must submit to Te Ohu Kai Moana Trustee Limited—
 
-  - **(a)** a coastline claim for each quota management stock included in Schedule 1 for which the iwi is entitled to receive an allocation based on coastline under sections 140 to 142; and
+  - **(a)** a coastline claim for each quota management stock included in Schedule 1 for which the iwi is entitled to receive an allocation based on coastline under sections 140 to 142; and
 
   - **(b)** coastline claims for each stock for which harbour quota is listed in Part 2 of Schedule 2 and for which the iwi is entitled to receive an allocation under section 143.
 

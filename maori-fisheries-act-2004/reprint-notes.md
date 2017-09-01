@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 Judicial Review Procedure Act 2016 (2016 No 50): section 24
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126

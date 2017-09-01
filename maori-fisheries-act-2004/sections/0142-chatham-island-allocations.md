@@ -24,15 +24,11 @@
 
 - **(3)** If settlement quota for a stock is to be divided under subsection (2), the portion of the quota for the stock attributable to the Chatham zone is given by—
 
-|  | a |  | × c |  |
-| --- | --- | --- | --- | --- |
-|  | b |  |  |  |
+> (a ÷ b) × c
 
   where
 
-|  | a = ac − |  | as |  |
-| --- | --- | --- | --- | --- |
-|  |  | 2 |  |  |
+> a = ac − (as ÷ 2)
 
   and
 

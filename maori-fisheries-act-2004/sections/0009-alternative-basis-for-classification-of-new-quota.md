@@ -2,7 +2,7 @@
 
 - **(1)** This section applies when Te Ohu Kai Moana Trustee Limited is unable to classify a stock under section 8.
 
-- **(2)** Te Ohu Kai Moana Trustee Limited must consider the evidence from the previous 5 fishing years referred to in section 8(1) for the stock, and classify the stock as—
+- **(2)** Te Ohu Kai Moana Trustee Limited must consider the evidence from the previous 5 fishing years referred to in section 8(1) for the stock, and classify the stock as—
 
   - **(a)** deepwater, if at least 75% of the commercial catch was taken in depths greater than 300 m from the surface; or
 

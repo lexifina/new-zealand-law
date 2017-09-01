@@ -2,7 +2,7 @@
 
 In this subpart, unless the context otherwise requires,—
 
-**auditor** means a person appointed in accordance with section 107
+**auditor** means a person appointed in accordance with section 107
 
 **restrictions on the disposal of settlement assets** means either or both, as the case may be,—
 
@@ -12,4 +12,4 @@ In this subpart, unless the context otherwise requires,—
 
 **restrictions on the disposal of settlement quota** means the restrictions imposed under subpart 2 of Part 4
 
-**reviewer** means a person appointed in accordance with section 121.
+**reviewer** means a person appointed in accordance with section 121.
