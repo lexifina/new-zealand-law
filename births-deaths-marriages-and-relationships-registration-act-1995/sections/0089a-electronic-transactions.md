@@ -12,10 +12,11 @@
 
   - **(b)** the obligation for a court or its Registrar to give the notice or certificate referred to in subsection (2A) ceases only when the Ministry of Justice has provided the information in accordance with that subsection.
 
-- **(3)** In this section, **transaction** has the same meaning as in section 5 of the Electronic Transactions Act 2002.
+- **(3)** In this section, **transaction** has the same meaning as in section 209 of the Contract and Commercial Law Act 2017.
 
 ## History
 
 - Section 89A: inserted, on 24 January 2009, by section 40 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89A(2A): inserted, on 5 December 2013, by section 4 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act (No 2) 2013 (2013 No 109).
 - Section 89A(2B): inserted, on 5 December 2013, by section 4 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act (No 2) 2013 (2013 No 109).
+- Section 89A(3): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).

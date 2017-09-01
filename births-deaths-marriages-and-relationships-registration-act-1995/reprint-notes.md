@@ -24,6 +24,8 @@ Part 2 subpart 1
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 District Court Act 2016 (2016 No 49): section 261
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015
