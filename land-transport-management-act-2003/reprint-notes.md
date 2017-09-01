@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
+Contract and Commercial Law Act 2017 (2017 No 5): section 347
+
 Statutes Amendment Act 2016 (2016 No 104):
 Part 17
 

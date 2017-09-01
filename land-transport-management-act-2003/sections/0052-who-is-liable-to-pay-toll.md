@@ -14,7 +14,7 @@
 
   - **(a)** sending it, or a copy of it, by post addressed to the registered person at that person’s last known place of residence or business or postal address; or
 
-  - **(b)** electronic means of communication delivered to the registered person's electronic address if the toll operator complies with the Electronic Transactions Act 2002.
+  - **(b)** electronic means of communication delivered to the registered person's electronic address if the toll operator complies with Part 4 of the Contract and Commercial Law Act 2017.
 
 - **(3B)** Unless the registered person proves that the registered person did not (through no fault of the registered person) receive the notice given under subsection (3), a notice delivered by—
 
@@ -45,6 +45,7 @@
 - Section 52(3)﻿(a): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 52(3A): inserted, on 13 June 2013, by section 46(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 52(3A)﻿(a): replaced, on 17 December 2016, by section 64 of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 52(3A)﻿(b): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 52(3B): inserted, on 13 June 2013, by section 46(1) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 52(5): replaced, on 13 June 2013, by section 46(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 52(6): inserted, on 13 June 2013, by section 46(2) of the Land Transport Management Amendment Act 2013 (2013 No 35).
