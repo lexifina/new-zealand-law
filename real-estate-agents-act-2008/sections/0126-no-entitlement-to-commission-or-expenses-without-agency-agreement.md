@@ -22,4 +22,8 @@
 
   - **(c)** failure to make the order would be unjust.
 
-- **(4)** This section overrides the Illegal Contracts Act 1970.
+- **(4)** This section overrides subpart 5 of Part 2 of the Contract and Commercial Law Act 2017.
+
+## History
+
+- Section 126(4): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
