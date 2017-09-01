@@ -54,4 +54,8 @@
 
     - **(ii)** alterations subsequently made in the information are detectable.
 
-- **(6)** In interpreting subsection (5)﻿(d)﻿(i), reference may be made to sections 6 and 22(1)﻿(a) of the Electronic Transactions Act 2002.
+- **(6)** In interpreting subsection (5)﻿(d)﻿(i), reference may be made to sections 210 and 226(1)﻿(a) of the Contract and Commercial Law Act 2017.
+
+## History
+
+- Section 19(6): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
