@@ -18,7 +18,7 @@
 
   - **(b)** by personal delivery to a person that is a body corporate, if the personal delivery is made to the person's office during working hours:
 
-  - **(c)** by an electronic means of communication to the person, if the RUC collector complies with the Electronic Transactions Act 2002:
+  - **(c)** by an electronic means of communication to the person, if the RUC collector complies with Part 4 of the Contract and Commercial Law Act 2017:
 
   - **(d)** by post—
 
@@ -29,3 +29,7 @@
     - **(iii)** to any other address, if the addressee has notified the RUC collector that the person accepts notices at that address.
 
 - **(4)** For the purposes of subclause (3)﻿(d), a notice given by post is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
+
+## History
+
+- Schedule 2 clause 1(3)﻿(c): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
