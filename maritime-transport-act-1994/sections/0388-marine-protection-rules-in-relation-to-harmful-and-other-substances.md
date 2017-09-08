@@ -46,10 +46,13 @@ The Minister may from time to time make marine protection rules for all or any o
 
 - **(l)** prescribing the requirements and procedures for the discharge or escape of water produced from geologic formations by marine operations in the high seas:
 
-- **(m)** prescribing the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships.
+- **(m)** prescribing the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships:
+
+- **(n)** prescribing requirements and procedures relating to the control and management of ballast water for the purposes of the convention, including, but not limited to, provision for the Director to issue guidelines that allow for exemptions from the requirements and procedures for ships complying with the guidelines.
 
 ## History
 
 - Section 388(ca): inserted, on 23 October 2013, by section 64 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 388(i): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 388(l): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 388(n): inserted, on 8 September 2017, by section 86(10) of the Biosecurity Law Reform Act 2012 (2012 No 73).

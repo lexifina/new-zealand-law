@@ -4,6 +4,8 @@
 
   - **(a)** suspend any marine protection document issued by the Director under this Act, or under any marine protection rules, or impose conditions in respect of any such marine protection document; or
 
+  - **(aa)** suspend the recognition by the Director as a marine protection document of any document issued under the convention, or impose conditions on recognition, if he or she considers the action necessary in the interests of protecting the environment, human health, property, or resources (**convention** having the meaning given to it in section 246A(2)); or
+
   - **(b)** suspend the recognition by the Director as a marine protection document of any document issued by another person or organisation, or impose conditions in respect of such recognition,—
 
   if he or she considers such action necessary in the interests of protecting the marine environment and if he or she—
@@ -40,6 +42,7 @@
 
 ## History
 
+- Section 272(1)﻿(aa): inserted, on 8 September 2017, by section 86(7) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 272(1)﻿(e)﻿(v): inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 272(1)﻿(e)﻿(vi): inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 272(6): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

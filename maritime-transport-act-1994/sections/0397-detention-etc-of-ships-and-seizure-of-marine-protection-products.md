@@ -20,6 +20,14 @@
 
   - **(c)** ships of a particular class are likely to give rise to a discharge of a harmful substance in breach of this Act, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 
+  - **(ca)** in relation to ballast water, and ships as defined in section 246A(3)﻿(a),—
+
+    - **(i)** there is an existing discharge from the ship of ballast water in breach of this Act; or
+
+    - **(ii)** there is likely to be a discharge from the ship of ballast water in breach of this Act; or
+
+    - **(iii)** ships of a particular class are likely to give rise to a discharge of ballast water in breach of this Act; or
+
   - **(d)** there has not been issued in respect of the ship or the marine protection product, as the case may be, a marine protection document as required by this Act or any regulations or marine protection rules made under this Act; or
 
   - **(e)** a marine protection document in respect of the ship or marine protection product, as the case may be, has expired; or
@@ -30,7 +38,7 @@
 
   - **(h)** any conditions imposed under paragraph (b) or paragraph (d) of subsection (1) have not been complied with.
 
-- **(3)** The powers under subsection (1) may also be exercised where the Director believes on clear grounds that the master or crew are not familiar with essential shipboard procedures for the prevention of marine pollution.
+- **(3)** The powers under subsection (1) may also be exercised where the Director believes on clear grounds that the master or crew are not familiar with essential shipboard procedures for the prevention of marine pollution or essential procedures on a ship, as defined in section 246A(3)﻿(a), for the prevention of harm to the environment, human health, property, or resources from ballast water.
 
 - **(4)** Without limiting the generality of subsection (2), the Director may detain any ship to which section 232 applies if the owner of that ship has not provided a contract of insurance or other financial security in accordance with the provisions of that section.
 
@@ -57,5 +65,7 @@
 - Section 397(2)﻿(a): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(2)﻿(b): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(2)﻿(c): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 397(2)﻿(ca): inserted, on 8 September 2017, by section 86(15) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 397(3): amended, on 8 September 2017, by section 86(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 397(7): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(11): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).

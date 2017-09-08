@@ -18,7 +18,11 @@
 
   - **(ba)** the risk to safety will not be significantly increased by the granting of the exemption; and
 
-  - **(c)** the risk of harm to the marine environment will not be significantly increased by the granting of the exemption.
+  - **(c)** the granting of the exemption will not significantly increase the risk of harm,—
+
+    - **(i)** for a marine protection rule on ballast water, to the environment, human health, property, or resources; or
+
+    - **(ii)** for any other marine protection rule, to the marine environment.
 
 - **(3)** The number and nature of exemptions granted under subsection (1) shall be notified as soon as practicable in the *Gazette*.
 
@@ -28,3 +32,4 @@
 
 - Section 395(2)﻿(a): amended, on 23 October 2013, by section 67(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 395(2)﻿(ba): inserted, on 23 October 2013, by section 67(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 395(2)﻿(c): replaced, on 8 September 2017, by section 86(11) of the Biosecurity Law Reform Act 2012 (2012 No 73).

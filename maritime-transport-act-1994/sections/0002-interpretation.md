@@ -48,6 +48,8 @@
 
   **Authority** means the authority continued by section 429
 
+  **ballast water** has the meaning given to it in section 246A(1)
+
   **commercial ship** means a ship that is not—
 
   - **(a)** a pleasure craft; or
@@ -330,6 +332,7 @@
 
 - Section 2(1) *all practicable steps*: repealed, on 5 May 2003, by section 35(1)﻿(b) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *Authority*: substituted, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) *ballast water*: inserted, on 8 September 2017, by section 86(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *demise charter*: inserted, on 15 December 2005, by section 3 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 2(1) *Director*: amended, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) *harbour*: inserted, on 23 October 2013, by section 5(5) of the Maritime Transport Amendment Act 2013 (2013 No 84).

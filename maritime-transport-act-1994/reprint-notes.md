@@ -45,6 +45,8 @@ Crown Entities Amendment Act 2013 (2013 No 51): section 72
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
+Biosecurity Law Reform Act 2012 (2012 No 73): section 86
+
 Search and Surveillance Act 2012 (2012 No 24): sections 279, 280
 
 Criminal Procedure Act 2011 (2011 No 81): section 413

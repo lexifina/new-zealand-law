@@ -10,6 +10,8 @@
 
   - **(c)** the ship is not fit to proceed to sea without presenting an unreasonable threat of harm to the marine environment; or
 
+  - **(ca)** for a document issued under the convention, the ship cannot discharge ballast water without presenting a threat of harm to the environment, human health, property, or resources (**convention** and **ship** having the meanings given to them in section 246A(2) and (3)﻿(a)); or
+
   - **(d)** any provision or condition of the document is not being met.
 
 - **(3)** Sections 269, 270, 272, 273, 274, 275, 276, 277, 395, and 406(b) shall not apply to any document to which this section relates.
@@ -21,3 +23,7 @@
   - **(b)** the crew of every ship referred to in paragraph (a):
 
   - **(c)** the marine protection products of every ship referred to in paragraph (a).
+
+## History
+
+- Section 271(2)﻿(ca): inserted, on 8 September 2017, by section 86(6) of the Biosecurity Law Reform Act 2012 (2012 No 73).

@@ -4,9 +4,9 @@
 
 - **(2)** Where this section applies, the Director may have regard to, and give such weight as the Director considers appropriate to, the following matters:
 
-  - **(a)** the person’s compliance history with any regulatory requirements relating to protection of the sea from harmful substances and the person’s compliance history with the Resource Management Act 1991 or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 in respect of the discharge of harmful substances:
+  - **(a)** the person’s compliance history with any regulatory requirements relating to protection of the sea from harmful substances or ballast water and the person’s compliance history with the Resource Management Act 1991 or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 in respect of the discharge of harmful substances:
 
-  - **(b)** any conviction for any offence related to the discharge of harmful substances into the sea, whether or not—
+  - **(b)** any conviction for any offence related to the discharge of harmful substances or ballast water into the sea, whether or not—
 
     - **(i)** the conviction was in a New Zealand court; or
 
@@ -50,6 +50,8 @@
 
 ## History
 
+- Section 276(2)﻿(a): amended, on 8 September 2017, by section 86(8) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 276(2)﻿(a): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 276(2)﻿(b): amended, on 8 September 2017, by section 86(9) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 276(2)﻿(c): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 276(7): substituted, on 15 December 2005, by section 10 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).

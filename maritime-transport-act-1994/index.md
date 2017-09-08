@@ -542,6 +542,7 @@
 - [Section 195: Recovery in certain cases where maritime levies not paid](sections/0195-recovery-in-certain-cases-where-maritime-levies-not-paid.md)
 - [Section 196: Issue of receipt for maritime levy](sections/0196-issue-of-receipt-for-maritime-levy.md)
 - [Section 197: Detention of ship where maritime levies not paid or receipt not produced](sections/0197-detention-of-ship-where-maritime-levies-not-paid-or-receipt-not-produc.md)
+- [Section 197A: Regulations may impose ballast water management levy](sections/0197a-regulations-may-impose-ballast-water-management-levy.md)
 
 *Coastal shipping*
 
@@ -645,6 +646,17 @@
 - [Section 244: Penalties in respect of sections 237, 238, 239, and 242](sections/0244-penalties-in-respect-of-sections-237-238-239-and-242.md)
 - [Section 245: Penalties in respect of sections 240, 241, and 242A](sections/0245-penalties-in-respect-of-sections-240-241-and-242a.md)
 - [Section 246: Amount of fine or other monetary penalty recoverable from agent](sections/0246-amount-of-fine-or-other-monetary-penalty-recoverable-from-agent.md)
+
+### Part 19A: Protection of marine environment from ballast water
+
+> Part 19A: inserted, on 8 September 2017, by section 86(5) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+
+- [Section 246A: Meaning of ballast water, convention, and ship](sections/0246a-meaning-of-ballast-water-convention-and-ship.md)
+- [Section 246B: Discharge from ships](sections/0246b-discharge-from-ships.md)
+- [Section 246C: Offence](sections/0246c-offence.md)
+- [Section 246D: Defences](sections/0246d-defences.md)
+- [Section 246E: Director's powers](sections/0246e-director-s-powers.md)
+- [Section 246F: Person subject of exercise of Director's powers](sections/0246f-person-subject-of-exercise-of-director-s-powers.md)
 
 ### Part 20: Protection of marine environment from hazardous ships, structures, and offshore operations
 
