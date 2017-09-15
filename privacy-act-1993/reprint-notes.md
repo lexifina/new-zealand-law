@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
 Part 1
 
+Privacy (Information Sharing Agreement between Ministry of Justice and Crown Law Office) Order 2017 (LI 2017/218): clause 14
+
 Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017 (LI 2017/176): clause 15
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
