@@ -8,7 +8,7 @@
 
     - **(ii)** the impairment of the confidentiality, availability, or integrity of telecommunications across the network; and
 
-  - **(b)** must consider the potential effect that an event described in paragraph (a)(i) or (ii) will have on the provision of—
+  - **(b)** must consider the potential effect that an event described in paragraph (a)﻿(i) or (ii) will have on the provision of—
 
     - **(i)** central or local government services:
 
@@ -28,7 +28,7 @@
 
   - **(c)** may consider any other matter that the Director or Minister considers relevant.
 
-- **(2)** In subsection (1)(a), the **matter giving rise to the risk** means—
+- **(2)** In subsection (1)﻿(a), the **matter giving rise to the risk** means—
 
   - **(a)** any proposed decision, course of action, or change that, if implemented, will give rise to the network security risk or significant network security risk; or
 

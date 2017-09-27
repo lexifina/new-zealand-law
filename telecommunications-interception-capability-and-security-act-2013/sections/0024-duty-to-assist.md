@@ -34,7 +34,7 @@
 
     - **(vi)** decrypt telecommunications where the person has provided the encryption.
 
-- **(4)** Subsection (3)(b)(vi) does not require the person to—
+- **(4)** Subsection (3)﻿(b)﻿(vi) does not require the person to—
 
   - **(a)** decrypt any telecommunication on that person's public telecommunications network or telecommunications service if the encryption has been provided by means of a product that is—
 
@@ -44,11 +44,11 @@
 
   - **(b)** ensure that a surveillance agency has the ability to decrypt any telecommunication.
 
-- **(5)** A network operator or service provider must consult with the surveillance agency executing the warrant or lawful authority, regarding the most efficient way to undertake the decryption referred to in subsection (3)(b)(vi).
+- **(5)** A network operator or service provider must consult with the surveillance agency executing the warrant or lawful authority, regarding the most efficient way to undertake the decryption referred to in subsection (3)﻿(b)﻿(vi).
 
 - **(6)** For the purposes of this section, a network operator may intercept a telecommunication on behalf of a surveillance agency.
 
-- **(7)** In subsection (3)(b)(iii), **useable format** means—
+- **(7)** In subsection (3)﻿(b)﻿(iii), **useable format** means—
 
   - **(a)** the format determined by a notice issued under section 42; or
 

@@ -46,7 +46,7 @@
 
   **designated officer** means a person appointed under section 72
 
-  **Director** has the same meaning as in section 4 of the Government Communications Security Bureau Act 2003
+  **Director** means the Director-General of the Government Communications Security Bureau
 
   **documents**, in subpart 4 of Part 4, means documents (within the meaning of section 4(1) of the Evidence Act 2006) in the possession or under the control of the network operator
 
@@ -76,13 +76,11 @@
 
   **intercept ready**, in relation to a network or service, means the capability described in section 11
 
-  **interception warrant** means a warrant that is issued under any of the following enactments:
+  **interception warrant** means—
 
-  - **(a)** section 53 of the Search and Surveillance Act 2012:
+  - **(a)** a warrant issued under section 53 of the Search and Surveillance Act 2012:
 
-  - **(b)** section 4A(1) or (2), 4IB(1) or (2), or 4ID(1) of the New Zealand Security Intelligence Service Act 1969:
-
-  - **(c)** section 15A(1)(a) of the Government Communications Security Bureau Act 2003
+  - **(b)** an intelligence warrant issued under Part 4 of the Intelligence and Security Act 2017
 
   **law enforcement agency** means—
 
@@ -94,7 +92,7 @@
 
   **Minister for Communications and Information Technology** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for communications and information technology
 
-  **Minister responsible for the Government Communications Security Bureau** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration for the department of State established under the Government Communications Security Bureau Act 2003
+  **Minister responsible for the Government Communications Security Bureau** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Government Communications Security Bureau
 
   **Minister of Trade** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for trade
 
@@ -138,9 +136,9 @@
 
   **other lawful interception authority**—
 
-  - **(a)** means an authority to access an information infrastructure (within the meaning of the Government Communications Security Bureau Act 2003) that is granted under section 15A(1)(b) of that Act; and
+  - **(a)** means an authorisation issued under Part 4 of the Intelligence and Security Act 2017 (within the meaning of section 47 of that Act); and
 
-  - **(b)** includes an authority to intercept a private communication (whether in an emergency situation or otherwise) that is granted to any member of a surveillance agency under any other enactment
+  - **(b)** includes an authority to intercept a private communication (whether in an urgent or emergency situation or otherwise) that is granted or issued to any member of a surveillance agency under any other enactment
 
   **outsourcing arrangement** means any arrangement (whether contractual or otherwise) entered into by a network operator and another person within New Zealand (other than a surveillance agency) that enables the sharing of services for the purpose of meeting any interception capability requirements in this Act
 
@@ -212,4 +210,7 @@
 
 ## History
 
-- Section 3(1) *interception warrant* paragraph (b): amended, on 12 December 2014, by section 9(2) of the New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73).
+- Section 3(1) *Director*: replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(1) *interception warrant*: replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(1) *Minister responsible for the Government Communications Security Bureau*: amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(1) *other lawful interception authority*: replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).

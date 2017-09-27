@@ -14,4 +14,4 @@
 
   - **(d)** any other matter that the Minister considers relevant in the circumstances.
 
-- **(4)** The Minister must give primacy to the matter described in subsection (3)(a).
+- **(4)** The Minister must give primacy to the matter described in subsection (3)﻿(a).

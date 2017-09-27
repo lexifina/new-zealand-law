@@ -8,7 +8,7 @@
 
   - **(c)** granting a class of network operators an exemption from all or any of the requirements of section 23.
 
-- **(2)** Regulations under subsection (1)(a) must not affect the requirements in section 10 that relate to the ability to protect the privacy of telecommunications that are not authorised to be intercepted under an interception warrant or any other lawful authority.
+- **(2)** Regulations under subsection (1)﻿(a) must not affect the requirements in section 10 that relate to the ability to protect the privacy of telecommunications that are not authorised to be intercepted under an interception warrant or any other lawful authority.
 
 - **(3)** Regulations under subsection (1) may, without limitation, apply to all or part of a specified service or network or class of service or network.
 

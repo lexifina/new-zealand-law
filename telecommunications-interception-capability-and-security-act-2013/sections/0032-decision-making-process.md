@@ -12,7 +12,7 @@
 
   - **(e)** any other matter that the designated officer considers relevant in the circumstances.
 
-- **(2)** The designated officer must, when taking account of the matters set out in subsection (1), give primacy to subsection (1)(a).
+- **(2)** The designated officer must, when taking account of the matters set out in subsection (1), give primacy to subsection (1)﻿(a).
 
 - **(3)** The designated officer must consult each of the surveillance agencies, as well as the applicant (if any), on the proposed decision.
 

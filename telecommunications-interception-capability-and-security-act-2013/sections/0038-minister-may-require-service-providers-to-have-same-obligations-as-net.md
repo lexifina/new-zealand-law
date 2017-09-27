@@ -42,6 +42,6 @@
 
   - **(d)** any other matter that the Minister considers relevant in the circumstances.
 
-- **(8)** The Minister must give primacy to the matter described in subsection (7)(a).
+- **(8)** The Minister must give primacy to the matter described in subsection (7)﻿(a).
 
 - **(9)** The Minister must not delegate to any person, other than another Minister, the power to make a direction under this section.

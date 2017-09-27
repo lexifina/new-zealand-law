@@ -4,7 +4,7 @@
 
   - **(a)** it has given an enforcement notice; and
 
-  - **(b)** the application is made on or after the date specified under section 90(2)(b).
+  - **(b)** the application is made on or after the date specified under section 90(2)﻿(b).
 
 - **(2)** However, a surveillance agency may apply to the High Court for an order under section 97 in relation to a contravention of a compliance order without complying with subsection (1).
 

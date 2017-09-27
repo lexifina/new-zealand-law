@@ -28,7 +28,7 @@
 
   - **(d)** is satisfied that the commencement of the regulations allows for a reasonable time for compliance.
 
-- **(3)** The consultation process referred to in subsection (2)(a) requires that the Minister—
+- **(3)** The consultation process referred to in subsection (2)﻿(a) requires that the Minister—
 
   - **(a)** publish, on an Internet site operated by the Ministry, a notice that—
 

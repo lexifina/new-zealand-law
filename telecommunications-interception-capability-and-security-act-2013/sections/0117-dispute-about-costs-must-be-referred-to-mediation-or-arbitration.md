@@ -8,4 +8,4 @@
 
   - **(b)** if the parties are unable to resolve the dispute at mediation, arbitration.
 
-- **(3)** If a dispute is referred to arbitration under subsection (2)(b), the provisions of the Arbitration Act 1996 apply to that dispute.
+- **(3)** If a dispute is referred to arbitration under subsection (2)﻿(b), the provisions of the Arbitration Act 1996 apply to that dispute.

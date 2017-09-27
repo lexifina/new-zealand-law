@@ -12,6 +12,6 @@
 
 - **(2)** The network operator must—
 
-  - **(a)** comply with subsection (1)(a) before any steps are taken, as part of the procurement or acquisition decision-making process, to approach the market (whether by request for quote, tender, or otherwise) or comply with subsection (1)(b) during the development of a business or change proposal; and
+  - **(a)** comply with subsection (1)﻿(a) before any steps are taken, as part of the procurement or acquisition decision-making process, to approach the market (whether by request for quote, tender, or otherwise) or comply with subsection (1)﻿(b) during the development of a business or change proposal; and
 
   - **(b)** ensure any notice given to the Director in compliance with subsection (1) is given within sufficient time for the Director to consider whether to take action under section 51.

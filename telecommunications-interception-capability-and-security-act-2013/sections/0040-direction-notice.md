@@ -4,7 +4,7 @@
 
 - **(2)** The direction—
 
-  - **(a)** must state which of the duties referred to in section 38(1)(a) that the affected service provider must comply with; and
+  - **(a)** must state which of the duties referred to in section 38(1)﻿(a) that the affected service provider must comply with; and
 
   - **(b)** must specify a time, which must be reasonable in the circumstances, by which the duty or duties must be complied with; and
 

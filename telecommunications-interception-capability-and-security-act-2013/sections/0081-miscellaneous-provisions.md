@@ -1,6 +1,6 @@
 # Section 81: Miscellaneous provisions
 
-- **(1)** Information supplied in response to a notice under section 77(1)(a) or 78(1)(a) must be—
+- **(1)** Information supplied in response to a notice under section 77(1)﻿(a) or 78(1)﻿(a) must be—
 
   - **(a)** given in writing; and
 

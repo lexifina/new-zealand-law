@@ -24,10 +24,10 @@
 
 - **(4)** If the network operator referred to in subsection (2) subsequently has an average of 4 000 or more customers over a 6-month period (**disqualifying 6 months**),—
 
-  - **(a)** the exemption in subsection (2)(a) ceases to have effect on the date that is 6 months after the disqualifying 6 months; and
+  - **(a)** the exemption in subsection (2)﻿(a) ceases to have effect on the date that is 6 months after the disqualifying 6 months; and
 
-  - **(b)** the network operator must comply with subsection (2)(b) until the date that the exemption ceases to have effect.
+  - **(b)** the network operator must comply with subsection (2)﻿(b) until the date that the exemption ceases to have effect.
 
 - **(5)** This section is subject to section 19.
 
-- **(6)** The record referred to in subsection (1)(a) must be made on the same working day of each month (or the next available working day, if that is not practicable).
+- **(6)** The record referred to in subsection (1)﻿(a) must be made on the same working day of each month (or the next available working day, if that is not practicable).

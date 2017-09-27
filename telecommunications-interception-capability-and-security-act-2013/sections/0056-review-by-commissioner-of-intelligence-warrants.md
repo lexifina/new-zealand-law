@@ -1,10 +1,10 @@
-# Section 56: Review by Commissioner of Security Warrants
+# Section 56: Review by Commissioner of Intelligence Warrants
 
 - **(1)** If the Director is of the opinion that a significant network security risk exists or may arise and is intending or considering whether to refer the matter to the Minister responsible for the Government Communications Security Bureau under section 54 or 55,—
 
-  - **(a)** the Director must, before referring the matter, notify the Commissioner; and
+  - **(a)** the Director must, before referring the matter, notify the Chief Commissioner of Intelligence Warrants; and
 
-  - **(b)** on receipt of the notice, the Commissioner must, as soon as practicable, conduct a review in accordance with this section.
+  - **(b)** on receipt of the notice, the Chief Commissioner of Intelligence Warrants must arrange for a review to be conducted in accordance with this section by a Commissioner as soon as practicable.
 
 - **(2)** The Director must make available to the Commissioner all of the material (including any classified information) that informed the Director's opinion.
 
@@ -12,9 +12,9 @@
 
   - **(a)** assessing the material made available to him or her; and
 
-  - **(b)** considering the matters that the Director was required to consider under section 50(1)(a) and (b); and
+  - **(b)** considering the matters that the Director was required to consider under section 50(1)﻿(a) and (b); and
 
-  - **(c)** considering any other matter that the Director, under section 50(1)(c), considered relevant.
+  - **(c)** considering any other matter that the Director, under section 50(1)﻿(c), considered relevant.
 
 - **(4)** The Commissioner must prepare a report on the Commissioner's consideration, under subsection (3), of the significant network security risk identified by the Director and—
 
@@ -28,4 +28,15 @@
 
 - **(7)** If the Director decides to refer the matter to the Minister, the Director must, when referring the matter, give the Minister a copy of the Commissioner's report under this section.
 
-- **(8)** In this section and section 57, **Commissioner** means the Commissioner of Security Warrants within the meaning of section 2 of the New Zealand Security Intelligence Service Act 1969.
+- **(8)** In this section and section 57,—
+
+  **Chief Commissioner of Intelligence Warrants** has the meaning given to it by section 4 of the Intelligence and Security Act 2017
+
+  **Commissioner** means a Commissioner of Intelligence Warrants within the meaning of section 4 of the Intelligence and Security Act 2017.
+
+## History
+
+- Section 56 heading: amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 56(1)﻿(a): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 56(1)﻿(b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 56(8): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).

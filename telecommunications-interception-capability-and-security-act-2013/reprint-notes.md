@@ -19,4 +19,4 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73): section 9
+Intelligence and Security Act 2017 (2017 No 10): section 335

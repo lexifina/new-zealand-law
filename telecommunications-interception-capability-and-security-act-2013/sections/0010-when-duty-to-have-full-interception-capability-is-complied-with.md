@@ -18,7 +18,7 @@
 
 - **(2)** If a network operator, or an employee or agent of a network operator, undertakes the interception of a telecommunication on behalf of a surveillance agency under subsection (1), the interception must be taken to be complete when the network operator provides the call associated data or the content of the telecommunication, or both, to the surveillance agency.
 
-- **(3)** A network operator must, in order to comply with subsection (1)(c), decrypt a telecommunication on that operator's public telecommunications network or telecommunications service if—
+- **(3)** A network operator must, in order to comply with subsection (1)﻿(c), decrypt a telecommunication on that operator's public telecommunications network or telecommunications service if—
 
   - **(a)** the content of that telecommunication has been encrypted; and
 
@@ -34,7 +34,7 @@
 
   - **(b)** ensure that a surveillance agency has the ability to decrypt any telecommunication.
 
-- **(5)** In subsection (1)(c), **useable format** means—
+- **(5)** In subsection (1)﻿(c), **useable format** means—
 
   - **(a)** a format that is determined by a notice issued under section 42; or
 

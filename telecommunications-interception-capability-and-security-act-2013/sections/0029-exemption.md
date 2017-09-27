@@ -10,7 +10,7 @@
 
   - **(d)** vary or revoke an exemption referred to in paragraph (a), (b), or (c).
 
-- **(2)** An exemption under subsection (1)(a) must not affect the requirements in section 10 that relate to the ability to protect the privacy of telecommunications that are not authorised to be intercepted under an interception warrant or any other lawful authority.
+- **(2)** An exemption under subsection (1)﻿(a) must not affect the requirements in section 10 that relate to the ability to protect the privacy of telecommunications that are not authorised to be intercepted under an interception warrant or any other lawful authority.
 
 - **(3)** An exemption under subsection (1)—
 

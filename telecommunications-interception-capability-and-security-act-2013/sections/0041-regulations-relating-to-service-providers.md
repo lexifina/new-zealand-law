@@ -22,7 +22,7 @@
 
   - **(c)** has consulted with the Ministers referred to in section 38(5).
 
-- **(4)** The consultation process referred to in subsection (3)(a) requires that the Minister—
+- **(4)** The consultation process referred to in subsection (3)﻿(a) requires that the Minister—
 
   - **(a)** publish, on an Internet site operated by the Ministry, a notice that—
 

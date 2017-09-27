@@ -6,7 +6,7 @@
 
   - **(b)** the non-compliance is minor.
 
-- **(2)** The surveillance agency may serve a notice on A under this section (a **breach notice**) that requires A, within the time and in the manner specified in the notice, to comply with the duties referred to in subsection (1)(a).
+- **(2)** The surveillance agency may serve a notice on A under this section (a **breach notice**) that requires A, within the time and in the manner specified in the notice, to comply with the duties referred to in subsection (1)﻿(a).
 
 - **(3)** The breach notice must identify the duties that have not been complied with.
 

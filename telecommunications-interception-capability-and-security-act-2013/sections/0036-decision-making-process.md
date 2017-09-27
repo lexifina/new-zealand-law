@@ -16,7 +16,7 @@
 
   - **(e)** any other matter that the Minister considers relevant in the circumstances.
 
-- **(4)** The Minister must, when taking account of the matters set out in subsection (3), give primacy to subsection (3)(a).
+- **(4)** The Minister must, when taking account of the matters set out in subsection (3), give primacy to subsection (3)﻿(a).
 
 - **(5)** The reasons for the decision must be set out in the decision, except those parts of the reasons that would reveal classified information.
 

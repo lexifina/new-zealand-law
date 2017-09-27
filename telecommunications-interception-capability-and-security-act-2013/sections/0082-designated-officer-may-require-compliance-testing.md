@@ -8,6 +8,6 @@
 
 - **(2)** The notice may specify various times for completing the testing in stages and a final date for completing the testing.
 
-- **(3)** Each of those times must be reasonable in the circumstances and must be set after having regard to any submissions made under section 83(1)(b).
+- **(3)** Each of those times must be reasonable in the circumstances and must be set after having regard to any submissions made under section 83(1)﻿(b).
 
 - **(4)** The network operator must comply with the notice within the time or times and in the manner specified in the notice.

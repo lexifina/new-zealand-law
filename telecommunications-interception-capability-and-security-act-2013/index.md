@@ -113,7 +113,7 @@
 - [Section 53: Network operator must implement response](sections/0053-network-operator-must-implement-response.md)
 - [Section 54: Director may refer matter to Minister](sections/0054-director-may-refer-matter-to-minister.md)
 - [Section 55: Failure to comply](sections/0055-failure-to-comply.md)
-- [Section 56: Review by Commissioner of Security Warrants](sections/0056-review-by-commissioner-of-security-warrants.md)
+- [Section 56: Review by Commissioner of Intelligence Warrants](sections/0056-review-by-commissioner-of-intelligence-warrants.md)
 - [Section 57: Minister may make direction](sections/0057-minister-may-make-direction.md)
 - [Section 58: Guidelines](sections/0058-guidelines.md)
 - [Section 59: Director must comply with regulations made under section 126 relating to time frames](sections/0059-director-must-comply-with-regulations-made-under-section-126-relating.md)
