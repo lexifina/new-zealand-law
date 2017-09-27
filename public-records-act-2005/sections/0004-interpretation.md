@@ -148,7 +148,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ix)** the New Zealand Defence Force; and
 
-  - **(x)** the New Zealand Security Intelligence Service; and
+  - **(x)**
 
   - **(xa)** the Approved Agency under the Harmful Digital Communications Act 2015, in its role under that Act; and
 
@@ -208,4 +208,5 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *chief executive*: inserted, on 1 February 2011, by section 4(3) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Section 4 *department*: inserted, on 1 February 2011, by section 4(3) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Section 4 *Minister*: substituted, on 1 February 2011, by section 4(2) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 4 *public office* paragraph (c)﻿(x): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *public office* paragraph (c)﻿(xa): inserted, on 21 November 2016, by section 28 of the Harmful Digital Communications Act 2015 (2015 No 63).
