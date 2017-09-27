@@ -6,7 +6,7 @@ After section 20, insert:
 
 ## 21: Requirement to hold periodic reviews
 
-A review of the intelligence and security agencies, the legislation governing them, and their oversight legislation must, in accordance with the terms of reference specified under section 22(3)(a), be—
+A review of the intelligence and security agencies, the legislation governing them, and their oversight legislation must, in accordance with the terms of reference specified under section 22(3)﻿(a), be—
 
 - **(a)** commenced before 30 June 2015; and
 
@@ -66,4 +66,4 @@ To assist the reviewers to conduct their review,—
 
 ## 27: Reviewers to determine own procedure
 
-The reviewers may determine their own procedure subject to any matters specified under section 22(3)(b).
+The reviewers may determine their own procedure subject to any matters specified under section 22(3)﻿(b).

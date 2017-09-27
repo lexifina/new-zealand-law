@@ -14,7 +14,7 @@ After section 7, insert:
 
   - **(a)** the Prime Minister must not act as chairperson of the Committee; and
 
-  - **(b)** another member of the Committee nominated by the Prime Minister, being one of the 2 members appointed under section 7(1)(c), must act as chairperson.
+  - **(b)** another member of the Committee nominated by the Prime Minister, being one of the 2 members appointed under section 7(1)﻿(c), must act as chairperson.
 
 - **(3)** The chairperson of the Committee may appoint either of the following (if not already a member of the Committee) to be an alternate chairperson to act as chairperson at the discretion of the chairperson in the absence of the chairperson at a meeting of the Committee:
 

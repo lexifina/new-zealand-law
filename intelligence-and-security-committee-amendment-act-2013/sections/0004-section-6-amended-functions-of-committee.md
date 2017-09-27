@@ -1,12 +1,10 @@
 # Section 4: Section 6 amended (Functions of Committee)
 
-- **(1)** After section 6(1)(a), insert:
+- **(1)** After section 6(1)﻿(a), insert:
 
   - **(ab)** without limiting paragraph (a), to conduct an annual financial review of the performance of an intelligence and security agency in the previous financial year after the responsible Minister has submitted a copy of the agency's annual report to the Committee:
 
-  .
-
-- **(2)** Replace section 6(1)(e) with:
+- **(2)** Replace section 6(1)﻿(e) with:
 
   - **(e)** subject to section 18,—
 
