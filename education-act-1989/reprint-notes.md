@@ -23,6 +23,8 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 
 Education (Update) Amendment Act 2017
 
+Intelligence and Security Act 2017 (2017 No 10): section 260
+
 Education Legislation Act 2016 (2016 No 72):
 Part 1
 
