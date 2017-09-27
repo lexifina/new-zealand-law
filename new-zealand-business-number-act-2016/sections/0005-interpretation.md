@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** the New Zealand Police:
 
-- **(e)** the New Zealand Security Intelligence Service:
+- **(e)**
 
 - **(f)** the Parliamentary Counsel Office:
 
@@ -71,3 +71,7 @@ In this Act, unless the context otherwise requires,—
 **third party**, in relation to an NZBN entity, means a person other than the NZBN entity or a government agency authorised under section 27(2)
 
 **unincorporated entity** has the meaning set out in section 9(1)﻿(b).
+
+## History
+
+- Section 5 *government agency* paragraph (e): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
