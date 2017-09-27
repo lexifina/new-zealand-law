@@ -12,7 +12,7 @@
 
 ## History
 
-- Section 2(1): remaining sections not in force immediately before 2 am on 29 November 2010 (except sections 30, 31, 60, 100, 104, 111, 120, 149(1)﻿(e), 278, 283–291, 312, and 400(l)) brought into force, at 2 am on 29 November 2010, by clause 2(2) of the Immigration Act 2009 Commencement Order 2010 (SR 2010/185).
+- Section 2(1): remaining sections not in force immediately before 2 am on 29 November 2010 (except sections 30, 31, 60, 100, 104, 111, 120, 149(1)﻿(e), 278, 283–291, 312, and 400(l)) brought into force, at 2 am on 29 November 2010, by clause 2(2) of the Immigration Act 2009 Commencement Order 2010 (SR 2010/185).
 - Section 2(1): amended, on 9 April 2010, by section 4(1) of the Immigration Act 2009 Amendment Act 2010 (2010 No 10).
 - Section 2(2): sections 30, 31, and 149(1)﻿(e) brought into force, on 20 December 2010, by clause 2 of the Immigration Act 2009 Commencement Order (No 2) 2010 (SR 2010/410).
 - Section 2(2): sections 60, 111, 120, and 288–291 brought into force, on 20 October 2011, by clause 2 of the Immigration Act 2009 Commencement Order 2011 (SR 2011/316).

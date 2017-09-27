@@ -4,9 +4,11 @@
 
   - **(a)** fails without reasonable excuse to comply with any of the carrier's or the person's responsibilities under section 96(2); or
 
-  - **(b)** allows a person to travel to New Zealand before a decision has been made by the chief executive under section 97(1); or
+  - **(b)** allows a person to travel to, or from, New Zealand before a decision has been made by the chief executive under section 97(1) or 97A(1); or
 
   - **(c)** having been notified under section 97(2) of a decision made by the chief executive under section 97(1)﻿(b) or (c), without reasonable excuse fails to ensure that the person to whom the decision relates complies with it; or
+
+  - **(ca)** having been notified under section 97A(3) of a decision made by the chief executive under section 97A(1)﻿(b) or (c), fails without reasonable excuse to ensure that the person to whom the decision relates complies with it; or
 
   - **(d)** fails without reasonable excuse to comply with any of the carrier’s or the person’s obligations under section 102(2), (4), or (5).
 
@@ -32,5 +34,7 @@
 
 ## History
 
+- Section 349(1)﻿(b): replaced, on 28 September 2017, by section 277(1) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 349(1)﻿(ca): inserted, on 28 September 2017, by section 277(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 349(1)﻿(d): replaced, on 6 June 2015, by section 85 of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 349(1)﻿(e): repealed, on 6 June 2015, by section 85 of the Immigration Amendment Act 2015 (2015 No 48).

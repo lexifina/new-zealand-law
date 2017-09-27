@@ -76,7 +76,7 @@
 
   - **(a)** are statements of government policy:
 
-  - **(b)** are neither legislative instruments nor disallowable instruments for the purposes of the Legislation Act 2012 and do not have to be presented to the House of Representatives under section 41 of that Act.
+  - **(b)** are neither legislative instruments nor disallowable instruments for the purposes of the Legislation Act 2012 and do not have to be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 

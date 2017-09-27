@@ -23,6 +23,8 @@ Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Intelligence and Security Act 2017 (2017 No 10): sections 266–279, 335
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Judicial Review Procedure Act 2016 (2016 No 50): section 24

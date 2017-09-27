@@ -28,7 +28,7 @@
 
   - **(b)** expires at the end of the period of 3 months (or such shorter period as is specified in the direction) following the day on which the direction was made, unless sooner cancelled by the Minister by a further special direction, or by regulations:
 
-  - **(c)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+  - **(c)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(5)** A special direction under subsection (2)﻿(a) or (b) may not be effectively continued in force by the making of a further special direction to the same or similar effect.
 

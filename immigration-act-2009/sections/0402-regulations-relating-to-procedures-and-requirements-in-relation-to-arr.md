@@ -2,7 +2,7 @@
 
 Without limiting the generality of section 400, regulations made under that section may—
 
-- **(a)** prescribe the information that must be obtained for the purposes of section 96(2)﻿(a) from every person who intends to board a commercial craft for the purposes of travelling to New Zealand:
+- **(a)** prescribe the information that must be obtained for the purposes of section 96(2)﻿(a) from every person who intends to board a commercial craft for the purposes of travelling to or from New Zealand:
 
 - **(b)** prescribe the information that must be provided to the chief executive for the purposes of section 96(2)﻿(b), which may include, without limitation,—
 
@@ -44,4 +44,5 @@ Without limiting the generality of section 400, regulations made under that sect
 
 ## History
 
+- Section 402(a): amended, on 28 September 2017, by section 279 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 402(b): replaced, on 7 May 2015, by section 105 of the Immigration Amendment Act 2015 (2015 No 48).

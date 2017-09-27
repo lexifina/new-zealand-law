@@ -58,7 +58,11 @@
 
   - **(22)** the person did or did not travel to New Zealand before a decision was made by the chief executive under section 97(1); or
 
+  - **(22A)** the person did or did not travel from New Zealand before a decision was made by the chief executive under section 97A(1); or
+
   - **(23)** the person travelled to New Zealand contrary to a decision made by the chief executive under section 97(1)﻿(b) or (c); or
+
+  - **(23A)** the person travelled from New Zealand contrary to a decision made by the chief executive under section 97A(1)﻿(b) or (c); or
 
   - **(24)** the person did not provide, or otherwise make available, to the chief executive the information prescribed for the purposes of section 102(2); or
 
@@ -101,4 +105,6 @@
 ## History
 
 - Section 366(2)﻿(13A): inserted, on 7 May 2015, by section 93(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 366(2)﻿(22A): inserted, on 28 September 2017, by section 278(1) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 366(2)﻿(23A): inserted, on 28 September 2017, by section 278(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 366(2)﻿(24): replaced, on 7 May 2015, by section 93(2) of the Immigration Amendment Act 2015 (2015 No 48).

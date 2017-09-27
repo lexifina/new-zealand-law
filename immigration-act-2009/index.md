@@ -177,8 +177,9 @@
 
 *Advance passenger processing*
 
-- [Section 96: Responsibilities of carrier, and person in charge, of commercial craft before it departs from another country to travel to New Zealand](sections/0096-responsibilities-of-carrier-and-person-in-charge-of-commercial-craft-b.md)
-- [Section 97: Chief executive may make decision about person boarding craft for purpose of travelling to New Zealand](sections/0097-chief-executive-may-make-decision-about-person-boarding-craft-for-purp.md)
+- [Section 96: Carrier, and person in charge, of commercial craft to provide advance passenger processing information before departure](sections/0096-carrier-and-person-in-charge-of-commercial-craft-to-provide-advance-pa.md)
+- [Section 97: Chief executive may make decision about person boarding commercial craft for purpose of travelling to New Zealand](sections/0097-chief-executive-may-make-decision-about-person-boarding-commercial-cra.md)
+- [Section 97A: Chief executive may make decision about person boarding commercial craft for purpose of travelling from New Zealand](sections/0097a-chief-executive-may-make-decision-about-person-boarding-commercial-cra.md)
 - [Section 98: Grant of entry permission outside New Zealand](sections/0098-grant-of-entry-permission-outside-new-zealand.md)
 - [Section 99: New Zealand citizen may confirm citizenship before arrival in New Zealand](sections/0099-new-zealand-citizen-may-confirm-citizenship-before-arrival-in-new-zeal.md)
 - [Section 100: Collection of biometric information from proposed arrivals](sections/0100-collection-of-biometric-information-from-proposed-arrivals.md)
@@ -517,6 +518,9 @@
 - [Section 301: Disclosure of immigration information to verify eligibility for publicly funded services](sections/0301-disclosure-of-immigration-information-to-verify-eligibility-for-public.md)
 - [Section 302: Disclosure of information to enable Department to check identity, character, and status](sections/0302-disclosure-of-information-to-enable-department-to-check-identity-chara.md)
 - [Section 303: Disclosure of information to enable specified agencies to check identity and character](sections/0303-disclosure-of-information-to-enable-specified-agencies-to-check-identi.md)
+- [Section 303A: Disclosure of information to specified agencies for purposes of law enforcement, counter-terrorism, and security](sections/0303a-disclosure-of-information-to-specified-agencies-for-purposes-of-law-en.md)
+- [Section 303B: Direct access to information for purposes of law enforcement, counter-terrorism, and security](sections/0303b-direct-access-to-information-for-purposes-of-law-enforcement-counter-t.md)
+- [Section 303C: Requirements for agreements entered into under section 303, 303A, or 303B](sections/0303c-requirements-for-agreements-entered-into-under-section-303-303a-or-303.md)
 - [Section 304: Disclosure of information to employers](sections/0304-disclosure-of-information-to-employers.md)
 - [Section 305: Disclosure of information overseas](sections/0305-disclosure-of-information-overseas.md)
 - [Section 306: Information that may be disclosed under section 305](sections/0306-information-that-may-be-disclosed-under-section-305.md)

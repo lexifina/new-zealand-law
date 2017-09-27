@@ -8,11 +8,19 @@
 
   - **(c)** the protection of border security.
 
-- **(2)** A person (being a carrier, or a person in charge, of a craft) to whom section 96 applies must provide the chief executive with the information prescribed for the purposes of this subsection about every person who intended to board the craft for the purpose of travelling to New Zealand, including persons who did not in fact board the craft for any reason (including because of a decision made by the chief executive under section 97).
+- **(2)** A carrier, and a person in charge, of a commercial craft who is required under section 96 to provide information to the chief executive must also provide to the chief executive the information prescribed for the purposes of this section about every person who intends or intended to board the craft for the purpose of—
 
-- **(3)** The chief executive may, in writing, exempt a person to whom section 96 applies from providing some or all of the information required under subsection (2) in all or any specified circumstances.
+  - **(a)** travelling to New Zealand, including persons who did not board the craft for any reason (including because of a decision made by the chief executive under section 97); or
 
-- **(4)** A person granted an exemption under subsection (3) must, despite that exemption, comply with any request made by the chief executive, not more than 14 days before or after the arrival of a craft in New Zealand, for some or all of the information prescribed for the purposes of subsection (2).
+  - **(b)** travelling from New Zealand, including persons who did not board the craft for any reason (including because of a decision made by the chief executive under section 97A).
+
+- **(3)** The chief executive may, by notice in writing, in any specified circumstances, exempt a carrier, or a person in charge, of a commercial craft from complying with some or all of the requirements under subsection (2).
+
+- **(4)** Despite being granted an exemption, a carrier, or a person in charge, of a commercial craft must provide to the chief executive—
+
+  - **(a)** some or all of the information required under subsection (2)﻿(a) if requested by the chief executive not more than 14 days before or after the arrival of the craft in New Zealand; or
+
+  - **(b)** some or all of the information required under subsection (2)﻿(b) if requested by the chief executive not more than 14 days before or after the departure of the craft from New Zealand.
 
 - **(5)** Information required under subsection (2) or (4) must be provided, or otherwise made available,—
 
@@ -27,3 +35,6 @@
 ## History
 
 - Section 102: replaced, on 6 June 2015, by section 28 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 102(2): replaced, on 28 September 2017, by section 274 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 102(3): replaced, on 28 September 2017, by section 274 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 102(4): replaced, on 28 September 2017, by section 274 of the Intelligence and Security Act 2017 (2017 No 10).

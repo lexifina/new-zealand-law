@@ -24,4 +24,8 @@
 
 - **(4)** Subsections (1) to (3) are subject to any applicable special direction or to regulations made under section 400.
 
-- **(5)** In this section, **scheduled international service** has the meaning given to it in section 96(4).
+- **(5)**
+
+## History
+
+- Section 101(5): repealed, on 28 September 2017, by section 273 of the Intelligence and Security Act 2017 (2017 No 10).

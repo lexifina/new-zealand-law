@@ -28,7 +28,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** providing information to the chief executive under section 96; or
 
-- **(b)** notifying a person to whom section 96 applies of a decision of the chief executive under section 97
+- **(b)** giving notice under section 97(2) of a decision made under section 97(1); or
+
+- **(c)** giving notice under section 97A(3) of a decision made under section 97A(1)
 
 **arrival hall** means a place licensed under section 12 of the Customs and Excise Act 1996 for the processing of persons arriving in New Zealand
 
@@ -72,7 +74,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** the chief executive of the Department:
 
-- **(b)** when used in relation to a relevant agency, the chief executive of that agency (including, where appropriate, the Commissioner of Police, the Director of Security, the Chief of Defence Force, the General Manager of the Aviation Security Service, and the Director of the Government Communications Security Bureau)
+- **(b)** when used in relation to a relevant agency, the chief executive of that agency (including, where appropriate, the Commissioner of Police, the Chief of Defence Force, and the General Manager of the Aviation Security Service)
 
 **claim** means a claim by a person in New Zealand for recognition, as the case may be, as—
 
@@ -190,7 +192,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** a Crown entity (within the meaning of section 7(1) of the Crown Entities Act 2004); and
 
-- **(b)** includes the New Zealand Police, the New Zealand Security Intelligence Service, and the Government Communications Security Bureau
+- **(b)** includes the New Zealand Police
 
 **grant**, in relation to any visa, or entry permission, includes the situation where this Act or any regulations made under this Act deems a grant of the relevant visa, or entry permission, to occur
 
@@ -352,6 +354,12 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** by way of an application for a declaratory judgment
 
+**scheduled international service** means a series of flights or voyages that are—
+
+- **(a)** performed by a craft for the transport of passengers, cargo, or mail between New Zealand and 1 or more points in any other country or territory, if the flights or voyages are so regular or frequent as to constitute a systematic service, whether or not in accordance with a published timetable; and
+
+- **(b)** operated in such a manner that each flight or voyage is open to use by members of the public
+
 **security**—
 
 - **(a)** means—
@@ -447,17 +455,20 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *address for service*: inserted, on 7 May 2015, by section 4(8) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *approved system*: replaced, on 28 September 2017, by section 267(1) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *biometric information*: replaced, on 22 August 2017, by section 30 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
-- Section 4 *chief executive* paragraph (b): amended, on 7 May 2015, by section 4(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *chief executive* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *compulsory education* paragraph (a): amended, on 13 June 2013, by section 45(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 4 *contact address*: inserted, on 7 May 2015, by section 4(8) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *course of study* paragraph (a)﻿(i): amended, on 13 June 2013, by section 45(3) of the Education Amendment Act 2013 (2013 No 34).
 - Section 4 *deportation liability notice*: amended, on 7 May 2015, by section 4(2) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *deportation order* paragraph (ab): inserted, on 7 May 2015, by section 4(3) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *government agency* paragraph (b): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *mass arrival group*: inserted, on 19 June 2013, by section 4(1) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 4 *New Zealand* paragraph (c): amended, on 7 May 2015, by section 4(4) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *New Zealand address*: repealed, on 7 May 2015, by section 4(7) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *review proceedings* paragraph (a): amended, on 1 March 2017, by section 24 of the Judicial Review Procedure Act 2016 (2016 No 50).
+- Section 4 *scheduled international service*: inserted, on 28 September 2017, by section 267(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 *transit passenger*: inserted, on 6 November 2015, by section 4(5) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *transit period*: replaced, on 6 November 2015, by section 4(6) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *warrant of commitment*: replaced, on 19 June 2013, by section 4(2) of the Immigration Amendment Act 2013 (2013 No 39).

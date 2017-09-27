@@ -1,16 +1,16 @@
-# Section 97: Chief executive may make decision about person boarding craft for purpose of travelling to New Zealand
+# Section 97: Chief executive may make decision about person boarding commercial craft for purpose of travelling to New Zealand
 
-- **(1)** The chief executive may decide that a person in relation to whom information has been received under section 96(2)—
+- **(1)** The chief executive may decide that a person in relation to whom information has been received under section 96(2) and who intends to board a commercial craft for the purpose of travelling to New Zealand—
 
-  - **(a)** may board a craft for the purpose of travelling to New Zealand; or
+  - **(a)** may board the craft; or
 
-  - **(b)** may not board a craft for the purpose of travelling to New Zealand; or
+  - **(b)** may not board the craft; or
 
-  - **(c)** may board a craft for the purpose of travelling to New Zealand only if he or she complies with conditions specified by the chief executive.
+  - **(c)** may board the craft only if he or she complies with conditions specified by the chief executive.
 
 - **(2)** The chief executive—
 
-  - **(a)** must notify a person to whom section 96 applies of a decision made under subsection (1); and
+  - **(a)** must notify a carrier, or a person in charge, of a commercial craft from whom information has been received under section 96(2) of a decision made under subsection (1); and
 
   - **(b)** may do so in any form he or she thinks appropriate, including, but not limited to, by means of an approved system, which may contain code that represents the outcome of the decision; and
 
@@ -46,4 +46,11 @@
 
 - **(5)** The chief executive is not obliged to give reasons for a decision made under subsection (1) other than that subsection (1) applies, and section 23 of the Official Information Act 1982 does not apply in respect of the decision.
 
-- **(6)** To avoid doubt, nothing in section 305 applies to the chief executive when he or she is notifying a carrier, or a person in charge, of a commercial craft to whom section 96 applies of a decision made under subsection (1).
+- **(6)** Nothing in section 305 applies to the chief executive when he or she is giving a notification under subsection (2).
+
+## History
+
+- Section 97 heading: replaced, on 28 September 2017, by section 271(1) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 97(1): replaced, on 28 September 2017, by section 271(2) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 97(2)﻿(a): replaced, on 28 September 2017, by section 271(3) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 97(6): replaced, on 28 September 2017, by section 271(4) of the Intelligence and Security Act 2017 (2017 No 10).

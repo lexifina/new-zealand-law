@@ -24,7 +24,7 @@
 
 - **(3)** The chief executive of the Department may compare the information he or she receives with information that the Department holds about the person.
 
-- **(4)** If the Department holds immigration information about the person, the chief executive of the Department may supply the information described in subsection (5) to an authorised officer under an agreement to which subsection (6) applies.
+- **(4)** If the Department holds immigration information about the person, the chief executive of the Department may supply the information described in subsection (5) to an authorised officer under an agreement entered into in accordance with section 303C.
 
 - **(5)** The information is—
 
@@ -48,41 +48,7 @@
 
   - **(j)** details of a visa held by the person.
 
-- **(6)** The following provisions apply to an agreement:
-
-### Making
-
-  - **(a)** it must not be made until the chief executive of the Department has consulted the Privacy Commissioner about it:
-
-  - **(b)** it must be made between the chief executive of the Department and the chief executive of the specified agency:
-
-  - **(c)** it must be in writing:
-
-### Contents
-
-  - **(d)** it must state the criteria for the disclosure under it of information by the Department to the specified agency:
-
-  - **(e)** it must state the use that the specified agency may make of the information disclosed to it:
-
-  - **(f)** it must—
-
-    - **(i)** state that the specified agency must not disclose the information disclosed to it to any other agencies, bodies, or persons; or
-
-    - **(ii)** state the other agencies, bodies, or persons to which the specified agency may disclose information disclosed to it, the extent to which the specified agency may disclose the information, and the conditions subject to which the specified agency may disclose the information:
-
-  - **(g)** it may state the form in which the information may be disclosed:
-
-  - **(h)** it may state the method by which the information may be disclosed:
-
-### Varying
-
-  - **(i)** it may be varied:
-
-  - **(j)** it must not be varied until the chief executive of the Department has consulted the Privacy Commissioner about the variation:
-
-### Reviews and reports
-
-  - **(k)** it, and the arrangements for disclosure under it, must be the subject of reviews and reports to the Privacy Commissioner by the chief executive of the specified agency at intervals of no less than 12 months, if the Privacy Commissioner so requires.
+- **(6)**
 
 - **(7)** The chief executive of the specified agency must ensure that each annual report of the specified agency includes information about agreements between the chief executive of the specified agency and the chief executive of the Department under this section, including—
 
@@ -137,3 +103,8 @@
   - **(d)** the department of State responsible for the administration of the Corrections Act 2004:
 
   - **(e)** the department of State responsible for the administration of the Customs and Excise Act 1996.
+
+## History
+
+- Section 303(4): amended, on 28 September 2017, by section 275(1) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 303(6): repealed, on 28 September 2017, by section 275(2) of the Intelligence and Security Act 2017 (2017 No 10).

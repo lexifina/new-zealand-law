@@ -30,7 +30,7 @@
 
   - **(b)** is first raised or proposed to be raised in the course of an application to the Tribunal or on appeal or in review proceedings; or
 
-  - **(c)** is raised in an application under Part 9.
+  - **(c)** is raised in an application under Part 9.
 
 - **(5)** A chief executive of a relevant agency must not delegate to any person the ability to certify information as classified information under subsection (1).
 

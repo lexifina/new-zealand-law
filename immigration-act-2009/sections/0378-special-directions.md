@@ -28,7 +28,7 @@
 
 - **(8)** The decision whether to grant a special direction is in the absolute discretion of the Minister.
 
-- **(9)** A special direction is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act, unless this Act otherwise provides.
+- **(9)** A special direction is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act, unless this Act otherwise provides.
 
 ## History
 
