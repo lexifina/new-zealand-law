@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Intelligence and Security Act 2017 (2017 No 10): section 242(3)﻿(a)
+
 Judicial Review Procedure Act 2016 (2016 No 50): section 24
 
 New Zealand Security Intelligence Service Amendment Act 2014
