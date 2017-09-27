@@ -104,7 +104,7 @@ The information privacy principles are as follows:
 |  |  |  |  |
 | Principle 10 |  |  |  |
 | *Limits on use of personal information* |  |  |  |
-| An agency that holds personal information that was obtained in connection with one purpose shall not use the information for any other purpose unless the agency believes, on reasonable grounds,— |  |  |  |
+| (1) | An agency that holds personal information that was obtained in connection with one purpose shall not use the information for any other purpose unless the agency believes, on reasonable grounds,— |  |  |
 |  | (a) | that the source of the information is a publicly available publication and that, in the circumstances of the case, it would not be unfair or unreasonable to use the information; or |  |
 |  | (b) | that the use of the information for that other purpose is authorised by the individual concerned; or |  |
 |  | (c) | that non-compliance is necessary— |  |
@@ -120,6 +120,7 @@ The information privacy principles are as follows:
 |  |  | (i) | is used in a form in which the individual concerned is not identified; or |
 |  |  | (ii) | is used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned; or |
 |  | (g) | that the use of the information is in accordance with an authority granted under section 54. |  |
+| (2) | In addition to subclause (1), an intelligence and security agency that holds personal information that was obtained in connection with one purpose may use the information for any other purpose (a **secondary purpose**) if the agency believes on reasonable grounds that the use of the information for the secondary purpose is necessary to enable the agency to perform any of its functions. |  |  |
 |  |  |  |  |
 | Principle 11 |  |  |  |
 | *Limits on disclosure of personal information* |  |  |  |
@@ -136,6 +137,7 @@ The information privacy principles are as follows:
 | (f) | that the disclosure of the information is necessary to prevent or lessen a serious threat (as defined in section 2(1)) to— |  |  |
 |  | (i) | public health or public safety; or |  |
 |  | (ii) | the life or health of the individual concerned or another individual; or |  |
+| (fa) | that the disclosure of the information is necessary to enable an intelligence and security agency to perform any of its functions; or |  |  |
 | (g) | that the disclosure of the information is necessary to facilitate the sale or other disposition of a business as a going concern; or |  |  |
 | (h) | that the information— |  |  |
 |  | (i) | is to be used in a form in which the individual concerned is not identified; or |  |
@@ -153,11 +155,13 @@ The information privacy principles are as follows:
 
 - Section 6 principle 2(2)﻿(d)﻿(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 3(4)﻿(c)﻿(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
-- Section 6 principle 10(a): amended, on 3 July 2015, by section 40(1) of the Harmful Digital Communications Act 2015 (2015 No 63).
-- Section 6 principle 10(c)﻿(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
-- Section 6 principle 10(d): amended, on 27 February 2013, by section 5(1) of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 6 principle 10(1)﻿(a): amended, on 3 July 2015, by section 40(1) of the Harmful Digital Communications Act 2015 (2015 No 63).
+- Section 6 principle 10(1)﻿(c)﻿(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 10(1)﻿(d): amended, on 27 February 2013, by section 5(1) of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 6 principle 10(2): inserted, on 28 September 2017, by section 314(1) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 6 principle 11(b): amended, on 3 July 2015, by section 40(2) of the Harmful Digital Communications Act 2015 (2015 No 63).
 - Section 6 principle 11(e)﻿(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 11(f): amended, on 27 February 2013, by section 5(2) of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 6 principle 11(fa): inserted, on 28 September 2017, by section 314(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 6 principle 12(2): amended, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 6 principle 12(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

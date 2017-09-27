@@ -80,9 +80,9 @@
 
   **information privacy request** has the meaning given to it by section 33
 
-  **intelligence organisation** means—
+  **intelligence and security agency** means—
 
-  - **(a)** the New Zealand Security Intelligence Service; and
+  - **(a)** the New Zealand Security Intelligence Service:
 
   - **(b)** the Government Communications Security Bureau
 
@@ -128,7 +128,7 @@
 
     - **(i)** the Office of the Clerk of the House of Representatives:
 
-    - **(ii)** an intelligence organisation
+    - **(ii)** an intelligence and security agency
 
   **permanent resident of New Zealand** means a person who—
 
@@ -205,7 +205,10 @@
 - Section 2(1) *Director of Human Rights Proceedings*: inserted, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) *enactment* paragraph (b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) *Human Rights Review Tribunal* or *Tribunal*: inserted, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 2(1) *intelligence and security agency*: inserted, on 28 September 2017, by section 313(1) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 2(1) *intelligence organisation*: repealed, on 28 September 2017, by section 313(1) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2(1) *news medium*: amended, on 5 July 1996, by section 2 of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
+- Section 2(1) *organisation* paragraph (b)﻿(ii): replaced, on 28 September 2017, by section 313(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2(1) *permanent resident of New Zealand*: replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) *personal information*: replaced, on 3 September 1996, by section 2(3) of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 2(1) *personal information*: amended, on 27 February 2013, by section 4(1) of the Privacy Amendment Act 2013 (2013 No 1).

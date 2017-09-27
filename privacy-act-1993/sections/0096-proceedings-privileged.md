@@ -14,9 +14,9 @@
 
 - **(3)** Nothing in subsection (2) applies in respect of proceedings for—
 
-  - **(a)** an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961; or
+  - **(a)** an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
 
-  - **(b)** the offence of conspiring to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961.
+  - **(b)** the offence of conspiring to commit an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961.
 
 - **(4)** Anything said or any information supplied or any document or thing produced by any person in the course of any inquiry by or proceedings before the Commissioner under this Act shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
 
@@ -25,3 +25,5 @@
 ## History
 
 - Section 96(2)﻿(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 96(3)﻿(a): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 96(3)﻿(b): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).

@@ -84,7 +84,7 @@
 - [Section 54: Commissioner may authorise collection, use, or disclosure of personal information](sections/0054-commissioner-may-authorise-collection-use-or-disclosure-of-personal-in.md)
 - [Section 55: Certain personal information excluded](sections/0055-certain-personal-information-excluded.md)
 - [Section 56: Personal information relating to domestic affairs](sections/0056-personal-information-relating-to-domestic-affairs.md)
-- [Section 57: Intelligence organisations](sections/0057-intelligence-organisations.md)
+- [Section 57: Exemption for intelligence and security agencies](sections/0057-exemption-for-intelligence-and-security-agencies.md)
 
 ### Part 7: Public register personal information
 
@@ -100,6 +100,8 @@
 ### Part 8: Complaints
 
 > Heading: replaced (with effect on 1 July 1993), on 3 September 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
+
+> Heading: amended, on 28 September 2017, by section 316 of the Intelligence and Security Act 2017 (2017 No 10).
 
 > Heading: amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 
@@ -134,9 +136,9 @@
 - [Section 79: Breaches of certain principles occurring before 1 July 1996](sections/0079-breaches-of-certain-principles-occurring-before-1-july-1996.md)
 - [Section 80: Commissioner to report breach of duty or misconduct](sections/0080-commissioner-to-report-breach-of-duty-or-misconduct.md)
 
-*Special procedure relating to intelligence organisations*
+*Special procedure relating to intelligence and security agencies*
 
-- [Section 81: Special procedure relating to intelligence organisations](sections/0081-special-procedure-relating-to-intelligence-organisations.md)
+- [Section 81: Special procedure relating to intelligence and security agencies](sections/0081-special-procedure-relating-to-intelligence-and-security-agencies.md)
 
 *Proceedings before Human Rights Review Tribunal*
 

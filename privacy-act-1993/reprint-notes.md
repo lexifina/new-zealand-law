@@ -30,6 +30,8 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 396, 397
 
+Intelligence and Security Act 2017 (2017 No 10): sections 313–317, 335
+
 Privacy (Information Sharing Agreement Between Ministry of Justice and Statistics New Zealand) Order 2017 (LI 2017/51): clause 12
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
