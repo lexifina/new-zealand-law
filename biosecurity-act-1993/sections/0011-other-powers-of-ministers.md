@@ -6,11 +6,11 @@
 
   - **(b)** take action under sections 144 and 147 in relation to biosecurity emergencies:
 
-  - **(c)** take action under section 145 in relation to biosecurity emergencies:
+  - **(c)** take action under section 145 in relation to biosecurity emergencies:
 
-  - **(d)** recommend to the Governor-General under section 150(1) the making of biosecurity emergency regulations, and where such regulations are made, the Minister has the duty of laying them before the House of Representatives under section 150(5):
+  - **(d)** recommend to the Governor-General under section 150(1) the making of biosecurity emergency regulations, and where such regulations are made, the Minister has the duty of laying them before the House of Representatives under section 150(5):
 
-  - **(e)** declare a provisional control programme under section 152(1):
+  - **(e)** declare a provisional control programme under section 152(1):
 
   - **(f)** extend under subsection (3) of section 152 a provisional control programme.
 

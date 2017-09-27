@@ -6,7 +6,7 @@
 
     - **(i)** evidence of his or her identity and appointment as an inspector, authorised person, or constable; and
 
-    - **(ii)** in the case of entry under section 109 to a place that is a dwellinghouse, a marae, or a building associated with a marae, the warrant or copy of the warrant under section 110 or in the case of entry under section 111, the warrant or copy of the warrant authorising the entry; and
+    - **(ii)** in the case of entry under section 109 to a place that is a dwellinghouse, a marae, or a building associated with a marae, the warrant or copy of the warrant under section 110 or in the case of entry under section 111, the warrant or copy of the warrant authorising the entry; and
 
   - **(b)** must produce them to any person appearing to be in charge of the place entered—
 

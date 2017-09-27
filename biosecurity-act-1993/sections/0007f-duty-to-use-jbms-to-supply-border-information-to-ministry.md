@@ -1,6 +1,6 @@
 # Section 7F: Duty to use JBMS to supply border information to Ministry
 
-- **(1)** This section applies to a requirement by or under an Act to supply to the Ministry any border information (as defined in section 41A(1)) if the Act is—
+- **(1)** This section applies to a requirement by or under an Act to supply to the Ministry any border information (as defined in section 41A(1)) if the Act is—
 
   - **(a)** this Act; or
 
@@ -8,7 +8,7 @@
 
 - **(2)** After the commencement of this section, the only ways in which a person can comply with the requirement are—
 
-  - **(a)** by using the JBMS (which, in this section, has the meaning given in section 131A of the Customs and Excise Act 1996); or
+  - **(a)** by using the JBMS (which, in this section, has the meaning given in section 131A of the Customs and Excise Act 1996); or
 
   - **(b)** by using another means for the time being generally or specifically approved in writing by—
 

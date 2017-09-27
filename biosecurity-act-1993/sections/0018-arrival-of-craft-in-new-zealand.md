@@ -6,7 +6,7 @@
 
     - **(i)** the person has not notified the Director-General under section 17; or
 
-    - **(ii)** the place is not the port or destination notified (or, as the case may be, last notified) under section 17,—
+    - **(ii)** the place is not the port or destination notified (or, as the case may be, last notified) under section 17,—
 
     give the Director-General notice of where and (approximately) when the craft arrived; and
 

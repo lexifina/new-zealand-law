@@ -16,13 +16,13 @@
 
   - **(b)** a certificate purporting to be signed by the Director-General stating that a person specified in the certificate is—
 
-    - **(i)** a chief technical officer appointed under section 101(1); or
+    - **(i)** a chief technical officer appointed under section 101(1); or
 
     - **(ii)** a deputy chief technical officer appointed under section 102:
 
   - **(c)** a certificate purporting to be signed by the chief executive of a department stating that a person specified in the certificate is—
 
-    - **(i)** a chief technical officer appointed under section 101(2); or
+    - **(i)** a chief technical officer appointed under section 101(2); or
 
     - **(ii)** a deputy chief technical officer appointed under section 102:
 

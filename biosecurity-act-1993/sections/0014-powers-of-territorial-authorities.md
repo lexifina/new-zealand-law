@@ -2,7 +2,7 @@
 
 Every territorial authority has power—
 
-- **(a)** to take any action any natural person could take under Part 5:
+- **(a)** to take any action any natural person could take under Part 5:
 
 - **(b)** to act as a management agency under a pest management plan or a pathway management plan:
 

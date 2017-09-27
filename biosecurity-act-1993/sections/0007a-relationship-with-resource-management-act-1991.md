@@ -1,6 +1,6 @@
 # Section 7A: Relationship with Resource Management Act 1991
 
-- **(1)** The responsible Minister may exempt an action from the provisions of Part 3 of the Resource Management Act 1991 if the action is taken in accordance with Part 6 of this Act in an attempt to eradicate an organism and if—
+- **(1)** The responsible Minister may exempt an action from the provisions of Part 3 of the Resource Management Act 1991 if the action is taken in accordance with Part 6 of this Act in an attempt to eradicate an organism and if—
 
   - **(a)** the action would be in breach of Part 3 of the Resource Management Act 1991; and
 

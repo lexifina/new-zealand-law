@@ -449,12 +449,12 @@
 - Section 2(1) *arrive in New Zealand* paragraph (d): inserted, on 18 September 2012, by section 4(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *arrive in the EEZ*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *auditor*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 2(1) *Authority*: replaced, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 2(1) *Authority*: replaced, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 2(1) *automated electronic system*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *biosecurity control area*: replaced, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *biosecurity database*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *biosecurity law*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 2(1) *border infringement offence*: inserted, on 22 April 2010, by section 4 of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 2(1) *border infringement offence*: inserted, on 22 April 2010, by section 4 of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 2(1) *compliance order*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *confine*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *containment facility*: replaced, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
@@ -471,8 +471,8 @@
 - Section 2(1) *import health permit*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *import health standard*: replaced, on 18 September 2012, by section 4(6) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *incidentally imported new organism*: inserted, on 9 April 2008, by section 4 of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
-- Section 2(1) *infringement fee*: inserted, on 22 April 2010, by section 4 of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Section 2(1) *infringement offence*: inserted, on 22 April 2010, by section 4 of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 2(1) *infringement fee*: inserted, on 22 April 2010, by section 4 of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 2(1) *infringement offence*: inserted, on 22 April 2010, by section 4 of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 2(1) *law*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *management agency*: replaced, on 18 September 2012, by section 4(7) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *Minister*: replaced, on 18 September 2012, by section 4(8) of the Biosecurity Law Reform Act 2012 (2012 No 73).

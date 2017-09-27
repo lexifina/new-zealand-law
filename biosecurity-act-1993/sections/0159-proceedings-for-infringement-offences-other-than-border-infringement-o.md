@@ -43,7 +43,7 @@
 
 ## History
 
-- Section 159 heading: replaced, on 22 April 2010, by section 6(1) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159 heading: replaced, on 22 April 2010, by section 6(1) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159 heading: amended, on 18 September 2012, by section 69(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(1): replaced, on 18 September 2012, by section 69(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(1A): inserted, on 18 September 2012, by section 69(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -52,4 +52,4 @@
 - Section 159(1C): inserted, on 18 September 2012, by section 69(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(2): amended, on 18 September 2012, by section 69(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(2)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 159(3)﻿(b): replaced, on 22 April 2010, by section 6(3) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159(3)﻿(b): replaced, on 22 April 2010, by section 6(3) of the Biosecurity Amendment Act 2009 (2009 No 66).

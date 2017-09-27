@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
+Intelligence and Security Act 2017 (2017 No 10): section 244
+
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b), (c)
@@ -29,7 +31,7 @@ Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
-Biosecurity Amendment Act (No 2) 2015
+Biosecurity Amendment Act (No 2) 2015
 
 Biosecurity Amendment Act 2015
 
@@ -62,13 +64,13 @@ Search and Surveillance Act 2012 (2012 No 24): section 203
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
+Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Biosecurity Amendment Act 2009
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
-Biosecurity Amendment Act (No 2) 2008
+Biosecurity Amendment Act (No 2) 2008
 
 Biosecurity Amendment Act 2008
 

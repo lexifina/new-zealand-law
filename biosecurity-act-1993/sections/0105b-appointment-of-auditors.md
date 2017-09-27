@@ -4,7 +4,7 @@
 
 - **(2)** The Director-General may appoint as auditors only those persons who have appropriate experience, technical competence, and qualifications relevant to the audits.
 
-- **(3)** Auditors may, but need not, be persons who are employed under the State Sector Act 1988 or by a regional council.
+- **(3)** Auditors may, but need not, be persons who are employed under the State Sector Act 1988 or by a regional council.
 
 ## History
 

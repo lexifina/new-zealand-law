@@ -6,7 +6,7 @@
 
   - **(a)** en route to, or has arrived in, New Zealand (as defined in section 2(1) of the Customs and Excise Act 1996), from a point outside New Zealand (as so defined); or
 
-  - **(b)** carrying goods subject to the control of the Customs (as defined in section 20 of the Customs and Excise Act 1996) brought in that craft or any other craft from a point outside New Zealand (as defined in section 2(1) of the Customs and Excise Act 1996).
+  - **(b)** carrying goods subject to the control of the Customs (as defined in section 20 of the Customs and Excise Act 1996) brought in that craft or any other craft from a point outside New Zealand (as defined in section 2(1) of the Customs and Excise Act 1996).
 
 ### Inward cargo report
 

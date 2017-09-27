@@ -54,7 +54,7 @@
 
   - **(b)** for the administration of that Act
 
-  **Joint Border Management System** or **JBMS** has the meaning given in section 131A of the Customs and Excise Act 1996
+  **Joint Border Management System** or **JBMS** has the meaning given in section 131A of the Customs and Excise Act 1996
 
   **Ministry** includes—
 

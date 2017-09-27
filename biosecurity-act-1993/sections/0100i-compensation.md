@@ -28,7 +28,7 @@
 
   - **(a)** the dispute must be submitted to arbitration; and
 
-  - **(b)** the arbitration must be conducted under the Arbitration Act 1996.
+  - **(b)** the arbitration must be conducted under the Arbitration Act 1996.
 
 ## History
 

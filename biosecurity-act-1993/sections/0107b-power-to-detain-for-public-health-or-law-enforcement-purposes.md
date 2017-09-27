@@ -12,23 +12,23 @@
 
     - **(iii)** is liable to be prosecuted for an offence punishable by imprisonment; or
 
-    - **(iv)** has contravened the Civil Aviation Act 1990; or
+    - **(iv)** has contravened the Civil Aviation Act 1990; or
 
-    - **(v)** has contravened the Customs and Excise Act 1996; or
+    - **(v)** has contravened the Customs and Excise Act 1996; or
 
-    - **(vi)** has contravened the Human Assisted Reproductive Technology Act 2004; or
+    - **(vi)** has contravened the Human Assisted Reproductive Technology Act 2004; or
 
-    - **(vii)** has contravened the Immigration Act 2009; or
+    - **(vii)** has contravened the Immigration Act 2009; or
 
-    - **(viii)** has contravened the Misuse of Drugs Act 1975; or
+    - **(viii)** has contravened the Misuse of Drugs Act 1975; or
 
-    - **(ix)** has contravened the Passports Act 1992; or
+    - **(ix)** has contravened the Passports Act 1992; or
 
-    - **(x)** has contravened the Terrorism Suppression Act 2002; or
+    - **(x)** has contravened the Terrorism Suppression Act 2002; or
 
-    - **(xi)** has contravened the Trade in Endangered Species Act 1989; or
+    - **(xi)** has contravened the Trade in Endangered Species Act 1989; or
 
-    - **(xii)** has contravened regulations under the United Nations Act 1946; or
+    - **(xii)** has contravened regulations under the United Nations Act 1946; or
 
     - **(xiii)** has contravened an enactment that contains an offence involving the unlawful entry into New Zealand of a person, matter, or thing and that is specified for the purposes of this section by the Governor-General in Council; or
 
