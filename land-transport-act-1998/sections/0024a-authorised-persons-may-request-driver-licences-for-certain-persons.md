@@ -10,11 +10,7 @@
 
     - **(iii)** needs protection because of his or her relationship to a Police employee:
 
-  - **(b)** the Director of Security, for the purpose of protecting a person who is, has been, or will be—
-
-    - **(i)** an employee or officer of the New Zealand Security Intelligence Service; or
-
-    - **(ii)** approved by the Director of Security to undertake activities for the New Zealand Security Intelligence Service:
+  - **(b)** the Director-General of an intelligence and security agency, for the purpose of protecting the identity of a person who is, has been, or will be an employee:
 
   - **(c)** the chief executive, for the purpose of protecting a person who is, has been, or will be—
 
@@ -34,7 +30,7 @@
 
   - **(a)** the Commissioner, in relation to the driver licence created as a result of a request under subsection (1)﻿(a); or
 
-  - **(b)** the Director of Security, in relation to new identity information created as a result of a request under subsection (1)﻿(b); or
+  - **(b)** the Director-General of an intelligence and security agency, in relation to new identity information created as the result of a request under subsection (1)﻿(b); or
 
   - **(c)** the chief executive, in relation to the driver licence created as a result of a request under subsection (1)﻿(c).
 
@@ -42,7 +38,11 @@
 
   **chief executive**, **fishery officer**, and **Ministry** have the same meanings as in section 2(1) of the Fisheries Act 1996
 
-  **Director of Security**, **employee**, and **officer** have the same meanings as in section 2(1) of the New Zealand Security Intelligence Service Act 1969
+  **Director-General of an intelligence and security agency** has the meaning given to it by section 4 of the Intelligence and Security Act 2017
+
+  **employee**, in relation to an intelligence and security agency, has the meaning given to it by section 22 of the Intelligence and Security Act 2017
+
+  **intelligence and security agency** has the meaning given to it by section 4 of the Intelligence and Security Act 2017
 
   **Police employee** means—
 
@@ -57,3 +57,9 @@
 ## History
 
 - Section 24A: inserted, on 10 May 2011, by section 11 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 24A(1)﻿(b): replaced, on 28 September 2017, by section 281(1) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 24A(4)﻿(b): replaced, on 28 September 2017, by section 281(2) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 24A(5) *Director-General of an intelligence and security agency*: inserted, on 28 September 2017, by section 281(4) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 24A(5) *Director of Security*, *employee*, and *officer*: repealed, on 28 September 2017, by section 281(3) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 24A(5) *employee*: inserted, on 28 September 2017, by section 281(4) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 24A(5) *intelligence and security agency*: inserted, on 28 September 2017, by section 281(4) of the Intelligence and Security Act 2017 (2017 No 10).

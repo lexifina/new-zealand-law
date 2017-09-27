@@ -1,6 +1,14 @@
 # Section 200: Restrictions on access to photographic images of driver licence holders
 
-- **(1)** Except as provided in this section or Part 10A of the Privacy Act 1993, no person other than a person acting in the course of the person’s official duties as an employee of the agency may access or use any photographic image stored under section 28(5).
+- **(1)** No person other than a person acting in the course of the person’s official duties as an employee of the Agency may access or use any photographic image stored under section 28(5).
+
+- **(1A)** Subsection (1) is subject to—
+
+  - **(a)** subsections (2), (3), and (4):
+
+  - **(b)** section 141 of the Intelligence and Security Act 2017:
+
+  - **(c)** Part 10A of the Privacy Act 1993.
 
 - **(2)** A person who is acting in the course of the person’s official duties as an employee of the Department of Internal Affairs may access or use any photographic image stored under section 28(5) to verify the identity of a particular individual.
 
@@ -35,3 +43,5 @@
 ## History
 
 - Section 200: replaced, on 22 August 2017, by section 41 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 200(1): replaced, on 28 September 2017, by section 282 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 200(1A): inserted, on 28 September 2017, by section 282 of the Intelligence and Security Act 2017 (2017 No 10).

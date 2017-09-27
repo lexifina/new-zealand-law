@@ -31,6 +31,8 @@ Part 3
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
+Intelligence and Security Act 2017 (2017 No 10): sections 281, 282
+
 Statutes Amendment Act 2016 (2016 No 104):
 Part 16
 
