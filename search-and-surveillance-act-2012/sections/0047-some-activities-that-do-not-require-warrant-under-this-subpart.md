@@ -10,11 +10,7 @@
 
   - **(b)** covert audio recording of a voluntary oral communication between 2 or more persons made with the consent of at least 1 of them:
 
-  - **(c)** activities carried out under the authority of an interception warrant issued under—
-
-    - **(i)** section 4A(1) or (2), 4IB(1) or (2), or 4ID(1) of the New Zealand Security Intelligence Service Act 1969; or
-
-    - **(ii)** section 15A(1)﻿(a) of the Government Communications Security Bureau Act 2003:
+  - **(c)** activities carried out under an authorisation issued under Part 4 of the Intelligence and Security Act 2017:
 
   - **(d)** activities carried out by the enforcement officer's use of a surveillance device, if that use is authorised under any enactment other than this Act.
 
@@ -22,5 +18,4 @@
 
 ## History
 
-- Section 47(1)﻿(c)﻿(i): amended, on 12 December 2014, by section 8(2) of the New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73).
-- Section 47(1)﻿(c)﻿(ii): amended, on 26 September 2013, by section 29 of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 47(1)﻿(c): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).

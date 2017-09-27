@@ -59,9 +59,11 @@
 - [Section 23: Internal search of person under arrest for offence against section 6, 7, or 11 of Misuse of Drugs Act 1975](sections/0023-internal-search-of-person-under-arrest-for-offence-against-section-6-7.md)
 - [Section 24: Effect of not permitting internal search under section 23 on bail application](sections/0024-effect-of-not-permitting-internal-search-under-section-23-on-bail-appl.md)
 
-#### Subpart 8: Warrantless powers in relation to offences against section 78 of Crimes Act 1961
+#### Subpart 8: Warrantless powers in relation to offences against section 78 or 78AA of Crimes Act 1961
 
-- [Section 25: Warrantless searches if offence against section 78 of Crimes Act 1961 suspected](sections/0025-warrantless-searches-if-offence-against-section-78-of-crimes-act-1961.md)
+> Part 2 subpart 8 heading: amended, on 28 September 2017, by section 328 of the Intelligence and Security Act 2017 (2017 No 10).
+
+- [Section 25: Warrantless searches if offence against section 78 or 78AA of Crimes Act 1961 suspected](sections/0025-warrantless-searches-if-offence-against-section-78-or-78aa-of-crimes-a.md)
 
 #### Subpart 9: Warrantless powers in relation to offences against section 202A of Crimes Act 1961
 

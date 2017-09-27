@@ -23,6 +23,8 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
+Intelligence and Security Act 2017 (2017 No 10): sections 328, 329, 335
+
 Wildlife (Powers) Amendment Act 2017 (2017 No 2): section 13(2)
 
 Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98): section 11
@@ -39,8 +41,6 @@ Immigration Amendment Act 2015 (2015 No 48): section 114(2)
 
 Land Transport Amendment Act 2015 (2015 No 17): section 8
 
-New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73): section 8
-
 Food Act 2014 (2014 No 32): section 447
 
 Road User Charges Amendment Act 2014 (2014 No 23): section 16
@@ -50,8 +50,6 @@ Fair Trading Amendment Act 2013 (2013 No 143): section 41(2)
 Non-bank Deposit Takers Act 2013 (2013 No 104): section 92(2)
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123
-
-Government Communications Security Bureau Amendment Act 2013 (2013 No 57): section 29
 
 Search and Surveillance Act Commencement Order 2013
 
