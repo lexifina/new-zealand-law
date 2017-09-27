@@ -282,7 +282,7 @@
 
   - **(b)** a Crown entity under section 7 of the Crown Entities Act 2004; or
 
-  - **(c)** the Reserve Bank, the Parliamentary Counsel Office, the New Zealand Police, and the New Zealand Security Intelligence Service; or
+  - **(c)** the Reserve Bank, the Parliamentary Counsel Office, and the New Zealand Police; or
 
   - **(d)** any overseas country's counterpart of any of the entities in paragraphs (a) to (c)
 
@@ -550,8 +550,6 @@
 
   **search warrant** means a warrant issued under section 117
 
-  **security** has the same meaning as in section 2(1) of the New Zealand Security Intelligence Service Act 1969
-
   **senior manager** (and **senior management** correspondingly) means,—
 
   - **(a)** in relation to a reporting entity that is a company, a director within the meaning of section 126 of the Companies Act 1993; and
@@ -653,11 +651,12 @@
 - Section 5(1) *designated business group*: replaced, on 11 August 2017, by section 5(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *designated non-financial business or profession*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *domestic physical cash transaction*: inserted, on 1 July 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
-- Section 5(1) *facility* paragraph (b)﻿(ii): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *existing customer*: replaced, on 11 August 2017, by section 5(3) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *facility* paragraph (b)﻿(ii): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *facility holder* paragraph (c): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *financial institution* paragraph (a)﻿(vii): amended, on 11 August 2017, by section 5(4) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *financial institution* paragraph (a)﻿(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5(1) *government agency* paragraph (c): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 5(1) *government agency* paragraph (d): replaced, on 5 December 2013, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 5(1) *high-value dealer*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *incorporated conveyancing firm*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -683,6 +682,7 @@
 - Section 5(1) *regulator*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *reporting entity* paragraph (a): replaced, on 11 August 2017, by section 5(8) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *search warrant*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) *security*: repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 5(1) *superannuation scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *suspicious activity report*: inserted, on 11 August 2017, by section 5(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) *suspicious transaction report*: repealed, on 11 August 2017, by section 5(9) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

@@ -26,7 +26,7 @@
 
     - **(ii)** is located in a country that has sufficient AML/CFT systems:
 
-  - **(g)** the New Zealand Security Intelligence Service:
+  - **(g)**
 
   - **(h)** a person licensed to be a supervisor or statutory supervisor under the Financial Markets Supervisors Act 2011, when the person acts for itself:
 
@@ -71,4 +71,5 @@
 - Section 18(1)﻿(b): amended, on 11 August 2017, by section 68 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 18(1)﻿(c): amended, on 5 December 2013, by section 6 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 18(2): replaced, on 11 August 2017, by section 12(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 18(2)﻿(g): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 18(3A): inserted, on 11 August 2017, by section 12(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).

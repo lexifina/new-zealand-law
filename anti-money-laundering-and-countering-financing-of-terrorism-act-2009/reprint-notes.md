@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017
 
+Intelligence and Security Act 2017 (2017 No 10): section 335
+
 Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015
 
 Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013

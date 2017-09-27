@@ -18,7 +18,7 @@
 
   - **(g)** the Financial Markets Conduct Act 2013:
 
-  - **(h)** the Financial Service Providers (Registration and Dispute Resolution) Act 2008:
+  - **(h)** Parts 1 to 7 of the Intelligence and Security Act 2017:
 
   - **(i)** the Financial Transactions Reporting Act 1996:
 
@@ -56,3 +56,4 @@
 
 - Section 140(1): amended, on 11 August 2017, by section 52(1) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 140(2): replaced, on 11 August 2017, by section 52(2) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 140(2)﻿(h): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
