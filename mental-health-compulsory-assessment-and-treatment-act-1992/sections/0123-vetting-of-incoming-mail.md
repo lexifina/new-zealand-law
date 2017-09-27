@@ -10,6 +10,8 @@
 
   - **(b)** a Judge or officer of any court, or a member or officer of any other judicial body:
 
+  - **(ba)** the Inspector-General of Intelligence and Security:
+
   - **(c)** an Ombudsman:
 
   - **(d)** the Director-General of Health or the Director:
@@ -21,3 +23,7 @@
   - **(g)** a barrister or solicitor:
 
   - **(h)** any psychiatrist from whom the patient has sought a second opinion about the patient's condition.
+
+## History
+
+- Section 123(3)﻿(ba): inserted, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
