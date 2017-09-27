@@ -1,12 +1,12 @@
 # Section 7: Section 11 amended (Functions of Inspector-General)
 
-- **(1)** After section 11(1)(b), insert:
+- **(1)** After section 11(1)﻿(b), insert:
 
   - **(ba)** to inquire into any complaint made by the Speaker of the House of Representatives on behalf of 1 or more members of Parliament:
 
   .
 
-- **(2)** Replace section 11(1)(c), (d), and (da) with:
+- **(2)** Replace section 11(1)﻿(c), (d), and (da) with:
 
   - **(c)** to inquire at the request of the Minister or the Prime Minister or of the Inspector-General's own motion into any matter where it appears that a New Zealand person has been or may be adversely affected by any act, omission, practice, policy, or procedure of an intelligence and security agency:
 
@@ -32,4 +32,4 @@
 
 - **(3)** Repeal section 11(2).
 
-- **(4)** In section 11(3), replace (1)(c)(ii) with (1)(ca).
+- **(4)** In section 11(3), replace (1)﻿(c)﻿(ii) with (1)﻿(ca).

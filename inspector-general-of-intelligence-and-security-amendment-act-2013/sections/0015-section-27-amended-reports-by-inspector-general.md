@@ -1,6 +1,6 @@
 # Section 15: Section 27 amended (Reports by Inspector-General)
 
-- **(1)** After section 27(2)(b), insert:
+- **(1)** After section 27(2)﻿(b), insert:
 
   - **(ba)** certify the extent to which each intelligence and security agency's compliance systems are sound; and
 
