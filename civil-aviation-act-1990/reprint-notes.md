@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40): section 35
 
+Intelligence and Security Act 2017 (2017 No 10): section 335
+
 District Court Act 2016 (2016 No 49): section 261
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14

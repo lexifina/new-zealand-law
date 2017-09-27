@@ -12,7 +12,7 @@
 
 - **(4)** For the purpose of determining whether a person poses a threat to aviation security, the Director may—
 
-  - **(a)** seek and receive any information that the Director considers relevant, including (but not limited to) a recommendation made by the New Zealand Security Intelligence Service under section 4(1)﻿(bb) of the New Zealand Security Intelligence Service Act 1969; and
+  - **(a)** seek and receive any information that the Director considers relevant, including (but not limited to) a recommendation made by the New Zealand Security Intelligence Service under section 11 of the Intelligence and Security Act 2017; and
 
   - **(b)** give weight to any component of the information as the Director considers appropriate in the circumstances.
 
@@ -49,3 +49,4 @@
 ## History
 
 - Section 77F: inserted, on 26 September 2007, by section 12(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77F(4)﻿(a): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).

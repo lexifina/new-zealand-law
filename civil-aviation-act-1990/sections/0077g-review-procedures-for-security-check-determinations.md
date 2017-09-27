@@ -1,6 +1,6 @@
 # Section 77G: Review procedures for security check determinations
 
-- **(1)** If the Director makes an adverse security check determination with respect to a New Zealand person based on a recommendation made by the New Zealand Security Intelligence Service under section 4(1)﻿(bb) of the New Zealand Security Intelligence Service Act 1969, the Director must advise the New Zealand person that the person may lodge a complaint regarding the recommendation with the Inspector-General of Intelligence and Security in accordance with sections 11 and 16 of the Inspector-General of Intelligence and Security Act 1996.
+- **(1)** If the Director makes an adverse security check determination with respect to a New Zealand person based on a recommendation made by the New Zealand Security Intelligence Service, the Director must advise the New Zealand person that the person may lodge a complaint regarding the recommendation with the Inspector-General of Intelligence and Security in accordance with sections 158(1)﻿(e) and 171 of the Intelligence and Security Act 2017.
 
 - **(2)** If the Director proposes to make an adverse security check determination with respect to a person based on information other than a recommendation made by the New Zealand Security Intelligence Service, the Director must—
 
@@ -44,12 +44,18 @@
 
   - **(b)** require any other entity to revoke any authorisation granted to the person, if a favourable security check determination is required under the rules for the authorisation.
 
-- **(5)** For the purposes of this section,—
+- **(5)** In this section,—
 
-  **Inspector-General of Intelligence and Security** means the person holding office under section 5 of the Inspector-General of Intelligence and Security Act 1996
+  **Inspector-General of Intelligence and Security** means the person holding office under section 157 of the Intelligence and Security Act 2017
 
-  **New Zealand person** has the same meaning as in section 2(1) of the Inspector-General of Intelligence and Security Act 1996.
+  **New Zealand person** means any person who is—
+
+  - **(a)** a New Zealand citizen; or
+
+  - **(b)** a person ordinarily resident in New Zealand.
 
 ## History
 
 - Section 77G: inserted, on 26 September 2007, by section 12(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77G(1): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 77G(5): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
