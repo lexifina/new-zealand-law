@@ -19,11 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Intelligence and Security Act 2017 (2017 No 10): section 335
+
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
 Companies Amendment Act 2013 (2013 No 111): section 14
-
-Government Communications Security Bureau Amendment Act 2013 (2013 No 57): section 29
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
