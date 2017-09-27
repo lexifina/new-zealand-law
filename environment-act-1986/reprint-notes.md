@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Intelligence and Security Act 2017 (2017 No 10): section 335
+
 Radiation Safety Act 2016 (2016 No 6): section 99
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
