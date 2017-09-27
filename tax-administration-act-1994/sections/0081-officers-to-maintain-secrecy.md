@@ -212,6 +212,8 @@
 
     - **(ii)** that is communicated to that person for the purposes of section 85K:
 
+  - **(sa)** allowing the Director-General of an intelligence and security agency (as defined in section 4 of the Intelligence and Security Act 2017), or an employee of that intelligence and security agency authorised by the Director-General for that purpose, access to information specified in a permission given under section 137 or 138 of the Intelligence and Security Act 2017:
+
   - **(sb)** communicating, for the purpose of section 85M, information relating to some offences under the Companies Act 1993 to the Registrar of Companies:
 
   - **(sc)** communicating, for the purpose of section 85N, information relating to a taxpayer and reportable unpaid tax to an approved credit reporting agency:
@@ -360,6 +362,7 @@
 - Section 81(4)﻿(s): inserted, on 26 September 2006, by section 51(2) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)﻿(s): amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).
 - Section 81(4)﻿(s)﻿(ii): amended (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 81(4)﻿(sa): inserted, on 28 September 2017, by section 334 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 81(4)﻿(sb): inserted, on 1 April 2017, by section 110 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 81(4)﻿(sc): inserted, on 1 April 2017, by section 110 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 81(4)﻿(t): inserted (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

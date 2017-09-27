@@ -25,6 +25,8 @@ Taxation (Disclosure of Information to Approved Credit Reporting Agencies) Regul
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 298–343
 
+Intelligence and Security Act 2017 (2017 No 10): section 334
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3):
