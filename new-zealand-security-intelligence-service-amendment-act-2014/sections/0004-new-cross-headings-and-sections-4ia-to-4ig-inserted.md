@@ -104,7 +104,7 @@ In sections 4IB to 4IF,—
 
   - **(k)** section 5AAC (which requires delegations involving the execution of warrants to be entered in a register).
 
-- **(2)** The immunities referred to in subsection (1)(a) have effect despite anything to the contrary in any other Act.
+- **(2)** The immunities referred to in subsection (1)﻿(a) have effect despite anything to the contrary in any other Act.
 
 ### Situations of emergency or urgency
 
@@ -120,9 +120,9 @@ In sections 4IB to 4IF,—
 
   - **(b)** that,—
 
-    - **(i)** in the case of an intelligence warrant, the conditions set out in section 4A(3)(b) to (d) apply; or
+    - **(i)** in the case of an intelligence warrant, the conditions set out in section 4A(3)﻿(b) to (d) apply; or
 
-    - **(ii)** in the case of a visual surveillance warrant, the conditions set out in section 4IB(3)(b) to (d) apply; and
+    - **(ii)** in the case of a visual surveillance warrant, the conditions set out in section 4IB(3)﻿(b) to (d) apply; and
 
   - **(c)** that obtaining an intelligence warrant or a visual surveillance warrant within the time in which it is proposed to exercise the power is impracticable in the circumstances and a delay is likely to result in a loss of intelligence.
 
@@ -200,7 +200,7 @@ In sections 4IB to 4IF,—
 
   - **(b)** to the gathering of foreign intelligence information that is essential to security.
 
-- **(10)** As soon as practicable after a decision is made to retain records under subsection (9)(a) or (b), the Minister must refer the matter to the Inspector-General for investigation.
+- **(10)** As soon as practicable after a decision is made to retain records under subsection (9)﻿(a) or (b), the Minister must refer the matter to the Inspector-General for investigation.
 
 - **(11)** Every person who knowingly fails to comply with subsection (9) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
@@ -220,9 +220,9 @@ In sections 4IB to 4IF,—
 
   - **(e)** how many determinations were made under subsection (7) that it was not appropriate for an authorisation under section 4ID(1) to have been given.
 
-- **(13)** As soon as practicable after each year ending on 31 December, the Director must deliver to the Minister an interim report of the matters in subsection (12)(a) to (e) in relation to the 6-month period from 1 July to 31 December.
+- **(13)** As soon as practicable after each year ending on 31 December, the Director must deliver to the Minister an interim report of the matters in subsection (12)﻿(a) to (e) in relation to the 6-month period from 1 July to 31 December.
 
-- **(14)** Section 4J(2) to (4) (except section 4J(3)(b)) applies to an interim report under subsection (13).
+- **(14)** Section 4J(2) to (4) (except section 4J(3)﻿(b)) applies to an interim report under subsection (13).
 
 ## 4IF: Provisions applying to authorisations under section 4ID(1)
 
@@ -242,7 +242,7 @@ In sections 4IB to 4IF,—
 
   - **(g)** section 5AAC (which requires delegations involving the execution of warrants to be entered in a register).
 
-- **(2)** The immunities conferred under subsection (1)(a) have effect despite anything to the contrary in any other Act.
+- **(2)** The immunities conferred under subsection (1)﻿(a) have effect despite anything to the contrary in any other Act.
 
 ### Repeals
 
