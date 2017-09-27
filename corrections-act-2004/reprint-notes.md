@@ -24,6 +24,8 @@ Part 2 subpart 2
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): sections 149, 150(2)
 
+Intelligence and Security Act 2017 (2017 No 10): sections 251, 252
+
 Statutes Amendment Act 2016 (2016 No 104):
 Part 9
 

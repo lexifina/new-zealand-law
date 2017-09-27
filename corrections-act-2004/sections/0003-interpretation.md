@@ -226,6 +226,8 @@
 
   - **(d)** a Visiting Justice; or
 
+  - **(da)** the Inspector-General of Intelligence and Security; or
+
   - **(e)** an Ombudsman; or
 
   - **(f)** the Commissioner for Children; or
@@ -446,6 +448,7 @@
 - Section 3(1) *officer* paragraph (a)﻿(v): amended, on 3 April 2009, by section 4(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *officer* paragraph (a)﻿(v): amended, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *officer* paragraph (a)﻿(vi): inserted, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) *official agency* paragraph (da): inserted, on 28 September 2017, by section 251 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) *official agency* paragraph (i): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *official agency* paragraph (j): amended, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *official agency* paragraph (k): inserted, on 3 April 2009, by section 4(4) of the Corrections Amendment Act 2009 (2009 No 3).
