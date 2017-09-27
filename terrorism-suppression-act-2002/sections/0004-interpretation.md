@@ -76,9 +76,9 @@
 
   - **(a)** the New Zealand Security Intelligence Service:
 
-  - **(b)** the Government Communications Security Bureau:
+  - **(b)** the Government Communications Security Bureau
 
-  - **(c)** any other agency declared by the Governor-General from time to time by Order in Council as an intelligence and security agency for the purposes of the Inspector-General of Intelligence and Security Act 1996
+  - **(c)**
 
   **international organisation** means any organisation of States or Governments of States, or any organ or agency of any organisation of that kind
 
@@ -232,6 +232,7 @@
 - Section 4(1) *duly authorised military device*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) *duly authorised military device*: amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 4(1) *financing of terrorism* paragraph (a): amended, on 22 June 2005, by section 3 of the Terrorism Suppression Amendment Act 2005 (2005 No 83).
+- Section 4(1) *intelligence and security agency* paragraph (c): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4(1) *manufacture*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) *nuclear facility*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *nuclear material*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
