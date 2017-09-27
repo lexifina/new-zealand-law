@@ -70,7 +70,7 @@ and, in relation to any person, means a death certificate containing registered 
 
 **Deputy Registrar-General** means a Deputy Registrar-General appointed under section 80(1)
 
-**Director of Security** means the Director of Security holding office under the New Zealand Security Intelligence Service Act 1969
+**Director-General of an intelligence and security agency** has the meaning given to it by section 4 of the Intelligence and Security Act 2017
 
 **disposal**, includes burial and cremation; and **to dispose of** has a corresponding meaning
 
@@ -91,6 +91,8 @@ and, in relation to any person, means a death certificate containing registered 
 **hospital** means a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001
 
 **index** includes part of an index
+
+**intelligence and security agency** has the meaning given to it by section 4 of the Intelligence and Security Act 2017
 
 **marriage** means a marriage solemnised under the Marriage Act 1955 or a former Act; and includes a service marriage
 
@@ -182,7 +184,8 @@ and, in relation to any marriage, means a marriage certificate containing regist
 - Section 2 *coroner's authorisation*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *coroner’s order*: repealed, on 24 January 2009, by section 7(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *delivery*: repealed, on 7 July 2010, by section 4 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
-- Section 2 *Director of Security*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *Director-General of an intelligence and security agency*: inserted, on 28 September 2017, by section 246(2) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 2 *Director of Security*: repealed, on 28 September 2017, by section 246(1) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2 *doctor*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 *doctor's certificate*: substituted, on 24 January 2009, by section 7(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *Family Court*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
@@ -191,6 +194,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 - Section 2 *give a doctor’s certificate*: repealed, on 24 January 2009, by section 7(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *hospital*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2 *index*: substituted, on 28 July 1997, by section 4(2) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 2 *intelligence and security agency*: inserted, on 28 September 2017, by section 246(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2 *midwife*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 *name change certificate*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *name change information*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

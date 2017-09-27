@@ -12,17 +12,17 @@
 
     - **(ii)** needs protection because of his or her relationship to a person who is, has been, or will be a witness in any proceeding:
 
-  - **(b)** the Minister in charge of the New Zealand Security Intelligence Service, for the purpose of protecting a person who is, has been, or will be—
+  - **(b)** the Director-General of an intelligence and security agency, for the purpose of protecting the identity of a person who is, has been, or will be an employee.
 
-    - **(i)** an officer or employee of the New Zealand Security Intelligence Service; or
+- **(2)** The Minister may give a written direction to the Registrar-General to create new identity information for the person if,—
 
-    - **(ii)** approved by the Director of Security to undertake activities for the New Zealand Security Intelligence Service.
+  - **(a)** on receiving a request under subsection (1)﻿(a), the Minister is satisfied that it is in the interests of justice that the new identity information be created; or
 
-- **(2)** The Minister may then direct the Registrar-General, in writing, to create new identity information for the person if the Minister is satisfied that it is—
+  - **(b)** on receiving a request under subsection (1)﻿(b), the Minister is satisfied, having regard to the matters set out in section 26(3) of the Intelligence and Security Act 2017 (which applies with any necessary modifications), that—
 
-  - **(a)** in the interests of justice that new identity information be created as a result of a request under subsection (1)﻿(a); or
+    - **(i)** the person will use the new identity information appropriately; and
 
-  - **(b)** in the interests of security that new identity information be created as a result of a request under subsection (1)﻿(b).
+    - **(ii)** it is otherwise appropriate to grant the request.
 
 - **(3)** New identity information is created by the Registrar-General by omitting, amending, or inserting—
 
@@ -34,14 +34,19 @@
 
   - **(a)** the Commissioner of Police in relation to new identity information created as a result of a request under subsection (1)﻿(a); or
 
-  - **(b)** the Director of Security in relation to new identity information created as a result of a request under subsection (1)﻿(b).
+  - **(b)** the Director-General of an intelligence and security agency in relation to new identity information created as the result of a request under subsection (1)﻿(b).
 
 - **(5)** In this section,—
 
-  **employee** and **officer** have the same meaning as in section 2 of the New Zealand Security Intelligence Service Act 1969
+  **employee** has the meaning given to it by section 22 of the Intelligence and Security Act 2017
 
   **undercover Police officer** means a person who is a member of the Police or a corresponding overseas law enforcement agency and whose identity is concealed for the purpose of an undercover investigation approved by the Commissioner of Police.
 
 ## History
 
 - Section 65: substituted, on 24 January 2009, by section 23 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 65(1)﻿(b): replaced, on 28 September 2017, by section 247(1) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 65(2): replaced, on 28 September 2017, by section 247(2) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 65(4)﻿(b): replaced, on 28 September 2017, by section 247(3) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 65(5) *employee*: inserted, on 28 September 2017, by section 247(5) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 65(5) *employee* and *officer*: repealed, on 28 September 2017, by section 247(4) of the Intelligence and Security Act 2017 (2017 No 10).

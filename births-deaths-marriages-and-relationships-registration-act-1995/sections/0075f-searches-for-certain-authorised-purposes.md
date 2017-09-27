@@ -18,10 +18,11 @@
 
   - **(b)** a public sector agency to whom disclosure of the information is contemplated or authorised by any other enactment:
 
-  - **(c)** the New Zealand Security Intelligence Service if it requires the information for the exercise of its security-related functions:
+  - **(c)** an intelligence and security agency, if it requires the information for the performance of its functions:
 
   - **(d)** the Police so they can notify next of kin of a person’s death.
 
 ## History
 
 - Section 75F: inserted, on 24 January 2009, by section 27 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 75F(2)﻿(c): replaced, on 28 September 2017, by section 248 of the Intelligence and Security Act 2017 (2017 No 10).

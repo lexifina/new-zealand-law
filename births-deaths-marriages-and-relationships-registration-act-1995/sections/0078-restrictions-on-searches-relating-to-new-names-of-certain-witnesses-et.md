@@ -26,7 +26,7 @@
 
   - **(a)** the Commissioner of Police, in the case of a new identity created as the result of a request made under section 65(1)﻿(a); or
 
-  - **(b)** the Director of Security, in the case of a new identity created as the result of a request made under section 65(1)﻿(b).
+  - **(b)** the Director-General of an intelligence and security agency, if the new identity was created as the result of a request made under section 65(1)﻿(b).
 
 - **(6)** Subsections (7) and (8) apply if a person requests, under this Act, birth information, death information, marriage information, civil union information, or name change information of a person for whom a new identity has been created.
 
@@ -38,9 +38,9 @@
 
     - **(i)** the Commissioner of Police, if the new identity was created as a result of a request under section 65(1)﻿(a); or
 
-    - **(ii)** the Director of Security, if the new identity was created as a result of a request under section 65(1)﻿(b).
+    - **(ii)** the Director-General of an intelligence and security agency, if the new identity was created as the result of a request made under section 65(1)﻿(b).
 
-- **(8)** The Registrar-General may also inform the person who has the new identity and the Commissioner of Police or the Director of Security (whichever is notified under subsection (7)) of the following information:
+- **(8)** The Registrar-General may also inform the person who has the new identity and the Commissioner of Police or the Director-General of the relevant intelligence and security agency (whichever is notified under subsection (7)) of the following information:
 
   - **(a)** the date and time of the request:
 
@@ -56,6 +56,9 @@
 - Section 78(3)﻿(b): amended, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
 - Section 78(4): substituted, on 24 January 2009, by section 28 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78(5): added, on 24 January 2009, by section 28 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78(5)﻿(b): replaced, on 28 September 2017, by section 249(1) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 78(6): added, on 24 January 2009, by section 28 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78(7): added, on 24 January 2009, by section 28 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78(7)﻿(b)﻿(ii): replaced, on 28 September 2017, by section 249(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 78(8): added, on 24 January 2009, by section 28 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78(8): amended, on 28 September 2017, by section 249(3) of the Intelligence and Security Act 2017 (2017 No 10).
