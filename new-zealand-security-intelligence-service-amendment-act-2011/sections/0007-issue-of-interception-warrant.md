@@ -2,11 +2,11 @@
 
 - **(1)** Section 4A(1) and (2) are amended by inserting or to undertake electronic tracking, after not otherwise lawfully obtainable by the person,.
 
-- **(2)** Section 4A(2)(b)(i) is amended by omitting whose communications may be intercepted and substituting who is to be subject to the warrant.
+- **(2)** Section 4A(2)﻿(b)﻿(i) is amended by omitting whose communications may be intercepted and substituting who is to be subject to the warrant.
 
-- **(3)** Section 4A(3)(a) and (b) are amended by inserting or electronic tracking after or seizure.
+- **(3)** Section 4A(3)﻿(a) and (b) are amended by inserting or electronic tracking after or seizure.
 
-- **(4)** Section 4A(3)(d) is amended by repealing subparagraph (i) and substituting the following subparagraph:
+- **(4)** Section 4A(3)﻿(d) is amended by repealing subparagraph (i) and substituting the following subparagraph:
 
   - **(i)** section 58 or 59 of the Evidence Act 2006; or
 

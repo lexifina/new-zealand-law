@@ -1,6 +1,6 @@
 # Section 8: Subject matter of interception warrant
 
-- **(1)** Section 4B(1)(b) and (c)(i) are amended by inserting or the facility after the place.
+- **(1)** Section 4B(1)﻿(b) and (c)﻿(i) are amended by inserting or the facility after the place.
 
 - **(2)** Section 4B(1) is amended by adding ; and and also by adding the following paragraph:
 

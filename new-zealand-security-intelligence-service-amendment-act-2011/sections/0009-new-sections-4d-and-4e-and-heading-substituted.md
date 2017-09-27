@@ -24,17 +24,17 @@ Sections 4D and 4E, and the heading above section 4E, are repealed and the follo
 
   - **(a)** any place that is specified in the warrant; or
 
-  - **(b)** any place that is owned or occupied by a person identified in the warrant under section 4B(1)(b) or (c); or
+  - **(b)** any place that is owned or occupied by a person identified in the warrant under section 4B(1)﻿(b) or (c); or
 
-  - **(c)** any place where a person identified in the warrant under section 4B(1)(b) or (c) is or is likely to be at any time; or
+  - **(c)** any place where a person identified in the warrant under section 4B(1)﻿(b) or (c) is or is likely to be at any time; or
 
-  - **(d)** in any case where a facility is identified in the warrant under section 4B(1)(b) or (c), any place—
+  - **(d)** in any case where a facility is identified in the warrant under section 4B(1)﻿(b) or (c), any place—
 
     - **(i)** where that facility is or is likely to be at any time; or
 
     - **(ii)** that it is necessary to enter in order to access that facility.
 
-- **(2)** The power conferred by subsection (1)(c) or (d) is subject to section 4F.
+- **(2)** The power conferred by subsection (1)﻿(c) or (d) is subject to section 4F.
 
 - **(3)** A person who is an authorised person under an intelligence warrant or any person who is requested under section 4D(2) to assist the authorised person may, in order to take the actions authorised by the warrant, do any of the following acts that are necessary for the purpose of giving effect to the warrant:
 

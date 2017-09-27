@@ -52,7 +52,7 @@ Subsection (2): omit domestic interception warrants in each place where it appea
 
 Subsection (4): omit foreign interception warrants and substitute foreign intelligence warrants.
 
-### Section 4L(2)(a)
+### Section 4L(2)﻿(a)
 
 Omit interception warrants and substitute intelligence warrants.
 
