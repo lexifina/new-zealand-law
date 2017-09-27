@@ -8,11 +8,11 @@
 
 - **(4)** Nothing in subsection (2) or subsection (3) applies in respect of proceedings for—
 
-  - **(a)** an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961; or
+  - **(a)** an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
 
-  - **(b)** the offence of conspiring to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961; or
+  - **(b)** the offence of conspiring to commit an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
 
-  - **(c)** the offence of attempting to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961.
+  - **(c)** the offence of attempting to commit an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961.
 
 - **(5)** Nothing in subsection (3) applies to any report made by the Commissioner to a court under section 12(1)﻿(g).
 
@@ -27,5 +27,8 @@
 ## History
 
 - Section 27(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 27(4)﻿(a): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 27(4)﻿(b): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 27(4)﻿(c): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 27(5A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 27(5B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
