@@ -8,11 +8,11 @@
 
 - **(2)** Nothing in subsection (1) applies in respect of proceedings for—
 
-  - **(a)** an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961; or
+  - **(a)** an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
 
-  - **(b)** the offence of conspiring to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961; or
+  - **(b)** the offence of conspiring to commit an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
 
-  - **(c)** the offence of attempting to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961.
+  - **(c)** the offence of attempting to commit an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961.
 
 - **(3)** Anything said or any information supplied or any document, paper, or thing produced by any person in the course of any inquiry by or proceedings before an Ombudsman under this Act or the Official Information Act 1982 or the Local Government Official Information and Meetings Act 1987 or the Protected Disclosures Act 2000 shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
 
@@ -25,9 +25,9 @@
 - Section 26(1)﻿(a): amended, on 1 March 1988, by section 57(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 26(1)﻿(b): amended, on 22 October 2003, by section 5(1) of the Ombudsmen Amendment Act 2003 (2003 No 91).
 - Section 26(1)﻿(b): amended, on 1 March 1988, by section 57(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
-- Section 26(2)﻿(a): amended, on 1 July 1993, by section 4 of the Ombudsmen Amendment Act 1993 (1993 No 34).
-- Section 26(2)﻿(b): amended, on 1 July 1993, by section 4 of the Ombudsmen Amendment Act 1993 (1993 No 34).
-- Section 26(2)﻿(c): amended, on 1 July 1993, by section 4 of the Ombudsmen Amendment Act 1993 (1993 No 34).
+- Section 26(2)﻿(a): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 26(2)﻿(b): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 26(2)﻿(c): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 26(3): amended, on 22 October 2003, by section 5(1) of the Ombudsmen Amendment Act 2003 (2003 No 91).
 - Section 26(3): amended, on 1 March 1988, by section 57(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 26(4): replaced, on 1 February 1993, by section 56(1) of the Defamation Act 1992 (1992 No 105).

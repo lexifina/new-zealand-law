@@ -23,6 +23,8 @@ Education (Update) Amendment Act 2017 (2017 No 20): section 161(2)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
+Intelligence and Security Act 2017 (2017 No 10): section 335
+
 Ombudsmen Act (Schedule 1—Ministry for Vulnerable Children, Oranga Tamariki) Order 2016
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
