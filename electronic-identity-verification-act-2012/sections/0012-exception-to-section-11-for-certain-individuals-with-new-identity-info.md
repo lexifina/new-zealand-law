@@ -2,13 +2,11 @@
 
 - **(1)** Section 11 does not apply to an individual who is specified in subsection (2) for whom new identity information has been created under section 65 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (which relates to the protection of certain witnesses, undercover police officers, and other protected persons).
 
-- **(2)** An individual referred to in subsection (1) (a **specified individual**) is a person who is, has been, or will be—
+- **(2)** An individual referred to in subsection (1) (a **specified individual**) is—
 
-  - **(a)** an undercover police officer; or
+  - **(a)** a person who is, has been, or will be, an undercover Police officer; or
 
-  - **(b)** an officer or employee of the New Zealand Security Intelligence Service; or
-
-  - **(c)** approved by the Director of Security to undertake activities for the New Zealand Security Intelligence Service.
+  - **(b)** an employee of an intelligence and security agency.
 
 - **(3)** Accordingly, a specified individual who already has a current electronic identity credential at the time the new identity information is created may, on application under section 28, be issued another electronic identity credential in respect of his or her new identity.
 
@@ -30,6 +28,13 @@
 
 - **(9)** In this section,—
 
-  - **(a)** **Director of Security** has the meaning given to it by section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995; and
+  **employee** has the meaning given to it by section 22 of the Intelligence and Security Act 2017
 
-  - **(b)** *employee*, *officer*, and *undercover Police officer* have the meanings given to them by section 65(5) of that Act.
+  **intelligence and security agency** has the meaning given to it by section 4 of the Intelligence and Security Act 2017
+
+  **undercover Police officer** has the meaning given to it by section 65(5) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+
+## History
+
+- Section 12(2): replaced, on 28 September 2017, by section 262(1) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 12(9): replaced, on 28 September 2017, by section 262(2) of the Intelligence and Security Act 2017 (2017 No 10).

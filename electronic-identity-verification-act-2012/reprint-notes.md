@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Intelligence and Security Act 2017 (2017 No 10): section 262
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Electronic Courts and Tribunals Act 2016 (2016 No 52): section 34(2)
