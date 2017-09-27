@@ -66,7 +66,7 @@
 
   - **(f)** the administration of the Mutual Assistance in Criminal Matters Act 1992:
 
-  - **(g)** the investigation of matters relating to security under the New Zealand Security Intelligence Service Act 1969:
+  - **(g)** the performance by the New Zealand Security Intelligence Service or the Government Communications Security Bureau of its function under section 10 or 11 of the Intelligence and Security Act 2017:
 
   - **(h)** any action referred to in paragraphs (a) to (g) taken in respect of legislation of an overseas jurisdiction that is broadly equivalent to the enactments listed in those paragraphs.
 
@@ -93,6 +93,7 @@
 - Section 79(1A): inserted, on 1 September 2014, by section 26(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(1B): inserted, on 1 September 2014, by section 26(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(1B) *law enforcement purposes* paragraph (b)﻿(v): replaced, on 7 November 2015, by section 4 of the Limited Partnerships Amendment Act 2015 (2015 No 105).
+- Section 79(1B) *law enforcement purposes* paragraph (g): replaced, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 79(2): amended, on 1 September 2014, by section 26(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(2): amended, on 25 February 2012, by section 5 of the Limited Partnerships Amendment Act 2012 (2012 No 12).
 - Section 79(3): amended, on 1 September 2014, by section 26(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).

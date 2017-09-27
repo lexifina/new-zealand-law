@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Intelligence and Security Act 2017 (2017 No 10): section 335
+
 Limited Partnerships Amendment Act 2015
 
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
