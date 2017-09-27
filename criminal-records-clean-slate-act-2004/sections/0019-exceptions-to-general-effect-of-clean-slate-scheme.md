@@ -12,7 +12,7 @@
 
     - **(ii)** the administration of sentences or the management of remand inmates by a law enforcement agency; or
 
-    - **(iii)** the exercise of security-related functions of the New Zealand Security Intelligence Service; or
+    - **(iii)** the exercise of the protective security advice and assistance function of the New Zealand Security Intelligence Service under section 11 of the Intelligence and Security Act 2017; or
 
   - **(b)** the eligible individual's criminal record or information about the eligible individual's criminal record is relevant to any criminal or civil proceedings before a court or tribunal (including sentencing) or proceedings before the New Zealand Parole Board; or
 
@@ -34,6 +34,7 @@
 
 ## History
 
+- Section 19(3)﻿(a)﻿(iii): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 19(3)﻿(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 19(3)﻿(d)﻿(iii): amended, on 1 October 2008, by section 123(2) of the Policing Act 2008 (2008 No 72).
 - Section 19(3)﻿(f): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
