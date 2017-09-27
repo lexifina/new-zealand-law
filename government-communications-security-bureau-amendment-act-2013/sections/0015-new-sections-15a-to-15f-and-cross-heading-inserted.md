@@ -88,7 +88,7 @@ After section 15, insert:
 
 - **(3)** On an application made in writing by the Director, the Minister may amend a warrant or authorisation (as appropriate)—
 
-  - **(a)** by substituting a person, persons, or classes of persons for the person, persons, or classes of persons specified in the warrant under section 15D(2)(a):
+  - **(a)** by substituting a person, persons, or classes of persons for the person, persons, or classes of persons specified in the warrant under section 15D(2)﻿(a):
 
   - **(b)** by substituting another person, other persons, or other classes of persons for a person, persons, or classes of persons requested under subsection (1):
 

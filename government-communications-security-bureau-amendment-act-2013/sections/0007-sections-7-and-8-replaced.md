@@ -56,7 +56,7 @@ This function of the Bureau is—
 
     - **(ii)** any person or office holder (whether in New Zealand or overseas) authorised by the Minister to receive the intelligence.
 
-- **(2)** For the purpose of performing its function under subsection (1)(a) and (b), the Bureau may co-operate with, and provide advice and assistance to, any public authority (whether in New Zealand or overseas) and any other entity authorised by the Minister for the purposes of this subsection.
+- **(2)** For the purpose of performing its function under subsection (1)﻿(a) and (b), the Bureau may co-operate with, and provide advice and assistance to, any public authority (whether in New Zealand or overseas) and any other entity authorised by the Minister for the purposes of this subsection.
 
 ## 8C: Co-operation with other entities to facilitate their functions
 

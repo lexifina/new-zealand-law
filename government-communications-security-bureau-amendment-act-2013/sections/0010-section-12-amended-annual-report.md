@@ -2,15 +2,15 @@
 
 - **(1)** In section 12(2), replace without delay with as soon as practicable.
 
-- **(2)** After section 12(3)(b), insert:
+- **(2)** After section 12(3)﻿(b), insert:
 
   - **(ba)** if any interception warrants have been issued during the year to which the report relates, the number of warrants issued; and
 
   .
 
-- **(3)** In section 12(3)(c), delete computer.
+- **(3)** In section 12(3)﻿(c), delete computer.
 
-- **(4)** After section 12(3)(c), insert:
+- **(4)** After section 12(3)﻿(c), insert:
 
   - **(ca)** if any access authorisations have been issued during the year to which the report relates, the number of authorisations issued; and
 

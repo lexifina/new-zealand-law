@@ -6,7 +6,7 @@
 
 - **(3)** Insert in their appropriate alphabetical order:
 
-  **access authorisation** means an authorisation issued under section 15A(1)(b)
+  **access authorisation** means an authorisation issued under section 15A(1)﻿(b)
 
   **incidentally obtained intelligence** means intelligence—
 
@@ -24,4 +24,4 @@
 
 - **(6)** In the definition of **foreign organisation**, paragraph (d), replace exclusively with principally.
 
-- **(7)** In the definition of **interception warrant**, replace section 17 with section 15A(1)(a).
+- **(7)** In the definition of **interception warrant**, replace section 17 with section 15A(1)﻿(a).
