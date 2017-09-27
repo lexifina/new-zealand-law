@@ -28,15 +28,15 @@ The Clerk of the House of Representatives and the Deputy Clerk of the House of R
 
 The Commissioner of Police and the Deputy Commissioner of Police
 
+The Commissioners of Intelligence Warrants
+
 The Controller and Auditor-General and the Deputy Controller and Auditor-General
-
-Director of the Government Communications Security Bureau
-
-The Director of the New Zealand Security Intelligence Service
 
 General Manager of the Parliamentary Service
 
 The Health and Disability Commissioner
+
+The Inspector-General of Intelligence and Security and the Deputy Inspector-General of Intelligence and Security
 
 Māori Trustee
 
@@ -85,6 +85,12 @@ The Retirement Commissioner
 The Solicitor-General
 
 The State Services Commissioner and other Commissioners of the State Services Commission
+
+> Schedule 4 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+
+> Schedule 4: amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
+
+> Schedule 4: amended, on 28 September 2017, by section 326 of the Intelligence and Security Act 2017 (2017 No 10).
 
 > Schedule 4: amended, on 1 July 2012, by section 7(1) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 
@@ -157,4 +163,3 @@ The State Services Commissioner and other Commissioners of the State Services Co
 ## History
 
 - Schedule 4: replaced, on 1 April 1988, by section 14 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
-- Schedule 4 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
