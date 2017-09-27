@@ -23,5 +23,5 @@
 ## History
 
 - Section 19(2): amended, on 6 May 2009, by section 10(1) of the Protected Disclosures Amendment Act 2009 (2009 No 11).
-- Section 19(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Protected Disclosures Amendment Act 2009 (2008 No 72).
+- Section 19(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Protected Disclosures Amendment Act 2009 (2008 No 72).
 - Section 19(3): added, on 6 May 2009, by section 10(2) of the Protected Disclosures Amendment Act 2009 (2009 No 11).

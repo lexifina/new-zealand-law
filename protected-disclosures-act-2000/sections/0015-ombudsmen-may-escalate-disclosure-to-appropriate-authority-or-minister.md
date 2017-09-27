@@ -2,15 +2,15 @@
 
 - **(1)** An Ombudsman may, with the consent of an employee who has made a protected disclosure of information to any organisation, appropriate authority, or other person in accordance with this Act,—
 
-  - **(a)** refer the disclosure to an appropriate authority or to another appropriate authority if the Ombudsman considers, after consultation with that appropriate authority, that any of the circumstances in section 9(1)(a) to (c) apply; or
+  - **(a)** refer the disclosure to an appropriate authority or to another appropriate authority if the Ombudsman considers, after consultation with that appropriate authority, that any of the circumstances in section 9(1)﻿(a) to (c) apply; or
 
-  - **(b)** refer the disclosure to a Minister of the Crown if the Ombudsman considers, after consultation with that Minister, that any of the circumstances in section 10(1)(b)(i) to (iii) apply; or
+  - **(b)** refer the disclosure to a Minister of the Crown if the Ombudsman considers, after consultation with that Minister, that any of the circumstances in section 10(1)﻿(b)﻿(i) to (iii) apply; or
 
   - **(c)** investigate the disclosure if the Ombudsman considers that—
 
     - **(i)** the disclosure relates to a public sector organisation; and
 
-    - **(ii)** any of the circumstances in section 9(1)(a) to (c) or section 10(1)(b)(i) to (iii) apply.
+    - **(ii)** any of the circumstances in section 9(1)﻿(a) to (c) or section 10(1)﻿(b)﻿(i) to (iii) apply.
 
 - **(2)** Subsection (1)—
 

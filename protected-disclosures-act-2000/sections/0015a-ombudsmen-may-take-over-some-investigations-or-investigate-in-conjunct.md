@@ -4,7 +4,7 @@
 
   - **(a)** the disclosure is in respect of the public sector organisation; and
 
-  - **(b)** the Ombudsman considers that any of the circumstances in section 10(1)(b)(i) to (iii) apply; and
+  - **(b)** the Ombudsman considers that any of the circumstances in section 10(1)﻿(b)﻿(i) to (iii) apply; and
 
   - **(c)** the employee who made the disclosure consents to the Ombudsman acting under this section; and
 

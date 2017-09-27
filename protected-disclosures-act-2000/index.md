@@ -24,8 +24,8 @@
 
 *Intelligence and security and international relations*
 
-- [Section 12: Special rules on procedures of intelligence and security agency](sections/0012-special-rules-on-procedures-of-intelligence-and-security-agency.md)
-- [Section 13: Special rules on procedures of certain organisations relating to international relations and intelligence and security](sections/0013-special-rules-on-procedures-of-certain-organisations-relating-to-inter.md)
+- [Section 12: Special rules on procedures of organisations relating to intelligence and security matters](sections/0012-special-rules-on-procedures-of-organisations-relating-to-intelligence.md)
+- [Section 13: Special rules on procedures of certain organisations relating to international relations](sections/0013-special-rules-on-procedures-of-certain-organisations-relating-to-inter.md)
 - [Section 14: Further protection of information relating to intelligence and security and international relations](sections/0014-further-protection-of-information-relating-to-intelligence-and-securit.md)
 
 *Further provisions concerning Ombudsmen*
