@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 15(1)(a): amended, on 26 September 2013, by section 14(1) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
-- Section 15(2): amended, on 26 September 2013, by section 14(2)(a) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
-- Section 15(2): amended, on 26 September 2013, by section 14(2)(b) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 15(1)﻿(a): amended, on 26 September 2013, by section 14(1) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 15(2): amended, on 26 September 2013, by section 14(2)﻿(a) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 15(2): amended, on 26 September 2013, by section 14(2)﻿(b) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).

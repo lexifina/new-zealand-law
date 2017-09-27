@@ -4,7 +4,7 @@ In this Act, unless the context otherwise requires,—
 
 **access**, in relation to any information infrastructure, means instruct, communicate with, store data in, retrieve data from, or otherwise make use of any of the resources of, the information infrastructure
 
-**access authorisation** means an authorisation issued under section 15A(1)(b)
+**access authorisation** means an authorisation issued under section 15A(1)﻿(b)
 
 **Bureau** means the Government Communications Security Bureau continued by section 6
 
@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 **interception device** means any electronic, mechanical, electromagnetic, optical, or electro-optical instrument, apparatus, equipment, or other device that is used or is capable of being used to intercept communications
 
-**interception warrant** means a warrant issued under section 15A(1)(a)
+**interception warrant** means a warrant issued under section 15A(1)﻿(a)
 
 **medium** means any form in which communications may be produced, sent, received, processed, or held; and includes electromagnetic, acoustic, or other energy
 

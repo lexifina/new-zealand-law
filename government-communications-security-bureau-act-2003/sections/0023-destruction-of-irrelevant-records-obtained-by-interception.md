@@ -12,6 +12,6 @@
 
 - Section 23(1): amended, on 26 September 2013, by section 23(1) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 - Section 23(1): amended, on 26 September 2013, by section 23(2) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
-- Section 23(1)(a): amended, on 26 September 2013, by section 23(3) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
-- Section 23(1)(b): amended, on 26 September 2013, by section 23(4) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 23(1)﻿(a): amended, on 26 September 2013, by section 23(3) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
+- Section 23(1)﻿(b): amended, on 26 September 2013, by section 23(4) of the Government Communications Security Bureau Amendment Act 2013 (2013 No 57).
 - Section 23(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
