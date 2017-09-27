@@ -24,13 +24,13 @@ Sections 45U and 45V of the Public Finance Act 1989
 
 ### Part 2
 
-Anti-Money Laundering and Countering Financing of Terrorism Act 2009
+Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
 Building Societies Act 1965
 
 Companies Act 1993
 
-Co-operative Companies Act 1996
+Co-operative Companies Act 1996
 
 Corporations (Investigation and Management) Act 1989
 
@@ -42,7 +42,7 @@ Friendly Societies and Credit Unions Act 1982
 
 Industrial and Provident Societies Act 1908
 
-Limited Partnerships Act 2008
+Limited Partnerships Act 2008
 
 Part 5C of the Reserve Bank of New Zealand Act 1989
 

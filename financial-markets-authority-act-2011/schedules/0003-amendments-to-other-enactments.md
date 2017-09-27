@@ -178,7 +178,7 @@ New section 385A: insert after section 385:
 
 - **(3)** Section 370 provides for appeals from the Registrar's acts or decisions under section 385.
 
-### Corporations (Investigation and Management) Act 1989 (1989 No 11)
+### Corporations (Investigation and Management) Act 1989 (1989 No 11)
 
 Long Title: insert *and the Financial Markets Authority* after *Registrar of Companies*.
 
@@ -549,7 +549,7 @@ Definition of **complying superannuation fund** in section YA 1: omit by the Gov
 
 Section 16(a) and (c): insert , the Financial Markets Authority, after Registrar in each place where it appears.
 
-### Judicature Act 1908 (1908 No 89)
+### Judicature Act 1908 (1908 No 89)
 
 Section 24B(1)﻿(e): omit Securities Commission and substitute Financial Markets Authority,.
 
@@ -709,7 +709,7 @@ Section 40H(2): omit the Government Actuary,.
 
 Section 40I(3): omit Government Actuary and substitute chief executive of the Ministry of Economic Development.
 
-### Limited Partnerships Act 2008 (2008 No 1)
+### Limited Partnerships Act 2008 (2008 No 1)
 
 Section 89(2): add:
 
@@ -818,7 +818,7 @@ Section 42I(4): repeal and substitute:
 
 Section 44: repeal.
 
-### Securities Transfer Act 1991 (1991 No 119)
+### Securities Transfer Act 1991 (1991 No 119)
 
 Section 7(6): repeal and substitute:
 
@@ -828,7 +828,7 @@ Section 7(6): repeal and substitute:
 
   - **(b)** the FMA has considered those comments.
 
-### Summary Proceedings Act 1957 (1957 No 87)
+### Summary Proceedings Act 1957 (1957 No 87)
 
 Item relating to section 385(9) of the Companies Act 1993 in Part 2 of Schedule 1: insert or Financial Markets Authority after Registrar.
 
@@ -942,7 +942,7 @@ Section 31E(b): repeal and substitute:
 
 - **(b)** for the purposes of this Act, the Financial Markets Authority Act 2011, or any of the Acts listed in Schedule 1 of that Act; or
 
-### Tax Administration Act 1994 (1994 No 166)
+### Tax Administration Act 1994 (1994 No 166)
 
 Section 3(1): insert in its appropriate alphabetical order:
 
@@ -960,7 +960,7 @@ Section 81(4)﻿(r): repeal and substitute:
 
 Sections 85GB and 85GC: repeal.
 
-### Unit Trusts Act 1960 (1960 No 99)
+### Unit Trusts Act 1960 (1960 No 99)
 
 Section 2(1): insert in its appropriate alphabetical order:
 

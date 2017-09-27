@@ -6,7 +6,7 @@
 
 - **(3)** Nothing in subsections (1) and (2) applies in respect of proceedings for—
 
-  - **(a)** an offence against section 78, 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
+  - **(a)** an offence against section 78, 78AA(1), 78A(1), 105, 105A, or 105B of the Crimes Act 1961; or
 
   - **(b)** the offence of conspiring to commit an offence against any of those sections of the Crimes Act 1961; or
 
@@ -20,4 +20,5 @@
 
 ## History
 
+- Section 22(3)﻿(a): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 22(6): amended, on 1 October 2012, by section 245(2) of the Search and Surveillance Act 2012 (2012 No 24).

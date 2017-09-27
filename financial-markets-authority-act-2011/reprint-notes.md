@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12):
 Part 1 subpart 6
 
+Intelligence and Security Act 2017 (2017 No 10): section 335
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): sections 63–72
