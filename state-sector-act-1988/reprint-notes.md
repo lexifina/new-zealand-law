@@ -25,6 +25,8 @@ Education (Update) Amendment Act 2017 (2017 No 20): section 161(1)
 
 State Sector (Social Investment Agency) Order 2017 (LI 2017/67): clause 3
 
+Intelligence and Security Act 2017 (2017 No 10): sections 331, 332
+
 Statutes Amendment Act 2016 (2016 No 104):
 Part 27
 

@@ -52,6 +52,8 @@ Ministry of Transport
 
 New Zealand Customs Service
 
+New Zealand Security Intelligence Service
+
 Serious Fraud Office
 
 State Services Commission
@@ -173,6 +175,8 @@ The Treasury
 > Schedule 1 New Zealand Customs Service: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 
 > Schedule 1 New Zealand Food Safety Authority: repealed, on 1 July 2010, by clause 3 of the State Sector (New Zealand Food Safety Authority) Order 2010 (SR 2010/93).
+
+> Schedule 1 New Zealand Security Intelligence Service: inserted, on 28 September 2017, by section 332 of the Intelligence and Security Act 2017 (2017 No 10).
 
 > Schedule 1 New Zealand Tourism Department: repealed, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 
