@@ -1,6 +1,6 @@
 # Section 27: Reviewers to determine own procedure
 
-The reviewers may determine their own procedure subject to any matters specified under section 22(3)(b).
+The reviewers may determine their own procedure subject to any matters specified under section 22(3)﻿(b).
 
 ## History
 

@@ -30,6 +30,6 @@
 
 ## History
 
-- Section 6(1)(ab): inserted, on 26 September 2013, by section 4(1) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
-- Section 6(1)(e): replaced, on 26 September 2013, by section 4(2) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
-- Section 6(1)(f): inserted, on 26 September 2013, by section 4(2) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+- Section 6(1)﻿(ab): inserted, on 26 September 2013, by section 4(1) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+- Section 6(1)﻿(e): replaced, on 26 September 2013, by section 4(2) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).
+- Section 6(1)﻿(f): inserted, on 26 September 2013, by section 4(2) of the Intelligence and Security Committee Amendment Act 2013 (2013 No 59).

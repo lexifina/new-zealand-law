@@ -22,7 +22,7 @@
 
   **New Zealand Security Intelligence Service** means the New Zealand Security Intelligence Service referred to in section 3 of the New Zealand Security Intelligence Service Act 1969
 
-  **nominated member** means a member of the Committee nominated in accordance with section 7(1)(c) or section 7(1)(d)
+  **nominated member** means a member of the Committee nominated in accordance with section 7(1)﻿(c) or section 7(1)﻿(d)
 
   **sensitive information** has the meaning given to it by section 3
 

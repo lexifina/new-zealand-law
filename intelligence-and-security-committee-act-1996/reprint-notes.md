@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Intelligence and Security Act 2017 (2017 No 10): section 242(3)﻿(b)
+
 Parliamentary Privilege Act 2014 (2014 No 58): section 37
 
 Intelligence and Security Committee Amendment Act 2013

@@ -6,15 +6,15 @@
 
   - **(b)** inform the Committee that those documents or that information cannot be disclosed because, in the opinion of the chief executive of the relevant intelligence and security agency, those documents are, or that information is, sensitive information.
 
-- **(2)** The fact that any particular documents are, or any particular information is, sensitive information shall not prevent the disclosure of those documents or that information under subsection (1)(a) if,—
+- **(2)** The fact that any particular documents are, or any particular information is, sensitive information shall not prevent the disclosure of those documents or that information under subsection (1)﻿(a) if,—
 
   - **(a)** in any case where the documents are, or the information is, in the possession or under the control of the chief executive of an intelligence and security agency, that chief executive considers it safe to disclose them; or
 
   - **(b)** in any case where the documents are, or information is, in the possession or under the control of any other person, the chief executive of the relevant intelligence and security agency considers it safe to disclose them.
 
-- **(3)** Subject to subsection (4), information that has not been disclosed to the Committee on the ground specified in subsection (1)(b) shall be disclosed to the Committee if the Prime Minister considers it desirable in the public interest.
+- **(3)** Subject to subsection (4), information that has not been disclosed to the Committee on the ground specified in subsection (1)﻿(b) shall be disclosed to the Committee if the Prime Minister considers it desirable in the public interest.
 
-- **(4)** Subsection (3) of this section shall not apply to information that is sensitive information under subsections (1)(d) and (2) of section 3.
+- **(4)** Subsection (3) of this section shall not apply to information that is sensitive information under subsections (1)﻿(d) and (2) of section 3.
 
 - **(5)** Where any document or other information having a security classification is provided to the Committee, the Committee shall ensure that the document or information—
 

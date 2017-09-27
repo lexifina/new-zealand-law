@@ -4,7 +4,7 @@
 
 - **(2)** The proceedings of the Committee shall be held in private unless the Committee by unanimous resolution resolves otherwise.
 
-- **(2A)** However, subsection (2) does not apply when the Committee is performing its function specified in section 6(1)(ab).
+- **(2A)** However, subsection (2) does not apply when the Committee is performing its function specified in section 6(1)﻿(ab).
 
 - **(3)** Where the proceedings of the Committee are conducted in private, the Committee may, having regard to the requirements of security and to such other matters as the Committee thinks fit, give directions as to the persons who may be present.
 
