@@ -52,11 +52,11 @@ The principal Act is amended by repealing sections 4AB to 4C, and substituting t
 
   - **(a)** Any place that is specified in the warrant; or
 
-  - **(b)** Any place that is owned or occupied by a person identified in the warrant under section 4B(1)(b) or (1)(c); or
+  - **(b)** Any place that is owned or occupied by a person identified in the warrant under section 4B(1)﻿(b) or (1)﻿(c); or
 
-  - **(c)** Any place where a person identified in the warrant under section 4B(1)(b) or (1)(c) is or is likely to be at any time.
+  - **(c)** Any place where a person identified in the warrant under section 4B(1)﻿(b) or (1)﻿(c) is or is likely to be at any time.
 
-- **(2)** The power conferred by subsection (1)(c) is subject to section 4F.
+- **(2)** The power conferred by subsection (1)﻿(c) is subject to section 4F.
 
 - **(3)** If a person enters a place under subsection (1) in order to intercept communications in accordance with an interception warrant, the person may do in the place any of the following acts that are necessary for the purposes of giving effect to the warrant:
 
@@ -90,7 +90,7 @@ The principal Act is amended by repealing sections 4AB to 4C, and substituting t
 
 - **(2)** A person acting under an interception warrant may not exercise a power to enter a place without the prior approval of the Director (or the person for the time being acting as the Director), if that place is neither—
 
-  - **(a)** Owned or occupied by a person identified in the warrant under section 4B(1)(b) or (1)(c); nor
+  - **(a)** Owned or occupied by a person identified in the warrant under section 4B(1)﻿(b) or (1)﻿(c); nor
 
   - **(b)** Specified in the interception warrant.
 
@@ -100,9 +100,9 @@ The principal Act is amended by repealing sections 4AB to 4C, and substituting t
 
   - **(b)** If the interception warrant concerned is a domestic interception warrant, also advise the Commissioner of the approval.
 
-- **(4)** When the Minister is advised under subsection (3)(a) of an approval, the Minister may direct every person acting under the warrant concerned not to proceed with, or to discontinue, interceptions or seizures of communications or documents or things at the place to which the approval relates.
+- **(4)** When the Minister is advised under subsection (3)﻿(a) of an approval, the Minister may direct every person acting under the warrant concerned not to proceed with, or to discontinue, interceptions or seizures of communications or documents or things at the place to which the approval relates.
 
-- **(5)** When the Commissioner is advised under subsection (3)(b) of an approval, the Commissioner, after consultation with the Minister, may direct every person acting under the warrant concerned not to proceed with, or to discontinue, interceptions or seizures of communications or documents or things at the place to which the approval relates.
+- **(5)** When the Commissioner is advised under subsection (3)﻿(b) of an approval, the Commissioner, after consultation with the Minister, may direct every person acting under the warrant concerned not to proceed with, or to discontinue, interceptions or seizures of communications or documents or things at the place to which the approval relates.
 
 - **(6)** The Director (or the person for the time being acting as the Director) must ensure that every direction under this section is carried out without delay.
 
@@ -122,7 +122,7 @@ The principal Act is amended by repealing sections 4AB to 4C, and substituting t
 
 ## 4H: Prevention or detection of serious crime
 
-- **(1)** Despite sections 4(1)(a) and 4G(1)(a), the Director, for the purpose of preventing or detecting serious crime in New Zealand or in any other country, may retain any information that comes into the possession of the Security Intelligence Service and may communicate any such information to members of the New Zealand Police or to any other persons, and in any manner, that the Director thinks fit.
+- **(1)** Despite sections 4(1)﻿(a) and 4G(1)﻿(a), the Director, for the purpose of preventing or detecting serious crime in New Zealand or in any other country, may retain any information that comes into the possession of the Security Intelligence Service and may communicate any such information to members of the New Zealand Police or to any other persons, and in any manner, that the Director thinks fit.
 
 - **(2)** In subsection (1), **serious crime** means,—
 
@@ -168,7 +168,7 @@ The principal Act is amended by repealing sections 4AB to 4C, and substituting t
 
   - **(c)** Includes the statement specified in section 39(3) of the Public Finance Act 1989 as set out in section 70I of that Act.
 
-- **(4)** Before presenting a copy of the report to the House of Representatives under subsection (3), the Minister may direct that any material (other than the statements referred to in subsection (3)(b) and (3)(c)) be deleted from the report, if the Minister considers that the material is likely—
+- **(4)** Before presenting a copy of the report to the House of Representatives under subsection (3), the Minister may direct that any material (other than the statements referred to in subsection (3)﻿(b) and (3)﻿(c)) be deleted from the report, if the Minister considers that the material is likely—
 
   - **(a)** To prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 
