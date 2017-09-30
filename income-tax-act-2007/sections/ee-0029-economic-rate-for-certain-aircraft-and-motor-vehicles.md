@@ -26,8 +26,12 @@
 
   - **(b)** is available for hire for a hire period of more than 1 month:
 
-  - **(c)** is a taxi:
+  - **(c)** is a small passenger service vehicle:
 
   - **(d)** is a minibus.
 
-*Defined in this Act: diminishing value rate, economic rate, international aircraft, minibus, straight-line rate*
+*Defined in this Act: diminishing value rate, economic rate, international aircraft, minibus, small passenger service vehicle, straight-line rate*
+
+## History
+
+- Section EE 29(3)﻿(c): amended, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
