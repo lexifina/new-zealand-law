@@ -314,8 +314,6 @@
 
   - **(b)** a matter in respect of which this Act provides must be carried out independently
 
-  **taxi service** has the same meaning as in section 2(1) of the Land Transport Act 1998
-
   **territorial authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
   **toll** means a toll that is payable under Part 2, and includes different levels of tolls if more than 1 level is set in respect of the same road
@@ -447,7 +445,7 @@
 - Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 August 2008, by section 6(9)﻿(b) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *statutorily independent function* paragraph (b): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(1) *taxi service*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) *taxi service*: repealed, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 5(1) *toll payment point*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *traffic management*: inserted, on 13 June 2013, by section 6(3) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) *Transfund*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).

@@ -4,11 +4,7 @@
 
   - **(a)** enter into any contract for the supply of any public transport service:
 
-  - **(b)** provide any financial assistance to any operator or user of—
-
-    - **(i)** a taxi service:
-
-    - **(ii)** a shuttle service.
+  - **(b)** provide any financial assistance to any operator or user of any other passenger service in a small passenger service vehicle.
 
 - **(2)** A regional council may, by resolution at any time, vary or renew a regional public transport plan previously adopted by it.
 
@@ -21,3 +17,4 @@
 ## History
 
 - Section 119: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 119(1)﻿(b): replaced, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).

@@ -16,7 +16,7 @@
 
     - **(vi)** identify any units for which the regional council intends to provide financial assistance; and
 
-    - **(vii)** identify any taxi services or shuttle services for which the regional council intends to provide financial assistance; and
+    - **(vii)** identify any passenger services in small passenger service vehicles for which the regional council intends to provide financial assistance; and
 
     - **(viii)** describe how the network of public transport services and the services referred to in subparagraph (vii) will assist the transport-disadvantaged; and
 
@@ -59,3 +59,4 @@
 ## History
 
 - Section 120: inserted, on 13 June 2013, by section 70 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 120(1)﻿(a)﻿(vii): amended, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
