@@ -95,7 +95,7 @@
 > Subpart 1: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30A: Requirements for vehicles](sections/0030a-requirements-for-vehicles.md)
-- [Section 30B: Provision of identification information in Braille](sections/0030b-provision-of-identification-information-in-braille.md)
+- [Section 30B: Provision of identification information in Braille](sections/0030b-provision-of-identification-information-in-braille.md) *(repealed)*
 
 #### Subpart 2: Fit and proper person test
 
@@ -109,8 +109,8 @@
 *Assessment criteria*
 
 - [Section 30C: General safety criteria](sections/0030c-general-safety-criteria.md)
-- [Section 30D: Additional criteria for small passenger service vehicles and vehicle recovery service](sections/0030d-additional-criteria-for-small-passenger-service-vehicles-and-vehicle-r.md)
-- [Section 30E: Additional criteria for large passenger service vehicles](sections/0030e-additional-criteria-for-large-passenger-service-vehicles.md)
+- [Section 30D: Additional criteria for small passenger service and vehicle recovery service](sections/0030d-additional-criteria-for-small-passenger-service-and-vehicle-recovery-s.md)
+- [Section 30E: Additional criteria for large passenger service](sections/0030e-additional-criteria-for-large-passenger-service.md)
 - [Section 30F: Additional criteria for goods service](sections/0030f-additional-criteria-for-goods-service.md)
 
 *Information requirements*
@@ -123,15 +123,15 @@
 
 > Subpart 3: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
-- [Section 30J: Transport service operators may not carry on certain transport services unless licensed to do so](sections/0030j-transport-service-operators-may-not-carry-on-certain-transport-service.md)
+- [Section 30J: Transport service operators must be licensed](sections/0030j-transport-service-operators-must-be-licensed.md)
 - [Section 30K: Application for transport service licence](sections/0030k-application-for-transport-service-licence.md)
 - [Section 30L: Grant of licence](sections/0030l-grant-of-licence.md)
-- [Section 30M: Conditions of transport service licences](sections/0030m-conditions-of-transport-service-licences.md)
+- [Section 30M: Conditions of goods service licence](sections/0030m-conditions-of-goods-service-licence.md)
 - [Section 30N: Transfer, assignment, or lease of transport service licence prohibited](sections/0030n-transfer-assignment-or-lease-of-transport-service-licence-prohibited.md)
 - [Section 30O: Term of transport service licence](sections/0030o-term-of-transport-service-licence.md)
-- [Section 30P: Agency may grant applications for approved taxi organisations](sections/0030p-agency-may-grant-applications-for-approved-taxi-organisations.md)
-- [Section 30Q: Circumstances in which Agency must grant applications for approved taxi organisations](sections/0030q-circumstances-in-which-agency-must-grant-applications-for-approved-tax.md)
-- [Section 30R: Agency may revoke approval](sections/0030r-agency-may-revoke-approval.md)
+- [Section 30P: Driver must have or drive under transport service licence](sections/0030p-driver-must-have-or-drive-under-transport-service-licence.md)
+- [Section 30Q: Records to be kept by facilitator of facilitated cost-sharing arrangement](sections/0030q-records-to-be-kept-by-facilitator-of-facilitated-cost-sharing-arrangem.md)
+- [Section 30R: Agency may revoke approval](sections/0030r-agency-may-revoke-approval.md) *(repealed)*
 
 #### Subpart 4: Revocation of transport service licences
 
@@ -296,6 +296,7 @@
 > Part 6A: inserted, on 1 October 2007, by section 38 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 79A: Offence to carry on transport service without licence](sections/0079a-offence-to-carry-on-transport-service-without-licence.md)
+- [Section 79AB: Offence to drive vehicle used in transport service without licence](sections/0079ab-offence-to-drive-vehicle-used-in-transport-service-without-licence.md)
 - [Section 79B: Provision of incorrect information](sections/0079b-provision-of-incorrect-information.md)
 - [Section 79C: Failure to present vehicle for inspection](sections/0079c-failure-to-present-vehicle-for-inspection.md)
 - [Section 79D: Contravention of section 30K](sections/0079d-contravention-of-section-30k.md)
@@ -303,6 +304,7 @@
 - [Section 79F: Contravention of section 30M](sections/0079f-contravention-of-section-30m.md)
 - [Section 79G: Contravention of section 87G](sections/0079g-contravention-of-section-87g.md)
 - [Section 79H: Contravention of section 128A](sections/0079h-contravention-of-section-128a.md)
+- [Section 79HA: Failure to keep or produce records](sections/0079ha-failure-to-keep-or-produce-records.md)
 - [Section 79I: Contravention of section 128B](sections/0079i-contravention-of-section-128b.md)
 - [Section 79J: Liability of employers and principal](sections/0079j-liability-of-employers-and-principal.md)
 - [Section 79K: Liability of directors of bodies corporate](sections/0079k-liability-of-directors-of-bodies-corporate.md)

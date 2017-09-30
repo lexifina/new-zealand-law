@@ -40,7 +40,7 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
     - **(B)** the obligations and restrictions in respect of signs on vehicles; and
 
-    - **(C)** the fixing and advertising of fares, complaints procedures, and the recording of complaints; and
+    - **(C)** requirements relating to fares, complaints procedures, and the recording of complaints; and
 
     - **(D)** the maintenance of a register of tows and hires; and
 
@@ -50,21 +50,21 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
     - **(G)** requirements of a safety management system where required for the issue of land transport documents:
 
-  - **(vii)** set out the categories of performance for transport service operators and approved taxi organisations; and
+  - **(vii)** set out the categories of performance for transport service operators; and
 
   - **(viia)** specify the publication requirements for the performance levels for the categories of performance; and
 
   - **(viib)** provide the means for assessing and re-assessing levels of performance; and
 
-  - **(viic)** provide incentives and rewards for transport service operators and approved taxi organisations that meet specified levels of performance:
+  - **(viic)** provide incentives and rewards for transport service operators that meet specified levels of performance:
 
-  - **(viii)** empower the Agency to approve tests, courses, and course providers for the purpose of issuing certificates of knowledge of law and practice or area knowledge certificates or other certificates:
+  - **(viii)** empower the Agency to approve tests, courses, and course providers for the purpose of issuing certificates of knowledge of law and practice or other certificates:
 
-  - **(ix)** specify the circumstances in which the Agency can require an applicant for, or the holder of, a certificate of knowledge of law and practice or an area knowledge certificate or other certificates to undergo such tests, including (but not limited to) a second or subsequent test:
+  - **(ix)** specify the circumstances in which the Agency can require an applicant for, or the holder of, a certificate of knowledge of law and practice or other certificates to undergo such tests, including (but not limited to) a second or subsequent test:
 
   - **(x)** specify the drivers involved in transport services that must display or wear a photographic identification card and the details of such a card:
 
-  - **(xi)** specify the requirements for approved taxi organisations, including (but not limited to) those required by persons in control of the approved taxi organisation:
+  - **(xi)**
 
   - **(xii)** provide for the notification of vehicles used in a transport service:
 
@@ -92,16 +92,21 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 - Section 158(a)﻿(ix): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 158(b)﻿(vi)﻿(A): amended, on 22 June 2005, by section 76(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)﻿(vi)﻿(C): amended, on 1 October 2017, by section 87(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)﻿(vii): substituted, on 10 May 2011, by section 82 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 158(b)﻿(vii): amended, on 1 October 2017, by section 87(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)﻿(viia): inserted, on 10 May 2011, by section 82 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 158(b)﻿(viib): inserted, on 10 May 2011, by section 82 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 158(b)﻿(viic): inserted, on 10 May 2011, by section 82 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 158(b)﻿(viic): amended, on 1 October 2017, by section 87(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)﻿(viii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)﻿(viii): amended, on 1 October 2017, by section 87(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)﻿(viii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 158(b)﻿(ix): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)﻿(ix): amended, on 1 October 2017, by section 87(5) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)﻿(ix): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 158(b)﻿(x): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 158(b)﻿(xi): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(b)﻿(xi): repealed, on 1 October 2017, by section 87(6) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 158(b)﻿(xii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(b)﻿(xiii): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(b)﻿(xiv): added, on 22 June 2005, by section 76(2) of the Land Transport Amendment Act 2005 (2005 No 77).

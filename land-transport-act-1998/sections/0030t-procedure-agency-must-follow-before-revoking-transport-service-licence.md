@@ -1,6 +1,6 @@
 # Section 30T: Procedure Agency must follow before revoking transport service licence
 
-If the proposed revocation of a licence under this section is on the ground that a person other than the licence holder is not a fit and proper person,—
+If the proposed revocation of a licence under section 30S is on the ground that a person other than the licence holder is not a fit and proper person,—
 
 - **(a)** the notice required to be given to the licence holder by section 30W must specify the steps that the Agency will require to be taken if the licence is not to be revoked, which steps may include a requirement that the person concerned cease all involvement in the service within a specified period; and
 
@@ -10,5 +10,6 @@ If the proposed revocation of a licence under this section is on the ground that
 
 - Section 30T: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30T heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30T: amended, on 1 October 2017, by section 71 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30T(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30T(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

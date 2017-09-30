@@ -30,31 +30,13 @@
 
   - **(m)** the dates of any amendments to the licence.
 
-- **(3)** The register of transport service licences must also show the following information for an approved taxi organisation:
-
-  - **(a)** the full name of the approved taxi organisation; and
-
-  - **(b)** the business address of the approved taxi organisation; and
-
-  - **(c)** the telephone number by which the services of the approved taxi organisation may be booked; and
-
-  - **(d)** the full names of the responsible officers of the approved taxi organisation; and
-
-  - **(e)** the date of approval; and
-
-  - **(f)** the status of the approval; and
-
-  - **(g)** the safety rating (if any) of the approved taxi organisation.
+- **(3)**
 
 - **(4)** A person who applies to the Agency and pays the prescribed fee (if any)—
 
   - **(a)** is, with the consent of the holder of the transport service licence named in the application, entitled to the information stored in the register in respect of the licence holder; but
 
-  - **(b)** is, without the consent of the holder of the transport service licence named in the application, entitled only to the information stored in the register in respect of the licence holder that is—
-
-    - **(i)** specified in subsection (2)﻿(a) and (g) to (l); and
-
-    - **(ii)** in the case of an approved taxi organisation, specified in subsection (3)﻿(a) to (c) and (e) to (g).
+  - **(b)** is, without the consent of the holder of the transport service licence named in the application, entitled only to the information stored in the register in respect of the licence holder that is specified in subsection (2)﻿(a) and (g) to (l).
 
 - **(5)** An application under subsection (4)—
 
@@ -68,5 +50,7 @@
 
 - Section 199A: inserted, on 1 October 2007, by section 83 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199A(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199A(3): repealed, on 1 October 2017, by section 88(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 199A(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199A(4)﻿(b): replaced, on 1 October 2017, by section 88(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 199A(5)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

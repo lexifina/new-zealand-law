@@ -34,8 +34,6 @@
 
   **approved provider**, in relation to alcohol interlock devices, means a person approved by the Agency to install, maintain, or remove alcohol interlock devices
 
-  **approved taxi organisation** means a taxi organisation approved or deemed to be approved by the Agency under this Act, the regulations, or the rules
-
   **approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister of Police, by notice in the *Gazette*
 
   **assessment centre** means an establishment or individual for the time being approved as an assessment centre for the purposes of this Act by the chief executive of the Ministry of Health
@@ -78,7 +76,7 @@
 
   **compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice in the *Gazette*, to determine whether a person’s capacity to drive is impaired
 
-  **control**, in relation to a transport service or a proposed or approved taxi organisation, means direct or indirect control of the management of the whole or part of the transport service or taxi organisation by a shareholding or the holding of any position (however described) in the management of the whole or part of the transport service or taxi organisation that gives the person a significant influence on the operation of the whole or part of the service or organisation (whether or not other persons are also involved)
+  **control**, in relation to a transport service, means direct or indirect control of the management of the whole or part of the transport service by a shareholding or the holding of any position (however described) in the management of the whole or part of the transport service that gives the person a significant influence on the operation of the whole or part of the service (whether or not other persons are also involved)
 
   **court** means the District Court
 
@@ -147,6 +145,26 @@
   **evidential breath test** means a test carried out by means of an evidential breath-testing device in a manner prescribed in respect of that device by the Minister of Police, by notice in the *Gazette*
 
   **evidential breath-testing device** means a device of a kind approved for the purpose of evidential breath tests by the Minister of Police, by notice in the *Gazette*
+
+  **facilitate**, in relation to a small passenger service,—
+
+  - **(a)** means to enable drivers and passengers to connect by electronic or any other means (for example, by telephone, Internet site, application, or software); but
+
+  - **(b)** does not include the mere provision of an answering or call centre service
+
+  **facilitated cost-sharing arrangement** means a small passenger service that is facilitated by a facilitator (whether or not the facilitator is paid) under which a passenger is carried in return for the driver’s costs being reimbursed, which costs—
+
+  - **(a)** may be up to a maximum amount per kilometre set by the Minister by notice in the *Gazette* (for example, the costs of fuel and reasonable vehicle wear and tear); but
+
+  - **(b)** may not include—
+
+    - **(i)** payment for the driver’s driving or travelling time; or
+
+    - **(ii)** any infringement fee incurred in the course of the journey; or
+
+    - **(iii)** registration and licensing costs for the driver or the driver’s vehicle
+
+  **facilitator** means a person who facilitates a small passenger service
 
   **financial year**, in relation to the Agency, means the period of 12 months commencing on 1 July and ending with the close of 30 June
 
@@ -235,6 +253,10 @@
   - **(ca)** a toll offence:
 
   - **(d)** any other offence against this Act or any other enactment that is specified as an infringement offence against this Act (other than an offence that carries a penalty of imprisonment or mandatory disqualification from holding or obtaining a driver licence)
+
+  **large passenger service** means a passenger service provided in a large passenger service vehicle
+
+  **large passenger service licence** means a licence granted or deemed to be granted under subpart 3 of Part 4A that authorises its holder to carry on a large passenger service
 
   **land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
 
@@ -418,6 +440,8 @@
 
     - **(ii)** by a person or an organisation that is funded by another person or organisation specifically for the provision of transport; or
 
+    - **(iia)** after a connection between a passenger and a small passenger service facilitated by a facilitator; or
+
     - **(iii)** in which the carriage of passengers is an integral part of, or reasonably necessary to provide, another service or activity (other than a transport service) for which payment is made; or
 
     - **(iv)** in which the carriage of passengers is made using the vehicle provided by one of the passengers and the driver is paid for the carriage; or
@@ -431,8 +455,6 @@
     - **(ii)** any service using a vehicle that is specified as an exempt passenger service vehicle in the regulations or the rules; or
 
     - **(iii)** any service specified as an exempt passenger service in the regulations or the rules
-
-  **passenger service licence** means a licence granted or deemed to be granted under subpart 3 of Part 4A that authorises its holder to carry on a passenger service
 
   **passenger service vehicle**—
 
@@ -588,6 +610,12 @@
 
   **rental service vehicle** means a vehicle used or available for use in a rental service for letting on hire for the carriage of passengers or goods, or both, to a person who drives the vehicle or provides a driver for the vehicle; but does not include a vehicle specified as an exempt vehicle in this Act or the regulations or the rules
 
+  **representative** means an agent authorised by a small passenger service operator to—
+
+  - **(a)** engage with the Agency on matters relating to the operator’s compliance with the relevant requirements of this Act, the regulations, and the rules; and
+
+  - **(b)** accept service of legal documents on behalf of the operator
+
   **responsible clinician** has the same meaning as it has in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
   **rest time** means all time that—
@@ -632,6 +660,24 @@
 
   **site**, in section 147, means a site where a dynamic axle weigher is used
 
+  **small passenger service** means a passenger service provided in—
+
+  - **(a)** a small passenger service vehicle; or
+
+  - **(b)** a vehicle designed or adapted to carry 12 or fewer persons (including the driver) that is provided by one of the passengers being carried; or
+
+  - **(c)** a vehicle designed or adapted to carry 12 or fewer persons (including the driver) that is being used in a facilitated cost-sharing arrangement
+
+  **small passenger service licence** means a licence granted or deemed to be granted under subpart 3 of Part 4A that authorises its holder to carry on or facilitate a small passenger service
+
+  **small passenger service operator**—
+
+  - **(a)** means a person who carries on a small passenger service; and
+
+  - **(b)** includes a facilitator; but
+
+  - **(c)** does not include any other person who is a driver in the small passenger service or who otherwise assists in the small passenger service
+
   **small passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry 12 or fewer persons (including the driver)
 
   **special vehicle lane** has the meaning given to it in clause 1.6 of the Land Transport (Road User) Rule 2004
@@ -651,16 +697,6 @@
   - **(b)** any offence specified as a stationary vehicle offence in regulations made under this Act
 
   **storage provider** means a person who stores vehicles impounded under this Act
-
-  **taxi** means a motor vehicle that is—
-
-  - **(a)** a small passenger service vehicle; and
-
-  - **(b)** fitted with a sign on its roof displaying the word taxi and any other signs required by the regulations or the rules; and
-
-  - **(c)** in use or available for use for hire or reward for the carriage of passengers other than on defined routes
-
-  **taxi service** means a passenger service carried on by means of a taxi or taxis
 
   **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
@@ -704,13 +740,21 @@
 
   - **(a)** a goods service licence:
 
-  - **(b)** a passenger service licence:
+  - **(b)** a large passenger service licence:
 
   - **(c)** a rental service licence:
 
-  - **(d)** a vehicle recovery service licence
+  - **(d)** a small passenger service licence:
 
-  **transport service operator** means a person who carries on a transport service, whether or not that person employs personnel to assist in doing so on its behalf; but does not include those personnel
+  - **(e)** a vehicle recovery service licence
+
+  **transport service operator**—
+
+  - **(a)** means a person who carries on a transport service; and
+
+  - **(b)** includes, in relation to a small passenger service, a facilitator; but
+
+  - **(c)** does not include any other person who is a driver in the transport service or who otherwise assists in the transport service
 
   **transport service vehicle** means any goods service vehicle, passenger service vehicle, rental service vehicle, or vehicle recovery service vehicle; but does not include—
 
@@ -868,8 +912,7 @@
 - Section 2(1) *alcohol interlock device*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *alcohol interlock licence*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *approved provider*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) *approved taxi organisation*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *approved taxi organisation*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *approved taxi organisation*: repealed, on 1 October 2017, by section 61(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *assessment centre*: amended, on 11 August 2017, by section 89(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *blood specimen collecting instrument*: inserted, on 5 November 2011, by section 4(18) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -882,6 +925,9 @@
 - Section 2(1) *compulsory impairment test*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *conclusive evidential breath-testing device*: repealed, on 29 December 2001, by section 4(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) *control*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *control*: amended, on 1 October 2017, by section 61(2)﻿(a) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *control*: amended, on 1 October 2017, by section 61(2)﻿(b) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *control*: amended, on 1 October 2017, by section 61(2)﻿(c) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *controlled drug*: repealed (without coming into force), on 1 November 2009, by section 4(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *court*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2(1) *cruising*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -898,6 +944,10 @@
 - Section 2(1) *enforcement authority* paragraph (d): substituted, on 10 May 2011, by section 4(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *enforcement officer* paragraph (b): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *facilitate*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *facilitated cost-sharing arrangement*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *facilitated cost-sharing arrangement*: maximum amount per kilometre that may be paid to a driver under a facilitated cost-sharing arrangement as reimbursement for the driver’s costs is $0.73, on 1 October 2017, by clause 3 of the Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274).
+- Section 2(1) *facilitator*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *financial year*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *fire brigade*: replaced, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) *goods service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -924,6 +974,8 @@
 - Section 2(1) *land transport register* paragraph (a): amended, on 1 October 2007, by section 4(7) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *land transport register* paragraph (a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *land transport register* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *large passenger service*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *large passenger service licence*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *large passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *licensed* paragraph (b): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *light rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
@@ -964,8 +1016,9 @@
 - Section 2(1) *parking warden*: amended, on 10 May 2011, by section 4(7) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *parking warden* second definition: repealed, on 11 August 2017, by section 89(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *passenger service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *passenger service* paragraph (b)﻿(iia): inserted, on 1 October 2017, by section 61(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *passenger service* paragraph (b)﻿(iii): amended, on 10 May 2011, by section 4(8) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) *passenger service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *passenger service licence*: repealed, on 1 October 2017, by section 61(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *passenger service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *performance agreement*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *permanent speed limit*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -997,19 +1050,23 @@
 - Section 2(1) *rental service* paragraph (b): amended, on 11 August 2017, by section 46(8) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *rental service licence*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rental service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *representative*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *rest time*: inserted, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *road* paragraph (e): amended, on 10 May 2011, by section 4(11) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *Science Minister*: amended, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Section 2(1) *service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *service charter*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 2(1) *small passenger service*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *small passenger service licence*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *small passenger service operator*: inserted, on 1 October 2017, by section 61(7) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *small passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *special vehicle lane*: inserted, on 28 June 2006, by section 4(2) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) *speed limit*: amended, on 10 May 2011, by section 4(12) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *speed limit*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *speed limit*: amended, on 19 December 2001, by section 4(3) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) *stationary vehicle offence*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) *taxi*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *taxi service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *taxi*: repealed, on 1 October 2017, by section 61(4) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *taxi service*: repealed, on 1 October 2017, by section 61(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *toll*: inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *toll offence*: inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
@@ -1020,8 +1077,8 @@
 - Section 2(1) *transport service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service* paragraph (b)﻿(i): substituted, on 10 May 2011, by section 4(13) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *transport service driver*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *transport service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *transport service operator*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *transport service licence*: replaced, on 1 October 2017, by section 61(5) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *transport service operator*: replaced, on 1 October 2017, by section 61(6) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *transport service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service vehicle* paragraph (a): substituted, on 10 May 2011, by section 4(14) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *transport service vehicle* paragraph (f): amended, on 10 May 2011, by section 4(15) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274): clause 3
+
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
 Part 2 subpart 7
 

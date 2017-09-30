@@ -6,25 +6,13 @@ In sections 30W to 30Y, unless the context otherwise requires,—
 
 - **(a)** that a person is not a fit and proper person under subpart 2; or
 
-- **(b)** to refuse to grant—
-
-  - **(i)** a transport service licence under section 30L; or
-
-  - **(ii)** approval as an approved taxi organisation under section 30Q(1); or
+- **(b)** to refuse to grant a transport service licence under section 30L; or
 
 - **(c)** to grant a licence on conditions under section 30M; or
 
-- **(d)** to revoke—
+- **(d)** to revoke a transport service licence under section 30S; or
 
-  - **(i)** a transport service licence under section 30S; or
-
-  - **(ii)** approval of an approved taxi organisation under section 30R(1); or
-
-- **(e)** to suspend—
-
-  - **(i)** a transport service licence under section 30U; or
-
-  - **(ii)**
+- **(e)** to suspend a transport service licence under section 30U; or
 
 - **(f)** to disqualify—
 
@@ -32,7 +20,7 @@ In sections 30W to 30Y, unless the context otherwise requires,—
 
   - **(ii)** a transport service licence holder or person in control of a transport service under section 87B
 
-**affected licence holder**, in relation to any person directly affected by an adverse decision, means the holder of or the applicant for the transport service licence for the transport service in which that person has or is to have control or is or will be involved, whether as a driver or otherwise
+**affected licence holder**, in relation to any person directly affected by an adverse decision, means the holder of or the applicant for the transport service licence for the transport service in which that person has or is to have control, whether as a driver or otherwise
 
 **person directly affected**, in relation to any adverse decision, means the person who would be entitled under section 106 to appeal against that adverse decision
 
@@ -41,6 +29,6 @@ In sections 30W to 30Y, unless the context otherwise requires,—
 ## History
 
 - Section 30V: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30V *adverse decision*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 30V *adverse decision* paragraph (e)﻿(ii): repealed, on 10 May 2011, by section 15 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 30V *adverse decision*: replaced, on 1 October 2017, by section 73(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30V *affected licence holder*: amended, on 1 October 2017, by section 73(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30V *person on the basis of whose character the adverse decision arises*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
