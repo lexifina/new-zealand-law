@@ -1,6 +1,6 @@
 # Section 339: Transport shelters
 
-- **(1)** The council may erect on the footpath of any road a shelter for use by intending public-transport passengers or taxi passengers:
+- **(1)** The council may erect on the footpath of any road a shelter for use by intending public-transport passengers or small passenger service vehicle passengers:
 
   provided that no such shelter may be erected so as to unreasonably prevent access to any land having a frontage to the road.
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 339: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 339(1): amended, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
