@@ -1,17 +1,34 @@
 # Section 9: Smoking restricted in passenger service vehicles
 
-- **(1)** Subject to subsection (3), the operator of a passenger service vehicle shall not permit any person to smoke in that vehicle while it is carrying passengers.
+- **(1)** This section applies to the following (**passenger service vehicles**):
 
-- **(1A)** The operator of an operating taxi must not permit any person to smoke in it.
+  - **(a)** a large passenger service vehicle while it is carrying passengers:
 
-- **(1B)** No person may smoke in an operating taxi, whether or not it is carrying passengers.
+  - **(b)** a small passenger service vehicle at all times except when it is returning from carrying a passenger at the end of a shift:
 
-- **(2)** Subject to subsection (3), no person shall smoke in any passenger service vehicle while it is carrying passengers.
+  - **(c)** a vehicle being used in a small passenger service.
 
-- **(3)** Nothing in this section shall apply to any small passenger service vehicle (other than an operating taxi) where the driver and every passenger in the vehicle agree that smoking shall be permitted.
+- **(1A)**
+
+- **(1B)**
+
+- **(2)** The operator of a passenger service vehicle must not permit any person to smoke in the vehicle.
+
+- **(3)** No person may smoke in a passenger service vehicle.
+
+- **(4)** In this section,—
+
+  **large passenger service vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
+
+  **small passenger service** has the same meaning as in section 2(1) of the Land Transport Act 1998
+
+  **small passenger service vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998.
 
 ## History
 
-- Section 9(1A): inserted, on 10 December 2004, by section 7(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 9(1B): inserted, on 10 December 2004, by section 7(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 9(3): amended, on 10 December 2004, by section 7(2) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 9(1): replaced, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 9(1A): repealed, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 9(1B): repealed, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 9(2): replaced, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 9(3): replaced, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 9(4): inserted, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).

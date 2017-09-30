@@ -126,27 +126,9 @@
 
   **open area**, in relation to any premises, means a part of the premises that is not an internal area
 
-  **operating taxi** means a taxi at a time when—
-
-  - **(a)** it is carrying a passenger; or
-
-  - **(b)** its driver is—
-
-    - **(i)** travelling to begin plying for hire; or
-
-    - **(ii)** plying for hire; or
-
-    - **(iii)** travelling to pick up a passenger; or
-
-    - **(iv)** returning from carrying a passenger (otherwise than at the end of a shift); or
-
-    - **(v)** resting, eating, or drinking before beginning or resuming plying for hire
-
   **organised activity** means any cultural, educational, sporting, or recreational activity or event
 
   **package** means a pack, carton, wrapping, or other container in which tobacco products, or (as the case may be) herbal smoking products, are customarily sold at retail
-
-  **passenger service vehicle** and **small passenger service vehicle** have the same meaning as in section 2 of the Land Transport Act 1998
 
   **point of sale**—
 
@@ -356,9 +338,9 @@
 - Section 2(1) *New Zealand ship*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *of the same kind*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *open area*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) *operating taxi*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) *operating taxi*: repealed, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *package*: substituted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 2(1) *passenger service vehicle* and *small passenger service vehicle*: amended, on 1 October 2007, by section 95(6) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *passenger service vehicle* and *small passenger service vehicle*: repealed, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *permitted smoking area*: repealed, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *point of sale*: inserted, on 11 December 2003, by section 3(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) *pouch pack*: repealed, on 23 July 2012, by section 7(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).

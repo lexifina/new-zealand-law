@@ -8,7 +8,7 @@
 
 - **(3)** The operator of an aircraft who, without reasonable excuse, permits a person to smoke in contravention of section 8(1) commits an offence.
 
-- **(4)** The operator of a passenger service vehicle who, without reasonable excuse, permits a person to smoke in contravention of subsection (1) or subsection (1A) of section 9 commits an offence.
+- **(4)** The operator of a passenger service vehicle who, without reasonable excuse, permits a person to smoke in contravention of section 9(2) commits an offence.
 
 - **(6)** The owner or occupier of an area to which section 11 applies who, without reasonable excuse, permits any person to smoke in the area commits an offence.
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 17: substituted, on 10 December 2004, by section 12 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 17(4): amended, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).

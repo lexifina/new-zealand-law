@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Health and Safety at Work Act 2015 (2015 No 70): section 232
@@ -44,8 +46,6 @@ Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Education Amendment Act 2006 (2006 No 19): section 60(1)
-
-Land Transport Amendment Act 2005 (2005 No 77): section 95(6)
 
 Crown Entities Act 2004 (2004 No 115): section 200
 
