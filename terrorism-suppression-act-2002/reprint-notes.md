@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
+
 Intelligence and Security Act 2017 (2017 No 10): section 335
 
 Judicial Review Procedure Act 2016 (2016 No 50): section 24

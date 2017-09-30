@@ -128,7 +128,7 @@
 
   - **(b)** includes an interest in any real or personal property of that kind
 
-  **public transportation system** means all conveyances (for example, aircraft, trains, ships, ferries, trucks, buses, or taxis), facilities, buildings, and objects (whether publicly or privately owned) used in or for services that are available to the public for the transportation of persons or cargo
+  **public transportation system** means all conveyances (for example, aircraft, trains, ships, ferries, trucks, buses, or small passenger vehicles), facilities, buildings, and objects (whether publicly or privately owned) used in or for services that are available to the public for the transportation of persons or cargo
 
   **radioactive device** means—
 
@@ -162,7 +162,7 @@
 
   **specified terrorism convention** means any treaty specified in Schedule 3
 
-  **State or government facility** means any conveyance (for example, an aircraft, train, ship, ferry, truck, bus, taxi, or car) or facility (whether permanent or temporary) used or occupied by any of the following persons in connection with their official duties:
+  **State or government facility** means any conveyance (for example, an aircraft, train, ship, ferry, truck, bus, small passenger vehicle, or car) or facility (whether permanent or temporary) used or occupied by any of the following persons in connection with their official duties:
 
   - **(a)** representatives of a State:
 
@@ -242,11 +242,13 @@
 - Section 4(1) *nuclear terrorism offence*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *plastic explosives*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) *Plastic Explosives Convention*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) *public transportation system*: amended, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 4(1) *radioactive device*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *radioactive material*: replaced, on 8 March 2016, by section 98(2) of the Radiation Safety Act 2016 (2016 No 6).
 - Section 4(1) *Resolution 1267*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *Resolution 1333*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *Resolution 1390*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 4(1) *State or government facility*: amended, on 1 October 2017, by section 110(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 4(1) *Taliban*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *Taliban entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *United Nations listed terrorist entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
