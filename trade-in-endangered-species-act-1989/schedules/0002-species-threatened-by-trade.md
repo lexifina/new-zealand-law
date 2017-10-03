@@ -370,20 +370,20 @@ The footnotes are at the end of this schedule.
 
 ### Class—Elasmobranchii (sharks)
 
-| *Order* |  | *Family* |  | *Genus, species, or subspecies* |  | *Common name* |  | *Exceptions/limitations* |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Carcharhiniformes |  | Carcharhinidae—Requiem sharks |  | *Carcharhinus longimanus* |  | Oceanic Whitetip Shark |  |  |  |  |
-|  |  | Sphyrnidae—Hammerhead sharks |  | *Sphyrna lewini* |  | Scalloped Hammerhead |  |  |  |  |
-|  |  |  | *Sphyrna mokarran* |  | Great Hammerhead |  |  |  |  |  |
-|  |  |  |  | *Sphyrna zygaena* |  | Smooth Hammerhead |  |  |  |  |
-| Lamniformes |  | Cetorhinidae—Basking sharks |  | *Cetorhinus maximus* |  | Basking Shark |  |  |  |  |
-|  |  | Lamnidae—Mackerel sharks |  | *Carcharodon carcharias* |  | Great White Shark |  |  |  |  |
-|  |  |  |  | *Lamna nasus* |  | Porbeagle |  |  |  |  |
-| Myliobatiformes |  | Myliobatidae—Eagle and mobulid rays |  | *Manta* spp |  | Manta Rays |  |  |  |  |
-|  |  |  |  | *Mobula* spp |  | Devil Rays |  |  |  |  |
-| Orectolobiformes |  | Rhincodontidae—Whale sharks |  | *Rhincodon typus* |  | Whale Shark |  |  |  |  |
-
-> Schedule 2 Part 1 Myliobatiformes: replaced, on 4 April 2017, by regulation 5(1) of the Trade in Endangered Species Order 2017 (LI 2017/22).
+| *Order* |  | *Family* |  | *Genus, species, or subspecies* |  | *Common name* |  | *Exceptions/limitations* |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Carcharhiniformes |  | Carcharhinidae—Requiem sharks |  | *Carcharhinus falciformis* |  | Silky Shark |  |  |
+|  |  |  |  | *Carcharhinus longimanus* |  | Oceanic Whitetip Shark |  |  |
+|  |  | Sphyrnidae—Hammerhead sharks |  | *Sphyrna lewini* |  | Scalloped Hammerhead |  |  |
+|  |  |  |  | *Sphyrna mokarran* |  | Great Hammerhead |  |  |
+|  |  |  |  | *Sphyrna zygaena* |  | Smooth Hammerhead |  |  |
+| Lamniformes |  | Alopiidae—Thresher sharks |  | *Alopias* spp |  | Thresher Sharks |  |  |
+|  |  | Cetorhinidae—Basking sharks |  | *Cetorhinus maximus* |  | Basking Shark |  |  |
+|  |  | Lamnidae—Mackerel sharks |  | *Carcharodon carcharias* |  | Great White Shark |  |  |
+|  |  |  |  | *Lamna nasus* |  | Porbeagle |  |  |
+| Myliobatiformes |  | Myliobatidae—Eagle and mobulid rays |  | *Manta* spp |  | Manta Rays |  |  |
+|  |  |  |  | *Mobula* spp |  | Devil Rays |  |  |
+| Orectolobiformes |  | Rhincodontidae—Whale sharks |  | *Rhincodon typus* |  | Whale Shark |  |  |
 
 ### Class—Actinopteri (fishes)
 
@@ -483,6 +483,8 @@ The footnotes are at the end of this schedule.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Milleporina |  | Milleporidae—Fire corals |  | Milleporidae spp |  | Fire Corals, Yellow Fire Corals, Stinging Corals |  | Excluding fossils |
 | Stylasterina |  | Stylasteridae—Lace corals |  | Stylasteridae spp |  | Lace Corals |  | Excluding fossils |
+
+> Schedule 2 Part 1: amended, on 4 October 2017, by clause 5(2) of the Trade in Endangered Species Order 2017 (LI 2017/22).
 
 ### Part 2: Flora (plants)
 
