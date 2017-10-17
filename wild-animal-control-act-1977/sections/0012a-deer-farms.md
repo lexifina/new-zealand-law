@@ -24,7 +24,7 @@
 
 - **(3)** Before giving a notice under subsection (2), the Minister shall,—
 
-  - **(a)** in any case where the notice does anything specified in any of paragraphs (a) to (d) of that subsection, publicly notify the intention to give the notice; and, in that case, section 49 of the Conservation Act 1987 shall apply with any necessary modifications:
+  - **(a)** in any case where the notice does anything specified in any of paragraphs (a) to (d) of that subsection, publicly notify the intention to give the notice; and, in that case, section 49 of the Conservation Act 1987 shall apply with any necessary modifications as if the giving of the notice under subsection (2) were an exercise of power under that Act:
 
   - **(b)** in every case, have regard to—
 
@@ -78,6 +78,7 @@
 
 - Section 12A: substituted, on 25 November 1994, by section 5(1) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 12A(2A): inserted, on 1 October 1997, by section 7(1) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 12A(3)﻿(a): amended, on 18 October 2017, by section 207(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 12A(8): amended, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 12A(8): amended, on 7 May 1999, by section 4 of the Wild Animal Control Amendment Act 1999 (1999 No 52).
 - Section 12A(11): added, on 1 October 1997, by section 7(2) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
