@@ -14,7 +14,7 @@
 
 - **(3)** If the Minister of Conservation determines the proposed mining activities to be significant mining activities,—
 
-  - **(a)** he or she must ensure that the application is publicly notified in accordance with section 49 of the Conservation Act 1987 as if the application were required to be publicly notified under that Act; and
+  - **(a)** he or she must ensure that the application is publicly notified in accordance with section 49 of the Conservation Act 1987 as if the application were an application for a concession that is required to be publicly notified under that Act; and
 
   - **(b)** section 49 of that Act applies with the necessary modifications; and
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 61C: inserted, on 24 May 2013, by section 42 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 61C(3)﻿(a): amended, on 18 October 2017, by section 206(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
