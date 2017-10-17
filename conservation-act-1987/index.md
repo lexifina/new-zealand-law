@@ -10,6 +10,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
+- [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 - [Section 4: Act to give effect to Treaty of Waitangi](sections/0004-act-to-give-effect-to-treaty-of-waitangi.md)
 
 ### Part 2: Establishment and functions of Department of Conservation
@@ -104,7 +105,12 @@
 - [Section 17Q: Powers to grant concessions](sections/0017q-powers-to-grant-concessions.md)
 - [Section 17R: Applications for leases, licences, etc](sections/0017r-applications-for-leases-licences-etc.md)
 - [Section 17S: Contents of application](sections/0017s-contents-of-application.md)
-- [Section 17T: Process for complete application](sections/0017t-process-for-complete-application.md)
+- [Section 17SA: Minister may return application that lacks required information](sections/0017sa-minister-may-return-application-that-lacks-required-information.md)
+- [Section 17SB: Minister may decline application that is obviously inconsistent with Act, etc](sections/0017sb-minister-may-decline-application-that-is-obviously-inconsistent-with-a.md)
+- [Section 17SC: Public notification of application for leases, licences, permits, or easements](sections/0017sc-public-notification-of-application-for-leases-licences-permits-or-ease.md)
+- [Section 17SD: Minister may require applicant to provide further information](sections/0017sd-minister-may-require-applicant-to-provide-further-information.md)
+- [Section 17SE: Minister may commission report or advice](sections/0017se-minister-may-commission-report-or-advice.md)
+- [Section 17T: Minister to consider applications](sections/0017t-minister-to-consider-applications.md)
 - [Section 17U: Matters to be considered by Minister](sections/0017u-matters-to-be-considered-by-minister.md)
 - [Section 17V: Limitations on concessions and leases over marginal strips](sections/0017v-limitations-on-concessions-and-leases-over-marginal-strips.md)
 - [Section 17W: Relationship between concessions and conservation management strategies and plans](sections/0017w-relationship-between-concessions-and-conservation-management-strategie.md)
@@ -357,6 +363,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Other enactments administered by Department](schedules/0001-other-enactments-administered-by-department.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Consequential amendments to regulations](schedules/0003-consequential-amendments-to-regulations.md)

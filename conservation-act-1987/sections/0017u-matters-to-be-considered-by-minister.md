@@ -8,7 +8,7 @@
 
   - **(c)** any measures that can reasonably and practicably be undertaken to avoid, remedy, or mitigate any adverse effects of the activity:
 
-  - **(d)** any information received by the Minister under section 17S or section 17T:
+  - **(d)** any information received by the Minister under sections 17S, 17SD, and 17SE:
 
   - **(e)** any relevant environmental impact assessment, including any audit or review:
 
@@ -58,6 +58,10 @@
 
 - **(7)** For the purposes of subsection (6), the competent operation of an activity includes the necessity for the activity to achieve adequate investment and maintenance.
 
+- **(8)** Nothing in this Act or any other Act requires the Minister to grant any concession if he or she considers that the grant of a concession is inappropriate in the circumstances of the particular application having regard to the matters set out in this section.
+
 ## History
 
 - Section 17U: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17U(1)﻿(d): amended, on 18 October 2017, by section 203(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 17U(8): inserted, on 18 October 2017, by section 203(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).

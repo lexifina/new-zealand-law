@@ -346,7 +346,7 @@
 
   - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 
-  - **(c)** a day in the period commencing on 25 December in any year and ending with 15 January in the following year.
+  - **(c)** a day in the period commencing on 20 December in any year and ending with 10 January in the following year.
 
 - **(2)** In this Act, unless the context otherwise requires, **conservation park**, **ecological area**, **sanctuary area**, or **wilderness area**, mean an area held for ecological, park, sanctuary, or wilderness purposes under section 18AA(1) or 18(1).
 
@@ -430,5 +430,6 @@
 - Section 2(1) *warranted officer*: substituted, on 2 May 1996, by section 2(2) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *wildlife*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *working day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2(1) *working day* paragraph (c): amended, on 18 October 2017, by section 200 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(2): amended, on 24 May 2013, by section 4(2) of the Conservation Amendment Act 2013 (2013 No 15).
 - Section 2(3): added, on 10 April 1990, by section 3(2) of the Conservation Law Reform Act 1990 (1990 No 31).
