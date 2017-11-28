@@ -1,10 +1,10 @@
-# Dumping and Countervailing Duties Act 1988: reprint notes
+# Trade (Anti-dumping and Countervailing Duties) Act 1988: reprint notes
 
 ### Reprints notes
 
 ### 1: General
 
-This is a reprint of the Dumping and Countervailing Duties Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Trade (Anti-dumping and Countervailing Duties) Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -29,8 +29,6 @@ Dumping and Countervailing Duties Amendment Act 2006
 
 New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95):
 Part 1
-
-Ministry of Economic Development Act 2000 (2000 No 28): section 8(1)
 
 Customs and Excise Act 1996 (1996 No 27): sections 289(1), 290(1)
 

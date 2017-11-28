@@ -1,6 +1,6 @@
 # Section 11: Termination of investigations
 
-- **(1)** Where the Minister, at any time before making a final determination under section 13, is satisfied in respect of some or all of the goods under investigation, that—
+- **(1)** Where the Minister, at any time before making a determination under section 10H(1) or, if appropriate, section 10D(1), is satisfied in respect of some or all of the goods under investigation, that—
 
   - **(a)** there is insufficient evidence of dumping or subsidisation to justify proceeding with the investigation; or
 
@@ -10,7 +10,7 @@
 
   - **(d)** the application for the investigation has been withdrawn in writing by those New Zealand producers by or on whose behalf the application was made; or
 
-  - **(e)** New Zealand producers who previously expressed support for the application for the investigation have withdrawn that support in writing to such an extent that, by reason of section 10(3), the investigation could not have been initiated,—
+  - **(e)** New Zealand producers who previously expressed support for the application for the investigation have withdrawn that support in writing to such an extent that, by reason of section 10A(1)﻿(b), the investigation could not have been started,—
 
   the Minister shall—
 
@@ -42,12 +42,18 @@
 
   - **(b)** any investigation is terminated pursuant to an undertaking given by the Government of the country of export or by an exporter, as the case may be, under section 15(1) and that Government or that exporter violates that undertaking,—
 
-  the Secretary may initiate a further investigation and all the provisions of this Act shall have effect accordingly.
+  the chief executive may start a further investigation and all the provisions of this Act shall have effect accordingly.
 
-- **(4)** Notice shall be given of the initiation of every further investigation under subsection (3).
+- **(4)** Notice shall be given of the start of every further investigation under subsection (3).
 
 ## History
 
 - Section 11: substituted, on 1 January 1995, by section 12 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 11(1): amended, on 29 November 2017, by section 14(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 11(1)﻿(e): amended, on 29 November 2017, by section 14(2) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 11(1)﻿(e): amended, on 29 November 2017, by section 14(3) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 11(2)﻿(a): substituted, on 1 January 2001, by section 5(1) of the New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95).
 - Section 11(2A): inserted, on 1 January 2001, by section 5(2) of the New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95).
+- Section 11(3): amended, on 29 November 2017, by section 14(4) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 11(3): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 11(4): amended, on 29 November 2017, by section 14(5) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).

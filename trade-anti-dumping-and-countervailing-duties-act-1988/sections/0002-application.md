@@ -1,3 +1,7 @@
 # Section 2: Application
 
-This Act shall apply to investigations initiated under section 10 on or after the commencement of this Act.
+*[repealed]*
+
+## History
+
+- Section 2: repealed, on 29 November 2017, by section 7 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).

@@ -64,15 +64,17 @@
 
     - **(xiv)** curtains, blinds, or drapes
 
+  **chief executive** means the chief executive of the Ministry
+
   **Customs** or **the Customs** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
 
-  **day**, except in sections 14(2), 17, and 17B(4), means any day of the week other than a day in the period beginning with 25 December in any year and ending with 15 January in the following year
+  **day**, except in sections 13A(1), 17, 17B(4), 17K(2), 17O(3) to (5), 17S(4), and 17W(4), means any day of the week other than a day in the period beginning with 25 December in any year and ending with 15 January in the following year
 
   **dumping**, in relation to goods, means the situation where the export price of goods imported into New Zealand or intended to be imported into New Zealand is less than the normal value of the goods as determined in accordance with the provisions of this Act, and **dumped** has a corresponding meaning
 
-  **exporter** has the meaning given to it in section 2(1) of the Customs and Excise Act 1996
+  **emergency** has the meaning given to it in section 4 of the Civil Defence Emergency Management Act 2002
 
-  **goods** means all kinds of movable personal property, including animals
+  **exporter** has the meaning given to it in section 2(1) of the Customs and Excise Act 1996
 
   **foreign country** means any country other than New Zealand
 
@@ -86,7 +88,17 @@
 
   - **(d)** a person, agency, or institution acting for, or on behalf of, a Government or body referred to in paragraph (a) or paragraph (b) or paragraph (c)
 
+  **full review stage 1** means stage 1 of a full review as described in sections 17F and 17G
+
+  **full review stage 2** means stage 2 of a full review as described in sections 17H to 17J
+
+  **goods** means all kinds of movable personal property, including animals
+
   **importer** has the meaning given to it in section 2(1) of the Customs and Excise Act 1996
+
+  **investigation step 1** means step 1 of an investigation as described in sections 10C to 10E
+
+  **investigation step 2** means step 2 of an investigation as described in sections 10F to 10H
 
   **like goods**, in relation to any goods, means—
 
@@ -98,13 +110,35 @@
 
   **Ministry** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of this Act
 
-  **residential building material** means any building material that is capable of being incorporated into or associated with a residential dwelling (regardless of whether it is also capable of being incorporated into or associated with commercial premises)
+  **new exporter** means an exporter who—
 
-  **Secretary** means the chief executive of the Ministry
+  - **(a)** exports goods into New Zealand that are subject to an anti-dumping or a countervailing duty imposed under this Act; and
+
+  - **(b)** did not export those goods into New Zealand during the period of the original investigation that led to the duty being imposed; and
+
+  - **(c)** is not related to an exporter who did export those goods into New Zealand during the period of the original investigation that led to the duty being imposed
+
+  **notified parties** means—
+
+  - **(a)** the Government or Governments of the country or countries of the export of goods to which the notice relates; and
+
+  - **(b)** exporters and importers known by the chief executive to have an interest in those goods; and
+
+  - **(c)** the applicant in relation to those goods; and
+
+  - **(d)** where the Minister or the chief executive is taking action under section 18, the Government of the third country on behalf of whom the Minister or the chief executive is taking action
+
+  **residential building material** means any building material that is capable of being incorporated into or associated with a residential dwelling (regardless of whether it is also capable of being incorporated into or associated with commercial premises)
 
   **shipment** has the meaning given to it in section 2(1) of the Tariff Act 1988
 
   **specific subsidy** means a subsidy that is specific to an enterprise or industry, or a group of enterprises or industries, within the jurisdiction of a foreign Government
+
+  **specified period** means (other than in section 14AA),—
+
+  - **(a)** in the case of goods of Singaporean origin, 3 years; and
+
+  - **(b)** in the case of goods of any other origin, 5 years
 
   **subsidised goods** means goods in respect of the production, manufacture, growth, processing, purchase, distribution, transportation, sale, export, or import of which a specific subsidy has been or will be paid, granted, authorised, or otherwise provided, directly or indirectly, by a foreign Government
 
@@ -120,19 +154,19 @@
 
   - **(b)** the price is influenced by a relationship between the buyer, or a related person, and the seller, or a related person; or
 
-  - **(c)** in the opinion of the Secretary, the buyer, or a person related to the buyer, will, directly or indirectly, be reimbursed, be compensated, or otherwise receive a benefit for, or in respect of, the whole or any part of the price.
+  - **(c)** in the opinion of the chief executive, the buyer, or a person related to the buyer, will, directly or indirectly, be reimbursed, be compensated, or otherwise receive a benefit for, or in respect of, the whole or any part of the price.
 
-- **(3)** Where goods are imported into New Zealand and are purchased by the importer from the exporter (whether before or after exportation) for a particular price and the Secretary is satisfied, after having regard to—
+- **(3)** Where goods are imported into New Zealand and are purchased by the importer from the exporter (whether before or after exportation) for a particular price and the chief executive is satisfied, after having regard to—
 
   - **(a)** the amount of the price paid or to be paid for the goods by the importer; and
 
-  - **(b)** such other amounts as the Secretary determines to be costs necessarily incurred in the importation and sale of the goods; and
+  - **(b)** such other amounts as the chief executive determines to be costs necessarily incurred in the importation and sale of the goods; and
 
   - **(c)** the likelihood that the amounts referred to in paragraph (a) and paragraph (b) will be able to be recovered within a reasonable time; and
 
-  - **(d)** such other matters as the Secretary considers relevant,—
+  - **(d)** such other matters as the chief executive considers relevant,—
 
-  that the importer, whether directly or through a related person, sells those goods in New Zealand (whether in the condition in which they were imported or otherwise) at a loss, the Secretary may treat the sale of those goods as indicating that the importer or a related person will, directly or indirectly, be reimbursed, be compensated, or otherwise receive a benefit for, or in respect of, the whole or any part of the price for the purposes of subsection (2)﻿(c).
+  that the importer, whether directly or through a related person, sells those goods in New Zealand (whether in the condition in which they were imported or otherwise) at a loss, the chief executive may treat the sale of those goods as indicating that the importer or a related person will, directly or indirectly, be reimbursed, be compensated, or otherwise receive a benefit for, or in respect of, the whole or any part of the price for the purposes of subsection (2)﻿(c).
 
 - **(4)** For the purposes of this Act, a person shall be deemed to be related to another person if—
 
@@ -150,13 +184,24 @@
 
 - Section 3: substituted, on 1 January 1995, by section 2 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
 - Section 3(1) *building material*: inserted, on 20 May 2014, by section 4(1) of the Dumping and Countervailing Duties Amendment Act 2014 (2014 No 31).
+- Section 3(1) *chief executive*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) *collector*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 3(1) *Customs* or *the Customs*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 3(1) *day*: inserted, on 22 November 2006 (not applying to investigations initiated before this date), by section 4(1) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
+- Section 3(1) *day*: amended, on 29 November 2017, by section 8(2) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 3(1) *emergency*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) *exporter*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3(1) *full review stage 1*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 3(1) *full review stage 2*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) *importer*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3(1) *investigation step 1*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 3(1) *investigation step 2*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) *Minister*: replaced, on 20 May 2014, by section 4(2) of the Dumping and Countervailing Duties Amendment Act 2014 (2014 No 31).
 - Section 3(1) *Ministry*: inserted, on 20 May 2014, by section 4(1) of the Dumping and Countervailing Duties Amendment Act 2014 (2014 No 31).
+- Section 3(1) *new exporter*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 3(1) *notified parties*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) *residential building material*: inserted, on 20 May 2014, by section 4(1) of the Dumping and Countervailing Duties Amendment Act 2014 (2014 No 31).
-- Section 3(1) *Secretary*: substituted, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
-- Section 3(1) *Secretary*: amended, on 20 May 2014, by section 4(3) of the Dumping and Countervailing Duties Amendment Act 2014 (2014 No 31).
+- Section 3(1) *Secretary*: repealed, on 29 November 2017, by section 8(3) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 3(1) *specified period*: inserted, on 29 November 2017, by section 8(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 3(2)﻿(c): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 3(3): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).

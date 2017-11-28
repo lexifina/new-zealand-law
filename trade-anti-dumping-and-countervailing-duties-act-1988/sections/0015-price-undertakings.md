@@ -1,6 +1,6 @@
 # Section 15: Price undertakings
 
-- **(1)** Subject to subsection (1A), where, in relation to the exportation of any consignment of goods to New Zealand, the Secretary has initiated an investigation pursuant to section 10, the Minister may terminate consideration of that consignment if the Minister is given and accepts an undertaking by the Government of the country of export or by the exporter of the goods that the Government or the exporter, as the case may be, will so conduct future export trade to New Zealand of like goods to the goods in the consignment to avoid causing or threatening material injury to an industry or materially retarding the establishment of an industry.
+- **(1)** Subject to subsection (1A), where, in relation to the exportation of any consignment of goods to New Zealand, the chief executive has started an investigation under section 10A, the Minister may terminate consideration of that consignment if the Minister is given and accepts an undertaking by the Government of the country of export or by the exporter of the goods that the Government or the exporter, as the case may be, will so conduct future export trade to New Zealand of like goods to the goods in the consignment to avoid causing or threatening material injury to an industry or materially retarding the establishment of an industry.
 
 - **(1A)** Before accepting any undertaking given under subsection (1), the Minister must have reasonable cause to believe, in relation to the importation or intended importation of goods into New Zealand, that—
 
@@ -16,9 +16,11 @@
 
 - **(5)** If an investigation referred to in subsection (4) is completed and no determination of material injury, threat thereof, or material retardation to the establishment of an industry is made, the undertaking shall automatically lapse, except in cases where a determination of no threat of injury is attributable to a significant degree to the existence of the undertaking, in which case the Minister may require that the undertaking be maintained for such reasonable period as the Minister may determine.
 
+- **(5A)** If an investigation referred to in subsection (4) is completed and the Minister determines that imposing an anti-dumping or a countervailing duty is not in the public interest, the undertaking automatically lapses.
+
 - **(6)** The Minister may require any party from whom undertakings have been accepted to provide information relevant to the fulfilment of the undertaking.
 
-- **(7)** The Secretary may, on his or her own initiative, and shall, where requested to do so by an interested party that submits positive evidence justifying the need for a review, initiate a review of any undertaking given and accepted under this section and shall complete that review within 180 days of its initiation.
+- **(7)** The chief executive may, on his or her own initiative, and shall, where requested to do so by an interested party that submits positive evidence justifying the need for a review, initiate a review of any undertaking given and accepted under this section and shall complete that review within 180 days of its initiation.
 
 - **(8)** Any undertaking given and accepted under this section shall automatically lapse from the date that is the later of 5 years after—
 
@@ -32,9 +34,13 @@
 
 ## History
 
+- Section 15(1): amended, on 29 November 2017, by section 17(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 15(1): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 15(1): amended, on 1 January 1995, by section 16(1) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
 - Section 15(1A): inserted, on 1 January 1995, by section 16(2) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
 - Section 15(2): amended, on 1 July 1990, by section 11(1) of the Dumping and Countervailing Duties Amendment Act 1990 (1990 No 43).
 - Section 15(4): amended, on 1 July 1990, by section 11(2) of the Dumping and Countervailing Duties Amendment Act 1990 (1990 No 43).
+- Section 15(5A): inserted, on 29 November 2017, by section 17(2) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 15(7): substituted, on 1 January 1995, by section 16(3) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 15(7): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 15(8): substituted, on 1 January 1995, by section 16(3) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).

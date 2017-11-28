@@ -12,9 +12,9 @@
 
   - **(a)** be made no later than 6 months after the end of the importation period; and
 
-  - **(b)** be addressed to the Secretary; and
+  - **(b)** be addressed to the chief executive; and
 
-  - **(c)** be in the form (if any) required by the Secretary; and
+  - **(c)** be in the form (if any) required by the chief executive; and
 
   - **(d)** be accompanied by the documentary evidence specified in subsection (4); and
 
@@ -30,11 +30,11 @@
 
   - **(d)** the normal value of the goods.
 
-- **(5)** After receiving an application, the Secretary may require the applicant to provide any further information relating to the application that the Secretary considers necessary.
+- **(5)** After receiving an application, the chief executive may require the applicant to provide any further information relating to the application that the chief executive considers necessary.
 
-- **(6)** As soon as practicable after receiving an application and any further information required under subsection (5), the Secretary must provide a report to the Minister.
+- **(6)** As soon as practicable after receiving an application and any further information required under subsection (5), the chief executive must provide a report to the Minister.
 
-- **(7)** If the Minister, after considering the application and Secretary's report, is satisfied that excess anti-dumping duty has been paid by the applicant in respect of goods imported during the importation period, the Minister may require Customs to refund that excess anti-dumping duty.
+- **(7)** If the Minister, after considering the application and chief executive's report, is satisfied that excess anti-dumping duty has been paid by the applicant in respect of goods imported during the importation period, the Minister may require Customs to refund that excess anti-dumping duty.
 
 - **(8)** In this section, **importation period** means a period of 6 months that—
 
@@ -45,3 +45,8 @@
 ## History
 
 - Section 14A: inserted, on 12 December 2012, by section 4 of the Dumping and Countervailing Duties Amendment Act 2012 (2012 No 101).
+- Section 14A(3)﻿(b): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 14A(3)﻿(c): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 14A(5): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 14A(6): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 14A(7): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).

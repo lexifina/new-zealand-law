@@ -1,6 +1,6 @@
 # Section 8: Material injury
 
-- **(1)** In determining for the purposes of this Act whether or not any material injury to an industry has been or is being caused or is threatened or whether or not the establishment of an industry has been or is being materially retarded by means of the dumping or subsidisation of goods imported or intended to be imported into New Zealand from another country, the Secretary shall examine—
+- **(1)** In determining for the purposes of this Act whether or not any material injury to an industry has been or is being caused or is threatened or whether or not the establishment of an industry has been or is being materially retarded by means of the dumping or subsidisation of goods imported or intended to be imported into New Zealand from another country, the chief executive shall examine—
 
   - **(a)** the volume of imports of the dumped or subsidised goods; and
 
@@ -8,7 +8,7 @@
 
   - **(c)** the consequent impact of the dumped or subsidised goods on the relevant New Zealand industry.
 
-- **(2)** Without limiting the generality of subsection (1), and without limiting the matters that the Secretary may consider, the Secretary shall have regard to the following matters:
+- **(2)** Without limiting the generality of subsection (1), and without limiting the matters that the chief executive may consider, the chief executive shall have regard to the following matters:
 
   - **(a)** the extent to which there has been or is likely to be a significant increase in the volume of imports of dumped or subsidised goods either in absolute terms or in relation to production or consumption in New Zealand:
 
@@ -24,7 +24,7 @@
 
     - **(iii)** the magnitude of the margin of dumping; and
 
-    - **(iv)** actual and potential effects on cash flow, inventories, employment, wages, growth, ability to raise capital, and investments:
+    - **(iv)** actual and potential negative effects on cash flow, inventories, employment, wages, growth, ability to raise capital, and investments:
 
   - **(e)** factors other than the dumped or subsidised goods that have injured, or are injuring, the industry, including—
 
@@ -40,8 +40,12 @@
 
   - **(f)** the nature and extent of importations of dumped or subsidised goods by New Zealand producers of like goods, including the value, quantity, frequency, and purpose of any such importations.
 
-- **(3)** For the purposes of this section, the Secretary may disregard any information that the Secretary considers to be unreliable.
+- **(3)** For the purposes of this section, the chief executive may disregard any information that the chief executive considers to be unreliable.
 
 ## History
 
 - Section 8: substituted, on 1 January 1995, by section 8 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 8(1): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 8(2): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 8(2)﻿(d)﻿(iv): amended, on 29 November 2017, by section 11 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 8(3): amended, on 29 November 2017, by section 25 of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
