@@ -24,9 +24,9 @@ Customs and Excise Act 1996
 
 —Schedule 1
 
-Dumping and Countervailing Duties Act 1988
-
 Tariff Act 1988
+
+Trade (Anti-dumping and Countervailing Duties) Act 1988
 
 Trade (Safeguard Measures) Act 2014
 
@@ -93,6 +93,8 @@ Gaming Duties Act 1971
 Goods and Services Tax Act 1985
 
 Stamp and Cheque Duties Act 1971
+
+> Schedule 1: amended, on 29 November 2017, by section 26(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 
 > Schedule 1: amended, on 27 July 2017, by section 64(3) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 
