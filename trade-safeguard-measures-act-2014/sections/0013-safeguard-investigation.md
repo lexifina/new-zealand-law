@@ -32,9 +32,9 @@
 
     - **(v)** the strategic importance of the domestic industry.
 
-- **(2)** In investigating whether there is serious injury or a threat of serious injury for the purposes of subsection (1)(a), the chief executive must consider the impact of the increased imports on the domestic industry, including actual and potential decline in output, sales, market share, profits, productivity, employment, and utilisation of production capacity.
+- **(2)** In investigating whether there is serious injury or a threat of serious injury for the purposes of subsection (1)﻿(a), the chief executive must consider the impact of the increased imports on the domestic industry, including actual and potential decline in output, sales, market share, profits, productivity, employment, and utilisation of production capacity.
 
-- **(3)** In investigating whether the increased imports have caused serious injury or a threat of serious injury for the purposes of subsection (1)(a), the chief executive must consider—
+- **(3)** In investigating whether the increased imports have caused serious injury or a threat of serious injury for the purposes of subsection (1)﻿(a), the chief executive must consider—
 
   - **(a)** the nature and extent of imports of the goods by the domestic industry, including the value, quantity, frequency, and purpose of the imports; and
 

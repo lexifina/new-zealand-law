@@ -14,7 +14,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** producers whose collective production constitutes a major proportion of the production in New Zealand of like goods or directly competitive goods
 
-**extended safeguard duty** means a safeguard duty extended under section 23(2)(a)
+**extended safeguard duty** means a safeguard duty extended under section 23(2)﻿(a)
 
 **extended safeguard measure** means a safeguard measure extended under section 23(2)
 
@@ -34,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
 **provisional safeguard duty** means a duty imposed under section 14(1)
 
-**safeguard duty** means a duty imposed under section 19(2)(a)
+**safeguard duty** means a duty imposed under section 19(2)﻿(a)
 
 **safeguard investigation** means an investigation by the chief executive initiated by the Minister under section 8
 

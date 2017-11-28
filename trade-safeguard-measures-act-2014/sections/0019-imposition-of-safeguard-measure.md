@@ -40,4 +40,4 @@
 
     - **(ii)** other information that the chief executive would be likely to withhold if it were requested under the Official Information Act 1982.
 
-- **(5)** An order under subsection (2)(a) and an exemption under subsection (3) are legislative instruments and disallowable instruments for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** An order under subsection (2)﻿(a) and an exemption under subsection (3) are legislative instruments and disallowable instruments for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.

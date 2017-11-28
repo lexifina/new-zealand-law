@@ -10,4 +10,4 @@
 
 - **(3)** If the chief executive is unable to report within the time period required by subsection (1) or (2), the chief executive must give the Minister written reasons for being unable to report within the time period.
 
-- **(4)** The Minister must set out any written reasons given by the chief executive under subsection (3) when the Minister notifies the chief executive's report under section 19(4)(b).
+- **(4)** The Minister must set out any written reasons given by the chief executive under subsection (3) when the Minister notifies the chief executive's report under section 19(4)﻿(b).

@@ -6,8 +6,6 @@
 
   - **(ba)** provisional safeguard duty, safeguard duty, and extended safeguard duty imposed under the Trade (Safeguard Measures) Act 2014:
 
-  .
-
 - **(3)** Section 102(4) is amended by adding or under the Trade (Safeguard Measures) Act 2014.
 
 - **(4)** Section 113(5) is amended by adding or under the Trade (Safeguard Measures) Act 2014.
