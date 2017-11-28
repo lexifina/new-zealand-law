@@ -1,6 +1,6 @@
 # Section 134B: Border information supplied using JBMS must be supplied in approved form and manner
 
-- **(1)** This section applies to a requirement by or under this Act to supply to the Customs any border information (as defined in section 282D).
+- **(1)** This section applies to a requirement by or under this Act to supply to the Customs any border information (as defined in section 282D).
 
 - **(2)** Any person who uses the JBMS to comply with the requirement (including, without limitation, by supplying the information to the Ministry, or to an appointed agency, in accordance with section 282G or 282K) must supply the information in a form and manner—
 
@@ -12,7 +12,7 @@
 
   - **(a)** must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
 
-  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)﻿(j).
+  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)﻿(j).
 
 ## History
 

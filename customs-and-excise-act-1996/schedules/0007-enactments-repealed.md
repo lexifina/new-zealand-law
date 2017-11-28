@@ -1,6 +1,6 @@
 # Schedule 7: Enactments repealed
 
-*Made under s 290(1)*
+*Made under s 290(1)*
 
 ### Age of Majority Act 1970 (1970 No 137) (RS Vol 21, p 1)
 

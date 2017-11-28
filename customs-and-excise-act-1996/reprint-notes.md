@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
 Part 2 subpart 3
 
+Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21): section 26(1)
+
 Intelligence and Security Act 2017 (2017 No 10): sections 257, 258
 
 Companies Amendment Act 2016 (2016 No 57): section 10
@@ -37,7 +39,7 @@ Part 1
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
-Customs and Excise Amendment Act (No 2) 2015
+Customs and Excise Amendment Act (No 2) 2015
 
 Customs and Excise Amendment Act 2015
 
@@ -101,9 +103,9 @@ Criminal Proceeds (Recovery) Act 2009 (2009 No 8): sections 180–182
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(i)
 
-Customs and Excise Amendment Act (No 3) 2008
+Customs and Excise Amendment Act (No 3) 2008
 
-Customs and Excise Amendment Act (No 2) 2008
+Customs and Excise Amendment Act (No 2) 2008
 
 Customs and Excise Amendment Act 2008
 
@@ -118,8 +120,6 @@ Student Loan Scheme Amendment Act 2007 (2007 No 13): section 41
 Customs and Excise Amendment Act 2007
 
 Evidence Act 2006 (2006 No 69): section 216
-
-Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63): section 6(2)
 
 Insolvency Act 2006 (2006 No 55): section 445
 
@@ -139,7 +139,7 @@ Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No�
 
 Civil Defence Emergency Management Act 2002 (2002 No 33): section 117
 
-Customs and Excise Amendment Act (No 2) 2002
+Customs and Excise Amendment Act (No 2) 2002
 
 Crimes Amendment Act 2002 (2002 No 20): section 8
 

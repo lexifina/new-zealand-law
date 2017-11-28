@@ -1,6 +1,6 @@
 # Schedule 2: Valuation of goods for the purposes of the Tariff
 
-*Made under ss 60, 61*
+*Made under ss 60, 61*
 
 ## 1: Interpretation
 

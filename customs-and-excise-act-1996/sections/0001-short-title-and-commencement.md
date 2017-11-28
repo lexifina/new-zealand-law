@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 1(2): this Act brought into force, on 1 October 1996, by the Customs and Excise Act Commencement Order 1996 (SR 1996/229).
+- Section 1(2): this Act brought into force, on 1 October 1996, by clause 2 of the Customs and Excise Act Commencement Order 1996 (SR 1996/229).

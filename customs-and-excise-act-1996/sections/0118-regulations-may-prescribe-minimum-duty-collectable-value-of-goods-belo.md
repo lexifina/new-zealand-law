@@ -4,13 +4,13 @@
 
   - **(a)** an amount of duty below which that duty need not be collected, and the circumstances in which that duty need not be collected; and
 
-  - **(ab)** the value of goods below which duty need not be collected, how that value must be determined (despite anything to the contrary in this Act and, in particular, in the definition of Customs value or value in section 2(1), and in sections 60, 61, 63(6)﻿(a), and 229(1)﻿(a), and Schedule 2), and the circumstances in which that duty need not be collected; and
+  - **(ab)** the value of goods below which duty need not be collected, how that value must be determined (despite anything to the contrary in this Act and, in particular, in the definition of Customs value or value in section 2(1), and in sections 60, 61, 63(6)﻿(a), and 229(1)﻿(a), and Schedule 2), and the circumstances in which that duty need not be collected; and
 
   - **(b)** the minimum amount of duty refundable on goods, and the circumstances in which duty below the prescribed amount shall not be refunded; and
 
   - **(c)** the minimum amount of drawback of duty allowable on goods, and the circumstances in which drawback below the prescribed amount will not be allowed.
 
-- **(2)** Regulations made under section 286 and prescribing all or any of the matters specified in subsection (1)﻿(a) or (ab) of this section may be made only on the Minister's recommendation.
+- **(2)** Regulations made under section 286 and prescribing all or any of the matters specified in subsection (1)﻿(a) or (ab) of this section may be made only on the Minister's recommendation.
 
 - **(3)** Before making a recommendation under subsection (2), the Minister must be satisfied that the persons that the Minister considers are representative of interests likely to be substantially affected by the proposed regulations have been consulted about the proposed regulations to the extent that is reasonably practicable having regard to the circumstances of the case.
 

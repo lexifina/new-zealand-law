@@ -1,6 +1,6 @@
 # Section 192A: Offences in relation to inward cargo report
 
-- **(1)** A person commits an offence if the person fails to comply with any 1 or more or all of the following requirements in section 21A (which relates to inward cargo reports):
+- **(1)** A person commits an offence if the person fails to comply with any 1 or more or all of the following requirements in section 21A (which relates to inward cargo reports):
 
   - **(a)** to give to the Customs before the prescribed deadline a report on the cargo:
 
@@ -10,7 +10,7 @@
 
   - **(d)** to ensure that information referred to in section 21A(4) is accompanied by the supporting documents required under section 21A(5):
 
-  - **(e)** to ensure that each supporting document that, as required under section 21A(5), accompanies information referred to in section 21A(4) is genuine, not erroneous, and not misleading.
+  - **(e)** to ensure that each supporting document that, as required under section 21A(5), accompanies information referred to in section 21A(4) is genuine, not erroneous, and not misleading.
 
 - **(2)** Every person who commits an offence against this section is liable on conviction,—
 

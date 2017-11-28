@@ -1,6 +1,6 @@
 # Schedule 8: Regulations, orders, and notices revoked
 
-*Made under s 290(2)*
+*Made under s 290(2)*
 
 ### Appointment of Customs Airports Notice 1969 (*Gazette* 1969, p 1836)
 

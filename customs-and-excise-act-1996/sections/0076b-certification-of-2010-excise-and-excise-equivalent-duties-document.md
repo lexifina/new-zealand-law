@@ -14,9 +14,9 @@
 
 - **(3)** The chief executive must ensure that—
 
-  - **(a)** references in the certified copy to Schedule 1 of the Tariff Act 1988 are replaced with references to the Tariff (as defined in section 2(1) of the Tariff Act 1988); and
+  - **(a)** references in the certified copy to Schedule 1 of the Tariff Act 1988 are replaced with references to the Tariff (as defined in section 2(1) of the Tariff Act 1988); and
 
-  - **(b)** the certified copy indicates clearly that any information in it that is not the contents of Schedule 3 as described in paragraphs (a) and (b) of subsection (2) does not form part of, or have legal effect as part of, the Excise and Excise-equivalent Duties Table.
+  - **(b)** the certified copy indicates clearly that any information in it that is not the contents of Schedule 3 as described in paragraphs (a) and (b) of subsection (2) does not form part of, or have legal effect as part of, the Excise and Excise-equivalent Duties Table.
 
 ## History
 

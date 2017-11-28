@@ -6,8 +6,9 @@
 
 - **(3)** In any case where the chief executive considers that undue hardship would result from the payment of duty as required by this section, the chief executive may, subject to such conditions as he or she may think fit to impose, direct the release of the goods from the control of the Customs and accept payment of duty by instalment over a specified period.
 
-- **(4)** Subsection (3) does not apply to duties imposed under the Dumping and Countervailing Duties Act 1988 or under the Trade (Safeguard Measures) Act 2014.
+- **(4)** Subsection (3) does not apply to duties imposed under the Trade (Anti-dumping and Countervailing Duties) Act 1988 or under the Trade (Safeguard Measures) Act 2014.
 
 ## History
 
+- Section 102(4): amended, on 29 November 2017, by section 26(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 102(4): amended, on 12 November 2014, by section 29(3) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).

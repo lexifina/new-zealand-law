@@ -10,7 +10,7 @@
 
 - **(3)** The chief executive may from time to time renew any authorisation given under this section for such further period, not exceeding 3 years, as the chief executive thinks fit.
 
-- **(4)** A person who is authorised under this section must for the purposes of the provisions of this Act (other than section 2, this subsection, and sections 7, 38P, and 175) be treated as a Customs officer when performing or exercising a function or power in accordance with that person's authorisation.
+- **(4)** A person who is authorised under this section must for the purposes of the provisions of this Act (other than section 2, this subsection, and sections 7, 38P, and 175) be treated as a Customs officer when performing or exercising a function or power in accordance with that person's authorisation.
 
 - **(5)** The chief executive may revoke an authorisation given under this section for incapacity, neglect of duty, or misconduct, or where the authorised person gives written notice to the chief executive that he or she wishes the authorisation to be revoked, or in any other circumstance where, in the opinion of the chief executive, the authorisation is no longer necessary.
 

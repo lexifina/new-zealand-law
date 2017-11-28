@@ -10,7 +10,7 @@
 
   - **(a)** authorises the Director-General (as defined in section 282D) to assign to an applicant entity that is an individual, or to an individual who is a or the nominated representative of an applicant entity that is not an individual, and to use for the purposes of the JBMS, a unique identifier that, to the Director-General's knowledge, has been assigned to that individual by another agency (namely by the Customs, under subsection (1)); and so
 
-  - **(b)** overrides information privacy principle 12(2) of (in section 6 of, and as contemplated by section 7(4) of) the Privacy Act 1993.
+  - **(b)** overrides information privacy principle 12(2) of (in section 6 of, and as contemplated by section 7(4) of) the Privacy Act 1993.
 
 - **(3)** A unique user identifier assigned under subsection (1) must be used by or on behalf of the registered JBMS user for the purpose of transmitting information to or receiving information from the JBMS.
 

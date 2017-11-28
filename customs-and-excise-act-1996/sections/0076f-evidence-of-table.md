@@ -8,4 +8,4 @@ Every copy of the documents referred to in section 76C(2) purporting to be publi
 
 ## History
 
-- Section 76F: inserted, on 1 January 2010, by section 10 of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 76F: inserted, on 1 January 2010, by section 10 of the Customs and Excise Amendment Act 2009 (2009 No 61).

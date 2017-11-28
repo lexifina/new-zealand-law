@@ -10,7 +10,7 @@
 
   - **(a)** a serious or repeated failure by or on behalf of the applicant entity to comply with requirements in or under this Act, the Biosecurity Act 1993, the Hazardous Substances and New Organisms Act 1996, or any other enactment that regulates the importation of goods (or with requirements in or under any corresponding overseas laws):
 
-  - **(b)** convictions for any border-related offence, dishonesty offence, or drugs offence (as those terms are defined by section 132B, or for any corresponding offence against overseas laws) entered against all or any individuals who are, or are representatives or other agents or employees of, or are concerned in the management of, the applicant entity:
+  - **(b)** convictions for any border-related offence, dishonesty offence, or drugs offence (as those terms are defined by section 132B, or for any corresponding offence against overseas laws) entered against all or any individuals who are, or are representatives or other agents or employees of, or are concerned in the management of, the applicant entity:
 
   - **(c)** other relevant grounds (including, without limitation, all other relevant grounds prescribed) for considering that the applicant entity (or, as the case requires, a or the nominated representative of the entity) is (in any way, and to any extent) likely to fail to comply with requirements in or under this Act, the Biosecurity Act 1993, or both (including, without limitation, the requirement to comply with conditions imposed under subsection (1)﻿(a)).
 

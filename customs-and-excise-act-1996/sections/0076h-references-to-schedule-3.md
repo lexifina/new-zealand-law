@@ -8,4 +8,4 @@ Every reference in the following to Schedule 3 must be read as if it were a refe
 
 ## History
 
-- Section 76H: inserted, on 1 January 2010, by section 10 of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 76H: inserted, on 1 January 2010, by section 10 of the Customs and Excise Amendment Act 2009 (2009 No 61).

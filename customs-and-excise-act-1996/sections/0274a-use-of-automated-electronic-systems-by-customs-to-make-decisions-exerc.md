@@ -28,7 +28,7 @@
 
 - **(7)** For the purposes of this section and sections 274B and 274C, the following provisions (and any regulations made under them, or made under this Act and made for their purposes) are the **designated border processing law**:
 
-  - **(a)** Part 3 (arrival and departure of goods, persons, and craft):
+  - **(a)** Part 3 (arrival and departure of goods, persons, and craft):
 
   - **(b)** Part 12 (powers of Customs officers):
 

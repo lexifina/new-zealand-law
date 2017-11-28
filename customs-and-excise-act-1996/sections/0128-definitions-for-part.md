@@ -32,7 +32,7 @@ In this Part,—
 
   - **(vii)** any permit number or code:
 
-  - **(viii)** the Tariff item in which the goods are classified under the Tariff Act 1988:
+  - **(viii)** the Tariff item in which the goods are classified under the Tariff Act 1988:
 
   - **(ix)** the statistical quantity of the goods:
 

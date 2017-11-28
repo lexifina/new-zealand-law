@@ -34,12 +34,13 @@
 
   - **(b)** any sum otherwise so secured must be paid to the Crown by the importer within 10 working days after the expiry of that period or such longer period as the chief executive may allow, and on such payment the security shall be released.
 
-- **(7)** Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the Dumping and Countervailing Duties Act 1988 or under the Trade (Safeguard Measures) Act 2014.
+- **(7)** Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the Trade (Anti-dumping and Countervailing Duties) Act 1988 or under the Trade (Safeguard Measures) Act 2014.
 
 - **(8)** This section does not apply to any goods that are, by regulations made under the Tariff Act 1988, declared to be goods to which this section does not apply.
 
 ## History
 
 - Section 116(3A): inserted, on 6 April 2012, by section 13 of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 116(7): amended, on 29 November 2017, by section 26(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 116(7): amended, on 12 November 2014, by section 29(5) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Section 116(7): amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).

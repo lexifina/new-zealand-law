@@ -50,13 +50,13 @@ In this section and sections 282E to 282L, unless the context otherwise requires
 
 **Ministry-related border management function** means—
 
-- **(a)** any function, duty, or power imposed or conferred on the Ministry by or under Part 3 of the Biosecurity Act 1993:
+- **(a)** any function, duty, or power imposed or conferred on the Ministry by or under Part 3 of the Biosecurity Act 1993:
 
-- **(b)** any other function, duty, or power imposed or conferred on the Ministry by or under the Biosecurity Act 1993 that is necessary—
+- **(b)** any other function, duty, or power imposed or conferred on the Ministry by or under the Biosecurity Act 1993 that is necessary—
 
-  - **(i)** to achieve the purpose of Part 3 of that Act; or
+  - **(i)** to achieve the purpose of Part 3 of that Act; or
 
-  - **(ii)** for the administration of Part 3 of that Act:
+  - **(ii)** for the administration of Part 3 of that Act:
 
 - **(c)** any function, duty, or power imposed or conferred on the Ministry by or under any of the following Acts in relation to the effective management of risks associated with the movement of goods, persons, or craft into or out of New Zealand:
 
@@ -70,7 +70,7 @@ In this section and sections 282E to 282L, unless the context otherwise requires
 
   - **(v)** the Wine Act 2003:
 
-  - **(vi)** any other Act specified by Order in Council made under section 165A of the Biosecurity Act 1993.
+  - **(vi)** any other Act specified by Order in Council made under section 165A of the Biosecurity Act 1993.
 
 ## History
 

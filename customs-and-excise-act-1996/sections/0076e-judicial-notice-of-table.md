@@ -4,4 +4,4 @@ Judicial notice must be taken by all courts and persons acting judicially of the
 
 ## History
 
-- Section 76E: inserted, on 1 January 2010, by section 10 of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 76E: inserted, on 1 January 2010, by section 10 of the Customs and Excise Amendment Act 2009 (2009 No 61).

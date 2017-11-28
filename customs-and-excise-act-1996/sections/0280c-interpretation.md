@@ -43,9 +43,9 @@ In sections 280D and 280E, unless the context otherwise requires,—
 ## History
 
 - Section 280C: inserted, on 10 April 2006, by section 4 of the Customs and Excise Amendment Act 2006 (2006 No 7).
-- Section 280C *amount of reparation*: inserted, on 13 February 2012, by section 4(3) of the Customs and Excise Amendment Act 2011 (2011 No 36).
+- Section 280C *amount of reparation*: inserted, on 13 February 2012, by section 4(3) of the Customs and Excise Amendment Act 2011 (2011 No 36).
 - Section 280C *authorised officer* paragraph (b): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 280C *fine*: replaced, on 13 February 2012, by section 4(1) of the Customs and Excise Amendment Act 2011 (2011 No 36).
+- Section 280C *fine*: replaced, on 13 February 2012, by section 4(1) of the Customs and Excise Amendment Act 2011 (2011 No 36).
 - Section 280C *fine* paragraph (d): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 280C *identifying information*: replaced, on 22 August 2017, by section 25 of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
-- Section 280C *reparation*: repealed, on 13 February 2012, by section 4(2) of the Customs and Excise Amendment Act 2011 (2011 No 36).
+- Section 280C *reparation*: repealed, on 13 February 2012, by section 4(2) of the Customs and Excise Amendment Act 2011 (2011 No 36).

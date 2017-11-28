@@ -32,7 +32,7 @@
 
   - **(o)** any other enactment involving the unlawful entry into, or unlawful removal from, New Zealand, of a person, matter, or thing.
 
-- **(2)** **Dishonesty offence**, in sections 132A(2)﻿(b) and 135(1)﻿(c), means an offence described in Part 10 of the Crimes Act 1961 except for an offence described in sections 267 to 271 of that Act.
+- **(2)** **Dishonesty offence**, in sections 132A(2)﻿(b) and 135(1)﻿(c), means an offence described in Part 10 of the Crimes Act 1961 except for an offence described in sections 267 to 271 of that Act.
 
 - **(3)** **Drugs offence**, in sections 132A(2)﻿(b) and 135(1)﻿(c), means an offence against an enactment in, or made under, the Misuse of Drugs Act 1975.
 

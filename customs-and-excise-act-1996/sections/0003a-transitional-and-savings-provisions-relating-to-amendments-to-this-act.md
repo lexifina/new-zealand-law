@@ -4,7 +4,7 @@ Schedule 1AA contains transitional and savings provisions—
 
 - **(a)** relating to amendments made to this Act on the day immediately after the expiry of the period of 3 months that starts on the date on which the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 receives the Royal assent; and
 
-- **(b)** that affect other provisions of this Act (*see* section 306A).
+- **(b)** that affect other provisions of this Act (*see* section 306A).
 
 ## History
 

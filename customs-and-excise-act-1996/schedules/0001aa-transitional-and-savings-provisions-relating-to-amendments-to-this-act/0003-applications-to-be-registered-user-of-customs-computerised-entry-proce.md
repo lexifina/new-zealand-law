@@ -6,4 +6,4 @@
 
   - **(b)** not withdrawn or finally determined before the changeover.
 
-- **(2)** An application to which subclause (1) applies must be treated as an application under section 132 (as in force after the changeover) to be a registered JBMS user.
+- **(2)** An application to which subclause (1) applies must be treated as an application under section 132 (as in force after the changeover) to be a registered JBMS user.

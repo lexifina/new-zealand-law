@@ -1,6 +1,6 @@
 # Schedule 1: Prohibited imports
 
-*Made under s 54(1)*
+*Made under s 54(1)*
 
 False or counterfeit coin or banknotes; and any coin that is not of the established standard in weight or composition; and any coin or banknotes that are intended for circulation in New Zealand and are not legal tender in New Zealand.
 

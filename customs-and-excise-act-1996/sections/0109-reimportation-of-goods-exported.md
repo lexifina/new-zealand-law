@@ -14,7 +14,7 @@
 
     - **(i)** the rate or amount of duty that would be payable on the goods if imported for the first time:
 
-    - **(ii)** the rate or amount of drawback of duty allowed under section 117 when the goods were (last) exported.
+    - **(ii)** the rate or amount of drawback of duty allowed under section 117 when the goods were (last) exported.
 
 ## History
 

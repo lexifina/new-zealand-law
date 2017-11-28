@@ -18,10 +18,11 @@
 
 - **(4)** A person who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
-- **(5)** Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the Dumping and Countervailing Duties Act 1988 or under the Trade (Safeguard Measures) Act 2014.
+- **(5)** Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the Trade (Anti-dumping and Countervailing Duties) Act 1988 or under the Trade (Safeguard Measures) Act 2014.
 
 ## History
 
 - Section 113(3): substituted, on 27 September 2001, by section 8 of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 113(5): amended, on 29 November 2017, by section 26(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 113(5): amended, on 12 November 2014, by section 29(4) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Section 113(5): amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).

@@ -220,7 +220,7 @@
 
   - **(ba)** provisional safeguard duty, safeguard duty, and extended safeguard duty imposed under the Trade (Safeguard Measures) Act 2014:
 
-  - **(c)** a duty imposed pursuant to sections 14, 16, 17, 17A, or 17B of the Dumping and Countervailing Duties Act 1988, including a duty resulting from the application of section 18 or section 19 of that Act:
+  - **(c)** a duty imposed pursuant to the Trade (Anti-dumping and Countervailing Duties) Act 1988:
 
   - **(d)** a duty or tax imposed by section 12 of the Goods and Services Tax Act 1985:
 
@@ -284,7 +284,7 @@
 
   - **(b)** began in New Zealand and is to continue outside New Zealand
 
-  **Joint Border Management System** or **JBMS** has the meaning given in section 131A
+  **Joint Border Management System** or **JBMS** has the meaning given in section 131A
 
   **liquefied petroleum gas** means propane, propylene, butane, butylene, or isobutane; and includes a mixture consisting wholly or principally of any such substance, whether or not the mixture contains any other hydrocarbon
 
@@ -430,7 +430,7 @@
 - Section 2(1) *Customs seal* paragraph (a): amended, on 8 December 2009, by section 4(2)﻿(d) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *dangerous item*: inserted, on 6 March 2007, by section 4(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 2(1) *duty* paragraph (ba): inserted, on 12 November 2014, by section 29(2) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
-- Section 2(1) *duty* paragraph (c): amended, on 22 November 2006, by section 6(2) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
+- Section 2(1) *duty* paragraph (c): replaced, on 29 November 2017, by section 26(1) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 2(1) *duty* paragraph (e): added, on 1 July 2003, by section 13(1) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 2(1) *duty* paragraph (e): amended, on 1 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 2(1) *duty* paragraph (f): added, on 1 October 2008, by section 4(1) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).

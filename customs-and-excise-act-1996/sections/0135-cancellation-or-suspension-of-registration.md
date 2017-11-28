@@ -4,9 +4,9 @@
 
   - **(a)** has failed to comply with a condition imposed by the chief executive under section 132A(1)﻿(a) or 133(4); or
 
-  - **(b)** has failed to comply with a condition imposed by the chief executive under section 134A(1) within the applicable time frame specified in section 134A(3) and (4); or
+  - **(b)** has failed to comply with a condition imposed by the chief executive under section 134A(1) within the applicable time frame specified in section 134A(3) and (4); or
 
-  - **(c)** has been convicted of any border-related offence, dishonesty offence, or drugs offence (as those terms are defined by section 132B); or
+  - **(c)** has been convicted of any border-related offence, dishonesty offence, or drugs offence (as those terms are defined by section 132B); or
 
   - **(d)** is, on 1 or more prescribed grounds, unfit to continue to be (or, as the case requires, to be a or the nominated representative of) a registered JBMS user.
 

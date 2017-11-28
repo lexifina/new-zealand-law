@@ -8,17 +8,17 @@
 
   - **(a)** prescribing the form and content of, and the particulars to be verified by declaration in, inward reports or advance notices of departure required to be delivered under this Act and the manner in which those reports must be delivered to the Customs:
 
-  - **(aa)** prescribing the form and manner in which an inward cargo report under section 21A must be given:
+  - **(aa)** prescribing the form and manner in which an inward cargo report under section 21A must be given:
 
   - **(b)**
 
   - **(c)** prescribing the form, or forms, of certificates of clearance to be issued under this Act:
 
-  - **(ca)** prescribing the form and manner in which an outward cargo report under section 37A must be given:
+  - **(ca)** prescribing the form and manner in which an outward cargo report under section 37A must be given:
 
   - **(d)** prescribing the form and manner in which goods to which section 39(1) applies must be entered, and the particulars to be provided in the entry, and the form of any declaration to be made in the entry:
 
-  - **(da)** prescribing the form and manner in which a transhipment request under section 48A must be made:
+  - **(da)** prescribing the form and manner in which a transhipment request under section 48A must be made:
 
   - **(e)** prescribing the form and manner in which goods to which section 49(1) applies must be entered, and the particulars to be provided in the entry, and the form of any declaration to be made in the entry:
 
@@ -46,17 +46,17 @@
 
   - **(a)** this Act (*see* section 134B(3)﻿(b) of this Act); or
 
-  - **(b)** the Biosecurity Act 1993 (*see* section 7E(3)﻿(b) of that Act); or
+  - **(b)** the Biosecurity Act 1993 (*see* section 7E(3)﻿(b) of that Act); or
 
   - **(c)** an Act that is specified by regulations under section 165A of the Biosecurity Act 1993 to be an Act for the purposes of the definition of Ministry-related border management function in section 41A(1) of that Act (*see* section 7E(3)﻿(b) of that Act); or
 
-  - **(d)** the Agricultural Compounds and Veterinary Medicines Act 1997 (*see* section 4B(3)﻿(b) of that Act); or
+  - **(d)** the Agricultural Compounds and Veterinary Medicines Act 1997 (*see* section 4B(3)﻿(b) of that Act); or
 
   - **(e)** the Animal Products Act 1999 (*see* section 6A(3)﻿(b) of that Act); or
 
   - **(f)** the Food Act 2014 (*see* section 132 of that Act); or
 
-  - **(g)** the Hazardous Substances and New Organisms Act 1996 (*see* section 97AA(3)﻿(b) of that Act); or
+  - **(g)** the Hazardous Substances and New Organisms Act 1996 (*see* section 97AA(3)﻿(b) of that Act); or
 
   - **(h)** the Wine Act 2003 (*see* section 113A(3)﻿(b) of that Act).
 
