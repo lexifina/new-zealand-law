@@ -20,7 +20,7 @@ In this Act, unless the context otherwise requires,—
 
 **relevant health and safety legislation** has the same meaning as in section 16 of the Health and Safety at Work Act 2015
 
-**transferred employee** means a person referred to in section 11 who has been offered and has accepted employment in WorkSafe New Zealand
+**transferred employee** means a person referred to in section 11 or clause 1 of Schedule 2 who has been offered and has accepted employment in WorkSafe New Zealand
 
 **worker** has the same meaning as in section 19 of the Health and Safety at Work Act 2015
 
@@ -33,5 +33,6 @@ In this Act, unless the context otherwise requires,—
 - Section 3 *EPA*: inserted, on 4 April 2016, by section 4(4) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
 - Section 3 *PCBU*: inserted, on 4 April 2016, by section 4(4) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
 - Section 3 *relevant health and safety legislation*: replaced, on 4 April 2016, by section 4(1) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 3 *transferred employee*: amended, on 1 December 2017, by section 4(2) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
 - Section 3 *worker*: inserted, on 4 April 2016, by section 4(4) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
 - Section 3 *workplace*: replaced, on 4 April 2016, by section 4(3) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).

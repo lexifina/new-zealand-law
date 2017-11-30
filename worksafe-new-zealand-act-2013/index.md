@@ -26,6 +26,8 @@
 
 ### Part 3: Transition to WorkSafe New Zealand and consequential amendments
 
+> Heading: inserted, on 1 December 2017, by section 9 of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+
 
 *Transfer of employees*
 
@@ -50,10 +52,15 @@
 - [Section 20: Continuation of inspectors and enforcement officers](sections/0020-continuation-of-inspectors-and-enforcement-officers.md)
 - [Section 21: Continuation and renaming of departmental medical practitioners](sections/0021-continuation-and-renaming-of-departmental-medical-practitioners.md)
 
+*Transfer of EPA employees and contracts*
+
+- [Section 21A: Transfer of EPA employees and contracts to WorkSafe New Zealand](sections/0021a-transfer-of-epa-employees-and-contracts-to-worksafe-new-zealand.md)
+
 *Amendments to other enactments*
 
 - [Section 22: Amendments to other enactments](sections/0022-amendments-to-other-enactments.md)
 
 ### Schedules
 
-- [Schedule : Amendments relating to WorkSafe New Zealand](schedules/9999-amendments-relating-to-worksafe-new-zealand.md)
+- [Schedule 1: Amendments relating to WorkSafe New Zealand](schedules/0001-amendments-relating-to-worksafe-new-zealand.md)
+- [Schedule 2: Transfer of EPA employees, contracts, and information to WorkSafe New Zealand](schedules/0002-transfer-of-epa-employees-contracts-and-information-to-worksafe-new-ze/index.md)

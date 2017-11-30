@@ -1,4 +1,4 @@
-# Schedule : Amendments relating to WorkSafe New Zealand
+# Schedule 1: Amendments relating to WorkSafe New Zealand
 
 *Made under s 22*
 
