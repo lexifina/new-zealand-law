@@ -19,3 +19,4 @@
 ## History
 
 - Section 2(3): section 10 brought into force, on 1 July 2016, by the Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2016 (LI 2016/110).
+- Section 2(3): the remaining provisions that have not earlier been brought into force, come into force, on 1 December 2017, by the Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2017 (LI 2017/232).

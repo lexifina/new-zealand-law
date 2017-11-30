@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2017
+
 Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2016
