@@ -8,4 +8,8 @@
 
   - **(a)** between the provisions of this Act and the provisions of the HSNO Act, the provisions of this Act prevail:
 
-  - **(b)** between the provisions of regulations made under this Act and the provisions of regulations made under the HSNO Act, the provisions of regulations made under this Act prevail.
+  - **(b)** between the provisions of regulations made under this Act and the provisions of regulations made or EPA notices issued under the HSNO Act, the provisions of regulations made under this Act prevail.
+
+## History
+
+- Section 104(3)﻿(b): amended, on 1 December 2017, by section 55 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
