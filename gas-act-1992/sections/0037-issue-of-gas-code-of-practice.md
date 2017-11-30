@@ -26,11 +26,12 @@
 
 - **(3)** Every gas code of practice and every amendment or revocation of a gas code of practice shall show the date on which it was issued.
 
-- **(4)** WorkSafe may issue any code of practice, issued in accordance with the Hazardous Substances and New Organisms Act 1996, as a gas code of practice under this Act.
+- **(4)** WorkSafe may issue any code of practice, issued in accordance with the Hazardous Substances and New Organisms Act 1996 or the Health and Safety at Work Act 2015, as a gas code of practice under this Act.
 
 ## History
 
 - Section 37(1): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 37(2): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 37(4): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 37(4): added, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 37(4): amended, on 1 December 2017, by section 55 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 37(4): amended, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

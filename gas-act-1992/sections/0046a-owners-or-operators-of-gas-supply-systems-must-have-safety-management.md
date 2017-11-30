@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 46A: inserted, on 4 May 2010, by section 11 of the Gas Amendment Act 2006 (2006 No 71).
+- Section 46A: inserted, on 4 May 2010, by section 11 of the Gas Amendment Act 2006 (2006 No 71).
 - Section 46A(1): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).

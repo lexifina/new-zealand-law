@@ -32,7 +32,7 @@
 
 ## History
 
-- Section 56B: inserted, on 4 May 2010, by section 15 of the Gas Amendment Act 2006 (2006 No 71).
+- Section 56B: inserted, on 4 May 2010, by section 15 of the Gas Amendment Act 2006 (2006 No 71).
 - Section 56B(1)﻿(c): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 56B(2)﻿(c): replaced, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 56B(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -12,4 +12,4 @@ The purposes of this Act are—
 
 ## History
 
-- Section 1A: inserted, on 4 May 2010, by section 5 of the Gas Amendment Act 2006 (2006 No 71).
+- Section 1A: inserted, on 4 May 2010, by section 5 of the Gas Amendment Act 2006 (2006 No 71).

@@ -227,37 +227,6 @@
 - [Section 43ZZE: Levy regulations that may be made](sections/0043zze-levy-regulations-that-may-be-made.md)
 - [Section 43ZZF: Expiry of subpart](sections/0043zzf-expiry-of-subpart.md)
 
-#### Subpart 3: Governance of gas industry by Energy Commission
-
-> Subpart 3: inserted (but not yet in force), on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
-
-> Heading: inserted (but not yet in force), on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
-
-> Heading: inserted (but not yet in force), on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
-
-> Heading: inserted (but not yet in force), on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
-
-
-*Preliminary provisions*
-
-- [Section 43ZZG: Purpose](sections/0043zzg-purpose.md)
-
-*Energy Commission*
-
-- [Section 43ZZH: Commission to govern gas industry established](sections/0043zzh-commission-to-govern-gas-industry-established.md)
-- [Section 43ZZI: Continuation of Commission's functions, objectives, etc](sections/0043zzi-continuation-of-commission-s-functions-objectives-etc.md)
-- [Section 43ZZJ: Additional principal objective of Energy Commission](sections/0043zzj-additional-principal-objective-of-energy-commission.md)
-- [Section 43ZZK: Additional specific outcomes in relation to gas](sections/0043zzk-additional-specific-outcomes-in-relation-to-gas.md)
-- [Section 43ZZL: Additional functions](sections/0043zzl-additional-functions.md)
-- [Section 43ZZM: Additional members and their duties](sections/0043zzm-additional-members-and-their-duties.md)
-
-*Role of Energy Commission in relation to gas governance regulations and rules*
-
-- [Section 43ZZN: Objectives of recommendations](sections/0043zzn-objectives-of-recommendations.md)
-- [Section 43ZZO: Consultation and accountability sections apply](sections/0043zzo-consultation-and-accountability-sections-apply.md)
-- [Section 43ZZP: Levy of industry participants](sections/0043zzp-levy-of-industry-participants.md)
-- [Section 43ZZQ: Amendments to Ombudsmen Act 1975 and Public Finance Act 1989](sections/0043zzq-amendments-to-ombudsmen-act-1975-and-public-finance-act-1989.md)
-
 #### Subpart 4: Exemptions from restrictive trade practice provisions of Commerce Act 1986
 
 > Subpart 4: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

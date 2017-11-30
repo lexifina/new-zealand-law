@@ -30,6 +30,8 @@ Senior Courts Act 2016 (2016 No 48): section 183(b)
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
+Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72): section 55
+
 Health and Safety at Work Act 2015 (2015 No 70): section 232
 
 Consumer Guarantees Amendment Act 2013 (2013 No 144): section 16
@@ -52,7 +54,7 @@ Search and Surveillance Act 2012 (2012 No 24): section 318
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
+Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): section 100(3)
 

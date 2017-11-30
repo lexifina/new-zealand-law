@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 57F: inserted, on 4 May 2010, by section 17(1) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 57F: inserted, on 4 May 2010, by section 17(1) of the Gas Amendment Act 2006 (2006 No 71).

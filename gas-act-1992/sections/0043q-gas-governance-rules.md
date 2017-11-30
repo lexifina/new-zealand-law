@@ -20,7 +20,7 @@
 
 - **(4)** Section 43R applies to the method of making the rule.
 
-- **(5)** A rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** A rule is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(6)** To the extent that a rule is inconsistent with a gas governance regulation, the rule is subject to the gas governance regulation.
 

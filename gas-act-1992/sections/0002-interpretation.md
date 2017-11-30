@@ -205,22 +205,22 @@
 - Section 2(1) *Board*: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)﻿(a) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)﻿(b) of the Commerce Amendment Act 2008 (2008 No 70).
-- Section 2(1) *distribution system*: substituted, on 4 May 2010, by section 6(2) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *distribution system*: substituted, on 4 May 2010, by section 6(2) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *distribution system* paragraph (a): amended, on 12 December 2012, by section 4(1) of the Gas Amendment Act 2012 (2012 No 103).
 - Section 2(1) *fire brigade*: repealed, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) *gas distributor*: replaced, on 31 March 2017, by section 142 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 2(1) *gas inspector*: repealed, on 4 May 2010, by section 6(3) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *gas inspector*: repealed, on 4 May 2010, by section 6(3) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *gas operator* paragraph (b): amended, on 22 October 2003, by section 3 of the Gas Amendment Act 2003 (2003 No 74).
 - Section 2(1) *gas producer*: inserted, on 12 December 2012, by section 4(3) of the Gas Amendment Act 2012 (2012 No 103).
 - Section 2(1) *gasfitting*: substituted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
-- Section 2(1) *infringement fee*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 2(1) *infringement notice*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 2(1) *infringement offence*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *infringement fee*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *infringement notice*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *infringement offence*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *level crossing*: substituted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *official standard* paragraph (a): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
-- Section 2(1) *place* paragraph (a): substituted, on 4 May 2010, by section 6(4) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 2(1) *point of supply*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *place* paragraph (a): substituted, on 4 May 2010, by section 6(4) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *point of supply*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *reasonably practicable*: inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *road*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *road*: amended, on 28 July 1997, by section 2(1) of the Gas Amendment Act 1997 (1997 No 46).
