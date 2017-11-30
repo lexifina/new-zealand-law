@@ -190,12 +190,14 @@
 - [Section 63: Reassessment](sections/0063-reassessment.md)
 - [Section 63A: Modified reassessment procedure for amendments to approvals of hazardous substances](sections/0063a-modified-reassessment-procedure-for-amendments-to-approvals-of-hazardo.md)
 - [Section 63B: Proposal for group standard may be consulted on in same way as reassessment](sections/0063b-proposal-for-group-standard-may-be-consulted-on-in-same-way-as-reasses.md)
+- [Section 63C: Modified reassessment to change controls in other cases](sections/0063c-modified-reassessment-to-change-controls-in-other-cases.md)
 - [Section 64: Suspension of approvals during reassessment](sections/0064-suspension-of-approvals-during-reassessment.md)
 - [Section 65: No compensation following reassessment](sections/0065-no-compensation-following-reassessment.md)
 - [Section 66: Requirement for disposing of substances](sections/0066-requirement-for-disposing-of-substances.md)
 - [Section 66A: Disposal of persistent organic pollutants](sections/0066a-disposal-of-persistent-organic-pollutants.md)
 - [Section 67: Authority to direct disposal of new organisms](sections/0067-authority-to-direct-disposal-of-new-organisms.md)
 - [Section 67A: Minor or technical amendments to approvals](sections/0067a-minor-or-technical-amendments-to-approvals.md)
+- [Section 67B: Revoking duplicated approvals](sections/0067b-revoking-duplicated-approvals.md)
 
 *Minister's call-in powers*
 
@@ -218,22 +220,26 @@
 - [Section 73F: No compensation](sections/0073f-no-compensation.md) *(repealed)*
 - [Section 73G: Expiry](sections/0073g-expiry.md) *(repealed)*
 
-### Part 6: Controls
+### Part 6: EPA controls
+
+> Part 6 heading: amended, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 > Heading: inserted, on 24 March 2004, by section 6 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+
+> Heading: amended, on 1 December 2017, by section 32 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 
 *Hazard classification system*
 
 - [Section 74: Establishment of hazard classification system](sections/0074-establishment-of-hazard-classification-system.md)
-- [Section 75: Regulations prescribing hazard classification control](sections/0075-regulations-prescribing-hazard-classification-control.md)
-- [Section 76: Requirements for containers, identification, disposal, emergencies, tracking, and fireworks](sections/0076-requirements-for-containers-identification-disposal-emergencies-tracki.md)
+- [Section 75: Authority may prescribe hazardous property controls](sections/0075-authority-may-prescribe-hazardous-property-controls.md)
+- [Section 76: Authority may prescribe controls and requirements relating to hazardous substances](sections/0076-authority-may-prescribe-controls-and-requirements-relating-to-hazardou.md)
 - [Section 76A: Authority may prescribe other matters relating to hazardous substances](sections/0076a-authority-may-prescribe-other-matters-relating-to-hazardous-substances.md)
 - [Section 76B: Further provisions relating to EPA notices](sections/0076b-further-provisions-relating-to-epa-notices.md)
 - [Section 76C: Procedure for issuing EPA notices](sections/0076c-procedure-for-issuing-epa-notices.md)
 - [Section 76D: Application of Legislation Act 2012 to EPA notices](sections/0076d-application-of-legislation-act-2012-to-epa-notices.md)
-- [Section 77: Controls on hazardous substances](sections/0077-controls-on-hazardous-substances.md)
-- [Section 77A: Authority's power to impose controls and vary specified controls](sections/0077a-authority-s-power-to-impose-controls-and-vary-specified-controls.md)
+- [Section 77: EPA controls on hazardous substances](sections/0077-epa-controls-on-hazardous-substances.md)
+- [Section 77A: Authority's power to impose EPA controls and vary specified controls](sections/0077a-authority-s-power-to-impose-epa-controls-and-vary-specified-controls.md)
 - [Section 77B: Exposure limits for substances with toxic or ecotoxic properties](sections/0077b-exposure-limits-for-substances-with-toxic-or-ecotoxic-properties.md)
 - [Section 78: Codes of practice](sections/0078-codes-of-practice.md)
 - [Section 79: Codes may be approved by Authority](sections/0079-codes-may-be-approved-by-authority.md)
@@ -242,14 +248,14 @@
 
 *Test certifiers*
 
-- [Section 82: Issue of test certificates by test certifiers](sections/0082-issue-of-test-certificates-by-test-certifiers.md)
-- [Section 82A: Register of test certificates](sections/0082a-register-of-test-certificates.md)
-- [Section 82B: Delegation by approved person](sections/0082b-delegation-by-approved-person.md)
-- [Section 82C: Revocation of test certificates](sections/0082c-revocation-of-test-certificates.md)
-- [Section 83: Applications for approval as test certifier](sections/0083-applications-for-approval-as-test-certifier.md)
-- [Section 84: Processing applications for approval as test certifier](sections/0084-processing-applications-for-approval-as-test-certifier.md)
-- [Section 85: Register of test certifiers](sections/0085-register-of-test-certifiers.md)
-- [Section 86: Complaints to Authority](sections/0086-complaints-to-authority.md)
+- [Section 82: Certificates](sections/0082-certificates.md)
+- [Section 82A: Register of test certificates](sections/0082a-register-of-test-certificates.md) *(repealed)*
+- [Section 82B: Delegation by approved person](sections/0082b-delegation-by-approved-person.md) *(repealed)*
+- [Section 82C: Revocation of certificates](sections/0082c-revocation-of-certificates.md)
+- [Section 83: Applications for approval as test certifier](sections/0083-applications-for-approval-as-test-certifier.md) *(repealed)*
+- [Section 84: Processing applications for approval as test certifier](sections/0084-processing-applications-for-approval-as-test-certifier.md) *(repealed)*
+- [Section 85: Register of test certifiers](sections/0085-register-of-test-certifiers.md) *(repealed)*
+- [Section 86: Complaints to Authority](sections/0086-complaints-to-authority.md) *(repealed)*
 
 *Transferable permits*
 
@@ -263,10 +269,10 @@
 - [Section 94: Transferable permit not to be mortgaged](sections/0094-transferable-permit-not-to-be-mortgaged.md)
 - [Section 95: Prohibition on import or manufacture until transferable permit obtained](sections/0095-prohibition-on-import-or-manufacture-until-transferable-permit-obtaine.md)
 
-*Permissions and licences*
+*Permissions*
 
 - [Section 95A: Permissions](sections/0095a-permissions.md)
-- [Section 95B: Licences](sections/0095b-licences.md)
+- [Section 95B: Licences](sections/0095b-licences.md) *(repealed)*
 
 *Environmental user charges*
 
@@ -292,14 +298,16 @@
 - [Section 97A: Enforcement of Act in respect of new organisms](sections/0097a-enforcement-of-act-in-respect-of-new-organisms.md)
 - [Section 97AA: Border information supplied using JBMS must be supplied in approved form and manner](sections/0097aa-border-information-supplied-using-jbms-must-be-supplied-in-approved-fo.md)
 - [Section 97AB: Duty to use JBMS to supply border information](sections/0097ab-duty-to-use-jbms-to-supply-border-information.md)
-- [Section 97B: Enforcement of Act in respect of hazardous substances in place of work](sections/0097b-enforcement-of-act-in-respect-of-hazardous-substances-in-place-of-work.md)
+- [Section 97B: Enforcement of Act in respect of hazardous substances in workplace](sections/0097b-enforcement-of-act-in-respect-of-hazardous-substances-in-workplace.md)
+- [Section 97C: Sharing of information between Authority and enforcement agencies](sections/0097c-sharing-of-information-between-authority-and-enforcement-agencies.md)
 - [Section 98: Co-ordination of inspection](sections/0098-co-ordination-of-inspection.md)
 - [Section 98A: Chief executives of Ministry and Authority to have functions, powers, duties, and protections of enforcement officers](sections/0098a-chief-executives-of-ministry-and-authority-to-have-functions-powers-du.md)
 - [Section 99: Supervision of inspection](sections/0099-supervision-of-inspection.md)
 - [Section 100: Appointment of enforcement officers](sections/0100-appointment-of-enforcement-officers.md)
 - [Section 101: Duty of territorial authorities](sections/0101-duty-of-territorial-authorities.md)
 - [Section 102: Building Act 2004](sections/0102-building-act-2004.md)
-- [Section 103: Powers of entry for inspection](sections/0103-powers-of-entry-for-inspection.md)
+- [Section 103: Powers of entry for inspection relating to new organisms](sections/0103-powers-of-entry-for-inspection-relating-to-new-organisms.md)
+- [Section 103A: Powers of entry for inspection relating to hazardous substances](sections/0103a-powers-of-entry-for-inspection-relating-to-hazardous-substances.md)
 
 *Compliance orders*
 

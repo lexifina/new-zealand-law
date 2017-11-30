@@ -28,19 +28,17 @@
 
   - **(a)** complied with any code of practice approved under section 79 as a method of achieving the controls that it is alleged that the defendant failed to comply with; or
 
-  - **(b)** was the holder of any current test certificate issued by any test certifier in accordance with section 82, certifying that the controls that it is alleged that the defendant failed to comply with had been met,—
+  - **(b)** was the holder of any current certificate issued by any certifier in accordance with section 82, certifying that the controls that it is alleged that the defendant failed to comply with had been met,—
 
-  unless the defendant had reason to believe that the code of practice or the structure or goods covered by the test certificate did not meet the relevant controls.
+  unless the defendant had reason to believe that the code of practice or the structure or goods covered by the certificate did not meet the relevant controls.
 
-- **(4)** It is a defence to prosecution for any offence specified in section 109(1)﻿(e)﻿(ii) or (iii) that, at the time of the alleged offence, the defendant was the holder of a conditional test certificate issued under section 82(4A) that—
-
-  - **(a)** specified, as requirements that had not been met, the controls that it is alleged that the defendant failed to comply with; and
-
-  - **(b)** had not expired under section 82(4C).
+- **(4)**
 
 ## History
 
 - Section 117(1): amended, on 22 December 2005, by section 31 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 117(1): amended, on 23 December 2004, by section 14 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 117(3): amended, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 117(3): amended, on 7 May 1999, by section 10 of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
-- Section 117(4): added, on 20 April 2010, by section 29 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 117(3)﻿(b): amended, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 117(4): repealed, on 1 December 2017, by section 46 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

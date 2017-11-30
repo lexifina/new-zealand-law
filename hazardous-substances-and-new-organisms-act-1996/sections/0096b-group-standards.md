@@ -4,7 +4,7 @@
 
   - **(a)** identify the group of hazardous substances or products (described in subsection (2)) concerned; and
 
-  - **(b)** impose as conditions under this section any obligations and restrictions that the Authority thinks fit on the identified group of hazardous substances or products.
+  - **(b)** impose as conditions that apply to the identified group of hazardous substances or products any obligations and restrictions that the Authority thinks fit for the purpose of setting EPA controls.
 
 - **(2)** A group standard may apply to 1 or more of the following hazardous substances or products:
 
@@ -37,4 +37,5 @@
 ## History
 
 - Section 96B: inserted, on 22 December 2005, by section 25 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 96B(1)﻿(b): replaced, on 1 December 2017, by section 34 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 96B(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

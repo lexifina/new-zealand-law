@@ -10,13 +10,13 @@
 
   - **(d)** imposes any charge on any person to recover costs in accordance with section 21; or
 
-  - **(da)** revokes a test certificate under section 82C; or
+  - **(da)** revokes a certificate under section 82C; or
 
-  - **(e)** declines any application for approval as a test certifier in respect of any relevant controls in accordance with section 84; or
+  - **(e)**
 
-  - **(f)** revokes any approval to act as a test certifier in respect of any relevant controls in accordance with section 86; or
+  - **(f)**
 
-  - **(g)** suspends all or any part of any approval to act as a test certifier in accordance with section 86; or
+  - **(g)**
 
   - **(h)**
 
@@ -24,19 +24,11 @@
 
   any person directly affected may appeal against that decision to the District Court.
 
-- **(1A)** A person may appeal to the District Court against—
+- **(1A)** A person may appeal to the District Court against a decision of the Authority, under section 95A,—
 
-  - **(a)** a decision of the Authority, under section 95A,—
+  - **(a)** about the terms and conditions of a permission held by the person; or
 
-    - **(i)** about the terms and conditions of a permission held by the person; or
-
-    - **(ii)** declining to grant the person a permission or revoking a permission held by the person; or
-
-  - **(b)** a decision of the Authority, under section 95B,—
-
-    - **(i)** about the terms and conditions of a licence held by the person; or
-
-    - **(ii)** declining to grant the person a licence or revoking a licence held by the person.
+  - **(b)** declining to grant the person a permission or revoking a permission held by the person.
 
 - **(2)** In any case where—
 
@@ -58,7 +50,7 @@
 
 - **(5)** The District Court shall not confirm a compliance order against which an appeal has been lodged where the person on whom the order was served was acting in accordance with—
 
-  - **(a)** controls on any hazardous substance under this Act; or
+  - **(a)** EPA controls on any hazardous substance under this Act; or
 
   - **(b)** conditions imposed on an approval granted under this Act.
 
@@ -66,10 +58,18 @@
 
 - **(7)** Any party to an appeal under this section may further appeal to the High Court on a question of law.
 
+- **(8)** An appeal under this section must be made and determined in accordance with the District Court Act 2016 and the District Court Rules 2014.
+
 ## History
 
 - Section 125(1)﻿(da): inserted, on 22 December 2005, by section 34(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 125(1)﻿(da): amended, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 125(1)﻿(e): repealed, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 125(1)﻿(f): repealed, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 125(1)﻿(g): repealed, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 125(1)﻿(h): repealed, on 7 May 1999, by section 12(1) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
-- Section 125(1A): inserted, on 24 March 2004, by section 9 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 125(1A): replaced, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 125(2A): inserted, on 7 May 1999, by section 12(2) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 - Section 125(2B): inserted, on 22 December 2005, by section 34(2) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 125(5)﻿(a): amended, on 1 December 2017, by section 47(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 125(8): inserted, on 1 December 2017, by section 47(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

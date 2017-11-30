@@ -1,4 +1,4 @@
-# Section 103: Powers of entry for inspection
+# Section 103: Powers of entry for inspection relating to new organisms
 
 - **(1)** Any enforcement officer may, at any reasonable time,—
 
@@ -8,9 +8,9 @@
 
   for the purpose of inspection to—
 
-  - **(c)** monitor compliance with the conditions or controls on any hazardous substance or new organism in any premises where a hazardous substance or new organism approved under this Act is located; or
+  - **(c)** monitor compliance with the conditions or controls on any new organism in any premises where a new organism approved under this Act is located; or
 
-  - **(d)** determine the nature of any substance or organism in the premises; or
+  - **(d)** determine the nature of any organism in the premises; or
 
   - **(e)** determine whether or not any person is complying with a compliance order.
 
@@ -58,8 +58,11 @@
 
 ## History
 
+- Section 103 heading: amended, on 1 December 2017, by section 41(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 103(1)﻿(a): amended, on 31 December 2000, by section 33(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 103(1)﻿(c): amended, on 1 December 2017, by section 41(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 103(1)﻿(c): amended, on 30 October 2003, by section 49 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 103(1)﻿(d): amended, on 1 December 2017, by section 41(3) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 103(2)﻿(c): substituted, on 31 December 2000, by section 33(2) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 103(2)﻿(ea): inserted, on 31 December 2000, by section 33(3) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 103(2)﻿(eb): inserted, on 31 December 2000, by section 33(3) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).

@@ -8,4 +8,8 @@ Every transferable permit shall specify—
 
 - **(c)** the amount of the substance which the permit holder is permitted to import or manufacture under the permit; and
 
-- **(d)** any other controls on the importation or manufacture of substances as the Authority thinks fit.
+- **(d)** any other EPA controls on the importation or manufacture of substances as the Authority thinks fit.
+
+## History
+
+- Section 91(d): amended, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

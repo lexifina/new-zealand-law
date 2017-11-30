@@ -6,7 +6,11 @@
 
   - **(b)** may obtain any existing relevant information on the substance or organism which is the subject of the application from any source:
 
-  - **(c)** shall consult with all departments or Crown entities notified of the application in accordance with section 53(4) and, where any application is for approval to import, develop, field test, conditionally release, or release a new organism, have particular regard to any submissions made by the Department of Conservation.
+  - **(c)** must consult with all departments or Crown entities notified of the application in accordance with section 53(4) and,—
+
+    - **(i)** if any application is for approval to import, develop, field test, conditionally release, or release a new organism, have particular regard to any submissions made by the Department of Conservation; and
+
+    - **(ii)** if any application is for approval to import or manufacture a hazardous substance, have particular regard to any submissions made by WorkSafe.
 
 - **(1A)** Any report, advice, or other information obtained under subsection (1) may be considered at any hearing conducted by the Authority.
 
@@ -16,6 +20,6 @@
 
 ## History
 
-- Section 58(1)﻿(c): amended, on 30 October 2003, by section 35 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 58(1)﻿(c): replaced, on 1 December 2017, by section 14 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 58(1A): inserted, on 31 December 2000, by section 21(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 58(2): amended, on 31 December 2000, by section 21(2) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).

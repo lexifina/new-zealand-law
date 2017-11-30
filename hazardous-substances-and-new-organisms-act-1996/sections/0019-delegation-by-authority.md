@@ -38,19 +38,19 @@
 
   - **(e)** the power to hear and decide any application made under section 31 to its chief executive:
 
-  - **(f)** the power to hear and decide an application made under section 83 for approval as a test certifier to any person, whether or not that person is a member of the Authority:
+  - **(f)**
 
   - **(g)** the power to appoint an enforcement officer under section 99(3)﻿(a) to its chief executive:
 
-  - **(h)** the power to decide any application for any permission or licence under Part 6, or the revocation of any permission or licence under that Part, to—
+  - **(h)** the power to decide any application for any permission under Part 6, or the revocation of any permission under that Part, to—
 
-    - **(i)** any employee of the Ministry of Agriculture and Forestry, any Medical Officer of Health (as defined in section 2(1) of the Health Act 1956), or any employee of any person specified in section 97, or any enforcement officer, with relevant experience in the subject matter of the application or the permission or licence; or
+    - **(i)** any employee of the department for the time being responsible for the administration of the Biosecurity Act 1993, any Medical Officer of Health (as defined in section 2(1) of the Health Act 1956), or any employee of any person specified in section 97, or any enforcement officer, with relevant experience in the subject matter of the application or the permission or licence; or
 
     - **(ii)** if there is no employee or enforcement officer with the relevant experience, any other person with the relevant experience, whether or not that person is a member of the Authority:
 
   - **(ha)** the power to revoke a certificate under section 82C to its chief executive:
 
-  - **(i)** the power to decide any application for any licence under Part 6, or the revocation of any licence under that Part, to any test certifier approved under section 84.
+  - **(i)**
 
 - **(3)** Every decision made in accordance with a delegation under this section shall be treated in all respects as though it were a decision of the Authority.
 
@@ -89,13 +89,15 @@
 - Section 19(2)﻿(cb): inserted, on 20 April 2010, by section 7(5) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(2)﻿(d): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 19(2)﻿(e): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 19(2)﻿(f): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 19(2)﻿(f): repealed, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 19(2)﻿(g): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 19(2)﻿(h): added, on 24 March 2004, by section 4 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 19(2)﻿(h): amended, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 19(2)﻿(h)﻿(i): amended, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 19(2)﻿(ha): inserted, on 22 December 2005, by section 6(2) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 19(2)﻿(ha): amended, on 5 September 2015, by section 8(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 19(2)﻿(ha): amended, on 20 April 2010, by section 7(6) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 19(2)﻿(i): added, on 24 March 2004, by section 4 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 19(2)﻿(i): repealed, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 19(3): amended, on 20 April 2010, by section 7(7) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(5A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 19(5B): inserted, on 5 September 2015, by section 8(3) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

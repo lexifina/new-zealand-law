@@ -26,9 +26,5 @@ The Authority may, in accordance with section 76C, issue an EPA notice that does
 
 ## History
 
-- Section 76A: inserted, on 5 September 2015, by section 24 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 76A(a): not yet in force.
-- Section 76A(b): not yet in force.
-- Section 76A(c): not yet in force.
-- Section 76A(e): not yet in force.
-- Section 76A(i): not yet in force.
+- Section 76A: inserted, on 5 September 2015 (paragraphs (a), (b), (c), (e), (i) not yet in force), by section 24 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 76A(a), (b), (c), (e), (i): brought into force, on 1 December 2017, by clause 2 of the Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2017 (LI 2017/232).

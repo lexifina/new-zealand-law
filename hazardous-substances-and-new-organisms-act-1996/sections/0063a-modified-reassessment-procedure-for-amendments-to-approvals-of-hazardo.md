@@ -8,7 +8,7 @@
 
 - **(2)** A reassessment under this section—
 
-  - **(a)** may vary the controls that attach to a hazardous substance, or the description of a hazardous substance, or both; but
+  - **(a)** may vary the EPA controls that attach to a hazardous substance, or the description of a hazardous substance, or both; but
 
   - **(b)** may not revoke an approval given to a hazardous substance under this Act to import or manufacture the substance.
 
@@ -30,10 +30,12 @@
 
   - **(b)** the best international practices and standards for the safe management of hazardous substances.
 
-- **(7)** Section 77 applies to any hazardous substance that is approved under this section.
+- **(7)** Sections 77, 77A, and 77B apply to any hazardous substance that is approved under this section and, for the purposes of this section, controls previously imposed under section 77A have effect as other specified controls under that section.
 
 - **(8)** Section 65(e) applies, with all necessary modifications, to a reassessment under this section.
 
 ## History
 
 - Section 63A: inserted, on 22 December 2005, by section 16 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 63A(2)﻿(a): amended, on 1 December 2017, by section 17(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 63A(7): replaced, on 1 December 2017, by section 17(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

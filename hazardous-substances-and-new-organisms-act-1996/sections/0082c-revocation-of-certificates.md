@@ -1,18 +1,18 @@
-# Section 82C: Revocation of test certificates
+# Section 82C: Revocation of certificates
 
-- **(1)** The Authority may, at any time and by notice in writing to the person to whom the test certificate was issued (the **certificate holder**), revoke a test certificate if the Authority is satisfied that the certificate holder—
+- **(1)** The Authority may, at any time and by notice in writing to the person to whom the certificate was issued (the **certificate holder**), revoke a certificate if the Authority is satisfied that the certificate holder—
 
-  - **(a)** obtained the test certificate by fraud, misrepresentation, or concealment of facts; or
+  - **(a)** obtained the certificate by fraud, misrepresentation, or concealment of facts; or
 
   - **(b)** has been negligent as a certificate holder; or
 
   - **(c)** is incompetent to act as a certificate holder; or
 
-  - **(d)** has not met, or continued to meet, any requirement for which the test certificate was issued.
+  - **(d)** has not met, or continued to meet, any requirement for which the certificate was issued.
 
-- **(2)** The Authority may not revoke a test certificate under subsection (1) unless the Authority—
+- **(2)** The Authority may not revoke a certificate under subsection (1) unless the Authority—
 
-  - **(a)** has notified the certificate holder in writing of its intention to investigate whether to revoke the test certificate; and
+  - **(a)** has notified the certificate holder in writing of its intention to investigate whether to revoke the certificate; and
 
   - **(b)** has given the certificate holder reasons in writing for the Authority's investigation; and
 
@@ -20,7 +20,7 @@
 
   - **(d)** has considered all submissions and any other information received; and
 
-  - **(e)** is, as a result of the investigation, satisfied that there are grounds for revoking the test certificate under subsection (1).
+  - **(e)** is, as a result of the investigation, satisfied that there are grounds for revoking the certificate under subsection (1).
 
 - **(3)** The Authority may seek, receive, or take into account any other information or evidence that the Authority considers relevant for the purposes of this section.
 
@@ -48,15 +48,23 @@
 
   - **(b)** the certificate holder's right of appeal against that decision.
 
-- **(8)** A test certificate that is revoked under this section is deemed to have expired on the date on which the test certificate was revoked.
+- **(8)** A certificate that is revoked under this section is deemed to have expired on the date on which the certificate was revoked.
 
 - **(9)**
 
 ## History
 
 - Section 82C: inserted, on 22 December 2005, by section 21 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 82C heading: amended, on 1 December 2017, by section 31(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 82C heading: amended, on 20 April 2010, by section 22(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82C(1): amended, on 1 December 2017, by section 31(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 82C(1): amended, on 20 April 2010, by section 22(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82C(1)﻿(a): amended, on 1 December 2017, by section 31(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 82C(1)﻿(c): amended, on 20 April 2010, by section 22(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 82C(1)﻿(d): added, on 20 April 2010, by section 22(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82C(1)﻿(d): amended, on 1 December 2017, by section 31(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 82C(2): amended, on 1 December 2017, by section 31(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 82C(2)﻿(a): amended, on 1 December 2017, by section 31(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 82C(2)﻿(e): amended, on 1 December 2017, by section 31(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 82C(8): amended, on 1 December 2017, by section 31(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 82C(9): repealed, on 20 April 2010, by section 22(4) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

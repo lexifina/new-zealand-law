@@ -10,7 +10,7 @@
 
   - **(d)** release any hazardous substance from containment in an emergency; or
 
-  - **(e)** use any hazardous substance in an emergency in a manner which would otherwise contravene the provisions of this Act or any regulations—
+  - **(e)** use any hazardous substance in an emergency in a manner which would otherwise contravene the provisions of this Act or any regulations or any EPA notice—
 
   shall, before importation or release or use, apply to the Authority for approval to import or release or use.
 
@@ -32,4 +32,5 @@
 
 ## History
 
+- Section 47(1)﻿(e): amended, on 1 December 2017, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 47(2): amended, on 31 December 2000, by section 18 of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).

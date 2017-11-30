@@ -20,6 +20,8 @@
 
   **carrier**, in relation to a craft, means the owner or charterer of the craft; and, where the owner or charterer is not in New Zealand, includes the agent in New Zealand of the owner or charterer or, if there is no such agent in New Zealand, the person in charge
 
+  **classification control** means a control imposed under this Act for any hazardous substance in any place that specifies any requirements for advertising, identification, labelling, packaging, or safety data sheets
+
   **code of practice** means any document issued or approved in accordance with section 78
 
   **compound** means any chemical combination of chemical elements
@@ -27,18 +29,6 @@
   **conditional release approval** means an approval under section 38BA or 38C
 
   **conditionally released new organism** means a new organism that is subject to a conditional release approval
-
-  **container** means any vessel or structure, whether moveable or fixed, in which hazardous substances may be cased, covered, enclosed, contained, or packed; and—
-
-  - **(a)** includes,—
-
-    - **(i)** any vessel (other than part of a vehicle's fuel system) which forms an integral part of any vehicle; and
-
-    - **(ii)** any stationary container; and
-
-    - **(iii)** any package; and
-
-  - **(b)** does not include any landfill
 
   **containment** means restricting an organism or substance to a secure location or facility to prevent escape; and includes, in respect of genetically modified organisms, field testing and large-scale fermentation
 
@@ -50,9 +40,25 @@
 
   **containment structure** means a containment facility that is a vehicle, room, building, or other structure, set aside and equipped for the development of genetically modified organisms
 
+  **content control** means a control imposed under this Act that—
+
+  - **(a)** specifies the allowable limits for the content of any—
+
+    - **(i)** substance contained in any substance or product; or
+
+    - **(ii)** element or compound that makes up any substance contained in any substance or product; or
+
+  - **(b)** specifies the allowable limits for the properties of any substance or product; or
+
+  - **(c)** prohibits the presence of any—
+
+    - **(i)** substance contained in any substance or product; or
+
+    - **(ii)** element or compound that makes up any substance contained in any substance or product
+
   **controller** means the person for the time being in charge of a location or facility
 
-  **controls** means any obligations or restrictions imposed on any hazardous substance or new organism, or on any person in relation to any hazardous substance or new organism, by this or any other Act or any regulations, rules, codes, or other documents made in accordance with the provisions of this or any other Act for the purposes of controlling the adverse effects of that substance or organism on people or the environment
+  **controls** means any obligations or restrictions imposed on any hazardous substance or new organism, or on any person in relation to any hazardous substance or new organism, by this or any other Act or any regulations, rules, EPA notices, codes, or other instruments or documents made in accordance with the provisions of this or any other Act for the purposes of controlling the adverse effects of that substance or organism on people or the environment
 
   **craft** means any form of aircraft, ship, or other vehicle or vessel capable of being used to transport any substance to or from New Zealand from or to any country outside New Zealand
 
@@ -60,7 +66,7 @@
 
   - **(a)** has the same meaning as in section 7(1) of the Crown Entities Act 2004; and
 
-  - **(b)** includes an organisation named or described in Schedule 4, or a company named in Schedule 4A, of the Public Finance Act 1989
+  - **(b)** includes an organisation named or described in Schedule 4, or a company named in Schedule 4A, of the Public Finance Act 1989
 
   **Customs officer** means any person holding office as a Customs officer appointed under the Customs and Excise Act 1996
 
@@ -108,7 +114,11 @@
 
   **distribution system** has the same meaning as in section 2 of the Gas Act 1992
 
+  **document** has the same meaning as in section 4(1) of the Evidence Act 2006
+
   **ecotoxic** means capable of causing ill health, injury, or death to any living organism
+
+  **ecotoxic control** means a control imposed under this Act for the purposes of controlling the ecotoxic effects of a hazardous substance
 
   **effect** includes—
 
@@ -150,6 +160,12 @@
 
   **environmentally sound disposal**, in relation to a substance that is a persistent organic pollutant, means disposal in accordance with directions given by the Authority by notice in the *Gazette*, being directions that are not inconsistent with Article 6 of the Stockholm Convention
 
+  **EPA control**—
+
+  - **(a)** means any control imposed by the Authority under this Act for the purpose of controlling the adverse effects of hazardous substances on people or on the environment; and
+
+  - **(b)** includes, but is not limited to, classification controls, content controls, disposal controls, and ecotoxic controls
+
   **EPA notice** means a notice issued in the *Gazette* by the Authority under Part 6 or under any other provision of this Act that applies section 76C
 
   **explosive** means capable of sudden expansion owing to a release of internal energy; and includes the capability to generate—
@@ -162,7 +178,7 @@
 
   **exportation** has the same meaning as in section 2(1) of the Customs and Excise Act 1996; and **to export** has a corresponding meaning
 
-  **exposure limit** means an environmental exposure limit, a tolerable exposure limit, or a workplace exposure standard (as these terms are defined in section 77B(6))
+  **exposure limit** means an environmental exposure limit or a tolerable exposure limit (as these terms are defined in section 77B(6))
 
   **field test** means, in relation to an organism, the carrying on of trials on the effects of the organism under conditions similar to those of the environment into which the organism is likely to be released, but from which the organism, or any heritable material arising from it, could be retrieved or destroyed at the end of the trials
 
@@ -171,6 +187,16 @@
   **gas appliance** has the same meaning as in section 2 of the Gas Act 1992
 
   **gas installation** has the same meaning as in section 2 of the Gas Act 1992
+
+  **gases under pressure** means—
+
+  - **(a)** a compressed gas; or
+
+  - **(b)** a liquefied gas; or
+
+  - **(c)** a refrigerated liquefied gas; or
+
+  - **(d)** a dissolved gas
 
   **genetic element**, in relation to a new organism, means—
 
@@ -186,7 +212,7 @@
 
   **hazard classification** means a combination of the hazardous property of a substance and the level or type of hazard related to that property prescribed in accordance with section 74
 
-  **hazardous substance** means, unless expressly provided otherwise by regulations, any substance—
+  **hazardous substance** means, unless expressly provided otherwise by regulations or an EPA notice, any substance—
 
   - **(a)** with 1 or more of the following intrinsic properties:
 
@@ -256,8 +282,6 @@
 
   **laboratory** means a vehicle, room, building, or any other structure set aside and equipped for scientific experiments or research, for teaching science, or for the development of chemical or medicinal products
 
-  **landfill** means any premises used for the lawful deposit or disposal of waste materials into or onto land
-
   **life cycle**, in relation to a substance, means the time for which the substance is in existence from (and including) its manufacture or importation to its disposal
 
   **light rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
@@ -301,10 +325,6 @@
   - **(c)** does not include a substance occurring in quantities as unintentional trace contaminants in products and articles
 
   **person** includes the Crown
-
-  **place of work** has the same meaning as in section 2(1) and (3) of the Health and Safety in Employment Act 1992
-
-  **port of entry** has the same meaning as in the Customs Act 1966
 
   **premises** includes a dwelling, building, aircraft, ship, carriage, vehicle, box, receptacle, and place
 
@@ -352,11 +372,7 @@
 
   **serious environmental damage** means any environmental damage prescribed under section 140
 
-  **serious harm** has the same meaning as in Schedule 1 of the Health and Safety in Employment Act 1992
-
   **ship** has the same meaning as in section 2(1) of the Maritime Transport Act 1994
-
-  **stationary container** means any building or part of a building, or vessel supported by or incorporated in any building, which is expressly designed to contain any hazardous substance
 
   **Stockholm Convention**—
 
@@ -378,11 +394,7 @@
 
   **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
-  **test certificate** means a certificate issued by a test certifier in accordance with section 82
-
   **toxic** means capable of causing ill health in, or injury to, human beings
-
-  **tracking system** means a system established under regulations made under section 76
 
   **transferable permit** means any permit to import or manufacture a hazardous substance issued in accordance with a transferable permit scheme
 
@@ -402,6 +414,8 @@
 
   - **(b)** a day in the period commencing on 20 December in any year and ending with 15 January in the following year
 
+  **workplace** has the same meaning as in section 20 of the Health and Safety at Work Act 2015
+
   **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013.
 
 - **(2)** For the purposes of paragraph (a) of the definition of the term substance in section 2(1), the definition of any mixture of elements or mixture of compounds may include a range of percentages of the elements or compounds making up the substance.
@@ -413,22 +427,32 @@
 - Section 2(1) *approved form*: amended, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 2(1) *Authority* or *EPA*: substituted, on 1 July 2011, by section 4 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 2(1) *building*: amended, on 31 March 2005, pursuant to section 415(1) of the Building Act 2004 (2004 No 72).
+- Section 2(1) *classification control*: inserted, on 1 December 2017, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *conditional release approval*: substituted, on 20 April 2010, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 2(1) *conditionally released new organism*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 2(1) *container*: repealed, on 1 December 2017, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *containment facility* paragraph (b): amended, on 30 October 2003, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *containment structure*: inserted, on 28 May 2002, by section 5 of the Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13).
+- Section 2(1) *content control*: inserted, on 1 December 2017, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 2(1) *controls*: amended, on 1 December 2017, by section 4(3) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *Crown entity*: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) *Crown entity* paragraph (b): amended, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) *Customs officer*: amended, on 1 October 1996, pursuant to section 294(2) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *department*: inserted, on 9 April 2008, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) *develop*: substituted, on 9 April 2008, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 2(1) *document*: inserted, on 1 December 2017, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 2(1) *ecotoxic control*: inserted, on 1 December 2017, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *environmental medium*: inserted, on 22 December 2005, by section 3(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) *environmentally sound disposal*: inserted, on 23 December 2004, by section 4 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 2(1) *EPA control*: inserted, on 1 December 2017, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *EPA notice*: inserted, on 5 September 2015, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *exportation*: amended, on 1 October 1996, pursuant to section 290(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *exposure limit*: inserted, on 22 December 2005, by section 3(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 2(1) *exposure limit*: amended, on 1 December 2017, by section 4(4) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *field test*: amended, on 30 October 2003, by section 4(4) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 2(1) *gases under pressure*: inserted, on 1 December 2017, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *genetic element*: inserted, on 28 May 2002, by section 5 of the Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13).
+- Section 2(1) *hazardous substance*: amended, on 1 December 2017, by section 4(5) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *heritable material*: inserted, on 28 May 2002, by section 5 of the Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13).
 - Section 2(1) *host organism*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *human cells*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
@@ -437,6 +461,7 @@
 - Section 2(1) *innovative medicine application*: inserted, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 2(1) *innovative TNP application*: inserted, on 8 November 2016, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 2(1) *laboratory*: inserted, on 31 December 2000, by section 3(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 2(1) *landfill*: repealed, on 1 December 2017, by section 4(6) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *light rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *local authority*: inserted, on 22 December 2005, by section 3(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) *motor vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
@@ -447,8 +472,8 @@
 - Section 2(1) *persistent organic pollutant*: inserted, on 23 December 2004, by section 4 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 2(1) *persistent organic pollutant* paragraph (b): amended, on 5 September 2015, by section 4(7) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *persistent organic pollutant* paragraph (ba): inserted, on 5 September 2015, by section 4(8) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 2(1) *place of work*: amended, on 24 March 2004, by section 13 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
-- Section 2(1) *place of work*: amended, on 5 May 2003, by section 34 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *place of work*: repealed, on 1 December 2017, by section 4(9) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 2(1) *port of entry*: repealed, on 1 December 2017, by section 4(9) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *premises*: substituted, on 31 December 2000, by section 3(2) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 2(1) *prescribed*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *prescribed*: amended, on 5 September 2015, by section 4(10) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -464,9 +489,13 @@
 - Section 2(1) *research and development*: substituted, on 22 December 2005, by section 3(2) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) *responsible chief executive*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *road*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 2(1) *serious harm*: repealed, on 1 December 2017, by section 4(12) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 2(1) *stationary container*: repealed, on 1 December 2017, by section 4(13) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *Stockholm Convention*: inserted, on 23 December 2004, by section 4 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 2(1) *taxonomic classification*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *test certificate*: substituted, on 7 May 1999, by section 2(2) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 2(1) *test certificate*: repealed, on 1 December 2017, by section 4(14) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 2(1) *tracking system*: repealed, on 1 December 2017, by section 4(15) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2(1) *workplace*: inserted, on 1 December 2017, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *WorkSafe*: inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).

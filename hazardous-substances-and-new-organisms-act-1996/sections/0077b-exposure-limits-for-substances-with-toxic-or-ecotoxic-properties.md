@@ -12,7 +12,7 @@
 
   - **(b)** tolerable exposure limits:
 
-  - **(c)** workplace exposure standards.
+  - **(c)**
 
 - **(3)** Without limiting anything in subsection (1), the Authority may—
 
@@ -22,7 +22,7 @@
 
   - **(c)** set, or provide for the setting of, exposure limits by adopting international values or international methodologies.
 
-- **(4)** Exposure limits imposed under this section are controls for the purposes of this Act, and such exposure limits may—
+- **(4)** Exposure limits imposed under this section are EPA controls for the purposes of this Act, and such exposure limits may—
 
   - **(a)** be additional to other specified exposure limits; or
 
@@ -54,12 +54,15 @@
 
 - **(6)** In this section,—
 
-  **environmental exposure limit** means the limit on the concentration of a substance (or any element or compound making up the substance) with ecotoxic properties in an environmental medium as set in accordance with this section or regulations made under section 75
+  **environmental exposure limit** means the limit on the concentration of a substance (or any element or compound making up the substance) with ecotoxic properties in an environmental medium as set in accordance with this section or EPA notices
 
-  **tolerable exposure limit** means the limit on the concentration of a substance (or any element or compound making up the substance) with toxic properties in an environmental medium as set in accordance with this section or regulations made under section 75
-
-  **workplace exposure standard** means the limit on the concentration of a substance (or any element or compound making up the substance) with toxic properties in air set in accordance with this section or regulations made under section 75 for the purpose of protecting persons in a workplace from the adverse effects of toxic substances.
+  **tolerable exposure limit** means the limit on the concentration of a substance (or any element or compound making up the substance) with toxic properties in an environmental medium as set in accordance with this section or EPA notices
 
 ## History
 
 - Section 77B: inserted, on 22 December 2005, by section 19 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 77B(2)﻿(c): repealed, on 1 December 2017, by section 27(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77B(4): amended, on 1 December 2017, by section 27(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77B(6) *environmental exposure limit*: amended, on 1 December 2017, by section 27(3) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77B(6) *tolerable exposure limit*: amended, on 1 December 2017, by section 27(4) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 77B(6) *workplace exposure standard*: repealed, on 1 December 2017, by section 27(5) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

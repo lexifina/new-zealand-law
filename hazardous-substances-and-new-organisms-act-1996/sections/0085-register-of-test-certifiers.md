@@ -1,21 +1,7 @@
 # Section 85: Register of test certifiers
 
-- **(1)** The Authority shall establish and maintain a register of test certifiers.
+*[repealed]*
 
-- **(2)** Whenever the Authority approves a person as a test certifier, it shall enter on the register—
+## History
 
-  - **(a)** the date of approval; and
-
-  - **(b)** the name and address of the person approved; and
-
-  - **(c)** the specific requirements in respect of, or in connection with which, the person may issue test certificates; and
-
-  - **(d)** any limitation on the matters in respect of which the person may issue test certificates; and
-
-  - **(e)** the date of expiry of the approval; and
-
-  - **(f)** such other matters relating to the approval as the Authority directs.
-
-- **(3)** A test certificate purporting to be under the hand of a person duly authorised by the Authority to issue such a certificate shall, in the absence of proof to the contrary, and without proof of the signature appended to the certificate, be sufficient evidence of the matters specified in the certificate.
-
-- **(4)** Every person shall have the right to inspect the register during the ordinary office hours of the Authority.
+- Section 85: repealed, on 1 December 2017, by section 30 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

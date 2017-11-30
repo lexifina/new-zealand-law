@@ -1,5 +1,7 @@
 # Section 86: Complaints to Authority
 
-- **(1)** If the Authority receives any complaint about, or has cause to query the conduct or ability of, a test certifier, the Authority may investigate the complaint or query and, if it considers the complaint or query to be justified, may amend or cancel the approval.
+*[repealed]*
 
-- **(2)** The Authority may, if it thinks fit, after the receipt of any complaint or query, suspend all or any part of the approval given under section 84 until the investigation under subsection (1) is complete.
+## History
+
+- Section 86: repealed, on 1 December 2017, by section 30 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
