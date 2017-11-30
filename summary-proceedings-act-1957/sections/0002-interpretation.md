@@ -70,6 +70,8 @@
 
   - **(e)** section 159 or section 159A of the Biosecurity Act 1993; or
 
+  - **(ea)** section 112 of the Hazardous Substances and New Organisms Act 1996; or
+
   - **(f)** section 66 of the Dog Control Act 1996; or
 
   - **(fa)** section 165B of the Electricity Act 1992; or
@@ -125,6 +127,7 @@
 - Section 2(1) *infringement notice* paragraph (ca): inserted, on 4 May 2010, by section 18 of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *infringement notice* paragraph (da): inserted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) *infringement notice* paragraph (e): replaced, on 7 May 1999, by section 6 of the Biosecurity Amendment Act 1999 (1999 No 29).
+- Section 2(1) *infringement notice* paragraph (ea): inserted, on 1 December 2017, by section 55 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *infringement notice* paragraph (f): replaced, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement notice* paragraph (fa): replaced, on 1 April 2010, by section 43 of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *infringement notice* paragraph (fb): replaced, on 17 June 2014, by section 30 of the Fair Trading Amendment Act 2013 (2013 No 143).

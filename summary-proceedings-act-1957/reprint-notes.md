@@ -29,6 +29,8 @@ Senior Courts Act 2016 (2016 No 48): section 183(c)
 
 Employment Relations Amendment Act 2016 (2016 No 9): section 39
 
+Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72): section 55
+
 Health and Safety at Work Act 2015 (2015 No 70): section 232
 
 Summary Proceedings Amendment Act 2015
