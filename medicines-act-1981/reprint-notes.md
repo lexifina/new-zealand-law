@@ -29,6 +29,8 @@ Radiation Safety Act 2016 (2016 No 6): section 99
 
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
+Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72): section 55
+
 Medicines Amendment Act 2013
 
 Legislation Act 2012 (2012 No 119): section 77(3)
