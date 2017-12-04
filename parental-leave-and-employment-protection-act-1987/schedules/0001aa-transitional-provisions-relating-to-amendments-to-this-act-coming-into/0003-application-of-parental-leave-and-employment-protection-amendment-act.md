@@ -15,7 +15,3 @@
   - **(a)** give notice of a request to take parental leave, in which case the person may begin his or her parental leave before 1 April 2016 as if those amendments were already in force; and
 
   - **(b)** apply for a parental leave payment under Part 7A as if those amendments were already in force.
-
-## History
-
-- Schedule 1AA Part 3 clause 3: inserted, on 18 March 2016, by section 81 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
