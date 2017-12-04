@@ -16,9 +16,9 @@
 
 - **(4)** The information specified in subsection (3) must be entered in the register,—
 
-  - **(a)** in the case of a publication examined by the Classification Office, within 5 working days after the date on which, under section 38(1), the Classification Office gives notice of its decision:
+  - **(a)** in the case of a publication examined by the Classification Office, within 5 working days after the date on which, under section 38(1), the Classification Office gives notice of its decision:
 
-  - **(b)** in the case of a publication examined by the Board, within 5 working days after the date on which, under section 55(1)﻿(c), the Board gives notice of its decision.
+  - **(b)** in the case of a publication examined by the Board, within 5 working days after the date on which, under section 55(1)﻿(c), the Board gives notice of its decision.
 
 - **(5)** The Chief Censor must take all reasonable steps to ensure that the information contained in the register is available at all reasonable times for inspection by the public.
 

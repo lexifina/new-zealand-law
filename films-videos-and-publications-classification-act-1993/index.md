@@ -124,7 +124,7 @@
 
 *Interim restrictions on review*
 
-- [Section 49: Interim restriction orders](sections/0049-interim-restriction-orders.md)
+- [Section 49: Interim restriction orders on review](sections/0049-interim-restriction-orders-on-review.md)
 - [Section 50: Notification of interim restriction order](sections/0050-notification-of-interim-restriction-order.md)
 - [Section 51: Duration and revocation of interim restriction order](sections/0051-duration-and-revocation-of-interim-restriction-order.md)
 
@@ -154,7 +154,7 @@
 
 *Interim restrictions on appeal*
 
-- [Section 67: Imposition of interim restrictions on appeal](sections/0067-imposition-of-interim-restrictions-on-appeal.md)
+- [Section 67: Interim restriction orders on appeal](sections/0067-interim-restriction-orders-on-appeal.md)
 - [Section 68: Notification of interim restriction order](sections/0068-notification-of-interim-restriction-order.md)
 - [Section 69: Duration and revocation of interim restriction order](sections/0069-duration-and-revocation-of-interim-restriction-order.md)
 
@@ -263,7 +263,8 @@
 
 *Miscellaneous offences*
 
-- [Section 133: Contravention of serial publication order or interim restriction order](sections/0133-contravention-of-serial-publication-order-or-interim-restriction-order.md)
+- [Section 133: Contravention of serial publication order](sections/0133-contravention-of-serial-publication-order.md)
+- [Section 133A: Contravention of interim restriction order](sections/0133a-contravention-of-interim-restriction-order.md)
 - [Section 134: Obstruction of Inspector](sections/0134-obstruction-of-inspector.md)
 - [Section 135: Failure to surrender warrant](sections/0135-failure-to-surrender-warrant.md)
 

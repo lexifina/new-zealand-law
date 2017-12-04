@@ -1,6 +1,6 @@
 # Schedule 1: Provisions applying in respect of Classification Office
 
-*Made under s 90*
+*Made under s 90*
 
 ## 1: Employment of experts
 

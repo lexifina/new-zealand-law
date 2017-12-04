@@ -1,6 +1,6 @@
 # Schedule 2: Enactments amended
 
-*Made under s 150(1)*
+*Made under s 150(1)*
 
 ### Broadcasting Act 1989 (1989 No 25)
 

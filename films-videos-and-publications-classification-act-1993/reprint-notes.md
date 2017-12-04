@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017
+
 District Court Act 2016 (2016 No 49): section 261
 
 Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015
@@ -41,7 +43,7 @@ Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii)
 
 Films, Videos, and Publications Classification Amendment Act 2007
 
-Films, Videos, and Publications Classification Amendment Act 2005
+Films, Videos, and Publications Classification Amendment Act 2005
 
 Crown Entities Act 2004 (2004 No 115): section 200
 
@@ -49,7 +51,7 @@ National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 
 
 Interpretation Act 1999 (1999 No 85): section 38(1)
 
-Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13)
+Films, Videos, and Publications Classification Amendment Act 1999
 
 District Courts Amendment Act 1998 (1998 No 76): section 7
 

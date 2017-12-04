@@ -18,7 +18,7 @@
 
   - **(b)** if the publication has been referred to the Classification Office under section 29(1) or section 41(3), to the report provided by the Classification Office to the court under section 30.
 
-- **(4)** The offender must be sentenced for the repeat offence to a sentence of imprisonment (within the meaning of the Sentencing Act 2002) unless the court considers that the offender should not be so sentenced, having regard to—
+- **(4)** The offender must be sentenced for the repeat offence to a sentence of imprisonment (within the meaning of the Sentencing Act 2002) unless the court considers that the offender should not be so sentenced, having regard to—
 
   - **(a)** the particular circumstances of the repeat offence; and
 
