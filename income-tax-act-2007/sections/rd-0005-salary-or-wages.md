@@ -14,6 +14,8 @@
 
     - **(iii)** an accident compensation earnings-related payment; and
 
+    - **(iiib)** a payment of earnings compensation under the Compensation for Live Organ Donors Act 2016; and
+
     - **(iv)**
 
   - **(c)** does not include—
@@ -103,6 +105,7 @@
 ## History
 
 - Section RD 5(1)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 504(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(1)﻿(b)﻿(iiib): inserted, on 5 December 2017, by section 30 of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section RD 5(1)﻿(b)﻿(iv): repealed (with effect on 7 December 2014), on 31 March 2015, by section 14(1) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(1)﻿(c)﻿(v): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 126(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 5(1)﻿(c)﻿(v): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

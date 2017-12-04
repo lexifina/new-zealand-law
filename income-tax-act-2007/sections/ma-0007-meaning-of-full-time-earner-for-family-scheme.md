@@ -16,6 +16,8 @@
 
   - **(b)** a person who is employed becomes incapacitated as described in subsection (3) and is unable to undertake employment in a week in which but for the incapacity they would be employed for the number of hours set out in subsection (1)﻿(a) and (b) is treated as having been employed for the hours referred to:
 
+  - **(bb)** a person who has a payment period under the Compensation for Live Organ Donors Act 2016 and is employed at the start of the period is treated as being employed during the period for the hours for which the person would have been employed during the period but for the organ donation:
+
   - **(c)** a person is treated as employed in any week in relation to which the person receives parental leave payments or preterm baby payments under Part 7A of the Parental Leave and Employment Protection Act 1987 for the number of hours that the person would have worked in a week that the person normally worked in their last period of employment before that week:
 
   - **(d)** a person who receives or will receive weekly compensation from the Accident Compensation Corporation, Veterans' Affairs New Zealand, or both, as a surviving spouse or partner of a deceased claimant is treated as being employed, during the week to which that compensation relates, for the number of hours that the deceased claimant would have been employed for in a week before dying, but for their incapacity.
@@ -41,6 +43,7 @@
 
 - Section MA 7(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 349(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MA 7(2)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 349(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MA 7(2)﻿(bb): inserted, on 5 December 2017, by section 30 of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section MA 7(2)﻿(c): replaced, on 1 April 2016, by section 83 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MA 7(2)﻿(d): inserted (with effect on 1 April 2008), on 2 November 2012, by section 120(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MA 7(2)﻿(d): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
