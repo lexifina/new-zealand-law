@@ -12,6 +12,8 @@
 
     - **(iii)** that specified requirements in relation to thermal resistance (as defined in the regulations) must be met where any work, or other activity, of a specified description is carried out during the tenancy; and
 
-- **(2)** Replace section 66I(1)﻿(bb) (as inserted by subsection (1) of this section) with:
+- **(2)**
 
-  - **(bb)** comply with all requirements in respect of insulation imposed on the landlord by regulations made under section 138B; and
+## History
+
+- Section 18(2): repealed, on 5 December 2017, by section 8(3) of the Healthy Homes Guarantee Act 2017 (2017 No 46).

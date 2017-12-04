@@ -14,9 +14,9 @@
 
     - **(iii)** that specified requirements in relation to thermal resistance (as defined in the regulations) must be met where any work, or other activity, of a specified description is carried out during the tenancy; and
 
-- **(2)** In section 45(1)﻿(bb) (as inserted by subsection (1) of this section), delete if the tenancy is an income-related rent tenancy,.
+- **(2)**
 
-- **(3)** Repeal section 45(1)﻿(bc) (as inserted by subsection (1) of this section).
+- **(3)**
 
 - **(4)** After section 45(1A), insert:
 
@@ -30,4 +30,10 @@
 
     - **(c)** that specified requirements in relation to thermal resistance (as defined in the regulations) must be met where any work, or other activity, of a specified description is carried out during the tenancy.
 
-- **(5)** Repeal section 45(1B) and (1C) (as inserted by subsection (4) of this section).
+- **(5)**
+
+## History
+
+- Section 14(2): repealed, on 5 December 2017, by section 8(3) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 14(3): repealed, on 5 December 2017, by section 8(3) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 14(5): repealed, on 5 December 2017, by section 8(3) of the Healthy Homes Guarantee Act 2017 (2017 No 46).

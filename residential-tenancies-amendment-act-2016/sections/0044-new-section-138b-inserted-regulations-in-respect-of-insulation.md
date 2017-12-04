@@ -22,4 +22,8 @@
 
   - **(c)** requirements about the quantities, locations, condition, types, or technical specifications of insulation (or any material or other item related to insulation) that is installed in connection with ceilings, floors, or walls that are at premises and requirements about methods of installation.
 
-- **(2)** In section 138B(1) (as inserted by subsection (1) of this section), delete or (bc).
+- **(2)**
+
+## History
+
+- Section 44(2): repealed, on 5 December 2017, by section 8(3) of the Healthy Homes Guarantee Act 2017 (2017 No 46).

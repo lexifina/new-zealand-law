@@ -10,7 +10,7 @@
 
   **New Zealand Standard** has the meaning given in section 4(1) of the Standards and Accreditation Act 2015
 
-- **(2)** In section 2(1), repeal the definitions of **income-related rent tenancy** and **New Zealand Standard** (as inserted by subsection (1) of this section).
+- **(2)**
 
 - **(3)** In section 2(1), replace the definition of **work order** with:
 
@@ -19,3 +19,7 @@
   - **(a)** means an order by the Tribunal to carry out any repairs to any premises or to any chattels, or to rectify any deficiency in the performance of any services, by doing such work or attending to such matters (including the replacement of chattels) as may be specified in the order; and
 
   - **(b)** includes (without limiting the generality of paragraph (a)), an order by the Tribunal requiring a party to carry out any work, as specified in the order, for the purpose of complying with any requirement in respect of smoke alarms or insulation imposed on the party by regulations made under section 138A or 138B
+
+## History
+
+- Section 4(2): repealed, on 5 December 2017, by section 8(3) of the Healthy Homes Guarantee Act 2017 (2017 No 46).

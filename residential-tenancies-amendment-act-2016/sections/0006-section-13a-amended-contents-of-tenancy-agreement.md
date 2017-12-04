@@ -42,6 +42,8 @@
 
     - **(b)** the landlord’s statement under subsection (1A) includes anything that the landlord knows to be false or misleading.
 
-- **(4)** Replace section 13A(1A)﻿(c) (as inserted by subsection (3) of this section) with:
+- **(4)**
 
-  - **(c)** if requirements in respect of insulation are imposed on the landlord as referred to in section 45(1)﻿(bb) or 66I(1)﻿(bb), an explanation of how the landlord will comply with those requirements.
+## History
+
+- Section 6(4): repealed, on 5 December 2017, by section 8(3) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
