@@ -23,6 +23,8 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
+Compensation for Live Organ Donors Act 2016 (2016 No 96): section 30
+
 Taxation (Transformation:
 First Phase Simplification and Other Measures) Act 2016 (2016 No 27): sections 209–218
 
