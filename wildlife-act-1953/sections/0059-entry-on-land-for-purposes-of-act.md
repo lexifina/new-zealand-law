@@ -23,7 +23,7 @@
 
 - **(4)** Before entry on any land pursuant to subsection (1), the Director-General, or the officer or servant of the Department authorised by the Minister, shall, when practicable, give reasonable notice to the occupier or controlling authority of the land of the intention to enter thereon, and where any person enters on any land pursuant to subsection (3), he shall, if required by the occupier or controlling authority, produce and show the authority under which he claims to enter, or has entered, on the land.
 
-- **(5)** Every person who, not being duly authorised, takes away or is found in possession of, or removes, destroys, displaces, or moves the position of, any tent or other structure or any services, conveniences, or amenities erected or provided on any land pursuant to subsection (1) commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(1).
+- **(5)** Every person who, not being duly authorised, takes away or is found in possession of, or removes, destroys, displaces, or moves the position of, any tent or other structure or any services, conveniences, or amenities erected or provided on any land pursuant to subsection (1) commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(1).
 
 - **(5A)** Every person who, not being duly authorised, wilfully removes, injures, or damages in any way any vehicle, animal, equipment, or supplies brought onto any land pursuant to subsection (1) commits an offence against this Act and is liable on conviction to the penalty set out in section 67F(1).
 

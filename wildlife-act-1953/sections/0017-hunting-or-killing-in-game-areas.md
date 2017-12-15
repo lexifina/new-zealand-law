@@ -10,7 +10,7 @@
 
   **waters** includes any river, stream, lake, lagoon, pond, estuary, swamp, or other waters, whether natural or wholly or partly of artificial formation.
 
-- **(2)** Every person who, without the consent of the Minister, hunts or kills waterfowl in any designated area where, during an open season for game or within the period of 30 days immediately preceding the open season, any food has been cast, thrown, placed, or planted commits an offence against this Act and is liable on conviction to the penalty set out in section 67E(3).
+- **(2)** Every person who, without the consent of the Minister, hunts or kills waterfowl in any designated area where, during an open season for game or within the period of 30 days immediately preceding the open season, any food has been cast, thrown, placed, or planted commits an offence against this Act and is liable on conviction to the penalty set out in section 67E(3).
 
 - **(3)** Every person who hunts or kills waterfowl in a designated area within which the waters were artificially formed during an open season for game or within the period of 30 days immediately preceding that open season commits an offence against this Act and is liable on conviction to the penalty set out in section 67E(3).
 

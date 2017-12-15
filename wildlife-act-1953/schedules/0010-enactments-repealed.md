@@ -10,7 +10,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Reserves and oher Lands Disposal and Public Bodies Empowering Act 1923 (1923 No 35)
+### Reserves and other Lands Disposal and Public Bodies Empowering Act 1923 (1923 No 35)
 
 *Amendment(s) incorporated in the Act(s)*.
 

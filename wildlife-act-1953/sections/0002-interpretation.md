@@ -8,7 +8,7 @@
 
   **aquatic life** means any species of plant or animal life which, at any time in the life history of the species, must inhabit water; and includes seabirds (whether or not in an aquatic environment)
 
-  **associated products** means products made in association with game bird habitat stamps as part of the game bird habitat stamp programme
+  **associated products** means goods or services produced or supplied in association with game bird habitat stamps as part of the game bird habitat stamp programme
 
   **bird** means any bird, whether native, introduced, or imported, or that has migrated to New Zealand or has arrived in New Zealand and become established there; but does not include any domestic bird
 
@@ -92,9 +92,11 @@
 
   **game** means all animals and game birds for the time being specified in Schedule 1
 
-  **game bird habitat stamp** means a stamp in a form approved by the Minister under section 19A
+  **game bird habitat stamp** means a stamp or mark in a form approved by the Minister under section 19A
 
   **game hunting guide** means a person whose services are actively promoted or advertised for hire or reward with the express purpose of organising and assisting persons to undertake game hunting
+
+  **game licence** means a licence to hunt or kill game issued by the Department or a Fish and Game Council under regulations made under this Act
 
   **human-induced mortality** means the death of any marine wildlife that can be attributed directly or indirectly to any human activity
 
@@ -135,8 +137,6 @@
     - **(iii)** any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a)) and issued under this Act before the commencement of the said section 2;—
 
   and **licensee** has a corresponding meaning
-
-  **licence** means any licence to hunt or kill game issued by a Fish and Game Council under regulations made under this Act
 
   **marine species** means any species inhabiting or found in or on the sea or foreshore
 
@@ -184,7 +184,7 @@
 
   **wildlife management reserve** means a wildlife management reserve declared under section 14A; and includes any reserve under the Reserves Act 1977 classified as a Government purpose reserve for a wildlife management reserve
 
-  **wildlife refuge** means a wildlife refuge declared under section 14; and includes any reserve under the Reserves Act 1977 classified as a Government purpose reserve for a wildlife refuge
+  **wildlife refuge** means a wildlife refuge declared under section 14; and includes any reserve under the Reserves Act 1977 classified as a Government purpose reserve for a wildlife refuge
 
   **wildlife sanctuary** or **sanctuary** means a wildlife sanctuary declared under section 9; and includes any reserve under the Reserves Act 1977 classified as a Government purpose reserve for a wildlife sanctuary.
 
@@ -199,6 +199,7 @@
 - Section 2(1) *animal*: amended, on 19 September 1980, by section 2(1) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 2(1) *aquatic life*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *associated products*: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 2(1) *associated products*: amended, on 16 December 2017, by section 86(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 2(1) *concession* or *concession document*: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *concessionaire*: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *conservation management plan*: inserted, on 10 April 1990, by section 65 of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -214,11 +215,13 @@
 - Section 2(1) *fishing-related mortality*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *game*: amended, on 17 May 1993, by section 2(1) of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) *game bird habitat stamp*: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 2(1) *game bird habitat stamp*: amended, on 16 December 2017, by section 86(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 2(1) *game hunting guide*: inserted, on 13 March 1996, by section 2(3) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 2(1) *game licence*: inserted, on 16 December 2017, by section 86(3) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 2(1) *human-induced mortality*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *lease*: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) *licence* first definition: inserted, on 1 July 1996, by section 2(1) of the Wildlife Amendment Act 1996 (1996 No 2).
-- Section 2(1) *licence* second definition: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 2(1) *licence* second definition: repealed, on 16 December 2017, by section 86(4) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 2(1) *marine species*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *marine wildlife*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) *Minister*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

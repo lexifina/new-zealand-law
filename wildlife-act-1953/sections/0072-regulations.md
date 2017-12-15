@@ -4,11 +4,11 @@
 
 - **(2)** Without limiting the general power to make regulations conferred by subsection (1), it is hereby declared that regulations may be made under that subsection for all or any of the following purposes:
 
-  - **(a)** prescribing the forms and classes of licences to hunt or kill game, and licences to operate as game hunting guides, to be issued under this Act and the fees to be paid therefor, and providing for the issue of those licences and for the disposal of fees for those licences and of fines recovered under this Act:
+  - **(a)** prescribing the forms and classes of game licences, and licences to operate as game hunting guides, to be issued under this Act and the fees to be paid therefor, and providing for the issue of those licences and for the disposal of fees for those licences and of fines recovered under this Act:
 
-  - **(b)** prescribing the scope and effect of licences to hunt or kill game, and licences to operate as game hunting guides, issued under this Act or of any specified class of licences, and providing for licences issued in respect of any district to be available in any other district or districts or in all districts:
+  - **(b)** prescribing the scope and effect of game licences, and licences to operate as game hunting guides, issued under this Act or of any specified class of licences, and providing for licences issued in respect of any district to be available in any other district or districts or in all districts:
 
-  - **(c)** providing for the revocation of licences to hunt or kill game, and licences to operate as game hunting guides, and for the refusal of the issue of licences in certain cases:
+  - **(c)** providing for the revocation of game licences, and licences to operate as game hunting guides, and for the refusal of the issue of licences in certain cases:
 
   - **(d)** providing for the control of wildlife refuges and closed game areas under this Act, for the protection and wellbeing of any wildlife in wildlife refuges and closed game areas, and, in particular, for the control of access to wildlife refuges and closed game areas and for the prohibition or restriction of the use in wildlife refuges and closed game areas of vehicles or vessels or boats of any description, whether propelled by mechanical power or not, or of aircraft:
 
@@ -78,13 +78,13 @@
 
 - **(3A)** Notwithstanding anything in section 72(1) or (2), the Minister may by notice in the *Gazette*,—
 
-  - **(a)** fix the forms and classes of licences to hunt or kill game:
+  - **(a)** fix the forms (including electronic forms) and classes of game licences:
 
-  - **(b)** fix the scope and effect of licences or of any specified class of licences to hunt or kill game:
+  - **(b)** fix the scope and effect of game licences or of any specified class of game licences:
 
-  - **(c)** provide for the licences issued in respect of any district for hunting or killing game to be available in any other district or districts or in all districts:
+  - **(c)** provide for the game licences issued in respect of any district to be available in any other district or districts or in all districts:
 
-  - **(d)** fix the fees payable for any licence to hunt or kill game:
+  - **(d)** fix the fees payable for any game licence:
 
   - **(e)** fix the fees payable in respect of game bird habitat stamps, the basis on which such fees are payable, and the persons or bodies to whom such fees are payable.
 
@@ -96,8 +96,11 @@
 
 ## History
 
+- Section 72(2)﻿(a): amended, on 16 December 2017, by section 95(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(2)﻿(a): amended, on 13 March 1996, by section 9 of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 72(2)﻿(b): amended, on 16 December 2017, by section 95(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(2)﻿(b): amended, on 13 March 1996, by section 9 of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 72(2)﻿(c): amended, on 16 December 2017, by section 95(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(2)﻿(c): amended, on 13 March 1996, by section 9 of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 72(2)﻿(h): amended, on 6 December 1983, by section 14(1) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 72(2)﻿(m): repealed, on 17 October 1960, by section 21(1) of the Animals Protection Act 1960 (1960 No 30).
@@ -120,6 +123,13 @@
 - Section 72(2A)﻿(b)﻿(ii): amended, on 25 October 2013, by section 34(3) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 72(2B): inserted, on 6 December 1983, by section 14(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 72(3A): inserted, on 2 September 1996, by section 2 of the Wildlife Amendment Act (No 2) 1996 (1996 No 151).
+- Section 72(3A)﻿(a): amended, on 16 December 2017, by section 95(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 72(3A)﻿(a): amended, on 16 December 2017, by section 95(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 72(3A)﻿(b): amended, on 16 December 2017, by section 95(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 72(3A)﻿(b): amended, on 16 December 2017, by section 95(3) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 72(3A)﻿(c): amended, on 16 December 2017, by section 95(4)﻿(a) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 72(3A)﻿(c): amended, on 16 December 2017, by section 95(4)﻿(b) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 72(3A)﻿(d): amended, on 16 December 2017, by section 95(5) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(3B): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 72(4): repealed, on 10 April 1990, by section 86(b) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 72(5): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

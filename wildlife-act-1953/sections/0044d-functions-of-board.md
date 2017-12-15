@@ -30,12 +30,16 @@ The Board shall have the following functions:
 
   - **(ii)** to appoint, or select by competition, an artist to produce the stamp artwork of the species approved by the New Zealand Fish and Game Council:
 
-- **(m)** to liaise with the New Zealand Fish and Game Council, or individual Fish and Game Councils, as the case may be, to have provision on licences for the affixing of a game bird habitat stamp:
+- **(m)** to liaise with the New Zealand Fish and Game Council, or individual Fish and Game Councils, as the case may be, to have provision on game licences for the display of a game bird habitat stamp:
 
-- **(n)** to co-ordinate with the New Zealand Fish and Game Council the production of game bird habitat stamps and their affixing to licences:
+- **(n)** to co-ordinate with the New Zealand Fish and Game Council the production of game bird habitat stamps and their display on game licences:
 
 - **(o)** to provide regular reports to the New Zealand Fish and Game Council, Fish and Game Councils, the Department of Conservation, Ducks Unlimited New Zealand Incorporated, and other similar interested persons or organisations.
 
 ## History
 
 - Section 44D: inserted, on 17 May 1993, by section 4 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 44D(m): amended, on 16 December 2017, by section 92(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 44D(m): amended, on 16 December 2017, by section 92(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 44D(n): amended, on 16 December 2017, by section 92(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 44D(n): amended, on 16 December 2017, by section 92(3) of the Electronic Interactions Reform Act 2017 (2017 No 50).

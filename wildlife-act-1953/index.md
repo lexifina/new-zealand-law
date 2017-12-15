@@ -63,7 +63,7 @@
 - [Section 19: Licence to hunt or kill game](sections/0019-licence-to-hunt-or-kill-game.md)
 - [Section 19A: Game bird habitat stamp](sections/0019a-game-bird-habitat-stamp.md)
 - [Section 20: Limitation of licence](sections/0020-limitation-of-licence.md) *(repealed)*
-- [Section 21: Holder of licence not to enter on land without consent](sections/0021-holder-of-licence-not-to-enter-on-land-without-consent.md)
+- [Section 21: Holder of game licence not to enter on land without consent](sections/0021-holder-of-game-licence-not-to-enter-on-land-without-consent.md)
 - [Section 22: Shooting of game not in flight prohibited](sections/0022-shooting-of-game-not-in-flight-prohibited.md)
 - [Section 23: Sale of game and sale of shooting rights prohibited](sections/0023-sale-of-game-and-sale-of-shooting-rights-prohibited.md)
 

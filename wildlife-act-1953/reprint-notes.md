@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Electronic Interactions Reform Act 2017 (2017 No 50):
+Part 4 subpart 2
+
 Wildlife (Powers) Amendment Act 2017
 
 Statutes Amendment Act 2016 (2016 No 104):
@@ -35,7 +38,7 @@ Legislation Act 2012 (2012 No 119): section 77(3)
 
 Wildlife (Oceanic Whitetip Shark) Order 2012
 
-Biosecurity Law Reform Act 2012 (2012 No 73): section 91
+Biosecurity Law Reform Act 2012 (2012 No 73): section 91
 
 Search and Surveillance Act 2012 (2012 No 24): section 309
 
@@ -47,7 +50,7 @@ Wildlife (Basking Shark) Order 2010
 
 Wildlife Order 2010 (SR 2010/159): clause 3
 
-Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
+Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
@@ -67,9 +70,9 @@ Wildlife (Penalties and Related Matters) Amendment Act 2000
 
 Interpretation Act 1999 (1999 No 85): section 38(1)
 
-Wildlife Order (No 2) 1996
+Wildlife Order (No 2) 1996
 
-Wildlife Amendment Act (No 2) 1996
+Wildlife Amendment Act (No 2) 1996
 
 Fisheries Act 1996 (1996 No 88): section 316(1)
 
@@ -96,7 +99,7 @@ State Sector Act 1988 (1988 No 20): section 88(1)
 
 Conservation Act 1987 (1987 No 65): section 65(1)
 
-Wildlife Order (No 2) 1986
+Wildlife Order (No 2) 1986
 
 Wildlife Order 1986
 
@@ -118,7 +121,7 @@ Public Finance Act 1977 (1977 No 65): section 163(1)
 
 Forest and Rural Fires Act 1977 (1977 No 52): section 70(a)
 
-Government Superannuation Fund Amendment Act 1976 (1976 No 30): section 3(3)
+Government Superannuation Fund Amendment Act 1976 (1976 No 30): section 3(3)
 
 Protected Objects Act 1975 (1975 No 41): section 24(a)
 
@@ -136,7 +139,7 @@ Wildlife Amendment Act 1971 (1971 No 140)
 
 Mining Act 1971 (1971 No 25): section 247(1)
 
-Wildlife Order (No 2) 1970
+Wildlife Order (No 2) 1970
 
 Wildlife Order 1970
 

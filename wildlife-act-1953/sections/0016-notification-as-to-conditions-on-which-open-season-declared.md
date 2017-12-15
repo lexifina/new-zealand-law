@@ -20,9 +20,9 @@
 
   - **(a)** the names and addresses of the persons by whom the game were taken; and
 
-  - **(b)** the numbers of the licences to hunt or kill game held by those persons; and
+  - **(b)** the numbers of the game licences held by those persons; and
 
-  - **(c)** the name of the Fish and Game Council by which those licences were issued; and
+  - **(c)** the name of the Fish and Game Council by which those game licences were issued; and
 
   - **(d)** the date or dates on which the game were taken.
 
@@ -34,3 +34,5 @@
 - Section 16(1)﻿(cc): amended, on 13 March 1996, by section 5(1)﻿(b) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 16(2): replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 16(3): replaced, on 15 October 2000, by section 8 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 16(3)﻿(b): amended, on 16 December 2017, by section 88(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 16(3)﻿(c): amended, on 16 December 2017, by section 88(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).

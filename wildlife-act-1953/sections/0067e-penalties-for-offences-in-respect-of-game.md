@@ -36,7 +36,7 @@
 
   - **(f)** section 18(1A) (which relates to breaching restrictions on the taking of game):
 
-  - **(g)** section 19(1) (which relates to hunting or killing game without a licence):
+  - **(g)** section 19(1) (which relates to hunting or killing game without a game licence):
 
   - **(h)** section 22(1) (which relates to shooting at or attempting to shoot at a game bird not in flight):
 
@@ -49,3 +49,4 @@
 ## History
 
 - Section 67E: inserted, on 15 October 2000, by section 6 of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 67E(4)﻿(g): amended, on 16 December 2017, by section 94 of the Electronic Interactions Reform Act 2017 (2017 No 50).
