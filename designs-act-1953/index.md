@@ -100,7 +100,7 @@
 - [Section 45A: Closing of Intellectual Property Office of New Zealand at short notice](sections/0045a-closing-of-intellectual-property-office-of-new-zealand-at-short-notice.md)
 - [Section 46: Regulations](sections/0046-regulations.md)
 - [Section 47: Fees](sections/0047-fees.md)
-- [Section 48: Service of notices, etc, by post](sections/0048-service-of-notices-etc-by-post.md)
+- [Section 48: Service of notices](sections/0048-service-of-notices.md)
 - [Section 49: Annual report](sections/0049-annual-report.md) *(repealed)*
 - [Section 50: Application of Act to Tokelau](sections/0050-application-of-act-to-tokelau.md)
 - [Section 51: Saving](sections/0051-saving.md)
