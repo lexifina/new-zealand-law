@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Electronic Interactions Reform Act 2017 (2017 No 50):
+Part 3 subpart 4
+
 Non-bank Deposit Takers Act 2013 (2013 No 104): section 90
 
 Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): section 12
@@ -37,7 +40,7 @@ Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 241(2)
 
 Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): section 14(1)
 
-Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)(b)
+Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
 
 Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53): sections 13, 14
 

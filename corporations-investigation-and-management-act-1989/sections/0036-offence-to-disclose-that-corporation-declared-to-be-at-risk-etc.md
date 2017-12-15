@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 36(2)(b): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 36(2)(c): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 36(2)﻿(b): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 36(2)﻿(c): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -16,6 +16,6 @@
 
 - **(3)** A corporation or an associated person commits an offence against this Act if, without lawful justification or excuse,—
 
-  - **(a)** it fails to comply with any requirement of the Registrar under subsection (1)(c); or
+  - **(a)** it fails to comply with any requirement of the Registrar under subsection (1)﻿(c); or
 
-  - **(b)** it supplies any information required to be supplied pursuant to subsection (1)(c) that is false or misleading in a material particular.
+  - **(b)** it supplies any information required to be supplied pursuant to subsection (1)﻿(c) that is false or misleading in a material particular.

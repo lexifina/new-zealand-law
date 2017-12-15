@@ -11,4 +11,4 @@
 ## History
 
 - Section 68(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 68(1)(a): amended, on 1 July 1994, by section 3 of the Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26).
+- Section 68(1)﻿(a): amended, on 1 July 1994, by section 3 of the Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26).

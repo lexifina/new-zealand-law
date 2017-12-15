@@ -18,7 +18,7 @@
 
 - **(4)** The date and time as specified must not be earlier than the date on which, and the time at which, the Order in Council is made.
 
-- **(5)** Subsections (1)(a) and (2) are subject to section 139J(4) of the Reserve Bank of New Zealand Act 1989.
+- **(5)** Subsections (1)﻿(a) and (2) are subject to section 139J(4) of the Reserve Bank of New Zealand Act 1989.
 
 ## History
 

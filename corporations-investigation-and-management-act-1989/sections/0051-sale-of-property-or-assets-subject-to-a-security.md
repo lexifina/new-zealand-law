@@ -4,9 +4,9 @@
 
   - **(a)** sell or otherwise dispose of any property or assets of a corporation pursuant to section 50(1); or
 
-  - **(b)** sell or otherwise dispose of any property or assets of a corporation to any body corporate formed and registered pursuant to section 50(2)(a); or
+  - **(b)** sell or otherwise dispose of any property or assets of a corporation to any body corporate formed and registered pursuant to section 50(2)﻿(a); or
 
-  - **(c)** sell or otherwise dispose of any shares in, or property or assets of, a body corporate formed and registered pursuant to section 50(2)(a)—
+  - **(c)** sell or otherwise dispose of any shares in, or property or assets of, a body corporate formed and registered pursuant to section 50(2)﻿(a)—
 
   notwithstanding the existence, or the terms and conditions, of any security over the property or those assets in favour of any other person.
 
@@ -24,11 +24,11 @@
 
     - **(ii)** proceeds of inventory that are subject to a security interest that is not a purchase money security interest that has been perfected at the time specified in section 74 of the Personal Property Securities Act 1999.
 
-- **(3)** Where a statutory manager of a corporation sells or otherwise disposes of any property or assets of that corporation to any body corporate formed and registered pursuant to section 50(2)(a), being property or assets subject to a security in favour of any other person, the property or those assets shall continue to be subject to that security.
+- **(3)** Where a statutory manager of a corporation sells or otherwise disposes of any property or assets of that corporation to any body corporate formed and registered pursuant to section 50(2)﻿(a), being property or assets subject to a security in favour of any other person, the property or those assets shall continue to be subject to that security.
 
-- **(4)** If a statutory manager of a corporation sells or otherwise disposes of any shares in a body corporate formed and registered under section 50(2)(a), any property or assets of which are subject to a security interest, other than a security interest of the kind described in subsection (6), the person entitled to the security interest must be paid out of the proceeds of sale or other disposition in priority to all other claims other than the costs of the statutory manager in selling or disposing of the shares.
+- **(4)** If a statutory manager of a corporation sells or otherwise disposes of any shares in a body corporate formed and registered under section 50(2)﻿(a), any property or assets of which are subject to a security interest, other than a security interest of the kind described in subsection (6), the person entitled to the security interest must be paid out of the proceeds of sale or other disposition in priority to all other claims other than the costs of the statutory manager in selling or disposing of the shares.
 
-- **(5)** If a statutory manager of a corporation sells or otherwise disposes of any property or assets of a body corporate formed and registered under section 50(2)(a), being property or assets subject to a security interest, other than a security interest of the kind described in subsection (6), the person entitled to the security interest must be paid out of the proceeds of sale or other disposition in priority to all other claims other than the costs of the statutory manager in selling or disposing of the property or assets.
+- **(5)** If a statutory manager of a corporation sells or otherwise disposes of any property or assets of a body corporate formed and registered under section 50(2)﻿(a), being property or assets subject to a security interest, other than a security interest of the kind described in subsection (6), the person entitled to the security interest must be paid out of the proceeds of sale or other disposition in priority to all other claims other than the costs of the statutory manager in selling or disposing of the property or assets.
 
 - **(6)** The kind of security interest referred to in this subsection is a security interest that—
 
@@ -43,12 +43,12 @@
 ## History
 
 - Section 51(2): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 51(2)(b)(i): substituted, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 51(2)(b)(ii): substituted, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 51(2)﻿(b)﻿(i): substituted, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 51(2)﻿(b)﻿(ii): substituted, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 51(4): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(5): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(6): added, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(6): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 51(6)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 51(6)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 51(6)﻿(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 51(6)﻿(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 51(7): added, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
