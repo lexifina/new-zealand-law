@@ -4,7 +4,7 @@
 
 - **(2)** An application made under subsection (1) must be accompanied by—
 
-  - **(a)** a statement signed by the chief office bearer and 10 members of the religious body setting out—
+  - **(a)** a statement setting out—
 
     - **(i)** the beliefs and objects of the organisation; and
 
@@ -14,14 +14,24 @@
 
   - **(c)** a statement containing a description of the rules and procedures by which the body proposes to solemnise marriages.
 
-- **(3)** In the case of a religious body whose rules and procedures or tenets do not recognise any chief office bearer, the statement referred to in subsection (2)﻿(a) need only be signed by 10 members of the body.
+- **(3)** The statement referred to in subsection (2)﻿(a) must be—
 
-- **(4)** The statement referred to in subsection (2)﻿(a) (whether signed by the persons referred to in that subsection or the persons referred to in subsection (3)) is invalid unless—
+  - **(a)** signed by the persons specified in subsection (4), each of whom must state his or her age and address; or
 
-  - **(a)** each signatory is of or over 18 years and includes in the statement his or her age and address; and
+  - **(b)** approved electronically by, or on behalf of, the persons specified in subsection (4) in a manner specified by the Registrar-General (*see also* section 82A of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
 
-  - **(b)** the signatures of the signatories are attested by another person who must, by statutory declaration attached to the statement, verify the signatures as the genuine signatures of the persons whose signatures they purport to be.
+- **(4)** The persons are—
+
+  - **(a)** the chief office bearer and at least 10 members of the religious body who are of or over the age of 18; or
+
+  - **(b)** in the case of a religious body whose rules and procedures or tenets do not recognise a chief office bearer, at least 10 members of the organisation who are of or over the age of 18.
+
+- **(5)** Another person must verify, either electronically in a manner specified by the Registrar-General or by statutory declaration, that the signatories to an application signed under subsection (3)﻿(a) are who they claim to be and are members of the body (*see also* section 82A of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
 
 ## History
 
 - Section 32B: inserted, on 1 January 2002, by section 61 of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 32B(2)﻿(a): amended, on 16 December 2017, by section 22(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 32B(3): replaced, on 16 December 2017, by section 22(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 32B(4): replaced, on 16 December 2017, by section 22(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 32B(5): inserted, on 16 December 2017, by section 22(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).

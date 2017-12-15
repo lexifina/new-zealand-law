@@ -108,6 +108,7 @@
 - [Section 62: Magistrate to have summary jurisdiction](sections/0062-magistrate-to-have-summary-jurisdiction.md) *(repealed)*
 - [Section 63: Limitation on prosecutions](sections/0063-limitation-on-prosecutions.md)
 - [Section 64: Regulations](sections/0064-regulations.md)
+- [Section 64AA: Registrar-General may specify manner of application and verification of information](sections/0064aa-registrar-general-may-specify-manner-of-application-and-verification-o.md)
 - [Section 64A: Rules of procedure](sections/0064a-rules-of-procedure.md)
 - [Section 65: Regulations may prescribe fees](sections/0065-regulations-may-prescribe-fees.md) *(repealed)*
 - [Section 66: Disposition of fines and fees](sections/0066-disposition-of-fines-and-fees.md)
