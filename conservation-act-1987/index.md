@@ -176,7 +176,7 @@
 
 > Heading: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 
-> Heading: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+> Heading: repealed, on 16 December 2017, by section 83 of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 > Heading: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 
@@ -206,8 +206,8 @@
 
 *Transitional Councils*
 
-- [Section 26N: Transitional Councils](sections/0026n-transitional-councils.md)
-- [Section 26O: Functions and powers of Transitional Councils](sections/0026o-functions-and-powers-of-transitional-councils.md)
+- [Section 26N: Transitional Councils](sections/0026n-transitional-councils.md) *(repealed)*
+- [Section 26O: Functions and powers of Transitional Councils](sections/0026o-functions-and-powers-of-transitional-councils.md) *(repealed)*
 
 *Fish and Game Councils*
 

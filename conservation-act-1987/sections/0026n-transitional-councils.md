@@ -1,15 +1,7 @@
 # Section 26N: Transitional Councils
 
-- **(1)** The Minister shall, by notice in the *Gazette*, establish—
-
-  - **(a)** a Transitional New Zealand Fish and Game Council; and
-
-  - **(b)** a Transitional Fish and Game Council for each region defined under section 26A(1)﻿(c).
-
-- **(2)** Each Transitional Fish and Game Council shall consist of not more than 12 members appointed by the Minister.
-
-- **(3)** The Transitional New Zealand Fish and Game Council and each Transitional Fish and Game Council shall be established for the period specified in the notice by which it is established.
+*[repealed]*
 
 ## History
 
-- Section 26N: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26N: repealed, on 16 December 2017, by section 83 of the Electronic Interactions Reform Act 2017 (2017 No 50).
