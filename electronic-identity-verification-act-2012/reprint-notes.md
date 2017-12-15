@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Electronic Interactions Reform Act 2017 (2017 No 50):
+Part 2
+
 Intelligence and Security Act 2017 (2017 No 10): section 262
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347

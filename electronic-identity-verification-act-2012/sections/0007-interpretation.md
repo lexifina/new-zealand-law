@@ -32,6 +32,12 @@ In this Act, unless the context otherwise requires,—
 
 **electronic identity credential** has the meaning given to it by section 8
 
+**electronic identity photograph** means a photograph of an individual that is either or both of the following:
+
+- **(a)** stored or recorded in or on the Service database:
+
+- **(b)** supplied to a participating agency under section 20A
+
 **electronic signature**, in relation to information in electronic form, means a method used to identify an individual and to indicate that individual's approval of that information
 
 **identity-related information**—
@@ -84,7 +90,7 @@ In this Act, unless the context otherwise requires,—
 
 **Privacy Commissioner** means the Privacy Commissioner appointed under section 12 of the Privacy Act 1993
 
-**record of usage history** means the record that the chief executive is required to keep under section 44 about the usage history of each electronic identity credential
+**record of usage history** means the record that the chief executive is required to keep under section 44 about the usage history of each electronic identity credential and each electronic identity photograph
 
 **Registrar-General** has the meaning given to it by section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
@@ -120,9 +126,9 @@ In this Act, unless the context otherwise requires,—
 
 **usage history** means information about each occasion that—
 
-- **(a)** an individual uses the individual's electronic identity credential:
+- **(a)** an individual uses the individual's electronic identity credential or electronic identity photograph:
 
-- **(b)** a participating agency uses an individual's electronic identity credential:
+- **(b)** a participating agency uses an individual's electronic identity credential or electronic identity photograph:
 
 - **(c)** any of the persons referred to in section 23(1) accesses the information referred to in paragraph (a) or (b)
 
@@ -135,3 +141,7 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 7 *conviction on indictment*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 7 *electronic identity photograph*: inserted, on 16 December 2017, by section 28(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 *record of usage history*: amended, on 16 December 2017, by section 28(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 *usage history* paragraph (a): amended, on 16 December 2017, by section 28(3) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 *usage history* paragraph (b): amended, on 16 December 2017, by section 28(3) of the Electronic Interactions Reform Act 2017 (2017 No 50).

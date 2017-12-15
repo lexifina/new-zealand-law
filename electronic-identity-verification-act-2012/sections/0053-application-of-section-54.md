@@ -20,4 +20,8 @@ Section 54 applies to the following decisions that are made by the chief executi
 
 - **(i)** a decision to revoke an electronic identity credential under section 35; or
 
-- **(j)** a decision to suspend the use of electronic identity credentials by a participating agency under section 49.
+- **(j)** a decision to suspend the use of electronic identity credentials or electronic identity photographs (or both) by a participating agency under section 49.
+
+## History
+
+- Section 53(j): amended, on 16 December 2017, by section 37 of the Electronic Interactions Reform Act 2017 (2017 No 50).

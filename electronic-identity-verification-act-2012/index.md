@@ -20,6 +20,10 @@
 
 #### Subpart 1: Electronic identity credential
 
+> Heading: amended, on 16 December 2017, by section 29 of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
+> Heading: inserted, on 16 December 2017, by section 30 of the Electronic Interactions Reform Act 2017 (2017 No 50).
+
 
 *General*
 
@@ -32,7 +36,7 @@
 - [Section 14: Electronic identity credential to be personal to individual](sections/0014-electronic-identity-credential-to-be-personal-to-individual.md)
 - [Section 15: Individual has no property rights in electronic identity credential](sections/0015-individual-has-no-property-rights-in-electronic-identity-credential.md)
 
-*Use*
+*Use of electronic identity credential*
 
 - [Section 16: Restrictions on use of electronic identity credential by individual](sections/0016-restrictions-on-use-of-electronic-identity-credential-by-individual.md)
 - [Section 17: Use of electronic identity credential by individual](sections/0017-use-of-electronic-identity-credential-by-individual.md)
@@ -40,10 +44,14 @@
 - [Section 19: Effect of using electronic identity credential](sections/0019-effect-of-using-electronic-identity-credential.md)
 - [Section 20: Effect of change in status of electronic identity credential](sections/0020-effect-of-change-in-status-of-electronic-identity-credential.md)
 
+*Use of electronic identity photograph*
+
+- [Section 20A: Use of electronic identity photograph by participating agency](sections/0020a-use-of-electronic-identity-photograph-by-participating-agency.md)
+
 *Access*
 
 - [Section 21: Access to core identity information and status information](sections/0021-access-to-core-identity-information-and-status-information.md)
-- [Section 22: Access to photograph](sections/0022-access-to-photograph.md)
+- [Section 22: Access to electronic identity photograph](sections/0022-access-to-electronic-identity-photograph.md)
 - [Section 23: Access to record of usage history via chief executive](sections/0023-access-to-record-of-usage-history-via-chief-executive.md)
 - [Section 24: Disclosure of record of usage history by chief executive](sections/0024-disclosure-of-record-of-usage-history-by-chief-executive.md)
 - [Section 25: Access to record of usage history via search warrant](sections/0025-access-to-record-of-usage-history-via-search-warrant.md)
@@ -89,9 +97,9 @@
 
 - [Section 45: Chief executive may approve manner in which applications to be made](sections/0045-chief-executive-may-approve-manner-in-which-applications-to-be-made.md)
 - [Section 46: Chief executive may specify information to be provided with applications](sections/0046-chief-executive-may-specify-information-to-be-provided-with-applicatio.md)
-- [Section 47: Chief executive may set standards or specifications for use of electronic identity credentials by participating agencies](sections/0047-chief-executive-may-set-standards-or-specifications-for-use-of-electro.md)
-- [Section 48: Chief executive may require participating agencies to report on use of electronic identity credentials](sections/0048-chief-executive-may-require-participating-agencies-to-report-on-use-of.md)
-- [Section 49: Chief executive may suspend use of electronic identity credentials by participating agencies](sections/0049-chief-executive-may-suspend-use-of-electronic-identity-credentials-by.md)
+- [Section 47: Chief executive may set standards or specifications for use of electronic identity credentials and electronic identity photographs by participating agencies](sections/0047-chief-executive-may-set-standards-or-specifications-for-use-of-electro.md)
+- [Section 48: Chief executive may require participating agencies to report on use of electronic identity credentials or electronic identity photographs](sections/0048-chief-executive-may-require-participating-agencies-to-report-on-use-of.md)
+- [Section 49: Chief executive may suspend use of electronic identity credentials or electronic identity photographs by participating agencies](sections/0049-chief-executive-may-suspend-use-of-electronic-identity-credentials-or.md)
 - [Section 50: Chief executive may delegate functions, duties, and powers](sections/0050-chief-executive-may-delegate-functions-duties-and-powers.md)
 - [Section 51: Chief executive may enter into agreement with third party for performance of functions and duties, or exercise of powers, under this Act](sections/0051-chief-executive-may-enter-into-agreement-with-third-party-for-performa.md)
 - [Section 52: Application of Ombudsmen Act 1975 and Official Information Act 1982 to certain delegates of chief executive and to certain third parties](sections/0052-application-of-ombudsmen-act-1975-and-official-information-act-1982-to.md)

@@ -16,7 +16,11 @@
 
   - **(b)** differently to different applicants in different circumstances.
 
-- **(4)** Those evidence of identity requirements may also include a requirement that every applicant must submit, or allow the Service to take, a photograph of the applicant.
+- **(4)** The evidence of identity requirements may include—
+
+  - **(a)** a requirement that every applicant submit, or allow the Service to take, a photograph of the applicant:
+
+  - **(b)** requirements in connection with photographs.
 
 - **(5)** The chief executive may compare the photograph with information held in the Service database or with information disclosed under an agreement entered into under section 39(1) to ensure that the applicant is not—
 
@@ -27,3 +31,7 @@
   - **(c)** an individual to whom an electronic identity credential must not be issued because of a court order under section 64(1)﻿(a).
 
 - **(6)** A comparison under subsection (5) may be carried out manually or electronically (for example, using facial recognition software).
+
+## History
+
+- Section 46(4): replaced, on 16 December 2017, by section 33 of the Electronic Interactions Reform Act 2017 (2017 No 50).

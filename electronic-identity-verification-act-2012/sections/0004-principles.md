@@ -16,7 +16,7 @@
 
   - **(e)** an individual may check whether information held about him or her by the Service is correct and up to date:
 
-  - **(f)** an individual may view the record of usage history for his or her electronic identity credential:
+  - **(f)** an individual may view the record of usage history for his or her electronic identity credential or electronic identity photograph:
 
   - **(g)** the Service may disclose core identity information contained in electronic identity credentials, photographs, or records of usage history only in accordance with this Act.
 
@@ -27,3 +27,7 @@
   - **(a)** override any other provision in this Act or any other enactment; or
 
   - **(b)** confer on any person any legal right that is enforceable, for example, in a court of law.
+
+## History
+
+- Section 4(1)﻿(f): amended, on 16 December 2017, by section 27 of the Electronic Interactions Reform Act 2017 (2017 No 50).

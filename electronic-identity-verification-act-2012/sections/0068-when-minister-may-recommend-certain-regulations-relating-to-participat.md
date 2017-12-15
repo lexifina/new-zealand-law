@@ -8,4 +8,8 @@ The Minister may recommend the making of regulations under section 67(2)﻿(d) t
 
   - **(ii)** a reporting requirement under section 48; or
 
-- **(b)** the agency's use of electronic identity credentials has been suspended by the chief executive for an indefinite period under section 49.
+- **(b)** the agency's use of electronic identity credentials or electronic identity photographs has been suspended by the chief executive for an indefinite period under section 49.
+
+## History
+
+- Section 68(b): amended, on 16 December 2017, by section 41 of the Electronic Interactions Reform Act 2017 (2017 No 50).

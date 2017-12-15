@@ -30,7 +30,7 @@
 
   - **(a)** may provide that they do not apply to any fees or charges that—
 
-    - **(i)** are payable to the chief executive by a participating agency or a class of participating agencies for the use of electronic identity credentials under section 18; and
+    - **(i)** are payable to the chief executive by a participating agency or a class of participating agencies for the use of electronic identity credentials under section 18 or electronic identity photographs under section 20A; and
 
     - **(ii)** the chief executive may set in accordance with an agreement between the chief executive and the participating agency or participating agencies:
 
@@ -41,3 +41,7 @@
     - **(ii)** may be set by the third party in accordance with a separate agreement between the third party and the other person.
 
 - **(5)** Nothing in subsection (4) prevents regulations being made under subsection (1) prescribing the fees or charges that are payable for applications to which any of sections 28(1)﻿(d), 30(2)﻿(e), and 31(1)﻿(b) apply even though the agreement referred to in subsection (4)﻿(b)﻿(i) provides for a third party to perform functions or duties, or exercise powers, in relation to those applications.
+
+## History
+
+- Section 71(4)﻿(a)﻿(i): amended, on 16 December 2017, by section 42 of the Electronic Interactions Reform Act 2017 (2017 No 50).

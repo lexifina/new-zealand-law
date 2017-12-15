@@ -12,7 +12,7 @@
 
   - **(b)** the number of electronic identity credentials that have been issued or cancelled:
 
-  - **(c)** the types of transactions or services for which electronic identity credentials are used:
+  - **(c)** the types of transactions or services for which electronic identity credentials or electronic identity photographs are used:
 
   - **(d)** the number of times electronic identity credentials have been used by all or any classes of individuals:
 
@@ -21,3 +21,7 @@
   - **(f)** any issues that have arisen, or that are likely to arise, in the use of the Service.
 
 - **(3)** A single report may address the matters in subsection (1)﻿(a) and (b) if reports on both of those matters are required by the Privacy Commissioner to be the subject of a report.
+
+## History
+
+- Section 57(2)﻿(c): amended, on 16 December 2017, by section 38 of the Electronic Interactions Reform Act 2017 (2017 No 50).

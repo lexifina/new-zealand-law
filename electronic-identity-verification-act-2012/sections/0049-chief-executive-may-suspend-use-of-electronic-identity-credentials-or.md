@@ -1,6 +1,6 @@
-# Section 49: Chief executive may suspend use of electronic identity credentials by participating agencies
+# Section 49: Chief executive may suspend use of electronic identity credentials or electronic identity photographs by participating agencies
 
-- **(1)** The chief executive may suspend the use of electronic identity credentials by a participating agency if satisfied that—
+- **(1)** The chief executive may suspend the use of electronic identity credentials or electronic identity photographs (or both) by a participating agency if satisfied that—
 
   - **(a)** the participating agency has failed to comply with—
 
@@ -8,7 +8,7 @@
 
     - **(ii)** a reporting requirement under section 48; or
 
-  - **(b)** the suspension is necessary to protect the security or integrity of the Service in respect of an investigation that it is undertaking into the possible misuse of electronic identity credentials by that participating agency or any other participating agency.
+  - **(b)** the suspension is necessary to protect the security or integrity of the Service in respect of an investigation that it is undertaking into the possible misuse of electronic identity credentials or electronic identity photographs (or both) by that participating agency or any other participating agency.
 
 - **(2)** Before exercising the power of suspension conferred by subsection (1), the chief executive must give the participating agency—
 
@@ -29,3 +29,9 @@
   - **(c)** the date on which and the time at which the suspension commences.
 
 - **(6)** Despite the suspension, the participating agency continues to be subject to the provisions of this Act and, among other things, remains liable to pay any outstanding fees or charges prescribed by regulations made under this Act or set by an agreement referred to in section 71(4)﻿(a)﻿(ii) or (b)﻿(ii).
+
+## History
+
+- Section 49 heading: amended, on 16 December 2017, by section 36(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 49(1): amended, on 16 December 2017, by section 36(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 49(1)﻿(b): amended, on 16 December 2017, by section 36(3) of the Electronic Interactions Reform Act 2017 (2017 No 50).
