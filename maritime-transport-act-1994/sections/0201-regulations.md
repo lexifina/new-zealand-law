@@ -14,9 +14,9 @@
 
   - **(d)** prescribing the infringement fee for each offence prescribed under paragraph (b) and for infringement offences against section 200B, which,—
 
-    - **(i)** in the case of an individual, shall be a fine not exceeding $2,000:
+    - **(i)** in the case of an individual, must not exceed $2,000:
 
-    - **(ii)** in the case of a body corporate, shall be a fine not exceeding $12,000:
+    - **(ii)** in the case of a body corporate, must not exceed $12,000:
 
   - **(e)** such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act (other than those referred to in section 394(1)﻿(i)) and for their due administration.
 
@@ -27,3 +27,5 @@
 - Section 201(1)﻿(a): amended, on 23 October 2013, by section 40 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 201(1)﻿(b): amended, on 23 October 2013, by section 40 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 201(1)﻿(d): amended, on 19 December 1998, by section 3 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+- Section 201(1)﻿(d)﻿(i): amended, on 16 December 2017, by section 35(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 201(1)﻿(d)﻿(ii): amended, on 16 December 2017, by section 35(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).

@@ -2,23 +2,23 @@
 
 The Minister may from time to time make marine protection rules for all or any of the following purposes:
 
-- **(a)** specifying the substances that are harmful substances for the purposes of section 225:
+- **(a)** the substances that are harmful substances for the purposes of section 225:
 
-- **(b)** specifying the substances that are noxious liquid substances for the purposes of section 225:
+- **(b)** the substances that are noxious liquid substances for the purposes of section 225:
 
-- **(c)** specifying the substances that are not to be noxious liquid substances for the purposes of section 225:
+- **(c)** the substances that are not to be noxious liquid substances for the purposes of section 225:
 
-- **(ca)** specifying the substances that are hazardous substances other than oil for the purposes of section 247:
+- **(ca)** the substances that are hazardous substances other than oil for the purposes of section 247:
 
-- **(d)** specifying things and substances that are to be included as marine protection products for the purposes of section 225:
+- **(d)** things and substances that are to be included as marine protection products for the purposes of section 225:
 
-- **(e)** prescribing requirements for the design and construction of ships and other real or personal property for which a marine protection document is required:
+- **(e)** requirements for the design and construction of ships and other real or personal property for which a marine protection document is required:
 
-- **(f)** prescribing areas of ships where harmful substances, or any specified harmful substance, or ballast water, may not be held:
+- **(f)** areas of ships where harmful substances, or any specified harmful substance, or ballast water, may not be held:
 
-- **(g)** prescribing the maximum quantities of harmful substances, or any specified harmful substance, that may be held on ships or any class of ship:
+- **(g)** the maximum quantities of harmful substances, or any specified harmful substance, that may be held on ships or any class of ship:
 
-- **(h)** prescribing standards and requirements in respect of marine protection products and reception facilities:
+- **(h)** standards and requirements in respect of marine protection products and reception facilities:
 
 - **(i)** regulating or prohibiting, in relation to ships, all or any of the following:
 
@@ -30,7 +30,7 @@ The Minister may from time to time make marine protection rules for all or any o
 
   - **(iv)** plans for emergencies involving harmful substances or any specified harmful substance:
 
-- **(j)** prescribing the requirements (and, in particular, in the case of any notice, the time periods to be complied with and the form and manner in which the notice is to be given) in respect of ships, offshore installations, pipelines, transfer facilities, reception facilities, and marine operations for the following:
+- **(j)** the requirements (and, in particular, in the case of any notice, the time periods to be complied with and the form and manner in which the notice is to be given) in respect of ships, offshore installations, pipelines, transfer facilities, reception facilities, and marine operations for the following:
 
   - **(i)** giving notice under section 227 of the discharge or escape of any harmful substance:
 
@@ -42,17 +42,30 @@ The Minister may from time to time make marine protection rules for all or any o
 
   - **(v)** records to be kept in respect of activities involving harmful substances or any specified harmful substance:
 
-- **(k)** prescribing shipping exclusion zones and navigation and shipping lanes within the territorial sea of New Zealand:
+- **(k)** shipping exclusion zones and navigation and shipping lanes within the territorial sea of New Zealand:
 
-- **(l)** prescribing the requirements and procedures for the discharge or escape of water produced from geologic formations by marine operations in the high seas:
+- **(l)** the requirements and procedures for the discharge or escape of water produced from geologic formations by marine operations in the high seas:
 
-- **(m)** prescribing the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships:
+- **(m)** the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships:
 
 - **(n)** prescribing requirements and procedures relating to the control and management of ballast water for the purposes of the convention, including, but not limited to, provision for the Director to issue guidelines that allow for exemptions from the requirements and procedures for ships complying with the guidelines.
 
 ## History
 
+- Section 388(a): amended, on 16 December 2017, by section 37(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(b): amended, on 16 December 2017, by section 37(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(c): amended, on 16 December 2017, by section 37(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 388(ca): inserted, on 23 October 2013, by section 64 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 388(ca): amended, on 16 December 2017, by section 37(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(d): amended, on 16 December 2017, by section 37(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(e): amended, on 16 December 2017, by section 37(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(f): amended, on 16 December 2017, by section 37(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(g): amended, on 16 December 2017, by section 37(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(h): amended, on 16 December 2017, by section 37(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 388(i): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 388(j): amended, on 16 December 2017, by section 37(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(k): amended, on 16 December 2017, by section 37(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 388(l): amended, on 16 December 2017, by section 37(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 388(l): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 388(m): amended, on 16 December 2017, by section 37(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 388(n): inserted, on 8 September 2017, by section 86(10) of the Biosecurity Law Reform Act 2012 (2012 No 73).

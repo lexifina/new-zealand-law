@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Maritime Transport Amendment Act 2017
+
 Resource Legislation Amendment Act 2017 (2017 No 15): section 286
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
@@ -59,7 +61,7 @@ Disability (United Nations Convention on the Rights of Persons with Disabilities
 
 Evidence Act 2006 (2006 No 69): section 216
 
-Maritime Transport Amendment Act (No 2) 2005
+Maritime Transport Amendment Act (No 2) 2005
 
 Maritime Transport Amendment Act 2005
 
@@ -89,7 +91,7 @@ Maritime Transport Amendment Act 2000
 
 Maritime Transport Amendment Act 1999
 
-Maritime Transport Amendment Act (No 2) 1998
+Maritime Transport Amendment Act (No 2) 1998
 
 Maritime Transport Act Commencement Order 1998
 

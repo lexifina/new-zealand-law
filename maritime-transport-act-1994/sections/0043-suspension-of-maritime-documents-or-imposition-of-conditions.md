@@ -20,7 +20,7 @@
 
 - **(3)** A suspension, or imposition of conditions, under subsection (1) or (2) remains in force until the earliest of the following:
 
-  - **(a)** the Director makes an adverse decision under section 51:
+  - **(a)** the Director makes an adverse decision under section 51:
 
   - **(b)** in the case of the imposition of conditions, the conditions no longer apply:
 

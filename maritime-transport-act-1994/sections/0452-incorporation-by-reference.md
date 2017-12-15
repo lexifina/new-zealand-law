@@ -32,7 +32,7 @@
 
 - **(4)** Any material incorporated in a rule by reference under subsection (1) is to be treated for all purposes as forming part of the rule; and, unless otherwise provided in the rules, every amendment to any material incorporated by reference under subsection (1) that is made by the person or organisation originating the material is, subject to subsections (5) and (6), to be treated as being a part of the rule.
 
-- **(5)** All material incorporated by reference under subsection (1) or (2) must be made available at the offices of the Authority for inspection by the public free of charge.
+- **(5)** All material incorporated by reference under subsection (1) or (2) must be made available at the head office of the Authority for inspection by the public free of charge.
 
 - **(6)** The Authority must give notice in the *Gazette* and on the Authority's Internet site stating—
 
@@ -58,4 +58,5 @@
 
 - Section 452: replaced, on 23 October 2013, by section 82 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 452(1)﻿(c)﻿(iii): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Section 452(5): amended, on 16 December 2017, by section 38 of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 452(9): amended, on 1 March 2016, by section 45(1) of the Standards and Accreditation Act 2015 (2015 No 91).

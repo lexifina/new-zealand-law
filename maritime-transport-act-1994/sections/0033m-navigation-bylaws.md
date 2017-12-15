@@ -26,7 +26,15 @@
 
   - **(j)** require the marking and identification of personal water craft.
 
-- **(2)** Navigation bylaws made under subsection (1) may not—
+- **(1A)** In relation to the launch of a vehicle or an object that a person has a licence or permit under New Zealand law to launch into outer space, a regional council may, in consultation with the Director, make bylaws—
+
+  - **(a)** to prohibit or regulate the use of ships:
+
+  - **(b)** to regulate, or authorise a person to regulate, the admission of persons to specified areas.
+
+- **(1B)** The agreement dated 16 September 2016 between Her Majesty the Queen in right of New Zealand acting by and through the Minister for Economic Development, Rocket Lab Limited (a company incorporated under the Companies Act 1993 under company number 1835428), and Rocket Lab USA (a corporation incorporated in the United States of America) is to be treated as a licence or permit under New Zealand law for the purposes of subsection (1A).
+
+- **(2)** Navigation bylaws made under subsection (1) or (1A) may not—
 
   - **(a)** limit or affect the ability of a port company or an operator of a commercial port to manage its operations within areas owned or controlled by it, except to the extent the regional council considers necessary in the interests of maritime safety:
 
@@ -49,3 +57,6 @@
 ## History
 
 - Section 33M: inserted, on 23 October 2013, by section 7 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33M(1A): inserted, on 16 December 2017, by section 30(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 33M(1B): inserted, on 16 December 2017, by section 30(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 33M(2): amended, on 16 December 2017, by section 30(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).

@@ -32,7 +32,7 @@
 
   - **(a)** the proposed suspension were a proposed adverse decision under this Act; and
 
-  - **(b)** the reference to the person's right of appeal under section 424 were a reference to the person's right of appeal to the Maritime Appeal Authority continued by section 82.
+  - **(b)** the reference to the person's right of appeal under section 424 were a reference to the person's right of appeal to the Maritime Appeal Authority continued by section 82.
 
 - **(3)** The Director may suspend a person under this section for any period the Director thinks fit and may impose such conditions on that person's return to work as the Director thinks fit.
 

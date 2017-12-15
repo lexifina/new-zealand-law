@@ -1,56 +1,74 @@
 # Section 36: Maritime rules relating to other matters
 
-- **(1)** The Minister may from time to time make maritime rules for all or any of the following purposes:
+- **(1)** The Minister may from time to time make maritime rules that provide for all or any of the following:
 
   - **(a)** classifying ships as to type, nature of service, operating limits, or otherwise:
 
   - **(b)** the implementation of technical standards, codes of practice, performance standards, and other requirements of the conventions:
 
-  - **(c)** prescribing standards and requirements for the design and construction of, or major alteration to, any ship:
+  - **(c)** standards and requirements for the design and construction of, or major alteration to, any ship:
 
-  - **(d)** prescribing standards and requirements for the accommodation of seafarers or passengers on any commercial ship:
+  - **(d)** standards and requirements for the accommodation of seafarers or passengers on any commercial ship:
 
-  - **(e)** prescribing the provision of medical supplies and facilities on any ship, their stowage, maintenance, and periodic inspection, and requiring medical officers on ships:
+  - **(e)** the provision of medical supplies and facilities on any ship, their stowage, maintenance, and periodic inspection, and requiring medical officers on ships:
 
-  - **(f)** prescribing the requirements for the maintenance and periodic inspection or testing of the hull, machinery, and systems of any ship, safety equipment, or any maritime products of any ship:
+  - **(ea)** any matter that is contemplated by or necessary for giving full effect to Part 4B, including, without limitation—
 
-  - **(g)** prescribing safe navigational and maritime operational and emergency procedures, including such procedures for any seaplane, and any training requirements in respect of such procedures:
+    - **(i)** the prescribing of safety-sensitive activities; and
 
-  - **(h)** prescribing operational and emergency procedures for the assistance of persons in distress at sea and in respect of collisions:
+    - **(ii)** a scheme for carrying out drug and alcohol testing of safety-sensitive workers, including the prescribing of—
 
-  - **(i)** defining operating limits and pilotage limits; and specifying requirements concerning pilotage (including when and where pilotage is required or is not required, and the classes of ships that must carry a pilot in circumstances described in the rules):
+      - **(A)** testable drugs; and
 
-  - **(j)** prescribing standards and requirements for the safe management of commercial shipping operations:
+      - **(B)** permissible levels of alcohol or testable drugs for testing purposes; and
 
-  - **(k)** requiring the recording and retention of operational information and prescribing the details of any reporting that is required by this Act:
+      - **(C)** testing processes and procedures; and
 
-  - **(l)** prescribing criteria for determining the maximum number of passengers or persons that may be carried on any ship and for assigning and marking load lines on any ship:
+    - **(iii)** the prescribing of matters to be stated in a document under section 40Z(5)﻿(a)﻿(iii); and
 
-  - **(m)** prescribing standards and requirements for the carriage on a ship of any cargo, container, or personal property (including any item brought on to the ship by a passenger or other person, or carried in or on a vehicle on the ship); and prescribing standards and requirements concerning containers carried on a ship:
+    - **(iv)** record keeping by operators and the Director:
 
-  - **(n)** prescribing the minimum number of seafarers to be employed on any commercial ship, their qualifications, and experience:
+  - **(f)** the requirements for the maintenance and periodic inspection or testing of the hull, machinery, and systems of any ship, safety equipment, or any maritime products of any ship:
 
-  - **(o)** prescribing standards, specifications, qualifications, restrictions, and licensing requirements for persons engaged in maritime activities, including any medical requirements and requirements relating to the keeping of records of qualifications, restrictions, and licences:
+  - **(g)** safe navigational and maritime operational and emergency procedures, including such procedures for any seaplane, and any training requirements in respect of such procedures:
 
-  - **(p)** prescribing technical standards or requirements relating to the health and safety of seafarers:
+  - **(h)** operational and emergency procedures for the assistance of persons in distress at sea and in respect of collisions:
 
-  - **(q)** prescribing the format of maritime documents, forms, and applications:
+  - **(i)** defining operating limits and pilotage limits:
 
-  - **(r)** prescribing the requirements and criteria for determining the tonnage measurement, length, and size of any ship:
+  - **(ia)** requirements concerning pilotage, including when and where, and the classes of ships for which, pilotage is required or not required:
 
-  - **(s)** prescribing the criteria and conditions under which foreign licences, permits, certificates, or other documents will be recognised by the Director under section 41:
+  - **(j)** standards and requirements for the safe management of commercial shipping operations:
 
-  - **(t)** prescribing standards and requirements for maritime products (including safety equipment), and prescribing the maritime products to be carried on any ship:
+  - **(k)** the recording and retention of operational information and the details of any reporting that is required by this Act:
 
-  - **(ta)** prescribing standards and requirements for navigational aids:
+  - **(l)** criteria for determining the maximum number of passengers or persons that may be carried on any ship and for assigning and marking load lines on any ship:
+
+  - **(m)** standards and requirements for the carriage on a ship of any cargo, container, or personal property (including any item brought on to the ship by a passenger or other person, or carried in or on a vehicle on the ship); and standards and requirements concerning containers carried on a ship:
+
+  - **(n)** the minimum number of seafarers to be employed on any commercial ship, their qualifications, and experience:
+
+  - **(o)** standards, specifications, qualifications, restrictions, and licensing requirements for persons engaged in maritime activities, including any medical requirements and requirements relating to the keeping of records of qualifications, restrictions, and licences:
+
+  - **(p)** technical standards or requirements relating to the health and safety of seafarers:
+
+  - **(q)** the format of maritime documents, forms, and applications:
+
+  - **(r)** the requirements and criteria for determining the tonnage measurement, length, and size of any ship:
+
+  - **(s)** the criteria and conditions under which foreign licences, permits, certificates, or other documents will be recognised by the Director under section 41:
+
+  - **(t)** standards and requirements for maritime products (including safety equipment), and the maritime products to be carried on any ship:
+
+  - **(ta)** standards and requirements for navigational aids:
 
   - **(tb)** regulating the conduct of ships in New Zealand waters or the conduct of ships in any defined part of New Zealand waters, for the purpose of securing safe navigation in those waters:
 
-  - **(tc)** prescribing standards and requirements for port and harbour safety:
+  - **(tc)** standards and requirements for port and harbour safety:
 
-  - **(td)** prescribing ship traffic separation and management schemes:
+  - **(td)** ship traffic separation and management schemes:
 
-  - **(u)** prescribing or providing for such matters as may be necessary—
+  - **(u)** such matters as may be necessary—
 
     - **(i)** to enable New Zealand to become a party to any international convention, protocol, or agreement relating to maritime transport:
 
@@ -92,13 +110,38 @@
 
 ## History
 
-- Section 36(1)﻿(i): substituted, on 9 June 1999, by section 4(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1): amended, on 16 December 2017, by section 33(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(c): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(d): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(e): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(ea): inserted, on 16 December 2017, by section 4 of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(f): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(g): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(h): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(i): replaced, on 16 December 2017, by section 33(3) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(ia): inserted, on 16 December 2017, by section 33(3) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(j): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(k): amended, on 16 December 2017, by section 33(4)﻿(a) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(k): amended, on 16 December 2017, by section 33(4)﻿(b) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(l): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)﻿(m): substituted, on 9 June 1999, by section 4(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1)﻿(m): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(n): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(o): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(p): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(q): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(r): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(s): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)﻿(t): substituted, on 9 June 1999, by section 4(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1)﻿(t): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)﻿(ta): inserted, on 9 June 1999, by section 4(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1)﻿(ta): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)﻿(tb): inserted, on 9 June 1999, by section 4(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 36(1)﻿(tc): inserted, on 23 October 2013, by section 9(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 36(1)﻿(tc): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)﻿(td): inserted, on 23 October 2013, by section 9(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 36(1)﻿(td): amended, on 16 December 2017, by section 33(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 36(1)﻿(u): amended, on 16 December 2017, by section 33(5) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 36(1)﻿(v): substituted, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)﻿(w): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(1)﻿(x): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).

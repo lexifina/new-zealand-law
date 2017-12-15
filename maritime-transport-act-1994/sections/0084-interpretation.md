@@ -2,9 +2,9 @@
 
 - **(1)** In this Part,—
 
-  **LLMC Convention** means the Convention on the Limitation of Liability for Maritime Claims done at London on 19 November 1976, a copy of the English text of which is set out in Schedule 8
+  **LLMC Convention** means the Convention on the Limitation of Liability for Maritime Claims done at London on 19 November 1976, a copy of the English text of which is set out in Schedule 8
 
-  **LLMC Protocol** means the Protocol of 1996 to amend the LLMC Convention done at London on 2 May 1996, a copy of the English text of which is set out in Schedule 9.
+  **LLMC Protocol** means the Protocol of 1996 to amend the LLMC Convention done at London on 2 May 1996, a copy of the English text of which is set out in Schedule 9.
 
 - **(2)** In the LLMC Convention and LLMC Protocol, **ship** or **seagoing ship**—
 

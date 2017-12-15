@@ -14,7 +14,7 @@ In this Part, unless the context otherwise requires,—
 
 **maritime-related activities** means any activity (including the use of land, buildings, equipment, or other property) that affects or is likely to affect maritime safety
 
-**oil** has the same meaning as in section 222(1)
+**oil** has the same meaning as in section 222(1)
 
 **owner**, in relation to a wreck, includes a purchaser of the wreck, or the materials of which the wreck was composed, if the wreck remains derelict, in distress, sunk, separated, stranded, or abandoned
 
@@ -46,11 +46,11 @@ In this Part, unless the context otherwise requires,—
 
 - **(e)** an iwi authority
 
-**region** has the meaning given to it in section 5(1) of the Local Government Act 2002
+**region** has the meaning given to it in section 5(1) of the Local Government Act 2002
 
 **regional council**—
 
-- **(a)** means a regional council within the meaning of section 5(1) of the Local Government Act 2002; and
+- **(a)** means a regional council within the meaning of section 5(1) of the Local Government Act 2002; and
 
 - **(b)** includes any unitary authority within the meaning of section 5(1) of that Act
 

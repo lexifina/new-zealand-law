@@ -202,6 +202,17 @@
 - [Section 40V: Enforcement officer may prevent seafarers from returning to duty](sections/0040v-enforcement-officer-may-prevent-seafarers-from-returning-to-duty.md)
 - [Section 40W: Evidential status of certain muster lists, or other official records, from ships](sections/0040w-evidential-status-of-certain-muster-lists-or-other-official-records-fr.md)
 
+### Part 4B: Drug and alcohol testing by Director
+
+> Part 4B: inserted, on 16 December 2017, by section 5 of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+- [Section 40X: Health and Safety at Work Act 2015 not limited by this Part](sections/0040x-health-and-safety-at-work-act-2015-not-limited-by-this-part.md)
+- [Section 40Y: Interpretation](sections/0040y-interpretation.md)
+- [Section 40Z: Director testing](sections/0040z-director-testing.md)
+- [Section 40ZA: Worker may request second Director test](sections/0040za-worker-may-request-second-director-test.md)
+- [Section 40ZB: What happens if worker refuses consent or test result is not negative](sections/0040zb-what-happens-if-worker-refuses-consent-or-test-result-is-not-negative.md)
+- [Section 40ZC: Use of test results in criminal proceedings](sections/0040zc-use-of-test-results-in-criminal-proceedings.md)
+
 ### Part 5: Powers and duties of Director of Maritime New Zealand in relation to maritime activity
 
 > Part 5 heading: amended, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
