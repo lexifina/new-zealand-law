@@ -29,7 +29,7 @@
 
 *Formalities*
 
-- [Section 11: Notice of civil union, and statutory declaration](sections/0011-notice-of-civil-union-and-statutory-declaration.md)
+- [Section 11: Notice of civil union](sections/0011-notice-of-civil-union.md)
 - [Section 12: Issue of licence and forms where solemnisation by civil union celebrant or exempt body](sections/0012-issue-of-licence-and-forms-where-solemnisation-by-civil-union-celebran.md)
 - [Section 13: Licence authorises but does not oblige](sections/0013-licence-authorises-but-does-not-oblige.md)
 - [Section 14: Solemnisation by Registrar](sections/0014-solemnisation-by-registrar.md)

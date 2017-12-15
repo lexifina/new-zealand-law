@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Electronic Interactions Reform Act 2017 (2017 No 50):
+Part 1 subpart 2
+
 District Court Act 2016 (2016 No 49): section 261
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
