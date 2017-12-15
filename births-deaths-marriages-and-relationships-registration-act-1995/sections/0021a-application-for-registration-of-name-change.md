@@ -14,15 +14,19 @@
 
   - **(b)** pay the prescribed fee (if any); and
 
-  - **(c)** deposit 1 of the following with the Registrar-General:
+  - **(c)** provide one of the following to the Registrar-General:
 
-    - **(i)** a statutory declaration made, in accordance with subsection (3), by an eligible person or the guardian of an eligible person (accompanied by the eligible person’s written consent if the eligible person is 16 years of age or older and the application was made by the eligible person’s guardian); or
+    - **(i)** a statement made, in accordance with subsection (3), by an eligible person or the guardian of an eligible person (accompanied by the eligible person’s written consent if the eligible person is 16 years of age or older and the application was made by the eligible person’s guardian) and verified—
+
+      - **(A)** electronically in a prescribed manner (*see also* section 82A); or
+
+      - **(B)** by statutory declaration; or
 
     - **(ii)** a deed poll executed before 1 September 1995, evidencing any change in the eligible person’s names; or
 
     - **(iii)** a copy of a deed poll executed and filed in an office of the High Court before 1 September 1995 and certified by a Registrar of the court in which it was filed.
 
-- **(3)** The eligible person or the guardian of the eligible person must declare, in the statutory declaration provided under subsection (2)﻿(c)﻿(i),—
+- **(3)** The eligible person or the guardian of the eligible person must declare, in the verified statement provided under subsection (2)﻿(c)﻿(i),—
 
   - **(a)** an intention to abandon (and to adopt some other names instead of) the names most recently included in—
 
@@ -40,7 +44,7 @@
 
     - **(iii)** a record of a name change deposited with a foreign registration authority.
 
-- **(3A)** The Registrar-General may require a person before whom the statutory declaration referred to in subsection (2)﻿(c)﻿(i) is made—
+- **(3A)** The Registrar-General may require a person before whom a statutory declaration referred to in subsection (2)﻿(c)﻿(i)﻿(B) or section 82A(2) is made—
 
   - **(a)** to verify the identity of the eligible person or the guardian of the eligible person, or both, in a manner specified by the Registrar-General; and
 
@@ -56,8 +60,12 @@
 
 - Section 21A: inserted, on 24 January 2009, by section 13 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 21A(2): replaced, on 26 March 2015, by section 4(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
+- Section 21A(2)﻿(c): amended, on 16 December 2017, by section 4(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 21A(2)﻿(c)﻿(i): replaced, on 16 December 2017, by section 4(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 21A(3): amended, on 16 December 2017, by section 4(3) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 21A(3): amended, on 26 March 2015, by section 4(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
 - Section 21A(3A): inserted, on 26 March 2015, by section 4(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
+- Section 21A(3A): amended, on 16 December 2017, by section 4(4) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 21A(4): amended, on 26 March 2015, by section 4(4) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
 - Section 21A(4A): inserted, on 26 March 2015, by section 4(5) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).
 - Section 21A(5): amended, on 26 March 2015, by section 4(6) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015 (2015 No 9).

@@ -163,7 +163,8 @@
 
 > Part 11 heading: substituted, on 24 January 2009, by section 32 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
-- [Section 82: Registrar-General's powers of inquiry](sections/0082-registrar-general-s-powers-of-inquiry.md)
+- [Section 82: Registrar-General's powers of inquiry in relation to registrable events](sections/0082-registrar-general-s-powers-of-inquiry-in-relation-to-registrable-event.md)
+- [Section 82A: Registrar-General’s powers of inquiry in relation to information provided or verified electronically](sections/0082a-registrar-generals-powers-of-inquiry-in-relation-to-information-provid.md)
 - [Section 83: Registrars must decline to record certain information](sections/0083-registrars-must-decline-to-record-certain-information.md)
 - [Section 84: Correction of errors](sections/0084-correction-of-errors.md)
 - [Section 84A: Amendments to birth registrations to include details of parents under Part 2 of Status of Children Act 1969](sections/0084a-amendments-to-birth-registrations-to-include-details-of-parents-under.md)

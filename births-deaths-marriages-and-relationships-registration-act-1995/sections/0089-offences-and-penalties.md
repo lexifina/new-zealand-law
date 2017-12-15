@@ -42,11 +42,15 @@
 
   - **(g)** makes a written or oral statement, knowing that it is false or being reckless as to whether it is false, for the purpose of obtaining a source document, or a copy of a source document, or information recorded under this Act:
 
-  - **(h)** for a purpose contemplated by this Act, provides any means of identification knowing that it is false or having reason to suspect that it has been forged or falsified.
+  - **(h)** for a purpose contemplated by this Act, provides any means of identification knowing that it is false or having reason to suspect that it has been forged or falsified:
+
+  - **(i)** for the purpose of applying for registration of a name change under section 21A, verifies a statement that the person knows to be false and that the person intends to be misleading.
 
 - **(2)** Every person who commits an offence against subsection (1)﻿(a) or subsection (1)﻿(b) or subsection (1)﻿(c) shall be liable on conviction to imprisonment for a term not exceeding 5 years.
 
 - **(2A)** A person who commits an offence against subsection (1)﻿(g) or (h) is liable, on conviction, to a term of imprisonment not exceeding 3 months or a fine not exceeding $10,000, or both.
+
+- **(2B)** A person who commits an offence against subsection (1)﻿(i) is liable, on conviction, to a term of imprisonment not exceeding 3 years.
 
 - **(3)** A person who commits any other offence against this Act is liable, on conviction, to a fine not exceeding—
 
@@ -66,9 +70,11 @@
 
 - Section 89(1)﻿(g): added, on 24 January 2009, by section 39(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89(1)﻿(h): added, on 24 January 2009, by section 39(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 89(1)﻿(i): inserted, on 16 December 2017, by section 12(1) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 89(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 89(2): amended, on 24 January 2009, by section 39(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89(2A): inserted, on 24 January 2009, by section 39(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89(2A): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 89(2B): inserted, on 16 December 2017, by section 12(2) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 89(3): substituted, on 24 January 2009, by section 39(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 89(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

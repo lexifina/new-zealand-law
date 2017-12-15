@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Electronic Interactions Reform Act 2017 (2017 No 50):
+Part 1 subpart 1
+
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
 Part 2 subpart 1
 

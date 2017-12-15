@@ -1,6 +1,6 @@
 # Section 21B: Registration of name change
 
-- **(1)** The Registrar-General must, subject to section 18, register a name change as soon as practicable if the documents and fee (if any) required by section 21A are deposited with the Registrar-General.
+- **(1)** The Registrar-General must, subject to section 18, register a name change as soon as practicable if the documents and fee (if any) required by section 21A are provided to the Registrar-General.
 
 - **(2)** The Registrar-General must register a name change as follows:
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 21B: inserted, on 24 January 2009, by section 13 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 21B(1): amended, on 16 December 2017, by section 5 of the Electronic Interactions Reform Act 2017 (2017 No 50).

@@ -1,4 +1,4 @@
-# Section 82: Registrar-General's powers of inquiry
+# Section 82: Registrar-General's powers of inquiry in relation to registrable events
 
 - **(1)** The Registrar-General may, if he or she considers it reasonably necessary for the purposes of this Act, make inquiries—
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 82: substituted, on 24 January 2009, by section 33 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 82 heading: amended, on 16 December 2017, by section 8 of the Electronic Interactions Reform Act 2017 (2017 No 50).
