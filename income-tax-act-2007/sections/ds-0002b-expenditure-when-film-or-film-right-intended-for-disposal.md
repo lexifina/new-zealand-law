@@ -10,7 +10,7 @@
 
 ### Deduction
 
-- **(2)** The person is allowed a deduction for the amount of the expenditure allocated under section EA 2 (Other revenue account property).
+- **(2)** The person is allowed a deduction for the amount of the expenditure allocated under section EA 2 (Other revenue account property).
 
 ### Link with subpart DA
 

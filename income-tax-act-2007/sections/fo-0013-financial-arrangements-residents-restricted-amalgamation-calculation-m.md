@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies, despite sections EW 42 and GB 21 (which relate to non-market transfers of financial arrangements) in an income year in which the obligations that an amalgamating company has under a financial arrangement pass to the amalgamated company on a resident’s restricted amalgamation when—
+- **(1)** This section applies, despite sections EW 42 and GB 21 (which relate to non-market transfers of financial arrangements) in an income year in which the obligations that an amalgamating company has under a financial arrangement pass to the amalgamated company on a resident’s restricted amalgamation when—
 
   - **(a)** the method of calculating income and expenditure from the financial arrangement does not change after the amalgamation; and
 
@@ -16,13 +16,13 @@
 
 - **(3)** For the income year of the amalgamation,—
 
-  - **(a)** the amalgamating company must calculate a base price adjustment under section EW 31 (Base price adjustment formula) as modified by subsection (4); and
+  - **(a)** the amalgamating company must calculate a base price adjustment under section EW 31 (Base price adjustment formula) as modified by subsection (4); and
 
   - **(b)** the amalgamated company has an amount of income or expenditure determined under subsection (5).
 
 ### Base price adjustment for amalgamating company
 
-- **(4)** For the income year of the amalgamation, the consideration for the disposal and acquisition of the financial arrangement is an amount that results in the base price adjustment for the amalgamating company under section EW 31 representing for the amalgamating company an allocation that is fair and reasonable, as between the amalgamating company and the amalgamated company, of the income or expenditure relating to the financial arrangement that the amalgamating company would have derived or incurred in the income year if the amalgamation had not taken place.
+- **(4)** For the income year of the amalgamation, the consideration for the disposal and acquisition of the financial arrangement is an amount that results in the base price adjustment for the amalgamating company under section EW 31 representing for the amalgamating company an allocation that is fair and reasonable, as between the amalgamating company and the amalgamated company, of the income or expenditure relating to the financial arrangement that the amalgamating company would have derived or incurred in the income year if the amalgamation had not taken place.
 
 ### Income or expenditure of amalgamated company
 

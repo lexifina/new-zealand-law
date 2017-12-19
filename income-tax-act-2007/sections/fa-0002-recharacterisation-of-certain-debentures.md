@@ -52,7 +52,7 @@
 
 ### Terminating provisions
 
-- **(8)** For the treatment of debentures issued before 8 pm New Zealand standard time on 23 October 1986, *see* section FZ 1.
+- **(8)** For the treatment of debentures issued before 8 pm New Zealand standard time on 23 October 1986, *see* section FZ 1.
 
 ### Relationship with agency rules
 

@@ -20,7 +20,7 @@
 
     - **(ii)** is made after the commencement of this Act in relation to an old law before 1 April 2010:
 
-    - **(iii)** is made in relation to an old law provision of the Income Tax Act 2004 to which section ZA 4 (Saving of binding rulings) of the Income Tax Act 2007 applies, that continues to exist at the commencement of this Act; and
+    - **(iii)** is made in relation to an old law provision of the Income Tax Act 2004 to which section ZA 4 (Saving of binding rulings) of the Income Tax Act 2007 applies, that continues to exist at the commencement of this Act; and
 
   - **(e)** in the absence of this section, the commencement of this Act would mean that the binding ruling would cease to apply because of section 91G of the Tax Administration Act 1994.
 

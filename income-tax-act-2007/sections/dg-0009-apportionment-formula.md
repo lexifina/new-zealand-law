@@ -2,7 +2,7 @@
 
 ### What this section does
 
-- **(1)** This section provides the formula for use where it is referred to in sections DG 8 and DG 11 to DG 13 to calculate the way in which an amount of expenditure or loss that a person incurs in relation to an asset is apportioned between its income-earning use and its private or other use.
+- **(1)** This section provides the formula for use where it is referred to in sections DG 8 and DG 11 to DG 13 to calculate the way in which an amount of expenditure or loss that a person incurs in relation to an asset is apportioned between its income-earning use and its private or other use.
 
 ### Formula
 
@@ -24,7 +24,7 @@
 
   - **(b)** **income-earning days** is the total number of days in the income year for which the person derives income from the use of the asset, other than exempt income, including any days on which—
 
-    - **(i)** the use made of the asset is use described in section DG 4(3) to (5):
+    - **(i)** the use made of the asset is use described in section DG 4(3) to (5):
 
     - **(ii)** the asset has become unavailable for use because another person who had earlier reserved the asset for their own use, subsequently did not take advantage of that reservation:
 

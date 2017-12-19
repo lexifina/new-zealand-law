@@ -1,6 +1,6 @@
 # Section EZ 49: Determination of core acquisition price where consideration for property denominated in foreign currency
 
-- **(1)** For the purposes of paragraph (c) of the definition of **core acquisition price** in section EZ 48, if the consideration payable under the relevant financial arrangement for the specified property is denominated in a foreign currency, the lowest price referred to in that paragraph must be the lowest price the parties would have agreed upon in that foreign currency converted into New Zealand dollars using, at the option of the taxpayer,—
+- **(1)** For the purposes of paragraph (c) of the definition of **core acquisition price** in section EZ 48, if the consideration payable under the relevant financial arrangement for the specified property is denominated in a foreign currency, the lowest price referred to in that paragraph must be the lowest price the parties would have agreed upon in that foreign currency converted into New Zealand dollars using, at the option of the taxpayer,—
 
   - **(a)** the rate, on the day on which the financial arrangement was entered into (in this section referred to as the **contract date**), available to the taxpayer from a New Zealand registered bank for the exchange of New Zealand dollars for that foreign currency on the day on which the first right in the specified property is to be transferred (in this section referred to as the **rights date**); or
 

@@ -2,7 +2,7 @@
 
 ### Wage intensity criteria
 
-- **(1)** For the purposes of section MX 1(1)﻿(f), a person meets the wage intensity criteria for an income year if, for the income year or for the part of the income year for which the person exists (the *part-year*) if that is not the whole income year,—
+- **(1)** For the purposes of section MX 1(1)﻿(f), a person meets the wage intensity criteria for an income year if, for the income year or for the part of the income year for which the person exists (the *part-year*) if that is not the whole income year,—
 
   - **(a)** the amount calculated for the person using the formula in subsection (2) is 0.2 or more; and
 
@@ -26,7 +26,7 @@
 
     - **(iii)** if the person chooses to include the amount referred to in subsection (4), the same proportion of that amount, for each employee who provides R&D material, as the proportion of the employee’s salary or wages that is paid to the employee for providing R&D material:
 
-    - **(iv)** the amount paid to shareholder-employees, to which section RD 3(3) or (4) (PAYE income payments) apply, for providing R&D material:
+    - **(iv)** the amount paid to shareholder-employees, to which section RD 3(3) or (4) (PAYE income payments) apply, for providing R&D material:
 
   - **(b)** *total labour expenditure* for a person, or an R&D group of which the person is a member, is the total, for amounts incurred in the income year or the part-year, of—
 
@@ -36,7 +36,7 @@
 
     - **(iii)** if the person makes the election referred to in paragraph (a)﻿(iii), the amount referred to in subsection (4) for each employee:
 
-    - **(iv)** the amount paid to shareholder-employees to which section RD 3(3) or (4) apply.
+    - **(iv)** the amount paid to shareholder-employees to which section RD 3(3) or (4) apply.
 
 ### Amount for optional inclusion in total R&D labour expenditure and total labour expenditure
 

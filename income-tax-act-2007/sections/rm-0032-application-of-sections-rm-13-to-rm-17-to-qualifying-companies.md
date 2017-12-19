@@ -4,7 +4,7 @@ Sections RM 13 to RM 17 do not apply to an overpayment of tax by a qualifying co
 
 - **(a)** the overpayment was made as part of or under an arrangement—
 
-  - **(i)** to obtain a tax advantage of a kind referred to in section GB 35 (Imputation arrangements to obtain tax advantage); or
+  - **(i)** to obtain a tax advantage of a kind referred to in section GB 35 (Imputation arrangements to obtain tax advantage); or
 
   - **(ii)** to avoid a tax liability of a shareholder under this Act; and
 

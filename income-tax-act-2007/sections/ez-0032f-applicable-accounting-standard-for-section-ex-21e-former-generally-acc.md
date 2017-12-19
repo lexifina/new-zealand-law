@@ -4,10 +4,10 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person (the *interest holder*) with an interest in a CFC is applying section EX 21E (Non-attributing active CFC:
+  - **(a)** a person (the *interest holder*) with an interest in a CFC is applying section EX 21E (Non-attributing active CFC:
     Test based on accounting standard) for an accounting period to determine whether the CFC is a non-attributing active CFC for the person; and
 
-  - **(b)** section GB 15C (Arrangements related to accounting test for non-attributing active CFC) does not apply.
+  - **(b)** section GB 15C (Arrangements related to accounting test for non-attributing active CFC) does not apply.
 
 ### Former generally accepted accounting practice without IFRS for CFC
 
@@ -35,7 +35,7 @@
 
     - **(ii)** comply with former generally accepted accounting practice without IFRS; and
 
-    - **(iii)** meet the audit requirements of section EX 21C(8).
+    - **(iii)** meet the audit requirements of section EX 21C(8).
 
 ### Former generally accepted accounting practice without IFRS for CFC's test group
 
@@ -63,17 +63,17 @@
 
     - **(ii)** comply with former generally accepted accounting practice without IFRS; and
 
-    - **(iii)** meet the audit requirements of section EX 21C(8).
+    - **(iii)** meet the audit requirements of section EX 21C(8).
 
 ### Terms relating to generally accepted accounting practice before repeal of Financial Reporting Act 1993
 
-- **(4)** In this section and section EX 21E,—
+- **(4)** In this section and section EX 21E,—
 
   **former Financial Reporting Act** means the Financial Reporting Act 1993—
 
   - **(a)** as it was before being repealed under the Financial Reporting Act 2013; and
 
-  - **(b)** treated as if it applied to resident companies for the purposes of this section and section EX 21E
+  - **(b)** treated as if it applied to resident companies for the purposes of this section and section EX 21E
 
   **former Financial Reporting Standard 34** means the Financial Reporting Standard 34 issued under the former Financial Reporting Act as the standard was before the repeal of the Financial Reporting Act 1993 under the Financial Reporting Act 2013
 

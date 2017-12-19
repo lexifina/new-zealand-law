@@ -8,21 +8,21 @@
 
   - **(b)** terminal tax:
 
-  - **(c)** an increased amount of tax described in section RP 17B(3):
+  - **(c)** an increased amount of tax described in section RP 17B(3):
 
-  - **(d)** interest under Part 7 of the Tax Administration Act 1994 on an increased amount of tax described in section RP 17B(3).
+  - **(d)** interest under Part 7 of the Tax Administration Act 1994 on an increased amount of tax described in section RP 17B(3).
 
 ### Person A and group companies
 
 - **(2)** For the purposes of this section, if person A is a company in a group of companies, person A also includes the other companies that are in the group at the time—
 
-  - **(a)** an amount is deposited in a tax pooling account under section RP 18; and
+  - **(a)** an amount is deposited in a tax pooling account under section RP 18; and
 
   - **(b)** as applicable,—
 
-    - **(i)** is used or transferred under section RP 17B:
+    - **(i)** is used or transferred under section RP 17B:
 
-    - **(ii)** is transferred under section RP 19.
+    - **(ii)** is transferred under section RP 19.
 
 *Defined in this Act: amount, ask, Commissioner, company, group of companies, intermediary, provisional tax, tax pooling account*
 

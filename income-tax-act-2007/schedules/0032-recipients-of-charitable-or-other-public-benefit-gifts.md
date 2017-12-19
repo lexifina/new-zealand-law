@@ -1,6 +1,6 @@
 # Schedule 32: Recipients of charitable or other public benefit gifts
 
-*Made under ss DB 41, DV 12, LD 3, YA 1*
+*Made under ss DB 41, DV 12, LD 3, YA 1*
 
 ADC Incorporated (Aotearoa Development Cooperative)
 

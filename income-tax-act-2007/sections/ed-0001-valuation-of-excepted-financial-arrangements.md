@@ -50,7 +50,7 @@
 
     - **(i)** to which section ED 1B applies; and
 
-    - **(ii)** that have not been assigned a cost under section ED 1B(3)﻿(a).
+    - **(ii)** that have not been assigned a cost under section ED 1B(3)﻿(a).
 
 ### Exceptions: types of emissions units pooled with other types
 
@@ -82,7 +82,7 @@
 
 - **(7B)** Despite subsection (1),—
 
-  - **(a)** an emissions unit transferred under Part 4, subpart 2, of the Climate Change Response Act 2002 in an income year for no payment of a price, and to which section ED 1B does not apply, has a value of zero for the period beginning with the transfer and ending before the end of the income year:
+  - **(a)** an emissions unit transferred under Part 4, subpart 2, of the Climate Change Response Act 2002 in an income year for no payment of a price, and to which section ED 1B does not apply, has a value of zero for the period beginning with the transfer and ending before the end of the income year:
 
   - **(b)** a forest land emissions unit has a value of zero at the end of each income year:
 
@@ -94,7 +94,7 @@
 
     - **(ii)** zero, if subparagraph (i) does not apply:
 
-  - **(d)** an emissions unit to which section ED 1B applies has the value at the end of each income year that is given by that section.
+  - **(d)** an emissions unit to which section ED 1B applies has the value at the end of each income year that is given by that section.
 
 ### Worthless arrangements
 
@@ -110,7 +110,7 @@
 
   - **(a)** the closing value of the excepted financial arrangement for the purposes of section CH 1 (Adjustment for closing values of trading stock, livestock, and excepted financial arrangements); and
 
-  - **(b)** the opening value of the excepted financial arrangement for the next income year for the purposes of section DB 49 (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
+  - **(b)** the opening value of the excepted financial arrangement for the next income year for the purposes of section DB 49 (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
 *Defined in this Act: emissions unit, excepted financial arrangement, excluded income, exempt income, fishing quota emissions unit, forest land emissions unit, forest sink emissions unit, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, pay, post-1989 forest land emissions unit, pre-1990 forest land, pre-1990 forest land emissions unit, replacement forest land emissions unit, revenue account property, share-lending arrangement, share-lending right, share supplier, share user*
 

@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** An ICA company has an imputation credit for a payment of imputation additional tax for which it is liable under section OB 72, excluding an excess tax payment applied under section OB 72(9).
+- **(1)** An ICA company has an imputation credit for a payment of imputation additional tax for which it is liable under section OB 72, excluding an excess tax payment applied under section OB 72(9).
 
 ### Table reference
 

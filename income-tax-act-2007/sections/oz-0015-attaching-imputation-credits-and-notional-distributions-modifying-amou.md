@@ -31,8 +31,8 @@
 ## History
 
 - Section OZ 15: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OZ 15(2): amended, on 1 October 2010, by section 22(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 15(3): amended, on 1 October 2010, by section 22(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 15(4): amended, on 1 October 2010, by section 22(c) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 15(5): amended, on 1 October 2010, by section 22(d) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 15(2): amended, on 1 October 2010, by section 22(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 15(3): amended, on 1 October 2010, by section 22(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 15(4): amended, on 1 October 2010, by section 22(c) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 15(5): amended, on 1 October 2010, by section 22(d) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 15 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by section 119 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -18,7 +18,7 @@
 
 ### Depreciation
 
-- **(4)** Despite sections EE 55 to EE 60, and EZ 22 (which relate to depreciation), the cost to a Maori authority of property to which this section applies is the lesser of—
+- **(4)** Despite sections EE 55 to EE 60, and EZ 22 (which relate to depreciation), the cost to a Maori authority of property to which this section applies is the lesser of—
 
   - **(a)** the market value of the property on the date it was acquired; and
 

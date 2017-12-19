@@ -20,9 +20,9 @@
 
   - **(c)** section EG 19(5) of the Income Tax Act 1994:
 
-  - **(d)** the provision described in section EZ 22(4) (Base value and total deductions in section EE 56: before 1 April 1995); and
+  - **(d)** the provision described in section EZ 22(4) (Base value and total deductions in section EE 56: before 1 April 1995); and
 
-  - **(e)** section EZ 23BA(3) (Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased).
+  - **(e)** section EZ 23BA(3) (Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased).
 
 ### Second amount for purposes of subsection (1)
 
@@ -34,14 +34,14 @@
 
     - **(ib)** if the item is a design registration, for the design registration application in relation to which the item was granted:
 
-    - **(ii)** if the item is a geothermal well that a person acquired under section EE 53(2), for the well before the person acquired it under that section; or
+    - **(ii)** if the item is a geothermal well that a person acquired under section EE 53(2), for the well before the person acquired it under that section; or
 
   - **(b)** the person would have been allowed if they had used the item wholly in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
 
 ### Treatment of assets not available for use
 
 - **(3B)** Subsection (3)﻿(b) does not apply in relation to an amount of depreciation loss for an item that is not available for use in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
-  However, this exclusion does not apply to an amount of depreciation loss for which the person has a deduction under section EE 39.
+  However, this exclusion does not apply to an amount of depreciation loss for which the person has a deduction under section EE 39.
 
 ### Method
 
@@ -59,7 +59,7 @@
 
     - **(i)** unless subparagraph (ii), (iii), or (iv) applies, the date on which the person acquired the item; or
 
-    - **(ii)** if the item is a geothermal well that a person acquired under section EE 53(2), the earliest date on which the person acquired the well under section EE 6(4) or otherwise; or
+    - **(ii)** if the item is a geothermal well that a person acquired under section EE 53(2), the earliest date on which the person acquired the well under section EE 6(4) or otherwise; or
 
     - **(iii)** if the item is a patent and the person acquired the patent application in relation to which the patent was granted, the date on which the person acquired the patent application; or
 

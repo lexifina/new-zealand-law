@@ -2,7 +2,7 @@
 
 ### General eligibility
 
-- **(1)** A person liable to pay provisional tax may choose to use a GST ratio to determine under section RC 5(6) the amount of provisional tax payable for a tax year only if they meet all the requirements of subsections (2) and (3) in relation to the same entity.
+- **(1)** A person liable to pay provisional tax may choose to use a GST ratio to determine under section RC 5(6) the amount of provisional tax payable for a tax year only if they meet all the requirements of subsections (2) and (3) in relation to the same entity.
 
 ### Requirements for preceding tax year
 
@@ -12,7 +12,7 @@
 
   - **(b)** they were a registered person for the whole income year, and provided a return under the Goods and Services Tax Act 1985 for an entity whose taxable activity did not begin operations in that tax year; and
 
-  - **(c)** the ratio of their residual income tax to total taxable supplies, as calculated under section RC 11 and expressed as a percentage, is between zero and 100%.
+  - **(c)** the ratio of their residual income tax to total taxable supplies, as calculated under section RC 11 and expressed as a percentage, is between zero and 100%.
 
 ### Requirement for current year
 
@@ -20,7 +20,7 @@
 
 ### When election applies
 
-- **(4)** A person’s election under section RC 15 to use a GST ratio applies for the tax year for which the election is made and in later tax years, unless the person changes their calculation method under section RC 18.
+- **(4)** A person’s election under section RC 15 to use a GST ratio applies for the tax year for which the election is made and in later tax years, unless the person changes their calculation method under section RC 18.
 
 ### References to preceding tax year
 

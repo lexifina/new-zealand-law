@@ -6,15 +6,15 @@
 
 ### Transfer of revenue account property subject to section EA 1
 
-- **(2)** If revenue account property of the person that is subject to section EA 1 (Trading stock, livestock, and excepted financial arrangements) vests in the Official Assignee, the transfer is treated as a disposal and acquisition of the property for an amount equal to the market value of the property on the date (the *transfer date*) on which the person is adjudicated bankrupt or the procedure under Part 5 of the Insolvency Act 2006 is approved by the Court.
+- **(2)** If revenue account property of the person that is subject to section EA 1 (Trading stock, livestock, and excepted financial arrangements) vests in the Official Assignee, the transfer is treated as a disposal and acquisition of the property for an amount equal to the market value of the property on the date (the *transfer date*) on which the person is adjudicated bankrupt or the procedure under Part 5 of the Insolvency Act 2006 is approved by the Court.
 
 ### Transfer of revenue account property subject to section EA 2
 
-- **(3)** If revenue account property of the person that is subject to section EA 2 (Other revenue account property) vests in the Official Assignee,—
+- **(3)** If revenue account property of the person that is subject to section EA 2 (Other revenue account property) vests in the Official Assignee,—
 
-  - **(a)** the person does not have a deduction under section DB 23 (Cost of revenue account property) for the cost of the revenue account property; and
+  - **(a)** the person does not have a deduction under section DB 23 (Cost of revenue account property) for the cost of the revenue account property; and
 
-  - **(b)** the cost of the property for the Official Assignee for the purposes of sections DB 23 and EA 2(2) is treated as being equal to the cost of the property for the person.
+  - **(b)** the cost of the property for the Official Assignee for the purposes of sections DB 23 and EA 2(2) is treated as being equal to the cost of the property for the person.
 
 ### Transfer of depreciable property
 

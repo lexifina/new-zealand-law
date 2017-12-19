@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections EC 32 to EC 37 (which relate to the valuation of high-priced livestock) when high-priced livestock is transferred on a settlement of relationship property.
+- **(1)** This section applies for the purposes of sections EC 32 to EC 37 (which relate to the valuation of high-priced livestock) when high-priced livestock is transferred on a settlement of relationship property.
 
 ### Transfer at cost
 

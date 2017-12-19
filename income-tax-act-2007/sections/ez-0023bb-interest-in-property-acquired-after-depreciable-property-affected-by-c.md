@@ -12,17 +12,17 @@
 
     - **(iii)** included in 1 of the categories (an *affected class*) of the person's depreciable property referred to in subsection (11)﻿(b); and
 
-    - **(iv)** not linked with replacement property under section EZ 23B or has a link with replacement property that may be removed under section EZ 23B(11B); and
+    - **(iv)** not linked with replacement property under section EZ 23B or has a link with replacement property that may be removed under section EZ 23B(11B); and
 
   - **(b)** is entitled to the earthquake compensation because each item of the affected property, as a result of a Canterbury earthquake as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011, is affected by—
 
-    - **(i)** damage meeting the requirements of section EE 47(4) (Events for purposes of section EE 44); or
+    - **(i)** damage meeting the requirements of section EE 47(4) (Events for purposes of section EE 44); or
 
-    - **(ii)** a disposal and reacquisition under section EZ 23C or EZ 70; and
+    - **(ii)** a disposal and reacquisition under section EZ 23C or EZ 70; and
 
-  - **(c)** would have, in the absence of this section, from the earthquake compensation for the affected class, depreciation recovery income under section EE 48 (Effect of disposal or event) in or before the current year; and
+  - **(c)** would have, in the absence of this section, from the earthquake compensation for the affected class, depreciation recovery income under section EE 48 (Effect of disposal or event) in or before the current year; and
 
-  - **(d)** has a total amount of depreciation loss under section EE 48 for the affected class that, treated as a positive amount, is less than the total amount of depreciation recovery income referred to in paragraph (c) by an amount (the *excess recovery*); and
+  - **(d)** has a total amount of depreciation loss under section EE 48 for the affected class that, treated as a positive amount, is less than the total amount of depreciation recovery income referred to in paragraph (c) by an amount (the *excess recovery*); and
 
   - **(e)** has in the current year an interest (a *replacement interest*) in a voting interest in a company (the *owning company*) having the purpose of acquiring depreciable property (the *replacement property*) meeting the requirements of subsection (6); and
 
@@ -108,7 +108,7 @@
 
 ### Notice of election for affected property
 
-- **(10)** A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from earthquake compensation must give notice under this section, or under section EZ 23B for years before the current year, to the Commissioner—
+- **(10)** A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from earthquake compensation must give notice under this section, or under section EZ 23B for years before the current year, to the Commissioner—
 
   - **(a)** for the earliest income year (the *estimate year*) in which the amount of the earthquake compensation for the affected property can be reasonably estimated, by the later of 31 January 2012 and the date on which the return of income is filed for the estimate year; and
 
@@ -132,7 +132,7 @@
 
     - **(iii)** depreciable property not referred to in subparagraphs (i) and (ii); and
 
-  - **(c)** indicate which items of affected property were linked with replacement property under section EZ 23B before the current year; and
+  - **(c)** indicate which items of affected property were linked with replacement property under section EZ 23B before the current year; and
 
   - **(d)** give details of each item of replacement property in which a replacement interest is held in the current year, and the affected class to which the person is linking the replacement interest; and
 

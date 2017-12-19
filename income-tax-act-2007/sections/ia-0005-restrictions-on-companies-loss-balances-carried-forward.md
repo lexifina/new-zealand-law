@@ -15,7 +15,7 @@
 
 ### Breach of continuity of ownership in period
 
-- **(4)** If a tax loss component cannot be carried forward because the requirements of subsections (2) and (3) are not met, the company may apply section IP 3 (Continuity breach: tax loss components of companies carried forward) to determine whether some or all of the tax loss component is carried forward in a loss balance.
+- **(4)** If a tax loss component cannot be carried forward because the requirements of subsections (2) and (3) are not met, the company may apply section IP 3 (Continuity breach: tax loss components of companies carried forward) to determine whether some or all of the tax loss component is carried forward in a loss balance.
 
 ### Avoidance arrangements
 

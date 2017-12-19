@@ -2,12 +2,12 @@
 
 ### Groups of companies
 
-- **(1)** Sections DG 11 to DG 14 provide for the apportionment of interest expenditure incurred by a company that has an asset to which this subpart applies, and by other companies that are in the same group of companies as the company, and by shareholders.
+- **(1)** Sections DG 11 to DG 14 provide for the apportionment of interest expenditure incurred by a company that has an asset to which this subpart applies, and by other companies that are in the same group of companies as the company, and by shareholders.
   Companies must provide information disclosure statements under section 30D of the Tax Administration Act 1994 to enable the calculations to be made.
 
 ### Exclusions: group companies
 
-- **(2)** A company (**company A**) that is treated as part of a wholly-owned group under this subpart, but is not part of a wholly-owned group for the other purposes of this Act, is excluded from the interest expenditure rules in sections DG 11 to DG 14 for an income year if—
+- **(2)** A company (**company A**) that is treated as part of a wholly-owned group under this subpart, but is not part of a wholly-owned group for the other purposes of this Act, is excluded from the interest expenditure rules in sections DG 11 to DG 14 for an income year if—
 
   - **(a)** no private use of an asset of a company in the group has been made in the income year by a shareholder of company A:
 
@@ -15,7 +15,7 @@
 
 ### Exclusion: corporate shareholders
 
-- **(3)** Section DG 13 does not apply to a corporate shareholder if—
+- **(3)** Section DG 13 does not apply to a corporate shareholder if—
 
   - **(a)** the shareholder has a direct or indirect interest of less than 50% in the company that has the asset; and
 
@@ -23,7 +23,7 @@
 
 ### Exclusion: non-corporate shareholders
 
-- **(4)** Section DG 14 does not apply to a shareholder if—
+- **(4)** Section DG 14 does not apply to a shareholder if—
 
   - **(a)** the shareholder has a direct or indirect interest of less than 50% in the company that has the asset; and
 

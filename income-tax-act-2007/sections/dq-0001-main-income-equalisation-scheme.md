@@ -2,11 +2,11 @@
 
 ### Deduction
 
-- **(1)** A person who has made a deposit for a tax year is allowed a deduction of the amount quantified in section EH 7(2) (Deduction of deposit).
+- **(1)** A person who has made a deposit for a tax year is allowed a deduction of the amount quantified in section EH 7(2) (Deduction of deposit).
 
 ### Timing of deduction
 
-- **(2)** The deduction is allocated to the income year corresponding to the tax year described in section EH 7(3).
+- **(2)** The deduction is allocated to the income year corresponding to the tax year described in section EH 7(3).
 
 ### Link with subpart DA
 

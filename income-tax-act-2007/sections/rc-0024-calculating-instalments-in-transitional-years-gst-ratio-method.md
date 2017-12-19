@@ -6,6 +6,6 @@
 
 ### Adjustment if required
 
-- **(2)** For a period or part period before the start of the new income year, the person must apply the GST ratio under section RC 11 on whichever dates of instalments A to F for their corresponding income year occur in the transitional year.
+- **(2)** For a period or part period before the start of the new income year, the person must apply the GST ratio under section RC 11 on whichever dates of instalments A to F for their corresponding income year occur in the transitional year.
 
 *Defined in this Act: corresponding income year, GST ratio, income year, pay, provisional tax, transitional year*

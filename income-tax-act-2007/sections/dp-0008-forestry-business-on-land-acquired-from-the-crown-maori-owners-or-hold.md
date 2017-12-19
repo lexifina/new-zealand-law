@@ -6,7 +6,7 @@
 
   - **(a)** it is paid by the company under a qualifying debenture issued by the company; and
 
-  - **(b)** it is exempt income of the person deriving it, under section CW 3 (Forestry companies and Maori investment companies).
+  - **(b)** it is exempt income of the person deriving it, under section CW 3 (Forestry companies and Maori investment companies).
 
 ### No deduction: Maori investment company
 
@@ -14,7 +14,7 @@
 
   - **(a)** it is paid by the company under a qualifying debenture issued by the company; and
 
-  - **(b)** it is exempt income of the person deriving it, under section CW 3.
+  - **(b)** it is exempt income of the person deriving it, under section CW 3.
 
 ### Relationship with section FA 2B
 

@@ -18,7 +18,7 @@
 
 ### General rules
 
-- **(4)** The general rules on memorandum accounts set out in sections OA 2 and OA 3 (which relate to the treatment of memorandum accounts) apply to a memorandum account of a consolidated group.
+- **(4)** The general rules on memorandum accounts set out in sections OA 2 and OA 3 (which relate to the treatment of memorandum accounts) apply to a memorandum account of a consolidated group.
 
 ### Tables
 

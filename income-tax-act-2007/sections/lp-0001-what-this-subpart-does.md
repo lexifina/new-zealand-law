@@ -14,5 +14,5 @@
 
 ## History
 
-- Section LP 1(2) heading: repealed, on 1 April 2011, pursuant to section 77 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section LP 1(2): repealed, on 1 April 2011, by section 77 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 1(2) heading: repealed, on 1 April 2011, pursuant to section 77 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 1(2): repealed, on 1 April 2011, by section 77 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

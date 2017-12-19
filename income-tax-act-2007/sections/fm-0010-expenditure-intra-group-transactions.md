@@ -10,6 +10,6 @@
 
 ### No deduction (with exception)
 
-- **(2)** If a deduction would not be allowed for the expenditure or loss if the consolidated group were 1 company, the company is denied a deduction under section DV 16 (Consolidated groups: intra-group transactions) unless the exceptions in section DV 16(2)﻿(a) or (b) apply.
+- **(2)** If a deduction would not be allowed for the expenditure or loss if the consolidated group were 1 company, the company is denied a deduction under section DV 16 (Consolidated groups: intra-group transactions) unless the exceptions in section DV 16(2)﻿(a) or (b) apply.
 
 *Defined in this Act: amount, arrangement, company, consolidated group, deduction, depreciation loss, loss, tax year*

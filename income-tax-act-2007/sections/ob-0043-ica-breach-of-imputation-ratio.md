@@ -22,7 +22,7 @@
 
 ### Ratio change declaration
 
-- **(4)** A debit under subsection (1) does not arise if the company provides a ratio change declaration under section OB 61(6).
+- **(4)** A debit under subsection (1) does not arise if the company provides a ratio change declaration under section OB 61(6).
 
 ### Debit date
 

@@ -42,7 +42,7 @@
 
   - **(c)** expenditure on property acquired after the start of commercial production from the permit area that has an estimated useful life that does not depend on the remaining assumed life of the mine:
 
-  - **(d)** expenditure referred to in section DU 8(1)﻿(a), (b), and (d):
+  - **(d)** expenditure referred to in section DU 8(1)﻿(a), (b), and (d):
 
   - **(e)** residual expenditure.
 

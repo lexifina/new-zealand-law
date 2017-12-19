@@ -42,7 +42,7 @@
 
 ### No other deduction
 
-- **(5)** No other deduction for film production expenditure is allowed under a provision of this Act other than section DS 2B.
+- **(5)** No other deduction for film production expenditure is allowed under a provision of this Act other than section DS 2B.
 
 ### Avoidance arrangements
 

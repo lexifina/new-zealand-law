@@ -10,7 +10,7 @@
 
 ### Tax credit
 
-- **(3)** If a mineral miner has a net mining loss for a tax year after taking into account an amount of mining rehabilitation expenditure incurred in relation to a permit area, they may have a tax credit for the amount under section LU 1 (Tax credits for mineral miners) for the corresponding income year.
+- **(3)** If a mineral miner has a net mining loss for a tax year after taking into account an amount of mining rehabilitation expenditure incurred in relation to a permit area, they may have a tax credit for the amount under section LU 1 (Tax credits for mineral miners) for the corresponding income year.
 
 ### Link with subpart DA
 

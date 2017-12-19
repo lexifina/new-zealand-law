@@ -2,7 +2,7 @@
 
 ### Use of 1 method
 
-- **(1)** If the tests in section CQ 5 (When FIF income arises) or DN 6 (When FIF loss arises) are met, the amount of a person’s FIF income or loss from an attributing interest is calculated under—
+- **(1)** If the tests in section CQ 5 (When FIF income arises) or DN 6 (When FIF loss arises) are met, the amount of a person’s FIF income or loss from an attributing interest is calculated under—
 
   - **(a)**
 

@@ -6,7 +6,7 @@
 
   - **(a)** before the 1995–96 income year in making an improvement on land; and
 
-  - **(b)** for which they would be allowed under section DP 3 (Improvements to forestry land) a deduction in the income year if the expenditure had been incurred in the 1995–96 income year or a later income year.
+  - **(b)** for which they would be allowed under section DP 3 (Improvements to forestry land) a deduction in the income year if the expenditure had been incurred in the 1995–96 income year or a later income year.
 
 ### Deduction
 

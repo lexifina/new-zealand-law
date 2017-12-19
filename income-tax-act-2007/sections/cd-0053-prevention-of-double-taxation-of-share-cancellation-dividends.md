@@ -24,7 +24,7 @@
 
 ### Non-taxable dividends
 
-- **(3)** Subsection (2) does not apply to the extent to which the dividend is exempt income of the person under sections CW 9 and CW 10 (which relate to income from equity).
+- **(3)** Subsection (2) does not apply to the extent to which the dividend is exempt income of the person under sections CW 9 and CW 10 (which relate to income from equity).
 
 ### Subsection (3)﻿(b): formula
 

@@ -12,7 +12,7 @@
 
 - **(1B)** This section also applies to bloodstock that, before person A acquired it, was used by another person for breeding in New Zealand if—
 
-  - **(a)** the other person transferred the bloodstock to person A under a relationship agreement to which section FB 18 (Bloodstock) applies:
+  - **(a)** the other person transferred the bloodstock to person A under a relationship agreement to which section FB 18 (Bloodstock) applies:
 
   - **(b)** the other person was a company in the same wholly-owned group as person A at the time person A acquired the bloodstock from the other person:
 
@@ -35,7 +35,7 @@
 
 ### Broodmare when first used on or after 1 April 2001
 
-- **(4)** For the purposes of sections EC 39 and EC 40, the reduction applying to the value of a broodmare to which section EC 39(2) applies is calculated using the formula—
+- **(4)** For the purposes of sections EC 39 and EC 40, the reduction applying to the value of a broodmare to which section EC 39(2) applies is calculated using the formula—
 
 > 1.25 × cost price of broodmare ÷ (9 − age of broodmare).
 

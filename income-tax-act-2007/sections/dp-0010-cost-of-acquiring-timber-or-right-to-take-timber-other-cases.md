@@ -6,15 +6,15 @@
 
 ### Recharacterisation or avoidance
 
-- **(2)** For a person acquiring timber or a right to take timber in a disposal or distribution to which section EB 24, FB 6, FB 7, GC 1, or GC 2 (which relate to the disposal of trading stock) applies, the cost of acquiring the timber or the cost of acquiring a right to take timber is the amount treated as—
+- **(2)** For a person acquiring timber or a right to take timber in a disposal or distribution to which section EB 24, FB 6, FB 7, GC 1, or GC 2 (which relate to the disposal of trading stock) applies, the cost of acquiring the timber or the cost of acquiring a right to take timber is the amount treated as—
 
-  - **(a)** the price paid or realised under section EB 24 (Apportionment on disposal of business assets that include trading stock); or
+  - **(a)** the price paid or realised under section EB 24 (Apportionment on disposal of business assets that include trading stock); or
 
-  - **(b)** the consideration under sections FB 6 and FB 7 (which relate to the disposal of timber under a relationship agreement); or
+  - **(b)** the consideration under sections FB 6 and FB 7 (which relate to the disposal of timber under a relationship agreement); or
 
-  - **(c)** the price realised under section GC 1 (Disposals of trading stock at below market value); or
+  - **(c)** the price realised under section GC 1 (Disposals of trading stock at below market value); or
 
-  - **(d)** the price realised under section GC 2 (Disposals of timber rights or standing timber).
+  - **(d)** the price realised under section GC 2 (Disposals of timber rights or standing timber).
 
 ### Transfers between associated persons
 
@@ -22,7 +22,7 @@
 
   - **(a)** a person (the **transferor**) disposes of timber, a right to take timber, or standing timber, to an associated person (the **transferee**); and
 
-  - **(b)** as a result, the transferor has an amount of income under section CB 24 or CB 25 (which relate to income from timber).
+  - **(b)** as a result, the transferor has an amount of income under section CB 24 or CB 25 (which relate to income from timber).
 
 ### Limit on deduction for transferor
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections YC 2 to YC 6 to a company that is a special corporate entity.
+- **(1)** This section applies for the purposes of sections YC 2 to YC 6 to a company that is a special corporate entity.
 
 ### Company treated as issuing shares
 
@@ -24,7 +24,7 @@
 
   - **(a)** any options over the shares; and
 
-  - **(b)** any rights derived from the shares and options, including any interests treated as held under section YC 4.
+  - **(b)** any rights derived from the shares and options, including any interests treated as held under section YC 4.
 
 ### Shareholders treated as notional single person existing with entity
 

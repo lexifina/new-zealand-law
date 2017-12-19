@@ -4,7 +4,7 @@
 
 - **(2)** A person who makes an election must apply the financial arrangements rules to all financial arrangements to which the person is a holder or an issuer.
 
-- **(3)** Despite subsections (1) and (2), a person must apply section EZ 38 if that section applies to a financial arrangement in the income year in which the election is made.
+- **(3)** Despite subsections (1) and (2), a person must apply section EZ 38 if that section applies to a financial arrangement in the income year in which the election is made.
 
 - **(4)** Once an election is made, the financial arrangement is subject to the financial arrangements rules and is treated in the same way as a financial arrangement that was entered into on or after 20 May 1999.
 
@@ -32,7 +32,7 @@
 
 - **(8)** In the income year in which the transitional adjustment is made to a financial arrangement, a person must take into account only the income derived or the expenditure incurred as a result of the adjustment for the financial arrangement.
 
-- **(9)** Despite subsections (2) to (8), a person is treated as transferring a financial arrangement at market value at the end of the income year of election and must calculate a base price adjustment under section EZ 38 if—
+- **(9)** Despite subsections (2) to (8), a person is treated as transferring a financial arrangement at market value at the end of the income year of election and must calculate a base price adjustment under section EZ 38 if—
 
   - **(a)** the financial arrangement is an arrangement to which the old financial arrangements rules apply; and
 

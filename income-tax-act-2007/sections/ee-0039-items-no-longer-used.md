@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a person in an income year has an item of depreciable property that—
 
-  - **(a)** is no longer used or, because the geothermal energy proving period has ended, becomes unavailable for use under section EE 6(4); and
+  - **(a)** is no longer used or, because the geothermal energy proving period has ended, becomes unavailable for use under section EE 6(4); and
 
   - **(b)** is not a building, unless the item meets the requirements of subsection (2); and
 

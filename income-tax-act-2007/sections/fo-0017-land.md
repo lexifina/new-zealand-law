@@ -8,9 +8,9 @@
 
 - **(2)** The amalgamating company is treated as having disposed of the land to the amalgamated company at the market value of the land at the date of the amalgamation if—
 
-  - **(a)** the land is not revenue account property of the amalgamating company, and the disposal of the land would give rise to income for the amalgamated company under any of sections CB 6A to CB 14 (which relate to the disposal of land):
+  - **(a)** the land is not revenue account property of the amalgamating company, and the disposal of the land would give rise to income for the amalgamated company under any of sections CB 6A to CB 14 (which relate to the disposal of land):
 
-  - **(b)** the land is revenue account property of the amalgamating company but not merely because of the 2-year bright-line test or the 10-year rule in any of sections CB 6A, CB 9 to CB 11, and CB 14, and the land is, or may be, revenue account property of the amalgamated company because of the 2-year bright-line test or the 10-year rule in any of sections CB 6A, CB 9 to CB 11, and CB 14.
+  - **(b)** the land is revenue account property of the amalgamating company but not merely because of the 2-year bright-line test or the 10-year rule in any of sections CB 6A, CB 9 to CB 11, and CB 14, and the land is, or may be, revenue account property of the amalgamated company because of the 2-year bright-line test or the 10-year rule in any of sections CB 6A, CB 9 to CB 11, and CB 14.
 
 ### Disposal of land within 2-year bright-line test or 10-year rule
 

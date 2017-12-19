@@ -24,7 +24,7 @@
 
     - **(i)** that are in the parental entitlement period; and
 
-    - **(ii)** for which the person meets the requirements of section MD 11.
+    - **(ii)** for which the person meets the requirements of section MD 11.
 
 ### Order in Council increasing amount
 
@@ -34,13 +34,13 @@
 
 - **(5)** If the 70-day parental entitlement period crosses 2 tax years, and the person is paid the parental tax credit as a lump sum for the tax year of the birth, then—
 
-  - **(a)** an additional amount of parental tax credit for the tax year of the birth is calculated under section MD 12B, based on the number of days that are—
+  - **(a)** an additional amount of parental tax credit for the tax year of the birth is calculated under section MD 12B, based on the number of days that are—
 
     - **(i)** in the parental entitlement period; and
 
     - **(ii)** in an entitlement period in the tax year following the tax year of the birth; and
 
-  - **(b)** the formula in subsection (2) should not be used to calculate an amount of parental tax credit for the days described in paragraph (a), except for the purposes of determining the amount of parental tax credit for the single day described in section MD 12B(3)﻿(a)﻿(ii).
+  - **(b)** the formula in subsection (2) should not be used to calculate an amount of parental tax credit for the days described in paragraph (a), except for the purposes of determining the amount of parental tax credit for the single day described in section MD 12B(3)﻿(a)﻿(ii).
 
 *Defined in this Act: amount, dependent child, entitlement period, parental entitlement period, parental tax credit, tax year*
 

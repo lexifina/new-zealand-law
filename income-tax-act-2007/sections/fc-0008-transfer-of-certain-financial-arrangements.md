@@ -2,7 +2,7 @@
 
 ### What this section applies to
 
-- **(1)** This section applies, in the circumstances described in section FC 1(1)﻿(a) or (b), to a transfer of a financial arrangement on a person’s death.
+- **(1)** This section applies, in the circumstances described in section FC 1(1)﻿(a) or (b), to a transfer of a financial arrangement on a person’s death.
 
 ### Financial arrangements: cash basis person
 

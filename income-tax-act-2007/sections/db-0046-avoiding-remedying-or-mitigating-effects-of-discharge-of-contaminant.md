@@ -10,7 +10,7 @@
 
     - **(i)** of a kind listed in schedule 19, in either part A or B (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant) and not in schedule 19, part C; and
 
-    - **(ii)** not incurred in relation to revenue account property other than land that is subject to section CB 8 (Disposal: land used for landfill, if notice of election); and
+    - **(ii)** not incurred in relation to revenue account property other than land that is subject to section CB 8 (Disposal: land used for landfill, if notice of election); and
 
   - **(c)** no other provision allows a deduction for the expenditure.
 

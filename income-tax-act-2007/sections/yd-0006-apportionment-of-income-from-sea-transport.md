@@ -18,7 +18,7 @@
 
 ### No deduction
 
-- **(4)** The non-resident is denied a deduction under section DW 3 (Non-resident general insurers and shippers) for expenditure or loss incurred.
+- **(4)** The non-resident is denied a deduction under section DW 3 (Non-resident general insurers and shippers) for expenditure or loss incurred.
 
 ### Intervening stop in New Zealand
 

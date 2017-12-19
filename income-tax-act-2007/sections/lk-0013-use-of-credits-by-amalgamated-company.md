@@ -6,7 +6,7 @@
 
   - **(a)** has not otherwise been used by the amalgamating company before the date of amalgamation:
 
-  - **(b)** if treated as a credit remaining for a tax year under section LA 4(1) (When total tax credit more than income tax liability), could be made available to each of the amalgamated company, unless it is a company incorporated only on amalgamation, and a company that is amalgamated with the amalgamated company.
+  - **(b)** if treated as a credit remaining for a tax year under section LA 4(1) (When total tax credit more than income tax liability), could be made available to each of the amalgamated company, unless it is a company incorporated only on amalgamation, and a company that is amalgamated with the amalgamated company.
 
 ### Amalgamated company’s credit
 

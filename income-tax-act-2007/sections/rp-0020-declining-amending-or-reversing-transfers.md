@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a tax pooling intermediary applies to the Commissioner to transfer an amount under section RP 19.
+- **(1)** This section applies when a tax pooling intermediary applies to the Commissioner to transfer an amount under section RP 19.
 
 ### Tax avoidance
 
@@ -10,7 +10,7 @@
 
 ### Non-compliance
 
-- **(2B)** If the Commissioner considers that the application does not comply with sections RP 17 to RP 21, the Commissioner may—
+- **(2B)** If the Commissioner considers that the application does not comply with sections RP 17 to RP 21, the Commissioner may—
 
   - **(a)** decline to process the application:
 
@@ -22,9 +22,9 @@
 
 - **(3)** The Commissioner must refuse the transfer if—
 
-  - **(a)** it relates to a deposit for which the details have not been provided under section RP 18(3) and the period of 5-working days has not expired:
+  - **(a)** it relates to a deposit for which the details have not been provided under section RP 18(3) and the period of 5-working days has not expired:
 
-  - **(b)** the details required under section RP 19(4) have not been provided.
+  - **(b)** the details required under section RP 19(4) have not been provided.
 
 *Defined in this Act: amount, apply, Commissioner, intermediary, tax avoidance, working day*
 

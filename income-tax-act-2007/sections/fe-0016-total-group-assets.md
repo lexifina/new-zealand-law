@@ -28,7 +28,7 @@
 
     - **(i)** in a CFC in which the relevant person has an income interest:
 
-    - **(ii)** in a FIF in which the relevant person has an interest meeting the requirements of section EX 35 (Exemption for interest for FIF resident in Australia) or for which the relevant person uses the attributable FIF income method:
+    - **(ii)** in a FIF in which the relevant person has an interest meeting the requirements of section EX 35 (Exemption for interest for FIF resident in Australia) or for which the relevant person uses the attributable FIF income method:
 
     - **(iii)** of a trustee or natural person in a CFC through an income interest in the CFC of an associated person, if the associated person would be a member of the New Zealand group but for being an excess debt outbound company or being included in the New Zealand group of an excess debt outbound company:
 

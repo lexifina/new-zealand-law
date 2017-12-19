@@ -4,13 +4,13 @@
 
 - **(1)** This section applies to an investor in a multi-rate PIE when—
 
-  - **(a)** an amount of attributed PIE loss is attributed under section HM 36 to the investor for an attribution period in a tax year; and
+  - **(a)** an amount of attributed PIE loss is attributed under section HM 36 to the investor for an attribution period in a tax year; and
 
   - **(b)** either—
 
     - **(i)** the investor is a zero-rated investor; or
 
-    - **(ii)** the PIE calculates its tax liability using the quarterly calculation option under section HM 43 and the amount is attributed to an exiting investor to whom section HM 61 applies.
+    - **(ii)** the PIE calculates its tax liability using the quarterly calculation option under section HM 43 and the amount is attributed to an exiting investor to whom section HM 61 applies.
 
 ### Deduction
 
@@ -21,4 +21,4 @@
 
 ## History
 
-- Section HM 40: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 40: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

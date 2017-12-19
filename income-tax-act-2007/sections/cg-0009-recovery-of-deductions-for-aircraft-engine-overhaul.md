@@ -1,6 +1,6 @@
 # Section CG 9: Recovery of deductions for aircraft engine overhaul
 
-An amount of recovery income that a person has under section EJ 27 (Disposal of aircraft engine or aircraft) is income of the person.
+An amount of recovery income that a person has under section EJ 27 (Disposal of aircraft engine or aircraft) is income of the person.
 
 ## History
 

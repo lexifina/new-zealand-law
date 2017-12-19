@@ -31,7 +31,7 @@
 
   - **(a)** income, under section CC 3(1) (Financial arrangements), of the person associated with the debtor; and
 
-  - **(b)** a deduction that the debtor is allowed under section DB 13(1) (Repayment of debt in certain circumstances).
+  - **(b)** a deduction that the debtor is allowed under section DB 13(1) (Repayment of debt in certain circumstances).
 
 *Defined in this Act: amount, associated person, deduction, income, pay*
 

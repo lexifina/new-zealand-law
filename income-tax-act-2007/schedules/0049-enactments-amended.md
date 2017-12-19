@@ -237,7 +237,7 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 Section 7: fringe benefit tax (within the meaning of the Income Tax Act 2004) is replaced by FBT (within the meaning of the Income Tax Act 2007).
 
-### Finance Act (No 2) 1988 (1988 No 128)
+### Finance Act (No 2) 1988 (1988 No 128)
 
 Section 23: replace by the following:
 
@@ -751,7 +751,7 @@ Section 103(1B): subpart KD of the Income Tax Act 2004 is replaced by subparts M
 
 Section 43: sections CW 31 and CW 32 of the Income Tax Act 2004 is replaced by sections CW 38 and CW 39 of the Income Tax Act 2007.
 
-### Public Service Investment Society Management Act (No 2) 1979 (1979 No 9)
+### Public Service Investment Society Management Act (No 2) 1979 (1979 No 9)
 
 Section 2(2): section OD 1 of the Income Tax Act 2004 is replaced by section YC 1 of the Income Tax Act 2007.
 

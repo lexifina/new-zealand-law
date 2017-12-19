@@ -10,11 +10,11 @@
 
     - **(ii)** is a life insurer who has general insurance contracts; and
 
-  - **(b)** general insurance contracts, excluding contracts having premiums to which section CR 3 (Income of non-resident general insurer) applies.
+  - **(b)** general insurance contracts, excluding contracts having premiums to which section CR 3 (Income of non-resident general insurer) applies.
 
 ### When this section does not apply
 
-- **(1B)** This section does not apply for contracts that section DZ 10 (General insurance with risk period straddling 1 July 1993) applies to.
+- **(1B)** This section does not apply for contracts that section DZ 10 (General insurance with risk period straddling 1 July 1993) applies to.
 
 ### No deduction on account of claims
 
@@ -40,7 +40,7 @@
 
 ### Contracts transferred to insurer
 
-- **(4B)** If a person (the *transferor*) transfers a general insurance contract (the *contract*) to the insurer by a transfer to which section ED 3(1B) (Part-year tax calculations for transfers: general insurance OCR) applies, the amount of the item opening outstanding claims reserve for the contract under subsection (4) for the insurer is the amount calculated using the formula—
+- **(4B)** If a person (the *transferor*) transfers a general insurance contract (the *contract*) to the insurer by a transfer to which section ED 3(1B) (Part-year tax calculations for transfers: general insurance OCR) applies, the amount of the item opening outstanding claims reserve for the contract under subsection (4) for the insurer is the amount calculated using the formula—
 
 > unreported claim events + reported claims unpaid + risk margin.
 

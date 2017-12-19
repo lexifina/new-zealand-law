@@ -36,7 +36,7 @@
 
   - **(a)** **total net dividend** is the total amount of the distribution excluding the amount of imputation credit:
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
 
 ### Member’s credits
 

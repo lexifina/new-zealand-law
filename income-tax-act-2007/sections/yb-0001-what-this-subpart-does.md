@@ -62,7 +62,7 @@
 
 ## History
 
-- Section YB 1: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 1: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YB 1(5) heading: repealed, on 17 July 2013, pursuant to section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 1(5): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 1(8) heading: repealed, on 1 April 2011, pursuant to section 119 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -6,7 +6,7 @@
 
 ### Treatment as tax loss component
 
-- **(1B)** For the purposes of the application of sections IA 5, IA 6, IA 9, and IA 10, a ring-fenced tax loss under this section is treated as if it were a tax loss component.
+- **(1B)** For the purposes of the application of sections IA 5, IA 6, IA 9, and IA 10, a ring-fenced tax loss under this section is treated as if it were a tax loss component.
 
 ### Tax losses of LAQCs
 
@@ -22,12 +22,12 @@
 
   - **(a)** the amount under section DV 5(4)﻿(a) that the fund must treat as a tax loss component under section IA 2(4)﻿(a)﻿(i); and
 
-  - **(b)** the amount under section DV 7(2) that the fund chooses to treat as a tax loss component under section IA 2(4)﻿(a)﻿(ii).
+  - **(b)** the amount under section DV 7(2) that the fund chooses to treat as a tax loss component under section IA 2(4)﻿(a)﻿(ii).
 
 ### Attributed CFC net losses
 
 - **(5)** The general rules do not apply to an attributed CFC net loss except a surplus under section IQ 2(3) (Ring-fencing cap on attributed CFC net losses).
-  The provisions that deal with this net loss, other than the surplus amount, are sections IQ 2, IQ 4, and IQ 6 to IQ 9 (which relate to foreign losses).
+  The provisions that deal with this net loss, other than the surplus amount, are sections IQ 2, IQ 4, and IQ 6 to IQ 9 (which relate to foreign losses).
 
 ### FIF net losses
 

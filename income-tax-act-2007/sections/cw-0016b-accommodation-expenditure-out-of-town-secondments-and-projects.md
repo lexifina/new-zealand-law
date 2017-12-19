@@ -12,7 +12,7 @@
 
     - **(i)** provides accommodation for the employee for a period that falls within a time limit described in section CW 16C:
 
-    - **(ii)** incurs expenditure on the employee's accommodation at the distant workplace for a period that falls within a time limit described in section CW 16C:
+    - **(ii)** incurs expenditure on the employee's accommodation at the distant workplace for a period that falls within a time limit described in section CW 16C:
 
     - **(iii)** incurs expenditure on the employee's accommodation for necessary travel to and from the distant workplace in connection with the performance of their duties.
 
@@ -38,7 +38,7 @@
 
 ### Definitions for this section
 
-- **(5)** In this section and sections CW 16C to CW 16F, CW 17CB, CZ 29, and CZ 30 (which relate to accommodation expenditure), as applicable,—
+- **(5)** In this section and sections CW 16C to CW 16F, CW 17CB, CZ 29, and CZ 30 (which relate to accommodation expenditure), as applicable,—
 
   **distant workplace**, for an employee, means a workplace that—
 

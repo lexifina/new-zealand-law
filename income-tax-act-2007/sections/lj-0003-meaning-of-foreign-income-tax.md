@@ -2,7 +2,7 @@
 
 For the purposes of this Part, **foreign income tax** means—
 
-- **(a)** an amount of a tax of another country meeting the requirements of section YA 2(5) (Meaning of income tax varied):
+- **(a)** an amount of a tax of another country meeting the requirements of section YA 2(5) (Meaning of income tax varied):
 
 - **(b)** in relation to a double tax agreement providing relief from tax or double taxation, an amount of tax to which the double tax agreement applies.
 

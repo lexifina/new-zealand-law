@@ -2,13 +2,13 @@
 
 ### When this section applies
 
-- **(1)** This section applies for an ICA company and a tax year (the *current year*) when the company has an R&D loss tax credit under section MX 4 (R&D loss tax credits) for the current year, or an earlier tax year, that does not give rise to R&D repayment tax under section MX 6 (Reinstatement of R&D tax losses and R&D repayment tax) before or in the income year corresponding to the current year.
+- **(1)** This section applies for an ICA company and a tax year (the *current year*) when the company has an R&D loss tax credit under section MX 4 (R&D loss tax credits) for the current year, or an earlier tax year, that does not give rise to R&D repayment tax under section MX 6 (Reinstatement of R&D tax losses and R&D repayment tax) before or in the income year corresponding to the current year.
 
 ### Debit
 
 - **(2)** The ICA company has an imputation debit for the current year equal to the lesser of the following:
 
-  - **(a)** the imputation credit that the company has for the current year under section OB 4:
+  - **(a)** the imputation credit that the company has for the current year under section OB 4:
 
   - **(b)** the total amount of the company’s R&D loss tax credits, for the period that begins with the earliest tax year to which the tax credits relate and ends with the current year, minus the total amount of imputation debits under this section for tax years that are in that period and end before the current year.
 

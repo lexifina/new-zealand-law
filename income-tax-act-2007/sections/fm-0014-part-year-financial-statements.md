@@ -10,7 +10,7 @@
 
 ### Who must provide statements
 
-- **(2)** The following returns of income for the tax year must include part-year financial statements under sections FM 38(5) and FM 40(4):
+- **(2)** The following returns of income for the tax year must include part-year financial statements under sections FM 38(5) and FM 40(4):
 
   - **(a)** by the company when the financial statements relate to a period in which the company is not in the consolidated group:
 

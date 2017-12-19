@@ -10,21 +10,21 @@
 
   - **(a)**
 
-  - **(b)** in the case of the attributable FIF income method, section EX 46(3)﻿(a) and (b) prevent its continued use or it is impossible to obtain enough information to continue to use it:
+  - **(b)** in the case of the attributable FIF income method, section EX 46(3)﻿(a) and (b) prevent its continued use or it is impossible to obtain enough information to continue to use it:
 
   - **(c)** in the case of the comparative value method,—
 
-    - **(i)** section EX 46(6) prevents its continued use:
+    - **(i)** section EX 46(6) prevents its continued use:
 
     - **(ii)** it is impossible to find out the end-of-year market value of the interest:
 
   - **(d)**
 
-  - **(e)** in the case of the deemed rate of return method, the person is required by section EX 47 to use the comparative value method:
+  - **(e)** in the case of the deemed rate of return method, the person is required by section EX 47 to use the comparative value method:
 
   - **(f)** in the case of the fair dividend rate method, it is impossible to find out the start-of-year market value of the interest except by an independent valuation:
 
-  - **(g)** in the case of the cost method, section EX 46(9) prevents its continued use.
+  - **(g)** in the case of the cost method, section EX 46(9) prevents its continued use.
 
 ### Choosing to change
 
@@ -84,7 +84,7 @@
 
     - **(i)** at all times in the income year, mainly for the benefit of a natural person for whom the gifting settlors of the trust have natural love and affection, or had natural love and affection when alive:
 
-    - **(ii)** mainly for the benefit of an organisation or trust with income that is exempt income under section CW 41 or CW 42 (which relate to the income of charities); and
+    - **(ii)** mainly for the benefit of an organisation or trust with income that is exempt income under section CW 41 or CW 42 (which relate to the income of charities); and
 
   - **(d)** is not a superannuation scheme.
 

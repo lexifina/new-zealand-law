@@ -2,7 +2,7 @@
 
 ### Rates set out in schedule
 
-- **(1)** The prescribed investor rate of an investor in a multi-rate PIE is determined under schedule 6, tables 1 and 1B (Prescribed rates:
+- **(1)** The prescribed investor rate of an investor in a multi-rate PIE is determined under schedule 6, tables 1 and 1B (Prescribed rates:
   PIE investments and retirement scheme contributions).
 
 ### When amount not included in taxable income
@@ -11,7 +11,7 @@
 
   - **(a)** arises because their notified investor rate is lower than their prescribed investor rate; and
 
-  - **(b)** is treated as taxable income because section CX 56 (Attributed income of certain investors in multi-rate PIEs) does not apply.
+  - **(b)** is treated as taxable income because section CX 56 (Attributed income of certain investors in multi-rate PIEs) does not apply.
 
 *Defined in this Act: amount, investor, multi-rate PIE, notified investor rate, prescribed investor rate, taxable income*
 

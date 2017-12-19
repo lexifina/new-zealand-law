@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section FA 4(3)﻿(b) (Recharacterisation of shareholder’s base: company reacquiring share).
+- **(1)** This section applies for the purposes of section FA 4(3)﻿(b) (Recharacterisation of shareholder’s base: company reacquiring share).
 
 ### No deduction
 

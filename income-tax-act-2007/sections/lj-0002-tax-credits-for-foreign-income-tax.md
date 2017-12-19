@@ -3,11 +3,11 @@
 ### Amount of credit
 
 - **(1)** A person described in section LJ 1(2)﻿(a) has a tax credit for a tax year for an amount of foreign income tax paid on a segment of foreign-sourced income, determined as if the segment were the net income of the person for the tax year.
-  The amount of the New Zealand tax payable is calculated under section LJ 5.
+  The amount of the New Zealand tax payable is calculated under section LJ 5.
 
 ### Limitation on amount of credit
 
-- **(2)** The amount of the person's credit in subsection (1) must not be more than the amount of New Zealand tax payable by the person in relation to the segment calculated under section LJ 5(2), modified as necessary under section LJ 5(4).
+- **(2)** The amount of the person's credit in subsection (1) must not be more than the amount of New Zealand tax payable by the person in relation to the segment calculated under section LJ 5(2), modified as necessary under section LJ 5(4).
 
 ### Amount adjusted
 
@@ -24,12 +24,12 @@
 
 ### When subsection (7) applies
 
-- **(6)** Subsection (7) applies to a person who derives an amount from an attributing interest in a FIF when the amount is treated as not being income under section EX 59(2) (Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method).
+- **(6)** Subsection (7) applies to a person who derives an amount from an attributing interest in a FIF when the amount is treated as not being income under section EX 59(2) (Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method).
 
 ### Tax credit
 
 - **(7)** The person has a tax credit under this subpart for foreign income tax paid on or withheld in relation to the amount.
-  The calculation of the maximum amount of the tax credit is made under section LJ 5(2), modified so that the item *segment* in the formula is the amount of FIF income from the attributing interest that the person derives in the period referred to in section EX 59(2).
+  The calculation of the maximum amount of the tax credit is made under section LJ 5(2), modified so that the item *segment* in the formula is the amount of FIF income from the attributing interest that the person derives in the period referred to in section EX 59(2).
 
 *Defined in this Act: amount, assessable income, attributing interest, FIF, FIF income, foreign income tax, income, income tax liability, investor, multi-rate PIE, net income, New Zealand, New Zealand tax, pay, segment of foreign-sourced income, tax credit, tax year*
 

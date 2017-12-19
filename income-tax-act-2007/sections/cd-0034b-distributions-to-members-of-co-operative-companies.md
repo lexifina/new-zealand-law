@@ -72,7 +72,7 @@
 
   - **(a)** the disposal and acquisition of trading stock of the vendor that is not intangible property; and
 
-  - **(b)** not subject to section CB 2 (Amounts received on disposal of business assets that include trading stock).
+  - **(b)** not subject to section CB 2 (Amounts received on disposal of business assets that include trading stock).
 
 ### Companies Act 1993
 
@@ -80,7 +80,7 @@
 
   - **(a)** the co-operative company or the subsidiary, as the case may be, has given a copy of the election described in subsection (1) to the Registrar of Companies before the relevant distributions are paid; and
 
-  - **(b)** for the purposes of section 125(1) of the Companies Act 1993, the co-operative company or the subsidiary, as the case may be, fixes a date in relation to members' entitlements to receive distributions before the entitlements arise, and that date is within the year or period to which the distributions relate.
+  - **(b)** for the purposes of section 125(1) of the Companies Act 1993, the co-operative company or the subsidiary, as the case may be, fixes a date in relation to members' entitlements to receive distributions before the entitlements arise, and that date is within the year or period to which the distributions relate.
 
 *Defined in this Act: Commissioner, company, co-operative company, dividend, limited non-transaction shares, notify, projected transaction shareholding, resident in New Zealand, share, trading stock, trading transactions, transaction shares*
 

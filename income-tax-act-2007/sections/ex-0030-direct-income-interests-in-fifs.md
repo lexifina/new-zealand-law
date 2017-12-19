@@ -26,7 +26,7 @@
 
 ### Varying decision-making rights
 
-- **(5)** When the direct income interest in the category in subsection (1)﻿(b) is calculated, if the percentage varies between the rights described in the different paragraphs of the definition of **shareholder decision-making rights** in section YA 1 (Definitions), the highest percentage is taken.
+- **(5)** When the direct income interest in the category in subsection (1)﻿(b) is calculated, if the percentage varies between the rights described in the different paragraphs of the definition of **shareholder decision-making rights** in section YA 1 (Definitions), the highest percentage is taken.
 
 ### Income distribution rights: assumptions
 
@@ -36,7 +36,7 @@
 
   - **(b)** the person’s entitlement is unchanged during the period; and
 
-  - **(c)** a payment of interest on a debenture subject to section FA 2 (Recharacterisation of certain debentures) or FA 2B (Stapled debt securities) is a distribution of income.
+  - **(c)** a payment of interest on a debenture subject to section FA 2 (Recharacterisation of certain debentures) or FA 2B (Stapled debt securities) is a distribution of income.
 
 ### Meaning of company
 

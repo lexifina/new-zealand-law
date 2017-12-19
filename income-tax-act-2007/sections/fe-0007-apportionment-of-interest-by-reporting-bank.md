@@ -18,7 +18,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** **amount below threshold** is the amount by which the New Zealand net equity for the New Zealand banking group is less than the equity threshold under section FE 19:
+  - **(a)** **amount below threshold** is the amount by which the New Zealand net equity for the New Zealand banking group is less than the equity threshold under section FE 19:
 
   - **(b)** **interest expenditure** is the financial value for the New Zealand banking group of interest expenditure measured under generally accepted accounting practice that is incurred—
 

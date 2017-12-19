@@ -10,7 +10,7 @@
 
   - **(c)** the item is assessed by the payer of the insurance or compensation as uneconomic to repair; and
 
-  - **(d)** the damage does not meet the requirements of section EE 47(4) (Events for purposes of section EE 44).
+  - **(d)** the damage does not meet the requirements of section EE 47(4) (Events for purposes of section EE 44).
 
 ### Treatment as disposal and reacquisition of item
 
@@ -22,7 +22,7 @@
 
 ### Relationship with section EE 52
 
-- **(3)** This section overrides section EE 52 (Amount of depreciation recovery income when compensation received).
+- **(3)** This section overrides section EE 52 (Amount of depreciation recovery income when compensation received).
 
 *Defined in this Act: amount, depreciable property, income year*
 

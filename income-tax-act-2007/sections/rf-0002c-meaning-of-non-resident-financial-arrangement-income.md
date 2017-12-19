@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section, and sections RF 12D to RF 12J, apply for the purposes of the NRWT rules when—
+- **(1)** This section, and sections RF 12D to RF 12J, apply for the purposes of the NRWT rules when—
 
   - **(a)** a person (the *borrower*) is—
 
@@ -14,9 +14,9 @@
 
   - **(c)** the financial arrangement—
 
-    - **(i)** gives rise to non-resident passive income under section RF 2(1)﻿(d); or
+    - **(i)** gives rise to non-resident passive income under section RF 2(1)﻿(d); or
 
-    - **(ii)** would give rise to income referred to in subparagraph (i) in the absence of section RF 2(2B)﻿(c).
+    - **(ii)** would give rise to income referred to in subparagraph (i) in the absence of section RF 2(2B)﻿(c).
 
 ### Meaning of non-resident financial arrangement income
 
@@ -74,7 +74,7 @@
 
 ### Choosing to disregard de minimis and deferral calculation
 
-- **(9)** See section RF 12G for elections to disregard the related-party de minimis and the deferral calculation.
+- **(9)** See section RF 12G for elections to disregard the related-party de minimis and the deferral calculation.
 
 > Example
 >
@@ -84,7 +84,7 @@
 > At the end of the second year, the deferral calculation is ($19,000 + $20,000) ÷ $42,000 = 92.9%, so no NRFAI arises.
 > However, at the end of the third year the deferral calculation is ($19,000 + $20,000 + $21,000) ÷ ($42,000 + $50,000) = 65.2%.
 > As this is below 90%, NRFAI arises for the first time in the third year.
-> The NRFAI will be treated as paid under section RF 12E on the last day of the second month after A’s balance date.
+> The NRFAI will be treated as paid under section RF 12E on the last day of the second month after A’s balance date.
 
 *Defined in this Act: amount, amount of tax, approved issuer, associated person, company, financial arrangement, financial arrangements rules, fixed establishment, income year, interest, money lent, non-resident, non-resident financial arrangement income, non-resident passive income, New Zealand, New Zealand banking group, NRFAI due date, NRWT, NRWT rules, pay, related-party debt, resident in New Zealand, source in New Zealand*
 

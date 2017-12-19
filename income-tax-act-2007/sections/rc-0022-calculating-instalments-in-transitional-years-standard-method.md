@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies to a person liable to pay provisional tax using the standard method in relation to instalments of provisional tax payable in a transitional year under section RC 21.
+- **(1)** This section applies to a person liable to pay provisional tax using the standard method in relation to instalments of provisional tax payable in a transitional year under section RC 21.
 
 ### Instalment other than final instalment
 
@@ -14,7 +14,7 @@
 
 - **(3)** In the formula in subsection (2),—
 
-  - **(a)** **person’s provisional tax** is the person’s provisional tax liability under section RC 5(2) or (3):
+  - **(a)** **person’s provisional tax** is the person’s provisional tax liability under section RC 5(2) or (3):
 
   - **(b)** **instalments payable** is the number of instalments that the person has in the transitional year on or before the instalment date:
 

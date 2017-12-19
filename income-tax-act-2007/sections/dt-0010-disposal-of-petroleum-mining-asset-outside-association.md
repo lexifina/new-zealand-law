@@ -34,7 +34,7 @@
 
 ### Amount of deduction
 
-- **(5)** The amount of the deduction is the amount for which the petroleum miner is denied a deduction under section DT 9.
+- **(5)** The amount of the deduction is the amount for which the petroleum miner is denied a deduction under section DT 9.
 
 ### Timing of deduction
 

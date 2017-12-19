@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies, despite sections EW 42 and GB 21 (which relate to non-market transfers of financial arrangements) in an income year in which the obligations that an amalgamating company has under a financial arrangement pass to the amalgamated company on a resident’s restricted amalgamation when,—
+- **(1)** This section applies, despite sections EW 42 and GB 21 (which relate to non-market transfers of financial arrangements) in an income year in which the obligations that an amalgamating company has under a financial arrangement pass to the amalgamated company on a resident’s restricted amalgamation when,—
 
   - **(a)** the financial arrangements rules apply to the financial arrangement; and
 
@@ -10,7 +10,7 @@
 
   - **(c)** the method of calculating income and expenditure from the financial arrangement does not change after the amalgamation, and the amalgamated company’s return of income for the corresponding tax year is made on this basis; and
 
-  - **(d)** sections IA 3 to IA 6 and subpart ID (which relate to tax losses of companies and consolidated groups) do not apply to allow the amalgamating company to carry a loss balance forward from an earlier tax year for use in the tax year corresponding to the income year except if section IE 2 (Treatment of tax losses by amalgamating company) allows all tax losses included in the loss balance, and arising from earlier tax years, to be attributed to the amalgamated company as a tax loss.
+  - **(d)** sections IA 3 to IA 6 and subpart ID (which relate to tax losses of companies and consolidated groups) do not apply to allow the amalgamating company to carry a loss balance forward from an earlier tax year for use in the tax year corresponding to the income year except if section IE 2 (Treatment of tax losses by amalgamating company) allows all tax losses included in the loss balance, and arising from earlier tax years, to be attributed to the amalgamated company as a tax loss.
 
 ### Amalgamated company’s election
 

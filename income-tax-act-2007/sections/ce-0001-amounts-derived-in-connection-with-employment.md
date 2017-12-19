@@ -8,7 +8,7 @@
 
   - **(b)** expenditure on account of an employee that is expenditure on account of the person:
 
-  - **((bb))** the value of accommodation referred to in sections CE 1B to CE 1E:
+  - **((bb))** the value of accommodation referred to in sections CE 1B to CE 1E:
 
   - **(c)**
 
@@ -26,7 +26,7 @@
 
 ### Meaning of accommodation
 
-- **(2)** For the purposes of this section, and sections CE 1B to CE 1E, CW 16B to CW 16F, CW 17CB, CZ 23, CZ 29, and CZ 30 (which relate to accommodation provided in connection with employment), **accommodation**—
+- **(2)** For the purposes of this section, and sections CE 1B to CE 1E, CW 16B to CW 16F, CW 17CB, CZ 23, CZ 29, and CZ 30 (which relate to accommodation provided in connection with employment), **accommodation**—
 
   - **(a)** includes—
 
@@ -48,13 +48,13 @@
 
 - **(3)** **Employer**,—
 
-  - **(a)** in this section, in sections CE 1B, and CW 16B to CW 16F, CZ 29, and CZ 30 (which relate to accommodation provided in connection with employment) and in the definition of **employee**, paragraph (e), includes a person, whether resident or non-resident, who, in connection with the employment or service of an employee of the employer,—
+  - **(a)** in this section, in sections CE 1B, and CW 16B to CW 16F, CZ 29, and CZ 30 (which relate to accommodation provided in connection with employment) and in the definition of **employee**, paragraph (e), includes a person, whether resident or non-resident, who, in connection with the employment or service of an employee of the employer,—
 
     - **(i)** provides accommodation for the employee at a distant workplace; or
 
     - **(ii)** pays an amount for the employee's accommodation at a distant workplace:
 
-  - **(b)** in sections CW 16B to CW 16F, CZ 29, and CZ 30, includes a company that is part of the same group of companies as the employer.
+  - **(b)** in sections CW 16B to CW 16F, CZ 29, and CZ 30, includes a company that is part of the same group of companies as the employer.
 
 ### Amendment of exclusions by Order in Council
 

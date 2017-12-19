@@ -16,9 +16,9 @@
 
     - **(i)** is made before or after the commencement of this Act and continues to exist at the commencement of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009; and
 
-    - **(ii)** is made in relation to a provision of the Income Tax Act 2004 to which section ZA 4 (Saving of binding rulings) of this Act would have applied but for the intended change listed in schedule 51 (Identified changes in legislation) for section HC 27(2) (Who is a settlor?); and
+    - **(ii)** is made in relation to a provision of the Income Tax Act 2004 to which section ZA 4 (Saving of binding rulings) of this Act would have applied but for the intended change listed in schedule 51 (Identified changes in legislation) for section HC 27(2) (Who is a settlor?); and
 
-  - **(d)** in the absence of this section, the commencement of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 would mean that the binding ruling would cease to apply because of section 91G of the Tax Administration Act 1994.
+  - **(d)** in the absence of this section, the commencement of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 would mean that the binding ruling would cease to apply because of section 91G of the Tax Administration Act 1994.
 
 ### Ruling about new law
 

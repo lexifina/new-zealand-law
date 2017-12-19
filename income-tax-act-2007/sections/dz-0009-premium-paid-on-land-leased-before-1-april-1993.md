@@ -6,7 +6,7 @@
 
 ### Deduction
 
-- **(2)** Person A is allowed a deduction of the amount quantified in section EZ 8(2) (Premium paid on land leased before 1 April 1993).
+- **(2)** Person A is allowed a deduction of the amount quantified in section EZ 8(2) (Premium paid on land leased before 1 April 1993).
 
 ### Link with subpart DA
 

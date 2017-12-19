@@ -6,7 +6,7 @@
 
   - **(a)** under the Climate Change Response Act 2002 for emissions relating to post-1989 forest land or pre-1990 forest land:
 
-  - **(b)** to transfer emissions units to the Crown under a forest sink covenant under section 67Y of the Forests Act 1949 entered by the person.
+  - **(b)** to transfer emissions units to the Crown under a forest sink covenant under section 67Y of the Forests Act 1949 entered by the person.
 
 ### No deduction
 

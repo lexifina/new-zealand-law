@@ -4,7 +4,7 @@
 
 - **(1)** This subpart—
 
-  - **(a)** quantifies the amount of depreciation loss for which a person is allowed a deduction if the provisions of Part D (Deductions) are met; and
+  - **(a)** quantifies the amount of depreciation loss for which a person is allowed a deduction if the provisions of Part D (Deductions) are met; and
 
   - **(b)** quantifies the amount of depreciation recovery income that is income under Part C (Income).
 
@@ -14,11 +14,11 @@
 
   - **(a)** the person owns an item of property, as described in sections EE 2 to EE 5; and
 
-  - **(b)** the item is depreciable property, as described in sections EE 6 to EE 8; and
+  - **(b)** the item is depreciable property, as described in sections EE 6 to EE 8; and
 
   - **(c)** the item is used, or is available for use, by the person in the income year; and
 
-  - **(d)** the amount of depreciation loss is calculated for the person, the item, and the income year under sections EE 9 to EE 11.
+  - **(d)** the amount of depreciation loss is calculated for the person, the item, and the income year under sections EE 9 to EE 11.
 
 ### When amount of depreciation recovery income arises
 
@@ -26,11 +26,11 @@
 
   - **(a)** the person owns an item of property, as described in sections EE 2 to EE 5; and
 
-  - **(b)** the item is depreciable property, as described in sections EE 6 to EE 8; and
+  - **(b)** the item is depreciable property, as described in sections EE 6 to EE 8; and
 
-  - **(c)** the item is disposed of or an event of a kind described in section EE 47 or EE 52 occurs; and
+  - **(c)** the item is disposed of or an event of a kind described in section EE 47 or EE 52 occurs; and
 
-  - **(d)** the amount of depreciation recovery income is calculated for the person, the item, and the income year under any of sections EE 22(5), EE 38(5), EE 48(1), EE 49(2), EE 51(3), EE 52(3), EZ 23B, and EZ 23BB (which relate to property, and interests in property, acquired after depreciable property was affected by the Canterbury earthquakes).
+  - **(d)** the amount of depreciation recovery income is calculated for the person, the item, and the income year under any of sections EE 22(5), EE 38(5), EE 48(1), EE 49(2), EE 51(3), EE 52(3), EZ 23B, and EZ 23BB (which relate to property, and interests in property, acquired after depreciable property was affected by the Canterbury earthquakes).
 
 ### Amounts of loss incurred and income derived
 
@@ -50,7 +50,7 @@
 
 ### Partial income-producing use
 
-- **(6)** Subpart DE (Motor vehicle expenditure) and section EE 50 contain rules for calculating the amount of deduction available for depreciation loss in circumstances in which an item of property is only partly used or available for use in a way that satisfies the general permission.
+- **(6)** Subpart DE (Motor vehicle expenditure) and section EE 50 contain rules for calculating the amount of deduction available for depreciation loss in circumstances in which an item of property is only partly used or available for use in a way that satisfies the general permission.
 
 *Defined in this Act: amount, deduction, depreciable property, depreciation loss, depreciation recovery income, development, dispose, general permission, income, income year, own, property, research*
 

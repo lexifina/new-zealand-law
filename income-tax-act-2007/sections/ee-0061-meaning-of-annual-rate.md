@@ -39,7 +39,7 @@
 
 ### Design registrations, applications
 
-- **(5B)** The rate is the rate set by section EE 34B if the item is a design registration and section EE 34B applies to the item and the person.
+- **(5B)** The rate is the rate set by section EE 34B if the item is a design registration and section EE 34B applies to the item and the person.
 
 ### 1994–95 income year
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a Maori authority is entitled to a refund of income tax under sections RM 2, RM 4, and RM 5.
+- **(1)** This section applies when a Maori authority is entitled to a refund of income tax under sections RM 2, RM 4, and RM 5.
 
 ### Amount of refund limited
 
@@ -21,7 +21,7 @@
 
 ### Satisfying liabilities or retained
 
-- **(4)** If the Maori authority has a refund of income tax, and an amount paid in excess is not refunded because of the application of subsection (2) or section RM 23, the amount prevented from being a refund or transfer—
+- **(4)** If the Maori authority has a refund of income tax, and an amount paid in excess is not refunded because of the application of subsection (2) or section RM 23, the amount prevented from being a refund or transfer—
 
   - **(a)** is used to satisfy an income tax or provisional tax liability of the Maori authority for the tax year of the entitlement; and
 

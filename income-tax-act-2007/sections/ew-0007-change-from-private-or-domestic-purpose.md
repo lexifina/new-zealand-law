@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person who is a party to an excepted financial arrangement described in any of section EW 5(18) to (20) stops using it for a private or a domestic purpose.
+- **(1)** This section applies when a person who is a party to an excepted financial arrangement described in any of section EW 5(18) to (20) stops using it for a private or a domestic purpose.
 
 ### Excepted financial arrangement becomes financial arrangement
 

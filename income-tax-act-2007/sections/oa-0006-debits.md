@@ -8,7 +8,7 @@
 
 - **(2)** A debit is an **imputation debit** if it is an amount—
 
-  - **(a)** set out in any of sections OA 7, OB 30 to OB 59, OP 28 to OP 50, and OZ 3:
+  - **(a)** set out in any of sections OA 7, OB 30 to OB 59, OP 28 to OP 50, and OZ 3:
 
   - **(b)** described in a row of table O2: imputation debits or table O20: imputation debits of consolidated imputation groups.
 
@@ -24,7 +24,7 @@
 
 - **(5)** A debit is a **branch equivalent tax debit** if it is an amount, for a BETA person,—
 
-  - **(a)** set out in any of sections OA 7 and OE 20 to OE 22:
+  - **(a)** set out in any of sections OA 7 and OE 20 to OE 22:
 
   - **(b)** described in a row of table O10: person's branch equivalent tax debits.
 

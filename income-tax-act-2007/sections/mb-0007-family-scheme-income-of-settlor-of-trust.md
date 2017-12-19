@@ -8,11 +8,11 @@
 
 - **(2)** This section does not apply if—
 
-  - **(a)** the trustee of the person's trust is registered as a charitable entity under the Charities Act 2005:
+  - **(a)** the trustee of the person's trust is registered as a charitable entity under the Charities Act 2005:
 
   - **(b)** the person's trust is solely for the benefit of a local authority:
 
-  - **(c)** interest and dividends derived by the trustee of the person's trust would be exempt income of the trustee under section CW 45 (Funeral trusts):
+  - **(c)** interest and dividends derived by the trustee of the person's trust would be exempt income of the trustee under section CW 45 (Funeral trusts):
 
   - **(d)** the person's trust is a superannuation fund:
 

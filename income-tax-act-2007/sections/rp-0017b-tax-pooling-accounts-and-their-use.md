@@ -87,7 +87,7 @@
 
   - **(a)** for a transfer under subsection (4)﻿(a) or (b), the amount payable:
 
-  - **(b)** for a transfer under subsection (4)﻿(c), the amount of the funds deposited by the person under section RP 18:
+  - **(b)** for a transfer under subsection (4)﻿(c), the amount of the funds deposited by the person under section RP 18:
 
   - **(c)** for a transfer under subsection (5), the total of—
 
@@ -103,7 +103,7 @@
 
 ### Extended meaning for increased amount of tax and deferrable tax
 
-- **(8)** For the purposes of sections RP 17 to RP 21, an increased amount of tax or deferrable tax includes an amount relating to—
+- **(8)** For the purposes of sections RP 17 to RP 21, an increased amount of tax or deferrable tax includes an amount relating to—
 
   - **(a)** tax paid or payable under the PAYE rules, ESCT rules, RSCT rules, RWT rules, or NRWT rules:
 

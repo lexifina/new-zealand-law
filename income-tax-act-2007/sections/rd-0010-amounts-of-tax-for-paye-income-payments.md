@@ -2,28 +2,28 @@
 
 ### PAYE income payments other than schedular payments
 
-- **(1)** The amount of tax for a PAYE income payment that a person must withhold and pay to the Commissioner under section RA 5 (Tax obligations for employment-related taxes) is the relevant amount under schedule 2 (Basic tax rates for PAYE income payments).
-  Subsections (2) and (3) and sections RD 12 to RD 20 override this subsection.
+- **(1)** The amount of tax for a PAYE income payment that a person must withhold and pay to the Commissioner under section RA 5 (Tax obligations for employment-related taxes) is the relevant amount under schedule 2 (Basic tax rates for PAYE income payments).
+  Subsections (2) and (3) and sections RD 12 to RD 20 override this subsection.
 
 ### Choosing rate for extra pay
 
 - **(2)** An employee who notifies their employer of their tax code may choose to have the amount of tax for an extra pay fixed as follows:
 
-  - **(a)** for an employee whose taxable income for the income year is expected to be not more than $48,000, the rate set out in schedule 2, part B, table 1, row 2; or
+  - **(a)** for an employee whose taxable income for the income year is expected to be not more than $48,000, the rate set out in schedule 2, part B, table 1, row 2; or
 
-  - **(b)** for an employee whose taxable income for the income year is expected to be not more than $70,000, the rate set out in schedule 2, part B, table 1, row 3; or
+  - **(b)** for an employee whose taxable income for the income year is expected to be not more than $70,000, the rate set out in schedule 2, part B, table 1, row 3; or
 
-  - **(c)** for other employees, the rate set out in schedule 2, part B, table 1, row 4.
+  - **(c)** for other employees, the rate set out in schedule 2, part B, table 1, row 4.
 
 ### Relationship with section RD 17
 
-- **(2B)** Despite subsection (2), a person must not choose a rate set out in schedule 2, part B, table 1 that is lower than the rate that would apply to the amount of extra pay under section RD 17.
+- **(2B)** Despite subsection (2), a person must not choose a rate set out in schedule 2, part B, table 1 that is lower than the rate that would apply to the amount of extra pay under section RD 17.
 
 ### Schedular payments
 
 - **(3)** The amount of tax for a schedular payment is determined—
 
-  - **(a)** under section RD 10B; and
+  - **(a)** under section RD 10B; and
 
   - **(b)** on the basis of the gross amount of the payment, other than GST, whether—
 

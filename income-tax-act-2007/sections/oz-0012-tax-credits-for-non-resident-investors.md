@@ -24,7 +24,7 @@
 
 ### Benchmark calculations
 
-- **(4)** In the application of sections GB 35, GB 36, OA 18, OB 60, and OB 61 (which relate to imputation credit ratios) under section LP 5 (Application of benchmark dividend rules and imputation credit ratio), the provisions apply using the ratio 30/70 and the old company tax rates.
+- **(4)** In the application of sections GB 35, GB 36, OA 18, OB 60, and OB 61 (which relate to imputation credit ratios) under section LP 5 (Application of benchmark dividend rules and imputation credit ratio), the provisions apply using the ratio 30/70 and the old company tax rates.
 
 ### Relationship with exempt income rules
 
@@ -36,18 +36,18 @@
 
 - Section OZ 12: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OZ 12(1)﻿(b)﻿(i): repealed, on 1 April 2017, by section 254(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OZ 12(1)﻿(b)﻿(ii): amended, on 1 October 2010, by section 19(1)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 12(1)﻿(b)﻿(ii): amended, on 1 October 2010, by section 19(1)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 12(2): amended, on 1 October 2010, by section 111(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OZ 12(2): amended, on 1 October 2010, by section 19(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 12(2): amended, on 1 October 2010, by section 19(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 12(1)﻿(b)﻿(ii): amended, on 1 October 2010, by section 19(1)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 12(1)﻿(b)﻿(ii): amended, on 1 October 2010, by section 19(1)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 12(2): amended, on 1 October 2010, by section 111(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OZ 12(2): amended, on 1 October 2010, by section 19(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 12(2): amended, on 1 October 2010, by section 19(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12(2): amended (with effect from 1 April 2008), on 29 May 2008, by section 37(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section OZ 12(3): amended, on 1 October 2010, by section 111(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OZ 12(3): amended, on 1 October 2010, by section 19(3)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 12(3): amended, on 1 October 2010, by section 19(3)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 12(3): amended, on 1 October 2010, by section 111(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OZ 12(3): amended, on 1 October 2010, by section 19(3)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 12(3): amended, on 1 October 2010, by section 19(3)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12(3): amended (with effect from 1 April 2008), on 29 May 2008, by section 37(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section OZ 12(4): amended, on 1 April 2017, by section 254(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OZ 12(4): amended, on 1 October 2010, by section 19(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 12(5): amended, on 1 October 2010, by section 19(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 12(4): amended, on 1 October 2010, by section 19(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 12(5): amended, on 1 October 2010, by section 19(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12 list of defined terms *combined imputation and FDP ratio*: repealed, on 1 April 2017, by section 254(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 12 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by section 119 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

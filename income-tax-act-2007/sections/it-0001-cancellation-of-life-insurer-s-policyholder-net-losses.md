@@ -8,7 +8,7 @@
 
 - **(2)** The cancelled amount—
 
-  - **(a)** is removed from the life insurer's available tax loss for the tax year, except as provided by section EY 5(2) (Part-year tax calculations) for the first part-year; and
+  - **(a)** is removed from the life insurer's available tax loss for the tax year, except as provided by section EY 5(2) (Part-year tax calculations) for the first part-year; and
 
   - **(b)** must not be subtracted from the life insurer's net income under section BC 5 (Taxable income) for the tax year, except as provided by section EY 5(2) for the first part-year; and
 

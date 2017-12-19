@@ -2,7 +2,7 @@
 
 ### Deduction
 
-- **(1)** A petroleum miner is allowed a deduction for the cost of repairing a damaged asset of the kind described in section CT 7(1)﻿(b) or (c) (Meaning of petroleum mining asset).
+- **(1)** A petroleum miner is allowed a deduction for the cost of repairing a damaged asset of the kind described in section CT 7(1)﻿(b) or (c) (Meaning of petroleum mining asset).
 
 ### Link with subpart DA
 

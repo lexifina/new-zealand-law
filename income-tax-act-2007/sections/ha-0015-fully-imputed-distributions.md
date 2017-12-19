@@ -56,7 +56,7 @@
 
 ### Relationship with sections HA 14 and HA 16
 
-- **(9)** If part of the dividend is exempt income under sections HA 14 and HA 16, an imputation credit is treated as attached to the part that is not exempt income.
+- **(9)** If part of the dividend is exempt income under sections HA 14 and HA 16, an imputation credit is treated as attached to the part that is not exempt income.
 
 *Defined in this Act: amount, dividend, exempt income, ICA company, imputation credit, imputation credit account, imputation rules, income tax, income year, non-cash dividend, pay, qualifying company, resident in New Zealand, shareholder, taxable bonus issue, tax year*
 

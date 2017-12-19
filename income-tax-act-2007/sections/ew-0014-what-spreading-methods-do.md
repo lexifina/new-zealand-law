@@ -8,17 +8,17 @@
 
 - **(2)** A **spreading method** is 1 of the following:
 
-  - **(aa)** a method for IFRS, to which sections EW 15B to EW 15I relate; or
+  - **(aa)** a method for IFRS, to which sections EW 15B to EW 15I relate; or
 
   - **(a)** the yield to maturity method or an alternative, to which sections EW 16, EW 19, and EW 23 are relevant; or
 
-  - **(b)** the straight-line method, to which sections EW 17 and EW 19 are relevant; or
+  - **(b)** the straight-line method, to which sections EW 17 and EW 19 are relevant; or
 
   - **(c)** a market valuation method, to which sections EW 18, EW 19, and EW 23 are relevant; or
 
   - **(d)** a determination method or an alternative, to which sections EW 20 and EW 23 are relevant; or
 
-  - **(e)** a financial reporting method, to which sections EW 21 and EW 23 are relevant; or
+  - **(e)** a financial reporting method, to which sections EW 21 and EW 23 are relevant; or
 
   - **(f)** a default method, to which section EW 22 is relevant.
 

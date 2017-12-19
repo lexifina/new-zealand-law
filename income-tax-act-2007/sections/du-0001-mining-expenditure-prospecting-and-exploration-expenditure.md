@@ -6,7 +6,7 @@
 
   - **(a)** mining prospecting expenditure:
 
-  - **(b)** mining exploration expenditure, subject to sections DU 6 and DU 7.
+  - **(b)** mining exploration expenditure, subject to sections DU 6 and DU 7.
 
 ### Link with subpart DA
 

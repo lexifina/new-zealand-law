@@ -40,7 +40,7 @@
 
   - **(e)** shares in a listed company that in total represent a direct voting interest of 10% or less in the listed company:
 
-  - **(f)** a share and an option that are acquired or created with an intention that the share or option will produce income that is employment income of a participant under section CE 1(1)﻿(d) (Amounts derived in connection with employment):
+  - **(f)** a share and an option that are acquired or created with an intention that the share or option will produce income that is employment income of a participant under section CE 1(1)﻿(d) (Amounts derived in connection with employment):
 
   - **(g)** a share in a foreign company, if the proceeds of a disposal of the share would not be assessable income of the holder other than under the FIF rules
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a PAYE intermediary assumes the PAYE and ESCT obligations in relation to an employee and a pay period that an employer would have under those rules in the absence of section RP 2(1).
+- **(1)** This section applies when a PAYE intermediary assumes the PAYE and ESCT obligations in relation to an employee and a pay period that an employer would have under those rules in the absence of section RP 2(1).
 
 ### No liability as employer
 

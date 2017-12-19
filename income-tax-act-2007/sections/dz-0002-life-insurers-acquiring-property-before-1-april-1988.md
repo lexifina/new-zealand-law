@@ -20,7 +20,7 @@
 
   - **(e)** either—
 
-    - **(i)** the life insurer has not already been allowed a deduction for the property, whether under section DR 2 (Disposal of property) or any other provision; or
+    - **(i)** the life insurer has not already been allowed a deduction for the property, whether under section DR 2 (Disposal of property) or any other provision; or
 
     - **(ii)** the life insurer has been allowed a deduction for the property, but only for an amount of depreciation loss or because of the application of the old financial arrangements rules or the financial arrangements rules; and
 

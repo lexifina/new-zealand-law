@@ -10,7 +10,7 @@
 
     - **(i)** an income interest in a CFC:
 
-    - **(ii)** an interest in a FIF that meets the requirements of section EX 35 (Exemption for interest in FIF resident in Australia):
+    - **(ii)** an interest in a FIF that meets the requirements of section EX 35 (Exemption for interest in FIF resident in Australia):
 
     - **(iii)** an interest in a FIF for which the natural person or trustee uses the attributable FIF income method.
 

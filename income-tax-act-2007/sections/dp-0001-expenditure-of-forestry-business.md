@@ -32,7 +32,7 @@
 
 ### Timing of deduction
 
-- **(2)** Although timber is revenue account property, a deduction for expenditure described in subsection (1) is not allocated under section EA 2(2) (Other revenue account property) but under section BD 4(2) (Allocation of deductions to particular income years).
+- **(2)** Although timber is revenue account property, a deduction for expenditure described in subsection (1) is not allocated under section EA 2(2) (Other revenue account property) but under section BD 4(2) (Allocation of deductions to particular income years).
 
 ### Link with subpart DA
 

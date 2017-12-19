@@ -2,7 +2,7 @@
 
 ### Normally full-time earner
 
-- **(1)** The fifth requirement for an entitlement to an in-work tax credit is that either or both the person referred to in section MD 4 and their spouse, civil union partner, or de facto partner, is normally a full-time earner (the *earner*).
+- **(1)** The fifth requirement for an entitlement to an in-work tax credit is that either or both the person referred to in section MD 4 and their spouse, civil union partner, or de facto partner, is normally a full-time earner (the *earner*).
   Also, the earner must—
 
   - **(a)** derive income as set out in subsections (2) and (3) as a full-time earner or derive an amount of compensation described in subsection (4); or
@@ -17,7 +17,7 @@
 
     - **(i)** not excluded under subsection (3), although it does not matter if the person also derives income of the type described in subsection (3); and
 
-    - **(ii)** not a benefit or allowance described in section MD 8; or
+    - **(ii)** not a benefit or allowance described in section MD 8; or
 
   - **(b)** income to which section RD 3(2) to (4) (PAYE income payments) applies; or
 
@@ -25,9 +25,9 @@
 
   - **(d)** an amount paid or benefit provided—
 
-    - **(i)** by a person (the *claimant*), who receives a personal service rehabilitation payment from which an amount of tax has been withheld at a rate specified in section RD 10B (Amounts of tax for schedular payments); and
+    - **(i)** by a person (the *claimant*), who receives a personal service rehabilitation payment from which an amount of tax has been withheld at a rate specified in section RD 10B (Amounts of tax for schedular payments); and
 
-    - **(ii)** to another person for providing to the claimant a key aspect of social rehabilitation referred to in paragraph (c) of the definition of **personal service rehabilitation payment** in section YA 1 (Definitions).
+    - **(ii)** to another person for providing to the claimant a key aspect of social rehabilitation referred to in paragraph (c) of the definition of **personal service rehabilitation payment** in section YA 1 (Definitions).
 
 ### Exclusions from income
 
@@ -35,9 +35,9 @@
 
   - **(a)** a payment referred to in paragraphs (a) to (c) of the definition of **accident compensation earnings-related payment**:
 
-  - **(b)** a PAYE income payment referred to in section RD 5(6)﻿(a) (Salary or wages), other than a parental leave payment or preterm baby payment referred to in section CF 1 (Benefits, pensions, compensation, and government grants):
+  - **(b)** a PAYE income payment referred to in section RD 5(6)﻿(a) (Salary or wages), other than a parental leave payment or preterm baby payment referred to in section CF 1 (Benefits, pensions, compensation, and government grants):
 
-  - **(c)** a PAYE income payment referred to in section RD 5(6)﻿(bb), (bc), or (bd):
+  - **(c)** a PAYE income payment referred to in section RD 5(6)﻿(bb), (bc), or (bd):
 
   - **(d)** a schedular payment that is a contract payment for a contract activity or service of a non-resident contractor:
 

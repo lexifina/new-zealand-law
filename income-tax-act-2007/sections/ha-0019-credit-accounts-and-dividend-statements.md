@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a qualifying company pays a dividend that is treated either as a fully imputed distribution under section HA 15 or as exempt income under sections HA 14 and HA 16.
+- **(1)** This section applies when a qualifying company pays a dividend that is treated either as a fully imputed distribution under section HA 15 or as exempt income under sections HA 14 and HA 16.
 
 ### Credit accounts
 
-- **(2)** For the purposes of sections OB 30 to OB 59 (which relate to imputation debits), if an imputation credit is attached to the dividend, the amount of the credit is debited to the company’s imputation account.
+- **(2)** For the purposes of sections OB 30 to OB 59 (which relate to imputation debits), if an imputation credit is attached to the dividend, the amount of the credit is debited to the company’s imputation account.
   The debit arises on the day the company pays the dividend.
 
 ### Dividend statements

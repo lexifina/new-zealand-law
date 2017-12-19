@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections RC 9 to RC 11 if, under sections OB 65 to OB 69 (which relate to further income tax for ICA companies), a company applies an amount of further income tax to pay an instalment of provisional tax for which the company becomes liable after the date of payment of the further income tax.
+- **(1)** This section applies for the purposes of sections RC 9 to RC 11 if, under sections OB 65 to OB 69 (which relate to further income tax for ICA companies), a company applies an amount of further income tax to pay an instalment of provisional tax for which the company becomes liable after the date of payment of the further income tax.
 
 ### Amount treated as provisional tax
 

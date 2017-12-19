@@ -18,13 +18,13 @@
 
   - **(e)** company B or company C has a tax loss, in the calculation of which the amount used is taken into account; and
 
-  - **(f)** company A, or a company that is part of the same group of companies as company A at any time in the income year in which company B or company C has the tax loss, offsets an amount for the tax loss under section IC 1 (Company A making tax loss available to company B); and
+  - **(f)** company A, or a company that is part of the same group of companies as company A at any time in the income year in which company B or company C has the tax loss, offsets an amount for the tax loss under section IC 1 (Company A making tax loss available to company B); and
 
   - **(g)** the offset is in a tax year before the tax year that corresponds to the income year in which company A incurs the share loss.
 
 ### No deduction (with exception)
 
-- **(2)** Company A is denied a deduction for the share loss, except to the extent to which the share loss, as adjusted under subsection (3), is more than the amount offset under section IC 1, as adjusted under subsection (4).
+- **(2)** Company A is denied a deduction for the share loss, except to the extent to which the share loss, as adjusted under subsection (3), is more than the amount offset under section IC 1, as adjusted under subsection (4).
 
 ### Other denied deductions added
 

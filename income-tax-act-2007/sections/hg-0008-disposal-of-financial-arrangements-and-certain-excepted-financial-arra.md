@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person disposes of some or all of their partner’s interests in a partnership, to the extent to which those interests include a financial arrangement or an excepted financial arrangement described in section EW 5(10) (What is an excepted financial arrangement?) and, ignoring section HG 2—
+- **(1)** This section applies when a person disposes of some or all of their partner’s interests in a partnership, to the extent to which those interests include a financial arrangement or an excepted financial arrangement described in section EW 5(10) (What is an excepted financial arrangement?) and, ignoring section HG 2—
 
   - **(a)** the purpose for which the financial arrangement or excepted financial arrangement was entered into was necessary and incidental to the business of the partnership; and
 
@@ -11,7 +11,7 @@
 ### Exiting partner: excluded payment
 
 - **(2)** The amount of consideration paid or payable to the exiting partner for the relevant financial arrangement or excepted financial arrangement is excluded income of the exiting partner.
-  The exiting partner is, for the relevant financial arrangement, a party that is not required to calculate a base price adjustment, despite section EW 29 (When calculation of base price adjustment required).
+  The exiting partner is, for the relevant financial arrangement, a party that is not required to calculate a base price adjustment, despite section EW 29 (When calculation of base price adjustment required).
 
 ### Exiting partner: no deduction
 
@@ -27,7 +27,7 @@
 
 ### Exclusion by election
 
-- **(6)** This section does not apply for the partners of a small partnership if section HG 3(2) applies.
+- **(6)** This section does not apply for the partners of a small partnership if section HG 3(2) applies.
 
 ### Relationship with section HG 4
 

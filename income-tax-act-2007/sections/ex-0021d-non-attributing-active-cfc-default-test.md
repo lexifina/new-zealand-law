@@ -16,7 +16,7 @@
 
     - **(ii)** companies that are all members of a wholly-owned group of companies that includes the interest holder; and
 
-  - **(c)** each of which is required to use the same currency under section EX 21(4); and
+  - **(c)** each of which is required to use the same currency under section EX 21(4); and
 
   - **(d)** that are consolidated for the purposes of this section—
 
@@ -30,7 +30,7 @@
 
   - **(a)** the CFCs in the test group are all acquired, or all disposed of, in the accounting period by the interest holder or by members (the *wholly-owned members*) of a wholly-owned group of companies that includes the interest holder; and
 
-  - **(b)** for the period in the accounting period in which the interest holder holds the interest in the first CFC, the interest holder or the wholly-owned members hold an income interest under section EX 17 of more than 50% in the first CFC and in each other CFC in the test group; and
+  - **(b)** for the period in the accounting period in which the interest holder holds the interest in the first CFC, the interest holder or the wholly-owned members hold an income interest under section EX 17 of more than 50% in the first CFC and in each other CFC in the test group; and
 
   - **(c)** the interest holder, or the wholly-owned members, own the first CFC and each other CFC in the test group—
 
@@ -42,7 +42,7 @@
 
 ### Threshold ratio
 
-- **(2)** A CFC is a non-attributing active CFC under section EX 21B(2)﻿(a) for an accounting period and a person if the amount calculated under subsection (3) using the formula in subsection (4)—
+- **(2)** A CFC is a non-attributing active CFC under section EX 21B(2)﻿(a) for an accounting period and a person if the amount calculated under subsection (3) using the formula in subsection (4)—
 
   - **(a)** is less than 0.05; and
 
@@ -96,9 +96,9 @@
 
   - **(a)** if the interest holder chooses that this paragraph apply, income derived from the supply of personal services—
 
-    - **(i)** included in an attributable CFC amount under section EX 20B(3)﻿(h); and
+    - **(i)** included in an attributable CFC amount under section EX 20B(3)﻿(h); and
 
-    - **(ii)** not included in an attributable CFC amount under another paragraph of section EX 20B(3) and (4):
+    - **(ii)** not included in an attributable CFC amount under another paragraph of section EX 20B(3) and (4):
 
   - **(b)** if the interest holder chooses that this paragraph apply, the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)﻿(k) to the extent, not exceeding the included amount, to which—
 
@@ -116,13 +116,13 @@
 
   - **(a)** the amount of the item attributable adjustments in subsection (7):
 
-  - **(b)** expenditure or loss that is included in the calculation of the attributable CFC amount under section EX 20B:
+  - **(b)** expenditure or loss that is included in the calculation of the attributable CFC amount under section EX 20B:
 
   - **(c)** income derived from a company that would meet the requirements of subsection (1)﻿(a) to (c) for a member of a test group with the CFC:
 
   - **(cb)** income that is derived from a fixed establishment by a member of the test group and is not an attributable CFC amount, if the member is included in the test group under subsection (1)﻿(a)﻿(ii):
 
-  - **(d)** income from a supply that meets the requirements of section GB 15B (Supplies affecting default test for non-attributing active CFC).
+  - **(d)** income from a supply that meets the requirements of section GB 15B (Supplies affecting default test for non-attributing active CFC).
 
 *Defined in this Act: accounting period, annual gross income, associated non-attributing active CFC, attributable CFC amount, CFC, company, fixed establishment, group of companies, income, interest, non-attributing active CFC, resident in New Zealand, royalty, taxed CFC connection, wholly-owned group of companies*
 

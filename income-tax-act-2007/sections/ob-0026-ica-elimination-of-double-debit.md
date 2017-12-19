@@ -2,17 +2,17 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an imputation debit in an ICA company’s imputation credit account under section OB 41 has the effect of cancelling an imputation credit under section OB 5.
+- **(1)** This section applies when an imputation debit in an ICA company’s imputation credit account under section OB 41 has the effect of cancelling an imputation credit under section OB 5.
 
 ### Credit
 
 - **(2)** The company has an imputation credit for an amount equal to the amount of the debit referred to in subsection (1), and—
 
-  - **(a)** another debit arises under section OB 34 for a refund of the amount of the deposit on a debit date after the debit date for the debit for loss of shareholder continuity; or
+  - **(a)** another debit arises under section OB 34 for a refund of the amount of the deposit on a debit date after the debit date for the debit for loss of shareholder continuity; or
 
-  - **(ab)** another debit arises under section OB 35 for a transfer to another person of the entitlement to the amount of the deposit on a debit date after the debit date for the debit for the loss of shareholder continuity; or
+  - **(ab)** another debit arises under section OB 35 for a transfer to another person of the entitlement to the amount of the deposit on a debit date after the debit date for the debit for the loss of shareholder continuity; or
 
-  - **(b)** the deposit is taken into account under section RP 19 (Transfers from tax pooling accounts) in determining the balance of the company’s tax account with the Commissioner after the debit date for the debit for loss of shareholder continuity.
+  - **(b)** the deposit is taken into account under section RP 19 (Transfers from tax pooling accounts) in determining the balance of the company’s tax account with the Commissioner after the debit date for the debit for loss of shareholder continuity.
 
 ### Table references
 

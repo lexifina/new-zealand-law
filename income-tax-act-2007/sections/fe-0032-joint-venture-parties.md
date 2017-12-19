@@ -16,7 +16,7 @@
 
 ### Exclusion of excluded joint venturer
 
-- **(2)** The joint venture company may choose to exclude the excluded joint venturer from its worldwide group for an income year, despite sections FE 31 and FE 31B.
+- **(2)** The joint venture company may choose to exclude the excluded joint venturer from its worldwide group for an income year, despite sections FE 31 and FE 31B.
 
 ### Ownership interests
 

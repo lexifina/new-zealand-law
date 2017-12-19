@@ -1,6 +1,6 @@
 # Section OZ 4: Terminating modifications to debits for loss of shareholder continuity
 
-The terminating modifications that apply under section OA 8(8) (Shareholder continuity requirements for memorandum accounts) are—
+The terminating modifications that apply under section OA 8(8) (Shareholder continuity requirements for memorandum accounts) are—
 
 - **(a)** the shareholder continuity requirement does not apply to a credit that arises on or before 16 December 1988; and
 

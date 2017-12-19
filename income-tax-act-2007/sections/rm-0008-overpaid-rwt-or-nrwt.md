@@ -10,7 +10,7 @@
 
   - **(a)** the person who derives the payment from which the amount of tax was withheld; or
 
-  - **(b)** the person who withheld the amount if they have paid the amount of the overpayment to the person deriving the payment and not subtracted the amount under section RA 12(5) and (6) (Adjustment to correct errors: certain excess amounts).
+  - **(b)** the person who withheld the amount if they have paid the amount of the overpayment to the person deriving the payment and not subtracted the amount under section RA 12(5) and (6) (Adjustment to correct errors: certain excess amounts).
 
 ### When subsections (4) and (5) apply
 
@@ -18,13 +18,13 @@
 
   - **(a)** a holder of an attributing interest in a FIF receives a distribution from which an amount of tax for resident passive income has been withheld; and
 
-  - **(b)** section CD 36 (Foreign investment fund income) applies to the distribution.
+  - **(b)** section CD 36 (Foreign investment fund income) applies to the distribution.
 
 ### Certain FIF income: application by holder
 
 - **(4)** The holder may apply for a refund if—
 
-  - **(a)** they apply before the next 31 March after the date on which the amount was withheld, with supporting information to show that the threshold referred to in section CQ 5(1)﻿(d) (When FIF income arises) has been exceeded for their corresponding income year; and
+  - **(a)** they apply before the next 31 March after the date on which the amount was withheld, with supporting information to show that the threshold referred to in section CQ 5(1)﻿(d) (When FIF income arises) has been exceeded for their corresponding income year; and
 
   - **(b)** the person making the distribution has not—
 
@@ -38,7 +38,7 @@
 
 - **(5)** The person making the distribution may apply for a refund if—
 
-  - **(a)** they apply before the next 31 March after the date on which the amount was withheld, with supporting information to show the payment has been made to the holder without any subtraction permitted by section RA 12(5) and (6) (Adjustment to correct errors: certain excess amounts); and
+  - **(a)** they apply before the next 31 March after the date on which the amount was withheld, with supporting information to show the payment has been made to the holder without any subtraction permitted by section RA 12(5) and (6) (Adjustment to correct errors: certain excess amounts); and
 
   - **(b)** the holder has not applied for a refund under subsection (4) in relation to the amount; and
 
@@ -50,7 +50,7 @@
 
 ### Use of refund
 
-- **(6)** An amount of a refund paid under subsection (4) or (5) may be used under section RM 10 to satisfy a liability under the Inland Revenue Acts.
+- **(6)** An amount of a refund paid under subsection (4) or (5) may be used under section RM 10 to satisfy a liability under the Inland Revenue Acts.
 
 *Defined in this Act: amount, amount of tax, apply, attributing interest, Commissioner, corresponding income year, FIF, Inland Revenue Acts, notify, NRWT, pay, resident passive income, RWT*
 

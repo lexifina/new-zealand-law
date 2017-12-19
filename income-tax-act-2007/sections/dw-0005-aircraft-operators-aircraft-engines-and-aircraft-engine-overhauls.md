@@ -26,7 +26,7 @@
 
   - **(a)** for expenditure incurred in acquiring the aircraft engine, if the aircraft engine is acquired other than under a finance lease; or
 
-  - **(b)** for part of the value of the aircraft engine determined under section EW 32 (Consideration for agreement for sale and purchase (ASAP) of property or services, hire purchase agreement, specified option, or finance lease), if the aircraft engine is acquired under a finance lease.
+  - **(b)** for part of the value of the aircraft engine determined under section EW 32 (Consideration for agreement for sale and purchase (ASAP) of property or services, hire purchase agreement, specified option, or finance lease), if the aircraft engine is acquired under a finance lease.
 
 ### Amount of deduction under subsection (3)
 
@@ -48,7 +48,7 @@
 
   - **(a)** for part of the expenditure incurred in acquiring the aircraft, if the aircraft is acquired other than under a finance lease; or
 
-  - **(b)** for part of the value of the aircraft determined under section EW 32, if the aircraft is acquired under a finance lease.
+  - **(b)** for part of the value of the aircraft determined under section EW 32, if the aircraft is acquired under a finance lease.
 
 ### Amount of deduction under subsection (5)
 
@@ -62,7 +62,7 @@
 
 ### Exception: person making election under section EJ 26
 
-- **(7)** If a person has made an election under section EJ 26 (Allocation of expenditure on aircraft engine overhauls: election by operator of single aircraft),—
+- **(7)** If a person has made an election under section EJ 26 (Allocation of expenditure on aircraft engine overhauls: election by operator of single aircraft),—
 
   - **(a)** the person is not allowed a deduction referred to in subsection (3) or (5); and
 

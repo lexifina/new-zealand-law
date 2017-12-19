@@ -8,7 +8,7 @@
 
   - **(b)** apportioned to that life insurer's policyholder base; and
 
-  - **(c)** not affected by a debit under section OP 42.
+  - **(c)** not affected by a debit under section OP 42.
 
 ### Table reference
 

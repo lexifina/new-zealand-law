@@ -6,7 +6,7 @@
 
   - **(a)** the LTC was a qualifying company that first becomes a look-through company for the first or second income year that starts on or after 1 April 2011; and
 
-  - **(b)** but for becoming a look-through company and the application of section HB 3 (Loss balances extinguished), there would have been a loss balance to carry forward to the first or second income year that starts on or after 1 April 2011 (the *relevant transitional income year*).
+  - **(b)** but for becoming a look-through company and the application of section HB 3 (Loss balances extinguished), there would have been a loss balance to carry forward to the first or second income year that starts on or after 1 April 2011 (the *relevant transitional income year*).
 
 ### Deduction
 
@@ -32,9 +32,9 @@
 
 - **(5)** Despite subsection (2), a person is denied a deduction for an amount in subsection (3) to the extent to which—
 
-  - **(a)** it arises from an amount carried forward under subparts IA and IQ (which relate to the treatment of foreign losses); and
+  - **(a)** it arises from an amount carried forward under subparts IA and IQ (which relate to the treatment of foreign losses); and
 
-  - **(b)** it is greater than the maximum amount they may subtract from their net income under subpart IQ, treating the amount as an attributed CFC net loss or a FIF net loss carried forward under subpart IQ, and the person as having the net income they would have for the income year if they were treated as having only income and deductions arising from the application of subpart HB for the LTC.
+  - **(b)** it is greater than the maximum amount they may subtract from their net income under subpart IQ, treating the amount as an attributed CFC net loss or a FIF net loss carried forward under subpart IQ, and the person as having the net income they would have for the income year if they were treated as having only income and deductions arising from the application of subpart HB for the LTC.
 
 ### Link with subpart DA
 

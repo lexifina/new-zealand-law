@@ -8,7 +8,7 @@
 
   - **(b)** before a person (**person A**) acquired it, was not used for breeding in New Zealand by any other person, unless—
 
-    - **(i)** the other person transferred the bloodstock to person A under a relationship agreement to which section FB 18 (Bloodstock) applies; or
+    - **(i)** the other person transferred the bloodstock to person A under a relationship agreement to which section FB 18 (Bloodstock) applies; or
 
     - **(ii)** the other person and person A were companies in the same wholly-owned group at the time person A acquired the bloodstock from the other person; and
 
@@ -16,7 +16,7 @@
 
     - **(i)** before 1 August 2006; or
 
-    - **(ii)** for an income year ending on or after 1 August 2006, if a requirement of paragraphs (a) to (c) of section EC 39(1) or (2) is first met before 1 August 2006.
+    - **(ii)** for an income year ending on or after 1 August 2006, if a requirement of paragraphs (a) to (c) of section EC 39(1) or (2) is first met before 1 August 2006.
 
 ### Stallion
 
@@ -43,7 +43,7 @@
 
 ### Broodmare when first used on or after 1 April 2001 but before 1 August 2006
 
-- **(6)** For the purposes of sections EC 39 and EC 40, the reduction applying to the value of a broodmare to which section EC 39(2) applies is calculated using the formula—
+- **(6)** For the purposes of sections EC 39 and EC 40, the reduction applying to the value of a broodmare to which section EC 39(2) applies is calculated using the formula—
 
 > 1.25 × cost price of broodmare ÷ (11 − age of broodmare).
 

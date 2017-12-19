@@ -36,7 +36,7 @@
 
   - **(a)** *untaxed reserves* is the amount given by the formula in subsection (6):
 
-  - **(b)** *reserves imputation credit* is the total amount of credits in the company’s imputation account, up to the maximum permitted ratio for the untaxed reserves under section OA 18 (Calculation of maximum permitted ratios) and is treated as an attached imputation credit included in the dividend calculated under this section:
+  - **(b)** *reserves imputation credit* is the total amount of credits in the company’s imputation account, up to the maximum permitted ratio for the untaxed reserves under section OA 18 (Calculation of maximum permitted ratios) and is treated as an attached imputation credit included in the dividend calculated under this section:
 
   - **(c)** *effective interest* is the person’s effective look-through interest for an LTC on the relevant day under subsection (1)﻿(a) or (b).
 
@@ -60,7 +60,7 @@
 
   - **(b)** *assessable income* is the total assessable income that the company would derive by taking the actions described in paragraph (a)﻿(i) and (ii) less the amount of any deduction that the company would have for taking those actions:
 
-  - **(c)** *exit exemption* is the amount given by the formula in section CX 63(2) (Dividends derived after ceased to be look-through company), treating the amount described in paragraph (a) as a dividend paid by the company for the purposes of section CX 63(1), if section CX 63 would apply to a dividend paid by the company.
+  - **(c)** *exit exemption* is the amount given by the formula in section CX 63(2) (Dividends derived after ceased to be look-through company), treating the amount described in paragraph (a) as a dividend paid by the company for the purposes of section CX 63(1), if section CX 63 would apply to a dividend paid by the company.
 
 ### Formula
 
@@ -96,9 +96,9 @@
 
 - **(11)** For the purposes of subsection (9)﻿(a)﻿(ii),—
 
-  - **(a)** income tax payable is income tax that would, when paid, give rise to a credit in the company’s imputation credit account under sections OB 4 to OB 29 (which relate to imputation credits):
+  - **(a)** income tax payable is income tax that would, when paid, give rise to a credit in the company’s imputation credit account under sections OB 4 to OB 29 (which relate to imputation credits):
 
-  - **(b)** a refund of income tax due is the amount that would, when paid, give rise to a debit to the company’s imputation credit account under sections OB 30 to OB 59 (which relate to imputation debits).
+  - **(b)** a refund of income tax due is the amount that would, when paid, give rise to a debit to the company’s imputation credit account under sections OB 30 to OB 59 (which relate to imputation debits).
 
 *Defined in this Act: amalgamating company, amalgamation, amount, assessable income, basic tax rate, company, deduction, dispose, dividend, effective look-through interest, fully imputed, imputation credit, imputation credit account, income, income tax, income year, liquidation, look-through company, qualifying company*
 

@@ -59,15 +59,15 @@
 
 - **(7)** For the purposes of this section, a company derives a capital gain amount if,—
 
-  - **(a)** after 31 March 1988, it disposes of capital property for an amount of consideration that is more than the cost of the property to the company, including a disposal that the company is treated as making under section DB 26 (Amount from profit-making undertaking or scheme and not already in income) or DB 27 (Amount from major development or division and not already in income); the capital gain amount is the excess; or
+  - **(a)** after 31 March 1988, it disposes of capital property for an amount of consideration that is more than the cost of the property to the company, including a disposal that the company is treated as making under section DB 26 (Amount from profit-making undertaking or scheme and not already in income) or DB 27 (Amount from major development or division and not already in income); the capital gain amount is the excess; or
 
   - **(b)** after 31 March 1988, it receives a capital gain, including a gift, and no part is assessable income of the company; the capital gain amount is the amount of the capital gain; or
 
-  - **(c)** an amount is derived by the company from another company on liquidation of the other company that is excluded from being a dividend as a result of section CD 26(2)﻿(b) and this section; or
+  - **(c)** an amount is derived by the company from another company on liquidation of the other company that is excluded from being a dividend as a result of section CD 26(2)﻿(b) and this section; or
 
   - **(d)** an amount is derived by the company that is attributable to a revaluation of livestock in the 1992–93 tax year or a later tax year under section 86D of the Income Tax Act 1976 or section EC 16 (Valuation under herd scheme) or EC 20 (Herd livestock disposed of before values determined); or
 
-  - **(db)** an amount is derived by the company that is attributable to the difference between the consideration for disposal or acquisition of livestock and the value of that livestock under section EC 4C (Value and timing of transfers); or
+  - **(db)** an amount is derived by the company that is attributable to the difference between the consideration for disposal or acquisition of livestock and the value of that livestock under section EC 4C (Value and timing of transfers); or
 
   - **(e)** the amount is described in section CZ 9(1) (Available capital distribution amount: 1965 and 1985–1992).
 
@@ -97,7 +97,7 @@
 
 ### Capital losses amount: herd scheme
 
-- **(9B)** For the purposes of this section, a company incurs a capital loss if it incurs a loss that is attributable to the difference between the consideration for disposal or acquisition of livestock and the value of that livestock under section EC 4C.
+- **(9B)** For the purposes of this section, a company incurs a capital loss if it incurs a loss that is attributable to the difference between the consideration for disposal or acquisition of livestock and the value of that livestock under section EC 4C.
 
 ### Capital losses amount: company existing before 1 April 1988
 

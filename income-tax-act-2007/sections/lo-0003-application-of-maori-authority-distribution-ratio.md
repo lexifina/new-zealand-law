@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person who has a tax credit under section LO 1 derives a taxable Maori authority distribution that has a Maori authority credit ratio greater than the maximum permitted ratio calculated under section OA 18 (Calculation of maximum permitted ratios).
+- **(1)** This section applies when a person who has a tax credit under section LO 1 derives a taxable Maori authority distribution that has a Maori authority credit ratio greater than the maximum permitted ratio calculated under section OA 18 (Calculation of maximum permitted ratios).
 
 ### Amount of reduction
 

@@ -16,6 +16,6 @@
 
 ### No amount of tax withheld
 
-- **(2)** No amount of tax is required to be withheld for a PAYE income payment relating to the person’s employment as a private domestic worker when sections RA 8 (Liability of persons receiving payments or benefits) and RD 4(2) apply.
+- **(2)** No amount of tax is required to be withheld for a PAYE income payment relating to the person’s employment as a private domestic worker when sections RA 8 (Liability of persons receiving payments or benefits) and RD 4(2) apply.
 
 *Defined in this Act: amount of tax, business, employer, employment, PAYE income payment, private domestic worker*

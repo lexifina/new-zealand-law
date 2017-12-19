@@ -4,7 +4,7 @@
 
 - **(1)** The following may apply to the Commissioner for a refund of some or all of the amount in a person’s main income equalisation account:
 
-  - **(a)** the person may apply under section EH 13, EH 15, or EH 17:
+  - **(a)** the person may apply under section EH 13, EH 15, or EH 17:
 
   - **(b)** the trustee of the person’s estate may apply under section EH 19:
 

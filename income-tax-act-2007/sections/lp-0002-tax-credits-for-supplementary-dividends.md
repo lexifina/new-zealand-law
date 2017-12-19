@@ -16,9 +16,9 @@
 
     - **(i)** a notified foreign investor (a *qualifying investor*) in the PIE meets the requirements of paragraph (a); and
 
-    - **(ii)** an amount representing the dividend and the related supplementary dividend is attributed to the qualifying investor, or would be attributed to them in the absence of section HM 44B(2) (NRWT calculation option); and
+    - **(ii)** an amount representing the dividend and the related supplementary dividend is attributed to the qualifying investor, or would be attributed to them in the absence of section HM 44B(2) (NRWT calculation option); and
 
-    - **(iii)** the PIE notifies the company under section HM 55FB (Notified foreign investors and tax credits for supplementary dividends), providing the relevant information on those qualifying investors who have an entitlement to the dividend and related supplementary dividend.
+    - **(iii)** the PIE notifies the company under section HM 55FB (Notified foreign investors and tax credits for supplementary dividends), providing the relevant information on those qualifying investors who have an entitlement to the dividend and related supplementary dividend.
 
 ### Amount of credit
 
@@ -60,10 +60,10 @@
 
 ## History
 
-- Section LP 2(1)﻿(a): substituted, on 1 February 2010, by section 78(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section LP 2(1)﻿(b): repealed, on 1 April 2011, by section 78(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(1)﻿(a): substituted, on 1 February 2010, by section 78(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(1)﻿(b): repealed, on 1 April 2011, by section 78(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(1)﻿(c): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 118(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section LP 2(2): amended, on 1 April 2011, by section 78(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(2): amended, on 1 April 2011, by section 78(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(2) formula: amended (with effect on 1 April 2008), on 30 March 2017, by section 162(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section LP 2(2) formula: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 91(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section LP 2(2) formula: amended, on 1 April 2008, by section 450(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -73,14 +73,14 @@
 - Section LP 2(3B)﻿(a): amended (with effect on 1 April 2008), on 30 March 2017, by section 162(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section LP 2(4) heading: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), pursuant to section 78(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(4): repealed, on 1 April 2013 (applying for the 2013–14 and later income years), by section 78(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section LP 2(5) heading: repealed, on 1 April 2011, pursuant to section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section LP 2(5): repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section LP 2(6) heading: repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section LP 2(6): repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(5) heading: repealed, on 1 April 2011, pursuant to section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(5): repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(6) heading: repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(6): repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(7) heading: inserted (with effect on 1 April 2008), on 17 July 2013, by section 71 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LP 2(7): added, on 1 April 2008, by section 450(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LP 2 list of defined terms *direct voting interest*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2 list of defined terms *direct voting interest*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section LP 2 list of defined terms *post-treaty tax rate*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section LP 2 list of defined terms *supplementary dividend holding company*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section LP 2 list of defined terms *year of payment*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2 list of defined terms *post-treaty tax rate*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2 list of defined terms *supplementary dividend holding company*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2 list of defined terms *year of payment*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

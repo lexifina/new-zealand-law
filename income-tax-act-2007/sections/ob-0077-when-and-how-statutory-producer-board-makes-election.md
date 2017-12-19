@@ -2,7 +2,7 @@
 
 ### Timing of election
 
-- **(1)** A statutory producer board may make an election under section OB 73, OB 74, or OB 76 in relation to a distribution either—
+- **(1)** A statutory producer board may make an election under section OB 73, OB 74, or OB 76 in relation to a distribution either—
 
   - **(a)** after the income year in relation to which the distribution is made; but
 

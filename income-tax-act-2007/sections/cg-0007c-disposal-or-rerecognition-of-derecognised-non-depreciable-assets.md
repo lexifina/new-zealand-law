@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when, for a non-depreciable intangible asset, a person has been allowed a deduction under section DB 34 (Research or development) because section DB 34(3) applies and—
+- **(1)** This section applies when, for a non-depreciable intangible asset, a person has been allowed a deduction under section DB 34 (Research or development) because section DB 34(3) applies and—
 
   - **(a)** the intangible asset is disposed of in an income year for consideration that is not income under another provision of this Act:
 

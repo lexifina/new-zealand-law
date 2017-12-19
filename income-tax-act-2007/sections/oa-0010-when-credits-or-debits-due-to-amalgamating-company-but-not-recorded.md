@@ -21,7 +21,7 @@
 
 ### Exclusion: shareholder continuity rules
 
-- **(3)** Subsection (2) does not apply to a debit for loss of shareholder continuity in an imputation credit account arising under section OB 41 (ICA debit for loss of shareholder continuity) and described in table O2: imputation debits, row 14 (debit for loss of shareholder continuity).
+- **(3)** Subsection (2) does not apply to a debit for loss of shareholder continuity in an imputation credit account arising under section OB 41 (ICA debit for loss of shareholder continuity) and described in table O2: imputation debits, row 14 (debit for loss of shareholder continuity).
 
 ### Recording in imputation credit account
 

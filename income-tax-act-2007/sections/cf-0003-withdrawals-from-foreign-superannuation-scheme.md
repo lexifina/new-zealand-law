@@ -10,7 +10,7 @@
 
     - **(ii)** in a transaction referred to in subsection (21)﻿(b) or (d) from a person who acquired the interest in the scheme when being a non-resident or when treated under a double tax agreement as being resident in a foreign country or territory:
 
-  - **(b)** is a FIF superannuation interest (a *low-value FIF superannuation interest*) from which the person does not have FIF income or loss because the person, although not acting as a trustee, does not meet the requirements of sections CQ 5(1)﻿(d) and DN 6(1)﻿(d) (which relate to when FIF income and FIF loss arise).
+  - **(b)** is a FIF superannuation interest (a *low-value FIF superannuation interest*) from which the person does not have FIF income or loss because the person, although not acting as a trustee, does not meet the requirements of sections CQ 5(1)﻿(d) and DN 6(1)﻿(d) (which relate to when FIF income and FIF loss arise).
 
 ### Income
 
@@ -46,13 +46,13 @@
 
 - **(4)** A foreign superannuation withdrawal derived by a resident is subject to—
 
-  - **(a)** section CW 28B (Foreign superannuation withdrawal in initial period of residency), if the person—
+  - **(a)** section CW 28B (Foreign superannuation withdrawal in initial period of residency), if the person—
 
-    - **(i)** is a resident under section YD 1; and
+    - **(i)** is a resident under section YD 1; and
 
     - **(ii)** derives the foreign superannuation withdrawal in the exemption period referred to in subsection (6):
 
-  - **(b)** section CW 28C (Foreign superannuation withdrawal exceeding given amount), if the foreign superannuation withdrawal is derived in the person's assessable period referred to in subsection (8), to the extent to which the foreign superannuation withdrawal exceeds—
+  - **(b)** section CW 28C (Foreign superannuation withdrawal exceeding given amount), if the foreign superannuation withdrawal is derived in the person's assessable period referred to in subsection (8), to the extent to which the foreign superannuation withdrawal exceeds—
 
     - **(i)** the amount referred to in subsection (10) as the assessable withdrawal amount, if the person uses the schedule method; or
 
@@ -70,9 +70,9 @@
 
 ### Exemption period
 
-- **(6)** The period (the *exemption period*) in which a foreign superannuation withdrawal may be exempt income of the person under section CW 28B is the period from the exemption commencement to the earlier of—
+- **(6)** The period (the *exemption period*) in which a foreign superannuation withdrawal may be exempt income of the person under section CW 28B is the period from the exemption commencement to the earlier of—
 
-  - **(a)** the end of the period of 48 months beginning after the month in which the person meets the requirements of section YD 1(2) or (3) ignoring the rule in section YD 1(4):
+  - **(a)** the end of the period of 48 months beginning after the month in which the person meets the requirements of section YD 1(2) or (3) ignoring the rule in section YD 1(4):
 
   - **(b)** the date on which the person becomes a non-resident again.
 

@@ -22,7 +22,7 @@
 
 - **(3)** If company B's debt value for the income year is equal to or less than the net asset balance for the income year, company B is allowed a deduction of a portion of interest expenditure incurred for the income year,—
 
-  - **(a)** of an amount calculated by company A using the formula in section DG 11(3B); and
+  - **(a)** of an amount calculated by company A using the formula in section DG 11(3B); and
 
   - **(b)** treating company B's total interest expenditure for the income year as if it were the item *interest expenditure* in the formula.
 
@@ -50,7 +50,7 @@
 
 - **(7)** Company B is allowed a deduction for the income year of a portion of the reduced amount described in subsection (5),—
 
-  - **(a)** of an amount calculated by company A using the formula in section DG 11(3B); and
+  - **(a)** of an amount calculated by company A using the formula in section DG 11(3B); and
 
   - **(b)** treating the reduced amount as if it were the item *interest expenditure* in the formula.
 
@@ -78,7 +78,7 @@
 
 ### Net asset balance
 
-- **(9)** If a net asset balance remains outstanding after the application of this section for an income year, the amount must be used under sections DG 13 and DG 14, as applicable.
+- **(9)** If a net asset balance remains outstanding after the application of this section for an income year, the amount must be used under sections DG 13 and DG 14, as applicable.
 
 > Example
 >

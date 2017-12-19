@@ -26,7 +26,7 @@
 
     - **(iii)** a schedular payment:
 
-    - **(iv)** an amount of income described in section RD 3(3) and (4):
+    - **(iv)** an amount of income described in section RD 3(3) and (4):
 
     - **(v)** an employer's superannuation contribution other than a contribution referred to in subsection (9):
 
@@ -40,11 +40,11 @@
 
 ### Payments to working partners
 
-- **(3)** A payment to a working partner under section DC 4 (Payments to working partners) is included in their salary or wages.
+- **(3)** A payment to a working partner under section DC 4 (Payments to working partners) is included in their salary or wages.
 
 ### Payments to working owners
 
-- **(3B)** A payment to a working owner under section DC 3B (Payments to working owners) is included in their salary or wages.
+- **(3B)** A payment to a working owner under section DC 3B (Payments to working owners) is included in their salary or wages.
 
 ### Payments to past employees
 
@@ -70,7 +70,7 @@
 
 - **(6)** A payment of the following benefits or grants is included in salary or wages
 
-  - **(a)** a gratuitous payment as described in paragraph (a) of the definition of **pension** in section CF 1(2) (Benefits, pensions, compensation, and government grants):
+  - **(a)** a gratuitous payment as described in paragraph (a) of the definition of **pension** in section CF 1(2) (Benefits, pensions, compensation, and government grants):
 
   - **(b)** an income-tested benefit:
 
@@ -86,7 +86,7 @@
 
   - **(bg)** weekly compensation or aggregated payments, as applicable, paid under schedule 2, part 4, clause 54, 55, 58, or 59 of the Veterans’ Support Act 2014:
 
-  - **(c)** a basic grant and independent circumstances grant made under regulations made under section 193 of the Education Act 1964, section 303 of the Education Act 1989, or an enactment substituted for those sections.
+  - **(c)** a basic grant and independent circumstances grant made under regulations made under section 193 of the Education Act 1964, section 303 of the Education Act 1989, or an enactment substituted for those sections.
 
 ### Parental leave and preterm baby payments
 
@@ -94,11 +94,11 @@
 
 ### Accommodation benefits
 
-- **(8)** A benefit treated as income under section CE 1(1)﻿(bb) (Amounts derived in connection with employment) is included in salary or wages.
+- **(8)** A benefit treated as income under section CE 1(1)﻿(bb) (Amounts derived in connection with employment) is included in salary or wages.
 
 ### Cash contributions
 
-- **(9)** An amount of an employer's superannuation cash contribution that an employee chooses to have treated as salary or wages under section RD 68 is included in salary or wages.
+- **(9)** An amount of an employer's superannuation cash contribution that an employee chooses to have treated as salary or wages under section RD 68 is included in salary or wages.
 
 *Defined in this Act: accident compensation earnings-related payment, accommodation, amount, de facto partner, employee, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, New Zealand superannuation, pay, salary or wages, schedular payment, veteran’s pension*
 

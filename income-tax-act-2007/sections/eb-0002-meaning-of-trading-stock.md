@@ -20,7 +20,7 @@
 
   - **(d)** property leased under a hire purchase agreement when the property—
 
-    - **(i)** is treated as having been acquired by the lessor under section FA 15 (Treatment when agreement ends: seller acquiring property); and
+    - **(i)** is treated as having been acquired by the lessor under section FA 15 (Treatment when agreement ends: seller acquiring property); and
 
     - **(ii)** is an asset of a business that the lessor carries on.
 
@@ -36,7 +36,7 @@
 
   - **(d)** an excepted financial arrangement that a life insurer has:
 
-  - **(e)** an excepted financial arrangement held by a person if section CX 55 (Proceeds from disposal of investment shares) applies to the income of the person from a disposal of the excepted financial arrangement:
+  - **(e)** an excepted financial arrangement held by a person if section CX 55 (Proceeds from disposal of investment shares) applies to the income of the person from a disposal of the excepted financial arrangement:
 
   - **(f)** livestock not used in a dealing business:
 

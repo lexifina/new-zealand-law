@@ -1,6 +1,6 @@
 # Schedule 3: Payment of provisional tax and terminal tax
 
-*Made under ss EF 3, RA 13, RA 14, RC 1, RC 9, RC 21, RC 25, RM 24, YA 1*
+*Made under ss EF 3, RA 13, RA 14, RC 1, RC 9, RC 21, RC 25, RM 24, YA 1*
 
 ### Part A: Dates for payment of provisional tax and terminal tax
 

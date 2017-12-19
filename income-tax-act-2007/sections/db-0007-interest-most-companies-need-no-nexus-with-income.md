@@ -16,7 +16,7 @@
 
   - **(b)** income exempted under section CW 58 (Disposal of companies’ own shares):
 
-  - **(bb)** income exempted under section CW 59C (Life reinsurance outside New Zealand):
+  - **(bb)** income exempted under section CW 59C (Life reinsurance outside New Zealand):
 
   - **(c)** income exempted under section CW 60 (Stake money) and ancillary to the company’s business of breeding.
 
@@ -34,7 +34,7 @@
 
 ### Relationship with subpart DE
 
-- **(6BA)** Subpart DE (Motor vehicle expenditure) overrides this section for expenditure to which that subpart relates, if a company is a close company that has chosen to apply that subpart instead of the FBT rules, in accordance with section CX 17(4B)﻿(c) (Benefits provided to employees who are shareholders or investors).
+- **(6BA)** Subpart DE (Motor vehicle expenditure) overrides this section for expenditure to which that subpart relates, if a company is a close company that has chosen to apply that subpart instead of the FBT rules, in accordance with section CX 17(4B)﻿(c) (Benefits provided to employees who are shareholders or investors).
 
 ### Relationship with subpart DG
 

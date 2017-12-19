@@ -20,10 +20,10 @@
 
 ### When instalment payable
 
-- **(2)** For the purposes of section RC 9(9)﻿(c), the instalment is payable on the date of instalment F for the person’s corresponding income year.
+- **(2)** For the purposes of section RC 9(9)﻿(c), the instalment is payable on the date of instalment F for the person’s corresponding income year.
 
 ### Amount of instalment
 
-- **(3)** The amount of the instalment is calculated under section RC 10.
+- **(3)** The amount of the instalment is calculated under section RC 10.
 
 *Defined in this Act: amount, corresponding income year, first business day, GST, initial provisional tax liability, pay, provisional tax, residual income tax, return of income, tax year*

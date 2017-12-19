@@ -30,7 +30,7 @@
 
 ### Surrender of unit: under forest sink covenant
 
-- **(4B)** The person is treated as selling the unit for an amount of zero if the person transfers the emissions unit to the Crown under a forest sink covenant under section 67Y of the Forests Act 1949.
+- **(4B)** The person is treated as selling the unit for an amount of zero if the person transfers the emissions unit to the Crown under a forest sink covenant under section 67Y of the Forests Act 1949.
 
 ### Surrender of unit: deforestation of some pre-1990 forest land
 
@@ -46,7 +46,7 @@
 
   - **(a)** for emissions in relation to post-1989 forest land:
 
-  - **(b)** by a transfer to the Crown under a forest sink covenant under section 67Y of the Forests Act 1949.
+  - **(b)** by a transfer to the Crown under a forest sink covenant under section 67Y of the Forests Act 1949.
 
 ### Surrender of unit: free unit other than forest land unit
 

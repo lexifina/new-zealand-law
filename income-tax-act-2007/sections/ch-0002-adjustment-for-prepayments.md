@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person has, under section EA 3 (Prepayments), an unexpired amount of expenditure at the end of an income year.
+- **(1)** This section applies when a person has, under section EA 3 (Prepayments), an unexpired amount of expenditure at the end of an income year.
 
 ### Income
 

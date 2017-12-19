@@ -45,7 +45,7 @@
 
     - **(i)** to the extent to which, looking through to the individual lives covered, the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the consumer price index for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; or
 
-    - **(ii)** in the case of a policy that is life reinsurance, to the extent to which a relevant underlying life insurance policy is, or would be ignoring section EY 10(2), one that this subsection or subsection (2) applies to.
+    - **(ii)** in the case of a policy that is life reinsurance, to the extent to which a relevant underlying life insurance policy is, or would be ignoring section EY 10(2), one that this subsection or subsection (2) applies to.
 
 ### Credit card repayment insurance and workplace group policies
 
@@ -111,7 +111,7 @@
 
   - **(a)** *premiums* is the life insurer’s total premiums for the income year or part of the income year, as applicable, for the policy, but subtracting relevant life reinsurance premiums:
 
-  - **(b)** *total net reserving amounts* is the total of reserving amounts for the income year or part of the income year, as applicable, for the policy, under section EY 25 or EY 26 (as applicable), but treating amounts that are shareholder base income as negative amounts, and amounts that are shareholder base allowable deductions as positive amounts:
+  - **(b)** *total net reserving amounts* is the total of reserving amounts for the income year or part of the income year, as applicable, for the policy, under section EY 25 or EY 26 (as applicable), but treating amounts that are shareholder base income as negative amounts, and amounts that are shareholder base allowable deductions as positive amounts:
 
   - **(c)** *expected death strain* is the amount calculated under the expected death strain formula (life) in accordance with sections EZ 53 to EZ 60 (which relate to the transitional adjustment for expected death strain) for the income year or part of the income year, as applicable, for the policy.
 

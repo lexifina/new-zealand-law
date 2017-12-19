@@ -32,7 +32,7 @@
 
     - **(ii)** if the current year is the first year that this section applies to the insurer and general insurance contracts, the amount of the insurer's reserve for outstanding claims liability, calculated at the end of the prior year using the basis the insurer used for tax purposes in that prior year, for general insurance contracts to which subparagraph (iii) does not apply:
 
-    - **(iii)** the amount calculated using the formula in section DW 4(4B) (Deductions for general insurance outstanding claims reserve), for general insurance contracts transferred to the insurer in the current year by a transfer to which section ED 3(1B) (Part-year tax calculations for transfers: general insurance OCR) applies:
+    - **(iii)** the amount calculated using the formula in section DW 4(4B) (Deductions for general insurance outstanding claims reserve), for general insurance contracts transferred to the insurer in the current year by a transfer to which section ED 3(1B) (Part-year tax calculations for transfers: general insurance OCR) applies:
 
   - **(b)** *closing outstanding claims reserve* is the amount of the insurer’s outstanding claims reserve, calculated at the end of the current year.
 

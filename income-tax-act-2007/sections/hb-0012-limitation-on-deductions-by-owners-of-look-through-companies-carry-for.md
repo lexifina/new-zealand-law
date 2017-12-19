@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when, for an income year, a person is denied a deduction under section HB 11.
+- **(1)** This section applies when, for an income year, a person is denied a deduction under section HB 11.
 
 ### Carry-forward: conditional on continued existence of look-through company and holding of effective look-through interest
 
-- **(2)** The person is allowed a deduction, for an amount for which the person is denied a deduction under section HB 11, for the income year (the *later year*) after the income year for which it is denied under section HB 11, unless—
+- **(2)** The person is allowed a deduction, for an amount for which the person is denied a deduction under section HB 11, for the income year (the *later year*) after the income year for which it is denied under section HB 11, unless—
 
   - **(a)** the look-through company ceases to be a look-through company in the later year:
 
@@ -27,7 +27,7 @@
 
 ### Relationship with subject matter
 
-- **(6)** A deduction allowed under this section, other than under subsection (4) or (5), is subject to section HB 11, to the extent to which that section applies to the deduction and the relevant person.
+- **(6)** A deduction allowed under this section, other than under subsection (4) or (5), is subject to section HB 11, to the extent to which that section applies to the deduction and the relevant person.
 
 *Defined in this Act: amount, deduction, dividend, effective look-through interest, income year, look-through company*
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section and sections HR 6 and HR 7 apply to determine for this Act certain aspects of the treatment of an airport operator that is a joint venture between the Crown and a local authority.
+- **(1)** This section and sections HR 6 and HR 7 apply to determine for this Act certain aspects of the treatment of an airport operator that is a joint venture between the Crown and a local authority.
 
 ### Company
 

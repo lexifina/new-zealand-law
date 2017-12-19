@@ -2,13 +2,13 @@
 
 In this Act,—
 
-**depreciation method** means a method described in section EE 12
+**depreciation method** means a method described in section EE 12
 
 **diminishing value method** means the method of calculating an amount of depreciation loss for an item of depreciable property by subtracting, in each income year, a constant percentage of the item’s adjusted tax value from the item’s adjusted tax value
 
 **diminishing value rate** means the rate that a person using the diminishing value method applies to an item of depreciable property
 
-**economic rate** means the economic depreciation rate of an item of depreciable property, set under sections EE 27 to EE 30
+**economic rate** means the economic depreciation rate of an item of depreciable property, set under sections EE 27 to EE 30
 
 **estimated residual market value** means, for an item of depreciable property, its market value at the end of its estimated useful life, estimated reasonably as at the date of acquisition and based on an assumption of normal and reasonable maintenance over its estimated useful life
 
@@ -58,7 +58,7 @@ In this Act,—
 
 **special excluded depreciable property** means all buildings that are items not specified in schedule 39 (Items for purposes of definition of special excluded depreciable property)
 
-**special rate** means a special rate as described in section EE 35
+**special rate** means a special rate as described in section EE 35
 
 **straight-line method** means the method of calculating an amount of depreciation loss for an item of depreciable property by subtracting, in each income year, a constant percentage of the item’s cost, to its owner, from the item’s adjusted tax value
 

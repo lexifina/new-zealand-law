@@ -2,7 +2,7 @@
 
 ### Deduction
 
-- **(1)** A person is allowed a deduction for the amount given by section MX 7(7) (Reinstatement of R&D tax losses and R&D repayment tax).
+- **(1)** A person is allowed a deduction for the amount given by section MX 7(7) (Reinstatement of R&D tax losses and R&D repayment tax).
 
 ### Allocation of deduction
 

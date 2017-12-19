@@ -37,11 +37,11 @@
 ### Entering owner: stepping in
 
 - **(6)** For the purposes of calculating the income and deductions of an entering owner for the part of the income year after the disposal of the interests occurs and later income years (the *post-disposal periods*), the entering owner is treated for the post-disposal periods as if they had originally acquired and held the current interests, not the exiting owner.
-  However, this subsection does not apply to a deduction carried forward under section HB 12.
+  However, this subsection does not apply to a deduction carried forward under section HB 12.
 
 ### Relationship with section HB 4
 
-- **(7)** Section HB 4 overrides this section.
+- **(7)** Section HB 4 overrides this section.
 
 *Defined in this Act: deduction, depreciable property, dispose, entering owner, excluded income, financial arrangement, income tax liability, look-through company, owner's interests, pay, return of income, revenue account property, year*
 

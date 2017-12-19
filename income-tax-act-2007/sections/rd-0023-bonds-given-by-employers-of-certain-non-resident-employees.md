@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies if it cannot reasonably be determined at the time an employer or PAYE intermediary is required to withhold the amount of tax for a PAYE income payment whether the payment will be exempt income of an employee under either section CW 19 (Amounts derived during short-term visits) or a double tax agreement.
+- **(1)** This section applies if it cannot reasonably be determined at the time an employer or PAYE intermediary is required to withhold the amount of tax for a PAYE income payment whether the payment will be exempt income of an employee under either section CW 19 (Amounts derived during short-term visits) or a double tax agreement.
 
 ### Providing bond
 
@@ -20,7 +20,7 @@
 
 ### When subsection (3) no longer applies
 
-- **(4)** If the employee later becomes liable to pay income tax because of an event provided for in an arrangement made under section BH 1 (Double tax agreements) or CW 19, the application of subsection (3) ends, and the employer or PAYE intermediary must withhold the amount of tax for a PAYE income payment made to the employee.
+- **(4)** If the employee later becomes liable to pay income tax because of an event provided for in an arrangement made under section BH 1 (Double tax agreements) or CW 19, the application of subsection (3) ends, and the employer or PAYE intermediary must withhold the amount of tax for a PAYE income payment made to the employee.
 
 ### Employee’s liability
 

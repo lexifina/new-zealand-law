@@ -12,9 +12,9 @@
 
 - **(4)** The Crown as owner of the New Zealand Superannuation Fund.
 
-- **(4B)** A Fund investment vehicle, as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under section HR 4B.
+- **(4B)** A Fund investment vehicle, as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under section HR 4B.
 
-- **(4C)** A company that is treated as being wholly owned by the Crown under section HR 4B.
+- **(4C)** A company that is treated as being wholly owned by the Crown under section HR 4B.
 
 - **(5)** The Accident Compensation Corporation, or a Crown entity subsidiary of the Corporation.
 
@@ -62,4 +62,4 @@
 
 ## History
 
-- Schedule 29: inserted, on 1 April 2010, by section 588 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 29: inserted, on 1 April 2010, by section 588 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

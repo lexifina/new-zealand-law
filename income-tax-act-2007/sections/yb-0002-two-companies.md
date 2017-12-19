@@ -22,7 +22,7 @@
 
 ### Aggregation rule for land provisions
 
-- **(5)** For the purposes of subsections (1) to (3), if a person (*person A*) and another person (*person B*) are associated under any of sections YB 4(1)﻿(b) and (2) to (4), YB 7, YB 8, and YB 10 to YB 14, person A is treated as holding anything held by person B.
+- **(5)** For the purposes of subsections (1) to (3), if a person (*person A*) and another person (*person B*) are associated under any of sections YB 4(1)﻿(b) and (2) to (4), YB 7, YB 8, and YB 10 to YB 14, person A is treated as holding anything held by person B.
 
 ### Exception for certain government entities
 
@@ -50,6 +50,6 @@
 
 ## History
 
-- Section YB 2: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 2: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YB 2(6)﻿(ab): inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YB 2 list of defined terms *mixed-ownership enterprise*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).

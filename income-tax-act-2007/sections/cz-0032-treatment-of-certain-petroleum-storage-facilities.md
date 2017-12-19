@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies for an income year when a petroleum miner disposes of an underground gas storage facility in relation to which they have been allowed a deduction under section DT 5 (Petroleum development expenditure) for expenditure incurred before the date of enactment of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014.
+- **(1)** This section applies for an income year when a petroleum miner disposes of an underground gas storage facility in relation to which they have been allowed a deduction under section DT 5 (Petroleum development expenditure) for expenditure incurred before the date of enactment of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014.
 
 ### Income
 
-- **(2)** Despite section CT 1(2) (Disposal of exploratory material or petroleum mining asset), the miner has an amount of income from the disposal of the storage facility for the income year calculated using the formula—
+- **(2)** Despite section CT 1(2) (Disposal of exploratory material or petroleum mining asset), the miner has an amount of income from the disposal of the storage facility for the income year calculated using the formula—
 
 > (past expenditure ÷ total expenditure) × amount on disposal.
 
@@ -14,7 +14,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** *past expenditure* is the total amount of expenditure that the miner incurs in relation to the storage facility for which they have been allowed a deduction under section DT 5:
+  - **(a)** *past expenditure* is the total amount of expenditure that the miner incurs in relation to the storage facility for which they have been allowed a deduction under section DT 5:
 
   - **(b)** *total expenditure* is the sum of—
 

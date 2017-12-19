@@ -2,7 +2,7 @@
 
 ### When subsections (2) to (4) apply
 
-- **(1)** Subsections (2) to (4) apply for the purposes of section EC 31 (Enhanced production) in an income year when—
+- **(1)** Subsections (2) to (4) apply for the purposes of section EC 31 (Enhanced production) in an income year when—
 
   - **(a)** non-specified livestock is transferred on a settlement of relationship property; and
 

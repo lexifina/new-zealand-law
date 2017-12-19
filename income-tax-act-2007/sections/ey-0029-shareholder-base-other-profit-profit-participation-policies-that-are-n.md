@@ -72,7 +72,7 @@
 
 ### Meaning of new business
 
-- **(10)** For the purposes of this section, **new business** means, for a policy, that it is not existing business under section EY 28.
+- **(10)** For the purposes of this section, **new business** means, for a policy, that it is not existing business under section EY 28.
 
 *Defined in this Act: actuarially determined, amount, best estimate assumptions, claim, existing business, income year, life insurance policy, life insurer, life reinsurance, new business, premium, profit participation policy, valuation premiums*
 

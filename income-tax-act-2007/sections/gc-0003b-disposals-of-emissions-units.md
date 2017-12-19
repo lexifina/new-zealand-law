@@ -10,7 +10,7 @@
 
   - **(a)** the surrender of the unit under the Climate Change Response Act 2002:
 
-  - **(b)** the transfer of the unit to the Crown under a forest sink covenant under section 67Y of the Forests Act 1949:
+  - **(b)** the transfer of the unit to the Crown under a forest sink covenant under section 67Y of the Forests Act 1949:
 
   - **(c)** the transfer of a forest land emissions unit—
 

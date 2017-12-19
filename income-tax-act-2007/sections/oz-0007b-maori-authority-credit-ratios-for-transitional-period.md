@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a Maori authority makes a taxable Maori authority distribution in the transitional period referred to in section OZ 7.
+- **(1)** This section applies when a Maori authority makes a taxable Maori authority distribution in the transitional period referred to in section OZ 7.
 
 ### Application of modified sections OZ 8 to OZ 15
 
-- **(2)** Sections OZ 8 to OZ 11 and OZ 13 apply for the transitional period to the Maori authority and the taxable Maori authority distribution as if,—
+- **(2)** Sections OZ 8 to OZ 11 and OZ 13 apply for the transitional period to the Maori authority and the taxable Maori authority distribution as if,—
 
   - **(a)** for each section,—
 
@@ -24,27 +24,27 @@
 
     - **(vii)**
 
-  - **(b)** in section OZ 8(2), the reference to 30% had been replaced by a reference to 19.5%:
+  - **(b)** in section OZ 8(2), the reference to 30% had been replaced by a reference to 19.5%:
 
-  - **(c)** in section OZ 9,—
+  - **(c)** in section OZ 9,—
 
-    - **(i)** in subsection (1)﻿(b), the reference to sections OB 61(4) and OC 28(4) had been replaced by a reference to section OK 20(3):
+    - **(i)** in subsection (1)﻿(b), the reference to sections OB 61(4) and OC 28(4) had been replaced by a reference to section OK 20(3):
 
     - **(ii)** in subsection (1)﻿(c)﻿(ii), the reference to a ratio of 30/70 had been replaced by a reference to a ratio of 19.5/80.5:
 
     - **(iii)** in subsection (3)﻿(b), the reference to a ratio of 28/72 had been replaced by a reference to a ratio of 17.5/82.5:
 
-  - **(d)** in section OZ 10,—
+  - **(d)** in section OZ 10,—
 
     - **(i)** in subsection (1)﻿(b), a reference to a ratio of 28/72 had been replaced by a reference to a ratio of 17.5/82.5 and a reference to a ratio of 30/70 had been replaced by a reference to a ratio of 19.5/80.5:
 
     - **(ii)** subsection (1)﻿(b)﻿(ii) and (iii) were omitted:
 
-    - **(iii)** in subsection (2), the reference to section LE 8 had been replaced by a reference to section LO 3:
+    - **(iii)** in subsection (2), the reference to section LE 8 had been replaced by a reference to section LO 3:
 
     - **(iv)** in subsection (2), the reference to a ratio of 30/70 had been replaced by a reference to a ratio of 19.5/80.5:
 
-  - **(e)** in section OZ 11,—
+  - **(e)** in section OZ 11,—
 
     - **(i)** in subsection (1)﻿(b)﻿(i), the reference to a ratio of 28/72 had been replaced by a reference to a ratio of 17.5/82.5 and the reference to a ratio of 30/70 had been replaced by a reference to a ratio of 19.5/80.5:
 
@@ -54,11 +54,11 @@
 
     - **(iv)** in subsection (2), in the formula, the figure 0.28 had been replaced by the figure 17.5:
 
-    - **(v)** in subsection (3), the reference to section LE 1(1) had been replaced by a reference to section LO 1(1):
+    - **(v)** in subsection (3), the reference to section LE 1(1) had been replaced by a reference to section LO 1(1):
 
     - **(vi)** subsections (4) and (5) had been omitted:
 
-  - **(f)** in section OZ 13,—
+  - **(f)** in section OZ 13,—
 
     - **(i)** in subsection (1), the reference to the ratio of 28/72 had been replaced by a reference to a ratio of 17.5/82.5 and the reference to a ratio of 30/70 had been replaced by a reference to a ratio of 19.5/80.5:
 

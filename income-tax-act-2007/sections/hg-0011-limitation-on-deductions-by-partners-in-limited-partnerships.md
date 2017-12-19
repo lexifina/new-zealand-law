@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for a limited partnership and an income year when, but for this section, a deduction by virtue of section HG 2 or HG 12 is allowed to—
+- **(1)** This section applies for a limited partnership and an income year when, but for this section, a deduction by virtue of section HG 2 or HG 12 is allowed to—
 
   - **(a)** a limited partner of the limited partnership:
 
@@ -48,11 +48,11 @@
 
 - **(7)** **Income** is the total of—
 
-  - **(a)** income that the partner has by virtue of section HG 2 in the income year and previous income years:
+  - **(a)** income that the partner has by virtue of section HG 2 in the income year and previous income years:
 
   - **(ab)** if the partner has FIF income or a FIF loss, an amount under subsection (7B):
 
-  - **(b)** capital gain amounts under section CD 44(7)﻿(a) (Available capital distribution amount) that the partner would have by virtue of section HG 2 in the income year and previous income years, if the partner were treated as a company for the purposes of section CD 44(7)﻿(a), unless the gain is accounted for under paragraph (a):
+  - **(b)** capital gain amounts under section CD 44(7)﻿(a) (Available capital distribution amount) that the partner would have by virtue of section HG 2 in the income year and previous income years, if the partner were treated as a company for the purposes of section CD 44(7)﻿(a), unless the gain is accounted for under paragraph (a):
 
   - **(c)** assessable income that the partner has in previous income years from goods and services they contributed to the limited partnership, if the income is not accounted for under subsection (5) or paragraph (a) or (b) of this subsection.
 
@@ -66,7 +66,7 @@
 
 - **(7C)** In the formula,—
 
-  - **(a)** *dividend* is the amount that would be the partner's share of the dividend paid by a FIF to the limited partnership, if section CD 36(1) (Foreign investment fund income) were ignored:
+  - **(a)** *dividend* is the amount that would be the partner's share of the dividend paid by a FIF to the limited partnership, if section CD 36(1) (Foreign investment fund income) were ignored:
 
   - **(b)** *FIF amount* is—
 
@@ -78,9 +78,9 @@
 
 - **(8)** *Deductions* is the total of—
 
-  - **(a)** expenditure or loss in previous income years, to the extent to which the expenditure or loss is incurred by virtue of section HG 2 in the partner deriving income by virtue of section HG 2, excluding any deductions denied in those previous years under this section:
+  - **(a)** expenditure or loss in previous income years, to the extent to which the expenditure or loss is incurred by virtue of section HG 2 in the partner deriving income by virtue of section HG 2, excluding any deductions denied in those previous years under this section:
 
-  - **(b)** capital loss amounts under section CD 44(9) that the partner would have by virtue of section HG 2 in the income year and previous income years, if the partner is treated as a company for the purposes of section CD 44(9), unless the loss is accounted for under paragraph (a):
+  - **(b)** capital loss amounts under section CD 44(9) that the partner would have by virtue of section HG 2 in the income year and previous income years, if the partner is treated as a company for the purposes of section CD 44(9), unless the loss is accounted for under paragraph (a):
 
   - **(c)** deductions that the partner is allowed in previous income year in relation to assessable income described in subsection (7)﻿(c), if the deduction is not accounted for under paragraph (a) or (b) or subsection (6).
 
@@ -94,7 +94,7 @@
 
 ### Relationship with subject matter
 
-- **(11)** This section is modified by sections HZ 3, HZ 4, and HZ 4B (which relate to transitions to limited partnerships).
+- **(11)** This section is modified by sections HZ 3, HZ 4, and HZ 4B (which relate to transitions to limited partnerships).
 
 ### Some definitions
 
@@ -116,7 +116,7 @@
 
   - **(b)** a person who is not described in paragraph (a)﻿(i) and (ii) but who secures the relevant debt by guarantee or indemnity, if the partner or a partner's associate also secures the relevant debt as described in paragraph (a)﻿(i) or (ii)
 
-  **limited partnership deduction** means, for the partner and the income year, the amount of any deductions that the partner would be allowed if the partner is treated as having no income or deductions other than those that arise by virtue of sections HG 2 and HG 12
+  **limited partnership deduction** means, for the partner and the income year, the amount of any deductions that the partner would be allowed if the partner is treated as having no income or deductions other than those that arise by virtue of sections HG 2 and HG 12
 
   **partner’s associate** means, for a partner, a person who is not a partner of the relevant limited partnership, and who is—
 
@@ -128,7 +128,7 @@
 
   **secured amounts** means, for the partner, the lesser of the following applicable amounts—
 
-  - **(a)** the amount of the limited partnership's debt ignoring section HG 2 (the *secured debt*) for which the partner is a guarantor, divided by the total number of guarantors for the secured debt:
+  - **(a)** the amount of the limited partnership's debt ignoring section HG 2 (the *secured debt*) for which the partner is a guarantor, divided by the total number of guarantors for the secured debt:
 
   - **(b)** the market value of the recourse property for the secured debt to the extent of the interest that the partner and the partner's associates have in it, net of higher-ranking calls whether actual, future, or contingent, divided by the total number of guarantors described in the definition of **guarantor**, paragraph (a), who have an interest in the recourse property or have a partner's associate with an interest in the recourse property.
 

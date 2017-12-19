@@ -22,7 +22,7 @@
 
 ### Period longer or shorter than income year
 
-- **(4)** When an employer accounts for FBT on an income year basis, and the period for which they have accounted under section RD 60 differs from an income year for the reasons described in subsection (5), an employer is liable for FBT on unclassified benefits provided in the period only if—
+- **(4)** When an employer accounts for FBT on an income year basis, and the period for which they have accounted under section RD 60 differs from an income year for the reasons described in subsection (5), an employer is liable for FBT on unclassified benefits provided in the period only if—
 
   - **(a)** the total taxable value of all unclassified benefits provided in the period by the employer to an employee is more than the figure that is the same fraction or multiple of $1,200 as the number of days in the period is a fraction or multiple of 365; or
 

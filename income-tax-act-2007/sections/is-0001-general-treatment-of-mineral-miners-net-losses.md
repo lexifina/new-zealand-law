@@ -2,7 +2,7 @@
 
 ### Groups of companies
 
-- **(1)** In a tax year in which a company that is a mineral miner is included in a group of companies, the company may not make a tax loss available under section IC 5 (Company B using company A’s tax loss) to another member of the group of companies.
+- **(1)** In a tax year in which a company that is a mineral miner is included in a group of companies, the company may not make a tax loss available under section IC 5 (Company B using company A’s tax loss) to another member of the group of companies.
 
 ### Consolidated groups
 
@@ -10,7 +10,7 @@
 
 ### Meaning of net mining loss
 
-- **(3)** For the purposes of this subpart, a **net mining loss** means that part of a net loss of a mineral miner that is described in section IA 7(7) (Restrictions relating to ring-fenced tax losses).
+- **(3)** For the purposes of this subpart, a **net mining loss** means that part of a net loss of a mineral miner that is described in section IA 7(7) (Restrictions relating to ring-fenced tax losses).
 
 *Defined in this Act: company, consolidated group, group of companies, mineral miner, net mining loss, tax loss, tax year*
 

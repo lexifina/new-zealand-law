@@ -10,7 +10,7 @@
 
 ### What this section does not apply to
 
-- **(2)** This section does not apply to a benefit arising under a share purchase scheme approved by the Commissioner on meeting the criteria set out in sections DC 13 and DC 14 (which relate to loans to employees under share purchase schemes).
+- **(2)** This section does not apply to a benefit arising under a share purchase scheme approved by the Commissioner on meeting the criteria set out in sections DC 13 and DC 14 (which relate to loans to employees under share purchase schemes).
 
 ### Withholding amounts of tax
 

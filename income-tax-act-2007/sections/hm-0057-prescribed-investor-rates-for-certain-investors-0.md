@@ -4,16 +4,16 @@ An investor (a *zero-rated investor*) in a multi-rate PIE has a prescribed inves
 
 - **(a)** a company:
 
-- **(b)** an organisation or trust with income that is exempt income under section CW 41 or CW 42 (which relate to charities):
+- **(b)** an organisation or trust with income that is exempt income under section CW 41 or CW 42 (which relate to charities):
 
-- **(c)** a proxy acting under section HM 33:
+- **(c)** a proxy acting under section HM 33:
 
 - **(d)**
 
-- **(e)** a PIE or superannuation fund, other than a trustee who chooses a rate under schedule 6, table 1, row 3 or 5 (Prescribed rates:
+- **(e)** a PIE or superannuation fund, other than a trustee who chooses a rate under schedule 6, table 1, row 3 or 5 (Prescribed rates:
   PIE investments and retirement scheme contributions):
 
-- **(f)** a person who derives income as a trustee and does not choose a rate under schedule 6, table 1, row 3, 5, or 7.
+- **(f)** a person who derives income as a trustee and does not choose a rate under schedule 6, table 1, row 3, 5, or 7.
 
 *Defined in this Act: company, exempt income, investor, multi-rate PIE, PIE, prescribed investor rate, resident in New Zealand, superannuation fund, trustee*
 

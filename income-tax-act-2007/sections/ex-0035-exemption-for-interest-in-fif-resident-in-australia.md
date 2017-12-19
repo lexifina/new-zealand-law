@@ -2,7 +2,7 @@
 
 A person's rights in a FIF in an income year are not an attributing interest if,—
 
-- **(a)** for the total period in the year for which the person has rights in the FIF, the item *income interest* calculated under section EX 50(4) for the person and the FIF is 10% or more; and
+- **(a)** for the total period in the year for which the person has rights in the FIF, the item *income interest* calculated under section EX 50(4) for the person and the FIF is 10% or more; and
 
 - **(b)** at all times in the year, the FIF is—
 

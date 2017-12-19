@@ -6,7 +6,7 @@
 
 ### Excluded income
 
-- **(2)** The amount is excluded income of the company under section CX 60 (Intra-group transactions).
+- **(2)** The amount is excluded income of the company under section CX 60 (Intra-group transactions).
 
 ### Exclusion of certain amounts
 

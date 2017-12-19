@@ -8,9 +8,9 @@
 
     - **(i)** is paid by an approved issuer under a registered security; and
 
-    - **(ii)** unless the approved issuer is a member of a New Zealand banking group as described in section FE 33 (New Zealand banking group), is derived by a person not associated with the approved issuer except by being a beneficiary of a trust established for the main purpose of protecting and enforcing beneficiaries’ rights under the registered security; and
+    - **(ii)** unless the approved issuer is a member of a New Zealand banking group as described in section FE 33 (New Zealand banking group), is derived by a person not associated with the approved issuer except by being a beneficiary of a trust established for the main purpose of protecting and enforcing beneficiaries’ rights under the registered security; and
 
-    - **(iii)** is not a payment to which section RF 12B applies; and
+    - **(iii)** is not a payment to which section RF 12B applies; and
 
     - **(iv)** does not relate to related-party debt:
 
@@ -22,7 +22,7 @@
 
     - **(iii)** is derived by a person not associated with the transitional resident; and
 
-    - **(iv)** is not a payment to which section RF 12B applies.
+    - **(iv)** is not a payment to which section RF 12B applies.
 
 ### Zero-rating
 

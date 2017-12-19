@@ -25,7 +25,7 @@
   - **(a)** if the tax credit apportioned to the policyholder base or the shareholder base is greater than the relevant base income tax liability described in subsection (2)﻿(a)﻿(i) or (ii), the tax credit is used, in the order prescribed in section LA 4(1), to satisfy the relevant base income tax liability.
     There is no cross-crediting:
 
-  - **(b)** tax credits not used under paragraph (a) are treated as remaining tax credits referred to in section LA 4(2) and the life insurer must deal with the credits under section LA 5.
+  - **(b)** tax credits not used under paragraph (a) are treated as remaining tax credits referred to in section LA 4(2) and the life insurer must deal with the credits under section LA 5.
 
 *Defined in this Act: income tax liability, life insurer, policyholder base, schedular policyholder base income, shareholder base, shareholder base allowable deduction, shareholder base income, tax credit, tax year*
 

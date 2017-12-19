@@ -16,13 +16,13 @@
 
     - **(ii)** section MD 3(4)﻿(b)﻿(iii) to equal the corresponding amount in section MD 3(4)﻿(b)﻿(ii), if the amount in section MD 3(4)﻿(b)﻿(ii) would otherwise be the greater:
 
-  - **(b)** increase the amounts appearing as items in the formula for the in-work tax credit set out in section MD 10(3) (Calculation of in-work tax credit):
+  - **(b)** increase the amounts appearing as items in the formula for the in-work tax credit set out in section MD 10(3) (Calculation of in-work tax credit):
 
-  - **(c)** increase the amount appearing as an item in the formula for the parental tax credit set out in section MD 12(3) (Calculation of parental tax credit):
+  - **(c)** increase the amount appearing as an item in the formula for the parental tax credit set out in section MD 12(3) (Calculation of parental tax credit):
 
   - **(cb)** increase the amounts appearing as the amount of the threshold set out in section MD 13(3):
 
-  - **(d)** increase the amount appearing as an item in the formula for the minimum family tax credit in section ME 1(3) (Minimum family tax credit):
+  - **(d)** increase the amount appearing as an item in the formula for the minimum family tax credit in section ME 1(3) (Minimum family tax credit):
 
   - **(e)** replace schedule 31 (Annualised equivalent amount for Part M).
 
@@ -54,9 +54,9 @@
 
 - **(2C)** An Order in Council must be made under subsection (1)﻿(ab) if an Order in Council under subsection (1)﻿(a) would otherwise result in—
 
-  - **(a)** the amount in section MD 3(4)﻿(a)﻿(i) exceeding the amount in section MD 3(4)﻿(a)﻿(ii):
+  - **(a)** the amount in section MD 3(4)﻿(a)﻿(i) exceeding the amount in section MD 3(4)﻿(a)﻿(ii):
 
-  - **(b)** the amount in section MD 3(4)﻿(b)﻿(ii) exceeding the amount in section MD 3(4)﻿(b)﻿(iii).
+  - **(b)** the amount in section MD 3(4)﻿(b)﻿(ii) exceeding the amount in section MD 3(4)﻿(b)﻿(iii).
 
 ### Timing of Order in Council
 

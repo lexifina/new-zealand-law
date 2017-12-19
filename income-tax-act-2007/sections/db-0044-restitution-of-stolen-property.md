@@ -2,7 +2,7 @@
 
 ### Deduction
 
-- **(1)** A person who derives income under section CB 32 (Property obtained by theft) is allowed a deduction for the amount of restitution that they make to a person who is beneficially entitled to property to which section CB 32 applies.
+- **(1)** A person who derives income under section CB 32 (Property obtained by theft) is allowed a deduction for the amount of restitution that they make to a person who is beneficially entitled to property to which section CB 32 applies.
 
 ### Timing of deduction
 

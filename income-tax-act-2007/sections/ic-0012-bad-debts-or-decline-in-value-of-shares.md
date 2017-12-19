@@ -6,7 +6,7 @@
 
   - **(a)** a company (*company C*) in the group has in the tax year a deduction—
 
-    - **(i)** under section DB 31 (Bad debts) for a loan to another company in the group:
+    - **(i)** under section DB 31 (Bad debts) for a loan to another company in the group:
 
     - **(ii)** for a decline in the value of shares in another company in the group; and
 
@@ -19,7 +19,7 @@
 ### Limitation on loss grouping
 
 - **(2)** The amount of company A's tax loss cannot be made available to another company in the group to use except to the extent to which the amount of the tax loss is more than the total amount of the deductions referred to in subsection (1)﻿(a).
-  To that extent, company A may choose to make the excess amount available to a group company to use under section IA 3(2) and IA 5 (which relate to using and carrying forward tax losses) if the requirements for grouping tax losses are met.
+  To that extent, company A may choose to make the excess amount available to a group company to use under section IA 3(2) and IA 5 (which relate to using and carrying forward tax losses) if the requirements for grouping tax losses are met.
 
 ### Determining decline in value of shares
 

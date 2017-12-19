@@ -10,7 +10,7 @@
 
     - **(i)** carried forward to the tax year:
 
-    - **(ii)** made available under section IQ 4 to the person by another company in the same group.
+    - **(ii)** made available under section IQ 4 to the person by another company in the same group.
 
 ### Amount subtracted: losses not from elective attributing CFCs or elective attributing FIFs
 
@@ -46,7 +46,7 @@
 
 ### Losses from year after transition
 
-- **(1B)** If an amount of attributed CFC net loss or FIF net loss arises for a person in an income year for which section IQ 2B applies to the person, or is made available to the person by a company for which the loss arises in an income year for which section IQ 2B applies to the company, all of the attributed CFC net loss or FIF net loss is available for subtracting from the person's net income for the tax year.
+- **(1B)** If an amount of attributed CFC net loss or FIF net loss arises for a person in an income year for which section IQ 2B applies to the person, or is made available to the person by a company for which the loss arises in an income year for which section IQ 2B applies to the company, all of the attributed CFC net loss or FIF net loss is available for subtracting from the person's net income for the tax year.
 
 ### Attributed CFC net losses from income year before transition
 
@@ -62,7 +62,7 @@
 
   - **(a)** calculating a deduction under sections DN 4 or DN 8 (which relate to ring-fencing caps); or
 
-  - **(b)** establishing their entitlement to make available, under section IC 5 (Company B using company A's tax loss) or IQ 4, an amount of attributed CFC net loss or FIF net loss carried forward; or
+  - **(b)** establishing their entitlement to make available, under section IC 5 (Company B using company A's tax loss) or IQ 4, an amount of attributed CFC net loss or FIF net loss carried forward; or
 
   - **(c)** applying subsection (1) in relation to another attributed CFC net loss or FIF net loss.
 

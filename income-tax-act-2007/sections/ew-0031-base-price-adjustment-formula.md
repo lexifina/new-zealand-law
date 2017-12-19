@@ -10,7 +10,7 @@
 
 ### Positive base price adjustment
 
-- **(3)** A base price adjustment, if positive, is income, under section CC 3 (Financial arrangements), derived by the person in the income year for which the calculation is made.
+- **(3)** A base price adjustment, if positive, is income, under section CC 3 (Financial arrangements), derived by the person in the income year for which the calculation is made.
   However, it is not income to the extent to which it arises from expenditure incurred by the person under the financial arrangement in earlier income years and for which a deduction was denied in those income years.
 
 ### Negative base price adjustment
@@ -33,13 +33,13 @@
 - **(7)** **Consideration** is all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, minus all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement.
   For the purposes of this subsection, the following are ignored:
 
-  - **(a)** non-contingent fees, if the relevant method is not the IFRS financial reporting method in section EW 15D:
+  - **(a)** non-contingent fees, if the relevant method is not the IFRS financial reporting method in section EW 15D:
 
-  - **(b)** non-integral fees, if the relevant method is the IFRS financial reporting method in section EW 15D.
+  - **(b)** non-integral fees, if the relevant method is the IFRS financial reporting method in section EW 15D.
 
 ### Consideration in particular cases
 
-- **(8)** If any of sections EW 32 to EW 48, or EZ 52D applies, the consideration referred to in subsection (7) is adjusted under the relevant section.
+- **(8)** If any of sections EW 32 to EW 48, or EZ 52D applies, the consideration referred to in subsection (7) is adjusted under the relevant section.
 
 ### Income
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an employer who meets the requirements of sections RP 8 to RP 11 arranges to transfer their PAYE obligations in relation to an employee and a pay period to a PAYE intermediary.
+- **(1)** This section applies when an employer who meets the requirements of sections RP 8 to RP 11 arranges to transfer their PAYE obligations in relation to an employee and a pay period to a PAYE intermediary.
 
 ### PAYE liabilities
 

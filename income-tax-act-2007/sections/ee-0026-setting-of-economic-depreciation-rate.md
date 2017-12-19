@@ -6,7 +6,7 @@
 
   - **(a)** section EE 27, for items that—
 
-    - **(i)** are not buildings, fixed life intangible property, excluded depreciable property, or property for which an economic rate is set under section EE 29 or EE 30; and
+    - **(i)** are not buildings, fixed life intangible property, excluded depreciable property, or property for which an economic rate is set under section EE 29 or EE 30; and
 
     - **(ii)** are acquired on or after 1 April 2005:
 
@@ -22,7 +22,7 @@
 
     - **(i)** have an estimated residual market value greater than 13.5% of cost:
 
-    - **(ii)** would, in the absence of section EE 30, have an economic depreciation rate set under section EE 27 or EE 28:
+    - **(ii)** would, in the absence of section EE 30, have an economic depreciation rate set under section EE 27 or EE 28:
 
   - **(e)** section EZ 23 for items that—
 
@@ -38,7 +38,7 @@
 
 ### Overriding effect of election under section EE 32
 
-- **(3)** Subsection (1)﻿(a), (c), and (d) are overridden by section EE 32.
+- **(3)** Subsection (1)﻿(a), (c), and (d) are overridden by section EE 32.
 
 *Defined in this Act: building, depreciable property, economic rate, estimated residual market value, excluded depreciable property, fixed life intangible property*
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections FE 16 (Total group assets) and FE 18 (Measurement of debts and assets of worldwide group) and a person if—
+- **(1)** This section applies for the purposes of sections FE 16 (Total group assets) and FE 18 (Measurement of debts and assets of worldwide group) and a person if—
 
   - **(a)** an asset of the person's New Zealand group is damaged as a result of a Canterbury earthquake, as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011; and
 
@@ -32,9 +32,9 @@
 
   - **(a)** notice that the person has applied this section for the income year; and
 
-  - **(b)** the amount of income that would arise under section CH 9 (Interest apportionment: excess debt entity) for the income year in the absence of this section; and
+  - **(b)** the amount of income that would arise under section CH 9 (Interest apportionment: excess debt entity) for the income year in the absence of this section; and
 
-  - **(c)** the amount of income that arises under section CH 9 for the income year after the application of this section; and
+  - **(c)** the amount of income that arises under section CH 9 for the income year after the application of this section; and
 
   - **(d)** further information required by the Commissioner.
 

@@ -2,7 +2,7 @@
 
 ### Natural persons and trustees: inbound, not described in section FE 2(1)﻿(g)
 
-- **(1)** This subpart applies to a natural person or trustee not described in section FE 2(1)﻿(g) with the following modifications:
+- **(1)** This subpart applies to a natural person or trustee not described in section FE 2(1)﻿(g) with the following modifications:
 
   - **(a)** the New Zealand group of a natural person other than a trustee is made up of the person and all associated persons who—
 
@@ -14,13 +14,13 @@
 
   - **(b)** the amount of the total assets of a natural person is calculated excluding the person's private and domestic assets:
 
-  - **(c)** the New Zealand group of a trustee is made up of the trustee and all companies identified under section FE 27 as being under the control of the trustee, other than a company with a New Zealand parent not determined under section FE 26(4D):
+  - **(c)** the New Zealand group of a trustee is made up of the trustee and all companies identified under section FE 27 as being under the control of the trustee, other than a company with a New Zealand parent not determined under section FE 26(4D):
 
   - **(d)** the worldwide group of a trustee is made up of the trustee's New Zealand group.
 
 ### Natural persons and trustees: outbound, described in section FE 2(1)﻿(g)
 
-- **(2)** This subpart applies to a natural person or trustee described in section FE 2(1)﻿(g) with the following modifications:
+- **(2)** This subpart applies to a natural person or trustee described in section FE 2(1)﻿(g) with the following modifications:
 
   - **(a)** the New Zealand group of the natural person or trustee is made up of the natural person or trustee and all associated persons who are not excess debt outbound companies and are not included in a New Zealand group of an excess debt outbound company, and who—
 
@@ -36,7 +36,7 @@
 
     - **(ii)** all CFCs in which the trustee or a member of the trustee's New Zealand group has an income interest; and
 
-    - **(iii)** all FIFs in which the trustee or a member of the trustee's New Zealand group has an interest that meets the requirements of section EX 35 (Exemption for interest in FIF resident in Australia); and
+    - **(iii)** all FIFs in which the trustee or a member of the trustee's New Zealand group has an interest that meets the requirements of section EX 35 (Exemption for interest in FIF resident in Australia); and
 
     - **(iv)** all FIFs in which the trustee or a member of the trustee's New Zealand group has an interest for which the person uses the attributable FIF income method:
 

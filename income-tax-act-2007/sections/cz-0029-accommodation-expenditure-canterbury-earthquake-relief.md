@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section CW 16B (Accommodation expenditure: out-of-town secondments and projects) when—
+- **(1)** This section applies for the purposes of section CW 16B (Accommodation expenditure: out-of-town secondments and projects) when—
 
   - **(a)** the employment duties of an employee require them to work on a project of limited duration for rebuilding or recovery, including the repair and reconstruction of land, infrastructure, and other property in greater Christchurch as a result of the Canterbury earthquakes; and
 
@@ -14,7 +14,7 @@
 
 ### Modified definition of project of limited duration
 
-- **(3)** Despite paragraph (c)﻿(iii) of the definition of **project of limited duration** and section CW 16C(2)﻿(d) (Time periods for certain accommodation expenditure), for the purposes of this section, the 3-year limit is ignored and is replaced by the following:
+- **(3)** Despite paragraph (c)﻿(iii) of the definition of **project of limited duration** and section CW 16C(2)﻿(d) (Time periods for certain accommodation expenditure), for the purposes of this section, the 3-year limit is ignored and is replaced by the following:
 
   - **(a)** 5 years, if the employee starts work at the distant workplace in the period commencing on 4 September 2010 and ending on 31 March 2015:
 
@@ -28,7 +28,7 @@
 
 ### Project periods: basis of time limits
 
-- **(4)** For the purposes of this section and section CW 16C,—
+- **(4)** For the purposes of this section and section CW 16C,—
 
   - **(a)** in subsection (3)﻿(a), the time limit is determined by whether the actual period of continuous work of the employee at the distant workplace is for a period of no more than 5 years:
 

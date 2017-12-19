@@ -19,16 +19,16 @@
 
 ### Shareholders’ interests after revocation
 
-- **(4)** A person who revokes an election under section HA 32 or HA 33 is treated as having no voting interest and no market value interest for the period of the income year after the revocation takes effect unless they make a later election for the same income year.
+- **(4)** A person who revokes an election under section HA 32 or HA 33 is treated as having no voting interest and no market value interest for the period of the income year after the revocation takes effect unless they make a later election for the same income year.
   In this subsection, the person is a trustee when an election is made under section HA 28 by a person other than the trustee.
 
 ### When majority shareholders’ liabilities excluded
 
-- **(5)** If a majority shareholder has made an election and agreed under sections HA 8 and HA 29 to take personal liability to the extent of a minority shareholder’s effective interest in the company, any effective interest for which the minority shareholder has agreed to be personally liable under section HA 8 is excluded in measuring the majority shareholder’s effective interest.
+- **(5)** If a majority shareholder has made an election and agreed under sections HA 8 and HA 29 to take personal liability to the extent of a minority shareholder’s effective interest in the company, any effective interest for which the minority shareholder has agreed to be personally liable under section HA 8 is excluded in measuring the majority shareholder’s effective interest.
 
 ### Minority shareholder’s liability after revocation
 
-- **(6)** If a majority shareholder’s election is revoked under section HA 32(1) or HA 33(1)﻿(d), the effective interest of the minority shareholder for which the majority shareholder is liable is treated as zero for the part of the income year that follows the day on which the revocation takes effect.
+- **(6)** If a majority shareholder’s election is revoked under section HA 32(1) or HA 33(1)﻿(d), the effective interest of the minority shareholder for which the majority shareholder is liable is treated as zero for the part of the income year that follows the day on which the revocation takes effect.
 
 *Defined in this Act: company, effective interest, income year, market value interest, shareholder, trustee, voting interest*
 

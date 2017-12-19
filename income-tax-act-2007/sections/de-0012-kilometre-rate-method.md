@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of calculating a deduction for the business use of a motor vehicle under section DE 2(1) if a person made an election under section DE 2B to apply this section.
+- **(1)** This section applies for the purposes of calculating a deduction for the business use of a motor vehicle under section DE 2(1) if a person made an election under section DE 2B to apply this section.
 
 ### Amount of deduction
 
@@ -18,7 +18,7 @@
 
   - **(b)** *kilometres travelled* is the total number of kilometres the vehicle has travelled, for both business purposes and other purposes, to which the applicable kilometre rate applies:
 
-  - **(c)** *business proportion* is the proportion of business use of the vehicle for the income year, calculated using a method described in sections DE 5 to DE 11, and expressed as a decimal.
+  - **(c)** *business proportion* is the proportion of business use of the vehicle for the income year, calculated using a method described in sections DE 5 to DE 11, and expressed as a decimal.
 
 ### Setting kilometre rates
 

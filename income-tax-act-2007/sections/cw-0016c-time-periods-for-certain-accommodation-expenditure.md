@@ -2,25 +2,25 @@
 
 ### Time limits: out-of-town secondments
 
-- **(1)** Section CW 16B applies for an employee on an out-of-town secondment to the value provided or expenditure incurred for a period that starts on the date on which the employee begins to work at a distant workplace, and ends at the earliest of the following dates:
+- **(1)** Section CW 16B applies for an employee on an out-of-town secondment to the value provided or expenditure incurred for a period that starts on the date on which the employee begins to work at a distant workplace, and ends at the earliest of the following dates:
 
   - **(a)** the date that is 2 years from the date on which they began work at the distant workplace:
 
   - **(b)** the date on which the out-of-town secondment ends:
 
-  - **(c)** the date on which the employee receives a relocation payment under section CW 17B in relation to the costs associated with settling the purchase of a new home:
+  - **(c)** the date on which the employee receives a relocation payment under section CW 17B in relation to the costs associated with settling the purchase of a new home:
 
   - **(d)** the date on which the employer's expectation regarding the length of the period changes, and the total period is expected to be more than 2 years.
 
 ### Time limits: projects of limited duration
 
-- **(2)** Section CW 16B applies for an employee on a project of limited duration to the value provided or expenditure incurred for a period that starts on the date on which the employee starts work at a distant workplace, and ends at the earliest of the following dates:
+- **(2)** Section CW 16B applies for an employee on a project of limited duration to the value provided or expenditure incurred for a period that starts on the date on which the employee starts work at a distant workplace, and ends at the earliest of the following dates:
 
   - **(a)** the date that is 3 years from the date on which the employee began work on the project at the distant workplace:
 
   - **(b)** the date on which the employee's participation in the project at the distant workplace ends:
 
-  - **(c)** the date on which the employee receives a relocation payment under section CW 17B in relation to the costs associated with settling the purchase of a new home:
+  - **(c)** the date on which the employee receives a relocation payment under section CW 17B in relation to the costs associated with settling the purchase of a new home:
 
   - **(d)** the date on which the employer's expectation regarding the employee's involvement in the project changes, and the total period of their involvement in the project is expected to be more than 3 years.
 
@@ -49,7 +49,7 @@
 
 ### Avoidance provision
 
-- **(6)** For the purposes of determining whether a time limit under this section applies, a break in a period of continuous work at a distant workplace is ignored if a reason, that is more than incidental, for the cessation of the employment or service is to allow a further period of exemption under section CW 16B or CZ 29 (Accommodation expenditure:
+- **(6)** For the purposes of determining whether a time limit under this section applies, a break in a period of continuous work at a distant workplace is ignored if a reason, that is more than incidental, for the cessation of the employment or service is to allow a further period of exemption under section CW 16B or CZ 29 (Accommodation expenditure:
   Canterbury earthquake relief).
 
 *Defined in this Act: accommodation, amount, distant workplace, employee, employer, employment, out-of-town secondment, pay, period of continuous work, project of limited duration, workplace*

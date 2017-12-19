@@ -10,7 +10,7 @@
 
 ### Dividend not exempt income
 
-- **(2)** The dividend is not exempt income under section CW 10, except to the extent to which section CW 9 (Dividend derived by company from overseas) applies to it.
+- **(2)** The dividend is not exempt income under section CW 10, except to the extent to which section CW 9 (Dividend derived by company from overseas) applies to it.
 
 *Defined in this Act: company, dividend, exempt income, qualifying company*
 

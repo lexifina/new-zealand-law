@@ -10,7 +10,7 @@
 
     - **(i)** subpart DE (Motor vehicle expenditure); or
 
-    - **(ii)** any applicable paragraph in section EZ 11 (Amounts of depreciation recovery income and depreciation loss for part business use up to 2004–05 income year); or
+    - **(ii)** any applicable paragraph in section EZ 11 (Amounts of depreciation recovery income and depreciation loss for part business use up to 2004–05 income year); or
 
     - **(iii)** section EE 50.
 
@@ -20,7 +20,7 @@
 
 ### No depreciation recovery income
 
-- **(2B)** Despite subsections (1) and (2), there is no depreciation recovery income under this section for a motor vehicle which is dealt with under subpart DE if the person has made an election under section DE 2B(1) (Election to use kilometre rate method or costs method) to use the kilometre rate method described in section DE 12 (Kilometre rate method) for that vehicle.
+- **(2B)** Despite subsections (1) and (2), there is no depreciation recovery income under this section for a motor vehicle which is dealt with under subpart DE if the person has made an election under section DE 2B(1) (Election to use kilometre rate method or costs method) to use the kilometre rate method described in section DE 12 (Kilometre rate method) for that vehicle.
 
 ### Formula
 
@@ -38,7 +38,7 @@
 
 ### Base value
 
-- **(6)** **Base value** has the applicable one of the meanings in sections EE 57 to EE 59.
+- **(6)** **Base value** has the applicable one of the meanings in sections EE 57 to EE 59.
 
 ### Adjusted tax value
 
@@ -46,7 +46,7 @@
 
 ### Amount of depreciation recovery income
 
-- **(8)** **Amount of depreciation recovery income** is the amount described in section EE 48(1)﻿(a).
+- **(8)** **Amount of depreciation recovery income** is the amount described in section EE 48(1)﻿(a).
 
 *Defined in this Act: adjusted tax value, amount, business, deduction, depreciation loss, depreciation recovery income, income year, own, property*
 

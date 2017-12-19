@@ -6,9 +6,9 @@
 
   - **(a)** calculates FIF income from an attributing interest in a FIF for an income year under the fair dividend rate method; and
 
-  - **(b)** is not required under section EX 52A to use the fair dividend rate periodic method; and
+  - **(b)** is not required under section EX 52A to use the fair dividend rate periodic method; and
 
-  - **(c)** does not choose under section EX 53 to use the fair dividend rate periodic method.
+  - **(c)** does not choose under section EX 53 to use the fair dividend rate periodic method.
 
 ### FIF income
 
@@ -34,7 +34,7 @@
 
     - **(i)** meets the requirements of section EX 35(b)﻿(i) to (iii); and
 
-    - **(ii)** does not have its liability for income tax reduced by an exemption, allowance, or relief referred to in section EX 35(c)﻿(i) or (ii).
+    - **(ii)** does not have its liability for income tax reduced by an exemption, allowance, or relief referred to in section EX 35(c)﻿(i) or (ii).
 
 ### Exclusion for certain managed funds
 
@@ -80,7 +80,7 @@
 
     - **(ii)** the difference between the greatest shareholding in the year and the shareholding at the end of the year; or
 
-  - **(b)** if a share reorganisation affecting the shareholding for the FDR interest occurs in the income year, the amount calculated under section EX 54 for the year.
+  - **(b)** if a share reorganisation affecting the shareholding for the FDR interest occurs in the income year, the amount calculated under section EX 54 for the year.
 
 ### Average cost
 
@@ -88,7 +88,7 @@
 
   - **(a)** if no share reorganisation occurs in the income year, the total amount of expenditure that the person incurs in acquiring or increasing during the income year the attributing interest in the FIF divided by the total for the year of the shareholding increase in the attributing interest in the FIF for each acquisition or increase; or
 
-  - **(b)** if a share reorganisation occurs in the income year, the amount calculated under section EX 54 for the year.
+  - **(b)** if a share reorganisation occurs in the income year, the amount calculated under section EX 54 for the year.
 
 ### Quick sale gain amount formula
 
@@ -108,7 +108,7 @@
 
     - **(i)** if no share reorganisation occurs in the income year, the total amount of expenditure that the person incurs in acquiring or increasing the attributing interest in the FIF divided by the total for the income year of the shareholding increase in the interest for each acquisition or increase; or
 
-    - **(ii)** if a share reorganisation occurs in the income year, the amount calculated under section EX 54 for the year.
+    - **(ii)** if a share reorganisation occurs in the income year, the amount calculated under section EX 54 for the year.
 
 ### LIFO for identifying attributing interests disposed of
 

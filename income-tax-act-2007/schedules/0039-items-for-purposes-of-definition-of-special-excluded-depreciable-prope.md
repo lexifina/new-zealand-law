@@ -36,4 +36,4 @@ Tannery buildings affected by acid
 
 ## History
 
-- Schedule 39: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 99(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Schedule 39: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 99(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

@@ -26,7 +26,7 @@
 
 ### When another person cares for dependent child
 
-- **(4)** The parental tax credit must be reduced in proportion to the time in the parental entitlement period that a dependent child spends in the exclusive care of another person who qualifies under section MC 2.
+- **(4)** The parental tax credit must be reduced in proportion to the time in the parental entitlement period that a dependent child spends in the exclusive care of another person who qualifies under section MC 2.
 
 ### Relationship with section 2B of Parental Leave and Employment Protection Act 1987
 
@@ -44,7 +44,7 @@
 
   - **(b)** in instalment payments, in the 70 days after the date on which an application is made if—
 
-    - **(i)** the person applies to receive the parental tax credit by instalment under section MF 1 (Application for payment of tax credit by instalment); and
+    - **(i)** the person applies to receive the parental tax credit by instalment under section MF 1 (Application for payment of tax credit by instalment); and
 
     - **(ii)** at any time during the period of 70 days, the person and their spouse, civil union partner, or de facto partner do not receive a social assistance payment and do not have a suspended entitlement to an income-tested benefit.
 

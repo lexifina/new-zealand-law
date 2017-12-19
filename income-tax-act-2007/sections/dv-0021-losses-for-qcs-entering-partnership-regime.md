@@ -6,15 +6,15 @@
 
   - **(a)** for an income year, a person's partnership (the *partnership*) has effectively replaced a qualifying company or companies under a QCP transitional process; and
 
-  - **(b)** ignoring the application of section HZ 4B(3) (Qualifying companies: transition into partnership), the company or companies would have had loss balances to carry forward to the first or second income year, as applicable, starting on or after 1 April 2011 (the *relevant transitional income year*).
+  - **(b)** ignoring the application of section HZ 4B(3) (Qualifying companies: transition into partnership), the company or companies would have had loss balances to carry forward to the first or second income year, as applicable, starting on or after 1 April 2011 (the *relevant transitional income year*).
 
 ### Losses extinguished
 
-- **(2)** Despite section HZ 4B(3), for the relevant transitional income year and subsequent income years, a loss balance under Part I (Treatment of tax losses) is cancelled if the loss balance arose in relation to an income year before the relevant transitional income year.
+- **(2)** Despite section HZ 4B(3), for the relevant transitional income year and subsequent income years, a loss balance under Part I (Treatment of tax losses) is cancelled if the loss balance arose in relation to an income year before the relevant transitional income year.
 
 ### Deduction
 
-- **(3)** The person is allowed a deduction for an amount equal to an amount given by the formula in subsection (4), to the extent to which it is equal to or less than the net income the person would have for the income year if they were treated as having only income and deductions arising from the application of subpart HG (Joint venturers, partners, and partnerships) for the partnership.
+- **(3)** The person is allowed a deduction for an amount equal to an amount given by the formula in subsection (4), to the extent to which it is equal to or less than the net income the person would have for the income year if they were treated as having only income and deductions arising from the application of subpart HG (Joint venturers, partners, and partnerships) for the partnership.
 
 ### Deduction formula
 
@@ -36,7 +36,7 @@
 
 - **(6)** Despite subsection (3), a person is not allowed a deduction for an amount in subsection (4) to the extent to which—
 
-  - **(a)** it arises from an amount carried forward under subparts IA and IQ (which relate to the treatment of foreign losses); and
+  - **(a)** it arises from an amount carried forward under subparts IA and IQ (which relate to the treatment of foreign losses); and
 
   - **(b)** it is greater than the maximum amount they may subtract from their net income under subpart IQ, treating the amount as an attributed CFC net loss or a FIF net loss carried forward under subpart IQ, and the person as having the net income they would have for the income year if they were treated as having only income and deductions arising from the application of subpart HG for the partnership.
 

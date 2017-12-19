@@ -1,6 +1,6 @@
 # Section EZ 39: Forgiveness of debt
 
-- **(1)** In determining the income or expenditure under the base price adjustment in section EZ 38, an amount owing under a debt, including an amount accrued and unpaid at the time of the forgiveness, is treated as paid when forgiven under the old financial arrangements rules if—
+- **(1)** In determining the income or expenditure under the base price adjustment in section EZ 38, an amount owing under a debt, including an amount accrued and unpaid at the time of the forgiveness, is treated as paid when forgiven under the old financial arrangements rules if—
 
   - **(a)** the creditor is a natural person who forgives the debt, whether in a will or otherwise, because of the natural love and affection the creditor has for the debtor; or
 
@@ -8,7 +8,7 @@
 
     - **(i)** a natural person for whom the creditor has natural love and affection; or
 
-    - **(ii)** an organisation or a trust whose income is exempt under section CW 41 or CW 42; or
+    - **(ii)** an organisation or a trust whose income is exempt under section CW 41 or CW 42; or
 
     - **(iii)** a natural person that meets paragraph (b)﻿(i) and an organisation or a trust that meets paragraph (b)﻿(ii).
 
@@ -16,7 +16,7 @@
 
   - **(a)** a natural person for whom the creditor has natural love and affection; nor
 
-  - **(b)** an organisation or a trust whose income is exempt under section CW 41 or CW 42.
+  - **(b)** an organisation or a trust whose income is exempt under section CW 41 or CW 42.
 
 - **(3)** Subsection (4) does not apply when a trustee of a trust (**trust A**) to which subsection (1)﻿(b) applies makes a distribution to another trust (**trust B**) if—
 

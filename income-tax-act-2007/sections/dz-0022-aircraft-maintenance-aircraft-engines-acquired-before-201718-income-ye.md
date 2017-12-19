@@ -8,9 +8,9 @@
 
   - **(b)** the person is required to perform aircraft engine overhauls of the aircraft engine when operating the aircraft; and
 
-  - **(c)** the adjusted tax value of the aircraft engine or aircraft is reduced at the beginning of the 2017–18 income year by an amount under section EZ 23BA (Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased); and
+  - **(c)** the adjusted tax value of the aircraft engine or aircraft is reduced at the beginning of the 2017–18 income year by an amount under section EZ 23BA (Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased); and
 
-  - **(d)** the person does not make an election under section EJ 26 (Allocation of expenditure on aircraft engine overhauls: election by operator of single aircraft) for the 2017–18 income year.
+  - **(d)** the person does not make an election under section EJ 26 (Allocation of expenditure on aircraft engine overhauls: election by operator of single aircraft) for the 2017–18 income year.
 
 ### Deduction if aircraft engine overhaul since acquisition
 

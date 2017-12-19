@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under LH 3(1), LH 5(3), (4), LH 7(2), LH 8*
+*Made under LH 3(1), LH 5(3), (4), LH 7(2), LH 8*
 
 ## History
 

@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a person—
 
-  - **(a)** derives an amount on the disposal of timber and the amount is income of the person under section CB 24 (Disposal of timber or right to take timber) or CB 25 (Disposal of land with standing timber); and
+  - **(a)** derives an amount on the disposal of timber and the amount is income of the person under section CB 24 (Disposal of timber or right to take timber) or CB 25 (Disposal of land with standing timber); and
 
   - **(b)** has incurred expenditure in relation to the timber that is a cost of timber.
 
@@ -18,7 +18,7 @@
 
   - **(a)** for timber harvested from the land before the time of disposal, to the income year in which the timber first becomes trading stock of the person; or
 
-  - **(b)** otherwise, by section EA 2 (Other revenue account property).
+  - **(b)** otherwise, by section EA 2 (Other revenue account property).
 
 ### Meaning of timber
 
@@ -32,7 +32,7 @@
 
 ### Exception
 
-- **(4B)** Subsection (2) does not apply if the amount of income of the person under section CB 24 would be exempt income under section CW 1B (Treaty of Waitangi claim settlements: rights to take timber) but for section CW 1B(3).
+- **(4B)** Subsection (2) does not apply if the amount of income of the person under section CB 24 would be exempt income under section CW 1B (Treaty of Waitangi claim settlements: rights to take timber) but for section CW 1B(3).
 
 ### Link with subpart DA
 

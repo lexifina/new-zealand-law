@@ -7,7 +7,7 @@
 
 ### Deduction
 
-- **(2)** The person is allowed a deduction of the amount quantified in section EZ 7(2) (Acquiring patent rights before 1 April 1993).
+- **(2)** The person is allowed a deduction of the amount quantified in section EZ 7(2) (Acquiring patent rights before 1 April 1993).
 
 ### Link with subpart DA
 

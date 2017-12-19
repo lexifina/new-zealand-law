@@ -20,7 +20,7 @@
 
 - **(3)** In order to calculate the post facto adjustment, a person must,—
 
-  - **(a)** having regard to all amounts specified in section EZ 35(1) which have been paid or are payable, in respect of the financial arrangement, since acquisition or issue of the financial arrangement by the person to the end of the income year in which the post facto adjustment applies, calculate amounts of income or expenditure under the arrangement for each income year using the yield to maturity method as prescribed in a determination made by the Commissioner for the purposes of section EZ 35(2):
+  - **(a)** having regard to all amounts specified in section EZ 35(1) which have been paid or are payable, in respect of the financial arrangement, since acquisition or issue of the financial arrangement by the person to the end of the income year in which the post facto adjustment applies, calculate amounts of income or expenditure under the arrangement for each income year using the yield to maturity method as prescribed in a determination made by the Commissioner for the purposes of section EZ 35(2):
 
     provided that where the post facto adjustment is made at a time determined by subsection (2)﻿(b) or (c), the person is, for the purpose of the post facto adjustment calculation, deemed to have transferred the financial arrangement for an amount equal to its market value on the last day of the income year; and
 

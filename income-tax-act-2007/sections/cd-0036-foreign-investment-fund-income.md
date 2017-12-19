@@ -22,9 +22,9 @@
 
 - **(2)** Subsection (1)﻿(b)﻿(iv) does not apply if the person's interest in the company is included, at the beginning of the income year in which the payment is made, in a direct income interest of 10% or more in a FIF that, at the beginning of the income year,—
 
-  - **(a)** meets the requirements of section EX 35(b)﻿(i) to (iii) (Exemption for interest in FIF resident in Australia); and
+  - **(a)** meets the requirements of section EX 35(b)﻿(i) to (iii) (Exemption for interest in FIF resident in Australia); and
 
-  - **(b)** does not have its liability for income tax reduced by an exemption, allowance, or relief referred to in section EX 35(c)﻿(i) or (ii).
+  - **(b)** does not have its liability for income tax reduced by an exemption, allowance, or relief referred to in section EX 35(c)﻿(i) or (ii).
 
 ### Application of rule for certain managed funds
 

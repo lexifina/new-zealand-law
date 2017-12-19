@@ -2,7 +2,7 @@
 
 ### When election takes effect
 
-- **(1)** In a notice of election made under section HA 5, an income year later than the year of notice may be nominated as the year in which the election is to take effect and, if so, the election takes effect at the start of that income year.
+- **(1)** In a notice of election made under section HA 5, an income year later than the year of notice may be nominated as the year in which the election is to take effect and, if so, the election takes effect at the start of that income year.
   If no income year is nominated in the notice, the election takes effect at the start of the income year after the year of notice.
 
 ### Shareholder’s election after company becomes qualifying company
@@ -11,7 +11,7 @@
 
 ### Company’s first income year
 
-- **(3)** Despite subsection (1), if the company has not previously been required to provide a return of income, the first income year of the company may be nominated as the year in which the election is to take effect, subject to section HA 5(1B).
+- **(3)** Despite subsection (1), if the company has not previously been required to provide a return of income, the first income year of the company may be nominated as the year in which the election is to take effect, subject to section HA 5(1B).
   The Commissioner must be advised of this decision in the notice of election to be received within the time allowed by section 37 of the Tax Administration Act 1994 for providing a return for the company’s first income year.
 
 ### Election in effect until revoked

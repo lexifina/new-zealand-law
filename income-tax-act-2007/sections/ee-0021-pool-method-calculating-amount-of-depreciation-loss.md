@@ -44,9 +44,9 @@
 - **(6)** **Ending adjusted tax value** is the pool's adjusted tax value at the end of the income year before the deduction of an amount of depreciation loss for the pool for the income year.
   The value is, as applicable,—
 
-  - **(a)** increased by the amounts referred to in section EE 22(1) and (2)﻿(a):
+  - **(a)** increased by the amounts referred to in section EE 22(1) and (2)﻿(a):
 
-  - **(b)** decreased by the amount referred to in section EE 22(3).
+  - **(b)** decreased by the amount referred to in section EE 22(3).
 
 ### Months
 

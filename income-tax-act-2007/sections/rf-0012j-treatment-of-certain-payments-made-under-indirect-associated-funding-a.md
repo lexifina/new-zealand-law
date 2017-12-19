@@ -2,7 +2,7 @@
 
 ### Payments made under funding arrangements
 
-- **(1)** The payment made under an indirect associated funding arrangement described in section RF 12I(2), to the extent to which subsection (2) applies, is treated as made under a financial arrangement between the borrower and the indirect lender, and not made under a financial arrangement between the borrower and the direct lender.
+- **(1)** The payment made under an indirect associated funding arrangement described in section RF 12I(2), to the extent to which subsection (2) applies, is treated as made under a financial arrangement between the borrower and the indirect lender, and not made under a financial arrangement between the borrower and the direct lender.
 
 ### Treatment of payments
 
@@ -14,7 +14,7 @@
 
 ### When amounts of tax not withheld
 
-- **(3)** For the purposes of subsection (2)﻿(b), if the borrower does not withhold the full amount required to be withheld under sections RA 6 (Withholding and payment obligations for passive income) and RF 3, the direct lender must withhold NRWT on interest paid to them.
+- **(3)** For the purposes of subsection (2)﻿(b), if the borrower does not withhold the full amount required to be withheld under sections RA 6 (Withholding and payment obligations for passive income) and RF 3, the direct lender must withhold NRWT on interest paid to them.
 
 ### No liability for direct lender
 

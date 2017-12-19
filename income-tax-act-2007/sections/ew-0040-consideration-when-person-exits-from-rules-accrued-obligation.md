@@ -12,7 +12,7 @@
 
     - **(ii)** the person, not resident in New Zealand, ceases to be a party to the arrangement for the purpose of a business carried on by them through a fixed establishment in New Zealand; or
 
-    - **(iii)** the person starts using the arrangement for a private or domestic purpose and so it becomes an excepted financial arrangement described in any of section EW 5(18) to (20); and
+    - **(iii)** the person starts using the arrangement for a private or domestic purpose and so it becomes an excepted financial arrangement described in any of section EW 5(18) to (20); and
 
   - **(c)** at the time the situation arises, the person has an accrued obligation to pay consideration under the arrangement.
 

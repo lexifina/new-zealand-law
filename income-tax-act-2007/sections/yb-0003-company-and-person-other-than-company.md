@@ -18,7 +18,7 @@
 
 ### Aggregation rule for land provisions
 
-- **(4)** For the purposes of subsections (1) and (2), if a person (*person A*) and another person (*person B*) are associated under any of sections YB 4(1)﻿(b) and (2) to (4), YB 7, YB 8, and YB 10 to YB 14, person A is treated as holding anything held by person B.
+- **(4)** For the purposes of subsections (1) and (2), if a person (*person A*) and another person (*person B*) are associated under any of sections YB 4(1)﻿(b) and (2) to (4), YB 7, YB 8, and YB 10 to YB 14, person A is treated as holding anything held by person B.
 
 ### Person other than company
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section YB 3: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 3: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

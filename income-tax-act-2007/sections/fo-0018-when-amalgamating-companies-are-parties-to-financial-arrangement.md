@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when amalgamating companies are parties to a financial arrangement that exists on the date of the amalgamation of the companies and section FO 21 does not apply.
+- **(1)** This section applies when amalgamating companies are parties to a financial arrangement that exists on the date of the amalgamation of the companies and section FO 21 does not apply.
 
 ### Financial arrangement discharged
 
-- **(2)** The financial arrangement is, for the purposes of section EW 31 (Base price adjustment formula), treated as having been discharged immediately before the amalgamation.
+- **(2)** The financial arrangement is, for the purposes of section EW 31 (Base price adjustment formula), treated as having been discharged immediately before the amalgamation.
   The consideration for the discharge is as follows:
 
   - **(a)** on a resident's restricted amalgamation,—
@@ -41,7 +41,7 @@
 
 ### Amount remitted
 
-- **(7)** For the purposes of subsection (6), the other party to the financial arrangement is treated as having remitted an amount equal to the excess over market value of the outstanding accrued balance for the financial arrangement, *see* section FO 20.
+- **(7)** For the purposes of subsection (6), the other party to the financial arrangement is treated as having remitted an amount equal to the excess over market value of the outstanding accrued balance for the financial arrangement, *see* section FO 20.
 
 *Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, company, consideration, financial arrangement, market value, pay, resident’s restricted amalgamation*
 

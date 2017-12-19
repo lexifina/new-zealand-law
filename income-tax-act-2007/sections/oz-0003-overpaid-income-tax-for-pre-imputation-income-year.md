@@ -9,7 +9,7 @@
 
 - **(2)** The debit does not include an amount of overpaid income tax that is—
 
-  - **(a)** paid before an imputation debit under section OB 41 (ICA debit for loss of shareholder continuity); and
+  - **(a)** paid before an imputation debit under section OB 41 (ICA debit for loss of shareholder continuity); and
 
   - **(b)** no more than the debit for loss of shareholder continuity.
 

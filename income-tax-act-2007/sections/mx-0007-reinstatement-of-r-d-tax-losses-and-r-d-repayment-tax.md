@@ -8,7 +8,7 @@
 
     - **(i)** disposes of or transfers intangible property, core technology, intellectual property, or know-how, other than to the amalgamated company as part of an amalgamation and other than for consideration that is assessable income of the company and has a value no less than the market value of the property transferred:
 
-    - **(ii)** fails to meet a corporate eligibility requirement in section MX 2(a) or (b):
+    - **(ii)** fails to meet a corporate eligibility requirement in section MX 2(a) or (b):
 
     - **(iii)** has a liquidator appointed:
 
@@ -64,7 +64,7 @@
 
 ### Reinstatement of R&D tax losses
 
-- **(7)** The company is allowed a deduction under section DV 26 (Deduction for reinstatement of R&D tax losses) of an amount equal to the R&D repayment tax divided by the basic tax rate for a company.
+- **(7)** The company is allowed a deduction under section DV 26 (Deduction for reinstatement of R&D tax losses) of an amount equal to the R&D repayment tax divided by the basic tax rate for a company.
 
 ### Related provisions in Tax Administration Act 1994
 

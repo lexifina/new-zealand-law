@@ -14,7 +14,7 @@
 
 - **(2)** This section does not apply to expenditure incurred on—
 
-  - **(a)** revenue account property to which section EA 2 applies:
+  - **(a)** revenue account property to which section EA 2 applies:
 
   - **(b)** trading stock valued under subpart EB (Valuation of trading stock (including dealer’s livestock)):
 
@@ -22,15 +22,15 @@
 
   - **(d)** an excepted financial arrangement valued under subpart ED (Valuation of excepted financial arrangements):
 
-  - **(db)** a leasehold estate, or licence to use land, to which section EI 4B (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence) applies:
+  - **(db)** a leasehold estate, or licence to use land, to which section EI 4B (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence) applies:
 
-  - **(e)** a film or a film right to which sections EJ 4 to EJ 8 (which relate to films) apply:
+  - **(e)** a film or a film right to which sections EJ 4 to EJ 8 (which relate to films) apply:
 
-  - **(f)** a specified lease or a lease to which section EJ 10 (Personal property lease payments) applies:
+  - **(f)** a specified lease or a lease to which section EJ 10 (Personal property lease payments) applies:
 
-  - **(g)** property that arises as a result of petroleum development expenditure or petroleum exploration expenditure to which sections EJ 12 to EJ 20 (which relate to petroleum mining) apply:
+  - **(g)** property that arises as a result of petroleum development expenditure or petroleum exploration expenditure to which sections EJ 12 to EJ 20 (which relate to petroleum mining) apply:
 
-  - **(gb)** property that arises as a result of mining development expenditure or mining exploration expenditure to which sections EJ 20B to EJ 20E (which relate to mineral mining) apply:
+  - **(gb)** property that arises as a result of mining development expenditure or mining exploration expenditure to which sections EJ 20B to EJ 20E (which relate to mineral mining) apply:
 
   - **(h)** a financial arrangement valued under subpart EW (Financial arrangements rules).
 
@@ -38,9 +38,9 @@
 
 - **(3)** The unexpired portion of a person’s expenditure at the end of an income year—
 
-  - **(a)** is income of the person in the income year under section CH 2 (Adjustment for prepayments); and
+  - **(a)** is income of the person in the income year under section CH 2 (Adjustment for prepayments); and
 
-  - **(b)** is an amount for which the person is allowed a deduction in the following income year under section DB 50 (Adjustment for prepayments), if subsection (4B) does not apply.
+  - **(b)** is an amount for which the person is allowed a deduction in the following income year under section DB 50 (Adjustment for prepayments), if subsection (4B) does not apply.
 
 ### Unexpired portion: expenditure on goods
 
@@ -52,7 +52,7 @@
 
 ### Expenditure on goods used in aircraft engine overhaul
 
-- **(4B)** The unexpired portion of expenditure on pieces that are fitted to an aircraft engine as part of an aircraft engine overhaul is treated as being expenditure incurred in carrying out the aircraft engine overhaul for the purposes of sections DW 5 and DW 6 (which relate to the acquisition, overhaul, and leasing of aircraft engines).
+- **(4B)** The unexpired portion of expenditure on pieces that are fitted to an aircraft engine as part of an aircraft engine overhaul is treated as being expenditure incurred in carrying out the aircraft engine overhaul for the purposes of sections DW 5 and DW 6 (which relate to the acquisition, overhaul, and leasing of aircraft engines).
 
 ### Unexpired portion: expenditure on services
 
@@ -64,7 +64,7 @@
 
 ### Allowances reimbursing employees
 
-- **(7)** In the case of expenditure subject to sections CW 16B to CW 16F, CW 17, CW 17B, CW 17C, CW 17CB, CW 17CC, and CW 18 (which relate to expenditure, reimbursement, and allowances of employees), this section applies on the basis that the relevant services were performed in the income year in which the employee’s expenditure is expected to occur.
+- **(7)** In the case of expenditure subject to sections CW 16B to CW 16F, CW 17, CW 17B, CW 17C, CW 17CB, CW 17CC, and CW 18 (which relate to expenditure, reimbursement, and allowances of employees), this section applies on the basis that the relevant services were performed in the income year in which the employee’s expenditure is expected to occur.
 
 ### Commissioner’s discretionary relief
 

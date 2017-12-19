@@ -11,7 +11,7 @@
 
 ### Group companies: imputation credit accounts
 
-- **(3)** On the day before the date on which the status ends, the company’s imputation credit account is debited under section OB 41 (ICA debit for loss of shareholder continuity) by the lesser of—
+- **(3)** On the day before the date on which the status ends, the company’s imputation credit account is debited under section OB 41 (ICA debit for loss of shareholder continuity) by the lesser of—
 
   - **(a)** the balance of the credit account on that day after any credits are attached under section HA 15; and
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a retirement scheme contributor or retirement savings scheme does not withhold an amount of tax for a retirement scheme contribution under section RH 2(4).
+- **(1)** This section applies when a retirement scheme contributor or retirement savings scheme does not withhold an amount of tax for a retirement scheme contribution under section RH 2(4).
 
 ### Calculation of amount
 

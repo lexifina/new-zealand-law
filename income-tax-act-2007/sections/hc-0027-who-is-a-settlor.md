@@ -18,7 +18,7 @@
 
   - **(b)** provides financial assistance to the trust or for the benefit of the trust with an obligation to pay on demand, and the right to demand is not exercised or is deferred:
 
-  - **(c)** is treated as a settlor under section HC 28.
+  - **(c)** is treated as a settlor under section HC 28.
 
 ### Trusts for retirement benefits for employees
 
@@ -34,7 +34,7 @@
 
   - **(a)** some or all of the payment is used by the trustee to acquire shares under the terms of the employee share purchase agreement; and
 
-  - **(b)** an amount that is less than or equal to the payment used by the trustee would be income of an employee under section CE 1(1)﻿(d) (Amounts derived in connection with employment).
+  - **(b)** an amount that is less than or equal to the payment used by the trustee would be income of an employee under section CE 1(1)﻿(d) (Amounts derived in connection with employment).
 
 ### Contributions to foreign superannuation scheme
 

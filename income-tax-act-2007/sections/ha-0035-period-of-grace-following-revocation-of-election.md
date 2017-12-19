@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a company has been a qualifying company but no longer meets the requirement of section HA 5 through revocation of a shareholder’s election under section HA 32 or HA 33.
+- **(1)** This section applies when a company has been a qualifying company but no longer meets the requirement of section HA 5 through revocation of a shareholder’s election under section HA 32 or HA 33.
   But this section does not apply when—
 
   - **(a)** the revocation is brought about by the death of a person; or
@@ -19,7 +19,7 @@
 
 ### Extension of time
 
-- **(4)** In subsections (2) and (3), the Commissioner may extend the 63-day period on the application of the company or a person who is entitled to make an election under section HA 5.
+- **(4)** In subsections (2) and (3), the Commissioner may extend the 63-day period on the application of the company or a person who is entitled to make an election under section HA 5.
 
 *Defined in this Act: apply, Commissioner, company, notice, qualifying company, shareholder*
 

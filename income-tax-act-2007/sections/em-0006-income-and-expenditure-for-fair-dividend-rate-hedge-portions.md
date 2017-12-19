@@ -20,9 +20,9 @@
 
   - **(b)** **valuation period** is the number of days in whichever of the following periods is relevant:
 
-    - **(i)** the period described in section EM 1(1)﻿(a)﻿(ii):
+    - **(i)** the period described in section EM 1(1)﻿(a)﻿(ii):
 
-    - **(ii)** the unit valuation period described in section EX 53 (Fair dividend rate periodic method):
+    - **(ii)** the unit valuation period described in section EX 53 (Fair dividend rate periodic method):
 
   - **(c)** **days in the year** is the number of days in the income year in which the relevant period falls.
 

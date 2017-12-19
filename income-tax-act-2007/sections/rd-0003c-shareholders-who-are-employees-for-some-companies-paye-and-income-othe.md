@@ -10,7 +10,7 @@
 
 ### When this section does not apply
 
-- **(2)** This section does not apply for an income year if it or section RD 3B did previously apply but then, for 1 of the last 3 income years, ceased to apply for the person.
+- **(2)** This section does not apply for an income year if it or section RD 3B did previously apply but then, for 1 of the last 3 income years, ceased to apply for the person.
 
 ### PAYE
 

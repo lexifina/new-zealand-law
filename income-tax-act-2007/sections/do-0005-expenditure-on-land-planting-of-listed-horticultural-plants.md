@@ -36,7 +36,7 @@
 
 ### Deduction: expenditure on replaced plant if no deduction under section DO 6
 
-- **(6)** If a listed horticultural plant in a planting of the person ceases in an income year to exist or to be used in deriving assessable income and the person has no deduction under section DO 6 for the income year for the expenditure incurred in replacing the listed horticultural plant,—
+- **(6)** If a listed horticultural plant in a planting of the person ceases in an income year to exist or to be used in deriving assessable income and the person has no deduction under section DO 6 for the income year for the expenditure incurred in replacing the listed horticultural plant,—
 
   - **(a)** the person is allowed a deduction:
 
@@ -46,7 +46,7 @@
 
 ### Treatment of expenditure on replaced plant if deduction under section DO 6
 
-- **(7)** If a listed horticultural plant in a planting of the person ceases in an income year to exist or to be used in deriving assessable income and the person is allowed a deduction under section DO 6 for the income year for all or some of the expenditure incurred in replacing the listed horticultural plant,—
+- **(7)** If a listed horticultural plant in a planting of the person ceases in an income year to exist or to be used in deriving assessable income and the person is allowed a deduction under section DO 6 for the income year for all or some of the expenditure incurred in replacing the listed horticultural plant,—
 
   - **(a)** the person is not allowed a deduction under this section; and
 

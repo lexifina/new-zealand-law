@@ -4,7 +4,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** a company that is part of a consolidated group has a ring-fenced tax loss consisting of either an attributed CFC net loss or FIF net loss, or both, that is carried forward to a tax year and must be used under section IQ 6; and
+  - **(a)** a company that is part of a consolidated group has a ring-fenced tax loss consisting of either an attributed CFC net loss or FIF net loss, or both, that is carried forward to a tax year and must be used under section IQ 6; and
 
   - **(b)** the company was not part of the consolidated group in the earlier tax year in which the net loss arose; and
 

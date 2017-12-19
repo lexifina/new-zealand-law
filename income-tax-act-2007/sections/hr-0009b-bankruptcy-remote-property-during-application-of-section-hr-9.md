@@ -6,9 +6,9 @@ Despite section HR 9, property that a financial institution holds because of the
 
   - **(i)** does not relate to income tax or provisional tax; and
 
-  - **(ii)** would have been the relevant financial institution special purpose vehicle's tax debt in the absence of section HR 9:
+  - **(ii)** would have been the relevant financial institution special purpose vehicle's tax debt in the absence of section HR 9:
 
-- **(b)** the property could have been attached, charged, disposed of, or otherwise used in payment of the tax debt in the absence of section HR 9.
+- **(b)** the property could have been attached, charged, disposed of, or otherwise used in payment of the tax debt in the absence of section HR 9.
 
 *Defined in this Act: dispose, financial institution, financial institution special purpose vehicle, income tax, provisional tax, tax*
 

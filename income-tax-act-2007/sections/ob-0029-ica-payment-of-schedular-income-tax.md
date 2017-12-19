@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** An Australian ICA company has an imputation credit for a payment of income tax relating to the company’s schedular income tax liability for income derived under section CR 3 (Income of non-resident general insurer) or CV 16 (Non-resident shippers).
+- **(1)** An Australian ICA company has an imputation credit for a payment of income tax relating to the company’s schedular income tax liability for income derived under section CR 3 (Income of non-resident general insurer) or CV 16 (Non-resident shippers).
 
 ### Table reference
 

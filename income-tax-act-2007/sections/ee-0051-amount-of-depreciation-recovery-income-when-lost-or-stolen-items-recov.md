@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an item of property to which section EE 47(3) applies—
+- **(1)** This section applies when an item of property to which section EE 47(3) applies—
 
   - **(a)** is recovered in a later income year; and
 
@@ -16,7 +16,7 @@
 
 ### Person treated as deriving income: amount
 
-- **(3)** The person is treated as deriving an amount of depreciation recovery income equal to the amount of depreciation loss that the person has under section EE 48(2) for which they have been allowed a deduction.
+- **(3)** The person is treated as deriving an amount of depreciation recovery income equal to the amount of depreciation loss that the person has under section EE 48(2) for which they have been allowed a deduction.
 
 ### Person treated as deriving income: income year
 

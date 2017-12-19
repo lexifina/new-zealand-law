@@ -6,11 +6,11 @@
 
   - **(a)** a zero-rated investor:
 
-  - **(b)** an exiting investor who is treated under section HM 61 as zero-rated.
+  - **(b)** an exiting investor who is treated under section HM 61 as zero-rated.
 
 ### Using tax credit to satisfy income tax liability
 
-- **(2)** The investor may use the tax credit under section LS 3 or LS 4 (which relate to the use of tax credits) to satisfy their income tax liability for the tax year.
+- **(2)** The investor may use the tax credit under section LS 3 or LS 4 (which relate to the use of tax credits) to satisfy their income tax liability for the tax year.
   The amount of the credit is determined under subsection (3) or (4).
 
 ### Amount
@@ -37,7 +37,7 @@
 
 ## History
 
-- Section HM 52: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 52(3)﻿(b): amended, on 1 October 2010, by section 7(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section HM 52(3)﻿(b)﻿(i): amended, on 1 October 2010, by section 7(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section HM 52: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 52(3)﻿(b): amended, on 1 October 2010, by section 7(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section HM 52(3)﻿(b)﻿(i): amended, on 1 October 2010, by section 7(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section HM 52 list of defined terms *foreign tax*: repealed, on 30 March 2017, by section 142 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

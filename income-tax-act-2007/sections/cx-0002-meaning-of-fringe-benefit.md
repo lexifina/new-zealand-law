@@ -8,7 +8,7 @@
 
   - **(b)** either—
 
-    - **(i)** arises in a way described in any of sections CX 6, CX 9, CX 10, or CX 12 to CX 16; or
+    - **(i)** arises in a way described in any of sections CX 6, CX 9, CX 10, or CX 12 to CX 16; or
 
     - **(ii)** is an unclassified benefit; and
 

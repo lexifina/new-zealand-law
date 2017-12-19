@@ -16,7 +16,7 @@
 
 ### Amount adjusted
 
-- **(2)** The amount of the person’s credit in subsection (1) may be reduced or increased if section LK 7 applies.
+- **(2)** The amount of the person’s credit in subsection (1) may be reduced or increased if section LK 7 applies.
 
 ### Limitation to quarantined amount
 
@@ -50,7 +50,7 @@
 
   - **(a)** must be paid to the Commissioner if it has been used under section LA 2:
 
-  - **(b)** is extinguished, if it is carried forward under section LK 4.
+  - **(b)** is extinguished, if it is carried forward under section LK 4.
 
 ### Date for payment
 

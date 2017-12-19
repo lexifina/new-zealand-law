@@ -2,7 +2,7 @@
 
 ### Applicable accounting standard
 
-- **(1)** A person (the *interest holder*) who chooses to determine under this section whether a CFC is a non-attributing active CFC for the person for an accounting period must use an accounting standard (the *applicable accounting standard*) permitted by section EX 21C.
+- **(1)** A person (the *interest holder*) who chooses to determine under this section whether a CFC is a non-attributing active CFC for the person for an accounting period must use an accounting standard (the *applicable accounting standard*) permitted by section EX 21C.
 
 ### CFC as part of test group
 
@@ -36,7 +36,7 @@
 
   - **(a)** the CFCs in the test group are all acquired, or all disposed of, in the accounting period by the interest holder or by members (the *wholly-owned members*) of a wholly-owned group of companies that includes the interest holder; and
 
-  - **(b)** for the period in the accounting period in which the interest holder holds the interest in the first CFC, the interest holder or the wholly-owned members hold an income interest under section EX 17 of more than 50% in the first CFC and in each other CFC in the test group; and
+  - **(b)** for the period in the accounting period in which the interest holder holds the interest in the first CFC, the interest holder or the wholly-owned members hold an income interest under section EX 17 of more than 50% in the first CFC and in each other CFC in the test group; and
 
   - **(c)** the interest holder, or the wholly-owned members, own the first CFC and each other CFC in the test group—
 
@@ -48,7 +48,7 @@
 
 ### Threshold ratio
 
-- **(3)** A CFC is a non-attributing active CFC under section EX 21B(2)﻿(b) for an accounting period and an interest holder if, under subsection (4),—
+- **(3)** A CFC is a non-attributing active CFC under section EX 21B(2)﻿(b) for an accounting period and an interest holder if, under subsection (4),—
 
   - **(a)** the amount calculated using the formula in subsection (5) is less than 0.05; and
 
@@ -164,21 +164,21 @@
 
   - **(d)** income from a supply of telecommunications services that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(m) or (n):
 
-  - **(e)** attributed PIE income that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(o).
+  - **(e)** attributed PIE income that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(o).
 
 ### Removed passive
 
 - **(9)** *Removed passive* is zero if the interest holder does not choose to include an amount for this item or is the total of amounts that are included in the item *reported passive* or *added passive* for the accounting period and are in a category included in categories chosen by the interest holder from the following:
 
-  - **(a)** a dividend that is not included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(a) to (c):
+  - **(a)** a dividend that is not included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(a) to (c):
 
-  - **(b)** a royalty that would be included in the attributable CFC amount for the accounting period but for section EX 20B(5)﻿(a) to (d):
+  - **(b)** a royalty that would be included in the attributable CFC amount for the accounting period but for section EX 20B(5)﻿(a) to (d):
 
-  - **(c)** rent that would be included in the attributable CFC amount for the accounting period but for section EX 20B(7)﻿(a) to (c):
+  - **(c)** rent that would be included in the attributable CFC amount for the accounting period but for section EX 20B(7)﻿(a) to (c):
 
-  - **(cb)** gain or loss from a financial asset or financial liability that is a financial arrangement or agreement referred to in section EX 20B(12):
+  - **(cb)** gain or loss from a financial asset or financial liability that is a financial arrangement or agreement referred to in section EX 20B(12):
 
-  - **(d)** the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)﻿(k) to the extent, not exceeding the included amount, to which—
+  - **(d)** the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)﻿(k) to the extent, not exceeding the included amount, to which—
 
     - **(i)** the cost would be a deduction of the CFC in the accounting period if the CFC were a resident of New Zealand; and
 
@@ -226,9 +226,9 @@
 
 - **(11)** *Added revenue* is zero if the interest holder does not choose to include an amount for this item or is the total of amounts that are not included in the item *reported revenue* for the accounting period and are either or both of the following:
 
-  - **(a)** income from a life insurance policy that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(g):
+  - **(a)** income from a life insurance policy that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(g):
 
-  - **(b)** income from the disposal of revenue account property that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(k), if the property is—
+  - **(b)** income from the disposal of revenue account property that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(k), if the property is—
 
     - **(i)** not a share, financial arrangement, or life insurance policy; and
 
@@ -242,7 +242,7 @@
 
   - **(b)** a dividend to the extent to which it is included in the item removed passive, under subsection (9)﻿(a):
 
-  - **(c)** income from a supply of personal services that is included in the item reported revenue, and in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(h):
+  - **(c)** income from a supply of personal services that is included in the item reported revenue, and in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(h):
 
   - **(d)** income or loss from a share that is not revenue account property under this Act in the form of—
 
@@ -270,7 +270,7 @@
 
     - **(iii)** a foreign exchange gain on the liability:
 
-  - **(g)** if the applicable standard is former generally accepted accounting practice without IFRS, income from an asset that is not a financial asset under NZIAS 32 and not revenue account property as defined in section YA 1 (Definitions) in the form of—
+  - **(g)** if the applicable standard is former generally accepted accounting practice without IFRS, income from an asset that is not a financial asset under NZIAS 32 and not revenue account property as defined in section YA 1 (Definitions) in the form of—
 
     - **(i)** an increase in the fair value of the asset:
 
@@ -280,7 +280,7 @@
 
 ### Compliance with accounting standards
 
-- **(13)** If accounts meet the requirements of section EX 21C for the relevant accounting standard—
+- **(13)** If accounts meet the requirements of section EX 21C for the relevant accounting standard—
 
   - **(a)** the accounts are treated as complying with the relevant accounting standard for the purposes of subsection (2):
 

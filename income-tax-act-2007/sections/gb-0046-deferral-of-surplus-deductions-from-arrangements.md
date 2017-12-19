@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** an arrangement of the type described in section GB 45 is made; and
+  - **(a)** an arrangement of the type described in section GB 45 is made; and
 
   - **(b)** a person (the **participant**) is a party to the arrangement or affected by it; and
 

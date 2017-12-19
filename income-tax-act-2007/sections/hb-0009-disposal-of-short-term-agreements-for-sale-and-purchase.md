@@ -22,7 +22,7 @@
 
 ### Relationship with section HB 4
 
-- **(6)** Section HB 4 overrides this section.
+- **(6)** Section HB 4 overrides this section.
 
 *Defined in this Act: deduction, dispose, entering owner, excluded income, income tax liability, income year, look-through company, owner's interests, pay, short-term agreement for sale and purchase*
 

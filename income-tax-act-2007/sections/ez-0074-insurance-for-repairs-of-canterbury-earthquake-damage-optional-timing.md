@@ -8,9 +8,9 @@
 
   - **(b)** the damage—
 
-    - **(i)** does not result in the item being subject to a disposal and reacquisition under section EZ 70; and
+    - **(i)** does not result in the item being subject to a disposal and reacquisition under section EZ 70; and
 
-    - **(ii)** does not meet the requirements of section EE 47(4) (Events for purposes of section EE 44); and
+    - **(ii)** does not meet the requirements of section EE 47(4) (Events for purposes of section EE 44); and
 
   - **(c)** the person is entitled to an amount of insurance or compensation for the damage to the item; and
 
@@ -42,7 +42,7 @@
 
 ### Relationship with other sections
 
-- **(4)** This section overrides sections CG 4, EE 22, and EE 52 (which provide for receipts of insurance or indemnity payments) in relation to the timing of the person's—
+- **(4)** This section overrides sections CG 4, EE 22, and EE 52 (which provide for receipts of insurance or indemnity payments) in relation to the timing of the person's—
 
   - **(a)** income from the insurance receipt:
 

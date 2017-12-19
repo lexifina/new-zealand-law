@@ -8,9 +8,9 @@
 
     - **(i)** written off as bad in the income year:
 
-    - **(ii)** for which the debtor is released from making all remaining payments under the Insolvency Act 2006 excluding Part 5, subparts 1 and 2 of that Act, or under the Companies Act 1993, or under the laws of a country or territory other than New Zealand, and the person is required to calculate a base price adjustment by section EW 29 (When calculation of base price adjustment required) for the debt for the income year:
+    - **(ii)** for which the debtor is released from making all remaining payments under the Insolvency Act 2006 excluding Part 5, subparts 1 and 2 of that Act, or under the Companies Act 1993, or under the laws of a country or territory other than New Zealand, and the person is required to calculate a base price adjustment by section EW 29 (When calculation of base price adjustment required) for the debt for the income year:
 
-    - **(iii)** for which the debtor is a company that is released from making all remaining payments by a deed or agreement of composition, and the person is required to calculate a base price adjustment by section EW 29 for the debt for the income year; and
+    - **(iii)** for which the debtor is a company that is released from making all remaining payments by a deed or agreement of composition, and the person is required to calculate a base price adjustment by section EW 29 for the debt for the income year; and
 
   - **(b)** in the case of the bad debts described in subsections (2) to (5), the requirements of the relevant subsection are met.
 
@@ -84,7 +84,7 @@
 
   - **(b)** *limited recourse consideration* is the amount of consideration paid to the person under a limited-recourse arrangement that relates to the financial arrangement:
 
-  - **(c)** *adjustment amount* is an amount allocated for the income year under section EW 15D (IFRS financial reporting method) for the limited-recourse arrangement, to the extent to which the amount arises solely because of the reduction in the value of the limited-recourse arrangement due to the financial arrangement’s relevant bad debt amount.
+  - **(c)** *adjustment amount* is an amount allocated for the income year under section EW 15D (IFRS financial reporting method) for the limited-recourse arrangement, to the extent to which the amount arises solely because of the reduction in the value of the limited-recourse arrangement due to the financial arrangement’s relevant bad debt amount.
 
 ### Limited recourse: base price adjustment
 
@@ -96,7 +96,7 @@
 
 ### Deduction: bad debt representing loss already offset
 
-- **(5)** A person is allowed a deduction for a bad debt only to the extent to which it is more than the total of the amounts offset under section IC 1 (Company A making tax loss available to company B) that are described in paragraphs (e) and (f) if—
+- **(5)** A person is allowed a deduction for a bad debt only to the extent to which it is more than the total of the amounts offset under section IC 1 (Company A making tax loss available to company B) that are described in paragraphs (e) and (f) if—
 
   - **(a)** the person writing off the amount of debt is a company (**company A**); and
 
@@ -110,7 +110,7 @@
 
   - **(d)** company B or company C has a tax loss, in the calculation of which the amount used is taken into account; and
 
-  - **(e)** company A, or a company that is part of the same group of companies as company A at any time in the income year in which company B or company C has the tax loss, offsets an amount for the tax loss under section IC 1; and
+  - **(e)** company A, or a company that is part of the same group of companies as company A at any time in the income year in which company B or company C has the tax loss, offsets an amount for the tax loss under section IC 1; and
 
   - **(f)** the offset is in a tax year before the tax year that corresponds to the income year in which company A writes off the amount of debt, but not before the 1993–94 tax year.
 

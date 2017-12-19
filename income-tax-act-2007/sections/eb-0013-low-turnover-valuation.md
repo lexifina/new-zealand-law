@@ -4,11 +4,11 @@
 
 - **(1)** A person who is a low-turnover trader may value closing stock—
 
-  - **(a)** by a standard valuation method, as described in sections EB 6 to EB 12; or
+  - **(a)** by a standard valuation method, as described in sections EB 6 to EB 12; or
 
-  - **(b)** by a low-turnover valuation method, as described in sections EB 14 to EB 22; or
+  - **(b)** by a low-turnover valuation method, as described in sections EB 14 to EB 22; or
 
-  - **(c)** as low value trading stock, in the circumstances described in section EB 23.
+  - **(c)** as low value trading stock, in the circumstances described in section EB 23.
 
 ### Meaning of low-turnover trader
 

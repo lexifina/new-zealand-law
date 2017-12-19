@@ -12,7 +12,7 @@
 
 ### Inclusion for particular purpose
 
-- **(2)** For the purposes of section GB 20 (Arrangements involving petroleum and mineral mining), a mineral mining asset also includes an asset that is acquired by a mineral miner for the purposes of their mining operations or associated mining operations.
+- **(2)** For the purposes of section GB 20 (Arrangements involving petroleum and mineral mining), a mineral mining asset also includes an asset that is acquired by a mineral miner for the purposes of their mining operations or associated mining operations.
 
 ### Exclusion
 

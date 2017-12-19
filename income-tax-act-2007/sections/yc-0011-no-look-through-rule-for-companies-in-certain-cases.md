@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a company (the **shareholder company**) has, before section YC 4 is applied to that interest, a voting interest or market value interest in another company (the **issuing company**) and either subsection (2) or (3) applies.
+- **(1)** This section applies when a company (the **shareholder company**) has, before section YC 4 is applied to that interest, a voting interest or market value interest in another company (the **issuing company**) and either subsection (2) or (3) applies.
 
 ### First case: limited attribution company holding less than 50%
 
@@ -10,11 +10,11 @@
 
   - **(a)** is a limited attribution company; and
 
-  - **(b)** the voting interest or market value interest, when added to any interests which the shareholder company is treated as having under section YC 4, as modified by this section and section YC 10, is less than 50%.
+  - **(b)** the voting interest or market value interest, when added to any interests which the shareholder company is treated as having under section YC 4, as modified by this section and section YC 10, is less than 50%.
 
 ### Second case: shareholder not associated and would be attributed less than 10%
 
-- **(3)** A person (the **shareholder**), who holds a voting or market value interest in the shareholder company, to whom the relevant portion of the voting interest or market value interest in the issuing company would be attributed under section YC 4, assuming section YC 10 does not then apply to the portion,—
+- **(3)** A person (the **shareholder**), who holds a voting or market value interest in the shareholder company, to whom the relevant portion of the voting interest or market value interest in the issuing company would be attributed under section YC 4, assuming section YC 10 does not then apply to the portion,—
 
   - **(a)** is not associated with the issuing company; and
 

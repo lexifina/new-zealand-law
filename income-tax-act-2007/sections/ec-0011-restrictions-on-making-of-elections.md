@@ -12,7 +12,7 @@
 
   - **(a)** an election to value livestock of a particular type under the herd scheme, as described in section EC 14; and
 
-  - **(b)** an election to adopt a herd value ratio or the Chatham Islands adjustment to the herd value ratio for livestock of any type when the income year is the first income year in which the particular livestock is valued under the herd scheme, as described in sections EC 17 to EC 19; and
+  - **(b)** an election to adopt a herd value ratio or the Chatham Islands adjustment to the herd value ratio for livestock of any type when the income year is the first income year in which the particular livestock is valued under the herd scheme, as described in sections EC 17 to EC 19; and
 
   - **(c)** a later election, described in section EC 8(2)﻿(b) and (c), to value livestock of a particular type under a valuation method other than the herd scheme.
 

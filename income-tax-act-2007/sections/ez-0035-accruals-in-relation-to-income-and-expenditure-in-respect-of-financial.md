@@ -120,7 +120,7 @@
 
   - **(a)** to a cash basis holder; or
 
-  - **(b)** in relation to a financial arrangement and a person, in any income year where section EZ 38 applies to that person and to that financial arrangement; or
+  - **(b)** in relation to a financial arrangement and a person, in any income year where section EZ 38 applies to that person and to that financial arrangement; or
 
   - **(c)** in relation to a financial arrangement where—
 

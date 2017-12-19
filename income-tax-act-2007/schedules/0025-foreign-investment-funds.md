@@ -1,6 +1,6 @@
 # Schedule 25: Foreign investment funds
 
-*Made under ss CQ 5, DN 6, EX 28, EX 29, EX 31, EX 32, EX 35–EX 39, EX 46, EZ 32*
+*Made under ss CQ 5, DN 6, EX 28, EX 29, EX 31, EX 32, EX 35–EX 39, EX 46, EZ 32*
 
 ### Part A: Entities treated as foreign investment funds
 

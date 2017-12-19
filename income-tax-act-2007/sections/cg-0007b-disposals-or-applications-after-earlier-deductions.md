@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a person—
 
-  - **(a)** has a deduction under section DB 19, DB 37, or DB 40BA (which relate to expenditure on abortive or failed applications) for expenditure; and
+  - **(a)** has a deduction under section DB 19, DB 37, or DB 40BA (which relate to expenditure on abortive or failed applications) for expenditure; and
 
   - **(b)** acquires property (the *application property*) as a result of the expenditure; and
 

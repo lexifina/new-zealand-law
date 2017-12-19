@@ -10,7 +10,7 @@ An employer must—
 
   - **(iii)** the amount of any payroll donations for the pay period; and
 
-  - **(iv)** the amount of any tax credit under section LD 4 (Tax credits for payroll donations); and
+  - **(iv)** the amount of any tax credit under section LD 4 (Tax credits for payroll donations); and
 
 - **(b)** provide information a PAYE intermediary seeks in the time agreed by the employer and PAYE intermediary.
 
@@ -18,5 +18,5 @@ An employer must—
 
 ## History
 
-- Section RD 8(a)﻿(iii): added, on 6 January 2010, by section 546 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 8(a)﻿(iv): added, on 6 January 2010, by section 546 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 8(a)﻿(iii): added, on 6 January 2010, by section 546 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 8(a)﻿(iv): added, on 6 January 2010, by section 546 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

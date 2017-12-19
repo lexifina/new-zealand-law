@@ -12,11 +12,11 @@
 
 ### Income
 
-- **(2)** The amount is income of the company under section CV 2 (Consolidated groups: income of company in group).
+- **(2)** The amount is income of the company under section CV 2 (Consolidated groups: income of company in group).
 
 ### Relationship with section CB 15C
 
-- **(3)** This section is overridden by section CB 15C(2) (Council-controlled organisations and other companies).
+- **(3)** This section is overridden by section CB 15C(2) (Council-controlled organisations and other companies).
 
 *Defined in this Act: amount, business, company, consolidated group, income*
 

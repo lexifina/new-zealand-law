@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an employer provides a benefit to their employee in an employment-related loan and the employer does not choose to determine the value of the benefit under section RD 35.
+- **(1)** This section applies when an employer provides a benefit to their employee in an employment-related loan and the employer does not choose to determine the value of the benefit under section RD 35.
 
 ### Amount of interest or amount under financial arrangement
 

@@ -2,7 +2,7 @@
 
 ### Choosing to become listed PIE
 
-- **(1)** A company that is not listed on a recognised exchange in New Zealand may choose under section HM 71 to become a listed PIE if it—
+- **(1)** A company that is not listed on a recognised exchange in New Zealand may choose under section HM 71 to become a listed PIE if it—
 
   - **(a)** has 100 shareholders or more; and
 
@@ -32,7 +32,7 @@
 
 ## History
 
-- Section HM 18: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 18: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 18(1)﻿(c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section HM 18(1)﻿(c): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section HM 18(3) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 48(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

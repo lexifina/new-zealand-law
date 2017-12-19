@@ -7,7 +7,7 @@
   - **(a)** the amount of a transfer under section LA 6(2)﻿(d) (Remaining refundable credits:
     PAYE, RWT, and certain other items) to the extent to which the transfer does not lead to a refund of income tax:
 
-  - **(b)** the amount of a refund to the authority under section LA 6(2)﻿(e).
+  - **(b)** the amount of a refund to the authority under section LA 6(2)﻿(e).
 
   - **(c)**
 

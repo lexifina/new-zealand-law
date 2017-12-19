@@ -24,10 +24,10 @@
 
 - Section OZ 10: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OZ 10 heading: amended, on 1 April 2017, by section 252(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OZ 10(1)﻿(a): amended, on 1 October 2010, by section 17(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 10(1)﻿(a): amended, on 1 October 2010, by section 17(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 10(1)﻿(b): amended, on 1 April 2017, by section 252(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 10(1)﻿(b)﻿(i): amended, on 1 April 2017, by section 252(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OZ 10(1)﻿(b)﻿(i): amended, on 1 October 2010, by section 17(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 10(1)﻿(b)﻿(i): amended, on 1 October 2010, by section 17(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 10(1)﻿(b)﻿(ii): repealed, on 1 April 2017, by section 252(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 10(1)﻿(b)﻿(iii): repealed, on 1 April 2017, by section 252(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 10(2): replaced, on 1 April 2017, by section 252(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

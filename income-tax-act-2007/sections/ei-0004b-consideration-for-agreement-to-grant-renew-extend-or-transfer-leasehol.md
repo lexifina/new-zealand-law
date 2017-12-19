@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person, in an income year, derives an amount that is income under section CC 1B (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence), or incurs an amount of expenditure that is allowed as a deduction under section DB 20B (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence), and the amount is incurred or derived—
+- **(1)** This section applies when a person, in an income year, derives an amount that is income under section CC 1B (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence), or incurs an amount of expenditure that is allowed as a deduction under section DB 20B (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence), and the amount is incurred or derived—
 
   - **(a)** in relation to a right (the **land right**) that is a leasehold estate or a licence to use land; and
 

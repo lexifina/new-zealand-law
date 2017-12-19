@@ -18,10 +18,10 @@
 
 ### Deduction reduced
 
-- **(2)** The deduction allowed to the person under section DS 1 or DS 2 is reduced to the amount that the Commissioner considers would have been allowed had the arrangements not occurred.
+- **(2)** The deduction allowed to the person under section DS 1 or DS 2 is reduced to the amount that the Commissioner considers would have been allowed had the arrangements not occurred.
 
 ### Allocation
 
-- **(3)** The deduction allocated under section EJ 4, EJ 5, EJ 7, or EJ 8 is allocated to the income year to which the Commissioner considers it would have been allocated had the arrangements not occurred.
+- **(3)** The deduction allocated under section EJ 4, EJ 5, EJ 7, or EJ 8 is allocated to the income year to which the Commissioner considers it would have been allocated had the arrangements not occurred.
 
 *Defined in this Act: arrangement, Commissioner, deduction, film production expenditure, film right, income year*

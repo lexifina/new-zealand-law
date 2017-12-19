@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person has ownership interests in a company or a trustee who is a linked trustee for the person under section FE 4 (Some definitions) has ownership interests in the company; and
+  - **(a)** a person has ownership interests in a company or a trustee who is a linked trustee for the person under section FE 4 (Some definitions) has ownership interests in the company; and
 
   - **(b)** an arrangement affects the relationship between the level of an ownership interest in the company relating to the person and the company's debt relating to the person; and
 

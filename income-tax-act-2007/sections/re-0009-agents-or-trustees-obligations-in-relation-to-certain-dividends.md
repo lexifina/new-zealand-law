@@ -6,7 +6,7 @@
 
 ### Dividends other than those having the nature of interest
 
-- **(2)** To the extent to which the resident passive income consists of a dividend other than a dividend treated as interest, an amount of tax that must be withheld under section RE 3 is treated as an amount to which the RWT rules apply.
+- **(2)** To the extent to which the resident passive income consists of a dividend other than a dividend treated as interest, an amount of tax that must be withheld under section RE 3 is treated as an amount to which the RWT rules apply.
 
 ### Non-cash dividends
 
@@ -14,7 +14,7 @@
 
 ### Obligation of person paying not overridden
 
-- **(4)** This section does not override the obligation of the person who pays the resident passive income to the agent or trustee to withhold RWT for the payment under section RE 4.
+- **(4)** This section does not override the obligation of the person who pays the resident passive income to the agent or trustee to withhold RWT for the payment under section RE 4.
 
 *Defined in this Act: amount, amount of tax, Commissioner, dividend, dividend treated as interest, non-cash dividend, pay, resident passive income, RWT, RWT rules, trustee*
 

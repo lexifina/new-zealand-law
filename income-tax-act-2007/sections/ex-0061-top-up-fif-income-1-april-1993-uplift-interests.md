@@ -12,7 +12,7 @@
 
   - **(d)** was treated as having reacquired the interest on 1 April 1993 for an uplifted cost under section CG 23(1)﻿(d) of the Income Tax Act 1994 or EZ 7 of the Income Tax Act 2004; and
 
-  - **(e)** derives in the period, from holding or disposing of the interest, an amount that would have been income if section EX 59(2) had not applied.
+  - **(e)** derives in the period, from holding or disposing of the interest, an amount that would have been income if section EX 59(2) had not applied.
 
 ### Formula
 
@@ -24,7 +24,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** **total income gains** is the total of amounts, including the amount in question, that the person derived until that time from holding or disposing of the interest that would have been income if section EX 59(2) had not applied:
+  - **(a)** **total income gains** is the total of amounts, including the amount in question, that the person derived until that time from holding or disposing of the interest that would have been income if section EX 59(2) had not applied:
 
   - **(b)** **total FIF income** is the total of FIF income, reduced by the total of any FIF losses, that the person derived from the interest until, and including, the relevant period.
 

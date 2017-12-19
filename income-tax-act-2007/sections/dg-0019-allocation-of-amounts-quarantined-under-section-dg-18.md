@@ -4,13 +4,13 @@
 
 - **(1)** This section applies for an income year (the **current year**) when—
 
-  - **(a)** a person has an amount of excess expenditure quarantined under section DG 18 for an income year before the current year; and
+  - **(a)** a person has an amount of excess expenditure quarantined under section DG 18 for an income year before the current year; and
 
-  - **(b)** an outstanding profit balance referred to in section DG 17(4) is available for use for the current year.
+  - **(b)** an outstanding profit balance referred to in section DG 17(4) is available for use for the current year.
 
 ### How this section applies
 
-- **(2)** This section applies sequentially in the order set out in section DG 18(2) and (3) until the outstanding profit balance is reduced to zero.
+- **(2)** This section applies sequentially in the order set out in section DG 18(2) and (3) until the outstanding profit balance is reduced to zero.
 
 ### Deduction and allocation
 
@@ -28,11 +28,11 @@
 
   - **(a)** **outstanding profit balance**,—
 
-    - **(i)** for company B, is the amount of the outstanding profit balance determined for the company for the current year under section DG 18(5), if applicable, or otherwise under section DG 17(4):
+    - **(i)** for company B, is the amount of the outstanding profit balance determined for the company for the current year under section DG 18(5), if applicable, or otherwise under section DG 17(4):
 
-    - **(ii)** for a shareholder, is the amount that is the person's share of the outstanding profit balance for the current year under section DG 18(5), if applicable, or otherwise under section DG 17(4), calculated using the formula in section DG 13(3), treating the outstanding profit balance as if it were the net asset balance:
+    - **(ii)** for a shareholder, is the amount that is the person's share of the outstanding profit balance for the current year under section DG 18(5), if applicable, or otherwise under section DG 17(4), calculated using the formula in section DG 13(3), treating the outstanding profit balance as if it were the net asset balance:
 
-  - **(b)** **expenditure** is the total amount of deductions that the person is allowed for the current year under sections DG 12 to DG 14, as applicable, and after any necessary apportionment.
+  - **(b)** **expenditure** is the total amount of deductions that the person is allowed for the current year under sections DG 12 to DG 14, as applicable, and after any necessary apportionment.
 
 ### Recalculation of outstanding profit balance
 

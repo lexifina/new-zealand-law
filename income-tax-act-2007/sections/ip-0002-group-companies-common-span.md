@@ -2,7 +2,7 @@
 
 ### Common span
 
-- **(1)** In this subpart, the corresponding parts of company A’s income year and company B’s income year when the requirements for commonality of ownership under section IC 5(1)﻿(a) (Company B using company A’s tax loss) are met is called the **common span**.
+- **(1)** In this subpart, the corresponding parts of company A’s income year and company B’s income year when the requirements for commonality of ownership under section IC 5(1)﻿(a) (Company B using company A’s tax loss) are met is called the **common span**.
 
 ### Common span when balance dates differ
 

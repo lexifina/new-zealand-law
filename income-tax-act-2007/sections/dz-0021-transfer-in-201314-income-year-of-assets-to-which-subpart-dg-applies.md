@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a company has on 31 March 2013 an asset described in section DG 3 (Meaning of asset for this subpart); and
+  - **(a)** a company has on 31 March 2013 an asset described in section DG 3 (Meaning of asset for this subpart); and
 
   - **(b)** the asset is transferred before the end of the company's 2013–14 income year to—
 
@@ -16,7 +16,7 @@
 
 ### Disposal by transferor
 
-- **(2)** For the purposes of section CG 1 (Amount of depreciation recovery income) and subpart EE (Depreciation),—
+- **(2)** For the purposes of section CG 1 (Amount of depreciation recovery income) and subpart EE (Depreciation),—
 
   - **(a)** the company is treated as disposing of the asset for an amount equal to the adjusted tax value of the asset on the day of the transfer; and
 

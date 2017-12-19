@@ -29,7 +29,7 @@
 
   - **(g)** income tax paid by crediting an amount under subpart LP (Tax credits for supplementary dividends); or
 
-  - **(h)** further income tax applied under section OB 65 or OB 66 (which relate to further income tax) to pay income tax or provisional tax; or
+  - **(h)** further income tax applied under section OB 65 or OB 66 (which relate to further income tax) to pay income tax or provisional tax; or
 
   - **(i)** income tax paid by crediting further income tax under section OB 69(3) (Further income tax paid satisfying liability for income tax).
 

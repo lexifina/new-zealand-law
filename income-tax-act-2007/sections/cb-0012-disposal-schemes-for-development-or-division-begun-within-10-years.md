@@ -16,6 +16,6 @@
 
 ### Exclusions
 
-- **(2)** Subsection (1) is overridden by the exclusions for residential land in section CB 17, for business premises in section CB 20, for farm land in section CB 21, and for investment land in section CB 23.
+- **(2)** Subsection (1) is overridden by the exclusions for residential land in section CB 17, for business premises in section CB 20, for farm land in section CB 21, and for investment land in section CB 23.
 
 *Defined in this Act: amount, business, dispose, income, land, year*

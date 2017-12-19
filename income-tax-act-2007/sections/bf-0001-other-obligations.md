@@ -8,7 +8,7 @@ A person must pay the following types of income or ancillary tax under the relev
 
 - **(c)** further income tax under Part O (Memorandum accounts):
 
-- **(d)** RLWT under subpart RL (Residential land withholding tax), if the person is described in section RL 2 (Vendors: who must pay, and how?).
+- **(d)** RLWT under subpart RL (Residential land withholding tax), if the person is described in section RL 2 (Vendors: who must pay, and how?).
 
 - **(e)**
 

@@ -40,7 +40,7 @@
 
 ### Relationship with sections CG 2C to CG 2E
 
-- **(5)** Sections CG 2C to CG 2E override this section.
+- **(5)** Sections CG 2C to CG 2E override this section.
 
 *Defined in this Act: amount, deduction, dividend, income, income year, New Zealand, pay*
 

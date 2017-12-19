@@ -4,7 +4,7 @@
 
 - **(1)** This section applies to a person who, in an income year (the **current year**),—
 
-  - **(a)** has an excepted financial arrangement, of a type (the **arrangement type**) described in section EW 5(21) to (25) (What is an excepted financial arrangement?), denominated in a foreign currency; and
+  - **(a)** has an excepted financial arrangement, of a type (the **arrangement type**) described in section EW 5(21) to (25) (What is an excepted financial arrangement?), denominated in a foreign currency; and
 
   - **(b)** has an amount of foreign currency payable or receivable under the excepted financial arrangement (a **foreign currency payment**) at the end of the current year.
 

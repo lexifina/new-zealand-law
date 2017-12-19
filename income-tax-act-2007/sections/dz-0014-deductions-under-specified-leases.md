@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections FZ 2 and FZ 4 (which relate to specified leases).
+- **(1)** This section applies for the purposes of sections FZ 2 and FZ 4 (which relate to specified leases).
 
 ### Lessor
 
@@ -12,9 +12,9 @@
 
 - **(3)** A lessee under a specified lease is denied a deduction for expenditure incurred by them under the lease except to the extent to which the expenditure—
 
-  - **(a)** would be allowed as a deduction to the lessee under section BD 2 (Deductions); and
+  - **(a)** would be allowed as a deduction to the lessee under section BD 2 (Deductions); and
 
-  - **(b)** is no more than the sum of the amounts calculated under section FZ 3(2)﻿(a) (Income of lessor under specified lease) for the initial period, if any, and each instalment period that ends in the income year.
+  - **(b)** is no more than the sum of the amounts calculated under section FZ 3(2)﻿(a) (Income of lessor under specified lease) for the initial period, if any, and each instalment period that ends in the income year.
 
 ### Link with subpart DA
 

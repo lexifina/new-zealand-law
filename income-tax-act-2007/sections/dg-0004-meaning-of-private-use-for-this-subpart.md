@@ -63,7 +63,7 @@
 ### Exempt income
 
 - **(6)** Subsections (3) to (5) do not apply if the person derives an amount of exempt income in relation to the use of the asset.
-  For the treatment of certain amounts of income derived from the use of assets as described in this section, *see* section CW 8B (Certain amounts derived from use of assets).
+  For the treatment of certain amounts of income derived from the use of assets as described in this section, *see* section CW 8B (Certain amounts derived from use of assets).
 
 > Example
 >

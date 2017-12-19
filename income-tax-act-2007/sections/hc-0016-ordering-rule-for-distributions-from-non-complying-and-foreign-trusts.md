@@ -49,7 +49,7 @@
 
 - **(6)** This section does not apply to the following distributions which are instead treated as consisting of the amount that reflects the terms of the trust or the terms of the exercise of the trustee’s discretion:
 
-  - **(a)** a distribution by the trustee of a complying trust which is treated as exempt income under section CW 53 (Distributions from complying trusts), unless an election to pay income tax on trustee income has been made for the purposes of section HZ 2 (Trusts that may become complying trusts); or
+  - **(a)** a distribution by the trustee of a complying trust which is treated as exempt income under section CW 53 (Distributions from complying trusts), unless an election to pay income tax on trustee income has been made for the purposes of section HZ 2 (Trusts that may become complying trusts); or
 
   - **(b)** a distribution from a non-discretionary trust—
 
@@ -59,11 +59,11 @@
 
     - **(iii)** on which no settlement has been made after 17 December 1987; or
 
-  - **(c)** a distribution from a trust other than a non-complying trust that is settled by a natural person who makes an election under section HC 30(2).
+  - **(c)** a distribution from a trust other than a non-complying trust that is settled by a natural person who makes an election under section HC 30(2).
 
 ### Exclusions: taxable distributions
 
-- **(7)** This section does not apply to a distribution described in section HC 15(6).
+- **(7)** This section does not apply to a distribution described in section HC 15(6).
 
 ### Meaning of non-discretionary trust
 

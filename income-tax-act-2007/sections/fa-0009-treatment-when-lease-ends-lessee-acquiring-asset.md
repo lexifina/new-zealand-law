@@ -22,7 +22,7 @@
 
 ### Payment relating to aircraft engine overhaul
 
-- **(5)** Expenditure of a person that relates to an aircraft including an unpriced aircraft engine and is deductible under sections DW 5 and DW 6 (which relate to aircraft engine acquisitions and overhauls) is not included in an amount of consideration paid by the person for the aircraft, for the purposes of this section.
+- **(5)** Expenditure of a person that relates to an aircraft including an unpriced aircraft engine and is deductible under sections DW 5 and DW 6 (which relate to aircraft engine acquisitions and overhauls) is not included in an amount of consideration paid by the person for the aircraft, for the purposes of this section.
 
 *Defined in this Act: aircraft engine, amount, associated person, consideration, finance lease, income, income year, lessee, personal property lease asset, term of the lease, unpriced aircraft engine*
 

@@ -6,9 +6,9 @@
 
   - **(a)** an ICA company joins a wholly-owned group of companies (the *new group*) from another group of companies (the *former group*); and
 
-  - **(ab)** if the former group is not a wholly-owned group of companies, the ICA company has transferred imputation credits under section OB 83 to a company in the former group; and
+  - **(ab)** if the former group is not a wholly-owned group of companies, the ICA company has transferred imputation credits under section OB 83 to a company in the former group; and
 
-  - **(b)** the ICA company is not liable for imputation additional tax under section OB 72(5).
+  - **(b)** the ICA company is not liable for imputation additional tax under section OB 72(5).
 
 ### Restricted refund amount for company and new group
 
@@ -24,13 +24,13 @@
 
     - **(i)** the amount in the tax pooling account provided by or for the benefit of the ICA company that is more than the company's liability to pay income tax or provisional tax at the time:
 
-    - **(ii)** the amount of the refund to which the ICA company is entitled under sections RM 2, RM 4, and RM 5 (which relate to refunds of excess tax) other than an amount affected by a restriction under subsection (5) for the company and another group:
+    - **(ii)** the amount of the refund to which the ICA company is entitled under sections RM 2, RM 4, and RM 5 (which relate to refunds of excess tax) other than an amount affected by a restriction under subsection (5) for the company and another group:
 
   - **(b)** *ICA credit balance* is the credit balance of the ICA company's imputation credit account immediately before the company joins the new group.
 
 ### Payment to Commissioner
 
-- **(4)** If the restricted refund amount is greater than the amount referred to in subsection (3)﻿(a)﻿(ii), the ICA company must pay to the Commissioner an amount equal to the excess and the Commissioner must hold the amount with the balance of the restricted refund amount as if the excess were a refund to which the company were entitled under section RM 2 (Refunds for overpaid tax).
+- **(4)** If the restricted refund amount is greater than the amount referred to in subsection (3)﻿(a)﻿(ii), the ICA company must pay to the Commissioner an amount equal to the excess and the Commissioner must hold the amount with the balance of the restricted refund amount as if the excess were a refund to which the company were entitled under section RM 2 (Refunds for overpaid tax).
 
 ### Use of restricted refund amount: former group wholly-owned
 
@@ -68,7 +68,7 @@
 
 ### Restriction additional to other requirements
 
-- **(6)** The restriction imposed by subsection (5) or (5B) on the use of a restricted refund amount is in addition to the requirements under other provisions of the Act for a refund or the satisfaction of a tax liability from an amount to which the ICA company is entitled under sections RM 2, RM 4, and RM 5.
+- **(6)** The restriction imposed by subsection (5) or (5B) on the use of a restricted refund amount is in addition to the requirements under other provisions of the Act for a refund or the satisfaction of a tax liability from an amount to which the ICA company is entitled under sections RM 2, RM 4, and RM 5.
 
 ### Reducing restricted refund amount
 
@@ -80,7 +80,7 @@
 
   - **(c)** a payment of imputation additional tax under subsection (8) relating to the restricted refund amount:
 
-  - **(d)** a payment of imputation additional tax under section OB 71(4) relating to the restricted refund amount.
+  - **(d)** a payment of imputation additional tax under section OB 71(4) relating to the restricted refund amount.
 
 ### Liability for imputation additional tax
 

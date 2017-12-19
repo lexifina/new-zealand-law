@@ -14,7 +14,7 @@
 
 ### Tax liability
 
-- **(3)** An entity that becomes a PIE in a tax year and is liable to pay an amount of income tax because of the disposal and reacquisition referred to in section HM 75 may satisfy the tax liability by paying the Commissioner at least—
+- **(3)** An entity that becomes a PIE in a tax year and is liable to pay an amount of income tax because of the disposal and reacquisition referred to in section HM 75 may satisfy the tax liability by paying the Commissioner at least—
 
   - **(a)** one third of the liability in the tax year; and
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section HM 73: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 73: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

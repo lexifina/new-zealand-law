@@ -14,8 +14,8 @@
 
 ### Expenditure that must be apportioned
 
-- **(2)** Despite subsection (1) and for the avoidance of doubt, all expenditure on repairs and maintenance incurred in relation to an asset must be treated as expenditure that is limited under section DG 8.
-  However, this subsection does not apply to the cost of repairing damage described in section DG 4(4).
+- **(2)** Despite subsection (1) and for the avoidance of doubt, all expenditure on repairs and maintenance incurred in relation to an asset must be treated as expenditure that is limited under section DG 8.
+  However, this subsection does not apply to the cost of repairing damage described in section DG 4(4).
 
 > Example
 >

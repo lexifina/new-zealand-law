@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section IA 4 (Using loss balances carried forward to tax year) if a breach occurs in the requirements for continuity of ownership of section IA 5 (Restrictions on companies’ loss balances carried forward) that enable a tax loss component included in a company’s loss balance to be carried forward to or from a tax year.
+- **(1)** This section applies for the purposes of section IA 4 (Using loss balances carried forward to tax year) if a breach occurs in the requirements for continuity of ownership of section IA 5 (Restrictions on companies’ loss balances carried forward) that enable a tax loss component included in a company’s loss balance to be carried forward to or from a tax year.
 
 ### Tax loss components for earlier income years
 

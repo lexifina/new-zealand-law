@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person incurs expenditure or loss for which they are allowed a deduction that is limited under section DG 7, DG 8, or DG 11, as applicable, for an income year; and
+  - **(a)** a person incurs expenditure or loss for which they are allowed a deduction that is limited under section DG 7, DG 8, or DG 11, as applicable, for an income year; and
 
   - **(b)** the amount of income derived for the income year from the use of an asset, other than an amount of exempt income, is less than 2% of—
 
@@ -42,7 +42,7 @@
 
   - **(a)** **expenditure** is the total of the following amounts:
 
-    - **(i)** the total amount of deductions that the person is allowed for the income year under sections DG 7, DG 8, and DG 11, as applicable and after any necessary apportionment; and
+    - **(i)** the total amount of deductions that the person is allowed for the income year under sections DG 7, DG 8, and DG 11, as applicable and after any necessary apportionment; and
 
     - **(ii)** an amount of the person that was quarantined under this section for an earlier income year and is not yet allocated to an income year:
 
@@ -54,7 +54,7 @@
 
 ### Outstanding profit balance
 
-- **(5)** If the amount of expenditure for the income year is less than the amount of income for the income year, the excess income is the **outstanding profit balance** for the income year to be used under section DG 18.
+- **(5)** If the amount of expenditure for the income year is less than the amount of income for the income year, the excess income is the **outstanding profit balance** for the income year to be used under section DG 18.
   If the amount of expenditure for the income year is equal to or more than the amount of income for the income year, the outstanding profit balance is treated as zero.
 
 ### Zero result

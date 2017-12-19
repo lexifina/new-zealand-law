@@ -30,7 +30,7 @@
 
   - **(c)** pay income tax on the investment income for the period; and
 
-  - **(d)** adjust the investor interest of the investor or distributions to the investor under section HM 48; and
+  - **(d)** adjust the investor interest of the investor or distributions to the investor under section HM 48; and
 
   - **(db)** for a foreign investment PIE, collect information required from the notified foreign investors and act generally on behalf of the PIE in relation to its notified foreign investors; and
 
@@ -44,7 +44,7 @@
 
 ## History
 
-- Section HM 33: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 33: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 33(2)﻿(bb): inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 68(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 33(3)﻿(db): inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 68(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 33 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 68(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

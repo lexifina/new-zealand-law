@@ -3,7 +3,7 @@
 ### What this section does
 
 - **(1)** This section applies to determine the treatment of a non-resident person who is an investor in a multi-rate PIE that chooses under section HM 71B to become a foreign investment PIE.
-  This section overrides section HM 32(1).
+  This section overrides section HM 32(1).
 
 ### Notification
 
@@ -17,7 +17,7 @@
 
   - **(b)** a CFC; or
 
-  - **(c)** a FIF for which the item *income interest* in section EX 50(4) (Attributable FIF income method), for a person who is a New Zealand resident and the FIF, is 10% or more; or
+  - **(c)** a FIF for which the item *income interest* in section EX 50(4) (Attributable FIF income method), for a person who is a New Zealand resident and the FIF, is 10% or more; or
 
   - **(d)** a non-resident trustee of a trust that is not a foreign trust.
 
@@ -27,7 +27,7 @@
 
 ### Non-residents' rates
 
-- **(5)** If the person does not meet the requirements of subsections (3) and (4), the PIE must treat them as a non-resident person to whom schedule 6, table 1, row 2 (Prescribed rates:
+- **(5)** If the person does not meet the requirements of subsections (3) and (4), the PIE must treat them as a non-resident person to whom schedule 6, table 1, row 2 (Prescribed rates:
   PIE investments and retirement scheme contributions) applies.
 
 ### PIE relying on notification
@@ -52,7 +52,7 @@
 
 ### Transitional residents
 
-- **(9)** Despite subsection (3)﻿(a), a transitional resident who is an investor in a foreign investment zero-rate PIE may choose the prescribed investor rate set out in schedule 6, table 1, row 10.
+- **(9)** Despite subsection (3)﻿(a), a transitional resident who is an investor in a foreign investment zero-rate PIE may choose the prescribed investor rate set out in schedule 6, table 1, row 10.
 
 *Defined in this Act: CFC, Commissioner, excluded income, FIF, foreign investment PIE, foreign trust, income interest, multi-rate PIE, non-resident, notified foreign investor, notify, resident in New Zealand, transitional resident, trustee*
 

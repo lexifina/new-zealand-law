@@ -6,7 +6,7 @@
 
 ### Relationship with section CX 43
 
-- **(2)** This section is overridden by section CX 43 (Farm-out arrangements for mining operations).
+- **(2)** This section is overridden by section CX 43 (Farm-out arrangements for mining operations).
 
 *Defined in this Act: income, mineral miner, mineral mining asset*
 

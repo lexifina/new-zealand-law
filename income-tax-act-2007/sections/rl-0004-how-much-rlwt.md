@@ -2,7 +2,7 @@
 
 ### How much tax?
 
-- **(1)** The total amount (*RLWT*) that the relevant person described in section RL 2 or RL 3 must pay or withhold for residential land purchase amounts is equal to the lesser of the amounts described in subsections (2), (4), and (6).
+- **(1)** The total amount (*RLWT*) that the relevant person described in section RL 2 or RL 3 must pay or withhold for residential land purchase amounts is equal to the lesser of the amounts described in subsections (2), (4), and (6).
   The RLWT is paid or withheld for each residential land purchase amount, up to the maximum of the relevant residential land purchase amount.
   All amounts in this section are GST exclusive.
 

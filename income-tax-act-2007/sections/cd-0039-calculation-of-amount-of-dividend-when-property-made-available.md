@@ -17,7 +17,7 @@
 
 - **(4)** Unless the property made available is a loan, the amount of the dividend for each quarter is the value of the fringe benefit for that quarter calculated under the fringe benefit tax (FBT) rules as if—
 
-  - **(a)** making the property available were the provision of a fringe benefit by the company to an employee in relation to employment, despite anything in sections CX 6 to CX 38 (which relate to fringe benefits); and
+  - **(a)** making the property available were the provision of a fringe benefit by the company to an employee in relation to employment, despite anything in sections CX 6 to CX 38 (which relate to fringe benefits); and
 
   - **(b)** the company were not to choose to pay fringe benefit tax on an income year basis under section RD 60 (Close company option).
 

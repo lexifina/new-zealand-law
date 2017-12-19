@@ -10,7 +10,7 @@
 
   - **(c)** company A includes some or all of the amount of the deduction in the calculation of a net loss for a tax year; and
 
-  - **(d)** the net loss is a tax loss component included in a tax loss of company A for a tax year under section IA 2(2) or (3) (Tax losses); and
+  - **(d)** the net loss is a tax loss component included in a tax loss of company A for a tax year under section IA 2(2) or (3) (Tax losses); and
 
   - **(e)** after the inclusion of the amount of the deduction in its net loss, company A makes some or all of the tax loss available to another company in the group (*company B*) to subtract from its net income for a tax year; and
 

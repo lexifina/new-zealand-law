@@ -10,7 +10,7 @@
 
   - **(a)** the item's economic rate, if the item is not a building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more; or
 
-  - **(b)** the pre-1993 depreciation rate described in section EZ 14, if the person chooses under that section; or
+  - **(b)** the pre-1993 depreciation rate described in section EZ 14, if the person chooses under that section; or
 
   - **(c)** 0%, for a building that has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more.
 

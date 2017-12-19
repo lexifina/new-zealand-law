@@ -10,7 +10,7 @@
 
 - **(2)** In the formula,—
 
-  - **(a)** **base value** has the applicable meaning in sections EE 57, EE 58, EE 59, and EZ 22(1) (Base value and total deductions in section EE 56: before 1 April 1995):
+  - **(a)** **base value** has the applicable meaning in sections EE 57, EE 58, EE 59, and EZ 22(1) (Base value and total deductions in section EE 56: before 1 April 1995):
 
   - **(b)** **total deductions** is defined in section EE 60.
 

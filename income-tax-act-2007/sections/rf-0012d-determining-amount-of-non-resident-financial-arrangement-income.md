@@ -6,7 +6,7 @@
 
 ### Applying general rule
 
-- **(2)** Subsections (3), (4), (5), (6), and (7) apply for the purposes of subsection (1) and sections RF 2B, RF 2C, RF 12E to RF 12J, and RZ 13 (Treatment of prepayments).
+- **(2)** Subsections (3), (4), (5), (6), and (7) apply for the purposes of subsection (1) and sections RF 2B, RF 2C, RF 12E to RF 12J, and RZ 13 (Treatment of prepayments).
 
 ### Expenditure
 
@@ -18,7 +18,7 @@
 
   - **(a)** the fair value method:
 
-  - **(b)** the market valuation method under section EW 18 (Market valuation method).
+  - **(b)** the market valuation method under section EW 18 (Market valuation method).
 
 ### Foreign exchange movements
 

@@ -16,6 +16,6 @@
 
 ### Relationship with sections EW 38 and GB 21
 
-- **(3)** This section overrides sections EW 38 (Consideration when disposal for no, or inadequate, consideration) and GB 21 (Dealing that defeats intention of financial arrangements rules).
+- **(3)** This section overrides sections EW 38 (Consideration when disposal for no, or inadequate, consideration) and GB 21 (Dealing that defeats intention of financial arrangements rules).
 
 *Defined in this Act: amount, company, consolidated group, financial arrangement, income, income year, return of income*

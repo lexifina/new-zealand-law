@@ -6,7 +6,7 @@
 
   - **(a)** sections CX 2 to CX 38 (which relate to fringe benefits); and
 
-  - **(b)** sections GA 2, GB 31, and GB 32 (which relate to FBT); and
+  - **(b)** sections GA 2, GB 31, and GB 32 (which relate to FBT); and
 
   - **(c)** sections RD 26 to RD 63; and
 

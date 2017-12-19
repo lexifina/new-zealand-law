@@ -8,15 +8,15 @@
 
   - **(b)** has, or intends to have, investors who are not resident in New Zealand; and
 
-  - **(c)** does not calculate its income tax liability using the provisional tax calculation option in section HM 44.
+  - **(c)** does not calculate its income tax liability using the provisional tax calculation option in section HM 44.
 
 ### Foreign investment zero-rate PIEs
 
-- **(2)** The entity may choose to become a foreign investment zero-rate PIE if it meets the requirements of section HM 19B.
+- **(2)** The entity may choose to become a foreign investment zero-rate PIE if it meets the requirements of section HM 19B.
 
 ### Foreign investment variable-rate PIEs
 
-- **(3)** An entity may choose to become a foreign investment variable-rate PIE if it meets the requirements of section HM 19C.
+- **(3)** An entity may choose to become a foreign investment variable-rate PIE if it meets the requirements of section HM 19C.
 
 ### Election to become foreign investment PIE
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections FB 3 and FB 4 when the transferor and the transferee are not associated persons.
+- **(1)** This section applies for the purposes of sections FB 3 and FB 4 when the transferor and the transferee are not associated persons.
 
 ### Persons treated as associated
 

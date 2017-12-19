@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person leasing under a finance lease an aircraft engine, or an aircraft including an unpriced aircraft engine, meets the requirements of section DW 5(1) for being allowed a deduction for expenditure incurred in performing an aircraft engine overhaul of the aircraft engine.
+- **(1)** This section applies when a person leasing under a finance lease an aircraft engine, or an aircraft including an unpriced aircraft engine, meets the requirements of section DW 5(1) for being allowed a deduction for expenditure incurred in performing an aircraft engine overhaul of the aircraft engine.
 
 ### Payments during lease to lessor towards aircraft engine maintenance
 
@@ -22,11 +22,11 @@
 
   - **(a)** an amount that the person is required to pay is allowed as a deduction of the person; and
 
-  - **(b)** an amount that the person is entitled to receive is income of the person under section CG 4(2) (Receipts for expenditure or loss from insurance, indemnity, or otherwise).
+  - **(b)** an amount that the person is entitled to receive is income of the person under section CG 4(2) (Receipts for expenditure or loss from insurance, indemnity, or otherwise).
 
 ### Relationship with section CG 4
 
-- **(5)** This section overrides section CG 4.
+- **(5)** This section overrides section CG 4.
 
 *Defined in this Act: aircraft engine, aircraft engine overhaul, deduction, finance lease, lease, lessor, pay, scheduled overhaul period, unpriced aircraft engine*
 

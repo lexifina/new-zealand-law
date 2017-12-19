@@ -90,7 +90,7 @@
 
 ### Controlling trustee
 
-- **(4D)** If an excess debt entity meets the requirements of section FE 2(1)﻿(cc) and the New Zealand parent of the entity cannot be determined in the absence of this subsection and subsection (6), the New Zealand parent of the entity is the trustee referred to in section FE 2(1)﻿(cc).
+- **(4D)** If an excess debt entity meets the requirements of section FE 2(1)﻿(cc) and the New Zealand parent of the entity cannot be determined in the absence of this subsection and subsection (6), the New Zealand parent of the entity is the trustee referred to in section FE 2(1)﻿(cc).
 
 ### Tie-breaker
 
@@ -106,7 +106,7 @@
 
 ### Determining ownership interests in subsections (3) to (4C)
 
-- **(7)** In subsections (3) to (4C), ownership interests are determined under sections FE 38 to FE 41, but for the purposes of identifying a New Zealand parent,—
+- **(7)** In subsections (3) to (4C), ownership interests are determined under sections FE 38 to FE 41, but for the purposes of identifying a New Zealand parent,—
 
   - **(a)** the ownership interests of a person associated with another person are not included with the ownership interests of the other person, except if the persons are associated under paragraph (b):
 

@@ -6,16 +6,16 @@
 
   - **(a)** a zero-rated investor:
 
-  - **(b)** an exiting investor who is treated under section HM 61 as zero-rated:
+  - **(b)** an exiting investor who is treated under section HM 61 as zero-rated:
 
   - **(c)** a notified foreign investor in a foreign investment PIE:
 
-  - **(d)** a transitional resident who chooses under section HM 55D(8) to use a prescribed investor rate set out in schedule 6, table 1, row 10 (Prescribed rates:
+  - **(d)** a transitional resident who chooses under section HM 55D(8) to use a prescribed investor rate set out in schedule 6, table 1, row 10 (Prescribed rates:
     PIE investments and retirement scheme contributions).
 
 ### Using tax credit to satisfy income tax liability
 
-- **(2)** The multi-rate PIE may use the tax credit under section LS 1 (Tax credits for multi-rate PIEs) to satisfy its income tax liability for the tax year in relation to the investor.
+- **(2)** The multi-rate PIE may use the tax credit under section LS 1 (Tax credits for multi-rate PIEs) to satisfy its income tax liability for the tax year in relation to the investor.
   The amount of the credit is determined under subsection (3).
 
 ### Amount
@@ -28,17 +28,17 @@
 
 ### Use under exit calculation option
 
-- **(4)** For a multi-rate PIE that calculates its tax liability for a tax year using the exit calculation option under section HM 42, the amount may be used for calculation periods earlier or later in the tax year, and in relation to different classes for the same investor.
+- **(4)** For a multi-rate PIE that calculates its tax liability for a tax year using the exit calculation option under section HM 42, the amount may be used for calculation periods earlier or later in the tax year, and in relation to different classes for the same investor.
 
 ### Use under quarterly option
 
-- **(5)** For a multi-rate PIE that calculates its tax liability for a tax year using the quarterly calculation option under section HM 43, the amount may be used only for the relevant calculation period and later periods in the tax year, and in relation to different classes for the same investor.
+- **(5)** For a multi-rate PIE that calculates its tax liability for a tax year using the quarterly calculation option under section HM 43, the amount may be used only for the relevant calculation period and later periods in the tax year, and in relation to different classes for the same investor.
 
 *Defined in this Act: amount, calculation period, foreign investment PIE, income tax liability, investor, investor class, multi-rate PIE, notified foreign investor, PIE, prescribed investor rate, quarter, tax credit, tax year, transitional resident, zero-rated investor*
 
 ## History
 
-- Section HM 51: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 51: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 51(1)﻿(b): amended, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 77(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 51(1)﻿(c): added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 77(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 51(1)﻿(c): amended, on 2 November 2012 (applying for the 2013–14 and later income years), by section 105(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

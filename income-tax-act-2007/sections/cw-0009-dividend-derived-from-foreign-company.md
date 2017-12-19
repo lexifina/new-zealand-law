@@ -8,7 +8,7 @@
 
 - **(2)** Subsection (1) does not apply to a dividend if the dividend is paid in relation to rights that are—
 
-  - **(a)** a direct income interest that meets the requirements of neither section EX 34 (CFC rules exemption) nor section EX 35 (Exemption for interest in FIF resident in Australia) and is excluded from being an attributing interest by—
+  - **(a)** a direct income interest that meets the requirements of neither section EX 34 (CFC rules exemption) nor section EX 35 (Exemption for interest in FIF resident in Australia) and is excluded from being an attributing interest by—
 
     - **(i)** section EX 31 (Exemption for ASX-listed Australian companies):
 
@@ -32,7 +32,7 @@
 
   - **(a)** derived by a portfolio investment entity:
 
-  - **(b)** excluded by section CD 36(2) (Foreign investment fund income) from the effect of section CD 36(1).
+  - **(b)** excluded by section CD 36(2) (Foreign investment fund income) from the effect of section CD 36(1).
 
 *Defined in this Act: company, dividend, deductible foreign equity distribution, exempt income, fixed-rate foreign equity, portfolio investment entity, resident in New Zealand*
 

@@ -1,6 +1,6 @@
 # Section EE 18B: Cost: some depreciable intangible property
 
-For the purposes of section EE 16 and this subpart, the cost to a person for an item of depreciable intangible property or a plant variety rights application (the *amortising item*) includes an amount of expenditure incurred by the person for an item of intangible property (the *underlying item*) if—
+For the purposes of section EE 16 and this subpart, the cost to a person for an item of depreciable intangible property or a plant variety rights application (the *amortising item*) includes an amount of expenditure incurred by the person for an item of intangible property (the *underlying item*) if—
 
 - **(a)** the underlying item gives rise to, supports, or is an item in which the person holds, the amortising item; and
 

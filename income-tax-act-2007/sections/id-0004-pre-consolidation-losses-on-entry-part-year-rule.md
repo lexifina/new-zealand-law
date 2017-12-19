@@ -18,7 +18,7 @@
 
 ### Formula
 
-- **(4)** The amount that may be made available under section ID 2(2) and referred to in subsection (2) is calculated using the formula—
+- **(4)** The amount that may be made available under section ID 2(2) and referred to in subsection (2) is calculated using the formula—
 
 > unused amount − (part-year net income + part-year net loss).
 

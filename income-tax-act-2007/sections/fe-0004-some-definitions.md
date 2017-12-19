@@ -6,13 +6,13 @@
 
   **excess debt entity** for an income year is a person who—
 
-  - **(a)** meets the requirements of section FE 2 in the income year; and
+  - **(a)** meets the requirements of section FE 2 in the income year; and
 
   - **(b)** is not, at any time in the income year, a reporting bank for a New Zealand banking group, or part of a New Zealand banking group; and
 
   - **(c)** is not a natural person other than a person acting as a trustee
 
-  **excess debt outbound company** for an income year is an excess debt entity that meets the requirements of section FE 2(1)﻿(e) or (f), and none of the requirements of section FE 2(1)﻿(a) to (d)
+  **excess debt outbound company** for an income year is an excess debt entity that meets the requirements of section FE 2(1)﻿(e) or (f), and none of the requirements of section FE 2(1)﻿(a) to (d)
 
   **linked trustee**, for a person, is a trustee to whom the person has provided money under a settlement or arrangement
 

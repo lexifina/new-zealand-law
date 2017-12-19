@@ -24,7 +24,7 @@
 
   - **(f)** the method is also used by the person for financial reporting purposes for financial arrangements that are the same as, or similar to, the arrangements, although section EW 23 may apply if the method is not used in this way; and
 
-  - **(g)** the person is not required to use a method under section EW 15B.
+  - **(g)** the person is not required to use a method under section EW 15B.
 
 ### Application of Tax Administration Act 1994
 

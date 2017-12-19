@@ -10,7 +10,7 @@
 
     - **(ii)** an amount from a purchase by the Crown from the person under section 91, 103, or 104 of the Greater Christchurch Regeneration Act 2016; and
 
-  - **(b)** in the absence of this section, would have in or before the current year a total amount of income (the *insurance income*) under sections CB 6, CB 7, CB 12, CB 13, and CG 6 (which relate to income from certain disposals of land and from compensation for trading stock) from the consideration, compensation, or insurance for the affected property that exceeds the total amount of deductions under sections DB 23 and DB 27 (which relate to deductions for the cost or value of land) for the affected property; and
+  - **(b)** in the absence of this section, would have in or before the current year a total amount of income (the *insurance income*) under sections CB 6, CB 7, CB 12, CB 13, and CG 6 (which relate to income from certain disposals of land and from compensation for trading stock) from the consideration, compensation, or insurance for the affected property that exceeds the total amount of deductions under sections DB 23 and DB 27 (which relate to deductions for the cost or value of land) for the affected property; and
 
   - **(c)** plans, in the current year, to acquire property (the *replacement property*)—
 
@@ -18,7 +18,7 @@
 
     - **(ii)** meeting the requirements of subsection (4); and
 
-    - **(iii)** having a cost exceeding the total amount of deductions under sections DB 23 and DB 27 for the affected property; and
+    - **(iii)** having a cost exceeding the total amount of deductions under sections DB 23 and DB 27 for the affected property; and
 
   - **(d)** notifies the Commissioner under subsection (6) in relation to the affected property.
 
@@ -30,13 +30,13 @@
 
 - **(3)** If the person incurs expenditure (the *replacement cost*) to acquire replacement property,—
 
-  - **(a)** for the purposes of determining the value of the replacement property for section EA 2 (Other revenue account property), the amount of the person's expenditure on the replacement property is reduced by—
+  - **(a)** for the purposes of determining the value of the replacement property for section EA 2 (Other revenue account property), the amount of the person's expenditure on the replacement property is reduced by—
 
-    - **(i)** the amount calculated by dividing the replacement cost by the total amount of deductions under sections DB 23 and DB 27 for the affected property and multiplying the result by the excess of the insurance income over the replacement cost, if the insurance income exceeds the replacement cost and the calculated amount is less than or equal to the amount of insurance income; or
+    - **(i)** the amount calculated by dividing the replacement cost by the total amount of deductions under sections DB 23 and DB 27 for the affected property and multiplying the result by the excess of the insurance income over the replacement cost, if the insurance income exceeds the replacement cost and the calculated amount is less than or equal to the amount of insurance income; or
 
     - **(ii)** the amount of the excess recovery, if the insurance income does not exceed the replacement cost or is less than the amount calculated in subparagraph (i); and
 
-  - **(b)** the amount of the suspended recovery income immediately before the expenditure is reduced by an amount equal to the reduction of expenditure under paragraph (a) for the purposes of section EA 2.
+  - **(b)** the amount of the suspended recovery income immediately before the expenditure is reduced by an amount equal to the reduction of expenditure under paragraph (a) for the purposes of section EA 2.
 
 ### Requirements for replacement property
 
@@ -76,7 +76,7 @@
 
   - **(b)** give details of replacement property acquired in the current year to replace, in full or in part, the affected property; and
 
-  - **(c)** give the cost of the replacement property and the reduction under subsection (3) of that cost for the purposes of section EA 2; and
+  - **(c)** give the cost of the replacement property and the reduction under subsection (3) of that cost for the purposes of section EA 2; and
 
   - **(d)** give the amount, for the affected property, of the income from insurance or compensation remaining suspended under this section at the end of the current year.
 

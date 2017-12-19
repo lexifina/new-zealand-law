@@ -11,6 +11,6 @@
 ### Excepted financial arrangement
 
 - **(3)** An excepted financial arrangement is not a financial arrangement.
-  The relationship between financial arrangements and excepted financial arrangements is dealt with in section EW 6.
+  The relationship between financial arrangements and excepted financial arrangements is dealt with in section EW 6.
 
 *Defined in this Act: excepted financial arrangement, financial arrangement, legal defeasance*

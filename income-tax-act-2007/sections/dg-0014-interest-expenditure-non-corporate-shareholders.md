@@ -6,11 +6,11 @@
 
   - **(a)** a net asset balance remains outstanding for an income year after the application of—
 
-    - **(i)** first, section DG 13, if applicable:
+    - **(i)** first, section DG 13, if applicable:
 
-    - **(ii)** secondly, section DG 12, if applicable:
+    - **(ii)** secondly, section DG 12, if applicable:
 
-    - **(iii)** thirdly, section DG 11, if neither applies; and
+    - **(iii)** thirdly, section DG 11, if neither applies; and
 
   - **(b)** the person—
 
@@ -22,11 +22,11 @@
 
 ### Amount to be apportioned
 
-- **(2)** For a natural person, the amount of interest expenditure that must be apportioned is only the amount of interest that the person incurs on money borrowed to acquire shares in company A or in a company referred to in section DG 13(1)﻿(b).
+- **(2)** For a natural person, the amount of interest expenditure that must be apportioned is only the amount of interest that the person incurs on money borrowed to acquire shares in company A or in a company referred to in section DG 13(1)﻿(b).
 
 ### Method of apportionment
 
-- **(3)** The apportionment is made using the rules set out in section DG 13(2) to (10), treating the person as if they were the company.
+- **(3)** The apportionment is made using the rules set out in section DG 13(2) to (10), treating the person as if they were the company.
 
 > Example
 >

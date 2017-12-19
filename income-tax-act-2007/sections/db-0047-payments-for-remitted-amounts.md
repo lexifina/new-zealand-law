@@ -12,7 +12,7 @@
 
   - **(d)** the person is not required to calculate a base price adjustment by section EW 29 (When calculation of base price adjustment required); and
 
-  - **(e)** the amount to which the remission or cancellation applies is assessable income of the person under section CG 2 (Remitted amounts); and
+  - **(e)** the amount to which the remission or cancellation applies is assessable income of the person under section CG 2 (Remitted amounts); and
 
   - **(f)** the person makes a payment for the amount to which the remission or cancellation applies.
 

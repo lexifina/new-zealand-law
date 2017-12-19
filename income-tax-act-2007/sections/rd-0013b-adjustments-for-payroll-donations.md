@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an employee makes a payroll donation for a pay period for which they have a tax credit under section LD 4 (Tax credits for payroll donations).
+- **(1)** This section applies when an employee makes a payroll donation for a pay period for which they have a tax credit under section LD 4 (Tax credits for payroll donations).
 
 ### Subtracting amount of tax credit
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section RD 13B: inserted, on 6 January 2010, by section 510 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 13B: inserted, on 6 January 2010, by section 510 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

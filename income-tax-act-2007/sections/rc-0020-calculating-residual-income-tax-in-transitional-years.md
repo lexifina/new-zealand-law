@@ -2,7 +2,7 @@
 
 ### Calculation for transitional year
 
-- **(1)** This section applies for the purposes of section RC 5(2) and (3) and the calculation of a person’s residual income tax for a tax year if—
+- **(1)** This section applies for the purposes of section RC 5(2) and (3) and the calculation of a person’s residual income tax for a tax year if—
 
   - **(a)** the preceding tax year is a transitional year:
 

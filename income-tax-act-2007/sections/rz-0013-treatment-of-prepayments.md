@@ -12,7 +12,7 @@
 
     - **(ii)** approved issuer levy has been paid in relation to the arrangement before the date of enactment; and
 
-  - **(c)** the arrangement would be a related-party debt if sections RF 12H to RF 12J (which relate to related-party debt) had applied to the arrangement before the date of enactment; and
+  - **(c)** the arrangement would be a related-party debt if sections RF 12H to RF 12J (which relate to related-party debt) had applied to the arrangement before the date of enactment; and
 
   - **(d)** the person is party to the arrangement on or after the date of enactment.
 

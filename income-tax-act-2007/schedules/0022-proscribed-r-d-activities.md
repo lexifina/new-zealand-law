@@ -1,6 +1,6 @@
 # Schedule 22: Proscribed R&D activities
 
-*Made under s YA 1, definitions of R&D expenditure, R&D material*
+*Made under s YA 1, definitions of R&D expenditure, R&D material*
 
 | 1 | An activity performed outside of New Zealand. |
 | --- | --- |

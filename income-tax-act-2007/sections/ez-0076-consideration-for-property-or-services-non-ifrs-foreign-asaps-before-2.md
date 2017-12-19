@@ -12,7 +12,7 @@
 
 ### Treatment
 
-- **(2)** The person, applying sections 81 and 82 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 as if in force, may treat sections EW 32 and EW 33C (which relate to certain financial arrangements) as applying to the financial arrangement for the 2013–14 income year and every earlier income year.
+- **(2)** The person, applying sections 81 and 82 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 as if in force, may treat sections EW 32 and EW 33C (which relate to certain financial arrangements) as applying to the financial arrangement for the 2013–14 income year and every earlier income year.
   Section EW 33B (Foreign ASAPs: designated FX hedges) is excluded.
 
 *Defined in this Act: amount, financial arrangement, foreign ASAP, FX hedge, IFRS, income year*

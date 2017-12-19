@@ -18,7 +18,7 @@
 
     - **(i)** the date on which the trustee files the return of income for the income year; or
 
-    - **(ii)** the date by which the trustee must file a return for the income year under section 37 of the Tax Administration Act 1994.
+    - **(ii)** the date by which the trustee must file a return for the income year under section 37 of the Tax Administration Act 1994.
 
 ### Exclusions
 
@@ -26,7 +26,7 @@
 
   - **(a)** an amount of income derived by a trustee of a trust in an income year in which the trust is a superannuation fund; or
 
-  - **(b)** an amount of income derived by a trustee that is income to which sections CC 3(2) (Financial arrangements) and EW 50 (Income when debt forgiven to trustee) apply.
+  - **(b)** an amount of income derived by a trustee that is income to which sections CC 3(2) (Financial arrangements) and EW 50 (Income when debt forgiven to trustee) apply.
 
 ### Deriving beneficiary income in same year
 

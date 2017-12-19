@@ -10,7 +10,7 @@
 
 ### What this section does not apply to
 
-- **((1B))** This section does not apply to an amount of net mining loss to the extent to which it gives rise to a tax credit under section LU 1 (Tax credits for mineral miners).
+- **((1B))** This section does not apply to an amount of net mining loss to the extent to which it gives rise to a tax credit under section LU 1 (Tax credits for mineral miners).
 
 ### Using loss balances
 
@@ -26,7 +26,7 @@
 
 ### Use against other income
 
-- **(5)** The company may subtract the amount of the net mining loss from its net income that is not attributable to the mining permit area but only after meeting for the whole of the continuity period the requirements set out in sections GB 3 (Arrangements for carrying forward loss balances: companies) and IA 5 (Restrictions on companies' loss balances carried forward).
+- **(5)** The company may subtract the amount of the net mining loss from its net income that is not attributable to the mining permit area but only after meeting for the whole of the continuity period the requirements set out in sections GB 3 (Arrangements for carrying forward loss balances: companies) and IA 5 (Restrictions on companies' loss balances carried forward).
   For the purposes of applying section IA 5, the net mining loss is treated as if it were a tax loss component.
 
 *Defined in this Act: amount, assessable income, company, mineral miner, mining development expenditure, mining exploration expenditure, mining permit area, net income, net mining loss, operational expenditure, tax loss component, tax year*

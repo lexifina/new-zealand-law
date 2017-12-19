@@ -33,10 +33,10 @@
 - **(5)** If the person uses market selling value to value closing stock, they must be able to substantiate that value.
   If they cannot, they must use 1 of the following to value their closing stock:
 
-  - **(a)** cost, as described in sections EB 6 to EB 8 or EB 15 to EB 18; or
+  - **(a)** cost, as described in sections EB 6 to EB 8 or EB 15 to EB 18; or
 
-  - **(b)** discounted selling price, as described in section EB 9 or EB 19; or
+  - **(b)** discounted selling price, as described in section EB 9 or EB 19; or
 
-  - **(c)** replacement price, as described in section EB 10 or EB 20.
+  - **(c)** replacement price, as described in section EB 10 or EB 20.
 
 *Defined in this Act: amount, business, closing stock, cost, financial statements, trading stock*

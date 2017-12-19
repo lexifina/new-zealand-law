@@ -42,7 +42,7 @@
 ### Relationship with other petroleum mining provisions
 
 - **(9)** Sections EJ 13 to EJ 16 override subsection (3).
-  Sections DT 7, DT 8, DT 10, DT 11, DT 16, and IS 5 (which relate to petroleum miners) override this section.
+  Sections DT 7, DT 8, DT 10, DT 11, DT 16, and IS 5 (which relate to petroleum miners) override this section.
 
 *Defined in this Act: amount, deduction, income year, permit area, petroleum development expenditure, petroleum miner, petroleum mining development*
 

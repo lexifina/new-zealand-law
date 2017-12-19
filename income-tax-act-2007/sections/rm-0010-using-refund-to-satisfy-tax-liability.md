@@ -2,9 +2,9 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person is entitled to a refund of an amount of tax under sections RM 2, RM 4, and RM 5.
-  An amount of tax under this section includes an amount of a refundable tax credit under section LA 5(5) (Treatment of remaining credits).
-  Section LB 4 (Tax credits for families) may apply to adjust the amount available.
+- **(1)** This section applies when a person is entitled to a refund of an amount of tax under sections RM 2, RM 4, and RM 5.
+  An amount of tax under this section includes an amount of a refundable tax credit under section LA 5(5) (Treatment of remaining credits).
+  Section LB 4 (Tax credits for families) may apply to adjust the amount available.
 
 ### Request for particular application
 
@@ -16,7 +16,7 @@
 
 ### Exclusion
 
-- **(4)** Despite subsection (3), the Commissioner must not apply the amount of a refund under section LA 7(1)﻿(a) (Remaining refundable credits: tax credits for social policy and other initiatives) or RM 8 to satisfy a liability of the person.
+- **(4)** Despite subsection (3), the Commissioner must not apply the amount of a refund under section LA 7(1)﻿(a) (Remaining refundable credits: tax credits for social policy and other initiatives) or RM 8 to satisfy a liability of the person.
 
 *Defined in this Act: amount, amount of tax, ask, Commissioner, Inland Revenue Acts, refundable tax credit, request*
 

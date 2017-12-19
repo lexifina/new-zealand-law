@@ -18,7 +18,7 @@
 
   - **(b)** if the associated entity is a partnership, the associated entity is treated as a taxpayer and section HG 2 (Partnerships are transparent) does not apply:
 
-  - **(c)** if the associated entity is a look-through company, the associated entity is treated as a taxpayer and section HB 1 (Look-through companies are transparent) does not apply.
+  - **(c)** if the associated entity is a look-through company, the associated entity is treated as a taxpayer and section HB 1 (Look-through companies are transparent) does not apply.
 
 ### Salary paid or fringe benefits treated as deductions
 

@@ -2,7 +2,7 @@
 
 ### Association
 
-- **(1)** Two persons (**person A** and **person B**) are associated persons if person A is the trustee of a trust under which a person associated under section YB 4 with person B has benefited or is eligible to benefit.
+- **(1)** Two persons (**person A** and **person B**) are associated persons if person A is the trustee of a trust under which a person associated under section YB 4 with person B has benefited or is eligible to benefit.
 
 ### Land provisions
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section YB 5: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 5: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

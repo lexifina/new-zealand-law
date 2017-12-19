@@ -8,7 +8,7 @@
 
 - **(2)** A credit is an **imputation credit** if it is an amount—
 
-  - **(a)** set out in any of sections OA 7, OB 4 to OB 29, and OP 7 to OP 27:
+  - **(a)** set out in any of sections OA 7, OB 4 to OB 29, and OP 7 to OP 27:
 
   - **(b)** described in a row of table O1: imputation credits or table O19: imputation credits of consolidated imputation groups.
 
@@ -26,7 +26,7 @@
 
 - **(5)** A credit is a **branch equivalent tax credit** if it is an amount, for a BETA person,—
 
-  - **(a)** set out in section OA 7 or OE 19:
+  - **(a)** set out in section OA 7 or OE 19:
 
   - **(b)** described in a row of table O9: person's branch equivalent tax credits.
 

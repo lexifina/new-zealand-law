@@ -6,7 +6,7 @@
 
   - **(a)** an amount of overpaid income tax applied to pay an amount due under the Inland Revenue Acts:
 
-  - **(b)** an increased amount of tax as described in section RP 17B(3) (Tax pooling accounts and their use) applied to pay an amount due under the Inland Revenue Acts other than income tax.
+  - **(b)** an increased amount of tax as described in section RP 17B(3) (Tax pooling accounts and their use) applied to pay an amount due under the Inland Revenue Acts other than income tax.
 
 ### Table reference
 
@@ -18,7 +18,7 @@
 
   - **(a)** applied to satisfy a liability for income tax or provisional tax; or
 
-  - **(b)** relating to income tax paid before an imputation debit arises under section OB 41 (table O2: imputation debits, row 14 (debit for loss of shareholder continuity)), but only to the extent to which the amount of overpaid income tax is no more than the amount of the debit for loss of shareholder continuity.
+  - **(b)** relating to income tax paid before an imputation debit arises under section OB 41 (table O2: imputation debits, row 14 (debit for loss of shareholder continuity)), but only to the extent to which the amount of overpaid income tax is no more than the amount of the debit for loss of shareholder continuity.
 
 ### Debit date
 
@@ -26,7 +26,7 @@
 
 ### Relationship with section OB 37
 
-- **(5)** This section does not apply to an amount that gives rise to a debit under section OB 37.
+- **(5)** This section does not apply to an amount that gives rise to a debit under section OB 37.
 
 *Defined in this Act: amount, ICA company, imputation debit, income tax, Inland Revenue Acts, pay, provisional tax, shareholder*
 

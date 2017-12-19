@@ -32,15 +32,15 @@
 
 ### When 70-day period crosses 2 tax years and parental tax credit paid in lump sum
 
-- **(4B)** If a person who qualifies under section MC 2 has a 70-day parental entitlement period that crosses 2 tax years and the person receives a lump sum payment of the parental tax credit for the tax year of the birth, then—
+- **(4B)** If a person who qualifies under section MC 2 has a 70-day parental entitlement period that crosses 2 tax years and the person receives a lump sum payment of the parental tax credit for the tax year of the birth, then—
 
-  - **(a)** an additional amount of parental tax credit abatement for the tax year of the birth is calculated under section MD 16, based on the number of days that are—
+  - **(a)** an additional amount of parental tax credit abatement for the tax year of the birth is calculated under section MD 16, based on the number of days that are—
 
     - **(i)** in the parental entitlement period; and
 
     - **(ii)** in an entitlement period in the tax year following the tax year of the birth; and
 
-  - **(b)** the formula in subsection (2) should not be used to calculate an amount of parental tax credit abatement for the days described in paragraph (a), except for the purposes of determining the amount of parental tax credit abatement for the single day described in section MD 16(3)﻿(a)﻿(ii).
+  - **(b)** the formula in subsection (2) should not be used to calculate an amount of parental tax credit abatement for the days described in paragraph (a), except for the purposes of determining the amount of parental tax credit abatement for the single day described in section MD 16(3)﻿(a)﻿(ii).
 
 ### Order in Council increasing amount
 

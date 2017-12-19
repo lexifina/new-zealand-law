@@ -2,7 +2,7 @@
 
 ### Exclusion from rules
 
-- **(1)** Sections DG 16 and DG 18 do not apply to the use of an asset for an income year when—
+- **(1)** Sections DG 16 and DG 18 do not apply to the use of an asset for an income year when—
 
   - **(a)** the person derives an amount of income for the income year from the use of the asset in a business activity; and
 

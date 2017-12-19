@@ -10,7 +10,7 @@
 
 ### No obligation if person B exempt
 
-- **(2)** For the purposes of determining whether person A is required under section RE 4 to withhold RWT, the payment is treated as not consisting of resident passive income if person A has established that person B holds an RWT exemption certificate issued under section RE 27.
+- **(2)** For the purposes of determining whether person A is required under section RE 4 to withhold RWT, the payment is treated as not consisting of resident passive income if person A has established that person B holds an RWT exemption certificate issued under section RE 27.
 
 ### No obligation if person B transitional resident
 
@@ -20,10 +20,10 @@
 
     - **(i)** they are a transitional resident for a period; and
 
-    - **(ii)** an amount paid during the period from a particular source is exempt income of person B under section CW 27 (Certain income derived by transitional resident); and
+    - **(ii)** an amount paid during the period from a particular source is exempt income of person B under section CW 27 (Certain income derived by transitional resident); and
 
   - **(b)** person A receives the payment during the period from the particular source; and
 
-  - **(c)** person A has no reasonable grounds for believing that the payment is not exempt income of person B under section CW 27.
+  - **(c)** person A has no reasonable grounds for believing that the payment is not exempt income of person B under section CW 27.
 
 *Defined in this Act: amount, exempt income, notify, pay, resident passive income, RWT, RWT exemption certificate, transitional resident, trustee*

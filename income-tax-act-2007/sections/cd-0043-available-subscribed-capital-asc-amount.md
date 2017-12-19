@@ -16,11 +16,11 @@
 
     - **(ii)** in any other case, zero:
 
-  - **(b)** **subscriptions**, subject to subsections (6) to (21), is the total amount of consideration that the company received, after 30 June 1994 and before the calculation time, for the issue of shares of the same class (the **class**) as the share, ignoring section HB 1 (Look-through companies are transparent):
+  - **(b)** **subscriptions**, subject to subsections (6) to (21), is the total amount of consideration that the company received, after 30 June 1994 and before the calculation time, for the issue of shares of the same class (the **class**) as the share, ignoring section HB 1 (Look-through companies are transparent):
 
-  - **(c)** **returns**, subject to subsections (22) and (23), is the total amount of consideration that the company paid, after 30 June 1994 and before the calculation time, on the cancellation of shares in the relevant class and that was not a dividend because of section CD 22, CD 23B, or CD 24 or a corresponding provision of an earlier Act:
+  - **(c)** **returns**, subject to subsections (22) and (23), is the total amount of consideration that the company paid, after 30 June 1994 and before the calculation time, on the cancellation of shares in the relevant class and that was not a dividend because of section CD 22, CD 23B, or CD 24 or a corresponding provision of an earlier Act:
 
-  - **(d)** *look-through company returns* is the total amount of consideration that the company paid, before the calculation time, on the cancellation or buyback of shares in the relevant class while the company was a look-through company, ignoring section HB 1.
+  - **(d)** *look-through company returns* is the total amount of consideration that the company paid, before the calculation time, on the cancellation or buyback of shares in the relevant class while the company was a look-through company, ignoring section HB 1.
 
 ### 1 July 1994 balance
 
@@ -64,30 +64,30 @@
 
 - **(6B)** Subsection (6D) applies for a company (the *calculation company*) for which the calculation in subsection (1) is being performed if—
 
-  - **(a)** section EW 46C(1)﻿(a) or (b) (Consideration when debt forgiven within economic group) applies to a creditor and debtor that are in the same wholly-owned group of companies as the calculation company; and
+  - **(a)** section EW 46C(1)﻿(a) or (b) (Consideration when debt forgiven within economic group) applies to a creditor and debtor that are in the same wholly-owned group of companies as the calculation company; and
 
   - **(b)** the creditor is a non-resident company; and
 
-  - **(c)** section EW 46C(3) does not apply; and
+  - **(c)** section EW 46C(3) does not apply; and
 
-  - **(d)** the calculation company is the debtor, or the calculation company holds, before section YC 4 (Look-through rule for corporate shareholders) is applied to the calculation company, voting interests or, if a market value exists for a company that is part of the wholly-owned group of companies, market value interests, in the debtor.
+  - **(d)** the calculation company is the debtor, or the calculation company holds, before section YC 4 (Look-through rule for corporate shareholders) is applied to the calculation company, voting interests or, if a market value exists for a company that is part of the wholly-owned group of companies, market value interests, in the debtor.
 
 ### When subsection (6D) applies
 
-- **(6C)** Subsection (6D) also applies if section EW 46C(1)﻿(c) applies to a creditor or single creditor group under that section, and the company for which the calculation in subsection (1) is being performed (the *calculation company*)—
+- **(6C)** Subsection (6D) also applies if section EW 46C(1)﻿(c) applies to a creditor or single creditor group under that section, and the company for which the calculation in subsection (1) is being performed (the *calculation company*)—
 
-  - **(a)** is the creditor’s debtor, to whom section EW 46C(1)﻿(c) applies:
+  - **(a)** is the creditor’s debtor, to whom section EW 46C(1)﻿(c) applies:
 
-  - **(b)** has, before the application of section YC 4, either voting interests in the creditor’s debtor, to whom section EW 46C(1)﻿(c) applies, or market value interests in the creditor’s debtor, to whom section EW 46C(1)﻿(c) applies, if a market value circumstance exists for the debtor.
+  - **(b)** has, before the application of section YC 4, either voting interests in the creditor’s debtor, to whom section EW 46C(1)﻿(c) applies, or market value interests in the creditor’s debtor, to whom section EW 46C(1)﻿(c) applies, if a market value circumstance exists for the debtor.
 
 ### Subscriptions amount: debt forgiven within economic group
 
-- **(6D)** For the calculation company, the subscriptions amount is treated as including the amount of debt to which section EW 46C(5) applies for the creditor, for the class of shares that the creditor has the most voting interests for, or, if the creditor is the single creditor group under section EW 46C(1)﻿(c), for the class of shares for which a member has the most voting interests.
+- **(6D)** For the calculation company, the subscriptions amount is treated as including the amount of debt to which section EW 46C(5) applies for the creditor, for the class of shares that the creditor has the most voting interests for, or, if the creditor is the single creditor group under section EW 46C(1)﻿(c), for the class of shares for which a member has the most voting interests.
   The maximum subscriptions amount included for an amount of debt for a calculation company is—
 
   - **(a)** if the calculation company is the debtor, the amount of debt:
 
-  - **(b)** if the calculation company is not the debtor, the amount of debt multiplied by 1 of the following interests, determined before the application of section YC 4:
+  - **(b)** if the calculation company is not the debtor, the amount of debt multiplied by 1 of the following interests, determined before the application of section YC 4:
 
     - **(i)** the calculation company’s voting interests in the creditor’s debtor; or
 
@@ -241,7 +241,7 @@
 
   - **(a)** **dividend excluding credits** is the dividend excluding any attached imputation credit:
 
-  - **(b)** *actual ratio* is the imputation ratio of the dividend (section OZ 13 (Fully credited dividends: modifying actual ratio) may apply to modify this paragraph):
+  - **(b)** *actual ratio* is the imputation ratio of the dividend (section OZ 13 (Fully credited dividends: modifying actual ratio) may apply to modify this paragraph):
 
   - **(c)** **maximum ratio** is the maximum imputation ratio specified in section OA 18 (Calculation of maximum permitted ratios).
 

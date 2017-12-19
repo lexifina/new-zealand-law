@@ -4,7 +4,7 @@
 
 - **(1)** Income derived by the entity, to the extent of 90% or more, must—
 
-  - **(a)** be derived from property referred to in section HM 11; and
+  - **(a)** be derived from property referred to in section HM 11; and
 
   - **(b)** consist of the following:
 
@@ -16,7 +16,7 @@
 
     - **(iv)** an amount of income derived from a lease of land, but this subparagraph does not apply if the lessee under the lease is associated with the entity receiving the amount:
 
-    - **(v)** an amount derived from the disposal of property referred to in section HM 11:
+    - **(v)** an amount derived from the disposal of property referred to in section HM 11:
 
     - **(vi)** FIF income:
 
@@ -24,13 +24,13 @@
 
     - **(viii)** a distribution from a superannuation fund:
 
-    - **(ix)** an amount of income under section CW 4 (Annuities under life insurance policies) or CX 40 (Superannuation fund deriving amount from life insurance policy):
+    - **(ix)** an amount of income under section CW 4 (Annuities under life insurance policies) or CX 40 (Superannuation fund deriving amount from life insurance policy):
 
     - **(x)** a rebate on a management fee.
 
 ### Foreign investment zero-rate PIEs
 
-- **(2)** Section HM 19B(1) overrides this section.
+- **(2)** Section HM 19B(1) overrides this section.
 
 ### Foreign investment variable-rate PIEs
 
@@ -40,7 +40,7 @@
 
 ## History
 
-- Section HM 12: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 12: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 12 heading: amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 59(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(1) heading: inserted, on 29 August 2011, by section 59(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(1)﻿(b)﻿(viii): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 59(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

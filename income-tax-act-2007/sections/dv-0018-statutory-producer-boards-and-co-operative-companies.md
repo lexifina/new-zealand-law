@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections OB 73 and OB 78 (which relate to imputation credits attached to cash distributions by statutory producer boards and co-operative companies) when a producer board or co-operative company chooses to treat a distribution as a dividend.
+- **(1)** This section applies for the purposes of sections OB 73 and OB 78 (which relate to imputation credits attached to cash distributions by statutory producer boards and co-operative companies) when a producer board or co-operative company chooses to treat a distribution as a dividend.
 
 ### No deduction
 

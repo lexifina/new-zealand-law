@@ -10,7 +10,7 @@
 
   - **(a)** the sections in this subpart; and
 
-  - **(b)** sections CC 3 (Financial arrangements), DB 11 to DB 15 (which relate to financial arrangements adjustments), EZ 51 (Transitional adjustment when changing to financial arrangements rules), FB 9 (Financial arrangements rules), GB 21 (Dealing that defeats intention of financial arrangements rules), RA 11 and RA 12 (which relate to adjustments to correct errors); and
+  - **(b)** sections CC 3 (Financial arrangements), DB 11 to DB 15 (which relate to financial arrangements adjustments), EZ 51 (Transitional adjustment when changing to financial arrangements rules), FB 9 (Financial arrangements rules), GB 21 (Dealing that defeats intention of financial arrangements rules), RA 11 and RA 12 (which relate to adjustments to correct errors); and
 
   - **(c)** sections 90AA to 90AD of the Tax Administration Act 1994.
 

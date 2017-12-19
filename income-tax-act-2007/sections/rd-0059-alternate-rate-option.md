@@ -14,7 +14,7 @@
 
 ### Final quarter
 
-- **(4)** For the final quarter of the tax year, the employer must calculate the total FBT payable for each employee under sections RD 50 and RD 53 for the tax year and subtract the amount of FBT payable for the previous 3 quarters of the tax year.
+- **(4)** For the final quarter of the tax year, the employer must calculate the total FBT payable for each employee under sections RD 50 and RD 53 for the tax year and subtract the amount of FBT payable for the previous 3 quarters of the tax year.
 
 ### Decision irrevocable
 

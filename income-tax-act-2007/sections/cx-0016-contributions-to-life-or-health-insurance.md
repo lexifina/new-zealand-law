@@ -12,9 +12,9 @@
 
 - **(3)** In this section, **specified insurance premium** means a premium paid for the benefit of an employee on an insurance policy to the extent to which the insurance policy is for—
 
-  - **(a)** life insurance under section EY 8 (Meaning of life insurance) on the life of the employee or their spouse, civil union partner, or de facto partner, or on their joint lives, or on the life of their child:
+  - **(a)** life insurance under section EY 8 (Meaning of life insurance) on the life of the employee or their spouse, civil union partner, or de facto partner, or on their joint lives, or on the life of their child:
 
-  - **(b)** accident or medical insurance referred to in section EY 8(3) on the life of the employee or their spouse, civil union partner, or de facto partner, or on their joint lives, or on the life of their child:
+  - **(b)** accident or medical insurance referred to in section EY 8(3) on the life of the employee or their spouse, civil union partner, or de facto partner, or on their joint lives, or on the life of their child:
 
   - **(c)** insurance against accident, disease, or sickness, whether fatal or not, suffered by the employee, their spouse, civil union partner, or de facto partner, or their child.
 

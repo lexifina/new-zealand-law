@@ -1,6 +1,6 @@
 # Schedule 20: Expenditure on farming, horticultural, aquacultural, and forestry improvements
 
-*Made under ss DO 4, DO 5, DO 11, DO 12, DO 13, DP 3, DZ 17, DZ 18, YA 1*
+*Made under ss DO 4, DO 5, DO 11, DO 12, DO 13, DP 3, DZ 17, DZ 18, YA 1*
 
 | *Improvement* | *Percentage of diminished value of improvement allowed as deduction* |  |
 | --- | --- | --- |

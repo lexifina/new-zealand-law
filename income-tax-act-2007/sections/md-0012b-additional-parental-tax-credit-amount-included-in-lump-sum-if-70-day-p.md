@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person is entitled under section MD 11 to a parental tax credit for a parental entitlement period; and
+  - **(a)** a person is entitled under section MD 11 to a parental tax credit for a parental entitlement period; and
 
   - **(b)** the credit is paid in a lump sum for the tax year of the birth; and
 

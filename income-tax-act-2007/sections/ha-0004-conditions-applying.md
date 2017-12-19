@@ -7,7 +7,7 @@
 
 ### Losing status
 
-- **(2)** Section HA 11 applies in relation to a failure to maintain the requirements and avoidance arrangements.
+- **(2)** Section HA 11 applies in relation to a failure to maintain the requirements and avoidance arrangements.
 
 ### Avoidance
 

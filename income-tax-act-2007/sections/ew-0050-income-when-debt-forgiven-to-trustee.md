@@ -60,7 +60,7 @@
 
 ### Distribution is income of trustee
 
-- **(4)** The distribution is income of the trustee, under section CC 3(2) (Financial arrangements), to the extent to which it is less than or equal to the total amount of the debts of the trust forgiven to it by the creditor.
+- **(4)** The distribution is income of the trustee, under section CC 3(2) (Financial arrangements), to the extent to which it is less than or equal to the total amount of the debts of the trust forgiven to it by the creditor.
 
 ### Distribution subtracted from total amount forgiven
 

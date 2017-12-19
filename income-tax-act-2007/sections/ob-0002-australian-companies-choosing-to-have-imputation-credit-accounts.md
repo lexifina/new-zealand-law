@@ -10,7 +10,7 @@
 
   - **(a)** the company—
 
-    - **(i)** is a company referred to in section OB 1(2)﻿(a)﻿(ii) to (iv), and (b) to (f); or
+    - **(i)** is a company referred to in section OB 1(2)﻿(a)﻿(ii) to (iv), and (b) to (f); or
 
     - **(ii)** is treated as resident in a country other than Australia under an agreement between Australia and the other country that would be a double tax agreement if negotiated between New Zealand and that other country; or
 
@@ -38,7 +38,7 @@
 
 ### Dividend in Australian currency
 
-- **(6)** An Australian ICA company that pays a dividend in Australian currency must make a currency conversion under section OB 60(6).
+- **(6)** An Australian ICA company that pays a dividend in Australian currency must make a currency conversion under section OB 60(6).
 
 ### How status ends
 

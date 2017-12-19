@@ -6,13 +6,13 @@
 
   - **(a)** a company pays a dividend in the transitional period; and
 
-  - **(b)** the dividend is a later dividend for the purposes of sections OB 61(4) and OC 28(4) (which relate to the benchmark dividend rules), as applicable; and
+  - **(b)** the dividend is a later dividend for the purposes of sections OB 61(4) and OC 28(4) (which relate to the benchmark dividend rules), as applicable; and
 
   - **(c)** the relevant benchmark dividend—
 
-    - **(i)** was 1 to which section OZ 8 applied; or
+    - **(i)** was 1 to which section OZ 8 applied; or
 
-    - **(ii)** has a ratio of 30/70, for a reason other than the application of section OZ 8.
+    - **(ii)** has a ratio of 30/70, for a reason other than the application of section OZ 8.
 
 ### When ratio treated as same as ratio for benchmark dividend
 
@@ -31,8 +31,8 @@
 ## History
 
 - Section OZ 9: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OZ 9(1)﻿(c)﻿(ii): amended, on 1 October 2010, by section 16(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 9(1)﻿(c)﻿(ii): amended, on 1 October 2010, by section 16(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 9(2): amended, on 1 April 2017, by section 251(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OZ 9(3)﻿(b): amended, on 1 October 2010, by section 16(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 9(3)﻿(b): amended, on 1 October 2010, by section 16(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 9 list of defined terms *FDP ratio*: repealed, on 1 April 2017, by section 251(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 9 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by section 119 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

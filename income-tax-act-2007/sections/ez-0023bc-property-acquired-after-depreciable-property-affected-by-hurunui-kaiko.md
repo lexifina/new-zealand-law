@@ -12,13 +12,13 @@
 
   - **(b)** is entitled to the earthquake compensation because each item of the affected property, as a result of a Hurunui/Kaikōura earthquake as that term is defined in section 4 of the Hurunui/Kaikōura Earthquakes Recovery Act 2016, is affected by—
 
-    - **(i)** damage meeting the requirements of section EE 47(4) (Events for purposes of section EE 44); or
+    - **(i)** damage meeting the requirements of section EE 47(4) (Events for purposes of section EE 44); or
 
-    - **(ii)** a disposal and reacquisition under section EZ 78; and
+    - **(ii)** a disposal and reacquisition under section EZ 78; and
 
-  - **(c)** would have, in the absence of this section, from the earthquake compensation for the affected property in the affected class, depreciation recovery income under section EE 48 (Effect of disposal or event) in or before the current year; and
+  - **(c)** would have, in the absence of this section, from the earthquake compensation for the affected property in the affected class, depreciation recovery income under section EE 48 (Effect of disposal or event) in or before the current year; and
 
-  - **(d)** has a total amount of depreciation loss under section EE 48 for the affected property in the affected class that, treated as a positive amount, is less than the total amount of depreciation recovery income referred to in paragraph (c) by an amount (the *excess recovery*); and
+  - **(d)** has a total amount of depreciation loss under section EE 48 for the affected property in the affected class that, treated as a positive amount, is less than the total amount of depreciation recovery income referred to in paragraph (c) by an amount (the *excess recovery*); and
 
   - **(e)** plans in the current year to acquire depreciable property (the *replacement property*) meeting the requirements of subsection (8); and
 
@@ -46,9 +46,9 @@
 
   - **(a)** is treated as not being included in the amount of the person’s expenditure on the replacement item, for the purposes of determining—
 
-    - **(i)** under section EE 16(4) (Amount resulting from standard calculation) the item value or cost for the replacement item, if the person uses the diminishing value method or straight-line method for the replacement item; or
+    - **(i)** under section EE 16(4) (Amount resulting from standard calculation) the item value or cost for the replacement item, if the person uses the diminishing value method or straight-line method for the replacement item; or
 
-    - **(ii)** under section EE 22 (Cases affecting pool) the cost of the replacement item, if the person uses the pool method for the replacement item; and
+    - **(ii)** under section EE 22 (Cases affecting pool) the cost of the replacement item, if the person uses the pool method for the replacement item; and
 
   - **(b)** is a reduction in the amount of the suspended recovery income for the affected class.
 
@@ -156,7 +156,7 @@
 
 ### Disposal of replacement property: reduction in cost treated as depreciation loss
 
-- **(12)** For the purposes of section EE 48, the amount by which a person’s expenditure on a replacement item is treated as being reduced under subsection (4) or (7) is an amount of depreciation loss for the item for which the person has been allowed a deduction.
+- **(12)** For the purposes of section EE 48, the amount by which a person’s expenditure on a replacement item is treated as being reduced under subsection (4) or (7) is an amount of depreciation loss for the item for which the person has been allowed a deduction.
 
 ### Order of acquisition for items acquired at same time
 

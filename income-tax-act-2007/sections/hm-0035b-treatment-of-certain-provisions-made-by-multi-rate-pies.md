@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section HM 35 when—
+- **(1)** This section applies for the purposes of section HM 35 when—
 
   - **(a)** a multi-rate PIE—
 
@@ -18,15 +18,15 @@
 
 ### Future amounts
 
-- **(2)** For the purposes of determining a net amount under section HM 35(2) for an attribution period, a multi-rate PIE may take account of an amount of future income or future expenditure or loss that is—
+- **(2)** For the purposes of determining a net amount under section HM 35(2) for an attribution period, a multi-rate PIE may take account of an amount of future income or future expenditure or loss that is—
 
-  - **(a)** for future income, an amount that, when derived, would be assessable income under section HM 35(3)﻿(a):
+  - **(a)** for future income, an amount that, when derived, would be assessable income under section HM 35(3)﻿(a):
 
   - **(b)** for future expenditure or loss,—
 
     - **(i)** an expense likely to be incurred by the PIE in the tax year in which the attribution period falls, or within 93 days after the end of the tax year; and
 
-    - **(ii)** an amount that, when incurred, would be a deduction under section HM 35(3)﻿(b).
+    - **(ii)** an amount that, when incurred, would be a deduction under section HM 35(3)﻿(b).
 
 ### Reasonable estimation
 

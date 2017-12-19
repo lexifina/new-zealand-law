@@ -6,7 +6,7 @@
 
   - **(a)** the obligations of a financial arrangement were the subject of a legal defeasance that required another person to meet the remaining obligations of the arrangement; and
 
-  - **(b)** the person who has a right to receive money under the arrangement is now required by section EW 29 to calculate a base price adjustment for it.
+  - **(b)** the person who has a right to receive money under the arrangement is now required by section EW 29 to calculate a base price adjustment for it.
 
 ### Consideration
 

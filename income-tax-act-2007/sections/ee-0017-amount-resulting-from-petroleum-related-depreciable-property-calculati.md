@@ -21,7 +21,7 @@
 
   - **(a)** when the person uses the diminishing value method, the item’s adjusted tax value at the end of the income year before the deduction of an amount of depreciation loss for the item for the income year:
 
-  - **(b)** when the person uses the straight-line method, the item’s cost to the person; a variation to **cost** is in section EE 18.
+  - **(b)** when the person uses the straight-line method, the item’s cost to the person; a variation to **cost** is in section EE 18.
 
 ### Days
 

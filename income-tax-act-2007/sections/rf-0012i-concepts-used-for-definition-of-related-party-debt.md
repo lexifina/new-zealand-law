@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section RF 12H to describe what is meant by indirect associated funding arrangements and funding through non-resident owning bodies.
+- **(1)** This section applies for the purposes of section RF 12H to describe what is meant by indirect associated funding arrangements and funding through non-resident owning bodies.
 
 ### Indirect associated funding arrangements
 
@@ -16,7 +16,7 @@
 
   - **(b)** the indirect lender is associated with the borrower; and
 
-  - **(c)** the funding does not meet the requirements of section RF 12H(1)﻿(a)﻿(i) and (iii) for related-party debt.
+  - **(c)** the funding does not meet the requirements of section RF 12H(1)﻿(a)﻿(i) and (iii) for related-party debt.
 
 ### Non-resident owning bodies
 

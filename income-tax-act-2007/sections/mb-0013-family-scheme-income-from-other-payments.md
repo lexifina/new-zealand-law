@@ -62,9 +62,9 @@
 
   - **(m)** a pension or allowance under the Veterans' Support Act 2014 that is exempt income:
 
-  - **(n)** a payment that is exempt income under section CW 33(1)﻿(c), (e), or (f) (Allowances and benefits):
+  - **(n)** a payment that is exempt income under section CW 33(1)﻿(c), (e), or (f) (Allowances and benefits):
 
-  - **(o)** an amount that is declared not to be income for the purposes of the Social Security Act 1964 by a regulation under section 132 of that Act:
+  - **(o)** an amount that is declared not to be income for the purposes of the Social Security Act 1964 by a regulation under section 132 of that Act:
 
   - **(p)** included in the family scheme income of the person under another section:
 

@@ -10,7 +10,7 @@
 
 ### Requirements for qualifying companies
 
-- **(2)** A qualifying company must meet the requirements of sections HA 5 to HA 9, and must maintain the conditions set out in section HA 4.
+- **(2)** A qualifying company must meet the requirements of sections HA 5 to HA 9, and must maintain the conditions set out in section HA 4.
 
 ### Requirements for loss-attributing qualifying companies
 

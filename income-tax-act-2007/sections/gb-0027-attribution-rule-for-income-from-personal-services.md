@@ -42,13 +42,13 @@
 
   - **(e)** if the associated entity is a CFC and—
 
-    - **(i)** the amount gives rise to attributed CFC income under section CQ 2(2B) (When attributed CFC income arises) or attributed CFC loss under section DN 2(2) (When attributed CFC loss arises) for a person who holds an attributing interest in the CFC; and
+    - **(i)** the amount gives rise to attributed CFC income under section CQ 2(2B) (When attributed CFC income arises) or attributed CFC loss under section DN 2(2) (When attributed CFC loss arises) for a person who holds an attributing interest in the CFC; and
 
-    - **(ii)** the person who holds the attributing interest in the CFC files, after the Royal assent date, a return of income in which the amount attributed to the working person is determined under section EX 20B (Attributable CFC amount).
+    - **(ii)** the person who holds the attributing interest in the CFC files, after the Royal assent date, a return of income in which the amount attributed to the working person is determined under section EX 20B (Attributable CFC amount).
 
 ### Treatment of certain dividends
 
-- **(4)** If a company that is required to attribute an amount to the working person under this section pays a dividend, sections HA 14 to HA 19 (which relate to qualifying companies) are treated as applying to the company and the dividend if the company—
+- **(4)** If a company that is required to attribute an amount to the working person under this section pays a dividend, sections HA 14 to HA 19 (which relate to qualifying companies) are treated as applying to the company and the dividend if the company—
 
   - **(a)** has no net income for the tax year in which it pays the dividend other than income attributed under this section, ignoring interest income that is incidental to the company's business; and
 
@@ -58,7 +58,7 @@
 
 ### Cancellation of notional imputation credits
 
-- **(5)** For the purposes of subsection (4), to the extent to which the dividend paid by the company would have had an imputation credit attached that arose under section OB 16 (ICA attribution for personal services) in the absence of the election made under subsection (4)﻿(c), the credit is treated as cancelled immediately before it would have been attached under sections HA 14 to HA 19 (which relate to dividends paid by qualifying companies).
+- **(5)** For the purposes of subsection (4), to the extent to which the dividend paid by the company would have had an imputation credit attached that arose under section OB 16 (ICA attribution for personal services) in the absence of the election made under subsection (4)﻿(c), the credit is treated as cancelled immediately before it would have been attached under sections HA 14 to HA 19 (which relate to dividends paid by qualifying companies).
 
 *Defined in this Act: amount, associated person, attributable CFC amount, attributed CFC income, attributed CFC loss, business, CFC, company, dividend, imputation credit, income, income year, net income, non-resident, pay, qualifying company, relative, tax year, trustee*
 

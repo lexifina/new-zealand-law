@@ -2,7 +2,7 @@
 
 ### Exempt income: expenditure on account
 
-- **(1)** Expenditure on account of an employee, being a payment to which section CE 5 (Meaning of expenditure on account of an employee) applies, that is incurred by an employer in connection with the employee’s employment or service is exempt income of the employee to the extent to which the expenditure is expenditure for which the employee would be allowed a deduction if they incurred the expenditure and if the employment limitation did not exist.
+- **(1)** Expenditure on account of an employee, being a payment to which section CE 5 (Meaning of expenditure on account of an employee) applies, that is incurred by an employer in connection with the employee’s employment or service is exempt income of the employee to the extent to which the expenditure is expenditure for which the employee would be allowed a deduction if they incurred the expenditure and if the employment limitation did not exist.
 
 ### Exempt income: reimbursement
 
@@ -34,7 +34,7 @@
 
 ### Determinations
 
-- **(2D)** The Commissioner may make a determination under section 91AAT of the Tax Administration Act 1994 as to whether, or the extent to which, tax must be paid on some or all of the amount.
+- **(2D)** The Commissioner may make a determination under section 91AAT of the Tax Administration Act 1994 as to whether, or the extent to which, tax must be paid on some or all of the amount.
 
 ### Estimated expenditure of employees
 
@@ -50,7 +50,7 @@
 
 ### Relationship with certain employment expenses provisions
 
-- **(5)** This section does not apply to an amount referred to in section CW 16B to CW 16F, CW 17B, CW 17C, CW 17CB, CW 17CC, or CW 18 (which relate to certain amounts of employment expenditure).
+- **(5)** This section does not apply to an amount referred to in section CW 16B to CW 16F, CW 17B, CW 17C, CW 17CB, CW 17CC, or CW 18 (which relate to certain amounts of employment expenditure).
 
 *Defined in this Act: amount, Commissioner, deduction, depreciation loss, employee, employer, employment, employment income, employment limitation, exempt income, expenditure on account of an employee, pay, tax*
 

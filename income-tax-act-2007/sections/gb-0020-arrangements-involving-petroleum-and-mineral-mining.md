@@ -8,7 +8,7 @@
 
     - **(i)** the disposal of a petroleum mining asset or a mineral mining asset (the *mining asset*); or
 
-    - **(ii)** the incurring of petroleum exploration expenditure or 1 or more of the classes of mineral mining expenditure referred to in section DU 8 (Classes of mineral mining expenditure) (the *mining expenditure*):
+    - **(ii)** the incurring of petroleum exploration expenditure or 1 or more of the classes of mineral mining expenditure referred to in section DU 8 (Classes of mineral mining expenditure) (the *mining expenditure*):
 
     - **(iii)** a farm-out arrangement; and
 
@@ -16,7 +16,7 @@
 
 ### Applying section GA 1
 
-- **(2)** The Commissioner may apply section GA 1 (Commissioner's power to adjust) to adjust the taxable income of a person affected by the arrangement so as to counteract a tax advantage obtained by the person.
+- **(2)** The Commissioner may apply section GA 1 (Commissioner's power to adjust) to adjust the taxable income of a person affected by the arrangement so as to counteract a tax advantage obtained by the person.
 
 ### Examples
 

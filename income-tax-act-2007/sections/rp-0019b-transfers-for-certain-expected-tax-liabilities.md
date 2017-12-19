@@ -32,11 +32,11 @@
 
   - **(a)** first, the amount is transferred to meet a liability of the person for—
 
-    - **(i)** provisional tax and terminal tax referred to in section RP 17B(4)﻿(a) or (b):
+    - **(i)** provisional tax and terminal tax referred to in section RP 17B(4)﻿(a) or (b):
 
-    - **(ii)** an amount referred to in section RP 17B(5) consisting of an increased amount of tax and interest payable under Part 7 of the Tax Administration Act 1994 on the increased amount of tax:
+    - **(ii)** an amount referred to in section RP 17B(5) consisting of an increased amount of tax and interest payable under Part 7 of the Tax Administration Act 1994 on the increased amount of tax:
 
-    - **(iii)** an amount referred to in section RP 17B(6) consisting of deferrable tax, or agreed delay tax, and interest payable under Part 7 of the Tax Administration Act 1994 on the deferrable tax or agreed delay tax:
+    - **(iii)** an amount referred to in section RP 17B(6) consisting of deferrable tax, or agreed delay tax, and interest payable under Part 7 of the Tax Administration Act 1994 on the deferrable tax or agreed delay tax:
 
   - **(b)** secondly, the amount is transferred with an effective date that is no earlier than the date on which the Commissioner received the later application:
 
@@ -44,7 +44,7 @@
 
 ### Relationship with section RP 17B
 
-- **(6)** This section overrides section RP 17B(7)﻿(a).
+- **(6)** This section overrides section RP 17B(7)﻿(a).
 
 *Defined in this Act: amount, apply, Commissioner, instalment date, provisional tax, provisional tax rules, request, return of income, tax pooling account, tax year, terminal tax*
 

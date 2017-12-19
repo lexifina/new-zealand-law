@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an adjustment made under section FA 11 (Adjustments for leases that become finance leases) is negative.
+- **(1)** This section applies when an adjustment made under section FA 11 (Adjustments for leases that become finance leases) is negative.
 
 ### Deduction
 

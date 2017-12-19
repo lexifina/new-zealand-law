@@ -6,13 +6,13 @@
 
   - **(a)** a share in a company (the **spun-out company**) is transferred or issued to a shareholder in another company (the **original parent**); and
 
-  - **(b)** before the transfer or issue, the original parent is treated, under section YC 11(3), as holding a voting interest or market value interest in another company (the **spun-out subsidiary**); and
+  - **(b)** before the transfer or issue, the original parent is treated, under section YC 11(3), as holding a voting interest or market value interest in another company (the **spun-out subsidiary**); and
 
-  - **(c)** before the transfer or issue, the original parent is treated as holding an interest in the spun-out company that is a voting interest of more than 50% or, if a market value circumstance exists, a market value interest of more than 50%, both calculated as if section YC 4 did not apply to treat the original parent's interests in the spun-out company as being held by others; and
+  - **(c)** before the transfer or issue, the original parent is treated as holding an interest in the spun-out company that is a voting interest of more than 50% or, if a market value circumstance exists, a market value interest of more than 50%, both calculated as if section YC 4 did not apply to treat the original parent's interests in the spun-out company as being held by others; and
 
   - **(d)** at the time of the transfer or issue, the original parent is a limited attribution company; and
 
-  - **(e)** after the transfer or issue, the spun-out company is treated under section YC 11(3) as holding the voting interest or market value interest in the spun-out subsidiary; and
+  - **(e)** after the transfer or issue, the spun-out company is treated under section YC 11(3) as holding the voting interest or market value interest in the spun-out subsidiary; and
 
   - **(f)** after the transfer or issue, the spun-out company is, at all times during the relevant period described in subsection (3), a limited attribution company.
 
@@ -24,7 +24,7 @@
 
   - **(b)** for the purposes of applying the continuity provisions from the date of the transfer or issue; and
 
-  - **(c)** to the extent to which, immediately after the transfer or issue, a group of persons exists who hold common interests in the original parent and the spun-out company, calculated on the assumption that the only voting interests and market value interests in those companies are those treated as held by those companies under section YC 11(3).
+  - **(c)** to the extent to which, immediately after the transfer or issue, a group of persons exists who hold common interests in the original parent and the spun-out company, calculated on the assumption that the only voting interests and market value interests in those companies are those treated as held by those companies under section YC 11(3).
 
 ### Meaning of relevant period
 
@@ -72,7 +72,7 @@
 
 ### Common interests: look-through rules partially overridden
 
-- **(7)** For the purposes of measuring common interests, neither section YB 21 (Transparency of nominees) nor YC 4 apply to treat a nominee’s or company’s voting interest or market value interest in the original parent or the spun-out company to be held by another person, if the interest the other person would be treated as holding would be less than 10%.
+- **(7)** For the purposes of measuring common interests, neither section YB 21 (Transparency of nominees) nor YC 4 apply to treat a nominee’s or company’s voting interest or market value interest in the original parent or the spun-out company to be held by another person, if the interest the other person would be treated as holding would be less than 10%.
 
 *Defined in this Act: common interest, common market value interest, common voting interest, company, continuity provisions, group of persons, limited attribution company, market value circumstance, market value interest, relevant period, share, shareholder, voting interest*
 

@@ -30,7 +30,7 @@
 
   - **(b)** *income-earning days* is the number of days in the income year for which the company derives income from the use of the asset, other than exempt income, including days on which—
 
-    - **(i)** the use of the asset is described in section DG 4(3) to (5):
+    - **(i)** the use of the asset is described in section DG 4(3) to (5):
 
     - **(ii)** the asset has become unavailable for use because another person who had earlier reserved the asset for their own use, subsequently did not take advantage of that reservation:
 
@@ -84,7 +84,7 @@
 
 ### Net asset balance
 
-- **(7)** When subsection (3) applies for an income year, the amount that remains outstanding after subtracting the debt value for the income year from the asset value for the income year (the **net asset balance**), must be used under sections DG 12 to DG 14, as applicable.
+- **(7)** When subsection (3) applies for an income year, the amount that remains outstanding after subtracting the debt value for the income year from the asset value for the income year (the **net asset balance**), must be used under sections DG 12 to DG 14, as applicable.
 
 ### Meaning of asset value
 
@@ -118,7 +118,7 @@
 
   - **(a)** means the average outstanding amount that gives rise to the interest payable by the company, measured by reference to the amounts outstanding at the start of and at the end of an income year; and
 
-  - **(b)** for a person who has, in the income year, more than 1 asset to which this subpart applies, is reduced in subsection (5)﻿(c), sections DG 12(6)﻿(c) and DG 13(8)﻿(c), by an amount previously taken into account under this subpart for the income year.
+  - **(b)** for a person who has, in the income year, more than 1 asset to which this subpart applies, is reduced in subsection (5)﻿(c), sections DG 12(6)﻿(c) and DG 13(8)﻿(c), by an amount previously taken into account under this subpart for the income year.
 
 > Example
 >

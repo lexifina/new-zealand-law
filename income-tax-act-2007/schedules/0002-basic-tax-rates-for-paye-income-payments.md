@@ -1,6 +1,6 @@
 # Schedule 2: Basic tax rates for PAYE income payments
 
-*Made under ss RD 9–RD 11, RD 13, RD 14, RD 17, YA 1*
+*Made under ss RD 9–RD 11, RD 13, RD 14, RD 17, YA 1*
 
 ### Part A: Salary or wages
 
@@ -8,7 +8,7 @@
 
 The basic tax rate amount for a payment of salary or wages is set by applying the Commissioner’s weekly PAYE table to the amount, using the employee’s tax code, if—
 
-- **(a)** the payment is for a weekly pay period (including the case of section RD 3 applying); and
+- **(a)** the payment is for a weekly pay period (including the case of section RD 3 applying); and
 
 - **(b)** the employee has notified their employer that the employee’s tax code is M or ME under section 24B(3) of the Tax Administration Act 1994.
 
@@ -42,31 +42,31 @@ If an employee’s tax code under section 24B(3) of the Tax Administration Act 1
 
 If an employee has notified their employer that the employee’s tax code is S under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.175 for each dollar of the payment.
 
-> Schedule 2 part A clause 4: amended, on 1 October 2010, by section 36(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 2 part A clause 4: amended, on 1 October 2010, by section 36(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 ## 5: SH tax code
 
 If an employee has notified their employer that the employee’s tax code is SH under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.300 for each dollar of the payment.
 
-> Schedule 2 part A clause 5: amended, on 1 October 2010, by section 36(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 2 part A clause 5: amended, on 1 October 2010, by section 36(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 ## 6: ST tax code
 
 If an employee has notified their employer that the employee’s tax code is ST under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.330 for each dollar of the payment.
 
-> Schedule 2 part A clause 6: amended, on 1 October 2010, by section 36(c) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 2 part A clause 6: amended, on 1 October 2010, by section 36(c) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 ## 7: CAE or EDW tax code
 
 If an employee has notified their employer that the employee’s tax code is CAE or EDW under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a casual agricultural worker or an election day worker (as applicable) is set by applying the rate of 0.175 for each dollar of the payment.
 
-> Schedule 2 part A clause 7: amended, on 1 October 2010, by section 36(d) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 2 part A clause 7: amended, on 1 October 2010, by section 36(d) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 ## 8: NSW tax code
 
 If an employee has notified their employer that the employee's tax code is NSW under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a non-resident seasonal worker is set by applying the rate of 0.105 for each dollar of the payment.
 
-> Schedule 2 part A clause 8: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 137(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+> Schedule 2 part A clause 8: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 137(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Schedule 2 part A clause 8: added, on 6 October 2009, by section 578 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -74,7 +74,7 @@ If an employee has notified their employer that the employee's tax code is NSW u
 
 If an employee has notified their employer that the employee's tax code is SB under section 24B(3)﻿(bb) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.105 for each dollar of the payment.
 
-> Schedule 2 part A clause 9: amended, on 1 October 2010, by section 36(e) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 2 part A clause 9: amended, on 1 October 2010, by section 36(e) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 2 part A clause 9: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 123(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -92,4 +92,4 @@ If an employee has notified their employer that the employee's tax code is SB un
 | *How to use this table:*Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |
 | --- |
 
-> Schedule 2 part B table 1: substituted, on 1 October 2010, by section 37 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 2 part B table 1: substituted, on 1 October 2010, by section 37 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

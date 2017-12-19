@@ -6,13 +6,13 @@
 
   - **(a)** section LB 4 (Tax credits for families):
 
-  - **(ab)** section LB 4B (Tax credit for R&D tax losses):
+  - **(ab)** section LB 4B (Tax credit for R&D tax losses):
 
   - **(b)** section LD 1(5) (Tax credits for charitable and other public benefit gifts).
 
 ### Use of credits
 
-- **(2)** The Commissioner must treat the person’s tax credit as transferable under Part 10B of the Tax Administration Act 1994 or refundable under sections RB 4, RM 2 to RM 8, and RM 10 (which relate to refunds and their use), as applicable.
+- **(2)** The Commissioner must treat the person’s tax credit as transferable under Part 10B of the Tax Administration Act 1994 or refundable under sections RB 4, RM 2 to RM 8, and RM 10 (which relate to refunds and their use), as applicable.
 
 *Defined in this Act: Commissioner, tax credit, tax year*
 

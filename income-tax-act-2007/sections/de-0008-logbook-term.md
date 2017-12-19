@@ -11,7 +11,7 @@
 
   - **(a)** the first day of the income year in which a person starts to keep a logbook:
 
-  - **(b)** the day that a person acquires the motor vehicle, unless the vehicle is a replacement vehicle, which is dealt with in section DE 11:
+  - **(b)** the day that a person acquires the motor vehicle, unless the vehicle is a replacement vehicle, which is dealt with in section DE 11:
 
   - **(c)** the day immediately after the last day of the previous logbook term:
 
@@ -25,7 +25,7 @@
 
   - **(b)** the day that is 3 years after the first day of the income year in which the logbook term started:
 
-  - **(c)** a day that the Commissioner specifies under section DE 9:
+  - **(c)** a day that the Commissioner specifies under section DE 9:
 
   - **(d)** a day that a person specifies.
 

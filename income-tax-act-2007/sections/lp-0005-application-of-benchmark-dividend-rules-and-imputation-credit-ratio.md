@@ -2,11 +2,11 @@
 
 ### Applying benchmark dividend rules
 
-- **(1)** The benchmark dividend rules in section OB 61 (ICA benchmark dividend rules) and sections GB 35 and GB 36 (which relate to imputation arrangements to obtain a tax advantage) apply as if the company had never paid the supplementary dividend.
+- **(1)** The benchmark dividend rules in section OB 61 (ICA benchmark dividend rules) and sections GB 35 and GB 36 (which relate to imputation arrangements to obtain a tax advantage) apply as if the company had never paid the supplementary dividend.
 
 ### Increase in imputation credit
 
-- **(2)** The maximum permitted ratio referred to in section OB 60(5) (Imputation credits attached to dividends) and sections GB 35 and GB 36 apply to a dividend as if the imputation credit attached to the dividend were increased by an amount equal to the related supplementary dividend.
+- **(2)** The maximum permitted ratio referred to in section OB 60(5) (Imputation credits attached to dividends) and sections GB 35 and GB 36 apply to a dividend as if the imputation credit attached to the dividend were increased by an amount equal to the related supplementary dividend.
 
 ### Relationship with section OZ 12
 

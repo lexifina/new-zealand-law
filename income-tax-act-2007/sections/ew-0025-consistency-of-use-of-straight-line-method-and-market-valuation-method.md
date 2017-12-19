@@ -10,7 +10,7 @@
 
 ### Straight-line method for every income year of term
 
-- **(2)** A person who starts to use the straight-line method for a financial arrangement must use it over the arrangement’s remaining term until section EW 29 requires them to calculate a base price adjustment for the arrangement, unless section EW 26(1) applies.
+- **(2)** A person who starts to use the straight-line method for a financial arrangement must use it over the arrangement’s remaining term until section EW 29 requires them to calculate a base price adjustment for the arrangement, unless section EW 26(1) applies.
 
 ### Total value may be over $1,850,000
 
@@ -18,11 +18,11 @@
 
 ### Market valuation method
 
-- **(4)** A person who starts to use a market valuation method for a financial arrangement must use it over the arrangement’s remaining term until section EW 29 requires them to calculate a base price adjustment for the arrangement, unless section EW 6(1) applies.
+- **(4)** A person who starts to use a market valuation method for a financial arrangement must use it over the arrangement’s remaining term until section EW 29 requires them to calculate a base price adjustment for the arrangement, unless section EW 6(1) applies.
 
 ### Increase in specified sum
 
-- **(5)** The Governor-General may make an Order in Council under section EW 17(3) increasing the sum specified in subsection (3).
+- **(5)** The Governor-General may make an Order in Council under section EW 17(3) increasing the sum specified in subsection (3).
 
 *Defined in this Act: financial arrangement, income year*
 

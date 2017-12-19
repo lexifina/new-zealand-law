@@ -30,7 +30,7 @@
 
     - **(i)** they have ownership interests of 50% or more in both the entity and the New Zealand parent; and
 
-    - **(ii)** a company included in the New Zealand group as a result of the control percentage would have been included in the group under section FE 28 through the application of the control test in subsection (3), had the control percentage in that subsection been chosen; and
+    - **(ii)** a company included in the New Zealand group as a result of the control percentage would have been included in the group under section FE 28 through the application of the control test in subsection (3), had the control percentage in that subsection been chosen; and
 
   - **(c)** any other company or companies that are included in the New Zealand group under section FE 28 through the application of any of these paragraphs.
 

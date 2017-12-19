@@ -20,7 +20,7 @@
 
 ### Amount of depreciation loss dealt with under section EE 48
 
-- **(4)** If the associated person has an amount of depreciation loss that has been dealt with under section EE 48 (Effect of disposal or event), person A has an amount of depreciation loss for the item based on the total of—
+- **(4)** If the associated person has an amount of depreciation loss that has been dealt with under section EE 48 (Effect of disposal or event), person A has an amount of depreciation loss for the item based on the total of—
 
   - **(a)** all amounts dealt with under section EE 48; and
 

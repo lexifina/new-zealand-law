@@ -2,7 +2,7 @@
 
 ### What this section is about
 
-- **(1)** This section is about the annual rate that applies to an item of depreciable property that a person acquires, other than under section FL 2(2) (Treatment of emigrating companies and their shareholders), in their 1995–96 income year or a later income year (not including fixed life intangible property or excluded depreciable property, for which rates are set in sections EE 33 and EZ 15 (Annual rate for excluded depreciable property: 1992–93 tax year)).
+- **(1)** This section is about the annual rate that applies to an item of depreciable property that a person acquires, other than under section FL 2(2) (Treatment of emigrating companies and their shareholders), in their 1995–96 income year or a later income year (not including fixed life intangible property or excluded depreciable property, for which rates are set in sections EE 33 and EZ 15 (Annual rate for excluded depreciable property: 1992–93 tax year)).
   Subsection (2) applies to specify the annual rate for the item if the requirements in subsection (2A) are met, and subsection (3) applies to specify the annual rate for the item if subsections (2A) and (2) do not apply and the requirements in subsection (3A) are met.
 
 ### Requirements for subsection (2) rate

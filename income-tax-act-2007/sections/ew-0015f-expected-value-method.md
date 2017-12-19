@@ -38,7 +38,7 @@
 
   - **(a)** has the features of an expected value approach described in *Determinations G9C and G14B*; and
 
-  - **(b)** allocates a reasonable amount for each income year of the term of the financial arrangement, having regard to the purposes of the financial arrangements rules under section EW 1(3).
+  - **(b)** allocates a reasonable amount for each income year of the term of the financial arrangement, having regard to the purposes of the financial arrangements rules under section EW 1(3).
 
 ### Meaning of derivative instrument
 

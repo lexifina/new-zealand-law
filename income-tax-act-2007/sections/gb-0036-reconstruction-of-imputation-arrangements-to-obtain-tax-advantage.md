@@ -10,7 +10,7 @@
 
 ### Reconstruction of streaming arrangement
 
-- **(2)** In the case of a streaming arrangement described in section GB 35(3) in which the company is the only party, or if the Commissioner decides this subsection should apply, the company has a debit to its imputation credit account in the tax year in which the arrangement began.
+- **(2)** In the case of a streaming arrangement described in section GB 35(3) in which the company is the only party, or if the Commissioner decides this subsection should apply, the company has a debit to its imputation credit account in the tax year in which the arrangement began.
   Subsection (1) does not apply to the extent to which this subsection applies to the arrangement.
 
 ### Amount of adjustment
@@ -25,9 +25,9 @@
 
 - **(5)** In this section and section 90AF of the Tax Administration Act 1994,—
 
-  **account advantage** means a credit arising to an imputation credit account under sections OB 4 to OB 29 (which relate to credits arising to imputation credit accounts)
+  **account advantage** means a credit arising to an imputation credit account under sections OB 4 to OB 29 (which relate to credits arising to imputation credit accounts)
 
-  **tax credit advantage** means a tax credit allowed under section LE 1 (Tax credits for imputation credits).
+  **tax credit advantage** means a tax credit allowed under section LE 1 (Tax credits for imputation credits).
 
 *Defined in this Act: account advantage, arrangement, Commissioner, company, imputation credit, imputation credit account, notice, tax credit advantage, tax year*
 

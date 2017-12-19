@@ -80,7 +80,7 @@
 
   - **(a)** if no share reorganisation occurs in the preceding income year, the difference between the person’s shareholding at the start of the relevant income year and the person’s shareholding at the start of the preceding income year:
 
-  - **(b)** if a share reorganisation occurs in the preceding income year, the amount calculated under section EX 54 for the preceding income year.
+  - **(b)** if a share reorganisation occurs in the preceding income year, the amount calculated under section EX 54 for the preceding income year.
 
 ### Average cost
 
@@ -88,7 +88,7 @@
 
   - **(a)** if no share reorganisation occurs in the preceding income year, the total amount of expenditure that the person incurs in acquiring or increasing during the preceding income year the attributing interest in the FIF divided by the total for the preceding income year of the increase in the attributing interest in the FIF for each acquisition or increase; or
 
-  - **(b)** if a share reorganisation occurs in the preceding income year, the amount calculated under section EX 54 for the preceding income year.
+  - **(b)** if a share reorganisation occurs in the preceding income year, the amount calculated under section EX 54 for the preceding income year.
 
 ### Opening shareholding
 
@@ -123,7 +123,7 @@
 
     - **(ii)** the difference between the greatest shareholding in the year and the shareholding at the end of the year; or
 
-  - **(b)** if a share reorganisation occurs in the relevant income year, the amount calculated under section EX 54 for the year.
+  - **(b)** if a share reorganisation occurs in the relevant income year, the amount calculated under section EX 54 for the year.
 
 ### Average cost
 

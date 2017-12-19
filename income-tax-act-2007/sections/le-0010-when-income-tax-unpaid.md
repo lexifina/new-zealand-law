@@ -4,11 +4,11 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person has a tax credit under section LE 1 and an imputation credit is attached to a dividend; and
+  - **(a)** a person has a tax credit under section LE 1 and an imputation credit is attached to a dividend; and
 
   - **(b)** the dividend is paid by a company that has a debit balance in its imputation credit account at the end of the tax year; and
 
-  - **(c)** the company has not paid further income tax by the due date in section OB 65(3) (Further income tax for ICA closing debit balance).
+  - **(c)** the company has not paid further income tax by the due date in section OB 65(3) (Further income tax for ICA closing debit balance).
 
 ### Amount of reduction
 

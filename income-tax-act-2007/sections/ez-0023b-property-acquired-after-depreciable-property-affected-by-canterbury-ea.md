@@ -10,13 +10,13 @@
 
     - **(ii)** included in 1 of the categories (an *affected class*) of the person's depreciable property referred to in subsection (10)﻿(b); and
 
-    - **(iii)** included in an affected class that is not linked with a replacement interest under section EZ 23BB; and
+    - **(iii)** included in an affected class that is not linked with a replacement interest under section EZ 23BB; and
 
   - **(b)** is entitled to the earthquake compensation because each item of the affected property, as a result of a Canterbury earthquake as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011, is affected by—
 
-    - **(i)** damage meeting the requirements of section EE 47(4) (Events for purposes of section EE 44); or
+    - **(i)** damage meeting the requirements of section EE 47(4) (Events for purposes of section EE 44); or
 
-    - **(ii)** a disposal and reacquisition under section EZ 23C or EZ 70; and
+    - **(ii)** a disposal and reacquisition under section EZ 23C or EZ 70; and
 
   - **(c)** would have, in the absence of this section, from the earthquake compensation for the affected property in the affected class, depreciation recovery income under section EE 48 (Effect of disposal or event) in or before the current year; and
 
@@ -156,7 +156,7 @@
 
 - **(11B)** If a person in the current year has an amount of suspended recovery income for an affected class of buildings or grandparented structures and has made an election under this section to link replacement property (the *linked property*) to the affected class and has not incurred expenditure in acquiring the linked property,—
 
-  - **(a)** the person may choose to make an election under section EZ 23BB linking the affected class with replacement property, which may include linked property:
+  - **(a)** the person may choose to make an election under section EZ 23BB linking the affected class with replacement property, which may include linked property:
 
   - **(b)** a consequence of an election referred to in paragraph (a) is that the affected class and the linked property are treated as not being linked under this section for the current year.
 

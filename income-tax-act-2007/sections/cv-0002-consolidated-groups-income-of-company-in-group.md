@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section FM 9 (Amounts that are company's income) to an amount derived by a company that is part of a consolidated group, when the amount would be income of the group if the group were 1 company.
+- **(1)** This section applies for the purposes of section FM 9 (Amounts that are company's income) to an amount derived by a company that is part of a consolidated group, when the amount would be income of the group if the group were 1 company.
 
 ### Income
 
@@ -10,7 +10,7 @@
 
 ### Relationship with section CB 15C
 
-- **(3)** This section is overridden by section CB 15C (Council-controlled organisations and other companies).
+- **(3)** This section is overridden by section CB 15C (Council-controlled organisations and other companies).
 
 *Defined in this Act: amount, company, consolidated group, income*
 

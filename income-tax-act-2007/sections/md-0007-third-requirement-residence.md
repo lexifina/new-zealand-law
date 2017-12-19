@@ -2,7 +2,7 @@
 
 ### Third requirement
 
-- **(1)** The third requirement for an entitlement to an in-work tax credit is that the person or child referred to in section MD 4 meet the residence requirements of subsections (2) and (3), as applicable.
+- **(1)** The third requirement for an entitlement to an in-work tax credit is that the person or child referred to in section MD 4 meet the residence requirements of subsections (2) and (3), as applicable.
 
 ### When person meets residence requirements
 
@@ -12,7 +12,7 @@
 
     - **(i)** both a New Zealand resident and present in New Zealand for a continuous period of 12 months at any time; and
 
-    - **(ii)** resident in New Zealand under section YD 1 (Residence of natural persons) on the days for which a tax credit arises under section MD 1; and
+    - **(ii)** resident in New Zealand under section YD 1 (Residence of natural persons) on the days for which a tax credit arises under section MD 1; and
 
   - **(b)** is neither a transitional resident, nor the spouse, civil union partner, or de facto partner of a transitional resident.
 

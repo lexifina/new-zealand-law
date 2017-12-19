@@ -31,7 +31,7 @@
 
 ### Shareholder continuity requirements
 
-- **(4)** For the application of shareholder continuity requirements to the memorandum accounts of qualifying companies, *see* section OA 8(3B) (Shareholder continuity requirements).
+- **(4)** For the application of shareholder continuity requirements to the memorandum accounts of qualifying companies, *see* section OA 8(3B) (Shareholder continuity requirements).
 
 *Defined in this Act: beneficiary income, company, dividend, income year, memorandum account, non-cash dividend, qualifying company, relative, share, shareholder, taxable bonus issue, trustee*
 

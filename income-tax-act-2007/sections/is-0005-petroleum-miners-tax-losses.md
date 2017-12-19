@@ -6,13 +6,13 @@
 
   - **(a)** relinquishes a petroleum permit for which they have a deduction under section DT 7 (Exploratory well expenditure); or
 
-  - **(b)** incurs expenditure on removal or restoration operations for which they have a deduction under section DT 16 (Removal or restoration operations).
+  - **(b)** incurs expenditure on removal or restoration operations for which they have a deduction under section DT 16 (Removal or restoration operations).
 
 ### Net losses reduced
 
 - **(2)** The petroleum miner's tax loss is reduced by the amount of the deduction, but only to the extent of the amount of the tax loss.
   For the reduction in their tax loss, the petroleum miner is allowed a deduction in an earlier tax year for an amount that is equal to the amount of the reduction.
-  The deduction is allocated under section EJ 14 (Spreading deduction backwards).
+  The deduction is allocated under section EJ 14 (Spreading deduction backwards).
 
 ### Petroleum mining activities outside New Zealand
 

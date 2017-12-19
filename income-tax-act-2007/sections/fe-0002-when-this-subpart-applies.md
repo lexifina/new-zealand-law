@@ -2,7 +2,7 @@
 
 ### Persons to whom interest apportionment rules may apply
 
-- **(1)** The interest apportionment rules in sections FE 6 and FE 7 may apply to the following persons if, at a time in an income year, they are:
+- **(1)** The interest apportionment rules in sections FE 6 and FE 7 may apply to the following persons if, at a time in an income year, they are:
 
   - **(a)** a non-resident who is not a company:
 
@@ -44,7 +44,7 @@
 
     - **(i)** an income interest in a CFC:
 
-    - **(ii)** an interest in a FIF that satisfies the requirements of section EX 35 (Exemption for interest in FIF resident in Australia):
+    - **(ii)** an interest in a FIF that satisfies the requirements of section EX 35 (Exemption for interest in FIF resident in Australia):
 
     - **(iii)** an interest in a FIF for which the person uses the attributable FIF income method:
 
@@ -58,7 +58,7 @@
 
     - **(i)** an income interest in a CFC:
 
-    - **(ib)** an interest in a FIF that satisfies the requirements of section EX 35:
+    - **(ib)** an interest in a FIF that satisfies the requirements of section EX 35:
 
     - **(ic)** an interest in a FIF for which the person uses the attributable FIF income method:
 
@@ -70,9 +70,9 @@
 
 - **(1B)** For the purposes of this subpart and the definition of **non-resident owning body**,—
 
-  - **(a)** a non-resident includes a person who meets the requirements of sections FE 2(1)﻿(cc), (d), or (db):
+  - **(a)** a non-resident includes a person who meets the requirements of sections FE 2(1)﻿(cc), (d), or (db):
 
-  - **(b)** in determining the relationship between the amount of a company’s debt relating to a member and the level of ownership interests in the company relating to the member, the level of each type of ownership interest in the company is considered, despite section FE 39.
+  - **(b)** in determining the relationship between the amount of a company’s debt relating to a member and the level of ownership interests in the company relating to the member, the level of each type of ownership interest in the company is considered, despite section FE 39.
 
 ### Ownership interests
 
@@ -92,7 +92,7 @@
 
 ### New Zealand banking group of Crown-owned registered bank
 
-- **(5)** If the members of the New Zealand banking group of a registered bank are given by section FE 36B, the interests held by a member of the group for the purposes of subsection (1)﻿(e) and (f) do not include interests held by an associated person who is not a member of the group.
+- **(5)** If the members of the New Zealand banking group of a registered bank are given by section FE 36B, the interests held by a member of the group for the purposes of subsection (1)﻿(e) and (f) do not include interests held by an associated person who is not a member of the group.
 
 *Defined in this Act: associated person, attributable FIF income method, CFC, company, double tax agreement, FIF, income interest, income year, interest, New Zealand, New Zealand banking group, non-complying trust, non-resident, non-resident company, non-resident owning body, ownership interest, relative, resident in New Zealand, settlement, trustee*
 

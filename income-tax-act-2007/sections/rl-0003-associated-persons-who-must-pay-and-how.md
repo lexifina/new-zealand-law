@@ -1,10 +1,10 @@
 # Section RL 3: Associated persons: who must pay, and how?
 
-Despite section RL 2, if the vendor and purchaser are associated persons—
+Despite section RL 2, if the vendor and purchaser are associated persons—
 
-- **(a)** the vendor is not liable to pay the amount of RLWT provided in section RL 4; and
+- **(a)** the vendor is not liable to pay the amount of RLWT provided in section RL 4; and
 
-- **(b)** the purchaser must withhold the amount of RLWT provided in section RL 4.
+- **(b)** the purchaser must withhold the amount of RLWT provided in section RL 4.
 
 *Defined in this Act: amount, associated person, RLWT, RLWT rules*
 

@@ -50,7 +50,7 @@
 
 - **(7)** Despite subsections (4) to (6), New Zealand currency calculations must be used to calculate that part of the attributable CFC amount and net attributable CFC income or loss arising from financial arrangements if—
 
-  - **(a)** the total value of financial arrangements to which the CFC is a party is more than $1,000,000 at any time during the relevant accounting period, applying section EW 17(2)﻿(b) (Straight-line method) to measure the values; or
+  - **(a)** the total value of financial arrangements to which the CFC is a party is more than $1,000,000 at any time during the relevant accounting period, applying section EW 17(2)﻿(b) (Straight-line method) to measure the values; or
 
   - **(b)** the CFC’s total net foreign exchange loss attributable to financial arrangements, calculated under subsections (4) to (6) for the accounting period, is more than $100,000.
 
@@ -118,7 +118,7 @@
 
   - **(e)** section CW 40(1) (Local and regional promotion bodies):
 
-  - **(f)** sections DO 1 (Enhancements to land) and DO 2 (Plantings for erosion, shelter, and water protection purposes):
+  - **(f)** sections DO 1 (Enhancements to land) and DO 2 (Plantings for erosion, shelter, and water protection purposes):
 
   - **(g)** sections EW 9 (Persons to whom financial arrangements rules apply) and EW 11(b) (What financial arrangements rules do not apply to):
 
@@ -126,15 +126,15 @@
 
   - **(i)** section GB 5 (Arrangements involving trust beneficiaries):
 
-  - **(j)** sections IA 2 to IA 9, subpart IC, and sections IP 3 to IP 7, IZ 4, and IZ 5 (which relate to the use of tax losses).
+  - **(j)** sections IA 2 to IA 9, subpart IC, and sections IP 3 to IP 7, IZ 4, and IZ 5 (which relate to the use of tax losses).
 
 ### Business treated as if carried on in New Zealand
 
 - **(14)** The following provisions apply as if the CFC’s business activities were carried on in New Zealand:
 
-  - **(a)** sections CT 1 to CT 3, CT 5 to CT 7, CX 42, CX 43, CZ 8, DT 1 to DT 15, DT 17 to DT 19, and IS 5 (which relate to petroleum mining):
+  - **(a)** sections CT 1 to CT 3, CT 5 to CT 7, CX 42, CX 43, CZ 8, DT 1 to DT 15, DT 17 to DT 19, and IS 5 (which relate to petroleum mining):
 
-  - **(b)** sections DO 4 to DO 7, DO 12, DP 1 to DP 3, DP 8, and DP 11 (which relate to farming, aquacultural, and forestry expenditure):
+  - **(b)** sections DO 4 to DO 7, DO 12, DP 1 to DP 3, DP 8, and DP 11 (which relate to farming, aquacultural, and forestry expenditure):
 
   - **(c)** section EZ 16 (Amount of depreciation loss for plant or machinery additional to section EZ 15 amount):
 
@@ -219,15 +219,15 @@
 
 ### Mineral mining activities
 
-- **(28)** Sections CU 1 to CU 9, DU 1 to DU 12, IS 1, and IS 2 (which relate to mineral mining) apply, with any necessary modifications, if the CFC carries on activities outside New Zealand that are substantially the same as the mineral mining activities to which those sections apply.
+- **(28)** Sections CU 1 to CU 9, DU 1 to DU 12, IS 1, and IS 2 (which relate to mineral mining) apply, with any necessary modifications, if the CFC carries on activities outside New Zealand that are substantially the same as the mineral mining activities to which those sections apply.
 
 ### Petroleum mining activities
 
-- **(29)** Sections CT 1 to CT 3, CT 5, CX 42, CX 43, CZ 8, DT 1 to DT 15, DT 17 to DT 19, and IS 5 (which relate to petroleum mining) apply, with any necessary modifications, if the CFC carries on petroleum mining activities outside New Zealand that are substantially the same as the petroleum mining activities to which those sections apply.
+- **(29)** Sections CT 1 to CT 3, CT 5, CX 42, CX 43, CZ 8, DT 1 to DT 15, DT 17 to DT 19, and IS 5 (which relate to petroleum mining) apply, with any necessary modifications, if the CFC carries on petroleum mining activities outside New Zealand that are substantially the same as the petroleum mining activities to which those sections apply.
 
 ### Finance leases and specified leases
 
-- **(30)** A lease entered into by the CFC before the start of the first accounting period in which the CFC is a CFC is neither a finance lease (subject to the financial arrangements rules and sections FA 6 to FA 11, which relate to finance leases), nor a specified lease (subject to sections FZ 2 to FZ 4, which relate to leases).
+- **(30)** A lease entered into by the CFC before the start of the first accounting period in which the CFC is a CFC is neither a finance lease (subject to the financial arrangements rules and sections FA 6 to FA 11, which relate to finance leases), nor a specified lease (subject to sections FZ 2 to FZ 4, which relate to leases).
 
 ### When subsection (30) does not apply
 

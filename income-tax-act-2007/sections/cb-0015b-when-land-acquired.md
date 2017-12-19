@@ -2,7 +2,7 @@
 
 ### General rule
 
-- **(1)** For the purposes of this subpart except section CB 6A, a person acquires an estate, interest, or option that is land (the *land*) on the date that begins a period in which the person has an estate or interest in, or an option to acquire, the land, alone or jointly or in common with another person.
+- **(1)** For the purposes of this subpart except section CB 6A, a person acquires an estate, interest, or option that is land (the *land*) on the date that begins a period in which the person has an estate or interest in, or an option to acquire, the land, alone or jointly or in common with another person.
 
 ### First exception: acquisition of land by company to be formed
 

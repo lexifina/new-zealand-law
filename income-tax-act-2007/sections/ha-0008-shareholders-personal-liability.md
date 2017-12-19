@@ -2,7 +2,7 @@
 
 ### Agreement required for election
 
-- **(1)** A person making an election as shareholder as described in section HA 5 must agree for each income year in which the election is in effect, to take personal liability on the basis of their effective interest in the company—
+- **(1)** A person making an election as shareholder as described in section HA 5 must agree for each income year in which the election is in effect, to take personal liability on the basis of their effective interest in the company—
 
   - **(a)** for their share of the company’s income tax liability for the income year; and
 
@@ -10,7 +10,7 @@
 
 ### Trustee shareholders
 
-- **(2)** A person making an election as trustee under section HA 28 must agree to take personal liability under subsection (1), modified as follows:
+- **(2)** A person making an election as trustee under section HA 28 must agree to take personal liability under subsection (1), modified as follows:
 
   - **(a)** the trustee together with 1 or more beneficiaries who have legal capacity must make the election; and
 

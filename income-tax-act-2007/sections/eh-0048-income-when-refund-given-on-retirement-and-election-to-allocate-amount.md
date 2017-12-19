@@ -2,7 +2,7 @@
 
 ### Year of income
 
-- **(1)** A refund under section EH 47 is income, under section CB 27 (Income equalisation schemes), derived by the person in the income year in which they retire.
+- **(1)** A refund under section EH 47 is income, under section CB 27 (Income equalisation schemes), derived by the person in the income year in which they retire.
 
 ### When year of income may be different
 
@@ -14,7 +14,7 @@
 
 ### Different year of income
 
-- **(3)** The amount allocated by the person to the earlier accounting year is income, under section CB 27, derived by them in the corresponding income year.
+- **(3)** The amount allocated by the person to the earlier accounting year is income, under section CB 27, derived by them in the corresponding income year.
 
 ### How election made
 

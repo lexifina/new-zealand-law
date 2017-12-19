@@ -16,19 +16,19 @@
 
 ### Fixed life intangible property
 
-- **(4)** If the patent is an item of fixed life intangible property to which section EE 18B or EE 19 applies, *legal life* is the patent’s remaining legal life from the start of the income year in which the relevant costs are recognised under the section.
+- **(4)** If the patent is an item of fixed life intangible property to which section EE 18B or EE 19 applies, *legal life* is the patent’s remaining legal life from the start of the income year in which the relevant costs are recognised under the section.
 
 ### No depreciation loss for patent application
 
-- **(5)** If sections EE 18B and EE 19 do not apply to the patent and the person has been denied a deduction for an amount of depreciation loss for the patent application, **legal life** is the patent’s remaining legal life from the time at which the person acquires the patent.
+- **(5)** If sections EE 18B and EE 19 do not apply to the patent and the person has been denied a deduction for an amount of depreciation loss for the patent application, **legal life** is the patent’s remaining legal life from the time at which the person acquires the patent.
 
 ### Depreciation loss for patent application
 
-- **(6)** If sections EE 18B and EE 19 do not apply to the patent, and have not applied to the patent application while the person has owned it, and the person has been allowed a deduction for an amount of depreciation loss for the patent application, **legal life** is the remaining legal life of the patent application from the start of the income year in which the person acquires the patent application.
+- **(6)** If sections EE 18B and EE 19 do not apply to the patent, and have not applied to the patent application while the person has owned it, and the person has been allowed a deduction for an amount of depreciation loss for the patent application, **legal life** is the remaining legal life of the patent application from the start of the income year in which the person acquires the patent application.
 
 ### When section EE 18B or EE 19 applied to patent application
 
-- **(7)** If sections EE 18B and EE 19 do not to the patent, but have applied to the patent application while the person has owned it, and the person has been allowed a deduction for an amount of depreciation loss for the patent application, **legal life** is the remaining legal life of the patent application from the start of the income year in which the person acquires the patent.
+- **(7)** If sections EE 18B and EE 19 do not to the patent, but have applied to the patent application while the person has owned it, and the person has been allowed a deduction for an amount of depreciation loss for the patent application, **legal life** is the remaining legal life of the patent application from the start of the income year in which the person acquires the patent.
 
 ### How rate expressed
 

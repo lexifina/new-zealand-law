@@ -17,7 +17,7 @@
 
   - **(a)** **total deduction** is the whole amount of the excess debt entity’s deduction for interest allowed under any of sections DB 6 to DB 8 (which relate to deductions for interest expenditure) less—
 
-    - **(i)** the total amount allowed in relation to interest payable to a company that is a member of the entity’s New Zealand group under sections FE 3 and FE 28, but this does not include an amount referred to in subparagraph (ii); and
+    - **(i)** the total amount allowed in relation to interest payable to a company that is a member of the entity’s New Zealand group under sections FE 3 and FE 28, but this does not include an amount referred to in subparagraph (ii); and
 
     - **(ii)** the total amount allowed in relation to interest payable under a financial arrangement excluded from the total group debt of its New Zealand group under section FE 15:
 
@@ -39,7 +39,7 @@
 
   - **(b)** **total debt** is the total amount of the debt of the excess debt entity’s New Zealand group for the income year as calculated under section FE 15, before allowing for a reduction under section FE 13:
 
-  - **(c)** **concession** is any reduction allowed under section FE 13 in the total group debt of the excess debt entity’s New Zealand group for the income year, averaged when section FE 8(1)﻿(a) or (b) applies:
+  - **(c)** **concession** is any reduction allowed under section FE 13 in the total group debt of the excess debt entity’s New Zealand group for the income year, averaged when section FE 8(1)﻿(a) or (b) applies:
 
   - **(d)** **group debt percentage** is the debt percentage of the excess debt entity’s New Zealand group for the income year:
 

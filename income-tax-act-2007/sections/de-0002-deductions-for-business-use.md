@@ -52,7 +52,7 @@
 
 - **(6)** In the formula in subsection (5),—
 
-  - **(a)** **standard calculation** is the amount resulting from a calculation made for the motor vehicle under section EE 16 (Amount resulting from standard calculation):
+  - **(a)** **standard calculation** is the amount resulting from a calculation made for the motor vehicle under section EE 16 (Amount resulting from standard calculation):
 
   - **(b)** **business proportion** is the proportion of business use of the motor vehicle for the income year (expressed as a decimal) calculated under sections DE 3 to DE 11.
 
@@ -74,7 +74,7 @@
 
 - **(9)** In the formula in subsection (8),—
 
-  - **(a)** **disposal depreciation loss** is the amount resulting from a calculation made for the vehicle under section EE 48(2):
+  - **(a)** **disposal depreciation loss** is the amount resulting from a calculation made for the vehicle under section EE 48(2):
 
   - **(b)** **all deductions** is all amounts of depreciation loss relating to the vehicle for which the person has been allowed a deduction in each of the income years in which the person has owned the vehicle:
 
@@ -86,7 +86,7 @@
 
 - **(10)** Subsection (11) applies when—
 
-  - **(a)** the amount of depreciation loss results from a calculation made for the motor vehicle under section EE 48(2); and
+  - **(a)** the amount of depreciation loss results from a calculation made for the motor vehicle under section EE 48(2); and
 
   - **(b)** the motor vehicle starts to have a business use in the same income year as that in which the amount of depreciation loss arose.
 
@@ -100,7 +100,7 @@
 
 - **(12)** In the formula in subsection (11),—
 
-  - **(a)** **disposal depreciation loss** is the amount resulting from a calculation made for the vehicle under section EE 48(2):
+  - **(a)** **disposal depreciation loss** is the amount resulting from a calculation made for the vehicle under section EE 48(2):
 
   - **(b)** **business proportion** is the proportion of business use of the vehicle for the income year calculated under sections DE 3 to DE 11, expressed as a decimal.
 

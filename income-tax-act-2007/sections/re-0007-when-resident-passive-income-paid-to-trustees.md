@@ -14,7 +14,7 @@
 
     - **(ii)** is paid the amount in the conduct of a taxable activity carried on by them; and
 
-    - **(iii)** is not a nominee to whom section RE 8 applies.
+    - **(iii)** is not a nominee to whom section RE 8 applies.
 
 ### Obligation to withhold
 

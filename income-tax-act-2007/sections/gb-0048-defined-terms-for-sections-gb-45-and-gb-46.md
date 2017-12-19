@@ -24,7 +24,7 @@
 
     - **(i)** relieving the borrower from the obligation to repay all or some of the money, whether the relief is contingent or not:
 
-    - **(ii)** requiring the borrower to make no repayment for a period of 10 or more years from the date on which the loan is made, other than repayments for the purpose of defeating the intent and application of section GB 46:
+    - **(ii)** requiring the borrower to make no repayment for a period of 10 or more years from the date on which the loan is made, other than repayments for the purpose of defeating the intent and application of section GB 46:
 
     - **(iii)** providing that the repayment of the money is in substance secured solely against assets that are employed in the arrangement:
 

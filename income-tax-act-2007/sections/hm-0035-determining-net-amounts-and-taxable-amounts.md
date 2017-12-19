@@ -2,7 +2,7 @@
 
 ### What this section applies to
 
-- **(1)** This section applies for the purposes of a calculation under section HM 36(2).
+- **(1)** This section applies for the purposes of a calculation under section HM 36(2).
 
 ### Net amounts
 
@@ -43,7 +43,7 @@
 
   - **(c)** *other loss used* is the lesser of the following amounts:
 
-    - **(i)** the total amount for the class of formation loss that is attributable for the attribution period under sections HM 66 to HM 70 and any amount of land loss under section HM 65 that has not been used for an earlier period:
+    - **(i)** the total amount for the class of formation loss that is attributable for the attribution period under sections HM 66 to HM 70 and any amount of land loss under section HM 65 that has not been used for an earlier period:
 
     - **(ii)** the total amount of net income referred to in paragraph (a).
 
@@ -64,7 +64,7 @@
 
 ## History
 
-- Section HM 35: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 35: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 35(3)﻿(a): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 94(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 35(3)﻿(a): amended, on 1 April 2013 (applying for the 2013–14 and later income years), by section 99(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 35(8)﻿(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 94(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -12,9 +12,9 @@
 
   - **(d)** is a deduction that—
 
-    - **(i)** relates to income that is included in the item investment in the formula in section EY 15(2) or meets the requirements of section EY 19(1)﻿(db); and
+    - **(i)** relates to income that is included in the item investment in the formula in section EY 15(2) or meets the requirements of section EY 19(1)﻿(db); and
 
-    - **(ii)** is not included in the life insurer's policyholder base allowable deduction under section EY 16:
+    - **(ii)** is not included in the life insurer's policyholder base allowable deduction under section EY 16:
 
   - **(e)** is a premium payback amount, and—
 
@@ -26,7 +26,7 @@
 
 ### No double-counting
 
-- **(2)** If an amount is included as shareholder base allowable deduction under sections EY 23 to EY 27, it is not included under this section.
+- **(2)** If an amount is included as shareholder base allowable deduction under sections EY 23 to EY 27, it is not included under this section.
 
 *Defined in this Act: amount, claim, deduction, income year, life insurance policy, life insurer, life reinsurance, life risk component, policyholder base allowable deduction, premium, premium payback amount, profit participation policy, shareholder base allowable deduction, shareholder base income*
 

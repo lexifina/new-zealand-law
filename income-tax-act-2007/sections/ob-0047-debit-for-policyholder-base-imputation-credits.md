@@ -8,7 +8,7 @@
 
   - **(b)** apportioned to their policyholder base; and
 
-  - **(c)** not affected by a debit under section OB 41.
+  - **(c)** not affected by a debit under section OB 41.
 
 ### Table reference
 

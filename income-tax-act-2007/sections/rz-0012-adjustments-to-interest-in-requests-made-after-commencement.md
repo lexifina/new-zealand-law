@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a tax pooling intermediary makes a request (the *original request*) to the Commissioner for a person under section RP 17B(5) or (6) (Tax pooling accounts and their use) after 2 July 2014 and before the date on which the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 receives the Royal assent.
+- **(1)** This section applies when a tax pooling intermediary makes a request (the *original request*) to the Commissioner for a person under section RP 17B(5) or (6) (Tax pooling accounts and their use) after 2 July 2014 and before the date on which the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 receives the Royal assent.
 
 ### Amendment request
 
@@ -12,13 +12,13 @@
 
 - **(3)** The amendments to the original request are limited to changes in—
 
-  - **(a)** the details required by section RP 19(4)﻿(a) (Transfers from tax pooling accounts):
+  - **(a)** the details required by section RP 19(4)﻿(a) (Transfers from tax pooling accounts):
 
-  - **(b)** the details required by section RP 19(4)﻿(b).
+  - **(b)** the details required by section RP 19(4)﻿(b).
 
 ### Maximum amount unchanged
 
-- **(4)** The original request as amended must not request the transfer of an amount exceeding the maximum amount specified in section RP 17B(7).
+- **(4)** The original request as amended must not request the transfer of an amount exceeding the maximum amount specified in section RP 17B(7).
 
 ### Time limit for amendment request
 

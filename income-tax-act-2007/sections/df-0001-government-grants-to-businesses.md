@@ -14,7 +14,7 @@
 
   - **(c)** the payment is not in the nature of an advance or loan other than a grant-related suspensory loan; and
 
-  - **(d)** the person does not make an election that section CX 47(4) (Government grants to businesses) apply to the payment.
+  - **(d)** the person does not make an election that section CX 47(4) (Government grants to businesses) apply to the payment.
 
 ### When this section does not apply
 

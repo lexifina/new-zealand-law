@@ -12,15 +12,15 @@
 
 ### Loss balance, credit account, and restructuring continuity
 
-- **(2)** Starting from when New Zealand Railways Corporation is first treated as having a notional single person under section YC 5, KiwiRail Holdings Limited is treated as—
+- **(2)** Starting from when New Zealand Railways Corporation is first treated as having a notional single person under section YC 5, KiwiRail Holdings Limited is treated as—
 
-  - **(a)** existing and having the same notional single person under section YC 5 that KiwiRail Holdings Limited has immediately after the Railways vesting:
+  - **(a)** existing and having the same notional single person under section YC 5 that KiwiRail Holdings Limited has immediately after the Railways vesting:
 
   - **(b)** holding the ownership interests in other companies that New Zealand Railways Corporation held before the Railways vesting.
 
 ### No notice requirement for joining consolidated group
 
-- **(3)** KiwiRail Holdings Limited may choose to join an existing consolidated group on and after 31 December 2012, despite section FM 38 (Notice requirements on forming or joining consolidated group).
+- **(3)** KiwiRail Holdings Limited may choose to join an existing consolidated group on and after 31 December 2012, despite section FM 38 (Notice requirements on forming or joining consolidated group).
 
 ### Effect of subsection (2)
 
@@ -30,9 +30,9 @@
 
 - **(5)** In this section,—
 
-  **ownership interest** has the same meaning as in section YC 18(6)
+  **ownership interest** has the same meaning as in section YC 18(6)
 
-  **Railways vesting** has the same meaning as in section EZ 68 (Definitions).
+  **Railways vesting** has the same meaning as in section EZ 68 (Definitions).
 
 *Defined in this Act: amalgamation rules, consolidation rules, consolidated group, ownership interest, Railways vesting, shareholder, wholly-owned group*
 

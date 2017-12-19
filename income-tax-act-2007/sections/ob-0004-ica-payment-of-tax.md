@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** An ICA company has an imputation credit for an amount of income tax or provisional tax paid or an amount treated under section RC 32(5)﻿(b) (Wholly-owned groups of companies) as a payment of provisional tax.
+- **(1)** An ICA company has an imputation credit for an amount of income tax or provisional tax paid or an amount treated under section RC 32(5)﻿(b) (Wholly-owned groups of companies) as a payment of provisional tax.
   Subsection (3) overrides this subsection.
 
 ### Table reference

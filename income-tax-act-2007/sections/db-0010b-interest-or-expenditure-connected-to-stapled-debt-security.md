@@ -2,7 +2,7 @@
 
 ### No deduction
 
-- **(1)** A company that issues a stapled debt security is denied, while section FA 2B(2) (Stapled debt securities) applies to the security, a deduction for—
+- **(1)** A company that issues a stapled debt security is denied, while section FA 2B(2) (Stapled debt securities) applies to the security, a deduction for—
 
   - **(a)** interest payable under the security:
 

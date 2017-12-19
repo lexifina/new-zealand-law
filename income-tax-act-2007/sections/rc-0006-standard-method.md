@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies to a person liable to pay provisional tax for the purposes of section RC 5(2) and (3) and the calculation of the amount of provisional tax payable for a tax year under the standard method.
+- **(1)** This section applies to a person liable to pay provisional tax for the purposes of section RC 5(2) and (3) and the calculation of the amount of provisional tax payable for a tax year under the standard method.
 
 ### Assessment for preceding tax year
 
@@ -30,7 +30,7 @@
 
 ### Transitional years and consolidated groups
 
-- **(6)** A person’s residual income tax in a transitional year is calculated under section RC 20.
-  For consolidated groups, the calculation is made under section RC 29.
+- **(6)** A person’s residual income tax in a transitional year is calculated under section RC 20.
+  For consolidated groups, the calculation is made under section RC 29.
 
 *Defined in this Act: amount, assessment, Commissioner, consolidated group, corresponding income year, income tax liability, instalment date, notice, pay, provisional tax, provisional tax rules, residual income tax, return of income, tax year, transitional year*

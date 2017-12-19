@@ -6,11 +6,11 @@
 
   - **(a)** a zero-rated investor:
 
-  - **(b)** an exiting investor who is treated under section HM 61 as zero-rated.
+  - **(b)** an exiting investor who is treated under section HM 61 as zero-rated.
 
 ### Using tax credit to satisfy income tax liability
 
-- **(2)** The investor may use the tax credit under section LS 3 or LS 4 (which relate to the use of tax credits) to satisfy their income tax liability for the tax year.
+- **(2)** The investor may use the tax credit under section LS 3 or LS 4 (which relate to the use of tax credits) to satisfy their income tax liability for the tax year.
 
 ### Amount
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section HM 54: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 54: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

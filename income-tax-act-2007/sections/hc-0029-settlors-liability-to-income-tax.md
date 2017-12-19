@@ -10,7 +10,7 @@
 
 - **(2)** If a trustee of the trust derives trustee income in the income year, the settlor is liable as agent of the trustee for income tax payable by the trustee.
   For a trust with more than 1 settlor, the liability is joint and several.
-  However, this subsection does not apply to income tax that the trustee is liable for as agent under section HC 32.
+  However, this subsection does not apply to income tax that the trustee is liable for as agent under section HC 32.
 
 ### Exclusion: resident trustee
 
@@ -24,11 +24,11 @@
 
   - **(b)** a superannuation fund; or
 
-  - **(c)** a trust to the extent to which trustee income is derived from the settlor’s remitting an amount under a financial arrangement to which section EW 31 or EZ 38 (which relate to base price adjustments) applies.
+  - **(c)** a trust to the extent to which trustee income is derived from the settlor’s remitting an amount under a financial arrangement to which section EW 31 or EZ 38 (which relate to base price adjustments) applies.
 
 ### Exclusion: settlor not resident at time of settlement
 
-- **(5)** This section does not apply if the settlor is a natural person who, unless they make an election under section HC 33,—
+- **(5)** This section does not apply if the settlor is a natural person who, unless they make an election under section HC 33,—
 
   - **(a)** is not resident in New Zealand at the time of any settlement on the trust; and
 
@@ -40,7 +40,7 @@
 
 ### Limited effect of disclosure
 
-- **(7)** Subsection (6) does not apply to determine whether the tax obligations in relation to the trustee’s income tax liability are met for the purposes of section HC 10(1)﻿(a) and (ab) and meeting the requirements for a complying trust.
+- **(7)** Subsection (6) does not apply to determine whether the tax obligations in relation to the trustee’s income tax liability are met for the purposes of section HC 10(1)﻿(a) and (ab) and meeting the requirements for a complying trust.
 
 *Defined in this Act: agent, amount, charitable trust, Commissioner, complying trust, financial arrangement, income tax, income tax liability, income year, pay, resident in New Zealand, settlement, settlor, superannuation fund, trustee, trustee income*
 

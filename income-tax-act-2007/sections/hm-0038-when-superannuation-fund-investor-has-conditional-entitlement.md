@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section HM 37 in relation to an attribution period when a person has a conditional entitlement to an investor interest in a multi-rate PIE that is a superannuation fund that meets the requirements of subsection (4) in income or property of the PIE.
+- **(1)** This section applies for the purposes of section HM 37 in relation to an attribution period when a person has a conditional entitlement to an investor interest in a multi-rate PIE that is a superannuation fund that meets the requirements of subsection (4) in income or property of the PIE.
 
 ### Attribution
 
@@ -38,7 +38,7 @@
 
 ## History
 
-- Section HM 38: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 38: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 38(3)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HM 38(3)﻿(b): replaced, on 1 April 2012 (applying for the 2012–13 and later income years), by section 71(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 38(3)﻿(bb): inserted, on 1 April 2012 (applying for the 2012–13 and later income years), by section 71(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

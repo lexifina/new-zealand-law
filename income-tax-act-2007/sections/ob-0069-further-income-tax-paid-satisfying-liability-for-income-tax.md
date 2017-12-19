@@ -37,7 +37,7 @@
 
   - **(a)** **further income tax paid** is the amount of further income tax paid that is not credited against an income tax liability:
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) at the time the further income tax is paid.
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) at the time the further income tax is paid.
 
 ### Benefit of the loss
 

@@ -20,7 +20,7 @@
 
   - **(i)** the cost of land:
 
-  - **(ii)** expenditure referred to in section DU 8(1)﻿(a) to (c):
+  - **(ii)** expenditure referred to in section DU 8(1)﻿(a) to (c):
 
   - **(iii)** residual expenditure.
 

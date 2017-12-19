@@ -10,17 +10,17 @@
 
     - **(i)** a zero-rated investor:
 
-    - **(ii)** an exiting investor who is treated under section HM 61 as zero-rated:
+    - **(ii)** an exiting investor who is treated under section HM 61 as zero-rated:
 
     - **(iii)** a notified foreign investor in a foreign investment PIE, in relation to a credit that is an imputation credit:
 
-    - **(iv)** a transitional resident who chooses under section HM 55D(8) to use a prescribed investor rate set out in schedule 6, table 1, row 10 (Prescribed rates:
+    - **(iv)** a transitional resident who chooses under section HM 55D(8) to use a prescribed investor rate set out in schedule 6, table 1, row 10 (Prescribed rates:
       PIE investments and retirement scheme contributions).
 
 ### Using tax credit to satisfy income tax liability
 
-- **(2)** The PIE may use the tax credit under section LS 1 (Tax credits for multi-rate PIEs) to satisfy its income tax liability for the tax year in relation to the investor as a member of the class or of another investor class.
-  A tax credit under this section is used only after the use of any credit under section HM 51.
+- **(2)** The PIE may use the tax credit under section LS 1 (Tax credits for multi-rate PIEs) to satisfy its income tax liability for the tax year in relation to the investor as a member of the class or of another investor class.
+  A tax credit under this section is used only after the use of any credit under section HM 51.
 
 ### Amount
 
@@ -30,7 +30,7 @@
 
 ## History
 
-- Section HM 53: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 53: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 53(1)﻿(b)﻿(ii): amended, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 78(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 53(1)﻿(b)﻿(iii): inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 78(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 53(1)﻿(b)﻿(iii): amended, on 2 November 2012 (applying for the 2013–14 and later income years), by section 106(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

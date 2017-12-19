@@ -6,15 +6,15 @@
 
   - **(a)** all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, ignoring—
 
-    - **(i)** non-contingent fees, if the relevant method is not the IFRS financial reporting method in section EW 15D:
+    - **(i)** non-contingent fees, if the relevant method is not the IFRS financial reporting method in section EW 15D:
 
-    - **(ii)** non-integral fees, if the relevant method is the IFRS financial reporting method in section EW 15D or the modified fair value method in section EW 15G; and
+    - **(ii)** non-integral fees, if the relevant method is the IFRS financial reporting method in section EW 15D or the modified fair value method in section EW 15G; and
 
   - **(b)** all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement, ignoring—
 
-    - **(i)** non-contingent fees, if the relevant method is not the IFRS financial reporting method in section EW 15D:
+    - **(i)** non-contingent fees, if the relevant method is not the IFRS financial reporting method in section EW 15D:
 
-    - **(ii)** non-integral fees, if the relevant method is the IFRS financial reporting method in section EW 15D or the modified fair value method in section EW 15G; and
+    - **(ii)** non-integral fees, if the relevant method is the IFRS financial reporting method in section EW 15D or the modified fair value method in section EW 15G; and
 
   - **(c)** all amounts that have been remitted, and all amounts that are to be remitted, by the person under the financial arrangement; and
 

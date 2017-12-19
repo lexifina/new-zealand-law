@@ -92,11 +92,11 @@
 
 - **(9)** If an election under subsection (1) ceases to be effective for a CFC or FIF,—
 
-  - **(a)** becoming effective for a FIF under subsection (7)﻿(a) because the CFC becomes a FIF for which the interest holder uses the attributable FIF income method, the interest holder may carry forward under section IQ 1B (Losses carried forward to tax year) attributed CFC losses of the CFC to a later tax year as if they were FIF net losses that were attributed from the FIF when the CFC losses were attributed from the CFC:
+  - **(a)** becoming effective for a FIF under subsection (7)﻿(a) because the CFC becomes a FIF for which the interest holder uses the attributable FIF income method, the interest holder may carry forward under section IQ 1B (Losses carried forward to tax year) attributed CFC losses of the CFC to a later tax year as if they were FIF net losses that were attributed from the FIF when the CFC losses were attributed from the CFC:
 
-  - **(b)** becoming effective for a CFC under subsection (7)﻿(b) because the FIF becomes a CFC of the interest holder in which the interest holder has an income interest of 10% or more, the interest holder may carry forward under section IQ 1B the FIF net losses of the FIF as if they were attributed CFC losses that were attributed from the CFC when the FIF losses were attributed from the FIF:
+  - **(b)** becoming effective for a CFC under subsection (7)﻿(b) because the FIF becomes a CFC of the interest holder in which the interest holder has an income interest of 10% or more, the interest holder may carry forward under section IQ 1B the FIF net losses of the FIF as if they were attributed CFC losses that were attributed from the CFC when the FIF losses were attributed from the FIF:
 
-  - **(c)** other than under paragraphs (a) and (b), the interest holder must not carry forward under section IQ 1B an attributed CFC loss from an elective attributing CFC, or a FIF net loss from an elective attributing FIF, to an income year for which the election for the CFC or FIF has ceased to be effective.
+  - **(c)** other than under paragraphs (a) and (b), the interest holder must not carry forward under section IQ 1B an attributed CFC loss from an elective attributing CFC, or a FIF net loss from an elective attributing FIF, to an income year for which the election for the CFC or FIF has ceased to be effective.
 
 ### Further election
 

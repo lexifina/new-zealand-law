@@ -2,7 +2,7 @@
 
 ### Election
 
-- **(1)** A person may elect to quantify and allocate under this section the amount of a deduction allowed by section DW 5 or DW 6 (which relate to the acquisition, overhaul, and leasing of aircraft engines) in relation to an aircraft or aircraft engine and an income year if—
+- **(1)** A person may elect to quantify and allocate under this section the amount of a deduction allowed by section DW 5 or DW 6 (which relate to the acquisition, overhaul, and leasing of aircraft engines) in relation to an aircraft or aircraft engine and an income year if—
 
   - **(a)** the person is a New Zealand resident or holds a valid certificate of registration for the aircraft from the Director of Civil Aviation under the Civil Aviation Act 1990; and
 
@@ -12,7 +12,7 @@
 
 ### Adjusted figures from financial statements
 
-- **(2)** A person who elects to rely on this subsection must quantify and allocate deductions under section DW 5 or DW 6 for an assessment to which the election applies by using the figures relating to aircraft and aircraft engines used in the person’s financial statements and using methods and adjustments agreed with the Commissioner.
+- **(2)** A person who elects to rely on this subsection must quantify and allocate deductions under section DW 5 or DW 6 for an assessment to which the election applies by using the figures relating to aircraft and aircraft engines used in the person’s financial statements and using methods and adjustments agreed with the Commissioner.
 
 ### Currency of election
 

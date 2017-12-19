@@ -28,7 +28,7 @@
 
     - **(i)** the investor has given the PIE a rate that is lower than the correct rate:
 
-    - **(ii)** the investor has been treated by a foreign investment PIE as a notified foreign investor for a period in which they do not in fact meet the requirements of section HM 55D for notified foreign investor status:
+    - **(ii)** the investor has been treated by a foreign investment PIE as a notified foreign investor for a period in which they do not in fact meet the requirements of section HM 55D for notified foreign investor status:
 
   - **(b)** the investor is liable for tax on any assessable income arising from proceeds for which the PIE has no tax liability:
 
@@ -38,7 +38,7 @@
 
 ## History
 
-- Section HM 6: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 6: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 6(1)﻿(a): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 54(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 6(1)﻿(ab): inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 54(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 6(2)﻿(a): substituted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 54(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

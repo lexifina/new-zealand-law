@@ -4,9 +4,9 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person incurs expenditure for an income year for which they are allowed a deduction that is limited under 1 or more of sections DG 12 to DG 14; and
+  - **(a)** a person incurs expenditure for an income year for which they are allowed a deduction that is limited under 1 or more of sections DG 12 to DG 14; and
 
-  - **(b)** the income year is an income year in which section DG 16(1)﻿(b) applies.
+  - **(b)** the income year is an income year in which section DG 16(1)﻿(b) applies.
 
 ### How this section applies: first looping rule
 
@@ -38,15 +38,15 @@
 
   - **(a)** **expenditure** is the total of the following amounts:
 
-    - **(i)** the total amount of deductions that the person is allowed for the income year under sections DG 12 to DG 14, as applicable and after any necessary apportionment; and
+    - **(i)** the total amount of deductions that the person is allowed for the income year under sections DG 12 to DG 14, as applicable and after any necessary apportionment; and
 
     - **(ii)** an amount of the person that was quarantined under this section for an earlier income year and is not yet allocated to an income year:
 
   - **(b)** **outstanding profit balance**,—
 
-    - **(i)** for company B, is the amount of the outstanding profit balance referred to in section DG 16(5):
+    - **(i)** for company B, is the amount of the outstanding profit balance referred to in section DG 16(5):
 
-    - **(ii)** for a shareholder, is the amount that is the person's share of the outstanding profit balance referred to in section DG 16(5), calculated using the formula in section DG 13(3), treating the outstanding profit balance as if it were the net asset balance.
+    - **(ii)** for a shareholder, is the amount that is the person's share of the outstanding profit balance referred to in section DG 16(5), calculated using the formula in section DG 13(3), treating the outstanding profit balance as if it were the net asset balance.
 
 ### No deduction for quarantined amount
 

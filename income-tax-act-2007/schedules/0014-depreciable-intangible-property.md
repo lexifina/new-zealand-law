@@ -1,6 +1,6 @@
 # Schedule 14: Depreciable intangible property
 
-*Made under ss DZ 11, EE 43, EE 2, EZ 12*
+*Made under ss DZ 11, EE 43, EE 2, EZ 12*
 
 - **(1)** the right to use a copyright
 

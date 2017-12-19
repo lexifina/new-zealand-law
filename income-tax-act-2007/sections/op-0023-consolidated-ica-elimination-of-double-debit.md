@@ -2,17 +2,17 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an imputation debit in a consolidated imputation group’s imputation credit account under section OP 42 has the effect of cancelling an imputation credit under section OP 8.
+- **(1)** This section applies when an imputation debit in a consolidated imputation group’s imputation credit account under section OP 42 has the effect of cancelling an imputation credit under section OP 8.
 
 ### Credit
 
 - **(2)** The consolidated imputation group has an imputation credit for an amount that equals the amount of the debit referred to in subsection (1), and—
 
-  - **(a)** another debit arises under section OP 32 for a refund of the deposit on a debit date that is after the debit date for the debit for loss of shareholder continuity; or
+  - **(a)** another debit arises under section OP 32 for a refund of the deposit on a debit date that is after the debit date for the debit for loss of shareholder continuity; or
 
-  - **(ab)** another debit arises under section OP 33 for a transfer to another person of the entitlement to the amount of the deposit on a debit date after the debit date for the debit for the loss of shareholder continuity; or
+  - **(ab)** another debit arises under section OP 33 for a transfer to another person of the entitlement to the amount of the deposit on a debit date after the debit date for the debit for the loss of shareholder continuity; or
 
-  - **(b)** the deposit is taken into account under sections RP 19 and RP 20 (which relate to transfers from tax pooling accounts) in determining the balance of the company’s tax account with the Commissioner after the debit date for the debit for loss of shareholder continuity.
+  - **(b)** the deposit is taken into account under sections RP 19 and RP 20 (which relate to transfers from tax pooling accounts) in determining the balance of the company’s tax account with the Commissioner after the debit date for the debit for loss of shareholder continuity.
 
 ### Table references
 

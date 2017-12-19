@@ -4,7 +4,7 @@
 
 - **(1)** The following steps are used to determine the membership of the New Zealand group of an excess debt entity that is a company or non-resident owning body:
 
-  - **(a)** identifying the New Zealand parent, *see* section FE 26:
+  - **(a)** identifying the New Zealand parent, *see* section FE 26:
 
   - **(b)** establishing the companies under the parent’s control, *see* section FE 27:
 
@@ -14,7 +14,7 @@
 
 ### Entity as company or non-resident owning body
 
-- **(2)** Sections FE 26 to FE 30 apply to an excess debt entity that is a company or a non-resident owning body.
+- **(2)** Sections FE 26 to FE 30 apply to an excess debt entity that is a company or a non-resident owning body.
   However, section FE 30 does not apply to an excess debt outbound company.
 
 *Defined in this Act: company, excess debt entity, excess debt outbound company, New Zealand, non-resident, ownership interest*

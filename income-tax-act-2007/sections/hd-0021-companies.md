@@ -2,7 +2,7 @@
 
 ### Paying dividends
 
-- **(1)** A company incorporated in New Zealand is an agent of an absentee to whom it pays or credits dividends as a shareholder, or as a holder of a debenture to which section FA 2 (Recharacterisation of certain debentures) applies.
+- **(1)** A company incorporated in New Zealand is an agent of an absentee to whom it pays or credits dividends as a shareholder, or as a holder of a debenture to which section FA 2 (Recharacterisation of certain debentures) applies.
 
 ### Relationship with NRWT rules
 

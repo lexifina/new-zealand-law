@@ -14,7 +14,7 @@
 
 ### Formula for net attributable CFC income or loss
 
-- **(2)** The amount of a CFC's net attributable CFC income or loss for an accounting period is calculated using the rules in section EX 21 and the formula—
+- **(2)** The amount of a CFC's net attributable CFC income or loss for an accounting period is calculated using the rules in section EX 21 and the formula—
 
 > attributable CFC − apportioned funding costs − other deductions.
 
@@ -100,17 +100,17 @@
 
 - **(11)** *Cost fraction* is,—
 
-  - **(a)** if the CFC is not excessively debt funded under section EX 20D, the amount of the item *asset fraction* referred to in subsection (8); or
+  - **(a)** if the CFC is not excessively debt funded under section EX 20D, the amount of the item *asset fraction* referred to in subsection (8); or
 
-  - **(b)** if the CFC is excessively debt funded under section EX 20D, the lesser of—
+  - **(b)** if the CFC is excessively debt funded under section EX 20D, the lesser of—
 
     - **(i)** the amount of the item *asset fraction* referred to in subsection (8):
 
-    - **(ii)** the amount calculated under section EX 20D.
+    - **(ii)** the amount calculated under section EX 20D.
 
 ### Determining debts and assets of CFC
 
-- **(12)** For the items referred to in subsection (9), the debts and assets of the CFC are determined under sections FE 8 to FE 11 (which contain rules for determining the apportionment of interest) as if the CFC were—
+- **(12)** For the items referred to in subsection (9), the debts and assets of the CFC are determined under sections FE 8 to FE 11 (which contain rules for determining the apportionment of interest) as if the CFC were—
 
   - **(a)** an excess debt outbound company; and
 
@@ -126,7 +126,7 @@
 
     - **(ii)** are not incurred for the purpose of deriving an amount that is not an attributable CFC amount; and
 
-    - **(iii)** correspond to amounts that would be deductions of the CFC after the adjustments that would be made under sections CH 2 and DB 50 (which relate to adjustments for prepayments) if the CFC were a resident:
+    - **(iii)** correspond to amounts that would be deductions of the CFC after the adjustments that would be made under sections CH 2 and DB 50 (which relate to adjustments for prepayments) if the CFC were a resident:
 
   - **(b)** the amounts relate to financial arrangements or shares referred to in the definition of the item *funding* in subsection (7)﻿(a) and exceed in total the amount given by multiplying the items *funding costs* and *funding fraction*, used in calculating the item *apportioned funding costs* under subsection (3)﻿(c):
 
@@ -134,7 +134,7 @@
 
     - **(i)** do not relate to financial arrangements that provide funds for the CFC; and
 
-    - **(ii)** relate to financial arrangements referred to in section EX 20B(4).
+    - **(ii)** relate to financial arrangements referred to in section EX 20B(4).
 
 *Defined in this Act: accounting period, attributable CFC amount, CFC, deductible foreign equity distribution, deduction, financial arrangement, fixed-rate foreign equity, generally accepted accounting practice, income interest, interest, loss, net attributable CFC income, net attributable CFC loss, share*
 

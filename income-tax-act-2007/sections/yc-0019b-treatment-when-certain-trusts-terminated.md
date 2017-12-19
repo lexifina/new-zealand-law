@@ -14,7 +14,7 @@
 
 ### Definition
 
-- **(3)** In this section, **ownership interest** has the meaning given in section YC 18(6).
+- **(3)** In this section, **ownership interest** has the meaning given in section YC 18(6).
 
 *Defined in this Act: company, New Zealand, ownership interest, trustee*
 

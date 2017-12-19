@@ -16,11 +16,11 @@
 
     - **(i)** a zero-rated investor:
 
-    - **(ii)** an exiting investor who is treated under section HM 61 (Certain exiting investors zero-rated) as zero-rated:
+    - **(ii)** an exiting investor who is treated under section HM 61 (Certain exiting investors zero-rated) as zero-rated:
 
     - **(iii)** a notified foreign investor in a foreign investment PIE in relation to an imputation credit attached to a dividend derived by the PIE:
 
-  - **(b)** if the PIE pays tax using the provisional tax calculation option under section HM 44 (Provisional tax calculation option).
+  - **(b)** if the PIE pays tax using the provisional tax calculation option under section HM 44 (Provisional tax calculation option).
 
 ### Amount of credit
 
@@ -32,7 +32,7 @@
 
 ### Exception: timing under exit calculation option
 
-- **(5)** If the PIE calculates its income tax liability using the exit calculation option under section HM 42 (Exit calculation option), the amount of a credit attributable to an investor is able to be used to satisfy a tax obligation relating to the investor.
+- **(5)** If the PIE calculates its income tax liability using the exit calculation option under section HM 42 (Exit calculation option), the amount of a credit attributable to an investor is able to be used to satisfy a tax obligation relating to the investor.
 
 *Defined in this Act: amount, calculation period, foreign investment PIE, imputation credit, income tax liability, investor, multi-rate PIE, notified foreign investor, pay, PIE, provisional tax, tax credit, tax loss, tax year, zero-rated investor*
 

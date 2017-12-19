@@ -6,7 +6,7 @@
 
 ### Income
 
-- **(2)** Despite section CE 1 (Amounts derived in connection with employment), the value of the accommodation is income of the person but is limited to the extent described in subsection (3).
+- **(2)** Despite section CE 1 (Amounts derived in connection with employment), the value of the accommodation is income of the person but is limited to the extent described in subsection (3).
 
 ### Limited amount
 
@@ -50,7 +50,7 @@
 
     - **(iii)** whose accommodation is used as an integral part of performing their duties; and
 
-  - **(b)** does not include a member of a religious society or order referred to in section CW 25 (Value of board for religious society members).
+  - **(b)** does not include a member of a religious society or order referred to in section CW 25 (Value of board for religious society members).
 
 *Defined in this Act: accommodation, amount, business, income, income year, minister of religion*
 

@@ -18,13 +18,13 @@
 
     - **(ii)** the exemption for Australian unit trusts with 25% turnover in section EX 32 (Exemption for Australian unit trusts with 25% turnover):
 
-    - **(iii)** the exemption for Australian regulated superannuation savings in section EX 33 (Exemption for Australian regulated superannuation savings):
+    - **(iii)** the exemption for Australian regulated superannuation savings in section EX 33 (Exemption for Australian regulated superannuation savings):
 
     - **(iv)** the CFC rules exemption in section EX 34 (CFC rules exemption):
 
-    - **(v)** the exemption in section EX 35 (Exemption for interest in FIF resident in Australia):
+    - **(v)** the exemption in section EX 35 (Exemption for interest in FIF resident in Australia):
 
-    - **(vi)** the 10-year exemption for a venture capital company emigrating to a grey list country in section EX 36 (Venture capital company emigrating to grey list country: 10-year exemption):
+    - **(vi)** the 10-year exemption for a venture capital company emigrating to a grey list country in section EX 36 (Venture capital company emigrating to grey list country: 10-year exemption):
 
     - **(vii)** the 10-year exemption for a grey list company owning a New Zealand venture capital company in section EX 37 (Grey list company owning New Zealand venture capital company: 10-year exemption):
 
@@ -32,7 +32,7 @@
 
     - **(ix)** the terminating exemption for a grey list company with numerous New Zealand shareholders in section EX 39 (Terminating exemption for grey list company with numerous New Zealand shareholders):
 
-    - **(x)** the terminating exemption for a grey list company investing in Australasian equities in section EZ 32 (Terminating exemption for grey list FIF investing in Australasian listed equities):
+    - **(x)** the terminating exemption for a grey list company investing in Australasian equities in section EZ 32 (Terminating exemption for grey list FIF investing in Australasian listed equities):
 
     - **(xi)** the foreign exchange control exemption in section EX 40 (Foreign exchange control exemption):
 
@@ -42,23 +42,23 @@
 
     - **(xiv)** the annuity or pension exemption in section EX 43 (Non-resident’s pension or annuity exception):
 
-    - **(xv)** an exemption for a non-attributing active FIF given by sections EX 50, EX 18A(2)﻿(b)﻿(i), and EX 21B (which relate to the attributable FIF income method and FIFs corresponding to non-attributing active CFCs); and
+    - **(xv)** an exemption for a non-attributing active FIF given by sections EX 50, EX 18A(2)﻿(b)﻿(i), and EX 21B (which relate to the attributable FIF income method and FIFs corresponding to non-attributing active CFCs); and
 
   - **(d)** if the person is a natural person and not acting as a trustee,—
 
-    - **(i)** the total cost, calculated under section EX 68 (Measurement of cost), of attributing interests in FIFs that the person holds at any time in the year when the person is a New Zealand resident is more than $50,000:
+    - **(i)** the total cost, calculated under section EX 68 (Measurement of cost), of attributing interests in FIFs that the person holds at any time in the year when the person is a New Zealand resident is more than $50,000:
 
     - **(ii)** the person includes, in a return for the year, FIF income or loss from an attributing interest in a FIF:
 
-    - **(iii)** the person has, in the return for 1 of the preceding 4 income years (the *earlier year*), included FIF income or loss from attributing interests in FIFs with a total cost of $50,000 or less, calculated under section EX 68, at all times in the earlier year when the person is a New Zealand resident; and
+    - **(iii)** the person has, in the return for 1 of the preceding 4 income years (the *earlier year*), included FIF income or loss from attributing interests in FIFs with a total cost of $50,000 or less, calculated under section EX 68, at all times in the earlier year when the person is a New Zealand resident; and
 
   - **(e)** if the person is acting as trustee of a trust that meets the requirements of subsection (5),—
 
-    - **(i)** the total cost, calculated under section EX 68, of attributing interests in FIFs that the person holds at any time in the year is more than $50,000:
+    - **(i)** the total cost, calculated under section EX 68, of attributing interests in FIFs that the person holds at any time in the year is more than $50,000:
 
     - **(ii)** the person includes, in a return for the year, FIF income or loss from an attributing interest in a FIF:
 
-    - **(iii)** the person has, in the return for 1 of the preceding 4 income years (the *earlier year*), included FIF income or loss from attributing interests in FIFs with a total cost of $50,000 or less, calculated under section EX 68, at all times in the earlier year; and
+    - **(iii)** the person has, in the return for 1 of the preceding 4 income years (the *earlier year*), included FIF income or loss from attributing interests in FIFs with a total cost of $50,000 or less, calculated under section EX 68, at all times in the earlier year; and
 
   - **(f)** at any time in the year, the person is a New Zealand resident who is not a transitional resident and holds the attributing interest; and
 
@@ -66,7 +66,7 @@
 
 ### Treatment of transaction under section EX 63, EX 65, or EX 67
 
-- **(1B)** If a person is treated under section EX 63(5), EX 65, or EX 67 (which relate to changes in method or application of FIF rules) as disposing of or acquiring rights in an income year, the disposal or acquisition is ignored for the purposes of subsection (1)﻿(d) and (e).
+- **(1B)** If a person is treated under section EX 63(5), EX 65, or EX 67 (which relate to changes in method or application of FIF rules) as disposing of or acquiring rights in an income year, the disposal or acquisition is ignored for the purposes of subsection (1)﻿(d) and (e).
 
 ### Look-through calculation methods
 
@@ -78,7 +78,7 @@
 
 ### FIF income from CFC with FIF interest
 
-- **(3)** **FIF income** also includes an additional amount that a person with an income interest of 10% or more in a CFC has in an income year under section EX 58 (Additional FIF income or loss if CFC owns FIF), regardless of whether the CFC is a non-attributing active CFC under section EX 21B (Non-attributing active CFCs) or a non-attributing Australian CFC under section EX 22 (Non-attributing Australian CFCs).
+- **(3)** **FIF income** also includes an additional amount that a person with an income interest of 10% or more in a CFC has in an income year under section EX 58 (Additional FIF income or loss if CFC owns FIF), regardless of whether the CFC is a non-attributing active CFC under section EX 21B (Non-attributing active CFCs) or a non-attributing Australian CFC under section EX 22 (Non-attributing Australian CFCs).
 
 ### Treated as derived while person New Zealand resident
 

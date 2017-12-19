@@ -12,7 +12,7 @@
 
 ### Link with subpart DA
 
-- **(2)** The life insurer is allowed a deduction as provided by section EY 20 (Shareholder base allowable deductions: non-participation policies) for the amount of expenditure or loss relating to the life risk component of a claim paid for the income year under a life insurance policy that is not an annuity and not a profit participation policy.
+- **(2)** The life insurer is allowed a deduction as provided by section EY 20 (Shareholder base allowable deductions: non-participation policies) for the amount of expenditure or loss relating to the life risk component of a claim paid for the income year under a life insurance policy that is not an annuity and not a profit participation policy.
 
 - **(3)** This section supplements the general permission.
   The general limitations still apply, except that the capital limitation does not apply for a life insurer and the life risk components of claims under life insurance policies that are not annuities and not profit participation policies and have been transferred to the life insurer.

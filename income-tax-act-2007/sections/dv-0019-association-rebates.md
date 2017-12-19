@@ -39,7 +39,7 @@
 
   - **(b)** **deductions** are the total deductions that the association is allowed, other than under this section, that are attributable to the assessable income referred to in paragraph (a):
 
-  - **(c)** **amount distributed** is the total amount that the association distributes to members in the income year through a cash distribution for which a determination is made under section OB 82(1)﻿(a) (When and how co-operative company makes election).
+  - **(c)** **amount distributed** is the total amount that the association distributes to members in the income year through a cash distribution for which a determination is made under section OB 82(1)﻿(a) (When and how co-operative company makes election).
 
 ### Statutory producer boards’ deductions
 

@@ -10,9 +10,9 @@
 
     - **(ii)** is abandoned; and
 
-  - **(b)** the petroleum miner has elected to apply section EJ 12B for the petroleum development expenditure described in paragraph (a) before the start of the income year; and
+  - **(b)** the petroleum miner has elected to apply section EJ 12B for the petroleum development expenditure described in paragraph (a) before the start of the income year; and
 
-  - **(c)** part of a deduction under section DT 5 (Petroleum development expenditure) for the petroleum development expenditure described in paragraphs (a) and (b) has not been allocated under section EJ 12B.
+  - **(c)** part of a deduction under section DT 5 (Petroleum development expenditure) for the petroleum development expenditure described in paragraphs (a) and (b) has not been allocated under section EJ 12B.
 
 ### Allocation
 

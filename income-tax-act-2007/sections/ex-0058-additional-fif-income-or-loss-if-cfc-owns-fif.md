@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person has an income interest of 10% or more in a CFC for an accounting period under sections EX 14 to EX 17; and
+  - **(a)** a person has an income interest of 10% or more in a CFC for an accounting period under sections EX 14 to EX 17; and
 
   - **(ab)** as a result of an income interest of the CFC in a FIF, the person has an indirect attributing interest in the FIF for the accounting period; and
 
@@ -30,17 +30,17 @@
 
   - **(a)** choose, under sections EX 44 to EX 48, the calculation method for calculating the CFC’s FIF income or loss; and
 
-  - **(b)** otherwise apply the calculation rules in sections EX 44 to EX 61 to the CFC and the CFC’s interest in the FIF, for the period when the person held the indirect attributing interest; and
+  - **(b)** otherwise apply the calculation rules in sections EX 44 to EX 61 to the CFC and the CFC’s interest in the FIF, for the period when the person held the indirect attributing interest; and
 
-  - **(c)** apply the FIF loss ring-fencing rules in section DN 8 (Ring-fencing cap on deduction: attributable FIF income method) to the CFC and the CFC's interest in the FIF.
+  - **(c)** apply the FIF loss ring-fencing rules in section DN 8 (Ring-fencing cap on deduction: attributable FIF income method) to the CFC and the CFC's interest in the FIF.
 
 ### Exceptions
 
-- **(5)** Despite subsection (4), the CFC's FIF income or loss does not include an amount actuarially determined to be attributable to policyholders in the CFC or another company as a result of applying section EX 21(25) and (26) to the CFC.
+- **(5)** Despite subsection (4), the CFC's FIF income or loss does not include an amount actuarially determined to be attributable to policyholders in the CFC or another company as a result of applying section EX 21(25) and (26) to the CFC.
 
 ### Non-attributing Australian CFCs and non-attributing active CFCs
 
-- **(6)** This section applies regardless of whether the CFC is a non-attributing active CFC under section EX 21B or a non-attributing Australian CFC under section EX 22 for the period.
+- **(6)** This section applies regardless of whether the CFC is a non-attributing active CFC under section EX 21B or a non-attributing Australian CFC under section EX 22 for the period.
 
 ### Exclusion for insurance CFC meeting requirements of determination
 

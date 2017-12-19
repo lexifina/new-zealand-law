@@ -14,7 +14,7 @@
 
 ### Qualifying companies
 
-- **(3B)** This section does not apply to a qualifying company in circumstances other than those set out in section HA 18 (Treatment of dividends when qualifying company status ends), and that section overrides subsections (1) to (3).
+- **(3B)** This section does not apply to a qualifying company in circumstances other than those set out in section HA 18 (Treatment of dividends when qualifying company status ends), and that section overrides subsections (1) to (3).
 
 ### Avoidance arrangements
 

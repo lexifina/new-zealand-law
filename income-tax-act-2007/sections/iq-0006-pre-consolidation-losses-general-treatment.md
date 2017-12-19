@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies if a company that is part of a consolidated group has under section IQ 1B an attributed CFC net loss or FIF net loss carried forward to a tax year.
+- **(1)** This section applies if a company that is part of a consolidated group has under section IQ 1B an attributed CFC net loss or FIF net loss carried forward to a tax year.
 
 ### First use
 
@@ -24,7 +24,7 @@
 
   - **(b)** make the remaining amount available to another consolidated group to subtract from its net income for the tax year under section IQ 4 or IQ 5; or
 
-  - **(c)** make the remaining amount available under section IC 5 (Company B using company A’s tax loss).
+  - **(c)** make the remaining amount available under section IC 5 (Company B using company A’s tax loss).
 
 *Defined in this Act: amount, attributed CFC income, attributed CFC net loss, CFC, company, consolidated group, FIF, FIF income, FIF net loss, net income, tax year*
 

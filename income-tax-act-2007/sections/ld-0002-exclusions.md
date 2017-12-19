@@ -20,6 +20,6 @@ Section LD 1 does not apply to—
 
 ## History
 
-- Section LD 2: amended, on 6 January 2010, by section 322(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LD 2(f): amended, on 6 January 2010, by section 322(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LD 2(g): added, on 6 January 2010, by section 322(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LD 2: amended, on 6 January 2010, by section 322(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LD 2(f): amended, on 6 January 2010, by section 322(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LD 2(g): added, on 6 January 2010, by section 322(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

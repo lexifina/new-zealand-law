@@ -2,12 +2,12 @@
 
 ### Relationship between disposal under this section, disposal safe harbours, and subpart FB
 
-- **(1)** This section overrides sections HB 5 to HB 9.
-  This section does not apply, and sections HB 5 to HB 9 do not apply, for disposals of owners' interests under transactions to which subpart FB (Transfers of relationship property) applies or is treated as applying.
+- **(1)** This section overrides sections HB 5 to HB 9.
+  This section does not apply, and sections HB 5 to HB 9 do not apply, for disposals of owners' interests under transactions to which subpart FB (Transfers of relationship property) applies or is treated as applying.
 
 ### Election for specified livestock disposed of to new owner
 
-- **(2)** Section HB 10 applies for an entering owner if the entering owner furnishes a return of income that applies the section.
+- **(2)** Section HB 10 applies for an entering owner if the entering owner furnishes a return of income that applies the section.
 
 ### Permanent cessation
 
@@ -24,7 +24,7 @@
 ### Cessation due to revocation or otherwise
 
 - **(6)** A person is treated as disposing of all of their owner's interests for a look-through company to a single third party for a payment equal to the interests' market value, if the look-through company ceases to be a look-through company because of a revocation or otherwise, but excluding cessation as described in subsection (3).
-  The company is treated as acquiring all of the person's interests immediately after the cessation, from the third party, for a payment equal to the interests' market value, and for the purposes of section CB 15 (Transactions between associated persons), the person disposing of, and the company acquiring, the interests are treated as associated persons.
+  The company is treated as acquiring all of the person's interests immediately after the cessation, from the third party, for a payment equal to the interests' market value, and for the purposes of section CB 15 (Transactions between associated persons), the person disposing of, and the company acquiring, the interests are treated as associated persons.
 
 ### Market value of debts owed
 

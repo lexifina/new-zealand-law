@@ -10,9 +10,9 @@
 
 - **(2)** In the formula,—
 
-  - **(a)** **ASC amount** is the amount of the available subscribed capital for the redemption calculated under section CD 22(4) (Returns of capital: off-market share cancellations):
+  - **(a)** **ASC amount** is the amount of the available subscribed capital for the redemption calculated under section CD 22(4) (Returns of capital: off-market share cancellations):
 
-  - **(b)** **redemption proceeds** is the amount of the proceeds from the redemption calculated under sections CD 4 to CD 6 (which relate to the nature of a dividend).
+  - **(b)** **redemption proceeds** is the amount of the proceeds from the redemption calculated under sections CD 4 to CD 6 (which relate to the nature of a dividend).
 
 ### Positive result
 

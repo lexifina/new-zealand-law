@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person (the *party*) enters an arrangement having a purpose, that is more than incidental, of enabling a CFC to meet the requirements of section EX 21E (Non-attributing active CFC: test based on accounting standard) when the CFC would not meet the requirements of section EX 21D (Non-attributing active CFC: default test) to be a non-attributing active CFC.
+- **(1)** This section applies when a person (the *party*) enters an arrangement having a purpose, that is more than incidental, of enabling a CFC to meet the requirements of section EX 21E (Non-attributing active CFC: test based on accounting standard) when the CFC would not meet the requirements of section EX 21D (Non-attributing active CFC: default test) to be a non-attributing active CFC.
 
 ### CFC not non-attributing active CFC
 
@@ -14,7 +14,7 @@
 
   - **(a)** the arrangement involves a financial arrangement producing a foreign exchange loss for the CFC; and
 
-  - **(b)** the foreign exchange loss decreases for the CFC the amount of the numerator in the formula in section EX 21E(5).
+  - **(b)** the foreign exchange loss decreases for the CFC the amount of the numerator in the formula in section EX 21E(5).
 
 *Defined in this Act: arrangement, associated, CFC, financial arrangement, loss, non-attributing active CFC*
 

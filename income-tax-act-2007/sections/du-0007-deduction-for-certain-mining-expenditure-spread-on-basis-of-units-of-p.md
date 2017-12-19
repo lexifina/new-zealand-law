@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a mineral miner—
 
-  - **(a)** incurs expenditure described in section DU 6(1)﻿(a) on or in relation to their mining operations or associated mining operations in a mining permit area; and
+  - **(a)** incurs expenditure described in section DU 6(1)﻿(a) on or in relation to their mining operations or associated mining operations in a mining permit area; and
 
   - **(b)** starts to use the permit area to derive income; and
 
@@ -14,11 +14,11 @@
 
     - **(ii)** keeps appropriate records that are sufficient to enable the Commissioner to verify the calculations used by the mineral miner; and
 
-  - **(d)** chooses to apply this section in the way described in section EJ 20E(2) (Certain mining expenditure spread on basis of units of production).
+  - **(d)** chooses to apply this section in the way described in section EJ 20E(2) (Certain mining expenditure spread on basis of units of production).
 
 ### No deduction (with exception)
 
-- **(2)** The mineral miner is denied a deduction for the expenditure except to the extent quantified and allocated under section EJ 20E.
+- **(2)** The mineral miner is denied a deduction for the expenditure except to the extent quantified and allocated under section EJ 20E.
 
 ### Link with subpart DA
 

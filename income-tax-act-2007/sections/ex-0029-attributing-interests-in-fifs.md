@@ -6,11 +6,11 @@
 
   - **(a)** the person holds rights in 1 of the categories of rights described in subsections (2) to (4); and
 
-  - **(b)** none of the exemptions in sections EX 31 to EX 43 applies to those rights.
+  - **(b)** none of the exemptions in sections EX 31 to EX 43 applies to those rights.
 
 ### Category 1: direct income interest in foreign company
 
-- **(2)** The first category is a direct income interest, as defined in section EX 30, in a foreign company or in an entity described in schedule 25, part A (Foreign investment funds).
+- **(2)** The first category is a direct income interest, as defined in section EX 30, in a foreign company or in an entity described in schedule 25, part A (Foreign investment funds).
 
 ### Category 2: FIF superannuation interest
 

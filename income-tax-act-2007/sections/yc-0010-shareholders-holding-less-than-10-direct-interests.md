@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person has a direct voting interest or direct market value interest of less than 10% in a company (the **issuing company**), calculated before section YC 4, as modified by section YC 11, is applied; and
+  - **(a)** a person has a direct voting interest or direct market value interest of less than 10% in a company (the **issuing company**), calculated before section YC 4, as modified by section YC 11, is applied; and
 
   - **(b)** the person is not a company that is associated with the issuing company.
 
@@ -22,7 +22,7 @@
 
 ### Overriding look-through rule for corporate shareholders
 
-- **(3)** This section overrides section YC 4.
+- **(3)** This section overrides section YC 4.
 
 *Defined in this Act: associated person, company, direct market value interest, direct voting interest, market value interest, shareholder, voting interest*
 

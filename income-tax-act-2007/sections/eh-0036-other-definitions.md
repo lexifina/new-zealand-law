@@ -4,13 +4,13 @@ In the main income equalisation scheme,—
 
 **date the deposit ends** means—
 
-- **(a)** the date on which the refund is calculated, when section EH 8 applies:
+- **(a)** the date on which the refund is calculated, when section EH 8 applies:
 
-- **(b)** the date that is 5 years after the end of the accounting year for which the deposit was made, when section EH 10 applies:
+- **(b)** the date that is 5 years after the end of the accounting year for which the deposit was made, when section EH 10 applies:
 
-- **(c)** the date on which the Commissioner receives the application for the refund, when section EH 13 or EH 15 applies:
+- **(c)** the date on which the Commissioner receives the application for the refund, when section EH 13 or EH 15 applies:
 
-- **(d)** the date of the person’s retirement, when section EH 17 applies:
+- **(d)** the date of the person’s retirement, when section EH 17 applies:
 
 - **(e)** the date of the person’s death, when section EH 19 applies:
 
@@ -22,7 +22,7 @@ In the main income equalisation scheme,—
 
 - **(a)** means a main deposit; and
 
-- **(b)** includes, for the purposes of sections EH 6(2) to (4) and EH 10 to EH 33, interest that is added to a main deposit under section EH 6(5)
+- **(b)** includes, for the purposes of sections EH 6(2) to (4) and EH 10 to EH 33, interest that is added to a main deposit under section EH 6(5)
 
 **fishing business** includes a business of—
 

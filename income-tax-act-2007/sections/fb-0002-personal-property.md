@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections CB 4 (Personal property acquired for purpose of disposal) and CB 5 (Business of dealing in personal property) when personal property, or an interest in personal property, is transferred on a settlement of relationship property.
+- **(1)** This section applies for the purposes of sections CB 4 (Personal property acquired for purpose of disposal) and CB 5 (Business of dealing in personal property) when personal property, or an interest in personal property, is transferred on a settlement of relationship property.
 
 ### Transfer at cost
 

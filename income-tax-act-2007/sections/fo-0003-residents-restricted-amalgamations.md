@@ -8,7 +8,7 @@
 
   - **(b)** is not treated under, and for the purposes of, a double tax agreement as resident in another country; and
 
-  - **(c)** is not a company that derives only exempt income, except income exempt under sections CW 9 and CW 10 (which relate to income from equity); and
+  - **(c)** is not a company that derives only exempt income, except income exempt under sections CW 9 and CW 10 (which relate to income from equity); and
 
   - **(d)** if the amalgamated company is a qualifying company, it meets the condition in subsection (2); and
 

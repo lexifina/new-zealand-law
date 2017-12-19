@@ -6,13 +6,13 @@
 
   - **(a)** the derived dividend is derived less than 7 years after the company ceases to be a qualifying company; and
 
-  - **(b)** section CW 10 applies to the derived dividend; and
+  - **(b)** section CW 10 applies to the derived dividend; and
 
-  - **(c)** the company paid a dividend that section CW 15 applied to, when the company was a qualifying company.
+  - **(c)** the company paid a dividend that section CW 15 applied to, when the company was a qualifying company.
 
 ### Dividend not exempt income
 
-- **(2)** The derived dividend is not exempt income under section CW 10, except to the extent to which section CW 9 applies.
+- **(2)** The derived dividend is not exempt income under section CW 10, except to the extent to which section CW 9 applies.
 
 *Defined in this Act: company, dividend, exempt income, qualifying company*
 

@@ -16,9 +16,9 @@
 
   - **(a)** **tax rate** is the basic rate set out in schedule 1, part D, clause 5 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 
-  - **(b)** **payment** is the amount of the replacement payment excluding an imputation credit attached under section OB 64 (Replacement payments):
+  - **(b)** **payment** is the amount of the replacement payment excluding an imputation credit attached under section OB 64 (Replacement payments):
 
-  - **(c)** **credit attached** is the amount of an imputation credit attached to the replacement payment under section OB 64:
+  - **(c)** **credit attached** is the amount of an imputation credit attached to the replacement payment under section OB 64:
 
   - **(d)** **credit transferred** is the amount of an imputation credit shown in a credit transfer notice relating to the replacement payment.
 

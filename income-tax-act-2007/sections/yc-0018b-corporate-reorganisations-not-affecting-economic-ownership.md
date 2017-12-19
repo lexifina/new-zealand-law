@@ -8,9 +8,9 @@
 
 - **(2)** The description of the arrangement for the purposes of subsection (1) is as follows:
 
-  - **(a)** the initial parent is a limited attribution company that is treated under section YC 11(3) and (4) as holding ownership interests in another company before the arrangement is entered into; and
+  - **(a)** the initial parent is a limited attribution company that is treated under section YC 11(3) and (4) as holding ownership interests in another company before the arrangement is entered into; and
 
-  - **(b)** the ownership of the initial parent is reorganised so that another company (the *new parent*) is a limited attribution company that is treated under section YC 11(3) and (4) as holding ownership interests in the initial parent after the arrangement is implemented; and
+  - **(b)** the ownership of the initial parent is reorganised so that another company (the *new parent*) is a limited attribution company that is treated under section YC 11(3) and (4) as holding ownership interests in the initial parent after the arrangement is implemented; and
 
   - **(c)** the percentage ownership interests (the *final percentage*) that a person receives in the new parent is the same as their percentage ownership interests (the *initial percentage*) in the initial parent that they cease to hold as a result of the arrangement.
     For the purposes of this paragraph, a difference between the initial and final percentages is ignored if the difference is caused by a transfer or non-transfer of ownership interests that—
@@ -28,11 +28,11 @@
 
 ### Loss balance and credit account continuity
 
-- **(3)** For the purposes of the tests of ownership and control in Part I and subparts LP, OA, OB, OC, and OP (which relate to loss balances, tax credits, and memorandum accounts), starting from when the initial parent is first treated under section YC 11(3) and (4) as holding the ownership interests in another company, the new parent is treated as—
+- **(3)** For the purposes of the tests of ownership and control in Part I and subparts LP, OA, OB, OC, and OP (which relate to loss balances, tax credits, and memorandum accounts), starting from when the initial parent is first treated under section YC 11(3) and (4) as holding the ownership interests in another company, the new parent is treated as—
 
   - **(a)** existing and having the shareholders it has immediately after the arrangement's implementation:
 
-  - **(b)** holding the ownership interests that the initial parent is treated under section YC 11(3) and (4) as holding:
+  - **(b)** holding the ownership interests that the initial parent is treated under section YC 11(3) and (4) as holding:
 
   - **(c)** holding all ownership interests in the initial parent.
 
@@ -44,7 +44,7 @@
 
 - **(5)** In this section,—
 
-  - **(a)** *ownership interest* has the same meaning as in section YC 18(6), except that for the purposes of this section, excluded preference shares are ignored:
+  - **(a)** *ownership interest* has the same meaning as in section YC 18(6), except that for the purposes of this section, excluded preference shares are ignored:
 
   - **(b)** *excluded preference share* means a share that is disregarded, under section 703–37 of the Income Tax Assessment Act 1997 (Aust), in determining whether a company can be a subsidiary member of a consolidated group for the purposes of that Act.
 

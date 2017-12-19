@@ -26,7 +26,7 @@
 
   - **(a)** **part of term** is the part of the term of the lease that falls within the income year:
 
-  - **(b)** **term of the lease** has the meaning given in section YA 1 (Definitions):
+  - **(b)** **term of the lease** has the meaning given in section YA 1 (Definitions):
 
   - **(c)** **total of payments** is the total amount of the personal property lease payments.
 

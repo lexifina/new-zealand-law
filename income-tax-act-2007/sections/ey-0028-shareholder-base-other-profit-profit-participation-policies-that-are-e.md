@@ -58,7 +58,7 @@
 
 ### Meaning of existing business
 
-- **(8)** For the purposes of this section and section EY 29, **existing business** means, for a policy, that it is—
+- **(8)** For the purposes of this section and section EY 29, **existing business** means, for a policy, that it is—
 
   - **(a)** issued on or before 30 June 2009:
 

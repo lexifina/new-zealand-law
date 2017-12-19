@@ -4,9 +4,9 @@
 
 - **(1)** A life insurer has policyholder base income,—
 
-  - **(a)** for savings product policies that are not profit participation policies, under section EY 15:
+  - **(a)** for savings product policies that are not profit participation policies, under section EY 15:
 
-  - **(b)** for profit participation policies, under section EY 17:
+  - **(b)** for profit participation policies, under section EY 17:
 
   - **(c)** under section EY 27(4).
 
@@ -14,11 +14,11 @@
 
 - **(2)** A life insurer has policyholder base allowable deductions,—
 
-  - **(a)** for savings product policies that are not profit participation policies, under section EY 16:
+  - **(a)** for savings product policies that are not profit participation policies, under section EY 16:
 
-  - **(ab)** for consideration for services provided to policyholders by the life insurer in administering and managing funds intended for use in meeting future policyholder claims under savings product policies that are not profit participation policies, under section EY 16B:
+  - **(ab)** for consideration for services provided to policyholders by the life insurer in administering and managing funds intended for use in meeting future policyholder claims under savings product policies that are not profit participation policies, under section EY 16B:
 
-  - **(b)** for profit participation policies, under section EY 18:
+  - **(b)** for profit participation policies, under section EY 18:
 
   - **(c)** under section EY 27(4):
 

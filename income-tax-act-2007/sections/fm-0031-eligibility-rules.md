@@ -8,7 +8,7 @@
 
   - **(b)** it is not a foreign company; and
 
-  - **(c)** it is not a company that derives only exempt income, except exempt income under sections CW 9 and CW 10 (which relate to income from equity); and
+  - **(c)** it is not a company that derives only exempt income, except exempt income under sections CW 9 and CW 10 (which relate to income from equity); and
 
   - **(d)** it is incorporated in New Zealand or carrying on a business in New Zealand through a fixed establishment; and
 

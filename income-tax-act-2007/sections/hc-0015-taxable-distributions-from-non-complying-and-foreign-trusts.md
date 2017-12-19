@@ -48,11 +48,11 @@
 
 ### Amounts not subject to ordering rule
 
-- **(6)** To the extent to which a distribution is made from a trust that is not a complying trust by disposing of property at less than market value or providing services to a beneficiary at less than market value, the distribution is a taxable distribution and is not subject to the ordering rule in section HC 16.
+- **(6)** To the extent to which a distribution is made from a trust that is not a complying trust by disposing of property at less than market value or providing services to a beneficiary at less than market value, the distribution is a taxable distribution and is not subject to the ordering rule in section HC 16.
 
 ### Inadequate records
 
-- **(7)** If the records of a trust that is not a complying trust do not allow an accurate determination of the elements of a distribution under section HC 16, the distribution is a taxable distribution.
+- **(7)** If the records of a trust that is not a complying trust do not allow an accurate determination of the elements of a distribution under section HC 16, the distribution is a taxable distribution.
 
 *Defined in this Act: amount, associated person, beneficiary income, complying trust, corpus, distribution, foreign superannuation withdrawal, foreign trust, income tax liability, income year, non-complying trust, pay, superannuation fund, taxable distribution, trustee*
 

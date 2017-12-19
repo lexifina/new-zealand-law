@@ -4,13 +4,13 @@
 
 - **(1)** The rules in this section apply to the calculation, for an entity's New Zealand group or worldwide group, of the following amounts:
 
-  - **(a)** deductions for interest allowed to the group under sections DB 6 to DB 9 (which relate to deductions for interest), for the purposes of section FE 5(1BB):
+  - **(a)** deductions for interest allowed to the group under sections DB 6 to DB 9 (which relate to deductions for interest), for the purposes of section FE 5(1BB):
 
-  - **(b)** the income of the group that is interest, for the purposes of section FE 5(1BB):
+  - **(b)** the income of the group that is interest, for the purposes of section FE 5(1BB):
 
-  - **(c)** the items in the formula for adjusted net profit in section FE 5(1BC):
+  - **(c)** the items in the formula for adjusted net profit in section FE 5(1BC):
 
-  - **(d)** the items in the formula for interest-income ratio in section FE 5(1E).
+  - **(d)** the items in the formula for interest-income ratio in section FE 5(1E).
 
 ### Generally accepted accounting practice for consolidation
 

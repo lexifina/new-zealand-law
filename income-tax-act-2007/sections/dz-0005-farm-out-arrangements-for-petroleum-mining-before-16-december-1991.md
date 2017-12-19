@@ -3,12 +3,12 @@
 ### Deduction: excess expenditure incurred before 16 December 1991
 
 - **(1)** A transferee under a farm-out arrangement is allowed a deduction of excess expenditure incurred before 16 December 1991 in a farm-out arrangement entered into before 16 December 1991, and for which a deduction has not been allowed in any earlier income year.
-  The deduction is allowed under section DT 1 (Petroleum exploration expenditure) or DT 5 (Petroleum development expenditure).
+  The deduction is allowed under section DT 1 (Petroleum exploration expenditure) or DT 5 (Petroleum development expenditure).
 
 ### Deduction: excess expenditure incurred on or after 16 December 1991
 
 - **(2)** A transferee under a farm-out arrangement is allowed a deduction of excess expenditure incurred on or after 16 December 1991 in a farm-out arrangement entered into before 16 December 1991 if the expenditure has the character of exploratory well expenditure, petroleum exploration expenditure, or petroleum development expenditure.
-  The deduction is allowed under section DT 1 or DT 5 to DT 7 (which relate to petroleum development expenditure) and quantified and allocated under whichever of sections EJ 12 to EJ 16 (which relate to petroleum mining) applies.
+  The deduction is allowed under section DT 1 or DT 5 to DT 7 (which relate to petroleum development expenditure) and quantified and allocated under whichever of sections EJ 12 to EJ 16 (which relate to petroleum mining) applies.
 
 ### Reduction of deductions
 

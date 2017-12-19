@@ -10,7 +10,7 @@
 
 ### Relationship with section CD 22
 
-- **(3)** Section CD 22 does not apply in relation to a share issued under a profit distribution plan and repurchased by the company as part of the plan.
+- **(3)** Section CD 22 does not apply in relation to a share issued under a profit distribution plan and repurchased by the company as part of the plan.
 
 *Defined in this Act: amount, company, dividend, profit distribution plan, RWT, share*
 

@@ -9,7 +9,7 @@
 ### Chatham Islands livestock
 
 - **(2)** Herd value ratios calculated under subsection (5) do not apply to livestock on the Chatham Islands.
-  The Chatham Islands adjustment to the herd value ratio is dealt with in section EC 19.
+  The Chatham Islands adjustment to the herd value ratio is dealt with in section EC 19.
 
 ### When herd value ratio applies
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person has assessable income for the purposes of section LE 1 (Tax credits for imputation credits) because section LE 1(4B) applies (the *LE 1(4B) income*), and the LE 1(4B) income includes an imputation credit.
+- **(1)** This section applies when a person has assessable income for the purposes of section LE 1 (Tax credits for imputation credits) because section LE 1(4B) applies (the *LE 1(4B) income*), and the LE 1(4B) income includes an imputation credit.
 
 ### Income
 

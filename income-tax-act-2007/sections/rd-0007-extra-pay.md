@@ -26,7 +26,7 @@
 
   - **(bb)** includes a benefit under section CE 2(2) or (4) (Value and timing of benefits under share purchase agreements) in relation to which the employer has made an election under section RD 7B to withhold an amount of tax; and
 
-  - **(c)** includes an amount of income that a person derives under section CE 9 (Restrictive covenants) or CE 10 (Exit inducements) if the income is derived in connection with an employment relationship between the person and the person who paid the amount; and
+  - **(c)** includes an amount of income that a person derives under section CE 9 (Restrictive covenants) or CE 10 (Exit inducements) if the income is derived in connection with an employment relationship between the person and the person who paid the amount; and
 
   - **(d)** does not include a payment of exempt income.
 

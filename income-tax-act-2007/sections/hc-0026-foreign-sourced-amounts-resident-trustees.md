@@ -2,7 +2,7 @@
 
 ### Exempt income
 
-- **(1)** A foreign-sourced amount that a New Zealand resident trustee derives in an income year is exempt income under section CW 54 (Foreign-sourced amounts derived by trustees) if—
+- **(1)** A foreign-sourced amount that a New Zealand resident trustee derives in an income year is exempt income under section CW 54 (Foreign-sourced amounts derived by trustees) if—
 
   - **(a)** no settlor of the trust is at any time in the income year a New Zealand resident who is not a transitional resident; and
 

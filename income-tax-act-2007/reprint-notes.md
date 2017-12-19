@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): sections 53, 54
+
 Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
 
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017 (LI 2017/178): clause 2
@@ -69,7 +71,7 @@ Income Tax (Maximum Pooling Value) Order 2015
 
 Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): sections 11–14
 
-Veterans' Support Act 2014 (2014 No 56): section 278
+Veterans' Support Act 2014 (2014 No 56): section 278
 
 Te Urewera Act 2014 (2014 No 51): section 40(6)
 
@@ -119,7 +121,7 @@ Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 201
 
 Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): section 26(2)–(4)
 
-Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section 11
+Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section 11
 
 State-Owned Enterprises Amendment Act 2012 (2012 No 44): sections 10(1), (2), (3), 11(1), (2), (3)
 

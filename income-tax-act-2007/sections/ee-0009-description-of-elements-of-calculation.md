@@ -5,20 +5,20 @@
 - **(1)** Sections EE 12 to EE 24 deal with the methods of calculating an amount of depreciation loss.
   The methods are—
 
-  - **(a)** the straight-line method, which is dealt with in sections EE 13 to EE 19; and
+  - **(a)** the straight-line method, which is dealt with in sections EE 13 to EE 19; and
 
   - **(b)** the diminishing value method, which is also dealt with in sections EE 13 to EE 19; and
 
-  - **(c)** the pool method, which is dealt with in sections EE 20 to EE 24.
+  - **(c)** the pool method, which is dealt with in sections EE 20 to EE 24.
 
 ### Depreciation rates
 
 - **(2)** Sections EE 26 to EE 36 deal with the rates of depreciation.
   The rates are—
 
-  - **(a)** the economic rate, which is dealt with in section EE 26; and
+  - **(a)** the economic rate, which is dealt with in section EE 26; and
 
-  - **(b)** the annual rate, which is dealt with in sections EE 31, EE 33, and EE 34; and
+  - **(b)** the annual rate, which is dealt with in sections EE 31, EE 33, and EE 34; and
 
   - **(c)** a special rate or a provisional rate, both of which are dealt with in sections EE 35 and EE 36.
 

@@ -14,15 +14,15 @@
 
   - **(c)** the expenditure is film production expenditure; or
 
-  - **(d)** section DS 2B applies to the expenditure.
+  - **(d)** section DS 2B applies to the expenditure.
 
 ### Timing of deduction
 
-- **(3)** The deduction is allocated under section EJ 4 (Expenditure incurred in acquiring film rights in feature films) or EJ 5 (Expenditure incurred in acquiring film rights in films other than feature films).
+- **(3)** The deduction is allocated under section EJ 4 (Expenditure incurred in acquiring film rights in feature films) or EJ 5 (Expenditure incurred in acquiring film rights in films other than feature films).
 
 ### No other deduction
 
-- **(4)** No other deduction for expenditure incurred in acquiring a film right is allowed under a provision of this Act other than section DS 2B.
+- **(4)** No other deduction for expenditure incurred in acquiring a film right is allowed under a provision of this Act other than section DS 2B.
 
 ### Avoidance arrangements
 

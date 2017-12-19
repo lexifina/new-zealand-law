@@ -10,7 +10,7 @@
 
 - **(2)** In the formula,—
 
-  - **(a)** *class net income* is the amount of the net income of the investor class for the period under section HM 35(4):
+  - **(a)** *class net income* is the amount of the net income of the investor class for the period under section HM 35(4):
 
   - **(b)** *credits* is the total amount attributed to the investor class for the period of—
 
@@ -28,6 +28,6 @@
 
 ## History
 
-- Section HM 70: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 70: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 70(2)﻿(b)﻿(iv): repealed, on 1 April 2017, by section 143(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HM 70 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 143(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

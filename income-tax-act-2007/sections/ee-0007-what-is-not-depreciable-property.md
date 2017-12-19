@@ -2,13 +2,13 @@
 
 The following property is not **depreciable property**:
 
-- **(a)** land other than depreciable intangible property, although buildings, fixtures, and the improvements listed in schedule 13 (Depreciable land improvements) are depreciable property if they are described by section EE 6(1):
+- **(a)** land other than depreciable intangible property, although buildings, fixtures, and the improvements listed in schedule 13 (Depreciable land improvements) are depreciable property if they are described by section EE 6(1):
 
 - **(ab)** a lease of land with a perpetual right of renewal:
 
 - **(b)** trading stock:
 
-- **(c)** livestock to which subpart EC (Valuation of livestock) applies:
+- **(c)** livestock to which subpart EC (Valuation of livestock) applies:
 
 - **(d)** financial arrangements:
 
@@ -16,7 +16,7 @@ The following property is not **depreciable property**:
 
 - **(f)** property that will not decline in value, as far as its owner is concerned, because, when they dispose of it, they have a right to be compensated for any decline in its value:
 
-- **(fb)** property that is a piece of an item of depreciable property that is an aircraft or an aircraft engine, if the expenditure on the piece is treated under section DW 5(8) (Aircraft operators: aircraft engines and aircraft engine overhauls) as being expenditure incurred in carrying out an aircraft engine overhaul:
+- **(fb)** property that is a piece of an item of depreciable property that is an aircraft or an aircraft engine, if the expenditure on the piece is treated under section DW 5(8) (Aircraft operators: aircraft engines and aircraft engine overhauls) as being expenditure incurred in carrying out an aircraft engine overhaul:
 
 - **(g)** property that its owner chooses, under section EE 8, to treat as not depreciable:
 

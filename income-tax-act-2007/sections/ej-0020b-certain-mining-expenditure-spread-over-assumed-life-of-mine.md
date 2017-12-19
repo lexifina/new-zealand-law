@@ -2,17 +2,17 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section DU 6 (Deduction for certain mining expenditure spread over assumed life of mine) when a mineral miner—
+- **(1)** This section applies for the purposes of section DU 6 (Deduction for certain mining expenditure spread over assumed life of mine) when a mineral miner—
 
   - **(a)** incurs an amount of mining development expenditure or mining exploration expenditure as described in that section; and
 
   - **(b)** starts to use the mining permit area to derive income; and
 
-  - **(c)** either does not meet the requirements to allow allocation of the expenditure under section EJ 20E or, if they do, they do not choose to allocate the expenditure under that section.
+  - **(c)** either does not meet the requirements to allow allocation of the expenditure under section EJ 20E or, if they do, they do not choose to allocate the expenditure under that section.
 
 ### Spreading rule
 
-- **(2)** The mineral miner is allowed a deduction for an income year that falls within the spreading period referred to in section EJ 20C calculated using the formula—
+- **(2)** The mineral miner is allowed a deduction for an income year that falls within the spreading period referred to in section EJ 20C calculated using the formula—
 
 > rate × value.
 
@@ -24,7 +24,7 @@
 
 - **(4)** **Rate** is—
 
-  - **(a)** the straight-line rate set out in schedule 12, column 2 (Old banded rates of depreciation) that is nearest to the rate calculated for the expenditure using the formula in section EJ 20D(2), if the mineral miner chooses to use the straight-line method:
+  - **(a)** the straight-line rate set out in schedule 12, column 2 (Old banded rates of depreciation) that is nearest to the rate calculated for the expenditure using the formula in section EJ 20D(2), if the mineral miner chooses to use the straight-line method:
 
   - **(b)** the diminishing value rate set out in schedule 12, column 1 that corresponds to the straight-line rate under paragraph (a), if the mineral miner chooses to use the diminishing value method.
 

@@ -6,9 +6,9 @@
 
   - **(a)** amalgamating companies are parties to a financial arrangement that exists on the date of the amalgamation; and
 
-  - **(b)** section EW 46C(1)﻿(a) or (b) (Consideration when debt forgiven within economic group) applies to the amalgamating companies as creditor and debtor for the financial arrangement; and
+  - **(b)** section EW 46C(1)﻿(a) or (b) (Consideration when debt forgiven within economic group) applies to the amalgamating companies as creditor and debtor for the financial arrangement; and
 
-  - **(c)** section EW 46C(3) does not apply.
+  - **(c)** section EW 46C(3) does not apply.
 
 ### Consideration: debtor
 

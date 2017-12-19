@@ -6,7 +6,7 @@
 
 ### When person must use fair dividend rate periodic method
 
-- **(2)** A person must use the fair dividend rate periodic method under section EX 53 for the attributing interest for the current year if the person—
+- **(2)** A person must use the fair dividend rate periodic method under section EX 53 for the attributing interest for the current year if the person—
 
   - **(a)** is a unit trust or other entity that—
 
@@ -16,7 +16,7 @@
 
     - **(iii)** determines the value of each investor’s interests for each of a number of periods making up the income year:
 
-  - **(b)** for the attributing interest, uses the fair dividend rate periodic method for the income year ending before the beginning of the current year and uses the fair dividend rate annual method under section EX 52 for an income year included in the period that is the shortest of—
+  - **(b)** for the attributing interest, uses the fair dividend rate periodic method for the income year ending before the beginning of the current year and uses the fair dividend rate annual method under section EX 52 for an income year included in the period that is the shortest of—
 
     - **(i)** the 4-year period ending before the beginning of the current year:
 

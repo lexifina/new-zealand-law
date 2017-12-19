@@ -18,7 +18,7 @@
 
   - **(a)** the definition of **instalment date** in section YA 1 (Definitions); and
 
-  - **(b)** sections RA 3 (Terminal tax obligations), RC 1(2), and RC 20 to RC 24 (which relate to provisional tax instalments in transitional years).
+  - **(b)** sections RA 3 (Terminal tax obligations), RC 1(2), and RC 20 to RC 24 (which relate to provisional tax instalments in transitional years).
 
 ### Meaning of ACC levy or premium
 

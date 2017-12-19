@@ -16,7 +16,7 @@
 
     - **(ii)** would have been attributable to any 1 or more of the factors set out in section CW 18(3) (Allowance for additional transport costs); or
 
-  - **(c)** an amount that, if it had been paid, would have been exempt income under sections CW 16B to CW 16F, CW 17B, CW 17CB, and CW 17CC (which relate to certain expenditure of an employer on an employee's accommodation, work-related meals, relocation, and clothing).
+  - **(c)** an amount that, if it had been paid, would have been exempt income under sections CW 16B to CW 16F, CW 17B, CW 17CB, and CW 17CC (which relate to certain expenditure of an employer on an employee's accommodation, work-related meals, relocation, and clothing).
 
 ### Temporary change in workplace
 

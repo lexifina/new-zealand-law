@@ -2,7 +2,7 @@
 
 ### Attributable CFC amount
 
-- **(1)** **Attributable CFC amount**, for an accounting period and a CFC, means the amount calculated under the rules in section EX 21 using the formula—
+- **(1)** **Attributable CFC amount**, for an accounting period and a CFC, means the amount calculated under the rules in section EX 21 using the formula—
 
 > gross + arrangement − apportioned funding income.
 
@@ -14,7 +14,7 @@
 
 - **(3)** *Gross* is the total amount of income derived in the accounting period by the CFC that is 1 or more of the following:
 
-  - **(a)** a dividend that is paid in relation to rights that are a direct income interest in a foreign company, meet the requirements of neither section EX 34 nor section EX 35, and are excluded from being an attributing interest by—
+  - **(a)** a dividend that is paid in relation to rights that are a direct income interest in a foreign company, meet the requirements of neither section EX 34 nor section EX 35, and are excluded from being an attributing interest by—
 
     - **(i)** section EX 31:
 
@@ -64,9 +64,9 @@
 
   - **(n)** income from a telecommunications service to the extent to which the service is physically performed in New Zealand and is not described in subsection (11):
 
-  - **(o)** attributed PIE income that, for a CFC, is not excluded income under section CX 56 (Attributed income of certain investors in multi-rate PIEs):
+  - **(o)** attributed PIE income that, for a CFC, is not excluded income under section CX 56 (Attributed income of certain investors in multi-rate PIEs):
 
-  - **(p)** a dividend that is excluded by section CD 36(2) (Foreign investment fund income) from the effect of section CD 36(1).
+  - **(p)** a dividend that is excluded by section CD 36(2) (Foreign investment fund income) from the effect of section CD 36(1).
 
 ### Arrangement
 
@@ -116,11 +116,11 @@
 
 ### Funding fraction
 
-- **(4E)** *Funding fraction* is the amount given by section EX 20C(6) for the CFC.
+- **(4E)** *Funding fraction* is the amount given by section EX 20C(6) for the CFC.
 
 ### Asset fraction
 
-- **(4F)** *Asset fraction* is the amount given by section EX 20C(8) for the CFC.
+- **(4F)** *Asset fraction* is the amount given by section EX 20C(8) for the CFC.
 
 ### Attributable CFC amount: royalties
 
@@ -142,7 +142,7 @@
 
     - **(iii)** from property that the CFC has created or developed, or to which the CFC has added substantial value; and
 
-    - **(iv)** an arm's length amount determined under section GC 13 (Calculation of arm's length amounts) for the arrangement between the CFC and the associated person:
+    - **(iv)** an arm's length amount determined under section GC 13 (Calculation of arm's length amounts) for the arrangement between the CFC and the associated person:
 
   - **(c)** the royalty is—
 
@@ -152,11 +152,11 @@
 
   - **(d)** the royalty is—
 
-    - **(i)** paid to the CFC by a person not associated with the CFC under section YB 2, or by a CFC associated with the CFC under section YB 2 that has received a royalty payment from such a person or a royalty payment arising from such a royalty payment; and
+    - **(i)** paid to the CFC by a person not associated with the CFC under section YB 2, or by a CFC associated with the CFC under section YB 2 that has received a royalty payment from such a person or a royalty payment arising from such a royalty payment; and
 
     - **(ii)** from property owned by a New Zealand resident who is resident in no other country under all applicable double tax agreements; and
 
-    - **(iii)** from property licensed to the CFC, or to a CFC associated with the CFC under section YB 2, (the *licensee*) by the New Zealand resident for an arm's length amount determined under section GC 13 for the arrangement between the licensee and the New Zealand resident.
+    - **(iii)** from property licensed to the CFC, or to a CFC associated with the CFC under section YB 2, (the *licensee*) by the New Zealand resident for an arm's length amount determined under section GC 13 for the arrangement between the licensee and the New Zealand resident.
 
 ### Attributable CFC amount: rent
 
@@ -210,11 +210,11 @@
 
   - **(b)** the personal services are not essential support for a product supplied by the CFC; and
 
-  - **(c)** the working person is associated with the CFC under section YB 3 (Company and person other than company) at the time the services are performed or is a relative, at the beginning of the accounting period, of a person associated with the CFC under section YB 3; and
+  - **(c)** the working person is associated with the CFC under section YB 3 (Company and person other than company) at the time the services are performed or is a relative, at the beginning of the accounting period, of a person associated with the CFC under section YB 3; and
 
   - **(d)** 80% or more of the CFC's total income in the accounting period from supplying personal services is derived through personal services meeting the requirements of paragraph (a) performed by working persons meeting the requirements of paragraph (b); and
 
-  - **(e)** to derive the income, the CFC uses a business structure that requires depreciable property having, at the end of the accounting period, a total cost under section GB 28(7) (Interpretation of terms used in section GB 27) less than or equal to the greater of $75,000 and 25% of the CFC's total income from personal services performed in the accounting period; and
+  - **(e)** to derive the income, the CFC uses a business structure that requires depreciable property having, at the end of the accounting period, a total cost under section GB 28(7) (Interpretation of terms used in section GB 27) less than or equal to the greater of $75,000 and 25% of the CFC's total income from personal services performed in the accounting period; and
 
   - **(f)** a person who holds an attributing interest in the CFC files, after the date on which the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 receives the Royal assent, a return of income in which the amount attributed to the working person is determined under this section.
 

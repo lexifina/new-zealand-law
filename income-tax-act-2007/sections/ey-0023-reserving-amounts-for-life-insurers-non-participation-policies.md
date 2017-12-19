@@ -2,7 +2,7 @@
 
 ### Reserves
 
-- **(1)** This section and sections EY 24 to EY 27 apply to calculate, a life insurer's reserving amounts for life insurance policies, other than annuities, that have a life risk component and that are not profit participation policies.
+- **(1)** This section and sections EY 24 to EY 27 apply to calculate, a life insurer's reserving amounts for life insurance policies, other than annuities, that have a life risk component and that are not profit participation policies.
 
 ### Actuarial determination
 
@@ -10,7 +10,7 @@
 
 ### Positive and negative amounts: shareholder base income or shareholder base allowable deduction
 
-- **(3)** If a reserving amount calculated under sections EY 24 to EY 27 is a positive amount, the life insurer has that amount as income included in their shareholder base income.
+- **(3)** If a reserving amount calculated under sections EY 24 to EY 27 is a positive amount, the life insurer has that amount as income included in their shareholder base income.
   If a reserving amount calculated under sections EY 24 to EY 27 is a negative amount, the life insurer has that amount as a deduction included in their shareholder base allowable deductions.
 
 ### Which reserve can be used when?

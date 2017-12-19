@@ -8,7 +8,7 @@
 
   - **(b)** before the election takes effect—
 
-    - **(i)** the entity holds a share in relation to which the proceeds of disposal would be excluded income under section CX 55(3)﻿(a) and (b) (Proceeds from disposal of investment shares) once the entity becomes a PIE:
+    - **(i)** the entity holds a share in relation to which the proceeds of disposal would be excluded income under section CX 55(3)﻿(a) and (b) (Proceeds from disposal of investment shares) once the entity becomes a PIE:
 
     - **(ii)** the entity is a share supplier in a returning share transfer in relation to that type of share; and
 
@@ -32,9 +32,9 @@
 
 - **(4)** Subsection (5) applies when an entity—
 
-  - **(a)** loses PIE status under any of sections HM 24 to HM 28 or chooses to cancel PIE status under section HM 29; and
+  - **(a)** loses PIE status under any of sections HM 24 to HM 28 or chooses to cancel PIE status under section HM 29; and
 
-  - **(b)** holds a share in relation to which the proceeds of disposal would be excluded income under section CX 55(3)﻿(a) and (b) while the entity is a PIE.
+  - **(b)** holds a share in relation to which the proceeds of disposal would be excluded income under section CX 55(3)﻿(a) and (b) while the entity is a PIE.
 
 ### Disposal and reacquisition
 
@@ -54,4 +54,4 @@
 
 ## History
 
-- Section HM 75: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 75: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -1,6 +1,6 @@
 # Section EJ 9: Avoidance arrangements
 
-The allocation of a deduction under any of sections EJ 4, EJ 5, EJ 7, and EJ 8 may be subject to adjustment under—
+The allocation of a deduction under any of sections EJ 4, EJ 5, EJ 7, and EJ 8 may be subject to adjustment under—
 
 - **(a)** section GB 18 (Arrangements to acquire film rights or incur production expenditure):
 

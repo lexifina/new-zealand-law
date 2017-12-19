@@ -6,11 +6,11 @@
 
 ### Cancellation of life insurer's tax loss
 
-- **(2)** When the life insurer has for an income year a policyholder base allowable deduction as provided by section EZ 61 (Allowance for cancelled amount: spreading), an equal amount—
+- **(2)** When the life insurer has for an income year a policyholder base allowable deduction as provided by section EZ 61 (Allowance for cancelled amount: spreading), an equal amount—
 
   - **(a)** is removed from the life insurer's available tax loss for the tax year corresponding to the income year; and
 
-  - **(b)** must not be subtracted from the life insurer's net income under section BC 5 for the tax year; and
+  - **(b)** must not be subtracted from the life insurer's net income under section BC 5 for the tax year; and
 
   - **(c)** is not a tax loss component; and
 

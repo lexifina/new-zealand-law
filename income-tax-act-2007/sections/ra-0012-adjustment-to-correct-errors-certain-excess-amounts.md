@@ -38,9 +38,9 @@
 
 - **(6)** For the purposes of subsection (5), if the excess amount has been refunded to the payee, the payer may—
 
-  - **(a)** subtract the amount from an amount paid later to the Commissioner under section RE 21 or RF 13 (which relate to resident passive income and non-resident passive income), noting the action in the statement required under section 50 of the Tax Administration Act 1994; or
+  - **(a)** subtract the amount from an amount paid later to the Commissioner under section RE 21 or RF 13 (which relate to resident passive income and non-resident passive income), noting the action in the statement required under section 50 of the Tax Administration Act 1994; or
 
-  - **(b)** apply for a refund of the amount under section RM 8 (Overpaid RWT or NRWT).
+  - **(b)** apply for a refund of the amount under section RM 8 (Overpaid RWT or NRWT).
 
 ### Overpayment through payee’s act or omission
 

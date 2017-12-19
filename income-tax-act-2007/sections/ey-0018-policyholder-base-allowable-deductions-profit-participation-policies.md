@@ -1,6 +1,6 @@
 # Section EY 18: Policyholder base allowable deductions: profit participation policies
 
-For an income year, a life insurer has policyholder base allowable deductions equal to the amount they would have, for profit participation policies, under the formula in section EY 17(1), if—
+For an income year, a life insurer has policyholder base allowable deductions equal to the amount they would have, for profit participation policies, under the formula in section EY 17(1), if—
 
 - **(a)** the life insurer is treated as having no assets other than the asset base; and
 

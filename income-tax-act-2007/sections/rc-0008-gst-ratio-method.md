@@ -2,7 +2,7 @@
 
 ### Using GST ratio
 
-- **(1)** A person liable to pay provisional tax who meets the requirements of section RC 16 and is not excluded by section RC 17 may choose to use a GST ratio to determine the amount of provisional tax payable for a tax year.
+- **(1)** A person liable to pay provisional tax who meets the requirements of section RC 16 and is not excluded by section RC 17 may choose to use a GST ratio to determine the amount of provisional tax payable for a tax year.
 
 ### Meaning of GST ratio
 
@@ -49,7 +49,7 @@
 
   - **(b)** a change in the value of the total taxable supplies for the corresponding income year; or
 
-  - **(c)** the disposal of an asset to which section RC 19 applies.
+  - **(c)** the disposal of an asset to which section RC 19 applies.
 
 ### New GST ratio
 
@@ -58,7 +58,7 @@
 
 ### Transitional years
 
-- **(7)** If a person has paid instalments of provisional tax in a transitional year, for the tax year that follows the transitional year, for the purposes of this section and section RC 11, they must—
+- **(7)** If a person has paid instalments of provisional tax in a transitional year, for the tax year that follows the transitional year, for the purposes of this section and section RC 11, they must—
 
   - **(a)** ignore the transitional year when determining their residual income tax or total taxable supplies; and
 
@@ -84,12 +84,12 @@
 
 ### Total taxable supplies
 
-- **(8)** In subsections (2), (5), and (7), and in sections RC 11, RC 19, and RC 31, **total taxable supplies**, for a person and a period, means the amount that is the total value of taxable supplies by the person for the period.
+- **(8)** In subsections (2), (5), and (7), and in sections RC 11, RC 19, and RC 31, **total taxable supplies**, for a person and a period, means the amount that is the total value of taxable supplies by the person for the period.
   The amount includes the GST charged on the supplies.
 
 ### Modification
 
-- **(9)** Sections RZ 4 (GST ratio method: 2010–11 to 2013–14 income years) and RZ 5D (Standard method or GST method: transition for Maori authorities) modify this section.
+- **(9)** Sections RZ 4 (GST ratio method: 2010–11 to 2013–14 income years) and RZ 5D (Standard method or GST method: transition for Maori authorities) modify this section.
 
 *Defined in this Act: amount, assessment, base amount, Commissioner, corresponding income year, GST, GST ratio, income tax, inform, instalment date, pay, provisional tax, residual income tax, return, tax year, taxable supply, total taxable supplies, transitional year*
 
@@ -101,6 +101,6 @@
 - Section RC 8(7B) heading: inserted, on 1 April 2008, by section 528(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 8(7B): inserted, on 1 April 2008, by section 528(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 8(9): amended (with effect on 1 October 2010), on 21 December 2010, by section 122 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RC 8(9): amended, on 1 October 2010, by section 26 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RC 8(9): amended, on 1 October 2010, by section 26 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 8(9): amended, on 1 October 2008, by section 40 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RC 8 list of defined terms *inform*: inserted, on 2 June 2016, by section 51(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

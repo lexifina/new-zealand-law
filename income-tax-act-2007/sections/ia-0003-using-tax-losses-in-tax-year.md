@@ -24,7 +24,7 @@
 
 ### Relationship with other provisions in this subpart
 
-- **(5)** Sections IA 3B, IA 5, IA 8, and IA 10 override this section.
+- **(5)** Sections IA 3B, IA 5, IA 8, and IA 10 override this section.
 
 *Defined in this Act: amount, company, corresponding income year, loss balance, net income, non-complying trust, pay, shortfall penalty, tax loss, tax year, taxable distribution*
 

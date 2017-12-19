@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections YC 2 to YC 5 if—
+- **(1)** This section applies for the purposes of sections YC 2 to YC 5 if—
 
   - **(a)** a company has issued an excluded fixed rate security:
 
@@ -20,7 +20,7 @@
 
 ### Credit account continuity provisions: excluded fixed return securities counted
 
-- **(4)** This section is overridden by section YC 20.
+- **(4)** This section is overridden by section YC 20.
 
 *Defined in this Act: company, excluded fixed rate security, excluded option, pre-1991 budget security, share*
 

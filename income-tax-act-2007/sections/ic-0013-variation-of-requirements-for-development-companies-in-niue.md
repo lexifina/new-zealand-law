@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies in relation to the required common ownership of group companies set out in sections IC 2(2), IC 3, and IC 5(1)﻿(a) for the purposes of providing relief to company A for losses incurred in connection with development work in Niue.
+- **(1)** This section applies in relation to the required common ownership of group companies set out in sections IC 2(2), IC 3, and IC 5(1)﻿(a) for the purposes of providing relief to company A for losses incurred in connection with development work in Niue.
 
 ### Order in Council
 

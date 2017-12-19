@@ -8,9 +8,9 @@
 
   - **(b)** the damage—
 
-    - **(i)** results in the item being affected by a disposal and reacquisition under section EZ 70; or
+    - **(i)** results in the item being affected by a disposal and reacquisition under section EZ 70; or
 
-    - **(ii)** meets the requirements of section EE 47(4) (Events for purposes of section EE 44); and
+    - **(ii)** meets the requirements of section EE 47(4) (Events for purposes of section EE 44); and
 
   - **(c)** the person is entitled to an amount of insurance or compensation for the damage to the item; and
 
@@ -32,7 +32,7 @@
 
 ### Attribution of deductions
 
-- **(3)** If the disposal cost is incurred or able to be reasonably estimated before the end of the 2018–19 income year, the person's deductions for the disposal cost and for depreciation loss under section EE 48 (Effect of disposal or event) are attributed to the earlier of—
+- **(3)** If the disposal cost is incurred or able to be reasonably estimated before the end of the 2018–19 income year, the person's deductions for the disposal cost and for depreciation loss under section EE 48 (Effect of disposal or event) are attributed to the earlier of—
 
   - **(a)** the 2018–19 income year:
 
@@ -46,7 +46,7 @@
 
 ### Relationship with other sections
 
-- **(4)** This section overrides sections EE 1, EE 22, and EE 48 (which state when depreciation loss and depreciation recovery income arise) in relation to the timing of the person's—
+- **(4)** This section overrides sections EE 1, EE 22, and EE 48 (which state when depreciation loss and depreciation recovery income arise) in relation to the timing of the person's—
 
   - **(a)** income from the insurance receipt and consideration from the disposal of the item:
 

@@ -2,7 +2,7 @@
 
 ### Purpose
 
-- **(1)** The purpose of this section, sections CW 65, EZ 65 to EZ 67, and YC 18C (which relate to the New Zealand Railways Corporation restructure) is to ensure that the Railways vesting gives rise to no tax consequences other than those necessary to account for the vesting of the Railways assets and liabilities from a public authority to a state enterprise.
+- **(1)** The purpose of this section, sections CW 65, EZ 65 to EZ 67, and YC 18C (which relate to the New Zealand Railways Corporation restructure) is to ensure that the Railways vesting gives rise to no tax consequences other than those necessary to account for the vesting of the Railways assets and liabilities from a public authority to a state enterprise.
   The treatments of KiwiRail Holdings Limited, New Zealand Railways Corporation, and associated companies in those sections also applies for the purposes of the Tax Administration Act 1994.
 
 ### Depreciation

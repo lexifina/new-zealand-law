@@ -2,15 +2,15 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an investor class of a multi-rate PIE that calculates and pays tax using the exit calculation option or the quarterly calculation option under section HM 42 or HM 43 has a land loss for a calculation period.
+- **(1)** This section applies when an investor class of a multi-rate PIE that calculates and pays tax using the exit calculation option or the quarterly calculation option under section HM 42 or HM 43 has a land loss for a calculation period.
 
 ### Amount carried forward
 
-- **(2)** The amount of land loss may be included in a loss balance carried forward under Part I (Losses) to a later calculation period and used under section HM 35(5) to reduce an amount of taxable income from the class.
+- **(2)** The amount of land loss may be included in a loss balance carried forward under Part I (Losses) to a later calculation period and used under section HM 35(5) to reduce an amount of taxable income from the class.
 
 ### Meaning of land loss
 
-- **(3)** For the purposes of this section, a **land loss** means a tax loss under section HM 35(7) of an investor class of a PIE for a calculation period if, at the end of the period, the class has, through the investor interests of the members of the class, an entitlement to the distribution of the proceeds of the PIE's investments that—
+- **(3)** For the purposes of this section, a **land loss** means a tax loss under section HM 35(7) of an investor class of a PIE for a calculation period if, at the end of the period, the class has, through the investor interests of the members of the class, an entitlement to the distribution of the proceeds of the PIE's investments that—
 
   - **(a)** are an investment of the type listed in subsection (4); and
 
@@ -34,7 +34,7 @@
 
 ## History
 
-- Section HM 65: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 65: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 65(3)﻿(a): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 73(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HM 65(4) heading: added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 73(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HM 65(4): added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 73(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

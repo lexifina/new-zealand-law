@@ -20,7 +20,7 @@
 
   - **(ab)** a person who uses the diminishing value method or the straight-line method for the item that was improved must use subsection (3B) if—
 
-    - **(i)** treating the improvement as an item, section EE 31(2A) does not apply, but section EE 31(3A) does apply; and
+    - **(i)** treating the improvement as an item, section EE 31(2A) does not apply, but section EE 31(3A) does apply; and
 
     - **(ii)** the item that was improved is a grandparented structure, or is not a building, is not a used import car, is not an international aircraft, or has not been used or held for use in New Zealand as an item of depreciable property before the date on which the person acquires it:
 
@@ -58,7 +58,7 @@
 
   - **(a)** the pool’s adjusted tax value is increased by the improvement’s adjusted tax value on the date it is included in the pool; and
 
-  - **(b)** the improvement’s adjusted tax value at the end of the previous income year is included in **starting adjusted tax value** in section EE 21(5).
+  - **(b)** the improvement’s adjusted tax value at the end of the previous income year is included in **starting adjusted tax value** in section EE 21(5).
 
 *Defined in this Act: adjusted tax value, building, depreciable property, diminishing value method, grandparented structure, improvement, income year, international aircraft, maximum pooling value, New Zealand, pool, pool method, straight-line method*
 

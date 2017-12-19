@@ -10,23 +10,23 @@
 
   - **(a)** the business is wholly carried on in New Zealand:
 
-  - **(b)** the business is partly carried on in New Zealand, to the extent to which the income is apportioned to a New Zealand source under section YD 5.
+  - **(b)** the business is partly carried on in New Zealand, to the extent to which the income is apportioned to a New Zealand source under section YD 5.
 
 ### Contracts made or performed in New Zealand
 
 - **(3)** Income derived by a person from a contract has a source in New Zealand if the contract is—
 
-  - **(a)** made in New Zealand, except to the extent to which the person wholly or partly performs the contract outside New Zealand, and the income is apportioned to a source outside New Zealand under section YD 5:
+  - **(a)** made in New Zealand, except to the extent to which the person wholly or partly performs the contract outside New Zealand, and the income is apportioned to a source outside New Zealand under section YD 5:
 
-  - **(b)** made outside New Zealand but the person wholly or partly performs the contract here, to the extent to which the income is apportioned to a New Zealand source under section YD 5.
+  - **(b)** made outside New Zealand but the person wholly or partly performs the contract here, to the extent to which the income is apportioned to a New Zealand source under section YD 5.
 
 ### Personal services in New Zealand
 
-- **(4)** An amount that is income under section CE 1 (Amounts derived in connection with employment) has a source in New Zealand if the amount is earned in New Zealand, even if the employer is not a New Zealand resident.
+- **(4)** An amount that is income under section CE 1 (Amounts derived in connection with employment) has a source in New Zealand if the amount is earned in New Zealand, even if the employer is not a New Zealand resident.
 
 ### Accident compensation payments
 
-- **(5)** An accident compensation payment as defined in section CF 1(2) (Benefits, pensions, compensation, and government grants) has a source in New Zealand.
+- **(5)** An accident compensation payment as defined in section CF 1(2) (Benefits, pensions, compensation, and government grants) has a source in New Zealand.
 
 ### Pensions
 
@@ -36,7 +36,7 @@
 
   - **(b)** a pension or annuity payable out of a superannuation scheme established in New Zealand:
 
-  - **(c)** a gratuitous payment, within the definition of **pension** in section CF 1(2), if the services are provided in New Zealand.
+  - **(c)** a gratuitous payment, within the definition of **pension** in section CF 1(2), if the services are provided in New Zealand.
 
 ### Income from land owned in New Zealand
 
@@ -70,7 +70,7 @@
 
   - **(b)** interest or a redemption payment derived from money lent outside New Zealand—
 
-    - **(i)** to a New Zealand resident, except to the extent to which the money is used by them for the purposes of a business they carry on outside New Zealand through a fixed establishment outside New Zealand and the interest or redemption payment is not apportioned to a New Zealand source under section YD 5(4):
+    - **(i)** to a New Zealand resident, except to the extent to which the money is used by them for the purposes of a business they carry on outside New Zealand through a fixed establishment outside New Zealand and the interest or redemption payment is not apportioned to a New Zealand source under section YD 5(4):
 
     - **(ii)** to a non-resident, if the money is used by them for the purposes of a business they carry on in New Zealand through a fixed establishment in New Zealand:
 
@@ -94,15 +94,15 @@
 
 ### Income from sea transport
 
-- **(15)** Income derived from transporting people or property by sea has a source in New Zealand if the transportation leaves from New Zealand to the extent to which the income is apportioned to a New Zealand source under section YD 6.
+- **(15)** Income derived from transporting people or property by sea has a source in New Zealand if the transportation leaves from New Zealand to the extent to which the income is apportioned to a New Zealand source under section YD 6.
 
 ### Non-resident general insurers
 
-- **(16)** A premium for general insurance paid to a non-resident general insurer of the type described in section YD 8 has a source in New Zealand to the extent set out in section YD 8(2).
+- **(16)** A premium for general insurance paid to a non-resident general insurer of the type described in section YD 8 has a source in New Zealand to the extent set out in section YD 8(2).
 
 ### Non-resident life insurers: policies in New Zealand
 
-- **(17)** Income of a non-resident life insurer calculated under section EY 48 (Non-resident life insurers with life insurance policies in New Zealand) has a source in New Zealand.
+- **(17)** Income of a non-resident life insurer calculated under section EY 48 (Non-resident life insurers with life insurance policies in New Zealand) has a source in New Zealand.
 
 ### Income from New Zealand partnerships
 

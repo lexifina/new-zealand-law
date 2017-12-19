@@ -2,13 +2,13 @@
 
 ### Event
 
-- **(1)** An election by a person as shareholder under section HA 5 is revoked if an event described in the following paragraphs occurs:
+- **(1)** An election by a person as shareholder under section HA 5 is revoked if an event described in the following paragraphs occurs:
 
   - **(a)** the person dies:
 
   - **(b)** the person disposes of all of their shares, unless they dispose of them to an existing shareholder in the company for whom an election exists:
 
-  - **(c)** if section HA 28(b) applies, or section HA 29 applies and the election is made in accordance with section HA 28(b), a beneficiary acquires legal capacity:
+  - **(c)** if section HA 28(b) applies, or section HA 29 applies and the election is made in accordance with section HA 28(b), a beneficiary acquires legal capacity:
 
   - **(d)** if section HA 29 applies,—
 

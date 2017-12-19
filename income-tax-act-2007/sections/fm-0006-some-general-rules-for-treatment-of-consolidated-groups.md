@@ -24,7 +24,7 @@
 
   - **(b)**
 
-  - **(c)** sections FM 8(3)﻿(c), GB 38, and OP 3 to OP 50 (which relate to dividends and consolidated groups):
+  - **(c)** sections FM 8(3)﻿(c), GB 38, and OP 3 to OP 50 (which relate to dividends and consolidated groups):
 
   - **(d)**
 

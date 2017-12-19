@@ -2,7 +2,7 @@
 
 ### Election
 
-- **(1)** A person may elect to quantify and allocate under this section the amount of a deduction allowed by section DW 5 or DW 6 (which relate to the acquisition, overhaul, and leasing of aircraft engines) in relation to an aircraft and an income year if—
+- **(1)** A person may elect to quantify and allocate under this section the amount of a deduction allowed by section DW 5 or DW 6 (which relate to the acquisition, overhaul, and leasing of aircraft engines) in relation to an aircraft and an income year if—
 
   - **(a)** no more than 1 aircraft is operated in business by the person and persons who are associated with the person other than by blood relationship; and
 
@@ -12,9 +12,9 @@
 
 - **(2)** A person who elects to rely on this subsection to the income year must—
 
-  - **(a)** allocate a deduction under section DW 5(2) to the income year of the aircraft engine overhaul to which the deduction relates; and
+  - **(a)** allocate a deduction under section DW 5(2) to the income year of the aircraft engine overhaul to which the deduction relates; and
 
-  - **(b)** treat each aircraft engine as an unpriced aircraft engine for the purposes of section DW 5.
+  - **(b)** treat each aircraft engine as an unpriced aircraft engine for the purposes of section DW 5.
 
 ### Currency of election
 

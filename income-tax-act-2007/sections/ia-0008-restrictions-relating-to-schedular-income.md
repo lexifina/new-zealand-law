@@ -18,7 +18,7 @@
 
 ### Grouping tax losses
 
-- **(2)** For the purposes of subsection (1), a company that is part of a group of companies must not take a tax loss of another company in the same group into account under section IC 5 or ID 2 (which relate to companies’ use of tax losses) in calculating a schedular income tax liability for the tax year.
+- **(2)** For the purposes of subsection (1), a company that is part of a group of companies must not take a tax loss of another company in the same group into account under section IC 5 or ID 2 (which relate to companies’ use of tax losses) in calculating a schedular income tax liability for the tax year.
 
 ### Relationship with sections IA 3 to IA 7
 

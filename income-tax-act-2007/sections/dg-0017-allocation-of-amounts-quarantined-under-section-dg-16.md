@@ -4,9 +4,9 @@
 
 - **(1)** This section applies for an income year (the **current year**) when—
 
-  - **(a)** a person has an amount of excess expenditure quarantined under section DG 16 in relation to an asset for an income year before the current year; and
+  - **(a)** a person has an amount of excess expenditure quarantined under section DG 16 in relation to an asset for an income year before the current year; and
 
-  - **(b)** the person's income for the current year from the use of the asset is more than the amount of their deductions under sections DG 7, DG 8, and DG 11, as applicable.
+  - **(b)** the person's income for the current year from the use of the asset is more than the amount of their deductions under sections DG 7, DG 8, and DG 11, as applicable.
 
 ### Deduction and allocation
 
@@ -24,12 +24,12 @@
 
   - **(a)** **asset income** is the total amount of income, other than an amount of exempt income, derived for the current year from the use of the asset:
 
-  - **(b)** **expenditure** is the total amount of deductions that the person is allowed in relation to the asset for the current year under sections DG 7, DG 8, and DG 11, as applicable, and after any necessary apportionment.
+  - **(b)** **expenditure** is the total amount of deductions that the person is allowed in relation to the asset for the current year under sections DG 7, DG 8, and DG 11, as applicable, and after any necessary apportionment.
 
 ### Outstanding profit balance
 
 - **(4)** If the lesser amount in subsection (2) is the quarantined amount referred to in subsection (2)﻿(a), an outstanding profit balance arises of an amount that is the difference between the amount of income for the current year and the amount of expenditure for the current year, including the quarantined amount allocated to the current year.
-  The outstanding profit balance is available for use under section DG 19.
+  The outstanding profit balance is available for use under section DG 19.
 
 ### Zero result
 

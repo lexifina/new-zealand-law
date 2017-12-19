@@ -6,7 +6,7 @@
 
   - **(a)** a mineral miner incurs an amount of mining exploration expenditure in relation to their mining operations or associated mining operations; and
 
-  - **(b)** the mineral miner is allowed a deduction for the expenditure for an income year under section DU 1(1)﻿(b) (Mining expenditure: prospecting and exploration expenditure); and
+  - **(b)** the mineral miner is allowed a deduction for the expenditure for an income year under section DU 1(1)﻿(b) (Mining expenditure: prospecting and exploration expenditure); and
 
   - **(c)** the income year is later than the 2013–14 income year; and
 

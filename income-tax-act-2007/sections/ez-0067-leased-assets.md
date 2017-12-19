@@ -6,7 +6,7 @@
 
 ### Future application of section EJ 10
 
-- **(2)** For the 2013–14 income year and later income years, section EJ 10 applies to KiwiRail Holdings Limited as if, for the period up to and including 31 December 2012, New Zealand Railways Corporation and KiwiRail Holdings Limited were the same person.
+- **(2)** For the 2013–14 income year and later income years, section EJ 10 applies to KiwiRail Holdings Limited as if, for the period up to and including 31 December 2012, New Zealand Railways Corporation and KiwiRail Holdings Limited were the same person.
 
 *Defined in this Act: deduction, income year, personal property lease payment, Railways assets and liabilities*
 

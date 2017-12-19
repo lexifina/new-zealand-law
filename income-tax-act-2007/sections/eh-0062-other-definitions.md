@@ -8,11 +8,11 @@ In the adverse event income equalisation scheme,—
 
 **date the deposit ends** means—
 
-- **(a)** the date on which the refund is calculated, when section EH 42 applies:
+- **(a)** the date on which the refund is calculated, when section EH 42 applies:
 
 - **(b)** the date on which the Commissioner receives the applications for the refund, when section EH 45 applies:
 
-- **(c)** the date of the person’s retirement, when section EH 47 applies:
+- **(c)** the date of the person’s retirement, when section EH 47 applies:
 
 - **(d)** the date of the person’s death, when section EH 49 applies:
 

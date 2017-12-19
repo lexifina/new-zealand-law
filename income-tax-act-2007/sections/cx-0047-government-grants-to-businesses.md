@@ -16,9 +16,9 @@
 
   - **(d)** the payment corresponds to—
 
-    - **(i)** expenditure that they incur and for which they would be allowed a deduction in the absence of section DF 1 (Government grants to businesses):
+    - **(i)** expenditure that they incur and for which they would be allowed a deduction in the absence of section DF 1 (Government grants to businesses):
 
-    - **(ii)** expenditure that they incur in acquiring, constructing, installing, or extending an asset for which they would have an amount of depreciation loss in the absence of section DF 1.
+    - **(ii)** expenditure that they incur in acquiring, constructing, installing, or extending an asset for which they would have an amount of depreciation loss in the absence of section DF 1.
 
 ### Excluded income
 

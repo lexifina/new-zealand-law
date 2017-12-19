@@ -4,13 +4,13 @@
 
 - **(1)** This section applies when a person is required—
 
-  - **(a)** to withhold under section RA 5 an amount of tax for a payment and pay it to the Commissioner; or
+  - **(a)** to withhold under section RA 5 an amount of tax for a payment and pay it to the Commissioner; or
 
-  - **(b)** to withhold and pay, or pay, under section RA 6 an amount to the Commissioner for a payment received or benefit provided by them; or
+  - **(b)** to withhold and pay, or pay, under section RA 6 an amount to the Commissioner for a payment received or benefit provided by them; or
 
-  - **(c)** to withhold and pay under section RA 6B an amount of tax to the Commissioner for a retirement scheme contribution; or
+  - **(c)** to withhold and pay under section RA 6B an amount of tax to the Commissioner for a retirement scheme contribution; or
 
-  - **(d)** to pay under section RA 6C(1) or to withhold and pay under section RA 6C(2), an amount to the Commissioner for a residential land purchase amount.
+  - **(d)** to pay under section RA 6C(1) or to withhold and pay under section RA 6C(2), an amount to the Commissioner for a residential land purchase amount.
 
 ### When payment due
 
@@ -36,11 +36,11 @@
 
     - **(ii)** for the second payment period, the last day of the month:
 
-  - **(b)** for PAYE, RWT, NRWT, RSCT, and RLWT payable monthly under section RD 4(1)﻿(a), RE 21(2) and (7), RF 3, RF 13(3), RH 2(2), or RL 5 (which set out the basis for payment of PAYE, RWT, NRWT, RSCT, and RLWT), as applicable, the last day of a month:
+  - **(b)** for PAYE, RWT, NRWT, RSCT, and RLWT payable monthly under section RD 4(1)﻿(a), RE 21(2) and (7), RF 3, RF 13(3), RH 2(2), or RL 5 (which set out the basis for payment of PAYE, RWT, NRWT, RSCT, and RLWT), as applicable, the last day of a month:
 
-  - **(c)** for FBT payable quarterly under sections RD 58, RD 59, and RD 62 (which set out the basis for payment of FBT), the last day of a quarter:
+  - **(c)** for FBT payable quarterly under sections RD 58, RD 59, and RD 62 (which set out the basis for payment of FBT), the last day of a quarter:
 
-  - **(d)** for RWT and NRWT payable by instalment under section RE 21(3) or RF 13(2) (which set out the basis for payment of RWT and NRWT)—
+  - **(d)** for RWT and NRWT payable by instalment under section RE 21(3) or RF 13(2) (which set out the basis for payment of RWT and NRWT)—
 
     - **(i)** for the first instalment, the last day of September; and
 

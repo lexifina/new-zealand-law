@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections HB 4 to HB 10 (which relate to transfers of interests) when a look-through interest for a look-through company is transferred on a settlement of relationship property.
+- **(1)** This section applies for the purposes of sections HB 4 to HB 10 (which relate to transfers of interests) when a look-through interest for a look-through company is transferred on a settlement of relationship property.
 
 ### Transferee treated as holding interest
 

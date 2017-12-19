@@ -10,7 +10,7 @@
 
   - **(c)** no other provision of this Act allows the person a deduction for the amount; and
 
-  - **(d)** an amount derived by the person from disposing of the mineral would be income of the person under section CB 29 (Disposal of minerals).
+  - **(d)** an amount derived by the person from disposing of the mineral would be income of the person under section CB 29 (Disposal of minerals).
 
 ### Deduction
 

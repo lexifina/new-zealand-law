@@ -10,7 +10,7 @@
 
     - **(ii)** a public authority; and
 
-  - **(b)** in the absence of this paragraph and sections EX 15, FE 2(5), FE 38(b) and (d), and FE 41(1), none of the entities that would be part of the banking group under this section would be a person to whom the interest apportionment rules might apply under section FE 2.
+  - **(b)** in the absence of this paragraph and sections EX 15, FE 2(5), FE 38(b) and (d), and FE 41(1), none of the entities that would be part of the banking group under this section would be a person to whom the interest apportionment rules might apply under section FE 2.
 
 ### Registered bank and person with direct voting interest of 100%
 

@@ -4,11 +4,11 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** the expenditure treated as being incurred by the master superannuation fund, under section DV 2(3), is more than the maximum amount for which it is allowed a deduction, as calculated under section DV 3, so there is surplus expenditure; and
+  - **(a)** the expenditure treated as being incurred by the master superannuation fund, under section DV 2(3), is more than the maximum amount for which it is allowed a deduction, as calculated under section DV 3, so there is surplus expenditure; and
 
   - **(b)** the member superannuation fund chooses to deal with the surplus expenditure under this section, rather than deducting it itself; and
 
-  - **(c)** the member superannuation fund has funds invested in the master superannuation fund at the time referred to in section DV 2(1)﻿(b) and while its election under section DV 2(3) continues and while it deals with the surplus expenditure under this section.
+  - **(c)** the member superannuation fund has funds invested in the master superannuation fund at the time referred to in section DV 2(1)﻿(b) and while its election under section DV 2(3) continues and while it deals with the surplus expenditure under this section.
 
 ### What this section does not apply to
 
@@ -24,7 +24,7 @@
 
   - **(a)** it gets the combined expenditure by adding the surplus expenditure to the expenditure, if any, incurred by it in the income year that it chooses to treat as being incurred by the master superannuation fund:
 
-  - **(b)** it calculates the maximum deduction for the income year, using the formula in section DV 3:
+  - **(b)** it calculates the maximum deduction for the income year, using the formula in section DV 3:
 
   - **(c)** if the combined expenditure is the same as or less than the maximum deduction, it—
 
@@ -49,7 +49,7 @@
 
 ### Amount of deduction
 
-- **(6)** The maximum amount of a deduction under subsection (5) is the maximum deduction for the income year, calculated using the formula in section DV 3.
+- **(6)** The maximum amount of a deduction under subsection (5) is the maximum deduction for the income year, calculated using the formula in section DV 3.
 
 ### Deducted expenditure not incurred by member superannuation fund
 

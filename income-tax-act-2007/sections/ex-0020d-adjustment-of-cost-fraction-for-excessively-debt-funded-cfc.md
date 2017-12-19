@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of the item (the CFC's *cost fraction*) in section EX 20C(11) to a CFC that is excessively debt funded under subsection (2) in relation to a person (the *interest holder*) with an income interest in the CFC.
+- **(1)** This section applies for the purposes of the item (the CFC's *cost fraction*) in section EX 20C(11) to a CFC that is excessively debt funded under subsection (2) in relation to a person (the *interest holder*) with an income interest in the CFC.
 
 ### Excessive debt funding
 
@@ -14,7 +14,7 @@
 
 ### Calculations for CFC
 
-- **(3)** For the purposes of subsections (4) to (8), the debts and assets of the CFC are determined under sections FE 8 to FE 11 (which contain rules for determining the apportionment of interest) as if the CFC were—
+- **(3)** For the purposes of subsections (4) to (8), the debts and assets of the CFC are determined under sections FE 8 to FE 11 (which contain rules for determining the apportionment of interest) as if the CFC were—
 
   - **(a)** an excess debt outbound company; and
 
@@ -52,9 +52,9 @@
 
   - **(b)** if the interest holder chooses to rely on this paragraph and the item *total CFC's assets* is greater than the item *total CFC's debts*, the lesser of the item *total CFC's debts* and the total of amounts, each of which is the outstanding balance for a financial arrangement, a fixed-rate foreign equity, or a share giving a right to a deductible foreign equity distribution,—
 
-    - **(i)** under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies) or to a FIF for which the interest holder uses the attributable FIF income method and that is associated with the CFC under section YB 2; and
+    - **(i)** under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies) or to a FIF for which the interest holder uses the attributable FIF income method and that is associated with the CFC under section YB 2; and
 
-    - **(ii)** that produces for the CFC an amount that is included in the item arrangement under section EX 20B(4) or is a deductible foreign equity distribution or a distribution for fixed-rate foreign equity.
+    - **(ii)** that produces for the CFC an amount that is included in the item arrangement under section EX 20B(4) or is a deductible foreign equity distribution or a distribution for fixed-rate foreign equity.
 
 ### Total CFC's assets
 
@@ -62,7 +62,7 @@
 
 ### Cost fraction for excessively debt funded CFC
 
-- **(9)** For a CFC that is excessively debt funded, the item *cost fraction* for the purposes of this section is the amount calculated using the formula in subsection (10) and determining the debts and assets of a CFC under sections FE 8 to FE 11 as if the CFC were—
+- **(9)** For a CFC that is excessively debt funded, the item *cost fraction* for the purposes of this section is the amount calculated using the formula in subsection (10) and determining the debts and assets of a CFC under sections FE 8 to FE 11 as if the CFC were—
 
   - **(a)** an excess debt outbound company; and
 

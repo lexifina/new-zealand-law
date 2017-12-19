@@ -6,6 +6,6 @@
 
 ### Maori authority credit
 
-- **(2)** The amount is treated as a Maori authority credit attached to the distribution by the Maori authority for the purposes of sections LO 1 to LO 4, OK 16, OK 19, and OK 20 (which relate to the amount and treatment of Maori authority credits).
+- **(2)** The amount is treated as a Maori authority credit attached to the distribution by the Maori authority for the purposes of sections LO 1 to LO 4, OK 16, OK 19, and OK 20 (which relate to the amount and treatment of Maori authority credits).
 
 *Defined in this Act: amount of tax, Maori authority, Maori authority credit, taxable Maori authority distribution*

@@ -12,11 +12,11 @@
 
     - **(iii)** a person who holds the asset for a person associated with the miner; and
 
-  - **(b)** section EJ 16(2) (Disposal of petroleum mining asset to associate) prevents the miner from taking the full amount of a deduction allocated under section EJ 15 (Disposal of petroleum mining asset) to the income year in which the miner disposes of the asset.
+  - **(b)** section EJ 16(2) (Disposal of petroleum mining asset to associate) prevents the miner from taking the full amount of a deduction allocated under section EJ 15 (Disposal of petroleum mining asset) to the income year in which the miner disposes of the asset.
 
 ### No deduction
 
-- **(2)** The miner is denied a deduction for the amount that section EJ 16(2) prevents from being allocated to the income year in which the miner disposes of the asset.
+- **(2)** The miner is denied a deduction for the amount that section EJ 16(2) prevents from being allocated to the income year in which the miner disposes of the asset.
 
 ### Link with subpart DA
 

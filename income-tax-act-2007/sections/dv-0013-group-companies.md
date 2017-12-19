@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when,—
 
-  - **(a)** in an income year, a company (**company A**) that is part of a wholly-owned group of companies derives income under section CV 1 (Group companies); and
+  - **(a)** in an income year, a company (**company A**) that is part of a wholly-owned group of companies derives income under section CV 1 (Group companies); and
 
   - **(b)** no other provision of this Act allows company A a deduction for the expenditure it incurs in deriving the income; and
 

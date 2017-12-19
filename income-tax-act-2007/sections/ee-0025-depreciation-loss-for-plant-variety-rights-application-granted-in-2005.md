@@ -20,7 +20,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** *cost* is the cost to the person of the plant variety rights application, including an amount incurred for the purpose of lodging an earlier application and giving rise under section CG 7B (Disposals or applications after earlier deductions) to a corresponding amount of income relating to the plant variety rights application:
+  - **(a)** *cost* is the cost to the person of the plant variety rights application, including an amount incurred for the purpose of lodging an earlier application and giving rise under section CG 7B (Disposals or applications after earlier deductions) to a corresponding amount of income relating to the plant variety rights application:
 
   - **(b)** **months of ownership** is the number of whole calendar months for which the person owns the plant variety rights application:
 

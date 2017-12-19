@@ -4,13 +4,13 @@
 
 - **(1)** This section applies to an investor in a multi-rate PIE when—
 
-  - **(a)** an amount of attributed PIE loss is attributed under section HM 36 (Calculating amounts attributed to investors) to an investor for an attribution period in a tax year; and
+  - **(a)** an amount of attributed PIE loss is attributed under section HM 36 (Calculating amounts attributed to investors) to an investor for an attribution period in a tax year; and
 
   - **(b)** either the investor is—
 
     - **(i)** a zero-rated investor; or
 
-    - **(ii)** treated under section HM 61 (Certain exiting investors zero-rated) as zero-rated.
+    - **(ii)** treated under section HM 61 (Certain exiting investors zero-rated) as zero-rated.
 
 ### Deduction
 

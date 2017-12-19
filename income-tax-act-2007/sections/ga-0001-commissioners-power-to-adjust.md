@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies if an arrangement is void under section BG 1 (Tax avoidance).
+- **(1)** This section applies if an arrangement is void under section BG 1 (Tax avoidance).
 
 ### Commissioner’s general power
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an insurer derives income under section CR 3 (Income of non-resident general insurer) to determine who is liable to provide a return of income and pay income tax on the income.
+- **(1)** This section applies when an insurer derives income under section CR 3 (Income of non-resident general insurer) to determine who is liable to provide a return of income and pay income tax on the income.
 
 ### Insurer
 

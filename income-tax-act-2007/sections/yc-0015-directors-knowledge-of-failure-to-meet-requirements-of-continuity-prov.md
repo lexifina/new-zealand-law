@@ -4,7 +4,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** for a company at a time, the requirements of a continuity provision would not have been met but for the application of section YC 10, YC 11, or both; and
+  - **(a)** for a company at a time, the requirements of a continuity provision would not have been met but for the application of section YC 10, YC 11, or both; and
 
   - **(b)** the failure, but for that concessionary application, to meet the requirements would have occurred in the absence of transactions of the following types:
 
@@ -14,7 +14,7 @@
 
     - **(iii)** the cancellation of shares in a unit trust, that falls within paragraph (a), (b), or (c) of the definition of **widely-held trust**, which were acquired from less than 10% holders by the manager or trustee of the unit trust in the ordinary course of their activities in relation to the unit trust:
 
-    - **(iv)** the transfer of shares in a company other than in the ordinary course of trading on a recognised exchange between persons, each of which is not a company associated with the company and has a direct voting interest or direct market value interest of less than 5%, calculated before the application of section YC 4 as modified by section YC 11:
+    - **(iv)** the transfer of shares in a company other than in the ordinary course of trading on a recognised exchange between persons, each of which is not a company associated with the company and has a direct voting interest or direct market value interest of less than 5%, calculated before the application of section YC 4 as modified by section YC 11:
 
     - **(v)** the issue, redemption, or cancellation by a company, or the transfer to or from the company, or the transfer to an employee of the company from a trustee of a trust with no beneficiary other than the company and the company's employees, of shares in the company, or options over shares in the company, that in total for the company's income year would be a direct voting interest or direct market value interest of less than 5% if held by a single person; and
 
@@ -26,7 +26,7 @@
 
 ### Meaning of less than 10% holder
 
-- **(3)** In this section, **less than 10% holder** means a person whose direct voting interest or direct market value interest is, at all relevant times, an interest to which section YC 10 applies.
+- **(3)** In this section, **less than 10% holder** means a person whose direct voting interest or direct market value interest is, at all relevant times, an interest to which section YC 10 applies.
 
 *Defined in this Act: company, continuity provisions, director, less than 10% holder, recognised exchange, share, trustee, unit trust, widely-held trust*
 

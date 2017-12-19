@@ -4,11 +4,11 @@
 
 - **(1)** This section is about the annual rate that applies to an item of fixed life intangible property, not including—
 
-  - **(a)** an item of excluded depreciable property for which a rate is set in section EZ 15 (Annual rate for excluded depreciable property: 1992–93 tax year):
+  - **(a)** an item of excluded depreciable property for which a rate is set in section EZ 15 (Annual rate for excluded depreciable property: 1992–93 tax year):
 
-  - **(ab)** a design registration for which a rate is set in section EE 34B:
+  - **(ab)** a design registration for which a rate is set in section EE 34B:
 
-  - **(b)** a patent for which a rate is set in section EE 34.
+  - **(b)** a patent for which a rate is set in section EE 34.
 
 ### Rate
 
@@ -20,9 +20,9 @@
 
 - **(3)** In the formula, **legal life** is,—
 
-  - **(a)** if section EE 18B or EE 19 apply, the item’s remaining legal life from the start of the income year in which the relevant costs are recognised under the section:
+  - **(a)** if section EE 18B or EE 19 apply, the item’s remaining legal life from the start of the income year in which the relevant costs are recognised under the section:
 
-  - **(b)** if sections EE 18B and EE 19 do not apply, the item’s remaining legal life from the time at which a person acquires it.
+  - **(b)** if sections EE 18B and EE 19 do not apply, the item’s remaining legal life from the time at which a person acquires it.
 
 ### How rate expressed
 

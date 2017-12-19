@@ -2,7 +2,7 @@
 
 ### Deduction
 
-- **(1)** When section EW 49(5)﻿(b) (Income and deduction when debt disposed of at discount to associate of debtor) or EW 49B(5)﻿(b) (Guarantees within economic group) applies, the debtor is allowed a deduction for the amount quantified in the relevant subsection.
+- **(1)** When section EW 49(5)﻿(b) (Income and deduction when debt disposed of at discount to associate of debtor) or EW 49B(5)﻿(b) (Guarantees within economic group) applies, the debtor is allowed a deduction for the amount quantified in the relevant subsection.
 
 ### Link with subpart DA
 

@@ -14,9 +14,9 @@
 
 - **(3)** In the formula in subsection (2),—
 
-  - **(a)** *rate A* is the rate of tax set out in section RF 8:
+  - **(a)** *rate A* is the rate of tax set out in section RF 8:
 
-  - **(b)** *dividend payment* is the amount of the dividend paid to the extent to which the amount of the dividend is not fully imputed, as described in section RF 9(2), disregarding the amount of tax to be withheld.
+  - **(b)** *dividend payment* is the amount of the dividend paid to the extent to which the amount of the dividend is not fully imputed, as described in section RF 9(2), disregarding the amount of tax to be withheld.
 
   - **(c)**
 
@@ -32,13 +32,13 @@
 
 - **(5)** In the formula in subsection (4),—
 
-  - **(a)** **rate A** is the rate of tax set out in section RF 8:
+  - **(a)** **rate A** is the rate of tax set out in section RF 8:
 
-  - **(b)** **dividend payment** is the amount of the dividend paid calculated under section CD 7(2), CD 7B(2), or CD 8(3) (which relate to bonus issues)—
+  - **(b)** **dividend payment** is the amount of the dividend paid calculated under section CD 7(2), CD 7B(2), or CD 8(3) (which relate to bonus issues)—
 
     - **(i)** other than a dividend referred to in the item **bonus issue**:
 
-    - **(ii)** to the extent to which the amount of the dividend is not fully imputed (as described in section RF 9).
+    - **(ii)** to the extent to which the amount of the dividend is not fully imputed (as described in section RF 9).
 
   - **(c)**
 

@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section LA 5(3) (Treatment of remaining credits) when a company has an amount of a tax credit that must be carried forward under section LP 3(4).
+- **(1)** This section applies for the purposes of section LA 5(3) (Treatment of remaining credits) when a company has an amount of a tax credit that must be carried forward under section LP 3(4).
 
 ### Minimum interests required
 
-- **(2)** The amount is available for use under section LP 3(4) if a group of persons exists that has, for the continuity period,—
+- **(2)** The amount is available for use under section LP 3(4) if a group of persons exists that has, for the continuity period,—
 
   - **(a)** minimum voting interests in the company that add up to 49% or more; and
 

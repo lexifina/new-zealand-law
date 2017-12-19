@@ -20,4 +20,4 @@
 
 ## History
 
-- Section LD 5: added, on 6 January 2010, by section 323 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LD 5: added, on 6 January 2010, by section 323 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

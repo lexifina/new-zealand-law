@@ -2,7 +2,7 @@
 
 ### Events to which sections EE 48 to EE 51 apply
 
-- **(1)** For the purposes of section EE 44, this section describes the events to which sections EE 48 to EE 51 apply.
+- **(1)** For the purposes of section EE 44, this section describes the events to which sections EE 48 to EE 51 apply.
 
 ### Change of use or location of use
 
@@ -46,9 +46,9 @@
 
 - **(8)** The seventh event is the cessation of ownership of a fixture or improvement—
 
-  - **(a)** that a lessee is treated as having under section EE 4(2); or
+  - **(a)** that a lessee is treated as having under section EE 4(2); or
 
-  - **(b)** that a person is treated as having under section EE 5(3).
+  - **(b)** that a person is treated as having under section EE 5(3).
 
 ### Cessation of rights in intangible property
 
@@ -56,11 +56,11 @@
 
 ### Item leaving New Zealand permanently
 
-- **(10)** The ninth event is described in section EZ 21(2) (Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995).
+- **(10)** The ninth event is described in section EZ 21(2) (Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995).
 
 ### Item fitted to aircraft or aircraft engine in aircraft engine overhaul
 
-- **(11)** The tenth event is the fitting of an item of property to an aircraft or aircraft engine as a replacement piece as part of an aircraft engine overhaul to which section DW 5 (Aircraft operators: aircraft engines and aircraft engine overhauls) applies.
+- **(11)** The tenth event is the fitting of an item of property to an aircraft or aircraft engine as a replacement piece as part of an aircraft engine overhaul to which section DW 5 (Aircraft operators: aircraft engines and aircraft engine overhauls) applies.
 
 *Defined in this Act: aircraft engine, aircraft engine overhaul, amount, assessable income, business, deduction, depreciation loss, geothermal energy proving period, geothermal well, improvement, income year, lessee, New Zealand, own, pay, property*
 

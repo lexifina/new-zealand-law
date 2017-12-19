@@ -2,7 +2,7 @@
 
 ### Associates included
 
-- **(1)** For the purpose of applying the 10% threshold in sections CD 45, CQ 2, EX 14, EX 21, EX 34, and EX 58, a person's income interest in a CFC is increased by each income interest in the CFC, for the relevant accounting period, of a person associated with the person.
+- **(1)** For the purpose of applying the 10% threshold in sections CD 45, CQ 2, EX 14, EX 21, EX 34, and EX 58, a person's income interest in a CFC is increased by each income interest in the CFC, for the relevant accounting period, of a person associated with the person.
 
 ### Exception
 

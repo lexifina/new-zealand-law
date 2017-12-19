@@ -44,7 +44,7 @@
 
 ### Relationship with section RD 8(3)
 
-- **(7)** A determination made by the Commissioner under section RD 8(3) (Schedular payments) may apply to modify an amount of expenditure under this section.
+- **(7)** A determination made by the Commissioner under section RD 8(3) (Schedular payments) may apply to modify an amount of expenditure under this section.
 
 *Defined in this Act: amount, exempt income, honorarium, income year, New Zealand, pay, PAYE rules, schedular payment, volunteer*
 

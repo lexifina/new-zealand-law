@@ -4,13 +4,13 @@
 
 - **(1)** This section applies to a person (*person A*) if, for an income year,—
 
-  - **(a)** person A derives income solely under section CB 6A (Disposal within 2 years: bright-line test for residential land) from disposing of residential land to an associated person; and
+  - **(a)** person A derives income solely under section CB 6A (Disposal within 2 years: bright-line test for residential land) from disposing of residential land to an associated person; and
 
   - **(b)** person A has deductions for expenditure or loss in relation to the disposal of the land (*residential land deductions*).
 
 ### Deduction cap for person A and transfer to associated person
 
-- **(2)** The total residential land deductions that person A is allowed are no more than the amount of income they derive under section CB 6A from the disposal of the land.
+- **(2)** The total residential land deductions that person A is allowed are no more than the amount of income they derive under section CB 6A from the disposal of the land.
   Deductions not allowed to person A under this section are treated as expenditure that the associated person has in relation to acquiring the land.
 
 *Defined in this Act: associated person, deduction, dispose, income, income year, land, person, residential land*

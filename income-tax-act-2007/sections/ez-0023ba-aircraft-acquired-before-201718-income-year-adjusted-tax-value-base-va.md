@@ -8,9 +8,9 @@
 
   - **(b)** the person is required to perform aircraft engine overhauls on the aircraft engine when operating an aircraft; and
 
-  - **(c)** for the purposes of section EE 56 (Formula), the item base value used to calculate the adjusted tax value of the aircraft engine or aircraft for income years before the 2017–18 income year includes an amount corresponding to the cost of an aircraft engine overhaul of the aircraft engine; and
+  - **(c)** for the purposes of section EE 56 (Formula), the item base value used to calculate the adjusted tax value of the aircraft engine or aircraft for income years before the 2017–18 income year includes an amount corresponding to the cost of an aircraft engine overhaul of the aircraft engine; and
 
-  - **(d)** the person does not make an election under section EJ 26 (Allocation of expenditure on aircraft engine overhauls: election by operator of single aircraft) for the 2017–18 income year.
+  - **(d)** the person does not make an election under section EJ 26 (Allocation of expenditure on aircraft engine overhauls: election by operator of single aircraft) for the 2017–18 income year.
 
 ### Base value reduced by cost of overhaul
 
@@ -22,13 +22,13 @@
 
 ### Total deductions increased by reduction in base value
 
-- **(4)** For the purposes of section EE 56, the amount of the reduction in base value under subsection (2) is included as an increase in the item total deductions for the aircraft engine or aircraft.
+- **(4)** For the purposes of section EE 56, the amount of the reduction in base value under subsection (2) is included as an increase in the item total deductions for the aircraft engine or aircraft.
 
 ### Fair and reasonable proportion of base value and adjusted tax value
 
 - **(5)** For the purposes of subsections (2) and (3), the proportion of the base value or adjusted tax value that corresponds to the cost or depreciated cost to the person of the aircraft engine overhaul is the amount that is fair and reasonable, taking into consideration—
 
-  - **(a)** the principles used in determining the amount of a deduction allowed under section DW 5 (Aircraft operators: aircraft engines and aircraft engine overhauls) for an aircraft engine or aircraft in the 2017–18 or a later income year:
+  - **(a)** the principles used in determining the amount of a deduction allowed under section DW 5 (Aircraft operators: aircraft engines and aircraft engine overhauls) for an aircraft engine or aircraft in the 2017–18 or a later income year:
 
   - **(b)** historical figures for the cost of an aircraft engine overhaul as a proportion of the cost of a similar aircraft and engine.
 

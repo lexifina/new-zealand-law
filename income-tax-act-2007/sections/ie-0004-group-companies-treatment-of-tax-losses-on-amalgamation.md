@@ -8,7 +8,7 @@
 
   - **(b)** has a tax loss for part of a tax year before the date of amalgamation; and
 
-  - **(c)** may use the tax loss under section IC 5, IQ 4, or IQ 5 (which relate to a company’s use of another company’s loss, including foreign losses).
+  - **(c)** may use the tax loss under section IC 5, IQ 4, or IQ 5 (which relate to a company’s use of another company’s loss, including foreign losses).
 
 ### Use by amalgamated company
 

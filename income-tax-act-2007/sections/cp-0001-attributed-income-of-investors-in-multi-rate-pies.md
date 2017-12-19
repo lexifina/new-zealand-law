@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a multi-rate PIE attributes an amount of income for an income year calculated under sections HM 35, HM 35C, and HM 36 (which relate to the attribution of amounts to investors) to a person who is an investor in the PIE.
+- **(1)** This section applies when a multi-rate PIE attributes an amount of income for an income year calculated under sections HM 35, HM 35C, and HM 36 (which relate to the attribution of amounts to investors) to a person who is an investor in the PIE.
 
 ### Income
 

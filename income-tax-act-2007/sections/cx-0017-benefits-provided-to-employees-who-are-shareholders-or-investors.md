@@ -31,7 +31,7 @@
 
     - **(i)** arises when a close company makes a motor vehicle available to a shareholder-employee for their private use; and
 
-    - **(ii)** would, in the absence of this subsection, be a fringe benefit arising under section CX 6; and
+    - **(ii)** would, in the absence of this subsection, be a fringe benefit arising under section CX 6; and
 
   - **(b)** the total benefits the close company provides to all employees in the income year are 1 or 2 of the benefits described in paragraph (a); and
 
@@ -63,7 +63,7 @@
 
 ### Relationship with subpart DG
 
-- **(6)** Section DG 2(4) (Application of this subpart) may apply to require a company to treat a benefit under this section as a dividend.
+- **(6)** Section DG 2(4) (Application of this subpart) may apply to require a company to treat a benefit under this section as a dividend.
 
 *Defined in this Act: business use, close company, Commissioner, company, dividend, employee, employment, FBT rules, fringe benefit, fringe benefit tax, group investment fund, income year, investor, motor vehicle, non-executive director, notice, return, return of income, share, shareholder, shareholder-employee, trustee, unclassified benefit*
 

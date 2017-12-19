@@ -32,7 +32,7 @@
 
 ### Formula for amount of instalment
 
-- **(6)** The amount of each instalment is calculated under section RC 10.
+- **(6)** The amount of each instalment is calculated under section RC 10.
 
 *Defined in this Act: amount, apply, ask, Commissioner, corresponding income year, GST, notify, pay, provisional tax, provisional tax rules, registered person, tax year, taxable period*
 

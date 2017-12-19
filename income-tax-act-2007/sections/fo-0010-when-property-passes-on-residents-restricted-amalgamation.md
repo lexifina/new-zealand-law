@@ -38,7 +38,7 @@
 ### Revenue account property
 
 - **(6)** If the property is revenue account property of the amalgamating company but not revenue account property of the amalgamated company, the consideration for the disposal and acquisition is taken as the market value of the property at the time of the amalgamation.
-  But this subsection does not apply to land that is revenue account property merely because of the 2-year bright-line test or the 10-year rule in any of sections CB 6A, CB 9 to CB 11, and CB 14 (which relate to the disposal of land), in which case section FO 17(3) may apply.
+  But this subsection does not apply to land that is revenue account property merely because of the 2-year bright-line test or the 10-year rule in any of sections CB 6A, CB 9 to CB 11, and CB 14 (which relate to the disposal of land), in which case section FO 17(3) may apply.
 
 ### Depreciation loss
 

@@ -2,7 +2,7 @@
 
 ### Year of income
 
-- **(1)** A refund under section EH 49 is income, under section CB 27 (Income equalisation schemes), derived by the person immediately before their death.
+- **(1)** A refund under section EH 49 is income, under section CB 27 (Income equalisation schemes), derived by the person immediately before their death.
 
 ### When year of income may be different
 

@@ -11,7 +11,7 @@
 
   - **(a)** applied to satisfy an income tax liability; or
 
-  - **(b)** for an amount paid before an imputation debit arises under section OP 42, no more than the debit for loss of shareholder continuity.
+  - **(b)** for an amount paid before an imputation debit arises under section OP 42, no more than the debit for loss of shareholder continuity.
 
 ### Table references
 
@@ -24,7 +24,7 @@
 
 ### Relationship with section OP 35
 
-- **(5)** This section does not apply to an amount that gives rise to a debit under section OP 35.
+- **(5)** This section does not apply to an amount that gives rise to a debit under section OP 35.
 
 *Defined in this Act: amount, company, consolidated imputation group, imputation debit, income tax, income tax liability, Inland Revenue Acts, pay, shareholder*
 

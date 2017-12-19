@@ -38,7 +38,7 @@ For the purposes of the old financial arrangements rules, each of the following 
 
 **core acquisition price**, in relation to a financial arrangement, means,—
 
-- **(a)** where section EZ 50 applies, the amount determined under that section; and
+- **(a)** where section EZ 50 applies, the amount determined under that section; and
 
 - **(b)** where the financial arrangement is a trade credit, an amount calculated in accordance with the following formula:
 
@@ -68,7 +68,7 @@ For the purposes of the old financial arrangements rules, each of the following 
 
   - **(w)** is—
 
-    - **(i)** the lowest price (determined in accordance with section EZ 49, if the consideration payable under the relevant financial arrangement is denominated in a foreign currency) that the parties would have agreed upon for the property that is the subject of the agreement for the sale and purchase of property or the specified option (referred to in this item and item x as the **specified property**) at the time at which the agreement for the sale and purchase of property was entered into or the specified option was granted on the basis of payment in full at the time at which the first right in the specified property is to be transferred; or
+    - **(i)** the lowest price (determined in accordance with section EZ 49, if the consideration payable under the relevant financial arrangement is denominated in a foreign currency) that the parties would have agreed upon for the property that is the subject of the agreement for the sale and purchase of property or the specified option (referred to in this item and item x as the **specified property**) at the time at which the agreement for the sale and purchase of property was entered into or the specified option was granted on the basis of payment in full at the time at which the first right in the specified property is to be transferred; or
 
     - **(ii)** if subparagraph (i) is not applicable, the discounted value of the amounts payable for the specified property as determined under a determination made by the Commissioner under section 90(1)﻿(h) of the Tax Administration Act 1994
 
@@ -126,15 +126,15 @@ For the purposes of the old financial arrangements rules, each of the following 
 
 **excepted financial arrangement**, other than an arrangement listed in paragraphs (p), (q), (r), (s), (t), (u), and (v) that a taxpayer has treated as a financial arrangement in a return of income already filed, means any of the following arrangements
 
-- **(a)** an annuity for a term contingent upon human life or an annuity for a term not contingent on human life to which section EY 8(2)﻿(c) applies:
+- **(a)** an annuity for a term contingent upon human life or an annuity for a term not contingent on human life to which section EY 8(2)﻿(c) applies:
 
 - **(b)** an insurance contract or membership of a superannuation scheme:
 
-- **(c)** a debenture to which section FA 2 applies:
+- **(c)** a debenture to which section FA 2 applies:
 
-- **(d)** a short term trade credit, unless the purchaser or vendor has elected in accordance with section EZ 46 to treat the short term trade credit as a financial arrangement to which the old financial arrangements rules apply:
+- **(d)** a short term trade credit, unless the purchaser or vendor has elected in accordance with section EZ 46 to treat the short term trade credit as a financial arrangement to which the old financial arrangements rules apply:
 
-- **(e)** a specified preference share to which section FZ 1 of the Income Tax Act 2004 applies:
+- **(e)** a specified preference share to which section FZ 1 of the Income Tax Act 2004 applies:
 
 - **(f)** in relation to a holder or an issuer, shares, other than withdrawable shares, or an option to buy shares, other than withdrawable shares, where those shares were or that option was acquired or issued by the person before 8.00 pm New Zealand Standard Time on 18 June 1987:
 
@@ -160,7 +160,7 @@ For the purposes of the old financial arrangements rules, each of the following 
 
 - **(n)** a farm-out arrangement:
 
-- **(o)** a hire purchase agreement, as defined in section YA 1, but including an agreement that would be a hire purchase agreement but for the exclusion in paragraph (f) of the definition of that term, entered into before 1 April 1993, or any assignment of such an agreement:
+- **(o)** a hire purchase agreement, as defined in section YA 1, but including an agreement that would be a hire purchase agreement but for the exclusion in paragraph (f) of the definition of that term, entered into before 1 April 1993, or any assignment of such an agreement:
 
 - **(p)** a loan that is interest free, repayable on demand, and denominated in New Zealand dollars, for the lender of the loan only:
 
@@ -222,7 +222,7 @@ but does not include an agreement for the sale and purchase of property or a spe
 
   and **hold** has a corresponding meaning; and
 
-- **(b)** is further defined in section EZ 38(8) for the purposes of that section
+- **(b)** is further defined in section EZ 38(8) for the purposes of that section
 
 **implementation date means**,—
 
@@ -274,7 +274,7 @@ but does not include an agreement for the sale and purchase of property or a spe
 
 **maturity**, in relation to a financial arrangement, means the date on which the last payment contingent upon the financial arrangement is made, and **matures** has a corresponding meaning:
 
-provided that where a financial arrangement has not matured and where the amount which has not been paid is immaterial and the financial arrangement has been structured to avoid the application of section EZ 38, the financial arrangement is deemed to have matured
+provided that where a financial arrangement has not matured and where the amount which has not been paid is immaterial and the financial arrangement has been structured to avoid the application of section EZ 38, the financial arrangement is deemed to have matured
 
 **money**, in paragraph (b) of the definition of **financial arrangement** and in the definition of **security payment**, includes money’s worth, whether or not convertible into money, and the right to money, including the deferral or cancellation of any obligation to pay money whether in whole or in part
 
@@ -340,7 +340,7 @@ provided that the mere right to enforce any agreement for the sale and purchase 
 
 - **(b)** because the supply of the goods or services is continuous and the vendor renders periodic invoices for the goods or services, within 63 days after the date of an invoice rendered for those goods or services
 
-**social assistance suspensory loan** is defined in section EZ 38(8)﻿(c) for the purposes of that section
+**social assistance suspensory loan** is defined in section EZ 38(8)﻿(c) for the purposes of that section
 
 **specified option** means an option to purchase or otherwise acquire or sell or otherwise dispose of property, and the agreement for the sale and purchase of property, if any, entered into as a result of the exercise of the option is deemed to be part of the option
 

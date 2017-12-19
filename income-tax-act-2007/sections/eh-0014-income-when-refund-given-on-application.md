@@ -2,7 +2,7 @@
 
 ### Year of income
 
-- **(1)** A refund under section EH 13 is income, under section CB 27 (Income equalisation schemes), derived by the person and is allocated to the income year in which the Commissioner receives the application for the refund.
+- **(1)** A refund under section EH 13 is income, under section CB 27 (Income equalisation schemes), derived by the person and is allocated to the income year in which the Commissioner receives the application for the refund.
 
 ### When year of income may be different
 

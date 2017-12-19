@@ -10,7 +10,7 @@
 
 ### Exclusions
 
-- **(2)** Subsection (1) is overridden by the exclusions for residential land in section CB 16 and for business premises in section CB 19.
+- **(2)** Subsection (1) is overridden by the exclusions for residential land in section CB 16 and for business premises in section CB 19.
 
 ### Land partially disposed of or disposed of with other land
 

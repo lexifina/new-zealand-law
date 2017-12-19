@@ -22,13 +22,13 @@
 
   - **(a)** exempt interest:
 
-  - **(b)** interest derived by a person who holds an RWT exemption certificate issued under section RE 27:
+  - **(b)** interest derived by a person who holds an RWT exemption certificate issued under section RE 27:
 
   - **(c)** interest that is non-resident passive income:
 
   - **(d)** interest derived from outside New Zealand by a non-resident:
 
-  - **(e)** interest that is exempt income under section CW 27 (Certain income derived by transitional resident):
+  - **(e)** interest that is exempt income under section CW 27 (Certain income derived by transitional resident):
 
   - **(f)** interest paid by a company and derived by another company when both companies are part of the same group of companies at the time of the payment:
 
@@ -36,7 +36,7 @@
 
     - **(i)** by a client in relation to the operation of a tax pooling account; or
 
-    - **(ii)** by the Commissioner under section RP 18 (Deposits in tax pooling accounts):
+    - **(ii)** by the Commissioner under section RP 18 (Deposits in tax pooling accounts):
 
   - **(h)** interest payable under section 120D or Part 7 of the Tax Administration Act 1994:
 
@@ -56,7 +56,7 @@
 
   - **(a)** a dividend that is exempt income—
 
-    - **(i)** through the application of either of sections CW 9 and CW 10 (which relate to income from equity); or
+    - **(i)** through the application of either of sections CW 9 and CW 10 (which relate to income from equity); or
 
     - **(ii)** under section CW 27 (Certain income derived by transitional resident); or
 
@@ -72,7 +72,7 @@
 
   - **(c)**
 
-  - **(d)** a dividend derived by a person who holds an RWT exemption certificate issued under section RE 27:
+  - **(d)** a dividend derived by a person who holds an RWT exemption certificate issued under section RE 27:
 
   - **(e)** a dividend that is non-resident passive income:
 
@@ -84,7 +84,7 @@
 
   - **(gb)** an amount treated as a dividend under section CB 32C (Dividend income for first year of look-through company):
 
-  - **(h)** a dividend that is excluded income under section CX 50B (Contributions to retirement savings schemes) or would be excluded income under that section in the absence of subsection (2)﻿(a) and (b):
+  - **(h)** a dividend that is excluded income under section CX 50B (Contributions to retirement savings schemes) or would be excluded income under that section in the absence of subsection (2)﻿(a) and (b):
 
   - **(i)** a dividend other than a non-cash dividend that—
 
@@ -92,7 +92,7 @@
 
     - **(ii)** is paid by a unit trust or group investment fund (or RWT proxy on their behalf) that has not withheld RWT from any earlier dividend:
 
-  - **(j)** a dividend treated as derived by a person under section GB 1(3) (Arrangements involving dividend stripping).
+  - **(j)** a dividend treated as derived by a person under section GB 1(3) (Arrangements involving dividend stripping).
 
 ### Beneficiary income
 

@@ -26,4 +26,4 @@
 
 ## History
 
-- Section RD 2(1)﻿(b): substituted, on 6 January 2010, by section 502 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 2(1)﻿(b): substituted, on 6 January 2010, by section 502 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

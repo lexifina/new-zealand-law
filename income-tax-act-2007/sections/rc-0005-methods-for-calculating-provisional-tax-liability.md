@@ -6,7 +6,7 @@
 
 ### Standard method: 5% uplift
 
-- **(2)** Under the standard method, the amount of provisional tax payable for the tax year is 105% of the person’s residual income tax for the preceding tax year, determined under section RC 6.
+- **(2)** Under the standard method, the amount of provisional tax payable for the tax year is 105% of the person’s residual income tax for the preceding tax year, determined under section RC 6.
   Subsection (3) overrides this subsection.
 
 ### Standard method: 10% uplift
@@ -24,15 +24,15 @@
 ### Relationships and modification of standard method
 
 - **(4)** Subsections (5) to (7) override subsection (3).
-  Sections RZ 3 (Standard method: 2010–11 to 2012–13 income years) and RZ 5D (Standard method or GST method: transition for Maori authorities) modify subsections (2) and (3).
+  Sections RZ 3 (Standard method: 2010–11 to 2012–13 income years) and RZ 5D (Standard method or GST method: transition for Maori authorities) modify subsections (2) and (3).
 
 ### Estimation method
 
-- **(5)** The person may estimate their provisional tax liability for the tax year under section RC 7.
+- **(5)** The person may estimate their provisional tax liability for the tax year under section RC 7.
 
 ### GST ratio method
 
-- **(6)** A person who is eligible under section RC 16 and not excluded by section RC 17 may choose to use a goods and services tax (GST) ratio under section RC 8 to determine their provisional tax liability for the tax year.
+- **(6)** A person who is eligible under section RC 16 and not excluded by section RC 17 may choose to use a goods and services tax (GST) ratio under section RC 8 to determine their provisional tax liability for the tax year.
 
 ### Commissioner’s determination
 
@@ -49,5 +49,5 @@
 ## History
 
 - Section RC 5(4): amended (with effect on 1 October 2010), on 21 December 2010, by section 121 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RC 5(4): amended, on 1 October 2010, by section 25 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RC 5(4): amended, on 1 October 2010, by section 25 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 5(4): amended, on 1 October 2008, by section 39 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

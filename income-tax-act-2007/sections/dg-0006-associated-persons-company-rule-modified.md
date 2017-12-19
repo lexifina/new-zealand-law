@@ -1,6 +1,6 @@
 # Section DG 6: Associated persons: company rule modified
 
-Despite section YB 3(1) (Company and person other than company), for the purposes of this subpart, a company and a person other than a company are associated persons if—
+Despite section YB 3(1) (Company and person other than company), for the purposes of this subpart, a company and a person other than a company are associated persons if—
 
 - **(a)**
 

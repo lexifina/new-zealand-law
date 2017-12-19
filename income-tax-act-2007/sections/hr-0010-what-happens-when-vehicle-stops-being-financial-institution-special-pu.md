@@ -4,11 +4,11 @@
 
 - **(1)** When a company or a trustee of a trust (the *vehicle*) stops being an financial institution special purpose vehicle for any reason, other than on unwind, the following apply:
 
-  - **(a)** the relevant financial institution is treated as disposing of its property (the *property*) that has been subject to section HR 9(b) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
+  - **(a)** the relevant financial institution is treated as disposing of its property (the *property*) that has been subject to section HR 9(b) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
 
   - **(b)** the vehicle is treated as acquiring the property immediately after the vehicle stops being an financial institution special purpose vehicle:
 
-  - **(c)** the relevant financial institution is treated as not being a party to an arrangement (the *arrangement*) that it was treated as being a party to under section HR 9(c) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
+  - **(c)** the relevant financial institution is treated as not being a party to an arrangement (the *arrangement*) that it was treated as being a party to under section HR 9(c) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
 
   - **(d)** the vehicle is treated as being a party to the arrangement immediately after the vehicle stops being an financial institution special purpose vehicle.
 
@@ -18,11 +18,11 @@
 
 ### Parties reconstituted: consideration
 
-- **(3)** At the time the financial institution or the vehicle becomes a party to an arrangement under subsection (1)﻿(c) or (d), the market value, at that time, of consideration that has been paid, or is or will be payable, to or by the financial institution or vehicle (as applicable) for or under the arrangement, ignoring section HR 9(c), is treated as consideration that has been paid, or is or will be payable, to or by the financial institution or vehicle for or under the arrangement.
+- **(3)** At the time the financial institution or the vehicle becomes a party to an arrangement under subsection (1)﻿(c) or (d), the market value, at that time, of consideration that has been paid, or is or will be payable, to or by the financial institution or vehicle (as applicable) for or under the arrangement, ignoring section HR 9(c), is treated as consideration that has been paid, or is or will be payable, to or by the financial institution or vehicle for or under the arrangement.
 
 ### Definition
 
-- **(4)** In this section, **unwind** means a process, ignoring section HR 9, by which—
+- **(4)** In this section, **unwind** means a process, ignoring section HR 9, by which—
 
   - **(a)** guarantees and residential mortgage backed securities, as the case may be, described in the definition of **financial institution special purpose vehicle**, paragraph (d) are cancelled; and
 

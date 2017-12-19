@@ -20,7 +20,7 @@
 
   - **(i)** the cost of land, plant, or machinery:
 
-  - **(ii)** expenditure referred to in section DU 8(1)﻿(a), (c), and (d):
+  - **(ii)** expenditure referred to in section DU 8(1)﻿(a), (c), and (d):
 
   - **(iii)** residual expenditure.
 

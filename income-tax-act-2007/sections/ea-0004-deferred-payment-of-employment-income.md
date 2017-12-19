@@ -18,9 +18,9 @@
 
 - **(2)** The unpaid amount is—
 
-  - **(a)** income of the person in the income year under section CH 3 (Adjustment for deferred payment of employment income); and
+  - **(a)** income of the person in the income year under section CH 3 (Adjustment for deferred payment of employment income); and
 
-  - **(b)** an amount for which the person is allowed a deduction in the following income year under section DB 51 (Adjustment for deferred payment of employment income).
+  - **(b)** an amount for which the person is allowed a deduction in the following income year under section DB 51 (Adjustment for deferred payment of employment income).
 
 ### Extension of payment period for shareholder-employee
 

@@ -18,7 +18,7 @@
 
     - **(ii)** of an amount equal to or greater than the amount given by subsection (3) for the amount of the refund; and
 
-    - **(iii)** after the first date on which the person made to the Commissioner a payment under section EK 2 for entry in the person’s environmental restoration account or a transfer under section EK 15, EK 16, or EK 19 was made to the person’s environmental restoration account:
+    - **(iii)** after the first date on which the person made to the Commissioner a payment under section EK 2 for entry in the person’s environmental restoration account or a transfer under section EK 15, EK 16, or EK 19 was made to the person’s environmental restoration account:
 
   - **(b)** the maximum account balance for the latest complete income year for the person’s environmental restoration account is less than the amount in the environmental restoration account at the end of that income year.
 
@@ -54,7 +54,7 @@
 
 - **(6)** If a person is entitled to a refund under subsection (2)﻿(b), the amount that the Commissioner must refund is the difference at the end of the latest complete income year between—
 
-  - **(a)** the amount in the person’s environmental restoration account after any transfer under section EK 15, EK 16, or EK 19 for the income year:
+  - **(a)** the amount in the person’s environmental restoration account after any transfer under section EK 15, EK 16, or EK 19 for the income year:
 
   - **(b)** the person’s maximum account balance for the income year.
 

@@ -6,11 +6,11 @@
 
   - **(a)** it is a fringe benefit subject to fringe benefit tax; or
 
-  - **(b)** it would be a fringe benefit subject to fringe benefit tax if an election had not been made under section CX 17(4B) (Benefits provided to employees who are shareholders or investors).
+  - **(b)** it would be a fringe benefit subject to fringe benefit tax if an election had not been made under section CX 17(4B) (Benefits provided to employees who are shareholders or investors).
 
 ### Board
 
-- **(2)** An amount that is employment income under section CE 1B (General rule: accommodation provided by employers) is not a dividend.
+- **(2)** An amount that is employment income under section CE 1B (General rule: accommodation provided by employers) is not a dividend.
 
 *Defined in this Act: amount, dividend, employee, employment income, FBT rules, fringe benefit, fringe benefit tax*
 

@@ -2,9 +2,9 @@
 
 ### Consistency
 
-- **(1)** A person who uses a method for IFRS under section EW 15C for a financial arrangement must use the method for—
+- **(1)** A person who uses a method for IFRS under section EW 15C for a financial arrangement must use the method for—
 
-  - **(a)** the remaining term of the arrangement until section EW 29 requires them to calculate a base price adjustment for the arrangement:
+  - **(a)** the remaining term of the arrangement until section EW 29 requires them to calculate a base price adjustment for the arrangement:
 
   - **(b)** other financial arrangements that are the same as, or similar to, the arrangement unless a different accounting treatment under IFRSs is used.
 
@@ -18,7 +18,7 @@
 
 ### Spreading method adjustment
 
-- **(3)** For the purposes of subsection (2), section EW 26(3), (4), and EW 27 apply as if the change in method were a change under section EW 26(2).
+- **(3)** For the purposes of subsection (2), section EW 26(3), (4), and EW 27 apply as if the change in method were a change under section EW 26(2).
   However, those sections do not apply if the change—
 
   - **(a)** is from the fair value method; and

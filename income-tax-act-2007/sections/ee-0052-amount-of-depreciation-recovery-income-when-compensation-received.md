@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person receives insurance, indemnity, or compensation for an item of property to which this section applies, as described in section EE 46, other than for an item that is lost, stolen, or irreparably damaged.
+- **(1)** This section applies when a person receives insurance, indemnity, or compensation for an item of property to which this section applies, as described in section EE 46, other than for an item that is lost, stolen, or irreparably damaged.
 
 ### Compensation subtracted
 

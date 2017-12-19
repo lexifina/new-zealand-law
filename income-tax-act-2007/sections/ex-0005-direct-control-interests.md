@@ -40,7 +40,7 @@
 
   - **(b)** the person’s entitlement is unchanged during the period; and
 
-  - **(c)** a payment of interest on a debenture subject to section FA 2 (Recharacterisation of certain debentures), FA 2B (Stapled debt securities), or FZ 1 (Treatment of interest payable under debentures issued before certain date) is a distribution of income.
+  - **(c)** a payment of interest on a debenture subject to section FA 2 (Recharacterisation of certain debentures), FA 2B (Stapled debt securities), or FZ 1 (Treatment of interest payable under debentures issued before certain date) is a distribution of income.
 
 *Defined in this Act: accounting period, available subscribed capital, control interest category, direct control interest, foreign company, income, interest, pay, share, shareholder decision-making right, slice rule*
 

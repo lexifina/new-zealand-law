@@ -1,6 +1,6 @@
 # Section CZ 26: Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 11 and CB 14 overridden for Crown purchases
 
-Sections CB 9 to CB 11 and CB 14 (which relate to disposals within 10 years of acquisition) do not apply to a person and land or buildings purchased by the Crown from the person under section 91, 103, or 104 of the Greater Christchurch Regeneration Act 2016.
+Sections CB 9 to CB 11 and CB 14 (which relate to disposals within 10 years of acquisition) do not apply to a person and land or buildings purchased by the Crown from the person under section 91, 103, or 104 of the Greater Christchurch Regeneration Act 2016.
 
 *Defined in this Act: land*
 

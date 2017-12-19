@@ -20,7 +20,7 @@
 
 ### Relationship with sections FB 2 to FB 21
 
-- **(3)** Sections FB 2 to FB 21 override this section.
+- **(3)** Sections FB 2 to FB 21 override this section.
 
 *Defined in this Act: property, settlement of relationship property, tax*
 

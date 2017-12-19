@@ -6,9 +6,9 @@
 
   - **(a)** for a person and 2 or more accounting periods, a CFC is not a non-attributing active CFC unless the person chooses to test the CFC together with other CFCs as a group (the *test group*) under—
 
-    - **(i)** section EX 21D (Non-attributing active CFC: default test); or
+    - **(i)** section EX 21D (Non-attributing active CFC: default test); or
 
-    - **(ii)** section EX 21E (Non-attributing active CFC: test based on accounting standard); and
+    - **(ii)** section EX 21E (Non-attributing active CFC: test based on accounting standard); and
 
   - **(b)** the person enters into an arrangement to—
 

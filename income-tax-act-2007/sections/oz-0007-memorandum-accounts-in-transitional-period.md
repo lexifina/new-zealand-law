@@ -10,4 +10,4 @@ Unless the context otherwise requires, sections OZ 8 to OZ 15 apply for a period
 
 ## History
 
-- Section OZ 7: substituted, on 1 October 2010, by section 14 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 7: substituted, on 1 October 2010, by section 14 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

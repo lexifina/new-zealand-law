@@ -18,7 +18,7 @@
 
   - **(b)** **person's deductions** is the amount of the person's deduction for the tax year corresponding to the income year that is attributable to the segment of foreign-sourced income:
 
-  - **(c)** **person's net income** is the person's net income for the tax year corresponding to the income year under section BC 4(1) to (3) (Net income and net loss):
+  - **(c)** **person's net income** is the person's net income for the tax year corresponding to the income year under section BC 4(1) to (3) (Net income and net loss):
 
   - **(d)** **notional liability** is the person's notional income tax liability for the income year under subsection (5).
 
@@ -50,7 +50,7 @@
 
   - **(b)** **losses**—
 
-    - **(i)** is the amount of the loss balance carried forward to the tax year that the person must subtract from their net income under section IA 4(1)﻿(a) (Using loss balances carried forward to tax year):
+    - **(i)** is the amount of the loss balance carried forward to the tax year that the person must subtract from their net income under section IA 4(1)﻿(a) (Using loss balances carried forward to tax year):
 
     - **(ii)** must be no more than the amount of the person's net income:
 

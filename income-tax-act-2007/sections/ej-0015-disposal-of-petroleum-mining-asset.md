@@ -11,7 +11,7 @@
 
   - **(a)** it is attributable to the asset; and
 
-  - **(b)** it has not been allocated under section EJ 12 or EJ 12B to the income year in which the miner disposes of the asset or to an earlier income year.
+  - **(b)** it has not been allocated under section EJ 12 or EJ 12B to the income year in which the miner disposes of the asset or to an earlier income year.
 
 ### Allocation to more than 1 year
 

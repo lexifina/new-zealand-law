@@ -6,9 +6,9 @@
 
   - **(a)** on the last day of a quarter (the **first quarter**),—
 
-    - **(i)** the entity no longer meets a requirement of sections HM 11 to HM 13; or
+    - **(i)** the entity no longer meets a requirement of sections HM 11 to HM 13; or
 
-    - **(ii)** an investor class of the entity no longer meets a requirement of sections HM 13 to HM 15; and
+    - **(ii)** an investor class of the entity no longer meets a requirement of sections HM 13 to HM 15; and
 
   - **(b)** the failure to meet the requirements—
 
@@ -36,7 +36,7 @@
 
 ## History
 
-- Section HM 25: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 25: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 25(2)﻿(a): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 65(1)﻿(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 25(2)﻿(b): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 65(1)﻿(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 25(3)﻿(b): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 67(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

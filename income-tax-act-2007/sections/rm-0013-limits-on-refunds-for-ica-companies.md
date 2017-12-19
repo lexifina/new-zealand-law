@@ -4,9 +4,9 @@
 
 - **(1)** This section applies when an ICA company is entitled to—
 
-  - **(a)** a refund of income tax under sections RM 2, RM 4, and RM 5; or
+  - **(a)** a refund of income tax under sections RM 2, RM 4, and RM 5; or
 
-  - **(b)** transfer an amount under section RC 32 (Wholly-owned groups of companies).
+  - **(b)** transfer an amount under section RC 32 (Wholly-owned groups of companies).
 
 ### Amount of refund or transfer limited
 

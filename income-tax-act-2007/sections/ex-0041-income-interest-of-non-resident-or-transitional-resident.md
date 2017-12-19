@@ -2,7 +2,7 @@
 
 ### Categories 2 and 3
 
-- **(1)** Subsection (2) applies only to rights described in section EX 29(3) or (4).
+- **(1)** Subsection (2) applies only to rights described in section EX 29(3) or (4).
 
 ### Exemption for non-resident or transitional resident
 

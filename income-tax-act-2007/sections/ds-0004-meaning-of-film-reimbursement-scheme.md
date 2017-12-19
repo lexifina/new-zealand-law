@@ -8,7 +8,7 @@
 
 - **(2)** The first requirement for a film reimbursement scheme is that it is a scheme under which a person may incur expenditure for which they are allowed a deduction under—
 
-  - **(a)** section DS 1 or DS 2, or would be allowed a deduction in the absence of section DS 3:
+  - **(a)** section DS 1 or DS 2, or would be allowed a deduction in the absence of section DS 3:
 
   - **(b)** subpart DA (General rules), if the expenditure is for—
 

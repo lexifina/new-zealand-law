@@ -3,19 +3,19 @@
 ### When this section applies
 
 - **(1)** This section applies when a person who is a minor derives an amount of beneficiary income from a trust in an income year.
-  Subsection (4) and sections HC 36 and HC 37 override this subsection.
+  Subsection (4) and sections HC 36 and HC 37 override this subsection.
 
 ### Treatment of amount derived
 
 - **(2)** The amount is—
 
-  - **(a)** excluded income of the minor under section CX 58 (Amounts derived by minors from trusts):
+  - **(a)** excluded income of the minor under section CX 58 (Amounts derived by minors from trusts):
 
   - **(b)** treated as trustee income for the purposes of determining the rate of tax that applies, who pays the relevant tax, and who provides the return of income.
 
 ### Meaning of minor
 
-- **(3)** For the purposes of this section, and sections HC 36, HC 37, LE 4, and LF 2 (which relate to the treatment of tax credits of beneficiary minors), a **minor** is a natural person resident in New Zealand who is under 16 years of age on the trust’s balance date for the income year.
+- **(3)** For the purposes of this section, and sections HC 36, HC 37, LE 4, and LF 2 (which relate to the treatment of tax credits of beneficiary minors), a **minor** is a natural person resident in New Zealand who is under 16 years of age on the trust’s balance date for the income year.
 
 ### Exclusions
 
@@ -25,9 +25,9 @@
 
   - **(b)** to beneficiary income derived—
 
-    - **(i)** from a trust settled in the way described in section HC 36:
+    - **(i)** from a trust settled in the way described in section HC 36:
 
-    - **(ii)** from a testamentary trust described in section HC 37:
+    - **(ii)** from a testamentary trust described in section HC 37:
 
     - **(iii)** from a Maori authority:
 
@@ -37,7 +37,7 @@
 
 ### Relationship with other provisions
 
-- **(5)** This section overrides sections HC 5, HC 18 to HC 20, HC 22, HC 23, and HC 32.
+- **(5)** This section overrides sections HC 5, HC 18 to HC 20, HC 22, HC 23, and HC 32.
 
 *Defined in this Act: amount, beneficiary income, excluded income, group investment fund, income year, Maori authority, minor, pay, resident in New Zealand, return of income, settlement, trustee, trustee income*
 

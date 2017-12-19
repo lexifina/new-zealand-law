@@ -1,6 +1,6 @@
 # Schedule 33: Default fractions of foreign superannuation withdrawals
 
-*Made under s CF 3*
+*Made under s CF 3*
 
 | *Column 1*schedule year | *Column 2*schedule year fraction(%) |
 | --- | --- |

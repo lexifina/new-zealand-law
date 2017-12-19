@@ -1,6 +1,6 @@
 # Section CU 5: Partnership interests and disposal of part of asset
 
-In this subpart and subpart DU (Mineral mining expenditure), and in sections CX 43 (Farm-out arrangements for mining operations), and GB 20 (Arrangements involving petroleum and mineral mining) unless the context otherwise requires,—
+In this subpart and subpart DU (Mineral mining expenditure), and in sections CX 43 (Farm-out arrangements for mining operations), and GB 20 (Arrangements involving petroleum and mineral mining) unless the context otherwise requires,—
 
 - **(a)** a partner is treated as having a share or interest in a mineral mining asset or other property of a partnership to the extent of their interest in the income of the partnership:
 

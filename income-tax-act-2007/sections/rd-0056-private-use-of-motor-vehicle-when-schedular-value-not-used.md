@@ -6,7 +6,7 @@
 
 ### Reduction
 
-- **(2)** In the calculation of the taxable value of the fringe benefit, the value of the benefit determined under sections RD 28 to RD 30 is reduced by an amount that is the applicable percentage of the cost (determined including GST under schedule 5, clause 8(a)) of the motor vehicle to the employee or the associated person as follows:
+- **(2)** In the calculation of the taxable value of the fringe benefit, the value of the benefit determined under sections RD 28 to RD 30 is reduced by an amount that is the applicable percentage of the cost (determined including GST under schedule 5, clause 8(a)) of the motor vehicle to the employee or the associated person as follows:
 
   - **(a)** if FBT is paid quarterly, 2.5%:
 
@@ -16,7 +16,7 @@
 
 ### When period longer or shorter than income year
 
-- **(3)** In subsection (2)﻿(c) and section RD 57(2)﻿(c) and (3), if the period for which the employer accounts for FBT differs from a normal income year for the reasons described in subsection (4), the amount by which the taxable value of the fringe benefit is reduced is a percentage of the cost (determined including GST under schedule 5, clause 8(a)) of the motor vehicle to the employer or the associated person equal to the amount calculated using the formula—
+- **(3)** In subsection (2)﻿(c) and section RD 57(2)﻿(c) and (3), if the period for which the employer accounts for FBT differs from a normal income year for the reasons described in subsection (4), the amount by which the taxable value of the fringe benefit is reduced is a percentage of the cost (determined including GST under schedule 5, clause 8(a)) of the motor vehicle to the employer or the associated person equal to the amount calculated using the formula—
 
 > 10% × number of days in period ÷ 365.
 

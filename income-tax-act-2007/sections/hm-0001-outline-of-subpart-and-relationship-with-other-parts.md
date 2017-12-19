@@ -10,9 +10,9 @@
 
   - **(c)** what a multi-rate PIE must do in relation to its investors and its investments, *see* sections HM 31 to HM 63:
 
-  - **(d)** the treatment of losses by PIEs, *see* sections HM 64 to HM 70:
+  - **(d)** the treatment of losses by PIEs, *see* sections HM 64 to HM 70:
 
-  - **(e)** how an entity makes an election to become a PIE, and the consequences of making the election, *see* sections HM 71 to HM 76.
+  - **(e)** how an entity makes an election to become a PIE, and the consequences of making the election, *see* sections HM 71 to HM 76.
 
 ### Relationship with Parts C and D
 
@@ -36,7 +36,7 @@
 
   - **(i)** section DB 54 (No deductions for fees relating to interests in multi-rate PIEs):
 
-  - **(ib)** section DB 54B (Expenditure incurred by foreign investment PIEs):
+  - **(ib)** section DB 54B (Expenditure incurred by foreign investment PIEs):
 
   - **(j)** sections DV 2, DV 4, and DV 5 (which relate to transfers of expenditure to a master superannuation fund that is a PIE).
 
@@ -125,7 +125,7 @@
 
 ## History
 
-- Section HM 1: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 1: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 1(2)﻿(i): amended, on 30 June 2014, by section 127 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section HM 1(2)﻿(ib): inserted, on 29 August 2011, by section 51(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 1(2B) heading: inserted, on 29 August 2011, by section 51(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

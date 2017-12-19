@@ -10,7 +10,7 @@
 
     - **(ii)** for a company or a trustee, the debt percentage of its New Zealand group for the income year is more than 110% of the debt percentage of the worldwide group; or
 
-  - **(b)** the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)﻿(g), and—
+  - **(b)** the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)﻿(g), and—
 
     - **(i)** the debt percentage of its New Zealand group for the income year is more than 75%; and
 
@@ -18,7 +18,7 @@
 
 ### Exceptions for excess debt outbound companies
 
-- **(1B)** Despite subsection (1), an excess debt outbound company and a natural person or trustee who is described in section FE 2(1)﻿(g) do not have to apportion interest expenditure for an income year under section FE 6 if, for the income year,—
+- **(1B)** Despite subsection (1), an excess debt outbound company and a natural person or trustee who is described in section FE 2(1)﻿(g) do not have to apportion interest expenditure for an income year under section FE 6 if, for the income year,—
 
   - **(a)** the ratio of the total group assets measured under section FE 16 for its New Zealand group to the total group assets measured under section FE 18 for its worldwide group is 90% or greater:
 
@@ -28,17 +28,17 @@
 
 ### Eligibility for optional threshold, apportionment method
 
-- **(1BB)** A company or person referred to in subsection (1B) that would otherwise be required to make an apportionment under section FE 6 may choose instead to be subject to the threshold in subsection (1D) and to the apportionment method in section FE 6B only if—
+- **(1BB)** A company or person referred to in subsection (1B) that would otherwise be required to make an apportionment under section FE 6 may choose instead to be subject to the threshold in subsection (1D) and to the apportionment method in section FE 6B only if—
 
   - **(a)** for each of the New Zealand group and the worldwide group, the amount (the *adjusted net profit*) given by subsection (1BC) is greater than zero; and
 
-  - **(b)** for the New Zealand group, the deductions for interest allowed to the group under sections DB 6 to DB 9 (which relate to deductions for interest) exceed the income of the group that is interest; and
+  - **(b)** for the New Zealand group, the deductions for interest allowed to the group under sections DB 6 to DB 9 (which relate to deductions for interest) exceed the income of the group that is interest; and
 
-  - **(c)** for the worldwide group, treating the members as residents for the purposes of this paragraph, the deductions for interest allowed to the group under sections DB 6 to DB 9 exceed the income of the group that is interest; and
+  - **(c)** for the worldwide group, treating the members as residents for the purposes of this paragraph, the deductions for interest allowed to the group under sections DB 6 to DB 9 exceed the income of the group that is interest; and
 
-  - **(d)** for the worldwide group, the amount of the total group debt, calculated for the income year as if for the purposes of determining the group's debt percentage under section FE 12, is equal to or more than 75% of the amount of total group assets, not including goodwill; and
+  - **(d)** for the worldwide group, the amount of the total group debt, calculated for the income year as if for the purposes of determining the group's debt percentage under section FE 12, is equal to or more than 75% of the amount of total group assets, not including goodwill; and
 
-  - **(e)** for the worldwide group, the proportion of the total group debt, calculated as for paragraph (d), for which the lender is not associated with the group under subpart YB (Associated persons) is equal to or more than 80%.
+  - **(e)** for the worldwide group, the proportion of the total group debt, calculated as for paragraph (d), for which the lender is not associated with the group under subpart YB (Associated persons) is equal to or more than 80%.
 
 ### Formula for adjusted net profit
 
@@ -54,11 +54,11 @@
 
   - **(b)** *attributed*, for the worldwide group, is zero and, for the New Zealand group, is the income—
 
-    - **(i)** under generally accepted accounting practice from an interest in a FIF or CFC described in section FE 2(1)﻿(e) to (g); and
+    - **(i)** under generally accepted accounting practice from an interest in a FIF or CFC described in section FE 2(1)﻿(e) to (g); and
 
     - **(ii)** included in the calculation of the item net profit or loss and not included in the calculation of the item net interest:
 
-  - **(c)** *net interest* is the deductions for interest allowed to the group under sections DB 6 to DB 9 from a financial arrangement providing funds to the group, treating the members as residents for the purpose of calculating this item for a worldwide group, reduced by the income of the group from a financial arrangement on arm's-length terms providing funds to a person who meets the requirements of section FE 13(3):
+  - **(c)** *net interest* is the deductions for interest allowed to the group under sections DB 6 to DB 9 from a financial arrangement providing funds to the group, treating the members as residents for the purpose of calculating this item for a worldwide group, reduced by the income of the group from a financial arrangement on arm's-length terms providing funds to a person who meets the requirements of section FE 13(3):
 
   - **(d)** *depreciation* is the depreciation for the group using generally accepted accounting practice:
 
@@ -74,7 +74,7 @@
 
   - **(c)** all CFCs in which the natural person or a member of the natural person's New Zealand group has an income interest:
 
-  - **(d)** all FIFs in which the natural person or a member of the natural person's New Zealand group has an interest that meets the requirements of section EX 35 (Exemption for interest in FIF resident in Australia); and
+  - **(d)** all FIFs in which the natural person or a member of the natural person's New Zealand group has an interest that meets the requirements of section EX 35 (Exemption for interest in FIF resident in Australia); and
 
   - **(e)** all FIFs in which the natural person or a member of the natural person's New Zealand group has an interest for which the natural person or member uses the attributable FIF income method.
 
@@ -96,7 +96,7 @@
 
 - **(1F)** In the formula in subsection (1E),—
 
-  - **(a)** *net interest* is the deductions for interest allowed to the group under sections DB 6 to DB 9 from a financial arrangement providing funds to the group, treating the members as residents for the purpose of calculating this item for a worldwide group, reduced by the income of the group from a financial arrangement on arm's-length terms providing funds to a person who meets the requirements of section FE 13(3):
+  - **(a)** *net interest* is the deductions for interest allowed to the group under sections DB 6 to DB 9 from a financial arrangement providing funds to the group, treating the members as residents for the purpose of calculating this item for a worldwide group, reduced by the income of the group from a financial arrangement on arm's-length terms providing funds to a person who meets the requirements of section FE 13(3):
 
   - **(b)** *adjusted net profit* is the amount given for the group by subsection (1BC).
 
@@ -112,9 +112,9 @@
 
 - **(3)** A natural person must apportion their interest expenditure for an income year under section FE 6 if,—
 
-  - **(a)** they are not described in section FE 2(1)﻿(g), and the debt percentage of their New Zealand group for the income year is more than 60%; or
+  - **(a)** they are not described in section FE 2(1)﻿(g), and the debt percentage of their New Zealand group for the income year is more than 60%; or
 
-  - **(b)** they are described in section FE 2(1)﻿(g), and the debt percentage of their New Zealand group for the income year is more than 75%.
+  - **(b)** they are described in section FE 2(1)﻿(g), and the debt percentage of their New Zealand group for the income year is more than 75%.
 
 ### Debt percentages
 
@@ -125,11 +125,11 @@
 
 - **(5)** The calculations that a reporting bank must make for the purposes of section FE 7 are set out as follows:
 
-  - **(a)** for the banking group’s equity threshold, *see* section FE 19:
+  - **(a)** for the banking group’s equity threshold, *see* section FE 19:
 
   - **(b)** for the banking group’s New Zealand net equity, *see* section FE 21:
 
-  - **(c)** for the banking group’s funding debt, *see* section FE 23.
+  - **(c)** for the banking group’s funding debt, *see* section FE 23.
 
 *Defined in this Act: attributable FIF income method, CFC, company, excess debt entity, excess debt outbound company, group funding debt, income interest, income year, interest, natural person, New Zealand, New Zealand banking group, New Zealand net equity, non-resident passive income, reporting bank, tax year, total group assets, trustee*
 

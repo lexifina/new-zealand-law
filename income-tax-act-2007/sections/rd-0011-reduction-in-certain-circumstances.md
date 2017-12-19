@@ -15,8 +15,8 @@
 
 ### When Commissioner makes determination under section RD 8(3)
 
-- **(4)** If the Commissioner makes a determination under section RD 8(3) in relation to the amount or proportion of expenditure that a person incurs in deriving a schedular payment, the basis for calculating the amount of tax for the schedular payment is the reduced amount found after subtracting the amount or proportion of expenditure determined by the Commissioner from the amount of the payment.
-  This subsection overrides section RD 10(3).
+- **(4)** If the Commissioner makes a determination under section RD 8(3) in relation to the amount or proportion of expenditure that a person incurs in deriving a schedular payment, the basis for calculating the amount of tax for the schedular payment is the reduced amount found after subtracting the amount or proportion of expenditure determined by the Commissioner from the amount of the payment.
+  This subsection overrides section RD 10(3).
 
 *Defined in this Act: amount, amount of tax, chief executive of the administering department, Commissioner, employee, income-tested benefit, PAYE income payment, PAYE rules, schedular payment*
 

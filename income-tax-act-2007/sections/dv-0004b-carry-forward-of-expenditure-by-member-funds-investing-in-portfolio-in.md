@@ -4,9 +4,9 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a master fund that is a multi-rate PIE has a deduction under section DV 2(8B) for an income year for expenditure transferred to it by a member fund; and
+  - **(a)** a master fund that is a multi-rate PIE has a deduction under section DV 2(8B) for an income year for expenditure transferred to it by a member fund; and
 
-  - **(b)** the amount of the expenditure that meets the tests set out in section DV 2(2) is more than the amount transferred for the income year, so there is surplus expenditure for the member fund.
+  - **(b)** the amount of the expenditure that meets the tests set out in section DV 2(2) is more than the amount transferred for the income year, so there is surplus expenditure for the member fund.
 
 ### Member fund carrying expenditure forward
 

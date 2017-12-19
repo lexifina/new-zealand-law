@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person would be allowed to use a method but for the fact that the person does not comply with whichever is relevant of sections EW 16(2)﻿(d), EW 18(1)﻿(f), EW 20(2)﻿(f) and EW 21(f).
+- **(1)** This section applies when a person would be allowed to use a method but for the fact that the person does not comply with whichever is relevant of sections EW 16(2)﻿(d), EW 18(1)﻿(f), EW 20(2)﻿(f) and EW 21(f).
 
 ### Person treated as complying
 
-- **(2)** The person is treated as complying with whichever is relevant of sections EW 16(2)﻿(d), EW 18(1)﻿(f), EW 20(2)﻿(f) and EW 21(f) if the method that the person uses for each financial arrangement—
+- **(2)** The person is treated as complying with whichever is relevant of sections EW 16(2)﻿(d), EW 18(1)﻿(f), EW 20(2)﻿(f) and EW 21(f) if the method that the person uses for each financial arrangement—
 
   - **(a)** is used for the financial arrangement, and each financial arrangement that is the same as, or similar to, the arrangements, for every income year over its term for the purposes of the financial arrangements rules; and
 

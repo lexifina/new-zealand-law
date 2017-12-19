@@ -16,7 +16,7 @@
 
   - **(b)** make the remaining amount available to another consolidated group to subtract from its net income for the tax year:
 
-  - **(c)** make the remaining amount available under section IC 5 (Company B using company A’s tax loss).
+  - **(c)** make the remaining amount available under section IC 5 (Company B using company A’s tax loss).
 
 ### Third use
 
@@ -25,6 +25,6 @@
 ### Relationship with sections IA 3, IA 4, IC 5, and provisions in this subpart
 
 - **(5)** This section overrides sections IA 3, IA 4, and IC 5 (which relate to the general use and grouping of tax losses).
-  Sections ID 3 to ID 5 override this section.
+  Sections ID 3 to ID 5 override this section.
 
 *Defined in this Act: amount, company, consolidated group, net income, loss balance, tax year*

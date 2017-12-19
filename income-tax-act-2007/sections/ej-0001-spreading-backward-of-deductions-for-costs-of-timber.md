@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person derives income under section CB 24 (Disposal of timber or right to take timber) or CB 25 (Disposal of land with standing timber).
+- **(1)** This section applies when a person derives income under section CB 24 (Disposal of timber or right to take timber) or CB 25 (Disposal of land with standing timber).
 
 ### Timing of deduction
 

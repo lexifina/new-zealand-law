@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a company (*company A*) has a tax credit arising under section LP 2 remaining for a tax year (the *current year*) under section LA 5(3) (Treatment of remaining credits).
+- **(1)** This section applies when a company (*company A*) has a tax credit arising under section LP 2 remaining for a tax year (the *current year*) under section LA 5(3) (Treatment of remaining credits).
 
 ### Use of remaining credits by group companies
 
@@ -18,7 +18,7 @@
 
 ### Carrying amount forward
 
-- **(4)** If company A has an amount of the tax credit remaining for the current year after applying subsections (2) and (3), and the amount has not been previously carried back under subsection (3), the amount is carried forward under section LA 5(3) to the tax year following the current year.
+- **(4)** If company A has an amount of the tax credit remaining for the current year after applying subsections (2) and (3), and the amount has not been previously carried back under subsection (3), the amount is carried forward under section LA 5(3) to the tax year following the current year.
 
 ### Notifying Commissioner
 

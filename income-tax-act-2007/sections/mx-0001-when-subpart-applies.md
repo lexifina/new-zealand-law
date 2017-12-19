@@ -4,7 +4,7 @@
 
   - **(a)** the person chooses that the subpart apply to the person for the income year; and
 
-  - **(b)** the corporate eligibility criteria in section MX 2 are met; and
+  - **(b)** the corporate eligibility criteria in section MX 2 are met; and
 
   - **(c)** ignoring this subpart, the person has a net loss for the corresponding tax year; and
 
@@ -12,7 +12,7 @@
 
   - **(e)** the person incurs R&D expenditure in the income year; and
 
-  - **(f)** the wage intensity criteria in section MX 3 are met; and
+  - **(f)** the wage intensity criteria in section MX 3 are met; and
 
   - **(g)** intellectual property and know-how that results from the research or development vests in the person, solely or jointly.
 
@@ -26,7 +26,7 @@
 
   - **(c)** each member of the group that is a look-through company would be a member of the company group if the look-through company were treated as being a company; and
 
-  - **(d)** each member of the group that is a limited partnership would be a member of the company group if the partnership were treated as being a company and each partner were treated as holding a proportion of the total shares in the company equal to the proportion of the total capital contributions, as defined in section HG 11 (Limitation on deductions by partners in limited partnerships), to the partnership that is capital contributions made by the partner to the partnership.
+  - **(d)** each member of the group that is a limited partnership would be a member of the company group if the partnership were treated as being a company and each partner were treated as holding a proportion of the total shares in the company equal to the proportion of the total capital contributions, as defined in section HG 11 (Limitation on deductions by partners in limited partnerships), to the partnership that is capital contributions made by the partner to the partnership.
 
 *Defined in this Act: capital contribution, company, group of companies, income year, intellectual property, know-how, limited partnership, look-through company, net loss, partner, partnership share, R&D expenditure, R&D group, tax year*
 

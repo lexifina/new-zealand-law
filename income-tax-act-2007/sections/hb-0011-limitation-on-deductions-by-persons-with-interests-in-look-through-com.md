@@ -4,9 +4,9 @@
 
 - **(1)** This section applies for a look-through company (the *LTC*) and an income year when,—
 
-  - **(a)** but for this section, a deduction by virtue of section HB 1 or HB 12(2) or (3) would be allowed to a person who has an effective look-through interest for the LTC; and
+  - **(a)** but for this section, a deduction by virtue of section HB 1 or HB 12(2) or (3) would be allowed to a person who has an effective look-through interest for the LTC; and
 
-  - **(b)** the LTC is a partner in a partnership that includes another look-through company, or the LTC is a member of a joint venture described in section HG 1 (Joint venturers) that includes another LTC.
+  - **(b)** the LTC is a partner in a partnership that includes another look-through company, or the LTC is a member of a joint venture described in section HG 1 (Joint venturers) that includes another LTC.
 
 ### No deduction
 
@@ -34,17 +34,17 @@
 
 ### Distributions
 
-- **(6)** *Distributions* is the market value of distributions to the person from the LTC, including loans made to the person from the LTC and payments to which section DC 3B (Payments to working owners) does not apply.
+- **(6)** *Distributions* is the market value of distributions to the person from the LTC, including loans made to the person from the LTC and payments to which section DC 3B (Payments to working owners) does not apply.
 
 ### Income
 
 - **(7)** *Income* is the total of—
 
-  - **(a)** income that the person has by virtue of section HB 1 in the income year and previous income years:
+  - **(a)** income that the person has by virtue of section HB 1 in the income year and previous income years:
 
   - **(ab)** if the person has FIF income or a FIF loss, an amount under subsection (7B):
 
-  - **(b)** capital gain amounts under section CD 44(7)﻿(a) (Available capital distribution amount) that the person would have by virtue of section HB 1 in the income year and previous income years, if the person were treated as a company for the purposes of section CD 44(7)﻿(a), unless the gain is accounted for under paragraph (a):
+  - **(b)** capital gain amounts under section CD 44(7)﻿(a) (Available capital distribution amount) that the person would have by virtue of section HB 1 in the income year and previous income years, if the person were treated as a company for the purposes of section CD 44(7)﻿(a), unless the gain is accounted for under paragraph (a):
 
   - **(c)** assessable income that the person has in previous income years from goods and services they contributed to the LTC, if the income is not accounted for under subsection (5) or paragraph (a) or (b) of this subsection.
 
@@ -58,7 +58,7 @@
 
 - **(7C)** In the formula,—
 
-  - **(a)** *dividend* is the amount that would, under section HB 1, be the person's proportion of the dividend paid by a FIF to the LTC, if section CD 36(1) were ignored:
+  - **(a)** *dividend* is the amount that would, under section HB 1, be the person's proportion of the dividend paid by a FIF to the LTC, if section CD 36(1) were ignored:
 
   - **(b)** *FIF amount* is—
 
@@ -70,9 +70,9 @@
 
 - **(8)** *Deductions* is the total of—
 
-  - **(a)** expenditure or loss in previous income years, to the extent to which the expenditure or loss is incurred by virtue of section HB 1 in the person deriving income by virtue of section HB 1, excluding any deductions denied in those previous years under this section:
+  - **(a)** expenditure or loss in previous income years, to the extent to which the expenditure or loss is incurred by virtue of section HB 1 in the person deriving income by virtue of section HB 1, excluding any deductions denied in those previous years under this section:
 
-  - **(b)** capital loss amounts under section CD 44(9) that the person would have by virtue of section HB 1 in the income year and previous income years, if the person is treated as a company for the purposes of section CD 44(9), unless the loss is accounted for under paragraph (a):
+  - **(b)** capital loss amounts under section CD 44(9) that the person would have by virtue of section HB 1 in the income year and previous income years, if the person is treated as a company for the purposes of section CD 44(9), unless the loss is accounted for under paragraph (a):
 
   - **(c)** deductions that the person is allowed in previous income years in relation to assessable income described in subsection (7)﻿(c), if the deduction is not accounted for under subsection (6) or paragraph (a) or (b) of this subsection.
 
@@ -86,7 +86,7 @@
 
 ### Relationship with subject matter
 
-- **(11)** This section is modified by section HZ 4C (Qualifying companies: transition into look-through companies).
+- **(11)** This section is modified by section HZ 4C (Qualifying companies: transition into look-through companies).
 
 ### Some definitions
 
@@ -96,7 +96,7 @@
 
   - **(a)** a person (*person A*) who has an effective look-through interest for the LTC, if—
 
-    - **(i)** person A, ignoring section HB 1, secures the relevant debt by guarantee or indemnity:
+    - **(i)** person A, ignoring section HB 1, secures the relevant debt by guarantee or indemnity:
 
     - **(ii)** an owner's associate of person A secures the relevant debt by guarantee or indemnity:
 
@@ -114,7 +114,7 @@
 
   **secured amounts** means, for the person, the lesser of the following applicable amounts:
 
-  - **(a)** the amount of the look-through company's debt ignoring section HB 1 (the*secured debt*) for which the person is a guarantor, divided by the total number of guarantors for the secured debt:
+  - **(a)** the amount of the look-through company's debt ignoring section HB 1 (the*secured debt*) for which the person is a guarantor, divided by the total number of guarantors for the secured debt:
 
   - **(b)** the market value of the recourse property for the secured debt to the extent of the interest that the person and their owner's associates have in it, net of higher-ranking calls whether actual, future or contingent, divided by the total number of guarantors described in paragraph (a) of the definition of **guarantor** who have an interest in the recourse property or have an owner's associate with an interest in the recourse property.
 

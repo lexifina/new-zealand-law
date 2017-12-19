@@ -1,6 +1,6 @@
 # Schedule 34: Community housing trusts and companies: income and assets of beneficiaries and clients
 
-*Made under s CW 42B*
+*Made under s CW 42B*
 
 ## 1: Income threshold
 

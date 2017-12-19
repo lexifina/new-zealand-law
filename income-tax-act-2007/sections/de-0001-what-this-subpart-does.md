@@ -8,7 +8,7 @@
 
 - **(2)** This subpart does not apply—
 
-  - **(a)** to a company, unless the company is a close company to which section CX 17(4B)﻿(b) and (c) (Benefits provided to employees who are shareholders or investors) applies:
+  - **(a)** to a company, unless the company is a close company to which section CX 17(4B)﻿(b) and (c) (Benefits provided to employees who are shareholders or investors) applies:
 
   - **(b)** to a person whose only income is income from employment:
 
@@ -20,7 +20,7 @@
 
 ### Application of subpart to close companies
 
-- **(3)** When this subpart applies to a close company to which section CX 17(4B)﻿(b) and (c) (Benefits provided to employees who are shareholders or investors) applies, business use of a motor vehicle by a shareholder-employee of the close company is treated as being business use by the close company.
+- **(3)** When this subpart applies to a close company to which section CX 17(4B)﻿(b) and (c) (Benefits provided to employees who are shareholders or investors) applies, business use of a motor vehicle by a shareholder-employee of the close company is treated as being business use by the close company.
 
 *Defined in this Act: business use, close company, company, fringe benefit, income, income from employment, motor vehicle*
 

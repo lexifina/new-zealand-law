@@ -6,7 +6,7 @@
 
   - **(a)** the film is not one for which a large budget film grant is made; and
 
-  - **(b)** the film does not have a final certificate under section EJ 6.
+  - **(b)** the film does not have a final certificate under section EJ 6.
 
 ### Timing of deduction: up to completion of film
 

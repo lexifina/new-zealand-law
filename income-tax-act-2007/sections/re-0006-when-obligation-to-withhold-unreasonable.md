@@ -10,7 +10,7 @@
 
 ### No obligation if unreasonable
 
-- **(2)** For the purposes of determining whether person A is required under section RE 4 to withhold RWT, the payment is treated as not consisting of resident passive income of person B to the extent to which—
+- **(2)** For the purposes of determining whether person A is required under section RE 4 to withhold RWT, the payment is treated as not consisting of resident passive income of person B to the extent to which—
 
   - **(a)** person A could not reasonably be expected to be aware that the payment was resident passive income; or
 

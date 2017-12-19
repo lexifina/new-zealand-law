@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** A consolidated imputation group has an imputation credit for an amount of further income tax paid under section OB 65 or OB 66 (which relate to further income tax).
+- **(1)** A consolidated imputation group has an imputation credit for an amount of further income tax paid under section OB 65 or OB 66 (which relate to further income tax).
 
 ### Table reference
 

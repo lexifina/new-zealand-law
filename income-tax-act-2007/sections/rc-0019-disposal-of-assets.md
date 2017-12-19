@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies if, as part of the taxable activity of an entity referred to in section RC 16(2) and (3), a person who is liable to pay provisional tax, disposes of an asset—
+- **(1)** This section applies if, as part of the taxable activity of an entity referred to in section RC 16(2) and (3), a person who is liable to pay provisional tax, disposes of an asset—
 
   - **(a)** that is not revenue account property; and
 
@@ -16,9 +16,9 @@
 
 - **(2)** The person may choose to take the disposal of the asset into account in adjusting their taxable supplies for the relevant taxable period and income year, by subtracting the value, including GST, of the asset from—
 
-  - **(a)** the total taxable supplies for a taxable period for the purposes of the formula in section RC 11(1), in proportion to the output tax which is attributed under section 20(4) of that Act to that taxable period for the supply of the asset:
+  - **(a)** the total taxable supplies for a taxable period for the purposes of the formula in section RC 11(1), in proportion to the output tax which is attributed under section 20(4) of that Act to that taxable period for the supply of the asset:
 
-  - **(b)** the base amount of total taxable supplies for the corresponding income year under section RC 8(2), in proportion to the output tax which is attributed under section 20(4) of that Act to a taxable period in that income year for the supply of the asset.
+  - **(b)** the base amount of total taxable supplies for the corresponding income year under section RC 8(2), in proportion to the output tax which is attributed under section 20(4) of that Act to a taxable period in that income year for the supply of the asset.
 
 ### Informing Commissioner
 

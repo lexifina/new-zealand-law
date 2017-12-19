@@ -6,7 +6,7 @@
 
   - **(a)** of attributed CFC net loss for the current tax year or carried forward from an earlier tax year, or FIF net loss for the current tax year or carried forward from an earlier tax year; and
 
-  - **(b)** remaining after section IQ 2 is applied for the current tax year and before any amount is made available to another company under this section.
+  - **(b)** remaining after section IQ 2 is applied for the current tax year and before any amount is made available to another company under this section.
 
 ### Modifications to general rules for grouping net losses
 
@@ -14,11 +14,11 @@
 
   - **(a)** the group of companies must be a wholly-owned group of companies; and
 
-  - **(b)** subpart IC (Grouping tax losses) and section GB 4 (Arrangements for grouping tax losses: companies) apply as if an amount of attributed CFC net loss or FIF net loss were a tax loss component; and
+  - **(b)** subpart IC (Grouping tax losses) and section GB 4 (Arrangements for grouping tax losses: companies) apply as if an amount of attributed CFC net loss or FIF net loss were a tax loss component; and
 
-  - **(c)** subsection (3) overrides sections IC 5(1)﻿(d) and IC 8 (which impose limits on the amount of transferred tax loss):
+  - **(c)** subsection (3) overrides sections IC 5(1)﻿(d) and IC 8 (which impose limits on the amount of transferred tax loss):
 
-  - **(d)** section IA 3(2) (Using tax losses in tax year) and subpart IP (Meeting requirements for part-years) do not apply.
+  - **(d)** section IA 3(2) (Using tax losses in tax year) and subpart IP (Meeting requirements for part-years) do not apply.
 
 ### Ring-fencing cap rule modified
 
@@ -28,7 +28,7 @@
 
   - **(b)** the resulting reduction in company B's net income in the tax year must not exceed the total amount that company B derives in the tax year of attributed CFC income from CFCs, or FIF income calculated under the attributable FIF income method from FIFs, resident in the country or territory (the *jurisdiction*) in which the loss arose, reduced by the total of the following:
 
-    - **(i)** the total amount of the attributed CFC income or FIF income taken into account in calculating a deduction of company B under section DN 4 or DN 8 (which relate to ring-fencing caps on deductions):
+    - **(i)** the total amount of the attributed CFC income or FIF income taken into account in calculating a deduction of company B under section DN 4 or DN 8 (which relate to ring-fencing caps on deductions):
 
     - **(ii)** the total amount of attributed CFC net loss or FIF net loss that company B derives in the tax year from CFCs or FIFs resident in the jurisdiction:
 

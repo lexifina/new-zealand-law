@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person is allowed a deduction under section DW 5 or DW 6 (which relate to the acquisition, overhaul, and leasing of aircraft engines) for expenditure incurred in acquiring an aircraft engine or in performing an aircraft engine overhaul of an aircraft engine or under a finance lease involving an aircraft engine.
+- **(1)** This section applies when a person is allowed a deduction under section DW 5 or DW 6 (which relate to the acquisition, overhaul, and leasing of aircraft engines) for expenditure incurred in acquiring an aircraft engine or in performing an aircraft engine overhaul of an aircraft engine or under a finance lease involving an aircraft engine.
 
 ### Allocation of deduction: general rule
 
-- **(2)** A person who does not make an election under section EJ 25 or EJ 26 must allocate a proportion of the deduction for an acquisition or aircraft engine overhaul to each income year that includes a part of the scheduled overhaul period following the acquisition or aircraft engine overhaul, with the proportion for an income year being equal to the proportion of the scheduled overhaul period that occurs in the income year.
+- **(2)** A person who does not make an election under section EJ 25 or EJ 26 must allocate a proportion of the deduction for an acquisition or aircraft engine overhaul to each income year that includes a part of the scheduled overhaul period following the acquisition or aircraft engine overhaul, with the proportion for an income year being equal to the proportion of the scheduled overhaul period that occurs in the income year.
 
 ### Exception: allocation of deduction when early aircraft engine overhaul
 

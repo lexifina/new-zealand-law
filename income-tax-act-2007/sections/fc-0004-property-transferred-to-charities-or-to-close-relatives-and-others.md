@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies in the circumstances described in section FC 1(1)﻿(b) when tax-base property is transferred on a person’s death if—
+- **(1)** This section applies in the circumstances described in section FC 1(1)﻿(b) when tax-base property is transferred on a person’s death if—
 
   - **(a)** each beneficiary of the deceased person is described in subsection (2); and
 
@@ -18,7 +18,7 @@
 
   - **(a)** a close relative of the deceased person:
 
-  - **(b)** a person exempt under section CW 41, CW 42, or CW 43 (which relate to exempt income of charities).
+  - **(b)** a person exempt under section CW 41, CW 42, or CW 43 (which relate to exempt income of charities).
 
 ### Income from estate must be distributed
 

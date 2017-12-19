@@ -7,7 +7,7 @@
 
   - **(a)** an arrangement described in any of subsections (18) to (20) may cease to be an excepted financial arrangement through the operation of section EW 7:
 
-  - **(b)** an arrangement described in any of subsections (21) to (25) may cease to be an excepted financial arrangement for a party who makes an election under section EW 8.
+  - **(b)** an arrangement described in any of subsections (21) to (25) may cease to be an excepted financial arrangement for a party who makes an election under section EW 8.
 
 ### Annuity
 
@@ -92,7 +92,7 @@
 
 ### Specified preference share
 
-- **(14)** A specified preference share to which section FZ 1 (Deduction for dividends paid on certain preference shares) of the Income Tax Act 2004 applies is an excepted financial arrangement.
+- **(14)** A specified preference share to which section FZ 1 (Deduction for dividends paid on certain preference shares) of the Income Tax Act 2004 applies is an excepted financial arrangement.
 
 ### Superannuation
 
@@ -150,7 +150,7 @@
 
 ### Agreement for the sale and purchase of property or services
 
-- **(21)** An agreement for the sale and purchase of property or services is an excepted financial arrangement, except for a party who makes an election under section EW 8, if—
+- **(21)** An agreement for the sale and purchase of property or services is an excepted financial arrangement, except for a party who makes an election under section EW 8, if—
 
   - **(a)** all a party’s sales or purchases under the agreement are prepaid; and
 
@@ -158,19 +158,19 @@
 
 ### Short-term agreement for sale and purchase
 
-- **(22)** A short-term agreement for sale and purchase is an excepted financial arrangement, except for a party who makes an election under section EW 8.
+- **(22)** A short-term agreement for sale and purchase is an excepted financial arrangement, except for a party who makes an election under section EW 8.
 
 ### Short-term option
 
-- **(23)** A short-term option is an excepted financial arrangement, except for a party who makes an election under section EW 8.
+- **(23)** A short-term option is an excepted financial arrangement, except for a party who makes an election under section EW 8.
 
 ### Travellers’ cheques
 
-- **(24)** Travellers’ cheques are excepted financial arrangements, except for a party who makes an election under section EW 8.
+- **(24)** Travellers’ cheques are excepted financial arrangements, except for a party who makes an election under section EW 8.
 
 ### Variable principal debt instrument
 
-- **(25)** A variable principal debt instrument is an excepted financial arrangement, except for a party who makes an election under section EW 8, if the total value on every day in an income year of all variable principal debt instruments to which a person is a party is $50,000 or less.
+- **(25)** A variable principal debt instrument is an excepted financial arrangement, except for a party who makes an election under section EW 8, if the total value on every day in an income year of all variable principal debt instruments to which a person is a party is $50,000 or less.
 
 *Defined in this Act: agreement for the sale and purchase of property or services, arrangement, bloodstock, cash basis person, emissions unit, excepted financial arrangement, farm-out arrangement, finance lease, group investment fund, hire purchase agreement, income year, insurance contract, lease, life financial reinsurance, look-through company, look-through interest, New Zealand, New Zealand resident, non-Kyoto greenhouse gas unit, non-resident, pay, property, public authority, share, share-lending arrangement, short-term agreement for sale and purchase, short-term option, superannuation scheme, transitional resident, variable principal debt instrument, withdrawable share*
 

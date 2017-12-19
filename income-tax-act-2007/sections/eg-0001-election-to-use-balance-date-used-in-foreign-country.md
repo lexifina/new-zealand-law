@@ -78,7 +78,7 @@
 
   - **(b)** if it allocates foreign source income derived or foreign expenditure incurred while the person is resident in New Zealand to a period after the person has ceased to be resident in New Zealand,—
 
-    - **(i)** the foreign source income is assessable income in the income year in which the foreign source income is allocated under this section, despite section BD 1(5)﻿(c) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income); and
+    - **(i)** the foreign source income is assessable income in the income year in which the foreign source income is allocated under this section, despite section BD 1(5)﻿(c) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income); and
 
     - **(ii)** the foreign expenditure is allowed as a deduction in the income year to which the foreign expenditure is allocated under this section.
 

@@ -25,13 +25,13 @@
 
 - **(4)** Subsection (2) does not apply to the following amounts:
 
-  - **(a)** expenditure or loss that relates to a person entering a partnership by acquiring partner’s interests disposed of by another partner, to the extent to which sections HG 5 to HG 10 do not apply to the partner’s interests:
+  - **(a)** expenditure or loss that relates to a person entering a partnership by acquiring partner’s interests disposed of by another partner, to the extent to which sections HG 5 to HG 10 do not apply to the partner’s interests:
 
   - **(b)** supplementary dividends, to the extent to which subpart LP (Tax credits for supplementary dividends) applies:
 
   - **(c)**
 
-  - **(d)** imputation credits, to the extent to which section LE 6 (Partners in partnerships) applies.
+  - **(d)** imputation credits, to the extent to which section LE 6 (Partners in partnerships) applies.
 
   - **(e)**
 

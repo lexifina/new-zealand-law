@@ -6,7 +6,7 @@
 
 ### Distinctive work clothing
 
-- **(2)** For the purposes of this section, **distinctive work clothing** has the meaning set out in section CX 30 (Distinctive work clothing).
+- **(2)** For the purposes of this section, **distinctive work clothing** has the meaning set out in section CX 30 (Distinctive work clothing).
 
 ### Certain plain clothes included
 

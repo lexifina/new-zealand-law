@@ -22,9 +22,9 @@
 
   - **(a)** on the last day of the first quarter, the PIE does not meet the requirements of—
 
-    - **(i)** section HM 13(6):
+    - **(i)** section HM 13(6):
 
-    - **(ii)** section HM 19C:
+    - **(ii)** section HM 19C:
 
     - **(iii)** section HM 55F(3):
 

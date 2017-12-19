@@ -24,7 +24,7 @@
 
 ### Restriction on reinstating excess allocations
 
-- **(4)** Despite subsection (3), the excess is not allocated to the next income year, and no deduction is allowed or allocated to any income year for the excess, if sections IA 5 and IP 3 (which relate to the carrying forward of tax losses for companies) would not have allowed the excess to be carried forward to that next income year in a loss balance, treating the excess as a tax loss component arising on the last day of the current year.
+- **(4)** Despite subsection (3), the excess is not allocated to the next income year, and no deduction is allowed or allocated to any income year for the excess, if sections IA 5 and IP 3 (which relate to the carrying forward of tax losses for companies) would not have allowed the excess to be carried forward to that next income year in a loss balance, treating the excess as a tax loss component arising on the last day of the current year.
 
 *Defined in this Act: deduction, income year, loss balance, New Zealand, petroleum development expenditure, petroleum exploration expenditure, petroleum mining operation, residual expenditure, tax loss component*
 

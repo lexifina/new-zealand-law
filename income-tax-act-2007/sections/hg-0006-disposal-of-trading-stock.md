@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person disposes of some or all of their partner’s interests in a partnership, to the extent to which those interests include trading stock that is not livestock, and, for the income year of disposal, the total turnover of the partnership, ignoring section HG 2, is $3,000,000 or less.
+- **(1)** This section applies when a person disposes of some or all of their partner’s interests in a partnership, to the extent to which those interests include trading stock that is not livestock, and, for the income year of disposal, the total turnover of the partnership, ignoring section HG 2, is $3,000,000 or less.
 
 ### Exiting partner: excluded payment
 
@@ -22,7 +22,7 @@
 
 ### Exclusion by election
 
-- **(6)** This section does not apply for the partners of a small partnership if section HG 3(2) applies.
+- **(6)** This section does not apply for the partners of a small partnership if section HG 3(2) applies.
 
 ### Relationship with section HG 4
 

@@ -8,7 +8,7 @@
 
     - **(i)** a mineral miner incurs an amount of mining rehabilitation expenditure in relation to a mining permit area; or
 
-    - **(ii)** a mineral miner derives an amount under section CU 2 (Treatment of mining land) from the disposal of land or an interest in land in a mining permit area, and the amount the mineral miner derives from the disposal is less than the consideration that the mineral miner paid to acquire the land or interest in land; or
+    - **(ii)** a mineral miner derives an amount under section CU 2 (Treatment of mining land) from the disposal of land or an interest in land in a mining permit area, and the amount the mineral miner derives from the disposal is less than the consideration that the mineral miner paid to acquire the land or interest in land; or
 
     - **(iii)** a mineral miner incurs an amount of mining development expenditure in relation to a mining permit area for which the mining permit has been relinquished, has expired, has been revoked or surrendered, as those terms are used in the Crown Minerals Act 1991, and the miner has no existing privilege for the permit area; and
 
@@ -64,12 +64,12 @@
 
 ### Nature of tax credit
 
-- **(9)** The tax credit is available for use under section LA 6(2) (Remaining refundable credits:
+- **(9)** The tax credit is available for use under section LA 6(2) (Remaining refundable credits:
   PAYE, RWT, and certain other items).
 
 ### Relationship with other sections
 
-- **(10)** Subsection (8) overrides sections IA 2 and IA 7 (which relate to losses generally) and IS 1, IS 2, and IS 6 (which relate to tax losses for mineral mining).
+- **(10)** Subsection (8) overrides sections IA 2 and IA 7 (which relate to losses generally) and IS 1, IS 2, and IS 6 (which relate to tax losses for mineral mining).
 
 *Defined in this Act: amount, income, income year, interest, land, mineral miner, mining development expenditure, mining rehabilitation expenditure, net income, net mining loss, pay, permit area, tax credit, tax loss, tax loss component, tax year*
 

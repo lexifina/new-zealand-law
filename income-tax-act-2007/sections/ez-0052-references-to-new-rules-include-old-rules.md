@@ -6,7 +6,7 @@
 
   - **(b)** a taxation law in this Act (**rewritten law**) refers only to, or applies only to, a financial arrangement to which the financial arrangements rules apply; and
 
-  - **(c)** the rewritten law is in neither subpart EW nor sections EZ 33 to EZ 51; and
+  - **(c)** the rewritten law is in neither subpart EW nor sections EZ 33 to EZ 51; and
 
   - **(d)** the rewritten law corresponds to and replaces, with or without amendments, a taxation law that applied to the old financial arrangement before 20 May 1999.
 
@@ -16,10 +16,10 @@
 
   - **(a)** a definition, or parts of a definition, in section YA 1 if that definition or part refers to section EZ 48; or
 
-  - **(b)** section GB 21, because the former taxation law to which it corresponds has been re-enacted as section EZ 50.
+  - **(b)** section GB 21, because the former taxation law to which it corresponds has been re-enacted as section EZ 50.
 
 - **(4)** Section FM 8(3)﻿(b)﻿(ii) applies to a financial arrangement to which the old financial arrangements rules apply as if—
 
-  - **(a)** the reference to section EW 31 were to section EZ 38; and
+  - **(a)** the reference to section EW 31 were to section EZ 38; and
 
   - **(b)** the words financial arrangements rules read old financial arrangements rules.

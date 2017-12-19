@@ -4,7 +4,7 @@
 
 - **(1)** This section applies for the purposes of this Act, other than the PAYE rules, the FBT rules, the NRWT rules, the RWT rules, the ESCT rules, and the RSCT rules, for a person in their capacity of owner of an effective look-through interest for a look-through company (the *LTC*), for an income year, if—
 
-  - **(a)** for the LTC, an LTC election described in section HB 13(1) and (2) has been received by the Commissioner under section HB 13(3) and (4) for the income year; and
+  - **(a)** for the LTC, an LTC election described in section HB 13(1) and (2) has been received by the Commissioner under section HB 13(3) and (4) for the income year; and
 
   - **(b)** the LTC meets the requirements in the definition of **look-through company** at all times in the income year; and
 
@@ -16,7 +16,7 @@
 
 ### When this section applies: revocation ignored
 
-- **(3)** An owner's revocation notice for the income year is ignored for the purposes of this section and section HB 13(4)﻿(a) if the owner stops having a look-through interest in the LTC and the new owner reverses the revocation notice before the start of the income year by notice to the Commissioner.
+- **(3)** An owner's revocation notice for the income year is ignored for the purposes of this section and section HB 13(4)﻿(a) if the owner stops having a look-through interest in the LTC and the new owner reverses the revocation notice before the start of the income year by notice to the Commissioner.
 
 ### Look-through for effective look-through interest
 

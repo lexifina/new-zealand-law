@@ -6,7 +6,7 @@
 
   - **(a)** means legal or equitable ownership; and
 
-  - **(b)** includes ownership of the kinds described in sections EE 3 to EE 5.
+  - **(b)** includes ownership of the kinds described in sections EE 3 to EE 5.
 
 ### Shared ownership
 

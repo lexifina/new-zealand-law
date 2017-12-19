@@ -6,7 +6,7 @@
 
 ### Minors’ beneficiary income
 
-- **(2)** An amount of beneficiary income to which section HC 35 applies that is derived in an income year by a person who is a minor is treated as if it were trustee income for the purposes of—
+- **(2)** An amount of beneficiary income to which section HC 35 applies that is derived in an income year by a person who is a minor is treated as if it were trustee income for the purposes of—
 
   - **(a)** determining the tax rate that applies; and
 
@@ -16,7 +16,7 @@
 
 ### Exclusions from corpus
 
-- **(3)** The amount that is the market value of a property settlement referred to in section HC 4(3) to (5) is treated as trustee income of the trustee of the recipient trust derived in the income year of settlement.
+- **(3)** The amount that is the market value of a property settlement referred to in section HC 4(3) to (5) is treated as trustee income of the trustee of the recipient trust derived in the income year of settlement.
 
 *Defined in this Act: amount, beneficiary income, corpus, income, income year, minor, pay, return of income, settlement, trustee, trustee income*
 

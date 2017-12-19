@@ -10,7 +10,7 @@
 
 ### Date of acquisition
 
-- **(3)** The transferee is treated as having acquired property in the residential land on the relevant date, for the transferor’s acquisition, in section CB 6A(1) to (4).
+- **(3)** The transferee is treated as having acquired property in the residential land on the relevant date, for the transferor’s acquisition, in section CB 6A(1) to (4).
 
 *Defined in this Act: date of transfer, dispose, residential land, settlement of relationship property*
 

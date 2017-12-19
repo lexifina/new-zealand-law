@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections CB 30 and DB 38 to DB 40 (which relate to patent applications and patent rights) when a patent application with complete specifications or a patent right is transferred on a settlement of relationship property.
+- **(1)** This section applies for the purposes of sections CB 30 and DB 38 to DB 40 (which relate to patent applications and patent rights) when a patent application with complete specifications or a patent right is transferred on a settlement of relationship property.
 
 ### Transfer: part of expenditure or cost of rights
 

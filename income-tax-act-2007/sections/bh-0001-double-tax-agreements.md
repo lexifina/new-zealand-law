@@ -40,7 +40,7 @@
 
 ### Overriding effect
 
-- **(4)** Despite anything in this Act, except subsection (5) or (5B) or section BG 1 (Tax avoidance), or in any other Inland Revenue Act or the Official Information Act 1982 or the Privacy Act 1993, a double tax agreement has effect in relation to—
+- **(4)** Despite anything in this Act, except subsection (5) or (5B) or section BG 1 (Tax avoidance), or in any other Inland Revenue Act or the Official Information Act 1982 or the Privacy Act 1993, a double tax agreement has effect in relation to—
 
   - **(a)** income tax:
 

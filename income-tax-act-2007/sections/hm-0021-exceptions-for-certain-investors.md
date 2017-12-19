@@ -2,19 +2,19 @@
 
 ### Investor classes
 
-- **(1)** The rule for a minimum number of investors in section HM 14(1) does not apply if—
+- **(1)** The rule for a minimum number of investors in section HM 14(1) does not apply if—
 
   - **(a)** an investor class of the entity includes at least 1 investor listed in schedule 29, part A (Portfolio investment entities: listed investors):
 
-  - **(b)** the only income that the investor derives is exempt income under section CW 41 or CW 42 (which relate to charities).
+  - **(b)** the only income that the investor derives is exempt income under section CW 41 or CW 42 (which relate to charities).
 
 ### Certain investors
 
-- **(2)** The rule for maximum investor interests in section HM 15(1) does not apply if the investor is—
+- **(2)** The rule for maximum investor interests in section HM 15(1) does not apply if the investor is—
 
   - **(a)** listed in schedule 29, part A or B:
 
-  - **(b)** a person whose only income is exempt income under section CW 41 or CW 42.
+  - **(b)** a person whose only income is exempt income under section CW 41 or CW 42.
 
 ### Certain investors in listed PIEs
 
@@ -32,7 +32,7 @@
 
 ## History
 
-- Section HM 21: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 21: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 21(1): substituted, on 29 August 2011, by section 64(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 21(2) heading: amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 90(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 21(2): substituted, on 29 August 2011, by section 64(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -2,7 +2,7 @@
 
 ### Types of distributions and gifts
 
-- **(1)** This subpart provides a value for property that is disposed of under the transactions referred to in section FC 10 and under transactions that are—
+- **(1)** This subpart provides a value for property that is disposed of under the transactions referred to in section FC 10 and under transactions that are—
 
   - **(a)** the transfer of a person’s estate to an executor or administrator on the death of the person:
 

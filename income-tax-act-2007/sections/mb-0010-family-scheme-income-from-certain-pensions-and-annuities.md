@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purpose of determining the amount that represents the family scheme income of a person for an income year when the person derives in the income year a pension or annuity that is exempt income of the person under section CW 4 (Annuities under life insurance policies) or is a pension from a superannuation fund.
+- **(1)** This section applies for the purpose of determining the amount that represents the family scheme income of a person for an income year when the person derives in the income year a pension or annuity that is exempt income of the person under section CW 4 (Annuities under life insurance policies) or is a pension from a superannuation fund.
 
 ### Half of pension or annuity included in family scheme income
 

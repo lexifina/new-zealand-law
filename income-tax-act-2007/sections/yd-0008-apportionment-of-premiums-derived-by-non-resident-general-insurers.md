@@ -24,9 +24,9 @@
 
 - **(3)** The following provisions apply in relation to taxation of the 10% amount:
 
-  - **(a)** the insurer is denied a deduction for expenditure or loss incurred, under section DW 3 (Non-resident general insurers and shippers):
+  - **(a)** the insurer is denied a deduction for expenditure or loss incurred, under section DW 3 (Non-resident general insurers and shippers):
 
-  - **(b)** sections HD 16 (Non-resident general insurers) and HD 17 (Agent paying premiums to residents of Switzerland) apply to impose certain obligations in relation to payment of income tax and provision of tax returns and other information.
+  - **(b)** sections HD 16 (Non-resident general insurers) and HD 17 (Agent paying premiums to residents of Switzerland) apply to impose certain obligations in relation to payment of income tax and provision of tax returns and other information.
 
 ### Types of insurance
 

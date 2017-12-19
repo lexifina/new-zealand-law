@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purpose of determining the amount that represents the family scheme income of a person to whom section MB 8 does not apply for an income year when the person has an employer who makes available—
+- **(1)** This section applies for the purpose of determining the amount that represents the family scheme income of a person to whom section MB 8 does not apply for an income year when the person has an employer who makes available—
 
   - **(a)** a motor vehicle for the person's private use when, under the terms of the person's employment, the person would be entitled to a greater amount of employment income should the person choose, or have chosen, not to receive the benefit of the motor vehicle:
 
-  - **(b)** a short-term charge facility as defined in section CX 25(3) (Benefits provided by charitable organisations).
+  - **(b)** a short-term charge facility as defined in section CX 25(3) (Benefits provided by charitable organisations).
 
 ### What is included in family scheme income
 

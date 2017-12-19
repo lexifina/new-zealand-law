@@ -22,7 +22,7 @@
 
 ### Withholding tax limitation
 
-- **(5)** A person is denied a deduction for an amount of expenditure or loss to the extent to which it is incurred in deriving non-resident passive income of the kind referred to in section RF 2(3) (Non-resident passive income).
+- **(5)** A person is denied a deduction for an amount of expenditure or loss to the extent to which it is incurred in deriving non-resident passive income of the kind referred to in section RF 2(3) (Non-resident passive income).
   This rule is called the **withholding tax limitation**.
 
 ### Non-residents’ foreign-sourced income limitation

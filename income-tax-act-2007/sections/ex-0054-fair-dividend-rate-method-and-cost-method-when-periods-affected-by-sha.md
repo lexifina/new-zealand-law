@@ -4,9 +4,9 @@
 
 - **(1)** This section provides for the calculation, for an income year or unit valuation period (the **affected period**) in which a share reorganisation occurs, of the following:
 
-  - **(a)** the item **peak holding differential** for the purposes of the formulas in sections EX 52(8), EX 53(10), and EX 56(15):
+  - **(a)** the item **peak holding differential** for the purposes of the formulas in sections EX 52(8), EX 53(10), and EX 56(15):
 
-  - **(b)** the item **average cost** for the purposes of the formulas in sections EX 52(8), EX 52(12), EX 53(10) and EX 56(5) and (15):
+  - **(b)** the item **average cost** for the purposes of the formulas in sections EX 52(8), EX 52(12), EX 53(10) and EX 56(5) and (15):
 
   - **(c)** the item **increase** for the purposes of the formula in section EX 56(5).
 

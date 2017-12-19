@@ -24,11 +24,11 @@
 
   - **(a)** a change occurs to the amounts of tax for PAYE income payments set out in schedule 2; and
 
-  - **(b)** an employee receives more than 1 payment of salary or wages for the week as described in section RD 12.
+  - **(b)** an employee receives more than 1 payment of salary or wages for the week as described in section RD 12.
 
 ### Determining amount of tax
 
-- **(4)** The total amount of tax for all payments of salary or wages for the week in which the change occurs is the amount determined under section RD 12.
+- **(4)** The total amount of tax for all payments of salary or wages for the week in which the change occurs is the amount determined under section RD 12.
 
 ### Later payment for earlier services
 

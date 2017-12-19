@@ -16,4 +16,4 @@ A PAYE intermediary must—
 
 ## History
 
-- Section RP 14(ab): inserted, on 6 January 2010, by section 549 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 14(ab): inserted, on 6 January 2010, by section 549 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

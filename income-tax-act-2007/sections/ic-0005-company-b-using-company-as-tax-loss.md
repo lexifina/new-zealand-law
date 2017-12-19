@@ -4,15 +4,15 @@
 
 - **(1)** Company A may make a tax loss available to company B to subtract from its net income under section IA 3(2) (Using tax losses in tax year) only if—
 
-  - **(a)** company A and company B have minimum common ownership for the relevant period as set out in sections IC 2(2) and IC 6; and
+  - **(a)** company A and company B have minimum common ownership for the relevant period as set out in sections IC 2(2) and IC 6; and
 
-  - **(b)** company A meets the residence requirements of section IC 7; and
+  - **(b)** company A meets the residence requirements of section IC 7; and
 
-  - **(c)** company A has the required continuity of ownership under section IC 2(1) and, if it applies, section IC 10(2)﻿(a); and
+  - **(c)** company A has the required continuity of ownership under section IC 2(1) and, if it applies, section IC 10(2)﻿(a); and
 
-  - **(d)** the amount falls within the limits set by section IC 8(1) and (2); and
+  - **(d)** the amount falls within the limits set by section IC 8(1) and (2); and
 
-  - **(e)** the payment and notification requirements of section IC 9 are met.
+  - **(e)** the payment and notification requirements of section IC 9 are met.
 
 ### Method: election or subvention payment
 

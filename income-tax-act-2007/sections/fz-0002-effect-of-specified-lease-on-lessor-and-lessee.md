@@ -42,11 +42,11 @@
 
 ### Consideration more than amount determined under subsection (4)
 
-- **(7)** Despite subsection (6), if the value of the consideration on the sale, assignment, or lease is more than the amount determined under subsection (4), the part, if any, of the excess that is not paid to the lessee is treated as income under section CZ 20 (Disposal of personal property lease asset under specified lease).
+- **(7)** Despite subsection (6), if the value of the consideration on the sale, assignment, or lease is more than the amount determined under subsection (4), the part, if any, of the excess that is not paid to the lessee is treated as income under section CZ 20 (Disposal of personal property lease asset under specified lease).
 
 ### Associated persons
 
-- **(8)** If the lessee under a specified lease, or another person who is associated with the lessee, at any time acquires the personal property lease asset, and disposes of the asset, and the value of the consideration for the disposal is more than the value of the consideration for which the lessee or other person acquired it, an amount equal to the excess is income under section CZ 20.
+- **(8)** If the lessee under a specified lease, or another person who is associated with the lessee, at any time acquires the personal property lease asset, and disposes of the asset, and the value of the consideration for the disposal is more than the value of the consideration for which the lessee or other person acquired it, an amount equal to the excess is income under section CZ 20.
 
 ### Meaning of outstanding balance
 

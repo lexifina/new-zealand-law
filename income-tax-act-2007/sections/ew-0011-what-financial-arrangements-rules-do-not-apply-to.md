@@ -8,7 +8,7 @@ The financial arrangements rules do not apply to—
 
   - **(i)** non-resident financial arrangement income; or
 
-  - **(ii)** income derived under a notional loan under section FG 3 (Notional interest):
+  - **(ii)** income derived under a notional loan under section FG 3 (Notional interest):
 
 - **(c)** interest paid by the Commissioner under Part 7 of the Tax Administration Act 1994 for an overpayment of income tax:
 

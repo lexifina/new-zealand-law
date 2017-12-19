@@ -14,7 +14,7 @@
 
 ### Income: closing value of trading stock
 
-- **(2)** The value of the trading stock, calculated under section EB 3 (Valuation of trading stock), is income of the person in the income year.
+- **(2)** The value of the trading stock, calculated under section EB 3 (Valuation of trading stock), is income of the person in the income year.
 
 ### Income: closing value of livestock
 

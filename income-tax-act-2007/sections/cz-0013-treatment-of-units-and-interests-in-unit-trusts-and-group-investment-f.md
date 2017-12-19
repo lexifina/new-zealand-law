@@ -6,7 +6,7 @@
 
 ### Election made for units or interests
 
-- **(2)** All units or interests to which subsection (1) applies and for which an election has been made relying on paragraph (c) of the definition of the term **shares of the same class** in section YA 1 (Definitions) are treated on and from 1 April 1996 as if the election made in reliance upon paragraph (c) had never been made.
+- **(2)** All units or interests to which subsection (1) applies and for which an election has been made relying on paragraph (c) of the definition of the term **shares of the same class** in section YA 1 (Definitions) are treated on and from 1 April 1996 as if the election made in reliance upon paragraph (c) had never been made.
 
 ### Exclusion
 

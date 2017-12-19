@@ -4,11 +4,11 @@
 
 - **(1)** This section applies in an income year when an employer that is a close company provides a fringe benefit to a shareholder-employee if, in the preceding income year,—
 
-  - **(a)** the gross amounts of tax for both PAYE income payments and employer's superannuation cash contributions withheld under section RA 5(1)﻿(a) and (c) (Tax obligations for employment-related taxes) for the tax year, as modified by section RA 20(2) (Amalgamation of companies), were no more than $1,000,000; or
+  - **(a)** the gross amounts of tax for both PAYE income payments and employer's superannuation cash contributions withheld under section RA 5(1)﻿(a) and (c) (Tax obligations for employment-related taxes) for the tax year, as modified by section RA 20(2) (Amalgamation of companies), were no more than $1,000,000; or
 
   - **(b)** the only benefit provided by the employer was a fringe benefit—
 
-    - **(i)** arising under section CX 6(1) (Private use of motor vehicle); and
+    - **(i)** arising under section CX 6(1) (Private use of motor vehicle); and
 
     - **(ii)** limited to making available to shareholder-employees 1 vehicle or 2 vehicles for their private use; or
 
@@ -28,7 +28,7 @@
 
   - **(a)** at the rate of 49.25% of the taxable value of a fringe benefit; or
 
-  - **(b)** by calculating for the relevant income year the total pay of each employee under sections RD 50 and RD 53.
+  - **(b)** by calculating for the relevant income year the total pay of each employee under sections RD 50 and RD 53.
 
 ### Replacing rate with calculated liability
 
@@ -41,7 +41,7 @@
 
 ### More than 1 business
 
-- **(6)** If an employer ceases business and starts a new business, or operates 2 or more businesses at the same time, the total of all amounts of tax withheld under section RA 5(1)﻿(a) and (c) must be aggregated.
+- **(6)** If an employer ceases business and starts a new business, or operates 2 or more businesses at the same time, the total of all amounts of tax withheld under section RA 5(1)﻿(a) and (c) must be aggregated.
 
 *Defined in this Act: amount of tax, ask, business, close company, Commissioner, employee, employer, employer's superannuation cash contribution, FBT, fringe benefit, gross, income year, inform, pay, PAYE income payment, quarter, shareholder-employee, tax year*
 

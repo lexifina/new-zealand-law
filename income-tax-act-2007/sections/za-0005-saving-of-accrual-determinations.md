@@ -14,7 +14,7 @@
 
   - **(c)** the determination is about—
 
-    - **(i)** a taxation law that is repealed by section ZA 1 (the **old law**); or
+    - **(i)** a taxation law that is repealed by section ZA 1 (the **old law**); or
 
     - **(ii)** a taxation law in the Income Tax Act 1994 or the Income Tax Act 1976 that preceded and corresponded to the old law; and
 

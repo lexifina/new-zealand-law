@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a person (the *interest holder*), who calculates under the fair dividend rate method the FIF income from an attributing interest in a FIF for an income year,—
 
-  - **(a)** is required under section EX 52A to use the fair dividend rate periodic method:
+  - **(a)** is required under section EX 52A to use the fair dividend rate periodic method:
 
   - **(b)** determines the market value of the attributing interest for each period of a day (the *unit valuation period*) in the income year and—
 
@@ -38,9 +38,9 @@
 
   - **(b)** are not, at the beginning of the income year, included in a direct income interest of 10% or more in a FIF that, at the beginning of the year,—
 
-    - **(i)** meets the requirements of section EX 35(b)﻿(i) to (iii); and
+    - **(i)** meets the requirements of section EX 35(b)﻿(i) to (iii); and
 
-    - **(ii)** does not have its liability for income tax reduced by an exemption, allowance, or relief referred to in section EX 35(c)﻿(i) or (ii).
+    - **(ii)** does not have its liability for income tax reduced by an exemption, allowance, or relief referred to in section EX 35(c)﻿(i) or (ii).
 
 ### Exclusion for certain managed funds
 
@@ -94,7 +94,7 @@
 
     - **(ii)** the difference between the greatest shareholding in the period and the shareholding at the end of the period; or
 
-  - **(b)** if a share reorganisation occurs in the period, the amount calculated under section EX 54 for the period.
+  - **(b)** if a share reorganisation occurs in the period, the amount calculated under section EX 54 for the period.
 
 ### Average cost
 
@@ -102,7 +102,7 @@
 
   - **(a)** if no share reorganisation occurs in the unit valuation period, the total amount of expenditure that the interest holder incurs in acquiring or increasing during the period the attributing interest in the FIF divided by the total for the period of the shareholding increase in the attributing interest in the FIF for each acquisition or increase; or
 
-  - **(b)** if a share reorganisation occurs in the period, the amount calculated under section EX 54 for the period.
+  - **(b)** if a share reorganisation occurs in the period, the amount calculated under section EX 54 for the period.
 
 ### Quick sale gain amount formula
 
@@ -126,7 +126,7 @@
 
 ### Deemed transaction under section EX 67 ignored
 
-- **(16B)** For the purposes of subsection (9), if the person is treated as disposing of or acquiring an attributing interest in an income year under section EX 67, the disposal or acquisition is ignored.
+- **(16B)** For the purposes of subsection (9), if the person is treated as disposing of or acquiring an attributing interest in an income year under section EX 67, the disposal or acquisition is ignored.
 
 ### Treatment of attributing interests subject to returning share transfer
 

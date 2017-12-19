@@ -26,7 +26,7 @@
 
   - **(a)** *base concession amount* is the lesser of the following:
 
-    - **(i)** the cancelled amount described in section IT 1 (Cancellation of life insurer's policyholder net losses); and
+    - **(i)** the cancelled amount described in section IT 1 (Cancellation of life insurer's policyholder net losses); and
 
     - **(ii)** the amount of available tax loss for the tax year that corresponds with the income year that includes 1 July 2010, before applying this section for the year:
 

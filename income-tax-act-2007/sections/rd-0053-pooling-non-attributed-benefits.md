@@ -6,13 +6,13 @@
 
   - **(a)** a benefit provided to a former employee; or
 
-  - **(b)** an employment-related loan provided by a life insurer under section CX 11 (Employment-related loans: loans by life insurers); or
+  - **(b)** an employment-related loan provided by a life insurer under section CX 11 (Employment-related loans: loans by life insurers); or
 
-  - **(c)** a benefit to which section RD 48 applies that cannot be attributed to a particular employee; or
+  - **(c)** a benefit to which section RD 48 applies that cannot be attributed to a particular employee; or
 
-  - **(d)** an attributed benefit to which section RD 49(2) applies; or
+  - **(d)** an attributed benefit to which section RD 49(2) applies; or
 
-  - **(e)** subsidised transport to which section RD 49(3) applies.
+  - **(e)** subsidised transport to which section RD 49(3) applies.
 
 ### Pooling value
 

@@ -6,9 +6,9 @@
 
   - **(a)** a net asset balance remains outstanding for an income year after the application of—
 
-    - **(i)** first, section DG 12, if applicable; or
+    - **(i)** first, section DG 12, if applicable; or
 
-    - **(ii)** secondly, section DG 11; and
+    - **(ii)** secondly, section DG 11; and
 
   - **(b)** the company is 1 or more of—
 
@@ -43,7 +43,7 @@
 
 - **(4)** In the formula in subsection (3),—
 
-  - **(a)** **net asset balance** is the amount of the net asset balance after the application of section DG 11 or DG 12, as applicable, and as recalculated under subsection (6):
+  - **(a)** **net asset balance** is the amount of the net asset balance after the application of section DG 11 or DG 12, as applicable, and as recalculated under subsection (6):
 
   - **(b)** **company's interest** is the relevant voting interest in company A, expressed as a percentage.
 
@@ -51,7 +51,7 @@
 
 - **(5)** If the debt value for the company for the income year is equal to or less than its share of the net asset balance for the income year, the company is allowed a deduction of a portion of interest expenditure incurred for the income year,—
 
-  - **(a)** of an amount calculated by company A using the formula in section DG 11(3B); and
+  - **(a)** of an amount calculated by company A using the formula in section DG 11(3B); and
 
   - **(b)** treating the total interest expenditure for the income year as if it were the item *interest expenditure* in the formula.
 
@@ -79,7 +79,7 @@
 
 - **(9)** The company is allowed a deduction for the income year of a portion of the reduced amount described in subsection (7),—
 
-  - **(a)** of an amount calculated by company A using the formula in section DG 11(3B); and
+  - **(a)** of an amount calculated by company A using the formula in section DG 11(3B); and
 
   - **(b)** treating the reduced amount as if it were the item *interest expenditure* in the formula.
 
@@ -107,7 +107,7 @@
 
 ### Net asset balance
 
-- **(11)** If a net asset balance remains outstanding after the application of this section for an income year, the amount must be used under section DG 14.
+- **(11)** If a net asset balance remains outstanding after the application of this section for an income year, the amount must be used under section DG 14.
 
 > Example
 >

@@ -14,7 +14,7 @@
 
 ### Basis of time limits for and after transitional period
 
-- **(4)** For the purposes of this section and section CW 16C, and for the period referred to in subsection (1), a time limit may be either—
+- **(4)** For the purposes of this section and section CW 16C, and for the period referred to in subsection (1), a time limit may be either—
 
   - **(a)** the actual period of continuous work of the employee at the distant workplace; or
 

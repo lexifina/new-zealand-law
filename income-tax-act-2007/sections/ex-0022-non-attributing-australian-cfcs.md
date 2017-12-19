@@ -22,7 +22,7 @@
 
 ### No attributed CFC income or loss
 
-- **(2)** Sections CQ 2(1)﻿(i) (When attributed CFC income arises) and DN 2(1)﻿(i) (When attributed CFC loss arises) provide that no attributed CFC income or attributed CFC loss arises from a non-attributing Australian CFC.
+- **(2)** Sections CQ 2(1)﻿(i) (When attributed CFC income arises) and DN 2(1)﻿(i) (When attributed CFC loss arises) provide that no attributed CFC income or attributed CFC loss arises from a non-attributing Australian CFC.
 
 ### CFCs with interest in FIF: look-through approach
 

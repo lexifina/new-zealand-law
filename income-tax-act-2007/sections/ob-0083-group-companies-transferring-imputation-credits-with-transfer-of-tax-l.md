@@ -2,7 +2,7 @@
 
 ### Election
 
-- **(1)** When a company that is an ICA company (the *loss company*) makes a tax loss available under section IC 5 (Company B using company A’s tax loss) to another ICA company (the *profit company*) for a tax year, the loss company may choose that the loss company or another company meeting the requirements of subsection (5) be able to transfer, when or after the tax loss is made available, imputation credits to the profit company.
+- **(1)** When a company that is an ICA company (the *loss company*) makes a tax loss available under section IC 5 (Company B using company A’s tax loss) to another ICA company (the *profit company*) for a tax year, the loss company may choose that the loss company or another company meeting the requirements of subsection (5) be able to transfer, when or after the tax loss is made available, imputation credits to the profit company.
 
 ### No election if companies in wholly-owned group
 
@@ -18,9 +18,9 @@
 
 - **(4)** In the formula,—
 
-  - **(a)** *loss offsets* is the amount of tax loss that is subject to the election under section IC 5(2)﻿(a) made by the loss company in favour of the profit company:
+  - **(a)** *loss offsets* is the amount of tax loss that is subject to the election under section IC 5(2)﻿(a) made by the loss company in favour of the profit company:
 
-  - **(b)** *subvention payments* is the amount of the payments referred to in section IC 5(2)﻿(b) made by the profit company to the loss company in relation to the tax loss:
+  - **(b)** *subvention payments* is the amount of the payments referred to in section IC 5(2)﻿(b) made by the profit company to the loss company in relation to the tax loss:
 
   - **(c)** *tax rate* is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year.
 
@@ -34,11 +34,11 @@
 
   - **(c)** there is no wholly-owned group of companies that includes the company and the profit company or the loss company and the profit company; and
 
-  - **(d)** the company, the loss company, and the profit company meet the requirements of section OA 8 (Shareholder continuity requirements for memorandum accounts) for the carrying forward of imputation credits during the period beginning from the end of the income year in which the tax loss arises and ending with the transfer of the imputation credits; and
+  - **(d)** the company, the loss company, and the profit company meet the requirements of section OA 8 (Shareholder continuity requirements for memorandum accounts) for the carrying forward of imputation credits during the period beginning from the end of the income year in which the tax loss arises and ending with the transfer of the imputation credits; and
 
   - **(e)** the transfer occurs in the period of 4 income years beginning from the end of the income year in which the tax loss arises; and
 
-  - **(f)** notice of the election meeting the requirements of section OB 84 is given to the Commissioner.
+  - **(f)** notice of the election meeting the requirements of section OB 84 is given to the Commissioner.
 
 ### Profit company must attach imputation credits to dividend
 
@@ -50,7 +50,7 @@
 
 ### Effect on election if tax loss reduced
 
-- **(8)** If a loss company makes an election under subsection (1) relating to a tax loss for a tax year that is made available to more than 1 profit company and the amount of tax loss made available to a profit company is reduced under section IC 11 (Reduction of amounts used by companies), the maximum amount of imputation credits able to be transferred to the profit company under the election is reduced by the same proportion as the amount of tax loss made available to the profit company is reduced under section IC 11.
+- **(8)** If a loss company makes an election under subsection (1) relating to a tax loss for a tax year that is made available to more than 1 profit company and the amount of tax loss made available to a profit company is reduced under section IC 11 (Reduction of amounts used by companies), the maximum amount of imputation credits able to be transferred to the profit company under the election is reduced by the same proportion as the amount of tax loss made available to the profit company is reduced under section IC 11.
 
 *Defined in this Act: Commissioner, company, dividend, group of companies, ICA company, imputation credit, income year, notice, notify, ownership interest, pay, tax loss, tax year, wholly-owned group of companies*
 

@@ -6,7 +6,7 @@
 
 ### Ring-fencing rule for loss calculated under attributable FIF income method
 
-- **(2)** The deduction for a FIF loss calculated under the attributable FIF income method is subject to the jurisdictional ring-fencing rule in section DN 8.
+- **(2)** The deduction for a FIF loss calculated under the attributable FIF income method is subject to the jurisdictional ring-fencing rule in section DN 8.
 
 ### Link with subpart DA
 

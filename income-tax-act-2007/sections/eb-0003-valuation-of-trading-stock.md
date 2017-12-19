@@ -8,9 +8,9 @@
 
 - **(2)** The value determined under subsection (1) is—
 
-  - **(a)** the closing value of the trading stock for the income year for the purposes of section CH 1 (Adjustment for closing values of trading stock, livestock, and excepted financial arrangements); and
+  - **(a)** the closing value of the trading stock for the income year for the purposes of section CH 1 (Adjustment for closing values of trading stock, livestock, and excepted financial arrangements); and
 
-  - **(b)** the opening value of the trading stock for the next income year for the purposes of section DB 49 (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
+  - **(b)** the opening value of the trading stock for the next income year for the purposes of section DB 49 (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
 ### Excepted financial arrangements valued at cost
 

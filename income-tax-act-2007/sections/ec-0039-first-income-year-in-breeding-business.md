@@ -26,7 +26,7 @@
 
 ### Determination of reduction
 
-- **(4)** The reduction that applies is determined under section EC 41, EC 42, EZ 5, or EZ 6 (which relate to bloodstock).
+- **(4)** The reduction that applies is determined under section EC 41, EC 42, EZ 5, or EZ 6 (which relate to bloodstock).
 
 *Defined in this Act: bloodstock, broodmare, business, cost price, income year, year*
 

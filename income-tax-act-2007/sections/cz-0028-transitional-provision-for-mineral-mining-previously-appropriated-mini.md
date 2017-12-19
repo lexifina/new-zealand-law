@@ -8,7 +8,7 @@
 
   - **(b)** the income year precedes the 2014–15 income year; and
 
-  - **(c)** the mineral miner has a deduction under section DU 4 (Income appropriated to expenditure) and a corresponding amount of income under section CU 9 (Previous deduction for income appropriated) as those sections were immediately before the enactment of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014; and
+  - **(c)** the mineral miner has a deduction under section DU 4 (Income appropriated to expenditure) and a corresponding amount of income under section CU 9 (Previous deduction for income appropriated) as those sections were immediately before the enactment of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014; and
 
   - **(d)** as a result of the application of those sections, the mineral miner has an income tax liability for the 2014–15 income year.
 

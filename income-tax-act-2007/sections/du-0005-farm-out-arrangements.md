@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a farm-in party under a farm-out arrangement incurs farm-in expenditure that, if it were incurred by the farm-out party, would fall into 1 of the classes of mining expenditure referred to in section DU 8(1).
+- **(1)** This section applies when a farm-in party under a farm-out arrangement incurs farm-in expenditure that, if it were incurred by the farm-out party, would fall into 1 of the classes of mining expenditure referred to in section DU 8(1).
 
 ### Treatment of farm-in expenditure
 

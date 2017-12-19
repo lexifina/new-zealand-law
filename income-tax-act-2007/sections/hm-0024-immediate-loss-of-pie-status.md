@@ -2,11 +2,11 @@
 
 An entity loses PIE status immediately if it does not meet—
 
-- **(a)** the residence requirements of section HM 8:
+- **(a)** the residence requirements of section HM 8:
 
-- **(b)** the requirements of section HM 9 about the nature of the entity:
+- **(b)** the requirements of section HM 9 about the nature of the entity:
 
-- **(c)** the requirements of section HM 17 concerning rights to investment proceeds.
+- **(c)** the requirements of section HM 17 concerning rights to investment proceeds.
 
 *Defined in this Act: PIE*
 

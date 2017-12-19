@@ -6,7 +6,7 @@
 
   - **(a)** a foreign investment PIE has an investment consisting of shares in a company resident in New Zealand; and
 
-  - **(b)** a notified foreign investor in the PIE is a non-resident who meets the requirements of section LP 2(1)﻿(c) (Tax credits for supplementary dividends); and
+  - **(b)** a notified foreign investor in the PIE is a non-resident who meets the requirements of section LP 2(1)﻿(c) (Tax credits for supplementary dividends); and
 
   - **(c)** the company has declared a dividend to be paid on a later date.
 

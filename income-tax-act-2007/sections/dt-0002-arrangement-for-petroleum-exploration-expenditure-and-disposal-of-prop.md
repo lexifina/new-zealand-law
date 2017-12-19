@@ -4,7 +4,7 @@
 
 - **(1)** This section applies to a person and an arrangement if—
 
-  - **(a)** the person may incur expenditure under the arrangement and would be allowed a deduction for the expenditure under section DT 1; and
+  - **(a)** the person may incur expenditure under the arrangement and would be allowed a deduction for the expenditure under section DT 1; and
 
   - **(b)** the person or a person associated with them may dispose of property—
 
@@ -38,7 +38,7 @@
 
 - **(4)** In the formulas in subsections (2) and (3),—
 
-  - **(a)** **expenditure** is the amount of expenditure for which the person would be allowed a deduction in the income year under section DT 1(1):
+  - **(a)** **expenditure** is the amount of expenditure for which the person would be allowed a deduction in the income year under section DT 1(1):
 
   - **(b)** **consideration** is the total consideration for the property that is derived before or during the income year:
 
@@ -46,13 +46,13 @@
 
     - **(i)** the amount of consideration; and
 
-    - **(ii)** the amount of expenditure for which a person would be allowed a deduction in earlier income years under section DT 1(1):
+    - **(ii)** the amount of expenditure for which a person would be allowed a deduction in earlier income years under section DT 1(1):
 
-  - **(d)** **previous expenditure** is the amount of expenditure for which a person would be allowed a deduction in earlier income years under section DT 1(1).
+  - **(d)** **previous expenditure** is the amount of expenditure for which a person would be allowed a deduction in earlier income years under section DT 1(1).
 
 ### Order of reduction
 
-- **(5)** When an adjustment under subsection (3) is being made, deductions are treated as denied in the same order in time as they would have been allowed under section DT 1(1).
+- **(5)** When an adjustment under subsection (3) is being made, deductions are treated as denied in the same order in time as they would have been allowed under section DT 1(1).
 
 ### Application of Tax Administration Act 1994
 

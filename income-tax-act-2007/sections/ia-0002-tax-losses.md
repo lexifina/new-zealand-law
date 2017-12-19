@@ -6,7 +6,7 @@
 
 ### Loss balances carried forward
 
-- **(2)** If the person has a loss balance carried forward under section IA 3(4) to the tax year, the amount is included in their tax loss for the tax year to the extent to which it is not subtracted under section IA 4(1)﻿(a) from their net income for the tax year.
+- **(2)** If the person has a loss balance carried forward under section IA 3(4) to the tax year, the amount is included in their tax loss for the tax year to the extent to which it is not subtracted under section IA 4(1)﻿(a) from their net income for the tax year.
 
 ### Net losses
 
@@ -18,15 +18,15 @@
 
   - **(a)** a member fund that incurs excess expenditure:
 
-    - **(i)** the amount that is included in the tax loss under section DV 5(4)﻿(b) (Investment funds: transfer of expenditure to master funds); and
+    - **(i)** the amount that is included in the tax loss under section DV 5(4)﻿(b) (Investment funds: transfer of expenditure to master funds); and
 
-    - **(ii)** the amount that the fund chooses under section DV 7(2) (Carry forward of expenditure) to treat as an amount added to the tax loss under this section:
+    - **(ii)** the amount that the fund chooses under section DV 7(2) (Carry forward of expenditure) to treat as an amount added to the tax loss under this section:
 
-  - **(b)** a person whose imputation credits are included in their annual gross income for the tax year: the amount of converted imputation credits arising under section LE 2 (Use of remaining credits by companies and trustees) for the tax year:
+  - **(b)** a person whose imputation credits are included in their annual gross income for the tax year: the amount of converted imputation credits arising under section LE 2 (Use of remaining credits by companies and trustees) for the tax year:
 
-  - **(c)** a person who has an unallocated deduction for the payment of a supplementary dividend in the corresponding income year: the amount referred to in section LP 10(3) (Limitation on deductions) for the tax year:
+  - **(c)** a person who has an unallocated deduction for the payment of a supplementary dividend in the corresponding income year: the amount referred to in section LP 10(3) (Limitation on deductions) for the tax year:
 
-  - **(d)** a company (**company A**) if an Australian ICA company has chosen under section OB 69(5) (Further income tax paid satisfying liability for income tax) to have a payment converted into a tax loss component of company A: the amount calculated under section OB 69(7) for the tax year:
+  - **(d)** a company (**company A**) if an Australian ICA company has chosen under section OB 69(5) (Further income tax paid satisfying liability for income tax) to have a payment converted into a tax loss component of company A: the amount calculated under section OB 69(7) for the tax year:
 
   - **(e)** a person who has an unused attributed controlled foreign company (CFC) net loss for the tax year: the amount referred to in section IQ 2(3) (Ring-fencing cap on attributed CFC net losses) for the tax year:
 
@@ -50,9 +50,9 @@
 
   - **(b)** includes—
 
-    - **(i)** an unused amount of a net loss or an amount treated as a net loss or as an available net loss of a person arising before the 2008–09 tax year which the person was entitled to have carried forward under section IE 1 (Net losses may be offset against future net income) of the Income Tax Act 2004 to that tax year:
+    - **(i)** an unused amount of a net loss or an amount treated as a net loss or as an available net loss of a person arising before the 2008–09 tax year which the person was entitled to have carried forward under section IE 1 (Net losses may be offset against future net income) of the Income Tax Act 2004 to that tax year:
 
-    - **(ii)** an amount included in a company's loss balance at the end of the tax year to which sections IZ 4 to IZ 6 (which relate to tax losses for tax years before 1992) apply, or other amounts in relation to which modified continuity rules apply.
+    - **(ii)** an amount included in a company's loss balance at the end of the tax year to which sections IZ 4 to IZ 6 (which relate to tax losses for tax years before 1992) apply, or other amounts in relation to which modified continuity rules apply.
 
 *Defined in this Act: amount, annual gross income, attributed CFC net loss, Australian ICA company, company, deduction, FIF net loss, imputation credit, income, loss balance, net income, net loss, pay, specified activity net loss, supplementary dividend, tax loss, tax loss component, tax year, trustee*
 

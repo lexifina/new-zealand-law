@@ -20,9 +20,9 @@
 
 - **(5)** If the debtor later repays the guarantor more than the guarantee payment, the excess paid by the debtor is—
 
-  - **(a)** income, under section CC 3(1) (Financial arrangements), of the guarantor; and
+  - **(a)** income, under section CC 3(1) (Financial arrangements), of the guarantor; and
 
-  - **(b)** a deduction that the debtor is allowed under section DB 13(1) (Repayment of debt in certain circumstances).
+  - **(b)** a deduction that the debtor is allowed under section DB 13(1) (Repayment of debt in certain circumstances).
 
 *Defined in this Act: amount, associated person, deduction, income*
 

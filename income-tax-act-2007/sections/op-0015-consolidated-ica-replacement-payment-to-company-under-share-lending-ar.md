@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** A consolidated imputation group has an imputation credit for the amount of an imputation credit attached under section OB 64 (Replacement payments) or treated as attached under section RE 25 (When amount of tax treated as imputation credit) to a replacement payment paid under a share-lending arrangement to a company that is part of the consolidated imputation group at the date of payment.
+- **(1)** A consolidated imputation group has an imputation credit for the amount of an imputation credit attached under section OB 64 (Replacement payments) or treated as attached under section RE 25 (When amount of tax treated as imputation credit) to a replacement payment paid under a share-lending arrangement to a company that is part of the consolidated imputation group at the date of payment.
 
 ### Table reference
 

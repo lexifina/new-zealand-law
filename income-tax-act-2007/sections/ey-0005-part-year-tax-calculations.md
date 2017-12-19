@@ -16,25 +16,25 @@
 
 ### Part-year calculations for transfers: application
 
-- **(3B)** Subsections (3C) to (5) apply where a life insurer (the *transferor*) transfers life insurance business to another life insurer (the *transferee*) and sections EY 23 to EY 27 apply to either or both of the transferor and transferee.
+- **(3B)** Subsections (3C) to (5) apply where a life insurer (the *transferor*) transfers life insurance business to another life insurer (the *transferee*) and sections EY 23 to EY 27 apply to either or both of the transferor and transferee.
 
 ### Part-year calculations for transfers: when non-resident transferor
 
-- **(3C)** If sections EY 23 to EY 27 apply to the transferee but not to the transferor, the transferee—
+- **(3C)** If sections EY 23 to EY 27 apply to the transferee but not to the transferor, the transferee—
 
-  - **(a)** does the calculations that would be required under this section for the transferor if sections EY 23 to EY 27 applied to the transferor; and
+  - **(a)** does the calculations that would be required under this section for the transferor if sections EY 23 to EY 27 applied to the transferor; and
 
   - **(b)** uses the results of the calculations in the way required under this section for a transferee.
 
 ### Part-year calculations for transfers
 
-- **(4)** A transferor to whom sections EY 23 to EY 27 apply does a part-year calculation immediately before the transfer, as described in subsection (2), for each class of policy in the transferred business, but only for their part-year ending on the day the transfer occurs.
+- **(4)** A transferor to whom sections EY 23 to EY 27 apply does a part-year calculation immediately before the transfer, as described in subsection (2), for each class of policy in the transferred business, but only for their part-year ending on the day the transfer occurs.
   A transferee to whom sections EY 23 to EY 27 apply also does a part-year calculation for the transferred policies, as described in subsection (2), but only for their part-year starting on the day the transfer occurs.
   The transferee's relevant opening part-year reserve amounts under sections EY 23 to EY 27 equal the transferor's relevant closing part-year reserve amounts immediately before the transfer, and if the life reinsurance associated with a class of policies is not assigned by the transferor to the transferee, those reserve amounts are calculated without subtracting relevant life reinsurance amounts.
 
 ### Class of policies transferred to insurer
 
-- **(4B)** If a class of policies (the *class*) is transferred by a transferor to whom sections EY 23 to EY 27 do not apply to a life insurer (the *insurer*) to whom sections EY 23 to EY 27 apply, the opening value of the reserve amounts for the class under sections EY 23 to EY 27 for the insurer is the closing value that the reserve amounts would have for the transferor if sections EY 23 to EY 27 applied to the transferor.
+- **(4B)** If a class of policies (the *class*) is transferred by a transferor to whom sections EY 23 to EY 27 do not apply to a life insurer (the *insurer*) to whom sections EY 23 to EY 27 apply, the opening value of the reserve amounts for the class under sections EY 23 to EY 27 for the insurer is the closing value that the reserve amounts would have for the transferor if sections EY 23 to EY 27 applied to the transferor.
 
 ### Part-year calculations for transfers: effect
 

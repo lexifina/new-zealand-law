@@ -6,7 +6,7 @@
 
 ### Claim probability
 
-- **(2)** In using the relevant expected death strain formula, the life insurer must use *claim probability* as defined in section EZ 54(4), without regard to the fact that the payment of the annuity is not contingent on the life insured’s death.
+- **(2)** In using the relevant expected death strain formula, the life insurer must use *claim probability* as defined in section EZ 54(4), without regard to the fact that the payment of the annuity is not contingent on the life insured’s death.
 
 ### Opening sum assured
 

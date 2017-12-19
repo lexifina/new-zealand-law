@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person has made an election in accordance with sections RE 13(1B) and RE 14(1B) and the amount of the cash dividend paid at the same time as the non-cash dividend is equal to or greater than the amount calculated by the formula in subsection (2).
+- **(1)** This section applies when a person has made an election in accordance with sections RE 13(1B) and RE 14(1B) and the amount of the cash dividend paid at the same time as the non-cash dividend is equal to or greater than the amount calculated by the formula in subsection (2).
 
 ### Calculation of amount of tax
 

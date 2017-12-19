@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when, through the application of sections RM 13 and RM 14, an overpayment of income tax by a company is not refunded to the company or transferred within a wholly-owned group of companies.
+- **(1)** This section applies when, through the application of sections RM 13 and RM 14, an overpayment of income tax by a company is not refunded to the company or transferred within a wholly-owned group of companies.
 
 ### Satisfying liabilities or retained
 

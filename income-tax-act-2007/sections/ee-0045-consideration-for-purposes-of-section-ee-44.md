@@ -2,7 +2,7 @@
 
 ### General rule
 
-- **(1)** For the purposes of section EE 44, the *consideration* equals the amount that a person derives excluding any GST charged if the person is a registered person, as modified by subsections (3) to (11) minus the amount (the *disposal cost*) that they incur in deriving that amount, to the extent to which the disposal cost—
+- **(1)** For the purposes of section EE 44, the *consideration* equals the amount that a person derives excluding any GST charged if the person is a registered person, as modified by subsections (3) to (11) minus the amount (the *disposal cost*) that they incur in deriving that amount, to the extent to which the disposal cost—
 
   - **(a)** is not allowed as a deduction to the person other than as a deduction for an amount of depreciation loss; and
 
@@ -10,11 +10,11 @@
 
 ### GST for disposal costs
 
-- **(1B)** All amounts deducted or deductible by the person under section 20(3) of the Goods and Services Tax Act 1985 in relation to the disposal cost described in subsection (1) are subtracted from the disposal costs under that subsection.
+- **(1B)** All amounts deducted or deductible by the person under section 20(3) of the Goods and Services Tax Act 1985 in relation to the disposal cost described in subsection (1) are subtracted from the disposal costs under that subsection.
 
 ### Consideration may be zero or negative
 
-- **(2)** For the purposes of section EE 44, the *consideration* may be zero or a negative amount.
+- **(2)** For the purposes of section EE 44, the *consideration* may be zero or a negative amount.
 
 ### Other than market value
 
@@ -78,7 +78,7 @@
 
 ### Item fitted to aircraft or aircraft engine in aircraft engine overhaul
 
-- **(12)** The amount that the person derives from the event referred to in section EE 47(11) is the adjusted tax value of the item before it is fitted as a replacement piece to an aircraft or aircraft engine as part of the aircraft engine overhaul.
+- **(12)** The amount that the person derives from the event referred to in section EE 47(11) is the adjusted tax value of the item before it is fitted as a replacement piece to an aircraft or aircraft engine as part of the aircraft engine overhaul.
 
 *Defined in this Act: adjusted tax value, aircraft engine, aircraft engine overhaul, amount, consideration, deduction, depreciation loss, dispose, geothermal well, GST, GST charged, New Zealand, registered person, relationship agreement, services, taxable supply*
 

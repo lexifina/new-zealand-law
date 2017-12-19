@@ -78,9 +78,9 @@ A payment for work or services referred to in the following paragraphs has a sta
 
 > Schedule 4 part C clause 1: amended, on 1 April 2017, by section 99(5) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
-> Schedule 4 part C clause 1(b): substituted, on 1 April 2010, by section 579(1)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 4 part C clause 1(b): substituted, on 1 April 2010, by section 579(1)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 4 part C clause 1(e): repealed, on 1 April 2010, by section 579(1)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 4 part C clause 1(e): repealed, on 1 April 2010, by section 579(1)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 2
 
@@ -118,7 +118,7 @@ In this part,—
 
 > Schedule 4 part C clause 2 *cultivation contract work*: substituted (with effect on 1 April 2010), on 7 September 2010, by section 121(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-> Schedule 4 part C clause 2 *horticultural contract work*: repealed, on 1 April 2010, by section 579(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 4 part C clause 2 *horticultural contract work*: repealed, on 1 April 2010, by section 579(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ### Part D: Payments for commercial cleaning and maintenance work, or for general contracting
 

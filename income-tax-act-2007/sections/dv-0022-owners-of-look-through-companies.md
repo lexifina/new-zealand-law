@@ -1,6 +1,6 @@
 # Section DV 22: Owners of look-through companies
 
-A person who has an effective look-through interest for a look-through company has a deduction to the extent to which a deduction results from the application of subpart HB (Look-through companies) to them and the look-through company.
+A person who has an effective look-through interest for a look-through company has a deduction to the extent to which a deduction results from the application of subpart HB (Look-through companies) to them and the look-through company.
 
 *Defined in this Act: deduction, effective look-through interest, look-through company*
 

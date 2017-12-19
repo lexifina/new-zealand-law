@@ -14,7 +14,7 @@
 
     - **(ii)** a standard cost method; and
 
-  - **(d)** is not a low-turnover trader to whom section EB 17(3) applies.
+  - **(d)** is not a low-turnover trader to whom section EB 17(3) applies.
 
 ### Apportionment of difference required
 

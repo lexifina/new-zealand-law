@@ -22,6 +22,6 @@
 
 ## History
 
-- Section HM 58: substituted, on 1 October 2010, by section 8 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section HM 58(1): amended, on 1 October 2010, by section 71(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HM 58(2)﻿(b): amended, on 1 October 2010, by section 71(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 58: substituted, on 1 October 2010, by section 8 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section HM 58(1): amended, on 1 October 2010, by section 71(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 58(2)﻿(b): amended, on 1 October 2010, by section 71(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

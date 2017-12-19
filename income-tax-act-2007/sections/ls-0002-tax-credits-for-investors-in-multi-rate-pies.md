@@ -10,7 +10,7 @@
 
     - **(i)** more than zero:
 
-    - **(ii)** for an investor who is a trustee, the rate set out in schedule 6, table 1, row 5 or 7 (Prescribed rates:
+    - **(ii)** for an investor who is a trustee, the rate set out in schedule 6, table 1, row 5 or 7 (Prescribed rates:
       PIE investments and retirement scheme contributions), as applicable; and
 
   - **(c)** the income is not excluded income of the investor because—

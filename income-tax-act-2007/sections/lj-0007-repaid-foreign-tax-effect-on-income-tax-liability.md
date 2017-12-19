@@ -4,7 +4,7 @@
 
 - **(1)** This section applies to a person who has—
 
-  - **(a)** paid an amount of foreign income tax, or in relation to whom an amount of foreign income tax has been paid, on a segment of foreign-sourced income in relation to which they are entitled to a tax credit under section LJ 2; and
+  - **(a)** paid an amount of foreign income tax, or in relation to whom an amount of foreign income tax has been paid, on a segment of foreign-sourced income in relation to which they are entitled to a tax credit under section LJ 2; and
 
   - **(b)** received a refund, amount, or benefit (the *refund*) determined directly or indirectly by reference to some or all of the payment of foreign income tax.
 
@@ -14,7 +14,7 @@
 
   - **(a)** the amount of the refund:
 
-  - **(b)** the amount of New Zealand tax payable on the foreign-sourced income calculated under section LJ 5.
+  - **(b)** the amount of New Zealand tax payable on the foreign-sourced income calculated under section LJ 5.
 
 ### When refund received after assessment
 
@@ -22,7 +22,7 @@
 
   - **(a)** the amount of the refund:
 
-  - **(b)** the amount of New Zealand tax payable on the foreign-sourced income calculated under section LJ 5.
+  - **(b)** the amount of New Zealand tax payable on the foreign-sourced income calculated under section LJ 5.
 
 ### Date for payment
 

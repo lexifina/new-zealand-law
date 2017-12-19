@@ -32,7 +32,7 @@
 
 - **(5)** In this section, cost and expenditure are qualified as follows:
 
-  - **(a)** expenditure is excluded from them if it is expenditure for which a person has been allowed a deduction for an amount of depreciation loss they have had under section EE 38(3) or EE 48(2) or the corresponding provision of the Income Tax Act 2004 or the Income Tax Act 1994; and
+  - **(a)** expenditure is excluded from them if it is expenditure for which a person has been allowed a deduction for an amount of depreciation loss they have had under section EE 38(3) or EE 48(2) or the corresponding provision of the Income Tax Act 2004 or the Income Tax Act 1994; and
 
   - **(b)** expenditure is not excluded from them if it is expenditure for which a person has been allowed a deduction for an amount of depreciation loss they have had under any other provision of this subpart or the corresponding provision of the Income Tax Act 2004 or the Income Tax Act 1994; and
 

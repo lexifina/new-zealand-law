@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections HD 8 to HD 27 in relation to all income derived by a principal through an agent.
+- **(1)** This section applies for the purposes of sections HD 8 to HD 27 in relation to all income derived by a principal through an agent.
 
 ### Assessments, returns, and payment of tax
 

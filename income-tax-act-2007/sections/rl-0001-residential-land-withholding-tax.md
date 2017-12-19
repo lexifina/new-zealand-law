@@ -8,7 +8,7 @@
 
 - **(2)** This subpart applies for a residential land purchase amount in relation to a disposal of residential land located in New Zealand by a person (the **vendor**) to another person (the **purchaser**) if—
 
-  - **(a)** the relevant residential land purchase amount would be income of the vendor under section CB 6A (Disposal within 2 years: bright-line test for residential land), ignoring sections CB 6A(6) and CB 16A (which relate to the bright-line test); and
+  - **(a)** the relevant residential land purchase amount would be income of the vendor under section CB 6A (Disposal within 2 years: bright-line test for residential land), ignoring sections CB 6A(6) and CB 16A (which relate to the bright-line test); and
 
   - **(b)** the vendor is an offshore RLWT person.
 
@@ -29,16 +29,16 @@
 
 - **(5)** In this subpart,—
 
-  - **(a)** section RL 2 provides rules for vendors and conveyancers in relation to who must pay RLWT and satisfy RLWT liability:
+  - **(a)** section RL 2 provides rules for vendors and conveyancers in relation to who must pay RLWT and satisfy RLWT liability:
 
-  - **(b)** section RL 3 provides rules for purchasers in relation to who must withhold RLWT from relevant residential land purchase amounts.
+  - **(b)** section RL 3 provides rules for purchasers in relation to who must withhold RLWT from relevant residential land purchase amounts.
     It also provides rules for segregating the RLWT withheld:
 
-  - **(c)** section RL 4 provides rules for calculating how much tax must be paid or withheld and paid for residential land purchase amounts:
+  - **(c)** section RL 4 provides rules for calculating how much tax must be paid or withheld and paid for residential land purchase amounts:
 
-  - **(d)** section RL 5 provides rules for paying RLWT:
+  - **(d)** section RL 5 provides rules for paying RLWT:
 
-  - **(e)** section RL 6 provides rules for the Commissioner repaying RLWT.
+  - **(e)** section RL 6 provides rules for the Commissioner repaying RLWT.
 
 ### Return and information provisions in Tax Administration Act 1994
 

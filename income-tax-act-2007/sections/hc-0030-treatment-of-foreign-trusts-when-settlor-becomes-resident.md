@@ -2,7 +2,7 @@
 
 ### What this section applies to
 
-- **(1)** This section applies for the purposes of section HC 15 and the definition of **taxable distribution** when—
+- **(1)** This section applies for the purposes of section HC 15 and the definition of **taxable distribution** when—
 
   - **(a)** a settlor of a trust is a natural person who on a day (the **transition date**)—
 
@@ -14,7 +14,7 @@
 
 ### Choosing to satisfy tax liability
 
-- **(2)** A settlor, trustee, or beneficiary of the trust may choose to satisfy the income tax liability of the trustee under section HC 33.
+- **(2)** A settlor, trustee, or beneficiary of the trust may choose to satisfy the income tax liability of the trustee under section HC 33.
   They must make the election by the election expiry date.
 
 ### Tax consequences of making election
@@ -23,9 +23,9 @@
 
   - **(a)** as a foreign trust to the extent to which the distribution consists of an amount derived by the trustee before the date of the election:
 
-  - **(b)** as a complying trust to the extent to which the distribution consists of an amount derived by the trustee on or after the date on which the election is made, if the requirements of section HC 10(1)﻿(a) are met for the trustee income derived after the date of the election:
+  - **(b)** as a complying trust to the extent to which the distribution consists of an amount derived by the trustee on or after the date on which the election is made, if the requirements of section HC 10(1)﻿(a) are met for the trustee income derived after the date of the election:
 
-  - **(c)** as a non-complying trust if the election is made but the requirements of section HC 10(1)﻿(a) are not met, for any distribution not within paragraph (a).
+  - **(c)** as a non-complying trust if the election is made but the requirements of section HC 10(1)﻿(a) are not met, for any distribution not within paragraph (a).
 
 ### Tax consequences when no election made
 

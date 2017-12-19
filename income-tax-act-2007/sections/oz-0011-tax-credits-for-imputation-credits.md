@@ -44,16 +44,16 @@
 
 - Section OZ 11: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OZ 11 heading: amended, on 1 April 2017, by section 253(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OZ 11(1)﻿(a): substituted, on 1 October 2010, by section 18(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(1)﻿(a): substituted, on 1 October 2010, by section 18(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11(1)﻿(b): amended, on 1 April 2017, by section 253(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 11(1)﻿(b)﻿(i): amended, on 1 April 2017, by section 253(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OZ 11(1)﻿(b)﻿(i): amended, on 1 October 2010, by section 18(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(1)﻿(b)﻿(i): amended, on 1 October 2010, by section 18(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11(1)﻿(b)﻿(ii): repealed, on 1 April 2017, by section 253(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 11(1)﻿(b)﻿(iii): repealed, on 1 April 2017, by section 253(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OZ 11(1)﻿(c): amended, on 1 October 2010, by section 18(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(1)﻿(c): amended, on 1 October 2010, by section 18(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11(2) heading: amended, on 1 April 2017, by section 253(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 11(2): amended, on 1 April 2017, by section 253(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OZ 11(2) formula: amended, on 1 October 2010, by section 18(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(2) formula: amended, on 1 October 2010, by section 18(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11(3): replaced, on 1 April 2017, by section 253(8) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 11(4) heading: repealed, on 1 April 2017, pursuant to section 253(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 11(4): repealed, on 1 April 2017, by section 253(9) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -62,6 +62,6 @@
 - Section OZ 11 list of defined terms *combined imputation and FDP ratio*: repealed, on 1 April 2017, by section 253(11) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 11 list of defined terms *FDP credit*: repealed, on 1 April 2017, by section 253(11) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 11 list of defined terms *FDP ratio*: repealed, on 1 April 2017, by section 253(11) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OZ 11 list of defined terms *multi-rate PIE*: inserted, on 1 October 2010, by section 18(6) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11 list of defined terms *new company tax rate person*: inserted, on 1 October 2010, by section 18(6) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11 list of defined terms *multi-rate PIE*: inserted, on 1 October 2010, by section 18(6) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11 list of defined terms *new company tax rate person*: inserted, on 1 October 2010, by section 18(6) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by section 119 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

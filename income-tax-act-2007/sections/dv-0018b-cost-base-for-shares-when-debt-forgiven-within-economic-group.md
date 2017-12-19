@@ -2,8 +2,8 @@
 
 ### 
 
-For a shareholder of a company that is a calculation company under section CD 43(6B) or (6C) (Available subscribed capital (ASC) amount), an amount of the subscriptions amount under section CD 43(6D) for the calculation company is treated as expenditure incurred for the purchase of the shareholder’s shares in the calculation company.
-The maximum expenditure for the shareholder’s shares is the subscriptions amount under section CD 43(6D) for the calculation company multiplied by one of the following interests, determined before the application of section YC 4 (Look-through rule for corporate shareholders):
+For a shareholder of a company that is a calculation company under section CD 43(6B) or (6C) (Available subscribed capital (ASC) amount), an amount of the subscriptions amount under section CD 43(6D) for the calculation company is treated as expenditure incurred for the purchase of the shareholder’s shares in the calculation company.
+The maximum expenditure for the shareholder’s shares is the subscriptions amount under section CD 43(6D) for the calculation company multiplied by one of the following interests, determined before the application of section YC 4 (Look-through rule for corporate shareholders):
 
 - **(a)** the shareholder’s voting interests in the calculation company; or
 

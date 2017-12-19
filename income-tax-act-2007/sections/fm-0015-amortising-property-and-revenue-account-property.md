@@ -18,11 +18,11 @@
 
 ### Whole pool
 
-- **(3)** When the property forms the whole of a pool of property that is depreciated by company A under sections EE 20 to EE 24 (which relate to depreciation loss calculated under the pool method), the amount in subsection (2) is the adjusted tax value of the pool immediately before the property is transferred to company B.
+- **(3)** When the property forms the whole of a pool of property that is depreciated by company A under sections EE 20 to EE 24 (which relate to depreciation loss calculated under the pool method), the amount in subsection (2) is the adjusted tax value of the pool immediately before the property is transferred to company B.
 
 ### Part pool
 
-- **(4)** When the property forms only part of a pool of property that is depreciated by company A under sections EE 20 to EE 24, the amount in subsection (2) is the lesser of—
+- **(4)** When the property forms only part of a pool of property that is depreciated by company A under sections EE 20 to EE 24, the amount in subsection (2) is the lesser of—
 
   - **(a)** the market value of the property transferred to company B; and
 

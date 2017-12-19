@@ -38,6 +38,6 @@
 
   - **(a)** the distribution has a Maori authority credit and the other distribution does not:
 
-  - **(b)** the Maori authority credit ratio under section OK 19(2) (Maori authority credits attached to distributions) of the distribution is higher than that of the other distribution.
+  - **(b)** the Maori authority credit ratio under section OK 19(2) (Maori authority credits attached to distributions) of the distribution is higher than that of the other distribution.
 
 *Defined in this Act: arrangement, Maori authority, Maori authority credit, member, share, tax advantage, taxable Maori authority distribution*

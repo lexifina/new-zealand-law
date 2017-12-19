@@ -1,6 +1,6 @@
 # Section HM 55G: Allowable amounts and thresholds for income with New Zealand source
 
-For the purposes of sections HM 19B and HM 55H, and schedule 6 (Prescribed rates:
+For the purposes of sections HM 19B and HM 55H, and schedule 6 (Prescribed rates:
 PIE investments and retirement scheme contributions) and for a foreign investment zero-rate PIE, the allowable amounts of income that have a source in New Zealand and the thresholds applying to the amounts are—
 
 - **(a)** interest income from financial arrangements with no term or a term of 90 days or less, for which the total value of the financial arrangements must not be more than 5% of the total value of the PIE's investments, determined without reference to an amount described in paragraph (c):

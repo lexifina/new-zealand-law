@@ -24,7 +24,7 @@
 
 - **(4)** This section overrides—
 
-  - **(a)** section CF 3 (Withdrawals from foreign superannuation scheme):
+  - **(a)** section CF 3 (Withdrawals from foreign superannuation scheme):
 
   - **(b)** for omitted withdrawals derived on or before 31 March 2014, the law that would apply in the absence of this section to the withdrawal at the time of the derivation of the withdrawal:
 

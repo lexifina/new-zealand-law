@@ -2,7 +2,7 @@
 
 ### Market value
 
-- **(1)** The transfer of property in circumstances described in section FC 1(1) is treated as a disposal by the transferor and an acquisition by the transferee at the market value of the item for the transferor.
+- **(1)** The transfer of property in circumstances described in section FC 1(1) is treated as a disposal by the transferor and an acquisition by the transferee at the market value of the item for the transferor.
   The disposal is treated as occurring on the date of the transaction.
 
 ### Date of transfer of estate of deceased person
@@ -11,7 +11,7 @@
 
 ### Exceptions to general rule
 
-- **(3)** Sections FC 3 to FC 6 and FC 10 override this section.
+- **(3)** Sections FC 3 to FC 6 and FC 10 override this section.
 
 *Defined in this Act: dispose, market value, property*
 

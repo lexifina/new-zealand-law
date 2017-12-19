@@ -6,7 +6,7 @@
 
   - **(a)** the interests are of different classes; and
 
-  - **(b)** the choice of method for a class is limited by this section or section EX 47, EX 48, or EX 62.
+  - **(b)** the choice of method for a class is limited by this section or section EX 47, EX 48, or EX 62.
 
 ### Accounting profits method
 
@@ -14,13 +14,13 @@
 
 ### Attributable FIF income method
 
-- **(3)** A person may use the attributable FIF income method to calculate FIF income or loss from an attributing interest in a FIF for an accounting period only if the person can provide to the Commissioner, if requested, sufficient information to enable the Commissioner to check the calculations required by section EX 50 and,—
+- **(3)** A person may use the attributable FIF income method to calculate FIF income or loss from an attributing interest in a FIF for an accounting period only if the person can provide to the Commissioner, if requested, sufficient information to enable the Commissioner to check the calculations required by section EX 50 and,—
 
   - **(a)** at all times in the accounting period,—
 
     - **(i)** the FIF is a company; and
 
-    - **(ii)** the item income interest given by section EX 50(4) for the person and the FIF is 10% or more; and
+    - **(ii)** the item income interest given by section EX 50(4) for the person and the FIF is 10% or more; and
 
     - **(iii)** the person is not a portfolio investment entity:
 
@@ -44,7 +44,7 @@
 
 ### Deemed rate of return method
 
-- **(5)** A person may use the deemed rate of return method to calculate FIF income or loss from an attributing interest in a FIF only if the person is required by section EX 47 to use the deemed rate of return method for the interest.
+- **(5)** A person may use the deemed rate of return method to calculate FIF income or loss from an attributing interest in a FIF only if the person is required by section EX 47 to use the deemed rate of return method for the interest.
 
 ### Comparative value method: shares in foreign companies
 
@@ -58,7 +58,7 @@
 
     - **(ii)** at all times in the income year, is a complying trust for a distribution made at the time; and
 
-    - **(iii)** is, at all times in the income year, mainly for the benefit of a natural person for whom the gifting settlors of the trust have natural love and affection (or had natural love and affection when alive) or is mainly for the benefit of an organisation or trust with income that is exempt income under section CW 41 or CW 42 (which relate to the income of charities); and
+    - **(iii)** is, at all times in the income year, mainly for the benefit of a natural person for whom the gifting settlors of the trust have natural love and affection (or had natural love and affection when alive) or is mainly for the benefit of an organisation or trust with income that is exempt income under section CW 41 or CW 42 (which relate to the income of charities); and
 
     - **(iv)** is not a superannuation scheme:
 
@@ -104,7 +104,7 @@
 
     - **(i)** the non-resident holds directly or indirectly assets of which 80% or more by value at a time in the income year consist of fixed-rate foreign equities or financial arrangements providing funds to a person ignoring financial arrangements between the non-resident and other members of a group of companies that it is a member of; and
 
-    - **(ii)** the non-resident is not listed on a recognised exchange or is listed on a recognised exchange but is a foreign PIE equivalent, ignoring section HL 10(4) (Further eligibility requirements relating to investments) for the purposes of this subparagraph; and
+    - **(ii)** the non-resident is not listed on a recognised exchange or is listed on a recognised exchange but is a foreign PIE equivalent, ignoring section HL 10(4) (Further eligibility requirements relating to investments) for the purposes of this subparagraph; and
 
     - **(iii)** the interest is, under NZIAS 39, a hedged item having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
 

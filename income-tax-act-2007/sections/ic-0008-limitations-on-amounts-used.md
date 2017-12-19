@@ -2,7 +2,7 @@
 
 ### Limit on amounts
 
-- **(1)** A tax loss made available, or a payment made, under section IC 5(2) must be no more than the amount that would be company B’s net income for the tax year in which it subtracts the amount of the tax loss.
+- **(1)** A tax loss made available, or a payment made, under section IC 5(2) must be no more than the amount that would be company B’s net income for the tax year in which it subtracts the amount of the tax loss.
 
 ### Limit for payments
 

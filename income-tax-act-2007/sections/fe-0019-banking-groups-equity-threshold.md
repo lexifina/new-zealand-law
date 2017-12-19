@@ -28,4 +28,4 @@
 
 ## History
 
-- Section FE 19(1) formula: replaced (with effect on 1 April 2012), on 2 November 2012 (applying for measurement dates under section FE 8(3) of the Income Tax Act 2007 for periods beginning on or after 1 April 2012), by section 70(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section FE 19(1) formula: replaced (with effect on 1 April 2012), on 2 November 2012 (applying for measurement dates under section FE 8(3) of the Income Tax Act 2007 for periods beginning on or after 1 April 2012), by section 70(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

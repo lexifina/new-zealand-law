@@ -6,7 +6,7 @@
 
 ### General treatment
 
-- **(2)** The dividend is exempt income of the person under section CW 15 (Dividends paid by qualifying companies) to the extent to which it is more than a fully imputed distribution.
+- **(2)** The dividend is exempt income of the person under section CW 15 (Dividends paid by qualifying companies) to the extent to which it is more than a fully imputed distribution.
 
 ### When shareholder has non-standard balance date
 

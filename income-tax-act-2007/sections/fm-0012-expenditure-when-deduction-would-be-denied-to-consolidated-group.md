@@ -12,9 +12,9 @@
 
 - **(2)** The company is denied a deduction for an amount under section DV 17 (Consolidated groups: expenditure or loss incurred by group companies) if the deduction would be denied to the consolidated group, treating the group as if it were 1 company, except to the extent to which the expenditure or loss or amount of depreciation loss is interest on money that the company has borrowed from a person that is not part of the consolidated group, and the company—
 
-  - **(a)** is allowed a deduction under section DB 7 (Interest: most companies need no nexus with income) or DB 8 (Interest: money borrowed to acquire shares in group companies):
+  - **(a)** is allowed a deduction under section DB 7 (Interest: most companies need no nexus with income) or DB 8 (Interest: money borrowed to acquire shares in group companies):
 
-  - **(b)** would be allowed a deduction under section DB 7 or DB 8 because the company is treated as having used the money borrowed, to the extent of the actual acquisition cost, to acquire certain shares when, through interposed intra-group borrowings, the money borrowed was in fact used by another group company in acquiring the shares.
+  - **(b)** would be allowed a deduction under section DB 7 or DB 8 because the company is treated as having used the money borrowed, to the extent of the actual acquisition cost, to acquire certain shares when, through interposed intra-group borrowings, the money borrowed was in fact used by another group company in acquiring the shares.
 
 *Defined in this Act: amount, company, consolidated group, deduction, depreciation loss, interest, loss, share, tax year*
 

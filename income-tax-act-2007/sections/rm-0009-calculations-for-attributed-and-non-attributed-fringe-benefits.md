@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an employer chooses to pay fringe benefit tax (FBT) under sections RD 47 to RD 53 (which relate to attributed fringe benefits and non-attributed fringe benefits).
+- **(1)** This section applies when an employer chooses to pay fringe benefit tax (FBT) under sections RD 47 to RD 53 (which relate to attributed fringe benefits and non-attributed fringe benefits).
 
 ### Result of calculations
 

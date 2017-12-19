@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** A Maori authority has a Maori authority credit for a payment of tax to another Maori authority that is treated as a payment transferred from company A to company B under section RC 32 (Wholly-owned groups of companies).
+- **(1)** A Maori authority has a Maori authority credit for a payment of tax to another Maori authority that is treated as a payment transferred from company A to company B under section RC 32 (Wholly-owned groups of companies).
 
 ### Table reference
 

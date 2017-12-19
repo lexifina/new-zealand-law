@@ -41,7 +41,7 @@
 
 ### Shareholder’s liability
 
-- **(4)** A person who is a controlling shareholder or an interested shareholder at the time of the arrangement is treated as an agent of the company in relation to the tax obligation other than penalties and interest but, despite section HD 3(2), the liability is limited to the greater of—
+- **(4)** A person who is a controlling shareholder or an interested shareholder at the time of the arrangement is treated as an agent of the company in relation to the tax obligation other than penalties and interest but, despite section HD 3(2), the liability is limited to the greater of—
 
   - **(a)** the market value of the person’s direct and indirect shareholding in the company at the time of the arrangement; and
 
@@ -77,7 +77,7 @@
 
   - **(a)** a person whose voting interest or market value interest in the company at the time of the arrangement, together with any interests of an associated person, is 50% or more; and
 
-  - **(b)** if the person or associated person is a company, the voting interest or market value interest of the person or associated person is calculated as if they were not a company and as if sections YC 4 (Look-through rule for corporate shareholders) and YC 6 (Disregarding certain securities) did not apply
+  - **(b)** if the person or associated person is a company, the voting interest or market value interest of the person or associated person is calculated as if they were not a company and as if sections YC 4 (Look-through rule for corporate shareholders) and YC 6 (Disregarding certain securities) did not apply
 
   **director** means,—
 

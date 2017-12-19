@@ -18,11 +18,11 @@
 ### Gains
 
 - **(4)** **Gains** is the total of all amounts that the person derives during the income year from holding or disposing of the interest.
-  The amounts include any foreign withholding tax or other amount that the person is allowed as a credit under section LE 1 (Tax credits for imputation credits) or LJ 2 (Tax credits for foreign income tax).
+  The amounts include any foreign withholding tax or other amount that the person is allowed as a credit under section LE 1 (Tax credits for imputation credits) or LJ 2 (Tax credits for foreign income tax).
 
 ### Opening value
 
-- **(5)** **Opening value** is the market value of the person's interest in the FIF at the end of the previous income year, calculated using the exchange rate applying under section EX 57 for that previous year.
+- **(5)** **Opening value** is the market value of the person's interest in the FIF at the end of the previous income year, calculated using the exchange rate applying under section EX 57 for that previous year.
   The value is zero if the person did not hold the interest then or was then applying another calculation method to it.
 
 ### Costs
@@ -43,7 +43,7 @@
 
 ### Losses from some attributing interests not subject to rule
 
-- **(7)** Subsection (8) applies to a person who calculates under subsection (1) an amount of FIF loss for an attributing interest in a FIF (the *affected interest*) that is not a non-ordinary share described in section EX 46(10).
+- **(7)** Subsection (8) applies to a person who calculates under subsection (1) an amount of FIF loss for an attributing interest in a FIF (the *affected interest*) that is not a non-ordinary share described in section EX 46(10).
 
 ### No total FIF loss from other attributing interests
 

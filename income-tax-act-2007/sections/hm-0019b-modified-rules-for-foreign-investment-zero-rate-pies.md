@@ -6,17 +6,17 @@
 
   - **(a)** a foreign-sourced amount:
 
-  - **(b)** an amount allowable under section HM 55G, as measured under section HM 55H.
+  - **(b)** an amount allowable under section HM 55G, as measured under section HM 55H.
 
 ### Residence
 
-- **(2)** A foreign investment zero-rate PIE is resident in New Zealand for the purposes of section HM 8 if it—
+- **(2)** A foreign investment zero-rate PIE is resident in New Zealand for the purposes of section HM 8 if it—
 
   - **(a)** is a unit trust; and
 
   - **(b)** has a trustee who is resident in New Zealand.
 
-*Defined in this Act: amount, foreign investment zero-rate PIE, foreign- sourced amount, income, resident in New Zealand, trustee, unit trust*
+*Defined in this Act: amount, foreign investment zero-rate PIE, foreign- sourced amount, income, resident in New Zealand, trustee, unit trust*
 
 ## History
 

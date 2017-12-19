@@ -8,11 +8,11 @@
 
 - **(2)** The WFF tax credit is the amount of a person's entitlement and tax credit made up of—
 
-  - **(a)** the family tax credit calculated under section MD 3 (Calculation of family tax credit):
+  - **(a)** the family tax credit calculated under section MD 3 (Calculation of family tax credit):
 
-  - **(b)** the in-work tax credit, *see* sections MD 4 to MD 10 (which relate to the entitlement to and calculation of the in-work tax credit), or the child tax credit continued under section MZ 1 (Entitlement to child tax credit):
+  - **(b)** the in-work tax credit, *see* sections MD 4 to MD 10 (which relate to the entitlement to and calculation of the in-work tax credit), or the child tax credit continued under section MZ 1 (Entitlement to child tax credit):
 
-  - **(c)** the parental tax credit, *see* sections MD 11 and MD 12 (which relate to the entitlement to and calculation of the parental tax credit):
+  - **(c)** the parental tax credit, *see* sections MD 11 and MD 12 (which relate to the entitlement to and calculation of the parental tax credit):
 
   - **(d)** the minimum family tax credit, *see* section ME 1 (Minimum family tax credit).
 

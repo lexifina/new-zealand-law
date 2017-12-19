@@ -4,11 +4,11 @@
 
 - **(1)** When a foreign-sourced amount is derived by a transitional resident, the following provisions apply to produce a result for income tax purposes that is the same as if the transitional resident were non-resident:
 
-  - **(a)** sections CD 45, CE 2, CF 3, CQ 2, CQ 5, and CW 27 (which relate to income):
+  - **(a)** sections CD 45, CE 2, CF 3, CQ 2, CQ 5, and CW 27 (which relate to income):
 
   - **(b)** sections DN 2 and DN 6 (which relate to deductions):
 
-  - **(c)** sections EW 5, EW 37, EW 41, EX 16, EX 41, and EX 64 (which relate to the financial arrangements rules and to the CFC and FIF rules):
+  - **(c)** sections EW 5, EW 37, EW 41, EX 16, EX 41, and EX 64 (which relate to the financial arrangements rules and to the CFC and FIF rules):
 
   - **(d)** sections HC 25, HC 26, and HC 30 (which relate to the trust rules):
 
@@ -26,9 +26,9 @@
 
   - **(a)** they are a natural person; and
 
-  - **(b)** they are resident in New Zealand through acquiring a permanent place of abode as described in section YD 1(2) or through the 183-day rule set out in section YD 1(3); and
+  - **(b)** they are resident in New Zealand through acquiring a permanent place of abode as described in section YD 1(2) or through the 183-day rule set out in section YD 1(3); and
 
-  - **(c)** for a continuous period (the *non-residence period*) of at least 10 years immediately before they meet the requirements of section YD 1(2) or (3) for becoming resident in New Zealand, ignoring the rule in section YD 1(4), they—
+  - **(c)** for a continuous period (the *non-residence period*) of at least 10 years immediately before they meet the requirements of section YD 1(2) or (3) for becoming resident in New Zealand, ignoring the rule in section YD 1(4), they—
 
     - **(i)** did not meet the requirements of that section:
 

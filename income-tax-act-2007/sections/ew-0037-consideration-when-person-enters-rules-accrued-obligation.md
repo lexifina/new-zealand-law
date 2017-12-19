@@ -16,7 +16,7 @@
 
   - **(d)** the person is a transitional resident who becomes a New Zealand resident who is not a transitional resident, resulting in the arrangement ceasing to be an excepted financial arrangement described in section EW 5(17):
 
-  - **(e)** the person stops using the arrangement for a private or domestic purpose, resulting in the arrangement ceasing to be an excepted financial arrangement described in any of section EW 5(18) to (20).
+  - **(e)** the person stops using the arrangement for a private or domestic purpose, resulting in the arrangement ceasing to be an excepted financial arrangement described in any of section EW 5(18) to (20).
 
 ### Assumption and consideration
 

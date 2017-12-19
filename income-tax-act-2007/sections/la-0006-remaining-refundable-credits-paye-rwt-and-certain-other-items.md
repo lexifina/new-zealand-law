@@ -12,7 +12,7 @@
 
   - **(cb)** section LB 6 (Tax credits for RSCT):
 
-  - **(cc)** section LB 6B (Tax credits for RLWT):
+  - **(cc)** section LB 6B (Tax credits for RLWT):
 
   - **(d)**
 
@@ -22,13 +22,13 @@
 
   - **(f)** section LS 1 (Tax credits for multi-rate PIEs):
 
-  - **(g)** section LS 2 (Tax credits for investors in multi-rate PIEs), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
+  - **(g)** section LS 2 (Tax credits for investors in multi-rate PIEs), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 
-  - **(h)** section LS 3 (Tax credits for zero-rated investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
+  - **(h)** section LS 3 (Tax credits for zero-rated investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 
-  - **(i)** section LS 4 (Tax credits for certain exiting investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
+  - **(i)** section LS 4 (Tax credits for certain exiting investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 
-  - **(j)** section LU 1 (Tax credits for mineral miners).
+  - **(j)** section LU 1 (Tax credits for mineral miners).
 
 ### Use of credits
 
@@ -42,7 +42,7 @@
 
   - **(d)** fourth, treat a tax credit as tax paid in excess and as transferable under Part 10B of the Tax Administration Act 1994:
 
-  - **(e)** fifth, refund a tax credit by applying sections RB 4, RM 2 to RM 8, and RM 10 (which relate to refunds and their use), as applicable, and the Tax Administration Act 1994.
+  - **(e)** fifth, refund a tax credit by applying sections RB 4, RM 2 to RM 8, and RM 10 (which relate to refunds and their use), as applicable, and the Tax Administration Act 1994.
 
 ### Time bar
 

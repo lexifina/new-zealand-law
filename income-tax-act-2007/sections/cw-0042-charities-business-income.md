@@ -45,7 +45,7 @@
 
 ### Control over business
 
-- **(5)** For the purposes of subsection (1)﻿(c) and section CW 42B(2)﻿(c) and (4) for an income year, a person is treated as having some control over the business, and as being able to direct or divert amounts from the business if, in the tax year,—
+- **(5)** For the purposes of subsection (1)﻿(c) and section CW 42B(2)﻿(c) and (4) for an income year, a person is treated as having some control over the business, and as being able to direct or divert amounts from the business if, in the tax year,—
 
   - **(a)** they are, in any way, whether directly or indirectly, able to determine, or materially influence the determination of,—
 
@@ -73,7 +73,7 @@
 
 ### No control
 
-- **(7)** For the purposes of subsection (1)﻿(c) and section CW 42B(2)﻿(c) and (5), a person is not treated as having some control over the business merely because—
+- **(7)** For the purposes of subsection (1)﻿(c) and section CW 42B(2)﻿(c) and (5), a person is not treated as having some control over the business merely because—
 
   - **(a)** they provide professional services to the trust or company by which the business is carried on; and
 
@@ -89,7 +89,7 @@
 
 ### Benefit or advantage
 
-- **(8)** For the purposes of subsection (1)﻿(c) and section CW 42B(2)﻿(c) and (6), a benefit or advantage to a person—
+- **(8)** For the purposes of subsection (1)﻿(c) and section CW 42B(2)﻿(c) and (6), a benefit or advantage to a person—
 
   - **(a)** may or may not be something that is convertible into money:
 

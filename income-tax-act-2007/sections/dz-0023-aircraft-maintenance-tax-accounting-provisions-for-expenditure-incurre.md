@@ -10,7 +10,7 @@
 
   - **(a)** is not allowed a deduction for the expenditure to the extent to which the expenditure in the income year is offset by an anticipated deduction for expenditure on such maintenance; and
 
-  - **(b)** if the anticipated deduction for such expenditure exceeds the amount of the expenditure in the income year, derives income under section CZ 34 (Income arising from tax accounting provision for aircraft engine overhauls) equal to the amount of the excess.
+  - **(b)** if the anticipated deduction for such expenditure exceeds the amount of the expenditure in the income year, derives income under section CZ 34 (Income arising from tax accounting provision for aircraft engine overhauls) equal to the amount of the excess.
 
 ### Expenditure on aircraft engine overhauls
 

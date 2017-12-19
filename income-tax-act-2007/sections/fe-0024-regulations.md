@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections FE 21 and FE 22.
+- **(1)** This section applies for the purposes of sections FE 21 and FE 22.
 
 ### Specifications
 
@@ -16,7 +16,7 @@
 
   - **(d)** amend or delete a specification under paragraphs (a) to (c):
 
-  - **(e)** set, replace, or repeal a figure for the threshold amount for the purposes of the definition of *threshold* in section FE 22(3)﻿(b)﻿(i):
+  - **(e)** set, replace, or repeal a figure for the threshold amount for the purposes of the definition of *threshold* in section FE 22(3)﻿(b)﻿(i):
 
   - **(f)** set, replace, or repeal a figure for the definition of *interest rate of return* in section FE 22(3)﻿(d)﻿(i).
 

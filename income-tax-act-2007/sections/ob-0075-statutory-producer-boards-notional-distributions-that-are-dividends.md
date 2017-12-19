@@ -2,7 +2,7 @@
 
 ### Dividend derived
 
-- **(1)** A notional distribution to which section OB 74 applies that has an imputation credit attached is a dividend under section CD 13 (Notional distributions of producer boards and co-operative companies) derived by a member.
+- **(1)** A notional distribution to which section OB 74 applies that has an imputation credit attached is a dividend under section CD 13 (Notional distributions of producer boards and co-operative companies) derived by a member.
 
 ### Calculation of amount
 
@@ -16,7 +16,7 @@
 
   - **(a)** **credit attached** is the amount of imputation credit attached to the member’s distribution:
 
-  - **(b)** **tax rate** is the basic rate of income tax for companies set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
+  - **(b)** **tax rate** is the basic rate of income tax for companies set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
 
 ### When derived
 

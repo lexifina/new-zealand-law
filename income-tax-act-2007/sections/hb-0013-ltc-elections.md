@@ -2,7 +2,7 @@
 
 ### LTC elections
 
-- **(1)** For the purposes of section HB 1, an LTC election (the *election*) is a notice that—
+- **(1)** For the purposes of section HB 1, an LTC election (the *election*) is a notice that—
 
   - **(a)** is signed and dated by a director of the company that becomes a look-through company (the *LTC*) or other agent with appropriate authority; and
 
@@ -14,7 +14,7 @@
 
     - **(i)** signed and dated by all persons who, on the date of signing the election, own look-through interests in the LTC; and
 
-    - **(ii)** evidence unanimous agreement of the owners in choosing to apply section HB 1.
+    - **(ii)** evidence unanimous agreement of the owners in choosing to apply section HB 1.
 
 ### Legal incapacities
 
@@ -22,19 +22,19 @@
 
 ### Time of receipt of LTC elections
 
-- **(3)** For the purposes of section HB 1, the election—
+- **(3)** For the purposes of section HB 1, the election—
 
   - **(a)** must be received by the Commissioner before the start of the income year specified in the election; or
 
-  - **(b)** in the case of a company that has not previously been required to file a return of income for a year before the income year specified in the election, must be received by the Commissioner before the last day for filing the return of income required by section 42B of the Tax Administration Act 1994 for the year specified in the election; or
+  - **(b)** in the case of a company that has not previously been required to file a return of income for a year before the income year specified in the election, must be received by the Commissioner before the last day for filing the return of income required by section 42B of the Tax Administration Act 1994 for the year specified in the election; or
 
-  - **(c)** in the case of a company that was a qualifying company that first becomes a look-through company for the first or second income year that starts on or after 1 April 2011, must be received by the Commissioner within 6 months of the start of the relevant transitional income year described in section HZ 4C(1) (Qualifying companies: transition into look-through companies).
+  - **(c)** in the case of a company that was a qualifying company that first becomes a look-through company for the first or second income year that starts on or after 1 April 2011, must be received by the Commissioner within 6 months of the start of the relevant transitional income year described in section HZ 4C(1) (Qualifying companies: transition into look-through companies).
 
 ### Income year for which LTC elections are treated as received
 
-- **(4)** For the purposes of section HB 1, the election is treated as received for the first relevant income year described in subsection (3) and for each income year after that one, except it is treated as not received by the Commissioner for an income year (the *income year*) and subsequent income years if—
+- **(4)** For the purposes of section HB 1, the election is treated as received for the first relevant income year described in subsection (3) and for each income year after that one, except it is treated as not received by the Commissioner for an income year (the *income year*) and subsequent income years if—
 
-  - **(a)** the election has been revoked for the income year under section HB 1:
+  - **(a)** the election has been revoked for the income year under section HB 1:
 
   - **(b)** the LTC does not meet the requirements in the definition of *look-through company* at all times in the income year:
 

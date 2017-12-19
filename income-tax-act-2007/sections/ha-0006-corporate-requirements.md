@@ -4,7 +4,7 @@
 
 - **(1)** A qualifying company must, in an income year,—
 
-  - **(a)** have 5 or fewer shareholders who meet the requirements of section HA 7; or
+  - **(a)** have 5 or fewer shareholders who meet the requirements of section HA 7; or
 
   - **(b)** be a flat-owning company.
 

@@ -2,7 +2,7 @@
 
 In subparts MB to MF and MZ,—
 
-**abating WFF tax credit** means a tax credit under section MD 1 (Abating WFF tax credit)
+**abating WFF tax credit** means a tax credit under section MD 1 (Abating WFF tax credit)
 
 **chief executive** means the chief executive of the department currently responsible for administering the Social Security Act 1964
 
@@ -16,7 +16,7 @@ In subparts MB to MF and MZ,—
 
 **family scheme** means all the entitlements and tax credits arising under subparts MB to MF and MZ
 
-**family scheme income** means the amount, described in section MB 1 (Adjustments for calculation of family scheme income), based on a person's net income and adjusted as provided by subpart MB (Adjustment of net income for family scheme), on which an entitlement and a tax credit under the family scheme is based
+**family scheme income** means the amount, described in section MB 1 (Adjustments for calculation of family scheme income), based on a person's net income and adjusted as provided by subpart MB (Adjustment of net income for family scheme), on which an entitlement and a tax credit under the family scheme is based
 
 **family support**
 
@@ -56,7 +56,7 @@ In subparts MB to MF and MZ,—
 
   - **(ii)** the last day of the third calendar month after the first day of the continuous period of eligibility for compensation
 
-**WFF tax credit** means a tax credit under either section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit).
+**WFF tax credit** means a tax credit under either section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit).
 
 *Defined in this Act: abating WFF tax credit, accident compensation earnings-related payment, amount, child tax credit, Commissioner, family tax credit, income-tested benefit, in-work payment, minimum family tax credit, net income, New Zealand, New Zealand superannuation, parental tax credit, relationship period, resident in New Zealand, tax credit, tax year, veteran's pension, WFF tax credit*
 

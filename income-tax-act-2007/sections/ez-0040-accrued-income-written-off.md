@@ -2,7 +2,7 @@
 
 - **(1)** A deduction is allowed to a person for an amount written off by the person as a bad debt in respect of a financial arrangement where and to the extent that—
 
-  - **(a)** the person derives income in respect of the financial arrangement under any of sections EZ 35, EZ 37(4), EZ 38, and EZ 42; and
+  - **(a)** the person derives income in respect of the financial arrangement under any of sections EZ 35, EZ 37(4), EZ 38, and EZ 42; and
 
   - **(b)** the amount written off is attributable to that income.
 
@@ -20,4 +20,4 @@
 
 - **(4)** A deduction for bad debts is allowed under this section only where the requirements of section DB 31(1) and (5) have been met.
 
-- **(5)** A deduction for a share loss (within the meaning of section DB 24) is allowed under subsection (3) only where the requirements of section DB 24 have been met.
+- **(5)** A deduction for a share loss (within the meaning of section DB 24) is allowed under subsection (3) only where the requirements of section DB 24 have been met.

@@ -30,9 +30,9 @@
 
   - **(a)** is not in the business of lending money; and
 
-  - **(b)** does not pay FBT on an income year basis under section RD 60; and
+  - **(b)** does not pay FBT on an income year basis under section RD 60; and
 
-  - **(c)** does not pay FBT on an annual basis under section RD 61; and
+  - **(c)** does not pay FBT on an annual basis under section RD 61; and
 
   - **(d)** notifies the Commissioner of the proposed change before 1 April 2016.
 

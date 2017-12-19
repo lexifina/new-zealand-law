@@ -3,7 +3,7 @@
 ### Credit
 
 - **(1)** An ICA company has an imputation credit for the transfer of an amount from its available subscribed capital (ASC) account.
-  The amount is calculated under section OF 5(4) (ASCA transfer to imputation credit account).
+  The amount is calculated under section OF 5(4) (ASCA transfer to imputation credit account).
 
 ### Table reference
 

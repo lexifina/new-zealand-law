@@ -2,9 +2,9 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section DU 7 (Deduction for certain mining expenditure spread on basis of units of production) when a mineral miner—
+- **(1)** This section applies for the purposes of section DU 7 (Deduction for certain mining expenditure spread on basis of units of production) when a mineral miner—
 
-  - **(a)** incurs expenditure described in section DU 6(1)﻿(a) (Deduction for certain mining expenditure spread over assumed life of mine) on or in relation to their mining operations or associated mining operations in a mining permit area; and
+  - **(a)** incurs expenditure described in section DU 6(1)﻿(a) (Deduction for certain mining expenditure spread over assumed life of mine) on or in relation to their mining operations or associated mining operations in a mining permit area; and
 
   - **(b)** starts to use the permit area to derive income; and
 

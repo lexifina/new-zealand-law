@@ -18,6 +18,6 @@
 
 ### Opening balances
 
-- **(4)** The opening balances for the imputation credit account of the consolidated imputation group referred to in subsection (3) are set out in section OA 7 (Opening balances of memorandum accounts).
+- **(4)** The opening balances for the imputation credit account of the consolidated imputation group referred to in subsection (3) are set out in section OA 7 (Opening balances of memorandum accounts).
 
 *Defined in this Act: company, consolidated group, consolidated imputation group, imputation credit account, imputation group*

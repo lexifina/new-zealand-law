@@ -12,6 +12,6 @@
 
 ### Amount of deduction
 
-- **(2)** The maximum amount that may be allocated under section EJ 15 to the income year is the amount that would be the net income of the petroleum miner in the income year if their only income were from the disposal.
+- **(2)** The maximum amount that may be allocated under section EJ 15 to the income year is the amount that would be the net income of the petroleum miner in the income year if their only income were from the disposal.
 
 *Defined in this Act: amount, associated person, dispose, income, income year, net income, petroleum miner, petroleum mining asset*

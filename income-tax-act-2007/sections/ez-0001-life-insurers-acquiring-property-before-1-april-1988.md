@@ -42,7 +42,7 @@
 
 ### Property acquired after end of 1982–83 income year: financial arrangement
 
-- **(9)** For property acquired after the end of the 1982–83 income year that is a financial arrangement, the property sum is the base price adjustment for the arrangement, calculated as if the arrangement had matured on 1 April 1988 but using the formula in section EW 31 (Base price adjustment formula).
+- **(9)** For property acquired after the end of the 1982–83 income year that is a financial arrangement, the property sum is the base price adjustment for the arrangement, calculated as if the arrangement had matured on 1 April 1988 but using the formula in section EW 31 (Base price adjustment formula).
 
 ### Timing of deduction
 

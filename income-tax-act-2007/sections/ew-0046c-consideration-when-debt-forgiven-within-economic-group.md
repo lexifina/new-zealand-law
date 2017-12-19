@@ -6,7 +6,7 @@
 
   - **(a)** the creditor is a member of the same wholly-owned group of companies as the debtor and the debtor is a New Zealand resident company:
 
-  - **(b)** the creditor is a member of the same wholly-owned group of companies as the debtor and, for the debtor, a group of persons who are New Zealand resident companies (the *NZ group*) hold, before section YC 4 (Look-through rule for corporate shareholders) is applied to the NZ group in relation to their interests,—
+  - **(b)** the creditor is a member of the same wholly-owned group of companies as the debtor and, for the debtor, a group of persons who are New Zealand resident companies (the *NZ group*) hold, before section YC 4 (Look-through rule for corporate shareholders) is applied to the NZ group in relation to their interests,—
 
     - **(i)** common voting interests that add up to 100%; and
 

@@ -6,7 +6,7 @@ In the thinning operations income equalisation scheme,—
 
 - **(a)** the date on which the refund is calculated, when section EH 68 applies:
 
-- **(b)** the date on which the Commissioner receives the application for the refund, when section EH 71 or EH 73 applies:
+- **(b)** the date on which the Commissioner receives the application for the refund, when section EH 71 or EH 73 applies:
 
 - **(c)** the date on which the Commissioner receives notice of the liquidation, when section EH 75 applies
 

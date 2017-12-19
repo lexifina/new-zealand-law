@@ -28,7 +28,7 @@
 
     - **(ii)**
 
-  - **(d)** **amount received** is the amount referred to in section MB 1(2) for the tax year:
+  - **(d)** **amount received** is the amount referred to in section MB 1(2) for the tax year:
 
   - **(e)** **amount paid** is the amount of the deduction referred to in section MB 1(3) for the tax year.
 

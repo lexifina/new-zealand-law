@@ -14,7 +14,7 @@
 
     - **(ii)** does not form, or is not intended to form, part of a mining permit area or land adjacent to it:
 
-  - **(b)** expenditure referred to in section DU 8(1):
+  - **(b)** expenditure referred to in section DU 8(1):
 
   - **(c)** expenditure for which the mineral miner has a deduction before disposing of the land or interest in land:
 
@@ -26,7 +26,7 @@
 
 ### Treatment of losses on disposal of land
 
-- **(4)** If the mineral miner has a net mining loss for a tax year after taking into account the amount derived from the disposal of the land or interest in land, they may have a tax credit for the amount of the loss on disposal under section LU 1 (Tax credits for mineral miners) for the corresponding income year.
+- **(4)** If the mineral miner has a net mining loss for a tax year after taking into account the amount derived from the disposal of the land or interest in land, they may have a tax credit for the amount of the loss on disposal under section LU 1 (Tax credits for mineral miners) for the corresponding income year.
 
 ### Link with subpart DA
 

@@ -6,7 +6,7 @@
 
   - **(a)** a notified foreign investor in the PIE:
 
-  - **(b)** a transitional resident who has chosen under section HM 55D(9) (Requirements for investors in foreign investment PIEs) to use the specified prescribed investor rate.
+  - **(b)** a transitional resident who has chosen under section HM 55D(9) (Requirements for investors in foreign investment PIEs) to use the specified prescribed investor rate.
 
 ### No deduction
 
@@ -14,7 +14,7 @@
 
 ### Relationship with section DB 7
 
-- **(3)** This section overrides section DB 7 (Interest: most companies need no nexus with income).
+- **(3)** This section overrides section DB 7 (Interest: most companies need no nexus with income).
 
 ### Link with subpart DA
 

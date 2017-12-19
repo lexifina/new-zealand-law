@@ -8,7 +8,7 @@
 
   - **(b)** if the former group is a wholly-owned group of companies, the loss balance carried forward from the previous tax year for companies in the former group is more than $1,000,000; and
 
-  - **(c)** if the former group is not a wholly-owned group of companies, company A has transferred imputation credits under section OB 83 to a company in the former group.
+  - **(c)** if the former group is not a wholly-owned group of companies, company A has transferred imputation credits under section OB 83 to a company in the former group.
 
 ### Sources of liability
 
@@ -43,7 +43,7 @@
 
     - **(i)** the amount in the tax pooling account provided by or for the benefit of company A that is more than its liability to pay income tax or provisional tax at the time; or
 
-    - **(ii)** the entitlement company A would have to a refund under sections RM 2, RM 4, and RM 5 (which relate to refunds of excess tax) as if sections RM 13 to RM 17 (which relate to limits on refunds) did not apply; or
+    - **(ii)** the entitlement company A would have to a refund under sections RM 2, RM 4, and RM 5 (which relate to refunds of excess tax) as if sections RM 13 to RM 17 (which relate to limits on refunds) did not apply; or
 
   - **(b)** the total of the amounts referred to in paragraph (a)﻿(i) and (ii) if no credit balance exists at the time; or
 

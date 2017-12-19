@@ -10,7 +10,7 @@
 
   - **(a)**
 
-  - **(b)** an allowance that is exempt income under section CW 17 (Expenditure on account, and reimbursement, of employees) to the extent to which it is made to enable the employee to provide a benefit to another person.
+  - **(b)** an allowance that is exempt income under section CW 17 (Expenditure on account, and reimbursement, of employees) to the extent to which it is made to enable the employee to provide a benefit to another person.
 
 ### Exempt cash payment not fringe benefit
 

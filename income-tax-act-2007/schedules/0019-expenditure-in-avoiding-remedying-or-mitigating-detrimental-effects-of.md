@@ -1,6 +1,6 @@
 # Schedule 19: Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant
 
-*Made under ss CB 28, DB 46, EK 2, EK 11, EK 12, EK 20, EK 23*
+*Made under ss CB 28, DB 46, EK 2, EK 11, EK 12, EK 20, EK 23*
 
 ### Part A: Expenditure relating to activity or improvement to land
 

@@ -12,11 +12,11 @@
 
 ### Taxable income
 
-- **(3)** **Taxable income** is the amount that would be the master fund’s taxable income in the tax year in which the expenditure is transferred in the absence of sections DV 5 to DV 7.
+- **(3)** **Taxable income** is the amount that would be the master fund’s taxable income in the tax year in which the expenditure is transferred in the absence of sections DV 5 to DV 7.
 
 ### Non-resident passive income
 
-- **(4)** **Non-resident passive income** is the total of any amounts of non-resident passive income of any of the kinds to which section RF 2(5) (Non-resident passive income) applies derived by the master fund in the corresponding income year in which the expenditure is incurred.
+- **(4)** **Non-resident passive income** is the total of any amounts of non-resident passive income of any of the kinds to which section RF 2(5) (Non-resident passive income) applies derived by the master fund in the corresponding income year in which the expenditure is incurred.
 
 ### Multi-rate PIEs
 

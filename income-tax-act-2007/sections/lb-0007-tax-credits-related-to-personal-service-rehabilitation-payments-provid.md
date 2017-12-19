@@ -28,7 +28,7 @@
 
   - **(a)** **amount paid** is the amount paid to the provider for providing a key aspect of social rehabilitation to the person for the period, to the extent to which the amount is equal to or less than the amount of the personal service rehabilitation payment for the period after taking into account any amount of tax withheld:
 
-  - **(b)** *tax rate* is the rate of tax applying to the personal service rehabilitation payment under section RD 10B (Amounts of tax for schedular payments).
+  - **(b)** *tax rate* is the rate of tax applying to the personal service rehabilitation payment under section RD 10B (Amounts of tax for schedular payments).
 
 *Defined in this Act: amount, amount of tax, income year, pay, personal service rehabilitation payment, tax credit, tax year*
 

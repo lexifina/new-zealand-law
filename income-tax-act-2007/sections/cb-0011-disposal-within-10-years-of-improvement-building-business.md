@@ -18,7 +18,7 @@
 
 ### Exclusions
 
-- **(3)** Subsection (2) is overridden by the exclusion for bodies controlled by a local authority in section CB 15C and subsections (1) and (2) are overridden by the exclusions for residential land in section CB 16 and for business premises in section CB 19.
+- **(3)** Subsection (2) is overridden by the exclusion for bodies controlled by a local authority in section CB 15C and subsections (1) and (2) are overridden by the exclusions for residential land in section CB 16 and for business premises in section CB 19.
 
 *Defined in this Act: amount, associated person, business, dispose, improvements, income, land, year*
 

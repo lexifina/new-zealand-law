@@ -20,7 +20,7 @@
 
   - **(a)** to the extent to which it is paid by the lessor to the lessee under the original finance lease, the notional sale price is increased by the amount of the difference; and
 
-  - **(b)** to the extent to which it is not paid by the lessor to the lessee under the original finance lease, the amount of the difference is income of the lessor under section CC 12 (Lessor acquiring lease asset on expiry of term of lease) in the income year in which the original lease term ends.
+  - **(b)** to the extent to which it is not paid by the lessor to the lessee under the original finance lease, the amount of the difference is income of the lessor under section CC 12 (Lessor acquiring lease asset on expiry of term of lease) in the income year in which the original lease term ends.
 
 ### When consideration less than notional sale price
 
@@ -42,7 +42,7 @@
 
 ### Payment relating to aircraft engine overhaul
 
-- **(7B)** Expenditure of a person that relates to an aircraft including an unpriced aircraft engine and is deductible for the person under sections DW 5 and DW 6 (which relate to aircraft engine acquisitions and overhauls) is not included in an amount of consideration paid by the person for the aircraft, for the purposes of this section.
+- **(7B)** Expenditure of a person that relates to an aircraft including an unpriced aircraft engine and is deductible for the person under sections DW 5 and DW 6 (which relate to aircraft engine acquisitions and overhauls) is not included in an amount of consideration paid by the person for the aircraft, for the purposes of this section.
 
 ### Relationship with section EE 45
 

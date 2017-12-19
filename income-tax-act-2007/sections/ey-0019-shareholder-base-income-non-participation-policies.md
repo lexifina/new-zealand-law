@@ -10,9 +10,9 @@
 
   - **(c)** relates to the life risk component of life reinsurance claims:
 
-  - **(d)** is income meeting the requirements of section EY 15(1)﻿(a) to (c) that is not included as their policyholder base income under section EY 15:
+  - **(d)** is income meeting the requirements of section EY 15(1)﻿(a) to (c) that is not included as their policyholder base income under section EY 15:
 
-  - **(db)** is income relating to annuities that would meet the requirements of section EY 15(1)﻿(a) to (c) if the annuities were treated as being savings product policies:
+  - **(db)** is income relating to annuities that would meet the requirements of section EY 15(1)﻿(a) to (c) if the annuities were treated as being savings product policies:
 
   - **(e)** is not otherwise accounted for in this subpart, for the income year.
 
@@ -22,11 +22,11 @@
 
   - **(a)** the life insurer has actuarially determined that the life risk is 1% or less of the premium or life reinsurance claim; and
 
-  - **(b)** chooses to apply section EY 15(5) for the policy.
+  - **(b)** chooses to apply section EY 15(5) for the policy.
 
 ### No double-counting
 
-- **(3)** If an amount is included as shareholder base income under sections EY 23 to EY 27, it is not included under this section.
+- **(3)** If an amount is included as shareholder base income under sections EY 23 to EY 27, it is not included under this section.
 
 *Defined in this Act: actuarially determined, amount, claim, income year, life insurer, life insurance policy, life reinsurance, life risk, life risk component, policyholder base income, premium, profit participation policy, shareholder base income*
 

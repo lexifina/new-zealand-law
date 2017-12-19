@@ -6,7 +6,7 @@
 
   - **(a)** in New Zealand carries on a business in a partnership that is not a limited partnership:
 
-  - **(b)** is a general partner of a limited partnership that carries on a business in New Zealand ignoring section HG 2 (Partnerships are transparent).
+  - **(b)** is a general partner of a limited partnership that carries on a business in New Zealand ignoring section HG 2 (Partnerships are transparent).
 
 ### Person treated as agent
 

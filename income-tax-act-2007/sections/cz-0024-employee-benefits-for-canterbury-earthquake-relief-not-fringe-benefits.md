@@ -6,7 +6,7 @@
 
   - **(a)** would be a fringe benefit in the absence of this section; and
 
-  - **(b)** is for the purpose of the relief of employees from the adverse effects of a Canterbury earthquake, as defined in section 4 of the Canterbury Earthquake Recovery Act 2011, of 4 September 2010 or 22 February 2011; and
+  - **(b)** is for the purpose of the relief of employees from the adverse effects of a Canterbury earthquake, as defined in section 4 of the Canterbury Earthquake Recovery Act 2011, of 4 September 2010 or 22 February 2011; and
 
   - **(c)** is received in the period of 8 weeks beginning on the day of that Canterbury earthquake; and
 

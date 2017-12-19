@@ -22,7 +22,7 @@
 
 ### Relationship with section HB 4
 
-- **(6)** Section HB 4 overrides this section.
+- **(6)** Section HB 4 overrides this section.
 
 *Defined in this Act: acquire, amount, deduction, depreciable intangible property, depreciable property, dispose, entering owner, excluded income, income tax liability, income year, look-through company, owner's interests, pay*
 

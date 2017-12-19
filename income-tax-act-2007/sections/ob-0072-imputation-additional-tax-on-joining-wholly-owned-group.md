@@ -16,7 +16,7 @@
 
   - **(b)** if the former group is a wholly-owned group of companies, the loss balance carried forward from the previous tax year for companies in the former group is more than $1,000,000; and
 
-  - **(c)** if the former group is not a wholly-owned group of companies, company A has transferred imputation credits under section OB 83 to a company in the former group.
+  - **(c)** if the former group is not a wholly-owned group of companies, company A has transferred imputation credits under section OB 83 to a company in the former group.
 
 ### First liability
 
@@ -26,7 +26,7 @@
 
   - **(b)** an imputation debit arose when the company was part of the former group; and
 
-  - **(c)** the imputation additional tax liability of the company has not been paid under section OB 71 by the company or another company in the former group.
+  - **(c)** the imputation additional tax liability of the company has not been paid under section OB 71 by the company or another company in the former group.
 
 ### Amount of liability
 
@@ -38,7 +38,7 @@
 
 ### Possible liability under section OB 72B
 
-- **(5B)** The company is liable for an amount of imputation additional tax given by section OB 72B(8) if the requirements of that provision are met.
+- **(5B)** The company is liable for an amount of imputation additional tax given by section OB 72B(8) if the requirements of that provision are met.
 
 ### Excess entitlement
 
@@ -48,7 +48,7 @@
 
     - **(i)** the amount in the tax pooling account provided by or for the benefit of the company that is more than the company's liability to pay income tax or provisional tax at the time:
 
-    - **(ii)** the amount of the refund to which the company is entitled under sections RM 2, RM 4, and RM 5 (which relate to refunds of excess tax), other than an amount affected by a restriction under section OB 72B(5); or
+    - **(ii)** the amount of the refund to which the company is entitled under sections RM 2, RM 4, and RM 5 (which relate to refunds of excess tax), other than an amount affected by a restriction under section OB 72B(5); or
 
   - **(b)** the total refundable amount, if there is no credit balance in the company's imputation credit account at the time; or
 

@@ -13,11 +13,11 @@
 
     - **(i)**
 
-    - **(ii)** is acting in the capacity of trustee, other than a trustee of a group investment fund described in paragraph (c) of the definition of **company** in section YA 1 (Definitions); or
+    - **(ii)** is acting in the capacity of trustee, other than a trustee of a group investment fund described in paragraph (c) of the definition of **company** in section YA 1 (Definitions); or
 
     - **(iii)** has a constitution that prohibits a distribution to a shareholder; or
 
-    - **(iv)** derives only exempt income other than income exempt under sections CW 9 and CW 10 (which relate to income from equity); or
+    - **(iv)** derives only exempt income other than income exempt under sections CW 9 and CW 10 (which relate to income from equity); or
 
     - **(v)** under a double tax agreement, is treated as not being resident in New Zealand; or
 

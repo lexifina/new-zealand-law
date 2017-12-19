@@ -37,11 +37,11 @@
 ### Entering partner: stepping in
 
 - **(6)** For the purposes of calculating the income and deductions of an entering partner for the part of the income year after the disposal of the interests occurs and later income years (the *post-disposal periods*), the entering partner is treated for the post-disposal periods as if they had originally acquired and held the current interests, not the exiting partner.
-  However, this subsection does not apply to a deduction carried forward under section HG 12.
+  However, this subsection does not apply to a deduction carried forward under section HG 12.
 
 ### Exclusion by election
 
-- **(7)** This section does not apply for the partners of a small partnership if section HG 3(2) applies.
+- **(7)** This section does not apply for the partners of a small partnership if section HG 3(2) applies.
 
 ### Relationship with section HG 4
 

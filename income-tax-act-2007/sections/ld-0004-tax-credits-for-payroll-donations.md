@@ -48,5 +48,5 @@
 
 ## History
 
-- Section LD 4: added, on 6 January 2010, by section 323 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LD 4: added, on 6 January 2010, by section 323 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LD 4(7)﻿(c): repealed, on 7 January 2010, by section 74 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
