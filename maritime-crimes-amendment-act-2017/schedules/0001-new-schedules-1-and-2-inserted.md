@@ -10,11 +10,11 @@
 
 - **(1)** For the purposes of this Convention:
 
-  - **(a)** *ship* means a vessel of any type whatsoever not permanently attached to the sea-bed, including dynamically supported craft, submersibles, or any other floating craft.
+  - **(a)** ship means a vessel of any type whatsoever not permanently attached to the sea-bed, including dynamically supported craft, submersibles, or any other floating craft.
 
-  - **(b)** *transport* means to initiate, arrange or exercise effective control, including decision-making authority, over the movement of a person or item.
+  - **(b)** transport means to initiate, arrange or exercise effective control, including decision-making authority, over the movement of a person or item.
 
-  - **(c)** *serious injury or damage* means:
+  - **(c)** serious injury or damage means:
 
     - **(i)** serious bodily injury; or
 
@@ -22,7 +22,7 @@
 
     - **(iii)** substantial damage to the environment, including air, soil, water, fauna, or flora.
 
-  - **(d)** *BCN weapon* means:
+  - **(d)** BCN weapon means:
 
     - **(i)** biological weapons, which are:
 
@@ -50,15 +50,15 @@
 
     - **(iii)** nuclear weapons and other nuclear explosive devices.
 
-  - **(e)** *toxic chemical* means any chemical which through its chemical action on life processes can cause death, temporary incapacitation or permanent harm to humans or animals.
+  - **(e)** toxic chemical means any chemical which through its chemical action on life processes can cause death, temporary incapacitation or permanent harm to humans or animals.
     This includes all such chemicals, regardless of their origin or of their method of production, and regardless of whether they are produced in facilities, in munitions or elsewhere.
 
-  - **(f)** *precursor* means any chemical reactant which takes part at any stage in the production by whatever method of a toxic chemical.
+  - **(f)** precursor means any chemical reactant which takes part at any stage in the production by whatever method of a toxic chemical.
     This includes any key component of a binary or multicomponent chemical system.
 
-  - **(g)** *Organization* means the International Maritime Organization (IMO).
+  - **(g)** Organization means the International Maritime Organization (IMO).
 
-  - **(h)** *Secretary-General* means the Secretary-General of the Organization.
+  - **(h)** Secretary-General means the Secretary-General of the Organization.
 
 - **(2)** For the purposes of this Convention:
 
@@ -108,7 +108,7 @@
 
 - **(1)** Any person commits an offence within the meaning of this Convention if that person unlawfully and intentionally:
 
-  - **(a)** when the purpose of the act, by its nature or context, is to intimidate a population, or to compel a Government or an international organization to do or to abstain from doing any act:
+  - **(a)** when the purpose of the act, by its nature or context, is to intimidate a population, or to compel a government or an international organization to do or to abstain from doing any act:
 
     - **(i)** uses against or on a ship or discharges from a ship any explosive, radioactive material or BCN weapon in a manner that causes or is likely to cause death or serious injury or damage; or
 
@@ -120,7 +120,7 @@
 
   - **(b)** transports on board a ship:
 
-    - **(i)** any explosive or radioactive material, knowing that it is intended to be used to cause, or in a threat to cause, with or without a condition, as is provided for under national law, death or serious injury or damage for the purpose of intimidating a population, or compelling a Government or an international organization to do or to abstain from doing any act; or
+    - **(i)** any explosive or radioactive material, knowing that it is intended to be used to cause, or in a threat to cause, with or without a condition, as is provided for under national law, death or serious injury or damage for the purpose of intimidating a population, or compelling a government or an international organization to do or to abstain from doing any act; or
 
     - **(ii)** any BCN weapon, knowing it to be a BCN weapon as defined in Article 1; or
 
@@ -130,7 +130,7 @@
 
 - **(2)** It shall not be an offence within the meaning of this Convention to transport an item or material covered by paragraph 1(b)﻿(iii) or, insofar as it relates to a nuclear weapon or other nuclear explosive device, paragraph 1(b)﻿(iv), if such item or material is transported to or from the territory of, or is otherwise transported under the control of, a State Party to the Treaty on the Non-Proliferation of Nuclear Weapons where:
 
-  - **(a)** the resulting transfer or receipt, inducting internal to a State, of the item or material is not contrary to such State Party's obligations under the Treaty on the Non-Proliferation of Nuclear Weapons; and
+  - **(a)** the resulting transfer or receipt, including internal to a State, of the item or material is not contrary to such State Party's obligations under the Treaty on the Non-Proliferation of Nuclear Weapons and,
 
   - **(b)** if the item or material is intended for the delivery system of a nuclear weapon or other nuclear explosive device of a State Party to the Treaty on the Non-Proliferation of Nuclear Weapons, the holding of such weapon or device is not contrary to that State Party's obligations under that Treaty.
 
@@ -178,7 +178,7 @@ Each State Party shall make the offences set forth in Articles 3, 3*bis*, 3*ter*
 
 ### Article 6
 
-- **(1)** Each State Party shall take such measures as may be necessary to establish its jurisdiction over the offences set forth in Articles 3, 3*bis*, 3*ter* or 3*quater* when the offence is committed:
+- **(1)** Each State Party shall take such measures as may be necessary to establish its jurisdiction over the offences set forth in Articles 3, 3*bis*, 3*ter* and 3*quater* when the offence is committed:
 
   - **(a)** against or on board a ship flying the flag of the State at the time the offence is committed; or
 
@@ -197,7 +197,7 @@ Each State Party shall make the offences set forth in Articles 3, 3*bis*, 3*ter*
 - **(3)** Any State Party which has established jurisdiction mentioned in paragraph 2 shall notify the Secretary-General.
   If such State Party subsequently rescinds that jurisdiction, it shall notify the Secretary-General.
 
-- **(4)** Each State Party shall take such measures as may be necessary to establish its jurisdiction over the offences set forth in Articles 3, 3*bis*, 3*ter* or 3*quater* in cases where the alleged offender is present in its territory and it does not extradite the alleged offender to any of the States Parties which have established their jurisdiction in accordance with paragraphs 1 and 2 of this article.
+- **(4)** Each State Party shall take such measures as may be necessary to establish its jurisdiction over the offences set forth in Articles 3, 3*bis*, 3*ter* and 3*quater* in cases where the alleged offender is present in its territory and it does not extradite the alleged offender to any of the States Parties which have established their jurisdiction in accordance with paragraphs 1 and 2 of this article.
 
 - **(5)** This Convention does not exclude any criminal jurisdiction exercised in accordance with national law.
 
@@ -319,9 +319,9 @@ States Parties shall provide effective recourse in respect of such damage, harm 
 
   - **(ii)** the authority of the flag State to exercise jurisdiction and control in administrative, technical and social matters involving the ship.
 
-- **(d)** Any measure taken pursuant to this article shall be carried out by law enforcement or other authorized officials from warships or military aircraft, or from other ships or aircraft clearly marked and identifiable as being on Government service and authorized to that effect and, notwithstanding Articles 2 and 2*bis*, the provisions of this article shall apply.
+- **(d)** Any measure taken pursuant to this article shall be carried out by law enforcement or other authorized officials from warships or military aircraft, or from other ships or aircraft clearly marked and identifiable as being on government service and authorized to that effect and, notwithstanding Articles 2 and 2*bis*, the provisions of this article shall apply.
 
-- **(e)** For the purposes of this article law enforcement or other authorized officials means uniformed or otherwise clearly identifiable members of law enforcement or other government authorities duly authorized by their Government.
+- **(e)** For the purposes of this article law enforcement or other authorized officials means uniformed or otherwise clearly identifiable members of law enforcement or other government authorities duly authorized by their government.
   For the specific purpose of law enforcement under this Convention, law enforcement or other authorized officials shall provide appropriate government-issued identification documents for examination by the master of the ship upon boarding.
 
 - **(11)** This article does not apply to or limit boarding of ships conducted by any State Party in accordance with international law, seaward of any State's territorial sea, including boardings based upon the right of visit, the rendering of assistance to persons, ships and property in distress or peril, or an authorization from the flag State to take law enforcement or other action.
@@ -349,15 +349,15 @@ Nothing in this Convention shall affect in any way the rules of international la
 
 ### Article 11
 
-- **(1)** The offences set forth in Article 3, 3*bis*, 3*ter* or 3*quater* shall be deemed to be included as extraditable offences in any extradition treaty existing between any of the States Parties.
+- **(1)** The offences set forth in Articles 3, 3*bis*, 3*ter* and 3*quater* shall be deemed to be included as extraditable offences in any extradition treaty existing between any of the States Parties.
   States Parties undertake to include such offences as extraditable offences in every extradition treaty to be concluded between them.
 
-- **(2)** If a State Party which makes extradition conditional on the existence of a treaty receives a request for extradition from another State Party with which it has no extradition treaty, the requested State Party may, at its option, consider this Convention as a legal basis for extradition in respect of the offences set forth in Articles 3, 3*bis*, 3*ter* or 3*quater*.
+- **(2)** If a State Party which makes extradition conditional on the existence of a treaty receives a request for extradition from another State Party with which it has no extradition treaty, the requested State Party may, at its option, consider this Convention as a legal basis for extradition in respect of the offences set forth in Articles 3, 3*bis*, 3*ter* and 3*quater*.
   Extradition shall be subject to the other conditions provided by the law of the requested State Party.
 
-- **(3)** States Parties which do not make extradition conditional on the existence of a treaty shall recognize the offences set forth in Articles 3, 3*bis*, 3*ter* or 3*quater* as extraditable offences between themselves, subject to the conditions provided by the law of the requested State Party.
+- **(3)** States Parties which do not make extradition conditional on the existence of a treaty shall recognize the offences set forth in Articles 3, 3*bis*, 3*ter* and 3*quater* as extraditable offences between themselves, subject to the conditions provided by the law of the requested State Party.
 
-- **(4)** If necessary, the offences set forth in Articles 3, 3*bis*, 3*ter* or 3*quater* shall be treated, for the purposes of extradition between States Parties, as if they had been committed not only in the place in which they occurred but also in a place within the jurisdiction of the State Party requesting extradition.
+- **(4)** If necessary, the offences set forth in Articles 3, 3*bis*, 3*ter* and 3*quater* shall be treated, for the purposes of extradition between States Parties, as if they had been committed not only in the place in which they occurred but also in a place within the jurisdiction of the State Party requesting extradition.
 
 - **(5)** A State Party which receives more than one request for extradition from States which have established jurisdiction in accordance with Article 6 and which decides not to prosecute shall, in selecting the State to which the offender or alleged offender is to be extradited, pay due regard to the interests and responsibilities of the State Party whose flag the ship was flying at the time of the commission of the offence.
 
@@ -376,7 +376,7 @@ Nothing in this Convention shall be interpreted as imposing an obligation to ext
 
 ### Article 12
 
-- **(1)** States Parties shall afford one another the greatest measure of assistance in connection with criminal proceedings brought in respect of the offences set forth in Articles 3, 3*bis*, 3*ter* or 3*quater*, including assistance in obtaining evidence at their disposal necessary for the proceedings.
+- **(1)** States Parties shall afford one another the greatest measure of assistance in connection with criminal proceedings brought in respect of the offences set forth in Articles 3, 3*bis*, 3*ter* and 3*quater*, including assistance in obtaining evidence at their disposal necessary for the proceedings.
 
 - **(2)** States Parties shall carry out their obligations under paragraph 1 in conformity with any treaties on mutual assistance that may exist between them.
   In the absence of such treaties, States Parties shall afford each other assistance in accordance with their national law.
@@ -403,7 +403,7 @@ Nothing in this Convention shall be interpreted as imposing an obligation to ext
 
 ### Article 13
 
-- **(1)** States Parties shall co-operate in the prevention of the offences set forth in Articles 3, 3*bis*, 3*ter* or 3*quater*, particularly by:
+- **(1)** States Parties shall co-operate in the prevention of the offences set forth in Articles 3, 3*bis*, 3*ter* and 3*quater*, particularly by:
 
   - **(a)** taking all practicable measures to prevent preparation in their respective territories for the commission of those offences within or outside their territories;
 
@@ -441,9 +441,9 @@ Any State Party having reason to believe that an offence set forth in Article 3,
 
 ### Article 16*bis*
 
-*Final clauses of the Convention*
+### Final clauses of the Convention for the Suppression of Unlawful Acts against the Safety of Maritime Navigation, 2005
 
-The final clauses of this Convention shall be Articles 17 to 24 of the Protocol of 2005 to the Convention for the Suppression of Unlawful Acts against the Safety of Maritime Navigation.
+The final clauses of this Convention for the Suppression of Unlawful Acts against the Safety of Maritime Navigation, 2005 shall be Articles 17 to 24 of the Protocol of 2005 to the Convention for the Suppression of Unlawful Acts against the Safety of Maritime Navigation.
 References in this Convention to States Parties shall be taken to mean references to States Parties to that Protocol.
 
 ### Final Clauses
@@ -478,7 +478,7 @@ References in this Convention to States Parties shall be taken to mean reference
 
 ### Article 19
 
-### Denunciations
+### Denunciation
 
 - **(1)** This Protocol may be denounced by any State Party at any time after the date on which this Protocol enters into force for that State.
 
@@ -560,8 +560,6 @@ References in this Convention to States Parties shall be taken to mean reference
 
 ### Languages
 
-*Languages*
-
 This Protocol is established in a single original in the Arabic, Chinese, English, French, Russian and Spanish languages, each text being equally authentic.
 
 DONE AT LONDON this fourteenth day of October two thousand and five.
@@ -582,13 +580,13 @@ IN WITNESS WHEREOF the undersigned, being duly authorized by their respective Go
 
 - **(6)** Protocol for the Suppression of Unlawful Acts of Violence at Airports Serving International Civil Aviation, supplementary to the Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on 24 February 1988.
 
-- **(7)** Protocol for the Suppression of Unlawful Acts against the Safety of Fixed Platforms located on the Continental Shelf, done at Rome on 10 March 1988.
+- **(7)** Protocol for the Suppression of Unlawful Acts against the Safety of Fixed Platforms Located on the Continental Shelf, done at Rome on 10 March 1988.
 
 - **(8)** International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations on 15 December 1997.
 
 - **(9)** International Convention for the Suppression of the Financing of Terrorism, adopted by the General Assembly of the United Nations on 9 December 1999.
 
-### 2: Consolidated text of the Protocol for the Suppression of Unlawful Acts against the Safety of Fixed Platforms located on the Continental Shelf and of the Protocol of 2005 to the Protocol
+### 2: Consolidated text of the Protocol for the Suppression of Unlawful Acts against the Safety of Fixed Platforms Located on the Continental Shelf and of the Protocol of 2005 to the Protocol
 
 *Made under s 2*
 
@@ -598,7 +596,7 @@ IN WITNESS WHEREOF the undersigned, being duly authorized by their respective Go
 
 - **(2)** In cases where this Protocol does not apply pursuant to paragraph 1, it nevertheless applies when the offender or the alleged offender is found in the territory of a State Party other than the State in whose internal waters or territorial sea the fixed platform is located.
 
-- **(3)** For the purposes of this Protocol, *fixed platform* means an artificial island, installation or structure permanently attached to the sea-bed for the purpose of exploration or exploitation of resources or for other economic purposes.
+- **(3)** For the purposes of this Protocol, fixed platform means an artificial island, installation or structure permanently attached to the sea-bed for the purpose of exploration or exploitation of resources or for other economic purposes.
 
 ### Article 2
 
@@ -616,7 +614,7 @@ IN WITNESS WHEREOF the undersigned, being duly authorized by their respective Go
 
 ### Article 2*bis*
 
-Any person commits an offence within the meaning of this Protocol if that person unlawfully and intentionally, when the purpose of the act, by its nature or context, is to intimidate a population, or to compel a Government or an international organization to do or to abstain from doing any act:
+Any person commits an offence within the meaning of this Protocol if that person unlawfully and intentionally, when the purpose of the act, by its nature or context, is to intimidate a population, or to compel a government or an international organization to do or to abstain from doing any act:
 
 - **(a)** uses against or on a fixed platform or discharges from a fixed platform any explosive, radioactive material or BCN weapon in a manner that causes or is likely to cause death or serious injury or damage; or
 
@@ -671,9 +669,9 @@ Nothing in this Protocol shall affect in any way the rules of international law 
 
 ### Article 4*bis*
 
-### Final clauses of the Protocol
+### Final clauses of the Protocol for the Suppression of Unlawful Acts against the Safety of Fixed Platforms Located on the Continental Shelf, 2005
 
-The final clauses of this Protocol shall be Articles 8 to 13 of the Protocol of 2005 to the Protocol for the Suppression of Unlawful Acts against the Safety of Fixed Platforms Located on the Continental Shelf.
+The final clauses of the Protocol for the Suppression of Unlawful Acts against the Safety of Fixed Platforms Located on the Continental Shelf, 2005, shall be Articles 8 to 13 of the Protocol of 2005 to the Protocol for the Suppression of Unlawful Acts against the Safety of Fixed Platforms Located on the Continental Shelf.
 References in this Protocol to States Parties shall be taken to mean references to States Parties to the 2005 Protocol.
 
 ### Final Clauses
@@ -711,7 +709,7 @@ References in this Protocol to States Parties shall be taken to mean references 
 
 ### Denunciation
 
-- **(1)** This Protocol may be denounced by any State Party any time after the date on which this Protocol enters into force for that State.
+- **(1)** This Protocol may be denounced by any State Party at any time after the date on which this Protocol enters into force for that State.
 
 - **(2)** Denunciation shall be effected by the deposit of an instrument of denunciation with the Secretary-General.
 
@@ -747,7 +745,7 @@ References in this Protocol to States Parties shall be taken to mean references 
 
   - **(b)** transmit certified true copies of this Protocol to all States which have signed or acceded to this Protocol.
 
-- **(3)** As soon as this Protocol enters into force, a certified the copy of the text shall be transmitted by the Secretary-General to the Secretary-General of the United Nations for registration and publication in accordance with Article 102 of the Charter of the United Nations.
+- **(3)** As soon as this Protocol enters into force, a certified true copy of the text shall be transmitted by the Secretary-General to the Secretary-General of the United Nations for registration and publication in accordance with Article 102 of the Charter of the United Nations.
 
 ### Article 13
 
