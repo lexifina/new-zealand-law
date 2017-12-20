@@ -2,7 +2,7 @@
 
 - **(1)** **Beneficiary**, in this section, means a person—
 
-  - **(a)** who has obtained any payment, or received any credit or advance, referred to in section 85A in excess of the amount to which he or she was entitled or to which he or she has no entitlement; and
+  - **(a)** who has obtained any payment, or received any credit or advance, referred to in section 85A in excess of the amount to which he or she was entitled or to which he or she has no entitlement; and
 
   - **(b)** who, in the chief executive's opinion, obtained that payment or credit or advance in excess by fraud.
 
@@ -22,7 +22,7 @@
 
   - **(b)** the operation of section 49 (conviction as evidence in criminal proceedings) of the Evidence Act 2006.
 
-- **(4)** Subsection (5) does not apply to the beneficiary's spouse or partner unless none of the amount in excess has been apportioned to him or her under section 83(1) or (2) and, in the chief executive's opinion, the spouse or partner—
+- **(4)** Subsection (5) does not apply to the beneficiary's spouse or partner unless none of the amount in excess has been apportioned to him or her under section 83(1) or (2) and, in the chief executive's opinion, the spouse or partner—
 
   - **(a)** knowingly benefited directly or indirectly from the beneficiary's fraud; or
 
@@ -38,9 +38,9 @@
 
 - **(7)** Section 86(2) and this section apply, in accordance with section 124(2A), to a payment to which section 124(2) applies—
 
-  - **(a)** as if it were made by way of benefit under Parts 1A to 1P; and
+  - **(a)** as if it were made by way of benefit under Parts 1A to 1P; and
 
-  - **(b)** as if the person to whom the payment was made were a beneficiary entitled to a benefit of the amount determined under section 124(2A)﻿(b).
+  - **(b)** as if the person to whom the payment was made were a beneficiary entitled to a benefit of the amount determined under section 124(2A)﻿(b).
 
 ## History
 

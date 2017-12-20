@@ -19,9 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51):
+Part 2 subpart 3
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
-Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017
+Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017
 
 Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30): clauses 4, 5, 7
 
@@ -39,7 +42,7 @@ Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Mat
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
-Social Security Amendment Act (No 2) 2015
+Social Security Amendment Act (No 2) 2015
 
 Social Security (Commencement of Benefits) Amendment Act 2015
 
@@ -54,7 +57,7 @@ Social Security Amendment Act 2015
 
 Veterans' Support Act 2014 (2014 No 56): section 278
 
-Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014
+Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): sections 4(1), 15, 29
 
@@ -74,7 +77,7 @@ Social Security (Benefit Categories and Work Focus) Amendment Act 2013
 
 Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): section 16(1)
 
-Social Security Amendment Act (No 2) 2012
+Social Security Amendment Act (No 2) 2012
 
 Social Security (Indexation—Budget Measures) Amendment Act 2012
 
@@ -94,7 +97,7 @@ Limitation Act 2010 (2010 No 110): section 58
 
 Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010
 
-Social Security Amendment Act (No 2) 2010
+Social Security Amendment Act (No 2) 2010
 
 Social Security Amendment Act 2010
 
@@ -168,7 +171,7 @@ New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84): section
 
 Accident Compensation Act 2001 (2001 No 49): section 337(1)
 
-Social Security Amendment Act (No 2) 2001
+Social Security Amendment Act (No 2) 2001
 
 Social Security Amendment Act 2001
 
@@ -188,7 +191,7 @@ Human Rights Amendment Act 1999 (1999 No 100): section 7
 
 Accident Insurance Act 1998 (1998 No 114): section 415(1)
 
-Social Security Amendment Act (No 3) 1998
+Social Security Amendment Act (No 3) 1998
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): sections 10(1)﻿(a), 11
 
@@ -198,15 +201,15 @@ Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91): section 30
 
 Student Allowance Regulations 1998 (SR 1998/277): regulation 49
 
-Social Security Amendment Act (No 2) 1998
+Social Security Amendment Act (No 2) 1998
 
 Social Security Amendment Act 1998
 
 Social Security (Overseas Pensions) Amendment Act 1998
 
-Social Security Amendment Act (No 4) 1997
+Social Security Amendment Act (No 4) 1997
 
-Social Security Amendment Act (No 3) 1997
+Social Security Amendment Act (No 3) 1997
 
 Social Security Amendment Act 1997
 
@@ -218,7 +221,7 @@ Social Security Amendment Act (No 5) 1996 (1996 No 155)
 
 Social Security Amendment Act (No 4) 1996 (1996 No 145)
 
-Social Security Amendment Act (No 3) 1996
+Social Security Amendment Act (No 3) 1996
 
 Social Security Amendment Act 1996 (1996 No 20)
 
@@ -256,7 +259,7 @@ Social Security Amendment Act (No 5) 1991 (1991 No 143)
 
 Social Security Amendment Act (No 4) 1991 (1991 No 124)
 
-Social Security Amendment Act (No 2) 1991
+Social Security Amendment Act (No 2) 1991
 
 Judicature Amendment Act 1991 (1991 No 60): section 3(4)
 

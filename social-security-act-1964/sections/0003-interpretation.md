@@ -546,7 +546,7 @@
 
   **work-test couple rate**—
 
-  - **(a)** means, in relation to jobseeker support, a rate in Schedule 9 that is payable to a person who is married or in a civil union or in a de facto relationship, other than a rate payable if the person's spouse or partner is entitled to a benefit in his or her own right:
+  - **(a)** means, in relation to jobseeker support, a rate in Schedule 9 that is payable to a person who is married or in a civil union or in a de facto relationship, other than a rate payable if the person's spouse or partner is entitled to a benefit in his or her own right:
 
   - **(b)** means, in relation to a supported living payment,—
 
@@ -652,7 +652,7 @@
 
       - **(B)** a person aged 20 years or over to whom obligations in section 170(1) continue to apply under section 171(5)
 
-  **youth payment** means a youth payment payable under Part 5
+  **youth payment** means a youth payment payable under Part 5
 
   **youth support payment** means a young parent payment or youth payment.
 
@@ -668,9 +668,9 @@
 
   - **(c)** is in receipt of a pension under a retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) or of payments under an annuity paid in respect of a policy of life insurance—
 
-    - **(i)** offered or entered into in New Zealand by a life insurer (as that term is defined in paragraph (a) of the definition of life insurer in section YA 1 of the Income Tax Act 2007); or
+    - **(i)** offered or entered into in New Zealand by a life insurer (as that term is defined in paragraph (a) of the definition of life insurer in section YA 1 of the Income Tax Act 2007); or
 
-    - **(ii)** offered or entered into outside of New Zealand by a life insurer (as so defined) that is resident in New Zealand within the meaning of section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007; and
+    - **(ii)** offered or entered into outside of New Zealand by a life insurer (as so defined) that is resident in New Zealand within the meaning of section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007; and
 
   - **(d)** commenced to receive payments of that pension or under that annuity—
 
@@ -820,12 +820,12 @@
 - Section 3(1) *income* paragraph (f)﻿(xvi): amended, on 1 July 2006, by section 5(2)﻿(h) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 3(1) *income* paragraph (f)﻿(xvii): inserted, on 26 September 2002, by section 4(1) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) *income* paragraph (f)﻿(xviii): inserted, on 4 June 2004, by section 4 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 3(1) *income* paragraph (f)﻿(xviii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *income* paragraph (f)﻿(xviii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *income-related insurance payment*: inserted, on 2 October 1994, by section 3(1) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 3(1) *income-related insurance payment*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *income-related purpose*: inserted, on 2 October 1994, by section 3(1) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 3(1) *income tax*: inserted, on 1 April 1969, pursuant to section 3(3) of the Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49).
-- Section 3(1) *income tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *income tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *Income Test 1*: inserted, on 1 July 1996, by section 2(2) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) *Income Test 1* paragraph (a): amended, on 27 September 2010, by section 4(3)﻿(a) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *Income Test 1* paragraph (a): amended, on 27 September 2010, by section 4(3)﻿(b) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -983,7 +983,7 @@
 - Section 3(3)﻿(a): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(3)﻿(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(3)﻿(c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 3(3)﻿(c)﻿(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(3)﻿(c)﻿(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(3)﻿(c)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(3)﻿(d)﻿(ii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(4): inserted, on 2 October 1994, by section 3(3) of the Social Security Amendment Act 1994 (1994 No 86).

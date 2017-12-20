@@ -58,7 +58,7 @@
 
     - **(ii)** the chief executive, in his or her discretion, so directs.
 
-- **(7)** Any amount that the chief executive directs to be repayable under subsection (6)﻿(b) is a debt due to the Crown under section 85A(b), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the person.
+- **(7)** Any amount that the chief executive directs to be repayable under subsection (6)﻿(b) is a debt due to the Crown under section 85A(b), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the person.
 
 ## History
 

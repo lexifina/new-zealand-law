@@ -14,7 +14,7 @@
 
   - **(b)** which is a payment to which the person would not have been entitled if the redundancy payment received had been taken into account in calculating the stand down period under section 80BA.
 
-- **(3)** A payment to which subsection (2) applies is a debt due to the Crown under section 85A(b), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the person.
+- **(3)** A payment to which subsection (2) applies is a debt due to the Crown under section 85A(b), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the person.
 
 ## History
 

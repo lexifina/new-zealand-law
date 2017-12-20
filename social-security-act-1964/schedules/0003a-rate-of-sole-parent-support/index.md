@@ -1,6 +1,6 @@
 # Schedule 3A: Rate of sole parent support
 
-*Made under ss 20A, 20B, 20G*
+*Made under ss 20A, 20B, 20G*
 
 ## Contents
 

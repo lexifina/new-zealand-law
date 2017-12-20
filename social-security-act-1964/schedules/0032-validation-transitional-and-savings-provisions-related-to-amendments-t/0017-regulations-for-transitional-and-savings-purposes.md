@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may, by Order in Council made on the Minister's recommendation, make regulations prescribing transitional provisions, savings provisions, or both, for either or both of the following purposes:
 
-  - **(a)** facilitating or ensuring the orderliness of the transition to the amendments made to this Act by the Social Security (Benefit Categories and Work Focus) Amendment Act 2013:
+  - **(a)** facilitating or ensuring the orderliness of the transition to the amendments made to this Act by the Social Security (Benefit Categories and Work Focus) Amendment Act 2013:
 
   - **(b)** ensuring that existing rights or obligations continue as part of, or despite, that transition.
 

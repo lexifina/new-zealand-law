@@ -8,7 +8,7 @@
 
     - **(ii)** another proportion of the benefit (**proportion B**) is paid to the other spouse or partner (**B**); and
 
-    - **(iii)** the person entitled to the benefit, for the purposes of section 83(1) and (2), is either A or B; and
+    - **(iii)** the person entitled to the benefit, for the purposes of section 83(1) and (2), is either A or B; and
 
   - **(b)** some or all of proportion A is—
 
@@ -24,11 +24,11 @@
 
     - **(ii)** an amount obtained by fraud by B; and
 
-    - **(iii)** a debt referred to in section 85A due to the Crown, and subject to recovery under section 86(1), from B; and
+    - **(iii)** a debt referred to in section 85A due to the Crown, and subject to recovery under section 86(1), from B; and
 
   - **(d)** B either knew, or ought to have known (even if B did not know), of the fraud by A.
 
-- **(2)** In the situation to which this section applies, B is jointly and severally liable for A's debt referred to in subsection (1)﻿(b), and that amount is a debt referred to in section 85A due to the Crown, and subject to recovery under section 86(1), from B.
+- **(2)** In the situation to which this section applies, B is jointly and severally liable for A's debt referred to in subsection (1)﻿(b), and that amount is a debt referred to in section 85A due to the Crown, and subject to recovery under section 86(1), from B.
 
 - **(3)** This section does not limit or affect any civil or criminal liability under any other law—
 

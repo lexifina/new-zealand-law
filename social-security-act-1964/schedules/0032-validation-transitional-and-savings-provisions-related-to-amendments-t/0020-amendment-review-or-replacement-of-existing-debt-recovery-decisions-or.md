@@ -6,7 +6,7 @@
 
   - **(b)** before that commencement.
 
-- **(2)** The decision or determination is not required by section 86(1BA) (as inserted by section 10(2) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014) to be amended, reviewed, or replaced until the chief executive determines as soon as is reasonably practicable after that commencement to amend, review, or replace it under that section (as so inserted).
+- **(2)** The decision or determination is not required by section 86(1BA) (as inserted by section 10(2) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014) to be amended, reviewed, or replaced until the chief executive determines as soon as is reasonably practicable after that commencement to amend, review, or replace it under that section (as so inserted).
 
 ## History
 

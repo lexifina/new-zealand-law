@@ -24,11 +24,11 @@
 
   - **(a)** was receiving, or had been granted and was entitled to receive, a domestic purposes benefit under section 27C; or
 
-  - **(b)** had been granted a domestic purposes benefit under section 27C that was subject to a stand down period under sections 80 to 80BA.
+  - **(b)** had been granted a domestic purposes benefit under section 27C that was subject to a stand down period under sections 80 to 80BA.
 
 - **(7)** Subclause (6) applies to a person even if the benefit in subclause (6)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (8) commences until the reduction or suspension would have ended, or the benefit in subclause (6)﻿(a) or (b) would otherwise have become payable again.
 
-- **(8)** A person to whom subclause (6) applies is, subject to subclauses (7) and (9) to (14) and to a review under section 81, entitled to jobseeker support at the appropriate rate in Schedule 9 (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
+- **(8)** A person to whom subclause (6) applies is, subject to subclauses (7) and (9) to (14) and to a review under section 81, entitled to jobseeker support at the appropriate rate in Schedule 9 (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
 
   - **(a)** on 15 July 2013, if subclause (6)﻿(a) applies to the person; or
 
@@ -40,7 +40,7 @@
 
 - **(10)** Obligations under sections 102 and 102A, and exemptions from the work test under section 105, that immediately before 15 July 2013 apply to a person to whom subclause (6)﻿(a) applies continue after 14 July 2013 in respect of jobseeker support to which the person is entitled under subclause (8).
 
-- **(11)** A person to whom subclause (6) applies who at the close of 14 July 2013 is subject to an exemption under section 105 from some or all of his or her work test obligations on the ground in regulation 6(2)﻿(d) or (e) of the Social Security (Exemptions under Section 105) Regulations 1998 is deemed to have all of his or her work test obligations deferred under section 88I for a period that is the same as the period for which the exemption was granted under section 105.
+- **(11)** A person to whom subclause (6) applies who at the close of 14 July 2013 is subject to an exemption under section 105 from some or all of his or her work test obligations on the ground in regulation 6(2)﻿(d) or (e) of the Social Security (Exemptions under Section 105) Regulations 1998 is deemed to have all of his or her work test obligations deferred under section 88I for a period that is the same as the period for which the exemption was granted under section 105.
 
 - **(12)** Failures under section 115 by a person to whom subclause (6)﻿(a) applies, and sanctions for those failures under section 117(1)﻿(a) or (b), continue after 14 July 2013 and are failures or sanctions in respect of jobseeker support to which the person is entitled under subclause (8).
 

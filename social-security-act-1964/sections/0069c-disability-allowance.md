@@ -100,7 +100,7 @@
 
 - **(7BC)** Non-payment, or deferred payment, under subsection (7BB) does not reduce any amounts due to the preferred supplier from the person under, or make the chief executive or the Crown liable for breaching, the person's contract of purchase.
 
-- **(7C)** However, if the disability allowance granted to the person to whom subsection (7A) applies is granted at the maximum appropriate rate specified in Schedule 19, the chief executive may, in the chief executive's discretion, determine in writing that, despite subsection (7B),—
+- **(7C)** However, if the disability allowance granted to the person to whom subsection (7A) applies is granted at the maximum appropriate rate specified in Schedule 19, the chief executive may, in the chief executive's discretion, determine in writing that, despite subsection (7B),—
 
   - **(a)** all, or the specified part, of the disability allowance that is granted in respect of the supply of the goods or services must be paid to the person for use only to purchase any 1 or more of the goods or services that the person chooses and that are goods or services in respect of the supply of which the disability allowance is granted; and
 

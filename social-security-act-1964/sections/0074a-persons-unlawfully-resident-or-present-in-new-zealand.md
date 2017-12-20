@@ -12,7 +12,7 @@
 
   - **(b)** a person who is recognised as a refugee or a protected person; or
 
-  - **(c)** a person applying for a residence class visa under the Immigration Act 2009 who is compelled to remain in New Zealand because of unforeseen circumstances.
+  - **(c)** a person applying for a residence class visa under the Immigration Act 2009 who is compelled to remain in New Zealand because of unforeseen circumstances.
 
 - **(1B)** The actions referred to in subsection (1A) are—
 

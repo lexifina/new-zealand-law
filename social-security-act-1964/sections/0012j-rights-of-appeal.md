@@ -4,7 +4,7 @@
 
 - **(1)** An applicant or beneficiary may appeal to the Appeal Authority against any decision or determination of the chief executive made in relation to the applicant or beneficiary under—
 
-  - **(a)** any of the provisions of Parts 1A to 1P, Part 2, Part 4, or Part 5; or
+  - **(a)** any of the provisions of Parts 1A to 1P, Part 2, Part 4, or Part 5; or
 
   - **(b)** a welfare programme approved by the Minister under section 124(1)﻿(d); or
 
@@ -42,9 +42,9 @@
 
 ### Decisions under section 86(3) to recover excess amount from spouse or partner
 
-- **(8)** A beneficiary's spouse or partner may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86(3) to recover from that spouse or partner (under sections 85A and 86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
+- **(8)** A beneficiary's spouse or partner may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86(3) to recover from that spouse or partner (under sections 85A and 86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
 
-- **(9)** A decision referred to in subsection (8), and made by the chief executive under section 86(3), includes, without limitation, the following component decisions:
+- **(9)** A decision referred to in subsection (8), and made by the chief executive under section 86(3), includes, without limitation, the following component decisions:
 
   - **(a)** the decision that, in the chief executive's opinion, the beneficiary's spouse or partner has made a false statement to or otherwise misled any officer engaged in the administration of this Act, in relation to any matter:
 
@@ -52,17 +52,17 @@
 
 ### Decisions under section 86(4) to recover excess amount from deceased beneficiary's estate
 
-- **(10)** The personal representative of a deceased beneficiary may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86(4) to recover from the beneficiary's estate (under sections 85A and 86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
+- **(10)** The personal representative of a deceased beneficiary may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86(4) to recover from the beneficiary's estate (under sections 85A and 86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
 
 ### Decisions under section 86(5) to recover excess amount from deceased spouse's or partner's estate
 
-- **(11)** The personal representative of a beneficiary's deceased spouse or partner may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86(5) to recover from that spouse's or partner's estate (under sections 85A and 86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
+- **(11)** The personal representative of a beneficiary's deceased spouse or partner may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86(5) to recover from that spouse's or partner's estate (under sections 85A and 86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
 
 - **(12)** Subsection (11) gives the personal representative of a beneficiary's deceased spouse or partner, without limitation, a right to appeal against the decision that the beneficiary was paid an amount in excess of the amount to which he or she was by law entitled.
 
 ### Decisions under section 86AA to recover excess amount from spouse or partner
 
-- **(13)** A beneficiary's spouse or partner may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86AA to recover from that spouse or partner (under sections 85A and 86(1)) an unapportioned amount in excess of the amount to which the beneficiary was by law entitled or to which the beneficiary has no entitlement.
+- **(13)** A beneficiary's spouse or partner may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86AA to recover from that spouse or partner (under sections 85A and 86(1)) an unapportioned amount in excess of the amount to which the beneficiary was by law entitled or to which the beneficiary has no entitlement.
 
 - **(14)** Subsection (13) gives the beneficiary's spouse or partner, without limitation, a right to appeal against the decision that the beneficiary obtained by fraud an amount in excess of the amount to which the beneficiary was by law entitled or to which the beneficiary has no entitlement.
 
@@ -74,7 +74,7 @@
 
 - **(16)** A decision cannot be appealed against under any other provision of this section unless the decision—
 
-  - **(a)** has been confirmed or varied by a benefits review committee under section 10A; or
+  - **(a)** has been confirmed or varied by a benefits review committee under section 10A; or
 
   - **(b)** was made by the chief executive other than pursuant to a delegation.
 

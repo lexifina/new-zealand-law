@@ -1,6 +1,6 @@
 # Schedule 32: Validation, transitional, and savings provisions related to amendments to this Act
 
-*Made under s 3C*
+*Made under s 3C*
 
 ## Contents
 
@@ -55,6 +55,13 @@
 - [Clause 24: Transfer to young parent payment on commencement date, and savings](0024-transfer-to-young-parent-payment-on-commencement-date-and-savings.md)
 - [Clause 25: Saving of existing information-sharing agreement](0025-saving-of-existing-information-sharing-agreement.md)
 - [Clause 26: Obligations of spouses or partners of specified beneficiaries](0026-obligations-of-spouses-or-partners-of-specified-beneficiaries.md)
+
+### Part 6: Families Package (Income Tax and Benefits) Act 2017: accommodation supplement areas
+
+> Schedule 32 Part 6: inserted, on 21 December 2017, by section 74 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+- [Clause 27: Parts of New Zealand taken to be as defined on 26 June 2017](0027-parts-of-new-zealand-taken-to-be-as-defined-on-26-june-2017.md)
+- [Clause 28: Continuation of Budget 2017 order](0028-continuation-of-budget-2017-order.md)
 
 ## History
 

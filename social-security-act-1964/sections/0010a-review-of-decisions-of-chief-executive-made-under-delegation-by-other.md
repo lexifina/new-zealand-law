@@ -5,11 +5,11 @@
 | *Row* | *Person* |  | *Decision* |
 | --- | --- | --- | --- |
 | 1 | An applicant or a beneficiary |  | A decision of the chief executive made in relation to the applicant or beneficiary under any enactment referred to in any of the paragraphs of section 12J(1) (other than a decision referred to in section 12J(2) or (3)) |
-| 2 | An applicant or beneficiary or other person |  | A decision of the chief executive made—ain relation to the applicant or beneficiary or other person; andbusing a power under section 19D(1)﻿(a) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (referred to in section 12J(7)) |
+| 2 | An applicant or beneficiary or other person |  | A decision of the chief executive made—ain relation to the applicant or beneficiary or other person; andbusing a power under section 19D(1)﻿(a) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (referred to in section 12J(7)) |
 | 3 | A beneficiary's spouse or partner |  | A decision of the chief executive made—ain relation to the beneficiary's spouse or partner; andbunder section 86(3) (referred to in section 12J(8), and including the component decisions specified in section 12J(9)) |
 | 4 | The personal representative of a deceased beneficiary |  | A decision of the chief executive made—ain relation to the estate of the deceased beneficiary; andbunder section 86(4) (referred to in section 12J(10)) |
-| 5 | The personal representative of a beneficiary's deceased spouse or partner |  | A decision of the chief executive made—ain relation to the estate of the beneficiary's deceased spouse or partner; andbunder section 86(5) (referred to in section 12J(11), and including the decision specified in section 12J(12)) |
-| 6 | A beneficiary's spouse or partner |  | A decision of the chief executive made—ain relation to the beneficiary's spouse or partner; andbunder section 86AA (referred to in section 12J(13), and including the decision specified in section 12J(14)) |
+| 5 | The personal representative of a beneficiary's deceased spouse or partner |  | A decision of the chief executive made—ain relation to the estate of the beneficiary's deceased spouse or partner; andbunder section 86(5) (referred to in section 12J(11), and including the decision specified in section 12J(12)) |
+| 6 | A beneficiary's spouse or partner |  | A decision of the chief executive made—ain relation to the beneficiary's spouse or partner; andbunder section 86AA (referred to in section 12J(13), and including the decision specified in section 12J(14)) |
 
 - **(1A)** A person to whom this section applies may apply in writing for a review of the decision to the appropriate benefits review committee established under this section.
 

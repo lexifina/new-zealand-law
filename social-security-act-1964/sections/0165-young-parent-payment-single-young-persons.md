@@ -20,7 +20,7 @@
 
   - **(b)** he or she is living with or being financially supported by a parent or guardian; and
 
-  - **(c)** the family scheme income (within the meaning of the Income Tax Act 2007) of the parent or guardian concerned and the spouse or partner (if any) of the parent or guardian concerned is less than the amount that would, in accordance with sections MD 1 and MD 13 of that Act, fully abate the amount of the parent or guardian concerned's family tax credit entitlement under that Act.
+  - **(c)** the family scheme income (within the meaning of the Income Tax Act 2007) of the parent or guardian concerned and the spouse or partner (if any) of the parent or guardian concerned is less than the amount that would, in accordance with sections MD 1 and MD 13 of that Act, fully abate the amount of the parent or guardian concerned's family tax credit entitlement under that Act.
 
 - **(4)** This subsection applies to a single young person who is aged 18 years or 19 years.
 

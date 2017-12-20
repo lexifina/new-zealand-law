@@ -32,11 +32,11 @@
 
   - **(a)** was receiving, or had been granted and was entitled to receive, an invalid's benefit; or
 
-  - **(b)** had been granted an invalid's benefit that was subject to a stand down period under sections 80 to 80BA.
+  - **(b)** had been granted an invalid's benefit that was subject to a stand down period under sections 80 to 80BA.
 
 - **(9)** Subclause (8) applies to a person even if the benefit in subclause (8)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no supported living payment to which the person is transferred by subclause (10) commences until the suspension or reduction would have ended, or the benefit in subclause (8)﻿(a) or (b) would otherwise have become payable again.
 
-- **(10)** A person to whom subclause (8) applies is, subject to subclauses (9) and (11) to (14) and to a review under section 81, entitled to a supported living payment under section 40B at the appropriate rate in Schedule 6 (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
+- **(10)** A person to whom subclause (8) applies is, subject to subclauses (9) and (11) to (14) and to a review under section 81, entitled to a supported living payment under section 40B at the appropriate rate in Schedule 6 (until that benefit ends or expires, or is for any reason cancelled or terminated) as if the person had applied for it, and commencing—
 
   - **(a)** on 15 July 2013, if subclause (8)﻿(a) applies to the person; or
 
@@ -58,13 +58,13 @@
 
   - **(a)** was receiving, or had been granted and was entitled to receive, a domestic purposes benefit under section 27G; or
 
-  - **(b)** had been granted a domestic purposes benefit under section 27G that was subject to a stand down period under sections 80 to 80BA.
+  - **(b)** had been granted a domestic purposes benefit under section 27G that was subject to a stand down period under sections 80 to 80BA.
 
 - **(16)** Subclause (15)﻿(a) applies, without limitation, to a domestic purposes benefit under section 27G that the person is entitled to continue to receive under the savings provision that is section 30(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012.
 
 - **(17)** Subclause (15) applies to a person even if the benefit in subclause (15)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no supported living payment to which the person is transferred by subclause (18) commences until the suspension or reduction would have ended, or the benefit in subclause (15)﻿(a) or (b) would otherwise have become payable again.
 
-- **(18)** A person to whom subclause (15) applies is, subject to subclauses (17) and (19) and to a review under section 81, entitled to a supported living payment under section 40D at the appropriate rate in Schedule 6 as if the person had applied for it, and commencing—
+- **(18)** A person to whom subclause (15) applies is, subject to subclauses (17) and (19) and to a review under section 81, entitled to a supported living payment under section 40D at the appropriate rate in Schedule 6 as if the person had applied for it, and commencing—
 
   - **(a)** on 15 July 2013, if subclause (15)﻿(a) applies to the person; or
 

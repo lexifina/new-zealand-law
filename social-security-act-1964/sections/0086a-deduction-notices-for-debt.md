@@ -1,6 +1,6 @@
 # Section 86A: Deduction notices for debt
 
-- **(1)** If an amount of money that is a debt due to the Crown referred to in section 85A and that is subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A) (including, subject to section 86(2B), any penalty under section 86(2)) is not paid by the expiration of the tenth day after the day on which notice of the debt is delivered or posted to that person (whether or not the notice is received by that person), the chief executive may issue, in writing, a deduction notice requiring any other person to deduct the amount due from any sum that is payable or becomes payable, until the deduction notice is revoked, by that other person whether—
+- **(1)** If an amount of money that is a debt due to the Crown referred to in section 85A and that is subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A) (including, subject to section 86(2B), any penalty under section 86(2)) is not paid by the expiration of the tenth day after the day on which notice of the debt is delivered or posted to that person (whether or not the notice is received by that person), the chief executive may issue, in writing, a deduction notice requiring any other person to deduct the amount due from any sum that is payable or becomes payable, until the deduction notice is revoked, by that other person whether—
 
   - **(a)** on his or her or its own account; or
 

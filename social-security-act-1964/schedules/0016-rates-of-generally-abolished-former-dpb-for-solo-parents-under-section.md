@@ -1,6 +1,6 @@
 # Schedule 16: Rates of generally abolished former DPB for solo parents under section 27B as saved by clause 3 of Schedule 32 for reciprocity agreement applicants or recipients
 
-*Made under s 3C*
+*Made under s 3C*
 
 | 1 | To a beneficiary with 1 or more dependent children |  | $329.57 a week, subject to Income Test 1 |
 | --- | --- | --- | --- |

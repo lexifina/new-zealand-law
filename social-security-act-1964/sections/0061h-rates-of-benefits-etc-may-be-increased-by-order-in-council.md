@@ -12,7 +12,7 @@
 
   - **(ca)** amend Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; and
 
-  - **(d)** amend Schedules 3, 3A,16, and 31, and Schedules 4, 6, 9, 18, 19, 22, 23, 26, 27, and 28—
+  - **(d)** amend Schedules 3, 3A, 16, and 31, and Schedules 4, 6, 9, 18, 19, 22, 23, 26, 27, and 28—
 
   by increasing the amount of any benefit, allowance, lump sum payment, subsidy rate, maximum amount of any component, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, benefit stand down income test, or annual or weekly income test (but not the rate of diminution of any benefit or allowance) set out in those sections and those schedules, and by decreasing the amount of any average regional rental.
 

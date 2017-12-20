@@ -32,15 +32,15 @@
 
 - **(1BC)** The Minister must give to the chief executive, and ensure that there are in force (as from time to time amended or replaced) at all times on and after the commencement of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014, directions for the purposes of subsection (1BA)﻿(a) and (b), which, without limitation, may—
 
-  - **(a)** identify for subsection (1BA)﻿(a) considerations that differ, or that contemplate different rates of recovery, or methods of recovery, or both, for determinations in respect of different kinds of debts referred to in section 85A:
+  - **(a)** identify for subsection (1BA)﻿(a) considerations that differ, or that contemplate different rates of recovery, or methods of recovery, or both, for determinations in respect of different kinds of debts referred to in section 85A:
 
-  - **(b)** identify for subsection (1BA)﻿(b) different kinds of circumstances for different kinds of debts referred to in section 85A.
+  - **(b)** identify for subsection (1BA)﻿(b) different kinds of circumstances for different kinds of debts referred to in section 85A.
 
 - **(1BD)** Directions under subsection (1BC)—
 
-  - **(a)** must as soon as practicable after they are given be published by the Minister in the *Gazette*, and are not legislative instruments for the purposes of the Legislation Act 2012; but
+  - **(a)** must as soon as practicable after they are given be published by the Minister in the *Gazette*, and are not legislative instruments for the purposes of the Legislation Act 2012; but
 
-  - **(b)** are disallowable instruments for the purposes of the Legislation Act 2012, and must be presented to the House of Representatives under section 41 of that Act.
+  - **(b)** are disallowable instruments for the purposes of the Legislation Act 2012, and must be presented to the House of Representatives under section 41 of that Act.
 
 - **(1C)**
 
@@ -138,9 +138,9 @@
 
 - **(9C)** This section and section 86AA apply, in accordance with section 124(2A), to a payment to which section 124(2) applies—
 
-  - **(a)** as if it were made by way of benefit under Parts 1A to 1P; and
+  - **(a)** as if it were made by way of benefit under Parts 1A to 1P; and
 
-  - **(b)** as if the person to whom the payment was made were a beneficiary entitled to a benefit of the amount determined under section 124(2A)﻿(b).
+  - **(b)** as if the person to whom the payment was made were a beneficiary entitled to a benefit of the amount determined under section 124(2A)﻿(b).
 
 - **(10)**
 

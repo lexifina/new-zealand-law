@@ -22,7 +22,7 @@
 
   - **(a)** was receiving, or had been granted and was entitled to receive, a sickness benefit under section 54 or 54A or
 
-  - **(b)** had been granted a sickness benefit that was subject to a stand down period under sections 80 to 80BA.
+  - **(b)** had been granted a sickness benefit that was subject to a stand down period under sections 80 to 80BA.
 
 - **(6)** Subclause (5) applies to a person even if the benefit in subclause (5)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no jobseeker support to which the person is transferred by subclause (7) commences until the suspension or reduction would have ended, or the benefit in subclause (5)﻿(a) or (b) would otherwise have become payable again.
 

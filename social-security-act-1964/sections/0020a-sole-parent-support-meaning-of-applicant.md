@@ -1,6 +1,6 @@
 # Section 20A: Sole parent support: meaning of applicant
 
-**Applicant**, in this section and sections 20B to 20H and Schedule 3A, means a person who is any of the following:
+**Applicant**, in this section and sections 20B to 20H and Schedule 3A, means a person who is any of the following:
 
 - **(a)** a person who is the mother or father of 1 or more dependent children and who is living apart from, and has lost the support of or is being inadequately maintained by, the person's spouse or partner:
 

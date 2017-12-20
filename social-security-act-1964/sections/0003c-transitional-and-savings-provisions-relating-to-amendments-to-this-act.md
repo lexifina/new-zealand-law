@@ -1,8 +1,8 @@
 # Section 3C: Transitional and savings provisions relating to amendments to this Act
 
-- **(1)** The transitional and savings provisions set out in Schedule 32, which relate to amendments to this Act that come into force on or after 1 July 2001, have effect for the purposes of this Act.
+- **(1)** The transitional and savings provisions set out in Schedule 32, which relate to amendments to this Act that come into force on or after 1 July 2001, have effect for the purposes of this Act.
 
-- **(2)** The transitional and savings provisions relating to, or to the provisions of, the amendment Acts specified in the first column of the following table are set out in the Parts of Schedule 32 specified in the second column of that table:
+- **(2)** The transitional and savings provisions relating to, or to the provisions of, the amendment Acts specified in the first column of the following table are set out in the Parts of Schedule 32 specified in the second column of that table:
 
 | *Amendment Act or provisions of it* |  | *Schedule 32 Part* |
 | --- | --- | --- |
@@ -11,6 +11,7 @@
 | Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 |  | Part 3 |
 | Social Security Amendment Act (No 2) 2015 |  | Part 4 |
 | Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 |  | Part 5 |
+| Families Package (Income Tax and Benefits) Act 2017, Part 2, subpart 3 |  | Part 6 |
 
 ## History
 

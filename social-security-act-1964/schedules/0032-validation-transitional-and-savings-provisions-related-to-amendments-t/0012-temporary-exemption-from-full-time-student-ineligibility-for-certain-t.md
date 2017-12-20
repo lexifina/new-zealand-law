@@ -28,7 +28,7 @@
 
   - **(f)** an emergency benefit under section 61; or
 
-  - **(g)** a youth payment (under Part 5); or
+  - **(g)** a youth payment (under Part 5); or
 
   - **(h)** a young parent payment (under Part 5).
 

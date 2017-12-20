@@ -28,9 +28,9 @@
 
 - **(6)** In this section,—
 
-  **income-tested benefit** has the meaning given to that term by section 2 of the Income Tax Act 1976 or section OB 1 of the Income Tax Act 1994 or section OB 1 of the Income Tax Act 2004 or section YA 1 of the Income Tax Act 2007 (whichever is applicable) and not the meaning in section 3(1) of this Act
+  **income-tested benefit** has the meaning given to that term by section 2 of the Income Tax Act 1976 or section OB 1 of the Income Tax Act 1994 or section OB 1 of the Income Tax Act 2004 or section YA 1 of the Income Tax Act 2007 (whichever is applicable) and not the meaning in section 3(1) of this Act
 
-  **source deduction payment** has the meaning given to that term by section 2 of the Income Tax Act 1976 or section OB 1 of the Income Tax Act 1994 or section OB 1 of the Income Tax Act 2004 (whichever is applicable) and includes a PAYE income payment, as that term is defined in section RD 3 of the Income Tax Act 2007 (if applicable)
+  **source deduction payment** has the meaning given to that term by section 2 of the Income Tax Act 1976 or section OB 1 of the Income Tax Act 1994 or section OB 1 of the Income Tax Act 2004 (whichever is applicable) and includes a PAYE income payment, as that term is defined in section RD 3 of the Income Tax Act 2007 (if applicable)
 
   **specified provision**, in relation to a source deduction payment, means (as the case requires)—
 
@@ -42,7 +42,7 @@
 
   - **(d)** section NC 6(1D) of the Income Tax Act 2004; or
 
-  - **(e)** section RD 11(3) of the Income Tax Act 2007.
+  - **(e)** section RD 11(3) of the Income Tax Act 2007.
 
 ## History
 

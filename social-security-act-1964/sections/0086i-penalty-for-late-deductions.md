@@ -14,7 +14,7 @@
 
 - **(2)** Where any penalty is payable by any person under subsection (1), the chief executive, in his or her discretion, may remit the whole or part of that penalty where he or she is satisfied that the failure to make the deduction or make the payment was due to circumstances reasonably beyond the person's control, or that in all circumstances, the imposition of that penalty would be inequitable; and, where the debtor has already paid any penalty under this section, the chief executive may refund any excess.
 
-- **(3)** An amount payable to the department under subsection (1) is a debt due to the Crown under section 85A(f), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the person as if it were money payable under a benefit to which the person was not entitled.
+- **(3)** An amount payable to the department under subsection (1) is a debt due to the Crown under section 85A(f), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the person as if it were money payable under a benefit to which the person was not entitled.
 
 ## History
 

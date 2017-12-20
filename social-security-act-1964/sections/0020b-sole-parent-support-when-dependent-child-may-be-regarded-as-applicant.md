@@ -1,6 +1,6 @@
 # Section 20B: Sole parent support: when dependent child may be regarded as applicant's child
 
-The chief executive may, in his or her discretion, regard a dependent child as being a child of an applicant, and the applicant as being the mother or father of the child, for the purposes of sections 20A and 20C to 20H and Schedule 3A, if—
+The chief executive may, in his or her discretion, regard a dependent child as being a child of an applicant, and the applicant as being the mother or father of the child, for the purposes of sections 20A and 20C to 20H and Schedule 3A, if—
 
 - **(a)** the child—
 

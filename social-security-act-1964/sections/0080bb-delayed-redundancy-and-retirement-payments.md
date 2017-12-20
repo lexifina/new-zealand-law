@@ -16,7 +16,7 @@
 
   - **(b)** to which the person would not be entitled but for subsection (2).
 
-- **(5)** A payment to which subsection (4) applies is a debt due to the Crown under section 85A(b), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the person.
+- **(5)** A payment to which subsection (4) applies is a debt due to the Crown under section 85A(b), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the person.
 
 ## History
 

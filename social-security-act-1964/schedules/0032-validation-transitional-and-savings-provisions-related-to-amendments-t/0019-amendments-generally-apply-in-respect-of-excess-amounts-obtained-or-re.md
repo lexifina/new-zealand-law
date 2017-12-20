@@ -14,13 +14,13 @@
 
 - **(3)** The following enactments apply only to, or in respect of, an amount of the kind specified in subclause (2):
 
-  - **(a)** section 83AA as inserted by section 7 of that Act:
+  - **(a)** section 83AA as inserted by section 7 of that Act:
 
   - **(b)** section 86(3) and (3A) as amended or inserted by section 10(5) and (6) of that Act:
 
-  - **(c)** section 86AA as inserted by section 11 of that Act:
+  - **(c)** section 86AA as inserted by section 11 of that Act:
 
-  - **(d)** section 127A as inserted by section 13 of that Act.
+  - **(d)** section 127A as inserted by section 13 of that Act.
 
 ## History
 

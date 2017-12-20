@@ -16,7 +16,7 @@
 
 - **(1C)** The parties to an appeal are—
 
-  - **(a)** the person to whom section 12J gives the right to appeal against the decision or determination; and
+  - **(a)** the person to whom section 12J gives the right to appeal against the decision or determination; and
 
   - **(b)** the chief executive.
 

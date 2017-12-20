@@ -4,7 +4,7 @@
 
 - **(2)** Debts referred to in section 85A(b) (conditional or provisional benefit that person is liable to repay) include the following:
 
-  - **(a)** an amount directed to be repayable under section 60H(6)﻿(b) (voluntary unemployment or loss of employment through misconduct, etc):
+  - **(a)** an amount directed to be repayable under section 60H(6)﻿(b) (voluntary unemployment or loss of employment through misconduct, etc):
 
   - **(b)** an amount the person granted a benefit is liable to repay under section 61CC(2)﻿(a) (granting of emergency benefits during epidemic in New Zealand), and to which section 85A(b) applies in accordance with section 61CC(2)﻿(b):
 
@@ -38,7 +38,7 @@
 
   - **(c)** an amount recoverable under section 86I(3) (penalty for late deductions):
 
-  - **(d)** an amount that regulations made under section 132AC(1)﻿(i) provide is a debt due to the Crown under section 85A(f).
+  - **(d)** an amount that regulations made under section 132AC(1)﻿(i) provide is a debt due to the Crown under section 85A(f).
 
 - **(6)** This section does not limit the generality of section 85A.
 
