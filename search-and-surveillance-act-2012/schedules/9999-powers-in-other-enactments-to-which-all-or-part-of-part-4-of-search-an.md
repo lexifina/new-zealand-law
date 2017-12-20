@@ -165,6 +165,8 @@
 | Oranga Tamariki Act 1989 |  | 39(1) and (3) |  | Constable or chief executive may obtain and execute place of safety warrant authorising search for, and removal of, child at risk of harm |  | Sections 99, 101, and 105 |
 |  |  | 40(1) and (4) |  | On application for order that child is in need of care and protection, constable or chief executive may obtain and execute search warrant authorising search for and removal of child |  | Sections 99, 101, and 105 |
 |  |  | 386(1) |  | If child or young person absconds, constable or chief executive may obtain and execute search warrant authorising search for, and removal and return of, child or young person |  | Sections 99, 101, and 105 |
+| Outer Space and High-altitude Activities Act 2017 |  | 60 |  | Powers of enforcement officers |  | Subparts 1, 4, 5, 6, 7, 9, and 10 (except for sections 118 and 119) |
+|  |  | 61 |  | Provisions relating to entry to dwellinghouse or marae |  | Subparts 1, 3, 4, 5, 7, 9, and 10 (except that sections 118 and 119 apply only in respect of warrant issued to a named constable or to every constable) |
 | Overseas Investment Act 2005 |  | 56(3) |  | Regulator may obtain search warrant to search place or thing if there are reasonable grounds to believe offence under Overseas Investment Act 2005 has been, or is being, committed at place or thing or there is on, under, or over place or thing evidence of offence against that Act |  | All (except sections 118 and 119) |
 | Ozone Layer Protection Act 1996 |  | 23(1) |  | Constable may obtain and execute search warrant to search for evidence of offence against Ozone Layer Protection Act 1996 |  | All (except sections 118 and 119) |
 |  |  | 25 |  | If any constable or officer seizes any substance or goods under Ozone Layer Protection Act 1996, subparts 1, 6, 7, 9, and 10 of Part 4 of Search and Surveillance Act 2012 apply |  | Subparts 1, 6, 7, 9, and 10 |
@@ -189,7 +191,7 @@
 | Trade in Endangered Species Act 1989 |  | 37(1) |  | Officer who has reasonable grounds to believe that breach of Trade in Endangered Species Act 1989 or of any regulations made under that Act has occurred may exercise certain entry, inspection, and related powers |  | All (except subpart 3) |
 |  |  | 38(1) and (2) |  | Officer may obtain and execute search warrant to enter and search dwellinghouse or marae if issuing officer is satisfied that there is in that place specimen of endangered, threatened, or exploited species in respect of which offence against Trade in Endangered Species Act 1989 may have been committed, or that there is evidence of such offence at that place or a thing intended to be used for purpose of committing offence |  | All |
 | Unsolicited Electronic Messages Act 2007 |  | 51(4) |  | Enforcement officer may obtain and execute search warrant to search place or thing if there are reasonable grounds for believing that civil liability event has been, or is being, committed at place or thing or that there is on, over, or under place or thing anything that is evidence of civil liability event |  | All (except that sections 118 and 119 apply to constables only) |
-| Waste Minimisation Act 2008 |  | 79(1) |  | Enforcement officer may enter land or buildings to inspect property and obtain information |  | All (except subpart 3 and sections 118 and 119) |
+| Waste Minimisation Act 2008 |  | 79(1) |  | Enforcement officer may enter land or buildings to inspect property and obtain information |  | All (except subpart 3 and sections 118 and 119) |
 |  |  | 80(3) |  | Enforcment officer may enter a dwellinghouse or marae with a warrant |  | All (sections 118 and 119) |
 |  |  | 82(1) |  | Enforcement officer may enter private land with warrant and seize property materially involved in commission of offence |  | All (except sections 118 and 119) |
 | Weights and Measures Act 1987 |  | 28(3) |  | Inspector of Weights and Measures may obtain and execute search warrant if issuing officer is satisfied that it is necessary for inspector to enter dwellinghouse to exercise certain entry, examination, and related powers conferred by section 28(1) of Weights and Measures Act 1987 |  | Subparts 1, 3, 7, 9, and 10 |
@@ -203,6 +205,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended, on 21 December 2017, by section 90(2) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
 
 > Schedule: amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 

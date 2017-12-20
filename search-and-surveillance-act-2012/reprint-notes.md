@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Outer Space and High-altitude Activities Act 2017 (2017 No 29): section 90
+
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
 Intelligence and Security Act 2017 (2017 No 10): sections 328, 329, 335
