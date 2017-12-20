@@ -1,0 +1,23 @@
+# Section 15: Functions of Panel
+
+- **(1)** The functions of the Panel are—
+
+  - **(a)** to review draft orders; and
+
+  - **(b)** to provide advice on request to the Minister in relation to orders that may be required for the purpose of this Act.
+
+- **(2)** Within 15 working days after the date on which a draft order is received for review, or any longer time allowed by the Minister, the Panel must—
+
+  - **(a)** review the draft; and
+
+  - **(b)** give the Panel’s recommendations to the Minister.
+
+- **(3)** A review by the Panel may be conducted in any manner that the convener thinks appropriate, including by telephone or video conference.
+
+- **(4)** The convener has a casting vote if there are more than 2 members voting and there is an equality of votes.
+
+- **(5)** The Minister must ensure that the Panel’s recommendations on a draft order are publicly available on an Internet site.
+
+- **(6)** The Panel’s recommendations must include the Panel’s reasons for making the recommendations.
+
+- **(7)** The Minister must, as soon as practicable after receiving the Panel’s recommendations on a draft order, present a copy of the recommendations to the House of Representatives.
