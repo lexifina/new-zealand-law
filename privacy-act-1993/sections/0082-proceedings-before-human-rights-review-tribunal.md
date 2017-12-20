@@ -4,7 +4,7 @@
 
   - **(a)** in respect of whom an investigation has been conducted under this Part in relation to any action alleged to be an interference with the privacy of an individual; or
 
-  - **(b)** in respect of whom a complaint has been made in relation to any such action, where conciliation under section 74 has not resulted in a settlement.
+  - **(b)** in respect of whom a complaint has been made in relation to any such action, where conciliation under section 74 has not resulted in a settlement.
 
 - **(2)** Subject to subsection (3), civil proceedings before the Human Rights Review Tribunal shall lie at the suit of the Director of Human Rights Proceedings against any person to whom this section applies in respect of any action of that person that is an interference with the privacy of an individual.
 

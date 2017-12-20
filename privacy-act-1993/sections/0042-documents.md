@@ -22,7 +22,7 @@
 
   - **(c)** prejudice the interests protected by section 27 or section 28 or section 29 and (in the case of the interests protected by section 28) there is no countervailing public interest.
 
-- **(3)** Where the information is not provided in the way preferred by the individual requesting it, the agency shall, subject to section 32, give to that individual—
+- **(3)** Where the information is not provided in the way preferred by the individual requesting it, the agency shall, subject to section 32, give to that individual—
 
   - **(a)** the reason for not providing the information in that way; and
 

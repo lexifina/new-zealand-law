@@ -1,6 +1,6 @@
 # Section 103: Notice of adverse action proposed
 
-- **(1)** Subject to subsections (1A) to (2A) and to section 180C(1) of the Corrections Act 2004, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
+- **(1)** Subject to subsections (1A) to (2A) and to section 180C(1) of the Corrections Act 2004, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
 
   - **(a)** unless that agency has given that individual written notice—
 
@@ -87,7 +87,7 @@
 - Section 103(3): amended, on 31 August 2017, by section 396(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 103(3): amended, on 30 June 1993, by section 2(3)﻿(b) of the Privacy Amendment Act 1993 (1993 No 59).
 - Section 103(5): inserted, on 10 April 2006, by section 4(3) of the Privacy Amendment Act 2006 (2006 No 11).
-- Section 103(5) *amount of reparation*: inserted, on 13 February 2012, by section 4(3) of the Privacy Amendment Act 2011 (2011 No 44).
-- Section 103(5) *fine*: replaced, on 13 February 2012, by section 4(1) of the Privacy Amendment Act 2011 (2011 No 44).
+- Section 103(5) *amount of reparation*: inserted, on 13 February 2012, by section 4(3) of the Privacy Amendment Act 2011 (2011 No 44).
+- Section 103(5) *fine*: replaced, on 13 February 2012, by section 4(1) of the Privacy Amendment Act 2011 (2011 No 44).
 - Section 103(5) *fine* paragraph (d): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 103(5) *reparation*: repealed, on 13 February 2012, by section 4(2) of the Privacy Amendment Act 2011 (2011 No 44).
+- Section 103(5) *reparation*: repealed, on 13 February 2012, by section 4(2) of the Privacy Amendment Act 2011 (2011 No 44).

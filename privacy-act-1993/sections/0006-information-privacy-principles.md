@@ -27,7 +27,7 @@ The information privacy principles are as follows:
 |  | (g) | that the information— |  |
 |  |  | (i) | will not be used in a form in which the individual concerned is identified; or |
 |  |  | (ii) | will be used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned; or |
-|  | (h) | that the collection of the information is in accordance with an authority granted under section 54. |  |
+|  | (h) | that the collection of the information is in accordance with an authority granted under section 54. |  |
 |  |  |  |  |
 | Principle 3 |  |  |  |
 | *Collection of information from subject* |  |  |  |

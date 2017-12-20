@@ -68,7 +68,7 @@
 
   - **(c)** for the purpose of deciding whether to insure any individual or property or to continue or renew the insurance of any individual or property.
 
-- **(4)** In subsection (1)﻿(c), **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+- **(4)** In subsection (1)﻿(c), **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
 ## History
 

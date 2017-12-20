@@ -8,7 +8,7 @@
 
   - **(c)** to monitor the use of unique identifiers, and to report to the Prime Minister from time to time on the results of that monitoring, including any recommendation relating to the need for, or desirability of taking, legislative, administrative, or other action to give protection, or better protection, to the privacy of the individual:
 
-  - **(d)** to maintain, and to publish, in accordance with section 21, directories of personal information:
+  - **(d)** to maintain, and to publish, in accordance with section 21, directories of personal information:
 
   - **(e)** to monitor compliance with the public register privacy principles, to review those principles from time to time with particular regard to the Council of Europe Recommendations on Communication to Third Parties of Personal Data Held by Public Bodies (Recommendation R (91) 10), and to report to the responsible Minister from time to time on the need for or desirability of amending those principles:
 

@@ -33,7 +33,7 @@
 
 > Schedule 3: amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 
-> Schedule 3: amended, on 20 May 2010, by section 78(3) of the Education Amendment Act 2010 (2010 No 25).
+> Schedule 3: amended, on 20 May 2010, by section 78(3) of the Education Amendment Act 2010 (2010 No 25).
 
 > Schedule 3: amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 

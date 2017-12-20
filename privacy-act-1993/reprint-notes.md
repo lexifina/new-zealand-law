@@ -28,6 +28,8 @@ Privacy (Information Sharing Agreement between Inland Revenue and Ministry of So
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Outer Space and High-altitude Activities Act 2017 (2017 No 29): section 93
+
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 396, 397
 
 Intelligence and Security Act 2017 (2017 No 10): sections 313–317, 335
@@ -102,7 +104,7 @@ Animal Products Amendment Act 2012 (2012 No 59): section 19
 
 Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58): section 21
 
-Road User Charges Act 2012 (2012 No 1): section 94
+Road User Charges Act 2012 (2012 No 1): section 94
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 

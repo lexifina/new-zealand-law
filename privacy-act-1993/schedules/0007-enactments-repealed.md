@@ -38,7 +38,7 @@
 
 ### Serious Fraud Office Act 1990 (1990 No 51)
 
-*Amendment(s) incorporated in the Act (s).*
+*Amendment(s) incorporated in the Act(s).*
 
 ### Transport Amendment Act 1980 (1980 No 96)
 

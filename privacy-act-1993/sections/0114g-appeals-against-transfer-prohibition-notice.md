@@ -8,7 +8,7 @@
 
   - **(c)** against the decision of the Commissioner to vary the notice in accordance with section 114E(1); or
 
-  - **(d)** against the refusal of an application under section 114E(2) to vary or cancel the notice.
+  - **(d)** against the refusal of an application under section 114E(2) to vary or cancel the notice.
 
 - **(2)** An appeal under subsection (1) must be lodged,—
 

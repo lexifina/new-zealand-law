@@ -22,7 +22,7 @@
 | Dog Control Act 1996 |  | Section 34 |
 | Electoral Act 1993 |  | Sections 100, 101, 103, 104, 105, 106, 107, 108, 109, 204V, 205R, 206Q, 206ZH, 209E, and 210F |
 | Electoral Referendum Act 2010 |  | Sections 50 and 65 |
-| Electricity Act 1992 |  | Section 124 |
+| Electricity Act 1992 |  | Section 124 |
 | Financial Markets Conduct Act 2013 |  | Section 215 and clauses 1 and 4 of Schedule 2 |
 | Financial Reporting Act 2013 |  | Section 36N |
 | Financial Service Providers (Registration and Dispute Resolution) Act 2008 |  | Section 24 |

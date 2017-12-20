@@ -22,4 +22,4 @@ Nothing in principle 6 or principle 7 applies in respect of—
 
 ## History
 
-- Section 55(b): replaced, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
+- Section 55(b): replaced, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).

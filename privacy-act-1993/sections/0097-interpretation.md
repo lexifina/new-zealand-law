@@ -34,7 +34,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** a benefit within the meaning of section 3(1) of the Social Security Act 1964:
 
-- **(b)** a lump sum payable under section 61DB or section 61DC or section 61DD of that Act:
+- **(b)** a lump sum payable under section 61DB or section 61DC or section 61DD of that Act:
 
 - **(c)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)﻿(d) or (da) of that Act:
 
@@ -46,7 +46,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(aa)** the Regulator, as defined by Part 10 of the Accident Compensation Act 2001:
 
-- **(b)** the Electoral Commission established by section 4B of the Electoral Act 1993:
+- **(b)** the Electoral Commission established by section 4B of the Electoral Act 1993:
 
 - **(ba)** the company within the meaning of section 2(1) of the Housing Restructuring and Tenancy Matters Act 1992:
 
@@ -98,11 +98,11 @@ In this Part, unless the context otherwise requires,—
 - Section 97 *monetary payment* paragraph (c): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
 - Section 97 *monetary payment* paragraph (d): replaced, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 97 *monetary payment* paragraph (d): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 97 *specified agency*: replaced, on 15 November 2000, by section 3(1) of the Privacy Amendment Act 2000 (2000 No 76).
+- Section 97 *specified agency*: replaced, on 15 November 2000, by section 3(1) of the Privacy Amendment Act 2000 (2000 No 76).
 - Section 97 *specified agency* paragraph (aa): inserted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 97 *specified agency* paragraph (aa): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 97 *specified agency* paragraph (b): amended, on 1 July 2012, by section 59(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 97 *specified agency* paragraph (ba): inserted, on 1 July 2006, by section 8(1) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 97 *specified agency* paragraph (ba): inserted, on 1 July 2006, by section 8(1) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 97 *specified agency* paragraph (bb): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (bc): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (bd): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -117,6 +117,6 @@ In this Part, unless the context otherwise requires,—
 - Section 97 *specified agency* paragraph (ha): inserted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 97 *specified agency* paragraph (ia): inserted, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 97 *specified agency* paragraph (k): inserted, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
-- Section 97 *specified agency* paragraph (l): inserted, on 20 May 2010, by section 78(2) of the Education Amendment Act 2010 (2010 No 25).
+- Section 97 *specified agency* paragraph (l): inserted, on 20 May 2010, by section 78(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 97 *specified agency* paragraph (l): amended, on 1 July 2015, by section 45(2) of the Education Amendment Act 2015 (2015 No 1).
 - Section 97 *specified agency* paragraph (m): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
