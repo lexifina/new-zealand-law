@@ -94,6 +94,8 @@
 
   - **(jb)** section 138 of the Health and Safety at Work Act 2015; or
 
+  - **(jba)** section 82 of the Outer Space and High-altitude Activities Act 2017; or
+
   - **(jc)** section 153 of the Fire and Emergency New Zealand Act 2017; or
 
   - **(k)** any provision of any other Act providing for the use of the infringement notice procedure under section 21
@@ -124,7 +126,7 @@
 - Section 2(1) *infringement notice* paragraph (a): repealed, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *infringement notice* paragraph (baa): inserted, on 1 April 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *infringement notice* paragraph (ba): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 2(1) *infringement notice* paragraph (ca): inserted, on 4 May 2010, by section 18 of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *infringement notice* paragraph (ca): inserted, on 4 May 2010, by section 18 of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *infringement notice* paragraph (da): inserted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) *infringement notice* paragraph (e): replaced, on 7 May 1999, by section 6 of the Biosecurity Amendment Act 1999 (1999 No 29).
 - Section 2(1) *infringement notice* paragraph (ea): inserted, on 1 December 2017, by section 55 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -139,6 +141,7 @@
 - Section 2(1) *infringement notice* first paragraph (ja): inserted, on 1 April 2016, by section 39 of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 2(1) *infringement notice* second paragraph (ja): inserted, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) *infringement notice* paragraph (jb): inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 2(1) *infringement notice* paragraph (jba): inserted, on 21 December 2017, by section 91(2) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
 - Section 2(1) *infringement notice* paragraph (jc): inserted, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 2(1) *infringement notice* paragraph (k): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement offence*: inserted, on 1 November 1987, by section 2(3) of the Summary Proceedings Amendment Act 1987 (1987 No 165).

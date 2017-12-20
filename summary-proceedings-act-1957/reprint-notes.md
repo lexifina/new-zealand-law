@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Outer Space and High-altitude Activities Act 2017 (2017 No 29): section 91
+
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
 District Court Act 2016 (2016 No 49): section 261
@@ -53,7 +55,7 @@ Electronic Identity Verification Act 2012 (2012 No 123): section 76
 
 Search and Surveillance Act 2012 (2012 No 24): section 337
 
-Summary Proceedings Amendment Act (No 2) 2011
+Summary Proceedings Amendment Act (No 2) 2011
 
 Criminal Procedure Act 2011 (2011 No 81): section 393
 
@@ -71,7 +73,7 @@ Electoral Referendum Act 2010 (2010 No 139): section 82
 
 Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137): section 41
 
-Summary Proceedings Amendment Act (No 2) 2010
+Summary Proceedings Amendment Act (No 2) 2010
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 241(2)
 
@@ -107,7 +109,7 @@ Real Estate Agents Act 2008 (2008 No 66): section 173
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
-Summary Proceedings Amendment Act (No 2) 2008
+Summary Proceedings Amendment Act (No 2) 2008
 
 Criminal Disclosure Act 2008 (2008 No 38): section 40(1)
 
@@ -119,7 +121,7 @@ Sentencing Amendment Act 2007 (2007 No 27): section 58
 
 Immigration Advisers Licensing Act 2007 (2007 No 15): section 97
 
-Summary Proceedings Amendment Act (No 2) 2006
+Summary Proceedings Amendment Act (No 2) 2006
 
 Crimes (Intimate Covert Filming) Amendment Act 2006 (2006 No 75): section 5
 
@@ -227,9 +229,9 @@ Land Transport Act 1998 (1998 No 110): section 215(1)
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
 
-Summary Proceedings Amendment Act (No 3) 1998
+Summary Proceedings Amendment Act (No 3) 1998
 
-Summary Proceedings Amendment Act (No 2) 1998
+Summary Proceedings Amendment Act (No 2) 1998
 
 Summary Proceedings Amendment Act 1998
 
@@ -243,7 +245,7 @@ Biosecurity Amendment Act 1997 (1997 No 89): section 127(2)
 
 Compulsory Retirement Savings Scheme Referendum Act 1997 (1997 No 13): section 64
 
-Summary Proceedings Amendment Act (No 2) 1996
+Summary Proceedings Amendment Act (No 2) 1996
 
 Fisheries Act 1996 (1996 No 88): section 316(1)
 
