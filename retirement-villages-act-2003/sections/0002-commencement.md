@@ -6,4 +6,4 @@
 
 > Section 2: Part 4 brought into force, on 1 October 2006, by the Retirement Villages Act Commencement Order 2006 (SR 2006/197).
 
-> Section 2: Part 2, sections 38–47, 94–100, 107–110, and Schedules 1–4 brought into force, on 1 May 2007, by the Retirement Villages Act Commencement Order (No 2) 2006 (SR 2006/296).
+> Section 2: Part 2, sections 38–47, 94–100, 107–110, and Schedules 1–4 brought into force, on 1 May 2007, by the Retirement Villages Act Commencement Order (No 2) 2006 (SR 2006/296).

@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
+Interest on Money Claims Act 2016 (2016 No 51): section 29
+
 District Court Act 2016 (2016 No 49): section 261
 
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
@@ -43,7 +45,7 @@ Retirement Villages Amendment Act 2007
 
 Insolvency Act 2006 (2006 No 55): section 445
 
-Retirement Villages Act Commencement Order (No 2) 2006
+Retirement Villages Act Commencement Order (No 2) 2006
 
 Retirement Villages Act Commencement Order 2006
 

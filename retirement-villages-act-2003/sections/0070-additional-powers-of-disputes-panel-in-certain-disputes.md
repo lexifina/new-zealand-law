@@ -6,7 +6,7 @@
 
   - **(b)** an order that the operator must pay the resident a sum in compensation:
 
-  - **(c)** an order that the operator must pay the resident interest not exceeding the rate of interest prescribed under section 87 of the Judicature Act 1908:
+  - **(c)** an order that the operator must pay the resident interest calculated in accordance with (or on a basis that ensures it does not exceed interest calculated in accordance with) Schedule 2 of the Interest on Money Claims Act 2016:
 
   - **(d)** an order that the operator,—
 
@@ -23,3 +23,7 @@
   - **(a)** suspend the operation of the order until a specified date:
 
   - **(b)** adjourn the hearing to a specified date to review an order or orders that it has made.
+
+## History
+
+- Section 70(1)﻿(c): replaced, on 1 January 2018, by section 29 of the Interest on Money Claims Act 2016 (2016 No 51).
