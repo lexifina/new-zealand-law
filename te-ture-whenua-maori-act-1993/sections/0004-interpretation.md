@@ -208,14 +208,14 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *applicable financial reporting standard*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *Chief Justice*: inserted, on 1 March 2017, by section 4 of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
-- Section 4 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 4 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 4 *financial statements*: replaced, on 12 May 2017, by section 19(1) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 4 *forestry right*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *General land owned by Maori*: amended, on 1 July 2002, by section 5(3) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *generally accepted accounting practice*: inserted, on 1 April 2014, by section 119 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 *kaitiaki*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *land*: substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 4 *land* paragraph (b): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 4 *land* paragraph (b): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 4 *large*: inserted, on 12 May 2017, by section 19(4) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 4 *lawyer*: inserted, on 1 March 2017, by section 4 of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 4 *long-term lease*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

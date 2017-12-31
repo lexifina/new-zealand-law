@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 72(1): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 72(1): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 72(4): repealed, on 1 January 2004, by section 48(2) of the Supreme Court Act 2003 (2003 No 53).

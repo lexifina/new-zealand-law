@@ -26,6 +26,8 @@ Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Te Ture Whenua Maori Amendment Act 2016
 
+Interest on Money Claims Act 2016 (2016 No 51): section 29
+
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
@@ -38,7 +40,7 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): se
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
 
-Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
+Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
 Crown Minerals Amendment Act 2013 (2013 No 14): section 65
 
@@ -78,11 +80,11 @@ Railways Act 2005 (2005 No 37): section 103(3)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
-Te Ture Whenua Maori Amendment Act (No 3) 2004
+Te Ture Whenua Maori Amendment Act (No 3) 2004
 
 Foreshore and Seabed Act 2004 (2004 No 93): section 103(1)
 
-Te Ture Whenua Maori Amendment Act (No 2) 2004
+Te Ture Whenua Maori Amendment Act (No 2) 2004
 
 Corrections Act 2004 (2004 No 50): section 206
 

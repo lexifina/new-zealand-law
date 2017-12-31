@@ -17,4 +17,4 @@
 ## History
 
 - Section 43(1): amended, on 17 January 2005, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 43(7): repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 43(7): repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).

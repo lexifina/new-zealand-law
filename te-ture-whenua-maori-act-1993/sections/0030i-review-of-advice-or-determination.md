@@ -14,7 +14,7 @@
 
 - **(5)** A review under subsection (1) must be completed within 3 months of receipt of the request or application for review.
 
-- **(6)** This section applies to advice given and determinations made under section 30 before Te Ture Whenua Maori Amendment Act 2002 (the Maori Land Amendment Act 2002) was passed.
+- **(6)** This section applies to advice given and determinations made under section 30 before Te Ture Whenua Maori Amendment Act 2002 (the Maori Land Amendment Act 2002) was passed.
 
 ## History
 
