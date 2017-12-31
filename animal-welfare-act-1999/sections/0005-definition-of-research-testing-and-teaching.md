@@ -1,6 +1,6 @@
 # Section 5: Definition of research, testing, and teaching
 
-- **(1)** In this Act, unless the context otherwise requires, the term **research, testing, and teaching** means, subject to subsections (2) to (4),—
+- **(1)** In this Act, unless the context otherwise requires, the term **research, testing, and teaching** means, subject to subsections (1A) to (4),—
 
   - **(a)** any work (being investigative work or experimental work or diagnostic work or toxicity testing work or potency testing work) that involves the manipulation of any animal; or
 
@@ -10,7 +10,15 @@
 
     - **(ii)** involves the manipulation of any animal; or
 
-  - **(c)** any teaching that involves the manipulation of any animal.
+  - **(c)** any teaching that involves the manipulation of any animal; or
+
+  - **(d)** any routine breeding of animals that may result in the birth or production of an animal that is more susceptible to, or at greater risk of, pain or distress during its life, being breeding for the purpose of carrying out any work or teaching of a type specified in paragraphs (a) to (c) on any offspring.
+
+- **(1A)** The term defined by subsection (1) includes any work of a kind described in subsection (1)﻿(a) or (b) carried out on the body or tissues of an animal after the animal was killed for the purpose, if the killing of the animal was a manipulation under section 3(1A).
+
+- **(1B)** A reference in subsection (1) to a manipulation of an animal includes a reference to the act of breeding or producing the animal in a way described in section 3(1B).
+
+- **(1C)** In applying subsection (1) in relation to a manipulation described in section 3(1B), the reference in subsection (1) to work must be read as a reference to scientific work but does not include normal animal management or practice.
 
 - **(2)** The term defined by subsection (1) does not include any manipulation that is carried out on any animal that is in the immediate care of a veterinarian, if—
 
@@ -23,6 +31,8 @@
     - **(ii)** for clinical purposes in order to assess the effectiveness of a proposed treatment regime for the animal or any associated animal; or
 
     - **(iii)** for the purposes of assessing the characteristics of the animal with a view to maximising the productivity of the animal or any associated animal.
+
+- **(2A)** Subsection (2)﻿(a) does not apply in relation to a manipulation described in section 3(1A).
 
 - **(3)** The term defined by subsection (1) does not include any manipulation of an animal—
 
@@ -63,3 +73,13 @@
   - **(b)** the term **testing** means any testing work that comes within the term defined by subsection (1); and
 
   - **(c)** the term **teaching** means any teaching that comes within the term defined by subsection (1).
+
+## History
+
+- Section 5(1): amended, on 1 January 2018, by section 8(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 5(1)﻿(c): amended, on 1 January 2018, by section 8(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 5(1)﻿(d): inserted, on 1 January 2018, by section 8(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 5(1A): inserted, on 1 January 2018, by section 8(4) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 5(1B): inserted, on 1 January 2018, by section 8(4) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 5(1C): inserted, on 1 January 2018, by section 8(4) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 5(2A): inserted, on 1 January 2018, by section 8(5) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
