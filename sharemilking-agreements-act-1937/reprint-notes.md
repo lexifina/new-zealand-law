@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Interest on Money Claims Act 2016 (2016 No 51): section 29
+
 Health and Safety at Work Act 2015 (2015 No 70): section 232
 
 Sharemilking Agreements Order 2011 (2011 No 295): clause 4

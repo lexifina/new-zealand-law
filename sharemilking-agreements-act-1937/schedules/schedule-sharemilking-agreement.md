@@ -1384,7 +1384,9 @@ The arbitrator may require the parties to lodge with the arbitrator a sum of mon
 
 ## 157
 
-In assessing a claim for interest, the arbitrator may set interest rates in excess of the rate prescribed under section 87(3) of the Judicature Act 1908 if the arbitrator considers it appropriate to do so.
+In assessing a claim for interest, the arbitrator may set interest rates in excess of the rate that would apply on an award of interest on a money judgment under Part 1 of the Interest on Money Claims Act 2016 if the arbitrator considers it appropriate to do so.
+
+> Schedule clause 157: amended, on 1 January 2018, by section 29 of the Interest on Money Claims Act 2016 (2016 No 51).
 
 ## 158
 
