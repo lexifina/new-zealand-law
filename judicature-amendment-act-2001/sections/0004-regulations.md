@@ -32,4 +32,4 @@ Section 100A of the principal Act is amended by repealing paragraph (d), and sub
 
 - **(2)** Section 100A of the principal Act is amended by adding, as subsection (2), the following subsection:
 
-  - **(2)** No fee is payable for an application for the exercise of a power specified in subsection (1)(d) or (db).
+  - **(2)** No fee is payable for an application for the exercise of a power specified in subsection (1)﻿(d) or (db).
