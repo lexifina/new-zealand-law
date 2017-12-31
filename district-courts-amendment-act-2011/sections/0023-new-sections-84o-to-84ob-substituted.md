@@ -36,7 +36,7 @@ Section 84O is repealed and the following sections are substituted:
 
   - **(b)** if not so satisfied, refer the application to a Judge.
 
-- **(2)** On the referral of the application under subsection (1)(b), the Judge must—
+- **(2)** On the referral of the application under subsection (1)﻿(b), the Judge must—
 
   - **(a)** deal with the application on the papers; and
 
@@ -46,7 +46,7 @@ Section 84O is repealed and the following sections are substituted:
 
 - **(4)** If the Judge is not so satisfied, he or she must decline the application.
 
-- **(5)** If the Registrar appoints a time and place for the hearing of the application under subsection (1)(a) or (3), the judgment debtor must be served with a copy of the application, and a notice of the time and place so appointed, by a person referred to in section 108A(3)(c).
+- **(5)** If the Registrar appoints a time and place for the hearing of the application under subsection (1)﻿(a) or (3), the judgment debtor must be served with a copy of the application, and a notice of the time and place so appointed, by a person referred to in section 108A(3)﻿(c).
 
 - **(6)** The Registrar must notify the judgment creditor of the time and place so appointed.
 
@@ -73,5 +73,5 @@ Section 84O is repealed and the following sections are substituted:
 ## History
 
 - Section 23: amended, on 4 September 2013, by section 44(3) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 23: amended, on 1 July 2013, by section 9(1)(b) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
-- Section 23: amended, on 1 July 2013, by section 11(1)(c) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+- Section 23: amended, on 1 July 2013, by section 9(1)﻿(b) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+- Section 23: amended, on 1 July 2013, by section 11(1)﻿(c) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).

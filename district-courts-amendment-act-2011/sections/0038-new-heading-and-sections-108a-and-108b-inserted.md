@@ -22,7 +22,7 @@ The following heading and sections are inserted after section 108:
 
 - **(2)** For recipients to whom section 108B applies, subsection (1) is modified to the extent provided by that section.
 
-- **(3)** Despite subsection (1), the following documents must be served in accordance with subsection (1)(a) or, where applicable, section 108B(2)(b) or (4):
+- **(3)** Despite subsection (1), the following documents must be served in accordance with subsection (1)﻿(a) or, where applicable, section 108B(2)﻿(b) or (4):
 
   - **(a)** a summons issued under section 84D, which must be served by an authorised process server:
 
@@ -30,7 +30,7 @@ The following heading and sections are inserted after section 108:
 
   - **(c)** a copy of the application and notice of the time and place appointed for the hearing of the application that is required to be served on the judgment debtor under section 84OA(5), which must be served by or on behalf of the judgment creditor or by an authorised process server.
 
-- **(4)** This section is subject to section 84L(4)(a).
+- **(4)** This section is subject to section 84L(4)﻿(a).
 
 - **(5)** In this section and in section 108B,—
 
@@ -62,7 +62,7 @@ The following heading and sections are inserted after section 108:
 
 - **(2)** If the recipient is a body corporate or a Crown organisation, a document may be served—
 
-  - **(a)** if it may be served under section 108A(1)(b) or (c), by being sent, in accordance with either of those paragraphs, to the body corporate or Crown organisation for the attention of an officer or employee of that body or organisation:
+  - **(a)** if it may be served under section 108A(1)﻿(b) or (c), by being sent, in accordance with either of those paragraphs, to the body corporate or Crown organisation for the attention of an officer or employee of that body or organisation:
 
   - **(b)** by being delivered to an officer or employee of the body corporate or Crown organisation at its head office, principal place of business, or registered office, or bringing it to the officer's notice or the employee's notice if that person refuses to accept it.
 

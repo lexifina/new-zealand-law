@@ -19,10 +19,12 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): section 240
+
 District Courts Amendment Act 2011 Commencement Order 2013
 
 Bail Amendment Act 2013 (2013 No 66): section 44
 
 District Courts Amendment Act 2011 Commencement Order 2011
 
-District Courts Amendment Act (No 2) 2011 (2011 No 88): sections 6(1)(b), 9(1)(b), 11(1)(c)
+District Courts Amendment Act (No 2) 2011 (2011 No 88): sections 6(1)﻿(b), 9(1)﻿(b), 11(1)﻿(c)

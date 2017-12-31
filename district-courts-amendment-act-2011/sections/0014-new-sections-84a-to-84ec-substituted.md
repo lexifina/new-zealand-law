@@ -62,7 +62,7 @@ Sections 84A to 84E are repealed and the following sections substituted:
 
   - **(c)** impose such other terms and conditions as the court thinks proper in respect of the hearing.
 
-- **(4)** The summons must be served on the judgment debtor by a person referred to in section 108A(3)(a) and, at the same time as the summons is served, the judgment debtor must be notified of the court's power to cancel the hearing in the circumstances referred to in subsection (6).
+- **(4)** The summons must be served on the judgment debtor by a person referred to in section 108A(3)﻿(a) and, at the same time as the summons is served, the judgment debtor must be notified of the court's power to cancel the hearing in the circumstances referred to in subsection (6).
 
 - **(5)** The hearing must not be held until at least 3 working days or any shorter period agreed by the judgment debtor has passed after the date on which the summons was served.
 
@@ -102,7 +102,7 @@ Sections 84A to 84E are repealed and the following sections substituted:
 
   - **(c)** impose such other terms and conditions as the court thinks proper in respect of the hearing.
 
-- **(4)** The summons must be served on the judgment debtor by a person referred to in section 108A(3)(b).
+- **(4)** The summons must be served on the judgment debtor by a person referred to in section 108A(3)﻿(b).
 
 - **(5)** The hearing must not be held until at least 3 working days or any shorter period agreed by the parties has passed after the date on which the summons was served.
 
@@ -197,4 +197,4 @@ Sections 84A to 84E are repealed and the following sections substituted:
 ## History
 
 - Section 14: amended, on 4 September 2013, by section 44(2) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 14: amended, on 1 July 2013, by section 6(1)(b) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).
+- Section 14: amended, on 1 July 2013, by section 6(1)﻿(b) of the District Courts Amendment Act (No 2) 2011 (2011 No 88).

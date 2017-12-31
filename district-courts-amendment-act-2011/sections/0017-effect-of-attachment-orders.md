@@ -2,11 +2,11 @@
 
 - **(1)** Section 84I(1) is amended by omitting by way of weekly payments of such amount as is specified in the attachment order and substituting by way of sums of such amount, and payable by reference to such earnings period, as is specified in the attachment order.
 
-- **(2)** Section 84I(2)(a) is amended by omitting week in each place where it appears and substituting in each case earnings period.
+- **(2)** Section 84I(2)﻿(a) is amended by omitting week in each place where it appears and substituting in each case earnings period.
 
 - **(3)** Section 84I(2) is amended by repealing paragraph (c) and substituting the following paragraph:
 
-  - **(c)** shall be subject to any charge created by an attachment order under the Family Proceedings Act 1980 or the Summary Proceedings Act 1957 and to any item referred to in subsection (5)(a) and (b) (whether created, issued, or authorised before or after the date on which the order referred to in subsection (1) was made); but
+  - **(c)** shall be subject to any charge created by an attachment order under the Family Proceedings Act 1980 or the Summary Proceedings Act 1957 and to any item referred to in subsection (5)﻿(a) and (b) (whether created, issued, or authorised before or after the date on which the order referred to in subsection (1) was made); but
 
   .
 

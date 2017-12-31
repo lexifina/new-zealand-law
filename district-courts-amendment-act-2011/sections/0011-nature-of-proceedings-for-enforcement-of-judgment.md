@@ -1,6 +1,6 @@
 # Section 11: Nature of proceedings for enforcement of judgment
 
-- **(1)** Section 79(1)(a) is amended by omitting distress warrant and substituting warrant to seize property.
+- **(1)** Section 79(1)﻿(a) is amended by omitting distress warrant and substituting warrant to seize property.
 
 - **(2)** Section 79 is amended by repealing subsection (5) and substituting the following subsections:
 
@@ -38,6 +38,6 @@
 
     - **(d)** the judgment or order includes the details specified in section 84H.
 
-  - **(5E)** Nothing in subsection (5D)(c) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from section 84I(3).
+  - **(5E)** Nothing in subsection (5D)﻿(c) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from section 84I(3).
 
   - **(5F)** For the purposes of subsection (5D), **hearing** includes a judicial settlement conference held under the rules.

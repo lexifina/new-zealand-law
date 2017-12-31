@@ -12,7 +12,7 @@ Sections 84G and 84H are repealed and the following sections substituted:
 
   - **(c)** on the application of the judgment creditor or judgment debtor.
 
-- **(2)** If an application is made under subsection (1)(c),—
+- **(2)** If an application is made under subsection (1)﻿(c),—
 
   - **(a)** the party who makes the application must serve a copy of it on the other party; and
 

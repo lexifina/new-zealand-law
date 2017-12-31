@@ -10,7 +10,7 @@
 
     - **(b)** in any other manner prescribed by the rules.
 
-  - **(1A)** An endorsement under subsection (1)(a) must be signed by the person who served the summons or document.
+  - **(1A)** An endorsement under subsection (1)﻿(a) must be signed by the person who served the summons or document.
 
 - **(3)** Section 116A(2) is amended by omitting Every officer or constable and substituting A person.
 
