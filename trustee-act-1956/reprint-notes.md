@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Interest on Money Claims Act 2016 (2016 No 51): section 29
+
 District Court Act 2016 (2016 No 49): section 183(b)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
@@ -28,8 +30,6 @@ Companies Amendment Act 2013 (2013 No 111): section 14
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-Trustee (Prescribed Rate of Interest) Order 2011 (SR 2011/178): clause 4
 
 Limitation Act 2010 (2010 No 110): section 58
 
