@@ -14,6 +14,6 @@ Section 67 is repealed and the following section substituted:
 
 - **(3)** An application under subsection (1) for leave to appeal directly to the Supreme Court must be made to the Supreme Court.
 
-- **(4)** If leave to appeal referred to in subsection (1)(a) is obtained, the decision of the Court of Appeal on appeal from the High Court is final unless a party, on application, obtains leave to appeal against that decision to the Supreme Court.
+- **(4)** If leave to appeal referred to in subsection (1)﻿(a) is obtained, the decision of the Court of Appeal on appeal from the High Court is final unless a party, on application, obtains leave to appeal against that decision to the Supreme Court.
 
 - **(5)** Subsections (1), (3), and (4) are subject to the Supreme Court Act 2003.
