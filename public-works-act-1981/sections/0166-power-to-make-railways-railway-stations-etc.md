@@ -28,7 +28,7 @@ Subject to the restrictions specified in this Part, the Minister may do the foll
 
 ## History
 
-- Section 166(e): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 166(f): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 166(g): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 166(e): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 166(f): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 166(g): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 166(ia): inserted, on 31 March 1987, by section 12 of the Public Works Amendment Act (No 2) 1987 (1987 No 67).

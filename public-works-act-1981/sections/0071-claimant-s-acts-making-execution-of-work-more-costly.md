@@ -43,14 +43,14 @@
 
 ## History
 
-- Section 71(1): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 71(1): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 71(2): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 71(5)﻿(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 71(6): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 71(6)﻿(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 71(6)﻿(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 71(7): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 71(8): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 71(9): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 71(9): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 71(10): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 71(8): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 71(9): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 71(9): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 71(10): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).

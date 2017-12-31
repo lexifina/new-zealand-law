@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 42A: inserted, on 3 November 1995, by section 38 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
+- Section 42A: inserted, on 3 November 1995, by section 38 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 42A(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).

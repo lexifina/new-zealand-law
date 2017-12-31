@@ -4,4 +4,4 @@ Where a notice has been issued in the *Gazette* defining the middle line of a ro
 
 ## History
 
-- Section 36A: inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 36A: inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

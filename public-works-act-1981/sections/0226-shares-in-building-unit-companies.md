@@ -8,7 +8,7 @@
 
 ## History
 
-- Section 226(1): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 226(1): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 226(1): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 226(2): amended, on 1 April 1988, by section 72 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 226(3): amended, on 1 April 1988, by section 72 of the Public Works Amendment Act 1988 (1988 No 43).

@@ -17,5 +17,5 @@ the chief executive of the department within the meaning of section 2 of the Sur
 ## History
 
 - Section 41: amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 41(a): substituted, on 1 July 1993, by section 362(1) of Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Section 41(e): amended, on 1 July 1993, by section 362(1) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 41(a): substituted, on 1 July 1993, by section 362(1) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 41(e): amended, on 1 July 1993, by section 362(1) of Te Ture Whenua Maori Act 1993 (1993 No 4).

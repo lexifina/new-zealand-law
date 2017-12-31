@@ -24,6 +24,8 @@ Statutes Repeal Act 2017 (2017 No 23): section 4(1)
 Resource Legislation Amendment Act 2017 (2017 No 15):
 Part 3
 
+Interest on Money Claims Act 2016 (2016 No 51): section 29
+
 District Court Act 2016 (2016 No 49): section 261
 
 Auctioneers Act 2013 (2013 No 148): section 27
@@ -42,7 +44,7 @@ Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): section 128
+Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): section 128
 
 Limitation Act 2010 (2010 No 110): section 58
 

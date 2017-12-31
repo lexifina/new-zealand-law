@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under s 107(7)*
+*Made under s 107(7)*
 
 ## History
 

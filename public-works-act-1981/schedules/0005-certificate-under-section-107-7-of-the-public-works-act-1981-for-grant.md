@@ -1,6 +1,6 @@
 # Schedule 5: Certificate under section 107(7) of the Public Works Act 1981 for grant of land under section 105 or section 106 of that Act
 
-*Made under s 107(7)*
+*Made under s 107(7)*
 
 Name, occupation, and address of person to whom land is granted:
 

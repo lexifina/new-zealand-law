@@ -1,6 +1,6 @@
 # Schedule 4: Notice requiring claim to be heard by Land Valuation Tribunal
 
-*Made under s 84*
+*Made under s 84*
 
 ### Public Works Act 1981
 

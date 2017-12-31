@@ -72,4 +72,4 @@
 - Section 18(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 18(5): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 18(5)﻿(a): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Section 18(8): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 18(8): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

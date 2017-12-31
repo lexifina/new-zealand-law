@@ -54,28 +54,28 @@
 
 ## History
 
-- Section 24 heading: amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 24(1): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 24(2): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 24(2)﻿(c): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 24(3): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 24(5): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24 heading: amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(1): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(2): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(2)﻿(c): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(3): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(5): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(6): amended, on 1 April 1988, by section 8 of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 24(6A): inserted, on 19 April 2017, by section 192 of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 24(7): substituted, on 31 March 1987, by section 8(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 24(7): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 24(7)﻿(c): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 24(7)﻿(e): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(7): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(7)﻿(c): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(7)﻿(e): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(8): repealed, on 31 March 1987, by section 8(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 24(9): substituted, on 31 March 1987, by section 8(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 24(9): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(9): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(10): substituted, on 31 March 1987, by section 8(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 24(10): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(10): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(11): substituted, on 31 March 1987, by section 8(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 24(11): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(11): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(12): substituted, on 31 March 1987, by section 8(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 24(12): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 24(13): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(12): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(13): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(14): substituted, on 16 December 1983, by section 38(1) of the Town and Country Planning Amendment Act 1983 (1983 No 149).
-- Section 24(14): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 24(14): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 24(14): amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 24(14): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

@@ -47,7 +47,7 @@ In this Part and in Part 6, unless the context otherwise requires,—
 ## History
 
 - Section 59 *Minister*: inserted, on 1 April 1988, by section 17(1) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 59 *notified* paragraph (a): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 59 *notified* paragraph (b): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 59 *notified* paragraph (a): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 59 *notified* paragraph (b): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 59 *notified* paragraph (d): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 59 *owner*: replaced, on 19 April 2017, by section 193 of the Resource Legislation Amendment Act 2017 (2017 No 15).

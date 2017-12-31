@@ -84,31 +84,31 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 *airport authority*: inserted, on 18 December 1986, by section 9 of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 2 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2 *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2 *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 *essential work*: repealed, on 31 March 1987, by section 2(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *Government work*: substituted, on 31 March 1987, by section 2(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *Government work*: amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2 *Government work*: amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 2 *Government work*: amended, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 *Government work*: amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 2 *Government work*: amended, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 *intellectual property*: inserted, on 31 March 1987, by section 2(3) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *intellectual property*: amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
-- Section 2 *intellectual property*: amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
+- Section 2 *intellectual property*: amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
 - Section 2 *intellectual property*: amended, on 1 January 1995, by section 236(1) of the Copyright Act 1994 (1994 No 143).
 - Section 2 *intellectual property*: amended, on 16 June 1988, pursuant to section 41(1) of the Plant Variety Rights Act 1987 (1987 No 5).
-- Section 2 *local authority*: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2 *local authority*: amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2 *local authority*: amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2 *local authority*: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *local authority*: amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 *local authority*: amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2 *local authority*: amended, on 31 March 1987, by section 2(4) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *Minister*: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 *Ministry*: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 2 *National Roads Board*: repealed, on 1 October 1989, by section 116(4) of the Government Roading Powers Act 1989 (1989 No 75).
-- Section 2 *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2 *National Roads Board*: repealed, on 1 October 1989, by section 116(4) of the Government Roading Powers Act 1989 (1989 No 75).
+- Section 2 *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 *public foreshore and seabed*: repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 *public work* and *work*: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 2 *public work* and *work* paragraph (c): amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2 *public work* and *work* paragraph (c): amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2 *railway* paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *State highway*: amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment act 2013 (2013 No 35).
-- Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *Transit New Zealand*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2 *urban area*: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *urban area*: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

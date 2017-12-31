@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 207(2): amended, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).
+- Section 207(2): amended, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).

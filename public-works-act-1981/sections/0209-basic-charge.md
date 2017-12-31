@@ -4,4 +4,4 @@ Notwithstanding that a basic charge may have been notified under section 202 or 
 
 ## History
 
-- Section 209: substituted, on 3 July 1990, by section 20(1) of the Irrigation Schemes Act 1990 (1990 No 52).
+- Section 209: substituted, on 3 July 1990, by section 20(1) of the Irrigation Schemes Act 1990 (1990 No 52).

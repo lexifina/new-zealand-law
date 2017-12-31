@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 169(4): amended, on 1 January 2004, by section 76 of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Section 169(4): amended, on 1 January 2004, by section 76 of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).

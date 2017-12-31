@@ -287,7 +287,7 @@
 
 ### Part 14: Railways and tramways regulation and inspection
 
-> Heading: substituted, on 1 April 1982, pursuant to section 120(5) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
+> Heading: substituted, on 1 April 1982, pursuant to section 120(5) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
 
 
 *New Zealand Railways Corporation railways*
@@ -312,7 +312,7 @@
 
 ### Part 16: Protection of public works (including aerodromes)
 
-> Part 16: repealed, on 1 October 1991, pursuant to section 362 of the Resource Management Act 1991 (1991 No 69).
+> Part 16: repealed, on 1 October 1991, pursuant to section 362 of the Resource Management Act 1991 (1991 No 69).
 
 - [Section 185A: Interpretation](sections/0185a-interpretation.md) *(repealed)*
 - [Section 186: This Part not to derogate from Town and Country Planning Act 1977](sections/0186-this-part-not-to-derogate-from-town-and-country-planning-act-1977.md) *(repealed)*

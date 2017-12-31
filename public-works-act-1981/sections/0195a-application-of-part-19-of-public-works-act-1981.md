@@ -4,4 +4,4 @@ This Part shall apply only to irrigation schemes owned by the Crown, irrigation 
 
 ## History
 
-- Section 195A: inserted, on 3 July 1990, by section 19 of the Irrigation Schemes Act 1990 (1990 No 52).
+- Section 195A: inserted, on 3 July 1990, by section 19 of the Irrigation Schemes Act 1990 (1990 No 52).

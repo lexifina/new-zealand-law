@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 204(1): substituted, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).
+- Section 204(1): substituted, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).

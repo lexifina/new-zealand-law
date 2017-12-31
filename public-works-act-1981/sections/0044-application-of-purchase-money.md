@@ -11,4 +11,4 @@ as the case may require.
 ## History
 
 - Section 44: substituted, on 8 August 1991, by section 2 of the Public Works Amendment Act 1991 (1991 No 87).
-- Section 44: amended, on 1 July 1998, by section 16(1) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- Section 44: amended, on 1 July 1998, by section 16(1) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).

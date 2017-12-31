@@ -24,7 +24,7 @@ Signature of Justice of the Peace:
 
 (*or* other person authorised to take a statutory declaration)
 
-> Schedule 2: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+> Schedule 2: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
 > Schedule 2: amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 

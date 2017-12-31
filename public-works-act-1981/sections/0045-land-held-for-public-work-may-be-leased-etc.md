@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 45(2): repealed, on 29 July 1995, by section 8(2) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 45(3): repealed, on 29 July 1995, by section 8(2) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 45(4): repealed, on 29 July 1995, by section 8(2) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 45(2): repealed, on 29 July 1995, by section 8(2) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 45(3): repealed, on 29 July 1995, by section 8(2) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 45(4): repealed, on 29 July 1995, by section 8(2) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 45(5): substituted, on 8 August 1991, by section 3 of the Public Works Amendment Act 1991 (1991 No 87).

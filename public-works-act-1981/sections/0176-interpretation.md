@@ -10,5 +10,5 @@ In sections 177 to 183—
 
 ## History
 
-- Section 176 *local railway*: substituted, on 28 August 1990, by section 35 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 176 *local railway*: substituted, on 28 August 1990, by section 35 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 176 *Minister*: inserted, on 1 April 1988, by section 45 of the Public Works Amendment Act 1988 (1988 No 43).

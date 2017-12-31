@@ -9,5 +9,5 @@
 ## History
 
 - Section 218(1): substituted, on 1 April 1988, by section 66(1) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 218(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 218(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 218(2): amended, on 1 April 1988, by section 66(2) of the Public Works Amendment Act 1988 (1988 No 43).

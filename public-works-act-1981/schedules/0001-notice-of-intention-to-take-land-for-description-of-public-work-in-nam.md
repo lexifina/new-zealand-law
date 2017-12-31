@@ -1,6 +1,6 @@
 # Schedule 1: Notice of intention to take land for [*description of* *public* *work*] in [*name of district*]
 
-*Made under s 23(1)﻿(c)*
+*Made under s 23(1)﻿(c)*
 
 *To* [*full name*] of [*address*]
 
@@ -55,11 +55,11 @@ Signature:
 
 for Minister of Lands *or* chief executive of local authority
 
-> Schedule 1 heading: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+> Schedule 1 heading: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
 > Schedule 1 heading: amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 
-> Schedule 1: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+> Schedule 1: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
 > Schedule 1: amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 

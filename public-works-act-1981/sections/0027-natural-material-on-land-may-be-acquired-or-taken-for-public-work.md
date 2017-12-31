@@ -42,4 +42,4 @@
 - Section 27(2): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 27(5): amended, on 1 April 1988, by section 9(2) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 27(5)﻿(g): substituted, on 1 April 1988, by section 9(3) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 27(8): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 27(8): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

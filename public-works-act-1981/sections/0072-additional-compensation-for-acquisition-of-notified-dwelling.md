@@ -54,5 +54,5 @@
 - Section 72(1): replaced on 19 April 2017, by section 194(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 72(1A): inserted on 19 April 2017, by section 194(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 72(1B): inserted on 19 April 2017, by section 194(1) of the Resource Legislation Amendment Act 2017 (2017 No 15).
-- Section 72(3)﻿(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 72(3)﻿(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 72(6): amended on 19 April 2017, by section 194(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).

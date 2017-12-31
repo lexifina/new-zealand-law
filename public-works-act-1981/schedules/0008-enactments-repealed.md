@@ -1,6 +1,6 @@
 # Schedule 8: Enactments repealed
 
-*Made under s 248(1)*
+*Made under s 248(1)*
 
 ### Finance Act (No 2) 1930 (1930 No 40) (Reprinted 1975, Vol 3, p 2472)
 

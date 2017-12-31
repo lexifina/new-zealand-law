@@ -40,13 +40,13 @@
 
 - Section 52(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 52(1)﻿(b): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 52(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 52(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 52(3)﻿(a): substituted, on 1 April 1988, by section 15(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 52(3)﻿(aa): repealed, on 1 April 1988, by section 15(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 52(3)﻿(ab): repealed, on 1 April 1988, by section 15(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 52(3)﻿(b): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 52(3)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 52(3)﻿(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 52(4): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 52(5): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 52(7): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 52(3)﻿(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 52(3)﻿(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 52(4): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 52(5): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 52(7): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

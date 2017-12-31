@@ -10,7 +10,7 @@
 
 ## History
 
-- Section 42B: inserted, on 3 November 1995, by section 38 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
+- Section 42B: inserted, on 3 November 1995, by section 38 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 42B(1): amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 42B(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 42B(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).

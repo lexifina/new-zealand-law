@@ -6,5 +6,5 @@ provided that the Minister may specify the addition of a further percentage to t
 
 ## History
 
-- Section 213: amended, on 1 July 1994, pursuant to section 5(1)﻿(a) of the National Bank of New Zealand Limited Act 1994 (1994 No 3 (P)).
+- Section 213: amended, on 1 July 1994, pursuant to section 5(1)﻿(a) of the National Bank of New Zealand Limited Act 1994 (1994 No 3 (P)).
 - Section 213 proviso: added, on 30 March 1987, by section 2(2) of the Public Works Amendment Act 1987 (1987 No 62).
