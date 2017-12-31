@@ -8,7 +8,7 @@
 
     - **(b)** the other Judges, up to a maximum of 55, who are from time to time appointed.
 
-  - **(1A)** For the purposes of subsection (1)(b),—
+  - **(1A)** For the purposes of subsection (1)﻿(b),—
 
     - **(a)** a Judge who is acting on a full-time basis counts as 1:
 
