@@ -6,7 +6,7 @@
 
 - **(2)** Section 9A is amended by inserting the following subsection after subsection (1):
 
-  - **(1A)** The higher duties allowance under subsection (1)(ba) is—
+  - **(1A)** The higher duties allowance under subsection (1)﻿(ba) is—
 
     - **(a)** payable only to a Judge who—
 
@@ -30,6 +30,6 @@
 
       - **(d)** is 10 (the number of working days per fortnight).
 
-- **(3)** Section 9A(5) is consequentially amended by omitting the payment of salary and allowances on a pro-rata basis under subsection (4) is not and substituting neither the cessation of the payment of a higher duties allowance payable and calculated under subsections (1)(ba) and (1A), nor the payment of salary and allowances on a pro-rata basis under subsection (4), is.
+- **(3)** Section 9A(5) is consequentially amended by omitting the payment of salary and allowances on a pro-rata basis under subsection (4) is not and substituting neither the cessation of the payment of a higher duties allowance payable and calculated under subsections (1)﻿(ba) and (1A), nor the payment of salary and allowances on a pro-rata basis under subsection (4), is.
 
-- **(4)** Section 11A(3) is consequentially amended by omitting shall also be paid and substituting must also be paid the higher duties allowance payable and calculated under section 9A(1)(ba) and (1A) and.
+- **(4)** Section 11A(3) is consequentially amended by omitting shall also be paid and substituting must also be paid the higher duties allowance payable and calculated under section 9A(1)﻿(ba) and (1A) and.
