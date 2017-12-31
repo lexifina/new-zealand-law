@@ -70,11 +70,11 @@ Education Amendment Act 2011
 
 Student Loan Scheme Act 2011 (2011 No 62): section 223
 
-Education Amendment Act (No 3) 2010
+Education Amendment Act (No 3) 2010
 
 Research, Science, and Technology Act 2010 (2010 No 131): section 18
 
-Education Amendment Act (No 2) 2010
+Education Amendment Act (No 2) 2010
 
 Education Amendment Act 2010
 
@@ -152,7 +152,7 @@ Education (Te Aho Matua) Amendment Act 1999
 
 Stamp Duty Abolition Act 1999 (1999 No 61): section 7
 
-Education Amendment Act (No 2) 1998
+Education Amendment Act (No 2) 1998
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
 
@@ -178,9 +178,9 @@ Education Amendment Act 1992 (1992 No 107)
 
 Building Act 1991 (1991 No 150): section 92(1)
 
-Education Amendment Act (No 4) 1991
+Education Amendment Act (No 4) 1991
 
-Education Amendment Act (No 2) 1991
+Education Amendment Act (No 2) 1991
 
 Education Amendment Act 1991
 
@@ -188,6 +188,6 @@ Education Amendment Act 1990
 
 Education Amendment Act 1989
 
-Education Act 1989 (1989 No 80): sections 9(8), 303(6)
+Education Act 1989 (1989 No 80): sections 9(8), 159FD(1), 303(6), Schedule 1 clause 10
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)

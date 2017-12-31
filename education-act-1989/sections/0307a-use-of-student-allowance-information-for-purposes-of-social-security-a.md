@@ -18,7 +18,7 @@
 
   **department** means the department for the time being responsible for the administration of the Social Security Act 1964
 
-  **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007.
+  **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007.
 
 - **(2)** During any period in which the Ministry and the department are the same department,—
 
@@ -59,7 +59,7 @@
 - Section 307A: replaced, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 307A(1) *allowance*: amended, on 17 May 2006, by section 51 of the Education Amendment Act 2006 (2006 No 19).
 - Section 307A(1) *benefit* paragraph (b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
-- Section 307A(1) *tax file number*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 307A(1) *tax file number*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 307A(2)﻿(a): amended, on 1 November 1999, by section 8(1)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307A(2)﻿(b): amended, on 1 November 1999, by section 8(1)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307A(2)﻿(c)﻿(i): amended, on 1 November 1999, by section 8(1)﻿(c) of the Education Amendment Act 1999 (1999 No 107).

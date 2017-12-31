@@ -4,7 +4,7 @@
 
 - **(2)** Subsection (1) does not exempt the Authority from—
 
-  - **(a)** the payment of goods and services tax under the Goods and Services Tax Act 1985; or
+  - **(a)** the payment of goods and services tax under the Goods and Services Tax Act 1985; or
 
   - **(b)** any obligation imposed by that Act.
 

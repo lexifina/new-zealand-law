@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 222AA: inserted, on 1 March 2010, by section 16 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 222AA: inserted, on 1 March 2010, by section 16 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).

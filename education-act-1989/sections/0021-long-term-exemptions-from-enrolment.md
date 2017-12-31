@@ -28,7 +28,7 @@
 
   the Secretary is not satisfied of whichever of the grounds specified in subsection (1)﻿(b) the certificate was originally granted on.
 
-- **(8)** If the Secretary thinks any person exempted under subsection (1) would be better off getting special education, the Secretary may revoke the certificate and issue a direction under section 9.
+- **(8)** If the Secretary thinks any person exempted under subsection (1) would be better off getting special education, the Secretary may revoke the certificate and issue a direction under section 9.
 
 - **(8A)** A certificate for the time being in force under subsection (1) or subsection (3) expires when the person to whom it applies turns 16 or enrols at a registered school, whichever happens first.
 

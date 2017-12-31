@@ -10,7 +10,7 @@
 
   - **(d)** whether the person is a defendant in proceedings in respect of an offence described in paragraph (c); and
 
-  - **(e)** whether the person was adjudicated bankrupt under the Insolvency Act 2006 or the Insolvency Act 1967; and
+  - **(e)** whether the person was adjudicated bankrupt under the Insolvency Act 2006 or the Insolvency Act 1967; and
 
   - **(f)** whether the person is prohibited from being a director or promoter of, or from being concerned or taking part in the management of, a company under any of sections 382, 383, 385, and 386A of the Companies Act 1993; and
 

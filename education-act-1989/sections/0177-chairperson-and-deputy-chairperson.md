@@ -47,4 +47,4 @@
 - Section 177(5): replaced, on 13 February 2015, by section 11(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 177(5A): inserted, on 13 February 2015, by section 11(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 177(6A): inserted, on 13 February 2015, by section 11(2) of the Education Amendment Act 2015 (2015 No 1).
-- Section 177(9): inserted, on 1 March 2010, by section 13 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 177(9): inserted, on 1 March 2010, by section 13 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).

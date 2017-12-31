@@ -4,7 +4,7 @@
 
   **authorised person** means the holder of an authority
 
-  **authority** means a limited authority to teach granted under Part 31
+  **authority** means a limited authority to teach granted under Part 31
 
   **Competence Authority** means the Competence Authority established by rules made under section 388
 

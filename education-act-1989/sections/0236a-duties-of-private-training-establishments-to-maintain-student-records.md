@@ -20,7 +20,7 @@
 
     - **(iii)** the administrator of the code (within the meaning of Part 18A):
 
-    - **(iv)** the department for the time being responsible for the administration of the Social Security Act 1964 and for the administration of Part 25 of this Act:
+    - **(iv)** the department for the time being responsible for the administration of the Social Security Act 1964 and for the administration of Part 25 of this Act:
 
     - **(v)** Public Trust, if it is approved as an independent trustee for the private training establishment.
 

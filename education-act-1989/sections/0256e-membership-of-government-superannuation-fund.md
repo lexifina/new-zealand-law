@@ -1,6 +1,6 @@
 # Section 256E: Membership of Government Superannuation Fund
 
-Employment in the service of the Authority is Government service within the meaning of the Government Superannuation Fund Act 1956.
+Employment in the service of the Authority is Government service within the meaning of the Government Superannuation Fund Act 1956.
 
 ## History
 

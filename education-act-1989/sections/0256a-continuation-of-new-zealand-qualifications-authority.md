@@ -4,9 +4,9 @@
 
 - **(2)** The Authority is a Crown entity for the purposes of section 7 of the Crown Entities Act 2004.
 
-- **(3)** The Crown Entities Act 2004 applies to the Authority except to the extent that this Act expressly provides otherwise.
+- **(3)** The Crown Entities Act 2004 applies to the Authority except to the extent that this Act expressly provides otherwise.
 
-- **(4)** The members of the Authority are the board for the purposes of the Crown Entities Act 2004.
+- **(4)** The members of the Authority are the board for the purposes of the Crown Entities Act 2004.
 
 ## History
 

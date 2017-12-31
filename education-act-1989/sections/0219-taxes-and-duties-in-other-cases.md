@@ -8,11 +8,11 @@
 
 - **(2)** For the purposes of determining whether—
 
-  - **(a)** any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
+  - **(a)** any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
 
-  - **(b)** any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of the Income Tax Act 2007; or
+  - **(b)** any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of the Income Tax Act 2007; or
 
-  - **(c)** any debit arises to be recorded in a taxpayer's imputation credit account under section OB 41 of the Income Tax Act 2007, or in a taxpayer’s FDP account under section OC 24 of that Act, or in a taxpayer’s branch equivalent tax account under section OE 15 of that Act,—
+  - **(c)** any debit arises to be recorded in a taxpayer's imputation credit account under section OB 41 of the Income Tax Act 2007, or in a taxpayer’s FDP account under section OC 24 of that Act, or in a taxpayer’s branch equivalent tax account under section OE 15 of that Act,—
 
   shares held by a disestablished institution in any company (whether directly or through any 1 or more interposed companies) immediately before the vesting effected by section 217(6) shall be treated as having been acquired by the Minister at the time when they were acquired by the disestablished institution.
 

@@ -26,7 +26,7 @@
 
 - **(3)** If there is any conflict between rules made under this section and the provisions of clause 40 of Schedule 6, the rules override clause 40.
 
-- **(4)** Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(4)** Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
