@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
+Interest on Money Claims Act 2016 (2016 No 51): section 29
+
 District Court Act 2016 (2016 No 49): sections 257–261
 
 Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): section 82
@@ -32,8 +34,6 @@ Patents Act 2013 (2013 No 68): section 249
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Disputes Tribunals Amendment Act 2011
-
-Disputes Tribunals (Prescribed Rate of Interest) Order 2011 (SR 2011/175): clause 4
 
 Limitation Act 2010 (2010 No 110): section 58
 
