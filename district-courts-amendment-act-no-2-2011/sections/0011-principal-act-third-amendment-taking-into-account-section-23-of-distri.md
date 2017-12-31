@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 11(2): repealed, on 1 July 2013, by section 11(1)(d).
+- Section 11(2): repealed, on 1 July 2013, by section 11(1)﻿(d).

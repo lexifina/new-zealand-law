@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 8(2): repealed, on 1 July 2013, by section 8(1)(b).
+- Section 8(2): repealed, on 1 July 2013, by section 8(1)﻿(b).

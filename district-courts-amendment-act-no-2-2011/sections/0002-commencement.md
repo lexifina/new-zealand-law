@@ -4,4 +4,4 @@ This Act comes into force on the day that is 2 years after the date on which thi
 
 ## History
 
-- Section 2: this Act brought into force, on 1 July 2013, by the District Courts Amendment Act (No 2) 2011 Commencement Order 2013 (SR 2013/164).
+- Section 2: this Act brought into force, on 1 July 2013, by the District Courts Amendment Act (No 2) 2011 Commencement Order 2013 (SR 2013/164).
