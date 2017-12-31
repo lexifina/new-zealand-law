@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 14 October 1981, by section 3(4)(b) Judicature Amendment Act 1981.
+- Subsection (1) was repealed, as from 14 October 1981, by section 3(4)﻿(b) Judicature Amendment Act 1981.
 - In subsection (3) the words subsection (1) or were omitted, as from 14 October 1981, by section 3(3) of the Judicature Amendment Act 1981 (1981 No 40).

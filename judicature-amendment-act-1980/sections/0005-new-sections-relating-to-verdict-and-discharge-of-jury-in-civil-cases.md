@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 5: repealed, on 25 December 2008, by section 16(3)(d) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5: repealed, on 25 December 2008, by section 16(3)﻿(d) of the Juries Amendment Act 2008 (2008 No 40).
