@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Interest on Money Claims Act 2016 (2016 No 51): section 29
+
 Senior Courts Act 2016 (2016 No 48): section 183(b)
 
 Companies Amendment Act 2013 (2013 No 111): section 14
@@ -63,7 +65,7 @@ Estate Duty Repeal Act 1999 (1999 No 64): section 15(1)
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
 
-Administration Amendment Act (No 2) 1998
+Administration Amendment Act (No 2) 1998
 
 Administration Amendment Act 1998
 
