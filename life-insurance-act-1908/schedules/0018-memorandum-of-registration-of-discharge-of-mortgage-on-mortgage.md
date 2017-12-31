@@ -2,6 +2,6 @@
 
 *Made under s 51*
 
-DISCHARGE of mortgage [*if discharge only partial, add words showing how far discharge operates*] registered this ______day of______ 19______ at ______o'clock in the ______noon.
+Discharge of within mortgage [*if discharge only partial, add words showing how far discharge operates*] registered this ______day of______, 19______, at ______o'clock in the ______noon.
 
-______, Secretary
+______, Secretary.

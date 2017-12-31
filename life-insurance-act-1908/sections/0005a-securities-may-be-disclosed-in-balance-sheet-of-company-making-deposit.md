@@ -1,4 +1,4 @@
-# Section 5A: Securities may be disclosed in statement of financial position of company making deposit
+# Section 5A: Securities may be disclosed in balance sheet of company making deposit
 
 *[repealed]*
 

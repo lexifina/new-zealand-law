@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 76 was repealed, as from 3 November 1964, by section 4(1) Administration Amendment Act 1964 (1964 No 24).
+- Section 76: repealed, on 3 November 1964, by section 4(1) of the Administration Amendment Act 1964 (1964 No 24).

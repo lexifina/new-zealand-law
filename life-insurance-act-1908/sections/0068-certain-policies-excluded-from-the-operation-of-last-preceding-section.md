@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 68 was repealed, as from 30 January 1922, by section 3(4) Life Insurance Amendment Act 1921-22 (1921-22 No 41).
+- Section 68: repealed, on 30 January 1922, by section 3(4) of the Life Insurance Amendment Act 1921–22 (1921–22 No 41).

@@ -1,0 +1,17 @@
+# Section 44: Form of mortgages
+
+- **(1)** Every mortgage made shall be in the form or to the effect set forth in Schedule 11 and executed by the mortgagor.
+
+- **(2)** A mortgage, if not to the company liable under the policy, shall be registered by leaving the same, executed as aforesaid, with the policy and a certified copy of the mortgage, at the office of the company, whereupon the secretary shall, if the mortgage is in his or her opinion in due form and properly executed, indorse on such policy a memorandum, in the form or to the effect set forth in Schedule 12; and also shall indorse on the mortgage a memorandum of the same having been registered, in the form or to the effect set forth in Schedule 13; and shall retain the certified copy of the mortgage in the office of the company, and shall return the policy and the original mortgage, with the respective indorsements thereon signed by himself or herself, to the person leaving the same.
+
+- **(3)** No such mortgage shall be of any validity until registered as herein provided.
+
+- **(4)** A mortgage of a policy to the company issuing the policy and a mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand need not be registered, but shall take effect from the date thereof in the same manner as if it were registered.
+
+- **(5)** Notwithstanding anything in subsection (4), no mortgage of a policy issued by a company that is established out of New Zealand and does not have a place of business in New Zealand shall be of any validity unless there is endorsed on the policy a memorandum in the form or to the effect set forth in Schedule 22, and signed, or, in the case of a corporation, sealed, by the mortgagor and the mortgagee.
+
+## History
+
+- Section 44(1): amended, on 23 November 1953, by section 2 of the Life Insurance Amendment Act 1953 (1953 No 60).
+- Section 44(4): amended, on 6 December 1962, by section 3(1) of the Life Insurance Amendment Act 1962 (1962 No 79).
+- Section 44(5): inserted, on 6 December 1962, by section 3(2) of the Life Insurance Amendment Act 1962 (1962 No 79).

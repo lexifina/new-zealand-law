@@ -1,6 +1,6 @@
 # Section 67C: Limitation on persons to whom payments may be made where deceased minor under the age of 16 years
 
-No company shall pay, on the death of a minor who is under the age of 16 years, any sum under any policy issued on or after 1 April 1986 to any person other than—
+No company shall pay, on the death of a minor who is under the age of 16 years, any sum under any policy issued on or after 1 April 1986 to any person other than—
 
 - **(a)** a person specified in section 67(1); or
 
@@ -12,4 +12,4 @@ No company shall pay, on the death of a minor who is under the age of 16 years, 
 
 ## History
 
-- Sections 67A to 67E were inserted, as from 1 April 1986, by section 9 Insurance Law Reform Act 1985 (1985 No 117).
+- Section 67C: inserted, on 1 April 1986, by section 9 of the Insurance Law Reform Act 1985 (1985 No 117).

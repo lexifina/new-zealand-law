@@ -10,4 +10,4 @@
 
 ## History
 
-- Sections 67A to 67E were inserted, as from 1 April 1986, by section 9 Insurance Law Reform Act 1985 (1985 No 117).
+- Section 67D: inserted, on 1 April 1986, by section 9 of the Insurance Law Reform Act 1985 (1985 No 117).

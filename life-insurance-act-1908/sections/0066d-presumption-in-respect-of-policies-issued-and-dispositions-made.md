@@ -12,5 +12,5 @@
 
 ## History
 
-- Sections 66A to 66D were inserted, as from 1 April 1986, by section 9 Insurance Law Reform Act 1985 (1985 No 117).
+- Section 66D: inserted, on 1 April 1986, by section 9 of the Insurance Law Reform Act 1985 (1985 No 117).
 - Section 66D(3): amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).

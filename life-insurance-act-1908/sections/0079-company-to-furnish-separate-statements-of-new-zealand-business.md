@@ -1,4 +1,4 @@
-# Section 79: Separate statements of New Zealand business
+# Section 79: Company to furnish separate statements of New Zealand business
 
 *[repealed]*
 

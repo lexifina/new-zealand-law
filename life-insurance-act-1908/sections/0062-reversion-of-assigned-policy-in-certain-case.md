@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 62 was repealed, as from 1 April 1921, by section 2(3) Life Insurance Amendment Act 1920 (1920 No 84).
+- Section 62: repealed, on 1 April 1921, by section 2(3) of the Life Insurance Amendment Act 1920 (1920 No 84).

@@ -1,3 +1,3 @@
-# Section 56: Date of registration
+# Section 56: What is date of registration
 
 The date of registration to be placed by the secretary on any policy or instrument shall in all cases, and for all purposes of this Act, be deemed to be as nearly as possible the hour and day when such registration was first capable of being effected by the secretary.

@@ -8,4 +8,4 @@ It shall be lawful for any company to issue, on the life of a minor of any age, 
 
 ## History
 
-- Sections 67A to 67E were inserted, as from 1 April 1986, by section 9 Insurance Law Reform Act 1985 (1985 No 117).
+- Section 67A: inserted, on 1 April 1986, by section 9 of the Insurance Law Reform Act 1985 (1985 No 117).

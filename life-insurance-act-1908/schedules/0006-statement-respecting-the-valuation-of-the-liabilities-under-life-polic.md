@@ -1,4 +1,4 @@
-# Schedule 6: Statement respecting the valuation of the liabilities under life policies and annuities of the______, to be made by the actuary
+# Schedule 6: Statement respecting the valuation of the liabilities under life policies and annuities of the [*specify*], to be made by the actuary
 
 *[repealed]*
 

@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 40 was repealed, as from 1 October 1983, by section 33(1) Government Life Insurance Corporation Act 1983 (1983 No 15).
+- Section 40: repealed, on 1 October 1983, by section 33(1) of the Government Life Insurance Corporation Act 1983 (1983 No 15).

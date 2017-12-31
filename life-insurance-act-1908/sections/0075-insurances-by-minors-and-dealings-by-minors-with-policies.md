@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 75 was repealed, as from 1 April 1986, by section 11(a) Insurance Law Reform Act 1985 (1985 No 117).
+- Section 75: repealed, on 1 April 1986, by section 11(a) of the Insurance Law Reform Act 1985 (1985 No 117).

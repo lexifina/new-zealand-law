@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 9: repealed, on 16 September 1938, by section 34(2) of the Statutes Amendment Act 1938 (1938 No 20).
+- Section 9: repealed, on 16 September 1938, by section 34(2) of the Statutes Amendment Act 1938 (1938 No 20).

@@ -1,4 +1,4 @@
-# Section 8: Securities to be held in trust for policyholders in New Zealand
+# Section 8: Securities to be held in trust for policy holders in New Zealand
 
 *[repealed]*
 

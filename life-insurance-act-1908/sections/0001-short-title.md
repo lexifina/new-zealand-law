@@ -1,4 +1,4 @@
-# Section 1: Short Title, etc
+# Section 1: Short Title
 
 - **(1)** The Short Title of this Act is the Life Insurance Act 1908.
 
@@ -11,7 +11,7 @@
 - **(3)** This Act is divided into Parts, as follows:
 
   Part 1—Life Insurance Companies.
-  (Sections 2 to 40.)
+  (Sections 2 to 40).
 
   Part 2—Life Insurance Policies.
-  (Sections 41 to 80.)
+  (Sections 41 to 80).

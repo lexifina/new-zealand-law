@@ -1,4 +1,4 @@
-# Schedule 2
+# Schedule 2: Revenue account of the [*specify*], for the year ending ______.
 
 *[repealed]*
 

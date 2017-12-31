@@ -1,4 +1,4 @@
-# Section 8A: Application of Securities by Public Trust
+# Section 8A: Application of securities by Public Trust
 
 *[repealed]*
 

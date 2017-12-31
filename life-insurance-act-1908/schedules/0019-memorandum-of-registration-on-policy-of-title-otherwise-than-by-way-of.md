@@ -2,6 +2,6 @@
 
 *Made under s 52*
 
-THE within policy has become vested in A B of ______, by virtue of [*here state how title to policy has been acquired*], this ______day of______ 19______ at ______o'clock in the ______noon.
+The within policy has become vested in A B, of ______, by virtue of [*here state how title to policy has been acquired*], this ______day of______, 19______, at ______o'clock in the ______noon.
 
-______, Secretary
+______, Secretary.

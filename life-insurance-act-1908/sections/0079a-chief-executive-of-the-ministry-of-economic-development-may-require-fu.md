@@ -1,4 +1,4 @@
-# Section 79A: Secretary of Commerce may require further information
+# Section 79A: Chief Executive of the Ministry of Economic Development may require further information
 
 *[repealed]*
 

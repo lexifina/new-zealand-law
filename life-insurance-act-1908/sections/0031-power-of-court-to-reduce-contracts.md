@@ -1,4 +1,4 @@
-# Section 31: Power of Court to reduce contracts
+# Section 31: Power of court to reduce contracts
 
 *[repealed]*
 

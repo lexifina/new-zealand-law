@@ -1,4 +1,4 @@
-# Schedule 7: Statement of the life assurance and annuity business of the______, on the______, 19______
+# Schedule 7: Statement of the life assurance and annuity business of the [*specify*], on the ______, 19______.
 
 *[repealed]*
 
