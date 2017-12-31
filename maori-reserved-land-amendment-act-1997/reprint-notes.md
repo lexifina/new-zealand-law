@@ -12,6 +12,8 @@ This eprint is not an official version of the legislation under section 18 of th
 
 ### 3: Amendments incorporated in this eprint
 
+Interest on Money Claims Act 2016 (2016 No 51): section 29
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150

@@ -180,7 +180,9 @@ Upon determination of the annual rent payable in accordance with clauses 32 to 3
 
 ## 8
 
-The interest payable under clause 7 is to be paid at the rate prescribed by or under section 87 of the Judicature Act 1908.
+The interest payable under clause 7 must be calculated in accordance with Schedule 2 of the Interest on Money Claims Act 2016.
+
+> Schedule 1 clause 8: amended, on 1 January 2018, by section 29 of the Interest on Money Claims Act 2016 (2016 No 51).
 
 ## 9
 
@@ -290,7 +292,9 @@ Upon determining the market value of the lessee's interest in this lease, the pu
 
 - **(2)** If the market value is not paid by the lessor in accordance with subclause (1) (otherwise than because of any default by the lessee), the lessor must pay to the lessee interest calculated from the date due for payment of the market value to the date of payment of the market value.
 
-- **(3)** The interest payable under subclause (2) is to be paid at the rate prescribed by or under section 87 of the Judicature Act 1908.
+- **(3)** The interest payable under subclause (2) must be calculated in accordance with Schedule 2 of the Interest on Money Claims Act 2016.
+
+> Schedule 1 clause 25(3): replaced, on 1 January 2018, by section 29 of the Interest on Money Claims Act 2016 (2016 No 51).
 
 ### Lessee's right of first refusal on transfer of lessor's interest for valuable consideration
 
