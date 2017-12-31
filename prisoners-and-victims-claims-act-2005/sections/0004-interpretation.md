@@ -118,7 +118,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** in the same manner as if he or she were a person to whom any of paragraphs (a) to (g) applies; and
 
-  - **(iii)** by or on behalf of the Crown (as defined in section 6(2))
+  - **(iii)** by or on behalf of the Crown (as defined in section 6(2))
 
 **prison** has the same meaning as in section 3(1) of the Corrections Act 2004
 

@@ -4,10 +4,16 @@
 
 - **(2)** In determining whether to order under section 46(3) or (4) that an amount be paid to a victim by way of damages or exemplary damages, and in quantifying that amount, the Tribunal must apply the general law relating to the awarding of damages.
 
-- **(3)** The Tribunal may, if it thinks fit, include in the amount ordered to be paid to a victim under section 46(3) or (4) interest at a rate, not exceeding the prescribed rate, it thinks fit on some or all of the damages for all or a part of the period between the date when the cause of action arose and the date of the order.
+- **(3)** The Tribunal may, if it thinks fit, include in the amount ordered to be paid to a victim under section 46(3) or (4) interest calculated in accordance with, or on a basis that ensures it does not exceed interest calculated in accordance with, Schedule 2 of the Interest on Money Claims Act 2016, on some or all of the damages for all or a part of the period between the date on which the cause of action arose and the date of the order.
 
-- **(4)** However, the Tribunal cannot give interest upon interest.
+- **(4)**
 
-- **(5)** In this section and in section 50, **the prescribed rate** means the prescribed rate as defined in section 62B(4) of the District Courts Act 1947.
+- **(5)**
 
 - **(6)** Without limiting the Tribunal’s powers, the Tribunal may dismiss a victim’s claim if satisfied that it is frivolous, vexatious, or made solely for the purpose of delay.
+
+## History
+
+- Section 47(3): replaced, on 1 January 2018, by section 29 of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 47(4): repealed, on 1 January 2018, by section 29 of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 47(5): repealed, on 1 January 2018, by section 29 of the Interest on Money Claims Act 2016 (2016 No 51).

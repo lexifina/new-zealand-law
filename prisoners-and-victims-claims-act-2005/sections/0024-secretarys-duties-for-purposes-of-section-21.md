@@ -2,7 +2,7 @@
 
 - **(1)** The Secretary must, for the purposes of section 21, take reasonable steps to identify, and ascertain the contact details of, people who may be or are victims of the accused or the offender.
 
-- **(2)** Those steps include requesting under section 33A of the Victims’ Rights Act 2002 the current address (including the full name) of a person—
+- **(2)** Those steps include requesting under section 33A of the Victims' Rights Act 2002 the current address (including the full name) of a person—
 
   - **(a)** who may be or is a victim of the accused or the offender; and
 

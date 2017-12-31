@@ -14,7 +14,7 @@
 
   - **(b)** the Privacy Act 1993, which enables the Ministry of Justice to have access to Police records on offender identity and victim identity for the purpose of providing assistance to victims in accordance with this Act; and
 
-  - **(c)** the Victims’ Rights Act 2002, which requires the Secretary for Justice to request, for the purposes of a notice under section 20 of this Act, the current address (including the full name) of a victim who has asked for notice of certain matters under that Act.
+  - **(c)** the Victims' Rights Act 2002, which requires the Secretary for Justice to request, for the purposes of a notice under section 20 of this Act, the current address (including the full name) of a victim who has asked for notice of certain matters under that Act.
 
 - **(3)** The purpose of subpart 3 of Part 2 is to suspend the running of limitation periods for certain claims by victims.
 
@@ -22,7 +22,7 @@
 
   - **(a)** the provisions of this Act as in force immediately before 1 July 2013; and
 
-  - **(b)** this subsection and subpart 4 of Part 2 as inserted or substituted, but nothing else in this Act after it is amended, on 1 July 2013 by the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013.
+  - **(b)** this subsection and subpart 4 of Part 2 as inserted or substituted, but nothing else in this Act after it is amended, on 1 July 2013 by the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013.
 
 ## History
 

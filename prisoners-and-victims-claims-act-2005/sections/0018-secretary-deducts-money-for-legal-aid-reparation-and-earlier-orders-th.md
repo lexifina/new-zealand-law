@@ -52,8 +52,8 @@
 
 ## History
 
-- Section 18(1)﻿(a)﻿(i): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
-- Section 18(1)﻿(a)﻿(iii): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 18(1)﻿(a)﻿(i): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 18(1)﻿(a)﻿(iii): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 18(2) *order of reparation* paragraph (b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18(2) *order of reparation* paragraph (c): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18(2) *order of reparation* paragraph (d): replaced, on 13 February 2012, by section 4 of the Prisoners' and Victims' Claims Amendment Act 2011 (2011 No 43).

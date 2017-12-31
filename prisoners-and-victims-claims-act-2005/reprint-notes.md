@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Interest on Money Claims Act 2016 (2016 No 51): section 29
+
 District Court Act 2016 (2016 No 49): section 261
 
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
@@ -43,6 +45,6 @@ Court Martial Act 2007 (2007 No 101): section 87
 
 Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): section 81
 
-Prisoners’ and Victims’ Claims Amendment Act 2007
+Prisoners' and Victims' Claims Amendment Act 2007
 
 Sentencing Amendment Act 2007 (2007 No 27): section 58

@@ -6,7 +6,7 @@
 
   - **(b)** section 3(4) and this subpart as inserted or substituted, but nothing else in this Act after it is amended, on 1 July 2013 by the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013.
 
-- **(2)** Despite subsection (1), the amendments made by sections 6 and 7 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 have effect (subject to the saving in subsection (3)) as from this Act's commencement, on 4 June 2005.
+- **(2)** Despite subsection (1), the amendments made by sections 6 and 7 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 have effect (subject to the saving in subsection (3)) as from this Act's commencement, on 4 June 2005.
 
 - **(3)** The amendments made by sections 6 and 7 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 do not apply to proceedings commenced before 3 December 2012 except insofar as those proceedings are on or after that date amended to challenge a matter—
 

@@ -42,10 +42,10 @@
 
 ## History
 
-- Section 17(1)﻿(a): substituted, on 1 July 2010, by section 7 of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
+- Section 17(1)﻿(a): substituted, on 1 July 2010, by section 7 of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
 - Section 17(1)﻿(a)﻿(i): amended, on 1 July 2013, by section 10(1) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 - Section 17(1)﻿(a)﻿(ii): amended, on 1 July 2013, by section 10(2) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
-- Section 17(1)﻿(b): substituted, on 1 July 2010, by section 7 of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
+- Section 17(1)﻿(b): substituted, on 1 July 2010, by section 7 of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
 - Section 17(1)﻿(b)﻿(i): amended, on 1 July 2013, by section 10(3) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 - Section 17(1)﻿(b)﻿(ii): amended, on 1 July 2013, by section 10(4) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 - Section 17(5): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
