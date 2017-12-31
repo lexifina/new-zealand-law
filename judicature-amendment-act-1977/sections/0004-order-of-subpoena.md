@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection 3 was repealed, as from 14 October 1981, by section 5(2)(c) Judicature Amendment Act 1981 (1981 No 40).
+- Subsection 3 was repealed, as from 14 October 1981, by section 5(2)﻿(c) Judicature Amendment Act 1981 (1981 No 40).
