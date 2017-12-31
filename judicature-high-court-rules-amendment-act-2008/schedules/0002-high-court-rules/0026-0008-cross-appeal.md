@@ -12,7 +12,7 @@
 
   - **(b)** the other question is the reason for the cross-appeal; and
 
-  - **(c)** clause 5(1)(a) or (b) of Schedule 2 applies with respect to the other question.
+  - **(c)** clause 5(1)﻿(a) or (b) of Schedule 2 applies with respect to the other question.
 
 - **(3)** The notice of cross-appeal—
 

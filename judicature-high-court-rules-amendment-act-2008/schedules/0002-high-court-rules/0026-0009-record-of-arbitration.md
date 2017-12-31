@@ -1,6 +1,6 @@
 # Clause 26.9: Record of arbitration
 
-- **(1)** This rule and rule 26.10 apply if the court gives a direction under rule 7.5(7)(d)(i) at a case management conference or at any other time.
+- **(1)** This rule and rule 26.10 apply if the court gives a direction under rule 7.5(7)﻿(d)﻿(i) at a case management conference or at any other time.
 
 - **(2)** The record of the arbitration comprises any—
 

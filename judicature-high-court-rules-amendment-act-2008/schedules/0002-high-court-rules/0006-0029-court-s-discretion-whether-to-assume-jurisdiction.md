@@ -6,7 +6,7 @@
 
     - **(i)** a good arguable case that the claim falls wholly within 1 or more of the paragraphs of rule 6.27; and
 
-    - **(ii)** the court should assume jurisdiction by reason of the matters set out in rule 6.28(5)(b) to (d); or
+    - **(ii)** the court should assume jurisdiction by reason of the matters set out in rule 6.28(5)﻿(b) to (d); or
 
   - **(b)** that, had the party applied for leave under rule 6.28,—
 

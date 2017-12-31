@@ -6,7 +6,7 @@
 
   - **(b)** requires the Registrar to allocate a hearing date for the proceeding.
 
-- **(2)** Unless the Judge otherwise directs, if no hearing date has been allocated for the proceeding by the time that a second case management conference is, under rule 7.3(1)(b), held for the proceeding, the hearing date must be allocated at that conference whether or not any interlocutory application is outstanding.
+- **(2)** Unless the Judge otherwise directs, if no hearing date has been allocated for the proceeding by the time that a second case management conference is, under rule 7.3(1)﻿(b), held for the proceeding, the hearing date must be allocated at that conference whether or not any interlocutory application is outstanding.
 
 - **(3)** When the Judge gives a direction under subclause (1), the Judge may also give a direction that fixes the setting down date for the proceeding.
 

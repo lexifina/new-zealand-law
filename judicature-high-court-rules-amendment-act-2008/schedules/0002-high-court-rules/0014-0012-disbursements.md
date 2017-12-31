@@ -38,7 +38,7 @@
 
 - **(4)** A Judge or an Associate Judge may direct a Registrar to exercise the powers of the court under subclause (2) or (3).
 
-- **(5)** When considering whether a disbursement paid or payable for an expert witness's fee or expenses is reasonable for the purposes of subclause (2)(d), a Judge or an Associate Judge may—
+- **(5)** When considering whether a disbursement paid or payable for an expert witness's fee or expenses is reasonable for the purposes of subclause (2)﻿(d), a Judge or an Associate Judge may—
 
   - **(a)** call for a report or an assessment from a professional organisation or otherwise; and
 

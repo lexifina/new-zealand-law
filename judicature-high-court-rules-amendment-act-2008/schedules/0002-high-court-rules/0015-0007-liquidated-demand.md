@@ -8,4 +8,4 @@
 
 - **(2)** If the plaintiff claims costs and disbursements, the plaintiff must file a memorandum setting out the amount claimed and how that amount is calculated, together with any submissions in support of the claim.
 
-- **(3)** Every Registrar has the jurisdiction and powers of the court under these rules to fix costs and disbursements under subclause (1)(b).
+- **(3)** Every Registrar has the jurisdiction and powers of the court under these rules to fix costs and disbursements under subclause (1)﻿(b).

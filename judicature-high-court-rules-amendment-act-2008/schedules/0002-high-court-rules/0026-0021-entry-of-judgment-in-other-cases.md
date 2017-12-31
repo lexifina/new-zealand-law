@@ -6,6 +6,6 @@
 
   - **(b)** apply to the court for entry of the award as a judgment.
 
-- **(2)** A party electing the method set out in subclause (1)(a) must commence a proceeding under Part 5.
+- **(2)** A party electing the method set out in subclause (1)﻿(a) must commence a proceeding under Part 5.
 
-- **(3)** A party electing the method set out in subclause (1)(b) must follow the procedure set out in rules 26.22 to 26.27.
+- **(3)** A party electing the method set out in subclause (1)﻿(b) must follow the procedure set out in rules 26.22 to 26.27.

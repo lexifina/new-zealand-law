@@ -1,6 +1,6 @@
 # Clause 6.6: Service by means of post office box, document exchange, fax, or email
 
-- **(1)** When a document is served on a party or person in accordance with rule 6.1(d)(i) or (ii), that document must,—
+- **(1)** When a document is served on a party or person in accordance with rule 6.1(d)﻿(i) or (ii), that document must,—
 
   - **(a)** if posted to a post office box address, be treated as served on the earlier of—
 
@@ -14,7 +14,7 @@
 
     - **(ii)** the day on which it was received.
 
-- **(2)** A document served on a party or person in accordance with rule 6.1(d)(iii) must—
+- **(2)** A document served on a party or person in accordance with rule 6.1(d)﻿(iii) must—
 
   - **(a)** be treated as dispatched at the time the electronic communication first enters an information system outside the control of its originator; and
 

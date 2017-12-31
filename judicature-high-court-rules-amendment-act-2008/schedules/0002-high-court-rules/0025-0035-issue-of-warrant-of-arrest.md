@@ -1,6 +1,6 @@
 # Clause 25.35: Issue of warrant of arrest
 
-- **(1)** The Registrar may require additional security to cover fees, expenses, and harbour dues (if any) referred to in rule 25.34(4)(b).
+- **(1)** The Registrar may require additional security to cover fees, expenses, and harbour dues (if any) referred to in rule 25.34(4)﻿(b).
 
 - **(2)** The Registrar must, before issuing the warrant of arrest, ascertain whether a caveat against the issue of a warrant of arrest has been entered, but, under rule 25.43(2), the entry of a caveat against arrest does not prevent the issue of a warrant of arrest.
 

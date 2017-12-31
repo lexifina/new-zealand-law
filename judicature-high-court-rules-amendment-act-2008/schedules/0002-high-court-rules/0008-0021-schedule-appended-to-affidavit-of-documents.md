@@ -1,6 +1,6 @@
 # Clause 8.21: Schedule appended to affidavit of documents
 
-- **(1)** The schedule referred to in rule 8.20(2)(d) must identify or list documents—
+- **(1)** The schedule referred to in rule 8.20(2)﻿(d) must identify or list documents—
 
   - **(a)** in the control of the party giving discovery and for which the party does not claim privilege or confidentiality, identifying them by number:
 

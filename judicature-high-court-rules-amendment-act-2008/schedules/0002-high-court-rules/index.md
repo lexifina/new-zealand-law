@@ -1431,7 +1431,7 @@
 - [Clause 26.1: Interpretation](0026-0001-interpretation.md)
 - [Clause 26.2: Application](0026-0002-application.md)
 
-#### Subpart 2: Appeals under clause 5(1)(a) or (b) of Schedule 2
+#### Subpart 2: Appeals under clause 5(1)﻿(a) or (b) of Schedule 2
 
 - [Clause 26.3: Originating application to commence appeal](0026-0003-originating-application-to-commence-appeal.md)
 - [Clause 26.4: Affidavit to be filed in support](0026-0004-affidavit-to-be-filed-in-support.md)
@@ -1446,7 +1446,7 @@
 - [Clause 26.13: Hearing of appeal](0026-0013-hearing-of-appeal.md)
 - [Clause 26.14: Leave to appeal to Court of Appeal](0026-0014-leave-to-appeal-to-court-of-appeal.md)
 
-#### Subpart 3: Leave to appeal under clause 5(1)(c) of Schedule 2
+#### Subpart 3: Leave to appeal under clause 5(1)﻿(c) of Schedule 2
 
 - [Clause 26.15: Applications for leave to appeal](0026-0015-applications-for-leave-to-appeal.md)
 - [Clause 26.16: Submissions](0026-0016-submissions.md)

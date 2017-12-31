@@ -8,4 +8,4 @@
 
   - **(c)** must, after being read by the witness at the trial, be endorsed by or on behalf of the Registrar with the words Given in evidence on [*date*].
 
-- **(2)** The endorsement made under subclause (1)(c) must be signed and dated by or on behalf of the Registrar.
+- **(2)** The endorsement made under subclause (1)﻿(c) must be signed and dated by or on behalf of the Registrar.

@@ -18,4 +18,4 @@
 
   - **(e)** in accordance with the terms of the order giving leave to register, within what period from the date of service of the notice an application to set aside may be made.
 
-- **(2)** Subclause (1)(d) does not require the notice to set out the grounds on which the registration can be set aside.
+- **(2)** Subclause (1)﻿(d) does not require the notice to set out the grounds on which the registration can be set aside.

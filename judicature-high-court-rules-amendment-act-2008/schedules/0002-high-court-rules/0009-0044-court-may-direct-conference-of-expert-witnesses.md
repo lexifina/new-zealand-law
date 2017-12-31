@@ -12,7 +12,7 @@
 
   - **(e)** prepare the joint witness statement without the assistance of the legal advisers of the parties.
 
-- **(2)** The court must not give a direction under subclause (1)(b) or (e) unless the parties agree.
+- **(2)** The court must not give a direction under subclause (1)﻿(b) or (e) unless the parties agree.
 
 - **(3)** The court may, on its own initiative or on the application of a party to the proceeding,—
 

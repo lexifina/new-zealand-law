@@ -16,7 +16,7 @@
 
     - **(iii)** an application under section 35, 47E, or 55 of the Terrorism Suppression Act 2002.
 
-- **(2)** Despite subclause (1)(a), if the place where the cause of action sued on, or some material part of it, arose is nearer to the place where the plaintiff or the plaintiff first-named in the statement of claim resides than to the place where the defendant resides, the proper registry of the court for the purposes of subclause (1) is, at the option of the plaintiff or the plaintiff first-named, as the case may be, the registry nearest to the residence of the plaintiff or the plaintiff first-named, as the case may be.
+- **(2)** Despite subclause (1)﻿(a), if the place where the cause of action sued on, or some material part of it, arose is nearer to the place where the plaintiff or the plaintiff first-named in the statement of claim resides than to the place where the defendant resides, the proper registry of the court for the purposes of subclause (1) is, at the option of the plaintiff or the plaintiff first-named, as the case may be, the registry nearest to the residence of the plaintiff or the plaintiff first-named, as the case may be.
 
 - **(3)** If a plaintiff proposes to exercise the option conferred by subclause (2), the plaintiff must file with the statement of claim and notice of proceeding an affidavit by the plaintiff or the plaintiff’s solicitor stating the place where the cause of action or the material part of it arose, and that that place is nearer to the place where the plaintiff or the plaintiff first-named in the statement of claim resides than to the place where the defendant resides.
 

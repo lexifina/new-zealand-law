@@ -6,7 +6,7 @@
 
   - **(b)** any other registry of the court in which the parties agree that the notice of appeal may be filed.
 
-- **(2)** If subclause (1)(b) applies, the parties must endorse on, or file with, the notice of appeal a memorandum recording their agreement to the filing of the notice of appeal in the registry of the court in which it is filed.
+- **(2)** If subclause (1)﻿(b) applies, the parties must endorse on, or file with, the notice of appeal a memorandum recording their agreement to the filing of the notice of appeal in the registry of the court in which it is filed.
 
 - **(3)** The court may direct as follows, in the circumstances set out in subclause (4):
 

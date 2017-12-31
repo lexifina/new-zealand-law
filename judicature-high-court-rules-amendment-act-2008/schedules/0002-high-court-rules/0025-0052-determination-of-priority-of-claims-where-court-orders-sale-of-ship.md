@@ -12,8 +12,8 @@
 
 - **(3)** However, if the order for sale contains a further order referred to in subclause (1), an application for an order determining priorities may be made only after the expiration of the period that applies under paragraph (a) or (b) of that subclause.
 
-- **(4)** An application to the court to extend the period referred to in subclause (1)(a) must be served on each party who has begun an action *in rem* against the ship or the proceeds of sale of the ship.
+- **(4)** An application to the court to extend the period referred to in subclause (1)﻿(a) must be served on each party who has begun an action *in rem* against the ship or the proceeds of sale of the ship.
 
-- **(5)** The Registrar must lodge in the registry a copy of each newspaper in which the notice referred to in subclause (1)(c) appeared.
+- **(5)** The Registrar must lodge in the registry a copy of each newspaper in which the notice referred to in subclause (1)﻿(c) appeared.
 
 - **(6)** The expenses incurred by the Registrar in complying with an order of the court under this rule must be included in the Registrar’s expenses relating to the sale of the ship.

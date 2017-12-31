@@ -12,4 +12,4 @@
 
   - **(b)** on a Judge’s own initiative.
 
-- **(3)** Before making an order under subclause (2)(b), the Judge must give the parties an opportunity to be heard.
+- **(3)** Before making an order under subclause (2)﻿(b), the Judge must give the parties an opportunity to be heard.

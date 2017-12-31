@@ -14,7 +14,7 @@
 
   - **(c)** make any order the court thinks just, including any order as to costs.
 
-- **(2)** The court must state its reasons for giving a direction under subclause (1)(b).
+- **(2)** The court must state its reasons for giving a direction under subclause (1)﻿(b).
 
 - **(3)** The court may give the decision-maker any direction it thinks fit relating to—
 

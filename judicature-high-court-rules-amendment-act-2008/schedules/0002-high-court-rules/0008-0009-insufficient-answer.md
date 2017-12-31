@@ -4,4 +4,4 @@ If a party fails to answer an interrogatory sufficiently, a Judge may, in additi
 
 - **(a)** if the party has made an insufficient answer, order the party to make a further answer verified by affidavit in accordance with rule 8.8; or
 
-- **(b)** order the party, or any of the persons mentioned in rule 8.8(1)(b) to (d) as the case requires, to attend to be orally examined.
+- **(b)** order the party, or any of the persons mentioned in rule 8.8(1)﻿(b) to (d) as the case requires, to attend to be orally examined.

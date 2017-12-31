@@ -18,4 +18,4 @@
 
   - **(b)** include a sheet bearing a proper heading, endorsement, and subscription.
 
-- **(3)** If the size, shape, or nature of an exhibit makes it impracticable to comply with subclause (1)(b) or (2), that exhibit must have firmly affixed to it a sheet bearing a proper heading, endorsement, and subscription.
+- **(3)** If the size, shape, or nature of an exhibit makes it impracticable to comply with subclause (1)﻿(b) or (2), that exhibit must have firmly affixed to it a sheet bearing a proper heading, endorsement, and subscription.

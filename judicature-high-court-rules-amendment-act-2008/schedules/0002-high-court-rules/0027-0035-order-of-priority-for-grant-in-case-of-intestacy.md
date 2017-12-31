@@ -24,7 +24,7 @@
 
     - **(iv)** in every case, by the choice of option A under section 61 of the Property (Relationships) Act 1976:
 
-  - **(b)** in a case of the kind referred to in section 77C of the Administration Act 1969 (succession on intestacy if intestate dies leaving a spouse or a civil union partner and 1 or more de facto partners, or 2 or more de facto partners), a surviving spouse, surviving civil union partner, or surviving de facto partner entitled to succeed on the intestacy, if his or her beneficial interest in the estate is not affected in any of the ways stated in paragraph (a)(i) to (iv):
+  - **(b)** in a case of the kind referred to in section 77C of the Administration Act 1969 (succession on intestacy if intestate dies leaving a spouse or a civil union partner and 1 or more de facto partners, or 2 or more de facto partners), a surviving spouse, surviving civil union partner, or surviving de facto partner entitled to succeed on the intestacy, if his or her beneficial interest in the estate is not affected in any of the ways stated in paragraph (a)﻿(i) to (iv):
 
   - **(c)** the children of the deceased (including any persons entitled by virtue of the Legitimation Act 1939 or the Status of Children Act 1969) or, failing them, the issue of a child who has died during the lifetime of the deceased:
 

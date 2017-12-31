@@ -12,6 +12,6 @@ If a judgment or order for the payment of a sum of money in Australian currency 
 
 - **(c)** the amount of interest that, under Australian law, will have become due and payable under the judgment or order up to the time of the application, expressed,—
 
-  - **(i)** if the application does not state that the judgment creditor wishes the judgment to be registered in Australian currency, in New Zealand currency calculated under paragraph (a)(i):
+  - **(i)** if the application does not state that the judgment creditor wishes the judgment to be registered in Australian currency, in New Zealand currency calculated under paragraph (a)﻿(i):
 
   - **(ii)** if the application states that the judgment is to be registered in Australian currency, in Australian currency.

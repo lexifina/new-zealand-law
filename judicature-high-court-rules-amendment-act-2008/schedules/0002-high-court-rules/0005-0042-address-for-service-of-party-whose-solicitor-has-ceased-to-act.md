@@ -1,6 +1,6 @@
 # Clause 5.42: Address for service of party whose solicitor has ceased to act
 
-- **(1)** This rule applies whenever the solicitor on the record for a party has obtained an order under rule 5.41 and has complied with rule 5.41(3)(b) and (c).
+- **(1)** This rule applies whenever the solicitor on the record for a party has obtained an order under rule 5.41 and has complied with rule 5.41(3)﻿(b) and (c).
 
 - **(2)** The last known address of the party, or, when the party is a body corporate, its registered or principal registry is, for the purpose of serving the party with any document not required to be served personally, the party’s address for service until the party either—
 

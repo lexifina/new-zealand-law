@@ -8,7 +8,7 @@
 
 - **(2)** When the person for whom the litigation guardian is to be appointed is a minor,—
 
-  - **(a)** subclause (1)(b) does not apply; and
+  - **(a)** subclause (1)﻿(b) does not apply; and
 
   - **(b)** unless the court otherwise orders, the application must be served instead on—
 

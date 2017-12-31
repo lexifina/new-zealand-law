@@ -4,9 +4,9 @@ Applications to the court under the following enactments must be made by origina
 
 - **(a)** the Arbitration Act 1996 (other than article 35 of Schedule 1 and clause 5 of Schedule 2 of that Act):
 
-- **(b)** section 21(1)(a) and (b) and Parts 3, 4, and 5 of the Charitable Trusts Act 1957:
+- **(b)** section 21(1)﻿(a) and (b) and Parts 3, 4, and 5 of the Charitable Trusts Act 1957:
 
-- **(c)** sections 228(1)(d), 233(1)(c), 233(2)(c), 236, 290, 294(5), 295, 299, and Part 15A of the Companies Act 1993:
+- **(c)** sections 228(1)﻿(d), 233(1)﻿(c), 233(2)﻿(c), 236, 290, 294(5), 295, 299, and Part 15A of the Companies Act 1993:
 
 - **(d)** sections 34, 41, 95, 97, and 126 of the Coroners Act 2006:
 
@@ -30,7 +30,7 @@ Applications to the court under the following enactments must be made by origina
 
 - **(n)** section 9A(3) of the Law Reform Act 1936:
 
-- **(o)** section 12(1)(a) of the Minors’ Contracts Act 1969:
+- **(o)** section 12(1)﻿(a) of the Minors’ Contracts Act 1969:
 
 - **(p)** section 41 of the Patents Act 1953 (subject to Part 22 of these rules):
 

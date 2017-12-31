@@ -2,9 +2,9 @@
 
 - **(1)** Subpart 2 of Part 7, relating to interlocutory applications, applies to applications to the court in respect of—
 
-  - **(a)** a defendant company sought to be put into liquidation under section 241(2)(c) of the Companies Act 1993; or
+  - **(a)** a defendant company sought to be put into liquidation under section 241(2)﻿(c) of the Companies Act 1993; or
 
-  - **(b)** a company in respect of which a liquidator has been appointed under section 241(2)(c) of the Companies Act 1993; or
+  - **(b)** a company in respect of which a liquidator has been appointed under section 241(2)﻿(c) of the Companies Act 1993; or
 
   - **(c)** a company in respect of which an application under section 174 of the Companies Act 1993 is pending.
 

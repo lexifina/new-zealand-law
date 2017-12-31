@@ -4,9 +4,9 @@
 
 - **(2)** The applicant must file and serve a synopsis of argument (**synopsis**) on every other party,—
 
-  - **(a)** if the respondent has filed a notice of opposition under rule 7.24(1)(a), at least 3 working days before the hearing of the interlocutory application; or
+  - **(a)** if the respondent has filed a notice of opposition under rule 7.24(1)﻿(a), at least 3 working days before the hearing of the interlocutory application; or
 
-  - **(b)** if the respondent has filed a notice of opposition under rule 7.24(1)(b), at least 2 working days before the hearing of the interlocutory application.
+  - **(b)** if the respondent has filed a notice of opposition under rule 7.24(1)﻿(b), at least 2 working days before the hearing of the interlocutory application.
 
 - **(3)** The applicant’s synopsis must—
 
@@ -22,7 +22,7 @@
 
     - **(ii)** a list of authorities.
 
-- **(4)** The material required to be included in the applicant’s synopsis under subclause (3)(a) to (c) must not exceed 10 pages.
+- **(4)** The material required to be included in the applicant’s synopsis under subclause (3)﻿(a) to (c) must not exceed 10 pages.
 
 - **(5)** The respondent must, at least 1 working day before the hearing, file and serve a synopsis on every other party.
 
@@ -40,4 +40,4 @@
 
     - **(ii)** a list of any authorities not included in the applicant’s synopsis.
 
-- **(7)** The material required to be included in the respondent’s synopsis under subclause (6)(a) to (c) must not exceed 10 pages.
+- **(7)** The material required to be included in the respondent’s synopsis under subclause (6)﻿(a) to (c) must not exceed 10 pages.

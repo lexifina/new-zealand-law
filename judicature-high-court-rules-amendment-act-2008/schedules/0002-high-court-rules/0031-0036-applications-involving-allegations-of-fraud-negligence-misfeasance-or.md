@@ -4,9 +4,9 @@
 
 - **(2)** The companies are—
 
-  - **(a)** a defendant company in relation to an application made to put that company into liquidation under section 241(2)(c) of the Companies Act 1993; or
+  - **(a)** a defendant company in relation to an application made to put that company into liquidation under section 241(2)﻿(c) of the Companies Act 1993; or
 
-  - **(b)** a company in respect of which a liquidator has been appointed under section 241(2)(c) of the Companies Act 1993; or
+  - **(b)** a company in respect of which a liquidator has been appointed under section 241(2)﻿(c) of the Companies Act 1993; or
 
   - **(c)** a company in respect of which an application under section 174 of the Companies Act 1993 is pending.
 

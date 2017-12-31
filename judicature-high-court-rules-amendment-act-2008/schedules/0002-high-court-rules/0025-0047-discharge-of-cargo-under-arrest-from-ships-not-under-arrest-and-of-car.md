@@ -8,6 +8,6 @@
 
   - **(b)** the applicant gives the Registrar a satisfactory undertaking in writing to pay on demand the fees and expenses incurred by the Registrar, and any of the Registrar’s appointed officers or agents, in taking the desired steps.
 
-- **(3)** If the interested persons are unable or unwilling to arrange for an undertaking under subclause (2)(b) to be given, they may intervene in the action in which the cargo is under arrest and apply for an order for discharge of the cargo and for directions as to the fees and expenses incurred by the Registrar, and any of the Registrar’s appointed officers or agents, in discharging and storing the cargo under the order.
+- **(3)** If the interested persons are unable or unwilling to arrange for an undertaking under subclause (2)﻿(b) to be given, they may intervene in the action in which the cargo is under arrest and apply for an order for discharge of the cargo and for directions as to the fees and expenses incurred by the Registrar, and any of the Registrar’s appointed officers or agents, in discharging and storing the cargo under the order.
 
 - **(4)** If a ship is under arrest but cargo on board the ship is not, persons interested in the cargo who wish to secure its discharge may follow 1 or other of the procedures specified in this rule.

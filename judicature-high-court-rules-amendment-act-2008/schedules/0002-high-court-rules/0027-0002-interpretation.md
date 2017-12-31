@@ -24,7 +24,7 @@ For the purposes of this Part,—
 
 - **(a)** for a will made on or after 1 November 2007, means signed and witnessed as described in section 11(3) and (4) of the Wills Act 2007; and
 
-- **(b)** for a will made before 1 November 2007, means signed and witnessed as described in section 11(3) and (4), as modified by section 40(2)(i), of the Wills Act 2007
+- **(b)** for a will made before 1 November 2007, means signed and witnessed as described in section 11(3) and (4), as modified by section 40(2)﻿(i), of the Wills Act 2007
 
 **grant** means a grant of administration
 

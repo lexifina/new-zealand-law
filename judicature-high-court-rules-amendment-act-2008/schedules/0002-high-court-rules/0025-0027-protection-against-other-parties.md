@@ -8,13 +8,13 @@
 
   - **(b)** if not advertised, operates only to protect the plaintiff against claims by the named defendants or persons claiming through or under those persons.
 
-- **(3)** To protect the plaintiff’s liability against claims by other persons as well as the defendants and persons referred to in subclause (2)(b), an order limiting the plaintiff’s liability must—
+- **(3)** To protect the plaintiff’s liability against claims by other persons as well as the defendants and persons referred to in subclause (2)﻿(b), an order limiting the plaintiff’s liability must—
 
   - **(a)** be advertised by the plaintiff in the manner provided, and within the period specified, in the order; and
 
   - **(b)** specify a period within which persons with claims against the plaintiff concerning the casualty to which the action relates may enter an appearance in the action (if they have not already done so) and file their claims, and, in cases to which subclause (5) applies, file a motion, if they think fit, to set the order aside.
 
-- **(4)** The period to be allowed under subclause (3)(b), unless the court otherwise orders, must be not less than 2 months from the latest date allowed for the appearance of the advertisement and, after the expiration of the period so allowed, leave of the court is required to enter an appearance, file a claim, or to make an application to set aside the order.
+- **(4)** The period to be allowed under subclause (3)﻿(b), unless the court otherwise orders, must be not less than 2 months from the latest date allowed for the appearance of the advertisement and, after the expiration of the period so allowed, leave of the court is required to enter an appearance, file a claim, or to make an application to set aside the order.
 
 - **(5)** If an order limiting the plaintiff’s liability specifies a period in accordance with subclause (3),—
 

@@ -2,9 +2,9 @@
 
 - **(1)** A proceeding ends against a defendant or defendants on—
 
-  - **(a)** the filing and service of a notice of discontinuance under rule 15.19(1)(a); or
+  - **(a)** the filing and service of a notice of discontinuance under rule 15.19(1)﻿(a); or
 
-  - **(b)** the giving of oral advice of the discontinuance at the hearing under rule 15.19(1)(b); or
+  - **(b)** the giving of oral advice of the discontinuance at the hearing under rule 15.19(1)﻿(b); or
 
   - **(c)** the making of an order under rule 15.20.
 

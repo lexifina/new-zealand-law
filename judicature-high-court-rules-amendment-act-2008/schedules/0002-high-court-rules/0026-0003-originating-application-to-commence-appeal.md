@@ -1,6 +1,6 @@
 # Clause 26.3: Originating application to commence appeal
 
-- **(1)** The plaintiff must commence an appeal to which clause 5(1)(a) or (b) of Schedule 2 applies by filing an originating application in the proper registry determined under rule 5.1.
+- **(1)** The plaintiff must commence an appeal to which clause 5(1)﻿(a) or (b) of Schedule 2 applies by filing an originating application in the proper registry determined under rule 5.1.
 
 - **(2)** The originating application—
 

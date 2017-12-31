@@ -6,7 +6,7 @@
 
   - **(b)** directed by the court.
 
-- **(2)** Despite any preferences of the liable party, the court may direct under subclause (1)(b) that the land be sold—
+- **(2)** Despite any preferences of the liable party, the court may direct under subclause (1)﻿(b) that the land be sold—
 
   - **(a)** before the chattels; or
 

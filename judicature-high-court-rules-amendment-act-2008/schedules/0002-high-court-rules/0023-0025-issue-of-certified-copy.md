@@ -14,4 +14,4 @@
 
     - **(ii)** any other particulars it is necessary to give to the court or tribunal in which enforcement of the judgment will be sought.
 
-- **(2)** In giving a certificate under subclause (1)(b) the Registrar is entitled to rely on the affidavit filed under rule 23.24(2) and the documents attached to it.
+- **(2)** In giving a certificate under subclause (1)﻿(b) the Registrar is entitled to rely on the affidavit filed under rule 23.24(2) and the documents attached to it.

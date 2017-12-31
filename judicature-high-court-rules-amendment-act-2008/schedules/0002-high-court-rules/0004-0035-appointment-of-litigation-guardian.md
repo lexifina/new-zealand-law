@@ -1,6 +1,6 @@
 # Clause 4.35: Appointment of litigation guardian
 
-- **(1)** This rule applies if an incapacitated person does not have a litigation guardian within the meaning of paragraph (a)(i) of the definition of litigation guardian in rule 4.29.
+- **(1)** This rule applies if an incapacitated person does not have a litigation guardian within the meaning of paragraph (a)﻿(i) of the definition of litigation guardian in rule 4.29.
 
 - **(2)** The court may appoint a litigation guardian if it is satisfied that—
 

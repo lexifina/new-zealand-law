@@ -1,12 +1,12 @@
 # Clause 7.16: Registrar’s functions in relation to hearing dates
 
-- **(1)** After a Judge has allocated a hearing date for a proceeding under rule 7.13(1)(a), the Registrar must promptly—
+- **(1)** After a Judge has allocated a hearing date for a proceeding under rule 7.13(1)﻿(a), the Registrar must promptly—
 
   - **(a)** record the hearing date and the setting down date for the proceeding in the appropriate list; and
 
   - **(b)** give written confirmation of both dates to all parties to the proceeding.
 
-- **(2)** After the Judge gives a direction under rule 7.13(1)(b) for a proceeding, the Registrar must—
+- **(2)** After the Judge gives a direction under rule 7.13(1)﻿(b) for a proceeding, the Registrar must—
 
   - **(a)** promptly record the proceeding in the appropriate list; and
 

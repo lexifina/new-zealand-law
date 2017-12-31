@@ -1,6 +1,6 @@
 # Clause 31.24: Additional and substituted plaintiffs in liquidation proceeding
 
-- **(1)** This rule applies to any person who is entitled to make an application to the court for putting a company into liquidation under section 241(2)(c) of the Companies Act 1993.
+- **(1)** This rule applies to any person who is entitled to make an application to the court for putting a company into liquidation under section 241(2)﻿(c) of the Companies Act 1993.
 
 - **(2)** The person may become a plaintiff in that proceeding by filing in the registry of the court and serving on all the parties to the proceeding—
 

@@ -12,4 +12,4 @@
 
 - **(2)** An order does not require an application and may be made on terms the court considers just.
 
-- **(3)** Despite subclause (1)(b), no person may be added as a plaintiff without that person’s consent.
+- **(3)** Despite subclause (1)﻿(b), no person may be added as a plaintiff without that person’s consent.

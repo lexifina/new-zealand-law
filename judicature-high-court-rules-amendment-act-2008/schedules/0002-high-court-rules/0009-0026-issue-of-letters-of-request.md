@@ -18,6 +18,6 @@
 
 - **(2)** The correctness of every translation must be certified or otherwise verified to the satisfaction of the Registrar.
 
-- **(3)** The Registrar may require security of a reasonable amount instead of an undertaking under subclause (1)(b)(ii).
+- **(3)** The Registrar may require security of a reasonable amount instead of an undertaking under subclause (1)﻿(b)﻿(ii).
 
 - **(4)** The letter of request must be in such form as the court approves and be issued under the hand of a Judge and the seal of the court.

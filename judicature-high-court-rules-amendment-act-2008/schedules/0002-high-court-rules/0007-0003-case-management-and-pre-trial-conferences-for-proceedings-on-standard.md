@@ -10,7 +10,7 @@
 
 - **(2)** After the commencement of a proceeding on the standard track,—
 
-  - **(a)** the Registrar must make arrangements for a case management conference to be held in accordance with subclause (1)(a); and
+  - **(a)** the Registrar must make arrangements for a case management conference to be held in accordance with subclause (1)﻿(a); and
 
   - **(b)** the plaintiff must, as soon as practicable after being notified of the date of the case management conference, give notice of that date to every other party.
 
@@ -24,7 +24,7 @@
 
   - **(b)** fix a date for the holding of the pre-trial conference, or direct the Registrar to do so.
 
-- **(6)** The date referred to in subclause (5)(b) must be as close as practicable to the date that is 10 working days after the date specified by these rules or directed by the court for service of the first written statements of evidence proposed to be called at the trial.
+- **(6)** The date referred to in subclause (5)﻿(b) must be as close as practicable to the date that is 10 working days after the date specified by these rules or directed by the court for service of the first written statements of evidence proposed to be called at the trial.
 
 - **(7)** The Registrar must—
 

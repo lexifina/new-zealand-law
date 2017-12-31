@@ -14,4 +14,4 @@
 
 - **(2)** If an opposing party does not file and serve the documents required by subclause (1), the party may not be heard in opposition to the application without the leave of the court.
 
-- **(3)** Rule 7.24(2) and (3) apply, with all necessary modifications, to a notice of opposition filed under subclause (1)(a).
+- **(3)** Rule 7.24(2) and (3) apply, with all necessary modifications, to a notice of opposition filed under subclause (1)﻿(a).

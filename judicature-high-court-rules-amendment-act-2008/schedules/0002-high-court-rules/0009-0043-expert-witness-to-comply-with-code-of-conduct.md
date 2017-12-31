@@ -8,4 +8,4 @@
 
   - **(b)** comply with the code of conduct in preparing any written statement of the proposed evidence of the witness to be served under rule 9.2 or 9.3 or in giving any oral or affidavit evidence in any proceeding.
 
-- **(3)** The evidence of an expert witness who has not complied with subclause (2)(a) may be offered only with the leave of the court.
+- **(3)** The evidence of an expert witness who has not complied with subclause (2)﻿(a) may be offered only with the leave of the court.

@@ -12,7 +12,7 @@
 
   - **(d)** is a former spouse or former civil union partner of the will-maker whose appointment is void under section 19 of the Wills Act 2007, for a will made on or after 1 November 2007; or
 
-  - **(e)** is a former spouse of the will-maker whose appointment is void under section 19, as modified by section 40(2)(q), of the Wills Act 2007, for a will made before 1 November 2007; or
+  - **(e)** is a former spouse of the will-maker whose appointment is void under section 19, as modified by section 40(2)﻿(q), of the Wills Act 2007, for a will made before 1 November 2007; or
 
   - **(f)** is incapable of acting as an executor but does not have an attorney for the purposes of section 9A of the Administration Act 1969.
 

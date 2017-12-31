@@ -10,7 +10,7 @@
 
 - **(2)** The Judge may, on review, make any orders he or she thinks just.
 
-- **(3)** It is not necessary to apply for an order for an extraordinary remedy under Part 30 or to make an application for review under Part 1 of the Judicature Amendment Act 1972 when seeking a review under subclause (1)(b) or (c).
+- **(3)** It is not necessary to apply for an order for an extraordinary remedy under Part 30 or to make an application for review under Part 1 of the Judicature Amendment Act 1972 when seeking a review under subclause (1)﻿(b) or (c).
 
 - **(4)** Notice of an application for review must be filed,—
 

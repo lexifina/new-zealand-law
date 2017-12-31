@@ -12,4 +12,4 @@
 
 - **(4)** The commercial list Judge may hear and determine the question involved in the dispute at such time and on such terms as that Judge considers appropriate.
 
-- **(5)** If the proper determination of the question requires evidence other than that contained in or attached as an exhibit to the affidavit filed under subclause (1)(b) or cross-examination on that affidavit or those exhibits, a commercial list Judge may, on the application of any party or on the Judge’s own initiative, order that the proceeding be placed on the commercial list.
+- **(5)** If the proper determination of the question requires evidence other than that contained in or attached as an exhibit to the affidavit filed under subclause (1)﻿(b) or cross-examination on that affidavit or those exhibits, a commercial list Judge may, on the application of any party or on the Judge’s own initiative, order that the proceeding be placed on the commercial list.

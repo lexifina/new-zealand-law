@@ -2,7 +2,7 @@
 
 - **(1)** If—
 
-  - **(a)** a statement of claim or statement of defence in any proceeding referred to in section 24B(1)(a) to (f) of the Act is filed in a registry of the court at which a commercial list is established; and
+  - **(a)** a statement of claim or statement of defence in any proceeding referred to in section 24B(1)﻿(a) to (f) of the Act is filed in a registry of the court at which a commercial list is established; and
 
   - **(b)** either—
 
@@ -28,10 +28,10 @@ requires the proceeding to be entered on the commercial list, the proceeding mus
 
   - **(e)** by a third or subsequent party.
 
-- **(5)** At the time of endorsement under subclause (1)(b)(i), the plaintiff must file and serve a statement of the essential issues believed to arise in the proceeding.
+- **(5)** At the time of endorsement under subclause (1)﻿(b)﻿(i), the plaintiff must file and serve a statement of the essential issues believed to arise in the proceeding.
 
-- **(6)** When filing a statement of defence, the defendant to a proceeding endorsed under subclause (1)(b)(i) must also file a statement of additional issues or affirmative defences believed to arise in the proceeding and not included in the statement required by subclause (5).
+- **(6)** When filing a statement of defence, the defendant to a proceeding endorsed under subclause (1)﻿(b)﻿(i) must also file a statement of additional issues or affirmative defences believed to arise in the proceeding and not included in the statement required by subclause (5).
 
-- **(7)** A plaintiff or other party to a proceeding endorsed under subclause (1)(b)(ii) must, within 5 working days after receiving the defendant’s statement of defence and statement under subclause (6), file and serve a statement of additional issues or affirmative replies or defences believed to arise in the proceeding and not included in the statement required by subclause (6).
+- **(7)** A plaintiff or other party to a proceeding endorsed under subclause (1)﻿(b)﻿(ii) must, within 5 working days after receiving the defendant’s statement of defence and statement under subclause (6), file and serve a statement of additional issues or affirmative replies or defences believed to arise in the proceeding and not included in the statement required by subclause (6).
 
 - **(8)** A party subsequently joined in proceedings governed by this Part must, within 5 working days of that joinder, file and serve a statement of additional issues or affirmative defences believed to arise in the proceeding and not included in statements filed under subclauses (5), (6), and (7).

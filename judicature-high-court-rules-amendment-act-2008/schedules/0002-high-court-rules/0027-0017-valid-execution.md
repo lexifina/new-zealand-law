@@ -10,6 +10,6 @@
 
 - **(2)** For wills made before 1 November 2007, each of the following is evidence that a will’s execution was valid:
 
-  - **(a)** an attestation clause in the will consisting of a recital describing the actions complying with section 11(3) and (4), as modified by section 40(2)(i), of the Wills Act 2007:
+  - **(a)** an attestation clause in the will consisting of a recital describing the actions complying with section 11(3) and (4), as modified by section 40(2)﻿(i), of the Wills Act 2007:
 
-  - **(b)** evidence given under rule 27.16 satisfying the court that the will complies with section 11(3) and (4), as modified by section 40(2)(i), of the Wills Act 2007.
+  - **(b)** evidence given under rule 27.16 satisfying the court that the will complies with section 11(3) and (4), as modified by section 40(2)﻿(i), of the Wills Act 2007.

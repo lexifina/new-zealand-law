@@ -1,6 +1,6 @@
 # Clause 7.4: Matters to be considered at case management conferences for proceedings other than appeals
 
-- **(1)** The matters to be considered at a case management conference under rule 7.3(1)(a) and (b) are—
+- **(1)** The matters to be considered at a case management conference under rule 7.3(1)﻿(a) and (b) are—
 
   - **(a)** the Schedule 5 matters that are relevant to the proceeding and its current stage; and
 
@@ -14,7 +14,7 @@
 
   - **(b)** each file a memorandum.
 
-- **(3)** Any memorandum filed for a conference under rule 7.3(1)(a) and (b) must—
+- **(3)** Any memorandum filed for a conference under rule 7.3(1)﻿(a) and (b) must—
 
   - **(a)** address the matters set out in Schedule 5 that are relevant to the proceeding and its current stage; and
 

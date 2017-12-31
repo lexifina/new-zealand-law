@@ -6,6 +6,6 @@
 
   - **(b)** orally advising the court at the hearing that the proceeding is discontinued.
 
-- **(2)** A notice of discontinuance under subclause (1)(a) must be in form G 24.
+- **(2)** A notice of discontinuance under subclause (1)﻿(a) must be in form G 24.
 
 - **(3)** This rule is subject to rule 15.20.

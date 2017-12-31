@@ -3029,7 +3029,7 @@ However, my appointment as executor is not void under section 19 of the Wills Ac
 The deceased’s will was made before 1 November 2007.
 I am the deceased’s former spouse.
 When the deceased died, a [*state details of order, decree, or enactment in force between the parties providing for the dissolution of their marriage*] was in force.
-However, my appointment as executor is not void under section 19, as modified by section 40(2)(q), of the Wills Act 2007 because [*state why*].
+However, my appointment as executor is not void under section 19, as modified by section 40(2)﻿(q), of the Wills Act 2007 because [*state why*].
 
 - **(9)** *Include this paragraph only if it applies.
   Select the statement that applies.*
@@ -3055,7 +3055,7 @@ A certified/sealed* copy of the document is attached and marked “[*specify*]�
 ### Statement D
 
 The deceased’s will was made before 1 November 2007. [*Full name*], the other executor named in the will, is the deceased’s former spouse.
-Section 19, as modified by section 40(2)(q), of the Wills Act 2007 makes the appointment void.
+Section 19, as modified by section 40(2)﻿(q), of the Wills Act 2007 makes the appointment void.
 The relevant document in force when the deceased died was [*state details of order, decree, or enactment in force between the parties providing for the dissolution of their marriage*].
 A certified/sealed* copy of the document is attached and marked “[*specify*]”.
 
@@ -3248,7 +3248,7 @@ A certified/sealed* copy of the document is attached and marked “[*specify*]�
 ### Statement E
 
 The deceased’s will was made before 1 November 2007. [*Full name*], the sole executor named in the will, is the deceased’s former spouse.
-Section 19, as modified by section 40(2)(q), of the Wills Act 2007 makes the appointment void.
+Section 19, as modified by section 40(2)﻿(q), of the Wills Act 2007 makes the appointment void.
 The relevant document in force when the deceased died was [*state details of order, decree, or enactment in force between the parties providing for the dissolution of their marriage*].
 A certified/sealed* copy of the document is attached and marked “[*specify*]”.
 
@@ -3315,11 +3315,11 @@ I am the deceased’s surviving spouse/surviving civil union partner/surviving d
 
 I am still a beneficiary under the will.
 
-I have not ceased to be a beneficiary under the will under section 19 of the Wills Act 2007 [*if the will was made on or after 1 November 2007*]/section 19, as modified by section 40(2)(q), of the Wills Act 2007 [*if the will was made before 1 November 2007*]*.
+I have not ceased to be a beneficiary under the will under section 19 of the Wills Act 2007 [*if the will was made on or after 1 November 2007*]/section 19, as modified by section 40(2)﻿(q), of the Wills Act 2007 [*if the will was made before 1 November 2007*]*.
 
 I have not ceased to be a beneficiary under the will under section 61 of the Property (Relationships) Act 1976.
 I chose option B under section 61.
-I lodged a notice of choice of option under section 65(2)(c) in this court on [*date*].
+I lodged a notice of choice of option under section 65(2)﻿(c) in this court on [*date*].
 A copy is attached and marked “[*specify*]”.
 
 | *Select one. |
@@ -3331,7 +3331,7 @@ A copy is attached and marked “[*specify*]”.
 
 ### Statement A
 
-I/We* have made reasonable inquiries for the purposes of section 5A(1)(a) of the Status of Children Act 1969 as to the existence of a parent or child of the deceased, in addition to those already known to me/us* who could claim an interest in the deceased’s estate/part of the deceased’s estate* only because of the Status of Children Act 1969 and the deceased’s will.
+I/We* have made reasonable inquiries for the purposes of section 5A(1)﻿(a) of the Status of Children Act 1969 as to the existence of a parent or child of the deceased, in addition to those already known to me/us* who could claim an interest in the deceased’s estate/part of the deceased’s estate* only because of the Status of Children Act 1969 and the deceased’s will.
 The inquiries included those required by section 5A(2) of the Status of Children Act 1969.
 The nature of the inquiries was [*specify*].
 
@@ -3340,7 +3340,7 @@ The nature of the inquiries was [*specify*].
 
 ### Statement B
 
-Making the inquiries specified in section 5A(1)(a) of the Status of Children Act 1969 would unduly delay a grant of administration because [*state why*].
+Making the inquiries specified in section 5A(1)﻿(a) of the Status of Children Act 1969 would unduly delay a grant of administration because [*state why*].
 
 ### Statement C
 
@@ -3348,7 +3348,7 @@ Getting in or preserving the assets of the deceased’s estate requires the maki
 
 ### Statement D
 
-No useful purpose would be served by making the inquiries specified in section 5A(1)(a) of the Status of Children Act 1969 because [*state why*].
+No useful purpose would be served by making the inquiries specified in section 5A(1)﻿(a) of the Status of Children Act 1969 because [*state why*].
 
 - **(13)** *If you selected statement A for paragraph 12, for this paragraph select the statement that applies, otherwise omit this paragraph.*
 
@@ -3362,7 +3362,7 @@ The result of my/our* inquiries was that I/we* did not discover any such parent 
 ### Statement B
 
 The result of my/our* inquiries was that I/we* discovered [*full names and the relationship of those discovered.
-In the case of children, also state their ages being children to whom neither section 16(2)(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies*].
+In the case of children, also state their ages being children to whom neither section 16(2)﻿(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies*].
 
 | *Select one. |
 | --- |
@@ -3462,7 +3462,7 @@ My beneficial interest in the estate is not affected—
 
 - **(b)** [*in the case of a surviving spouse or surviving civil union partner*] by section 26(1) of the Family Proceedings Act 1980; or
 
-- **(c)** [*in every case*] by the choice I have made between option A and option B, under section 61 of the Property (Relationships) Act 1976, because I have chosen option B and I lodged a notice of choice of option in accordance with section 65(2)(c) of that Act in this court on [*date*].
+- **(c)** [*in every case*] by the choice I have made between option A and option B, under section 61 of the Property (Relationships) Act 1976, because I have chosen option B and I lodged a notice of choice of option in accordance with section 65(2)﻿(c) of that Act in this court on [*date*].
   A copy is attached and marked “[*specify*]”.
 
 | *Select one. |
@@ -3470,7 +3470,7 @@ My beneficial interest in the estate is not affected—
 
 |  | *Statement B* |  |  |
 | --- | --- | --- | --- |
-|  | (a) |  | I am the surviving de facto partner of the deceased. I am entitled to succeed on the intestacy. My beneficial interest in the estate is not affected by the choice I have made between option A and option B, under section 61 of the Property (Relationships) Act 1976, because I have chosen option B and I lodged a notice of choice of option in accordance with section 65(2)(c) of that Act in this court on [*date*]. A copy is attached and marked “[*specify*]”. |
+|  | (a) |  | I am the surviving de facto partner of the deceased. I am entitled to succeed on the intestacy. My beneficial interest in the estate is not affected by the choice I have made between option A and option B, under section 61 of the Property (Relationships) Act 1976, because I have chosen option B and I lodged a notice of choice of option in accordance with section 65(2)﻿(c) of that Act in this court on [*date*]. A copy is attached and marked “[*specify*]”. |
 |  | (b) |  | My interest is not affected by section 77B of the Administration Act 1969 (which negates the beneficial interest of a surviving de facto partner to a relationship of short duration in some circumstances [*if you claim that section 77B(2) applies, state the facts supporting your claim*]. |
 
 - **(7)** *For this paragraph select the statement that applies.*
@@ -3526,7 +3526,7 @@ The deceased was survived by the following children, all of whom, except where o
 
 - **(10)** *Include this paragraph if you selected statement B for paragraph 9, otherwise omit.*
 
-The children named in paragraph [*number*] are children to whom neither section 16(2)(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies.
+The children named in paragraph [*number*] are children to whom neither section 16(2)﻿(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies.
 
 - **(11)** *Include this paragraph if you selected statement B for paragraph 9, otherwise omit.*
 
@@ -3551,7 +3551,7 @@ Those inquiries, which included those required by section 5A(2) of the Status of
 
 ### Statement B
 
-Making the inquiries specified in section 5A(1)(a) of the Status of Children Act 1969 would unduly delay a grant of administration because [*state why*].
+Making the inquiries specified in section 5A(1)﻿(a) of the Status of Children Act 1969 would unduly delay a grant of administration because [*state why*].
 
 ### Statement C
 
@@ -3559,7 +3559,7 @@ The getting in or preservation of the assets of the estate of the deceased requi
 
 ### Statement D
 
-No useful purpose would be served by making the inquiries specified in section 5A(1)(a) of the Status of Children Act 1969 because [*state why*].
+No useful purpose would be served by making the inquiries specified in section 5A(1)﻿(a) of the Status of Children Act 1969 because [*state why*].
 
 - **(13)** *If you selected statement A for paragraph 12, for this paragraph select the statement that applies, otherwise omit this paragraph.*
 
@@ -3571,7 +3571,7 @@ Attached and marked “[*specify*]” is a certificate from the office of the Re
 ### Statement B
 
 The result of my inquiries was that I discovered [*full names and relationship of those discovered.
-In the case of children, in addition, state their ages and add* *being children to whom neither section 16(2)(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies*].
+In the case of children, in addition, state their ages and add* *being children to whom neither section 16(2)﻿(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies*].
 
 - **(14)** To the best of my knowledge, information, and belief, the gross value of the estate left by the deceased does not exceed $[*amount*].
 
@@ -3714,11 +3714,11 @@ I attach the consents marked [*specify*] of [*full names*], adult children of th
 
 ### Statement A
 
-Neither section 16(2)(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies to me.
+Neither section 16(2)﻿(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies to me.
 
 ### Statement B
 
-Both in the case of the children of the deceased who are named in paragraph [*number*] of this affidavit and in my case, neither section 16(2)(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies.
+Both in the case of the children of the deceased who are named in paragraph [*number*] of this affidavit and in my case, neither section 16(2)﻿(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies.
 
 - **(10)** *For this paragraph select the statement that applies.*
 
@@ -3737,7 +3737,7 @@ The getting in or preservation of the assets of the estate of the deceased requi
 
 ### Statement D
 
-No useful purpose would be served by making the inquiries specified in section 5A(1)(a) of the Status of Children Act 1969 because [*state why*].
+No useful purpose would be served by making the inquiries specified in section 5A(1)﻿(a) of the Status of Children Act 1969 because [*state why*].
 
 - **(11)** *If you selected statement A for paragraph 10, for this paragraph select the statement that applies, otherwise omit this paragraph.*
 
@@ -3749,7 +3749,7 @@ Attached and marked [*specify*] is a certificate from the office of the Registra
 ### Statement B
 
 The result of my inquiries was that I discovered [*full names and relationship of those discovered.
-In the case of children, in addition, state their ages, and add**being children to whom neither section 16(2)(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies*].
+In the case of children, in addition, state their ages, and add**being children to whom neither section 16(2)﻿(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies*].
 
 - **(12)** To the best of my knowledge, information, and belief, the gross value of the estate left by the deceased does not exceed $[*amount*].
 
@@ -3930,7 +3930,7 @@ The getting in or preservation of the assets of the estate of the deceased requi
 
 ### Statement D
 
-No useful purpose would be served by making the inquiries specified in section 5A(1)(a) of the Status of Children Act 1969 because [*state why*].
+No useful purpose would be served by making the inquiries specified in section 5A(1)﻿(a) of the Status of Children Act 1969 because [*state why*].
 
 - **(11)** *If you selected statement A for paragraph 10, for this paragraph select the statement that applies, otherwise omit this paragraph.*
 
@@ -3942,7 +3942,7 @@ Attached and marked [*specify*] is a certificate from the office of the Registra
 ### Statement B
 
 The result of my inquiries was that I discovered [*full names and relationship of those discovered.
-In the case of children, in addition, state their ages, and add being children to whom neither section 16(2)(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies*].
+In the case of children, in addition, state their ages, and add being children to whom neither section 16(2)﻿(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies*].
 
 - **(12)** To the best of my knowledge, information, and belief, the gross value of the estate left by the deceased does not exceed $[*amount*].
 
@@ -4104,11 +4104,11 @@ I attach to this affidavit the consents, marked “[*specify*]”, of [*full nam
 
 ### Statement A
 
-Neither section 16(2)(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies to me.
+Neither section 16(2)﻿(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies to me.
 
 ### Statement B
 
-Both in the case of the brothers and sisters of the deceased who are named in paragraph 11 of this affidavit and in my case, neither section 16(2)(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies.
+Both in the case of the brothers and sisters of the deceased who are named in paragraph 11 of this affidavit and in my case, neither section 16(2)﻿(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies.
 
 - **(13)** *For this paragraph select the statement that applies.*
 
@@ -4127,7 +4127,7 @@ The getting in or preservation of the assets of the estate of the deceased requi
 
 ### Statement D
 
-No useful purpose would be served by making the inquiries specified in section 5A(1)(a) of the Status of Children Act 1969 because [*state why*].
+No useful purpose would be served by making the inquiries specified in section 5A(1)﻿(a) of the Status of Children Act 1969 because [*state why*].
 
 - **(14)** *If you selected statement A for paragraph 13, for this paragraph select the statement that applies, otherwise omit this paragraph.*
 
@@ -4139,7 +4139,7 @@ Attached and marked [*specify*] is a certificate from the office of the Registra
 ### Statement B
 
 The result of my inquiries was that I discovered [*full names and relationship of those discovered.
-In the case of children, in addition, state their ages, and add being children to whom neither section 16(2)(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies*].
+In the case of children, in addition, state their ages, and add being children to whom neither section 16(2)﻿(d) of the Adoption Act 1955 nor section 4 of the Status of Children Act 1969 is relevant or applies*].
 
 - **(15)** To the best of my knowledge, information, and belief, the gross value of the estate left by the deceased does not exceed $[*amount*].
 
@@ -5155,7 +5155,7 @@ and
 
   - **(c)** [*specify any grounds for the appeal other than those set out above, giving enough detail to inform the court and the other parties of the issues*].
 
-- **(6)** This application is made in reliance on clause 5(1)(a)/5(1)(b)* of Schedule 2 of the Arbitration Act 1996.
+- **(6)** This application is made in reliance on clause 5(1)﻿(a)/5(1)﻿(b)* of Schedule 2 of the Arbitration Act 1996.
 
 | *Select one. |
 | --- |
@@ -5224,7 +5224,7 @@ and
 
   - **(b)** [*specify any grounds for the appeal other than those set out above, giving enough detail to inform the court and the other parties of the issues*].
 
-- **(6)** This application is made in reliance on clause 5(1)(c) of Schedule 2 of the Arbitration Act 1996.
+- **(6)** This application is made in reliance on clause 5(1)﻿(c) of Schedule 2 of the Arbitration Act 1996.
 
 [*Specify any other enactment or principle of law relied on.*]
 

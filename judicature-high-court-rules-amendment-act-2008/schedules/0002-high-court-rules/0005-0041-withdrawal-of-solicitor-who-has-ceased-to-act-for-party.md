@@ -14,7 +14,7 @@
 
     - **(iii)** has filed an affidavit proving that service and attaching and verifying a copy of the notice served.
 
-- **(3)** Unless subclause (2)(a) or (b) applies, the solicitor on the record for a party to a proceeding, for the purposes of that proceeding, is the solicitor on the record for that party until the final conclusion of the proceeding unless and until the solicitor—
+- **(3)** Unless subclause (2)﻿(a) or (b) applies, the solicitor on the record for a party to a proceeding, for the purposes of that proceeding, is the solicitor on the record for that party until the final conclusion of the proceeding unless and until the solicitor—
 
   - **(a)** obtains an order under subclause (1); and
 

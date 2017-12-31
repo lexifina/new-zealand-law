@@ -10,9 +10,9 @@
 
 - **(2)** The registrars have the powers of the court under—
 
-  - **(a)** sections 5 to 9A and sections 12, 19, 21, 44, and 61(a)(ii) of the Administration Act 1969; and
+  - **(a)** sections 5 to 9A and sections 12, 19, 21, 44, and 61(a)﻿(ii) of the Administration Act 1969; and
 
-  - **(b)** section 380(4)(c)(iii) of the Insolvency Act 2006; and
+  - **(b)** section 380(4)﻿(c)﻿(iii) of the Insolvency Act 2006; and
 
   - **(c)** section 154(3) of the Insolvency Act 1967; and
 
@@ -22,7 +22,7 @@
 
   - **(f)** section 8(1) of the Trustee Companies Act 1967; and
 
-  - **(g)** rule 27.10(6)(b); and
+  - **(g)** rule 27.10(6)﻿(b); and
 
   - **(h)** rule 27.12(6), if an unopposed application has been made under rule 27.12(3); and
 
