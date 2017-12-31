@@ -48,9 +48,9 @@
 | Section 208 | Abduction for purposes of marriage or sexual connection |
 | Section 209 | Kidnapping |
 | Section 232(1) | Aggravated burglary |
-| Section 235(1)(a) and (c)† | Aggravated robbery (causing grievous bodily harm) |
+| Section 235(1)﻿(a) and (c)† | Aggravated robbery (causing grievous bodily harm) |
 | Section 235 | Aggravated robbery |
-| Section 235(1)(b)† | Aggravated robbery (with other person or persons) |
+| Section 235(1)﻿(b)† | Aggravated robbery (with other person or persons) |
 | Section 236(1) | Assault with intent to rob |
 | Section 239(1) | Demanding with intent to steal, etc |
 | Section 240A† | Aggravated burglary |
@@ -69,7 +69,7 @@
 | *Section* | *Offence* |
 | --- | --- |
 | Section 6 | Dealing with controlled drugs (but only where the charge relates to a class B controlled drug) |
-| Section 12C | Commission of offences outside New Zealand (other than offences against subsection (1)(a)) |
+| Section 12C | Commission of offences outside New Zealand (other than offences against subsection (1)﻿(a)) |
 
 ### *Part C—Offences against Prostitution Reform Act 2003*
 
@@ -182,19 +182,19 @@
 
 | *Section* | *Offence* |
 | --- | --- |
-| Section 4(1)(a)–(h) | Crimes relating to ships |
-| Section 4(2)(a), (b) | Crimes relating to ships |
-| Section 4(3)(a), (b) | Crimes relating to ships |
-| Section 5(1)(a)–(e) | Crimes relating to fixed platforms |
-| Section 5(2)(a), (b) | Crimes relating to fixed platforms |
-| Section 5(3)(a), (b) | Crimes relating to fixed platforms |
+| Section 4(1)﻿(a)–(h) | Crimes relating to ships |
+| Section 4(2)﻿(a), (b) | Crimes relating to ships |
+| Section 4(3)﻿(a), (b) | Crimes relating to ships |
+| Section 5(1)﻿(a)–(e) | Crimes relating to fixed platforms |
+| Section 5(2)﻿(a), (b) | Crimes relating to fixed platforms |
+| Section 5(3)﻿(a), (b) | Crimes relating to fixed platforms |
 
 ### *Part J—Crimes against Misuse of Drugs Act 1975*
 
 | *Section* | *Offence* |
 | --- | --- |
-| Section 6(2)(a) | Dealing with controlled drugs (Class A) |
-| Section 6(2A)(a) | Conspiring to deal with controlled drugs (Class A) |
+| Section 6(2)﻿(a) | Dealing with controlled drugs (Class A) |
+| Section 6(2A)﻿(a) | Conspiring to deal with controlled drugs (Class A) |
 | Section 10(1) | Aiding offences against law of another country |
 
 ### *Part K—Crimes against New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987*

@@ -8,6 +8,6 @@ Section 28F(3) is amended by repealing paragraph (a) and substituting the follow
 
   - **(ii)** any indictable offence under any enactment (other than the offences referred to in Part 2 of Schedule 1A); or
 
-  - **(iii)** any offence to which section 28A(1)(d), (e), or (f) applies; and
+  - **(iii)** any offence to which section 28A(1)﻿(d), (e), or (f) applies; and
 
 .

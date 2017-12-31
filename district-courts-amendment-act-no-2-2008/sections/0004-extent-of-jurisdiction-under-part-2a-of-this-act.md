@@ -22,16 +22,16 @@
 
 - **(2)** Section 28A(2) is amended by omitting paragraphs (d), (f), (g), and (h) and substituting paragraphs (c) to (f).
 
-- **(3)** Section 153A(6)(a) of the Summary Proceedings Act 1957 is consequentially amended by repealing subparagraphs (i) to (v) and substituting the following subparagraphs:
+- **(3)** Section 153A(6)﻿(a) of the Summary Proceedings Act 1957 is consequentially amended by repealing subparagraphs (i) to (v) and substituting the following subparagraphs:
 
   - **(i)** the defendant elected under section 66 to be tried by a jury; or
 
   - **(ii)** the offence is an indictable offence under any enactment (other than an offence referred to in Part 2 of Schedule 1A of the District Courts Act 1947); or
 
-  - **(iii)** the offence is an offence to which section 28A(1)(d), (e), or (f) of the District Courts Act 1947 applies,—
+  - **(iii)** the offence is an offence to which section 28A(1)﻿(d), (e), or (f) of the District Courts Act 1947 applies,—
 
   .
 
-- **(4)** Section 168A(1)(a) of the Summary Proceedings Act 1957 is consequentially amended by omitting paragraphs (a) to (d) of section 28A(1) of the District Courts Act 1947 and substituting paragraphs (a), (b), and (d) to (f) of section 28A(1) of the District Courts Act 1947.
+- **(4)** Section 168A(1)﻿(a) of the Summary Proceedings Act 1957 is consequentially amended by omitting paragraphs (a) to (d) of section 28A(1) of the District Courts Act 1947 and substituting paragraphs (a), (b), and (d) to (f) of section 28A(1) of the District Courts Act 1947.
 
 - **(5)** Section 168AA(1) of the Summary Proceedings Act 1957 is consequentially amended by omitting Part 2 and substituting Part 1.
