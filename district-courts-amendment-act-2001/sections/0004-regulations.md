@@ -28,8 +28,6 @@
 
   - **(be)** providing for the manner in which an application for the exercise of a power specified in paragraph (ba) or paragraph (bc) is to be made, including, without limitation, requiring such an application to be in a form approved for the purpose by the chief executive of the Department for Courts:
 
-  .
-
 - **(2)** Section 123 of the principal Act is amended by adding, as subsection (2), the following subsection:
 
-  - **(2)** No fee is payable for an application for the exercise of a power specified in subsection (1)(ba) or (bc).
+  - **(2)** No fee is payable for an application for the exercise of a power specified in subsection (1)﻿(ba) or (bc).
