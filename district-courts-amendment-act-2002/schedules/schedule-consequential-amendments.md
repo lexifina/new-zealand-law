@@ -234,7 +234,7 @@ Repeal sections 31 and 31A and substitute:
 
 ## 31A: Effect of High Court's order or decision
 
-Except as provided in section 31B(1)(b), an order or decision of the High Court on an appeal under section 31 is final.
+Except as provided in section 31B(1)﻿(b), an order or decision of the High Court on an appeal under section 31 is final.
 
 ### Harassment Act 1997 (1997 No 92)
 
@@ -258,7 +258,7 @@ Repeal subsections (1) to (3) of section 34 and substitute:
 
 ### Housing Restructuring Act 1992 (1992 No 76)
 
-Omit from section 63(1)(a)(iii) the words rules made under it, and substitute the words the High Court Rules.
+Omit from section 63(1)﻿(a)﻿(iii) the words rules made under it, and substitute the words the High Court Rules.
 
 ### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 

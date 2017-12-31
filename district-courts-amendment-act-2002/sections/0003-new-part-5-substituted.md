@@ -54,7 +54,7 @@ All appeals under section 72 must be by way of rehearing.
 
   - **(c)** make any further or other orders it thinks fit (including any orders as to costs).
 
-- **(2)** The High Court must state its reasons for giving a direction under subsection (1)(b).
+- **(2)** The High Court must state its reasons for giving a direction under subsection (1)﻿(b).
 
 - **(3)** The High Court may give the District Court any direction it thinks fit relating to—
 
