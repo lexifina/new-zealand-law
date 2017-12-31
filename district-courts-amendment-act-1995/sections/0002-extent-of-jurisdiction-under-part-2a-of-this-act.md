@@ -1,6 +1,6 @@
 # Section 2: Extent of jurisdiction under Part 2A of this Act
 
-- **(1)** This subsection inserted s 28A(1)(f) to (h) of the principal Act.
+- **(1)** This subsection inserted s 28A(1)﻿(f) to (h) of the principal Act.
 
 - **(2)** This subsection amended s 28A(2) of the principal Act.
 
