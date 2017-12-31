@@ -114,7 +114,7 @@ In this Act, unless the context otherwise requires,—
 
 **leaky building** means a dwellinghouse into which water has penetrated as a result of any aspect of the design, construction, or alteration of the dwellinghouse, or materials used in its construction or alteration
 
-**lower-value ceiling** means the value prescribed under section 123(b)
+**lower-value ceiling** means the value prescribed under section 123(b)
 
 **lower-value claim** means a claim—
 
@@ -212,13 +212,13 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 8 *civil proceedings* paragraph (b): amended, on 23 July 2011, by section 6 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 8 *civil proceedings* paragraph (b): amended, on 23 July 2011, by section 6 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
 - Section 8 *court of competent jurisdiction* paragraph (b): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 8 *damages*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 *Disputes Tribunal*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 8 *general damages*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 *mental distress*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 *relevant mental distress*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-- Section 8 *representative* paragraph (c): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
-- Section 8 *unit title complex*: amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
+- Section 8 *representative* paragraph (c): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
+- Section 8 *unit title complex*: amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
 - Section 8 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

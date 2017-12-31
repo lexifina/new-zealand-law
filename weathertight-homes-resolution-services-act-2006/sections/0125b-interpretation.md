@@ -101,13 +101,13 @@
 
   - **(b)** includes demolishing the dwellinghouse and rebuilding or re-erecting it, if provided for under the contribution agreement
 
-  **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002.
+  **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002.
 
-- **(2)** In this Part and subpart 8 of Part 2, unless the context otherwise requires, **approved**, **chief executive**, **civil proceedings**, **claim**, **claimant**, **court of competent jurisdiction**, **damages**, **department**, **dwellinghouse**, **eligible claim**, **leaky building**, and **Minister** have the meanings given to them by section 8.
+- **(2)** In this Part and subpart 8 of Part 2, unless the context otherwise requires, **approved**, **chief executive**, **civil proceedings**, **claim**, **claimant**, **court of competent jurisdiction**, **damages**, **department**, **dwellinghouse**, **eligible claim**, **leaky building**, and **Minister** have the meanings given to them by section 8.
 
 ## History
 
-- Section 125B: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 125B: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
 - Section 125B(1): amended, on 15 March 2016, by section 4(1) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
 - Section 125B(1) *2011 *Gazette* notice*: inserted, on 15 March 2016, by section 4(3) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
 - Section 125B(1) *participating territorial authority*: inserted, on 15 March 2016, by section 4(3) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).

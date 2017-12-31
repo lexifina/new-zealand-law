@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Interest on Money Claims Act 2016 (2016 No 51): section 29
+
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
@@ -31,7 +33,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011
 
-Limitation Act 2010 (2010 No 110): section 58
+Limitation Act 2010 (2010 No 110): section 58
 
 Unit Titles Act 2010 (2010 No 22): section 233(1)
 

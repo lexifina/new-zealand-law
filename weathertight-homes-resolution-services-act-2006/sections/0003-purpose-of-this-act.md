@@ -8,4 +8,4 @@ The purpose of this Act is—
 
 ## History
 
-- Section 3: substituted, on 23 July 2011, by section 4 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 3: substituted, on 23 July 2011, by section 4 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).

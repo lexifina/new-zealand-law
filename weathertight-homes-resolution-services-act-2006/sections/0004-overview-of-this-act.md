@@ -59,6 +59,6 @@ In general terms, this Act provides for the following matters:
 
 ## History
 
-- Section 4(ha) heading: inserted, on 23 July 2011, by section 5 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
-- Section 4(ha): inserted, on 23 July 2011, by section 5 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 4(ha) heading: inserted, on 23 July 2011, by section 5 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 4(ha): inserted, on 23 July 2011, by section 5 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
 - Section 4(i): replaced, on 15 March 2016, by section 6 of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).

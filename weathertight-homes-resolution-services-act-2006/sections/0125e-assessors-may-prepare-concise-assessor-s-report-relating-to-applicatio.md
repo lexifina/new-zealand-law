@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 125E: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 125E: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
