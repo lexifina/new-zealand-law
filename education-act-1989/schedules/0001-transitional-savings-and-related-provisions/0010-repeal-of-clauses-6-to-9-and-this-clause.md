@@ -1,5 +1,7 @@
 # Clause 10: Repeal of clauses 6 to 9 and this clause
 
-- **(1)** Clauses 6 to 9 are repealed on 1 January 2018.
+*[repealed]*
 
-- **(2)** This clause is repealed on 2 January 2018.
+## History
+
+- Schedule 1 clause 10: repealed, on 2 January 2018, by Schedule 1 clause 10(2).

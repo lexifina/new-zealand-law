@@ -844,7 +844,7 @@
 - [Section 159FA: Offers of employment in equivalent positions for Careers New Zealand employees](sections/0159fa-offers-of-employment-in-equivalent-positions-for-careers-new-zealand-e.md) *(repealed)*
 - [Section 159FB: Effect of offers on certain agreements and entitlements](sections/0159fb-effect-of-offers-on-certain-agreements-and-entitlements.md) *(repealed)*
 - [Section 159FC: No compensation for technical redundancy of employees of Careers New Zealand](sections/0159fc-no-compensation-for-technical-redundancy-of-employees-of-careers-new-z.md) *(repealed)*
-- [Section 159FD: Repeal of sections 159FA to 159FD](sections/0159fd-repeal-of-sections-159fa-to-159fd.md)
+- [Section 159FD: Repeal of sections 159FA to 159FD](sections/0159fd-repeal-of-sections-159fa-to-159fd.md) *(repealed)*
 - [Section 159G: Principles guiding how Commission operates](sections/0159g-principles-guiding-how-commission-operates.md)
 - [Section 159H: Minister may review performance of Commission](sections/0159h-minister-may-review-performance-of-commission.md) *(repealed)*
 - [Section 159I: Delegation of functions or powers of Minister](sections/0159i-delegation-of-functions-or-powers-of-minister.md)

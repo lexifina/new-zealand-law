@@ -1,9 +1,7 @@
 # Section 159FD: Repeal of sections 159FA to 159FD
 
-- **(1)** Sections 159FA to 159FC are repealed on 1 January 2018.
-
-- **(2)** This section is repealed on 2 January 2018.
+*[repealed]*
 
 ## History
 
-- Section 159FD: inserted, on 19 May 2017, by section 130 of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 159FD: repealed, on 2 January 2018, by section 159FD(2).

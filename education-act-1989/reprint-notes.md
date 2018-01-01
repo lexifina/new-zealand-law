@@ -188,6 +188,6 @@ Education Amendment Act 1990
 
 Education Amendment Act 1989
 
-Education Act 1989 (1989 No 80): sections 9(8), 159FD(1), 303(6), Schedule 1 clause 10
+Education Act 1989 (1989 No 80): sections 9(8), 159FD, 303(6), Schedule 1 clause 10
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)

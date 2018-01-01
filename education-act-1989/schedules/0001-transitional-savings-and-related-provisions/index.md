@@ -27,7 +27,7 @@
 - [Clause 7: Transfer of information](0007-transfer-of-information.md) *(repealed)*
 - [Clause 8: Proceedings](0008-proceedings.md) *(repealed)*
 - [Clause 9: References to Careers New Zealand](0009-references-to-careers-new-zealand.md) *(repealed)*
-- [Clause 10: Repeal of clauses 6 to 9 and this clause](0010-repeal-of-clauses-6-to-9-and-this-clause.md)
+- [Clause 10: Repeal of clauses 6 to 9 and this clause](0010-repeal-of-clauses-6-to-9-and-this-clause.md) *(repealed)*
 
 ### Part 5: Provision relating to cohort entry
 
