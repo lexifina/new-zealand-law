@@ -30,8 +30,6 @@ Ministry for Pacific Peoples
 
 Ministry for Primary Industries
 
-Ministry for Vulnerable Children, Oranga Tamariki
-
 Ministry for Women
 
 Ministry of Business, Innovation, and Employment
@@ -59,6 +57,8 @@ New Zealand Customs Service
 New Zealand Defence Force
 
 Office of the State Services Commission
+
+Oranga Tamariki—Ministry for Children
 
 Parliamentary Counsel Office
 
@@ -152,7 +152,7 @@ Treasury
 
 > Schedule 1 Part 1 Ministry for Primary Industries: inserted, on 30 April 2012, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
 
-> Schedule 1 Part 1 Ministry for Vulnerable Children, Oranga Tamariki: inserted, on 1 April 2017, by clause 3 of the Ombudsmen Act (Schedule 1—Ministry for Vulnerable Children, Oranga Tamariki) Order 2016 (LI 2016/178).
+> Schedule 1 Part 1 Ministry for Vulnerable Children, Oranga Tamariki: repealed, on 18 January 2018, by clause 3(1) of the Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017 (LI 2017/301).
 
 > Schedule 1 Part 1 Ministry for Women: inserted, on 1 December 2015, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015 (LI 2015/247).
 
@@ -234,6 +234,8 @@ Treasury
 
 > Schedule 1 Part 1 Office of Youth Affairs: repealed, on 7 May 1999, by section 2(b) of the Ombudsmen Amendment Act 1999 (1999 No 44).
 
+> Schedule 1 Part 1 Oranga Tamariki—Ministry for Children: inserted, on 18 January 2018, by clause 3(2) of the Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017 (LI 2017/301).
+
 > Schedule 1 Part 1 Police Department: repealed, on 19 December 1989, by section 18 of the Police Amendment Act 1989 (1989 No 138).
 
 > Schedule 1 Part 1 Post Office: repealed, on 21 December 1989, by clause 2(7) of the Ombudsmen Act Schedule 1 Order 1989 (SR 1989/406).
@@ -304,7 +306,7 @@ Commerce Commission
 
 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994 or the Arts Council of New Zealand Toi Aotearoa Act 2014
 
-Companies named in Schedule 4A of the Public Finance Act 1989
+Companies named in Schedule 4A of the Public Finance Act 1989
 
 Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority)
 
@@ -692,9 +694,9 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Electoral Commission: inserted, on 1 July 1994, by section 282 of the Electoral Act 1993 (1993 No 87).
 
-> Schedule 1 Part 2 Electricity Authority: inserted, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
+> Schedule 1 Part 2 Electricity Authority: inserted, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
 
-> Schedule 1 Part 2 Electricity Commission and every subsidiary of the Electricity Commission: repealed, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
+> Schedule 1 Part 2 Electricity Commission and every subsidiary of the Electricity Commission: repealed, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
 
 > Schedule 1 Part 2 Electricity Corporation of New Zealand Limited: inserted, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 
@@ -810,7 +812,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Legal Services Board: repealed, on 1 February 2001, by section 128 of the Legal Services Act 2000 (2000 No 42).
 
-> Schedule 1 Part 2 Management agencies under the Biosecurity Act 1993: inserted, on 18 September 2012, by section 89 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+> Schedule 1 Part 2 Management agencies under the Biosecurity Act 1993: inserted, on 18 September 2012, by section 89 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 > Schedule 1 Part 2 Management Council and Special Councils under the National Art Gallery, Museum, and War Memorial Act 1972: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
@@ -976,7 +978,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Pharmaceutical Management Agency: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
-> Schedule 1 Part 2 Plumbers, Gasfitters, and Drainlayers Board: inserted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
+> Schedule 1 Part 2 Plumbers, Gasfitters, and Drainlayers Board: inserted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 
 > Schedule 1 Part 2 Poisons Committee: repealed, on 1 August 1984, by section 113(b) of the Medicines Act 1981 (1981 No 118).
 
@@ -1258,7 +1260,7 @@ Wellington Regional Water Board
 
 > Schedule 1 Part 3 Area welfare executive committees established under section 7K of the Social Security Act 1964: inserted, on 21 December 1989, by clause 4(1) of the Ombudsmen Act Schedule 1 Order 1989 (SR 1989/406).
 
-> Schedule 1 Part 3 Auckland Council: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+> Schedule 1 Part 3 Auckland Council: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 > Schedule 1 Part 3 Auckland Harbour Bridge Authority: repealed, on 1 April 1984, by section 17(1) of the Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153).
 
@@ -1266,7 +1268,7 @@ Wellington Regional Water Board
 
 > Schedule 1 Part 3 Auckland Museum Trust Board: inserted, on 2 September 1996, by section 32(1) of the Auckland War Memorial Museum Act 1996 (1996 No 4 (L)).
 
-> Schedule 1 Part 3 Auckland Regional Authority: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+> Schedule 1 Part 3 Auckland Regional Authority: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 > Schedule 1 Part 3 Auckland Regional Services Trust: repealed, on 1 October 1998, by section 11(1) of the Local Government Amendment Act 1998 (1998 No 89).
 

@@ -19,13 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017 (LI 2017/301): clause 3
+
 Education (Update) Amendment Act 2017 (2017 No 20): section 161(2)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
 Intelligence and Security Act 2017 (2017 No 10): section 335
-
-Ombudsmen Act (Schedule 1—Ministry for Vulnerable Children, Oranga Tamariki) Order 2016
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): section 50
 
@@ -43,7 +43,7 @@ Ombudsmen Amendment Act 2015
 
 Education Amendment Act 2015 (2015 No 1): section 44
 
-Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2014
+Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2014
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 78
 
@@ -63,7 +63,7 @@ WorkSafe New Zealand Act 2013 (2013 No 94): section 22
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
-Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013
+Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013
 
 Psychoactive Substances Act 2013 (2013 No 53): section 110(1)
 
@@ -93,7 +93,7 @@ New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41): secti
 
 Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012
 
-Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012
+Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012
 
 National Animal Identification and Tracing Act 2012 (2012 No 2): section 75
 
@@ -149,7 +149,7 @@ State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): cl
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): section 26
 
-Ombudsmen Act (Schedule 1) Order (No 2) 2007
+Ombudsmen Act (Schedule 1) Order (No 2) 2007
 
 Ombudsmen Act (Schedule 1) Order 2007
 
@@ -163,9 +163,9 @@ Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60):
 
 Sports Anti-Doping Act 2006 (2006 No 58): section 61
 
-Ombudsmen Act (Schedule 1) Order (No 3) 2006
+Ombudsmen Act (Schedule 1) Order (No 3) 2006
 
-Ombudsmen Act (Schedule 1) Order (No 2) 2006
+Ombudsmen Act (Schedule 1) Order (No 2) 2006
 
 Ombudsmen Act (Schedule 1) Order 2006
 
