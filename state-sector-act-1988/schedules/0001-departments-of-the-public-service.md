@@ -26,8 +26,6 @@ Ministry for Pacific Peoples
 
 Ministry for Primary Industries
 
-Ministry for Vulnerable Children, Oranga Tamariki
-
 Ministry for Women
 
 Ministry for the Environment
@@ -53,6 +51,8 @@ Ministry of Transport
 New Zealand Customs Service
 
 New Zealand Security Intelligence Service
+
+Oranga Tamariki—Ministry for Children
 
 Serious Fraud Office
 
@@ -114,7 +114,7 @@ The Treasury
 
 > Schedule 1 Ministry for Primary Industries: inserted, on 30 April 2012, by clause 3(2) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
 
-> Schedule 1 Ministry for Vulnerable Children, Oranga Tamariki: inserted, on 1 April 2017, by clause 3 of the State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016 (LI 2016/177).
+> Schedule 1 Ministry for Vulnerable Children, Oranga Tamariki: repealed, on 18 January 2018, by clause 3(1) of the State Sector (Oranga Tamariki—Ministry for Children) Order 2017 (LI 2017/300).
 
 > Schedule 1 Ministry for Women: inserted, on 1 December 2015, by clause 3(2) of the State Sector (Ministry for Women) Order 2015 (LI 2015/245).
 
@@ -181,6 +181,8 @@ The Treasury
 > Schedule 1 New Zealand Tourism Department: repealed, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 
 > Schedule 1 Office of Youth Affairs: repealed, on 7 May 1999, by section 2(b) of the State Sector Amendment Act 1999 (1999 No 47).
+
+> Schedule 1 Oranga Tamariki—Ministry for Children: inserted, on 18 January 2018, by clause 3(2) of the State Sector (Oranga Tamariki—Ministry for Children) Order 2017 (LI 2017/300).
 
 > Schedule 1 Public Trust Office: repealed, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 

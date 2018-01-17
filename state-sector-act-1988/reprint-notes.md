@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+State Sector (Oranga Tamariki—Ministry for Children) Order 2017
+
 Statutes Repeal Act 2017 (2017 No 23): sections 3(2), 4(1)
 
 Education (Update) Amendment Act 2017 (2017 No 20): section 161(1)
@@ -33,8 +35,6 @@ Part 27
 Education Legislation Act 2016 (2016 No 72):
 Part 2 subpart 5
 
-State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016
-
 State Sector (Ministry for Women) Order 2015
 
 State Sector (Ministry for Pacific Peoples) Order 2015
@@ -45,7 +45,7 @@ State Sector (Establishment of Canterbury Earthquake Recovery Authority as Depar
 
 Employment Relations Amendment Act 2014 (2014 No 61): section 78
 
-State Sector Amendment Act (No 2) 2013
+State Sector Amendment Act (No 2) 2013
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
@@ -73,7 +73,7 @@ Education Amendment Act 2006 (2006 No 19): section 58
 
 Public Records Act 2005 (2005 No 40): section 67(1)
 
-State Sector Amendment Act (No 2) 2004
+State Sector Amendment Act (No 2) 2004
 
 Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
@@ -83,7 +83,7 @@ State Sector Amendment Act 2004
 
 State Sector (Ministry of Youth Affairs) Order 2003
 
-State Sector Amendment Act (No 2) 2003
+State Sector Amendment Act (No 2) 2003
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 
@@ -155,6 +155,6 @@ Acts and Regulations Publication Act 1989 (1989 No 142): section 32(1)
 
 Ministry of Energy (Abolition) Act 1989 (1989 No 140): section 3(2)
 
-State Sector Amendment Act (No 2) 1989
+State Sector Amendment Act (No 2) 1989
 
 State Sector Amendment Act 1989
