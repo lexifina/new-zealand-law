@@ -66,6 +66,8 @@ Serious Fraud Office
 
 Statistics New Zealand
 
+Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency
+
 Treasury
 
 > Schedule 1 Part 1 Archives New Zealand: repealed, on 1 February 2011, by section 19 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
@@ -251,6 +253,8 @@ Treasury
 > Schedule 1 Part 1 State Insurance Office: repealed, on 28 June 1990, by section 21(2)﻿(a) of the State Insurance Act 1990 (1990 No 36).
 
 > Schedule 1 Part 1 Statistics New Zealand: inserted, on 15 December 1994, by section 2(5) of the Statistics Amendment Act 1994 (1994 No 159).
+
+> Schedule 1 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: inserted, on 31 January 2018, by clause 3 of the Ombudsmen Act (Schedule 1—Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017 (LI 2017/293).
 
 > Schedule 1 Part 1 Tourist and Publicity Department: repealed, on 1 November 1991, by section 18(2) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 

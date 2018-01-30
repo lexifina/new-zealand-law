@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017 (LI 2017/301): clause 3
+Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017
+
+Ombudsmen Act (Schedule 1—Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017
 
 Education (Update) Amendment Act 2017 (2017 No 20): section 161(2)
 
