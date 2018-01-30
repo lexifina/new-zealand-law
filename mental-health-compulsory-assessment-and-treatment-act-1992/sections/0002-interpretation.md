@@ -20,7 +20,7 @@
 
   **district inspector** means a person appointed pursuant to section 94 to be a district inspector; and includes a person appointed pursuant to that section to be a deputy district inspector
 
-  **duly authorised officer** means a person who, under section 93, is authorised by the Director of Area Mental Health Services to perform the functions and exercise the powers conferred on duly authorised officers by or under this Act
+  **duly authorised officer** means a person who, under section 93, is authorised by the Director of Area Mental Health Services to perform the functions and exercise the powers conferred on duly authorised officers by or under this Act
 
   **first period** means the first period of assessment and treatment, which is a period—
 
@@ -29,6 +29,8 @@
   - **(b)** that ends when 5 clear days have passed after that date
 
   **fit to be released from compulsory status**, in relation to a patient, means no longer mentally disordered and fit to be released from the requirement of assessment or treatment under this Act
+
+  **health practitioner** has the same meaning as in section 5 of the Health Practitioners Competence Assurance Act 2003
 
   **hospital**—
 
@@ -58,9 +60,15 @@
 
   **Minister** means the Minister of Health
 
-  **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
+  **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of nursing functions
 
-  **official visitor** means a person appointed pursuant to section 94 to be an official visitor
+  **nurse practitioner** means a health practitioner who—
+
+  - **(a)** is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice permits the performance of nurse practitioner functions; and
+
+  - **(b)** holds a current practising certificate
+
+  **official visitor** means a person appointed pursuant to section 94 to be an official visitor
 
   **patient** means a person who is—
 
@@ -73,6 +81,8 @@
   **person in charge**, in relation to a hospital or service, means the chief executive of the hospital or service
 
   **principal caregiver**, in relation to any patient, means the friend of the patient or the member of the patient's family group or whanau who is most evidently and directly concerned with the oversight of the patient's care and welfare
+
+  **primary health care provider** means a health practitioner who manages and provides primary and ongoing health care to a patient
 
   **prison** has the same meaning as in section 3(1) of the Corrections Act 2004; and in section 45 of this Act includes a hospital or a Police station while it is deemed by section 36 of the Corrections Act 2004 to be a prison
 
@@ -112,11 +122,11 @@
 
   - **(a)** a person who is liable to be detained in a hospital under an order made under—
 
-    - **(i)** section 24(2)﻿(a) or section 38(2)﻿(c) or section 44(1) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
+    - **(i)** section 24(2)﻿(a) or section 38(2)﻿(c) or section 44(1) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
 
     - **(ii)** section 169 of the Criminal Procedure Act 2011; or
 
-  - **(b)** a person who is remanded to a hospital under section 23 or section 35 of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
+  - **(b)** a person who is remanded to a hospital under section 23 or section 35 of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
 
   - **(c)** a person who is liable to be detained in a hospital under section 34(1)﻿(a)﻿(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, and who has not ceased, under section 48 of this Act, to be a special patient; or
 
@@ -139,13 +149,17 @@
 - Section 2(1) *Director of Area Mental Health Services*: replaced, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *duly authorised officer*: replaced, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *first period*: inserted, on 1 April 2000, by section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 2(1) *health practitioner*: inserted, on 31 January 2018, by section 4(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 2(1) *hospital*: replaced, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) *hospital mental health care*: inserted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) *medical officer*: replaced, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *medical practitioner*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *nurse*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *nurse*: amended, on 31 January 2018, by section 4(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 2(1) *nurse practitioner*: inserted, on 31 January 2018, by section 4(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 2(1) *penal institution*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) *person in charge*: inserted, on 1 April 2000, by section 2(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 2(1) *primary health care provider*: inserted, on 31 January 2018, by section 4(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 2(1) *prison*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) *proposed patient*: inserted, on 1 April 2000, by section 2(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 2(1) *psychiatrist*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -157,5 +171,5 @@
 - Section 2(1) *service* paragraph (a): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) *special patient*: replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2(1) *special patient* paragraph (a)﻿(ii): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 2(1) *special patient* paragraph (da): inserted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 2(1) *special patient* paragraph (da): inserted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(2): repealed, on 1 April 2000, by section 2(6) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

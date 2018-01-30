@@ -20,6 +20,6 @@
 
   - **(a)** that any patient who is subject to an inpatient order presents special difficulties because of the danger he or she poses to others; and
 
-  - **(b)** that, for that reason, it would be appropriate that an order be made under section 55 declaring the patient to be a restricted patient,—
+  - **(b)** that, for that reason, it would be appropriate that an order be made under section 55 declaring the patient to be a restricted patient,—
 
   the Director may apply to the court for an order under section 55 declaring the patient to be a restricted patient.

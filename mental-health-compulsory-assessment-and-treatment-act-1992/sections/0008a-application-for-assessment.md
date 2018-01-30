@@ -2,7 +2,7 @@
 
 An application is made under this section when the Director of Area Mental Health Services receives a filled out application form that complies with the following:
 
-- **(a)** it is accompanied by a certificate issued under section 8B relating to the person that states a date of examination within the 3 days immediately before the date of the application; and
+- **(a)** it is accompanied by a certificate issued under section 8B relating to the person that states a date of examination within the 3 days immediately before the date of the application; and
 
 - **(b)** it states that the applicant is 18 years or over; and
 

@@ -34,11 +34,11 @@
 
     - **(ii)** ensure that the medical practitioner is able to examine the person, including calling for Police assistance under section 41; and
 
-  - **(e)** once a certificate is issued under section 8B(4)﻿(b), assist someone else to apply under section 8A for assessment of the person, or apply himself or herself if nobody else is willing to apply; and
+  - **(e)** once a certificate is issued under section 8B(4)﻿(b), assist someone else to apply under section 8A for assessment of the person, or apply himself or herself if nobody else is willing to apply; and
 
   - **(f)** arrange for an assessment examination to be conducted under section 9.
 
-- **(5)** A duly authorised officer who receives a request need not comply with subsections (3)﻿(a) or (4)﻿(a) to (d) if that officer has available to him or her a certificate issued under section 8B(4)﻿(b) by a medical practitioner who examined the person who is the subject of the request within the 72 hours before the receipt of the request.
+- **(5)** A duly authorised officer who receives a request need not comply with subsections (3)﻿(a) or (4)﻿(a) to (d) if that officer has available to him or her a certificate issued under section 8B(4)﻿(b) by a medical practitioner who examined the person who is the subject of the request within the 72 hours before the receipt of the request.
 
 - **(6)** A medical practitioner doing an examination under subsections (3)﻿(a) or (4)﻿(b) or (d) need not issue another certificate if that medical practitioner has available to him or her a certificate issued under section 8B(4)﻿(b) by a medical practitioner who examined the person who is the subject of the request within the 72 hours before the receipt of the request.
 

@@ -12,13 +12,13 @@
 - [Section 5: Powers to be exercised with proper respect for cultural identity and personal beliefs](sections/0005-powers-to-be-exercised-with-proper-respect-for-cultural-identity-and-p.md)
 - [Section 6: Interpreters to be provided](sections/0006-interpreters-to-be-provided.md)
 - [Section 7: Obligation to assign patient to responsible clinician](sections/0007-obligation-to-assign-patient-to-responsible-clinician.md)
-- [Section 7A: Medical practitioner or responsible clinician to consult](sections/0007a-medical-practitioner-or-responsible-clinician-to-consult.md)
+- [Section 7A: Practitioner or responsible clinician to consult](sections/0007a-practitioner-or-responsible-clinician-to-consult.md)
 
 ### Part 1: Compulsory assessment and treatment
 
 - [Section 8: Any person may fill out application form](sections/0008-any-person-may-fill-out-application-form.md)
 - [Section 8A: Application for assessment](sections/0008a-application-for-assessment.md)
-- [Section 8B: Medical practitioner's certificate to accompany application for assessment](sections/0008b-medical-practitioner-s-certificate-to-accompany-application-for-assess.md)
+- [Section 8B: Certificate to accompany application for assessment](sections/0008b-certificate-to-accompany-application-for-assessment.md)
 - [Section 9: Assessment examination to be arranged and conducted](sections/0009-assessment-examination-to-be-arranged-and-conducted.md)
 - [Section 10: Certificate of preliminary assessment](sections/0010-certificate-of-preliminary-assessment.md)
 - [Section 11: Further assessment and treatment for 5 days](sections/0011-further-assessment-and-treatment-for-5-days.md)

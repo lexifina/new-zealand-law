@@ -12,7 +12,7 @@
 
   - **(d)** of his or her right to appeal under section 83 where the Review Tribunal decides under section 79 that he or she is not fit to be released from compulsory status; and
 
-  - **(e)** of his or her right to seek a judicial inquiry under section 84; and
+  - **(e)** of his or her right to seek a judicial inquiry under section 84; and
 
   - **(f)** of all orders made by a court or the Review Tribunal in respect of his or her case; and
 

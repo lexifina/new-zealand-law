@@ -1,6 +1,8 @@
 # Section 9: Assessment examination to be arranged and conducted
 
-- **(1)** Where an application is made under section 8A, the Director of Area Mental Health Services, or a duly authorised officer acting with the authority of that Director, shall make the necessary arrangements for the proposed patient to undergo an assessment examination forthwith.
+- **(1)** When the Director of Area Mental Health Services or a duly authorised officer receives notice of an application made under section 8A from the health practitioner who issued the certificate accompanying that application, the Director of Area Mental Health Services must make the necessary arrangements for the proposed patient to immediately undergo an assessment examination.
+
+- **(1A)** Notice of an application made under section 8A may be given by any means, including by telephone.
 
 - **(2)** The arrangements required by subsection (1) shall include the following:
 
@@ -20,21 +22,18 @@
 
   - **(e)** ensuring, where necessary, that appropriate arrangements are made to convey the proposed patient at the required time to the place where the assessment examination is to be conducted, and, where it is necessary or desirable that the proposed patient be accompanied on the journey, ensuring that an appropriate person is available to do so.
 
-- **(3)** Every assessment examination shall be conducted by a medical practitioner (but not being the medical practitioner who issued the certificate under section 8B(4)﻿(b)), being—
+- **(3)** An assessment examination must be conducted by a health practitioner who is—
 
-  - **(a)** a psychiatrist approved by the Director of Area Mental Health Services for the purposes of the assessment examination or of assessment examinations generally; or
+  - **(a)** a psychiatrist approved by the Director of Area Mental Health Services for the purposes of the assessment examination, or of assessment examinations generally; or
 
-  - **(b)** if no such psychiatrist is reasonably available, some other medical practitioner who, in the opinion of the Director of Area Mental Health Services, is suitably qualified to conduct the assessment examination or assessment examinations generally.
+  - **(b)** if no such psychiatrist is reasonably available, a medical practitioner or nurse practitioner (not being a medical practitioner or nurse practitioner who issued the certificate under section 8B(4)﻿(b)) who, in the opinion of the Director of Mental Health, is suitably qualified to conduct the assessment examination or assessment examinations generally.
 
-- **(4)** For the purposes of subsection (1), an application under section 8A is deemed to have been made if the Director of Area Mental Health Services or a duly authorised officer receives notice of it from the medical practitioner who issued the certificate relating to the person under section 8B(4)﻿(b).
-  The medical practitioner may give notice by any means, including by telephone.
-  The assessment examination must not take place until the Director of Area Mental Health Services, or a duly authorised officer, or the medical practitioner who is to conduct the examination receives an application relating to the person and complying with section 8A.
+- **(4)** The Director of Mental Health may delegate his or her function under subsection (3)﻿(b) to the Director of Area Mental Health Services.
 
 ## History
 
-- Section 9(1): amended, on 1 April 2000, by section 76 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 9(1): replaced, on 31 January 2018, by section 8(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 9(1A): inserted, on 31 January 2018, by section 8(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 9(2)﻿(e): amended, on 1 April 2000, by section 9(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 9(3): amended, on 1 April 2000, by section 9(2)﻿(a) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 9(3): amended, on 1 April 2000, by section 9(2)﻿(b) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 9(3): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 9(4): replaced, on 1 April 2000, by section 9(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 9(3): replaced, on 31 January 2018, by section 8(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 9(4): replaced, on 31 January 2018, by section 8(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).

@@ -6,7 +6,7 @@
 
   - **(b)** thereafter at intervals of not longer than 6 months.
 
-- **(2)** The provisions of subsections (2), (4), and (8) to (12) of section 76 shall apply in respect of every review under this section as if it were a review under that section.
+- **(2)** The provisions of subsections (2), (4), and (8) to (12) of section 76 shall apply in respect of every review under this section as if it were a review under that section.
 
 - **(3)** At the conclusion of the review, the responsible clinician shall record his or her findings in a certificate of clinical review, stating—
 

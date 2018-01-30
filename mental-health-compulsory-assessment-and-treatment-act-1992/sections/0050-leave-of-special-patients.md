@@ -12,7 +12,7 @@
 
 - **(4)** In any case to which subsection (3) applies, the patient may be taken to the specified hospital by the Director, or by the Director of Area Mental Health Services, or by a duly authorised officer, or by any constable, or by any person to whom the charge of the patient has been entrusted during the period of leave.
 
-- **(5)** If the specified hospital is not the one from which the patient was on leave, the patient shall be received and detained there as if he or she had been transferred to that hospital pursuant to section 49.
+- **(5)** If the specified hospital is not the one from which the patient was on leave, the patient shall be received and detained there as if he or she had been transferred to that hospital pursuant to section 49.
 
 ## History
 

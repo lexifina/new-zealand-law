@@ -36,7 +36,7 @@
 
 - **(9)** Notwithstanding anything in subsection (8), if the patient is a special patient (other than a special patient to whom paragraph (e) of the definition of special patient in section 2(1) applies) he or she shall be dealt with in accordance with subsection (1) of section 47, and subsections (3) and (5) of that section shall apply.
 
-- **(9A)** Despite anything in subsection (8), if a patient or special patient is subject to a compulsory treatment order that was made following an application under section 136(2) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, he or she must be dealt with in accordance with section 47A.
+- **(9A)** Despite anything in subsection (8), if a patient or special patient is subject to a compulsory treatment order that was made following an application under section 136(2) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, he or she must be dealt with in accordance with section 47A.
 
 - **(10)** If the Review Tribunal considers that the patient is not fit to be released from compulsory status, the convener shall send a copy of the certificate of Tribunal review to each of the following:
 
@@ -52,7 +52,7 @@
 
   - **(f)** the patient's principal caregiver:
 
-  - **(g)** the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under Part 1:
+  - **(g)** the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under Part 1:
 
   - **(h)** a district inspector:
 
@@ -75,3 +75,4 @@
 - Section 79(6): replaced, on 1 April 2000, by section 43(b) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 79(9): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 79(9A): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 79(10)﻿(g): amended, on 31 January 2018, by section 15 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).

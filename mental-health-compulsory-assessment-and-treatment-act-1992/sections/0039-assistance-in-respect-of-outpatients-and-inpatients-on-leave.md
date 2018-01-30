@@ -6,7 +6,7 @@
 
   - **(b)** every patient who is subject to a community treatment order; and
 
-  - **(c)** every patient who is subject to an inpatient order but is on leave from the hospital in accordance with section 31.
+  - **(c)** every patient who is subject to an inpatient order but is on leave from the hospital in accordance with section 31.
 
 - **(2)** Anyone may at any time request the advice or assistance of a duly authorised officer in relation to any aspect of the care, treatment, or conduct of a patient to whom this section applies.
 

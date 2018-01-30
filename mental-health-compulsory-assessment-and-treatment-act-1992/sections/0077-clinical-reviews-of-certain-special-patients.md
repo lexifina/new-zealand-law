@@ -6,7 +6,7 @@
 
   - **(b)** thereafter at intervals of not longer than 6 months.
 
-- **(2)** The provisions of subsections (2), (4), and (8) to (12) of section 76 shall apply in respect of every review under this section as if it were a review under that section.
+- **(2)** The provisions of subsections (2), (4), and (8) to (12) of section 76 shall apply in respect of every review under this section as if it were a review under that section.
 
 - **(3)** In the case of a special patient who was ordered to be detained following a finding of unfitness to stand trial, the following provisions shall apply to any review of that patient's condition under this section:
 

@@ -2,7 +2,7 @@
 
 - **(1)** A duly authorised officer who is intending or attempting to do any thing specified in section 38(4)﻿(b) or (d) or section 40(2) may call to his or her assistance a constable.
 
-- **(2)** A constable called to the assistance of a duly authorised officer for the purposes described in section 38(4)﻿(b) or (d) or section 40(2)—
+- **(2)** A constable called to the assistance of a duly authorised officer for the purposes described in section 38(4)﻿(b) or (d) or section 40(2)—
 
   - **(a)** may enter the premises where the person or proposed patient or patient is; and
 
@@ -34,7 +34,7 @@
 
     - **(ii)** the time it takes to conduct whichever of the following the proposed patient or patient was refusing to attend for:
 
-      - **(A)** an assessment examination under section 9; or
+      - **(A)** an assessment examination under section 9; or
 
       - **(B)** an assessment to which a notice given under section 11 or section 13 relates; or
 

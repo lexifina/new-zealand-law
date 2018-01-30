@@ -6,4 +6,4 @@ Where, before the commencement of this Act,—
 
 - **(b)** an application was made under section 21 of that Act for a reception order in respect of any person,—
 
-but no reception order has been made, the notification or application shall be deemed for the purposes of this Act to be an application to the court for a compulsory treatment order, and shall be determined under Part 2 accordingly.
+but no reception order has been made, the notification or application shall be deemed for the purposes of this Act to be an application to the court for a compulsory treatment order, and shall be determined under Part 2 accordingly.

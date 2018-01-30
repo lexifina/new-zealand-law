@@ -16,7 +16,7 @@
 
   - **(b)** full particulars of the reasons for his or her opinion of the patient's condition, and any relevant reports from other health professionals involved in the case; and
 
-  - **(c)** a copy of any notice given to the patient under section 13(1).
+  - **(c)** a copy of any notice given to the patient under section 13(1).
 
 - **(3)** If the responsible clinician is of the opinion that the patient is not mentally disordered, that clinician shall direct that the patient be released from compulsory status forthwith (but without prejudice to the making of a further application under section 8A in respect of the patient at some time in the future).
 
@@ -32,7 +32,7 @@
 
   - **(d)** the patient's principal caregiver:
 
-  - **(e)** the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under this Part:
+  - **(e)** the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under this Part:
 
   - **(f)** a district inspector:
 
@@ -55,4 +55,5 @@
 ## History
 
 - Section 12(3): amended, on 1 April 2000, by section 76 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 12(5)﻿(e): amended, on 31 January 2018, by section 11 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 12(12): amended, on 1 April 2000, by section 12 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

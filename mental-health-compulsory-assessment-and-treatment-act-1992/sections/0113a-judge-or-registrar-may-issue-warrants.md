@@ -6,7 +6,7 @@
 
     - **(i)** is required to attend at any place for—
 
-      - **(A)** an assessment examination under section 9; or
+      - **(A)** an assessment examination under section 9; or
 
       - **(B)** an assessment to which a notice given under section 11 or section 13 relates; or
 

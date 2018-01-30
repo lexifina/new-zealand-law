@@ -8,7 +8,7 @@
 
   - **(c)** a statement of the right of the person receiving the documents to appear before the court and be heard in respect of the application.
 
-- **(2)** A responsible clinician who applies to the court under section 14(4) must give a copy of the documents to each of the following persons:
+- **(2)** A responsible clinician who applies to the court under section 14(4) must give a copy of the documents to each of the following persons:
 
   - **(a)** any welfare guardian of the patient:
 
@@ -16,7 +16,7 @@
 
   - **(c)** the patient's principal caregiver:
 
-  - **(d)** the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under this Part:
+  - **(d)** the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under this Part:
 
   - **(e)** the Director of Area Mental Health Services:
 
@@ -44,3 +44,4 @@
 ## History
 
 - Section 14A: inserted, on 1 April 2000, by section 15(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 14A(2)﻿(d): amended, on 31 January 2018, by section 12 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).

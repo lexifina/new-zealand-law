@@ -4,7 +4,7 @@
 
 - **(2)** Notwithstanding any of the preceding provisions of this Part, a compulsory treatment order in respect of any person shall cease to have effect if that person—
 
-  - **(a)** becomes subject to an order under section 24 or section 34 of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
+  - **(a)** becomes subject to an order under section 24 or section 34 of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
 
   - **(b)** is sentenced by a court to be detained in a prison.
 

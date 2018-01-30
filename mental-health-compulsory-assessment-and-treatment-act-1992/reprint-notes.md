@@ -24,6 +24,8 @@ Part 2 subpart 8
 
 Intelligence and Security Act 2017 (2017 No 10): section 335
 
+Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016
+
 District Court Act 2016 (2016 No 49): section 261
 
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): section 144
@@ -36,7 +38,7 @@ Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Court Martial Act 2007 (2007 No 101): section 87
 
-Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): section 81
+Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): section 81
 
 Crimes of Torture Amendment Act 2006 (2006 No 68): section 12
 

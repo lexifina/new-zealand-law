@@ -20,7 +20,7 @@
 
 - **(2)** The superintendent of an institution, or any other officer of the institution authorised by the superintendent, may make an application under section 8A in respect of a person detained in the institution if the superintendent has reasonable grounds to believe that the person may be mentally disordered.
 
-- **(3)** An application under subsection (2) is dealt with under Parts 1 and 2, subject to the following provisions:
+- **(3)** An application under subsection (2) is dealt with under Parts 1 and 2, subject to the following provisions:
 
   - **(a)** if the detained person is already subject to the process described in sections 9 to 16, he or she remains subject to that process:
 

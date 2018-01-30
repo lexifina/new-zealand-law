@@ -44,7 +44,7 @@
 
     - **(iii)** the patient's principal caregiver:
 
-    - **(iv)** the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under Part 1:
+    - **(iv)** the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under Part 1:
 
     - **(v)** a district inspector:
 
@@ -72,4 +72,5 @@
 - Section 76(6): replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 76(6A): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 76(7)﻿(a): repealed, on 1 April 2000, by section 40(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 76(7)﻿(b)﻿(iv): amended, on 31 January 2018, by section 14 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 76(9): replaced, on 1 April 2000, by section 40(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

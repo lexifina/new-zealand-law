@@ -6,7 +6,7 @@
 
   - **(a)** such of the registers and records required to be kept by or under this Act, and such orders and other documents relating to any of the patients, as the district inspector or the official visitor requires to be so produced; and
 
-  - **(b)** all letters and other postal packets withheld by the responsible clinician pursuant to section 123 or section 124.
+  - **(b)** all letters and other postal packets withheld by the responsible clinician pursuant to section 123 or section 124.
 
 - **(3)** The district inspector or the official visitor may sign any such registers, records, and books under the last entry.
 

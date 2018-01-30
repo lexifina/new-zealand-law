@@ -20,7 +20,7 @@
 
     - **(ii)** sections 13 to 15 and 17 to 27 apply, with any necessary modifications, to the re-assessment:
 
-  - **(c)** when the direction is given under subsection (3)﻿(a) or (b), the patient, or a person specified in section 10(4)﻿(a)﻿(ii) to (v), may apply to the court to have the patient's condition reviewed under section 16.
+  - **(c)** when the direction is given under subsection (3)﻿(a) or (b), the patient, or a person specified in section 10(4)﻿(a)﻿(ii) to (v), may apply to the court to have the patient's condition reviewed under section 16.
 
 - **(5)** The responsible clinician may not give a direction under subsection (3)﻿(a) in respect of any patient more than twice in any 6-month period.
 
@@ -30,7 +30,7 @@
 
   - **(b)** the patient's principal caregiver:
 
-  - **(c)** the medical practitioner who usually attended the patient immediately before the patient was required to undergo assessment and treatment under Part 1:
+  - **(c)** the primary health care provider who usually attended the patient immediately before the patient was required to undergo assessment and treatment under Part 1:
 
   - **(d)** a district inspector:
 
@@ -44,3 +44,4 @@
 - Section 29(4): inserted, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 29(5): inserted, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 29(6): inserted, on 1 April 2000, by section 22(3) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 29(6)﻿(c): amended, on 31 January 2018, by section 13 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
