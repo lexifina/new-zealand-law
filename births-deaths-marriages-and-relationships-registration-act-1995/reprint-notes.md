@@ -31,13 +31,15 @@ Intelligence and Security Act 2017 (2017 No 10): sections 246–249
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
+Burial and Cremation Amendment Act 2016 (2016 No 74): section 11
+
 District Court Act 2016 (2016 No 49): section 261
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015
 
 Passports Amendment Act 2013 (2013 No 127): section 5
 
-Births, Deaths, Marriages, and Relationships Registration Amendment Act (No 2) 2013
+Births, Deaths, Marriages, and Relationships Registration Amendment Act (No 2) 2013
 
 Education Amendment Act 2013 (2013 No 34): section 43
 

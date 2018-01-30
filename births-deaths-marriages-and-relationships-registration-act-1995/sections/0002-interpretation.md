@@ -76,8 +76,6 @@ and, in relation to any person, means a death certificate containing registered 
 
 **doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
-**doctor's certificate**, in relation to a death or a body, means a doctor's certificate referred to in sections 46B and 46C of the Burial and Cremation Act 1964 relating to the cause of death or, as the case may be, the cause of death of the person whose body it is
-
 **document** means a document in any form; and includes any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced; and **documentary** has a corresponding meaning
 
 **Family Court** means the division of the District Court known, in accordance with section 4 of the Family Court Act 1980, as the Family Court
@@ -187,7 +185,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 - Section 2 *Director-General of an intelligence and security agency*: inserted, on 28 September 2017, by section 246(2) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2 *Director of Security*: repealed, on 28 September 2017, by section 246(1) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2 *doctor*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2 *doctor's certificate*: substituted, on 24 January 2009, by section 7(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *doctor's certificate*: repealed, on 31 January 2018, by section 11 of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2 *Family Court*: replaced, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 2 *foreign registration authority*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 *funeral director*: repealed, on 24 January 2009, by section 7(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
