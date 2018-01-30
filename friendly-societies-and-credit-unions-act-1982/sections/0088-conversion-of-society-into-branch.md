@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsection (2), a registered society may, by resolution, determine to become a branch of another registered society or of any registered branch of that other society.
 
-- **(2)** A resolution under this section shall be passed in the same manner as if it were a special resolution specified under section 82(1) with the words “a majority” substituted for the words “75%” in both places where they occur in paragraph (b) of that subsection.
+- **(2)** A resolution under this section shall be passed in the same manner as if it were a special resolution specified under section 82(1) with the words “a majority” substituted for the words “75%” in both places where they occur in paragraph (b) of that subsection.
 
 - **(3)** If the rules of the society do not comply with all the provisions of this Act in respect of the registration of branches, the meeting at which the resolution is passed may amend the rules so as to bring them into compliance with this Act.
 

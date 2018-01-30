@@ -26,6 +26,6 @@
 
 ## History
 
-- Section 117(2): substituted, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 117(2): substituted, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).
 - Section 117(2): amended, on 31 August 2012, by section 12(1) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 - Section 117(5) proviso: amended, on 31 August 2012, by section 12(2) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).

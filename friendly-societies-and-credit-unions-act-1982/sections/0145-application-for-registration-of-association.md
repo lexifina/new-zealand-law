@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 145(2): amended, on 20 September 2007, by section 10 of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+- Section 145(2): amended, on 20 September 2007, by section 10 of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).

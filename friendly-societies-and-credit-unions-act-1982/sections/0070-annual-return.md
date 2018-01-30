@@ -14,7 +14,7 @@
 
   - **(d)** shall have attached a list containing the names, addresses, and designations of the committee of management, the secretary, treasurer, and other principal officers, the trustees, and those persons who are authorised to sue and be sued on behalf of the society or branch; and
 
-  - **(e)** shall be accompanied by a statement giving details of the total number of members in each category of member as recorded in the register kept pursuant to section 40.
+  - **(e)** shall be accompanied by a statement giving details of the total number of members in each category of member as recorded in the register kept pursuant to section 40.
 
 - **(4)** In the case of a branch, the annual return, list, and statement shall be sent to the Registrar under the hand of the secretary of the society of which the branch forms part or, alternatively, may be comprised in the annual return of that society.
 

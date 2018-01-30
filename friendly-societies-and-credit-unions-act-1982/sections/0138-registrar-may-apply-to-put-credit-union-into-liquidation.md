@@ -12,4 +12,4 @@ On the application of the Registrar, the High Court may appoint a liquidator of 
 
 ## History
 
-- Section 138: substituted, on 22 November 2006, by section 10 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 138: substituted, on 22 November 2006, by section 10 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).

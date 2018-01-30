@@ -1,6 +1,6 @@
 # Section 155: Status of trustees and officers for purposes of Crimes Act 1961
 
-- **(1)** The trustees of a registered society or branch or credit union shall be deemed to be trustees within the meaning of section 229 of the Crimes Act 1961.
+- **(1)** The trustees of a registered society or branch or credit union shall be deemed to be trustees within the meaning of section 229 of the Crimes Act 1961.
 
 - **(2)**
 

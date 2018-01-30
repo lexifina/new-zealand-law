@@ -26,7 +26,7 @@
 
 - **(12)** The inspection of the books and accounts of the credit union by every person having an interest in the funds of the credit union.
 
-- **(13)** The manner in which disputes of a kind referred to in section 78(2) must be settled.
+- **(13)** The manner in which disputes of a kind referred to in section 78(2) must be settled.
 
 > Schedule 4 clause 13: substituted, on 15 April 2004, by section 7 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
 

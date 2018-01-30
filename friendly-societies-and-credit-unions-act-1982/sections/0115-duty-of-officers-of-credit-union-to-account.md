@@ -12,6 +12,6 @@
 
 - **(2)** In case of any neglect or refusal to deliver the account or to pay over the money or to deliver the property in accordance with subsection (1), the trustees or authorised officers of the credit union—
 
-  - **(a)** may sue upon any bond or security given under section 114; or
+  - **(a)** may sue upon any bond or security given under section 114; or
 
   - **(b)** may apply to the District Court for an order requiring the officer to remedy that neglect or to comply with the provisions of subsection (1).

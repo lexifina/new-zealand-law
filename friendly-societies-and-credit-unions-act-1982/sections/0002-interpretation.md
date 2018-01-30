@@ -94,9 +94,9 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *exempt society* or *exempt branch* or *exempt credit union*: repealed, on 1 April 2014, by section 64(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 *financial statements*: inserted, on 1 April 2014, by section 64(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 *generally accepted accounting practice*: inserted, on 1 April 2014, by section 64(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 2 *Government Actuary*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2 *Government Actuary*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2 *licensed auditor*: repealed, on 1 April 2014, by section 64(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 2 *licensed insurer*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 2 *licensed insurer*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2 *non-GAAP standard*: inserted, on 1 April 2014, by section 64(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 *qualified auditor*: inserted, on 1 April 2014, by section 64(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 *registered audit firm*: repealed, on 1 April 2014, by section 64(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

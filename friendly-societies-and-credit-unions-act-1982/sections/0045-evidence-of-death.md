@@ -4,7 +4,7 @@
 
   - **(a)** of a death certificate (within the meaning of section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995) relating to the death of the member or other person; or
 
-  - **(ab)** of a doctor's certificate (within the meaning of section 2(1) of the Burial and Cremation Act 1964) relating to the death of the member or other person; or
+  - **(ab)** of a certificate of cause of death (as defined in section 2(1) of the Burial and Cremation Act 1964) relating to the death of the member or other person; or
 
   - **(b)** of the grant of probate of the will of the member or other person or of letters of administration to his estate.
 
@@ -14,4 +14,5 @@
 
 - Section 45(1)﻿(a): substituted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 45(1)﻿(ab): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 45(1)﻿(ab): amended, on 31 January 2018, by section 11 of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 45(2): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

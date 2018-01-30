@@ -16,7 +16,7 @@
 
   - **(b)** transferring its engagements to another registered society or company registered under the Companies Act 1993—
 
-  the Registrar shall not register the copy before the expiry of a period of 6 weeks commencing with the day on which he receives it, or, where objection has been made under section 85, he shall not register the copy until the period specified in subsection (3) of that section has expired.
+  the Registrar shall not register the copy before the expiry of a period of 6 weeks commencing with the day on which he receives it, or, where objection has been made under section 85, he shall not register the copy until the period specified in subsection (3) of that section has expired.
 
 ## History
 

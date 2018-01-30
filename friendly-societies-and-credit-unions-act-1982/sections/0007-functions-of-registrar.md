@@ -8,7 +8,7 @@
 
   - **(a)** the power to request and be supplied with information or reports (including actuarial reports) from registered societies, branches (whether registered or not), or credit unions, whether regularly or otherwise, and whether in respect of any class or classes of society, branch, or credit union, or in respect of any society, branch, or credit union in particular; and
 
-  - **(b)** the power to inspect any accounting records or other documents pursuant to section 8.
+  - **(b)** the power to inspect any accounting records or other documents pursuant to section 8.
 
 ## History
 

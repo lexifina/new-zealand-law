@@ -2,7 +2,7 @@
 
 - **(1)** The provisions of sections 12, 16, 17, 18, 22, 23, 24(1), 25, 26, 27, and 28 shall, as far as they are applicable and with any necessary modification, apply in respect of credit unions as if—
 
-  - **(a)** the references to societies and Schedule 2 or Schedule 3 were references to credit unions and Schedule 4 respectively; and
+  - **(a)** the references to societies and Schedule 2 or Schedule 3 were references to credit unions and Schedule 4 respectively; and
 
   - **(b)** the reference in section 12(1) to 7 adult members were a reference to 21 members and each of the 21 members is—
 
