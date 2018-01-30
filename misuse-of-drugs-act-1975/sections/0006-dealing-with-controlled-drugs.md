@@ -2,7 +2,7 @@
 
 - **(1)** Except as provided in section 8, or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
 
-  - **(a)** import into or export from New Zealand any controlled drug, other than a controlled drug specified or described in Part 6 of Schedule 3; or
+  - **(a)** import into or export from New Zealand any controlled drug; or
 
   - **(b)** produce or manufacture any controlled drug; or
 
@@ -50,7 +50,7 @@
 
 ## History
 
-- Section 6(1)﻿(a): replaced, on 6 November 1986, by section 2 of the Misuse of Drugs Amendment Act 1986 (1986 No 102).
+- Section 6(1)﻿(a): replaced, on 31 January 2018, by section 5 of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 - Section 6(2): replaced, on 16 October 1978, by section 3(1) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
 - Section 6(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(2A): inserted, on 16 October 1978, by section 4(1) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).

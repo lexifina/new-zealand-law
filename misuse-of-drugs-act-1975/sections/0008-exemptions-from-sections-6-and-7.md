@@ -1,12 +1,8 @@
 # Section 8: Exemptions from sections 6 and 7
 
-- **(1)** In subsection (2), references to a medical practitioner, dentist, veterinarian, midwife, nurse practitioner, optometrist, designated prescriber, or pharmacist mean a medical practitioner, dentist, veterinarian, midwife, nurse practitioner, optometrist, designated prescriber, or pharmacist, acting as such in the course of his or her practice or employment, and references to the supply of controlled drugs include an offer to supply controlled drugs.
+- **(1)** Despite sections 6 and 7,—
 
-- **(2)** Notwithstanding anything in section 6 or section 7, but subject to sections 22 to 25 and any prohibitions, limitations, restrictions, or conditions, imposed thereby or thereunder or by or pursuant to any regulations under this Act,—
-
-  - **(a)** any medical practitioner, dentist or veterinarian may prescribe, produce, manufacture, supply, or administer controlled drugs:
-
-  - **(aa)**
+  - **(a)** any medical practitioner, dentist, or veterinarian may prescribe, produce, manufacture, supply, or administer controlled drugs:
 
   - **(b)** any pharmacist or any person with the authority and under the immediate supervision of a pharmacist may produce, manufacture, or supply controlled drugs—
 
@@ -16,21 +12,17 @@
 
     - **(iii)** pursuant to a prescription or order issued by a medical practitioner, dentist, nurse practitioner, optometrist, midwife, designated prescriber, or veterinarian:
 
-  - **(ba)**
-
-  - **(c)** any person for whom a controlled drug is supplied by a medical practitioner or dentist, or prescribed by a medical practitioner or dentist and lawfully supplied, may administer that drug to himself in accordance with the advice of the medical practitioner or dentist who supplied or prescribed it:
+  - **(c)** any person for whom a controlled drug is supplied by a medical practitioner or dentist, or prescribed by a medical practitioner or dentist and lawfully supplied, may administer that drug to himself or herself in accordance with the advice of the medical practitioner or dentist who supplied or prescribed it:
 
   - **(d)** any person having the care of a patient for whom a controlled drug is supplied by a medical practitioner or dentist, or prescribed by a medical practitioner or dentist and lawfully supplied, may administer that drug to that patient in accordance with the advice of the medical practitioner or dentist who supplied or prescribed it:
 
-  - **(da)**
-
   - **(e)** any person having the care of an animal for which a controlled drug is supplied by a veterinarian, or prescribed by a veterinarian and lawfully supplied, may administer that drug to that animal in accordance with the advice of the veterinarian who supplied or prescribed it:
 
-  - **(f)** any district health board established by or under the New Zealand Public Health and Disability Act 2000 or other corporate body, and any individual person being the manager or person licensed to carry on a hospital or any other institution, having the care of patients for whom controlled drugs are lawfully prescribed or supplied, may possess those drugs for the purposes of the treatment of those patients:
+  - **(f)** any district health board established by or under the New Zealand Public Health and Disability Act 2000 or other corporate body, and any individual person who is the manager or person licensed to carry on a hospital or any other institution, that has the care of patients for whom controlled drugs are lawfully prescribed or supplied may possess those drugs for the purposes of the treatment of those patients:
 
-  - **(g)** any person in the service of the Crown or any Medical Officer of Health or any pharmacist approved by a Medical Officer of Health may procure and possess a controlled drug for the purposes of and in connection with his official duties:
+  - **(g)** any person in the service of the Crown, or any Medical Officer of Health or any pharmacist approved by a Medical Officer of Health, may procure and possess a controlled drug for the purposes of and in connection with his or her official duties:
 
-  - **(h)** any carrier may possess a controlled drug in the course of carriage to such extent as is necessary or incidental to his business:
+  - **(h)** any carrier may possess a controlled drug in the course of carriage to such extent as is necessary or incidental to the carrier’s business:
 
   - **(i)** any person who is permitted by or under this Act to import, export, supply, or administer a controlled drug may procure that drug from a person lawfully entitled to supply it and may possess that drug in the manner and for the purposes expressed or implied in that authority:
 
@@ -40,54 +32,60 @@
 
   - **(l)** a person may, while entering or leaving New Zealand, possess a controlled drug required for treating the medical condition of the person or any other person in his or her care or control, if the quantity of drug is no greater than that required for treating the medical condition for 1 month, and the drug was—
 
-    - **(i)** lawfully supplied to the person by a medical practitioner, nurse practitioner, optometrist, midwife, designated prescriber (as defined in section 2(1) of the Medicines Act 1981), or dentist in New Zealand; or
+    - **(i)** lawfully supplied to the person by a medical practitioner, nurse practitioner, optometrist, midwife, designated prescriber, or dentist in New Zealand; or
 
-    - **(ii)** prescribed by a medical practitioner, nurse practitioner, optometrist, midwife, designated prescriber (as defined in section 2(1) of the Medicines Act 1981), or dentist, and lawfully supplied to the person in New Zealand; or
+    - **(ii)** prescribed by a medical practitioner, nurse practitioner, optometrist, midwife, designated prescriber, or dentist, and lawfully supplied to the person in New Zealand; or
 
-    - **(iii)** lawfully supplied to the person overseas and supplied for the purpose of treating a medical condition.
+    - **(iii)** lawfully supplied to the person overseas and supplied for the purpose of treating a medical condition:
 
-- **(2A)** Despite sections 6 and 7, but subject to sections 22 to 25 and any prohibitions, limitations, restrictions, or conditions imposed under those sections or any regulations made under this Act,—
+  - **(m)** a designated prescriber, nurse practitioner, optometrist, or midwife who is authorised by regulations made under this Act to prescribe controlled drugs of any specified class or description may prescribe, supply, or administer such drugs:
 
-  - **(a)** a designated prescriber, nurse practitioner, optometrist, or midwife who is authorised by regulations made under this Act to prescribe controlled drugs of any specified class or description, may prescribe, supply, or administer such drugs:
+  - **(n)** a person who is authorised to issue a standing order may include in a standing order authority to supply and administer controlled drugs of any specified class or description, and a person who is authorised under a standing order to supply and administer any controlled drugs may supply and administer those drugs in accordance with that standing order.
 
-  - **(b)** a person who is authorised to issue a standing order may include in a standing order authority to supply and administer controlled drugs of any specified class or description, and a person who is authorised under a standing order to supply and administer any controlled drugs may supply and administer those drugs in accordance with that standing order.
+- **(2)** However, subsection (1) is subject to any prohibitions, limitations, restrictions, or conditions imposed by any regulations made under this Act.
 
-- **(2B)** In subsection (2A),—
+- **(3)** Nothing in subsection (1) or (2) overrides—
 
-  - **(a)** references to a **designated prescriber** or a **person authorised under a standing order to supply and administer any controlled drugs**, mean a designated prescriber or person acting in the course of his or her practice or employment; and
+  - **(a)** sections 22 to 25; or
 
-  - **(b)** references to the **supply of controlled drugs** include an offer to supply controlled drugs.
+  - **(b)** any prohibitions, limitations, restrictions, or conditions imposed under any of those sections.
 
-- **(3)** Subject to section 22 and to any regulations under this Act and to any other enactment or rule of law prohibiting, restricting, or regulating the import, export, supply, or administration of drugs, any person may—
+- **(4)** Despite section 6(1)﻿(a), any person may import, export, supply, administer, or possess any controlled drug specified or described in Part 6 of Schedule 3.
 
-  - **(a)** import or export any controlled drug specified or described in Part 6 of Schedule 3:
+- **(5)** However, subsection (4) is subject to any prohibitions, limitations, restrictions, or conditions imposed by any regulations made under this Act.
 
-  - **(b)** supply or administer any controlled drug specified or described in the said Part 6.
+- **(6)** Nothing in subsection (4) or (5) overrides—
+
+  - **(a)** section 22; or
+
+  - **(b)** any prohibitions, limitations, restrictions, or conditions imposed under that section; or
+
+  - **(c)** any other enactment.
+
+- **(7)** In this section,—
+
+  - **(a)** a reference to a person of any of the following descriptions is a reference to that person acting in the course of his or her practice or employment:
+
+    - **(i)** medical practitioner:
+
+    - **(ii)** dentist:
+
+    - **(iii)** veterinarian:
+
+    - **(iv)** pharmacist:
+
+    - **(v)** midwife:
+
+    - **(vi)** nurse practitioner:
+
+    - **(vii)** optometrist:
+
+    - **(viii)** designated prescriber:
+
+    - **(ix)** person authorised under a standing order authority; and
+
+  - **(b)** a reference to the supply of controlled drugs includes an offer to supply a controlled drug.
 
 ## History
 
-- Section 8(1): amended, on 1 July 2014, by section 42(1) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(1): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
-- Section 8(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 8(1): amended, on 22 October 2003, by section 3(1) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
-- Section 8(1): amended, on 28 August 1990, by section 14(1)﻿(a) of the Nurses Amendment Act 1990 (1990 No 107).
-- Section 8(1): amended, on 28 August 1990, by section 14(1)﻿(b) of the Nurses Amendment Act 1990 (1990 No 107).
-- Section 8(2)﻿(a): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
-- Section 8(2)﻿(aa): repealed, on 1 July 2014, by section 42(2) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)﻿(b): replaced, on 22 October 2003, by section 3(2) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
-- Section 8(2)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 8(2)﻿(b)﻿(iii): amended, on 1 July 2014, by section 42(3) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)﻿(ba): repealed, on 1 July 2014, by section 42(4) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)﻿(da): repealed, on 1 July 2014, by section 42(5) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)﻿(e): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
-- Section 8(2)﻿(f): replaced, on 1 July 1983, by section 32 of the Health Reforms (Transfers) Act 1993 (1993 No 23).
-- Section 8(2)﻿(f): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 8(2)﻿(g): replaced, on 1 July 1993, by section 32 of the Health Reforms (Transfers) Act 1993 (1993 No 23).
-- Section 8(2)﻿(l): inserted, on 15 November 2000, by section 8 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
-- Section 8(2)﻿(l)﻿(i): amended, on 1 July 2014, by section 42(6) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)﻿(l)﻿(ii): amended, on 1 July 2014, by section 42(6) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2A): inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 8(2A)﻿(a): amended, on 1 July 2014, by section 42(7) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2A)﻿(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 8(2B): inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 8(3)﻿(a): amended, on 2 September 1996, by section 4 of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Section 8: replaced, on 31 January 2018, by section 6 of the Misuse of Drugs Amendment Act 2016 (2016 No 80).

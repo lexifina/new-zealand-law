@@ -38,11 +38,11 @@
 
   **Minister** means the Minister of Health
 
-  **nurse practitioner** means a health practitioner—
+  **nurse practitioner** means a health practitioner who—
 
-  - **(a)** who is, or is deemed to be, registered with the Nursing Council as a practitioner of the profession of nursing; and
+  - **(a)** is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice permits the performance of nurse practitioner functions; and
 
-  - **(b)** for whom the Nursing Council has authorised a scope of practice that includes prescribing medicines
+  - **(b)** holds a current practising certificate
 
   **Nursing Council** means the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003
 
@@ -75,6 +75,12 @@
   - **(f)** any other plant which is declared to be a prohibited plant by regulations made under this Act
 
   **registered health professional** means a health practitioner who is, or is deemed to be, registered with an authority established or continued by section 114 of the Health Practitioners Competence Assurance Act 2003 as a practitioner of a particular health profession
+
+  **registered nurse** means a health practitioner who—
+
+  - **(a)** is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice permits the performance of registered nurse functions; and
+
+  - **(b)** holds a current practising certificate
 
   **standing order** has the same meaning as it has in section 2(1) of the Medicines Act 1981
 
@@ -109,7 +115,7 @@
 - Section 2(1) *designated prescriber*: inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) *medical practitioner*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *midwife*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) ***nurse practitioner***: inserted, on 1 July 2014, by section 41 of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) *nurse practitioner*: replaced, on 31 January 2018, by section 4(2) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 - Section 2(1) ***Nursing Council***: inserted, on 1 July 2014, by section 41 of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) ***optometrist***: inserted, on 1 July 2014, by section 41 of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) ***Optometrists and Dispensing Opticians Board***: inserted, on 1 July 2014, by section 41 of the Medicines Amendment Act 2013 (2013 No 141).
@@ -119,6 +125,7 @@
 - Section 2(1) *prohibited plant* paragraph (e): replaced, on 13 January 1988, by section 2(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 2(1) *registered health professional*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *registered midwife*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *registered nurse*: inserted, on 31 January 2018, by section 4(1) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 - Section 2(1) *standing order*: inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) *temporary class drug*: repealed, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) *temporary class drug notice*: repealed, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).

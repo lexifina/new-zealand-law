@@ -22,11 +22,14 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Statutes Amendment Act 2016 (2016 No 104):
 Part 19
 
+Misuse of Drugs Amendment Act 2016
+
 Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016
 
 Misuse of Drugs Amendment Act 2015
 
-Medicines Amendment Act 2013 (2013 No 141): sections 41–47
+Medicines Amendment Act 2013 (2013 No 141):
+Part 2 subpart 1
 
 Psychoactive Substances Act 2013 (2013 No 53): section 110(1)
 
@@ -40,7 +43,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Misuse of Drugs (Classification of Tapentadol) Order 2011 (SR 2011/247): clause 3
 
-Misuse of Drugs Amendment Act (No 2) 2011
+Misuse of Drugs Amendment Act (No 2) 2011
 
 Misuse of Drugs Amendment Act 2011
 
@@ -48,7 +51,7 @@ Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009
 
 Misuse of Drugs (Classification of Ketamine) Order 2009
 
-Misuse of Drugs Amendment Act 2010
+Misuse of Drugs Amendment Act 2010
 
 Policing Act 2008 (2008 No 72): sections 116(a)﻿(i), (ii), (iv), (b), 130(1)
 
@@ -66,7 +69,7 @@ Misuse of Drugs Amendment Act 2005
 
 Corrections Act 2004 (2004 No 50): section 206
 
-Misuse of Drugs Amendment Act (No 2) 2003
+Misuse of Drugs Amendment Act (No 2) 2003
 
 Misuse of Drugs Amendment Act 2003
 
@@ -96,7 +99,7 @@ Misuse of Drugs Amendment Act 1998
 
 Postal Services Act 1998 (1998 No 2): section 62(1)
 
-Misuse of Drugs Amendment Act (No 2) 1997
+Misuse of Drugs Amendment Act (No 2) 1997
 
 Misuse of Drugs Amendment Act 1997
 
@@ -124,7 +127,7 @@ Misuse of Drugs Amendment Act 1985 (1985 No 130)
 
 Criminal Justice Act 1985 (1985 No 120): section 150(1)
 
-Misuse of Drugs Order (No 2) 1984
+Misuse of Drugs Order (No 2) 1984
 
 Misuse of Drugs Order 1984
 
