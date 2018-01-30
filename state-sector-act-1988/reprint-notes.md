@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 State Sector (Oranga Tamariki—Ministry for Children) Order 2017
 
+State Sector (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017
+
 Statutes Repeal Act 2017 (2017 No 23): sections 3(2), 4(1)
 
 Education (Update) Amendment Act 2017 (2017 No 20): section 161(1)

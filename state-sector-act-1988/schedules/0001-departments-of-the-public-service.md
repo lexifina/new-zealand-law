@@ -60,6 +60,8 @@ State Services Commission
 
 Statistics New Zealand
 
+Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency
+
 The Treasury
 
 > Schedule 1 Archives New Zealand: repealed, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
@@ -189,6 +191,8 @@ The Treasury
 > Schedule 1 State Insurance Office: repealed, on 28 June 1990, by section 23(1) of the State Insurance Act 1990 (1990 No 36).
 
 > Schedule 1 Statistics New Zealand: inserted, on 15 December 1994, by section 2(6) of the Statistics Amendment Act 1994 (1994 No 159).
+
+> Schedule 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: inserted, on 31 January 2018, by clause 3 of the State Sector (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017 (LI 2017/292).
 
 > Schedule 1 Valuation Department: repealed, on 1 July 1998, by section 14(2) of the Valuation Department (Restructuring) Act 1998 (1998 No 70).
 
