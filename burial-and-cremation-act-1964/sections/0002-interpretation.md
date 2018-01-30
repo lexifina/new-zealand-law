@@ -8,6 +8,8 @@
 
   **cemetery** means any land held, taken, purchased, acquired, set apart, dedicated, or reserved, under the provisions of any Act or before the commencement of this Act, exclusively for the burial of the dead generally, and, where the context so permits, includes a closed cemetery
 
+  **certificate of cause of death**, in relation to a death or a body, means a certificate referred to in section 46B or 46C relating to the cause of death or, as the case may require, the cause of death of the person whose body it is
+
   **closed cemetery** means a cemetery which has been closed by a closing order and **closed burial ground** has a corresponding meaning
 
   **closing order** means an order made under paragraph (a) of subsection (1) of section 41 before 1 January 1969, or a notice published under that paragraph after that date, or an Order in Council made under any corresponding former provision
@@ -26,25 +28,29 @@
 
   **disposal** includes burial and cremation
 
-  **doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
-
-  **doctor's certificate**, in relation to a death or a body, means a doctor's certificate referred to in section 46B or 46C relating to the cause of death or, as the case may require, the cause of death of the person whose body it is
-
   **financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
 
   **funeral director** means a person whose business is or includes disposing of bodies
 
   **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
-  **give a doctor's certificate**, in relation to a person's death, means complete and sign a doctor's certificate and give it to the person having charge of the person's body
+  **give a certificate of cause of death**, in relation to a person's death, means complete and sign a certificate of cause of death and give it to the person having charge of the person's body
 
   **guardian** means a person appointed to be a guardian under section 14
+
+  **health practitioner** has the same meaning as in section 5 of the Health Practitioners Competence Assurance Act 2003
 
   **local authority** means a territorial authority within the meaning of the Local Government Act 2002
 
   **manager** means the manager of a denominational burial ground
 
   **Maori burial ground** means any land set apart for the purposes of a burial ground under section 439 of the Maori Affairs Act 1953 or any corresponding former provision
+
+  **medical practitioner** means a health practitioner who—
+
+  - **(a)** is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine; and
+
+  - **(b)** holds a current practising certificate
 
   **midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by section 114(3) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery
 
@@ -53,6 +59,12 @@
   **monument** includes any tombstone, headstone, memorial, kerbing, or other erection
 
   **non-GAAP standard** has the same meaning as in section 5 of the Financial Reporting Act 2013
+
+  **nurse practitioner** means a health practitioner who—
+
+  - **(a)** is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice permits the performance of nurse practitioner functions; and
+
+  - **(b)** holds a current practising certificate
 
   **private burial ground** means a parcel of land declared to be a private burial ground under the provisions of the Cemeteries Amendment Act 1912
 
@@ -72,20 +84,25 @@
 
 ## History
 
+- Section 2(1) *certificate of cause of death*: inserted, on 31 January 2018, by section 4(2) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) *closing order*: amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
 - Section 2(1) *coroner's authorisation*: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) *corporation*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *dead foetus*: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) *disposal*: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 2(1) *doctor*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *doctor's certificate*: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2(1) *doctor*: repealed, on 31 January 2018, by section 4(1) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 2(1) *doctor's certificate*: repealed, on 31 January 2018, by section 4(1) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) *financial statements*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *funeral director*: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 2(1) *give a doctor's certificate*: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2(1) *give a certificate of cause of death*: inserted, on 31 January 2018, by section 4(2) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 2(1) *give a doctor's certificate*: repealed, on 31 January 2018, by section 4(1) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 2(1) *health practitioner*: inserted, on 31 January 2018, by section 4(2) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *medical practitioner*: inserted, on 31 January 2018, by section 4(2) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) *midwife*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *non-GAAP standard*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) *nurse practitioner*: inserted, on 31 January 2018, by section 4(2) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Section 2(1) *specified not-for-profit entity*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *stillborn child*: substituted, on 28 July 1997, by section 2 of the Burial and Cremation Amendment Act 1997 (1997 No 36).
 - Section 2(1) *stillborn child*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

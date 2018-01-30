@@ -77,10 +77,10 @@
 ### Part 7: General provisions
 
 - [Section 46: Unlawful burials](sections/0046-unlawful-burials.md)
-- [Section 46AA: Doctor's certificate or coroner's authorisation required before body disposed of](sections/0046aa-doctor-s-certificate-or-coroner-s-authorisation-required-before-body-d.md)
+- [Section 46AA: Certificate of cause of death or coroner's authorisation required before body disposed of](sections/0046aa-certificate-of-cause-of-death-or-coroner-s-authorisation-required-befo.md)
 - [Section 46A: Stillborn children](sections/0046a-stillborn-children.md)
-- [Section 46B: Doctor's certificate in relation to illness](sections/0046b-doctor-s-certificate-in-relation-to-illness.md)
-- [Section 46C: Doctor's certificate in relation to accidents to elderly persons](sections/0046c-doctor-s-certificate-in-relation-to-accidents-to-elderly-persons.md)
+- [Section 46B: Certificate of cause of death in relation to illness](sections/0046b-certificate-of-cause-of-death-in-relation-to-illness.md)
+- [Section 46C: Certificate of cause of death in relation to accidents to persons aged 70 years or more](sections/0046c-certificate-of-cause-of-death-in-relation-to-accidents-to-persons-aged.md)
 - [Section 46D: No liability for costs incurred in supplying information](sections/0046d-no-liability-for-costs-incurred-in-supplying-information.md)
 - [Section 46E: Bodies to be disposed of within reasonable time](sections/0046e-bodies-to-be-disposed-of-within-reasonable-time.md)
 - [Section 46F: Transfer of charge of body](sections/0046f-transfer-of-charge-of-body.md)
@@ -94,7 +94,7 @@
 
 ### Part 8: Offences and penalties
 
-- [Section 54AA: Offences concerning doctor's certificate or certificate relating to stillbirth](sections/0054aa-offences-concerning-doctor-s-certificate-or-certificate-relating-to-st.md)
+- [Section 54AA: Offences concerning certificate of cause of death or certificate relating to stillbirth](sections/0054aa-offences-concerning-certificate-of-cause-of-death-or-certificate-relat.md)
 - [Section 54: Offences concerning burials](sections/0054-offences-concerning-burials.md)
 - [Section 55: Unlawful exhumation](sections/0055-unlawful-exhumation.md)
 - [Section 56: Offences concerning cremation](sections/0056-offences-concerning-cremation.md)
