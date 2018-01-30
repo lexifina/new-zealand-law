@@ -14,7 +14,11 @@
 
   - **(c)** requiring any designated prescriber or any class of designated prescriber to undergo an assessment of competence to prescribe prescription medicines of a specified class or description (including an assessment at regular intervals):
 
-  - **(d)** requiring any designated prescriber or any class of designated prescriber who prescribes prescription medicines of any specified class or description to undertake those duties under the supervision of a practitioner, or a specified class of practitioner:
+  - **(d)** requiring any designated prescriber or any class of designated prescriber who prescribes prescription medicines of any specified class or description to undertake those duties under the supervision of—
+
+    - **(i)** a practitioner, or any specified class of practitioner; or
+
+    - **(ii)** a nurse practitioner:
 
   - **(e)** prohibiting any person who fails to comply with any requirement imposed by or under regulations referred to in paragraphs (a) to (d) from prescribing prescription medicines or prescription medicines of any specified class or description.
 
@@ -24,4 +28,5 @@
 
 - Section 105B: inserted, on 15 October 1999, by section 15 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 105B(1)﻿(c): amended, on 17 May 2005, by section 4 of the Medicines Amendment Act 2005 (2005 No 60).
+- Section 105B(1)﻿(d): replaced, on 31 January 2018, by section 5 of the Medicines Amendment Act 2016 (2016 No 78).
 - Section 105B(2): amended, on 18 September 2004, by section 20 of the Medicines Amendment Act 2003 (2003 No 50).

@@ -1,6 +1,6 @@
 # Clause 5: Proof of material incorporated by reference
 
-- **(1)** A copy of material incorporated by reference in regulations in reliance on section 105F must be—
+- **(1)** A copy of material incorporated by reference in regulations in reliance on section 105F must be—
 
   - **(a)** certified as a correct copy of the material by the Director-General; and
 

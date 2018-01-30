@@ -182,11 +182,11 @@
 
   **new organism** has the same meaning as in section 2A of the Hazardous Substances and New Organisms Act 1996
 
-  **nurse practitioner** means a health practitioner—
+  **nurse practitioner** means a health practitioner who—
 
-  - **(a)** who is, or is deemed to be, registered with the Nursing Council as a practitioner of the profession of nursing; and
+  - **(a)** is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice permits the performance of nurse practitioner functions; and
 
-  - **(b)** for whom the Nursing Council has authorised a scope of practice that includes prescribing medicines
+  - **(b)** holds a current practising certificate
 
   **Nursing Council** means the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003
 
@@ -300,8 +300,8 @@
 - Section 2(1) *designated prescriber* paragraph (a): amended, on 1 July 2014, by section 4(2)﻿(b) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *Director-General*: substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *dispensing*: inserted, on 18 September 2004, by section 3(2) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 2(1) *EPA*: inserted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Section 2(1) *ERMA*: repealed, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 2(1) *EPA*: inserted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 2(1) *ERMA*: repealed, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 2(1) *health services*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) *hospital*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) *importer*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
@@ -310,7 +310,7 @@
 - Section 2(1) *Medical Officer of Health*: amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *medical practitioner*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *new organism*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
-- Section 2(1) *nurse practitioner*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) *nurse practitioner*: replaced, on 31 January 2018, by section 4 of the Medicines Amendment Act 2016 (2016 No 78).
 - Section 2(1) *Nursing Council*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *officer*: substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *optician*: repealed, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).

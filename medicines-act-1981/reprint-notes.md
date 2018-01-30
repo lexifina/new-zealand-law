@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82): section 11
 
+Medicines Amendment Act 2016
+
 District Court Act 2016 (2016 No 49): section 261
 
 Medicines (Deferral of Expiry of Part 7A) Order 2016 (LI 2016/186): clause 3
@@ -37,7 +39,7 @@ Legislation Act 2012 (2012 No 119): section 77(3)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
+Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), 130(1)
 
@@ -55,9 +57,9 @@ Human Assisted Reproductive Technology Act 2004 (2004 No 92): section 86(1), (2
 
 Corrections Act 2004 (2004 No 50): section 206
 
-Medicines Amendment Act (No 3) 2003
+Medicines Amendment Act (No 3) 2003
 
-Medicines Amendment Act (No 2) 2003
+Medicines Amendment Act (No 2) 2003
 
 Medicines Amendment Act 2003
 

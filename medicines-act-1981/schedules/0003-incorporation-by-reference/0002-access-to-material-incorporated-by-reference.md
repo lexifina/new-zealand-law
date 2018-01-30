@@ -1,6 +1,6 @@
 # Clause 2: Access to material incorporated by reference
 
-- **(1)** This clause applies if regulations incorporating material by reference in reliance on section 105F are made.
+- **(1)** This clause applies if regulations incorporating material by reference in reliance on section 105F are made.
 
 - **(2)** The Director-General must—
 
