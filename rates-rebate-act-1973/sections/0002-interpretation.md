@@ -44,6 +44,8 @@
 
   **local authority** means a local authority within the meaning of the Local Government Act 2002
 
+  **operator** has the same meaning as in section 5 of the Retirement Villages Act 2003
+
   **partner**, in relation to any ratepayer, means the civil union partner or de facto partner of the ratepayer, being a civil union partner or de facto partner who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable
 
   **preceding tax year** means the period of 12 months ending with 31 March preceding the commencement of the rating year in respect of which the application is made
@@ -62,11 +64,21 @@
 
   - **(d)** rates for which judgment has been entered in a court
 
-  **rates rebate** or **rebate** includes a refund of rates under section 6
+  **rates rebate** or **rebate** includes a refund of rates under section 6
 
   **rating year** means a period of 12 months beginning on 1 July
 
-  **residential property** means a rating unit under the Local Government (Rating) Act 2002 that is used as the usual place of residence of the ratepayer at the commencement of the rating year in respect of which an application for a rebate under this Act is made; but does not include any unit that is also used principally for commercial or industrial or business or farming purposes
+  **resident** has the same meaning as in section 5 of the Retirement Villages Act 2003
+
+  **residential property** means—
+
+  - **(a)** a rating unit under the Local Government (Rating) Act 2002 that is used as the usual place of residence of the ratepayer at the commencement of the rating year in respect of which an application for a rebate under this Act is made, but does not include any unit that is also used principally for commercial or industrial or business or farming purposes; or
+
+  - **(b)** a rating unit under the Local Government (Rating) Act 2002 that is used as a retirement village at the commencement of the rating year in respect of which an application for a refund under section 7A is made
+
+  **residential unit** has the same meaning as in section 5 of the Retirement Villages Act 2003
+
+  **retirement village** has the meaning specified in section 6 of the Retirement Villages Act 2003
 
   **spouse**, in relation to any ratepayer, means the wife or husband of the ratepayer, being a wife or husband who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable
 
@@ -105,6 +117,7 @@
 - Section 2(1) *income* paragraph (d)﻿(vii): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 2(1) *income* paragraph (d)﻿(vii): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *operator*: inserted (with effect from 1 July 2018), on 3 February 2018, by section 4(2) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 2(1) *partner*: inserted, on 1 July 2006, by section 5(4) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *preceding income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) *preceding tax year*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -114,9 +127,10 @@
 - Section 2(1) *rates*: amended, on 1 July 2006, by section 4(1)﻿(a) of the Rates Rebate Amendment Act 2006 (2006 No 29).
 - Section 2(1) *rates* paragraph (a): repealed, on 1 July 2006, by section 4(1)﻿(b) of the Rates Rebate Amendment Act 2006 (2006 No 29).
 - Section 2(1) *rating year*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *residential property*: amended, on 1 July 2006, by section 4(2) of the Rates Rebate Amendment Act 2006 (2006 No 29).
-- Section 2(1) *residential property*: amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2(1) *residential property*: amended (with effect on 1 April 1974), on 19 July 1974, by section 2(3) of the Rates Rebate Amendment Act 1974 (1974 No 29).
+- Section 2(1) *resident*: inserted (with effect from 1 July 2018), on 3 February 2018, by section 4(2) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
+- Section 2(1) *residential property*: replaced (with effect from 1 July 2018), on 3 February 2018, by section 4(1) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
+- Section 2(1) *residential unit*: inserted (with effect from 1 July 2018), on 3 February 2018, by section 4(2) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
+- Section 2(1) *retirement village*: inserted (with effect from 1 July 2018), on 3 February 2018, by section 4(2) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 2(1) *spouse*: replaced, on 1 July 2006, by section 5(5) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) *territorial authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

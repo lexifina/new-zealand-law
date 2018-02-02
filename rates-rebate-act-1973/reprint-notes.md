@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Rates Rebate (Retirement Village Residents) Amendment Act 2018
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Rates Rebate (Specified Amounts) Order 2017
@@ -74,5 +76,3 @@ Rates Rebate Amendment Act 1979 (1979 No 106)
 Rates Rebate Amendment Act 1978 (1978 No 35)
 
 Rates Rebate Amendment Act 1976 (1976 No 32)
-
-Rates Rebate Amendment Act 1974 (1974 No 29)

@@ -11,6 +11,7 @@
 - [Section 5: Applications to territorial authority for rates rebate](sections/0005-applications-to-territorial-authority-for-rates-rebate.md)
 - [Section 6: Applications for refunds of rates paid](sections/0006-applications-for-refunds-of-rates-paid.md)
 - [Section 7: Refund to owner of owner-occupier flat of contribution towards rates](sections/0007-refund-to-owner-of-owner-occupier-flat-of-contribution-towards-rates.md)
+- [Section 7A: Refund to resident of retirement village of contribution towards rates](sections/0007a-refund-to-resident-of-retirement-village-of-contribution-towards-rates.md)
 - [Section 8: Provisions applying where system of rating by instalments in force](sections/0008-provisions-applying-where-system-of-rating-by-instalments-in-force.md)
 - [Section 9: Refund to territorial authorities of rebates granted](sections/0009-refund-to-territorial-authorities-of-rebates-granted.md)
 - [Section 10: Recovery of overpayments](sections/0010-recovery-of-overpayments.md)
