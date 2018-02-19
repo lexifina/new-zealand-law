@@ -1,3 +1,7 @@
 # Section 3: Expiry
 
-Section 149 provides for the expiry of subpart 5 of Part 2 (regulation of dairy markets and obligations of new co-op).
+*[repealed]*
+
+## History
+
+- Section 3: repealed, on 20 February 2018, by section 5 of the Dairy Industry Restructuring Amendment Act 2018 (2018 No 2).

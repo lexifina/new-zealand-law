@@ -9,7 +9,7 @@
 ### Part 1: Preliminary provisions
 
 - [Section 2: Commencement](sections/0002-commencement.md)
-- [Section 3: Expiry](sections/0003-expiry.md)
+- [Section 3: Expiry](sections/0003-expiry.md) *(repealed)*
 - [Section 4: Purpose](sections/0004-purpose.md)
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
@@ -207,7 +207,7 @@
 
 > Heading: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 
-> Heading: amended, on 27 July 2012, by section 11 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+> Heading: repealed, on 20 February 2018, by section 4 of the Dairy Industry Restructuring Amendment Act 2018 (2018 No 2).
 
 
 *Purpose and principles*
@@ -345,12 +345,12 @@
 
 *Expiry of this subpart and subpart 5A*
 
-- [Section 147: Minister to certify that market share thresholds met](sections/0147-minister-to-certify-that-market-share-thresholds-met.md)
-- [Section 148: Subparts 5 and 5A cease to apply to island that meets its market share threshold](sections/0148-subparts-5-and-5a-cease-to-apply-to-island-that-meets-its-market-share.md)
-- [Section 148A: Report required if not requested before 1 June 2015](sections/0148a-report-required-if-not-requested-before-1-june-2015.md)
-- [Section 148B: Procedure where market share threshold is met after report requested under section 148A](sections/0148b-procedure-where-market-share-threshold-is-met-after-report-requested-u.md)
-- [Section 149: Subparts 5 and 5A expire if both islands meet their market share thresholds](sections/0149-subparts-5-and-5a-expire-if-both-islands-meet-their-market-share-thres.md)
-- [Section 150: Transition](sections/0150-transition.md)
+- [Section 147: Minister to certify that market share thresholds met](sections/0147-minister-to-certify-that-market-share-thresholds-met.md) *(repealed)*
+- [Section 148: Subparts 5 and 5A cease to apply to island that meets its market share threshold](sections/0148-subparts-5-and-5a-cease-to-apply-to-island-that-meets-its-market-share.md) *(repealed)*
+- [Section 148A: Report required if not requested before 1 June 2015](sections/0148a-report-required-if-not-requested-before-1-june-2015.md) *(repealed)*
+- [Section 148B: Procedure where market share threshold is met after report requested under section 148A](sections/0148b-procedure-where-market-share-threshold-is-met-after-report-requested-u.md) *(repealed)*
+- [Section 149: Subparts 5 and 5A expire if both islands meet their market share thresholds](sections/0149-subparts-5-and-5a-expire-if-both-islands-meet-their-market-share-thres.md) *(repealed)*
+- [Section 150: Transition](sections/0150-transition.md) *(repealed)*
 
 #### Subpart 5A: Base milk price
 

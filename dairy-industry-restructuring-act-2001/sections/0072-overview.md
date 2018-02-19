@@ -28,9 +28,9 @@
 
   - **(b)** contain general provisions.
 
-- **(11)** Sections 147 to 149 describe the circumstances that must exist before the subpart expires, and how the subpart expires.
+- **(11)**
 
-- **(12)** Section 150 is a transitional provision.
+- **(12)**
 
 ## History
 
@@ -38,3 +38,5 @@
 - Section 72(5A): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 72(5B): inserted, on 27 July 2012, by section 5 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 72(6): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 72(11): repealed, on 20 February 2018, by section 6 of the Dairy Industry Restructuring Amendment Act 2018 (2018 No 2).
+- Section 72(12): repealed, on 20 February 2018, by section 6 of the Dairy Industry Restructuring Amendment Act 2018 (2018 No 2).

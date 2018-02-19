@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Dairy Industry Restructuring Amendment Act 2018
+
 Standards and Accreditation Act 2015 (2015 No 91): section 45(1)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
@@ -36,8 +38,6 @@ Dairy Industry Restructuring Amendment Act 2012
 Search and Surveillance Act 2012 (2012 No 24): section 230
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-Dairy Industry Restructuring (New Sunset Provisions) Amendment Act 2011
 
 Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010
 
