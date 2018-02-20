@@ -2,7 +2,7 @@
 
 - **(1)** The responsible coroner must, if not prohibited from doing so by section 43 or 44, authorise the release of the body concerned as soon as he or she is satisfied that it is no longer necessary to withhold it from family members.
 
-- **(2)** The coroner may, if not prohibited from doing so by section 43 or 44, authorise the release of the body.
+- **(2)** The coroner may, if not prohibited from doing so by section 43 or 44, authorise the release of the body.
 
 - **(3)** The coroner's authorisation must be—
 

@@ -1,6 +1,6 @@
 # Section 56: Use and disposal of retained parts or samples whose return is not requested
 
-- **(1)** This section applies to a part or sample retained under section 48(2) if—
+- **(1)** This section applies to a part or sample retained under section 48(2) if—
 
   - **(a)** no request for its return was made under section 50 or 51; or
 

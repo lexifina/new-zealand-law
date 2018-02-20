@@ -44,7 +44,7 @@ In this Act, unless the context otherwise requires,—
 
 **death in official custody or care** means the death of any of the following:
 
-- **(a)** a patient who is required to be detained in an institution pursuant to an order under section 9 of the Alcoholism and Drug Addiction Act 1966 (whether or not the death occurred in the institution):
+- **(a)** a patient within the meaning of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (whether or not the death occurred in a treatment centre):
 
 - **(b)** a child or young person who has been placed in a residence within the meaning of section 2(1) or 364 of the Oranga Tamariki Act 1989 (whether or not the death occurred in the residence):
 
@@ -180,7 +180,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means a doctor who is competent to perform post-mortems because his or her scope of practice (as defined in section 5(1) of the Health Practitioners Competence Assurance Act 2003) includes the branch of medicine of pathology; and
 
-- **(b)** in relation to a post-mortem directed under section 31, means the pathologist directed to perform the post-mortem; and includes another pathologist who, with a coroner's authorisation under section 38(1)﻿(b), is attending, participating in, and helping with, the post-mortem
+- **(b)** in relation to a post-mortem directed under section 31, means the pathologist directed to perform the post-mortem; and includes another pathologist who, with a coroner's authorisation under section 38(1)﻿(b), is attending, participating in, and helping with, the post-mortem
 
 **pathologist’s report** means a report given by a pathologist to a coroner under section 31(6)
 
@@ -212,6 +212,7 @@ In this Act, unless the context otherwise requires,—
 - Section 9 *chief coroner*: replaced, on 21 July 2016, by section 7(1) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *death*: amended, on 21 July 2016, by section 7(2) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 *death in official custody or care*: replaced, on 21 July 2016, by section 7(3) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 *death in official custody or care* paragraph (a): replaced, on 21 February 2018, by section 122(1) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 9 *death in official custody or care* paragraph (b): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 9 *death in official custody or care* paragraph (c)﻿(i): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 9 *dentist*: inserted, on 21 July 2016, by section 7(6) of the Coroners Amendment Act 2016 (2016 No 29).
