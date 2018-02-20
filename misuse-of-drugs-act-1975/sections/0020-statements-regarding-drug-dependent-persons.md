@@ -14,7 +14,7 @@
 
   - **(c)** managers of prisons within the meaning of the Corrections Act 2004:
 
-  - **(d)** managers and superintendents of institutions within the meaning of the Alcoholism and Drug Addiction Act 1966:
+  - **(d)** managers of treatment centres within the meaning of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017:
 
   - **(e)** medical practitioners:
 
@@ -42,6 +42,7 @@
 - Section 20(3)﻿(aa): repealed, on 1 July 1993, by section 32 of the Health Reforms (Transfers) Act 1993 (1993 No 23).
 - Section 20(3)﻿(b): replaced, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 20(3)﻿(c): replaced, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 20(3)﻿(d): replaced, on 21 February 2018, by section 122(1) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 20(3)﻿(fa): inserted, on 28 August 1990, by section 15 of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 20(3)﻿(fa): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 20(3)﻿(fb): inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).

@@ -8,7 +8,7 @@
 
 - **(2)** Subsection (1) does not apply to—
 
-  - **(a)** the treatment of a patient, within the meaning of the Alcoholism and Drug Addiction Act 1966, while the patient is in an institution, within the meaning of that Act:
+  - **(a)** the treatment of a patient, within the meaning of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017, while the patient is in a treatment centre, within the meaning of that Act:
 
   - **(b)** the emergency treatment of a patient in a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001 for a period not exceeding 3 days:
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 24: replaced, on 31 January 2018, by section 7 of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
+- Section 24(2)﻿(a): replaced, on 21 February 2018, by section 122(1) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
