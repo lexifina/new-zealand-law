@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): section 122(1)
+
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): section 144
 
 Criminal Procedure Act 2011 (2011 No 81): section 413

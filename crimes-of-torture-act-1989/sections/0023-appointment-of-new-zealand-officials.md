@@ -4,4 +4,4 @@ The Minister may appoint 1 or more persons to accompany or assist the Subcommitt
 
 ## History
 
-- Section 23: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 23: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).

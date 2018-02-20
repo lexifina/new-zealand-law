@@ -10,4 +10,4 @@ shall be sufficient evidence of that fact.
 
 ## History
 
-- Section 13: amended, on 1 July 1993, pursuant to section 9(4) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 13: amended, on 1 July 1993, pursuant to section 9(4) of the Foreign Affairs Amendment Act 1993 (1993 No 48).

@@ -10,4 +10,4 @@ The Minister may issue a certificate identifying—
 
 ## History
 
-- Section 24: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 24: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).

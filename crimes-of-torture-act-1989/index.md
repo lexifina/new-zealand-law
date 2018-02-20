@@ -9,7 +9,7 @@
 
 ### Part 1: Prosecution of crimes of torture
 
-> Part 1 heading: inserted, on 5 December 2006, by section 6 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+> Part 1 heading: inserted, on 5 December 2006, by section 6 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 
 - [Section 2A: Purpose of this Part](sections/0002a-purpose-of-this-part.md)
 - [Section 3: Acts of torture](sections/0003-acts-of-torture.md)
@@ -27,17 +27,17 @@
 
 ### Part 2: Prevention of crimes of torture
 
-> Part 2: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+> Part 2: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 
-> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 
-> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 
-> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 
-> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 
-> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 
 
 *Preliminary provisions*

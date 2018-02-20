@@ -40,10 +40,10 @@
 
 ## History
 
-- Section 2(1) *the Convention*: amended, on 5 December 2006, by section 5 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 2(1) *the Convention*: amended, on 5 December 2006, by section 5 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 - Section 2(1) *conviction on indictment*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 2(1) *Fugitive Offenders Act 1881*: repealed, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).
+- Section 2(1) *Fugitive Offenders Act 1881*: repealed, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).
 - Section 2(1) *New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
-- Section 2(1) *public official* paragraph (a)﻿(iii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 2(1) *public official* paragraph (a)﻿(iii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) *public official* paragraph (a)﻿(iiia): inserted, on 1 March 1995, by section 31 of the Penal Institutions Amendment Act 1994 (1994 No 120).
-- Section 2(1) *public official* paragraph (a)﻿(iiia): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 2(1) *public official* paragraph (a)﻿(iiia): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

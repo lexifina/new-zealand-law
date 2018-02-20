@@ -10,4 +10,4 @@ For the purposes of this Act, every person must permit a National Preventive Mec
 
 ## History
 
-- Section 28: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 28: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).

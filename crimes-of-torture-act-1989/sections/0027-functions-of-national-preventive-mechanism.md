@@ -26,4 +26,4 @@ A National Preventive Mechanism has the following functions under this Act in re
 
 ## History
 
-- Section 27: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 27: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).

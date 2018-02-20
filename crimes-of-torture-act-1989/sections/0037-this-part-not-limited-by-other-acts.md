@@ -4,4 +4,4 @@ Where an agency or person (including a National Preventive Mechanism) has invest
 
 ## History
 
-- Section 37: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 37: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
