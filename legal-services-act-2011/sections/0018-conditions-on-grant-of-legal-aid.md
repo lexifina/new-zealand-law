@@ -26,7 +26,7 @@
 
   - **(d)** a grant made in the manner authorised by section 16A(1); or
 
-  - **(e)** applications for legal aid by a person who is charged with or convicted of a prescribed offence and to whom section 9(2) does not apply.
+  - **(e)** applications for legal aid by a person who is charged with or convicted of a prescribed offence and to whom section 9(2) does not apply.
 
 ## History
 
