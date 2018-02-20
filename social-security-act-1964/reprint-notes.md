@@ -28,6 +28,8 @@ Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017
 
 Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30): clauses 4, 5, 7
 
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): section 122(1)
+
 Property Law Amendment Act 2016 (2016 No 66): section 9
 
 District Court Act 2016 (2016 No 49): section 261
@@ -249,8 +251,6 @@ Student Loan Scheme Act 1992 (1992 No 141): section 89
 
 Social Security Amendment Act (No 4) 1992 (1992 No 99)
 
-Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46): section 137(1)
-
 Social Security Amendment Act 1992
 
 Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13): section 172(2)
@@ -294,8 +294,6 @@ Social Security Amendment Act 1983
 Friendly Societies and Credit Unions Act 1982 (1982 No 118): section 161(2)
 
 Social Security Amendment Act 1982
-
-Social Security Amendment Act 1981 (1981 No 46)
 
 Social Security Amendment Act (No 2) 1980 (1980 No 158)
 

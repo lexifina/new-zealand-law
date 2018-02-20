@@ -483,7 +483,7 @@
 - [Section 74AA: Residential requirements for certain benefits](sections/0074aa-residential-requirements-for-certain-benefits.md)
 - [Section 74A: Persons unlawfully resident or present in New Zealand](sections/0074a-persons-unlawfully-resident-or-present-in-new-zealand.md)
 - [Section 75: Beneficiaries in hospital](sections/0075-beneficiaries-in-hospital.md)
-- [Section 75A: Beneficiaries in institutions under Alcoholism and Drug Addiction Act 1966](sections/0075a-beneficiaries-in-institutions-under-alcoholism-and-drug-addiction-act.md)
+- [Section 75A: Beneficiaries in treatment centres under Substance Addiction (Compulsory Assessment and Treatment) Act 2017](sections/0075a-beneficiaries-in-treatment-centres-under-substance-addiction-compulsor.md)
 - [Section 75B: Effect on benefit of warrant to arrest beneficiary](sections/0075b-effect-on-benefit-of-warrant-to-arrest-beneficiary.md)
 - [Section 76: Forfeiture of benefit during detention in a prison](sections/0076-forfeiture-of-benefit-during-detention-in-a-prison.md)
 - [Section 77: Effect of absence of beneficiary from New Zealand: provisions](sections/0077-effect-of-absence-of-beneficiary-from-new-zealand-provisions.md)
