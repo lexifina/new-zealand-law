@@ -23,6 +23,8 @@ Intelligence and Security Act 2017 (2017 No 10): section 335
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): section 122(1)
+
 District Court Act 2016 (2016 No 49): section 261
 
 Health and Disability Commissioner Amendment Act 2013

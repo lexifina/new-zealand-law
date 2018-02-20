@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 1(3): Part 4 and sections 76(1), (2), 81(1), and (3) brought into force, on 1 July 1996, by the Health and Disability Commissioner Act Commencement Order 1996 (SR 1996/79).
+- Section 1(3): Part 4 and sections 76(1), (2), 81(1), and (3) brought into force, on 1 July 1996, by clause 2 of the Health and Disability Commissioner Act Commencement Order 1996 (SR 1996/79).

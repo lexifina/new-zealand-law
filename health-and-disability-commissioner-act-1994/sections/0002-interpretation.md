@@ -52,7 +52,7 @@
 
   - **(b)** a children’s health camp operated by Children’s Health Camps—The New Zealand Foundation for Child and Family Health and Development; or
 
-  - **(c)** a certified institution within the meaning of the Alcoholism and Drug Addiction Act 1966
+  - **(c)** a treatment centre within the meaning of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017
 
   **health care procedure** means any health treatment, health examination, health teaching, or health research administered to or carried out on or in respect of any person by any health care provider; and includes any provision of health services to any person by any health care provider
 
@@ -143,6 +143,7 @@
 - Section 2(1) *disciplinary proceedings*: amended, on 18 September 2004, by section 3(2) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) *former health registration enactment*: inserted, on 18 September 2004, by section 3(4) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) *health care institution*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 2(1) *health care institution* paragraph (c): replaced, on 21 February 2018, by section 122(1) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 2(1) *health practitioner*: inserted, on 18 September 2004, by section 3(4) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) *health practitioner* second paragraph (b)﻿(iii): added, on 1 October 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *health professional body*: repealed, on 18 September 2004, by section 3(3) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).

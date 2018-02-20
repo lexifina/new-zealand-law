@@ -14,7 +14,7 @@ In this Act, unless the context otherwise requires, the term **health care provi
 
 - **(f)**
 
-- **(g)** a manager of a certified institution within the meaning of the Alcoholism and Drug Addiction Act 1966:
+- **(g)** a manager of a treatment centre within the meaning of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017:
 
 - **(h)** any health practitioner:
 
@@ -31,4 +31,5 @@ In this Act, unless the context otherwise requires, the term **health care provi
 - Section 3(d): repealed, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 3(e): substituted, on 1 April 2000, by section 8 of the Children’s Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Section 3(f): repealed, on 1 April 2000, by section 8 of the Children’s Health Camps Board Dissolution Act 1999 (1999 No 141).
+- Section 3(g): replaced, on 21 February 2018, by section 122(1) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 3(h): substituted, on 18 September 2004, by section 4 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
