@@ -10,7 +10,7 @@
 
   - **(c)** identify at least 1 person as a liable, or potentially liable, parent of each qualifying child identified; and
 
-  - **(d)** include the tax file number (as defined in section YA 1 of the Income Tax Act 2007) of each qualifying child (except to the extent that the application form permits otherwise).
+  - **(d)** include the tax file number (as defined in section YA 1 of the Income Tax Act 2007) of each qualifying child (except to the extent that the application form permits otherwise).
 
 - **(3)** The application, and every document accompanying it, must be verified as specified in the application form.
 

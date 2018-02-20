@@ -158,7 +158,7 @@
 
   **social security benefit** means—
 
-  - **(a)** sole parent support granted under section 20D of the Social Security Act 1964:
+  - **(a)** sole parent support granted under section 20D of the Social Security Act 1964:
 
   - **(b)** an unsupported child's benefit granted under section 29 of the Social Security Act 1964:
 

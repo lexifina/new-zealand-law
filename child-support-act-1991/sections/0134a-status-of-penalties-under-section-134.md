@@ -4,7 +4,7 @@ A penalty payable under section 134—
 
 - **(a)** is a debt due to the Crown; and
 
-- **(b)** must for all purposes (except the purposes of Part 9) be treated as, and is accordingly recoverable as if it were, of the same nature as the amount in respect of which it was imposed.
+- **(b)** must for all purposes (except the purposes of Part 9) be treated as, and is accordingly recoverable as if it were, of the same nature as the amount in respect of which it was imposed.
 
 ## History
 

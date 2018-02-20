@@ -8,7 +8,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** a patient in a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001; or
 
-- **(b)** a resident of an institution certified under the Alcoholism and Drug Addiction Act 1966
+- **(b)** a patient within the meaning of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017
 
 **income**—
 
@@ -47,5 +47,6 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 89B: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89B *hospital patient* paragraph (b): replaced, on 21 February 2018, by section 122(1) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 89B *income* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 89B *income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

@@ -1,6 +1,6 @@
 # Clause 10: Amendments to Part 8 (penalties imposed under section 134 before 1 April 2016)
 
-- **(1)** Section 134 (as substituted on 1 April 2016 by the Child Support Amendment Act 2013) does not limit or affect a person's liability to pay any penalties imposed in respect of the same debt under section 134 (as in force before 1 April 2016).
+- **(1)** Section 134 (as substituted on 1 April 2016 by the Child Support Amendment Act 2013) does not limit or affect a person's liability to pay any penalties imposed in respect of the same debt under section 134 (as in force before 1 April 2016).
 
 - **(2)** The reference in section 134(1) (as substituted on 1 April 2016) to a financial support debt incurred before 1 April 2016 includes any initial late payment penalties or incremental penalties or both that are imposed under section 134(1) (as in force before 1 April 2016) in respect of, and that are deemed under section 134(2) (as in force before 1 April 2016) to be of the same nature as, that debt.
 

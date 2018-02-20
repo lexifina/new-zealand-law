@@ -23,6 +23,8 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): section 383
 
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): section 122(1)
+
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
@@ -40,7 +42,7 @@ Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 9
 
-Child Support Amendment Act (No 3) 2013
+Child Support Amendment Act (No 3) 2013
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
@@ -58,7 +60,7 @@ District Courts Amendment Act 2011 (2011 No 30): section 43
 
 Limitation Act 2010 (2010 No 110): section 58
 
-Child Support Amendment Act 2008 (2008 No 75)
+Child Support Amendment Act 2008
 
 Policing Act 2008 (2008 No 72): section 130(1)
 
@@ -122,7 +124,7 @@ Social Security Amendment Act 1998 (1998 No 19): sections 57, 80
 
 Student Allowances Regulations 1998 (SR 1998/277): regulation 49
 
-Child Support Amendment Act (No 3) 1997
+Child Support Amendment Act (No 3) 1997
 
 Child Support Amendment Act (No 2) 1997
 

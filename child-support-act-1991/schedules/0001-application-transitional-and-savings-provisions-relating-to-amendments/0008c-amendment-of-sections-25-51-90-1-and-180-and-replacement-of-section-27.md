@@ -1,6 +1,6 @@
 # Clause 8C: Amendment of sections 25, 51, 90(1), and 180 and replacement of section 27 (election by receiving carer to end formula assessment, etc)
 
-The amendments made by sections 10, 11, 24, 28(1), 65, and 65 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016—
+The amendments made by sections 10, 11, 24, 28(1), 52, and 65 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016—
 
 - **(a)** apply only in relation to child support in respect of the child support year commencing on 1 April 2015 or a later child support year; but
 

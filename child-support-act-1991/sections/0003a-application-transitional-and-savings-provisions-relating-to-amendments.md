@@ -1,6 +1,6 @@
 # Section 3A: Application, transitional, and savings provisions relating to amendments to this Act
 
-Schedule 1 contains application, transitional, and savings provisions (relating to amendments made to this Act on or after 1 April 2015) that affect other provisions of this Act (*see* section 276).
+Schedule 1 contains application, transitional, and savings provisions (relating to amendments made to this Act on or after 1 April 2015) that affect other provisions of this Act (*see* section 276).
 
 ## History
 
