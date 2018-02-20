@@ -2,4 +2,8 @@
 
 - **(1)** *Amendment(s) incorporated in the Act(s)*.
 
-- **(2)** Section 37A(6) of the Alcoholism and Drug Addiction Act 1966 (as inserted by subsection (1)) shall come into force on the date appointed for the commencement of the Armed Forces Discipline Act 1971.
+- **(2)**
+
+## History
+
+- Section 49(2): repealed, on 21 February 2018, by section 122(1) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
