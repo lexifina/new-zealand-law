@@ -24,6 +24,8 @@ Part 2 subpart 8
 
 Intelligence and Security Act 2017 (2017 No 10): section 335
 
+Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): section 122(1)
+
 Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016
 
 District Court Act 2016 (2016 No 49): section 261
