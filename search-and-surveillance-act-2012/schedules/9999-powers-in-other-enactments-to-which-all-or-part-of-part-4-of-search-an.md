@@ -93,7 +93,7 @@
 |  |  | 308 |  | Food safety officer may ask about documents, etc |  | Subpart 5 of Part 4 |
 |  |  | 309 |  | Food safety officer must identify himself or herself |  | Section 131 |
 |  |  | 311 |  | Food safety officer may enter places without search warrant |  | Part 4 (other than subparts 2, 3, 6, and 8 and sections 118 and 119) |
-|  |  | 322 |  | Requirements about applications for search warrant |  | Sections 98 to 100 |
+|  |  | 322 |  | Constable or food safety officer may apply for warrant |  | Sections 98 to 100 |
 |  |  | 323 |  | Issuing officer's power to issue search warrant |  | Sections 102 to 104 and 107, and subpart 5 of Part 4 |
 |  |  | 325 |  | How search warrant can be transmitted |  | Section 105 |
 |  |  | 326 |  | Search powers under warrant |  | Section 110 |
@@ -205,6 +205,8 @@
 |  |  | 63(1)﻿(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended, on 2 March 2018, by section 256(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 > Schedule: amended, on 21 December 2017, by section 90(2) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
 
