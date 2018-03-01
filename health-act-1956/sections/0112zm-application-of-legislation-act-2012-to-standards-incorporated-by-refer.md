@@ -4,7 +4,7 @@
 
 - **(2)** Subpart 1 of Part 3 of the Legislation Act 2012 applies to regulations that incorporate standards by reference.
 
-- **(3)** However, nothing in section 41 of the Legislation Act 2012 requires standards incorporated by reference in regulations to be presented to the House of Representatives.
+- **(3)** However, nothing in section 41 of the Legislation Act 2012 requires standards incorporated by reference in regulations to be presented to the House of Representatives.
 
 ## History
 

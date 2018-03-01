@@ -2,7 +2,7 @@
 
 - **(1)** Part 2 of the Legislation Act 2012 does not apply to material incorporated by reference in this Act or in an instrument or to an amendment to, or replacement of, that material.
 
-- **(2)** Nothing in section 41 of the Legislation Act 2012 requires material that is incorporated by reference in this Act or in an instrument made or issued under this Act to be presented to the House of Representatives.
+- **(2)** Nothing in section 41 of the Legislation Act 2012 requires material that is incorporated by reference in this Act or in an instrument made or issued under this Act to be presented to the House of Representatives.
 
 ## History
 

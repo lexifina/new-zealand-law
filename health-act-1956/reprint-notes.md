@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Food Safety Law Reform Act 2018 (2018 No 3): section 254
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
@@ -49,13 +51,13 @@ Search and Surveillance Act 2012 (2012 No 24): section 330
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
+Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
 Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009
 
-Health (Non-Seasonal Influenza) Order 2009
+Health (Non-Seasonal Influenza) Order 2009
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(i), (ii)
 

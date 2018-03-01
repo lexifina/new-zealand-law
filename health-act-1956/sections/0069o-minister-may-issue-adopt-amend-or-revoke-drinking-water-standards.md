@@ -40,7 +40,7 @@
 
 - **(4)** Despite section 28 of the State Sector Act 1988, the Minister may not delegate any of the powers conferred by subsection (1).
 
-- **(5)** Standards issued or adopted under subsection (1) are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(5)** Standards issued or adopted under subsection (1) are a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 

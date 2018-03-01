@@ -34,7 +34,7 @@
 
 - **(2)** The functions referred to in subsection (1)﻿(e) and (f) do not apply in relation to any recognised laboratory.
 
-- **(3)** A notice under subsection (1)﻿(j)﻿(ii) is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(3)** A notice under subsection (1)﻿(j)﻿(ii) is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012 and does not have to be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
