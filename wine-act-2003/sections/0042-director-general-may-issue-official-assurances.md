@@ -6,7 +6,7 @@
 
   - **(a)** any specified process has been completed under this Act with respect to the wine concerned:
 
-  - **(b)** the wine concerned meets the standards and specifications set under subpart 2 of Part 2 and any relevant New Zealand food standards for that wine:
+  - **(b)** the wine concerned meets the relevant wine standards and any supplementary notices and any relevant New Zealand food standards for that wine:
 
   - **(c)** any overseas market access requirements of any foreign government that are recognised by New Zealand, and that are stated in the assurance, have been met by the system under which the wine was made:
 
@@ -21,3 +21,7 @@
   - **(c)** are fit for a purpose other than that for which they were intended.
 
 - **(4)** The Crown is not liable to any person in respect of the provision of any official assurance given in good faith and with reasonable care as to the compliance of wine with the requirements of an importing country.
+
+## History
+
+- Section 42(2)﻿(b): amended, on 2 March 2018, by section 210 of the Food Safety Law Reform Act 2018 (2018 No 3).

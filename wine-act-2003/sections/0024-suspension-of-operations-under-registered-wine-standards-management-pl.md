@@ -1,10 +1,12 @@
 # Section 24: Suspension of operations under registered wine standards management plan
 
-- **(1)** The Director-General may at any time suspend any or all operations under a registered wine standards management plan for a period of up to 3 months if the Director-General has reasonable grounds to believe that—
+- **(1)** The Director-General may suspend any or all operations under a registered wine standards management plan for a period of up to 3 months if the Director-General has reasonable grounds to believe that—
 
   - **(a)** the plan may not be or is no longer effective; or
 
-  - **(b)** the wine made under the plan does not meet or no longer meets the requirements of this Act.
+  - **(b)** the wine made under the plan does not meet or no longer meets the requirements imposed by or under this Act; or
+
+  - **(c)** suspension is permitted under section 23A.
 
 - **(2)** The Director-General may impose conditions and requirements in respect of the implementation and operation of a suspension under this section.
 
@@ -34,7 +36,7 @@
 
   - **(d)** how the operator intends to deal with any affected product.
 
-- **(5)** The Director-General must notify the appropriate recognised verifying agency of a suspension under this section.
+- **(5)** The Director-General must notify the operator’s verifying agency of a suspension under this section.
 
 - **(6)** The Director-General may notify any suspension under this section in the *Gazette*.
 
@@ -46,5 +48,9 @@
 
 ## History
 
+- Section 24(1): amended, on 2 March 2018, by section 193(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 24(1)﻿(b): amended, on 2 March 2018, by section 193(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 24(1)﻿(c): inserted, on 2 March 2018, by section 193(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 24(4A): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 24(4B): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 24(5): amended, on 2 March 2018, by section 193(4) of the Food Safety Law Reform Act 2018 (2018 No 3).

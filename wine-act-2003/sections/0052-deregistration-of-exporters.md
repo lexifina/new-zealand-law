@@ -1,6 +1,6 @@
 # Section 52: Deregistration of exporters
 
-- **(1)** The Director-General may at any time remove a person from the register of exporters if satisfied that—
+- **(1)** The Director-General may remove a person from the register of exporters if satisfied that—
 
   - **(a)** there has been a serious or repeated failure by the registered exporter to comply with the duties specified in section 40; or
 
@@ -10,7 +10,7 @@
 
     - **(ii)** first came to the attention of the Director-General after the person's registration as an exporter; or
 
-  - **(c)** any failure to pay the annual fee or other fee prescribed under section 51 by the due date has persisted for more than 20 working days.
+  - **(c)** any failure to pay the annual fee or other fee prescribed for the purposes of section 51 by the due date has persisted for more than 20 working days.
 
 - **(2)** Before removing a person from the register, the Director-General must—
 
@@ -31,3 +31,8 @@
   - **(a)** make a final decision as to whether or not to remove the person from the register; and
 
   - **(b)** as soon as practicable, notify the person of the decision in writing, giving reasons and the facts or assumptions on which the decision is based in the case of an unfavourable decision.
+
+## History
+
+- Section 52(1): amended, on 2 March 2018, by section 215(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 52(1)﻿(c): amended, on 2 March 2018, by section 215(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

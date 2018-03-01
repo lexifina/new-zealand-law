@@ -1,4 +1,4 @@
-# Section 22: Significant amendment of wine standards management plan
+# Section 22: Registration of significant amendment of wine standards management plan
 
 - **(1)** The operator of a registered wine standards management plan must amend that plan, and apply for registration of the amendment, where any change, event, or other matter means that the plan—
 
@@ -8,7 +8,17 @@
 
 - **(2)** The operator must amend the plan, and apply for registration of the amendment, before the event where the operator knows of the change, event, or other matter in advance, and in all other cases must do so without unreasonable delay.
 
-- **(3)** The operator of a wine standards management plan may at any time apply to the Director-General, in a manner approved by the Director-General and on payment of the prescribed fee (if any), for registration of an amendment to the plan.
+- **(3)** The operator of a wine standards management plan may at any time apply to the Director-General for registration of an amendment to the plan.
+
+- **(3A)** An application under this section must be made in writing in a form or manner approved by the Director-General and be accompanied by—
+
+  - **(a)** any information and other material required by the regulations or any supplementary notice; and
+
+  - **(b)** the prescribed fee (if any).
+
+- **(3B)** The information or material accompanying the application must be provided in a way that complies with any requirements prescribed by the regulations or any supplementary notice.
+
+- **(3C)** Sections 18(2) and (3), 19, and 20 apply to an application under this section, with any necessary modifications, as if it were an application for registration under section 18.
 
 - **(4)** As soon as practicable after determining to register an amendment, the Director-General must—
 
@@ -16,7 +26,7 @@
 
   - **(b)** where the amendment relates to future events or matters, specify the date or occasion on which the amendment takes effect or will apply; and
 
-  - **(c)** supply to both the applicant and the appropriate recognised verifying agency a certified copy of the amendment (or, where appropriate, of a redraft of the relevant part of the plan that incorporates the amendment); and
+  - **(c)** give the applicant’s verifying agency a copy of the amendment (or, where appropriate, of a redraft of the relevant part of the plan that incorporates the amendment); and
 
   - **(d)** make an appropriate entry on the register of wine standards management plans.
 
@@ -30,8 +40,14 @@
 
 - **(7)** If a person acting under the delegated authority of the Director-General refuses to register an amendment, the applicant may seek a review of that decision under section 114.
 
-- **(8)** The Director-General may, by notice under section 120, specify matters in relation to amendments to wine standards management plans, including—
+- **(8)**
 
-  - **(a)** specifying the kinds of amendments that require registration and those that do not; and
+## History
 
-  - **(b)** specifying any amount of notice that may be required in respect of events or matters of a kind known to the operator in advance that will require an amendment to a registered wine standards management plan.
+- Section 22 heading: amended, on 2 March 2018, by section 190(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 22(3): amended, on 2 March 2018, by section 190(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 22(3A): inserted, on 2 March 2018, by section 190(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 22(3B): inserted, on 2 March 2018, by section 190(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 22(3C): inserted, on 2 March 2018, by section 190(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 22(4)﻿(c): amended, on 2 March 2018, by section 190(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 22(8): repealed, on 2 March 2018, by section 190(5) of the Food Safety Law Reform Act 2018 (2018 No 3).

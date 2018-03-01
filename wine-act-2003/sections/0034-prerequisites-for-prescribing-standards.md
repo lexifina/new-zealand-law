@@ -1,6 +1,6 @@
 # Section 34: Prerequisites for prescribing standards
 
-- **(1)** In recommending the prescribing of standards under section 33, the Minister must have regard to—
+- **(1)** In determining whether to recommend the making of a wine standard under section 33, the Minister must have regard to—
 
   - **(a)** the desirability of maintaining consistency between New Zealand wine standards and any relevant standards, requirements, or recommended practices that apply or are accepted internationally:
 
@@ -12,4 +12,9 @@
 
   - **(e)** such other matters as the Minister considers relevant.
 
-- **(2)** The Minister may not recommend the prescribing of any wine standard unless the Minister is satisfied that appropriate consultation has been carried out in accordance with section 115.
+- **(2)**
+
+## History
+
+- Section 34(1): amended, on 2 March 2018, by section 203(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 34(2): repealed, on 2 March 2018, by section 203(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

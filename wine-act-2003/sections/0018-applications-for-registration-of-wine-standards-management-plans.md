@@ -10,9 +10,9 @@
 
   - **(b)** a copy of a report of an independent evaluation, carried out not more than 6 months before the date of the application for registration, of the validity of the wine standards management plan, in terms of sections 8 and 14; and
 
-  - **(c)** the name of the recognised verifying agency that has indicated it is prepared to undertake verification functions in respect of the plan; and
+  - **(c)** the name of the verifying agency that has indicated it is prepared to undertake verification of the plan; and
 
-  - **(d)** such further information and other material (including declarations, where appropriate) as may be required by regulations made under this Act; and
+  - **(d)** such further information and other material (including declarations, where appropriate) as may be required by the regulations or any supplementary notice; and
 
   - **(e)** the prescribed fee (if any).
 
@@ -24,10 +24,16 @@
 
   - **(c)** the risks to human health are negligible and the Director-General is satisfied that the nature of the business does not require an independent evaluation report to ensure validity in terms of sections 8 and 14.
 
+- **(1B)** The information or material accompanying the application must be provided in a way that complies with any requirements prescribed by the regulations or any supplementary notice.
+
 - **(2)** The Director-General may require an applicant to supply further information or other material before determining whether or not to register a wine standards management plan.
 
 - **(3)** If the information or material is not supplied within 6 months of the date of the request, or within such further time as the Director-General allows, the application for registration lapses.
 
 ## History
 
+- Section 18(1)﻿(c): amended, on 2 March 2018, by section 186(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 18(1)﻿(c): amended, on 2 March 2018, by section 186(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 18(1)﻿(d): amended, on 2 March 2018, by section 186(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 18(1A): inserted, on 15 December 2005, by section 3 of the Wine Amendment Act 2005 (2005 No 119).
+- Section 18(1B): inserted, on 2 March 2018, by section 186(4) of the Food Safety Law Reform Act 2018 (2018 No 3).

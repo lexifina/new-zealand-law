@@ -10,11 +10,11 @@
 
   - **(d)** has systems, processes, and procedures to manage appropriately any conflict of interest that might arise while carrying out those functions and activities; and
 
-  - **(e)** complies with all conditions of recognition imposed under section 81; and
+  - **(e)** complies with all conditions of recognition imposed under section 81; and
 
-  - **(f)** complies with all applicable directions given under section 57; and
+  - **(f)** complies with all applicable directions given under section 57; and
 
-  - **(g)** complies with all applicable requirements of this Act.
+  - **(g)** complies with all other applicable requirements of this Act.
 
 - **(2)** When carrying out its specified functions and activities, a recognised agency must also ensure that each recognised person that the agency manages and supplies (if any)—
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 82G: inserted, on 31 August 2012, by section 9 of the Wine Amendment Act 2012 (2012 No 70).
+- Section 82G(1)﻿(g): amended, on 2 March 2018, by section 225 of the Food Safety Law Reform Act 2018 (2018 No 3).

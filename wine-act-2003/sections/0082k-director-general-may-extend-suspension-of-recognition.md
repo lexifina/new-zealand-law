@@ -1,6 +1,6 @@
 # Section 82K: Director-General may extend suspension of recognition
 
-- **(1)** The Director-General may extend the period of a suspension under section 82J if the Director-General has reasonable grounds to believe that—
+- **(1)** The Director-General may extend the period of a suspension under section 82J if the Director-General has reasonable grounds to believe that—
 
   - **(a)** any conditions imposed under that section have not been satisfied within the suspension period; or
 
@@ -8,7 +8,7 @@
 
 - **(2)** The period of extension—
 
-  - **(a)** may be for any further period that the Director-General notifies in writing to the agency or the person, or notifies to the class in accordance with section 82W, before the expiry of the original suspension; but
+  - **(a)** may be for any further period that the Director-General notifies in writing to the agency or the person, or notifies to the class in accordance with section 82W, before the expiry of the original suspension; but
 
   - **(b)** must not exceed a further 3 months.
 

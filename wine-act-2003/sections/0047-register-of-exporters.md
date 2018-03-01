@@ -28,7 +28,7 @@
 
   - **(c)** the date of any deregistration under section 52:
 
-  - **(d)** such other particulars as may be prescribed by or under this Act.
+  - **(d)** any other particulars required by the Director-General by notice under section 120(1).
 
 - **(4)** The Director-General must—
 
@@ -43,3 +43,7 @@
   - **(b)** that permits the information so recorded to be readily inspected or reproduced in usable form; and
 
   - **(c)** that permits the information in the register to be accessed by electronic means, including (without limitation) by means of remote log-on access.
+
+## History
+
+- Section 47(3)﻿(d): replaced, on 2 March 2018, by section 213 of the Food Safety Law Reform Act 2018 (2018 No 3).

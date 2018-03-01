@@ -1,6 +1,6 @@
 # Section 48: Applications for registration as exporter
 
-- **(1)** A person who intends to export any wine (other than wine to which export eligibility requirements apply, or wine exempted under section 39 or by regulations under this Act) must apply to the Director-General, in a manner approved by the Director-General, for registration on the register of exporters.
+- **(1)** A person who intends to export any wine (other than wine to which export eligibility requirements apply, or wine exempted under section 39 or by the regulations) must apply to the Director-General, in a manner approved by the Director-General, for registration on the register of exporters.
 
 - **(2)** On receipt of a properly made application accompanied by the prescribed fee (if any), the Director-General must register the applicant as an exporter unless the Director-General considers that—
 
@@ -21,3 +21,7 @@
 - **(4)** For the purpose of assessing the matters specified in subsection (2), the Director-General may require an applicant to supply information additional to that contained in the application.
 
 - **(5)** If the applicant fails to supply the information within 3 months after the request, or within such further time as the Director-General may allow, the application lapses.
+
+## History
+
+- Section 48(1): amended, on 2 March 2018, by section 214 of the Food Safety Law Reform Act 2018 (2018 No 3).

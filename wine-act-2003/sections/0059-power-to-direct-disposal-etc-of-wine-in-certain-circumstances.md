@@ -14,7 +14,7 @@
 
   - **(f)** has reasonable grounds to believe that a person who is required to be registered as an exporter under subpart 3 of Part 2 is exporting, has exported, or is about to export wine without being so registered; or
 
-  - **(g)** has reasonable grounds to believe that a person is exporting, has exported, or is about to export wine that does not meet relevant export eligibility requirements.
+  - **(g)** has reasonable grounds to believe that a person is exporting, has exported, or is about to export wine that does not meet relevant export eligibility requirements or any supplementary notice.
 
 - **(2)** In a situation to which this section applies, the Director-General may, whether immediately before, at the same time as, or after taking any relevant action referred to in subsection (1),—
 
@@ -23,3 +23,7 @@
   - **(b)** if the directions are not complied with, undertake the appropriate directed activities himself or herself (through wine officers or other Ministry officers or employees) in relation to the affected wine.
 
 - **(3)** The Director-General may recover all actual and reasonable costs of any activities undertaken under subsection (2)﻿(b) from the person to whom the direction in question was given under subsection (2)﻿(a) and who failed to comply with the direction.
+
+## History
+
+- Section 59(1)﻿(g): amended, on 2 March 2018, by section 219 of the Food Safety Law Reform Act 2018 (2018 No 3).

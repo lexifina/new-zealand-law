@@ -4,7 +4,7 @@
 
   - **(a)** a certificate purporting to be signed by the Director-General, or by a delegate of the Director-General, to the effect that, at any specified date or period,—
 
-    - **(i)** a named person or body is or was, or is not or was not, a wine officer, a recognised verifying agency, a recognised person, a recognised agency, or an employee of the Ministry; or
+    - **(i)** a named person or body is or was, or is not or was not, a wine officer, a verifier, a verifying agency, a recognised person, a recognised agency, or an employee of the Ministry; or
 
     - **(ii)** a specified wine standards management plan was or was not registered or was or was not amended, deregistered, or surrendered under subpart 1 of Part 2; or
 
@@ -42,7 +42,7 @@
 
 - **(2)** The production of a certificate or document purporting to be a certificate or document to which subsection (1) applies is prima facie evidence that it is such a certificate or document, without proof of the signature of the person purporting to have signed it or of its nature.
 
-- **(3)** No certificate of an analyst, a recognised agency, or a recognised person, and no other evidence of an analysis, test, or examination under this Act, is to be ruled inadmissible or disregarded by reason only of the fact that any of the provisions of this Act or of any regulations or specifications made under this Act relating to the taking, analysing, testing, or examining of samples have not been strictly complied with, if there has been reasonable compliance with those provisions.
+- **(3)** No certificate of an analyst, a recognised agency, or a recognised person, and no other evidence of an analysis, test, or examination under this Act, is to be ruled inadmissible or disregarded by reason only of the fact that any of the provisions of this Act or of any regulations, notices, or orders made under this Act relating to the taking, analysing, testing, or examining of samples have not been strictly complied with, if there has been reasonable compliance with those provisions.
 
 - **(4)** A certificate or document to which subsection (1) applies is not admissible in evidence unless—
 
@@ -54,5 +54,7 @@
 
 ## History
 
+- Section 105(1)﻿(a)﻿(i): amended, on 2 March 2018, by section 241(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 105(1)﻿(c): amended, on 31 August 2012, by section 11(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 105(3): amended, on 2 March 2018, by section 241(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 105(3): amended, on 31 August 2012, by section 11(2) of the Wine Amendment Act 2012 (2012 No 70).

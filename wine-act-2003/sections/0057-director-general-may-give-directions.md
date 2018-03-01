@@ -14,7 +14,7 @@
 
   - **(e)** any producer or transporter of a commodity.
 
-- **(3)** A direction must be given to a recognised class by notifying the class in accordance with section 82W.
+- **(3)** A direction must be given to a recognised class by notifying the class in accordance with section 82W.
 
 ## History
 

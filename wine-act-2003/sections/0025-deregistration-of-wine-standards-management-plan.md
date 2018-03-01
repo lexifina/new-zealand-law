@@ -1,10 +1,12 @@
 # Section 25: Deregistration of wine standards management plan
 
-- **(1)** The Director-General may at any time remove a wine standards management plan from the register if the Director-General is satisfied that—
+- **(1)** The Director-General may remove a wine standards management plan from the register if the Director-General is satisfied that—
 
   - **(a)** the Director-General would be justified under section 24 in suspending operations under the plan but, in light of repeated suspensions of operations under the wine standards management plan in the past under that section, it would be more appropriate to deregister the plan; or
 
   - **(b)** there is or has been such a serious failure of operations or other matters under the plan as to cast doubt on the fitness for its intended purpose of the wine produced under the plan; or
+
+  - **(ba)** removal of the plan from the register is permitted under section 23A; or
 
   - **(c)** whether by reason of the passage of time or changing circumstances, or for any other reason, the wine standards management plan no longer ensures the fitness for its intended purpose of the wine under the plan; or
 
@@ -22,7 +24,7 @@
 
   - **(a)** give written notice of that fact to the operator of the plan, giving reasons and specifying the date on which the deregistration takes effect (which may not be earlier than the date of notification); and
 
-  - **(b)** notify the appropriate recognised verifying agency of that fact.
+  - **(b)** notify the operator’s verifying agency of that fact.
 
 - **(4)** Where a wine standards management plan is deregistered under this section, the Director-General may direct the operator or person in charge to take action appropriate to deal with any affected wine and may exercise any of his or her other powers under section 59.
 
@@ -31,3 +33,9 @@
 - **(6)** The deregistration of a wine standards management plan does not affect any other actions that the Director-General may take under this Act.
 
 - **(7)** If a person acting under the delegated authority of the Director-General deregisters a wine standards management plan under this section, the operator of the wine standards management plan or of the wine business concerned may seek a review of the deregistration under section 114.
+
+## History
+
+- Section 25(1): amended, on 2 March 2018, by section 194(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 25(1)﻿(ba): inserted, on 2 March 2018, by section 194(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 25(3)﻿(b): amended, on 2 March 2018, by section 194(3) of the Food Safety Law Reform Act 2018 (2018 No 3).

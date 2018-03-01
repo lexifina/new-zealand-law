@@ -1,8 +1,8 @@
 # Section 80: Proposal to exclude members, or categories of members, from recognition of class
 
-- **(1)** If the Director-General proposes to exclude any members, or categories of members, from the recognition of a class, the Director-General must consult those members and the applicant (if any) in accordance with section 82X about the exclusion of the members.
+- **(1)** If the Director-General proposes to exclude any members, or categories of members, from the recognition of a class, the Director-General must consult those members and the applicant (if any) in accordance with section 82X about the exclusion of the members.
 
-- **(2)** The notification given to the members and the applicant (if any) in accordance with section 82X(a) must—
+- **(2)** The notification given to the members and the applicant (if any) in accordance with section 82X(a) must—
 
   - **(a)** specify the grounds for proposing to exclude the members; and
 
@@ -12,7 +12,7 @@
 
   - **(a)** the decision and the Director-General's reasons for it; and
 
-  - **(b)** if applicable, the members' and the applicant's right to seek a review of that decision under section 114.
+  - **(b)** if applicable, the members' and the applicant's right to seek a review of that decision under section 114.
 
 ## History
 

@@ -1,0 +1,7 @@
+# Section 54D: Verification
+
+A regulated person must comply with any requirements relating to verification that are prescribed by regulations made under section 54F or any supplementary notice.
+
+## History
+
+- Section 54D: inserted, on 2 March 2018, by section 217 of the Food Safety Law Reform Act 2018 (2018 No 3).

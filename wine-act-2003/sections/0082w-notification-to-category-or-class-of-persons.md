@@ -1,6 +1,6 @@
 # Section 82W: Notification to category or class of persons
 
-- **(1)** If any matter is required to be notified to a category or class of persons or a recognised class under sections 70 to 82Z, it must be notified in 1 or more of the following ways:
+- **(1)** If any matter is required to be notified to a category or class of persons or a recognised class under sections 70 to 82Z, it must be notified in 1 or more of the following ways:
 
   - **(a)** by notice in the *Gazette*:
 

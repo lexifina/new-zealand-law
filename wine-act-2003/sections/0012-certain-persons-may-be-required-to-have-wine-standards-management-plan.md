@@ -8,28 +8,37 @@
 
   - **(c)** producers of commodities:
 
-  - **(d)** persons manufacturing wine products.
+  - **(d)** persons manufacturing wine products, extension products, or partial process products.
 
 - **(2)** The persons to whom and operations to which the order applies may be defined by reference to—
 
-  - **(a)** the class, kind, or description of commodity or wine or wine product produced:
+  - **(a)** the class, kind, or description of commodity, wine, wine product, extension product, or partial process product:
 
-  - **(b)** the intended purpose or destination of the commodity or wine or wine product in question:
+  - **(b)** the intended purpose or destination of the commodity, wine, wine product, extension product, or partial process product:
 
-  - **(c)** the type of operations or processes carried out in relation to the commodity or wine or wine product:
+  - **(c)** the type of operations or processes carried out in relation to the commodity, wine, wine product, extension product, or partial process product:
 
-  - **(d)** the type of premises or place in which operations or processes are carried out in relation to the commodity or wine or wine product in question:
+  - **(d)** the type of premises or place in which operations or processes are carried out in relation to the commodity, wine, wine product, extension product, or partial process product:
 
   - **(e)** any combination of the above.
 
-- **(3)** The Minister may not recommend the making of an order under this section unless—
+- **(3)** The Minister may not recommend the making of an order under this section unless the Minister is satisfied that the order is necessary or desirable—
 
-  - **(a)** the Minister is satisfied that the order is necessary or desirable—
+  - **(a)** in the interests of producing wine, wine products, extension products, or partial process products that are fit for intended purpose; or
 
-    - **(i)** in the interests of producing wine or wine product that is fit for its intended purpose; or
+  - **(b)** for the purpose of facilitating access to overseas markets.
 
-    - **(ii)** for the purpose of facilitating access to overseas markets; and
+- **(4)** If an order under this section requires a wine standards management plan in respect of operations relating to wine, this Act (including the regulations and any notices under section 120) applies in relation to the wine unless the order provides otherwise.
 
-  - **(b)** there has been appropriate consultation on the subject matter of the order in accordance with section 115, except where the Minister considers the making of the order a matter of urgency in the public interest.
+- **(5)** If an order under this section requires a wine standards management plan in respect of operations relating to commodities, wine products, extension products, or partial process products, this Act (including the regulations and any notices under section 120) applies to the commodities, wine products, extension products, or partial process products as if they were wine unless the order provides otherwise.
 
-- **(4)** Where an order under this section requires a wine standards management plan in respect of any specified operations, it may also, to ensure the appropriate application of any relevant provisions of this Act to the commodity or wine product or other matter concerned, specify that those provisions are to apply as if the commodity, wine product, or matter were wine, or otherwise make appropriate provision to ensure the application of this Act to the operations for which a registered wine standards management plan is required; and those provisions then apply accordingly.
+## History
+
+- Section 12(1)﻿(d): amended, on 2 March 2018, by section 177(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 12(2)﻿(a): amended, on 2 March 2018, by section 177(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 12(2)﻿(b): amended, on 2 March 2018, by section 177(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 12(2)﻿(c): amended, on 2 March 2018, by section 177(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 12(2)﻿(d): amended, on 2 March 2018, by section 177(5) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 12(3): replaced, on 2 March 2018, by section 177(6) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 12(4): replaced, on 2 March 2018, by section 177(6) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 12(5): inserted, on 2 March 2018, by section 177(6) of the Food Safety Law Reform Act 2018 (2018 No 3).

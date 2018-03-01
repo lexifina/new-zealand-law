@@ -12,8 +12,9 @@ An operator of a wine standards management plan has the following duties:
 
 - **(e)** to give relevant recognised agencies and recognised persons such freedom and access as will allow them to carry out their functions and activities under the Act, including verification functions and activities:
 
-- **(f)** to notify the Director-General, in advance where practicable, and otherwise as soon as possible, of any change in the operator's recognised verifying agency.
+- **(f)** to notify the Director-General, in advance where practicable, and otherwise as soon as possible, of any change in the operator's verifying agency.
 
 ## History
 
 - Section 13(e): amended, on 31 August 2012, by section 5 of the Wine Amendment Act 2012 (2012 No 70).
+- Section 13(f): amended, on 2 March 2018, by section 178 of the Food Safety Law Reform Act 2018 (2018 No 3).

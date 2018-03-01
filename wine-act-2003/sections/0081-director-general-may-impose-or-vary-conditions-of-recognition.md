@@ -6,9 +6,9 @@
 
   - **(a)** giving a recognised agency or a recognised person written notice of the variation; or
 
-  - **(b)** notifying a recognised class of the variation in accordance with section 82W.
+  - **(b)** notifying a recognised class of the variation in accordance with section 82W.
 
-- **(3)** However, before varying a condition the Director-General must consult the recognised agency, recognised person, or recognised class in accordance with section 82X about the proposed variation, unless the agency is, or is within, the Ministry or the person is within the Ministry.
+- **(3)** However, before varying a condition the Director-General must consult the recognised agency, recognised person, or recognised class in accordance with section 82X about the proposed variation, unless the agency is, or is within, the Ministry or the person is within the Ministry.
 
 - **(4)** If a person acting under the delegated authority of the Director-General varies a condition, the recognised agency, the recognised person, or a member of the recognised class to whom the condition applies may seek a review of the variation under section 114.
 

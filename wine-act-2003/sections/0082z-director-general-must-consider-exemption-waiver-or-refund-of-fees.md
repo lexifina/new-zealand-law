@@ -6,9 +6,9 @@
 
   - **(b)** an application is made under section 82C by 1 person to renew more than 1 type of recognition; or
 
-  - **(c)** 1 person is liable under section 82F to pay a prescribed fee, charge, or levy for ongoing recognition under more than 1 of sections 71 to 75.
+  - **(c)** 1 person is liable under section 82F to pay a prescribed fee, charge, or levy for ongoing recognition under more than 1 of sections 71 to 75.
 
-- **(2)** However, subsection (1) only applies if regulations prescribing the relevant fee, charge, or levy authorise the Director-General to grant an exemption, waiver, or refund in these circumstances (*see* section 92).
+- **(2)** However, subsection (1) only applies if regulations prescribing the relevant fee, charge, or levy authorise the Director-General to grant an exemption, waiver, or refund in these circumstances (*see* section 92).
 
 ## History
 

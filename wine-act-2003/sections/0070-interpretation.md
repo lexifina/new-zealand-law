@@ -6,9 +6,9 @@ In sections 71 to 82Z,—
 
 - **(a)** this Act; or
 
-- **(b)** regulations made under this Act; or
+- **(b)** the regulations or any supplementary notice; or
 
-- **(c)** a notice issued under section 120
+- **(c)** a notice issued under section 120(1)
 
 **specified conviction** means—
 
@@ -25,3 +25,5 @@ In sections 71 to 82Z,—
 ## History
 
 - Section 70: replaced, on 31 August 2012, by section 9 of the Wine Amendment Act 2012 (2012 No 70).
+- Section 70 *requirements of this Act* paragraph (b): replaced, on 2 March 2018, by section 224 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 70 *requirements of this Act* paragraph (c): replaced, on 2 March 2018, by section 224 of the Food Safety Law Reform Act 2018 (2018 No 3).

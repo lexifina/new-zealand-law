@@ -1,9 +1,7 @@
 # Section 35: Director-General may issue specifications supplementary to wine standards
 
-- **(1)** The Director-General may from time to time, by notice under section 120, set specifications and other detailed requirements that—
+*[repealed]*
 
-  - **(a)** are specified or contemplated by or necessary to give effect to any prescribed standard; or
+## History
 
-  - **(b)** are necessary or desirable to amplify the manner in which any such standard may or must be achieved.
-
-- **(2)** The Director-General may set specifications under this section only after having regard to the matters specified in section 34(1) and after appropriate consultation carried out in accordance with section 115.
+- Section 35: repealed, on 2 March 2018, by section 204 of the Food Safety Law Reform Act 2018 (2018 No 3).

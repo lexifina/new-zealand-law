@@ -20,7 +20,7 @@
 
       - **(C)** a statement specifying where information about the membership of the class may be obtained; and
 
-    - **(iii)** a list of any members, or a description of any categories of members, within the class that are excluded from the recognised class in accordance with section 75(5); and
+    - **(iii)** a list of any members, or a description of any categories of members, within the class that are excluded from the recognised class in accordance with section 75(5); and
 
     - **(iv)** any suspension of the class's recognition; and
 
@@ -30,7 +30,7 @@
 
   - **(d)** the date on which each agency, person, and class was recognised and the duration of that recognition; and
 
-  - **(e)** any other particulars that are prescribed in regulations made under this Act.
+  - **(e)** any other particulars required by the regulations or any supplementary notice.
 
 - **(2)** A suspension of recognition that is recorded on the public register must specify—
 
@@ -49,3 +49,4 @@
 ## History
 
 - Section 82T: inserted, on 31 August 2012, by section 9 of the Wine Amendment Act 2012 (2012 No 70).
+- Section 82T(1)﻿(e): replaced, on 2 March 2018, by section 228 of the Food Safety Law Reform Act 2018 (2018 No 3).

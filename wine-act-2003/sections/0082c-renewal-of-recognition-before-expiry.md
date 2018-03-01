@@ -16,17 +16,17 @@
 
   - **(b)** the reasons why the Director-General recognised the agency, person, or class still apply; and
 
-  - **(c)** the agency or person has, or a sufficient proportion of the members of the class have, complied with all applicable conditions of recognition imposed under section 81 and requirements of this Act during the period of recognition.
+  - **(c)** the agency or person has, or a sufficient proportion of the members of the class have, complied with all applicable conditions of recognition imposed under section 81 and requirements of this Act during the period of recognition.
 
-- **(3)** If the Director-General proposes to vary any conditions of recognition imposed on the agency, person, or class of persons under section 81 when the Director-General renews the recognition, the Director-General—
+- **(3)** If the Director-General proposes to vary any conditions of recognition imposed on the agency, person, or class of persons under section 81 when the Director-General renews the recognition, the Director-General—
 
-  - **(a)** must vary the conditions in accordance with section 81(2) to (6); and
+  - **(a)** must vary the conditions in accordance with section 81(2) to (6); and
 
-  - **(b)** may, by notice in writing to the agency, person, or class, temporarily extend the specified period of the existing recognition in order to allow consultation in accordance with section 81(3) (if required) to be completed before the period of recognition ends.
+  - **(b)** may, by notice in writing to the agency, person, or class, temporarily extend the specified period of the existing recognition in order to allow consultation in accordance with section 81(3) (if required) to be completed before the period of recognition ends.
 
 - **(4)** Sections 78 to 82B apply with all necessary modifications to applications under this section.
 
-- **(5)** An application under this section that is received by the Director-General after the deadline specified in subsection (1) must be treated as if it were a new application for recognition under section 71, 73, or 75, as applicable.
+- **(5)** An application under this section that is received by the Director-General after the deadline specified in subsection (1) must be treated as if it were a new application for recognition under section 71, 73, or 75, as applicable.
 
 - **(6)** In this section, **appropriate representative** means any person who the Director-General is reasonably satisfied—
 

@@ -14,4 +14,8 @@
 
 - **(3)** An official assurance may be communicated to its appropriate destination by writing, fax, electronic means, or any other form of communication that is accurate, clear, and verifiable.
 
-- **(4)** The Director-General may issue notices under section 120 that set out requirements and procedures for the issue and control of official assurances.
+- **(4)**
+
+## History
+
+- Section 43(4): repealed, on 2 March 2018, by section 211 of the Food Safety Law Reform Act 2018 (2018 No 3).

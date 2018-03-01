@@ -8,7 +8,7 @@
 
   - **(c)** for a recognised class,—
 
-    - **(i)** notify the class in accordance with section 82W of its recognition; and
+    - **(i)** notify the class in accordance with section 82W of its recognition; and
 
     - **(ii)** if there was an applicant, give the applicant written notice of the recognition of the class.
 
@@ -16,11 +16,11 @@
 
   - **(a)** the permissible functions and activities for which the recognition is granted; and
 
-  - **(b)** for a recognised class, any members or categories of members that are excluded from the recognised class in accordance with section 75(5); and
+  - **(b)** for a recognised class, any members or categories of members that are excluded from the recognised class in accordance with section 75(5); and
 
-  - **(c)** any conditions of recognition imposed under section 81(1); and
+  - **(c)** any conditions of recognition imposed under section 81(1); and
 
-  - **(d)** the duration of the recognition under section 82B.
+  - **(d)** the duration of the recognition under section 82B.
 
 ## History
 

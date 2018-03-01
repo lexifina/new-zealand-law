@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Food Safety Law Reform Act 2018 (2018 No 3):
+Part 3
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
 Food Act 2014 (2014 No 32): section 447
@@ -26,8 +29,6 @@ Food Act 2014 (2014 No 32): section 447
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): sections 16 and 18(5)
 
 Wine Amendment Act 2013
-
-Legislation Act 2012 (2012 No 119): section 77(3)
 
 Wine Amendment Act 2012
 

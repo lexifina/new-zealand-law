@@ -30,15 +30,17 @@
 
   - **(f)** the location and type of premises or place to which the plan applies:
 
-  - **(g)** the name of the recognised verifying agency responsible for the verification function under the plan:
+  - **(g)** the name of the verifying agency responsible for verification of the plan:
 
   - **(h)** the date (and period, if appropriate) of any suspension of operations under the plan or any deregistration or surrender of registration of the plan:
 
   - **(i)** a brief indication of the reason for any such suspension or deregistration:
 
-  - **(j)** the date of the most recent amendment to the plan:
+  - **(j)** the date on which the most recent significant amendment to the wine standards management plan has been registered under section 22:
 
-  - **(k)** such other particulars as may be prescribed by or under this Act.
+  - **(k)** the date of any notifications of minor amendments to the wine standards management plan under section 23:
+
+  - **(l)** any other particulars required by the regulations or any supplementary notice.
 
 - **(4)** The Director-General must—
 
@@ -53,3 +55,10 @@
   - **(b)** that permits the information so recorded to be readily inspected or reproduced in usable form; and
 
   - **(c)** that permits the information in the register to be accessed by electronic means, including (without limitation) by means of remote log-on access.
+
+## History
+
+- Section 17(3)﻿(g): amended, on 2 March 2018, by section 185(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 17(3)﻿(j): replaced, on 2 March 2018, by section 185(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 17(3)﻿(k): replaced, on 2 March 2018, by section 185(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 17(3)﻿(l): inserted, on 2 March 2018, by section 185(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

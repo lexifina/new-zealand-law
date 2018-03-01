@@ -2,15 +2,15 @@
 
 - **(1)** The Director-General may withdraw all or part of the recognition of a recognised agency or a recognised person if the Director-General has reasonable grounds to believe that—
 
-  - **(a)** suspending all or part of the agency’s or person’s recognition under section 82J (or extending a suspension under section 82K) would be justified, but repeated suspensions in the past have been ineffective; or
+  - **(a)** suspending all or part of the agency’s or person’s recognition under section 82J (or extending a suspension under section 82K) would be justified, but repeated suspensions in the past have been ineffective; or
 
   - **(b)** the agency or person is no longer a fit and proper person to carry out the agency's or person's specified functions and activities; or
 
-  - **(c)** the agency or person has failed to comply with section 82G or 82H or any other applicable requirements of this Act, and that failure causes the Director-General to question the agency’s or the person’s ability to carry out the agency's or person's specified functions or activities; or
+  - **(c)** the agency or person has failed to comply with section 82G or 82H or any other applicable requirements of this Act, and that failure causes the Director-General to question the agency’s or the person’s ability to carry out the agency's or person's specified functions or activities; or
 
   - **(d)** the agency or person has ceased to operate as a recognised agency or a recognised person; or
 
-  - **(e)** the agency or person has continued to fail to pay an ongoing recognition fee, charge, or levy after the agency's or person's recognition has been suspended on the ground set out in section 82J(1)﻿(d); or
+  - **(e)** the agency or person has continued to fail to pay an ongoing recognition fee, charge, or levy after the agency's or person's recognition has been suspended on the ground set out in section 82J(1)﻿(d); or
 
   - **(f)** the agency or person has failed to comply with or maintain any criteria or competencies that led to the recognition of the agency or person; or
 
@@ -18,7 +18,7 @@
 
 - **(2)** However, before withdrawing recognition, the Director-General must consult the agency or person in accordance with section 82X about the proposed withdrawal of recognition, unless the agency is, or is within, the Ministry or the person is within the Ministry.
 
-- **(3)** The notification given to the agency or person in accordance with section 82X(a)﻿(i) must—
+- **(3)** The notification given to the agency or person in accordance with section 82X(a)﻿(i) must—
 
   - **(a)** specify the grounds for the proposed withdrawal; and
 

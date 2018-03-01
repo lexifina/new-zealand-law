@@ -14,14 +14,15 @@ When carrying out his or her specified functions and activities, a recognised pe
 
   - **(i)** any matter that a recognised person is required to report; and
 
-  - **(ii)** for a recognised management plan verifier, any failure to comply with, or any inadequacy in, a wine standards management plan; and
+  - **(ii)** for a verifier, any failure to comply with, or any inadequacy in, a wine standards management plan; and
 
-- **(f)** complies with all conditions of recognition imposed under section 81; and
+- **(f)** complies with all conditions of recognition imposed under section 81; and
 
-- **(g)** complies with all applicable directions given under section 57; and
+- **(g)** complies with all applicable directions given under section 57; and
 
 - **(h)** complies with all applicable requirements of this Act.
 
 ## History
 
 - Section 82H: inserted, on 31 August 2012, by section 9 of the Wine Amendment Act 2012 (2012 No 70).
+- Section 82H(e)﻿(ii): amended, on 2 March 2018, by section 226 of the Food Safety Law Reform Act 2018 (2018 No 3).

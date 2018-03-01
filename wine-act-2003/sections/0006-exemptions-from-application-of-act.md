@@ -28,6 +28,10 @@
 
   - **(f)** such other matters as the Minister considers relevant.
 
-- **(4)** The Minister may not recommend the making of an order under this section unless satisfied that appropriate consultation has been carried out in accordance with section 115.
+- **(4)**
 
 - **(5)** An exemption under this section may have retrospective effect.
+
+## History
+
+- Section 6(4): repealed, on 2 March 2018, by section 172 of the Food Safety Law Reform Act 2018 (2018 No 3).
