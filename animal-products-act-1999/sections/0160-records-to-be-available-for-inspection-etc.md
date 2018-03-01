@@ -1,7 +1,7 @@
 # Section 160: Records to be available for inspection, etc
 
-A person who is required by or under section 159 to keep records or any other information must at all reasonable times—
+*[repealed]*
 
-- **(a)** permit the Director-General, any animal product officer, or any official assessor to inspect and make copies of any such record or information; and
+## History
 
-- **(b)** on demand from the Director-General, any animal product officer, or any official assessor, provide access to all relevant information required to be kept under this Act in the person's possession with respect to any animal material or animal product or thing subject to this Act or any associated thing.
+- Section 160: repealed, on 2 March 2018, by section 157 of the Food Safety Law Reform Act 2018 (2018 No 3).

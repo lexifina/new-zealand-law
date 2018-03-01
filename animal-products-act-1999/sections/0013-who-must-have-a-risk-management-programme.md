@@ -1,6 +1,6 @@
-# Section 13: Who must have a risk management programme?
+# Section 13: Who must have a risk management programme
 
-- **(1)** Subject to subsection (3), the following persons must operate under a registered risk management programme, whether as the registered holder of the programme or as a business to which the programme applies under section 17A, in respect of their production or processing of animal material or animal product:
+- **(1)** Subject to subsection (3), the following persons must operate under a registered risk management programme, whether as the registered holder of the programme or as a business or part of a business to which the programme applies under section 17A, in respect of their production or processing of animal material or animal product:
 
   - **(a)** all primary processors of animal material:
 
@@ -34,6 +34,8 @@
 
 ## History
 
+- Section 13 heading: amended, on 2 March 2018, by section 65(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 13(1): amended, on 2 March 2018, by section 65(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 13(1): amended, on 1 June 2005, by section 8(1) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 13(1): amended, on 26 September 2002, by section 9(a) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 13(1)﻿(d): amended, on 26 September 2002, by section 9(a) of the Animal Products Amendment Act 2002 (2002 No 29).

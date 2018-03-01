@@ -6,9 +6,9 @@ It is the duty of every exporter of animal material or products to which this Pa
 
 - **(b)** to export only animal material or products that meet—
 
-  - **(i)** any relevant animal product standards and specifications; and
+  - **(i)** any relevant animal product standards and any supplementary notices; and
 
-  - **(ii)** any relevant requirements pertaining to exports notified or made available under section 60A; and
+  - **(ii)** any relevant export requirements; and
 
 - **(c)** to notify the Director-General as soon as possible, and in any case not later than 24 hours after the event or first knowledge of the event, in any case where animal material or products exported or to be exported by the exporter—
 
@@ -16,7 +16,7 @@ It is the duty of every exporter of animal material or products to which this Pa
 
   - **(ii)** are refused entry by the foreign government concerned; or
 
-  - **(iii)** do not or no longer meet relevant requirements notified or made available under section 60A; or
+  - **(iii)** do not or no longer meet relevant export requirements; or
 
   - **(iv)** do not have, or no longer have, the required official assurances; and
 
@@ -24,5 +24,6 @@ It is the duty of every exporter of animal material or products to which this Pa
 
 ## History
 
-- Section 51(b)﻿(ii): substituted, on 1 June 2005, by section 15(1) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 51(c)﻿(iii): substituted, on 1 June 2005, by section 15(2) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 51(b)﻿(i): amended, on 2 March 2018, by section 102(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 51(b)﻿(ii): replaced, on 2 March 2018, by section 102(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 51(c)﻿(iii): replaced, on 2 March 2018, by section 102(3) of the Food Safety Law Reform Act 2018 (2018 No 3).

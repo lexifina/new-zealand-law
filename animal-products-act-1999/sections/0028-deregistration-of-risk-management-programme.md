@@ -1,10 +1,12 @@
 # Section 28: Deregistration of risk management programme
 
-- **(1)** The Director-General may at any time remove a risk management programme from the register if the Director-General is satisfied that—
+- **(1)** The Director-General may remove a risk management programme from the register if the Director-General is satisfied that—
 
   - **(a)** the Director-General would be justified under section 27 in suspending operations under the programme but, in light of repeated suspensions of operations under the risk management programme in the past under that section, it would be more appropriate to deregister the programme; or
 
   - **(b)** there is or has been such a serious failure of operations or other matters under the programme as to cast doubt on the fitness for intended purpose of the animal product produced under the programme; or
+
+  - **(ba)** removal of the programme from the register is permitted under section 26A; or
 
   - **(c)** whether by reason of the passage of time, changing circumstances, or for any other reason, the risk management programme no longer ensures the fitness for intended purpose of animal product produced under the programme; or
 
@@ -42,7 +44,7 @@
 
   - **(a)** give written notice of that fact to the operator of the programme, giving reasons and specifying the date on which the deregistration takes effect (which may not be earlier than the date of notification); and
 
-  - **(b)** notify the appropriate recognised risk management programme verifying agency of that fact.
+  - **(b)** notify the operator’s verifying agency of that fact.
 
 - **(4)** Where a risk management programme is deregistered under this section, the Director-General may direct the operator or person in charge to take action appropriate to deal with any affected animal material or product and may exercise any of his or her other powers under section 82.
 
@@ -54,6 +56,9 @@
 
 ## History
 
+- Section 28(1): amended, on 2 March 2018, by section 80(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 28(1)﻿(ba): inserted, on 2 March 2018, by section 80(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 28(1)﻿(c): substituted, on 26 September 2002, by section 19 of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 28(2): replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 28(3)﻿(b): amended, on 2 March 2018, by section 80(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 28(3)﻿(b): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).

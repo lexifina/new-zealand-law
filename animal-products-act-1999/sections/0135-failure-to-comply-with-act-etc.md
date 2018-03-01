@@ -4,7 +4,7 @@
 
   - **(a)** any provision of this Act; or
 
-  - **(b)** any provision of any regulations made under this Act the failure to comply with which is specified in those regulations as an offence; or
+  - **(b)** any provision of the regulations the failure to comply with which is identified in the regulations as an offence; or
 
   - **(c)** any direction, condition, notice, or requirement lawfully given, made, or imposed by or under this Act.
 
@@ -18,4 +18,5 @@
 
 ## History
 
+- Section 135(1)﻿(b): replaced, on 2 March 2018, by section 152 of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 135(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

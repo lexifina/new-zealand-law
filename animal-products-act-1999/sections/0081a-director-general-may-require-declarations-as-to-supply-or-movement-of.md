@@ -1,6 +1,6 @@
 # Section 81A: Director-General may require declarations as to supply or movement of animals, animal material, or animal products
 
-- **(1)** The Director-General may, by notice under section 167, require the owner or person in control (or reasonably appearing to be in control) of any animal, animal material, or animal product to complete and supply, in accordance with the notice, a declaration under this section where—
+- **(1)** The Director-General may, by notice under section 167(1), require the owner or person in control (or reasonably appearing to be in control) of any animal, animal material, or animal product to complete and supply, in accordance with the notice, a declaration under this section where—
 
   - **(a)** there is to be a change of ownership in the animal, animal material, or animal product concerned; or
 
@@ -53,3 +53,4 @@
 ## History
 
 - Section 81A: inserted, on 26 September 2002, by section 36 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 81A(1): amended, on 2 March 2018, by section 125 of the Food Safety Law Reform Act 2018 (2018 No 3).

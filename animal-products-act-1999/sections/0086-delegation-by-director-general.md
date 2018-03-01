@@ -1,3 +1,7 @@
 # Section 86: Delegation by Director-General
 
-The Director-General may delegate under section 41 of the State Sector Act 1988 all or any of his or her functions, powers, or duties under this Act, except the power to issue statements under section 84.
+The Director-General may delegate under section 41 of the State Sector Act 1988 all or any of his or her functions, powers, or duties under this Act.
+
+## History
+
+- Section 86: amended, on 2 March 2018, by section 130 of the Food Safety Law Reform Act 2018 (2018 No 3).

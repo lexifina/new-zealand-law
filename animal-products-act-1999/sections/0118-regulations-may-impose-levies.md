@@ -1,6 +1,6 @@
 # Section 118: Regulations may impose levies
 
-- **(1)** Regulations may be made under this Act, on the recommendation of the Minister, prescribing levies for the purposes of this Act.
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing levies for the purposes of this Act, including levies payable on an ongoing basis by a person given a particular status under this Act (for example, for ongoing registration under Part 2 or 5, for ongoing listing under Part 6, or for ongoing recognition under Part 8).
 
 - **(2)** Different levies or rates of levy or bases on which an amount of levy is to be calculated or ascertained may be prescribed for different purposes, and different levies or rates of levy or bases for calculation may be set for different classes or descriptions of animal material, animal products, persons or businesses, operations, or other matters, or any combination of them.
 
@@ -25,3 +25,10 @@
     and provide for related matters, including procedures and remuneration for arbitrators or mediators.
 
 - **(4)** The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of sections 113 and 115 have been met.
+
+- **(5)** Where regulations prescribe a formula for determining a levy, the formula may specify the value of 1 or more of its components as being an amount or amounts notified for those components by the Director-General by notice under section 167(1).
+
+## History
+
+- Section 118(1): replaced, on 2 March 2018, by section 146(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 118(5): inserted, on 2 March 2018, by section 146(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

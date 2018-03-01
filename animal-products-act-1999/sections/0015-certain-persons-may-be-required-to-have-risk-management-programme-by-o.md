@@ -14,18 +14,15 @@
 
   - **(e)** any combination of the above.
 
-- **(3)** The Minister may not recommend the making of an order under this section unless—
+- **(3)** The Minister may not recommend the making of an order under this section unless satisfied that the order is necessary or desirable—
 
-  - **(a)** the Minister is satisfied that the order is necessary or desirable—
+  - **(a)** in the interests of achieving the fitness for intended purpose of the animal product concerned; or
 
-    - **(i)** in the interests of achieving the fitness for intended purpose of the animal product concerned; or
-
-    - **(ii)** for the purpose of facilitating access to overseas markets; and
-
-  - **(b)** except where the Minister considers the making of the order a matter of urgency in the public interest, there has been appropriate consultation on the subject matter of the order in accordance with section 163.
+  - **(b)** for the purpose of facilitating access to overseas markets.
 
 ## History
 
 - Section 15(1): amended, on 1 June 2005, by section 9(a) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 15(1): amended, on 1 June 2005, by section 9(b) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 15(1): amended, on 26 September 2002, by section 11 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 15(3): replaced, on 2 March 2018, by section 67 of the Food Safety Law Reform Act 2018 (2018 No 3).

@@ -44,11 +44,11 @@
 
 - **(6)** The notice continues in force until revoked, or until such earlier time as is specified in the notice.
 
-- **(7)** A notice may at any time be amended or revoked in the same manner as that in which it was issued.
+- **(7)** A notice may be amended or revoked in the same manner as that in which it was issued.
 
 - **(8)** Section 164(2) to (4) applies to the issue of notices under this section as if—
 
-  - **(a)** they were notices of a kind listed in section 167; and
+  - **(a)** they were notices made under section 167(1); and
 
   - **(b)** section 164(3) applied in cases where it was not possible, reasonable, or practical to notify a matter in accordance with section 164(2).
 
@@ -61,3 +61,5 @@
 ## History
 
 - Section 81B: inserted, on 26 September 2002, by section 36 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 81B(7): amended, on 2 March 2018, by section 126(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 81B(8)﻿(a): amended, on 2 March 2018, by section 126(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

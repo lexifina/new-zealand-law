@@ -1,14 +1,66 @@
 # Section 166: Regulations
 
-- **(1)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+- **(1)** The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-  - **(a)** prescribing requirements, criteria, specifications, procedures, and related matters in relation to risk management programmes and the amending and updating of risk management programmes, and to elections to operate under a risk management programme under section 32 or the registration of a food control plan as a risk management programme under section 34:
+  - **(a)**
 
-  - **(b)** prescribing requirements, criteria, specifications, and other related matters in respect of regulated control schemes in accordance with section 38:
+  - **(aa)** prescribing, in relation to risk management programmes (*see* section 17),—
 
-  - **(c)** prescribing animal product standards, including criteria, specifications, and other related matters, in accordance with section 44:
+    - **(i)** requirements relating to the content of programmes:
 
-  - **(d)** prescribing exemptions for any class of consignment, animal material or product, or person for the purposes of section 50, including prescribing conditions in respect of any such exemption and authorising the Director-General to exempt or impose conditions in relation to any consignment, animal material or product, or person of a prescribed class:
+    - **(ii)** other requirements relating to programmes:
+
+    - **(iii)** how programmes are to be differentiated from other information kept by operators:
+
+  - **(ab)** prescribing, in relation to the registration of risk management programmes (*see* sections 19 and 20),—
+
+    - **(i)** the particulars to be shown in the register:
+
+    - **(ii)** when part only of a risk management programme may be lodged and the parts that must be lodged:
+
+    - **(iii)** information and other material that must accompany applications for registration:
+
+    - **(iv)** how accompanying information and material is to be provided to the Director-General:
+
+  - **(ac)** prescribing, in relation to significant amendments to registered risk management programmes (*see* section 25),—
+
+    - **(i)** the kinds of amendments that require registration under section 25 and those that do not:
+
+    - **(ii)** how long before a known change, event, or other matter an application for registration of an amendment to the programme must be made:
+
+    - **(iii)** information and other material that must accompany applications for registration:
+
+    - **(iv)** how accompanying information and material is to be provided to the Director-General:
+
+    - **(v)** other requirements relating to registration of significant amendments:
+
+  - **(ad)** prescribing, in relation to minor amendments to registered risk management programmes (*see* section 26),—
+
+    - **(i)** the intervals at which notification must be given to the Director-General:
+
+    - **(ii)** information and other material that must accompany a notification:
+
+    - **(iii)** other requirements relating to notification of minor amendments:
+
+  - **(ae)** prescribing, in relation to the relationship between the Food Act regime and risk management plans (*see* sections 32 to 34),—
+
+    - **(i)** when and to what extent section 34(3)﻿(b) or (c) does not apply:
+
+    - **(ii)** requirements for determining whether all or any classes of registered food control plans are to be subject to the verification regime of this Act or the Food Act 2014:
+
+    - **(iii)** any other requirements relating to elections to operate under a risk management programme under section 34:
+
+    - **(iv)** matters relating to the registration of food control plans as risk management programmes:
+
+  - **(b)**
+
+  - **(c)**
+
+  - **(d)** prescribing, in relation to exports,—
+
+    - **(i)** exemptions for any class of consignment, animal material or product, or person for the purposes of section 48:
+
+    - **(ii)** the kinds of consignments and animal material and products in relation to which the Director-General may grant exemptions under section 50(1):
 
   - **(e)** prescribing requirements and procedures for the recognition and renewal of recognition of agencies, persons, and classes of persons under Part 8:
 
@@ -17,6 +69,8 @@
     - **(i)** in order for a person to be recognised as a recognised agency or a recognised person under Part 8:
 
     - **(ii)** in order for a class of persons to be recognised as a recognised class under Part 8:
+
+    - **(iia)** in order for an agency, a person, or a class of persons to maintain recognition:
 
     - **(iii)** by a recognised agency, recognised person, or recognised class:
 
@@ -30,15 +84,13 @@
 
   - **(g)** prescribing procedures and requirements for applying for and obtaining official assurances, and otherwise prescribing matters in relation to official assurances:
 
-  - **(h)** prescribing procedures and requirements relating to the use by persons of identification, differentiation, and security systems and devices approved or specified under section 158, including prohibitions, restrictions, and conditions on the use of such systems and devices:
+  - **(ga)** specifying persons, or classes of persons, for the purposes of the definition of regulated person in section 77A:
 
-  - **(i)** prescribing fees, charges, or levies for the purposes of this Act in accordance with the requirements for regulations made under section 117 or 118, including—
+  - **(h)** prescribing requirements relating to the use of approved systems or devices (*see* section 158(4)):
 
-    - **(i)** fees or charges for applications, renewals, or related matters under this Act (for example, for applications for registration under Part 2 or 5 or for applications for recognition under Part 8):
+  - **(i)**
 
-    - **(ii)** fees, charges, or levies that are payable on an ongoing basis by a person given a particular status under this Act (for example, for ongoing registration under Part 2 or 5, for ongoing listing under Part 6, or for ongoing recognition under Part 8):
-
-  - **(j)** prescribing records, returns, or information in relation to animal material or animal products or associated things which any person or class of persons may be required to keep or provide to the Director-General or any animal product officer or official assessor:
+  - **(j)**
 
   - **(k)**
 
@@ -52,23 +104,37 @@
 
   - **(o)** specifying matters which constitute offences for the purposes of section 135(1)﻿(b):
 
+  - **(oa)** specifying decisions as decisions that are subject to review under section 162:
+
+  - **(ob)** permitting supplementary notices to be made to supplement specified provisions of the regulations (*see* section 167(2)﻿(b)):
+
   - **(p)** providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-- **(2)** Regulations made under this Act may—
-
-  - **(a)** authorise the Minister or the Director-General to issue or impose any approval, requirement, prohibition, specification, restriction, condition, direction, instruction, or order in any particular case or class of cases:
-
-  - **(b)** authorise an animal product officer or official assessor to issue or impose any requirement, prohibition, condition, direction, or instruction in any particular case or class of cases:
-
-  - **(c)** exempt from compliance with or from the application of any provisions of the regulations any animal material, animal product, process, operation, person, place, premises, or area, or authorise the Minister or the Director-General to grant such exemptions as the regulations may specify.
+- **(2)**
 
 ## History
 
-- Section 166(1)﻿(a): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 166(1): amended, on 2 March 2018, by section 163(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(a): repealed, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(aa): inserted, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(ab): inserted, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(ac): inserted, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(ad): inserted, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(ae): inserted, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(b): repealed, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(c): repealed, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(d): replaced, on 2 March 2018, by section 163(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)﻿(e): replaced, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 166(1)﻿(ea): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)﻿(ea)﻿(iia): inserted, on 2 March 2018, by section 163(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)﻿(eb): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 166(1)﻿(ec): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 166(1)﻿(i): replaced, on 31 August 2012, by section 16(2) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)﻿(ga): inserted, on 2 March 2018, by section 163(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(h): replaced, on 2 March 2018, by section 163(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(i): repealed, on 2 March 2018, by section 163(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(j): repealed, on 2 March 2018, by section 163(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)﻿(k): repealed, on 31 August 2012, by section 16(3) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 166(1)﻿(ka): inserted, on 26 September 2002, by section 47 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 166(1)﻿(oa): inserted, on 2 March 2018, by section 163(5) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(1)﻿(ob): inserted, on 2 March 2018, by section 163(5) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(2): repealed, on 2 March 2018, by section 163(6) of the Food Safety Law Reform Act 2018 (2018 No 3).

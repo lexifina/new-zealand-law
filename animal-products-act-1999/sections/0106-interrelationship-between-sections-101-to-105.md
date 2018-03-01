@@ -1,6 +1,6 @@
 # Section 106: Interrelationship between sections 101 to 105
 
-To avoid doubt, a natural person may be recognised under any 1 or more of sections 101 to 105 despite already being recognised in another capacity under any 1 or more of those sections.
+To avoid doubt, a natural person may be recognised under any 1 or more of sections 101 to 105 despite already being recognised in another capacity under any 1 or more of those sections.
 
 ## History
 

@@ -4,7 +4,7 @@
 
   - **(a)** a certificate purporting to be signed by the Director-General, or by a delegate of the Director-General, to the effect that, at any specified date or period,—
 
-    - **(i)** a named person or body is or was, or is not or was not, an official assessor, an animal product officer, a recognised risk management programme verifier, a recognised risk management programme verifying agency, a recognised person, a recognised agency, or an employee of the Ministry; or
+    - **(i)** a named person or body is or was, or is not or was not, an official assessor, an animal product officer, a verifier, a verifying agency, a recognised person, a recognised agency, or an employee of the Ministry; or
 
     - **(ii)** a specified risk management programme was or was not registered, or was or was not amended, deregistered, or surrendered under Part 2; or
 
@@ -38,7 +38,7 @@
 
   - **(c)** a certificate purporting to be signed by an analyst, a recognised agency, or a recognised person stating the results of an analysis, test, or examination of a sample taken under or for the purposes of this Act:
 
-  - **(d)** a document purporting to be a copy of any material incorporated by reference into any regulation or notice or order under section 167:
+  - **(d)** a document purporting to be a copy of any material incorporated by reference into any regulation or notice or order under section 168:
 
   - **(e)** a document purporting to be a copy of a registered risk management programme:
 
@@ -48,7 +48,7 @@
 
 - **(2)** The production of a certificate or document purporting to be a certificate or document to which subsection (1) applies is prima facie evidence that it is such a certificate or document, without proof of the signature of the person purporting to have signed it or of its nature.
 
-- **(3)** No certificate of an analyst, a recognised agency, or a recognised person, and no other evidence of an analysis, test, or examination under this Act, is to be ruled inadmissible or disregarded by reason only of the fact that any of the provisions of this Act or of any regulations or specifications made under this Act relating to the taking, analysing, testing, or examining of samples have not been strictly complied with, if there has been reasonable compliance with those provisions.
+- **(3)** No certificate of an analyst, a recognised agency, or a recognised person, and no other evidence of an analysis, test, or examination under this Act, is to be ruled inadmissible or disregarded by reason only of the fact that any of the provisions of this Act or of any regulations, notices, or orders made under this Act relating to the taking, analysing, testing, or examining of samples have not been strictly complied with, if there has been reasonable compliance with those provisions.
 
 - **(4)** A certificate or document to which subsection (1) applies is not admissible in evidence unless—
 
@@ -60,11 +60,14 @@
 
 ## History
 
+- Section 140(1)﻿(a)﻿(i): amended, on 2 March 2018, by section 153(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 140(1)﻿(a)﻿(i): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 140(1)﻿(a)﻿(i): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 140(1)﻿(a)﻿(iia): inserted, on 1 June 2005, by section 23 of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 140(1)﻿(a)﻿(vii): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 140(1)﻿(c): amended, on 31 August 2012, by section 13(1) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 140(1)﻿(c): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 140(1)﻿(d): amended, on 2 March 2018, by section 153(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 140(3): amended, on 2 March 2018, by section 153(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 140(3): amended, on 31 August 2012, by section 13(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 140(3): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).

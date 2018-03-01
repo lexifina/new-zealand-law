@@ -8,7 +8,9 @@
 
     - **(i)** by Order in Council made under section 9; or
 
-    - **(ii)** by regulations under this Act or by notice given by the Director-General under section 50.
+    - **(ii)** by the regulations or any supplementary notice; or
+
+    - **(iii)** by notice as referred to in section 50.
 
 - **(2)** Subject to subsection (1)﻿(b), this Part applies to—
 
@@ -16,7 +18,7 @@
 
   - **(b)** all animal material or products in respect of which—
 
-    - **(i)** requirements are notified or made available under section 60A; and
+    - **(i)** export requirements apply; and
 
     - **(ii)** an official assurance is required:
 
@@ -25,4 +27,7 @@
 ## History
 
 - Section 48(1)﻿(b): amended, on 1 June 2005, by section 14(1) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 48(1)﻿(b)﻿(ii): replaced, on 2 March 2018, by section 99(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 48(1)﻿(b)﻿(iii): inserted, on 2 March 2018, by section 99(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 48(2)﻿(b): substituted, on 1 June 2005, by section 14(2) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 48(2)﻿(b)﻿(i): replaced, on 2 March 2018, by section 99(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

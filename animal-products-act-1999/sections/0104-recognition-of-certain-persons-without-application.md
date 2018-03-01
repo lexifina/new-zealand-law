@@ -1,6 +1,6 @@
 # Section 104: Recognition of certain persons without application
 
-- **(1)** The Director-General may, without receiving an application under section 103(1), recognise any of the following natural persons to carry out specified functions and activities:
+- **(1)** The Director-General may, without receiving an application under section 103(1), recognise any of the following natural persons to carry out specified functions and activities:
 
   - **(a)** any officer or employee of the Ministry:
 

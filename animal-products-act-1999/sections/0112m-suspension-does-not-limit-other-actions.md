@@ -1,6 +1,6 @@
 # Section 112M: Suspension does not limit other actions
 
-A suspension under section 112J or an extension of a suspension under section 112K does not affect any other actions that the Director-General may take under this Act.
+A suspension under section 112J or an extension of a suspension under section 112K does not affect any other actions that the Director-General may take under this Act.
 
 ## History
 

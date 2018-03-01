@@ -18,8 +18,9 @@
 
 - **(5)** If any amendment to material incorporated by reference under this section (other than to any standard work of reference) is made, that amendment does not take effect until the date specified for that purpose by the Director-General by notification in the *Gazette*.
 
-- **(6)** The Director-General must—
+- **(6)** A **standard work of reference** is a work of reference that the Director-General considers is accepted internationally or by an industry as a standard one to refer to on its subject matter.
+  An example is the *Codex Alimentarius*.
 
-  - **(a)** make available for inspection free of charge, at the head office of the Ministry and at such other places as the Director-General determines as necessary or appropriate, copies of all material incorporated in an instrument by reference under this section; and
+## History
 
-  - **(b)** either make copies of such material available for purchase, at reasonable cost, or advise where copies of the material may be obtained.
+- Section 168(6): replaced, on 2 March 2018, by section 165 of the Food Safety Law Reform Act 2018 (2018 No 3).

@@ -1,6 +1,6 @@
 # Section 107: Application for recognition
 
-An application for recognition under section 101, 103, or 105 must—
+An application for recognition under section 101, 103, or 105 must—
 
 - **(a)** be in the appropriate form and manner provided or approved by the Director-General for that purpose; and
 

@@ -8,7 +8,7 @@
 
   - **(ba)** regulated animal product must be processed and stored separately from any homekill or recreational catch animal material or product:
 
-  - **(c)** the dual operator butcher must operate under a risk management programme in respect of all regulated animal products within the retail butchery business (and accordingly is deemed to have made an election under section 32) at the premises or place concerned, and may not operate under the Food Act regime at the premises or place:
+  - **(c)** the dual operator butcher must operate under a risk management programme in respect of all regulated animal products at the premises or place (and accordingly is deemed to have made an election under section 32 in respect of those animal products):
 
   - **(d)** in addition to any other matters required under Part 2, the risk management programme of the dual operator butcher must identify and specify the following matters:
 
@@ -20,7 +20,11 @@
 
 - **(2)** For the avoidance of doubt, homekill or recreational catch product may not be treated as regulated animal product merely because it is processed at any premises or place subject to a risk management programme as required by subsection (1)﻿(c) and (d).
 
+- **(3)** For the avoidance of doubt, subsection (1)﻿(c) does not prevent a person from operating under the Food Act regime in respect of food that is not animal product.
+
 ## History
 
 - Section 71(1)﻿(ba): inserted, on 26 September 2002, by section 34 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 71(1)﻿(c): replaced, on 2 March 2018, by section 118(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 71(1)﻿(d)﻿(i): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 71(3): inserted, on 2 March 2018, by section 118(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

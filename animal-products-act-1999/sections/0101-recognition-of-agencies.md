@@ -4,7 +4,7 @@
 
 - **(2)** Before recognising an applicant, the Director-General must—
 
-  - **(a)** consider whether to impose a condition under section 111(1) requiring the applicant to manage or supply recognised persons to carry out some or all of the permissible functions and activities for which recognition is sought; and
+  - **(a)** consider whether to impose a condition under section 111(1) requiring the applicant to manage or supply recognised persons to carry out some or all of the permissible functions and activities for which recognition is sought; and
 
   - **(b)** be satisfied that the applicant is a fit and proper person to manage and carry out the permissible functions and activities for which recognition is sought.
 

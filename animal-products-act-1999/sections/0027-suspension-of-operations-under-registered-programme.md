@@ -1,6 +1,12 @@
 # Section 27: Suspension of operations under registered programme
 
-- **(1)** The Director-General may at any time suspend any or all operations under a registered risk management programme for a period of up to 3 months if the Director-General has reasonable grounds to believe that the risk management programme may not be or is no longer effective, or that the animal product produced under the risk management programme does not meet or no longer meets the requirements of this Act.
+- **(1)** The Director-General may suspend any or all operations under a registered risk management programme for a period of up to 3 months if the Director-General has reasonable grounds to believe that—
+
+  - **(a)** the programme may not be or is no longer effective; or
+
+  - **(b)** the animal product produced under the programme does not meet or no longer meets the requirements imposed by or under this Act; or
+
+  - **(c)** suspension is permitted under section 26A.
 
 - **(2)** The Director-General may impose conditions and requirements in respect of the implementation and operation of a suspension under this section.
 
@@ -30,7 +36,7 @@
 
   - **(d)** how the operator intends to deal with any affected animal material or product.
 
-- **(5)** The Director-General must notify the appropriate recognised risk management programme verifying agency of any suspension under this section.
+- **(5)** The Director-General must notify the operator’s verifying agency of any suspension under this section.
 
 - **(6)** The Director-General may notify any suspension under this section in the *Gazette*.
 
@@ -42,6 +48,8 @@
 
 ## History
 
+- Section 27(1): replaced, on 2 March 2018, by section 79(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 27(4A): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 27(4B): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 27(5): amended, on 2 March 2018, by section 79(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 27(5): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).

@@ -10,4 +10,8 @@ The list of homekill and recreational catch service providers must contain the f
 
 - **(d)** the date on which the service provider was listed:
 
-- **(e)** such other particulars as may be prescribed by or under this Act.
+- **(e)** any other particulars required by the Director-General by notice under section 167(1).
+
+## History
+
+- Section 74(e): replaced, on 2 March 2018, by section 120 of the Food Safety Law Reform Act 2018 (2018 No 3).

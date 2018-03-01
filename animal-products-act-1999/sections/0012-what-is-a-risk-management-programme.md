@@ -1,4 +1,4 @@
-# Section 12: What is a risk management programme?
+# Section 12: What is a risk management programme
 
 - **(1)** A risk management programme is a programme designed to both—
 
@@ -22,12 +22,14 @@
 
 - **(4)** A risk management programme for each type of animal material or product, each type of process or operation, and each set of premises or place may be formulated as a single stand-alone programme, or may form part of a larger risk management programme that applies to 1 or more materials, products, processes, operations, places, or premises within the same business or operation.
 
-- **(4A)** A risk management programme may also apply to 1 or more comparable animal product businesses in cases where the Director-General has given approval under section 17A.
+- **(4A)** A risk management programme may also apply to 1 or more comparable animal product businesses or parts of businesses in cases where the Director-General has given approval under section 17A.
 
 - **(5)** A food control plan may be registered as a risk management programme in accordance with section 34.
 
 ## History
 
+- Section 12 heading: amended, on 2 March 2018, by section 64(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 12(3A): inserted, on 26 September 2002, by section 8(1) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 12(4A): inserted, on 26 September 2002, by section 8(2) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 12(4A): amended, on 2 March 2018, by section 64(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 12(5): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).

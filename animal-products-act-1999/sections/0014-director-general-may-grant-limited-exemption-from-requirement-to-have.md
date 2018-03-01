@@ -1,6 +1,6 @@
 # Section 14: Director-General may grant limited exemption from requirement to have risk management programme
 
-- **(1)** The Director-General may, by notice under section 167, exempt in whole or in part any producer or processor from the requirement to formulate or operate under a risk management programme—
+- **(1)** The Director-General may, by notice under section 167(1), exempt in whole or in part any producer or processor from the requirement to formulate or operate under a risk management programme—
 
   - **(a)** for such period as is specified in the notice; and
 
@@ -14,5 +14,6 @@
 
 ## History
 
+- Section 14(1): amended, on 2 March 2018, by section 66 of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 14(3): repealed, on 26 September 2002, by section 10(a) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 14(4): amended, on 26 September 2002, by section 10(b) of the Animal Products Amendment Act 2002 (2002 No 29).

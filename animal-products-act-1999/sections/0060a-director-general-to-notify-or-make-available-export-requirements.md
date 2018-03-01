@@ -2,9 +2,9 @@
 
 - **(1)** The Director-General must—
 
-  - **(a)** either notify or ensure that there is made available to registered exporters any export requirements specified under section 60; and
+  - **(a)** either notify or ensure that there is made available to registered exporters any notices specifying export requirements; and
 
-  - **(b)** make those requirements available for inspection free of charge, or for purchase at reasonable cost, to such exporters, operators of risk management programmes, and other persons as are affected by the requirements.
+  - **(b)** make those notices available for inspection free of charge, or for purchase at reasonable cost, to such exporters, operators of risk management programmes, and other persons as are affected by the requirements.
 
 - **(2)** Nothing in subsection (1) prevents the Director-General from—
 
@@ -15,3 +15,5 @@
 ## History
 
 - Section 60A: inserted, on 1 June 2005, by section 17 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 60A(1)﻿(a): amended, on 2 March 2018, by section 107(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 60A(1)﻿(b): amended, on 2 March 2018, by section 107(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

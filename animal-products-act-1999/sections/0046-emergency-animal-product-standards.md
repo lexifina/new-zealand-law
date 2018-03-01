@@ -1,6 +1,6 @@
-# Section 46: Emergency animal product standards and specifications
+# Section 46: Emergency animal product standards
 
-- **(1)** The Minister may, by order, issue emergency animal product standards and specifications if, in the opinion of the Minister,—
+- **(1)** The Minister may, by order, issue emergency animal product standards if, in the opinion of the Minister,—
 
   - **(a)** an emergency or urgent situation has arisen involving risk to—
 
@@ -12,11 +12,11 @@
 
   - **(b)** it is not practicable in the circumstances of the particular case, in time to deal with the situation, to—
 
-    - **(i)** issue or amend regulations or specifications in accordance with sections 44 and 45; or
+    - **(i)** make or amend regulations under section 44 or issue or amend a supplementary notice; or
 
     - **(ii)** otherwise effectively alleviate or minimise the relevant risk.
 
-- **(2)** Any such order may contain any of the matters specified in sections 44 and 45.
+- **(2)** Any such order may contain any matter that could be included in regulations made under section 44 or a supplementary notice.
 
 - **(3)** Any such order must as soon as practicable be—
 
@@ -38,9 +38,9 @@
 
 - **(6)** Before making an order under this section, the Minister must ensure that such consultation as is reasonable and practicable in the circumstances has been undertaken, but section 163 does not apply to an order under this section.
 
-- **(7)** In the case of inconsistency between a Ministerial order under this section and any animal product standard or specification prescribed or issued under section 44 or section 45, the Ministerial order prevails.
+- **(7)** In the case of inconsistency between a Ministerial order under this section and any animal product standard or supplementary notice, the Ministerial order prevails.
 
-- **(8)** A Ministerial order may be amended at any time in the same manner as it was made.
+- **(8)** A Ministerial order may be amended in the same manner as it was made.
 
 - **(9)** Despite anything in section 28 of the State Sector Act 1988, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
 
@@ -48,4 +48,10 @@
 
 ## History
 
+- Section 46 heading: amended, on 2 March 2018, by section 98(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 46(1): amended, on 2 March 2018, by section 98(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 46(1)﻿(b)﻿(i): replaced, on 2 March 2018, by section 98(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 46(2): amended, on 2 March 2018, by section 98(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 46(7): amended, on 2 March 2018, by section 98(5) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 46(8): amended, on 2 March 2018, by section 98(6) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 46(10): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

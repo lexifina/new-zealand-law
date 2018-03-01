@@ -12,11 +12,11 @@
 
   - **(b)** it is not practicable in the circumstances of the particular case, in time to deal with the situation, to—
 
-    - **(i)** issue or amend regulations or specifications in accordance with sections 39 and 40; or
+    - **(i)** make or amend regulations under section 40 or issue or amend a supplementary notice or a notice referred to in section 38(2)﻿(b); or
 
     - **(ii)** otherwise effectively alleviate or minimise the relevant risk.
 
-- **(2)** Any such order may contain any of the matters specified in sections 39 and 40.
+- **(2)** Any such order may contain any matter that could be included in regulations made under section 40 or a supplementary notice.
 
 - **(3)** Any such order must as soon as practicable be—
 
@@ -40,7 +40,7 @@
 
 - **(7)** In the case of inconsistency between a Ministerial order under this section and any other regulated control scheme, the Ministerial order prevails.
 
-- **(8)** A Ministerial order may be amended at any time in the same manner as it was made.
+- **(8)** A Ministerial order may be amended in the same manner as it was made.
 
 - **(9)** Despite anything in section 28 of the State Sector Act 1988, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
 
@@ -48,4 +48,7 @@
 
 ## History
 
+- Section 41(1)﻿(b)﻿(i): replaced, on 2 March 2018, by section 92(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 41(2): amended, on 2 March 2018, by section 92(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 41(8): amended, on 2 March 2018, by section 92(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 41(10): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -16,7 +16,7 @@
 
     - **(i)** are not for human or animal consumption; or
 
-    - **(ii)** are sold or disposed of to a renderer in accordance with any conditions imposed by the Director-General by notice under section 167.
+    - **(ii)** are sold or disposed of to a renderer in accordance with any conditions imposed by the Director-General by notice under section 167(1).
 
 - **(3)** Despite subsection (1), animal product from an animal that is killed at a location other than the animal owner's own property or a listed service provider's premises or place, or by a person other than the owner or a listed service provider, may nevertheless be treated as homekill product if—
 
@@ -34,3 +34,4 @@
 
 - Section 67(1): substituted, on 26 September 2002, by section 30(1) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 67(2)﻿(b): substituted, on 26 September 2002, by section 30(2) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 67(2)﻿(b)﻿(ii): amended, on 2 March 2018, by section 115 of the Food Safety Law Reform Act 2018 (2018 No 3).

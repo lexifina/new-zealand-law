@@ -1,6 +1,6 @@
 # Section 115: Cost recovery to relate generally to a financial year
 
-- **(1)** Except as provided in subsection (2), any regulations under this Part that set a fee, charge, or levy that applies in any financial year—
+- **(1)** Except as provided in subsection (2), any regulations that set a fee, charge, or levy that applies in any financial year—
 
   - **(a)** must have been made before the start of that financial year; but
 
@@ -18,4 +18,5 @@
 
 ## History
 
+- Section 115(1): amended, on 2 March 2018, by section 143 of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 115(2): amended, on 26 September 2002, by section 40 of the Animal Products Amendment Act 2002 (2002 No 29).

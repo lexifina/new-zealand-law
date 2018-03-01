@@ -1,0 +1,29 @@
+# Section 77F: Regulations relating to verification
+
+- **(1)** The Governor-General may, by Order in Council, make regulations prescribing requirements in relation to verification of any or all of the following:
+
+  - **(a)** risk management programmes:
+
+  - **(b)** regulated control schemes:
+
+  - **(c)** animal material or animal products for whose export an official assurance is required:
+
+  - **(d)** compliance by regulated persons with requirements imposed by or under this Act.
+
+- **(2)** The regulations may (without limitation) do any or all of the following:
+
+  - **(a)** in relation to verification of risk management programmes or regulated control schemes, specify the operations, or the parts of the operations, that must be verified:
+
+  - **(b)** set requirements relating to the frequency, intensity, and cost of verification:
+
+  - **(c)** specify matters in relation to verification that must be included in risk management programmes (*see* section 17):
+
+  - **(d)** set out matters relating to the rights of verifiers and verifying agencies in relation to the undertaking of verification activities:
+
+  - **(e)** set reporting requirements for verifiers (*see* section 112H):
+
+  - **(f)** set out requirements relating to the exercise, carrying out, and managing of verification functions and activities (*see* sections 112G and 112H).
+
+## History
+
+- Section 77F: inserted, on 2 March 2018, by section 121 of the Food Safety Law Reform Act 2018 (2018 No 3).

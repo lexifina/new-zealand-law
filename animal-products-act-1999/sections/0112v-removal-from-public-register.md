@@ -2,11 +2,11 @@
 
 - **(1)** The Director-General must, as soon as practicable, remove the name of a recognised agency, recognised person, or recognised class from the public register if the period for which the recognition is granted expires and is not extended under section 112C(3)﻿(b) or renewed.
 
-- **(2)** Subsection (3) applies if the recognition of a recognised agency, a person who is recognised under section 103, or a recognised class is—
+- **(2)** Subsection (3) applies if the recognition of a recognised agency, a person who is recognised under section 103, or a recognised class is—
 
-  - **(a)** withdrawn under section 112N or 112O; or
+  - **(a)** withdrawn under section 112N or 112O; or
 
-  - **(b)** surrendered under section 112Q.
+  - **(b)** surrendered under section 112Q.
 
 - **(3)** The Director-General must, as soon as practicable after withdrawing the recognition or being notified of the surrender,—
 

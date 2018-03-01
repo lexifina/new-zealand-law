@@ -14,14 +14,14 @@
 
   - **(e)** any combination of the above.
 
-- **(3)** The Minister may not recommend the making of an order under this section unless—
+- **(3)** The Minister may not recommend the making of an order under this section unless satisfied that the order is necessary or desirable—
 
-  - **(a)** the Minister is satisfied that the order is necessary or desirable—
+  - **(a)** in the interests of protecting the health of humans or animals, or otherwise to ensure the fitness for intended purpose of the animal product concerned; or
 
-    - **(i)** in the interests of protecting the health of humans or animals, or otherwise to ensure the fitness for intended purpose of the animal product concerned; or
+  - **(b)** for the purpose of facilitating access to overseas markets; or
 
-    - **(ii)** for the purpose of facilitating access to overseas markets; or
+  - **(c)** to protect the integrity or reputation of New Zealand exports of animal material and products.
 
-    - **(iii)** to protect the integrity or reputation of New Zealand exports of animal material and products; and
+## History
 
-  - **(b)** in the case of an order recommended on a ground specified in paragraph (a)﻿(i), there has been appropriate consultation on the subject matter of the order in accordance with section 163.
+- Section 49: replaced, on 2 March 2018, by section 100 of the Food Safety Law Reform Act 2018 (2018 No 3).

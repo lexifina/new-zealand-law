@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Food Safety Law Reform Act 2018 (2018 No 3):
+Part 2
+
 District Court Act 2016 (2016 No 49): section 261
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
@@ -29,7 +32,7 @@ Standards and Accreditation Act 2015 (2015 No 91): section 45(2)
 
 Food Act 2014 (2014 No 32): section 447
 
-Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): sections 16 and 18(2)
+Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): sections 16, 18(2)
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
@@ -43,15 +46,9 @@ National Animal Identification and Tracing Act 2012 (2012 No 2): section 75
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Animal Products Amendment Act 2010
-
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
-Dairy Industry Restructuring Amendment Act 2007 (2007 No 107): section 22
-
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
-
-Animal Products Amendment Act 2007
 
 Animal Products Amendment Act 2005
 

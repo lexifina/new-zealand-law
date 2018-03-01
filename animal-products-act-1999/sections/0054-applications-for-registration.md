@@ -1,6 +1,6 @@
 # Section 54: Applications for registration
 
-- **(1)** A person who intends to export any animal material or product to which this Part applies (other than animal material or product exempted under section 9 or section 50 or by regulations under this Act) must apply to the Director-General, in a manner approved by the Director-General, for registration on the register of exporters.
+- **(1)** A person who intends to export any animal material or product to which this Part applies (other than animal material or product exempted under section 9 or section 50 or by the regulations) must apply to the Director-General, in a manner approved by the Director-General, for registration on the register of exporters.
 
 - **(2)** On receipt of a properly made application accompanied by the prescribed fee (if any), the Director-General must register the applicant as an exporter unless the Director-General considers that—
 
@@ -14,7 +14,7 @@
 
 - **(3)** No person may be registered as an exporter unless—
 
-  - **(a)** they are a New Zealand resident within the meaning of section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007; or
+  - **(a)** they are a New Zealand resident within the meaning of section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007; or
 
   - **(b)** they have an agent who is a New Zealand resident within the meaning of those sections.
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 54(1): amended, on 2 March 2018, by section 104 of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 54(3)﻿(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

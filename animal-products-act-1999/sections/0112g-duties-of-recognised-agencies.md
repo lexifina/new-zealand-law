@@ -10,11 +10,11 @@
 
   - **(d)** has systems, processes, and procedures to manage appropriately any conflict of interest that might arise while carrying out those functions and activities; and
 
-  - **(e)** complies with all conditions of recognition imposed under section 111; and
+  - **(e)** complies with all conditions of recognition imposed under section 111; and
 
-  - **(f)** complies with all applicable directions given under section 81; and
+  - **(f)** complies with all applicable directions given under section 81; and
 
-  - **(g)** complies with all applicable requirements of this Act.
+  - **(g)** complies with all other applicable requirements of this Act.
 
 - **(2)** When carrying out its specified functions and activities, a recognised agency must also ensure that each recognised person that the agency manages and supplies (if any)—
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 112G: inserted, on 31 August 2012, by section 10 of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 112G(1)﻿(g): amended, on 2 March 2018, by section 137 of the Food Safety Law Reform Act 2018 (2018 No 3).

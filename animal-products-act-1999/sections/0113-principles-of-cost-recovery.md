@@ -12,7 +12,7 @@
 
   - **(d)** transparency, in that costs should be identified and allocated as closely as practicable in relation to tangible service provision for the recovery period in which the service is provided.
 
-- **(3)** Costs should not be recovered under this Part unless there has been appropriate consultation with affected parties in accordance with section 163, and the parties involved have been given sufficient time and information to make an informed contribution.
+- **(3)** Costs should not be recovered under this Part unless there has been consultation with affected parties in accordance with section 163, and the parties involved have been given sufficient time and information to make an informed contribution.
 
 - **(4)** Nothing in subsection (3) or section 163 requires consultation in relation to specific fees or charges, or the specific levels of fees or charges, so long as the fees or charges set are reasonably within the purview of any general consultation or any consultation carried out for the purposes of section 116, and a failure to comply with subsection (3) does not affect the validity of any regulations made for the purposes of this Part.
 
@@ -21,3 +21,7 @@
   - **(a)** is determined by calculations that involve an averaging of costs or potential costs:
 
   - **(b)** takes into account costs or potential costs of services that are not directly to be provided to the person who pays the fee or charge but which are an indirect or potential cost arising from the delivery of the service in question to a class of persons or all persons who use the service.
+
+## History
+
+- Section 113(3): amended, on 2 March 2018, by section 142 of the Food Safety Law Reform Act 2018 (2018 No 3).

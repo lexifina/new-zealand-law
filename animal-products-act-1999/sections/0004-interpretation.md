@@ -2,10 +2,6 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **accredited person** has the same meaning as recognised person
-
-  **accredited risk management programme verifier** has the same meaning as recognised risk management programme verifier
-
   **animal** means any member of the animal kingdom, and includes—
 
   - **(a)** any mammal, bird, finfish, shellfish, reptile, amphibian, insect, or invertebrate:
@@ -26,7 +22,9 @@
 
   **animal product officer**, or **officer**, means a person appointed as an animal product officer under section 78, and includes the Director-General
 
-  **animal product standard**, or **standard**, means a standard prescribed under section 44 or section 46 that specifies the criteria that must be met to determine fitness for intended purpose of any class or description of animal product
+  **animal product standard** means a standard prescribed by regulations made under section 44 or issued by order under section 46
+
+  **automated electronic system** means a system that is the subject of an arrangement under section 165B
 
   **client hunter** means a person who pays the operator of a game estate for the right to hunt or catch animals on the estate as if they were in the wild
 
@@ -84,7 +82,19 @@
 
     - **(v)** a transporter of dairy material to the place of export or sale for consumption or end use for purposes other than consumption:
 
-  - **(b)** does not include persons (such as airline or shipping staff, stevedores, retailers, or wholesalers) handling the relevant product at the port of export or at the place of sale for consumption or use
+  - **(b)** does not include—
+
+    - **(i)** persons (such as airline or shipping staff or stevedores) handling dairy material at the port of export:
+
+    - **(ii)** wholesalers or other persons (other than retailers) handling dairy material at the place of sale for consumption or use:
+
+    - **(iii)** retailers doing any or all of the following at the place of sale for consumption or use:
+
+      - **(A)** handling dairy material:
+
+      - **(B)** dividing or combining dairy material into smaller or larger quantities:
+
+      - **(C)** repackaging dairy material
 
   **dairy product**—
 
@@ -105,6 +115,8 @@
   - **(b)** processes homekill or recreational catch at the same premises or place as the retail butcher processes or trades in regulated animal product
 
   **eaten**, or **edible**, includes eaten or edible by animals
+
+  **export requirements** means requirements specified by the Director-General by notice under section 167(1) for the purposes of section 60
 
   **exporter** means a person who exports any animal material or product from New Zealand, whether or not for reward or for purposes of trade; and, where an exporter registered under Part 5 is based overseas, includes the New Zealand agent or representative of that exporter
 
@@ -156,6 +168,10 @@
 
   **in writing** means printed, typewritten, or otherwise visibly represented, copied, or reproduced, including by fax or email or other electronic means
 
+  **infringement fee**, in relation to an infringement offence, means the amount set out in regulations made under section 125E to be payable for the offence
+
+  **infringement offence** means an offence identified in regulations made under section 125E as an infringement offence
+
   **listed**, in relation to a homekill or recreational catch service provider, means currently listed under section 76
 
   **marae** includes the area of land on which all buildings such as wharenui (meeting house), wharekai (dining room), ablution blocks, and any other associated buildings are situated
@@ -182,11 +198,11 @@
 
   **parenterally** means administering a substance to a human or animal by a route other than orally or topically
 
-  **permissible functions and activities** means verification functions and activities and other specialist functions and activities that may be carried out by a recognised agency, recognised person, or recognised class of persons for the purposes of this Act, and includes—
+  **permissible functions and activities** means specialist functions and activities that may be carried out by a recognised agency, recognised person, or recognised class of persons for the purposes of this Act, and includes—
 
-  - **(a)** verification functions and activities in relation to risk management programmes:
+  - **(a)** verification functions and activities:
 
-  - **(b)** other verification functions and activities in relation to regulated control schemes and export requirements:
+  - **(b)**
 
   - **(c)** the provision of independent evaluations of the validity of risk management programmes for the purposes of section 20(2)﻿(b)
 
@@ -210,7 +226,7 @@
 
     - **(iii)** any other animal, or animal material derived from any other animal,—
 
-    processes those animals or that animal material to the extent specified by the Minister by notice in the *Gazette* after appropriate consultation in accordance with section 163 and after having regard to the following matters:
+    processes those animals or that animal material to the extent specified by the Minister by notice in the *Gazette* after consultation in accordance with section 163 and after having regard to the following matters:
 
     - **(iv)** industry practice in relation to the animal material concerned:
 
@@ -252,17 +268,13 @@
 
   **recognised person** means a natural person who—
 
-  - **(a)** is recognised by the Director-General under section 103 or 104; or
+  - **(a)** is recognised by the Director-General under section 103 or 104; or
 
   - **(b)** is a member of a recognised class, but only—
 
     - **(i)** to the extent that the person carries out the specified functions and activities for which the class is recognised; and
 
     - **(ii)** while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with section 112(1)﻿(a)
-
-  **recognised risk management programme verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities in relation to risk management programmes
-
-  **recognised risk management programme verifying agency** means a recognised agency whose specified functions and activities include managing and carrying out verification functions and activities in relation to risk management programmes
 
   **recreational catch** means a wild animal that—
 
@@ -279,6 +291,10 @@
   **regulated animal product** means animal material or product for trade or export that is processed, or has been or is required to be processed, in accordance with Parts 2 to 4 (or with the Food Act 2014); and does not include any homekill or recreational catch product, or any product processed by a homekill or recreational catch service provider that ceases to be regulated animal product in terms of section 72
 
   **regulated control scheme** means a scheme of a kind described in section 38, and includes an emergency control scheme instituted under section 41
+
+  **regulated person** has the meaning given in section 77A
+
+  **regulations** means regulations made under this Act
 
   **rendering** means the breaking down of animal tissues into constituent fat and protein elements, whether by the application of heat and pressure or otherwise
 
@@ -310,6 +326,8 @@
 
   - **(c)** persons who are members of a recognised class may carry out
 
+  **supplementary notice** means a notice issued under section 167(2)
+
   **topically** means applying a substance externally to a part of the body of a human or animal
 
   **trade** means sell for human or animal consumption or use; and includes—
@@ -328,11 +346,23 @@
 
   - **(g)** every other method of disposition for valuable consideration
 
-  **verification** includes the ongoing checks carried out by recognised persons to determine whether—
+  **verification** includes the application of methods, procedures, tests, and other checks to confirm,—
 
-  - **(a)** operations that are subject to a risk management programme or a regulated control scheme are in compliance with the requirements of the programme or the scheme or of this Act:
+  - **(a)** in relation to a risk management programme or regulated control scheme,—
 
-  - **(b)** animal material or products for whose export an official assurance is required have been produced or processed in a way that meets the requirements for the official assurance
+    - **(i)** whether operations that are subject to the programme or scheme are being carried out in compliance with it; and
+
+    - **(ii)** the applicability of the programme or scheme to the operations of the relevant animal product business; and
+
+    - **(iii)** the effectiveness of the programme or scheme:
+
+  - **(b)** in relation to animal material or animal products for whose export an official assurance is required, whether the animal material or animal products have been produced or processed in a way that meets the requirements for the official assurance:
+
+  - **(c)** whether a regulated person has complied with a requirement imposed by or under this Act
+
+  **verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities
+
+  **verifying agency** means a recognised agency whose specified functions and activities include managing and carrying out verification functions and activities
 
   **wholesomeness**, in relation to any regulated animal product, means that the product does not contain or have attached to it, enclosed with it, or in contact with it anything that is offensive, or whose presence would be unexpected or unusual in product of that description
 
@@ -344,9 +374,9 @@
 
 - **(2)** For the purposes of this Act,—
 
-  - **(a)** references to the requirements of Parts 2 to 4 include references to the requirements of any regulations, standards, specifications, Ministerial orders, notices, or directions made or given for the purposes of those Parts; and similarly, references to the requirements of any other Part or provision include references to the requirements of any regulations, standards, specifications, notices, or directions made for the purposes of that Part or provision:
+  - **(a)** references to the requirements of Parts 2 to 4 include references to the requirements of any regulations, standards, Ministerial orders, notices, or directions made or given for the purposes of those Parts; and similarly, references to the requirements of any other Part or provision include references to the requirements of any regulations, standards, notices, or directions made for the purposes of that Part or provision:
 
-  - **(b)** references to any regulations under, or made under, a particular Part include references to regulations made under section 166 of this Act or section 25 of the Animal Products (Ancillary and Transitional Provisions) Act 1999, for the purposes of that Part.
+  - **(b)** references to any regulations under, or made under, a particular Part include references to regulations made under any other section of this Act or section 25 of the Animal Products (Ancillary and Transitional Provisions) Act 1999, for the purposes of that Part.
 
 - **(3)** The categorisation of any person as a primary producer, a primary processor, a secondary processor, an exporter, or a homekill or recreational catch service provider relates to the identification of the person in that capacity only, and does not prevent the person from being identified also, and accordingly treated as being, a person in any of the other categories.
 
@@ -356,14 +386,18 @@
 
 ## History
 
-- Section 4(1) *accredited person*: substituted, on 1 June 2005, by section 5(1) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 4(1) *accredited risk management programme verifier*: substituted, on 1 June 2005, by section 5(1) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) *accredited person*: repealed, on 2 March 2018, by section 58(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *accredited risk management programme verifier*: repealed, on 2 March 2018, by section 58(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *accredited verifier*: repealed, on 26 September 2002, by section 5(1) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) *animal product standard*: replaced, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *automated electronic system*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *client hunter*: inserted, on 26 September 2002, by section 5(2) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *dairy material*: inserted, on 1 June 2005, by section 5(2) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *dairy processing*: inserted, on 1 June 2005, by section 5(2) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *dairy processor*: inserted, on 1 June 2005, by section 5(2) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) *dairy processor* paragraph (b): replaced, on 2 March 2018, by section 58(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *dairy product*: inserted, on 1 June 2005, by section 5(2) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) *export requirements*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *farm dairy*: inserted, on 1 June 2005, by section 5(3) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *farm dairy operator*: inserted, on 1 June 2005, by section 5(3) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *Food Act regime*: replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
@@ -371,27 +405,38 @@
 - Section 4(1) *food safety programme*: repealed, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *Food Standards Code*: replaced, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *game estate*: inserted, on 26 September 2002, by section 5(2) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) *infringement fee*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *infringement offence*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *milk*: inserted, on 1 June 2005, by section 5(5) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *national programme*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *notice of recognition*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *permissible functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) *permissible functions and activities*: amended, on 2 March 2018, by section 58(4) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *permissible functions and activities* paragraph (a): amended, on 2 March 2018, by section 58(5) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *permissible functions and activities* paragraph (b): repealed, on 2 March 2018, by section 58(6) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *primary processor* paragraph (b): substituted, on 26 September 2002, by section 5(3) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *primary processor* paragraph (ca): inserted, on 1 June 2005, by section 5(6) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) *primary processor* paragraph (d): substituted, on 26 September 2002, by section 5(4) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) *primary processor* paragraph (d): amended, on 2 March 2018, by section 58(7) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *public register*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *recognised agency*: replaced, on 31 August 2012, by section 4(1) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *recognised class*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) *recognised person*: replaced, on 31 August 2012, by section 4(1) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 4(1) *recognised risk management programme verifier*: replaced, on 31 August 2012, by section 4(1) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 4(1) *recognised risk management programme verifying agency*: replaced, on 31 August 2012, by section 4(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 4(1) *recognised risk management programme verifier*: repealed, on 2 March 2018, by section 58(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *recognised risk management programme verifying agency*: repealed, on 2 March 2018, by section 58(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *recognised verifying agency*: repealed, on 26 September 2002, by section 5(5) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *recreational catch* paragraph (a): amended, on 26 September 2002, by section 5(6) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *regulated animal product*: amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
+- Section 4(1) *regulated person*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *regulations*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) *rendering*: inserted, on 26 September 2002, by section 5(7) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *risk-based measure*: inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 4(1) *risk factors*: amended, on 26 September 2002, by section 5(8) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) *specified functions and activities*: inserted, on 31 August 2012, by section 4(2) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 4(1) *verification*: amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 4(1) *verification*: amended, on 26 September 2002, by section 5(9) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 4(1) *verification* paragraph (a): amended, on 7 July 2010, by section 4 of the Animal Products Amendment Act 2010 (2010 No 47).
+- Section 4(1) *supplementary notice*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *verification*: replaced, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *verifier*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(1) *verifying agency*: inserted, on 2 March 2018, by section 58(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(2)﻿(a): amended, on 2 March 2018, by section 58(8) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 4(2)﻿(b): amended, on 2 March 2018, by section 58(9) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

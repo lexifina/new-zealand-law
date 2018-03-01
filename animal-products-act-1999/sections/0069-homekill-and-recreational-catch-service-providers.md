@@ -6,7 +6,7 @@
 
   - **(b)** persons who are in the business of providing meals and who prepare and serve recreational catch as a meal to its catcher and members of the catcher's party:
 
-  - **(c)** any other class of persons specified for the purposes of this section by regulations made under this Act.
+  - **(c)** any other class of persons specified for the purposes of this section by the regulations or any supplementary notice.
 
 - **(2)** Except as provided in section 70, a person listed as a homekill or recreational catch service provider under this Part is exempt from the requirement to operate under a risk management programme in respect of the processing of animal material or products that are homekill or recreational catch; and nothing in Parts 2 to 4 applies in respect of such operations.
 
@@ -14,8 +14,10 @@
 
   - **(a)** is skins, hides, horns, antlers, or other material that is not for human or animal consumption; or
 
-  - **(b)** is sold or disposed of to a renderer in accordance with any conditions imposed by the Director-General by notice under section 167.
+  - **(b)** is sold or disposed of to a renderer in accordance with any conditions imposed by the Director-General by notice under section 167(1).
 
 ## History
 
+- Section 69(1)﻿(c): amended, on 2 March 2018, by section 117(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 69(3): added, on 26 September 2002, by section 32 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 69(3)﻿(b): amended, on 2 March 2018, by section 117(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

@@ -10,7 +10,7 @@
 
     - **(ii)** first came to the attention of the Director-General after the person's registration as an exporter; or
 
-  - **(c)** any failure to pay the annual fee or other fee prescribed under section 57 by the due date has persisted for more than 30 days.
+  - **(c)** any failure to pay the annual fee or other fee prescribed for the purposes of section 57 by the due date has persisted for more than 30 days.
 
 - **(2)** Before removing a person from the register, the Director-General must—
 
@@ -34,4 +34,5 @@
 
 ## History
 
+- Section 58(1)﻿(c): amended, on 2 March 2018, by section 105 of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 58(4): amended, on 26 September 2002, by section 25 of the Animal Products Amendment Act 2002 (2002 No 29).

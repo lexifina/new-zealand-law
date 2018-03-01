@@ -16,7 +16,7 @@
 
   - **(b)** there are other sufficient safeguards, whether by way of regulated control scheme or in other legislation or by other means, to minimise any risk to human or animal health involved in providing the exemption.
 
-- **(3)** In determining whether or not to make an order under this section, the Minister is to have regard to the following considerations:
+- **(3)** In determining whether or not to make a recommendation under this section, the Minister is to have regard to the following considerations:
 
   - **(a)** the need to protect the health of consumers and users of animal products:
 
@@ -30,6 +30,11 @@
 
   - **(f)** such other matters as the Minister considers relevant.
 
-- **(4)** The Minister may not recommend the making of an order under this section unless satisfied that appropriate consultation has been carried out in accordance with section 163.
+- **(4)**
 
 - **(5)** An exemption under this section may have retrospective effect.
+
+## History
+
+- Section 9(3): amended, on 2 March 2018, by section 63(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 9(4): repealed, on 2 March 2018, by section 63(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

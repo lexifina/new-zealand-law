@@ -12,6 +12,10 @@
 
 - **(3)** Every official assessor must, in the performance of his or her powers and functions,—
 
-  - **(a)** use his or her best endeavours to comply with and give effect to any relevant performance standards or other requirements issued by the Director-General by notice under section 167; and
+  - **(a)** use his or her best endeavours to comply with and give effect to any relevant performance standards or other requirements prescribed by the regulations or any supplementary notice or by the Director-General by notice under section 167(1); and
 
   - **(b)** comply with any lawful direction given by the Director-General under section 81.
+
+## History
+
+- Section 93(3)﻿(a): amended, on 2 March 2018, by section 134 of the Food Safety Law Reform Act 2018 (2018 No 3).

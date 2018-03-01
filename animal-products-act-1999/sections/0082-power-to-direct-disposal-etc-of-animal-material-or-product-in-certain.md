@@ -10,7 +10,7 @@
 
   - **(d)** suspends export operations of an exporter in accordance with section 58; or
 
-  - **(e)** suspends an operation subject to a regulated control scheme, or deregisters or accepts deregistration of an operator or operation that is subject to a regulated control scheme, as is provided for in the relevant regulations.
+  - **(e)** suspends an operation subject to a regulated control scheme, or deregisters or accepts deregistration of an operator or operation that is subject to a regulated control scheme, as is provided for in the scheme.
 
 - **(2)** In a situation to which this section applies, the Director-General may, whether immediately before, at the same time as, or after taking the relevant action referred to in subsection (1),—
 
@@ -24,3 +24,4 @@
 
 - Section 82(1)﻿(d): amended, on 1 June 2005, by section 18 of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 82(1)﻿(e): added, on 1 June 2005, by section 18 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 82(1)﻿(e): amended, on 2 March 2018, by section 127 of the Food Safety Law Reform Act 2018 (2018 No 3).

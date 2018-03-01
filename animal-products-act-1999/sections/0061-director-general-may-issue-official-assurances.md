@@ -6,9 +6,9 @@
 
   - **(a)** any specified process has been completed under this Act with respect to the animal material or product concerned:
 
-  - **(b)** the animal product concerned meets the applicable animal product standards set under this Act:
+  - **(b)** the animal product concerned meets the applicable animal product standards and any supplementary notices:
 
-  - **(c)** any requirements specified by notice under section 60A that are stated in the assurance have been met:
+  - **(c)** any export requirements that are stated in the assurance have been met:
 
   - **(d)** the situation in New Zealand, in relation to any matter concerning animal material or animal products, is as stated in the assurance.
 
@@ -23,3 +23,5 @@
 ## History
 
 - Section 61: substituted, on 1 June 2005, by section 17 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 61(2)﻿(b): amended, on 2 March 2018, by section 109(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 61(2)﻿(c): amended, on 2 March 2018, by section 109(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

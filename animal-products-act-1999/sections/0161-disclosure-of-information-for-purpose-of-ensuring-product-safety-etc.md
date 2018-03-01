@@ -66,7 +66,7 @@
 
   - **(b)** any primary producer, processor, transporter of animal material or product, or exporter:
 
-  - **(c)** any recognised risk management programme verifier or recognised risk management programme verifying agency:
+  - **(c)** any verifier or verifying agency:
 
   - **(d)** any other person or body having functions or duties under this Act:
 
@@ -91,7 +91,7 @@
 - Section 161(5)﻿(a)﻿(xic): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 161(5)﻿(a)﻿(xid): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 161(5)﻿(a)﻿(xie): inserted, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
-- Section 161(5)﻿(c): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 161(5)﻿(c): amended, on 2 March 2018, by section 158 of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 161(5)﻿(c): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 161(5)﻿(e): amended, on 1 March 2016, by section 447 of the Food Act 2014 (2014 No 32).
 - Section 161(5)﻿(f): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).

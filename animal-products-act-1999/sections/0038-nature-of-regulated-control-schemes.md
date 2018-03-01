@@ -6,15 +6,21 @@
 
   - **(b)** having regard to considerations of economic efficiency, or to legal considerations that may require the exercise of statutory authority for the successful management of risk factors, it is necessary or appropriate that the measures be imposed generally rather than being dealt with by way of individual risk management programmes; or
 
-  - **(c)** the measures are additional to those normally required to meet New Zealand animal product standards, and are necessary to meet access requirements of overseas markets as notified or made available under section 60.
+  - **(c)** the measures are additional to those normally required to meet New Zealand animal product standards, and are necessary to meet any export requirements.
 
 - **(2)** A regulated control scheme may be imposed—
 
-  - **(a)** by way of regulations made under section 166 on the recommendation of the Minister, supplemented by specifications and other requirements set by the Director-General under section 40:
+  - **(a)** by regulations made under section 40, which may be supplemented by supplementary notices; or
 
-  - **(b)** in the case of measures required to meet access requirements of overseas markets that have been notified or made available under section 60, by way of specifications and requirements set by the Director-General under section 40.
+  - **(b)** by the Director-General by notice under section 167(1) if—
+
+    - **(i)** export requirements have been specified under section 60; and
+
+    - **(ii)** the Director-General is satisfied that the risk management measures imposed by the scheme are necessary or desirable to meet those export requirements.
 
 ## History
 
 - Section 38(1)﻿(a): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 38(1)﻿(b): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 38(1)﻿(c): amended, on 2 March 2018, by section 90(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 38(2): replaced, on 2 March 2018, by section 90(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

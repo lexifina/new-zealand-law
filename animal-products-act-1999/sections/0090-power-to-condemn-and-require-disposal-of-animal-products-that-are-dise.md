@@ -2,11 +2,11 @@
 
 - **(1)** An animal product officer may condemn, and require the owner or person in control to destroy, dispose of, or otherwise rectify,—
 
-  - **(a)** any animal product which in the opinion of the officer, reasonably formed in the light of any relevant standards and specifications for the time being in force, is not fit for intended purpose:
+  - **(a)** any animal product which in the opinion of the officer, reasonably formed in the light of any relevant animal product standards and any supplementary notices, is not fit for intended purpose:
 
   - **(b)** any animal material, or other input, substance, or thing which in the reasonable opinion of the officer has contributed to, or may have contributed to, any animal product not being fit for intended purpose:
 
-  - **(c)** any animal material or animal product which in the opinion of the officer, reasonably formed in the light of any relevant standards and specifications for the time being in force, is contaminated or diseased or otherwise not in compliance with this Act.
+  - **(c)** any animal material or animal product which in the opinion of the officer, reasonably formed in the light of any relevant animal product standards and any supplementary notices, is contaminated or diseased or otherwise not in compliance with this Act.
 
 - **(2)** An animal product officer may seize and detain, and if necessary dispose of or arrange for the disposal of or otherwise rectify,—
 
@@ -40,5 +40,7 @@
 
 ## History
 
+- Section 90(1)﻿(a): amended, on 2 March 2018, by section 132 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 90(1)﻿(c): amended, on 2 March 2018, by section 132 of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 90(2A): inserted, on 26 September 2002, by section 38(1) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 90(5): amended, on 26 September 2002, by section 38(2) of the Animal Products Amendment Act 2002 (2002 No 29).

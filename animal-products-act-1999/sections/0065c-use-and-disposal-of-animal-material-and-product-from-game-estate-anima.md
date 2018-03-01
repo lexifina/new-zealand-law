@@ -16,10 +16,11 @@
 
   - **(b)** sell or otherwise dispose of any parts of a game estate animal (including such things as skins, hides, and trophy heads) from the operator's estate, by whomever caught or killed or processed, that are not for human or animal consumption:
 
-  - **(c)** sell or dispose of any parts of such an animal to a renderer in accordance with any conditions imposed by the Director-General by notice under section 167.
+  - **(c)** sell or dispose of any parts of such an animal to a renderer in accordance with any conditions imposed by the Director-General by notice under section 167(1).
 
 - **(5)** A game estate operator who is listed under this Part may also present killed game estate animals for primary processing in accordance with Parts 2 to 4 for use or consumption as regulated animal product.
 
 ## History
 
 - Section 65C: inserted, on 26 September 2002, by section 29 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 65C(4)﻿(c): amended, on 2 March 2018, by section 113 of the Food Safety Law Reform Act 2018 (2018 No 3).

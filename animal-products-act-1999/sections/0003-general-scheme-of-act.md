@@ -19,7 +19,7 @@
 
   - **(c)** *Animal product standards*
 
-    Part 4 provides for the setting of animal product standards that set criteria that must be met for particular animal products to be treated as fit for their intended purpose (whether or not those products are also produced under an individual risk management programme or a regulated control scheme), and for the setting of any technical specifications required to meet those standards:
+    Part 4 provides for the setting of animal product standards that set criteria that must be met for particular animal products to be treated as fit for their intended purpose (whether or not those products are also produced under an individual risk management programme or a regulated control scheme):
 
   - **(d)** *Exports of animal material and products*
 
@@ -43,7 +43,7 @@
 
 - **(3)** The Ministry, under the Minister, is the regulatory agency responsible for the administration of this Act, with the following main functions:
 
-  - **(a)** establishing the New Zealand standards and specifications relating to animal products that determine fitness for intended purpose:
+  - **(a)** establishing the New Zealand standards relating to animal products that determine fitness for intended purpose:
 
   - **(b)** establishing and implementing regulated control schemes:
 
@@ -57,5 +57,7 @@
 
 - Section 3(1)﻿(a): amended, on 26 September 2002, by section 4 of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 3(1)﻿(a): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 3(1)﻿(c): amended, on 2 March 2018, by section 57(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 3(1)﻿(d)﻿(ii): substituted, on 1 June 2005, by section 4 of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 3(1)﻿(d)﻿(iii): substituted, on 1 June 2005, by section 4 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 3(3)﻿(a): amended, on 2 March 2018, by section 57(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

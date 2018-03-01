@@ -6,9 +6,9 @@ In this Part,—
 
 - **(a)** this Act; or
 
-- **(b)** regulations made under this Act; or
+- **(b)** the regulations or any supplementary notice; or
 
-- **(c)** a notice issued under section 167
+- **(c)** a notice issued under section 167(1)
 
 **specified conviction** means—
 
@@ -25,3 +25,5 @@ In this Part,—
 ## History
 
 - Section 100: replaced, on 31 August 2012, by section 10 of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 100 *requirements of this Act* paragraph (b): replaced, on 2 March 2018, by section 136 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 100 *requirements of this Act* paragraph (c): replaced, on 2 March 2018, by section 136 of the Food Safety Law Reform Act 2018 (2018 No 3).

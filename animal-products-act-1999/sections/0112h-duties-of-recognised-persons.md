@@ -14,16 +14,17 @@ When carrying out his or her specified functions and activities, a recognised pe
 
   - **(i)** any matter that a recognised person is required to report; and
 
-  - **(ii)** for a recognised risk management programme verifier, any failure to comply with, or any inadequacy in, a risk management programme; and
+  - **(ii)** for a verifier, any failure to comply with, or any inadequacy in, a risk management programme; and
 
   - **(iii)** for a recognised person who carries out functions and activities in relation to a regulated control scheme, any failure to comply with the scheme; and
 
-- **(f)** complies with all conditions of recognition imposed under section 111; and
+- **(f)** complies with all conditions of recognition imposed under section 111; and
 
-- **(g)** complies with all applicable directions given under section 81; and
+- **(g)** complies with all applicable directions given under section 81; and
 
 - **(h)** complies with all applicable requirements of this Act.
 
 ## History
 
 - Section 112H: inserted, on 31 August 2012, by section 10 of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 112H(e)﻿(ii): amended, on 2 March 2018, by section 138 of the Food Safety Law Reform Act 2018 (2018 No 3).
