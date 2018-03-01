@@ -114,4 +114,8 @@
 
 - **(9)** The regulations may confer a discretion on the Minister, the chief executive, a food safety officer, or a territorial authority.
 
-- **(10)** This section must be read in conjunction with sections 383 to 392.
+- **(10)**
+
+## History
+
+- Section 381(10): repealed, on 2 March 2018, by section 35 of the Food Safety Law Reform Act 2018 (2018 No 3).

@@ -14,7 +14,7 @@
 
 - **(3)** Before recognising a class of natural persons, the chief executive must—
 
-  - **(a)** consult the members of the class and the applicant (if any) in accordance with section 169 about the application for recognition of the class; and
+  - **(a)** consult the members of the class and the applicant (if any) in accordance with section 169 about the application for recognition of the class; and
 
   - **(b)** be satisfied that the class is an appropriate class to carry out the permissible functions and activities for which the class is proposed to be recognised.
 
@@ -36,4 +36,4 @@
 
   - **(b)** may take into account any other matters that the chief executive considers relevant.
 
-- **(5)** If the chief executive recognises a class of persons under this section, the chief executive may, if he or she considers on reasonable grounds that it is appropriate to do so, exclude 1 or more members of the class, or categories of members of the class, from the recognised class (*see* section 146).
+- **(5)** If the chief executive recognises a class of persons under this section, the chief executive may, if he or she considers on reasonable grounds that it is appropriate to do so, exclude 1 or more members of the class, or categories of members of the class, from the recognised class (*see* section 146).

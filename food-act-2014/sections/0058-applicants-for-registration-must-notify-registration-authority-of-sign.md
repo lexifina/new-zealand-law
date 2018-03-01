@@ -10,8 +10,16 @@
 
 - **(3)** In this section, *significant change in circumstances means*—
 
-  - **(a)** any change in the information that the applicant has provided in respect of the application for registration of the food control plan under section 53 in respect of the information required under section 42(a) to (e) and under section 55:
+  - **(a)** if the application is for registration of a food control plan under section 53(3), any change in the information that the applicant—
+
+    - **(i)** has provided in the food control plan to meet the requirements of section 42(a) to (e):
+
+    - **(ii)** has provided under section 55:
 
   - **(b)** any change in the procedures set out in the food control plan that relate to the matters referred to in section 42(h)﻿(ii):
 
   - **(c)** any matter that results in the food control plan not meeting the criteria under section 56.
+
+## History
+
+- Section 58(3)﻿(a): replaced, on 2 March 2018, by section 11 of the Food Safety Law Reform Act 2018 (2018 No 3).

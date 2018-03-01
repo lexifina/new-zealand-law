@@ -8,4 +8,8 @@
 
   - **(c)** section 100 (mode of application for search warrant).
 
-- **(2)** An application for a search warrant is made to an issuing officer.
+- **(2)** A constable or a food safety officer may apply to an issuing officer for a search warrant.
+
+## History
+
+- Section 322(2): replaced, on 2 March 2018, by section 33 of the Food Safety Law Reform Act 2018 (2018 No 3).

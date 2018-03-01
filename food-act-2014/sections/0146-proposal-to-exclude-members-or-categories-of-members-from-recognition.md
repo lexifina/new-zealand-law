@@ -1,8 +1,8 @@
 # Section 146: Proposal to exclude members, or categories of members, from recognition of class
 
-- **(1)** If the chief executive proposes to exclude any members, or categories of members, from the recognition of a class, the chief executive must consult those members and the applicant (if any) in accordance with section 169 about the exclusion of the members.
+- **(1)** If the chief executive proposes to exclude any members, or categories of members, from the recognition of a class, the chief executive must consult those members and the applicant (if any) in accordance with section 169 about the exclusion of the members.
 
-- **(2)** The notification given to the members and the applicant (if any) in accordance with section 169(a) must—
+- **(2)** The notification given to the members and the applicant (if any) in accordance with section 169(a) must—
 
   - **(a)** specify the grounds for proposing to exclude the members; and
 
@@ -12,4 +12,4 @@
 
   - **(a)** the decision and the chief executive's reasons for it; and
 
-  - **(b)** the members' and the applicant's right to seek a review of that decision under section 355.
+  - **(b)** the members' and the applicant's right to seek a review of that decision under section 355.

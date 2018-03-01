@@ -16,17 +16,17 @@
 
   - **(b)** the reasons why the chief executive recognised the agency, person, or class still apply; and
 
-  - **(c)** the agency or person has, or a sufficient proportion of the members of the class have, complied with all applicable conditions of recognition imposed under section 147 and requirements of this Act during the period of recognition.
+  - **(c)** the agency or person has, or a sufficient proportion of the members of the class have, complied with all applicable conditions of recognition imposed under section 147 and requirements of this Act during the period of recognition.
 
-- **(3)** If the chief executive proposes to vary any conditions of recognition imposed on the agency, person, or class of persons under section 147 when the chief executive renews the recognition, the chief executive—
+- **(3)** If the chief executive proposes to vary any conditions of recognition imposed on the agency, person, or class of persons under section 147 when the chief executive renews the recognition, the chief executive—
 
-  - **(a)** must vary the conditions in accordance with section 147(2) to (6); and
+  - **(a)** must vary the conditions in accordance with section 147(2) to (6); and
 
-  - **(b)** may, by notice in writing to the agency, person, or class, temporarily extend the specified period of the existing recognition in order to allow consultation in accordance with section 147(3) (if required) to be completed before the period of recognition ends.
+  - **(b)** may, by notice in writing to the agency, person, or class, temporarily extend the specified period of the existing recognition in order to allow consultation in accordance with section 147(3) (if required) to be completed before the period of recognition ends.
 
 - **(4)** Sections 144 to 150 apply with all necessary modifications to applications under this section.
 
-- **(5)** An application under this section that is received by the chief executive after the deadline specified in subsection (1) must be treated as if it were a new application for recognition under section 135, 139, or 141, as applicable.
+- **(5)** An application under this section that is received by the chief executive after the deadline specified in subsection (1) must be treated as if it were a new application for recognition under section 135, 139, or 141, as applicable.
 
 - **(6)** In this section, **appropriate representative** means any person who the chief executive is reasonably satisfied—
 

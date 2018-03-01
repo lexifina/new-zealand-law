@@ -16,4 +16,11 @@ The registration authority must register a food control plan if satisfied that�
 
   - **(i)** if the plan applies to 1 food business, the operator of the food business is able to comply with the requirements of this Act; or
 
-  - **(ii)** if the plan applies to more than 1 food business, every operator of the food businesses and the operator of the plan are able to comply with the requirements of this Act.
+  - **(ii)** if the plan applies to more than 1 food business, every operator of the food businesses and the operator of the plan are able to comply with the requirements of this Act; and
+
+- **(e)** the plan is clear enough to be readily understood by the operator, the relevant registration authority, and the operator’s verifier or verification agency.
+
+## History
+
+- Section 56(d)﻿(ii): amended, on 2 March 2018, by section 10(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 56(e): inserted, on 2 March 2018, by section 10(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

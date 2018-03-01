@@ -14,7 +14,7 @@
 
   - **(a)** be given to a recognised agency or a recognised person by notice in writing; and
 
-  - **(b)** be given to a recognised class by notifying the class in accordance with section 168; and
+  - **(b)** be given to a recognised class by notifying the class in accordance with section 168; and
 
   - **(c)** specify—
 
@@ -26,9 +26,9 @@
 
     - **(iv)** the specified functions and activities that the suspension relates to; and
 
-    - **(v)** any conditions or corrective actions imposed under section 158(3) or 159(3); and
+    - **(v)** any conditions or corrective actions imposed under section 158(3) or 159(3); and
 
-  - **(d)** set out the right of the recognised agency, recognised person, or recognised class (under section 355) to seek a review of the decision to suspend the recognition.
+  - **(d)** set out the right of the recognised agency, recognised person, or recognised class (under section 355) to seek a review of the decision to suspend the recognition.
 
 - **(3)** The chief executive may notify any suspension of recognition in the *Gazette*.
 

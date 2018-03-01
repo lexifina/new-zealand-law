@@ -24,6 +24,8 @@
 
   - **(j)** monitoring compliance with the applicable requirements of this Act; and
 
+  - **(ja)** undertaking contingency planning for incidents that may affect the safety and suitability of food; and
+
   - **(k)** monitoring and implementing the enforcement system under this Act and working collaboratively with territorial authorities and other regulatory bodies; and
 
   - **(l)** co-ordinating the response to emergencies that may undermine the purpose of this Act; and
@@ -33,3 +35,7 @@
   - **(n)** conducting, on application, reviews of certain decisions made by persons acting under his or her delegated authority; and
 
   - **(o)** carrying out any functions that are incidental and related to, or consequential upon, the roles set out in paragraphs (a) to (n).
+
+## History
+
+- Section 18(2)﻿(ja): inserted, on 2 March 2018, by section 5 of the Food Safety Law Reform Act 2018 (2018 No 3).

@@ -1,4 +1,4 @@
-# Section 76: Regulations about national programmes
+# Section 76: Regulations and notices about national programmes
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
@@ -27,3 +27,16 @@
   - **(l)** prescribing any other matters that may be necessary for the purpose of giving effect to a national programme.
 
 - **(2)** Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with section 379.
+
+- **(3)** The chief executive may, by notice under section 405,—
+
+  - **(a)** set requirements as to how persons who operate under national programmes are to demonstrate competence (in relation to the safety and suitability of food, food production, and food processing and handling), the appropriate training for those persons, and the staff training to be provided; and
+
+  - **(b)** specify information or other material (including any declarations) that must be provided in an application for registration; and
+
+  - **(c)** supplement regulations made under this section.
+
+## History
+
+- Section 76 heading: amended, on 2 March 2018, by section 17(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 76(3): inserted, on 2 March 2018, by section 17(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

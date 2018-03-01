@@ -18,10 +18,18 @@
 
   - **(e)** differ depending on the amount of service required or the components of the service required for the particular person or class of persons.
 
-- **(5)** If regulations prescribe a formula for determining a fee or charge, the formula may specify the value attributed to any component of that formula.
+- **(5)** If regulations prescribe a formula for determining a fee or charge, the value to be attributed to a component of that formula may—
+
+  - **(a)** be specified in the formula; or
+
+  - **(b)** be specified by the chief executive by notice under section 405.
 
 - **(6)** The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of sections 198 and 201 have been met.
 
 - **(7)** This section does not limit or affect section 205.
 
 - **(8)** Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with section 379.
+
+## History
+
+- Section 204(5): replaced, on 2 March 2018, by section 26 of the Food Safety Law Reform Act 2018 (2018 No 3).

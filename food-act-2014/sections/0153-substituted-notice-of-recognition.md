@@ -2,7 +2,7 @@
 
 - **(1)** A recognised agency or a recognised person may apply to the chief executive for a new notice of recognition to be issued in substitution for an existing notice of recognition if—
 
-  - **(a)** any conditions of recognition imposed on the agency or person are varied under section 147(2); or
+  - **(a)** any conditions of recognition imposed on the agency or person are varied under section 147(2); or
 
   - **(b)** the existing notice has become disfigured or dilapidated, or contains a mistake; or
 

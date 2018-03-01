@@ -35,3 +35,20 @@
   - **(b)** the date on which this Act's introductory period ends.
 
 - **(5)** A food standard that is issued under section 11M of the Food Act 1981 and is in force on the relevant appointed date is treated as if it had been issued as an emergency notice under this Act.
+
+- **(6)** If a food standard to which subsection (2) applies cannot be amended under section 404 because the requirements of section 404(1)﻿(a) are not satisfied, the Minister may, by notice, amend the standard if the Minister—
+
+  - **(a)** is satisfied that the amendment could have been made under section 11C of the Food Act 1981 (had it been in force); and
+
+  - **(b)** is satisfied that the amendment does not have the effect of extending the application of the standard; and
+
+  - **(c)** has taken into account the matters described in section 404(2); and
+
+  - **(d)** is satisfied that there has been appropriate consultation on the amendment in accordance with section 379.
+
+- **(7)** Sections 398 to 402 apply, subject to any necessary modifications, in respect of an amendment made under subsection (6).
+
+## History
+
+- Section 421(6): inserted, on 2 March 2018, by section 52 of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 421(7): inserted, on 2 March 2018, by section 52 of the Food Safety Law Reform Act 2018 (2018 No 3).

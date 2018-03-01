@@ -30,7 +30,9 @@
 
   - **(f)** the operator of the plan has transferred the food business covered by the plan to a new operator, but the registration authority is not satisfied of the matters in section 56(c) or (d) in relation to the new operator; or
 
-  - **(g)** the operator of the plan has failed to pay any fees or charges imposed or prescribed by or under this Act or any regulations made under this Act (excluding any infringement fee).
+  - **(g)** the operator of the plan has failed to pay any fees or charges imposed or prescribed by or under this Act or any regulations made under this Act (excluding any infringement); or
+
+  - **(h)** in the case of a registered food control plan that is not based on an official template or model, the operator has failed to comply with a requirement under section 61A.
 
 - **(2)** If the registration authority decides to cancel the registration of a food control plan, the registration authority—
 
@@ -41,3 +43,8 @@
     - **(ii)** the chief executive, if the registration authority is not the chief executive; and
 
   - **(b)** may notify the cancellation in the *Gazette*.
+
+## History
+
+- Section 67(1)﻿(g): amended, on 2 March 2018, by section 14(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 67(1)﻿(h): inserted, on 2 March 2018, by section 14(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

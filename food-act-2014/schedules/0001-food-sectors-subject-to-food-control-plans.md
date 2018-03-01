@@ -86,7 +86,7 @@ mobile or vehicle-based businesses that prepare or manufacture meals, snacks or 
 
 other categories of retailers listed in Schedules 2 and 3:
 
-persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003).
+persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003).
 
 ### Food service sector
 
@@ -168,7 +168,7 @@ food businesses that prepare or manufacture jams (included in the manufacturers 
 
 food businesses that prepare or manufacture non-shelf-stable sauces, spreads, dips, soups, broths, gravies, or dressings (subject to food control plans):
 
-persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003).
+persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003).
 
 ### Manufacturers of dairy products
 
@@ -204,7 +204,7 @@ food businesses that prepare or manufacture formulated caffeinated beverages or 
 
 manufacturers of oils or fats for human consumption that do not consist principally of dairy material or product (subject to national programme level 3):
 
-persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003):
+persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003):
 
 retailers of soft-serve and scooped ice creams for immediate consumption (included in the food service and retail sector and subject to template food control plans or national programme level 3).
 
@@ -244,7 +244,7 @@ food businesses that prepare or manufacture and serve meals, snacks or beverages
 
 food businesses that prepare or manufacture and serve meals, snacks, or beverages for consumption by children under 5 years of age in non-residential (day) care settings (subject to national programme level 2):
 
-persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003).
+persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003).
 
 ### Manufacturers of fresh ready-to-eat salads
 
@@ -311,7 +311,7 @@ non-shelf-stable sauces, spreads, dips, soups, broths, gravies, or dressings (su
 
 wholesale bakeries (subject to food control plans or national programme level 2):
 
-persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003).
+persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003).
 
 ### Manufacturers of meat, poultry, or fish products
 
@@ -335,7 +335,7 @@ further processed meat products (for example, smallgoods, salami, or smoked prod
 
 This food sector does not include—
 
-persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003):
+persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003):
 
 retail butchers and fishmongers (included in the food retail sector and subject to food control plans).
 
@@ -358,7 +358,7 @@ margarine and vegetable oils (included in the manufacturers of oils or fats for 
 
 shelf-stable condiments (subject to national programme level 2):
 
-persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003).
+persons that are exempt from the requirement to have a food control plan under sections 349 (certain persons covered by the Animal Products Act 1999) and 350 (certain persons covered by the Wine Act 2003).
 
 ### Wholesale bakeries
 

@@ -1,4 +1,4 @@
-# Section 383: Regulations about standards in relation to food
+# Section 383: Regulations and notices about standards in relation to food
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting standards in relation to food that specify the criteria that the composition of food, and the sampling and testing of food to determine its composition, must meet to ensure that food is safe and suitable.
 
@@ -44,9 +44,9 @@
 
   - **(a)** specify how residue levels are to be determined for specified foods:
 
-  - **(b)** prohibit the sale of any food containing residues of a substance that exceed limits specified by a notice under section 406(1)﻿(u):
+  - **(b)** prohibit the sale of any food containing residues of a substance that exceed limits specified by a notice under subsection (8):
 
-  - **(c)** provide for exemptions from specified requirements of the regulations where the residues present in the food concerned are within allowable limits specified in a notice under section 406(1)﻿(u) and the food complies with any other requirements specified in the notice.
+  - **(c)** provide for exemptions from specified requirements of the regulations where the residues present in the food concerned are within allowable limits specified in a notice under subsection (8) and the food complies with any other requirements specified in the notice.
 
 - **(5)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting food standards that food-related accessories must meet to ensure that food is safe and suitable.
 
@@ -67,3 +67,20 @@
   - **(g)** any other matters that the Minister considers relevant.
 
 - **(7)** Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with section 379.
+
+- **(8)** The chief executive may, by notice under section 405,—
+
+  - **(a)** specify the maximum amount of contaminants or residues that may be present in food:
+
+  - **(b)** set requirements in relation to the matters specified in paragraph (a):
+
+  - **(c)** provide for the matters referred to in subsection (4)﻿(b) and (c):
+
+  - **(d)** supplement regulations made under this section.
+
+## History
+
+- Section 383 heading: amended, on 2 March 2018, by section 36(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 383(4)﻿(b): amended, on 2 March 2018, by section 36(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 383(4)﻿(c): amended, on 2 March 2018, by section 36(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 383(8): inserted, on 2 March 2018, by section 36(4) of the Food Safety Law Reform Act 2018 (2018 No 3).

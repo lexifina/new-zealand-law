@@ -1,4 +1,4 @@
-# Section 43: Regulations about food control plans
+# Section 43: Regulations and notices about food control plans
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
@@ -6,9 +6,9 @@
 
   - **(b)** prescribing controls, restrictions, requirements, and prohibitions in relation to a food sector, including provisions about how a food sector must manage or deal with risks that arise from trading in food:
 
-  - **(c)** prescribing verification requirements, including provisions that deal with the frequency, intensity, and cost of verification:
+  - **(c)** requiring a food control plan to be differentiated from other information kept by the operator and prescribing how this must be done:
 
-  - **(d)** prescribing requirements for the registration of food control plans and providing for the manner and form in which a person must register a food control plan:
+  - **(d)** prescribing requirements for the registration of food control plans, including the manner and form in which the operator must provide the food control plan for registration:
 
   - **(e)** prescribing conditions, or restrictions on conditions, that the registration authority may impose on the registration of a food control plan:
 
@@ -29,3 +29,18 @@
   - **(m)** prescribing any other matters that may be necessary for the purpose of giving effect to the implementation of food control plans.
 
 - **(2)** Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with section 379.
+
+- **(3)** The chief executive may, by notice under section 405,—
+
+  - **(a)** set requirements as to how persons who operate under food control plans are to demonstrate competency (in relation to the safety and suitability of food, food production, and food processing and handling), the appropriate training for those persons, and the staff training to be provided:
+
+  - **(b)** set requirements for the validation and evaluation of food control plans:
+
+  - **(c)** supplement regulations made under this section.
+
+## History
+
+- Section 43 heading: amended, on 2 March 2018, by section 8(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 43(1)﻿(c): replaced, on 2 March 2018, by section 8(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 43(1)﻿(d): replaced, on 2 March 2018, by section 8(2) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 43(3): inserted, on 2 March 2018, by section 8(3) of the Food Safety Law Reform Act 2018 (2018 No 3).

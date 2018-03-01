@@ -112,7 +112,7 @@
 - [Section 40: Food control plan: chief executive's power to approve official template or model developed by third party](sections/0040-food-control-plan-chief-executive-s-power-to-approve-official-template.md)
 - [Section 41: Food control plan: form](sections/0041-food-control-plan-form.md)
 - [Section 42: Food control plan: contents](sections/0042-food-control-plan-contents.md)
-- [Section 43: Regulations about food control plans](sections/0043-regulations-about-food-control-plans.md)
+- [Section 43: Regulations and notices about food control plans](sections/0043-regulations-and-notices-about-food-control-plans.md)
 
 *Amendments to food control plans*
 
@@ -146,6 +146,7 @@
 - [Section 59: Registration of food control plan](sections/0059-registration-of-food-control-plan.md)
 - [Section 60: Registration authority may impose conditions on registration of food control plan](sections/0060-registration-authority-may-impose-conditions-on-registration-of-food-c.md)
 - [Section 61: Duration of registration](sections/0061-duration-of-registration.md)
+- [Section 61A: Clarity of food control plans not based on official template or model](sections/0061a-clarity-of-food-control-plans-not-based-on-official-template-or-model.md)
 
 *Suspension of operations under registered food control plan*
 
@@ -175,9 +176,9 @@
 
 - [Section 74: National programme: general description](sections/0074-national-programme-general-description.md)
 - [Section 75: How national programme may be imposed](sections/0075-how-national-programme-may-be-imposed.md)
-- [Section 76: Regulations about national programmes](sections/0076-regulations-about-national-programmes.md)
+- [Section 76: Regulations and notices about national programmes](sections/0076-regulations-and-notices-about-national-programmes.md)
 - [Section 77: National programme not invalid on certain grounds](sections/0077-national-programme-not-invalid-on-certain-grounds.md)
-- [Section 78: Requirements of national programme to prevail in cases of inconsistency with other regulations or specifications made under this Act](sections/0078-requirements-of-national-programme-to-prevail-in-cases-of-inconsistenc.md)
+- [Section 78: Requirements of national programme to prevail in cases of inconsistency with other regulations or notices made under this Act](sections/0078-requirements-of-national-programme-to-prevail-in-cases-of-inconsistenc.md)
 
 *Requirement for food businesses subject to national programme to register*
 
@@ -220,7 +221,7 @@
 - [Section 100: Purpose of this subpart](sections/0100-purpose-of-this-subpart.md)
 - [Section 101: Monitoring programme: general description](sections/0101-monitoring-programme-general-description.md)
 - [Section 102: Monitoring programme: scope](sections/0102-monitoring-programme-scope.md)
-- [Section 103: Regulations about monitoring programmes](sections/0103-regulations-about-monitoring-programmes.md)
+- [Section 103: Regulations and notices about monitoring programmes](sections/0103-regulations-and-notices-about-monitoring-programmes.md)
 - [Section 104: Chief executive may specify certain matters by notice](sections/0104-chief-executive-may-specify-certain-matters-by-notice.md)
 - [Section 105: Monitoring programme not invalid on certain grounds](sections/0105-monitoring-programme-not-invalid-on-certain-grounds.md)
 
@@ -273,6 +274,27 @@
 - [Section 132: Border information supplied using JBMS must be supplied in approved form and manner](sections/0132-border-information-supplied-using-jbms-must-be-supplied-in-approved-fo.md)
 - [Section 133: Duty to use JBMS to supply border information](sections/0133-duty-to-use-jbms-to-supply-border-information.md)
 
+### Part 3A: Tracing, recall, and verification
+
+> Part 3A: inserted, on 2 March 2018, by section 23 of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+
+#### Subpart 1: Tracing and recall
+
+> Subpart 1: inserted, on 2 March 2018, by section 23 of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+- [Section 133A: Application of this subpart](sections/0133a-application-of-this-subpart.md)
+- [Section 133B: Tracing and recall](sections/0133b-tracing-and-recall.md)
+- [Section 133C: Regulations and notices relating to tracing and recall of food](sections/0133c-regulations-and-notices-relating-to-tracing-and-recall-of-food.md)
+
+#### Subpart 2: Verification
+
+> Subpart 2: inserted, on 2 March 2018, by section 23 of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+- [Section 133D: Application](sections/0133d-application.md)
+- [Section 133E: Verification](sections/0133e-verification.md)
+- [Section 133F: Regulations and notices relating to verification](sections/0133f-regulations-and-notices-relating-to-verification.md)
+
 ### Part 4: Provisions relating to recognition, territorial authorities, administration, and enforcement
 
 
@@ -311,6 +333,7 @@
 - [Section 155: Duties of recognised agencies](sections/0155-duties-of-recognised-agencies.md)
 - [Section 156: Duties of recognised persons](sections/0156-duties-of-recognised-persons.md)
 - [Section 157: Recognised agency or person may act in other capacities](sections/0157-recognised-agency-or-person-may-act-in-other-capacities.md)
+- [Section 157A: Recognised agency and recognised person accountable to chief executive](sections/0157a-recognised-agency-and-recognised-person-accountable-to-chief-executive.md)
 
 *Suspension of recognition*
 
@@ -504,6 +527,8 @@
 
 #### Subpart 6: Powers and enforcement
 
+> Heading: replaced, on 2 March 2018, by section 29 of the Food Safety Law Reform Act 2018 (2018 No 3).
+
 
 *Appointments by chief executive*
 
@@ -535,13 +560,14 @@
 
 *Information collection by chief executive*
 
-- [Section 292: Require production of information for purpose of determining safety and suitability of food](sections/0292-require-production-of-information-for-purpose-of-determining-safety-an.md)
+- [Section 292: Chief executive may require information from operator to determine safety and suitability of food](sections/0292-chief-executive-may-require-information-from-operator-to-determine-saf.md)
+- [Section 292A: Chief executive may require information to determine safety of food](sections/0292a-chief-executive-may-require-information-to-determine-safety-of-food.md)
 - [Section 293: Require production of information if reasonable belief that requirement of this Act has been breached](sections/0293-require-production-of-information-if-reasonable-belief-that-requiremen.md)
 
-*Powers of verifiers*
+*Rights of access of verifiers, verification agencies, recognised persons, and recognised agencies*
 
-- [Section 294: Verifiers' rights of access and certain verifier powers](sections/0294-verifiers-rights-of-access-and-certain-verifier-powers.md)
-- [Section 295: Recognised persons' rights of access](sections/0295-recognised-persons-rights-of-access.md)
+- [Section 294: Rights of access and related powers and duties of verifiers and verification agencies](sections/0294-rights-of-access-and-related-powers-and-duties-of-verifiers-and-verifi.md)
+- [Section 295: Rights of access and related powers and duties of recognised persons and recognised agencies](sections/0295-rights-of-access-and-related-powers-and-duties-of-recognised-persons-a.md)
 
 *Powers and duties of food safety officers*
 
@@ -570,7 +596,7 @@
 - [Section 318: District Court may order return of seized food or food-related accessory](sections/0318-district-court-may-order-return-of-seized-food-or-food-related-accesso.md)
 - [Section 319: Food or food-related accessory unable to be released](sections/0319-food-or-food-related-accessory-unable-to-be-released.md)
 - [Section 320: Reasonable belief by food safety officer](sections/0320-reasonable-belief-by-food-safety-officer.md)
-- [Section 321: Matters may be completed by different food safety officer](sections/0321-matters-may-be-completed-by-different-food-safety-officer.md)
+- [Section 321: Matters may be continued by different food safety officer](sections/0321-matters-may-be-continued-by-different-food-safety-officer.md)
 
 *Search warrants*
 
@@ -692,14 +718,14 @@
 
 - [Section 381: Regulations: what they can apply to and what they can do](sections/0381-regulations-what-they-can-apply-to-and-what-they-can-do.md)
 - [Section 382: Regulations: how they apply to stock in trade](sections/0382-regulations-how-they-apply-to-stock-in-trade.md)
-- [Section 383: Regulations about standards in relation to food](sections/0383-regulations-about-standards-in-relation-to-food.md)
-- [Section 384: Regulations about risk-based measures and related matters](sections/0384-regulations-about-risk-based-measures-and-related-matters.md)
-- [Section 385: Regulations about grading schemes](sections/0385-regulations-about-grading-schemes.md)
+- [Section 383: Regulations and notices about standards in relation to food](sections/0383-regulations-and-notices-about-standards-in-relation-to-food.md)
+- [Section 384: Regulations and notices about risk-based measures and related matters](sections/0384-regulations-and-notices-about-risk-based-measures-and-related-matters.md)
+- [Section 385: Regulations and notices about grading schemes](sections/0385-regulations-and-notices-about-grading-schemes.md)
 - [Section 386: Regulations about approved documents, materials, or facilities, or persons or classes of persons](sections/0386-regulations-about-approved-documents-materials-or-facilities-or-person.md)
-- [Section 387: Regulations about imported food](sections/0387-regulations-about-imported-food.md)
-- [Section 388: Regulations about verification functions in relation to importers](sections/0388-regulations-about-verification-functions-in-relation-to-importers.md)
-- [Section 389: Regulations about recognised agencies, persons, and classes of persons](sections/0389-regulations-about-recognised-agencies-persons-and-classes-of-persons.md)
-- [Section 390: Regulations about information](sections/0390-regulations-about-information.md)
+- [Section 387: Regulations and notices about imported food](sections/0387-regulations-and-notices-about-imported-food.md)
+- [Section 388: Regulations about verification functions in relation to importers](sections/0388-regulations-about-verification-functions-in-relation-to-importers.md) *(repealed)*
+- [Section 389: Regulations and notices about recognised agencies, persons, and classes of persons](sections/0389-regulations-and-notices-about-recognised-agencies-persons-and-classes.md)
+- [Section 390: Regulations and notices about information](sections/0390-regulations-and-notices-about-information.md)
 - [Section 391: Regulations about offences](sections/0391-regulations-about-offences.md)
 - [Section 392: Regulations about administrative matters](sections/0392-regulations-about-administrative-matters.md)
 
@@ -707,7 +733,7 @@
 
 - [Section 393: Regulations about definitions](sections/0393-regulations-about-definitions.md)
 - [Section 394: Regulations for purposes of section 368](sections/0394-regulations-for-purposes-of-section-368.md)
-- [Section 395: Regulations about other matters](sections/0395-regulations-about-other-matters.md)
+- [Section 395: Regulations and notices about other matters](sections/0395-regulations-and-notices-about-other-matters.md)
 
 #### Subpart 5: Food standards
 
@@ -732,8 +758,8 @@
 
 *Notices*
 
-- [Section 405: Notices relating to general matters](sections/0405-notices-relating-to-general-matters.md)
-- [Section 406: Notices relating to specifications or requirements for specific matters](sections/0406-notices-relating-to-specifications-or-requirements-for-specific-matter.md)
+- [Section 405: Notices](sections/0405-notices.md)
+- [Section 406: Notices relating to specifications or requirements for specific matters](sections/0406-notices-relating-to-specifications-or-requirements-for-specific-matter.md) *(repealed)*
 - [Section 407: Notices: consultation](sections/0407-notices-consultation.md)
 - [Section 408: Notices: publication](sections/0408-notices-publication.md)
 - [Section 409: Application of Legislation Act 2012 to certain notices](sections/0409-application-of-legislation-act-2012-to-certain-notices.md)

@@ -15,4 +15,8 @@
 - **(3)** A reference in a document to a specific edition of a specified standard work of reference means that the specific edition must be used.
 
 - **(4)** A standard work of reference is a work of reference that the chief executive considers is accepted internationally or by an industry as a standard one to refer to on its subject matter.
-  Examples are the *Food Chemicals Codex* and the *Pharmaceutical Codex*.
+  An example is the *Codex Alimentarius*.
+
+## History
+
+- Section 445(4): amended, on 2 March 2018, by section 53 of the Food Safety Law Reform Act 2018 (2018 No 3).

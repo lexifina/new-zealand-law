@@ -1,4 +1,4 @@
-# Section 103: Regulations about monitoring programmes
+# Section 103: Regulations and notices about monitoring programmes
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for 1 or both of the following purposes:
 
@@ -27,3 +27,10 @@
     - **(iii)** any other matters that the Minister considers relevant; and
 
   - **(d)** be satisfied that there has been appropriate consultation on the regulations in accordance with section 379.
+
+- **(4)** The chief executive may, by notice under section 405, supplement regulations made under this section.
+
+## History
+
+- Section 103 heading: amended, on 2 March 2018, by section 20(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 103(4): inserted, on 2 March 2018, by section 20(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

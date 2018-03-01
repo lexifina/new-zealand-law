@@ -14,7 +14,7 @@
 
   - **(a)** be given to a recognised agency, a recognised person, or an applicant by notice in writing; and
 
-  - **(b)** be given to a recognised class by notifying the class in accordance with section 168; and
+  - **(b)** be given to a recognised class by notifying the class in accordance with section 168; and
 
   - **(c)** specify—
 
@@ -24,10 +24,10 @@
 
     - **(iii)** the specified functions and activities that the withdrawal relates to; and
 
-  - **(d)** set out the right of the recognised agency, recognised person, or recognised class (under section 355) to seek a review of the decision to withdraw the recognition.
+  - **(d)** set out the right of the recognised agency, recognised person, or recognised class (under section 355) to seek a review of the decision to withdraw the recognition.
 
 - **(3)** The chief executive may notify any withdrawal of recognition in the *Gazette*.
 
-- **(4)** An agency or a person who is recognised under any of sections 135, 136, 139, and 140 and whose recognition is withdrawn must return the agency’s or person’s notice of recognition to the chief executive as soon as practicable after the withdrawal of recognition takes effect.
+- **(4)** An agency or a person who is recognised under any of sections 135, 136, 139, and 140 and whose recognition is withdrawn must return the agency’s or person’s notice of recognition to the chief executive as soon as practicable after the withdrawal of recognition takes effect.
 
 - **(5)** An agency or a person whose recognition is withdrawn must, as soon as practicable after the withdrawal of recognition takes effect, take reasonable steps to notify each person who was a client of the agency or person immediately before the withdrawal that the agency's or person’s recognition has been withdrawn.

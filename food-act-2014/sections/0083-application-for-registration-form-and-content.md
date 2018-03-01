@@ -18,6 +18,10 @@ An application for registration must—
 
 - **(h)** include confirmation of the verifier or verification agency that will carry out the verification functions in respect of the food business; and
 
-- **(i)** include any further information or other material (including declarations, if appropriate) that may be required by notice under section 405 or by regulations made under this Act; and
+- **(i)** include any further information or other material (including declarations, if appropriate) that may be required by any regulations made under this Act or any notice under section 405; and
 
 - **(j)** be accompanied by the fee (if any) that is prescribed or set under section 204 or 205.
+
+## History
+
+- Section 83(i): replaced, on 2 March 2018, by section 19 of the Food Safety Law Reform Act 2018 (2018 No 3).

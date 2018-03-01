@@ -6,11 +6,11 @@
 
   - **(a)** giving a recognised agency or a recognised person written notice of the variation; or
 
-  - **(b)** notifying a recognised class of the variation in accordance with section 168.
+  - **(b)** notifying a recognised class of the variation in accordance with section 168.
 
-- **(3)** However, before varying a condition the chief executive must consult the recognised agency, recognised person, or recognised class in accordance with section 169 about the proposed variation, unless the agency is, or is within, the Ministry or the person is within the Ministry.
+- **(3)** However, before varying a condition the chief executive must consult the recognised agency, recognised person, or recognised class in accordance with section 169 about the proposed variation, unless the agency is, or is within, the Ministry or the person is within the Ministry.
 
-- **(4)** If the chief executive varies a condition, the recognised agency, the recognised person, or a member of the recognised class to whom the condition applies may seek a review of the variation under section 355.
+- **(4)** If the chief executive varies a condition, the recognised agency, the recognised person, or a member of the recognised class to whom the condition applies may seek a review of the variation under section 355.
 
 - **(5)** Subsections (3) and (4) do not apply if the variation is made on the application of the recognised agency, recognised person, or recognised class in accordance with the terms of that application.
 

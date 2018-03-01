@@ -4,8 +4,15 @@
 
 - **(2)** The other provisions of the Food Act 1981 are repealed on the date or dates appointed by Order in Council for the purpose of their repeal (*see* section 2(1)).
 
-- **(3)** Despite subsection (2), the Dietary Supplements Regulations 1985, the Food Hygiene Regulations 1974, and the Food (Safety) Regulations 2002 continue in force until the end of this Act's introductory period, or until earlier revoked by regulations made under this Act, and while continued may be amended as if that Act had not been repealed.
+- **(3)** Despite subsection (2),—
+
+  - **(a)** the Food Hygiene Regulations 1974 and the Food (Safety) Regulations 2002 continue in force until the end of this Act’s introductory period unless revoked earlier by regulations made under this Act; and
+
+  - **(b)** the Dietary Supplements Regulations 1985 continue in force until 1 March 2021 unless revoked earlier by regulations made under this Act; and
+
+  - **(c)** the regulations continued by paragraph (a) or (b) may be amended as if the Food Act 1981 had not been repealed.
 
 ## History
 
 - Section 420(2): 1 March 2016 appointed as the date for the purpose of commencing the repeals effected by that section, on 1 March 2016, by clause 7 of Schedule 1 of the Food Regulations 2015 (LI 2015/310).
+- Section 420(3): replaced, on 2 March 2018, by section 51 of the Food Safety Law Reform Act 2018 (2018 No 3).

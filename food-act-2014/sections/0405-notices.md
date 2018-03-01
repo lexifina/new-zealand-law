@@ -1,0 +1,23 @@
+# Section 405: Notices
+
+- **(1)** The chief executive may issue notices that—
+
+  - **(a)** set requirements or specify matters that are permitted by this Act; or
+
+  - **(b)** are permitted by a provision of this Act to supplement regulations made under this Act.
+
+- **(2)** The chief executive must not issue a notice under subsection (1)﻿(b) unless satisfied that the notice—
+
+  - **(a)** sets out matters of detail to elaborate on matters provided for in the regulations; or
+
+  - **(b)** sets out procedures, methodologies, forms, or other matters of an administrative nature relating to matters provided for in the regulations; or
+
+  - **(c)** sets out how requirements imposed by the regulations may or must be met; or
+
+  - **(d)** otherwise supplements matters of general principle set out in the regulations.
+
+- **(3)** If a notice issued under this section is inconsistent with the regulations, the regulations prevail to the extent of the inconsistency.
+
+## History
+
+- Section 405: replaced, on 2 March 2018, by section 47 of the Food Safety Law Reform Act 2018 (2018 No 3).

@@ -18,6 +18,11 @@
 
   - **(h)** surveillance and the consequences of surveillance.
 
-- **(2)** The chief executive may, by notice under section 405, supplement any regulations referred to in section 103 by providing for any other matters necessary to give effect to the monitoring programme that have not been provided for by the regulations.
+- **(2)**
 
-- **(3)** A notice referred to in subsection (1) or (2) must not be inconsistent with the regulations.
+- **(3)** A notice referred to in subsection (1) must not be inconsistent with the regulations.
+
+## History
+
+- Section 104(2): repealed, on 2 March 2018, by section 21(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 104(3): amended, on 2 March 2018, by section 21(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

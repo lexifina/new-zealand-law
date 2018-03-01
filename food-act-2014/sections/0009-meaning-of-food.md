@@ -26,7 +26,11 @@
 
     - **(ii)** any cosmetics; or
 
-    - **(iii)** any substances used only as medicines (within the meaning of the Medicines Act 1981), any controlled drugs (within the meaning of the Misuse of Drugs Act 1975), or any psychoactive substance (within the meaning of the Psychoactive Substances Act 2013); or
+    - **(iii)** any substance that—
+
+      - **(A)** is used only as a medicine or is a controlled drug or psychoactive substance; but
+
+      - **(B)** is not the subject of a declaration referred to in paragraph (b)﻿(vii); or
 
     - **(iv)** any inedible food-related accessory; or
 
@@ -36,4 +40,17 @@
 
 - **(3)** However, the food in its final consumable form must still comply with the applicable requirements of this Act.
 
-- **(4)** In this section, **animal** has the meaning given to it by section 4(1) of the Animal Products Act 1999.
+- **(4)** In this section,—
+
+  **animal** has the meaning given by section 4(1) of the Animal Products Act 1999
+
+  **controlled drug** has the meaning given by section 2 of the Misuse of Drugs Act 1975
+
+  **medicine** has the meaning given by section 3 of the Medicines Act 1981
+
+  **psychoactive substance** has the meaning given by section 9 of the Psychoactive Substances Act 2013.
+
+## History
+
+- Section 9(1)﻿(c)﻿(iii): replaced, on 2 March 2018, by section 4(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 9(4): replaced, on 2 March 2018, by section 4(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

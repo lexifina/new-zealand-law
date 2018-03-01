@@ -1,6 +1,6 @@
 # Section 136: Recognition of certain agencies without application
 
-- **(1)** The chief executive may, without receiving an application under section 135(1), recognise any of the following, or any group of persons within each of the following, as an agency that is responsible for the management and carrying out of specified functions and activities:
+- **(1)** The chief executive may, without receiving an application under section 135(1), recognise any of the following, or any group of persons within each of the following, as an agency that is responsible for the management and carrying out of specified functions and activities:
 
   - **(a)** the Ministry:
 

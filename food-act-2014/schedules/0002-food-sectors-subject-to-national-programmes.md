@@ -401,7 +401,7 @@ This food sector does not include—
 
 manufacturers of vegetable proteins or other protein products sector (subject to food control plans):
 
-processors of nuts or seeds (subject to food control plans).
+processors of nuts or seeds (subject to national programme level 2).
 
 ### Manufacturers of dried or dehydrated fruit or vegetables
 
@@ -429,7 +429,7 @@ split peas.
 
 This food sector does not include—
 
-processors of herbs or spices (subject to food control plans):
+processors of herbs or spices (subject to national programme level 3):
 
 horticultural production and packing operations (subject to national programme level 1).
 
@@ -716,3 +716,7 @@ This food sector does not include—
 food businesses that undertake distribution, transportation, or storage of food that is incidental to an alternative primary activity:
 
 persons that are exempt from the requirement to operate under a national programme under section 349 (certain persons covered by the Animal Products Act 1999) and section 350 (certain persons covered by the Wine Act 2003).
+
+> Schedule 2 Part 4: amended, on 2 March 2018, by section 54(1) of the Food Safety Law Reform Act 2018 (2018 No 3).
+
+> Schedule 2 Part 4: amended, on 2 March 2018, by section 54(2) of the Food Safety Law Reform Act 2018 (2018 No 3).

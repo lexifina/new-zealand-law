@@ -44,6 +44,12 @@ A food control plan must set out—
 
   - **(vii)** document control and record keeping; and
 
+- **(ha)** if subpart 1 of Part 3A applies, any matters relating to the tracing of food and recall of food that are required by any regulations made under section 133C and any notice under section 405; and
+
 - **(i)** any validation information as appropriate; and
 
 - **(j)** any other matters that may be specified in regulations or in notices under section 405.
+
+## History
+
+- Section 42(ha): inserted, on 2 March 2018, by section 7 of the Food Safety Law Reform Act 2018 (2018 No 3).
