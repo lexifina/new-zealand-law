@@ -88,7 +88,7 @@
 
   - **(j)** section 357 of the Gambling Act 2003; or
 
-  - **(ja)** section 235A of the Employment Relations Act 2000; or
+  - **(jaa)** section 235A of the Employment Relations Act 2000; or
 
   - **(ja)** section 74 of the Psychoactive Substances Act 2013; or
 
@@ -97,6 +97,12 @@
   - **(jba)** section 82 of the Outer Space and High-altitude Activities Act 2017; or
 
   - **(jc)** section 153 of the Fire and Emergency New Zealand Act 2017; or
+
+  - **(jca)** section 219 of the Food Act 2014; or
+
+  - **(jd)** section 125B of the Animal Products Act 1999; or
+
+  - **(je)** section 96B of the Wine Act 2003; or
 
   - **(k)** any provision of any other Act providing for the use of the infringement notice procedure under section 21
 
@@ -138,11 +144,14 @@
 - Section 2(1) *infringement notice* paragraph (ha): inserted, on 6 June 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 2(1) *infringement notice* paragraph (i): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement notice* paragraph (j): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 2(1) *infringement notice* first paragraph (ja): inserted, on 1 April 2016, by section 39 of the Employment Relations Amendment Act 2016 (2016 No 9).
-- Section 2(1) *infringement notice* second paragraph (ja): inserted, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Section 2(1) *infringement notice* paragraph (jaa): inserted (as paragraph (ja)), on 1 April 2016, by section 39 of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 2(1) *infringement notice* paragraph (ja): inserted, on 18 July 2013, by section 110(1) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) *infringement notice* paragraph (jb): inserted, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) *infringement notice* paragraph (jba): inserted, on 21 December 2017, by section 91(2) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
 - Section 2(1) *infringement notice* paragraph (jc): inserted, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 2(1) *infringement notice* paragraph (jca): inserted, on 2 March 2018 by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 2(1) *infringement notice* paragraph (jd): inserted, on 2 March 2018 by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 2(1) *infringement notice* paragraph (je): inserted, on 2 March 2018 by section 253(3) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 2(1) *infringement notice* paragraph (k): inserted, on 9 October 2006, by section 4 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) *infringement offence*: inserted, on 1 November 1987, by section 2(3) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 2(1) *medical practitioner*: repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

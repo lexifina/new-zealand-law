@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Food Safety Law Reform Act 2018 (2018 No 3): section 253
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Outer Space and High-altitude Activities Act 2017 (2017 No 29): section 91
