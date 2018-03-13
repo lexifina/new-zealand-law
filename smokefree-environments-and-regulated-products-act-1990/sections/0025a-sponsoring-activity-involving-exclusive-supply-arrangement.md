@@ -6,7 +6,7 @@
 
 - **(3)** Subsection (2) does not limit subsection (1).
 
-- **(4)** This section operates in parallel with (that is, is not subject to, and does not override) the Commerce Act 1986.
+- **(4)** This section operates in parallel with (that is, is not subject to, and does not override) the Commerce Act 1986.
 
 ## History
 

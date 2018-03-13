@@ -1,6 +1,6 @@
 # Section 22: Advertising of tobacco products
 
-- **(1)** No person may, unless authorised by section 22A or 23, publish in New Zealand, or arrange for any other person to publish in New Zealand, a tobacco product advertisement (as defined in section 2(1)).
+- **(1)** No person may, unless authorised by section 22A or 23, publish in New Zealand, or arrange for any other person to publish in New Zealand, a tobacco product advertisement (as defined in section 2(1)).
 
 - **(2)** A notice or sign must be treated as a tobacco product advertisement if the notice or sign—
 
@@ -18,7 +18,7 @@
 
   - **(c)** is not required or permitted by this Act, regulations under this Act, or both.
 
-- **(4)** Subsections (2) and (3) do not limit the generality of subsection (1) or of the definition in section 2(1) of the term tobacco product advertisement.
+- **(4)** Subsections (2) and (3) do not limit the generality of subsection (1) or of the definition in section 2(1) of the term tobacco product advertisement.
 
 ## History
 

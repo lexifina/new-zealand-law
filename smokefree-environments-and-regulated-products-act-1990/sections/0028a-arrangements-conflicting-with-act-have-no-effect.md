@@ -4,7 +4,7 @@
 
   - **(a)** it is expressed or implied in an arrangement of any kind in any form; and
 
-  - **(b)** compliance with it would limit or prevent compliance with section 28(1) or (2).
+  - **(b)** compliance with it would limit or prevent compliance with section 28(1) or (2).
 
 - **(2)** The arrangement may be a contract, or a legally binding or other agreement, undertaking, or understanding.
 

@@ -20,9 +20,9 @@
 
   - **(a)** to a person and at or from a place or machine specified in that paragraph; and
 
-  - **(b)** using a form of visible delivery prescribed by any relevant acceptable forms of visible delivery regulations for the time being in force under section 39(1)﻿(ie).
+  - **(b)** using a form of visible delivery prescribed by any relevant acceptable forms of visible delivery regulations for the time being in force under section 39(1)﻿(ie).
 
-- **(6)** Subsections (1) and (2) do not, however, apply to a tobacco product, tobacco package, or tobacco carton that is visible in a way that complies with any relevant temporary transitional exemption regulations for the time being in force under section 39(1)﻿(if).
+- **(6)** Subsections (1) and (2) do not, however, apply to a tobacco product, tobacco package, or tobacco carton that is visible in a way that complies with any relevant temporary transitional exemption regulations for the time being in force under section 39(1)﻿(if).
 
 ## History
 

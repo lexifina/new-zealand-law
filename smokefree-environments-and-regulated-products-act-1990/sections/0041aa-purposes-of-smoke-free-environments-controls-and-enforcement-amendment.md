@@ -1,6 +1,6 @@
 # Section 41AA: Purposes of Smoke-free Environments (Controls and Enforcement) Amendment Act 2011
 
-- **(1)** The purpose of Part 1 of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 is to amend this Act so that it—
+- **(1)** The purpose of Part 1 of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 is to amend this Act so that it—
 
   - **(a)** generally prohibits the display of tobacco products in or at the outside of retail and other sales outlets, but also provides for temporary transitional exemptions from compliance during a 12-month transition period:
 
@@ -18,7 +18,7 @@
 
   - **(h)** is adjusted by related amendments and repeals.
 
-- **(2)** The purpose of Part 2 of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 is to amend this Act so that—
+- **(2)** The purpose of Part 2 of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 is to amend this Act so that—
 
   - **(a)** it makes an infringement notice scheme available to enforce specified prohibitions, including the prohibitions on the sale of tobacco products and herbal smoking products to people younger than 18 years:
 

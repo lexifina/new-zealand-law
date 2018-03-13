@@ -23,6 +23,8 @@ Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
+Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016
+
 Health and Safety at Work Act 2015 (2015 No 70): section 232
 
 Companies Amendment Act 2013 (2013 No 111): section 14

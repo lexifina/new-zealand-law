@@ -42,6 +42,8 @@
 
 > Part 2 heading: substituted, on 11 December 2003, by section 14 of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 
+> Heading: replaced, on 14 March 2018, by section 8 of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+
 - [Section 21: Purpose of this Part](sections/0021-purpose-of-this-part.md)
 
 *Promotion and advertising*
@@ -61,7 +63,7 @@
 - [Section 28A: Arrangements conflicting with Act have no effect](sections/0028a-arrangements-conflicting-with-act-have-no-effect.md)
 - [Section 29: Tobacco product not to be advertised or labelled as suitable for chewing, etc](sections/0029-tobacco-product-not-to-be-advertised-or-labelled-as-suitable-for-chewi.md)
 
-*Sale and labelling*
+*Sale and messages and information*
 
 - [Section 29AA: Point-of-sale health information or warnings signs](sections/0029aa-point-of-sale-health-information-or-warnings-signs.md)
 - [Section 29AAB: Internet-sales health information or warnings](sections/0029aab-internet-sales-health-information-or-warnings.md)
@@ -72,8 +74,9 @@
 - [Section 30AB: Certain repeat offenders may be ordered not to sell tobacco products](sections/0030ab-certain-repeat-offenders-may-be-ordered-not-to-sell-tobacco-products.md)
 - [Section 30A: Restrictions on sale of certain tobacco products in small quantities](sections/0030a-restrictions-on-sale-of-certain-tobacco-products-in-small-quantities.md)
 - [Section 31: Limits on harmful constituents](sections/0031-limits-on-harmful-constituents.md)
-- [Section 32: Labelling and health messages for tobacco products](sections/0032-labelling-and-health-messages-for-tobacco-products.md)
-- [Section 32AA: Labelling and health messages for herbal smoking products](sections/0032aa-labelling-and-health-messages-for-herbal-smoking-products.md)
+- [Section 31A: Standardised packaging of tobacco products](sections/0031a-standardised-packaging-of-tobacco-products.md)
+- [Section 32: Messages and information required for tobacco products](sections/0032-messages-and-information-required-for-tobacco-products.md)
+- [Section 32AA: Messages and information required for herbal smoking products](sections/0032aa-messages-and-information-required-for-herbal-smoking-products.md)
 
 *Testing, reports, and returns*
 
@@ -84,6 +87,8 @@
 *Offences*
 
 - [Section 36: Offences in respect of tobacco products and herbal smoking products](sections/0036-offences-in-respect-of-tobacco-products-and-herbal-smoking-products.md)
+- [Section 36AA: Offence in respect of standardised packaging of tobacco products](sections/0036aa-offence-in-respect-of-standardised-packaging-of-tobacco-products.md)
+- [Section 36AAB: Presumption about large retailer](sections/0036aab-presumption-about-large-retailer.md)
 - [Section 36A: Toy tobacco products](sections/0036a-toy-tobacco-products.md)
 - [Section 37: Enforcement](sections/0037-enforcement.md)
 - [Section 38: Liability of employees, employers, agents, and principals](sections/0038-liability-of-employees-employers-agents-and-principals.md)
@@ -95,6 +100,7 @@
 *Miscellaneous provisions*
 
 - [Section 39: Regulations](sections/0039-regulations.md)
+- [Section 39A: Regulations for standardised packaging (including messages and information)](sections/0039a-regulations-for-standardised-packaging-including-messages-and-informat.md)
 - [Section 40: Transitional provisions](sections/0040-transitional-provisions.md)
 - [Section 41: Amendment, repeals, and revocations](sections/0041-amendment-repeals-and-revocations.md)
 - [Section 41AA: Purposes of Smoke-free Environments (Controls and Enforcement) Amendment Act 2011](sections/0041aa-purposes-of-smoke-free-environments-controls-and-enforcement-amendment.md)
@@ -105,10 +111,17 @@
 
 - [Section 41A: Powers of entry and inspection](sections/0041a-powers-of-entry-and-inspection.md)
 - [Section 41B: Requirement to give identifying information](sections/0041b-requirement-to-give-identifying-information.md)
+- [Section 41BA: Search warrant](sections/0041ba-search-warrant.md)
 - [Section 41C: Purposes for which powers may be used](sections/0041c-purposes-for-which-powers-may-be-used.md)
 - [Section 41D: Duties of enforcement officers](sections/0041d-duties-of-enforcement-officers.md)
 - [Section 41E: Offences in respect of enforcement officers](sections/0041e-offences-in-respect-of-enforcement-officers.md)
 - [Section 41F: Enforcement](sections/0041f-enforcement.md)
+
+### Part 3: Transitional provisions for certain amendments
+
+> Part 3: inserted, on 14 March 2018, by section 19 of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+
+- [Section 42: Transitional provisions for certain amendments](sections/0042-transitional-provisions-for-certain-amendments.md)
 
 ### Part 3: Health Sponsorship Council
 
@@ -139,3 +152,7 @@
 - [Section 63: Annual reports](sections/0063-annual-reports.md) *(repealed)*
 - [Section 64: Ombudsmen Act 1975 amended](sections/0064-ombudsmen-act-1975-amended.md) *(repealed)*
 - [Section 65: Films Act 1983 amended](sections/0065-films-act-1983-amended.md) *(repealed)*
+
+### Schedules
+
+- [Schedule : Transitional provisions for certain amendments](schedules/9999-transitional-provisions-for-certain-amendments/index.md)

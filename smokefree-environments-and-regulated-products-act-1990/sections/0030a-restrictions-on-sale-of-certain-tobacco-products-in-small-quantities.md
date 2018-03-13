@@ -4,21 +4,13 @@
 
   **cigarette** includes the tobacco product commonly known as a cigarillo
 
-  **loose cigarettes** means cigarettes that are not contained in a package
-
   **loose tobacco** means—
 
   - **(a)** tobacco prepared for smoking in hand-rolled cigarettes:
 
   - **(b)** pipe tobacco.
 
-- **(2)** No person may—
-
-  - **(a)** sell by retail; or
-
-  - **(b)** offer for sale by retail—
-
-  loose cigarettes in amounts of fewer than 20 cigarettes.
+- **(2)**
 
 - **(3)** No manufacturer, importer, distributor, or retailer may sell or offer for sale—
 
@@ -26,8 +18,11 @@
 
   - **(b)** loose tobacco in a package that contains less than 30 grams of loose tobacco.
 
-- **(4)** Nothing in subsection (2) or subsection (3)﻿(a) applies in respect of cigars (other than cigarillos).
+- **(4)** Nothing in subsection (3)﻿(a) applies in respect of cigars (other than cigarillos).
 
 ## History
 
 - Section 30A: inserted, on 29 July 1997, by section 9 of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
+- Section 30A(1) *loose cigarettes*: repealed, on 14 March 2018, by section 9(1) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 30A(2): repealed, on 14 March 2018, by section 9(2) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
+- Section 30A(4): amended, on 14 March 2018, by section 9(3) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
