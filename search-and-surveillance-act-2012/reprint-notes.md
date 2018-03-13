@@ -35,6 +35,8 @@ Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settin
 
 District Court Act 2016 (2016 No 49): section 261
 
+Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43): section 22
+
 Coroners Amendment Act 2016 (2016 No 29): section 75
 
 Radiation Safety Act 2016 (2016 No 6): section 99
