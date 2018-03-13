@@ -1,6 +1,6 @@
 # Section 41F: Order to be made on payment of unpaid fees
 
-- **(1)** If the Commissioner has published a request under section 41D, he or she must make an order under section 41A in accordance with the request after the prescribed period for giving notice of opposition if—
+- **(1)** If the Commissioner has published a request under section 41D, he or she must make an order under section 41A in accordance with the request after the prescribed period for giving notice of opposition if—
 
   - **(a)** all unpaid prescribed fees are paid; and
 

@@ -16,7 +16,7 @@
 
 - **(3)** Subject to the provisions of subsection (2), where the registered design or the right to apply for or obtain registration of the design has been assigned to the registered proprietor in consideration of royalties or other benefits determined by reference to the use of the design, then,—
 
-  - **(a)** in relation to any use of the design by virtue of section 16, subsection (3) of that section shall have effect as if the reference to the registered proprietor included a reference to the assignor, and any sum payable by virtue of that subsection shall be divided between the registered proprietor and the assignor in such proportion as may be agreed upon between them or as may in default of agreement be determined by the court on a reference under section 18; and
+  - **(a)** in relation to any use of the design by virtue of section 16, subsection (3) of that section shall have effect as if the reference to the registered proprietor included a reference to the assignor, and any sum payable by virtue of that subsection shall be divided between the registered proprietor and the assignor in such proportion as may be agreed upon between them or as may in default of agreement be determined by the court on a reference under section 18; and
 
   - **(b)** in relation to any use of the design made for the services of the Crown by the registered proprietor to the order of a government department, subsection (3) of section 16 shall have effect as if that use were made by virtue of an authority given under that subsection.
 

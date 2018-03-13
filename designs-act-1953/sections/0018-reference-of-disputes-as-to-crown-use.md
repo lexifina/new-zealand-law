@@ -8,7 +8,7 @@
 
   - **(b)** in any case, put in issue the validity of the registration of the design without applying for its cancellation.
 
-- **(3)** If in such proceedings as aforesaid any question arises whether a design has been recorded or applied as mentioned in section 16, and the disclosure of any document recording the design, or of any evidence of the application thereof, would in the opinion of the department be prejudicial to the public interest, the disclosure may be made confidentially to counsel for the other party or to an independent expert mutually agreed upon.
+- **(3)** If in such proceedings as aforesaid any question arises whether a design has been recorded or applied as mentioned in section 16, and the disclosure of any document recording the design, or of any evidence of the application thereof, would in the opinion of the department be prejudicial to the public interest, the disclosure may be made confidentially to counsel for the other party or to an independent expert mutually agreed upon.
 
 - **(4)** In determining under this paragraph any dispute between a government department and any person as to terms for the use of a design for the services of the Crown, the court shall have regard to any benefit or compensation which that person or any person from whom he derives title may have received, or may be entitled to receive, directly or indirectly from any government department in respect of the design in question.
 

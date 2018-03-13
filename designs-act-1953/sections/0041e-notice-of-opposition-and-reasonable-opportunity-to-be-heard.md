@@ -4,7 +4,7 @@
 
   - **(a)** that the relevant failure to comply with section 12(2) was not unintentional:
 
-  - **(b)** if the period within which a request for an order under section 41A may be made is extended under section 41C, that the delay in making the request was undue.
+  - **(b)** if the period within which a request for an order under section 41A may be made is extended under section 41C, that the delay in making the request was undue.
 
 - **(2)** The Commissioner must notify the person who made the request if a person has given notice under subsection (1) and provide the person who made the request with a copy of that notice.
 

@@ -54,7 +54,7 @@
 
 ## History
 
-- Section 2(1) *convention country*: replaced, on 14 October 1999, by section 2(2) of the Designs Amendment Act 1999 (1999 No 120).
+- Section 2(1) *convention country*: replaced, on 14 October 1999, by section 2(2) of the Designs Amendment Act 1999 (1999 No 120).
 - Section 2(1) *court*: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 2(1) *Journal*: replaced, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 - Section 2(1) *Ministry*: inserted, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).

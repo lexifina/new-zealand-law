@@ -22,6 +22,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Electronic Interactions Reform Act 2017 (2017 No 50):
 Part 3 subpart 5
 
+Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43): section 21
+
 New Zealand Business Number Act 2016 (2016 No 16): section 41
 
 Patents Act 2013 (2013 No 68): section 249
