@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Superannuation (Political Commitment) Order 2018
+
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12):
 Part 1 subpart 11
 
@@ -73,7 +75,7 @@ New Zealand Superannuation and Retirement Income Amendment Act 2009
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 13
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2007
 
@@ -99,7 +101,7 @@ Employment Relations Amendment Act (No 2) 2004 (2004 No 86): section 72
 
 Social Security (Working for Families) Amendment Act 2004 (2004 No 51): section 21
 
-Income Tax Act 2004 (2004 No 35): section YA 2
+Income Tax Act 2004 (2004 No 35): section YA 2
 
 New Zealand Superannuation (Political Commitment) Order 2003
 

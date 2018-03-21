@@ -20,7 +20,7 @@ The functions of the Commissioner are as follows:
 
 - **(g)** to perform such other functions as are conferred on the Commissioner by this Act or any other enactment:
 
-- **(h)** to perform any additional function that the Minister directs under section 112 of the Crown Entities Act 2004.
+- **(h)** to perform any additional function that the Minister directs under section 112 of the Crown Entities Act 2004.
 
 ## History
 

@@ -23,7 +23,7 @@
 ## History
 
 - Section 59(3)﻿(b): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 59(3)﻿(b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 59(3)﻿(b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 59(4): amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 59(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 59(5): inserted, on 23 October 2015, by section 6 of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).

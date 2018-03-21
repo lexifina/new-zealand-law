@@ -51,7 +51,7 @@ The following rates are before deduction of tax:
 
 > Schedule 1 clause 3: amended, on 1 April 2017 (immediately after clause 6 of the order came into force), by clause 7(2) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
 
-> Schedule 1 clause 3: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Schedule 1 clause 3: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Schedule 1 clause 3: amended, on 1 April 2007, by section 4 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 

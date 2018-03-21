@@ -28,10 +28,10 @@
 
 ## History
 
-- Section 15(1) *CPI*: amended (with effect on 20 May 2010), on 28 May 2010, by section 3(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
+- Section 15(1) *CPI*: amended (with effect on 20 May 2010), on 28 May 2010, by section 3(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
 - Section 15(1) *earner premium*: repealed, on 11 May 2005, by section 63(2) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 15(1) *standard tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 15(2A): inserted (with effect on 20 May 2010), on 28 May 2010, by section 3(2) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
+- Section 15(1) *standard tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15(2A): inserted (with effect on 20 May 2010), on 28 May 2010, by section 3(2) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
 - Section 15(2A): amended, on 31 May 2016, by section 9 of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
 - Section 15(2A): amended, on 24 October 2012, by section 3 of the New Zealand Superannuation and Retirement Income (Indexation—Budget Measures) Amendment Act 2012 (2012 No 81).
 - Section 15(5): amended, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
