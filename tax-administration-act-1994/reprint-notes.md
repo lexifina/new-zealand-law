@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5):
+Part 3
+
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
 
 Taxation (Disclosure of Information to Approved Credit Reporting Agencies) Regulations 2017 (LI 2017/112): regulation 3
@@ -86,7 +89,7 @@ Taxation (Budget Measures) Act 2012 (2012 No 38):
 Part 2
 
 Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34):
-Part 2
+Part 2
 
 Student Loan Scheme Amendment Act 2012 (2012 No 32): section 58
 
@@ -256,7 +259,7 @@ Part 3
 Taxation (Core Provisions) Act 1996 (1996 No 67):
 Part 2
 
-Tax Administration Amendment Act (No 2) 1996
+Tax Administration Amendment Act (No 2) 1996
 
 Tax Administration Amendment Act 1996 (1996 No 19)
 

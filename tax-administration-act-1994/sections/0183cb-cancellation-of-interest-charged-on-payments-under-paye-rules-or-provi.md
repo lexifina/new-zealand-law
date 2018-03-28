@@ -10,7 +10,7 @@
 
   - **(b)** the income relates to a period beginning after 4 September 2010 and ending before 4 September 2011.
 
-- **(2)** If a person is required under the PAYE rules to withhold an amount of tax from a PAYE income payment to the earner for the work and does not pay the amount to the Commissioner by the time required by the PAYE rules, the Commissioner must, on receiving an application by the person, cancel the person's liability to pay interest under Part 7 for the period—
+- **(2)** If a person is required under the PAYE rules to withhold an amount of tax from a PAYE income payment to the earner for the work and does not pay the amount to the Commissioner by the time required by the PAYE rules, the Commissioner must, on receiving an application by the person, cancel the person's liability to pay interest under Part 7 for the period—
 
   - **(a)** beginning on the day of the PAYE income payment; and
 

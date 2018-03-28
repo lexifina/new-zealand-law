@@ -1,6 +1,6 @@
 # Section 166: Tax paid in excess may be set off against additional tax when assessment reopened
 
-- **(1)** Subject to sections OA 2(5), RA 19, RA 20, RM 13 to RM 17, RM 32, and RZ 6 of the Income Tax Act 2007 and section 104B of this Act, in any case where, upon the investigation by the Commissioner of the liability of a taxpayer for tax over a group of successive years,—
+- **(1)** Subject to sections OA 2(5), RA 19, RA 20, RM 13 to RM 17, RM 32, and RZ 6 of the Income Tax Act 2007 and section 104B of this Act, in any case where, upon the investigation by the Commissioner of the liability of a taxpayer for tax over a group of successive years,—
 
   - **(a)** the Commissioner assesses the taxpayer with tax for a tax year in respect of which no assessment has been made previously, or amends an assessment for any year so as to increase the amount of the assessment; and
 
@@ -13,6 +13,6 @@
 ## History
 
 - Section 166(1): amended, on 1 April 2017, by section 339 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 166(1)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 166(1)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 166(1)﻿(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 231(1)﻿(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 166(1)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 166(1)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

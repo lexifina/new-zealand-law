@@ -18,7 +18,7 @@
 
   is liable to prosecution for an offence under Part 9 but is not liable—
 
-  - **(c)** to pay interest on the amount of unpaid tax under Part 7; or
+  - **(c)** to pay interest on the amount of unpaid tax under Part 7; or
 
   - **(d)** to pay a civil penalty under Part 9.
 

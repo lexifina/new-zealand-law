@@ -8,4 +8,4 @@ A taxpayer must provide to the Commissioner, as soon as possible, all relevant i
 
 ## History
 
-- Section 78C: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 78C: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

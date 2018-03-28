@@ -1,6 +1,6 @@
 # Section 54C: Information in relation to payment of RLWT
 
-- **(1)** This section applies if a person (the **vendor**) disposes of residential land (the **disposal**), and the bright-line date for the residential land is within 2 years of—
+- **(1)** This section applies if a person (the **vendor**) disposes of residential land (the **disposal**), and the bright-line date for the residential land is within 5 years of—
 
   - **(a)** the date on which the instrument to transfer the land to the person was registered under the Land Transfer Act 1952; or
 
@@ -22,7 +22,7 @@
 
     - **(i)** whether or not they are associated with the purchaser; and
 
-    - **(ii)** whether or not section RL 1(2)﻿(a) of the Income Tax Act 2007 applies for the disposal.
+    - **(ii)** whether or not section RL 1(2)﻿(a) of the Income Tax Act 2007 applies for the disposal.
 
 - **(6)** If the vendor is not an offshore RLWT person, the following people must verify, as prescribed by the Commissioner, the information and any relevant and appropriate documents:
 
@@ -38,3 +38,4 @@
 ## History
 
 - Section 54C: inserted, on 1 July 2016, by section 80 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 54C(1): amended, on 29 March 2018, by section 321(1) (see section 321(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

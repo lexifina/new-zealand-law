@@ -10,7 +10,7 @@
 
   - **(b)** the references to *tax already assessed* in section 113 included an amount of R&D repayment tax already assessed under this section.
 
-- **(4)** An assessment made under this section is subject to challenge in the same manner as an assessment of income tax imposed under section BB 1 of the Income Tax Act 2007, and Part 7 of this Act applies accordingly.
+- **(4)** An assessment made under this section is subject to challenge in the same manner as an assessment of income tax imposed under section BB 1 of the Income Tax Act 2007, and Part 7 of this Act applies accordingly.
 
 ## History
 

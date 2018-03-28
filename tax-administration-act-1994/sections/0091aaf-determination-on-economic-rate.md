@@ -1,6 +1,6 @@
 # Section 91AAF: Determination on economic rate
 
-- **(1)** Having followed the procedure in section EE 27, EE 28, EE 30, or EZ 23 of the Income Tax Act 2007, the Commissioner may set in a determination—
+- **(1)** Having followed the procedure in section EE 27, EE 28, EE 30, or EZ 23 of the Income Tax Act 2007, the Commissioner may set in a determination—
 
   - **(a)** only the diminishing value rate for the kind of item; or
 
@@ -48,9 +48,9 @@
 ## History
 
 - Section 91AAF: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91AAF(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAF(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAF(1B): inserted (with effect on 1 April 2005), on 6 October 2009 (applying for 2005–06 and later income years), by section 646(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAF(4)﻿(b): replaced (with effect on 3 April 2006), on 6 October 2009 (applying for 2005–06 and later income years), by section 646(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAF(5): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 238(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 91AAF(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAF(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAF(6): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 646(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

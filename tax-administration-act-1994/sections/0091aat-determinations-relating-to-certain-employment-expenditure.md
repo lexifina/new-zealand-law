@@ -1,9 +1,9 @@
 # Section 91AAT: Determinations relating to certain employment expenditure
 
-- **(1)** The Commissioner may determine the extent to which, on average, an amount that an employer pays in connection with an employee's employment or service as described in section CW 17(2C) and (3) of the Income Tax Act 2007 is exempt income of a member of the relevant group or class of employees to which the employee belongs.
+- **(1)** The Commissioner may determine the extent to which, on average, an amount that an employer pays in connection with an employee's employment or service as described in section CW 17(2C) and (3) of the Income Tax Act 2007 is exempt income of a member of the relevant group or class of employees to which the employee belongs.
 
 - **(2)** For the purposes of subsection (1), the Commissioner may set a percentage that represents the extent to which the payment for a particular type of expense is taxable, and may do so by making a reasonable estimate of the amount that is taxable.
-  This subsection does not apply to expenditure incurred under sections CW 16B to CW 16F, CW 17B, CW 17C, CW 17CB, CW 17CC, and CW 18 of that Act.
+  This subsection does not apply to expenditure incurred under sections CW 16B to CW 16F, CW 17B, CW 17C, CW 17CB, CW 17CC, and CW 18 of that Act.
 
 - **(3)** The determination may set out the income year or income years for which it is to apply, but may not apply for income years before the 2014–15 income year.
 

@@ -56,7 +56,17 @@
 
     - **(ii)** a benefit arising under a share purchase scheme approved by the Commissioner on meeting the criteria set out in sections DC 13 and DC 14 of that Act.
 
-- **(7)** In this section, **employee** includes any person who receives or is entitled to receive a payment that would, but for section RD 3(2) to (4) of the Income Tax Act 2007, be a PAYE income payment.
+- **(7)** In this section, **employee** includes any person who receives or is entitled to receive a payment that would, but for section RD 3B or RD 3C of the Income Tax Act 2007, be a PAYE income payment.
+
+- **(8)** For the purposes of the new rules relating to the delivery of employment income information set out in section 200 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018, the Governor-General may, by Order in Council, on the recommendation of the Minister of Revenue, make regulations providing—
+
+  - **(a)** the nature and type of errors that are able to be corrected by an employer or PAYE intermediary:
+
+  - **(b)** the manner in which errors in employment income information may be corrected and the specifications for the correction of particular errors in employment income information:
+
+  - **(c)** the periods to which corrections may relate, including past periods and future periods.
+
+- **(9)** Before making a recommendation under subsection (8), the Minister must undertake consultation on the proposed regulation that is appropriate and reasonable for the purposes of this section.
 
 ## History
 
@@ -67,11 +77,14 @@
 - Section 46(5): replaced, on 7 October 1998 (applying on and after 1 April 1999), by section 19(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(5)﻿(da): inserted, on 20 May 1999 (applying on and after 1 July 1999), by section 68(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 46(5)﻿(db): inserted, on 20 May 1999 (applying on and after 1 July 1999), by section 68(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 46(5)﻿(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 46(5)﻿(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 46(5A): inserted, on 7 October 1998 (applying on and after 1 April 1999), by section 19(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(5B): inserted, on 7 October 1998 (applying on and after 1 April 1999), by section 19(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(5B): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 46(6): amended, on 7 October 1998 (applying on and after 1 April 1999), by section 19(3)﻿(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(6)﻿(c): repealed, on 7 October 1998 (applying on and after 1 April 1999), by section 19(3)﻿(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(6B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 114(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 46(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 46(7): amended (with effect on 30 March 2017), on 29 March 2018, by section 311 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 46(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 46(8): inserted, on 29 March 2018, by section 312 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 46(9): inserted, on 29 March 2018, by section 312 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

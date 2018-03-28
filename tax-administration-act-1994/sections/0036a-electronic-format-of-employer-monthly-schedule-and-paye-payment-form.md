@@ -18,10 +18,10 @@
 ## History
 
 - Section 36A: inserted, on 7 October 1998 (applying to employer monthly schedules, forms, and returns furnished on or after 1 April 1999), by section 12(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 36A heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 36A heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 36A(1): amended, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 91(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 36A(2): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 620(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 36A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 36A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 36A(2): amended, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 91(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 36A(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 620(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 36A(3): amended, on 26 March 2003 (applying for pay periods beginning on or after 1 April 2004), by section 91(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

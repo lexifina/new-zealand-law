@@ -48,7 +48,7 @@
 - Section 91F(4)﻿(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 89(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91F(4)﻿(d): replaced, on 23 September 1997, by section 76(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91F(4)﻿(e): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 89(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91F(4)﻿(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91F(4)﻿(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91F(4)﻿(g): amended, on 26 November 1998, by section 30 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 91F(4)﻿(h): inserted, on 26 November 1998, by section 30 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 91F(4)﻿(h): amended, on 7 September 2010, by section 160(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

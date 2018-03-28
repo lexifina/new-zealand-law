@@ -70,7 +70,7 @@
 
   - **(kb)**
 
-  - **(kc)** the amount of the person's tax credit under section LH 2 of the Income Tax Act 2007; and
+  - **(kc)** the amount of the person's tax credit under section LH 2 of the Income Tax Act 2007; and
 
   - **(kd)** the person's compliance with section LH 15(1) of that Act, if the person is a listed research provider under section LH 15 of that Act, to show—
 
@@ -138,7 +138,7 @@
 
   - **(b)** vouchers, bank statements, invoices, receipts, and such other documents as are necessary to verify the entries in the books of account referred to in paragraph (a):
 
-  - **(c)** accounts (whether contained in a manual, mechanical, or electronic format) to be maintained under the imputation rules, or section OA 3 for accounts under subpart OE, of the Income Tax Act 2007, and any statement to be retained under section 31 of this Act:
+  - **(c)** accounts (whether contained in a manual, mechanical, or electronic format) to be maintained under the imputation rules, or section OA 3 for accounts under subpart OE, of the Income Tax Act 2007, and any statement to be retained under section 31 of this Act:
 
   - **(d)** in the case of a foreign trust, other than for the period for which section 59C(3) applies,—
 
@@ -187,14 +187,14 @@
 - Section 22 heading: amended, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(1): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(1)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(1)﻿(aa): inserted, on 27 February 2014, by section 135 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 22(1)﻿(c)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(1)﻿(c)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(1)﻿(c)﻿(iii): inserted, on 26 November 1998, by section 26 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 22(1)﻿(c)﻿(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1)﻿(c)﻿(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(1)﻿(c)﻿(iv): inserted, on 26 November 1998, by section 26 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 22(1)﻿(c)﻿(iv): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 22(1)﻿(c)﻿(iv): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1)﻿(c)﻿(iv): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 211(1)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(1)﻿(c)﻿(iv): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(1)﻿(c)﻿(iv): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(1)﻿(c)﻿(v): inserted, on 26 November 1998, by section 26 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 22(1)﻿(c)﻿(v): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1)﻿(c)﻿(v): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -216,7 +216,7 @@
 - Section 22(2)﻿(eb): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(ec): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(ed): inserted (with effect on 6 January 2010), on 6 October 2009, by section 605(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 22(2)﻿(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)﻿(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)﻿(f): amended, on 1 April 2017, by section 302(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 22(2)﻿(f): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by section 140(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(2)﻿(fb): inserted (with effect on 1 April 2005), on 1 October 2006, by section 211(2)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -231,7 +231,7 @@
 - Section 22(2)﻿(j): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 605(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 22(2)﻿(k): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)﻿(k): amended (with effect on 1 July 2011 and applying for records relating to income years beginning on or after that date), on 7 May 2012, by section 140(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section 22(2)﻿(kb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)﻿(kb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)﻿(kc): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(kd): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(ke): inserted (with effect on 6 January 2010), on 6 October 2009, by section 605(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

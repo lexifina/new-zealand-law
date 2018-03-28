@@ -51,7 +51,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(eb): inserted, on 21 December 2004 (applying to assessments for which notices are issued on or after 1 April 2005), by section 95(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89C(eb): amended, on 18 December 2006, by section 190 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 89C(g): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 202(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 89C(i): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 89C(i): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 89C(k): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 202(3)﻿(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(k): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 202(3)﻿(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89C(k): amended, on 7 October 1998 (applying to assessments made or deemed to be made on or after 1 April 1999), by section 25(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

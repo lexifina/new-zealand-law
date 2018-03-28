@@ -74,7 +74,7 @@
 
   - **(a)** means, for a taxpayer, unpaid tax—
 
-    - **(i)** that results from liability for or excess refunds of income tax, excluding refunds under section MF 5 or MF 6 of the Income Tax Act 2007, or is otherwise the overpayment or over-crediting of WFF tax credits; and
+    - **(i)** that results from liability for or excess refunds of income tax, excluding refunds under section MF 5 or MF 6 of the Income Tax Act 2007, or is otherwise the overpayment or over-crediting of WFF tax credits; and
 
     - **(ii)** that results from liability for or refunds of GST, amounts required to be deducted under the PAYE rules, amounts required to be deducted under the Student Loan Scheme Act 2011, amounts required to be deducted under the Child Support Act 1991, ESCT, RSCT, or any tax credits under Part L of the Income Tax Act 2007 excluding tax credits under section LB 4 of that Act; and
 

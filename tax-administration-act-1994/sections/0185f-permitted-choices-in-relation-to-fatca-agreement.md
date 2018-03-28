@@ -12,7 +12,7 @@
 
 - **(4)** The Commissioner must publish an appropriate notice of a choice made or revoked by the New Zealand government under the agreement in a publication chosen by the Commissioner.
 
-- **(5)** A person's permitted choice and a choice made by the New Zealand government under the agreement are treated as part of the agreement for the purposes of this Part and section BH 1 of the Income Tax Act 2007.
+- **(5)** A person's permitted choice and a choice made by the New Zealand government under the agreement are treated as part of the agreement for the purposes of this Part and section BH 1 of the Income Tax Act 2007.
 
 - **(6)** Subsections (2) to (5) do not apply to a choice or course of action or inaction listed in subsection (7) (an **excluded choice**).
 

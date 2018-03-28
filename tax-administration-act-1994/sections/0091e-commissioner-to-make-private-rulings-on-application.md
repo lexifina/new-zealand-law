@@ -12,7 +12,7 @@
 
   - **(c)** the applicant has outstanding debts relating to earlier binding ruling applications.
 
-- **(3B)** Despite subsection (1), the Commissioner may decide to not make a private ruling, to the extent to which it would be a ruling on how section GA 1 of the Income Tax Act 2007 applies or would apply.
+- **(3B)** Despite subsection (1), the Commissioner may decide to not make a private ruling, to the extent to which it would be a ruling on how section GA 1 of the Income Tax Act 2007 applies or would apply.
 
 - **(4)** The Commissioner may not make a private ruling if—
 
@@ -68,17 +68,17 @@
 - Section 91E(4)﻿(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 82(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)﻿(d)﻿(i): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 82(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)﻿(d)﻿(ii): replaced, on 23 September 1997, by section 75(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 91E(4)﻿(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)﻿(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91E(4)﻿(e): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 82(5) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)﻿(f): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 82(6) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4)﻿(f): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)﻿(f): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91E(4)﻿(g): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 82(7) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4)﻿(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)﻿(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91E(4)﻿(ga): replaced, on 2 June 2016, by section 142(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91E(4)﻿(i): amended, on 26 November 1998, by section 29 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 91E(4)﻿(j): inserted, on 26 November 1998, by section 29 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 91E(4)﻿(j): amended, on 7 September 2010, by section 154(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(4)﻿(j): amended (with effect on 17 October 2002), on 25 November 2003, by section 121 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 91E(4A): replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 82(8) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 91E(4A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 91E(6): repealed, on 21 June 2005, by section 141 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

@@ -6,7 +6,7 @@
 
   - **(b)** liability for the imputation penalty tax arose by virtue of a refund of income tax having been sent but not having been received by the company, or not having been known by the company to have been received, before the end of the tax year; or
 
-  - **(c)** liability for the imputation penalty tax arose by virtue of a debit arising under any of sections OB 33, OP 31, and OZ 3 of the Income Tax Act 2007, and the taxpayer did not become aware of the arising of the debit in sufficient time to allow it to remove the debit balance before the end of the year.
+  - **(c)** liability for the imputation penalty tax arose by virtue of a debit arising under any of sections OB 33, OP 31, and OZ 3 of the Income Tax Act 2007, and the taxpayer did not become aware of the arising of the debit in sufficient time to allow it to remove the debit balance before the end of the year.
 
 - **(2)** Where the Commissioner remits any imputation penalty tax under this section, the Commissioner shall also remit any late payment penalty imposed under section 139B to the extent that the Commissioner is satisfied that the penalty was imposed in respect of the imputation penalty tax so remitted.
 
@@ -15,8 +15,8 @@
 ## History
 
 - Section 180(1): amended, on 26 July 1996, by section 58(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 180(1)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 180(1)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 180(1)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 180(1)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 180(1)﻿(b): amended(with effect on 17 August 1995), on 12 December 1995, by section 11(1) of the Tax Administration Act (No 3) 1995 (1995 No 77).
 - Section 180(1)﻿(c): amended, on 1 April 2017, by section 341 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 180(1)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

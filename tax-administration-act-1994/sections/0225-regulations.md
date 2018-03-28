@@ -21,13 +21,13 @@
 - Section 225 heading: replaced, on 21 December 2004, by section 141(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 225(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 225(1): amended, on 21 December 2004, by section 141(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 225(1)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 225(1)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 225(1)﻿(a): amended, on 21 December 2004, by section 141(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 225(1)﻿(c): amended, on 1 July 1995, pursuant to section 6(1)﻿(b) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
-- Section 225(1)﻿(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 225(1)﻿(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 225(1)﻿(d): amended, on 21 December 2004, by section 141(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 225(1)﻿(d): amended, on 1 October 1996, by section 65 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 225(1)﻿(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 225(1)﻿(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 225(1)﻿(e): amended, on 21 December 2004, by section 141(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 225(1)﻿(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 225(1)﻿(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 225(1)﻿(f): amended, on 21 December 2004, by section 141(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

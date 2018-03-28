@@ -93,23 +93,23 @@
 
 ### Part 3: Information, record-keeping, and returns
 
-> Heading: inserted, on 1 October 2015, by section 5 of the Tax Administration Amendment Act 2015 (2015 No 83).
+> Heading: repealed, on 29 March 2018, by section 277 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
 > Heading: inserted (with effect on 6 January 2010), on 6 October 2009, by section 610 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 132(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
 > Heading: repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 617(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
 > Heading: repealed, on 1 April 2017, by section 318 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
@@ -147,7 +147,7 @@
 
 *Offshore persons’ bank accounts and tax file numbers*
 
-- [Section 24BA: Offshore persons’ bank accounts and tax file numbers](sections/0024ba-offshore-persons-bank-accounts-and-tax-file-numbers.md)
+- [Section 24BA: Offshore persons’ bank accounts and tax file numbers](sections/0024ba-offshore-persons-bank-accounts-and-tax-file-numbers.md) *(repealed)*
 
 *PAYE tax codes*
 
@@ -239,6 +239,7 @@
 - [Section 36B: Other formats of employer monthly schedule](sections/0036b-other-formats-of-employer-monthly-schedule.md)
 - [Section 36BB: Electronic format for details required for tax pooling intermediaries](sections/0036bb-electronic-format-for-details-required-for-tax-pooling-intermediaries.md)
 - [Section 36BC: Electronic format for details required under subpart EK of Income Tax Act 2007](sections/0036bc-electronic-format-for-details-required-under-subpart-ek-of-income-tax.md)
+- [Section 36BD: Electronic filing requirements for registered persons](sections/0036bd-electronic-filing-requirements-for-registered-persons.md)
 - [Section 36C: Particulars furnished in electronic format](sections/0036c-particulars-furnished-in-electronic-format.md)
 - [Section 36CA: Electronic filing exemption for new businesses](sections/0036ca-electronic-filing-exemption-for-new-businesses.md)
 - [Section 36D: Non-electronic filing of employer monthly schedule](sections/0036d-non-electronic-filing-of-employer-monthly-schedule.md)
@@ -287,6 +288,7 @@
 - [Section 54D: Information in relation to repayment of RLWT](sections/0054d-information-in-relation-to-repayment-of-rlwt.md)
 - [Section 54E: RLWT certificate of exemption](sections/0054e-rlwt-certificate-of-exemption.md)
 - [Section 55: Consequence of inability to provide tax file numbers](sections/0055-consequence-of-inability-to-provide-tax-file-numbers.md)
+- [Section 55B: Information relating to offshore persons and tax file numbers](sections/0055b-information-relating-to-offshore-persons-and-tax-file-numbers.md)
 - [Section 56: Returns of special accounts](sections/0056-returns-of-special-accounts.md) *(repealed)*
 - [Section 57: Maori authority to make returns of income](sections/0057-maori-authority-to-make-returns-of-income.md)
 - [Section 57B: Return requirements for multi-rate PIEs](sections/0057b-return-requirements-for-multi-rate-pies.md)
@@ -300,6 +302,7 @@
 - [Section 61: Disclosure of interest in foreign company or foreign investment fund](sections/0061-disclosure-of-interest-in-foreign-company-or-foreign-investment-fund.md)
 - [Section 62: Returns as to debentures and interest on debentures](sections/0062-returns-as-to-debentures-and-interest-on-debentures.md)
 - [Section 63: Commissioner to be notified of bonus issue](sections/0063-commissioner-to-be-notified-of-bonus-issue.md)
+- [Section 63B: Disclosure requirements for exempt ESSs](sections/0063b-disclosure-requirements-for-exempt-esss.md)
 - [Section 64: Co-operative company to provide particulars of deemed dividend](sections/0064-co-operative-company-to-provide-particulars-of-deemed-dividend.md)
 - [Section 65: Information to be furnished with return by petroleum mining entity making dispositions of shares or trust interests](sections/0065-information-to-be-furnished-with-return-by-petroleum-mining-entity-mak.md)
 - [Section 65B: Information to be furnished with return by entity apportioning interest expenditure under section FE 6B](sections/0065b-information-to-be-furnished-with-return-by-entity-apportioning-interes.md)
@@ -353,17 +356,17 @@
 
 ### Part 3B: Credits of tax
 
-> Part 3B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Part 3B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
 
 *Applying for payment by instalment*
@@ -734,6 +737,7 @@
 - [Section 120V: Interest on overpaid RWT](sections/0120v-interest-on-overpaid-rwt.md)
 - [Section 120VC: Interest on some provisional tax](sections/0120vc-interest-on-some-provisional-tax.md)
 - [Section 120W: Commissioner's official opinions](sections/0120w-commissioner-s-official-opinions.md)
+- [Section 120X: Petroleum miners’ tax losses](sections/0120x-petroleum-miners-tax-losses.md)
 - [Section 121: Interest to be charged where residual income tax exceeds provisional tax](sections/0121-interest-to-be-charged-where-residual-income-tax-exceeds-provisional-t.md) *(repealed)*
 - [Section 122: Interest on tax overpaid](sections/0122-interest-on-tax-overpaid.md) *(repealed)*
 - [Section 123: Amount in nature of interest to be added to fringe benefit tax paid on annual or income year basis](sections/0123-amount-in-nature-of-interest-to-be-added-to-fringe-benefit-tax-paid-on.md) *(repealed)*

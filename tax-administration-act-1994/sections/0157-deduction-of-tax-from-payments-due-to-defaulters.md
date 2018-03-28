@@ -136,7 +136,7 @@
 
 - Section 157(1): replaced (with effect on 1 April 1997), on 23 September 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157(1)﻿(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 157(1)﻿(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 157(1A): inserted (with effect on 1 April 1997), on 23 September 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(1B): inserted (with effect on 1 April 1997), on 23 September 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(4): amended, on 2 June 2016, by section 172(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -162,7 +162,7 @@
 - Section 157(10) *income tax* paragraph (bb): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) *income tax* paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) *income tax* paragraph (c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157(10) *income tax* paragraph (e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 157(10) *income tax* paragraph (e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) *income tax* paragraph (e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) *income tax* paragraph (f): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 111(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 157(10) *income tax* paragraph (g): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).

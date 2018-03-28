@@ -1,6 +1,6 @@
 # Section 24J: Proof of payment
 
-- **(1)** An employer or PAYE intermediary who is required to withhold and pay to the Commissioner an amount of tax for a PAYE income payment must provide a PAYE payment form to the Commissioner by the applicable due date set out in section RA 15 of the Income Tax Act 2007.
+- **(1)** An employer or PAYE intermediary who is required to withhold and pay to the Commissioner an amount of tax for a PAYE income payment must provide a PAYE payment form to the Commissioner by the applicable due date set out in section RA 15 of the Income Tax Act 2007.
 
 - **(2)** If the PAYE payment form is not provided electronically, it must be signed by the employer or PAYE intermediary, as applicable.
 
@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 24J: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 24J: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

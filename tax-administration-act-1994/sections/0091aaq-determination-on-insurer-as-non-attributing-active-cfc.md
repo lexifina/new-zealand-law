@@ -16,19 +16,15 @@
 
   - **(b)** the CFC has, in a country or territory outside New Zealand, a business of insurance that is registered under the laws of the country or territory relating to the business of insurance; and
 
-  - **(c)** the CFC or a company in the group of companies to which the CFC belongs, before and after 30 June 2009,—
-
-    - **(i)** was controlled by a New Zealand resident; and
-
-    - **(ii)** had the business in the country or territory.
+  - **(c)**
 
 - **(3)** A group of CFCs satisfies this subsection if—
 
-  - **(a)** the group is a group of companies that, before and after 30 June 2009,—
+  - **(a)** the group is a group of companies that—
 
-    - **(i)** was controlled by a New Zealand resident; and
+    - **(i)** is controlled by a New Zealand resident; and
 
-    - **(ii)** had, in a country or territory outside New Zealand, a business of insurance that is registered under the laws of the country or territory relating to the business of insurance; and
+    - **(ii)** has, in a country or territory outside New Zealand, a business of insurance that is registered under the laws of the country or territory relating to the business of insurance; and
 
   - **(b)** each CFC—
 
@@ -82,6 +78,8 @@
 - Section 91AAQ(1): amended, on 2 June 2016, by section 140 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91AAQ(2)﻿(a)﻿(i): replaced (with effect on 7 March 2012), on 2 November 2012, by section 194(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 91AAQ(2)﻿(a)﻿(ii): replaced (with effect on 7 March 2012), on 2 November 2012, by section 194(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 91AAQ(2)﻿(c): repealed (with effect on 1 April 2017), on 29 March 2018, by section 338(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 91AAQ(3)﻿(a): replaced (with effect on 1 April 2017), on 29 March 2018, by section 338(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 91AAQ(3)﻿(b)﻿(i): amended (with effect on 7 March 2012), on 2 November 2012, by section 194(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 91AAQ(4)﻿(b): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 147(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 91AAQ(5B): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 147(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

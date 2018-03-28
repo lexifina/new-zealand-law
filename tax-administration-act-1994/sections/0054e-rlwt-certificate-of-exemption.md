@@ -26,7 +26,7 @@
 
   - **(c)** has complied with all obligations for the 2 years before the person applies for the certificate, or the counted associate has complied with all obligations for the 2 years before the person applies for the certificate.
 
-- **(4)** The requirements in this subsection are that the person, for the residential land, will meet the requirements in section CB 16A.
+- **(4)** The requirements in this subsection are that the person, for the residential land, will meet the requirements in section CB 16A.
 
 - **(5)** The Commissioner must issue an RLWT certificate of exemption to the person.
 

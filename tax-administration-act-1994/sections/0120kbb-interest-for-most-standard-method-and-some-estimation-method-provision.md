@@ -43,8 +43,9 @@
 
     - **(ii)** if person A is a company, another person that is associated with person A under section YB 3 of the Income Tax Act 2007, treating section YB 3 as requiring 50% voting interests and market value interests instead of 25% and also ignoring section YB 3(3) and (4):
 
-    - **(iii)** if person A is not a company or is a company acting as a trustee, another person that is associated with person A, treating section YB 3 of the Income Tax Act 2007 as requiring 50% voting interests and market value interests, instead of 25% and also ignoring section YB 3(3) and (4).
+    - **(iii)** if person A is not a company or is a company acting as a trustee, another person that is associated with person A, treating, for the purposes of the definition of *associated*, section YB 3 as requiring 50% voting interests and market value interests, instead of 25% and also ignoring section YB 3(3) and (4).
 
 ## History
 
 - Section 120KBB: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 115(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 120KBB(4)﻿(c)﻿(iii): amended (with effect on 1 April 2017 and applying for the 2017–18 and later income years), on 29 March 2018, by section 345(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

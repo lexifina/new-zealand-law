@@ -128,8 +128,8 @@
 - Section 141(9): amended (with effect on 1 April 1997), on 23 September 1997, by section 92(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141(11): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 227(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 141(12A): inserted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 474(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 141(12A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 141(12A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 141(12A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 141(12A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 141(12A): amended, on 26 March 2003 (applying to an arrangement that a taxpayer enters into on or after 26 March 2003), by section 123(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141(14): inserted (with effect on 1 April 1997), on 23 September 1997, by section 92(4) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 141(14)﻿(a)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 141(14)﻿(a)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -20,9 +20,9 @@
 
   - **(b)** being treated as an approved issuer by the Commissioner because the person has paid interest under a security, and—
 
-    - **(i)** the security is a notional loan under section FG 2 of the Income Tax Act 2007, and NRWT was not withheld from the interest under section RF 3 of that Act; or
+    - **(i)** the security is a notional loan under section FG 2 of the Income Tax Act 2007, and NRWT was not withheld from the interest under section RF 3 of that Act; or
 
-    - **(ii)** an amount of the interest was apportioned to a New Zealand source under section YD 5(4) of the Income Tax Act 2007, and NRWT was not withheld from the amount under section RF 3 of that Act.
+    - **(ii)** an amount of the interest was apportioned to a New Zealand source under section YD 5(4) of the Income Tax Act 2007, and NRWT was not withheld from the amount under section RF 3 of that Act.
 
 - **(3)** The Commissioner may revoke a person’s approved issuer status at a particular time if—
 
@@ -38,7 +38,7 @@
 
 ## History
 
-- Section 32M: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 32M: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 32M(1): replaced (with effect on 1 August 2010), on 21 December 2010, by section 145(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(2): replaced (with effect on 1 August 2010), on 21 December 2010, by section 145(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(2B): replaced, on 30 March 2017, by section 311(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

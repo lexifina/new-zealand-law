@@ -6,7 +6,7 @@
 
   - **(b)** derives no income from employment for which an amount of tax that is withheld or deducted is determined under a special tax code issued under section 24F; and
 
-  - **(c)** derives from schedular payments a total amount of $200 or less, not including an amount or proportion of an amount for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007; and
+  - **(c)** derives from schedular payments a total amount of $200 or less, not including an amount or proportion of an amount for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007; and
 
   - **(d)** derives no beneficiary income or has assessable income of $200 or less; and
 
@@ -16,21 +16,21 @@
 
     - **(i)** a New Zealand resident:
 
-    - **(ii)** a non-resident deriving no income with a source in New Zealand other than non-resident passive income referred to in section RF 2(3) of the Income Tax Act 2007; and
+    - **(ii)** a non-resident deriving no income with a source in New Zealand other than non-resident passive income referred to in section RF 2(3) of the Income Tax Act 2007; and
 
   - **(g)** is not a provisional taxpayer; and
 
   - **(h)** is a cash basis person; and
 
-  - **(i)** has no tax loss balance or tax loss component, other than a tax loss component under section LE 2 of the Income Tax Act 2007; and
+  - **(i)** has no tax loss balance or tax loss component, other than a tax loss component under section LE 2 of the Income Tax Act 2007; and
 
   - **(j)** has no loss balance; and
 
-  - **(k)** has not carried forward to the tax year a tax credit under section LE 3 of the Income Tax Act 2007; and
+  - **(k)** has not carried forward to the tax year a tax credit under section LE 3 of the Income Tax Act 2007; and
 
   - **(l)** at no time holds an RWT exemption certificate under section 32E; and
 
-  - **(lb)** for an inflation-indexed instrument, derives no interest payment for which RWT is capped by the application of section RE 18B(1)﻿(a) of the Income Tax Act 2007; and
+  - **(lb)** for an inflation-indexed instrument, derives no interest payment for which RWT is capped by the application of section RE 18B(1)﻿(a) of the Income Tax Act 2007; and
 
   - **(m)** is not required under section 44 to furnish a return of income; and
 
@@ -42,7 +42,7 @@
 
     - **(i)** is issued with a family notice of entitlement for any part of the tax year:
 
-    - **(ii)** is paid by the chief executive of the administering department a family assistance credit for which the amount of family credit abatement under section MD 13 of the Income Tax Act 2007 is greater than zero.
+    - **(ii)** is paid by the chief executive of the administering department a family assistance credit for which the amount of family credit abatement under section MD 13 of the Income Tax Act 2007 is greater than zero.
 
 - **(2)** A person’s assessable income meets the requirements of this subsection if the assessable income,—
 
@@ -66,7 +66,7 @@
 
   - **(b)** an amount of income from which the combined tax and earner-related payment is not withheld correctly:
 
-  - **(c)** an amount of interest or a dividend that is resident passive income to which section RE 3(1)﻿(c) of the Income Tax Act 2007 applies, other than interest for which an RWT withholding certificate was not required under section 25(7), and from which RWT is withheld at a rate other than—
+  - **(c)** an amount of interest or a dividend that is resident passive income to which section RE 3(1)﻿(c) of the Income Tax Act 2007 applies, other than interest for which an RWT withholding certificate was not required under section 25(7), and from which RWT is withheld at a rate other than—
 
     - **(i)** 0.175, if the person's annual gross income is more than $14,000 and not more than $48,000; or
 
@@ -94,7 +94,7 @@
 
   - **(g)** an amount of interest, a dividend, or a taxable Maori authority distribution if the person is required to pay financial support in the tax year under the Child Support Act 1991:
 
-  - **(h)** an amount of interest or a dividend that does not have a New Zealand source and is not resident passive income to which section RE 3(1)﻿(c) of the Income Tax Act 2007 applies:
+  - **(h)** an amount of interest or a dividend that does not have a New Zealand source and is not resident passive income to which section RE 3(1)﻿(c) of the Income Tax Act 2007 applies:
 
   - **(i)** an amount of salary or wages from employment as an election day worker, if the worker has used the EDW tax code:
 

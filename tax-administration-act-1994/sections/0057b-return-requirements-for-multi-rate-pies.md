@@ -12,7 +12,7 @@
 
   - **(b)** to pay an amount of tax equal to the PIE’s tax liability for the investor for the period.
 
-- **(3)** If the PIE does not calculate and pay its tax liability using the exit calculation or provisional tax calculation option in section HM 42 or HM 44 of the Income Tax Act 2007 for a tax year, the PIE must carry out their responsibilities for a calculation period in the tax year by the end of the month that follows the month in which the calculation period ends.
+- **(3)** If the PIE does not calculate and pay its tax liability using the exit calculation or provisional tax calculation option in section HM 42 or HM 44 of the Income Tax Act 2007 for a tax year, the PIE must carry out their responsibilities for a calculation period in the tax year by the end of the month that follows the month in which the calculation period ends.
 
 - **(4)** If the PIE calculates and pays its income tax liability using the provisional tax calculation option under section HM 44 of that Act for a tax year, the PIE must carry out their responsibilities for the tax year as a person with a provisional tax liability under the provisional tax rules.
 

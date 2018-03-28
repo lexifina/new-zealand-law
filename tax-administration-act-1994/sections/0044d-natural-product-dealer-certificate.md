@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 44D: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 44D: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 44D(1): amended, on 2 June 2016, by section 113 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

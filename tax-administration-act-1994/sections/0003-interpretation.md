@@ -238,7 +238,7 @@
 
   - **(b)** goods and services tax, payable (as defined in section 20A(1) of the Goods and Services Tax Act 1985) by the person on a due date, in relation to which the person makes a competent objection under Part 8 or that the person challenges under Part 8A:
 
-  - **(c)** an amount of tax assessed under a tax law as payable by the person and described in section RP 17B(3)﻿(bb) of the Income Tax Act 2007
+  - **(c)** an amount of tax assessed under a tax law as payable by the person and described in section RP 17B(3)﻿(bb) of the Income Tax Act 2007
 
   **department** means the Inland Revenue Department
 
@@ -246,7 +246,7 @@
 
   **discovery obligation** means an order of a court or Taxation Review Authority, or notice of discovery in proceedings before a court or Authority, requiring the disclosure of information to the Commissioner in relation to proceedings before the court or Authority
 
-  **discretion** is defined in section 91B for the purposes of Part 5A
+  **discretion** is defined in section 91B for the purposes of Part 5A
 
   **disposition**, in section 65, has a meaning corresponding to paragraph (e) of the definition of dispose in section YA 1 of the Income Tax Act 2007
 
@@ -308,7 +308,7 @@
 
   **employee** is defined in section 46(7) for the purposes of that section
 
-  **employer**, in section 47, has the same meaning as in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007
+  **employer**, in section 47, has the same meaning as in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007
 
   **encumbrance**, in respect of an estate or interest in land, means any trust, contract, easement, condition, or contingency affecting the same, and any restriction, however imposed, on the owner's power of user, alienation, or disposition
 
@@ -320,7 +320,7 @@
 
   - **(c)** is defined in section 138D(2) for the purposes of that section
 
-  **exempt person** is defined in section 53(1) for the purposes of that section and section 27(1)
+  **exempt person** is defined in section 53(1) for the purposes of that section and section 27(2)
 
   **exploratory well**, in section 91(1)﻿(e), has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -338,7 +338,7 @@
 
   **foreign account information-sharing agreement** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **fringe benefit**, in section 22, has the meaning given by section CX 2 of the Income Tax Act 2007
+  **fringe benefit**, in section 22, has the meaning given by section CX 2 of the Income Tax Act 2007
 
   **full and complete inspection**—
 
@@ -456,6 +456,12 @@
 
   **Minister** means the Minister of Finance
 
+  **natural person**—
+
+  - **(a)** does not include a natural person who is acting in the capacity of trustee:
+
+  - **(b)** for the purposes of sections 177 and 177A, includes a natural person who is acting in the capacity of trustee
+
   **new provisional taxpayer** means a person who has an initial provisional tax liability as described in section YA 1 of the Income Tax Act 2007
 
   **non-exempt person** is defined in section 53(1) for the purposes of that section and section 27
@@ -562,9 +568,9 @@
 
   **petroleum permit**, in section 91 of this Act, means—
 
-  - **(a)** a petroleum permit under section YA 1 of the Income Tax Act 2007:
+  - **(a)** a petroleum permit under section YA 1 of the Income Tax Act 2007:
 
-  - **(b)** a replacement permit under section YA 1 of that Act
+  - **(b)** a replacement permit under section YA 1 of that Act
 
   **policyholder net loss**, in section 112 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -616,7 +622,7 @@
 
   **provisional taxpayer** means a person who is liable to pay provisional tax under section RC 3 of the Income Tax Act 2007
 
-  **ratio instalment date** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **ratio instalment date** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **reconciliation statement** means a reconciliation statement under section 49
 
@@ -628,7 +634,7 @@
 
   **record holder** is defined in section 220(18) for the purposes of that section and section 26
 
-  **registered person** is defined in section 36(4) for the purposes of that section
+  **registered person** has the meaning given by section 2(1) of the Goods and Services Tax Act 1985
 
   **registration Act** is defined in section 169(11) for the purposes of that section
 
@@ -658,7 +664,7 @@
 
   **residual income tax**—
 
-  - **(a)** is defined in section 120KB(4) for the purposes of Part 7:
+  - **(a)** is defined in section 120KB(4) for the purposes of Part 7:
 
   - **(b)** for the purposes of any other provision of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -752,7 +758,7 @@
 
     - **(xii)** is a tax prescribed in section 173D:
 
-    - **(xiii)** the amount of a subsidy payable under section RP 4 of the Income Tax Act 2007 to a listed PAYE intermediary:
+    - **(xiii)** the amount of a subsidy payable under section RP 4 of the Income Tax Act 2007 to a listed PAYE intermediary:
 
     - **(xiv)** a fee described in section 226C:
 
@@ -856,7 +862,7 @@
 
   **tax paid** is defined in section 120C for the purposes of Part 7
 
-  **tax payable** is defined in section 120C for the purposes of Part 7
+  **tax payable** is defined in section 120C for the purposes of Part 7
 
   **tax position** means a position or approach with regard to tax under 1 or more tax laws, including without limitation a position or approach with regard to—
 
@@ -902,17 +908,19 @@
 
   - **(c)** does not include the prescribed form or electronic format under section 185K
 
-  **tax shortfall**, for a return period, means the difference between the tax effect of—
+  **tax shortfall**, for a return period, means—
 
-  - **(a)** a taxpayer's tax position for the return period; and
+  - **(a)** the difference between the tax effect of a taxpayer’s tax position for the return period and the correct tax position for that period, when the taxpayer’s tax position—
 
-  - **(b)** the correct tax position for that period,—
+    - **(i)** results in too little tax paid or payable by the taxpayer or another person:
 
-  when the taxpayer's tax position results in too little tax paid or payable by the taxpayer or another person or overstates a tax benefit, credit, or advantage of any type or description whatever by or benefiting (as the case may be) the taxpayer or another person
+    - **(ii)** overstates a tax benefit, credit, or advantage of any type or description whatever by or benefiting the taxpayer or another person; but
+
+  - **(b)** for a person that has taken a tax position for section 46(6B) (the *tax position*) and has not made an election under section RD 7B of the Income Tax Act 2007, the amount of tax that they would have been liable to pay, if they had made an election under section RD 7B of that Act for the period, for the difference between the tax position and the correct tax position
 
   **tax to pay** is defined in section 139B
 
-  **taxation law** is defined in section 91B for the purposes of Part 5A
+  **taxation law** is defined in section 91B for the purposes of Part 5A
 
   **Taxation Review Authority**, or **Authority**, means a Taxation Review Authority established or continued in existence under the Taxation Review Authorities Act 1994
 
@@ -990,7 +998,7 @@
 - Section 3(1) *bank account*: inserted, on 1 October 2015, by section 4(2) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) *base amount*: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *base amount*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *basis of exemption*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *basis of exemption*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *beneficiary*: replaced, on 31 August 2017, by section 299(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *beneficiary information*: replaced, on 31 August 2017, by section 299(5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *benefit*: repealed, on 31 August 2017, by section 299(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -1077,10 +1085,11 @@
 - Section 3(1) *employer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *employer*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *employer*: amended, on 25 September 2000 (applying on and after 1 April 2001, for an employer who pays fringe benefit tax on an annual basis and to 2001–2002 and subsequent income years, for an employer who pays fringe benefit tax on an income year basis), by section 34(1) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
-- Section 3(1) *encumbrance*: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) *encumbrance*: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *entitlement card*: repealed, on 31 August 2017, by section 299(12) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) *exceptional circumstance*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(20) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *excess tax*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(21) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *exempt person*: amended (with effect on 1 April 1995), on 29 March 2018, by section 261(7) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *exploratory well*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *exploratory well expenditure*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *family certificate of entitlement*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1097,12 +1106,12 @@
 - Section 3(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 3(1) *foreign account information-sharing agreement*: inserted, on 1 July 2014, by section 151(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *foreign tax*: repealed, on 24 October 2001 (applying on first day of 2002–03 income years), by section 189(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 3(1) *fringe benefit*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *fringe benefit*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *fringe benefit*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *fringe benefit tax*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(23) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *full and complete inspection*: inserted, on 18 December 2006, by section 169(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 3(1) *gift-exempt body* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *gift-exempt body* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *gift-exempt body* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *gift-exempt body* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *gift-exempt body* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *government agency*: inserted, on 10 April 1995, by section 3(5) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) *government agency*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1117,7 +1126,7 @@
 - Section 3(1) *income statement*: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(f) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *income statement*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *income tax payable*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(25) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) *income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) *income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *incremental late payment penalty*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by section 3(26) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *incremental late payment penalty*: amended, on 19 December 2007, by section 188(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) *incremental tax*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(27) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1154,6 +1163,7 @@
 - Section 3(1) *maintain*: inserted, on 1 July 2017, by section 9(6) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *Maori*: repealed, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 82(8) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *Maori authority distribution penalty tax*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *natural person*: inserted, on 29 March 2018, by section 261(11) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *new provisional taxpayer*: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *new return date*: repealed (with effect on 1 April 2005), on 18 December 2006, by section 169(3)﻿(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) *New Zealand tax*: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 189(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -1214,7 +1224,7 @@
 - Section 3(1) *reconciliation statement*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *record* paragraph (a): amended, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(49) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *Regional Controller of Inland Revenue* or *Regional Controller*: repealed, on 10 April 1995, by section 3(6) of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 3(1) *registered person*: inserted, on 12 December 1995, by section 2(2) of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
+- Section 3(1) *registered person*: replaced, on 29 March 2018, by section 261(19) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *registration Act*: inserted, on 25 November 2003, by section 103(1) of the Taxation (GST, Trans-Tasman, Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 3(1) *registration Act to which the property is subject*: repealed, on 25 November 2003, by section 103(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 3(1) *reject*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(50) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1327,7 +1337,7 @@
 - Section 3(1) *tax return*: replaced, on 1 July 2014, by section 151(6) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *tax return* paragraph (a): amended, on 2 June 2016, by section 76(12) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) *tax return* paragraph (bb): inserted, on 21 February 2017, by section 9(11) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 3(1) *tax shortfall*: replaced (with effect on 1 April 1997), on 23 September 1997, by section 68(4) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 3(1) *tax shortfall*: replaced, on 29 March 2018, by section 261(28) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *tax to pay*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *taxation law*: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(8) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) *taxpayer*: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(62) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

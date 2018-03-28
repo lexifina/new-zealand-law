@@ -1,6 +1,6 @@
 # Section 184: Refund of tax paid on income subsequently exempted by Order in Council
 
-If a double tax agreement exempts from tax any income derived before the date of the Order in Council that gives effect to the double tax agreement, and the Commissioner is satisfied tax has been paid in relation to that income, and application is made by or on behalf of the taxpayer at any time within 4 years after the date of the Order in Council, then notwithstanding anything in sections LA 6 to LA 8, RM 2, RM 4, RM 5, RM 8, and RM 10 of the Income Tax Act 2007 the Commissioner may refund the tax paid.
+If a double tax agreement exempts from tax any income derived before the date of the Order in Council that gives effect to the double tax agreement, and the Commissioner is satisfied tax has been paid in relation to that income, and application is made by or on behalf of the taxpayer at any time within 4 years after the date of the Order in Council, then notwithstanding anything in sections LA 6 to LA 8, RM 2, RM 4, RM 5, RM 8, and RM 10 of the Income Tax Act 2007 the Commissioner may refund the tax paid.
 
 ## History
 

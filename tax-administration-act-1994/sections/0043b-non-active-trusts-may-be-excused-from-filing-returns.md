@@ -6,7 +6,7 @@
 
     - **(i)** a non-active trust; and
 
-    - **(ii)** a complying trust as described in section HC 10 of the Income Tax Act 2007; and
+    - **(ii)** a complying trust as described in section HC 10 of the Income Tax Act 2007; and
 
   - **(b)** a trustee of the trust has made and furnished to the Commissioner, in a form approved by the Commissioner,—
 
