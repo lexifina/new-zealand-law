@@ -6,7 +6,7 @@
 
     - **(i)** in the case of an exemption under section 89C, the person receives any income (subject to section 89C(1A)) other than from investments or a social security benefit payable at the rate specified in Schedule 22 of the Social Security Act 1964; or
 
-    - **(ii)** in the case of an exemption under section 89D or 89E, the person receives any income (subject to sections 89C(1A) and 89D(1A)) other than from investments; or
+    - **(ii)** in the case of an exemption under section 89D or 89E, the person receives any income (subject to sections 89C(1A) and 89D(1A)) other than from investments, or employment under section 66 of the Corrections Act 2004; or
 
   - **(b)** the person receives income from investments during the relevant period that—
 
@@ -32,4 +32,5 @@
 
 - Section 89F: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 89F(1)﻿(a)﻿(i): amended, on 1 April 2014, by section 19A(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 89F(1)﻿(a)﻿(ii): amended (with effect on 1 April 2017), on 29 March 2018, by section 405 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 89F(1)﻿(a)﻿(ii): amended, on 1 April 2014, by section 19A(2) of the Child Support Amendment Act 2013 (2013 No 12).

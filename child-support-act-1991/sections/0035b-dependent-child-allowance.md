@@ -4,7 +4,7 @@
 
 - **(2)** The amount of a parent's dependent child allowance, in relation to each dependent child, is—
 
-> c% × e ÷ n
+> c% × (e ÷ n)
 
   where—
 

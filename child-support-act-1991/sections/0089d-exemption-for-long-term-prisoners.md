@@ -2,7 +2,11 @@
 
 - **(1)** A liable person is eligible for an exemption from the payment of financial support for the whole, or part, of a long-term period of imprisonment of that person if—
 
-  - **(a)** the person's income for that whole period, or that part, will be or was nil, or will be or was calculated only from income consisting solely of income from investments; and
+  - **(a)** the person’s income for the whole period, or that part, will be or was nil or will include or included no income other than income from—
+
+    - **(i)** investments:
+
+    - **(ii)** employment under section 66 of the Corrections Act 2004; and
 
   - **(b)** the person's income from investments (if any) during that whole period, or that part, did not or will not—
 
@@ -19,4 +23,5 @@
 ## History
 
 - Section 89D: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89D(1)﻿(a): replaced (with effect on 1 April 2017), on 29 March 2018, by section 404 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 89D(1A): inserted, on 1 April 2014, by section 19 of the Child Support Amendment Act 2013 (2013 No 12).

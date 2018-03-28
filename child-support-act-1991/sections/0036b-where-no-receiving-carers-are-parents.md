@@ -6,7 +6,7 @@
 
 - **(3)** If the liable parent is liable to pay child support in respect of 2 non-parent receiving carers, the amount of child support payable in respect of each carer is—
 
-> f × c% ÷ g%
+> f × (c% ÷ g%)
 
   where—
 
