@@ -247,14 +247,14 @@
 
 ## History
 
-- Section CD 32(10B): inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(1) (and see section 386(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section CD 32(10C): inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(1) (and see section 386(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section CD 32(10D): inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(1) (and see section 386(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32(10B): inserted (with effect on 1 April 2006), on 30 March 2017, by section 386(1) (and see section 386(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32(10C): inserted (with effect on 1 April 2006), on 30 March 2017, by section 386(1) (and see section 386(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32(10D): inserted (with effect on 1 April 2006), on 30 March 2017, by section 386(1) (and see section 386(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Subsection (15) (excluding the heading) was substituted, as from 1 April 2005, by section 11(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (15B) was inserted, as from 3 April 2006, by section 11(2)Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Section CD 32(26)﻿(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 12 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 32 list of defined terms *consideration*: inserted (with effect on 25 February 2008), on 6 October 2009, by section 740 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 32 list of defined terms *market value circumstance*: inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section CD 32 list of defined terms *market value interest*: inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section CD 32 list of defined terms *non-resident company*: inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section CD 32 list of defined terms *voting interest*: inserted (with effect on 1 April 2005), on 30 March 2017, by section 386(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32 list of defined terms *market value circumstance*: inserted, on 30 March 2017, by section 386(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32 list of defined terms *market value interest*: inserted, on 30 March 2017, by section 386(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32 list of defined terms *non-resident company*: inserted, on 30 March 2017, by section 386(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32 list of defined terms *voting interest*: inserted, on 30 March 2017, by section 386(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
