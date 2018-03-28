@@ -1,6 +1,6 @@
 # Schedule 25: Foreign investment funds
 
-*Made under ss CQ 5, DN 6, EX 28, EX 29, EX 31, EX 32, EX 35–EX 39, EX 46, EZ 32*
+*Made under ss CQ 5, DN 6, ED 2B, EX 28, EX 29, EX 31, EX 32, EX 35–EX 39, EX 46, EZ 32*
 
 ### Part A: Entities treated as foreign investment funds
 
@@ -14,4 +14,5 @@
 
 ## History
 
+- Schedule 25 heading: amended, on 29 March 2018 (with effect on 1 April 2016), by section 254 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 25 heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 585(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

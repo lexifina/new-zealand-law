@@ -3,7 +3,7 @@
 ### When this section applies
 
 - **(1)** This section applies when a multi-rate PIE chooses to calculate its income tax liability on an income year basis and pay provisional tax by notifying the Commissioner before the start of the income year or when choosing to become a PIE.
-  Notification regarding the type of PIE and attribution period is made under section 31C of the Tax Administration Act 1994.
+  The PIE must notify the Commissioner under section 31B of the Tax Administration Act 1994 of the calculation option and of the applicable attribution period.
 
 ### When this section does not apply
 
@@ -17,12 +17,14 @@
 
 - **(3)** If the calculation of the liability results in a negative amount, the loss must be carried forward to a later tax year, and section HM 64 does not apply.
 
-*Defined in this Act: foreign investment PIE, income tax liability, income year, multi-rate PIE, notify, pay, PIE, provisional tax, tax year*
+*Defined in this Act: attribution period, Commissioner, foreign investment PIE, income tax liability, income year, multi-rate PIE, notify, pay, PIE, provisional tax, tax year*
 
 ## History
 
 - Section HM 44: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 44(1): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 24 February 2016, by section 192(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HM 44(1): replaced, on 29 March 2018 (with effect on 1 April 2010), by section 130(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 44(1B) heading: inserted, on 29 August 2011, by section 73(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 44(1B): inserted, on 29 August 2011, by section 73(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 44 list of defined terms *attribution period*: inserted, on 29 March 2018 (with effect on 1 April 2010), by section 130(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 44 list of defined terms *Commissioner*: inserted, on 29 March 2018 (with effect on 1 April 2010), by section 130(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 44 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 73(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

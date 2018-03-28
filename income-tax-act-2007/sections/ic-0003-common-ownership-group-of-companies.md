@@ -43,11 +43,11 @@
 
 ### Measuring common voting interests
 
-- **(3)** In subsection (1)﻿(a), a person's common voting interest in the relevant companies at a particular time is the percentage of their voting interests under section YC 2 (Voting interests) in each of the companies at the time.
+- **(3)** In subsection (1)﻿(a) and section IC 4(1)﻿(a), a person’s common voting interest in the relevant companies at a particular time is the percentage of their voting interests under sections YC 2, YC 4(1) to (3), YC 5, and YC 6 (which relate to voting interests) in each of the companies at the time.
 
 ### Measuring common market value interests
 
-- **(4)** In subsection (1)﻿(b), a person's common market value interest in the relevant companies at a particular time is the percentage of their market value interests under section YC 3 (Market value interests) in each of the companies at the time.
+- **(4)** In subsection (1)﻿(b), a person's common market value interest in the relevant companies at a particular time is the percentage of their market value interests under sections YC 3, YC 4(1) to (3), YC 5, and YC 6 (which relate to market value interests) in each of the companies at the time.
 
 ### Common interest percentages
 
@@ -73,9 +73,10 @@
 - Section IC 3(2D) heading: inserted, on 29 August 2011, by section 90(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3(2D): inserted, on 29 August 2011, by section 90(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3(3) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 82(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section IC 3(3): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 82(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 3(3): replaced, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 146(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IC 3(4) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 82(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IC 3(4): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 82(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section IC 3(4): amended, on 29 March 2018 (with effect on 1 April 2008), by section 146(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IC 3(5) heading: added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 82(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IC 3(5): added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 82(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IC 3 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 90(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

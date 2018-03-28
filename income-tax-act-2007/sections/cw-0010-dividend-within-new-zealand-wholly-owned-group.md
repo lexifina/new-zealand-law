@@ -38,7 +38,7 @@
 
 - **(6)** The dividend must not be derived by a trustee in trust for a sickness, accident, or death benefit fund from a company registered as an insurer under the Accident Insurance Act 1998 that is under the control of the trustee.
 
-*Defined in this Act: amount, company, council-controlled organisation, deduction, dividend, exempt income, foreign company, friendly society, income year, local authority, net income, New Zealand, resident in New Zealand, sickness, accident, or death benefit fund, tax avoidance arrangement, trustee, wholly-owned group of companies*
+*Defined in this Act: company, council-controlled organisation, dividend, exempt income, foreign company, friendly society, local authority, New Zealand, resident in New Zealand, sickness, accident, or death benefit fund, trustee, wholly-owned group of companies*
 
 ## History
 
@@ -47,3 +47,8 @@
 - Section CW 10(2): repealed, on 29 August 2011, by section 8(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CW 10(4) heading: repealed (with effect on 1 April 2015), on 30 March 2017, pursuant to section 31 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CW 10(4): repealed (with effect on 1 April 2015), on 30 March 2017, by section 31 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CW 10 list of defined terms *amount*: amended, on 29 March 2018, by section 33 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 10 list of defined terms *deduction*: amended, on 29 March 2018, by section 33 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 10 list of defined terms *income year*: amended, on 29 March 2018, by section 33 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 10 list of defined terms *net income*: amended, on 29 March 2018, by section 33 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 10 list of defined terms *tax avoidance arrangement*: amended, on 29 March 2018, by section 33 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

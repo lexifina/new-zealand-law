@@ -2,7 +2,7 @@
 
 ### Election to satisfy tax liability
 
-- **(1)** A person who is a trustee, settlor, or beneficiary of a trust as described in subsection (2) may choose to satisfy the income tax liability of the trustee of the trust as described in subsection (2).
+- **(1)** A person who is a trustee, settlor, or beneficiary of a trust as described in subsection (2) may choose to satisfy the income tax liability of the trustee of the trust.
 
 ### Trustee treated as making election
 
@@ -39,6 +39,7 @@
 
 ## History
 
+- Section HC 33(1): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 116(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 33(1): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 188(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 33(1B) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 188(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 33(1B): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 188(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

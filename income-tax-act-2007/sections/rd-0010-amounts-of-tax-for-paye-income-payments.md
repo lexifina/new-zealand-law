@@ -3,7 +3,7 @@
 ### PAYE income payments other than schedular payments
 
 - **(1)** The amount of tax for a PAYE income payment that a person must withhold and pay to the Commissioner under section RA 5 (Tax obligations for employment-related taxes) is the relevant amount under schedule 2 (Basic tax rates for PAYE income payments).
-  Subsections (2) and (3) and sections RD 12 to RD 20 override this subsection.
+  Subsections (2), (2B), (2C), (2D), and (3) and sections RD 12 to RD 20 override this subsection.
 
 ### Choosing rate for extra pay
 
@@ -18,6 +18,16 @@
 ### Relationship with section RD 17
 
 - **(2B)** Despite subsection (2), a person must not choose a rate set out in schedule 2, part B, table 1 that is lower than the rate that would apply to the amount of extra pay under section RD 17.
+
+### Rates for extra pays: non-resident seasonal workers
+
+- **(2C)** The amount of tax for an extra pay that is paid to a non-resident seasonal worker is calculated at the rate set out in schedule 2, part B, table 1, row 1B (Basic tax rates for PAYE income payments).
+  This rate applies for both a worker who has notified their employer under section 24B of the Tax Administration Act 1994 of their tax code under schedule 2, part A, clause 8, and a worker to whom section 24B(3C) of that Act applies.
+  This subsection overrides subsection (2).
+
+### Rates for extra pays: non-notified tax codes
+
+- **(2D)** The amount of tax for an extra pay that is paid to an employee who has not notified their employer of their tax code is calculated at the rate set out in schedule 2, part B, table 1, row 5.
 
 ### Schedular payments
 
@@ -35,14 +45,20 @@
 
 - **(4)** The Commissioner may provide tables for the calculation of an amount of tax for a PAYE income payment that may incorporate other relevant information.
 
-*Defined in this Act: amount, amount of tax, Commissioner, employee, employer, extra pay, gross, income, income tax liability, income year, notify, pay, PAYE income payment, schedular payment, tax code, taxable income*
+*Defined in this Act: amount, amount of tax, Commissioner, employee, employer, extra pay, gross, income, income tax liability, income year, non-resident seasonal worker, notify, pay, PAYE income payment, schedular payment, tax code, taxable income*
 
 ## History
 
+- Section RD 10(1): amended, on 29 March 2018, by section 198(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2)﻿(a): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2)﻿(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2)﻿(c): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2C) heading: inserted, on 29 March 2018, by section 198(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10(2C): inserted, on 29 March 2018, by section 198(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10(2D) heading: inserted, on 29 March 2018, by section 198(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10(2D): inserted, on 29 March 2018, by section 198(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(3)﻿(a): replaced, on 1 April 2017, by section 90 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 10(3)﻿(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 124(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section RD 10 list of defined terms *non-resident seasonal worker*: inserted, on 29 March 2018, by section 198(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

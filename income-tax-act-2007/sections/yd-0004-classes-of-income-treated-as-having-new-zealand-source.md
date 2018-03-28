@@ -122,4 +122,4 @@
 - Section YD 4(17B): inserted, on 1 April 2008, by section 26(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YD 4 list of defined terms *New Zealand partnership*: inserted, on 1 April 2008, by section 26(2) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YD 4 list of defined terms *partner*: inserted, on 1 April 2008, by section 26(2) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YD 4 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by section 573 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 4 compare note: amended, on 29 March 2018 (with effect on 1 April 2008), by section 248 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

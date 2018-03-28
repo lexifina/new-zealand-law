@@ -10,7 +10,7 @@
 
 ### Condition
 
-- **(2)** Despite subsection (1), this section applies only if a company forming or joining a consolidated group remains entitled to be in the consolidated group either at the start of the relevant income year or for the notice period, as applicable.
+- **(2)** Despite subsection (1), this section applies only if a company forming or joining a consolidated group remains eligible to be in the consolidated group either at the start of the relevant income year or for the notice period, as applicable.
 
 ### Setting out income year in notice
 
@@ -43,3 +43,7 @@
 - **(7)** Subsection (5) does not apply if it would be reasonable to conclude that an arrangement has been entered into for a purpose of enabling the company to meet the requirements of the subsection so as to defeat the intent and application of the consolidation rules.
 
 *Defined in this Act: arrangement, Commissioner, company, consolidated group, consolidation rules, income year, notice, notice period, working day*
+
+## History
+
+- Section FM 38(2): amended, on 29 March 2018 (with effect on 1 April 2008), by section 104 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

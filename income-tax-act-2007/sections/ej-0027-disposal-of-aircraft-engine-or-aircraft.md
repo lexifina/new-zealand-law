@@ -44,7 +44,7 @@
 
 - **(7)** For the purposes of sections CC 12 and FA 10 (which relate to a lessor acquiring a lease asset when a lease ends), the amount of consideration received by the lessor for a disposal of an aircraft engine or aircraft after the term of a finance lease of the aircraft engine or aircraft does not include an amount of consideration allocated under subsection (3) to the unexpired portion of the scheduled overhaul period for the aircraft engine or aircraft.
 
-*Defined in this Act: aircraft engine, aircraft engine overhaul, deduction, depreciable year, dispose, finance lease, income, income year, scheduled overhaul period, unpriced aircraft engine*
+*Defined in this Act: aircraft engine, aircraft engine overhaul, deduction, dispose, finance lease, income, income year, scheduled overhaul period, unpriced aircraft engine*
 
 ## History
 

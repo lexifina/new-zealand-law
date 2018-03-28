@@ -12,7 +12,7 @@
 
   - **(b)** section OP 8, row 3 (deposit in tax pooling account):
 
-  - **(bb)** section OP 11B, row 6B (tax credit for research and development expenditure):
+  - **(bb)**
 
   - **(c)** section OP 12, row 7 (dividend derived with imputation credit).
 
@@ -58,7 +58,7 @@
 
 ## History
 
-- Section OP 5(2)﻿(bb): inserted, on 1 April 2008, by section 513 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OP 5(2)﻿(bb): repealed, on 29 March 2018 (with effect on 1 April 2009), by section 173 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section OP 5(2)﻿(c): amended, on 1 April 2017, by section 227(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 5(2)﻿(d): repealed, on 1 April 2017, by section 227(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 5(2)﻿(e): repealed (with effect on 1 April 2009), on 6 October 2009, by section 445(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

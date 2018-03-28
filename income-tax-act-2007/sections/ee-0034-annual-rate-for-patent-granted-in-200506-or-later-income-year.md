@@ -28,7 +28,7 @@
 
 ### When section EE 18B or EE 19 applied to patent application
 
-- **(7)** If sections EE 18B and EE 19 do not to the patent, but have applied to the patent application while the person has owned it, and the person has been allowed a deduction for an amount of depreciation loss for the patent application, **legal life** is the remaining legal life of the patent application from the start of the income year in which the person acquires the patent.
+- **(7)** If sections EE 18B and EE 19 do not apply to the patent, but have applied to the patent application while the person has owned it, and the person has been allowed a deduction for an amount of depreciation loss for the patent application, **legal life** is the remaining legal life of the patent application from the start of the income year in which the person acquires the patent.
 
 ### How rate expressed
 
@@ -42,4 +42,5 @@
 - Section EE 34(5): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 122(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 34(6): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 122(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 34(7) heading: amended (with effect on 1 April 2015), on 24 February 2016, by section 122(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 34(7): amended, on 29 March 2018 (with effect on 1 April 2015), by section 67 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EE 34(7): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 122(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

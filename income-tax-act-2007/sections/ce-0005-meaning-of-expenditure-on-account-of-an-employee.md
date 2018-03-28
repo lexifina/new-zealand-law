@@ -50,7 +50,7 @@
 
   - **(j)** a premium for income protection insurance that an employer is liable to pay or make a contribution towards for the benefit of an employee.
 
-*Defined in this Act: additional transport costs, amount, associated person, close company, contribution, dividend, employee, employer, employer’s superannuation contribution, employment, employment-related loan, expenditure on account of an employee, FBT rules, life insurance policy, pay, premium, superannuation category 1 scheme, superannuation category 2 scheme, superannuation category 3 scheme, trustee*
+*Defined in this Act: additional transport costs, amount, contribution, employee, employer, employer’s superannuation contribution, employment, employment-related loan, expenditure on account of an employee, FBT rules, pay, premium*
 
 ## History
 
@@ -65,4 +65,12 @@
 - Section CE 5(3)﻿(h): repealed, on 30 March 2017, by section 25(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CE 5(3)﻿(i): repealed, on 30 March 2017, by section 25(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CE 5 list of defined terms *amount*: inserted, on 1 April 2015, by section 16(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 5 list of defined terms *associated person*: repealed, on 29 March 2018, by section 21 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 5 list of defined terms *close company*: repealed, on 29 March 2018, by section 21 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 5 list of defined terms *dividend*: repealed, on 29 March 2018, by section 21 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 5 list of defined terms *employment*: inserted, on 1 April 2015, by section 16(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 5 list of defined terms *life insurance policy*: repealed, on 29 March 2018, by section 21 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 5 list of defined terms *superannuation category 1 scheme*: repealed, on 29 March 2018, by section 21 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 5 list of defined terms *superannuation category 2 scheme*: repealed, on 29 March 2018, by section 21 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 5 list of defined terms *superannuation category 3 scheme*: repealed, on 29 March 2018, by section 21 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 5 list of defined terms *trustee*: repealed, on 29 March 2018, by section 21 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

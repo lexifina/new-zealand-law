@@ -16,7 +16,7 @@
 
   - **(b)** information concerning the employee must not be included in an employer monthly schedule; and
 
-  - **(c)** the **no notification** rate referred to in section 24B(3)﻿(h) of the Tax Administration Act 1994 must not be used in relation to the PAYE income payment.
+  - **(c)** the **no notification** rate referred to in section 24B(3B) of the Tax Administration Act 1994 must not be used in relation to the PAYE income payment.
 
 ### When subsection (3) no longer applies
 
@@ -36,6 +36,7 @@
 
 ## History
 
+- Section RD 23(3)﻿(c): amended, on 29 March 2018 (with effect on 2 June 2016), by section 209(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 23(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RD 23 list of defined terms *apply*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 23 list of defined terms *notice*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

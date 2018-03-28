@@ -4,7 +4,7 @@
 
 - **(1)** For the purposes of section CD 44(7)﻿(e) (Available capital distribution amount), a company derives a capital gain amount if—
 
-  - **(a)** before 1 April 1988, a net profit or gain was derived by the company to which section 4(5) of the Income Tax Act 1976 applied immediately before those provisions were repealed by section 31(1) of the Income Tax Amendment Act (No 5) 1988; or
+  - **(a)** before 1 April 1988, a net profit or gain was derived by the company to which section 4(5) of the Income Tax Act 1976 applied immediately before that provision was repealed by section 31(1) of the Income Tax Amendment Act (No 5) 1988; or
 
   - **(b)** an amount is derived by the company that is attributable to—
 
@@ -26,4 +26,5 @@
 
 ## History
 
+- Section CZ 9(1)﻿(a): amended, on 29 March 2018 (with effect on 30 March 2017), by section 43 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CZ 9(1)﻿(a): amended, on 30 March 2017, by section 42 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

@@ -38,9 +38,38 @@
 
   - **(b)** when a week ends with a Saturday, the total of the increase for the week, and of the salary or wages for the week excluding the increase, and of any other salary or wages that the person earns for the week, is more than $4.
 
+### Remedial payments for certain entitlements
+
+- **(3)** A remedial payment made in relation to 1 or more of a person’s entitlements under the Holidays Act 2003, an employment agreement, or both, is treated as an extra pay if—
+
+  - **(a)** the payment is made to a person in connection with their employment; and
+
+  - **(b)** but for this subsection, the payment would be a payment of salary or wages or an extra pay, or a combination of both; and
+
+  - **(c)** the payment is made to the person to meet all or part of a shortfall in 1 or more previous payments to the person who has an entitlement under the Holidays Act 2003, or an employment agreement, or both.
+
+### Exclusion
+
+- **(4)** A payment made to a person to address some or all of a failure to pay the person any salary or wages for a pay period is excluded from a remedial payment under subsection (3).
+  If more than 1 payment is made to the person to address the failure, this subsection applies to exclude only the first of these payments.
+
+### Meaning of employment agreement
+
+- **(5)** For the purposes of subsection (3), an *employment agreement* has the meaning given by section 5 of the Employment Relations Act 2000 except that—
+
+  - **(a)** it includes an individual employment contract continued in force by section 242(1) of that Act; and
+
+  - **(b)** it excludes a contract for services described in paragraph (b) of the definition.
+
 *Defined in this Act: amount, amount of tax, employment, exempt income, income, pay, pay period, salary or wages*
 
 ## History
 
 - Section RD 7(1)﻿(bb): inserted, on 1 April 2017, by section 56(1) (and see section 56(3)) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 7(3) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by section 194(1) (and see section 194(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(3): inserted, on 29 March 2018 (with effect on 1 April 2008), by section 194(1) (and see section 194(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(4) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by section 194(1) (and see section 194(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(4): inserted, on 29 March 2018 (with effect on 1 April 2008), by section 194(1) (and see section 194(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(5) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by section 194(1) (and see section 194(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(5): inserted, on 29 March 2018 (with effect on 1 April 2008), by section 194(1) (and see section 194(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7 list of defined terms *amount of tax*: inserted, on 1 April 2017, by section 56(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

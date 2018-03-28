@@ -18,7 +18,13 @@
 
     - **(ii)** a special allowance, relief, or exemption with respect to offshore banking units; and
 
-  - **(c)** the CFC is not a unit trust or is a unit trust subject under Australian law to income tax on its income in the same way as a company.
+  - **(c)** the CFC—
+
+    - **(i)** is not a unit trust; or
+
+    - **(ii)** is a unit trust that is subject under Australian law to income tax on its income in the same way as a company; or
+
+    - **(iii)** is a unit trust whose units are owned by an entity resident in Australia as described in paragraph (a)﻿(iii), and either the unit holder meets the requirements of paragraph (a)﻿(ii) or the unit trust is treated as part of the head company of a consolidated group subject under Australian law to tax on its income.
 
 ### No attributed CFC income or loss
 
@@ -34,4 +40,4 @@
 
 - Section EX 22: substituted (with effect on 30 June 2009), on 6 October 2009, by section 163(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 22(1)﻿(b)﻿(ii): amended (with effect on 1 April 2014), on 30 June 2014, by section 92(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 22(1)﻿(c): inserted (with effect on 1 April 2014 and applying for income years beginning on or after 1 July 2014), on 30 June 2014, by section 92(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 22(1)﻿(c): replaced, on 29 March 2018 (with effect on 1 April 2014 and applying for income years beginning on or after 1 July 2014), by section 86(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

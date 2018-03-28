@@ -13,6 +13,18 @@
 
 - **(1B)** For the purposes of calculating the amount that is the annualised value referred to in subsection (1)﻿(b), the amount of the extra pay referred to in subsection (1)﻿(a) is excluded.
 
+### Exclusion: non-resident seasonal workers and non-notified tax codes
+
+- **(1C)** This section does not apply to—
+
+  - **(a)** a non-resident seasonal worker who—
+
+    - **(i)** has a tax code under section 24B(3C) of the Tax Administration Act 1994; or
+
+    - **(ii)** has notified their employer of their tax code under section 24B(3)﻿(gb) of that Act:
+
+  - **(b)** an employee who has a no notification tax code under section 24B(3B) of that Act.
+
 ### Rates applying
 
 - **(2)** For the sum of the amounts referred to in subsection (1) listed in the following paragraphs, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in the relevant row of schedule 2, part B, table 1 (Basic tax rates for PAYE income payments):
@@ -49,7 +61,7 @@
 
     - **(iv)** for secondary code ST, $70,001.
 
-*Defined in this Act: amount, amount of tax, employee, extra pay, notify, pay, PAYE income payment*
+*Defined in this Act: amount, amount of tax, employee, extra pay, non-resident seasonal worker, notify, pay, PAYE income payment, tax code*
 
 ## History
 
@@ -57,10 +69,14 @@
 - Section RD 17(1): substituted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(1C) heading: inserted, on 29 March 2018, by section 206(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 17(1C): inserted, on 29 March 2018, by section 206(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(3) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17 list of defined terms *non-resident seasonal worker*: inserted, on 29 March 2018, by section 206(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 17 list of defined terms *tax code*: inserted, on 29 March 2018, by section 206(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

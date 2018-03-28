@@ -34,9 +34,9 @@
 
 - **(5)** In this section and sections CW 42 and CW 43, **tax charity** means,—
 
-  - **(a)** a trustee or trustees of a trust, a society, or an institution, registered as a charitable entity under the Charities Act 2005:
+  - **(a)** a trustee, a society, or an institution, registered as a charitable entity under the Charities Act 2005:
 
-  - **(b)** a trustee or trustee of a trust, a society, or an institution (the *entity*), that—
+  - **(b)** a trustee, a society, or an institution (the *entity*), that—
 
     - **(i)** has started, before 1 July 2008, to take reasonable steps in the process of preparing an application for registering the entity as a charitable entity under the Charities Act 2005; and
 
@@ -44,7 +44,7 @@
 
     - **(iii)** has not been notified by the Commissioner that the entity is not a tax charity:
 
-  - **(c)** a trustee or trustee of a trust, a society, or an institution, that is or are non-resident and carrying out its or their charitable purposes outside New Zealand, and which is approved as a tax charity by the Commissioner in circumstances where registration as a charitable entity under the Charities Act 2005 is unavailable:
+  - **(c)** a trustee, a society, or an institution, that is or are non-resident and carrying out its or their charitable purposes outside New Zealand, and which is approved as a tax charity by the Commissioner in circumstances where registration as a charitable entity under the Charities Act 2005 is unavailable:
 
   - **(d)** a person who is removed from the register, in the period starting with the day they are registered on the register and ending with the earlier of the following days:
 
@@ -61,6 +61,9 @@
 - Section CW 41(4): substituted, on 1 April 2008, by section 331 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 41(5) heading: added, on 1 July 2008, by section 20(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 41(5): added, on 1 July 2008, by section 20(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 41(5)﻿(a): amended, on 29 March 2018 (with effect on 1 July 2008), by section 37(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 41(5)﻿(b): amended, on 29 March 2018 (with effect on 1 July 2008), by section 37(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 41(5)﻿(c): amended, on 29 March 2018 (with effect on 1 July 2008), by section 37(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 41(5)﻿(c): amended (with effect on 14 April 2014), on 30 June 2014, by section 30(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 41(5)﻿(d): inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by section 30(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 41 list of defined terms *day of final decision*: inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by section 30(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

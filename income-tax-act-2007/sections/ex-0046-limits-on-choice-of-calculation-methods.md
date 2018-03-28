@@ -90,7 +90,7 @@
 
 - **(10)** For the purposes of subsections (6)﻿(d) and (8)﻿(a), a non-ordinary share in a foreign company is—
 
-  - **(a)** a fixed-rate share:
+  - **(a)** a fixed-rate share that meets the requirements of the definition of *fixed-rate share*, paragraph (f)﻿(i) or (f)﻿(iii), or both:
 
   - **(b)** a non-participating redeemable share:
 
@@ -132,7 +132,7 @@
 
   - **(b)** is not the trustee of a trust.
 
-*Defined in this Act: accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, foreign company, foreign PIE equivalent, generally accepted accounting practice, gifting settlor, grey list company, income, income year, loss, market value, PIE, portfolio investment entity, recognised exchange, request, share, shareholder, superannuation scheme, tax, trustee*
+*Defined in this Act: accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, fixed-rate share, foreign company, foreign PIE equivalent, generally accepted accounting practice, gifting settlor, grey list company, income, income year, loss, market value, PIE, portfolio investment entity, recognised exchange, request, share, shareholder, superannuation scheme, tax, trustee*
 
 ## History
 
@@ -158,6 +158,7 @@
 - Section EX 46(10) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10): amended (with effect on 1 April 2008), on 6 October 2009, by section 173(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)﻿(a): substituted (with effect on 30 June 2009), on 29 August 2011, by section 39(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 46(10)﻿(a): amended, on 29 March 2018 (with effect on 30 June 2009), by section 88(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 46(10)﻿(c): substituted, on 1 April 2008, by section 392(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(10)﻿(c)﻿(i): amended (with effect on 1 April 2009), on 7 December 2009, by section 30 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 46(10)﻿(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 173(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -171,6 +172,7 @@
 - Section EX 46 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 32(9)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 32(9)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46 list of defined terms *fixed-rate foreign equity*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 173(13) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46 list of defined terms *fixed-rate share*: inserted, on 29 March 2018 (with effect on 30 June 2009), by section 88(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 46 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 173(12)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms *foreign PIE*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 173(11)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 173(12)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

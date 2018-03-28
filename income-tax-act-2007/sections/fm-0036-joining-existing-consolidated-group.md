@@ -6,10 +6,14 @@
 
 ### Eligible for and entitled to membership
 
-- **(2)** If a company is eligible under section FM 31 and entitled to join the consolidated group, it may choose to join the consolidated group by notifying the Commissioner.
+- **(2)** If a company is eligible under section FM 31, it may choose to join the consolidated group by notifying the Commissioner.
 
 ### Joint and several liability
 
 - **(3)** The company providing the notification referred to in subsection (2) must agree in the notice to be jointly and severally liable under section FM 3(5) for income tax payable by the consolidated group.
 
 *Defined in this Act: Commissioner, company, consolidated group, income tax, notice, notify, pay*
+
+## History
+
+- Section FM 36(2): amended, on 29 March 2018 (with effect on 1 April 2008), by section 102 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

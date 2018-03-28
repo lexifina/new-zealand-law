@@ -16,8 +16,10 @@
 
 - **(3)** If the branch makes an amount available to the bank as a notional repayment of the amount referred to in subsection (1), recording the transaction in their accounting records for an income year, the amount is treated as a repayment of some or all of the amount of the notional loan.
 
-*Defined in this Act: amount, approved issuer levy, financial arrangement, income year, interest, money lent, NRWT, NRWT rules, pay, source in New Zealand*
+*Defined in this Act: amount, approved issuer, financial arrangement, income year, interest, money lent, NRWT, NRWT rules, pay, source in New Zealand*
 
 ## History
 
 - Section FG 2: inserted, on 30 March 2017, by section 105(1) (and see section 105(2)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FG 2 list of defined terms *approved issuer*: inserted, on 29 March 2018 (with effect on 30 March 2017), by section 99 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FG 2 list of defined terms *approved issuer levy*: repealed, on 29 March 2018 (with effect on 30 March 2017), by section 99 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

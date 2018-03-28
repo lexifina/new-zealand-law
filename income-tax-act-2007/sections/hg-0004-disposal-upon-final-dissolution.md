@@ -34,8 +34,15 @@
 
 - **(6)** This section overrides sections HG 5 to HG 10.
 
-*Defined in this Act: amount, associated person, dispose, partner, partner’s interests, partnership, settlement of relationship property*
+### Market value of debt owed
+
+- **(7)** In this section, in relation to a limited partnership, the market value of a partner’s interest in a financial arrangement as debtor must take into account the amount of any adjustment for credit impairment.
+
+*Defined in this Act: amount, associated person, dispose, financial arrangement, partner, partner’s interests, partnership, settlement of relationship property*
 
 ## History
 
 - Section HG 4: substituted (with effect on 1 April 2008), on 6 October 2009, by section 270(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 4(7) heading: inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by section 122(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HG 4(7): inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by section 122(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HG 4 list of defined terms *financial arrangement*: inserted, on 29 March 2018 (with effect on 1 April 2011), by section 122(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

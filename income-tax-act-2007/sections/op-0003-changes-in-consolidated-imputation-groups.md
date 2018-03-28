@@ -18,6 +18,16 @@
 
 ### Opening balances
 
-- **(4)** The opening balances for the imputation credit account of the consolidated imputation group referred to in subsection (3) are set out in section OA 7 (Opening balances of memorandum accounts).
+- **(4)** The opening balance for a tax year for the imputation credit account of the consolidated imputation group is determined as follows:
 
-*Defined in this Act: company, consolidated group, consolidated imputation group, imputation credit account, imputation group*
+  - **(a)** for an imputation group to which subsection (2) applies, the opening balance is equal to the amount that is the sum of the opening balances of each imputation group that is part of the consolidated imputation group:
+
+  - **(b)** for an imputation group to which subsection (3) applies, the opening balance is the amount that is the sum of the opening balances of the imputation groups that chose to convert their status.
+
+*Defined in this Act: amount, company, consolidated group, consolidated imputation group, imputation credit account, imputation group, tax year*
+
+## History
+
+- Section OP 3(4): replaced, on 29 March 2018 (with effect on 1 April 2008), by section 171(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OP 3 list of defined terms *amount*: inserted, on 29 March 2018 (with effect on 1 April 2008), by section 171(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OP 3 list of defined terms *tax year*: inserted, on 29 March 2018 (with effect on 1 April 2008), by section 171(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

@@ -54,12 +54,19 @@
 - **(7)** The time limit referred to in subsection (5) does not apply if exceptional circumstances arise beyond the control of the employer and employee that require the employee to continue to work away from their employer's workplace after the period expires.
   However, an extension of time must be limited to the period for which the employee is unable, because of the exceptional circumstances, to return to their employer's workplace.
 
+### Meaning of employer’s workplace
+
+- **(7B)** In this section, **employer’s workplace** means the workplace of the employer at which the employee normally works.
+
 ### Relationship with FBT rules
 
 - **(8)** To the extent to which the expenditure of an employer described in subsection (1) gives rise to a fringe benefit, the fringe benefit tax rules override this section.
 
-*Defined in this Act: accommodation, amount, business, employee, employer, employment, employment income, exempt income, fringe benefit, fringe benefit tax rules, pay, workplace*
+*Defined in this Act: accommodation, amount, business, employee, employer, employer’s workplace, employment, employment income, exempt income, fringe benefit, fringe benefit tax rules, pay, workplace*
 
 ## History
 
 - Section CW 17CB: inserted, on 1 April 2015, by section 26 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 17CB(7B) heading: inserted, on 29 March 2018 (with effect on 1 April 2015), by section 34(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 17CB(7B): inserted, on 29 March 2018 (with effect on 1 April 2015), by section 34(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CW 17CB list of defined terms *employer’s workplace*: inserted, on 29 March 2018 (with effect on 1 April 2015), by section 34(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

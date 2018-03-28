@@ -16,7 +16,7 @@
 
 - **(2)** The person may choose to take the disposal of the asset into account in adjusting their taxable supplies for the relevant taxable period and income year, by subtracting the value, including GST, of the asset from—
 
-  - **(a)** the total taxable supplies for a taxable period for the purposes of the formula in section RC 11(1), in proportion to the output tax which is attributed under section 20(4) of that Act to that taxable period for the supply of the asset:
+  - **(a)** the total taxable supplies for a taxable period for the purposes of the formula in section RC 11(1), in proportion to the output tax which is attributed under section 20(4) of the Goods and Services Tax Act 1985 to that taxable period for the supply of the asset:
 
   - **(b)** the base amount of total taxable supplies for the corresponding income year under section RC 8(2), in proportion to the output tax which is attributed under section 20(4) of that Act to a taxable period in that income year for the supply of the asset.
 
@@ -33,5 +33,6 @@
 ## History
 
 - Section RC 19(2): substituted, on 1 April 2008, by section 534 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 19(2)﻿(a): amended, on 29 March 2018 (with effect on 1 April 2008), by section 184 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RC 19(3): amended, on 2 June 2016, by section 54(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RC 19 list of defined terms *inform*: inserted, on 2 June 2016, by section 54(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

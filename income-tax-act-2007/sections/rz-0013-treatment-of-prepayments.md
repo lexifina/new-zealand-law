@@ -35,8 +35,10 @@
 > X calculates that $35,000 of this payment covers the period from 1 April 2016 to the date on which the amendments to section RF 2(1)﻿(d) are enacted.
 > The remaining $365,000 is treated as a prepayment that is paid on the date of enactment, so X is required to withhold NRWT of $36,500.
 
-*Defined in this Act: amount, approved issuer levy, financial arrangement, income year, interest, NRWT, NRWT rules, pay, related-party debt, resident in New Zealand*
+*Defined in this Act: amount, approved issuer, financial arrangement, income year, interest, NRWT, NRWT rules, pay, related-party debt, resident in New Zealand*
 
 ## History
 
 - Section RZ 13: inserted, on 30 March 2017, by section 287 (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RZ 13 list of defined terms *approved issuer*: inserted, on 29 March 2018 (with effect on 30 March 2017), by section 241 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RZ 13 list of defined terms *approved issuer levy*: repealed, on 29 March 2018 (with effect on 30 March 2017), by section 241 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

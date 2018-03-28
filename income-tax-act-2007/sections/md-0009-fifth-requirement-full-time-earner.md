@@ -19,7 +19,7 @@
 
     - **(ii)** not a benefit or allowance described in section MD 8; or
 
-  - **(b)** income to which section RD 3(2) to (4) (PAYE income payments) applies; or
+  - **(b)** income, other than from a PAYE income payment, to which section RD 3B or RD 3C (which relate to income other than PAYE) applies; or
 
   - **(c)** income from a business carried on for profit; or
 
@@ -68,6 +68,7 @@
 - Section MD 9(1): replaced (with effect on 1 April 2011), on 2 November 2012, by section 126(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 9(1): amended (with effect on 1 April 2008), on 2 November 2012, by section 126(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 9(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 360(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MD 9(2)﻿(b): replaced, on 29 March 2018 (with effect on 30 March 2017), by section 163 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section MD 9(2)﻿(c): amended (with effect on 1 July 2008), on 6 October 2009, by section 360(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)﻿(d): added (with effect on 1 July 2008), on 6 October 2009, by section 360(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)﻿(d)﻿(i): replaced, on 1 April 2017, by section 84 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).

@@ -14,7 +14,7 @@
 
 ### Exclusions
 
-- **(2)** Sections EE 48 to EE 52 do not apply when—
+- **(2)** Sections EE 48 to EE 51 do not apply when—
 
   - **(a)** a person disposes of an item of intangible property as part of an arrangement to replace it with an item of the same kind:
 
@@ -33,6 +33,7 @@
 - Section EE 44 heading: amended, on 30 March 2017, by section 61(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 44(1): amended, on 30 March 2017, by section 61(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 44(1): amended (with effect on 1 April 2008), on 21 December 2010, by section 51 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 44(2): amended, on 29 March 2018 (with effect on 30 March 2017), by section 68 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EE 44(2)﻿(bb): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 124(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 44(2)﻿(c): amended (with effect on 4 September 2010), on 29 August 2011, by section 24 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 44(2)﻿(d): added (with effect on 4 September 2010), on 29 August 2011, by section 24 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

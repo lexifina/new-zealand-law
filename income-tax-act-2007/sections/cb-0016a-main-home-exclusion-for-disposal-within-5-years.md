@@ -1,4 +1,4 @@
-# Section CB 16A: Main home exclusion for disposal within 2 years
+# Section CB 16A: Main home exclusion for disposal within 5 years
 
 ### Main home exclusion
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section CB 16A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 8(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section CB 16A heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 7(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

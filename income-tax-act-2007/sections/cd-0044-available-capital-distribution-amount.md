@@ -81,13 +81,26 @@
 
 ### Capital gain amount: consideration when debt forgiven within economic group
 
-- **(8B)** The amount of a debt to which section EW 46C (Consideration when debt forgiven within economic group) applies does not give rise to a capital gain amount if section CD 43(6D) does not apply to it.
+- **(8B)** The amount of a debt to which section EW 46C (Consideration when debt forgiven within economic group) applies does not give rise to a capital gain amount if section CD 43(6D) does not apply to it.
+
+### Capital gain amount: FIF income calculated using fair dividend rate or cost methods
+
+- **(8C)** A company derives a capital gain amount for the purposes of this section in relation to an attributing interest in a FIF for which the company uses the fair dividend rate method or the cost method to calculate their FIF income for a period.
+  The capital gain amount is an amount equal to the greater of—
+
+  - **(a)** the total amount of dividends and gains on disposal derived from the interest in the period that is excluded income under section CX 57B (Amounts derived during periods covered by calculation methods) reduced by the total amount of FIF income the company has from that interest for the same period; and
+
+  - **(b)** zero.
+
+### Gains on disposal
+
+- **(8D)** For the purposes of subsection (8C)﻿(a), a gain on disposal is the difference between the consideration on disposal of the interest and the cost of acquisition of the interest.
 
 ### When capital losses arise
 
 - **(9)** For the purposes of this section, a company incurs a capital loss if it disposes of capital property for an amount of consideration that is less than—
 
-  - **(a)** the adjusted tax value of the property at the date of disposal, if the property is an item of depreciable property; or
+  - **(a)** for property that is a building for which no depreciation loss arises under section EE 48(2) and (3) (Effect of disposal or event), the adjusted tax value of the property at the date of disposal, if the property is an item of depreciable property; or
 
   - **(b)** the cost of the property to the company at the date of disposal, if the property is not an item of depreciable property.
 
@@ -183,9 +196,9 @@
 
 ### Meaning of capital property
 
-- **(18)** In this section, **capital property** means property of the company that is not revenue account property.
+- **(18)** In this section, **capital property** means property of the company that is not revenue account property, and includes an attributing interest in a FIF for which income is calculated using either the fair dividend rate method or the cost method.
 
-*Defined in this Act: adjusted tax value, amalgamated company, amalgamating company, amalgamation, amount, assessable income, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, depreciable property, dividend, group of persons, income, liquidation, market value circumstance, market value interest, non-taxable bonus issue, ordering rule, pay, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee, voting interest*
+*Defined in this Act: adjusted tax value, amalgamated company, amalgamating company, amalgamation, amount, assessable income, attributing interest, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, cost method, depreciable property, dividend, fair dividend rate method, FIF, FIF income, group of persons, income, liquidation, market value circumstance, market value interest, non-taxable bonus issue, ordering rule, pay, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee, voting interest*
 
 ## History
 
@@ -193,8 +206,13 @@
 - Section CD 44(7)﻿(db): inserted (with effect on 28 March 2012), on 24 February 2016, by section 75(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 44(8B) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by section 23(1) (and see section 23(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(8B): inserted (with effect on 1 April 2008), on 30 March 2017, by section 23(1) (and see section 23(8)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(8C) heading: inserted, on 29 March 2018, by section 16(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 44(8C): inserted, on 29 March 2018, by section 16(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 44(8D) heading: inserted, on 29 March 2018, by section 16(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 44(8D): inserted, on 29 March 2018, by section 16(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 44(9) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 23(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(9): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 23(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44(9)﻿(a): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 16(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 44(9BA) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 23(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(9BA): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by section 23(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44(9B) heading: inserted (with effect on 28 March 2012), on 24 February 2016, by section 75(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -220,9 +238,15 @@
 - Section CD 44(16): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(17) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(17): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44(18): amended, on 29 March 2018, by section 16(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 44 list of defined terms *adjusted tax value*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 23(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44 list of defined terms *assessable income*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 4(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CD 44 list of defined terms *attributing interest*: inserted, on 29 March 2018, by section 16(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 44 list of defined terms *cost method*: inserted, on 29 March 2018, by section 16(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 44 list of defined terms *depreciable property*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 23(6) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 44 list of defined terms *fair dividend rate method*: inserted, on 29 March 2018, by section 16(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 44 list of defined terms *FIF*: inserted, on 29 March 2018, by section 16(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 44 list of defined terms *FIF income*: inserted, on 29 March 2018, by section 16(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 44 list of defined terms *group of persons*: inserted, on 30 March 2017, by section 23(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44 list of defined terms *market value circumstance*: inserted, on 30 March 2017, by section 23(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 44 list of defined terms *market value interest*: inserted, on 30 March 2017, by section 23(7) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

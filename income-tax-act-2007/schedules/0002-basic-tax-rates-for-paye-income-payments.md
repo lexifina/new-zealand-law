@@ -36,7 +36,9 @@ If an employee has notified their employer that the employee’s tax code is M o
 
 ## 3: No notification tax code
 
-If an employee’s tax code under section 24B(3) of the Tax Administration Act 1994 is no notification, the basic tax rate amount for a payment of salary or wages is set by applying the rate of 0.45 for each dollar of the payment.
+If an employee’s tax code under section 24B(3B) of the Tax Administration Act 1994 is no notification, the basic tax rate amount for a payment of salary or wages is set by applying the rate of 0.45 for each dollar of the payment.
+
+> Schedule 2 part A clause 3: amended, on 29 March 2018 (with effect on 2 June 2016), by section 252(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 ## 4: S tax code
 
@@ -58,7 +60,9 @@ If an employee has notified their employer that the employee’s tax code is ST 
 
 ## 7: CAE or EDW tax code
 
-If an employee has notified their employer that the employee’s tax code is CAE or EDW under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a casual agricultural worker or an election day worker (as applicable) is set by applying the rate of 0.175 for each dollar of the payment.
+If an employee has notified their employer that the employee’s tax code is CAE or EDW under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a casual agricultural employee or an election day worker (as applicable) is set by applying the rate of 0.175 for each dollar of the payment.
+
+> Schedule 2 part A clause 7: amended, on 29 March 2018 (with effect on 1 April 2008), by section 252(6) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 > Schedule 2 part A clause 7: amended, on 1 October 2010, by section 36(d) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
@@ -85,11 +89,17 @@ If an employee has notified their employer that the employee's tax code is SB un
 | *Row* | *Condition* | *Tax rate* |
 | --- | --- | --- |
 | 1 | Section RD 17(2)﻿(a) applies and the sum is $14,000 or less. | 0.105 |
+| 1B | Section RD 10(2C) applies. | 0.105 |
 | 2 | Section RD 10(2)﻿(a) or RD 17(2)﻿(b) applies. | 0.175 |
 | 3 | Section RD 10(2)﻿(b) or RD 17(2)﻿(c) applies. | 0.300 |
 | 4 | Section RD 10(2)﻿(c) or RD 17(2)﻿(d) applies. | 0.330 |
+| 5 | Section RD 10(2D) applies. | 0.450 |
 
 | *How to use this table:*Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |
 | --- |
 
 > Schedule 2 part B table 1: substituted, on 1 October 2010, by section 37 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+> Schedule 2 part B table 1 row 1B: inserted, on 29 March 2018, by section 252(8) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+> Schedule 2 part B table 1 row 5: inserted, on 29 March 2018, by section 252(8) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

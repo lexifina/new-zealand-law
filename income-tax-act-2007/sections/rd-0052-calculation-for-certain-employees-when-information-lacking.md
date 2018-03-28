@@ -4,7 +4,7 @@
 
 - **(1)** This section applies in relation to the following persons when an employer does not have sufficient information to complete a calculation under section RD 50 or RD 51:
 
-  - **(a)** a shareholder-employee who derives salary or wages, or income to which section RD 3(2) to (4) applies; or
+  - **(a)** a shareholder-employee who derives salary or wages, or income, other than from a PAYE income payment, to which section RD 3B or RD 3C applies; or
 
   - **(b)** an employee receiving attributed income under section GB 29 (Attribution rule: calculation) from a company or trust that is their employer.
 
@@ -24,6 +24,7 @@
 
 ## History
 
+- Section RD 52(1)﻿(a): amended, on 29 March 2018 (with effect on 30 March 2017), by section 213 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 52(3)﻿(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 65(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 52(3)﻿(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 65(1)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 52(3)﻿(b): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 65(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

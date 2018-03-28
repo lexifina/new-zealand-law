@@ -40,7 +40,7 @@
 
   - **(c)** third, pay the person’s provisional tax for a tax year that is later than the tax year referred to in subsection (1), applying this paragraph to earlier tax years before later tax years:
 
-  - **(d)** fourth, treat a tax credit as tax paid in excess and as transferable under Part 10B of the Tax Administration Act 1994:
+  - **(d)** fourth, treat a tax credit as tax paid in excess and as transferable under section LB 1B (Treatment of tax credits of certain companies with shareholders who are employees) or Part 10B of the Tax Administration Act 1994:
 
   - **(e)** fifth, refund a tax credit by applying sections RB 4, RM 2 to RM 8, and RM 10 (which relate to refunds and their use), as applicable, and the Tax Administration Act 1994.
 
@@ -64,5 +64,6 @@
 - Section LA 6(1)﻿(h): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)﻿(i): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)﻿(j): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 102(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section LA 6(2)﻿(d): amended, on 29 March 2018 (with effect on 1 April 2017), by section 152(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LA 6 compare note: amended (with effect on 1 April 2008), on 17 July 2013, by section 68(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6 compare note: amended, on 1 April 2008, by section 433(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

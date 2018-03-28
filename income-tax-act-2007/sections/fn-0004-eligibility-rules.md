@@ -22,7 +22,7 @@
 
 - **(2)** A company that is part of a consolidated group is eligible to be part of an imputation group at a particular time if, at the time,—
 
-  - **(a)** all companies in the consolidated group meet the criteria set out in subsection (1) and are part of the imputation group; and
+  - **(a)** all companies in the consolidated group meet the criteria set out in subsection (1) and are part of or would be part of the imputation group; and
 
   - **(b)** for an imputation group that includes or will include companies from more than 1 consolidated group, the companies in the consolidated groups are part of a single wholly-owned group of companies from the earliest date on which a credit arose and remains uncancelled in the imputation credit account of a consolidated group or an imputation group, all of whose members are, or would be, in the imputation group.
 
@@ -52,6 +52,7 @@
 
 - Section FN 4(1)﻿(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 73(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section FN 4(1)﻿(g): amended, on 17 July 2013, by section 57 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FN 4(2)﻿(a): amended, on 29 March 2018 (with effect on 1 April 2008), by section 106 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FN 4(3)﻿(b): replaced, on 1 April 2014, by section 73(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section FN 4(4) heading: repealed, on 17 July 2013, pursuant to section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section FN 4(4): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

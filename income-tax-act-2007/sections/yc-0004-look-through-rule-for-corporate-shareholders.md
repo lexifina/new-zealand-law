@@ -2,7 +2,7 @@
 
 ### When subsection (2) applies
 
-- **(1)** Subsection (2) applies if a company (the **shareholder company**) is or is treated as having, whether under subsection (2) or otherwise, a voting interest in another company (the **issuing company**).
+- **(1)** Subsection (2) applies if a company (the **shareholder company**) has or is treated as having, whether under subsection (2) or otherwise, a voting interest in another company (the **issuing company**).
 
 ### Voting interest attributed to shareholders
 
@@ -41,4 +41,5 @@
 
 ## History
 
+- Section YC 4(1): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 245(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YC 4 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by section 567 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

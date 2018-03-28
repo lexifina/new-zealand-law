@@ -22,10 +22,11 @@
 
 ### Schedule 5 rate
 
-- **(3)** In the formulas, **schedule 5 rate** is the rate of GST specified in schedule 5, clause 6(b), (c), (d), or (e) for the employer and the relevant quarter and relevant income year, as applicable.
+- **(3)** In the formulas, **schedule 5 rate** is the rate of GST specified in schedule 5, clause 10(b) to (e) for the employer and the relevant quarter and relevant income year, as applicable.
 
 *Defined in this Act: amount, associated person, employee, employer, FBT, fringe benefit, GST, income year, motor vehicle, pay, quarter*
 
 ## History
 
 - Section RD 57(1): amended, on 1 April 2008, by section 541 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 57(3): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 214(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

@@ -2,15 +2,15 @@
 
 ### Property transferred and parties reconstituted
 
-- **(1)** When a company or a trustee of a trust (the *vehicle*) stops being an financial institution special purpose vehicle for any reason, other than on unwind, the following apply:
+- **(1)** When a company or a trustee of a trust (the *vehicle*) stops being a financial institution special purpose vehicle for any reason, other than on unwind, the following apply:
 
-  - **(a)** the relevant financial institution is treated as disposing of its property (the *property*) that has been subject to section HR 9(b) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
+  - **(a)** the relevant financial institution is treated as disposing of its property (the *property*) that has been subject to section HR 9(b) in relation to the vehicle immediately before the vehicle stops being a financial institution special purpose vehicle:
 
-  - **(b)** the vehicle is treated as acquiring the property immediately after the vehicle stops being an financial institution special purpose vehicle:
+  - **(b)** the vehicle is treated as acquiring the property immediately after the vehicle stops being a financial institution special purpose vehicle:
 
-  - **(c)** the relevant financial institution is treated as not being a party to an arrangement (the *arrangement*) that it was treated as being a party to under section HR 9(c) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
+  - **(c)** the relevant financial institution is treated as not being a party to an arrangement (the *arrangement*) that it was treated as being a party to under section HR 9(c) in relation to the vehicle immediately before the vehicle stops being a financial institution special purpose vehicle:
 
-  - **(d)** the vehicle is treated as being a party to the arrangement immediately after the vehicle stops being an financial institution special purpose vehicle.
+  - **(d)** the vehicle is treated as being a party to the arrangement immediately after the vehicle stops being a financial institution special purpose vehicle.
 
 ### Property transferred: market value
 
@@ -36,13 +36,13 @@
 
 - Section HR 10: added (with effect on 1 April 2008), on 6 October 2009, by section 294(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 10 heading: amended (with effect on 1 June 2010), on 7 September 2010, by section 79(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1): amended, on 29 March 2018 (with effect on 1 June 2010), by section 136 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HR 10(1)﻿(a): amended, on 29 March 2018 (with effect on 1 June 2010), by section 136 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HR 10(1)﻿(a): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)﻿(a): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)﻿(b): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)﻿(b): amended, on 29 March 2018 (with effect on 1 June 2010), by section 136 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HR 10(1)﻿(c): amended, on 29 March 2018 (with effect on 1 June 2010), by section 136 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HR 10(1)﻿(c): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)﻿(c): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)﻿(d): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)﻿(d): amended, on 29 March 2018 (with effect on 1 June 2010), by section 136 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HR 10(3): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HR 10(4): substituted (with effect on 1 June 2010), on 7 September 2010, by section 79(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HR 10 list of defined terms *financial institution*: inserted (with effect on 1 June 2010), on 7 September 2010, by section 79(5)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

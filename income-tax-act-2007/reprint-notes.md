@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5):
+Part 2
+
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): sections 53, 54
 
 Land Transport Amendment Act 2017 (2017 No 34): section 110(3)

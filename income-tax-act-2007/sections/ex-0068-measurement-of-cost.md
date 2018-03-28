@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when the cost of a person’s attributing interest in a FIF is being measured for the purposes of—
 
-  - **(a)** the natural person $50,000 threshold in sections CQ 5(1)﻿(d) or (e) (When FIF income arises) and DN 6(1)﻿(d) or (e) (When FIF loss arises):
+  - **(a)** the $50,000 threshold in sections CQ 5(1)﻿(d) or (e) (When FIF income arises) and DN 6(1)﻿(d) or (e) (When FIF loss arises):
 
   - **(b)** the comparative value method:
 
@@ -72,6 +72,7 @@
 
 ## History
 
+- Section EX 68(1)﻿(a): amended, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 68(2) heading: substituted, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 68(2): substituted, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 68(3) heading: repealed, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

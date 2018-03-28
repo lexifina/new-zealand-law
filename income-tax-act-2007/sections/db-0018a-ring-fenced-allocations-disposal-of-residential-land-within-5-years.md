@@ -1,8 +1,8 @@
-# Section DB 18A: Ring-fenced allocations: disposal of residential land within 2 years
+# Section DB 18A: Ring-fenced allocations: disposal of residential land within 5 years
 
 ### When this section applies
 
-- **(1)** This section applies to an amount of a person’s deductions (*bright-line deductions*) under section DB 23, for an income year, that relate to residential land for which the person derives income solely under section CB 6A (Disposal within 2 years: bright-line test for residential land).
+- **(1)** This section applies to an amount of a person’s deductions (*bright-line deductions*) under section DB 23, for an income year, that relate to residential land for which the person derives income solely under section CB 6A (Disposal within 5 years: bright-line test for residential land).
 
 ### Basis for allocation of deductions: formula
 
@@ -35,3 +35,5 @@
 ## History
 
 - Section DB 18A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 10(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section DB 18A heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 45(1)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DB 18A(1): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by section 45(1)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

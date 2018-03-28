@@ -128,8 +128,9 @@
 
 - **(12)** A notice to the Commissioner under this section must be given in the form and by the means prescribed by the Commissioner.
 
-*Defined in this Act: attributable FIF income method, attributed CFC loss, CFC, Commissioner, elective attributing CFC, elective attributing FIF, FIF, income interest, income year, net attributable FIF loss, non-attributing active CFC, non-attributing active FIF, non-attributing Australian CFC, notice*
+*Defined in this Act: attributable FIF income method, attributed CFC loss, CFC, Commissioner, elective attributing CFC, elective attributing FIF, FIF, income interest, income year, net attributable FIF loss, non-attributing active CFC, non-attributing Australian CFC, notice*
 
 ## History
 
 - Section EX 73: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 52(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 73 list of defined terms *non-attributing active FIF*: repealed, on 29 March 2018, by section 90 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

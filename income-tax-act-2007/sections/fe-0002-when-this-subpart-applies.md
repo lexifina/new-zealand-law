@@ -70,7 +70,7 @@
 
 - **(1B)** For the purposes of this subpart and the definition of **non-resident owning body**,—
 
-  - **(a)** a non-resident includes a person who meets the requirements of sections FE 2(1)﻿(cc), (d), or (db):
+  - **(a)** a non-resident includes a person who meets the requirements of section FE 2(1)﻿(cc), (d), or (db):
 
   - **(b)** in determining the relationship between the amount of a company’s debt relating to a member and the level of ownership interests in the company relating to the member, the level of each type of ownership interest in the company is considered, despite section FE 39.
 
@@ -110,6 +110,7 @@
 - Section FE 2(1)﻿(g)﻿(ic): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(1B) heading: inserted, on 30 March 2017, by section 101(1) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FE 2(1B): inserted, on 30 March 2017, by section 101(1) (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FE 2(1B)﻿(a): amended, on 29 March 2018 (with effect on 30 March 2017), by section 97 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FE 2(4): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 2(5) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(5): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

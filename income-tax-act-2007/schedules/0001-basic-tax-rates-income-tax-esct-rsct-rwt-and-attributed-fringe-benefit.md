@@ -97,6 +97,12 @@ The basic rate of income tax on each dollar of taxable income derived by the Cro
 
 > Schedule 1 part A clause 10: inserted (with effect on 1 April 2011), on 2 November 2012 (applying for the 2011–12 and later income years), by section 162(6) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
+## 11: Schedular taxable income: life insurance premiums derived by Lloyd’s of London
+
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is income under section CR 3B (Lloyd’s of London: income from life insurance premiums) is 0.28.
+
+> Schedule 1 part A clause 11: inserted, on 29 March 2018 (with effect on 1 April 2017 and applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by section 251(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
 ### Part B: Low income amount
 
 > Schedule 1 part B: repealed (with effect from 1 April 2008), on 29 May 2008, by section 50(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
@@ -210,8 +216,9 @@ If clause 4 does not apply, the payment rate for a payment of resident passive i
 
 ## 4: Interest: most companies
 
-The payment rate for a payment of resident passive income that consists of interest is set out in table 3 if the recipient of the payment is a company that is not a trustee or a Maori authority.
-However, this restriction does not apply if the trustee is a portfolio investment entity.
+- **(1)** The payment rate for a payment of resident passive income that consists of interest is set out in table 3 if the recipient of the payment is a company that is not a Maori authority.
+
+- **(2)** For the purposes of subclause (1), a company includes a company that is acting in the capacity of trustee for a portfolio investment entity.
 
 | *Table 3* |
 | --- |
@@ -234,7 +241,7 @@ However, this restriction does not apply if the trustee is a portfolio investmen
 | *How to use this table:*Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |
 | --- |
 
-> Schedule 1 part D clause 4: substituted (with effect on 1 April 2010), on 7 September 2010, by section 120(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Schedule 1 part D clause 4: replaced, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 > Schedule 1 part D table 3: substituted (with effect on 1 April 2010), on 7 September 2010, by section 120(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 

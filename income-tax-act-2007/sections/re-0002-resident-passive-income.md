@@ -107,7 +107,7 @@
 - **(8)** The RWT substitution payment is treated as an amount of resident passive income that is beneficiary income, with the same nature as the RPI beneficiary income.
   There is no liability or obligation to withhold RWT in relation to the RWT substitution payment.
 
-*Defined in this Act: amount, beneficiary, beneficiary income, building society, Commissioner, company, dividend, excluded income, exempt income, exempt interest, friendly society, fully imputed, group investment fund, group of companies, imputation ratio, inflation-indexed instrument, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT exemption certificate, RWT proxy, RWT substitution payment, share, share-lending arrangement, source in New Zealand, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share*
+*Defined in this Act: amount, beneficiary, beneficiary income, building society, Commissioner, company, dividend, excluded income, exempt income, exempt interest, friendly society, fully imputed, group investment fund, group of companies, imputation ratio, inflation-indexed instrument, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT proxy, RWT substitution payment, share, share-lending arrangement, source in New Zealand, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share*
 
 ## History
 
@@ -145,6 +145,8 @@
 - Section RE 2 list of defined terms *portfolio investment entity*: inserted (with effect from 1 April 2008), on 29 May 2008, by section 44(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 2 list of defined terms *resident in New Zealand*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 525(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RE 2 list of defined terms *RWT*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *RWT-exempt status*: inserted, on 29 March 2018, by section 218(5)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RE 2 list of defined terms *RWT exemption certificate*: repealed, on 29 March 2018, by section 218(5)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 2 list of defined terms *RWT proxy*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms *RWT substitution payment*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 124(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RE 2 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 129(2)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

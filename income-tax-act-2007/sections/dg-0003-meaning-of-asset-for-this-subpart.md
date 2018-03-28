@@ -34,7 +34,7 @@
 
 ### Which persons?
 
-- **(3)** A person excludes a company other than a close company and, for the purposes of this subpart, a reference in the definition of *close company* to a natural person includes a reference to a trustee.
+- **(3)** A person excludes a company other than a close company.
 
 ### Exclusions
 
@@ -84,4 +84,5 @@
 ## History
 
 - Section DG 3: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 3(3): amended, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DG 3(4)﻿(c): repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 27 February 2014, by section 35(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

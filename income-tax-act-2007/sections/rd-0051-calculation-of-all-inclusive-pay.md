@@ -58,7 +58,7 @@
 
   - **(a)** salary or wages; and
 
-  - **(b)** income to which section RD 3(2) to (4) applies; and
+  - **(b)** income, other than from a PAYE income payment, to which section RD 3B or RD 3C applies; and
 
   - **(c)** an amount attributed under section GB 29 (Attribution rule: calculation); and
 
@@ -78,3 +78,4 @@
 - Section RD 51(3)﻿(b)﻿(ii): repealed, on 1 April 2008, by section 43(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RD 51(4)﻿(b)﻿(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 43(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RD 51(4)﻿(b)﻿(ii): repealed, on 1 April 2008, by section 43(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 51(6) *pay* paragraph (b): replaced, on 29 March 2018 (with effect on 30 March 2017), by section 212 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

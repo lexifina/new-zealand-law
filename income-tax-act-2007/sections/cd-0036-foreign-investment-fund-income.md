@@ -14,9 +14,11 @@
 
     - **(iii)** the cost method:
 
-    - **(iv)** the fair dividend rate method.
+    - **(iv)** the fair dividend rate method; and
 
   - **(c)**
+
+  - **(d)** the amount is excluded income under section CX 57B (Amounts derived during periods covered by calculation methods).
 
 ### Exclusion for interests in FIFs resident in Australia
 
@@ -34,20 +36,22 @@
 
   - **(b)** the FIF is a foreign PIE equivalent.
 
-*Defined in this Act: amount, attributing interest, company, comparative value method, cost method, deemed rate of return method, direct income interest, dividend, fair dividend rate method, FIF income, foreign investment fund, foreign PIE equivalent, income year, life insurance, liquidation, loss, pay, portfolio investment entity*
+*Defined in this Act: amount, attributing interest, company, comparative value method, cost method, deemed rate of return method, direct income interest, dividend, excluded income, fair dividend rate method, FIF income, foreign investment fund, foreign PIE equivalent, income year, life insurance, liquidation, loss, pay, portfolio investment entity*
 
 ## History
 
 - Section CD 36(1) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 19(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 36(b): substituted, on 1 April 2008, by section 315(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CD 36(1)﻿(b)﻿(iv): amended (with effect on 1 April 2008), on 6 October 2009, by section 19(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36(1)﻿(b): substituted, on 1 April 2008, by section 315(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CD 36(1)﻿(b)﻿(iv): amended, on 29 March 2018, by section 13(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 36(1)﻿(c): repealed (with effect on 1 April 2008), on 6 October 2009, by section 19(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36(1)﻿(d): inserted, on 29 March 2018, by section 13(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 36(2) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 5(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CD 36(2): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 5(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CD 36(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 19(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(3): added (with effect on 1 April 2008), on 6 October 2009, by section 19(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(3)﻿(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 19(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms *direct income interest*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 19(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36 list of defined terms *excluded income*: inserted, on 29 March 2018, by section 13(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 36 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 19(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 19(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms *grey list company*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 5(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

@@ -11,6 +11,10 @@
 
   - **(a)** calculate the trust’s taxable income for a tax year; and
 
-  - **(b)** for that tax year, provide a joint return of income for the trust under section 42(1)﻿(a) of the Tax Administration Act 1994.
+  - **(b)** for that tax year, provide a joint return of income for the trust under section 33(1) of the Tax Administration Act 1994.
 
 *Defined in this Act: income, income tax liability, return of income, tax year, taxable income, trustee*
+
+## History
+
+- Section HC 2(2)﻿(b): amended, on 29 March 2018, by section 113 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

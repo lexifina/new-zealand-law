@@ -10,7 +10,7 @@
 
   - **(a)** the company—
 
-    - **(i)** is a company referred to in section OB 1(2)﻿(a)﻿(ii) to (iv), and (b) to (f); or
+    - **(i)** is a company referred to in section OB 1(2)﻿(a)﻿(iii) or (iv), and (b) to (f); or
 
     - **(ii)** is treated as resident in a country other than Australia under an agreement between Australia and the other country that would be a double tax agreement if negotiated between New Zealand and that other country; or
 
@@ -75,6 +75,7 @@
 - Section OB 2 heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 2(1) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section OB 2(1): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section OB 2(2)﻿(a)﻿(i): amended, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section OB 2(2)﻿(a)﻿(i): amended, on 1 April 2008, by section 493(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 2(2)﻿(a)﻿(ii): substituted, on 1 April 2008, by section 493(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 2(3) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 120(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

@@ -40,6 +40,13 @@
 
   - **(b)** in a way that the person could have allocated the deduction but for the adjudication or procedure under the Insolvency Act 2006.
 
+*Defined in this Act: adjusted tax value, amount, deduction, depreciable property, revenue account property*
+
 ## History
 
 - Section FC 10: inserted, on 30 March 2017, by section 100 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FC 10 list of defined terms *adjusted tax value*: inserted, on 29 March 2018 (with effect on 30 March 2017), by section 96 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FC 10 list of defined terms *amount*: inserted, on 29 March 2018 (with effect on 30 March 2017), by section 96 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FC 10 list of defined terms *deduction*: inserted, on 29 March 2018 (with effect on 30 March 2017), by section 96 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FC 10 list of defined terms *depreciable property*: inserted, on 29 March 2018 (with effect on 30 March 2017), by section 96 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FC 10 list of defined terms *revenue account property*: inserted, on 29 March 2018 (with effect on 30 March 2017), by section 96 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

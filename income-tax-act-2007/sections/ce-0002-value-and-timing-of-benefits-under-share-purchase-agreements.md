@@ -32,7 +32,7 @@
 
 ### If benefits arise under approved schemes
 
-- **(7)** The value of the benefit is zero if the benefit arises under a share purchase scheme.
+- **(7)**
 
 ### Disposal of rights under share purchase option
 
@@ -60,10 +60,12 @@
 
 - **(11)** The employee is treated as deriving employment income in relation to the benefit in the PAYE income payment form period after the 1 in which they receive the benefit.
 
-*Defined in this Act: amount, amount of tax, associated person, employee, employer, employment income, income year, non-resident, pay, pay period, PAYE income payment form period, share, share purchase agreement, share purchase scheme, transitional resident*
+*Defined in this Act: amount, amount of tax, associated person, employee, employer, employment income, income year, non-resident, pay, pay period, PAYE income payment form period, share, share purchase agreement, transitional resident*
 
 ## History
 
+- Section CE 2(7) heading: repealed, on 29 March 2018, pursuant to section 18(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2(7): repealed, on 29 March 2018, by section 18(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 2(10) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 8(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CE 2(10): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 8(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CE 2(11) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 8(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -73,3 +75,4 @@
 - Section CE 2 list of defined terms *employment income*: inserted, on 1 April 2017, by section 8(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CE 2 list of defined terms *pay period*: inserted, on 1 April 2017, by section 8(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CE 2 list of defined terms *PAYE income payment form period*: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 66(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CE 2 list of defined terms *share purchase scheme*: repealed, on 29 March 2018, by section 18(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

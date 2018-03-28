@@ -2,7 +2,7 @@
 
 ### What this section does
 
-- **(1)** This section applies for the purposes of sections RF 2C, and RF 12D to RF 12J to provide an outline of the provisions relating to the taxation of non-resident financial arrangement income and to describe the key terms used in the provisions.
+- **(1)** This section applies for the purposes of sections RF 2C and RF 12D to RF 12J to provide an outline of the provisions relating to the taxation of non-resident financial arrangement income and to describe the key terms used in the provisions.
   This section—
 
   - **(a)** operates only as an aid to understanding; and
@@ -55,3 +55,4 @@
 ## History
 
 - Section RF 2B: inserted, on 30 March 2017, by section 274 (and see section 5) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 2B(1): amended, on 29 March 2018 (with effect on 30 March 2017), by section 230 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

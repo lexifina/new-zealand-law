@@ -1,5 +1,7 @@
 # Section MX 1: When subpart applies
 
+### When this subpart applies
+
 - **(1)** This subpart applies to a person for an income year when—
 
   - **(a)** the person chooses that the subpart apply to the person for the income year; and
@@ -33,3 +35,4 @@
 ## History
 
 - Section MX 1: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by section 213(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MX 1(1) heading: inserted, on 29 March 2018 (with effect on 1 April 2015), by section 165 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

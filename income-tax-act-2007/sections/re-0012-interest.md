@@ -36,11 +36,11 @@
 
     - **(i)** a portfolio investment entity; or
 
-    - **(ii)** a company that is not a trustee or a Maori authority; and
+    - **(ii)** a company that is not a Maori authority; and
 
   - **(b)** the tax rate under subsection (3)﻿(a) would be 0.33 in the absence of this subsection.
 
-*Defined in this Act: amount of tax, Commissioner, company, foreign withholding tax, income year, interest, Maori authority, pay, portfolio investment entity, resident passive income, trustee*
+*Defined in this Act: amount of tax, Commissioner, company, foreign withholding tax, income year, interest, Maori authority, pay, portfolio investment entity, resident passive income*
 
 ## History
 
@@ -53,8 +53,9 @@
 - Section RE 12(5) heading: amended (with effect on 1 April 2010), on 7 September 2010, by section 115(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section RE 12(5): added, on 1 April 2010 (applying for the 2010–11 income year), by section 108(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RE 12(5)﻿(a): substituted (with effect on 1 April 2010), on 7 September 2010, by section 115(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section RE 12(5)﻿(a)﻿(ii): amended, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 12 list of defined terms *company*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RE 12 list of defined terms *income year*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RE 12 list of defined terms *Maori authority*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 115(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section RE 12 list of defined terms *portfolio investment entity*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RE 12 list of defined terms *trustee*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 115(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section RE 12 list of defined terms *trustee*: repealed, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

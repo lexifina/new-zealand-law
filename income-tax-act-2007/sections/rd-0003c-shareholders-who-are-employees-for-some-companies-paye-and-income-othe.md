@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for an income year for a person who is a shareholder and an employee of a company that is not a look-through company and is a close company or has 25 or fewer shareholders if—
+- **(1)** This section applies for an income year for a person who is a shareholder and an employee of a company that is not a look-through company and is a close company or has 25 or fewer shareholders if the person elects to apply this section and—
 
   - **(a)** the person derives as an employee payments of salary or wages of a regular amount for regular pay periods; but
 
@@ -10,7 +10,7 @@
 
 ### When this section does not apply
 
-- **(2)** This section does not apply for an income year if it or section RD 3B did previously apply but then, for 1 of the last 3 income years, ceased to apply for the person.
+- **(2)**
 
 ### PAYE
 
@@ -25,3 +25,6 @@
 ## History
 
 - Section RD 3C: inserted, on 30 March 2017, by section 261 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RD 3C(1): amended, on 29 March 2018 (with effect on 30 March 2017), by section 188(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 3C(2) heading: repealed, on 29 March 2018 (with effect on 30 March 2017), pursuant to section 188(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 3C(2): repealed, on 29 March 2018 (with effect on 30 March 2017), by section 188(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

@@ -96,7 +96,7 @@
 
 *Land*
 
-- [Section CB 6A: Disposal within 2 years: bright-line test for residential land](sections/cb-0006a-disposal-within-2-years-bright-line-test-for-residential-land.md)
+- [Section CB 6A: Disposal within 5 years: bright-line test for residential land](sections/cb-0006a-disposal-within-5-years-bright-line-test-for-residential-land.md)
 - [Section CB 6: Disposal: land acquired for purpose or with intention of disposal](sections/cb-0006-disposal-land-acquired-for-purpose-or-with-intention-of-disposal.md)
 - [Section CB 7: Disposal: land acquired for purposes of business relating to land](sections/cb-0007-disposal-land-acquired-for-purposes-of-business-relating-to-land.md)
 - [Section CB 8: Disposal: land used for landfill, if notice of election](sections/cb-0008-disposal-land-used-for-landfill-if-notice-of-election.md)
@@ -115,7 +115,7 @@
 
 *Exclusions for residential land*
 
-- [Section CB 16A: Main home exclusion for disposal within 2 years](sections/cb-0016a-main-home-exclusion-for-disposal-within-2-years.md)
+- [Section CB 16A: Main home exclusion for disposal within 5 years](sections/cb-0016a-main-home-exclusion-for-disposal-within-5-years.md)
 - [Section CB 16: Residential exclusion from sections CB 6 to CB 11](sections/cb-0016-residential-exclusion-from-sections-cb-6-to-cb-11.md)
 - [Section CB 17: Residential exclusion from sections CB 12 and CB 13](sections/cb-0017-residential-exclusion-from-sections-cb-12-and-cb-13.md)
 - [Section CB 18: Residential exclusion from section CB 14](sections/cb-0018-residential-exclusion-from-section-cb-14.md)
@@ -266,6 +266,7 @@
 - [Section CD 28: Transfers of certain excepted financial arrangements within wholly-owned groups](sections/cd-0028-transfers-of-certain-excepted-financial-arrangements-within-wholly-own.md)
 - [Section CD 29: Non-taxable bonus issues](sections/cd-0029-non-taxable-bonus-issues.md)
 - [Section CD 29B: Issues to shareholders of rights to subscribe for or sell back shares](sections/cd-0029b-issues-to-shareholders-of-rights-to-subscribe-for-or-sell-back-shares.md)
+- [Section CD 29C: Transfers to shareholders by ASX-listed Australian company of shares in subsidiary](sections/cd-0029c-transfers-to-shareholders-by-asx-listed-australian-company-of-shares-i.md)
 - [Section CD 30: Transfer by unit trust of legal interest after beneficial interest vests](sections/cd-0030-transfer-by-unit-trust-of-legal-interest-after-beneficial-interest-ves.md)
 - [Section CD 31: Flat-owning companies](sections/cd-0031-flat-owning-companies.md)
 - [Section CD 32: Employee benefits](sections/cd-0032-employee-benefits.md)
@@ -440,6 +441,7 @@
 - [Section CR 1: Policyholder base income of life insurer](sections/cr-0001-policyholder-base-income-of-life-insurer.md)
 - [Section CR 2: Shareholder base income of life insurer](sections/cr-0002-shareholder-base-income-of-life-insurer.md)
 - [Section CR 3: Income of non-resident general insurer](sections/cr-0003-income-of-non-resident-general-insurer.md)
+- [Section CR 3B: Lloyd’s of London: income from life insurance premiums](sections/cr-0003b-lloyds-of-london-income-from-life-insurance-premiums.md)
 - [Section CR 4: Income for general insurance outstanding claims reserve](sections/cr-0004-income-for-general-insurance-outstanding-claims-reserve.md)
 
 #### Subpart CS: Superannuation funds
@@ -634,6 +636,12 @@
 - [Section CW 24: Deferred military pay for active service](sections/cw-0024-deferred-military-pay-for-active-service.md)
 - [Section CW 25: Value of board for religious society members](sections/cw-0025-value-of-board-for-religious-society-members.md)
 - [Section CW 26: Jurors’ and witnesses’ fees](sections/cw-0026-jurors-and-witnesses-fees.md)
+- [Section CW 26B: Exempt ESS](sections/cw-0026b-exempt-ess.md)
+- [Section CW 26C: Meaning of exempt ESS](sections/cw-0026c-meaning-of-exempt-ess.md)
+- [Section CW 26D: Meaning of employee](sections/cw-0026d-meaning-of-employee.md)
+- [Section CW 26E: Meaning of normal retiring age](sections/cw-0026e-meaning-of-normal-retiring-age.md)
+- [Section CW 26F: Meaning of share](sections/cw-0026f-meaning-of-share.md)
+- [Section CW 26G: Meaning of trustee](sections/cw-0026g-meaning-of-trustee.md)
 
 *Certain income of transitional resident*
 
@@ -714,6 +722,8 @@
 > Heading: repealed (with effect on 1 April 2009), on 30 March 2017, by section 40(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 > Heading: inserted (with effect on 26 September 2008), on 6 October 2009, by section 61 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: inserted, on 29 March 2018, by section 40 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 > Heading: added, on 1 April 2008, by section 9(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
@@ -839,10 +849,15 @@
 *Portfolio investment income*
 
 - [Section CX 55: Proceeds from disposal of investment shares](sections/cx-0055-proceeds-from-disposal-of-investment-shares.md)
+- [Section CX 55B: Proceeds from disposal of certain shares and financial arrangements](sections/cx-0055b-proceeds-from-disposal-of-certain-shares-and-financial-arrangements.md)
 - [Section CX 56: Attributed income of certain investors in multi-rate PIEs](sections/cx-0056-attributed-income-of-certain-investors-in-multi-rate-pies.md)
 - [Section CX 56B: Distributions to investors in multi-rate PIEs](sections/cx-0056b-distributions-to-investors-in-multi-rate-pies.md)
 - [Section CX 56C: Distributions to investors by listed PIEs](sections/cx-0056c-distributions-to-investors-by-listed-pies.md)
 - [Section CX 57: Credits for investment fees](sections/cx-0057-credits-for-investment-fees.md)
+
+*Foreign investment income*
+
+- [Section CX 57B: Amounts derived during periods covered by calculation methods](sections/cx-0057b-amounts-derived-during-periods-covered-by-calculation-methods.md)
 
 *Minors’ beneficiary income*
 
@@ -970,8 +985,8 @@
 *Premises or land costs*
 
 - [Section DB 18AA: Square metre rate method](sections/db-0018aa-square-metre-rate-method.md)
-- [Section DB 18A: Ring-fenced allocations: disposal of residential land within 2 years](sections/db-0018a-ring-fenced-allocations-disposal-of-residential-land-within-2-years.md)
-- [Section DB 18AB: Deduction cap: disposal of residential land within 2 years to associated persons](sections/db-0018ab-deduction-cap-disposal-of-residential-land-within-2-years-to-associate.md)
+- [Section DB 18A: Ring-fenced allocations: disposal of residential land within 5 years](sections/db-0018a-ring-fenced-allocations-disposal-of-residential-land-within-5-years.md)
+- [Section DB 18AB: Deduction cap: disposal of residential land within 5 years to associated persons](sections/db-0018ab-deduction-cap-disposal-of-residential-land-within-5-years-to-associate.md)
 - [Section DB 18: Transaction costs: leases](sections/db-0018-transaction-costs-leases.md)
 - [Section DB 19: Expenses in application for resource consent](sections/db-0019-expenses-in-application-for-resource-consent.md)
 - [Section DB 20: Destruction of temporary building](sections/db-0020-destruction-of-temporary-building.md)
@@ -984,6 +999,7 @@
 *Revenue account property*
 
 - [Section DB 23: Cost of revenue account property](sections/db-0023-cost-of-revenue-account-property.md)
+- [Section DB 23B: Revenue account property: certain intra-group transactions](sections/db-0023b-revenue-account-property-certain-intra-group-transactions.md)
 - [Section DB 24: Share losses](sections/db-0024-share-losses.md)
 - [Section DB 25: Cancellation of shares held as revenue account property](sections/db-0025-cancellation-of-shares-held-as-revenue-account-property.md)
 - [Section DB 26: Amount from profit-making undertaking or scheme and not already in income](sections/db-0026-amount-from-profit-making-undertaking-or-scheme-and-not-already-in-inc.md)
@@ -1052,6 +1068,7 @@
 - [Section DB 53: Attributed PIE losses of certain investors](sections/db-0053-attributed-pie-losses-of-certain-investors.md)
 - [Section DB 54: No deductions for fees relating to interests in multi-rate PIEs](sections/db-0054-no-deductions-for-fees-relating-to-interests-in-multi-rate-pies.md)
 - [Section DB 54B: Expenditure incurred by foreign investment PIEs](sections/db-0054b-expenditure-incurred-by-foreign-investment-pies.md)
+- [Section DB 54C: Certain expenditure incurred by foreign PIE equivalents](sections/db-0054c-certain-expenditure-incurred-by-foreign-pie-equivalents.md)
 
 *Exempt income*
 
@@ -1105,10 +1122,10 @@
 - [Section DC 9: Restrictive covenants or exit inducements](sections/dc-0009-restrictive-covenants-or-exit-inducements.md)
 - [Section DC 10: Disposal of business: transferred employment income obligations](sections/dc-0010-disposal-of-business-transferred-employment-income-obligations.md)
 - [Section DC 11: Transfers of employment income obligations to associates](sections/dc-0011-transfers-of-employment-income-obligations-to-associates.md)
-- [Section DC 12: Loans to employees under share purchase schemes](sections/dc-0012-loans-to-employees-under-share-purchase-schemes.md)
-- [Section DC 13: Criteria for approval of share purchase schemes: before period of restriction ends](sections/dc-0013-criteria-for-approval-of-share-purchase-schemes-before-period-of-restr.md)
-- [Section DC 14: Criteria for approval of share purchase schemes: when period of restriction ends](sections/dc-0014-criteria-for-approval-of-share-purchase-schemes-when-period-of-restric.md)
-- [Section DC 15: Some definitions](sections/dc-0015-some-definitions.md)
+- [Section DC 12: Loans to employees under share purchase schemes](sections/dc-0012-loans-to-employees-under-share-purchase-schemes.md) *(repealed)*
+- [Section DC 13: Criteria for approval of share purchase schemes: before period of restriction ends](sections/dc-0013-criteria-for-approval-of-share-purchase-schemes-before-period-of-restr.md) *(repealed)*
+- [Section DC 14: Criteria for approval of share purchase schemes: when period of restriction ends](sections/dc-0014-criteria-for-approval-of-share-purchase-schemes-when-period-of-restric.md) *(repealed)*
+- [Section DC 15: Some definitions](sections/dc-0015-some-definitions.md) *(repealed)*
 
 #### Subpart DD: Entertainment expenditure
 
@@ -1232,6 +1249,7 @@
 - [Section DN 6: When FIF loss arises](sections/dn-0006-when-fif-loss-arises.md)
 - [Section DN 7: Calculation of FIF loss](sections/dn-0007-calculation-of-fif-loss.md)
 - [Section DN 8: Ring-fencing cap on deduction: attributable FIF income method](sections/dn-0008-ring-fencing-cap-on-deduction-attributable-fif-income-method.md)
+- [Section DN 9: Treatment of certain costs incurred in acquiring FIF interests](sections/dn-0009-treatment-of-certain-costs-incurred-in-acquiring-fif-interests.md)
 
 #### Subpart DO: Farming and aquacultural business expenditure
 
@@ -1407,12 +1425,14 @@
 *Reinstatement of R&D tax losses*
 
 - [Section DV 26: Deduction for reinstatement of R&D tax losses](sections/dv-0026-deduction-for-reinstatement-of-r-d-tax-losses.md)
+- [Section DV 28: Exempt employee share schemes](sections/dv-0028-exempt-employee-share-schemes.md)
 
 #### Subpart DW: Expenditure specific to certain industries
 
 - [Section DW 1: Airport operators](sections/dw-0001-airport-operators.md)
 - [Section DW 2: Bloodstock racing](sections/dw-0002-bloodstock-racing.md)
 - [Section DW 3: Non-resident general insurers and shippers](sections/dw-0003-non-resident-general-insurers-and-shippers.md)
+- [Section DW 3B: Lloyd’s of London: deductions for life insurance business](sections/dw-0003b-lloyds-of-london-deductions-for-life-insurance-business.md)
 - [Section DW 4: Deduction for general insurance outstanding claims reserve](sections/dw-0004-deduction-for-general-insurance-outstanding-claims-reserve.md)
 - [Section DW 5: Aircraft operators: aircraft engines and aircraft engine overhauls](sections/dw-0005-aircraft-operators-aircraft-engines-and-aircraft-engine-overhauls.md)
 - [Section DW 6: Aircraft operators: payments and adjustments under finance leases](sections/dw-0006-aircraft-operators-payments-and-adjustments-under-finance-leases.md)
@@ -1592,6 +1612,7 @@
 - [Section ED 1: Valuation of excepted financial arrangements](sections/ed-0001-valuation-of-excepted-financial-arrangements.md)
 - [Section ED 1B: Valuation of emissions units issued for zero price](sections/ed-0001b-valuation-of-emissions-units-issued-for-zero-price.md)
 - [Section ED 2: Transfers of certain excepted financial arrangements within wholly-owned groups](sections/ed-0002-transfers-of-certain-excepted-financial-arrangements-within-wholly-own.md)
+- [Section ED 2B: Transfers to shareholders by ASX-listed Australian company of shares in subsidiary](sections/ed-0002b-transfers-to-shareholders-by-asx-listed-australian-company-of-shares-i.md)
 - [Section ED 3: Part-year tax calculations for transfers: general insurance OCR](sections/ed-0003-part-year-tax-calculations-for-transfers-general-insurance-ocr.md)
 - [Section ED 4: Valuation of certain excepted financial arrangements denominated in foreign currency](sections/ed-0004-valuation-of-certain-excepted-financial-arrangements-denominated-in-fo.md)
 
@@ -2033,6 +2054,8 @@
 
 #### Subpart EW: Financial arrangements rules
 
+> Heading: inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by section 82(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
 
 *Introductory provisions*
 
@@ -2123,6 +2146,10 @@
 *Consideration when legal defeasance has occurred*
 
 - [Section EW 47: Legal defeasance](sections/ew-0047-legal-defeasance.md)
+
+*Consideration for cessation of LTCs and dissolution of partnerships*
+
+- [Section EW 47B: Cessation of LTCs and dissolution of partnerships](sections/ew-0047b-cessation-of-ltcs-and-dissolution-of-partnerships.md)
 
 *Consideration when anti-avoidance provision applies*
 
@@ -2230,6 +2257,7 @@
 - [Section EX 21C: Applicable accounting standards for section EX 21E](sections/ex-0021c-applicable-accounting-standards-for-section-ex-21e.md)
 - [Section EX 21D: Non-attributing active CFC: default test](sections/ex-0021d-non-attributing-active-cfc-default-test.md)
 - [Section EX 21E: Non-attributing active CFC: test based on accounting standard](sections/ex-0021e-non-attributing-active-cfc-test-based-on-accounting-standard.md)
+- [Section EX 21F: Part-period calculations](sections/ex-0021f-part-period-calculations.md)
 
 *Non-attributing Australian CFCs*
 
@@ -2910,7 +2938,7 @@
 
 - [Section FM 38: Notice requirements on forming or joining consolidated group](sections/fm-0038-notice-requirements-on-forming-or-joining-consolidated-group.md)
 - [Section FM 39: Choosing to leave consolidated group](sections/fm-0039-choosing-to-leave-consolidated-group.md)
-- [Section FM 40: Losing eligibility or entitlement to be part of consolidated group](sections/fm-0040-losing-eligibility-or-entitlement-to-be-part-of-consolidated-group.md)
+- [Section FM 40: Losing eligibility to be part of consolidated group](sections/fm-0040-losing-eligibility-to-be-part-of-consolidated-group.md)
 - [Section FM 41: No nominated company](sections/fm-0041-no-nominated-company.md)
 - [Section FM 42: When company liquidated](sections/fm-0042-when-company-liquidated.md)
 
@@ -3383,6 +3411,7 @@
 - [Section HD 15: Asset stripping of companies](sections/hd-0015-asset-stripping-of-companies.md)
 - [Section HD 16: Non-resident general insurers](sections/hd-0016-non-resident-general-insurers.md)
 - [Section HD 17: Agent paying premiums to residents of Switzerland](sections/hd-0017-agent-paying-premiums-to-residents-of-switzerland.md)
+- [Section HD 17B: Lloyd’s of London: agents for life insurance](sections/hd-0017b-lloyds-of-london-agents-for-life-insurance.md)
 
 *Absentees*
 
@@ -3755,6 +3784,8 @@
 
 > Heading: inserted (with effect on 14 April 2014), on 30 June 2014, by section 128 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
+> Heading: inserted, on 29 March 2018 (with effect on 1 April 2017 applying in relation to a life insurance premium that is derived on or after that date by Lloyd’s of London), by section 138(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
 
 *Partnerships and joint ventures*
 
@@ -3786,7 +3817,11 @@
 *Non-exempt charities: cessation of tax-exempt status*
 
 - [Section HR 11: Non-exempt charities: initial tax base](sections/hr-0011-non-exempt-charities-initial-tax-base.md)
-- [Section HR 12: Non-exempt charities: taxation of tax-exempt accumulation](sections/hr-0012-non-exempt-charities-taxation-of-tax-exempt-accumulation.md)
+- [Section HR 12: Non-exempt charities: treatment of tax-exempt accumulations](sections/hr-0012-non-exempt-charities-treatment-of-tax-exempt-accumulations.md)
+
+*Lloyd’s of London: life insurance*
+
+- [Section HR 13: Lloyd’s of London: life insurance](sections/hr-0013-lloyds-of-london-life-insurance.md)
 
 #### Subpart HZ: Terminating provisions
 
@@ -3956,6 +3991,7 @@
 > Subpart LB heading: substituted, on 1 April 2008, by section 436 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 - [Section LB 1: Tax credits for PAYE income payments](sections/lb-0001-tax-credits-for-paye-income-payments.md)
+- [Section LB 1B: Treatment of tax credits of certain companies with shareholders who are employees](sections/lb-0001b-treatment-of-tax-credits-of-certain-companies-with-shareholders-who-ar.md)
 - [Section LB 2: Tax credits for provisional tax payments](sections/lb-0002-tax-credits-for-provisional-tax-payments.md)
 - [Section LB 3: Tax credits for resident withholding tax](sections/lb-0003-tax-credits-for-resident-withholding-tax.md)
 - [Section LB 4: Tax credits for families](sections/lb-0004-tax-credits-for-families.md)
@@ -4950,6 +4986,8 @@
 
 #### Subpart OK: Maori authority credit accounts (MACA)
 
+> Table O18 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by section 177 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
 > Table O18 row 6: repealed, on 1 April 2017, by section 226 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 > Table O18 row 6B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 444(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -5006,6 +5044,8 @@
 
 
 #### Subpart OP: Memorandum accounts of consolidated groups
+
+> Table O20 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by section 177 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 > Table O20 row 7B: inserted, on 1 July 2010, by section 460(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -5623,6 +5663,7 @@
 - [Section RE 13: Dividends other than non-cash dividends](sections/re-0013-dividends-other-than-non-cash-dividends.md)
 - [Section RE 14: Non-cash dividends other than certain share issues](sections/re-0014-non-cash-dividends-other-than-certain-share-issues.md)
 - [Section RE 14B: Combined cash and non-cash dividends](sections/re-0014b-combined-cash-and-non-cash-dividends.md)
+- [Section RE 14C: Non-cash dividends distributed through intermediaries](sections/re-0014c-non-cash-dividends-distributed-through-intermediaries.md)
 - [Section RE 15: Bonus issues in lieu and shares issued under profit distribution plans](sections/re-0015-bonus-issues-in-lieu-and-shares-issued-under-profit-distribution-plans.md)
 - [Section RE 16: Taxable Maori authority distributions](sections/re-0016-taxable-maori-authority-distributions.md)
 - [Section RE 17: Replacement payments under share-lending arrangements](sections/re-0017-replacement-payments-under-share-lending-arrangements.md)
@@ -5922,6 +5963,7 @@
 - [Section YA 2: Meaning of income tax varied](sections/ya-0002-meaning-of-income-tax-varied.md)
 - [Section YA 3: Treatment of qualifying company election tax, FBT, FDP penalty tax, imputation penalty tax, and withdrawal tax](sections/ya-0003-treatment-of-qualifying-company-election-tax-fbt-fdp-penalty-tax-imput.md) *(repealed)*
 - [Section YA 4: General rules for giving information or communicating matters](sections/ya-0004-general-rules-for-giving-information-or-communicating-matters.md)
+- [Section YA 5: General rule: capacity of trustees](sections/ya-0005-general-rule-capacity-of-trustees.md)
 
 #### Subpart YB: Associated persons and nominees
 
@@ -6019,6 +6061,7 @@
 - [Section YD 6: Apportionment of income from sea transport](sections/yd-0006-apportionment-of-income-from-sea-transport.md)
 - [Section YD 7: Apportionment of film rental income](sections/yd-0007-apportionment-of-film-rental-income.md) *(repealed)*
 - [Section YD 8: Apportionment of premiums derived by non-resident general insurers](sections/yd-0008-apportionment-of-premiums-derived-by-non-resident-general-insurers.md)
+- [Section YD 8B: Apportionment of life insurance premiums derived by Lloyd’s of London](sections/yd-0008b-apportionment-of-life-insurance-premiums-derived-by-lloyds-of-london.md)
 
 *Conduit tax relief companies: special residence rules*
 

@@ -60,7 +60,7 @@
 
     - **(i)** payable without any amount of tax being withheld and paid under the PAYE rules, the RWT rules, or the NRWT rules:
 
-    - **(ii)** a fully-imputed dividend.
+    - **(ii)** a fully imputed dividend.
 
 ### Daily loan balance: company nominating amount
 
@@ -102,15 +102,17 @@
 
 - **(14)**
 
-*Defined in this Act: accounting period, amount, amount of tax, CFC, Commissioner, company, dividend, employee, extra pay, FBT rules, fringe benefit, fringe benefit tax, fully-imputed dividend, income, income year, interest, loan, New Zealand, notice, notify, NRWT rules, pay, PAYE rules, prescribed rate of interest, quarter, return of income, RWT rules, shareholder, tax year, variable principal debt instrument*
+*Defined in this Act: accounting period, amount, amount of tax, CFC, Commissioner, company, dividend, employee, extra pay, FBT rules, fringe benefit, fringe benefit tax, fully imputed, income, income year, interest, loan, New Zealand, notice, notify, NRWT rules, pay, PAYE rules, prescribed rate of interest, quarter, return of income, RWT rules, shareholder, tax year, variable principal debt instrument*
 
 ## History
 
 - Section CD 39(9)﻿(c): replaced (with effect on 1 April 2008), on 30 March 2017, by section 20(1) (and see section 20(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 39(9)﻿(c)﻿(ii): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 14(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 39(13) heading: repealed, on 24 February 2016, pursuant to section 74(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 39(13): repealed, on 24 February 2016, by section 74(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 39(14) heading: repealed, on 24 February 2016, pursuant to section 74(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 39(14): repealed, on 24 February 2016, by section 74(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 39 list of defined terms *attributed repatriation*: repealed, on 24 February 2016, by section 74(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section CD 39 list of defined terms *fully-imputed dividend*: inserted (with effect on 1 April 2008), on 30 March 2017, by section 20(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 39 list of defined terms *fully-imputed dividend*: repealed, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 14(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 39 list of defined terms *fully imputed*: inserted, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 14(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 39 list of defined terms *New Zealand repatriation amount*: repealed, on 24 February 2016, by section 74(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -1,5 +1,7 @@
 # Section MX 4: R&D loss tax credits
 
+### Amount of tax credit
+
 - **(1)** For a tax year, the person has a tax credit equal to the least of the following:
 
   - **(a)** $500,000 multiplied by the basic tax rate for a company, if the tax year is the 2015–16 tax year:
@@ -29,3 +31,4 @@
 ## History
 
 - Section MX 4: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by section 213(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MX 4(1) heading: inserted, on 29 March 2018 (with effect on 1 April 2015), by section 166 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

@@ -35,7 +35,11 @@
 
   - **(a)** non-contingent fees, if the relevant method is not the IFRS financial reporting method in section EW 15D:
 
-  - **(b)** non-integral fees, if the relevant method is the IFRS financial reporting method in section EW 15D.
+  - **(b)** non-integral fees, if the relevant method is—
+
+    - **(i)** the IFRS financial reporting method in section EW 15D:
+
+    - **(ii)** the modified fair value method in section EW 15G.
 
 ### Consideration in particular cases
 
@@ -67,7 +71,7 @@
 
   - **(b)** does not include a remission that is self-remission.
 
-*Defined in this Act: amount, consideration, deduction, dividend, financial arrangement, IFRS, income, income year, non-contingent fee, non-integral fee, pay, self-remission*
+*Defined in this Act: amount, consideration, deduction, dividend, fair value method, financial arrangement, IFRS, income, income year, non-contingent fee, non-integral fee, pay, self-remission*
 
 ## History
 
@@ -77,10 +81,11 @@
 - Section EW 31(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 147(1)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31(7): amended, on 1 April 2008, by section 379(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 31(7)﻿(a): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EW 31(7)﻿(b): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EW 31(7)﻿(b): replaced, on 29 March 2018 (with effect on 1 April 2008), by section 80(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EW 31(8): amended, on 26 September 2010, by section 41 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 31(9)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 147(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31(11): replaced (with effect on 1 April 2011 and applying for income years beginning on or after that date), on 30 March 2017, by section 73(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EW 31 list of defined terms *fair value method*: inserted, on 29 March 2018 (with effect on 1 April 2008), by section 80(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EW 31 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 379(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 31 list of defined terms *non-integral fee*: inserted, on 1 April 2008, by section 379(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 31 list of defined terms *self-remission*: inserted (with effect on 1 April 2011), on 30 March 2017, by section 73(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

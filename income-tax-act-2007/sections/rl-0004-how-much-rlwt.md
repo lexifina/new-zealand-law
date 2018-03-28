@@ -58,11 +58,13 @@
 
   - **(a)** a registered bank:
 
-  - **(b)** a licensed NBDT, as defined in section 4 of the Non-bank Deposit Takers Act 2013.
+  - **(b)** a licensed non-bank deposit taker.
 
-*Defined in this Act: amount, amount of tax, company, dispose, licensed security holder, registered bank, residential land, residential land purchase amount, RLWT*
+*Defined in this Act: amount, amount of tax, company, dispose, licensed non-bank deposit taker, licensed security holder, registered bank, residential land, residential land purchase amount, RLWT*
 
 ## History
 
 - Section RL 4: inserted, on 1 July 2016, by section 49 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RL 4(1): amended (with effect on 1 July 2016), on 21 February 2017, by section 97 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RL 4(8)﻿(b): amended, on 29 March 2018, by section 232(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RL 4 list of defined terms *licensed non-bank deposit taker*: inserted, on 29 March 2018, by section 232(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

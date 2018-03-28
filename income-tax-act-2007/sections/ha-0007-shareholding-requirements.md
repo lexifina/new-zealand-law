@@ -4,7 +4,7 @@
 
 - **(1)** A shareholder in a qualifying company must be 1 of the following:
 
-  - **(a)** a natural person other than a trustee; or
+  - **(a)** a natural person; or
 
   - **(b)** a trustee of a trust, but only if subsection (2) applies in relation to dividends derived by the trustee; or
 
@@ -37,6 +37,7 @@
 
 ## History
 
+- Section HA 7(1)﻿(a): amended, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HA 7(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 251(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 7(4): added (with effect on 1 April 2008), on 6 October 2009, by section 251(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 7 list of defined terms *memorandum account*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 251(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

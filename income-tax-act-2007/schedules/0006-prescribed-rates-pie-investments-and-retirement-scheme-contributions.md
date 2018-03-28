@@ -67,7 +67,7 @@ A foreign investment variable-rate PIE must apply the prescribed investor rates 
 | 6 | Interest derived under a financial arrangement, being an amount referred to in the definition of interest, paragraph (a) or (b), that has a source in New Zealand and is of an amount calculated under subpart EW. | 0.0144 |
 | 7 | A fully imputed dividend derived from a company resident in New Zealand, other than a dividend in relation to which a supplementary dividend is paid. | 0.0000 |
 | 8 | A foreign-sourced amount. | 0.0000 |
-| 9 | An amount derived under a financial arrangement that has a source in New Zealand other than an amount of interest referred to in row 4. | 0.0000 |
+| 9 | An amount derived under a financial arrangement that has a source in New Zealand other than an amount of interest referred to in row 6. | 0.0000 |
 
 > Schedule 6 clause 1B: inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 137(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -76,6 +76,8 @@ A foreign investment variable-rate PIE must apply the prescribed investor rates 
 > Schedule 6 table 1B row 1: amended (with effect on 1 April 2012 and applying for the 2012–13 and later income years but not applying for a dividend attributed to an investor by a PIE before 26 February 2015, if the PIE takes, before that date, a tax position for the dividend relying on the table amended by section 237 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 as it was immediately before the amendments made by section 237 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016), on 24 February 2016, by section 237(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 > Schedule 6 table 1B row 3: amended (with effect on 1 April 2012 and applying for the 2012–13 and later income years but not applying for a dividend attributed to an investor by a PIE before 26 February 2015, if the PIE takes, before that date, a tax position for the dividend relying on the table amended by section 237 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 as it was immediately before the amendments made by section 237 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016), on 24 February 2016, by section 237(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+> Schedule 6 table 1B row 9: amended, on 29 March 2018 (with effect on 1 April 2012 and applying for the 2012–13 and later income years), by section 253(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 ## 2: Retirement scheme contributions
 

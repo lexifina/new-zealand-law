@@ -11,7 +11,7 @@
 
 ### Exceptions to general rule
 
-- **(3)** Sections FC 3 to FC 6 and FC 10 override this section.
+- **(3)** Sections ED 2B (Transfers to shareholders by ASX-listed Australian company of shares in subsidiary) and FC 3 to FC 6 and FC 10 override this section.
 
 *Defined in this Act: dispose, market value, property*
 
@@ -19,6 +19,7 @@
 
 - Section FC 2(1): amended, on 30 March 2017, by section 99(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FC 2(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 204 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FC 2(3): amended, on 29 March 2018 (with effect on 1 April 2016), by section 94 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FC 2(3): amended, on 30 March 2017, by section 99(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FC 2(3): amended, on 2 November 2012, by section 67 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section FC 2 list of defined terms *property*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -28,7 +28,7 @@
 
 - **(7)**
 
-*Defined in this Act: amalgamated company, amalgamation, company, consolidated group, nominated company, pay, resident’s restricted amalgamation, tax*
+*Defined in this Act: amalgamated company, amalgamation, company, consolidated group, pay, resident’s restricted amalgamation, tax*
 
 ## History
 
@@ -49,4 +49,5 @@
 - Section FM 30 list of defined terms *FDPA company*: repealed, on 1 April 2017, by section 113(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FM 30 list of defined terms *foreign dividend*: repealed, on 1 April 2017, by section 113(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FM 30 list of defined terms *further FDP*: repealed, on 1 April 2017, by section 113(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30 list of defined terms *nominated company*: repealed, on 29 March 2018 (with effect on 30 March 2017), by section 101 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FM 30 list of defined terms *policyholder credit account*: repealed, on 30 March 2017, by section 112(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

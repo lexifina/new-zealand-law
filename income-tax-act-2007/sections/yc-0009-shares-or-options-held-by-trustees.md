@@ -36,6 +36,10 @@
 
   - **(d)** to the extent to which the disposal, issue, or grant changes the beneficial ownership of the share or option over a share in the first company, unless it can be shown not to have a purpose or effect of defeating the intent and application of any of the continuity provisions.
 
+### Company acting as trustee
+
+- **(3B)** A reference to company in subsection (3)﻿(b) includes a company that is acting in the capacity of trustee.
+
 ### Trustee treated as disposing of share or option
 
 - **(4)** The trustee is treated as having disposed of the share or option in the first company, at the time of the disposal, issue, or grant, to an unrelated person and having immediately reacquired the share or option.
@@ -45,3 +49,8 @@
 - **(5)** Section GB 5 (Arrangements involving trust beneficiaries) may apply to treat a share or option held by a trustee as being disposed of at the time of a change in trust beneficiaries.
 
 *Defined in this Act: company, continuity provisions, market value interest, share, statutory trustee company, trustee, voting interest*
+
+## History
+
+- Section YC 9(3B) heading: inserted, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YC 9(3B): inserted, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

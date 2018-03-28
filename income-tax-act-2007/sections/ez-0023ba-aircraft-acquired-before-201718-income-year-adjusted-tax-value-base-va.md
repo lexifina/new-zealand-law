@@ -22,7 +22,7 @@
 
 ### Total deductions increased by reduction in base value
 
-- **(4)** For the purposes of section EE 56, the amount of the reduction in base value under subsection (2) is included as an increase in the item total deductions for the aircraft engine or aircraft.
+- **(4)** For the purposes of section EE 60, an amount equal to the difference between the reduction required by subsection (2) and the reduction required by subsection (3) is included as a decrease in the item total deductions for the aircraft engine or aircraft.
 
 ### Fair and reasonable proportion of base value and adjusted tax value
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section EZ 23BA: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by section 91(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EZ 23BA(4): replaced, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by section 92(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

@@ -22,10 +22,12 @@
 
 ### Person other than company
 
-- **(5)** In this section, a person other than a company includes a company acting in its capacity as a trustee of a trust.
+- **(5)**
 
 *Defined in this Act: associated person, company, land provisions, market value circumstance, market value interest, voting interest*
 
 ## History
 
 - Section YB 3: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 3(5) heading: repealed, on 29 March 2018, pursuant to section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YB 3(5): repealed, on 29 March 2018, by section 258 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

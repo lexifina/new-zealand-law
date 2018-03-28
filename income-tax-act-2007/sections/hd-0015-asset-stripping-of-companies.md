@@ -69,15 +69,21 @@
 
   - **(b)** the Commissioner has not issued a notice of assessment of the company for the tax year before the end of 4 years following the end of the tax year in which the company is liquidated.
 
+### Meaning of company in voting interest or market value interest tests
+
+- **(8B)** When applying sections YC 2 to YC 6 (which relate to voting and market value interests) for the purposes of the definitions of *controlling shareholder* and *interested shareholder* in subsection (9), the reference to **company** in sections YC 2 to YC 6 includes a company that is acting in the capacity of trustee.
+
 ### Some definitions
 
 - **(9)** In this section,—
+
+  **company** includes a company that is acting in the capacity of trustee
 
   **controlling shareholder**, for a company, means—
 
   - **(a)** a person whose voting interest or market value interest in the company at the time of the arrangement, together with any interests of an associated person, is 50% or more; and
 
-  - **(b)** if the person or associated person is a company, the voting interest or market value interest of the person or associated person is calculated as if they were not a company and as if sections YC 4 (Look-through rule for corporate shareholders) and YC 6 (Disregarding certain securities) did not apply
+  - **(b)** if the person or associated person is a company, the voting interest or market value interest of the person or associated person is calculated as if they were not a company and as if sections YC 4 (Look-through rule for corporate shareholders) and YC 6 did not apply
 
   **director** means,—
 
@@ -89,4 +95,12 @@
 
   **penalties and interest** means a civil penalty or amount payable under Part 7 of the Tax Administration Act 1994 that is part of the tax obligation.
 
-*Defined in this Act: agent, amount, arrangement, assessment, associated person, Commissioner, company, controlling shareholder, director, income tax, income tax liability, interested shareholder, liquidation, market value, market value interest, New Zealand, notice, notify, penalties and interest, return of income, tax, tax year, time bar, voting interest*
+*Defined in this Act: agent, amount, arrangement, assessment, associated person, Commissioner, company, controlling shareholder, director, income tax, income tax liability, interested shareholder, liquidation, market value, market value interest, New Zealand, notice, notify, penalties and interest, return of income, tax, tax year, time bar, trustee, voting interest*
+
+## History
+
+- Section HD 15(8B) heading: inserted, on 29 March 2018, by section 119(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HD 15(8B): inserted, on 29 March 2018, by section 119(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HD 15(9) *company*: inserted, on 29 March 2018, by section 119(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HD 15(9) *controlling shareholder* paragraph (b): amended, on 29 March 2018, by section 119(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HD 15 list of defined terms *trustee*: inserted, on 29 March 2018, by section 119(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

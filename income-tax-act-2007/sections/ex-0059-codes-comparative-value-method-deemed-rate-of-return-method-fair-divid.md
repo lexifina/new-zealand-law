@@ -30,7 +30,7 @@
 
 ### No income other than FIF income
 
-- **(2)** The person is treated as not having any income from the interest for the period other than FIF income and, in particular, any dividends derived in the period from the interest and any income gained from disposing of the interest in the period are disregarded.
+- **(2)** An amount, other than FIF income, that is derived in the period from the interest is excluded income under section CX 57B (Amounts derived during periods covered by calculation methods).
 
 ### Exception to subsection (2): fees rebate
 
@@ -48,7 +48,7 @@
 
 - **(4)** The interest is not trading stock in the period and accordingly subpart EB (Valuation of trading stock (including dealer’s livestock)) does not apply.
 
-*Defined in this Act: amount, attributing interest, calculation method, company, comparative value method, cost method, deduction, deemed rate of return method, direct income interest, dividend, fair dividend rate method, FIF, FIF income, FIF loss, foreign PIE equivalent, income, life insurance, loss, portfolio investment entity, trading stock*
+*Defined in this Act: amount, attributing interest, calculation method, company, comparative value method, cost method, deduction, deemed rate of return method, direct income interest, excluded income, fair dividend rate method, FIF, FIF income, FIF loss, foreign PIE equivalent, income, life insurance, loss, portfolio investment entity, trading stock*
 
 ## History
 
@@ -58,10 +58,13 @@
 - Section EX 59(1C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(1C): inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(1C)﻿(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 181(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 59(2): replaced, on 29 March 2018, by section 89(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 59(2B) heading: inserted (with effect on 1 April 2009), on 6 October 2009, by section 181(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59(2B): inserted (with effect on 1 April 2009), on 6 October 2009, by section 181(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms *company*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms *direct income interest*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 181(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 59 list of defined terms *dividend*: repealed, on 29 March 2018, by section 89(2)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 59 list of defined terms *excluded income*: inserted, on 29 March 2018, by section 89(2)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 59 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 181(6)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 181(6)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 59 list of defined terms *grey list company*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 40(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

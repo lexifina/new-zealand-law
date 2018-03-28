@@ -61,7 +61,12 @@
 
   - **(b)** from the market value method to a method for IFRS under section EW 15B.
 
-*Defined in this Act: amount, associated person, business, consideration, creditor workout, fair value method, financial arrangement, fixed establishment, legal defeasance, maturity, New Zealand, New Zealand resident, pay*
+### Cessation of LTCs and dissolution of partnerships
+
+- **(14)** A person that is party to a financial arrangement in their capacity as owner or partner of a look-through company or a partnership must calculate a base price adjustment as at the date of disposal of the financial arrangement under section HB 4(3) or (6) or HG 4 (which relate to cessation of LTCs and dissolution of partnerships) if they are also a party in a capacity other than as owner or partner (*private capacity*).
+  They calculate the base price adjustment under this subsection in their private capacity.
+
+*Defined in this Act: amount, associated person, business, consideration, creditor workout, fair value method, financial arrangement, fixed establishment, legal defeasance, look-through company, maturity, New Zealand, New Zealand resident, partner, partnership, pay*
 
 ## History
 
@@ -70,5 +75,10 @@
 - Section EW 29(13) heading: added, on 1 April 2008, by section 378(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 29(13): amended (with effect on 1 April 2008), on 29 August 2011, by section 33 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 29(13): substituted (with effect on 1 April 2008), on 6 October 2009, by section 146(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 29(14) heading: inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by section 79(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EW 29(14): inserted, on 29 March 2018 (with effect on 1 April 2011 and applying for income years beginning on or after that date), by section 79(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EW 29 list of defined terms *creditor workout*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 146(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 29 list of defined terms *fair value method*: inserted, on 1 April 2008, by section 378(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 29 list of defined terms *look-through company*: inserted, on 29 March 2018 (with effect on 1 April 2011), by section 79(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EW 29 list of defined terms *partner*: inserted, on 29 March 2018 (with effect on 1 April 2011), by section 79(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EW 29 list of defined terms *partnership*: inserted, on 29 March 2018 (with effect on 1 April 2011), by section 79(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

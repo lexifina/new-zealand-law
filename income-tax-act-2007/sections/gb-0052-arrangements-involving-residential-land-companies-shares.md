@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a company owns residential land directly or indirectly for which the relevant date in sections CB 6A(1)﻿(a) or (b) (Disposal within 2 years: bright-line test for residential land) is within 2 years of a disposal of shares that paragraph (c) of this section applies to (*company residential land*); and
+  - **(a)** a company owns residential land directly or indirectly for which the relevant date in section CB 6A(1)﻿(a) or (b) (Disposal within 5 years: bright-line test for residential land) is within 5 years of a disposal of shares that paragraph (c) of this section applies to (*company residential land*); and
 
   - **(b)** residential land owned directly or indirectly by the company makes up 50% or more, by market value, of the assets of the company; and
 
@@ -24,3 +24,4 @@
 ## History
 
 - Section GB 52: inserted (with effect on 1 October 2015), on 16 November 2015, by section 18 of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section GB 52(1)﻿(a): amended, on 29 March 2018 (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after 29 March 2018), by section 110(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

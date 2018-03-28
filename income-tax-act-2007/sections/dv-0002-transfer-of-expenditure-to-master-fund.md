@@ -55,7 +55,7 @@
 
 - **(8)** The formula in section DV 3 is used to calculate the maximum deduction that the master superannuation fund is allowed for expenditure of the member superannuation fund treated as being incurred by the master superannuation fund.
 
-### Amount of deduction when master fund is portfolio tax rate entity
+### Amount of deduction when master fund is multi-rate PIE
 
 - **(8B)** Despite subsection (8), a master superannuation fund that is a multi-rate PIE is allowed a deduction for expenditure transferred to it by a member superannuation fund.
   However, the maximum amount transferred must be no more than the member fund's share of the taxable income of the PIE for the income year in which the amount is transferred, any excess being treated as not transferred.
@@ -84,6 +84,7 @@
 
 - Section DV 2(6): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 102(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2(8B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 102(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 2(8B) heading: amended, on 29 March 2018 (with effect on 1 April 2008), by section 60 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DV 2(8B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 102(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 2 list of defined terms *investor interest*: repealed (with effect on 1 April 2010), on 21 December 2010, by section 43 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DV 2 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 102(6)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

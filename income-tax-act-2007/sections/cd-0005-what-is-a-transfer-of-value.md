@@ -18,7 +18,7 @@
 
 ### When shares are cancelled
 
-- **(2B)** The market value of any transfer from the shareholder to the company on the cancellation of a share of the shareholder's rights as a shareholder is zero.
+- **(2B)** The market value of any transfer from the shareholder to the company on the cancellation of a share or the shareholder’s rights as a shareholder is zero.
 
 ### Provision of services for less than market value
 
@@ -35,6 +35,7 @@
 - Section CD 5(2): replaced (with effect on 1 April 2008), on 30 March 2017, by section 16(1) (and see section 16(3)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 5(2B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 12(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 12(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 5(2B): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 9(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 5 list of defined terms *market value*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 12(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5 list of defined terms *share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 12(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 5 list of defined terms *shareholder*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 12(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

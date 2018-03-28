@@ -6,7 +6,9 @@
 
   - **(a)** a bonus issue in lieu:
 
-  - **(b)** a share issued under a profit distribution plan.
+  - **(b)** a share issued under a profit distribution plan:
+
+  - **(c)** a dividend referred to in section RE 14C.
 
 ### When this section does not apply
 
@@ -50,6 +52,7 @@
 
 - Section RE 14 heading: replaced (with effect on 1 October 2012), on 2 November 2012, by section 147(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 14(1): replaced (with effect on 1 October 2012), on 2 November 2012, by section 147(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RE 14(1)﻿(c): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by section 224(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 14(1B) heading: inserted, on 1 April 2017, by section 267(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 14(1B): inserted, on 1 April 2017, by section 267(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 14(2) formula: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 141(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

@@ -10,6 +10,8 @@ Agriquality New Zealand Limited
 
 Airways Corporation of New Zealand Limited
 
+Animal Control Products Limited
+
 Asure New Zealand Limited
 
 Electricity Corporation of New Zealand Limited
@@ -21,6 +23,8 @@ Housing New Zealand Corporation
 Housing New Zealand Limited
 
 KiwiRail Holdings Limited
+
+Kordia Group Limited
 
 Landcorp Farming Limited
 
@@ -41,6 +45,8 @@ Television New Zealand Limited
 Transpower New Zealand Limited
 
 Works and Development Services Corporation (NZ)
+
+> Schedule 36 Part A: amended, on 29 March 2018, by section 257 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 > Schedule 36 Part A: amended, on 3 June 2017, by section 4(2) of the Statutes Repeal Act 2017 (2017 No 23).
 

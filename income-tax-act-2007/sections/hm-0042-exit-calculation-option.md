@@ -3,7 +3,7 @@
 ### When this section applies
 
 - **(1)** This section applies when a multi-rate PIE chooses for a tax year to calculate its income tax liability for exiting investors and remaining investors.
-  The PIE must notify the Commissioner under section 31C of the Tax Administration Act 1994 of this election.
+  The PIE must notify the Commissioner under section 31B of the Tax Administration Act 1994 of the calculation option and of the applicable attribution period.
 
 ### Calculation for exiting investors
 
@@ -30,10 +30,11 @@
 
 - **(5)** The PIE is not required to pay provisional tax under subpart RC (Provisional tax) for the tax year.
 
-*Defined in this Act: amount, Commissioner, exit level, exit period, income tax liability, income year, investor, multi-rate PIE, notify, pay, PIE, provisional tax, tax year*
+*Defined in this Act: amount, attribution period, Commissioner, exit level, exit period, income tax liability, income year, investor, multi-rate PIE, notify, pay, PIE, provisional tax, tax year*
 
 ## History
 
 - Section HM 42: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 42(1): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 24 February 2016, by section 190(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HM 42(1): replaced, on 29 March 2018 (with effect on 1 April 2010), by section 128(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 42 list of defined terms *attribution period*: inserted, on 29 March 2018 (with effect on 1 April 2010), by section 128(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HM 42 list of defined terms *notify*: inserted, on 2 June 2016, by section 74 of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

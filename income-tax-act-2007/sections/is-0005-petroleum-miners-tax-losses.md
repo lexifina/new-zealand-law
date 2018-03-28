@@ -4,7 +4,7 @@
 
 - **(1)** This section applies in a tax year in which a petroleum miner with a tax loss for the tax year—
 
-  - **(a)** relinquishes a petroleum permit for which they have a deduction under section DT 7 (Exploratory well expenditure); or
+  - **(a)** relinquishes a petroleum permit for which they have a deduction under section DT 5 (Petroleum development expenditure); or
 
   - **(b)** incurs expenditure on removal or restoration operations for which they have a deduction under section DT 16 (Removal or restoration operations).
 
@@ -30,4 +30,5 @@
 
 ## History
 
+- Section IS 5(1)﻿(a): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by section 147(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IS 5(2): substituted (with effect on 1 April 2008), on 7 December 2009, by section 71(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
