@@ -94,15 +94,15 @@ In Schedule 1, after clause 49(5), insert:
 
 ### Income Tax Act 2007 (2007 No 97)
 
-After section CF 1(1)﻿(f), insert:
+After section CF 1(1)﻿(f), insert:
 
 - **(fb)** a payment of earnings compensation under the Compensation for Live Organ Donors Act 2016:
 
-After section MA 7(2)﻿(b), insert:
+After section MA 7(2)﻿(b), insert:
 
 - **(bb)** a person who has a payment period under the Compensation for Live Organ Donors Act 2016 and is employed at the start of the period is treated as being employed during the period for the hours for which the person would have been employed during the period but for the organ donation:
 
-After section RD 5(1)﻿(b)﻿(iii), insert:
+After section RD 5(1)﻿(b)﻿(iii), insert:
 
 - **(iiib)** a payment of earnings compensation under the Compensation for Live Organ Donors Act 2016; and
 

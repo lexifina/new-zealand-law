@@ -12,7 +12,7 @@
 
   - **(a)** any amount that is treated as income from employment; or
 
-  - **(b)** any salary, wages, or other income to which section RD 3(2) to (4) of the Income Tax Act 2007 applies
+  - **(b)** any income to which section RD 3B or RD 3C of the Income Tax Act 2007 applies
 
   **employer**—
 
@@ -20,7 +20,7 @@
 
     - **(i)** any amount that, in relation to any other person, is treated as income from employment; and
 
-    - **(ii)** any salary, wages, or other income to which section RD 3(2) to (4) of the Income Tax Act 2007 applies; but
+    - **(ii)** any income to which section RD 3B or RD 3C of the Income Tax Act 2007 applies; but
 
   - **(b)** does not include a person who is an employer solely by reason of any of section RD 5(1)﻿(b)﻿(iii), (6)﻿(b) to (c), and (7) of the Income Tax Act 2007
 
@@ -37,3 +37,8 @@
   **tax year** has the meaning given by section YA 1 of the Income Tax Act 2007.
 
 - **(2)** For the purpose of defining the terms earnings as an employee, earnings as a self-employed person, and earnings as a shareholder-employee, sections 9 to 15 of the Accident Compensation Act 2001 must be read with the necessary modifications, including that references to the Corporation must be read as references to the Director-General.
+
+## History
+
+- Schedule 2 clause 1(1) *employee* paragraph (b): replaced (with effect on 30 March 2017), on 29 March 2018, by section 419(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 2 clause 1(1) *employer* paragraph (a)﻿(ii): replaced (with effect on 30 March 2017), on 29 March 2018, by section 419(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
