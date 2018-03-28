@@ -236,7 +236,7 @@
 
 - **(57)** In the definition of **petroleum development expenditure**, after paragraph (b)﻿(ii), insert:
 
-  - **(iii)** expenditure that relates to an amount for which a deduction is allowed under section DT 7B (Resuming commercial production: petroleum development expenditure), except as provided in that section
+  - **(iib)** expenditure that relates to an amount for which a deduction is allowed under section DT 7B (Resuming commercial production: petroleum development expenditure), except as provided in that section
 
 - **(58)** Repeal the definition of **petroleum mining company**.
 
