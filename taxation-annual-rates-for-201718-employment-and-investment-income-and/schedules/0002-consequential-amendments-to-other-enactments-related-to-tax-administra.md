@@ -1,0 +1,29 @@
+# Schedule 2: Consequential amendments to other enactments related to tax administration
+
+*Made under s 259*
+
+### Companies Act 1993
+
+In schedule 7, clause 1(2)﻿(aa), replace section 24Q with section 15ZB.
+
+### Education Act 1989
+
+In section 303(3F), in the definition of *standard tax*, replace section 24B with schedule 5, part A, clause 4, table row 1.
+
+### Housing Restructuring and Tenancy Matters Act 1992
+
+In section 2, in the definition of *standard tax*, replace section 24B with schedule 5, part A, clause 4, table row 1.
+
+### Insolvency Act 2006
+
+In section 274(2)﻿(aa), replace section 24Q with section 15ZB.
+
+### New Zealand Superannuation and Retirement Income Act 2001
+
+In section 15(1), in the definition of *standard tax,* replace section 24B with schedule 5, part A, clause 4, table row 1.
+
+In schedule 1, item 3, replace section 24B with schedule 5, part A, clause 4, table row 1.
+
+### Veterans’ Support Act 2014
+
+In section 170(2), in the definition of *standard tax*, replace section 24B with schedule 5, part A, clause 4, table row 1.

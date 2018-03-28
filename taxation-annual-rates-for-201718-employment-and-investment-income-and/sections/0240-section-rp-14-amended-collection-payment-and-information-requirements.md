@@ -1,0 +1,17 @@
+# Section 240: Section RP 14 amended (Collection, payment, and information requirements)
+
+- **(1)** In section RP 14(ab), replace section 24Q with section 15ZB.
+
+- **(2)** Replace section RP 14(b) with:
+
+  - **(b)** provide the relevant employment income information to the Commissioner under subpart 3C of that Act in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
+
+- **(3)** Repeal section RP 14(c).
+
+- **(4)** In section RP 14(d), replace section 24 of the Tax Administration Act 1994 with section 22AA of that Act.
+
+- **(5)** In section RP 14, in the list of defined terms,—
+
+  - **(a)** insert employment income information:
+
+  - **(b)** delete employer monthly schedule and PAYE income payment form.

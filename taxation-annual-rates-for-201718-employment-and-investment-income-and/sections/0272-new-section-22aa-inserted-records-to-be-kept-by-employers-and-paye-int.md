@@ -1,0 +1,17 @@
+# Section 272: New section 22AA inserted (Records to be kept by employers and PAYE intermediaries)
+
+After section 22, insert:
+
+## 22AA: Records to be kept by employers and PAYE intermediaries
+
+- **(1)** An employer who makes a PAYE income payment to an employee must keep proper records in English relating to the payment, the amount of tax withheld for the payment, and the other items of information set out in schedule 3, table 1, as required under this Act, the Child Support Act 1991, the KiwiSaver Act 2006, or the Student Loan Scheme Act 2011.
+
+- **(2)** A person acting as a PAYE intermediary for an employer must keep proper records relating to their activity as a PAYE intermediary in relation to an employee of the employer.
+
+- **(3)** An employer or PAYE intermediary must take reasonable steps to ensure the safe-keeping of their records for a period of not less than 7 years after the making of the payments to which the records relate, except to the extent to which—
+
+  - **(a)** the Commissioner has notified the employer or PAYE intermediary that retention is not required; or
+
+  - **(b)** the employer or PAYE intermediary has delivered the records to the Commissioner as required by this Act or the Income Tax Act 2007.
+
+- **(4)** On application by the person, the Commissioner may authorise the keeping of records under this section in a language other than English.
