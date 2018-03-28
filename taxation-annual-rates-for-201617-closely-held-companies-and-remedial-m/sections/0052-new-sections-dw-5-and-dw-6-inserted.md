@@ -1,6 +1,6 @@
 # Section 52: New sections DW 5 and DW 6 inserted
 
-- **(1)** After section DW 4, insert:
+- **(1)** After section DW 4, insert:
 
 ## DW 5: Aircraft operators: aircraft engines and aircraft engine overhauls
 

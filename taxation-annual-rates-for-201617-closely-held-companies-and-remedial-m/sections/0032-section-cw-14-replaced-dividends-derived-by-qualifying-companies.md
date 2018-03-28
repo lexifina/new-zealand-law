@@ -1,6 +1,6 @@
 # Section 32: Section CW 14 replaced (Dividends derived by qualifying companies)
 
-- **(1)** Replace section CW 14 with:
+- **(1)** Replace section CW 14 with:
 
 ## CW 14: Dividends derived by qualifying companies
 

@@ -1,6 +1,6 @@
 # Section 146: New section HZ 8 inserted (Retrospective transitional provision for market valuation under section HB 4)
 
-After section HZ 7, insert:
+After section HZ 7, insert:
 
 ## HZ 8: Retrospective transitional provision for market valuation under section HB 4
 

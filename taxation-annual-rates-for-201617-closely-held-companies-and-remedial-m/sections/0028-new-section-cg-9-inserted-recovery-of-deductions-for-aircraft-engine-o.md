@@ -1,6 +1,6 @@
 # Section 28: New section CG 9 inserted (Recovery of deductions for aircraft engine overhaul)
 
-After section CG 8, insert:
+After section CG 8, insert:
 
 ## CG 9: Recovery of deductions for aircraft engine overhaul
 

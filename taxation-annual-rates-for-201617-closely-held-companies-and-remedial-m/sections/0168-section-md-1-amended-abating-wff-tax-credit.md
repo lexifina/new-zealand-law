@@ -1,6 +1,6 @@
 # Section 168: Section MD 1 amended (Abating WFF tax credit)
 
-- **(1)** Replace section MD 1(3)﻿(c) with:
+- **(1)** Replace section MD 1(3)﻿(c) with:
 
   - **(c)** *parental tax credit* is the total amount, for the entitlement period, of parental tax credit calculated using—
 
@@ -8,7 +8,7 @@
 
     - **(ii)** the formula in section MD 12B(2), if section MD 12B applies, and if the entitlement period includes the day described in section MD 12B(3)﻿(a)﻿(i) or (ii):
 
-- **(2)** Replace section MD 1(3)﻿(d) with:
+- **(2)** Replace section MD 1(3)﻿(d) with:
 
   - **(d)** *credit abatement* is the total amount, for the entitlement period, of—
 

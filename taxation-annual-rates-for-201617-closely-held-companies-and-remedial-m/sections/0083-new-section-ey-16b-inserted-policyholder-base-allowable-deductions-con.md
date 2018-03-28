@@ -1,6 +1,6 @@
 # Section 83: New section EY 16B inserted (Policyholder base allowable deductions: consideration for investment management services)
 
-- **(1)** After section EY 16, insert:
+- **(1)** After section EY 16, insert:
 
 ## EY 16B: Policyholder base allowable deductions: consideration for investment management services
 

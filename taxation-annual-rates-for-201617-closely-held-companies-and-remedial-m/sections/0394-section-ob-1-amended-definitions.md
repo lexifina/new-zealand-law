@@ -1,6 +1,6 @@
 # Section 394: Section OB 1 amended (Definitions)
 
-- **(1)** This section amends section OB 1.
+- **(1)** This section amends section OB 1.
 
 - **(2)** Insert, in appropriate alphabetical order:
 

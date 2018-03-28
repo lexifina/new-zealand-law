@@ -1,6 +1,6 @@
 # Section 261: New sections RD 3B and RD 3C inserted
 
-After section RD 3, insert:
+After section RD 3, insert:
 
 ## RD 3B: Shareholders who are employees, for some companies: income other than PAYE
 

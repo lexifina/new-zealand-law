@@ -1,6 +1,6 @@
 # Section 163: Section LP 3 amended (Use of remaining credits)
 
-- **(1)** Replace section LP 3(1) to (4) with:
+- **(1)** Replace section LP 3(1) to (4) with:
 
 ### When this section applies
 

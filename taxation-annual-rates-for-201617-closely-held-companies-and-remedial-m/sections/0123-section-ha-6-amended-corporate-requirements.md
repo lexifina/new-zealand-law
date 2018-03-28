@@ -1,6 +1,6 @@
 # Section 123: Section HA 6 amended (Corporate requirements)
 
-- **(1)** After section HA 6(2), insert:
+- **(1)** After section HA 6(2), insert:
 
 ### Exclusion: loss of continuity
 
@@ -19,6 +19,6 @@
 
     **QC continuity period** means the period starting on the day that the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 receives the Royal assent and ending on the last day in the income year.
 
-- **(2)** In section HA 6, list of defined terms, insert close relative, market value interest, minimum QC interest, QC continuity period, and voting interest.
+- **(2)** In section HA 6, list of defined terms, insert close relative, market value interest, minimum QC interest, QC continuity period, and voting interest.
 
 - **(3)** Subsection (1) applies for the 2017–18 and later income years.

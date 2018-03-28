@@ -1,6 +1,6 @@
 # Section 115: Section FO 18 amended (When amalgamating companies are parties to financial arrangement)
 
-Replace section FO 18(1) with:
+Replace section FO 18(1) with:
 
 ### When this section applies
 

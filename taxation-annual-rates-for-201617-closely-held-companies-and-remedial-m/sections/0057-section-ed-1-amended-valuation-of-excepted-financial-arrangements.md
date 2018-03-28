@@ -1,6 +1,6 @@
 # Section 57: Section ED 1 amended (Valuation of excepted financial arrangements)
 
-- **(1)** After section ED 1(4), insert:
+- **(1)** After section ED 1(4), insert:
 
 ### Valuation when disposal of shares acquired under taxable bonus issue
 

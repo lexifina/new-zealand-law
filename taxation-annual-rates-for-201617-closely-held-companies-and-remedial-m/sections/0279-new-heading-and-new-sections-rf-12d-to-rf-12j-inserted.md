@@ -1,6 +1,6 @@
 # Section 279: New heading and new sections RF 12D to RF 12J inserted
 
-After section RF 12C, insert:
+After section RF 12C, insert:
 
 ### Certain financial arrangements involving related-party debt
 

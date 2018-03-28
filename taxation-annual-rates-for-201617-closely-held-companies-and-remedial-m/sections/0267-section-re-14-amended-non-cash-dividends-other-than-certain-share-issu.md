@@ -1,6 +1,6 @@
 # Section 267: Section RE 14 amended (Non-cash dividends other than certain share issues)
 
-- **(1)** After section RE 14(1), insert:
+- **(1)** After section RE 14(1), insert:
 
 ### When this section does not apply
 
@@ -12,8 +12,8 @@
 
     - **(c)** the requirements of section RE 14B are met.
 
-- **(2)** In section RE 14(3)﻿(c)﻿(ii), replace dividend: with dividend.
+- **(2)** In section RE 14(3)﻿(c)﻿(ii), replace dividend: with dividend.
 
-- **(3)** Repeal section RE 14(3)﻿(c)﻿(iii).
+- **(3)** Repeal section RE 14(3)﻿(c)﻿(iii).
 
-- **(4)** In section RE 14, list of defined terms, delete FDP credit.
+- **(4)** In section RE 14, list of defined terms, delete FDP credit.

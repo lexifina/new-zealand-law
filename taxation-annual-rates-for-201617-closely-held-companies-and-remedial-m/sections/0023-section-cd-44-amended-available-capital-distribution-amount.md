@@ -1,12 +1,12 @@
 # Section 23: Section CD 44 amended (Available capital distribution amount)
 
-- **(1)** After section CD 44(8), insert:
+- **(1)** After section CD 44(8), insert:
 
 ### Capital gain amount: consideration when debt forgiven within economic group
 
   - **(8B)** The amount of a debt to which section EW 46C (Consideration when debt forgiven within economic group) applies does not give rise to a capital gain amount if section CD 43(6D) does not apply to it.
 
-- **(2)** Replace section CD 44(9) with:
+- **(2)** Replace section CD 44(9) with:
 
 ### When capital losses arise
 
@@ -20,9 +20,9 @@
 
   - **(9BA)** The capital loss amount for a disposal referred to in subsection (9) is equal to the deficit referred to in that subsection for the disposal.
 
-- **(3)** In section CD 44(10B), replace subsection (10C) with subsections (7)﻿(c) and (10C).
+- **(3)** In section CD 44(10B), replace subsection (10C) with subsections (7)﻿(c) and (10C).
 
-- **(4)** Replace section CD 44(10B) and (10C) with:
+- **(4)** Replace section CD 44(10B) and (10C) with:
 
 ### Company common interest transactions
 
@@ -58,11 +58,11 @@
 
   - **(10E)** Subsection (10B) is overridden by subsection (7)﻿(c).
 
-- **(5)** Repeal section CD 44(14B).
+- **(5)** Repeal section CD 44(14B).
 
-- **(6)** In section CD 44, list of defined terms, insert adjusted tax value and depreciable property.
+- **(6)** In section CD 44, list of defined terms, insert adjusted tax value and depreciable property.
 
-- **(7)** In section CD 44, list of defined terms, insert group of persons, market value circumstance, market value interest, and voting interest.
+- **(7)** In section CD 44, list of defined terms, insert group of persons, market value circumstance, market value interest, and voting interest.
 
 - **(8)** Subsection (1) applies for a person for the 2008–09 and later income years, except for an income year before the 2015–16 income year for which the person takes a tax position in a return of income that is inconsistent with the amendment made by subsection (1).
 

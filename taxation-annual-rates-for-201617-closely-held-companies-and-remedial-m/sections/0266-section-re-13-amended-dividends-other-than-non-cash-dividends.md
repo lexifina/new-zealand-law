@@ -1,6 +1,6 @@
 # Section 266: Section RE 13 amended (Dividends other than non-cash dividends)
 
-- **(1)** After section RE 13(1), insert:
+- **(1)** After section RE 13(1), insert:
 
 ### When this section does not apply
 
@@ -12,8 +12,8 @@
 
     - **(c)** the requirements of section RE 14B are met.
 
-- **(2)** In section RE 13(3)﻿(c)﻿(ii), replace dividend: with dividend.
+- **(2)** In section RE 13(3)﻿(c)﻿(ii), replace dividend: with dividend.
 
-- **(3)** Repeal section RE 13(3)﻿(c)﻿(iii).
+- **(3)** Repeal section RE 13(3)﻿(c)﻿(iii).
 
-- **(4)** In section RE 13, list of defined terms, delete FDP credit.
+- **(4)** In section RE 13, list of defined terms, delete FDP credit.

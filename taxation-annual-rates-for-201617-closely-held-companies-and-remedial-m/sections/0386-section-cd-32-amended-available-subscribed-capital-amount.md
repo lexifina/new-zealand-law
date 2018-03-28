@@ -1,6 +1,6 @@
 # Section 386: Section CD 32 amended (Available subscribed capital amount)
 
-- **(1)** After section CD 32(10), insert:
+- **(1)** After section CD 32(10), insert:
 
 ### When subsection (10D) applies
 
@@ -35,6 +35,6 @@
 
       - **(ii)** the calculation company’s market value interest in the creditor’s debtor, if there is a market value circumstance.
 
-- **(2)** In section CD 32, list of defined terms, insert market value circumstance, market value interest, non-resident company, and voting interest.
+- **(2)** In section CD 32, list of defined terms, insert market value circumstance, market value interest, non-resident company, and voting interest.
 
 - **(3)** Subsection (1) applies for the 2006–07 and later income years, except for income years before the 2008–09 income year for which a person has taken a tax position in a return of income that is inconsistent with the amendment made by subsection (1).

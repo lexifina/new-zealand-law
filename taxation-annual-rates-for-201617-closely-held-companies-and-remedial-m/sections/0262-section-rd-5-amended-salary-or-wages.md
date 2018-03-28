@@ -1,6 +1,6 @@
 # Section 262: Section RD 5 amended (Salary or wages)
 
-Replace section RD 5(5) with:
+Replace section RD 5(5) with:
 
 ### Payments to Governor-General, members of Parliament, and other office holders
 

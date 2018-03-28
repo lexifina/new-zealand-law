@@ -1,6 +1,6 @@
 # Section 151: Section IE 3 replaced (Treatment of tax losses by amalgamated company)
 
-- **(1)** Replace section IE 3 with:
+- **(1)** Replace section IE 3 with:
 
 ## IE 3: Treatment of tax losses by amalgamated company
 

@@ -1,6 +1,6 @@
 # Section 166: New section MB 14 inserted (Remission income of discharged bankrupt excluded)
 
-- **(1)** After section MB 13, insert:
+- **(1)** After section MB 13, insert:
 
 ## MB 14: Remission income of discharged bankrupt excluded
 

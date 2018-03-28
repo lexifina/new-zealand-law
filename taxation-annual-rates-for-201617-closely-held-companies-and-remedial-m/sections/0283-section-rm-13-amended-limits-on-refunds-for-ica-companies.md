@@ -1,6 +1,6 @@
 # Section 283: Section RM 13 amended (Limits on refunds for ICA companies)
 
-Replace section RM 13(3) with:
+Replace section RM 13(3) with:
 
 ### Limits when company has extension of time for filing return
 

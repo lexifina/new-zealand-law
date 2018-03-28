@@ -1,6 +1,6 @@
 # Section 148: New section IA 3B inserted (Tax losses and procedures under Insolvency Act 2006)
 
-- **(1)** After section IA 3, insert:
+- **(1)** After section IA 3, insert:
 
 ## IA 3B: Tax losses and procedures under Insolvency Act 2006
 

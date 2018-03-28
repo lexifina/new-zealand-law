@@ -1,6 +1,6 @@
 # Section 389: New section DV 10C inserted (Cost base for shares when debt forgiven within economic group)
 
-- **(1)** After section DV 10B, insert:
+- **(1)** After section DV 10B, insert:
 
 ## DV 10C: Cost base for shares when debt forgiven within economic group
 

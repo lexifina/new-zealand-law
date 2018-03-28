@@ -1,6 +1,6 @@
 # Section 44: New section CZ 34 inserted (Income arising from tax accounting provision for aircraft engine overhauls)
 
-After section CZ 33, insert:
+After section CZ 33, insert:
 
 ## CZ 34: Income arising from tax accounting provision for aircraft engine overhauls
 

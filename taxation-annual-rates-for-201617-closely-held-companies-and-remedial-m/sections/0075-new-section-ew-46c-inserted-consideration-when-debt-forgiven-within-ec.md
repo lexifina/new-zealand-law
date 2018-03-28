@@ -1,6 +1,6 @@
 # Section 75: New section EW 46C inserted (Consideration when debt forgiven within economic group)
 
-- **(1)** After section EW 46B, insert:
+- **(1)** After section EW 46B, insert:
 
 ## EW 46C: Consideration when debt forgiven within economic group
 

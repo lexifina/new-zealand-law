@@ -1,6 +1,6 @@
 # Section 92: New section EZ 23BC inserted (Property acquired after depreciable property affected by Hurunui/Kaikōura earthquakes)
 
-- **(1)** After section EZ 23BB, insert:
+- **(1)** After section EZ 23BB, insert:
 
 ## EZ 23BC: Property acquired after depreciable property affected by Hurunui/Kaikōura earthquakes
 

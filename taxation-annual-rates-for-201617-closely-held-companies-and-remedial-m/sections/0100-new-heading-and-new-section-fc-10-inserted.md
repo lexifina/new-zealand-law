@@ -1,6 +1,6 @@
 # Section 100: New heading and new section FC 10 inserted
 
-After section FC 9, insert:
+After section FC 9, insert:
 
 ### Bankruptcy or insolvency of person under Insolvency Act 2006
 

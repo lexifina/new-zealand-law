@@ -35,24 +35,24 @@
 
       - **(ii)** the calculation company’s market value interest in the creditor’s debtor, if there is a market value circumstance.
 
-- **(2)** In section CD 43(7), replace the heading with *Subscriptions amount: exclusions for bonus issues*.
+- **(2)** In section CD 43(7), replace the heading with *Subscriptions amount: exclusions for bonus issues*.
 
-- **(3)** In section CD 43(7)﻿(a), replace applies; or with applies:.
+- **(3)** In section CD 43(7)﻿(a), replace applies; or with applies:.
 
-- **(4)** After section CD 43(7)﻿(a), insert:
+- **(4)** After section CD 43(7)﻿(a), insert:
 
   - **(ab)** an amount for an imputation credit attached to the dividend arising from a taxable bonus issue if subsection (6)﻿(b) applies:
 
-- **(5)** Repeal section CD 43(8)﻿(a)﻿(ii).
+- **(5)** Repeal section CD 43(8)﻿(a)﻿(ii).
 
-- **(6)** In section CD 43(27)﻿(a), delete or FDP credit.
+- **(6)** In section CD 43(27)﻿(a), delete or FDP credit.
 
-- **(7)** Replace section CD 43(27)﻿(b) with:
+- **(7)** Replace section CD 43(27)﻿(b) with:
 
   - **(b)** *actual ratio* is the imputation ratio of the dividend (section OZ 13 (Fully credited dividends: modifying actual ratio) may apply to modify this paragraph):
 
-- **(8)** In section CD 43, list of defined terms, delete FDP, FDP credit, and FDP ratio.
+- **(8)** In section CD 43, list of defined terms, delete FDP, FDP credit, and FDP ratio.
 
-- **(9)** In section CD 43, list of defined terms, insert market value circumstance, market value interest, non-resident company, and voting interest.
+- **(9)** In section CD 43, list of defined terms, insert market value circumstance, market value interest, non-resident company, and voting interest.
 
 - **(10)** Subsection (1) applies for a person for the 2008–09 and later income years, except for an income year before the 2015–16 income year for which the person takes a tax position in a return of income that is inconsistent with the amendment made by subsection (1).

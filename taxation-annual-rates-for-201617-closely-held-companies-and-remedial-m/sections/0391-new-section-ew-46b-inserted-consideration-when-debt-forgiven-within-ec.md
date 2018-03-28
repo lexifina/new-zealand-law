@@ -1,6 +1,6 @@
 # Section 391: New section EW 46B inserted (Consideration when debt forgiven within economic group)
 
-- **(1)** After section EW 46, insert:
+- **(1)** After section EW 46, insert:
 
 ## EW 46B: Consideration when debt forgiven within economic group
 

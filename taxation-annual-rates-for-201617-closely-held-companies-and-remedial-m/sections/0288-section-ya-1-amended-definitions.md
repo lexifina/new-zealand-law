@@ -1,6 +1,6 @@
 # Section 288: Section YA 1 amended (Definitions)
 
-- **(1)** This section amends section YA 1.
+- **(1)** This section amends section YA 1.
 
 - **(2)** Insert, in appropriate alphabetical order:
 

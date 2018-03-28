@@ -1,6 +1,6 @@
 # Section 71: Section EW 8 amended (Election to treat certain excepted financial arrangements as financial arrangements)
 
-- **(1)** Replace section EW 8(1), other than the heading, with:
+- **(1)** Replace section EW 8(1), other than the heading, with:
 
   - **(1)** A person may choose to treat as financial arrangements—
 

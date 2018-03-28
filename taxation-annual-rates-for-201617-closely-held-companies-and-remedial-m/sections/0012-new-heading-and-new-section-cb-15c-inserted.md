@@ -1,6 +1,6 @@
 # Section 12: New heading and new section CB 15C inserted
 
-After section CB 15B, insert:
+After section CB 15B, insert:
 
 ### Exclusions for bodies controlled by local authorities
 

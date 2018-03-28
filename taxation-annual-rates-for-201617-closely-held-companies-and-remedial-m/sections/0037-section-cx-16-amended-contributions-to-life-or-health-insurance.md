@@ -1,6 +1,6 @@
 # Section 37: Section CX 16 amended (Contributions to life or health insurance)
 
-- **(1)** Replace section CX 16(3) with:
+- **(1)** Replace section CX 16(3) with:
 
 ### Meaning of specified insurance premium
 
@@ -12,10 +12,10 @@
 
     - **(c)** insurance against accident, disease, or sickness, whether fatal or not, suffered by the employee, their spouse, civil union partner, or de facto partner, or their child.
 
-- **(2)** Repeal section CX 16(4).
+- **(2)** Repeal section CX 16(4).
 
-- **(3)** Repeal section CX 16(5).
+- **(3)** Repeal section CX 16(5).
 
-- **(4)** Repeal section CX 16(6).
+- **(4)** Repeal section CX 16(6).
 
-- **(5)** In section CX 16, list of defined terms, insert de facto partner and premium.
+- **(5)** In section CX 16, list of defined terms, insert de facto partner and premium.

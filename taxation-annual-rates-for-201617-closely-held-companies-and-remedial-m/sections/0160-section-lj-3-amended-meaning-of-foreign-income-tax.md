@@ -1,6 +1,6 @@
 # Section 160: Section LJ 3 amended (Meaning of foreign income tax)
 
-Replace section LJ 3, other than the heading, with:
+Replace section LJ 3, other than the heading, with:
 
 For the purposes of this Part, **foreign income tax** means—
 

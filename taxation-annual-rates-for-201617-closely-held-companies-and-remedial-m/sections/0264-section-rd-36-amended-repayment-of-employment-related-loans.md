@@ -1,6 +1,6 @@
 # Section 264: Section RD 36 amended (Repayment of employment-related loans)
 
-- **(1)** Replace section RD 36(2)﻿(b) with:
+- **(1)** Replace section RD 36(2)﻿(b) with:
 
   - **(b)** the amount payable by the company is—
 
@@ -8,7 +8,7 @@
 
     - **(ii)** a fully-imputed dividend; and
 
-- **(2)** In section RD 36, list of defined terms, insert fully-imputed dividend.
+- **(2)** In section RD 36, list of defined terms, insert fully-imputed dividend.
 
 - **(3)** For the 2008–09 income year or a later income year ending before the date (the *introduction date*) on which the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Bill is introduced, a person is not permitted to take a tax position that relies on the amendment made by subsection (1) if the person takes a tax position for the income year—
 

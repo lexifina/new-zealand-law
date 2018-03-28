@@ -1,6 +1,6 @@
 # Section 194: New section OB 19B inserted (ICA transfer to loss-using group company)
 
-- **(1)** After section OB 19, insert:
+- **(1)** After section OB 19, insert:
 
 ## OB 19B: ICA transfer to loss-using group company
 

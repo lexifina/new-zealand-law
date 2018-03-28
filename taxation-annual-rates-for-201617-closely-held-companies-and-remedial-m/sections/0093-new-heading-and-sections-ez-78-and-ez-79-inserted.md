@@ -1,6 +1,6 @@
 # Section 93: New heading and sections EZ 78 and EZ 79 inserted
 
-- **(1)** After section EZ 77, insert:
+- **(1)** After section EZ 77, insert:
 
 ### Damage from Hurunui/Kaikōura earthquakes
 

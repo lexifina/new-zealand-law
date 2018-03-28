@@ -1,6 +1,6 @@
 # Section 388: New section CX 17B inserted (Transport in vehicle other than motor vehicle)
 
-- **(1)** After section CX 17, insert:
+- **(1)** After section CX 17, insert:
 
 ## CX 17B: Transport in vehicle other than motor vehicle
 

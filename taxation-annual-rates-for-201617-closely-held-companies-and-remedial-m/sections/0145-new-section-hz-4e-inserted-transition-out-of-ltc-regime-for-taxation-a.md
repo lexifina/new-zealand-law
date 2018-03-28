@@ -1,6 +1,6 @@
 # Section 145: New section HZ 4E inserted (Transition out of LTC regime for Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017)
 
-After section HZ 4D, insert:
+After section HZ 4D, insert:
 
 ## HZ 4E: Transition out of LTC regime for Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017
 

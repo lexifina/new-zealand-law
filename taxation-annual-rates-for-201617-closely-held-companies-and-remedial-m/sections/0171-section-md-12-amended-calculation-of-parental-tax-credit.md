@@ -1,6 +1,6 @@
 # Section 171: Section MD 12 amended (Calculation of parental tax credit)
 
-- **(1)** In section MD 12(1), after section MD 11, insert in an entitlement period.
+- **(1)** In section MD 12(1), after section MD 11, insert in an entitlement period.
 
 - **(2)** Replace section MD 12(3)﻿(b) with:
 
@@ -10,7 +10,7 @@
 
     - **(ii)** for which the person meets the requirements of section MD 11.
 
-- **(3)** After section MD 12(4), insert:
+- **(3)** After section MD 12(4), insert:
 
 ### Modification where 56-day period crosses 2 tax years and credit paid in lump sum
 
@@ -24,10 +24,10 @@
 
     - **(b)** the formula in subsection (2) should not be used to calculate an amount of parental tax credit for the days described in paragraph (a), except for the purposes of determining the amount of parental tax credit for the single day described in section MD 12B(3)﻿(a)﻿(ii).
 
-- **(4)** In the heading to section MD 12(5), replace *56-day* with *70-day*.
+- **(4)** In the heading to section MD 12(5), replace *56-day* with *70-day*.
 
-- **(5)** In section MD 12(5), before paragraph (a), replace 56-day with 70-day.
+- **(5)** In section MD 12(5), before paragraph (a), replace 56-day with 70-day.
 
-- **(6)** In section MD 12, list of defined terms, insert entitlement period and tax year.
+- **(6)** In section MD 12, list of defined terms, insert entitlement period and tax year.
 
 - **(7)** Subsections (4) and (5) apply for dependent children born on or after 1 April 2015.

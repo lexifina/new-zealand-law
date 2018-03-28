@@ -1,16 +1,16 @@
 # Section 295: Section YD 5 amended (Apportionment of income derived partly in New Zealand)
 
-- **(1)** In section YD 5(1)﻿(c), replace person in New Zealand. with person in New Zealand; or.
+- **(1)** In section YD 5(1)﻿(c), replace person in New Zealand. with person in New Zealand; or.
 
-- **(2)** After section YD 5(1)﻿(c), insert:
+- **(2)** After section YD 5(1)﻿(c), insert:
 
   - **(d)** interest or a redemption payment is derived from money lent outside New Zealand to a New Zealand resident (the *borrower*) for the purposes of a business they carry on outside New Zealand through a fixed establishment outside New Zealand and through which the borrower lends money to another New Zealand resident.
 
-- **(3)** In section YD 5(1B), replace YD 4(2) and (3), in each place where it appears, with YD 4(2), (3), and (11)﻿(b)﻿(i).
+- **(3)** In section YD 5(1B), replace YD 4(2) and (3), in each place where it appears, with YD 4(2), (3), and (11)﻿(b)﻿(i).
 
-- **(4)** In section YD 5(2), replace The amount of income with Subject to subsection (4), the amount of income.
+- **(4)** In section YD 5(2), replace The amount of income with Subject to subsection (4), the amount of income.
 
-- **(5)** After section YD 5(3), insert:
+- **(5)** After section YD 5(3), insert:
 
 ### First formula: Apportionment of income from interest or redemption payment
 
@@ -66,4 +66,4 @@
 > NZ Sub UK Branch calculates the apportionment of income from interest in section YD 5(4) as: 0.75 x NZ$60m = NZ$45m.
 > Therefore, NZ$45m of the interest payment on 31 January 2019 has a New Zealand source, so NZ Sub UK Branch pays AIL of $900,000 which is included in its AIL return for January 2019.
 
-- **(6)** In section YD 5, list of defined terms, insert financial arrangement, fixed establishment, income year, interest, loan, money lent, New Zealand resident, pay, redemption payment, and source in New Zealand.
+- **(6)** In section YD 5, list of defined terms, insert financial arrangement, fixed establishment, income year, interest, loan, money lent, New Zealand resident, pay, redemption payment, and source in New Zealand.

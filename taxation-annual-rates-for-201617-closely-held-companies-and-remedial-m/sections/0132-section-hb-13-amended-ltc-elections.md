@@ -1,6 +1,6 @@
 # Section 132: Section HB 13 amended (LTC elections)
 
-After section HB 13(5), insert:
+After section HB 13(5), insert:
 
 ### Valuation transfer
 

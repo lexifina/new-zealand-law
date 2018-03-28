@@ -1,6 +1,6 @@
 # Section 213: New heading and new sections OB 83 and OB 84 inserted
 
-- **(1)** After section OB 82, insert:
+- **(1)** After section OB 82, insert:
 
 ### Election by group company for transfer of imputation credits with transfer of tax loss
 

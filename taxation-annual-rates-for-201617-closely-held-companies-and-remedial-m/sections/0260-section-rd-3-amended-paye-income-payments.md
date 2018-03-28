@@ -1,10 +1,10 @@
 # Section 260: Section RD 3 amended (PAYE income payments)
 
-- **(1)** In section RD 3(1)﻿(b)﻿(ii), replace subsection (2) with section RD 3B or RD 3C.
+- **(1)** In section RD 3(1)﻿(b)﻿(ii), replace subsection (2) with section RD 3B or RD 3C.
 
-- **(2)** Repeal section RD 3(2) to (4).
+- **(2)** Repeal section RD 3(2) to (4).
 
-- **(3)** Replace section RD 3(5) with:
+- **(3)** Replace section RD 3(5) with:
 
 ### If questions arise
 

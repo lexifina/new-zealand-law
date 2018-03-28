@@ -1,6 +1,6 @@
 # Section 53: New sections DZ 22 and DZ 23 inserted
 
-- **(1)** After section DZ 21, insert:
+- **(1)** After section DZ 21, insert:
 
 ## DZ 22: Aircraft maintenance: aircraft engines acquired before 2017–18 income year
 

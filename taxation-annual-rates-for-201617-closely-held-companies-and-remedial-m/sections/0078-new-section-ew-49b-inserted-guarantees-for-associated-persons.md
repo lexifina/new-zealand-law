@@ -1,6 +1,6 @@
 # Section 78: New section EW 49B inserted (Guarantees for associated persons)
 
-- **(1)** After section EW 49, insert:
+- **(1)** After section EW 49, insert:
 
 ## EW 49B: Guarantees for associated persons
 

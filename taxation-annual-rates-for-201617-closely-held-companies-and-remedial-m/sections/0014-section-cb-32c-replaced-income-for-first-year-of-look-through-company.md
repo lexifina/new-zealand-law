@@ -1,6 +1,6 @@
 # Section 14: Section CB 32C replaced (Income for first year of look-through company)
 
-- **(1)** Replace section CB 32C with:
+- **(1)** Replace section CB 32C with:
 
 ## CB 32C: Dividend income for first year of look-through company
 

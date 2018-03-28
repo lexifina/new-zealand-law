@@ -1,6 +1,6 @@
 # Section 91: New section EZ 23BA inserted (Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased)
 
-- **(1)** After section EZ 23, insert:
+- **(1)** After section EZ 23, insert:
 
 ## EZ 23BA: Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased
 

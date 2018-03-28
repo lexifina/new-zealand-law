@@ -1,6 +1,6 @@
 # Section 287: New heading and new section RZ 13 inserted
 
-After section RZ 12, insert:
+After section RZ 12, insert:
 
 ### Non-resident financial arrangement income
 

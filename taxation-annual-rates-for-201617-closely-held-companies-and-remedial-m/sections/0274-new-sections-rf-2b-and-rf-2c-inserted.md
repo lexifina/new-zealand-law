@@ -1,6 +1,6 @@
 # Section 274: New sections RF 2B and RF 2C inserted
 
-After section RF 2, insert:
+After section RF 2, insert:
 
 ## RF 2B: Non-resident financial arrangement income: outline and concepts
 

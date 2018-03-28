@@ -1,12 +1,12 @@
 # Section 169: Section MD 2 amended (Calculating net contributions to credits)
 
-- **(1)** Replace section MD 2(3), other than the heading, with:
+- **(1)** Replace section MD 2(3), other than the heading, with:
 
   - **(3)** For the purposes of subsection (2)﻿(c)﻿(iii) and sections MD 1(3)﻿(d)﻿(i) and MD 16(3)﻿(a), the amount of family credit abatement for an entitlement period applied to reduce the amount of parental tax credit for that entitlement period is calculated using the formula—
 
 > (entitlement period abatement amount − amount used) × 365 ÷ 70.
 
-- **(2)** Replace section MD 2(4), other than the heading, with:
+- **(2)** Replace section MD 2(4), other than the heading, with:
 
   - **(4)** In the formula,—
 

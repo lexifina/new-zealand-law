@@ -2,17 +2,17 @@
 
 - **(1)** This section provides for the application of—
 
-  - **(a)** section 15, which amends section CC 4:
+  - **(a)** section 15, which amends section CC 4:
 
-  - **(b)** section 72, which amends section EW 11:
+  - **(b)** section 72, which amends section EW 11:
 
-  - **(c)** section 101(1), which amends section FE 2:
+  - **(c)** section 101(1), which amends section FE 2:
 
-  - **(d)** section 102, which amends section FE 4:
+  - **(d)** section 102, which amends section FE 4:
 
-  - **(e)** section 272, which amends section RF 1:
+  - **(e)** section 272, which amends section RF 1:
 
-  - **(f)** section 273(1), (2), (5), and (6), which amends section RF 2:
+  - **(f)** section 273(1), (2), (5), and (6), which amends section RF 2:
 
   - **(g)** section 274, which inserts new sections RF 2B and RF 2C:
 
@@ -20,11 +20,11 @@
 
   - **(i)** section 287, which inserts new section RZ 13:
 
-  - **(j)** section 288(8), (31), (43), (53), (54), (68), (72), (73), (75), (79), and (96), which amends, in section YA 1, the definitions of **balance date**, **expenditure**, **foreign bank**, **interest**, **money lent**, **non-resident financial arrangement income**, **non-resident owning body**, **NRFAI due date**, **pay**, and **related-party debt**:
+  - **(j)** section 288(8), (31), (43), (53), (54), (68), (72), (73), (75), (79), and (96), which amends, in section YA 1, the definitions of **balance date**, **expenditure**, **foreign bank**, **interest**, **money lent**, **non-resident financial arrangement income**, **non-resident owning body**, **NRFAI due date**, **pay**, and **related-party debt**:
 
-  - **(k)** section 294, which amends section YD 4:
+  - **(k)** section 294, which amends section YD 4:
 
-  - **(l)** section 295, which amends section YD 5.
+  - **(l)** section 295, which amends section YD 5.
 
 - **(2)** Subject to subsections (3) to (7), the provisions set out in subsection (1) apply, for a person and a financial arrangement,—
 

@@ -1,6 +1,6 @@
 # Section 117: New section FO 21 inserted (When amalgamating companies are parties to financial arrangements: economic groups)
 
-After section FO 20, insert:
+After section FO 20, insert:
 
 ## FO 21: When amalgamating companies are parties to financial arrangements: economic groups
 

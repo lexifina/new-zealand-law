@@ -1,6 +1,6 @@
 # Section 51: New section DV 18B inserted (Cost base for shares when debt forgiven within economic group)
 
-- **(1)** After section DV 18, insert:
+- **(1)** After section DV 18, insert:
 
 ## DV 18B: Cost base for shares when debt forgiven within economic group
 

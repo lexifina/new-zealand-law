@@ -1,8 +1,8 @@
 # Section 88: Section EY 25 amended (Premium smoothing reserving amount: non-participation policies not annuities)
 
-- **(1)** In section EY 25(3)﻿(a), replace proportion: with proportion; and.
+- **(1)** In section EY 25(3)﻿(a), replace proportion: with proportion; and.
 
-- **(2)** Replace section EY 25(3) with:
+- **(2)** Replace section EY 25(3) with:
 
 ### Reserving amount: calculation
 
@@ -14,7 +14,7 @@
 
     - **(c)** the amount in the premium smoothing reserve does not include amounts for policies for which all obligations have ceased.
 
-- **(3)** Replace section EY 25(6), other than the heading, with:
+- **(3)** Replace section EY 25(6), other than the heading, with:
 
   - **(6)** In this section, **expected life risk proportion** means, for life insurance policies in a class of policies and an income year, the proportion of the premiums that fairly reflects the proportion of the life risk and the life risk renewal expenses, for the term of the policy, expected to be borne in the income year and is determined from the corresponding proportions calculated, for each PSR period that begins, continues, or ends in the income year,—
 

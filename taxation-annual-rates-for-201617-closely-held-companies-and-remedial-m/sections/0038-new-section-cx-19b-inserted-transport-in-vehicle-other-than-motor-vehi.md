@@ -1,6 +1,6 @@
 # Section 38: New section CX 19B inserted (Transport in vehicle other than motor vehicle)
 
-- **(1)** After section CX 19, insert:
+- **(1)** After section CX 19, insert:
 
 ## CX 19B: Transport in vehicle other than motor vehicle
 

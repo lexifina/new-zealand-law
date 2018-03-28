@@ -1,6 +1,6 @@
 # Section 85: New section EY 19B inserted (Shareholder base income: consideration credited for investment management services)
 
-- **(1)** After section EY 19, insert:
+- **(1)** After section EY 19, insert:
 
 ## EY 19B: Shareholder base income: consideration credited for investment management services
 

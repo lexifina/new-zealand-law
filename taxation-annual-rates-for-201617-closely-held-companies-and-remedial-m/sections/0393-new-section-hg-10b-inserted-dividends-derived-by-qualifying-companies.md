@@ -1,6 +1,6 @@
 # Section 393: New section HG 10B inserted (Dividends derived by qualifying companies)
 
-- **(1)** After section HG 10, insert:
+- **(1)** After section HG 10, insert:
 
 ## HG 10B: Dividends derived by qualifying companies
 

@@ -1,6 +1,6 @@
 # Section 268: New section RE 14B inserted (Combined cash and non-cash dividends)
 
-After section RE 14, insert:
+After section RE 14, insert:
 
 ## RE 14B: Combined cash and non-cash dividends
 

@@ -1,6 +1,6 @@
 # Section 69: New heading and new sections EJ 24, EJ 25, EJ 26, and EJ 27 inserted
 
-- **(1)** After section EJ 23, insert:
+- **(1)** After section EJ 23, insert:
 
 ### Aircraft engine overhauls
 

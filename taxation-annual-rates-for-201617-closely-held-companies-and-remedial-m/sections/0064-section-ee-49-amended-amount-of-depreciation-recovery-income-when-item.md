@@ -1,6 +1,6 @@
 # Section 64: Section EE 49 amended (Amount of depreciation recovery income when item partly used for business)
 
-- **(1)** In section EE 49(8), replace section EE 48(1) with section EE 48(1)﻿(a).
+- **(1)** In section EE 49(8), replace section EE 48(1) with section EE 48(1)﻿(a).
 
 - **(2)** Subsection (1) applies for the 2008–09 and later income years, except as provided in subsection (3).
 

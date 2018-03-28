@@ -1,6 +1,6 @@
 # Section 202: New section OB 46B inserted (ICA transfer from group company to loss-using group company)
 
-- **(1)** After section OB 46, insert:
+- **(1)** After section OB 46, insert:
 
 ## OB 46B: ICA transfer from group company to loss-using group company
 

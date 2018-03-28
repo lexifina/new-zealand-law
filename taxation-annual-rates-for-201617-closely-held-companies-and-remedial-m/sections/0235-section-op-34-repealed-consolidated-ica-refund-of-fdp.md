@@ -1,3 +1,3 @@
 # Section 235: Section OP 34 repealed (Consolidated ICA refund of FDP)
 
-Repeal section OP 34.
+Repeal section OP 34.

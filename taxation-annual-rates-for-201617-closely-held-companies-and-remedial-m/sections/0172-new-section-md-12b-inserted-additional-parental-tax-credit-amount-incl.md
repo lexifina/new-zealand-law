@@ -1,6 +1,6 @@
 # Section 172: New section MD 12B inserted (Additional parental tax credit amount included in lump sum if 56-day period crosses 2 tax years)
 
-- **(1)** After section MD 12, insert:
+- **(1)** After section MD 12, insert:
 
 ## MD 12B: Additional parental tax credit amount included in lump sum if 56-day period crosses 2 tax years
 

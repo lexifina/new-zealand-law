@@ -1,6 +1,6 @@
 # Section 165: Section MB 7B amended (Family scheme income from employment benefits: employees not controlling shareholders)
 
-After section MB 7B(2), insert:
+After section MB 7B(2), insert:
 
 ### Calculating fringe benefit tax on benefit
 

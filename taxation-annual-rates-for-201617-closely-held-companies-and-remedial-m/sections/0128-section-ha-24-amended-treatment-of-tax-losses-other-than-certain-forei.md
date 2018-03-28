@@ -1,6 +1,6 @@
 # Section 128: Section HA 24 amended (Treatment of tax losses other than certain foreign losses)
 
-- **(1)** Replace section HA 24(1), other than the heading, with:
+- **(1)** Replace section HA 24(1), other than the heading, with:
 
   - **(1)** This section applies in a tax year when an LAQC has—
 
@@ -8,11 +8,11 @@
 
     - **(b)** a net mining loss.
 
-- **(2)** Replace section HA 24(3)﻿(a) with:
+- **(2)** Replace section HA 24(3)﻿(a) with:
 
   - **(a)** *company’s tax loss* is the total amount for the tax year of the company’s tax loss and net mining loss:
 
-- **(3)** In section HA 24, list of defined terms, insert net mining loss.
+- **(3)** In section HA 24, list of defined terms, insert net mining loss.
 
 - **(4)** Subsections (1) and (2) apply for the 2008–09 income year and later income years beginning before 1 April 2011, except if subsection (5) applies.
 
