@@ -2,11 +2,11 @@
 
 - **(1)** For the purposes of this section,—
 
-  - **(a)** *rate change day* is the day on which an increase in the rate of tax imposed by section 8 comes into force:
+  - **(a)** *rate change day* is the day on which an increase in the rate of tax imposed by section 8 comes into force:
 
-  - **(b)** *original rate* is the rate of tax imposed by section 8 immediately before the rate change day.
+  - **(b)** *original rate* is the rate of tax imposed by section 8 immediately before the rate change day.
 
-- **(2)** Despite section 8(1), subsection (3) applies to an insurer who is deemed under section 5(13B) to receive a recovered amount as consideration for a supply—
+- **(2)** Despite section 8(1), subsection (3) applies to an insurer who is deemed under section 5(13B) to receive a recovered amount as consideration for a supply—
 
   - **(a)** to the extent that the insurer, before the rate change day, accepts the claim to which the recovery relates and—
 
@@ -20,7 +20,7 @@
 
 - **(3)** The deemed supply by the insurer is charged with tax at the original rate.
 
-- **(4)** Despite section 8(1), subsection (5) applies to a supply of goods that are personal property by a registered person under an agreement if—
+- **(4)** Despite section 8(1), subsection (5) applies to a supply of goods that are personal property by a registered person under an agreement if—
 
   - **(a)** section 9(3)﻿(a) applies to the supply; and
 
@@ -28,7 +28,7 @@
 
   - **(c)** part of the amount payable to the registered person under the agreement is consideration for a supply that is the provision of credit under a credit contract; and
 
-  - **(d)** if the agreement were to end early, the amount of tax imposed by section 8 on the supply of the goods would be calculated on the basis that a periodic payment included an amount of payment for the supply referred to in paragraph (c) that decreased for each successive periodic payment; and
+  - **(d)** if the agreement were to end early, the amount of tax imposed by section 8 on the supply of the goods would be calculated on the basis that a periodic payment included an amount of payment for the supply referred to in paragraph (c) that decreased for each successive periodic payment; and
 
   - **(e)** the term of the agreement—
 

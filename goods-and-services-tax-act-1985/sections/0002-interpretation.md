@@ -294,9 +294,9 @@
 
   **public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament, the Parliamentary Service, and the Office of the Clerk of the House of Representatives; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
 
-  **Railways assets and liabilities, Railways assets**, and **Railways liabilities** have the same meaning as in section EZ 68 of the Income Tax Act 2007
+  **Railways assets and liabilities, Railways assets**, and **Railways liabilities** have the same meaning as in section EZ 68 of the Income Tax Act 2007
 
-  **Railways vesting** has the same meaning as in section EZ 68 of the Income Tax Act 2007
+  **Railways vesting** has the same meaning as in section EZ 68 of the Income Tax Act 2007
 
   **recipient**, in relation to any supply of goods and services, means the person receiving the supply
 
@@ -322,11 +322,11 @@
 
   - **(b)** a person who is an unincorporated body is deemed to be resident in New Zealand if the body has its centre of administrative management in New Zealand:
 
-  - **(c)** the effect of the rules in section YD 1(4) and (6) of that Act are ignored in determining the residence or non-residence of a natural person, and residence is treated as—
+  - **(c)** the effect of the rules in section YD 1(4) and (6) of that Act are ignored in determining the residence or non-residence of a natural person, and residence is treated as—
 
-    - **(i)** starting on the day immediately following the relevant day that triggers residence under section YD 1(3) of that Act; or
+    - **(i)** starting on the day immediately following the relevant day that triggers residence under section YD 1(3) of that Act; or
 
-    - **(ii)** ending on the day immediately following the relevant day that triggers non-residence under section YD 1(5) of that Act
+    - **(ii)** ending on the day immediately following the relevant day that triggers non-residence under section YD 1(5) of that Act
 
   **residential establishment** means any commercial dwelling in which not less than 70% of the individuals to whom domestic goods and services are supplied reside, or are expected to reside, for a period of, or in excess of, 4 weeks; and also includes any hospital to the extent that it is used to provide domestic goods and services in a way similar to any such residential establishment
 

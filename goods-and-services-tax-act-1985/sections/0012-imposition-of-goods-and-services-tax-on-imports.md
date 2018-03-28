@@ -56,7 +56,7 @@
 
       - **(B)** in the case of faulty goods, within 12 months after their importation; and
 
-  - **(e)** reference numbers 40, 45, 70, 75, 80, 81, and 82 of Part 2 of the Tariff (as defined in section 2(1) of the Tariff Act 1988) if—
+  - **(e)** reference numbers 40, 45, 70, 75, 80, 81, and 82 of Part 2 of the Tariff (as defined in section 2(1) of the Tariff Act 1988) if—
 
     - **(i)** the goods are entitled to be entered under any of these reference numbers; or
 

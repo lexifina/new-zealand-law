@@ -78,7 +78,7 @@
 
   but does not include the services referred to in paragraphs (a) to (d) where those services are supplied by a supplier of a financial service and are reasonably incidental and necessary to the supply of that financial service by that supplier of the financial service
 
-  **life insurance contract** means a contract lawfully entered into to the extent that it places a sum or sums at risk upon the contingency of the termination or continuance of human life, marriage, civil union or de facto relationship, or the birth of a child, but not to the extent that it provides for entitlements under Schedule 1, Part 4 of the Accident Compensation Act 2001 (which relates to entitlements arising from fatal injuries)
+  **life insurance contract** means a contract lawfully entered into to the extent that it places a sum or sums at risk upon the contingency of the termination or continuance of human life, marriage, civil union or de facto relationship, or the birth of a child, but not to the extent that it provides for entitlements under Schedule 1, Part 4 of the Accident Compensation Act 2001 (which relates to entitlements arising from fatal injuries)
 
   **participatory security** means any interest or right to participate in any capital, assets, earnings, or other property of any person where that interest or right forms part of a contributory scheme; and includes an interest in a unit trust (within the meaning of section YA 1 of the Income Tax Act 2007); but does not include an equity security, a debt security, money, or a cheque
 

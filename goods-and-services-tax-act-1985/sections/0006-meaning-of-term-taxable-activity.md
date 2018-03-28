@@ -41,7 +41,7 @@
 - Section 6(3)﻿(b): amended, on 30 June 2014, by section 187(1)﻿(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 6(3)﻿(b) proviso: repealed, on 30 June 2014, by section 187(1)﻿(b) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 6(3)﻿(c)﻿(i): amended, on 16 December 2013, by section 66 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
-- Section 6(3)﻿(c)﻿(i): amended, on 23 November 2010, by section 21(2) of the Governor-General Act 2010 (2010 No 122).
+- Section 6(3)﻿(c)﻿(i): amended, on 23 November 2010, by section 21(2) of the Governor-General Act 2010 (2010 No 122).
 - Section 6(3)﻿(c)﻿(iia): inserted (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(3) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 6(3)﻿(c)﻿(iii): amended, on 30 June 2014, by section 187(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 6(4): inserted, on 30 June 2014, by section 187(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

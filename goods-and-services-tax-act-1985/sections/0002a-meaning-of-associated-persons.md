@@ -52,6 +52,16 @@
 
     - **(ii)** the supply is made in, or enables, the carrying out of the charitable, benevolent, philanthropic, or cultural purposes:
 
+  - **(hb)** A trustee of a trust and a person who has a power of appointment or of removal of the trustee, except if the person—
+
+    - **(i)** holds the power as a provider of professional services; and
+
+    - **(ii)** is subject to a professional code of conduct, and disciplinary process intended to enforce compliance with the code, of an approved organisation as that term is defined in section 3(1) of the Tax Administration Act 1994, for such providers of professional services; and
+
+    - **(iii)** has not benefited from the trust; and
+
+    - **(iv)** is not eligible to benefit from the trust:
+
   - **(i)** a person (person A) and another person (person B) if—
 
     - **(i)** person B is associated with a third person (person C) under any one of paragraphs (a) to (h); and
@@ -94,6 +104,7 @@
 - Section 2A(1)﻿(f): substituted, on 8 December 2009, by section 145(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 2A(1)﻿(g): substituted, on 27 March 2001 (applying on and after 10 October 2000), by section 61(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 2A(1)﻿(h): substituted, on 8 December 2009, by section 145(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 2A(1)﻿(hb): inserted, on 29 March 2018, by section 398 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 2A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2A(3)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2A(3)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

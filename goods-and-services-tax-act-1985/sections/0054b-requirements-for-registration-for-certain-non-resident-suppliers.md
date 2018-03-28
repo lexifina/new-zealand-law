@@ -44,8 +44,8 @@
 
 - Section 54B: inserted, on 1 April 2014, by section 141 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 54B heading: replaced, on 1 October 2016, by section 68 of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 54B(1)﻿(b): replaced, on 30 March 2017, by section 367(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 54B(1)﻿(c): amended, on 30 March 2017, by section 367(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 54B(1)﻿(b): replaced (with effect on 1 October 2016), on 30 March 2017, by section 367(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 54B(1)﻿(c): amended (with effect on 1 October 2016), on 30 March 2017, by section 367(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 54B(1)﻿(d): replaced (with effect on 1 April 2014), on 30 March 2017, by section 367(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 54B(1)﻿(e): inserted (with effect on 1 April 2014), on 30 March 2017, by section 367(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 54B(4): inserted (with effect on 1 April 2014), on 30 March 2017, by section 367(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).

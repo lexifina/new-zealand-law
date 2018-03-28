@@ -201,7 +201,7 @@
 
   - **(c)** is required to account for output tax under paragraph (a) or (b), then the recipient must, for later adjustment periods, make adjustments under the apportionment rules set out in sections 20G and 21 to 21H in relation to the taxable supply referred to in paragraph (a) or (b).
 
-- **(3K)** For the purposes of subsections (3), (3C), and (3J), and the definitions of **percentage actual use** and **percentage intended use** in section 21G(1), to the extent to which a non-profit body that is resident in New Zealand uses goods or services other than for making exempt supplies, the goods or services are treated as being used for making taxable supplies.
+- **(3K)** For the purposes of subsections (3), (3C), and (3J), and the definitions of **percentage actual use** and **percentage intended use** in section 21G(1), to the extent to which a non-profit body that is resident in New Zealand uses goods or services other than for making exempt supplies, the goods or services are treated as being used for making taxable supplies.
 
 - **(3L)** For the purposes of subsection (3), for a non-resident person who is registered under section 54B, input tax may be deducted only to the extent to which the goods or services are used for, or are available for use in, making taxable supplies, treating all the supplies made by the person as if they were made and received in New Zealand.
 

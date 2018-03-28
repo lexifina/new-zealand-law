@@ -1,6 +1,6 @@
 # Section 20G: Treatment of supplies of certain assets
 
-- **(1)** A registered person who uses an asset described in section DG 3 of the Income Tax Act 2007 for making taxable supplies has a deduction under section 20(3)﻿(hb) of an amount calculated using the formula—
+- **(1)** A registered person who uses an asset described in section DG 3 of the Income Tax Act 2007 for making taxable supplies has a deduction under section 20(3)﻿(hb) of an amount calculated using the formula—
 
 > input tax for asset × total income-earning days ÷ (total income-earning days + total private days).
 
@@ -8,19 +8,19 @@
 
   - **(a)** **input tax for asset** is the input tax on expenditure that the person incurs in relation to the use of the asset, other than expenditure that is—
 
-    - **(i)** related solely to the income-earning use of the asset as described in section DG 7 of that Act; or
+    - **(i)** related solely to the income-earning use of the asset as described in section DG 7 of that Act; or
 
-    - **(ii)** related solely to the private use of the asset, as that term is defined in section DG 4 of that Act:
+    - **(ii)** related solely to the private use of the asset, as that term is defined in section DG 4 of that Act:
 
-  - **(b)** *total income-earning days* is the total number of days in the period on which the person supplies the asset for use and derives consideration for the supply, whether at, above, or below market value as that term is defined in section DG 3(5) of that Act, including any days on which—
+  - **(b)** *total income-earning days* is the total number of days in the period on which the person supplies the asset for use and derives consideration for the supply, whether at, above, or below market value as that term is defined in section DG 3(5) of that Act, including any days on which—
 
-    - **(i)** the use made of the asset is described in section DG 4(3) to (5) of that Act:
+    - **(i)** the use made of the asset is described in section DG 4(3) to (5) of that Act:
 
     - **(ii)** the asset has become unavailable for use because another person who had earlier reserved the asset for their own use, subsequently did not take advantage of that reservation:
 
     - **(iii)** a fringe benefit tax liability arises:
 
-  - **(c)** *total private days* is the total number of days in the period on which the asset is in active use as described in section DG 3(7) of that Act and the day is not an income-earning day as described in paragraph (b).
+  - **(c)** *total private days* is the total number of days in the period on which the asset is in active use as described in section DG 3(7) of that Act and the day is not an income-earning day as described in paragraph (b).
 
 - **(3)** A unit of measurement of time other than days, whether relating to hours, or nights, or anything else is to be used in the formula and in subsection (2)﻿(b) and (c), if the use of the unit provides a fair and reasonable result.
   For this purpose, the same unit must be used in relation to both total income-earning days and total private days.
@@ -39,7 +39,7 @@
 
 - **(7)** Sections 8 and 21F apply to the disposal of the asset, treating the disposal as in the course or furtherance of a taxable activity.
 
-- **(8)** For the purposes of this section, a registered person does not include a widely-held company, as that term is defined in section YA 1 of the Income Tax Act 2007.
+- **(8)** For the purposes of this section, a registered person does not include a widely-held company, as that term is defined in section YA 1 of the Income Tax Act 2007.
 
 ## History
 

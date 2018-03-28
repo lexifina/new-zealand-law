@@ -19,11 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): sections 396–402
+
 Statutes Repeal Act 2017 (2017 No 23): section 4(2)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197
 
-Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 345–371
+Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): sections 345–371 (as amended by section 415 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018)
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
 
@@ -62,7 +64,7 @@ Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): secti
 
 Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): sections 4–24, 189
 
-Governor-General Act 2010 (2010 No 122): section 21
+Governor-General Act 2010 (2010 No 122): section 21
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): sections 191–194
 
@@ -164,7 +166,7 @@ Goods and Services Tax Amendment Act 1996
 
 Customs and Excise Act 1996 (1996 No 27): section 289(1)
 
-Goods and Services Tax Amendment Act (No 2) 1995
+Goods and Services Tax Amendment Act (No 2) 1995
 
 Banking Act Repeal Act 1995 (1995 No 32): section 2(2)
 
@@ -186,7 +188,7 @@ Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116)
 
 Goods and Services Tax Amendment Act 1992 (1992 No 2)
 
-Goods and Services Tax Amendment Act (No 3) 1991
+Goods and Services Tax Amendment Act (No 3) 1991
 
 Goods and Services Tax Amendment Act 1991 (1991 No 11)
 

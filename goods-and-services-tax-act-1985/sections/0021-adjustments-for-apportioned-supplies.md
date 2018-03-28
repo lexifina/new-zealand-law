@@ -37,7 +37,7 @@
 
     - **(ii)** an industry association, if the method is intended by the Commissioner and the industry association to be available to a person such as the registered person.
 
-- **(5)** In determining the extent of percentage actual use and percentage intended use of a motor vehicle, a registered person may refer to a logbook as provided for in sections DE 6 to DE 11 of the Income Tax Act 2007.
+- **(5)** In determining the extent of percentage actual use and percentage intended use of a motor vehicle, a registered person may refer to a logbook as provided for in sections DE 6 to DE 11 of the Income Tax Act 2007.
 
 ## History
 
