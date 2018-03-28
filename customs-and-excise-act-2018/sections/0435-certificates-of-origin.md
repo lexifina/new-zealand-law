@@ -1,0 +1,49 @@
+# Section 435: Certificates of origin
+
+- **(1)** A **New Zealand certificate of origin** is a document issued by an authorised certification body that—
+
+  - **(a)** identifies the goods to which it relates; and
+
+  - **(b)** certifies that those goods originate in New Zealand.
+
+- **(2)** An authorised certification body may issue a New Zealand certificate of origin in respect of goods for export—
+
+  - **(a)** to a party to a free trade agreement in respect of which the body is authorised; but
+
+  - **(b)** only if the authorised certification body is satisfied that the goods meet the requirements of the rules of origin prescribed for that agreement.
+
+- **(3)** The chief executive may designate a body as an authorised certification body for the purpose of certifying that goods for export originate in New Zealand if the chief executive is satisfied that the body—
+
+  - **(a)** is suitably qualified; and
+
+  - **(b)** meets any prescribed criteria for designation.
+
+- **(4)** A designation under subsection (3)—
+
+  - **(a)** must specify the free trade agreements and parties to free trade agreements in respect of which the body is authorised; and
+
+  - **(b)** may be subject to—
+
+    - **(i)** prescribed terms and conditions; and
+
+    - **(ii)** any additional terms and conditions the chief executive considers appropriate.
+
+- **(5)** Regulations may—
+
+  - **(a)** make provision, and prescribe fees, for applications for designation as an authorised certification body; and
+
+  - **(b)** without limiting paragraph (a), require applications for designation to be made in the way prescribed by the chief executive’s rules.
+
+- **(6)** In this section, **free trade agreement** means—
+
+  - **(a)** the Free Trade Agreement between the Government of New Zealand and the Government of the People’s Republic of China done at Beijing on 7 April 2008 (the **China FTA**); or
+
+  - **(b)** the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009 (**AANZFTA**).
+
+- **(7)** In this section, **party to a free trade agreement** means—
+
+  - **(a)** in relation to the China FTA, the People’s Republic of China:
+
+  - **(b)** in relation to AANZFTA, a specified AANZFTA party (*see* subsection (8)).
+
+- **(8)** The Governor-General may, by Order in Council, declare a country that is a party to AANZFTA to be a specified AANZFTA party for the purposes of this section.

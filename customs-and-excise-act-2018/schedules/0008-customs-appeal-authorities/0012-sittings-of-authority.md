@@ -1,0 +1,7 @@
+# Clause 12: Sittings of Authority
+
+- **(1)** Sittings of an Authority must be held at the times and places that the Authority appoints.
+
+- **(2)** An Authority may adjourn a sitting from time to time or place to place before the time of the sitting or at the sitting.
+
+- **(3)** During the absence of the Authority or his or her inability from any cause to act, the Registrar of the Authority has the same powers as the Authority to adjourn a sitting.
