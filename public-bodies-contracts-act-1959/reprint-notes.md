@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6): section 38
+
 Standards and Accreditation Act 2015 (2015 No 91): section 45
 
 Veterans’ Support Act 2014 (2014 No 56): section 278
@@ -76,8 +78,6 @@ Energy Companies Act 1992 (1992 No 56): sections 79(2), 95(2), 96(1)
 Sport, Fitness, and Leisure Amendment Act 1992 (1992 No 18): section 4(4)
 
 New Zealand Planning Council Dissolution Act 1991 (1991 No 97): section 7
-
-Education Amendment Act 1990 (1990 No 60): section 50(4)
 
 Social Welfare (Transitional Provisions) Act 1990 (1990 No 26): section 50
 

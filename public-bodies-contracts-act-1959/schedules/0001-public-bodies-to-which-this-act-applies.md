@@ -26,7 +26,6 @@
 | Road boards |  | Counties Act 1956 (1956 No 64) (1957 Reprint, Vol 3, p 1) |
 | Secondary schools councils |  | Education Act 1964 (1964 No 135) |
 | Secondary schools governing bodies |  | Education Act 1914 (1914 No 56) (1931 Reprint, Vol 2, p 1007) and, in case of the secondary schools named in Schedule 9 of that Act, the several Acts constituting those schools |
-| Tertiary institutions |  | Education Act 1989 (1989 No 80) |
 | Town councils |  | Municipal Corporations Act 1954 (1954 No 76) |
 | United councils |  | Local Government Act 1974 (1974 No 66) |
 | Urban fire authorities |  | Fire Services Act 1949 (1949 No 18) (1957 Reprint, Vol 5, p 179) |
@@ -84,7 +83,7 @@
 
 > Schedule 1 Part 1 Technical schools governing bodies or boards of managers: repealed, on 8 November 1974, by section 2(2)﻿(b) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
 
-> Schedule 1 Part 1 Tertiary institutions: inserted, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+> Schedule 1 Part 1 Tertiary institutions: repealed, on 30 March 2018, by section 38 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 > Schedule 1 Part 1 Underground water authorities: repealed, on 2 October 1973, by section 15(1) of the Water and Soil Conservation Amendment Act 1973 (1973 No 24).
 
