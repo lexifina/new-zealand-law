@@ -752,8 +752,9 @@
 - [Section 424: Timing and method of disclosure](sections/0424-timing-and-method-of-disclosure.md)
 - [Section 425: Purpose of disclosure statement](sections/0425-purpose-of-disclosure-statement.md)
 - [Section 426: Disclosure statement](sections/0426-disclosure-statement.md)
+- [Section 426A: Further prescribed information to be made available](sections/0426a-further-prescribed-information-to-be-made-available.md)
 - [Section 427: False or misleading statements and omissions](sections/0427-false-or-misleading-statements-and-omissions.md)
-- [Section 428: Further prescribed information to be made available](sections/0428-further-prescribed-information-to-be-made-available.md)
+- [Section 428: Miscellaneous provisions relating to false or misleading statements and omissions](sections/0428-miscellaneous-provisions-relating-to-false-or-misleading-statements-an.md)
 
 #### Subpart 5: Requirement for certain services to be provided under client agreements
 

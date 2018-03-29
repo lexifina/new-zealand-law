@@ -12,4 +12,4 @@ A **government agency** is any of the following:
 
 - **(e)** the Reserve Bank:
 
-- **(f)** the Board of Trustees of the National Provident Fund continued under the National Provident Fund Restructuring Act 1990 (and a company appointed under clause 3(1)﻿(b) of Schedule 4 of that Act).
+- **(f)** the Board of Trustees of the National Provident Fund continued under the National Provident Fund Restructuring Act 1990 (and a company appointed under clause 3(1)﻿(b) of Schedule 4 of that Act).

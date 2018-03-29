@@ -10,4 +10,4 @@
 
 - **(3)** Despite anything to the contrary in Part 8, only the FMA may commence a proceeding or make an application under that Part in relation to conduct to which this Part applies by virtue of subsection (2).
 
-- **(4)** In this section, **registered** means registered under the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
+- **(4)** In this section, **registered** means registered under the Financial Service Providers (Registration and Dispute Resolution) Act 2008.

@@ -1,21 +1,39 @@
 # Section 427: False or misleading statements and omissions
 
-- **(1)** A person must not provide a disclosure statement to a person under section 423, or provide the service to a person who was required to be provided, or has been provided, with the disclosure statement (until subsection (5) applies), if—
+- **(1)** Subsections (2) to (5) apply if—
 
   - **(a)** there is—
 
-    - **(i)** a statement in the disclosure statement that is false or misleading or is likely to mislead; or
+    - **(i)** a statement in a disclosure statement that is false or misleading or is likely to mislead; or
 
-    - **(ii)** an omission from the disclosure statement of information that is required to be contained in the disclosure statement by the regulations; and
+    - **(ii)** an omission from a disclosure statement of information that is required to be contained in the disclosure statement by the regulations; and
 
-  - **(b)** the statement or omission is materially adverse from the point of view of the retail investor.
+  - **(b)** the statement or omission is materially adverse from the point of view of a retail investor.
 
-- **(2)** For the purposes of this section, a statement about a future matter (including the doing of, or refusing to do, an act) must be taken to be misleading if the person making the statement does not have reasonable grounds for making it.
+- **(2)** The licensee or authorised body must not provide the disclosure statement to a person under section 423.
 
-- **(3)** Subsection (2) does not limit the meaning of a reference to a misleading statement.
+- **(3)** If the disclosure statement has already been provided to a person (**A**), the licensee or authorised body must not continue to provide the service to A—
 
-- **(4)** This section does not limit sections 423 to 426.
+  - **(a)** in the prescribed circumstances (if any); or
 
-- **(5)** The licensee or authorised body may provide the service to the person if a new disclosure statement is provided to the person that is not defective in terms of subsection (1)﻿(a) and (b).
+  - **(b)** if the licensee or authorised body fails to comply with any prescribed conditions.
 
-- **(6)** *See* section 511 (offence to knowingly or recklessly contravene this section).
+- **(4)** If the licensee or authorised body continues to provide the service to A, the licensee or authorised body must provide to A a new disclosure statement that is not defective in terms of subsection (1)﻿(a) and (b).
+
+- **(5)** The new disclosure statement under subsection (4) must be provided in the prescribed manner (if any).
+
+- **(6)** A person must not make available to any person or the public any information under section 426A (the **further disclosure**) if—
+
+  - **(a)** there is—
+
+    - **(i)** a statement in the further disclosure that is false or misleading or is likely to mislead; or
+
+    - **(ii)** an omission from the further disclosure of information that is required to be contained in the further disclosure by this Act or the regulations; and
+
+  - **(b)** the statement or omission is materially adverse from the point of view of a retail investor.
+
+- **(7)** *See* section 511 (offence to knowingly or recklessly contravene subsection (2) or (6)).
+
+## History
+
+- Section 427: replaced, on 30 March 2018, by section 76 of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

@@ -14,7 +14,7 @@
 
     - **(i)** in relation to an interest in a KiwiSaver scheme, the KiwiSaver Act 2006:
 
-    - **(ii)** in relation to an interest in a superannuation scheme (other than a KiwiSaver scheme), the Superannuation Schemes Act 1989:
+    - **(ii)** in relation to an interest in a superannuation scheme (other than a KiwiSaver scheme), the Superannuation Schemes Act 1989:
 
     - **(iii)** in relation to a unit in a unit trust, the Unit Trusts Act 1960:
 

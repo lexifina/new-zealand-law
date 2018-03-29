@@ -4,11 +4,11 @@
 
   - **(a)** the Crown; or
 
-  - **(b)** the Board of Trustees of the National Provident Fund continued under the National Provident Fund Restructuring Act 1990; or
+  - **(b)** the Board of Trustees of the National Provident Fund continued under the National Provident Fund Restructuring Act 1990; or
 
   - **(c)** the Reserve Bank; or
 
-  - **(d)** Housing New Zealand Corporation established by the Housing Corporation Act 1974; or
+  - **(d)** Housing New Zealand Corporation established by the Housing Corporation Act 1974; or
 
   - **(e)** the Māori Trustee, but in relation only to money constituted in the common fund of the Māori Trustee that is entitled to the protection against deficiency afforded by section 27 of the Māori Trustee Act 1953; or
 

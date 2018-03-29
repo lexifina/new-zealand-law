@@ -12,4 +12,4 @@
 
   - **(b)** section 441 applies to the transaction or transactions or all related party benefits to be given.
 
-- **(3)** A failure to comply with this section does not affect the validity of any transaction (subject to any court order under Part 8).
+- **(3)** A failure to comply with this section does not affect the validity of any transaction (subject to any court order under Part 8).

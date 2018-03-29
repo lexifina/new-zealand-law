@@ -98,7 +98,7 @@
 
   **convertible note** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **co-operative company** means a company registered as a co-operative company under the Co-operative Companies Act 1996
+  **co-operative company** means a company registered as a co-operative company under the Co-operative Companies Act 1996
 
   **court** means, in relation to any matter, the court before which the matter is to be determined (*see* section 538, which confers exclusive jurisdiction on the High Court in proceedings other than proceedings for offences)
 
@@ -266,7 +266,7 @@
 
   **independent trustee**, in relation to a restricted scheme, means the trustee, or director of a sole corporate trustee, who is the licensed independent trustee for the purposes of the restricted scheme
 
-  **industrial and provident society** means a society registered under the Industrial and Provident Societies Act 1908
+  **industrial and provident society** means a society registered under the Industrial and Provident Societies Act 1908
 
   **information** includes documents
 
@@ -278,7 +278,7 @@
 
   **infringement offence** means an offence identified in this Act as being an infringement offence
 
-  **Inland Revenue Acts** means the Acts listed in the Schedule of the Tax Administration Act 1994
+  **Inland Revenue Acts** means the Acts listed in the Schedule of the Tax Administration Act 1994
 
   **inside information** has the meaning set out in section 234
 

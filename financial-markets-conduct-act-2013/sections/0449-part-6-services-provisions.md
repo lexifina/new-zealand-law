@@ -10,7 +10,7 @@
 
   - **(b)** section 391 (prohibitions on holding out):
 
-  - **(c)** section 427 (false or misleading statements and omissions):
+  - **(c)** section 427(2), (3), and (6) (false or misleading statements and omissions):
 
   - **(d)** section 430 (need for client agreement):
 
@@ -34,7 +34,9 @@
 
   - **(f)** section 423 (disclosure must be made to retail investor):
 
-  - **(g)** section 428 (further prescribed information to be made available):
+  - **(g)** section 426A (further prescribed information to be made available):
+
+  - **(ga)** section 427(4) or (5) (failure to provide a new disclosure statement):
 
   - **(h)** sections 433 to 435 (duties of DIMS licensee and of directors and senior managers of DIMS licensee):
 
@@ -47,3 +49,9 @@
   - **(l)** those conditions imposed on a market services licence by the regulations that are stated by those regulations to be Part 6 services provisions:
 
   - **(m)** those provisions of the regulations made under subpart 7 that are stated by those regulations to be Part 6 services provisions.
+
+## History
+
+- Section 449(3)﻿(c): amended, on 30 March 2018, by section 79(1) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 449(4)﻿(g): amended, on 30 March 2018, by section 79(2) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 449(4)﻿(ga): inserted, on 30 March 2018, by section 79(3) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).

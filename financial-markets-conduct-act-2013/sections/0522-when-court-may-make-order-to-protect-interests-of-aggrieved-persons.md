@@ -26,7 +26,7 @@
 
 - **(2)** The court may, on application by the FMA or by an aggrieved person, make 1 or more of the orders listed in section 523 if the court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
 
-- **(3)** In this section, a reference to any Act referred to in Schedule 1 of the Financial Markets Authority Act 2011 includes a reference to any regulations made under any of those Acts.
+- **(3)** In this section, a reference to any Act referred to in Schedule 1 of the Financial Markets Authority Act 2011 includes a reference to any regulations made under any of those Acts.
 
 - **(4)** In this section and section 523,—
 

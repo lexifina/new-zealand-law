@@ -1,6 +1,6 @@
 # Clause 5: Offers to relatives
 
-- **(1)** An offer of financial products to a relative of the offeror or of a director of the offeror does not require disclosure under Part 3 of this Act.
+- **(1)** An offer of financial products to a relative of the offeror or of a director of the offeror does not require disclosure under Part 3 of this Act.
 
 - **(2)** In this clause, **relative**, in relation to a person (**A**), means any of the following:
 

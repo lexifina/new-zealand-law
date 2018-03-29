@@ -22,4 +22,4 @@
 
 - **(2)** The register must contain any other prescribed information (whether or not relating to a regulated offer).
 
-- **(3)** In this clause, **financial service provider number**, in relation to a person, is the number given to the person on the person's registration under the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
+- **(3)** In this clause, **financial service provider number**, in relation to a person, is the number given to the person on the person's registration under the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
