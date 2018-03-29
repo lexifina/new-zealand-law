@@ -35,6 +35,18 @@
 
 - [Clause 11: Determining mid-term dates under cohort entry policy for 2018](0011-determining-mid-term-dates-under-cohort-entry-policy-for-2018.md)
 
+### Part 5A: Provisions relating to Education (Tertiary Education and Other Matters) Amendment Act 2018
+
+> Schedule 1 Part 5A: inserted, on 30 March 2018, by section 37 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+
+- [Clause 11A: Interpretation](0011a-interpretation.md)
+- [Clause 11B: Variation of determination of design of funding mechanisms (section 159OA)](0011b-variation-of-determination-of-design-of-funding-mechanisms-section-159.md)
+- [Clause 11C: Accountability for funding (sections 159YD and 159ZE)](0011c-accountability-for-funding-sections-159yd-and-159ze.md)
+- [Clause 11D: Casual vacancies (section 176)](0011d-casual-vacancies-section-176.md)
+- [Clause 11E: Annual report (section 220)](0011e-annual-report-section-220.md)
+- [Clause 11F: Ministerial direction relating to compulsory student services fees (sections 227A and 235D)](0011f-ministerial-direction-relating-to-compulsory-student-services-fees-sec.md)
+- [Clause 11G: Refund entitlements of domestic students (section 235)](0011g-refund-entitlements-of-domestic-students-section-235.md)
+
 ## History
 
 - Schedule 1: replaced, on 19 May 2017, by section 156(1) of the Education (Update) Amendment Act 2017 (2017 No 20).

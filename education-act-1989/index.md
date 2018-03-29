@@ -42,6 +42,8 @@
 
 > Heading: inserted, on 12 July 1999, by section 7 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
+> Heading: amended, on 30 March 2018, by section 6 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+
 - [Section 11: Limitations on enrolment at certain primary schools](sections/0011-limitations-on-enrolment-at-certain-primary-schools.md) *(repealed)*
 
 *Enrolment schemes*
@@ -70,9 +72,10 @@
 - [Section 11Q: Obligation to report to Parliament on enrolment schemes](sections/0011q-obligation-to-report-to-parliament-on-enrolment-schemes.md)
 - [Section 12: Enrolment schemes for certain other schools](sections/0012-enrolment-schemes-for-certain-other-schools.md) *(repealed)*
 
-*Standing-down, suspension, exclusion, and expulsion of students*
+*Standing-down, suspension, exclusion, and expulsion of domestic students*
 
 - [Section 13: Purpose](sections/0013-purpose.md)
+- [Section 13A: Application of sections 14 to 18AA](sections/0013a-application-of-sections-14-to-18aa.md)
 - [Section 14: Principal may stand-down or suspend students](sections/0014-principal-may-stand-down-or-suspend-students.md)
 - [Section 15: Board's powers when suspended student younger than 16](sections/0015-board-s-powers-when-suspended-student-younger-than-16.md)
 - [Section 16: Secretary's powers when excluded student younger than 16](sections/0016-secretary-s-powers-when-excluded-student-younger-than-16.md)
@@ -866,6 +869,7 @@
 - [Section 159M: Restrictions on design of funding mechanisms](sections/0159m-restrictions-on-design-of-funding-mechanisms.md)
 - [Section 159N: Funding mechanisms consistent with quality assurance principle](sections/0159n-funding-mechanisms-consistent-with-quality-assurance-principle.md)
 - [Section 159O: Commission to implement funding mechanisms](sections/0159o-commission-to-implement-funding-mechanisms.md)
+- [Section 159OA: Variation of determination of design of funding mechanisms](sections/0159oa-variation-of-determination-of-design-of-funding-mechanisms.md)
 
 *Requirements for, and content of, proposed plans*
 
@@ -900,9 +904,9 @@
 
 *Suspension or revocation of funding given under section 159YA*
 
-- [Section 159YG: Commission may suspend or revoke funding given under section 159YA](sections/0159yg-commission-may-suspend-or-revoke-funding-given-under-section-159ya.md)
+- [Section 159YG: Commission may suspend, revoke, or withdraw funding given under section 159YA](sections/0159yg-commission-may-suspend-revoke-or-withdraw-funding-given-under-section.md)
 - [Section 159YH: Extending suspension of funding](sections/0159yh-extending-suspension-of-funding.md)
-- [Section 159YI: Effect of suspending or revoking funding given under section 159YA](sections/0159yi-effect-of-suspending-or-revoking-funding-given-under-section-159ya.md)
+- [Section 159YI: Effect of suspending, revoking, or withdrawing funding given under section 159YA](sections/0159yi-effect-of-suspending-revoking-or-withdrawing-funding-given-under-secti.md)
 - [Section 159YJ: Review of decision by delegate to suspend or revoke funding given under section 159YA](sections/0159yj-review-of-decision-by-delegate-to-suspend-or-revoke-funding-given-unde.md)
 
 *Amending or replacing plans*
@@ -927,7 +931,7 @@
 - [Section 159ZC: Funding other than via plans](sections/0159zc-funding-other-than-via-plans.md)
 - [Section 159ZD: Conditions on funding received under section 159ZC](sections/0159zd-conditions-on-funding-received-under-section-159zc.md)
 - [Section 159ZE: Accountability for funding received under section 159ZC](sections/0159ze-accountability-for-funding-received-under-section-159zc.md)
-- [Section 159ZF: Commission may suspend or revoke funding given under section 159ZC](sections/0159zf-commission-may-suspend-or-revoke-funding-given-under-section-159zc.md)
+- [Section 159ZF: Commission may suspend, revoke, or withdraw funding given under section 159ZC](sections/0159zf-commission-may-suspend-revoke-or-withdraw-funding-given-under-section.md)
 - [Section 159ZG: Extending suspension of funding](sections/0159zg-extending-suspension-of-funding.md)
 - [Section 159ZH: Review of decision made by delegate to suspend or revoke funding under section 159ZC](sections/0159zh-review-of-decision-made-by-delegate-to-suspend-or-revoke-funding-under.md)
 
@@ -973,7 +977,8 @@
 
 - [Section 165: Institutions to be governed by councils](sections/0165-institutions-to-be-governed-by-councils.md)
 - [Section 166: Incorporation](sections/0166-incorporation.md)
-- [Section 167: Affixing of council's common seal](sections/0167-affixing-of-council-s-common-seal.md)
+- [Section 167: Common seal](sections/0167-common-seal.md)
+- [Section 167A: Method of contracting](sections/0167a-method-of-contracting.md)
 
 *Constitution of councils*
 
@@ -1059,6 +1064,9 @@
 - [Section 201: Proper accounts to be kept](sections/0201-proper-accounts-to-be-kept.md)
 - [Section 201A: How institutions may use income and capital](sections/0201a-how-institutions-may-use-income-and-capital.md)
 - [Section 201B: Gifts](sections/0201b-gifts.md)
+- [Section 201C: Council may establish common fund](sections/0201c-council-may-establish-common-fund.md)
+- [Section 201D: Investment of funds held in common fund](sections/0201d-investment-of-funds-held-in-common-fund.md)
+- [Section 201E: Income and capital of common fund](sections/0201e-income-and-capital-of-common-fund.md)
 - [Section 202: Application of money](sections/0202-application-of-money.md)
 - [Section 203: Institutions are Crown entities](sections/0203-institutions-are-crown-entities.md)
 
@@ -1175,6 +1183,8 @@
 
 > Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
 
+> Heading: inserted, on 30 March 2018, by section 29 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+
 > Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
 
 > Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
@@ -1199,6 +1209,10 @@
 *Interpretation*
 
 - [Section 232: Interpretation](sections/0232-interpretation.md)
+
+*Recognition of community tertiary education provider*
+
+- [Section 232AA: Minister may recognise community tertiary education provider](sections/0232aa-minister-may-recognise-community-tertiary-education-provider.md)
 
 *Programmes and training schemes in which international students enrolled*
 
@@ -1324,7 +1338,7 @@
 
 > Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
 
-> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+> Heading: replaced, on 30 March 2018, by section 33 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 
 > Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
 
@@ -1390,9 +1404,9 @@
 
 - [Section 253B: Powers of Authority in granting of awards](sections/0253b-powers-of-authority-in-granting-of-awards.md)
 
-*Use of certain terms in name of registered establishment*
+*Use of certain terms in name or description of registered establishment or wananga*
 
-- [Section 253C: Minister may consent to registered establishments using certain terms in their names](sections/0253c-minister-may-consent-to-registered-establishments-using-certain-terms.md)
+- [Section 253C: Minister may consent to use of certain terms in name or description of registered establishment or wananga](sections/0253c-minister-may-consent-to-use-of-certain-terms-in-name-or-description-of.md)
 
 *Fees*
 

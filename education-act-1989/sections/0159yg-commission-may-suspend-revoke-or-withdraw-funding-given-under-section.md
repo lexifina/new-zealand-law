@@ -1,4 +1,4 @@
-# Section 159YG: Commission may suspend or revoke funding given under section 159YA
+# Section 159YG: Commission may suspend, revoke, or withdraw funding given under section 159YA
 
 - **(1)** The Commission may suspend or revoke some or all funding given under section 159YA if it is satisfied on reasonable grounds that—
 
@@ -28,6 +28,13 @@
 
   - **(b)** the action referred to in subsection (4)﻿(b).
 
+- **(6)** The Commission may withdraw some or all funding given under section 159YA at the written request of the organisation to which the funding has been given.
+
+- **(7)** If the Commission withdraws some or all funding under subsection (6), it must advise the organisation of the date on which the funding will be withdrawn.
+
 ## History
 
 - Section 159YG: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159YG heading: amended, on 30 March 2018, by section 17(1) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159YG(6): inserted, on 30 March 2018, by section 17(2) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 159YG(7): inserted, on 30 March 2018, by section 17(2) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).

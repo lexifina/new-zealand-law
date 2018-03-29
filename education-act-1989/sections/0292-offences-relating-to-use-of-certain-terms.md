@@ -6,7 +6,7 @@
 
     - **(i)** is a university; or
 
-    - **(ii)** is a registered establishment that has the Minister's consent under section 253C to use the term; or
+    - **(ii)** is a registered establishment or wananga that has the Minister's consent under section 253C to use the term; or
 
     - **(iii)** was a university but, despite being incorporated under section 164(4) into another institution, retains the characteristics of a university as set out in section 162(4)﻿(a) and (b)﻿(iii):
 
@@ -14,7 +14,7 @@
 
     - **(i)** is a college of education; or
 
-    - **(ii)** is a registered establishment that has the Minister's consent under section 253C to use the term; or
+    - **(ii)** is a registered establishment or wananga that has the Minister's consent under section 253C to use the term; or
 
     - **(iii)** was a college of education but, despite being incorporated under section 164(4) into another institution, retains the characteristics of a college of education as set out in section 162(4)﻿(b)﻿(i):
 
@@ -22,7 +22,7 @@
 
     - **(i)** is a polytechnic or institute of technology; or
 
-    - **(ii)** is a registered establishment that has the Minister's consent under section 253C to use the term; or
+    - **(ii)** is a registered establishment or wananga that has the Minister's consent under section 253C to use the term; or
 
     - **(iii)** was a polytechnic or institute of technology but, despite being incorporated under section 164(4) into another institution, retains the characteristics of a polytechnic as set out in section 162(4)﻿(b)﻿(ii):
 
@@ -30,7 +30,7 @@
 
     - **(i)** is an institute of technology or a polytechnic; or
 
-    - **(ii)** is a registered establishment that has the Minister's permission under section 253C to use the term; or
+    - **(ii)** is a registered establishment or wananga that has the Minister's permission under section 253C to use the term; or
 
     - **(iii)** was an institute of technology or a polytechnic but, despite being incorporated under section 164(4) into another institution, retains the characteristics of a polytechnic as set out in section 162(4)﻿(b)﻿(ii).
 
@@ -47,4 +47,8 @@
 ## History
 
 - Section 292: replaced, on 30 August 2011, by section 42 of the Education Amendment Act 2011 (2011 No 66).
+- Section 292(1)﻿(a)﻿(ii): amended, on 30 March 2018, by section 35 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 292(1)﻿(b)﻿(ii): amended, on 30 March 2018, by section 35 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 292(1)﻿(c)﻿(ii): amended, on 30 March 2018, by section 35 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 292(1)﻿(d)﻿(ii): amended, on 30 March 2018, by section 35 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 292(4): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

@@ -28,6 +28,8 @@
 
   **Commission** means the Tertiary Education Commission established under section 159C
 
+  **community tertiary education provider** means a registered establishment that has been recognised by the Minister under section 232AA
+
   **constituents**, in relation to an institution, means the people who (by virtue of section 163) constitute it
 
   **council**, in relation to an institution, means the body that governs the institution in accordance with section 165
@@ -45,6 +47,14 @@
   - **(b)** the holder of a residence class visa granted under the Immigration Act 2009 who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
 
   - **(c)** a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not international students
+
+  **educational outcome** means a credit, grade, mark, or other measure of student achievement that contributes towards the student gaining—
+
+  - **(a)** a qualification listed on the Qualifications Framework; or
+
+  - **(b)** an award that recognises the successful completion of a training scheme; or
+
+  - **(c)** recognition for successfully meeting the learning outcomes of a standard listed on the Directory of Assessment Standards
 
   **enrol** includes admit and **enrolment** and **enrolled** have corresponding meanings
 
@@ -136,6 +146,8 @@
 
   - **(b)** in relation to any other polytechnic, means 1 May 2010
 
+  **record of achievement** means a record of a student’s educational outcomes maintained by the Qualifications Authority, a tertiary education provider, or an industry training organisation
+
   **Regional Employment and Access Council** means a council of that name established under section 7 of the Access Training Scheme Act 1988
 
   **registered establishment** means a private training establishment that has been granted registration by the Qualifications Authority under Part 18, other than a registration that has been cancelled
@@ -156,7 +168,7 @@
 
   - **(c)** a government training establishment:
 
-  - **(d)** any other person or body that provides, or proposes to provide, tertiary education and that is funded through non-departmental output classes from Vote Education (for example, community education providers)
+  - **(d)** any other person or body that provides, or proposes to provide, tertiary education and that is funded through non-departmental output classes from Vote Education
 
   **tertiary education strategy** means the latest strategy document issued under section 159AA
 
@@ -216,11 +228,13 @@
 - Section 159(1) *Chief Review Officer*: repealed, on 25 June 1993, by section 26(1) of the Education Amendment Act 1993 (1993 No 51).
 - Section 159(1) *combined council*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *Commission*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) *community tertiary education provider*: inserted, on 30 March 2018, by section 9(1) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159(1) *constituents*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *course of study or training*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *designated polytechnic*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *domestic student*: replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 159(1) *domestic student*: amended, on 30 August 2011, by section 17(3) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) *educational outcome*: inserted, on 30 March 2018, by section 9(1) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159(1) *exempt student*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *foreign student*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *funding approval*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
@@ -242,9 +256,11 @@
 - Section 159(1) *proposed plan*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *Qualifications Framework*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *reconstitution day*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 159(1) *record of achievement*: inserted, on 30 March 2018, by section 9(1) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159(1) *specialist college*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *statement of tertiary education priorities*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *tertiary education provider*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) *tertiary education provider* paragraph (d): amended, on 30 March 2018, by section 9(2) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159(1) *tertiary education strategy*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *tertiary education strategy*: amended, on 1 January 2008, by section 6(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *training scheme*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).

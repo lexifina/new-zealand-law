@@ -1,6 +1,6 @@
 # Section 159ZE: Accountability for funding received under section 159ZC
 
-- **(1)** An organisation (other than an institution) that receives funding under section 159ZC must ensure that—
+- **(1)** An organisation that receives funding under section 159ZC must ensure that—
 
   - **(a)** it keeps records, in a form consistent with that required by the Commission, for the period to which the funding relates, that fully and fairly show—
 
@@ -37,4 +37,5 @@
 ## History
 
 - Section 159ZE: replaced, on 1 January 2008, by section 21 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159ZE(1): amended, on 30 March 2018, by section 20 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159ZE(3): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).

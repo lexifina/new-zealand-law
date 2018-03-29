@@ -1,6 +1,6 @@
 # Section 159M: Restrictions on design of funding mechanisms
 
-In determining a design for a funding mechanism under section 159L, the Minister may not—
+In determining a design for a funding mechanism under section 159L or in varying a determination under section 159OA, the Minister may not—
 
 - **(a)** identify a specified organisation or organisations to which funding is to be provided or denied under any funding mechanism; or
 
@@ -21,4 +21,5 @@ In determining a design for a funding mechanism under section 159L, the Minister
 ## History
 
 - Section 159M: replaced, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159M: amended, on 30 March 2018, by section 11 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 159M(b): replaced, on 29 October 2016, by section 30 of the Education Legislation Act 2016 (2016 No 72).

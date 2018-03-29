@@ -18,7 +18,23 @@
 
     - **(v)** the method for authorising expenditure on student services:
 
-  - **(d)** requires the establishment or establishments to provide each year to students a written report describing the services that have been funded out of the student services fee and a statement of the fee income and expenditure on each type of student service.
+  - **(d)** requires the establishment or establishments to provide each year to students a written report including the following information:
+
+    - **(i)** a description of the services funded out of the student services fee:
+
+    - **(ii)** a statement of the fee income and expenditure for each type of student service:
+
+    - **(iii)** the student services fee expressed as an amount payable per student:
+
+    - **(iv)** a statement describing how the establishment has complied with any requirement to hold fees in a manner specified in a direction given under paragraph (b):
+
+  - **(e)** requires the establishment or establishments to publish information about the following matters on an Internet site maintained by the establishment:
+
+    - **(i)** the student services fee expressed as an amount payable per student:
+
+    - **(ii)** the arrangements that the establishment has established for decisions to be made jointly or in consultation with students or their representatives in accordance with paragraph (c):
+
+    - **(iii)** how students can participate in the process of joint decision making or consultation mentioned in paragraph (c).
 
 - **(2)** If the Minister lists under subsection (1)﻿(a) categories of student services that may be made available to students (**listed categories**),—
 
@@ -57,3 +73,5 @@
 ## History
 
 - Section 235D: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 235D(1)﻿(d): replaced, on 30 March 2018, by section 31 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 235D(1)﻿(e): inserted, on 30 March 2018, by section 31 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).

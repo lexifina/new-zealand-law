@@ -12,6 +12,8 @@
 
   **composite school** has the same meaning as in section 145(1)
 
+  **contract of enrolment**, in relation to an international student, means a written contract entered into between the student (or the student’s parent if the student is under the age of 18) and the board of a State school that entitles the student to receive tuition at the school
+
   **correspondence school** has the same meaning as in section 145(1)
 
   **crime involving dishonesty** has the same meaning as in section 2(1) of the Crimes Act 1961
@@ -160,6 +162,7 @@
 
 - Section 2(1) *assisted student*: repealed, on 30 August 2011, by section 4(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) *composite school*: inserted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *contract of enrolment*: inserted, on 30 March 2018, by section 4 of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 2(1) *correspondence school*: replaced, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *crime involving dishonesty*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *criteria for registration*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).

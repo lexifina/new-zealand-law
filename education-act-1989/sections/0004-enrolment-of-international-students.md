@@ -6,7 +6,11 @@
 
   - **(b)** shall not be enrolled in special education without the consent of the person or body administering the institution or service concerned.
 
-- **(2)** Subject to section 4B and to subsections (3) and (4) of this section, once enrolled at a State school or in special education an international student has the same rights to remain enrolled, and to tuition, at the school as a domestic student.
+- **(2)** Subject to sections 4B and 13A and to subsections (2A) to (4) of this section, once enrolled at a State school or in special education an international student has the same rights to remain enrolled, and to tuition, at the school as a domestic student.
+
+- **(2A)** If an international student’s conduct is in breach of the contract of enrolment, the board of the school may take appropriate disciplinary action against the student.
+
+- **(2B)** For the purposes of subsection (2A), disciplinary action, including suspension, exclusion, or the termination of the student’s enrolment, is appropriate disciplinary action if it is taken in accordance with the most recent code of practice published under section 238F and the contract of enrolment.
 
 - **(3)** Except as provided in subsection (5), no international student may be enrolled at a State school if the student's enrolment has the effect that a domestic student who is entitled to enrol there and has applied for enrolment is not able to be enrolled.
 
@@ -40,7 +44,10 @@
 - Section 4 heading: amended, on 30 August 2011, by section 6(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(1): amended, on 30 August 2011, by section 6(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(1)﻿(b): amended, on 20 May 2010, by section 5 of the Education Amendment Act 2010 (2010 No 25).
+- Section 4(2): amended, on 30 March 2018, by section 5(1) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 4(2): amended, on 30 August 2011, by section 6(2) of the Education Amendment Act 2011 (2011 No 66).
+- Section 4(2A): inserted, on 30 March 2018, by section 5(2) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 4(2B): inserted, on 30 March 2018, by section 5(2) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 4(3): replaced, on 30 August 2011, by section 6(3) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(4): replaced, on 30 August 2011, by section 6(3) of the Education Amendment Act 2011 (2011 No 66).
 - Section 4(5): replaced, on 30 August 2011, by section 6(3) of the Education Amendment Act 2011 (2011 No 66).

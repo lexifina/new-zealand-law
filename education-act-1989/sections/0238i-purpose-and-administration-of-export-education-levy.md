@@ -24,23 +24,23 @@
 
 - **(1A)** Subsection (1B) applies if—
 
-  - **(a)** an international student is or was enrolled with a private training establishment for a course of study or training; and
+  - **(a)** an international student is or was enrolled with a private training establishment or a private school for a course of study or training; and
 
-  - **(b)** at the time of the student's enrolment the private training establishment held a current registration under Part 18; and
+  - **(b)** at the time of the student's enrolment the private training establishment held a current registration under Part 18, or the private school held a current registration under section 35A; and
 
-  - **(c)** the private training establishment has not, cannot, or will not provide, in whole or in part, the course of study or training.
+  - **(c)** the private training establishment or private school has not, cannot, or will not provide, in whole or in part, the course of study or training.
 
 - **(1B)** If this subsection applies, the funds of the levy may be used for any of the following:
 
-  - **(a)** to make payment to any person to ensure the reimbursement of the student, in whole or in part, for tuition fees or for any payment other than tuition fees made by or on behalf of that student to the private training establishment in respect of the student's course of study or training if, and to the extent that,—
+  - **(a)** to make payment to any person to ensure the reimbursement of the student, in whole or in part, for tuition fees or for any payment other than tuition fees made by or on behalf of that student to the private training establishment or private school in respect of the student's course of study or training if, and to the extent that,—
 
-    - **(i)** the private training establishment has not refunded the tuition fees or other payment; and
+    - **(i)** the private training establishment or private school has not refunded the tuition fees or other payment; and
 
     - **(ii)** the agency responsible for the administration of the levy approves the reimbursement of the student as necessary and appropriate in the circumstances:
 
-  - **(b)** with the approval of the Minister, to reimburse the Crown for any sum provided by the Crown and paid to any person to ensure the reimbursement of the student, in whole or in part, for tuition fees or for any payment other than tuition fees made by or on behalf of that student to the private training establishment in respect of the student's course of study or training if, and to the extent that,—
+  - **(b)** with the approval of the Minister, to reimburse the Crown for any sum provided by the Crown and paid to any person to ensure the reimbursement of the student, in whole or in part, for tuition fees or for any payment other than tuition fees made by or on behalf of that student to the private training establishment or private school in respect of the student's course of study or training if, and to the extent that,—
 
-    - **(i)** the private training establishment had not refunded the tuition fees or other payment; and
+    - **(i)** the private training establishment or private school had not refunded the tuition fees or other payment; and
 
     - **(ii)** the agency responsible for the administration of the levy approved the reimbursement of the student as necessary and appropriate in the circumstances:
 
@@ -48,7 +48,7 @@
 
     - **(i)** costs incurred by that agency or Crown entity in placing the student with an alternative provider; or
 
-    - **(ii)** other costs incurred by that agency or Crown entity as a direct result of the private training establishment not providing the course of study or training.
+    - **(ii)** other costs incurred by that agency or Crown entity as a direct result of the private training establishment or private school not providing the course of study or training.
 
 - **(2)** The funds of the levy must be kept in a separate bank account that is used only for the purposes of the levy.
 
@@ -70,4 +70,12 @@
 - Section 238I(1)﻿(ab): inserted, on 31 August 2004, by section 4(1) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
 - Section 238I(1)﻿(ba): inserted, on 1 July 2016, by section 28 of the Education Amendment Act 2015 (2015 No 1).
 - Section 238I(1A): inserted, on 31 August 2004, by section 4(2) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
+- Section 238I(1A)﻿(a): amended, on 30 March 2018, by section 32(1) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 238I(1A)﻿(b): amended, on 30 March 2018, by section 32(2) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 238I(1A)﻿(c): amended, on 30 March 2018, by section 32(3) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
 - Section 238I(1B): inserted, on 31 August 2004, by section 4(2) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
+- Section 238I(1B)﻿(a): amended, on 30 March 2018, by section 32(4) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 238I(1B)﻿(a)﻿(i): amended, on 30 March 2018, by section 32(4) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 238I(1B)﻿(b): amended, on 30 March 2018, by section 32(4) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 238I(1B)﻿(b)﻿(i): amended, on 30 March 2018, by section 32(4) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
+- Section 238I(1B)﻿(c)﻿(ii): amended, on 30 March 2018, by section 32(4) of the Education (Tertiary Education and Other Matters) Amendment Act 2018 (2018 No 6).
