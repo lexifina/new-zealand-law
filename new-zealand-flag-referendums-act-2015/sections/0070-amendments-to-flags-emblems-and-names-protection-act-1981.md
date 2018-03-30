@@ -60,7 +60,7 @@
 
 - **(9)** In section 11(2), replace Schedule 1 with Part 2 of Schedule 1.
 
-- **(10)** Replace Schedule 1 with the new Schedules 1 and 1A set out in Schedule 5 of this Act.
+- **(10)** Replace Schedule 1 with the new Schedules 1 and 1A set out in Schedule 5 of this Act.
 
 - **(11)** In Schedule 1 (as substituted by this Act),—
 

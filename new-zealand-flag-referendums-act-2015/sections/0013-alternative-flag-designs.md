@@ -10,7 +10,7 @@
 
   - **(c)** the technical specifications of the design, including the colours, dimensions, and proportions of the design and of any shapes or images in it.
 
-- **(3)** When producing voting papers for the first flag referendum, the Electoral Commission must ensure that the 5 alternative flag designs prescribed under subsection (1) are inserted in the spaces indicated on the form in Schedule 1.
+- **(3)** When producing voting papers for the first flag referendum, the Electoral Commission must ensure that the 5 alternative flag designs prescribed under subsection (1) are inserted in the spaces indicated on the form in Schedule 1.
 
 - **(4)** For the purposes of subsection (3), the Electoral Commission must arrange the alternative flag designs on the voting paper in random order.
 

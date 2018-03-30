@@ -6,7 +6,7 @@
 
     - **(i)** calculate the number of first preference votes received for each option; and
 
-    - **(ii)** count the votes in the manner described in Schedule 4; and
+    - **(ii)** count the votes in the manner described in Schedule 4; and
 
     - **(iii)** declare the result of the referendum by giving public notice of the following:
 
@@ -28,7 +28,7 @@
 
     - **(i)** calculate the total number of votes received for each option; and
 
-    - **(ii)** declare the result of the referendum by giving public notice of it in form 2 of Schedule 3; and
+    - **(ii)** declare the result of the referendum by giving public notice of it in form 2 of Schedule 3; and
 
     - **(iii)** give public notice of the following for each district:
 
@@ -38,4 +38,4 @@
 
 - **(2)** However, if there is a tie within the meaning of section 39(3), the Returning Officer must not declare the result of the referendum until the tie has been resolved under section 39(1) or (2).
 
-- **(3)** In this section, **absolute majority of votes** means the number arrived at using the formula specified in clause 3 of Schedule 4.
+- **(3)** In this section, **absolute majority of votes** means the number arrived at using the formula specified in clause 3 of Schedule 4.

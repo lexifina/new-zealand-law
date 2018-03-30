@@ -21,3 +21,5 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 New Zealand Flag Referendums Amendment Act 2015 (2015 No 86):
 Part 1
+
+New Zealand Flag Referendums Act 2015 (2015 No 66): section 4(1)

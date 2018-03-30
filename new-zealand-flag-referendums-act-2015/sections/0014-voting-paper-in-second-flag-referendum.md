@@ -1,6 +1,6 @@
 # Section 14: Voting paper in second flag referendum
 
-- **(1)** When producing voting papers for the second flag referendum, the Electoral Commission must ensure that the following 2 flag designs are inserted in the spaces indicated on the form in Schedule 2:
+- **(1)** When producing voting papers for the second flag referendum, the Electoral Commission must ensure that the following 2 flag designs are inserted in the spaces indicated on the form in Schedule 2:
 
   - **(a)** the alternative flag design that was successful in the first flag referendum; and
 

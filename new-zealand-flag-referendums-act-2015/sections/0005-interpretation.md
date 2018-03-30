@@ -36,7 +36,7 @@ In this Act, unless the context otherwise requires,—
 
 **panel** means any panel appointed by the Minister to conduct, on behalf of the New Zealand Government, a publicity campaign or other activity in relation to a referendum or referendums
 
-**Preferential Voting** means the electoral system described generally in section 6
+**Preferential Voting** means the electoral system described generally in section 6
 
 **promoter** has the meaning given in section 62
 
@@ -72,9 +72,9 @@ In this Act, unless the context otherwise requires,—
 
 **voting paper** means,—
 
-- **(a)** in relation to the first flag referendum, a voting paper in the form prescribed in Schedule 1; and
+- **(a)** in relation to the first flag referendum, a voting paper in the form prescribed in Schedule 1; and
 
-- **(b)** in relation to the second flag referendum, a voting paper in the form prescribed in Schedule 2
+- **(b)** in relation to the second flag referendum, a voting paper in the form prescribed in Schedule 2
 
 **voting period**, in relation to a referendum, means the period specified in section 12(1)
 

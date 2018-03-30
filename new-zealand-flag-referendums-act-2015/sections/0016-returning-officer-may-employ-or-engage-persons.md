@@ -8,4 +8,4 @@
 
   - **(a)** is under the direction of the Returning Officer; and
 
-  - **(b)** must, as the person’s first duty, make a declaration in form 1 of Schedule 3 before the Returning Officer, a Justice of the Peace, or a lawyer.
+  - **(b)** must, as the person’s first duty, make a declaration in form 1 of Schedule 3 before the Returning Officer, a Justice of the Peace, or a lawyer.
