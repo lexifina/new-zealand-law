@@ -430,13 +430,13 @@ If a member dies, the manager must,—
 
 - **(1)** Unless clause 14B applies, a member may, on application to the manager, and no earlier than 1 year after the member's permanent emigration from New Zealand, withdraw an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
 
-  - **(a)** the amount of the Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
+  - **(a)** the amount of the Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
 
   - **(b)** the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 
 - **(2)** Unless clause 14B applies, a member may, on application to the manager, at any time after the member's permanent emigration from New Zealand, have the manager transfer to a foreign superannuation scheme authorised for that purpose under regulations made under section 228 the member's accumulation, less the total of the following 2 amounts:
 
-  - **(a)** the amount of the Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
+  - **(a)** the amount of the Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
 
   - **(b)** the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 

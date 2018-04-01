@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): sections 374–389
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
@@ -69,7 +71,7 @@ Taxation (Budget Tax Measures) Act 2009 (2009 No 14): section 5
 
 Employment Relations Amendment Act 2008 (2008 No 106): section 10
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 43–46, 48, 50
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 43–46, 50
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(vii)
 
@@ -79,7 +81,7 @@ Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 27–62, 63(2), (3), 64–103
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): sections 58–60, 62, 63, 65, 69(3)
 

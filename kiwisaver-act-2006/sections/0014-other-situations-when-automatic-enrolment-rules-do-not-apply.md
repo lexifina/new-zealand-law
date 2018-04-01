@@ -12,7 +12,7 @@
 
     - **(iib)** section RD 5(3B) (which relates to payments to working owners):
 
-    - **(iic)** section RD 5(6)﻿(be) to (bg) (which relate to payments made under the Veterans’ Support Act 2014):
+    - **(iic)** section RD 5(6)﻿(be) to (bg) (which relate to payments made under the Veterans’ Support Act 2014):
 
     - **(iii)** section RD 5(7) (which relates to parental leave payments paid under Part 7A of the Parental Leave and Employment Protection Act 1987):
 

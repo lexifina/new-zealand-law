@@ -78,9 +78,9 @@
 
   - **(a)** in relation to a person (**person A**) who is not a private domestic worker, the person (**person B**) who pays, or is liable to pay, salary or wages to person A:
 
-  - **(b)** for the purposes of subparts 1 and 3 of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B:
+  - **(b)** for the purposes of subparts 1 and 3 of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B:
 
-  - **(c)** for the purposes of subpart 3A of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B, if the worker chooses to be the employer by applying subpart 3A of Part 3
+  - **(c)** for the purposes of subpart 3A of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B, if the worker chooses to be the employer by applying subpart 3A of Part 3
 
   **employer contribution**—
 
@@ -250,11 +250,11 @@
 
     - **(v)** for the purposes of subpart 3A of Part 3 of this Act,—
 
-      - **(A)** salary or wages described in section RD 5(1)﻿(b)﻿(iii), (6)﻿(bd) to (bg), and (7) of the Income Tax Act 2007; and
+      - **(A)** salary or wages described in section RD 5(1)﻿(b)﻿(iii), (6)﻿(bd) to (bg), and (7) of the Income Tax Act 2007; and
 
       - **(B)** payments of weekly compensation, as defined in the Accident Compensation Act 2001, made by an employer, unless the employer chooses to not exclude the payments from this definition of salary or wages; and
 
-    - **(vi)** the amount of a benefit that an employee receives under section CE 2(2) or (4) of the Income Tax Act 2007 under a share purchase agreement when the amount is treated as an amount of extra pay of the employee:
+    - **(vi)** the amount of a benefit that an employee receives under section CE 2(2) or (4) of the Income Tax Act 2007 under a share purchase agreement when the amount is treated as an amount of extra pay of the employee:
 
   - **(b)** it includes extra pay (as defined in section YA 1 of the Income Tax Act 2007), unless—
 
@@ -268,7 +268,7 @@
 
   **supervisor** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-  **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **trust deed**, in relation to a scheme, means the governing document of the scheme within the meaning of section 6(1) of the Financial Markets Conduct Act 2013
 
