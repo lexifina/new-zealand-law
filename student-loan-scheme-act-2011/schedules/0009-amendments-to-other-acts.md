@@ -84,9 +84,9 @@ Section MK 2(1)﻿(d)﻿(ii): repeal and substitute:
 
 Section RH 3(2)﻿(b)﻿(i): omit Student Loan Scheme Act 1992 and substitute Student Loan Scheme Act 2011.
 
-Paragraph (f) of the definition of *employer monthly schedule* in section YA 1: omit and student loan deductions made and substitute deductions made, and salary or wage deductions made under the Student Loan Scheme Act 2011.
+Paragraph (f) of the definition of *employer monthly schedule* in section YA 1: omit and student loan deductions made and substitute deductions made, and salary or wage deductions made under the Student Loan Scheme Act 2011.
 
-Paragraph (f) of the definition of *PAYE income payment form* in section YA 1: omit student loan payments and substitute salary or wage deductions made under the Student Loan Scheme Act 2011.
+Paragraph (f) of the definition of *PAYE income payment form* in section YA 1: omit student loan payments and substitute salary or wage deductions made under the Student Loan Scheme Act 2011.
 
 ### Insolvency Act 2006 (2006 No 55)
 

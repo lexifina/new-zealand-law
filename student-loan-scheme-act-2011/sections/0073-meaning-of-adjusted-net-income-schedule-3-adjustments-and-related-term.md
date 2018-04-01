@@ -4,7 +4,7 @@
 
   **adjusted net income**—
 
-  - **(a)** means net income (as defined in section YA 1 of the Income Tax Act 2007) with any Schedule 3 adjustments; but
+  - **(a)** means net income (as defined in section YA 1 of the Income Tax Act 2007) with any Schedule 3 adjustments; but
 
   - **(b)** excludes salary and wages
 

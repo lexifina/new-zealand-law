@@ -37,7 +37,7 @@
 > Schedule 6 Part 2 heading: inserted, on 30 March 2013, by section 43(6) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 - [Clause 16: Interpretation](0016-interpretation.md)
-- [Clause 17: Regulations for transitional purposes](0017-regulations-for-transitional-purposes.md)
+- [Clause 17: Regulations for transitional purposes](0017-regulations-for-transitional-purposes.md) *(repealed)*
 
 ### Part 3: Transitional provision relating to Student Loan Scheme Amendment Act 2014
 

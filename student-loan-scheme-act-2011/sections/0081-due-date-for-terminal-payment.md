@@ -1,6 +1,6 @@
 # Section 81: Due date for terminal payment
 
-A borrower must pay his or her terminal payment on or before the borrower's **terminal tax date**, as defined in section YA 1 of the Income Tax Act 2007, for the tax year.
+A borrower must pay his or her terminal payment on or before the borrower's **terminal tax date**, as defined in section YA 1 of the Income Tax Act 2007, for the tax year.
 
 ## History
 

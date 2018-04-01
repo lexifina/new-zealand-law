@@ -8,6 +8,6 @@
 
 - **(2)** The adjusted net income of the borrower for the income year includes an amount equal to the total of the following amounts:
 
-  - **(a)** the taxable value of the fringe benefits that the company must attribute to the borrower under sections RD 47 to RD 49 of the Act for the income year; and
+  - **(a)** the taxable value of the fringe benefits that the company must attribute to the borrower under sections RD 47 to RD 49 of the Act for the income year; and
 
-  - **(b)** the company’s FBT liability in relation to the borrower under section RD 50 of the Act (Employer’s liability for attributed benefits) for the income year.
+  - **(b)** the company’s FBT liability in relation to the borrower under section RD 50 of the Act (Employer’s liability for attributed benefits) for the income year.

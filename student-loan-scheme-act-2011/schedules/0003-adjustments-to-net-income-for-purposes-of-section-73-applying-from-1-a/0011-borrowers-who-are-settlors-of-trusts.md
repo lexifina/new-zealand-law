@@ -8,7 +8,7 @@
 
   - **(b)** the borrower’s trust is solely for the benefit of a local authority:
 
-  - **(c)** interest and dividends derived by the trustee of the borrower’s trust would be exempt income of the trustee under section CW 45 (Funeral trusts) of the Act:
+  - **(c)** interest and dividends derived by the trustee of the borrower’s trust would be exempt income of the trustee under section CW 45 (Funeral trusts) of the Act:
 
   - **(d)** the borrower’s trust is a superannuation fund:
 

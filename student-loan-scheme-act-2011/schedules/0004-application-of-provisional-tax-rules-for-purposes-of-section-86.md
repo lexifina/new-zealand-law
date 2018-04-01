@@ -28,7 +28,7 @@
 
 - **(2)** However,—
 
-  - **((a))** sections LB 2, RC 3, RC 4, RC 5(6) and (8), RC 7(6), RC 8, RC 11, RC 15 to RC 19, RC 24, RC 28 to RC 35, RC 37 to RC 39, RZ 3, and RZ 5B of the Income Tax Act 2007, and the definition of early-payment discount in section RC 40 of that Act, do not apply to an interim payment; and
+  - **((a))** sections LB 2, RC 3, RC 4, RC 5(6) and (8), RC 7(6), RC 8, RC 11, RC 15 to RC 19, RC 24, RC 28 to RC 35, RC 37 to RC 39, RZ 3, and RZ 5B of the Income Tax Act 2007, and the definition of early-payment discount in section RC 40 of that Act, do not apply to an interim payment; and
 
   - **((b))** section RC 5(2) of the Income Tax Act 2007—
 
@@ -36,7 +36,7 @@
 
     - **((ii))** applies as if the calculation in that section were a reference to the calculation in section 82 of this Act; and
 
-  - **((c))** for a borrower required to provide a statement of adjusted net income, section RC 5(3) of the Income Tax Act 2007—
+  - **((c))** for a borrower required to provide a statement of adjusted net income, section RC 5(3) of the Income Tax Act 2007—
 
     - **((i))** applies only if the borrower’s end-of-year repayment obligation for the second preceding tax year is $1,000 or more; and
 

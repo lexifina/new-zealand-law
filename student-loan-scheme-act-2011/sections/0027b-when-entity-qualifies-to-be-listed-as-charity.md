@@ -2,7 +2,7 @@
 
 - **(1)** An entity qualifies to be listed as a charity under section 27A if the Commissioner is satisfied that—
 
-  - **(a)** the entity is a tax charity under section CW 41(5) of the Income Tax Act 2007; or
+  - **(a)** the entity is a tax charity under section CW 41(5) of the Income Tax Act 2007; or
 
   - **(b)** the entity meets the requirements of section 13(1)﻿(a) or (b) of the Charities Act 2005 and it is otherwise appropriate for the entity to be listed as a charity for the purposes of section 25(1)﻿(b).
 

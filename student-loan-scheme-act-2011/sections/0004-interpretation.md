@@ -114,15 +114,15 @@
 
   **loan manager** means any person who is appointed by the lender to make, charge, and administer loan advances under the student loan scheme
 
-  **main income equalisation account** has the same meaning as in section EH 36 of the Income Tax Act 2007
+  **main income equalisation account** has the same meaning as in section EH 36 of the Income Tax Act 2007
 
-  **main income equalisation deposit** means a payment made to the Commissioner on or after 1 April 2014 under section EH 4 of the Income Tax Act 2007, for which a deduction is allowed under section DQ 1 of that Act
+  **main income equalisation deposit** means a payment made to the Commissioner on or after 1 April 2014 under section EH 4 of the Income Tax Act 2007, for which a deduction is allowed under section DQ 1 of that Act
 
-  **main income equalisation refund** means a refund under sections EH 8 to EH 26 of the Income Tax Act 2007, to the extent to which the refund—
+  **main income equalisation refund** means a refund under sections EH 8 to EH 26 of the Income Tax Act 2007, to the extent to which the refund—
 
   - **(a)** relates to a deposit made on or after 1 April 2014; and
 
-  - **(b)** is not interest payable under section EH 6 of the Income Tax Act 2007
+  - **(b)** is not interest payable under section EH 6 of the Income Tax Act 2007
 
   **new borrower**, in relation to a tax year, means—
 
@@ -138,7 +138,7 @@
 
   **New Zealand-based** has the meaning given to it in section 22
 
-  **New Zealand resident** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **New Zealand resident** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **non-resident** means a person who is not a New Zealand resident
 
@@ -152,9 +152,9 @@
 
   **pay period**, for a borrower who receives a payment of salary or wages, means the period for which that payment is payable
 
-  **PAYE intermediary** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **PAYE intermediary** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **PAYE rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **PAYE rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **primary employment earnings** has the same meaning as in section 3(1) of the Tax Administration Act 1994, except that it—
 
@@ -162,13 +162,13 @@
 
   - **(b)** does not include—
 
-    - **(i)** salary or wages from employment as a casual agricultural employee, as defined in section YA 1 of the Income Tax Act 2007:
+    - **(i)** salary or wages from employment as a casual agricultural employee, as defined in section YA 1 of the Income Tax Act 2007:
 
-    - **(ii)** salary or wages from employment as an election day worker, as defined in section YA 1 of the Income Tax Act 2007
+    - **(ii)** salary or wages from employment as an election day worker, as defined in section YA 1 of the Income Tax Act 2007
 
-  **provisional tax** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **provisional tax** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **provisional tax rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **provisional tax rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **regulations** means regulations made under this Act
 
@@ -184,7 +184,7 @@
 
   - **(e)** overseas-based repayment obligation
 
-  **repayment percentage** means 10% or any other rate prescribed by regulations
+  **repayment percentage** means 12% or any other rate prescribed by regulations
 
   **return of income** means a return of income required under section 33 of the Tax Administration Act 1994
 
@@ -202,9 +202,9 @@
 
   - **(b)** does not include salary or wages from employment as—
 
-    - **(i)** a casual agricultural employee, as defined in section YA 1 of the Income Tax Act 2007; or
+    - **(i)** a casual agricultural employee, as defined in section YA 1 of the Income Tax Act 2007; or
 
-    - **(ii)** an election day worker, as defined in section YA 1 of the Income Tax Act 2007
+    - **(ii)** an election day worker, as defined in section YA 1 of the Income Tax Act 2007
 
   **Schedule 3 adjustments** has the meaning given to it in section 73
 
@@ -214,9 +214,9 @@
 
   - **(b)** does not include—
 
-    - **(i)** salary or wages from employment as a casual agricultural employee, as defined in section YA 1 of the Income Tax Act 2007:
+    - **(i)** salary or wages from employment as a casual agricultural employee, as defined in section YA 1 of the Income Tax Act 2007:
 
-    - **(ii)** salary or wages from employment as an election day worker, as defined in section YA 1 of the Income Tax Act 2007
+    - **(ii)** salary or wages from employment as an election day worker, as defined in section YA 1 of the Income Tax Act 2007
 
   **significant over-deduction** means a standard deduction that—
 
@@ -252,9 +252,9 @@
 
   **student loan shortfall penalty** means a student loan shortfall penalty imposed on a borrower by the Commissioner under section 159
 
-  **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **tax year** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **tax year** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **terminal payment** means the amount that a borrower is obliged to pay in relation to an end-of-year repayment obligation in accordance with section 80 and section 81 or 85
 
@@ -262,7 +262,7 @@
 
   **unpaid amount** has the meaning given to it in section 5.
 
-- **(2)** A reference to a borrower estimating his or her end-of-year repayment obligation is a reference to a borrower making a fair and reasonable estimate of his or her end-of-year repayment obligation in accordance with section RC 7 of the Income Tax Act 2007, as applied by section 86 and Schedule 4 of this Act.
+- **(2)** A reference to a borrower estimating his or her end-of-year repayment obligation is a reference to a borrower making a fair and reasonable estimate of his or her end-of-year repayment obligation in accordance with section RC 7 of the Income Tax Act 2007, as applied by section 86 and Schedule 4 of this Act.
 
 ## History
 

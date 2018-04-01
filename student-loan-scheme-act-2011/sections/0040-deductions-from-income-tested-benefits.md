@@ -24,7 +24,7 @@
 
   - **(b)** any amount that was paid to the Commissioner in accordance with section 83A of the Social Security Act 1964 for income tax payable on that income-tested benefit
 
-  **income-tested benefit** means an income-tested benefit as defined in section YA 1 of the Income Tax Act 2007.
+  **income-tested benefit** means an income-tested benefit as defined in section YA 1 of the Income Tax Act 2007.
 
 ## History
 
