@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): section 58
+
 Taxation (Support for Children in Hardship) Act 2015 (2015 No 118): sections 7–10
