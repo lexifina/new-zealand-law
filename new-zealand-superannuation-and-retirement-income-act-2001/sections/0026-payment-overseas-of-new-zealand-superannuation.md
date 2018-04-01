@@ -44,7 +44,7 @@
 
   - **(a)** for a single person, a rate that is a proportion (calculated under section 26A(1)) of the amount stated in clause 1(b) of Schedule 1:
 
-  - **(b)** for a person who is married or in a civil union or in a de facto relationship, a rate that is a proportion (calculated under subsection 26A(1)) of the amount stated in clause 1(c) of that schedule.
+  - **(b)** for a person who is married or in a civil union or in a de facto relationship, a rate that is a proportion (calculated under section 26A(1)) of the amount stated in clause 1(c) of that schedule.
 
 - **(7)** This section is subject to section 26B.
 
