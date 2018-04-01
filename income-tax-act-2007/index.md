@@ -505,6 +505,7 @@
 - [Section CT 3: Exploratory well used for commercial production](sections/ct-0003-exploratory-well-used-for-commercial-production.md)
 - [Section CT 4: Partnership interests and disposal of part of asset](sections/ct-0004-partnership-interests-and-disposal-of-part-of-asset.md)
 - [Section CT 5: Petroleum mining operations outside New Zealand](sections/ct-0005-petroleum-mining-operations-outside-new-zealand.md)
+- [Section CT 5B: Resuming commercial production](sections/ct-0005b-resuming-commercial-production.md)
 
 *Definitions*
 
@@ -1327,6 +1328,7 @@
 - [Section DT 5: Petroleum development expenditure](sections/dt-0005-petroleum-development-expenditure.md)
 - [Section DT 6: Expenditure on petroleum mining assets](sections/dt-0006-expenditure-on-petroleum-mining-assets.md)
 - [Section DT 7: Exploratory well expenditure](sections/dt-0007-exploratory-well-expenditure.md)
+- [Section DT 7B: Resuming commercial production: petroleum development expenditure](sections/dt-0007b-resuming-commercial-production-petroleum-development-expenditure.md)
 - [Section DT 8: Acquisition of certain petroleum mining assets](sections/dt-0008-acquisition-of-certain-petroleum-mining-assets.md)
 - [Section DT 9: Disposal of petroleum mining asset to associate](sections/dt-0009-disposal-of-petroleum-mining-asset-to-associate.md)
 - [Section DT 10: Disposal of petroleum mining asset outside association](sections/dt-0010-disposal-of-petroleum-mining-asset-outside-association.md)
@@ -1338,7 +1340,7 @@
 - [Section DT 13: Disposal of ownership interests in controlled petroleum mining entities](sections/dt-0013-disposal-of-ownership-interests-in-controlled-petroleum-mining-entitie.md)
 - [Section DT 14: Farm-out arrangements](sections/dt-0014-farm-out-arrangements.md)
 - [Section DT 15: Persons associated with petroleum miner](sections/dt-0015-persons-associated-with-petroleum-miner.md)
-- [Section DT 16: Removal or restoration operations](sections/dt-0016-removal-or-restoration-operations.md)
+- [Section DT 16: Decommissioning](sections/dt-0016-decommissioning.md)
 
 *General provisions*
 
@@ -1976,10 +1978,10 @@
 
 - [Section EJ 12: Petroleum development expenditure: default allocation rule](sections/ej-0012-petroleum-development-expenditure-default-allocation-rule.md)
 - [Section EJ 12B: Petroleum development expenditure: reserve depletion method](sections/ej-0012b-petroleum-development-expenditure-reserve-depletion-method.md)
-- [Section EJ 13: Relinquishing petroleum mining permit](sections/ej-0013-relinquishing-petroleum-mining-permit.md)
+- [Section EJ 13: Permanently ceasing petroleum mining operations](sections/ej-0013-permanently-ceasing-petroleum-mining-operations.md)
 - [Section EJ 13B: Dry well drilled](sections/ej-0013b-dry-well-drilled.md)
 - [Section EJ 13C: Well not producing](sections/ej-0013c-well-not-producing.md)
-- [Section EJ 14: Spreading deduction backwards](sections/ej-0014-spreading-deduction-backwards.md)
+- [Section EJ 14: Spreading deduction backwards](sections/ej-0014-spreading-deduction-backwards.md) *(repealed)*
 - [Section EJ 15: Disposal of petroleum mining asset](sections/ej-0015-disposal-of-petroleum-mining-asset.md)
 - [Section EJ 16: Disposal of petroleum mining asset to associate](sections/ej-0016-disposal-of-petroleum-mining-asset-to-associate.md)
 - [Section EJ 17: Partnership interests and disposal of part of asset](sections/ej-0017-partnership-interests-and-disposal-of-part-of-asset.md)
@@ -3407,6 +3409,7 @@
 - [Section HD 11: Nominated companies](sections/hd-0011-nominated-companies.md)
 - [Section HD 12: Trusts](sections/hd-0012-trusts.md)
 - [Section HD 13: Unit trusts](sections/hd-0013-unit-trusts.md)
+- [Section HD 13B: AIM companies](sections/hd-0013b-aim-companies.md)
 - [Section HD 14: Companies issuing debentures](sections/hd-0014-companies-issuing-debentures.md)
 - [Section HD 15: Asset stripping of companies](sections/hd-0015-asset-stripping-of-companies.md)
 - [Section HD 16: Non-resident general insurers](sections/hd-0016-non-resident-general-insurers.md)
@@ -3939,7 +3942,7 @@
 - [Section IS 2: Treatment of net losses resulting from certain expenditure](sections/is-0002-treatment-of-net-losses-resulting-from-certain-expenditure.md)
 - [Section IS 3: Holding companies’ tax losses](sections/is-0003-holding-companies-tax-losses.md) *(repealed)*
 - [Section IS 4: Adjustments in certain circumstances](sections/is-0004-adjustments-in-certain-circumstances.md) *(repealed)*
-- [Section IS 5: Petroleum miners’ tax losses](sections/is-0005-petroleum-miners-tax-losses.md)
+- [Section IS 5: Petroleum miners’ tax losses](sections/is-0005-petroleum-miners-tax-losses.md) *(repealed)*
 - [Section IS 6: When company stops being mineral miner](sections/is-0006-when-company-stops-being-mineral-miner.md)
 
 #### Subpart IT: Cancellation of life insurer's losses
@@ -3961,9 +3964,9 @@
 
 #### Subpart IZ: Terminating provisions
 
-- [Section IZ 1: Use of specified activity net losses](sections/iz-0001-use-of-specified-activity-net-losses.md)
-- [Section IZ 2: Petroleum mining companies: treatment of payments from shareholders](sections/iz-0002-petroleum-mining-companies-treatment-of-payments-from-shareholders.md)
-- [Section IZ 3: Petroleum mining companies: use of loss balances](sections/iz-0003-petroleum-mining-companies-use-of-loss-balances.md)
+- [Section IZ 1: Use of specified activity net losses](sections/iz-0001-use-of-specified-activity-net-losses.md) *(repealed)*
+- [Section IZ 2: Petroleum mining companies: treatment of payments from shareholders](sections/iz-0002-petroleum-mining-companies-treatment-of-payments-from-shareholders.md) *(repealed)*
+- [Section IZ 3: Petroleum mining companies: use of loss balances](sections/iz-0003-petroleum-mining-companies-use-of-loss-balances.md) *(repealed)*
 - [Section IZ 4: Tax losses for tax years before 1977–78 tax year](sections/iz-0004-tax-losses-for-tax-years-before-197778-tax-year.md)
 - [Section IZ 5: Companies’ tax losses for tax years before 1991–92 tax year](sections/iz-0005-companies-tax-losses-for-tax-years-before-199192-tax-year.md)
 - [Section IZ 6: Companies’ tax losses for 1990–91 and 1991–92 tax years](sections/iz-0006-companies-tax-losses-for-199091-and-199192-tax-years.md)
@@ -4248,6 +4251,13 @@
 - [Section LS 3: Tax credits for zero-rated investors](sections/ls-0003-tax-credits-for-zero-rated-investors.md)
 - [Section LS 4: Tax credits for certain exiting investors](sections/ls-0004-tax-credits-for-certain-exiting-investors.md)
 
+#### Subpart LT: Tax credits for petroleum miners
+
+> Subpart LT: inserted, on 1 April 2018, by section 162(1) (and see section 162(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+- [Section LT 1: Tax credits for petroleum miners](sections/lt-0001-tax-credits-for-petroleum-miners.md)
+- [Section LT 2: Petroleum mining operations outside New Zealand](sections/lt-0002-petroleum-mining-operations-outside-new-zealand.md)
+
 #### Subpart LU: Tax credits for mineral miners
 
 > Subpart LU: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 106(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -4394,6 +4404,8 @@
 - [Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009](sections/mf-0004c-calculation-of-instalments-1-october-2008-to-31-march-2009.md) *(repealed)*
 - [Section MF 4D: Calculation of instalments: 1 April 2010 to 30 September 2010](sections/mf-0004d-calculation-of-instalments-1-april-2010-to-30-september-2010.md) *(repealed)*
 - [Section MF 4E: Calculation of instalments: 1 October 2010 to 31 March 2011](sections/mf-0004e-calculation-of-instalments-1-october-2010-to-31-march-2011.md) *(repealed)*
+- [Section MF 4F: Calculation of instalments: 1 April 2018 to 30 June 2018](sections/mf-0004f-calculation-of-instalments-1-april-2018-to-30-june-2018.md)
+- [Section MF 4G: Calculation of instalments: 1 July 2018 to 31 March 2019](sections/mf-0004g-calculation-of-instalments-1-july-2018-to-31-march-2019.md)
 - [Section MF 5: Recovery of overpaid tax credit](sections/mf-0005-recovery-of-overpaid-tax-credit.md)
 - [Section MF 6: Overpayment or underpayment of tax credit](sections/mf-0006-overpayment-or-underpayment-of-tax-credit.md)
 - [Section MF 7: Orders in Council](sections/mf-0007-orders-in-council.md)
@@ -5439,6 +5451,7 @@
 - [Section RC 5: Methods for calculating provisional tax liability](sections/rc-0005-methods-for-calculating-provisional-tax-liability.md)
 - [Section RC 6: Standard method](sections/rc-0006-standard-method.md)
 - [Section RC 7: Estimation method](sections/rc-0007-estimation-method.md)
+- [Section RC 7B: AIM method](sections/rc-0007b-aim-method.md)
 - [Section RC 8: GST ratio method](sections/rc-0008-gst-ratio-method.md)
 
 *Instalments of provisional tax*
@@ -5448,6 +5461,7 @@
 **Table R1: Summary of instalment dates and calculation methods for provisional tax**
 
 - [Section RC 10: Calculating amount of instalment under standard and estimation methods](sections/rc-0010-calculating-amount-of-instalment-under-standard-and-estimation-methods.md)
+- [Section RC 10B: Calculating amount of instalment for periods using AIM method](sections/rc-0010b-calculating-amount-of-instalment-for-periods-using-aim-method.md)
 - [Section RC 11: Calculating amount of instalment using GST ratio](sections/rc-0011-calculating-amount-of-instalment-using-gst-ratio.md)
 - [Section RC 12: Voluntary payments](sections/rc-0012-voluntary-payments.md)
 - [Section RC 13: Paying 2 instalments for tax year](sections/rc-0013-paying-2-instalments-for-tax-year.md)
@@ -5491,6 +5505,7 @@
 *Credits*
 
 - [Section RC 35: Further income tax credited to provisional tax liability](sections/rc-0035-further-income-tax-credited-to-provisional-tax-liability.md)
+- [Section RC 35B: Treatment of overpaid provisional tax instalments calculated using AIM method](sections/rc-0035b-treatment-of-overpaid-provisional-tax-instalments-calculated-using-aim.md)
 
 *Disaster relief*
 
@@ -5536,14 +5551,15 @@
 - [Section RD 9: Maximum amount](sections/rd-0009-maximum-amount.md)
 - [Section RD 10: Amounts of tax for PAYE income payments](sections/rd-0010-amounts-of-tax-for-paye-income-payments.md)
 - [Section RD 10B: Amounts of tax for schedular payments](sections/rd-0010b-amounts-of-tax-for-schedular-payments.md)
+- [Section RD 10C: Calculating amounts of tax following changes to rates or thresholds](sections/rd-0010c-calculating-amounts-of-tax-following-changes-to-rates-or-thresholds.md)
 - [Section RD 11: Reduction in certain circumstances](sections/rd-0011-reduction-in-certain-circumstances.md)
 
 *Adjustments for certain PAYE income payments*
 
 - [Section RD 12: Multiple payments of salary or wages](sections/rd-0012-multiple-payments-of-salary-or-wages.md)
-- [Section RD 13: Advance payments of salary or wages](sections/rd-0013-advance-payments-of-salary-or-wages.md)
+- [Section RD 13: Advance payments](sections/rd-0013-advance-payments.md)
 - [Section RD 13B: Adjustments for payroll donations](sections/rd-0013b-adjustments-for-payroll-donations.md)
-- [Section RD 14: Changes to tax rates for salary or wages](sections/rd-0014-changes-to-tax-rates-for-salary-or-wages.md)
+- [Section RD 14: Changes to tax rates for salary or wages](sections/rd-0014-changes-to-tax-rates-for-salary-or-wages.md) *(repealed)*
 - [Section RD 15: Payments of salary or wages in pay periods](sections/rd-0015-payments-of-salary-or-wages-in-pay-periods.md)
 - [Section RD 16: Payments to private domestic workers](sections/rd-0016-payments-to-private-domestic-workers.md)
 - [Section RD 17: Payment of extra pay with other PAYE income payments](sections/rd-0017-payment-of-extra-pay-with-other-paye-income-payments.md)
@@ -5627,6 +5643,7 @@
 *Calculating amounts of tax*
 
 - [Section RD 67: Calculating amounts of tax for employer's superannuation cash contributions](sections/rd-0067-calculating-amounts-of-tax-for-employer-s-superannuation-cash-contribu.md)
+- [Section RD 67B: Calculating amounts of tax following changes to rates or thresholds](sections/rd-0067b-calculating-amounts-of-tax-following-changes-to-rates-or-thresholds.md)
 - [Section RD 68: Choosing to have amount treated as salary or wages](sections/rd-0068-choosing-to-have-amount-treated-as-salary-or-wages.md)
 - [Section RD 69: Choosing different rates for employer's superannuation cash contributions](sections/rd-0069-choosing-different-rates-for-employer-s-superannuation-cash-contributi.md) *(repealed)*
 - [Section RD 70: Calculating amounts of tax on failure to withhold](sections/rd-0070-calculating-amounts-of-tax-on-failure-to-withhold.md)
@@ -5813,6 +5830,7 @@
 - [Section RM 4: Overpayment on amended assessment](sections/rm-0004-overpayment-on-amended-assessment.md)
 - [Section RM 5: Overpayment on income statements](sections/rm-0005-overpayment-on-income-statements.md)
 - [Section RM 6: Refunds after 4-year period ends](sections/rm-0006-refunds-after-4-year-period-ends.md) *(repealed)*
+- [Section RM 6B: Refunds for overpaid AIM method instalments](sections/rm-0006b-refunds-for-overpaid-aim-method-instalments.md)
 - [Section RM 7: Refunds to PAYE intermediaries](sections/rm-0007-refunds-to-paye-intermediaries.md)
 - [Section RM 8: Overpaid RWT or NRWT](sections/rm-0008-overpaid-rwt-or-nrwt.md)
 - [Section RM 9: Calculations for attributed and non-attributed fringe benefits](sections/rm-0009-calculations-for-attributed-and-non-attributed-fringe-benefits.md)

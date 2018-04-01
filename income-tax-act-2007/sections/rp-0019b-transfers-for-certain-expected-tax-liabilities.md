@@ -4,7 +4,7 @@
 
 - **(1)** This section applies to a person who—
 
-  - **(a)** expects to have an income tax or provisional tax liability for a tax year; and
+  - **(a)** expects to have an income tax or provisional tax liability other than under the AIM method for a tax year; and
 
   - **(b)** has acquired funds in a tax pooling account other than by depositing them on their own account; and
 
@@ -20,7 +20,7 @@
 
   - **(a)** for an income tax liability, have met all their return filing requirements for earlier tax years:
 
-  - **(b)** for a provisional tax liability, have met all their obligations under the provisional tax rules for the tax year.
+  - **(b)** for a provisional tax liability other than under the AIM method, have met all their obligations under the provisional tax rules for the tax year.
 
 ### Effective date of transfer
 
@@ -51,6 +51,8 @@
 ## History
 
 - Section RP 19B: inserted, on 29 August 2011, by section 128 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 19B(1)﻿(a): amended, on 1 April 2018, by section 45(1) (and see section 45(4) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RP 19B(3)﻿(b): amended, on 1 April 2018, by section 45(2) (and see section 45(4) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RP 19B(5): replaced (with effect on 3 July 2014), on 24 February 2016, by section 232 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 19B(5)﻿(b): amended, on 2 June 2016, by section 67(1) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 19B list of defined terms *apply*: inserted, on 2 June 2016, by section 67(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

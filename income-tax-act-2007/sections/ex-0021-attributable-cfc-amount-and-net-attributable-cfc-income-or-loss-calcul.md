@@ -132,7 +132,7 @@
 
 - **(14)** The following provisions apply as if the CFC’s business activities were carried on in New Zealand:
 
-  - **(a)** sections CT 1 to CT 3, CT 5 to CT 7, CX 42, CX 43, CZ 8, DT 1 to DT 15, DT 17 to DT 19, and IS 5 (which relate to petroleum mining):
+  - **(a)** sections CT 1 to CT 3, CT 5 to CT 7, CX 42, CX 43, CZ 8, DT 1 to DT 15, and DT 17 to DT 19 (which relate to petroleum mining):
 
   - **(b)** sections DO 4 to DO 7, DO 12, DP 1 to DP 3, DP 8, and DP 11 (which relate to farming, aquacultural, and forestry expenditure):
 
@@ -223,7 +223,7 @@
 
 ### Petroleum mining activities
 
-- **(29)** Sections CT 1 to CT 3, CT 5, CX 42, CX 43, CZ 8, DT 1 to DT 15, DT 17 to DT 19, and IS 5 (which relate to petroleum mining) apply, with any necessary modifications, if the CFC carries on petroleum mining activities outside New Zealand that are substantially the same as the petroleum mining activities to which those sections apply.
+- **(29)** Sections CT 1 to CT 3, CT 5, CX 42, CX 43, CZ 8, DT 1 to DT 15, and DT 17 to DT 19 (which relate to petroleum mining) apply, with any necessary modifications, if the CFC carries on petroleum mining activities outside New Zealand that are substantially the same as the petroleum mining activities to which those sections apply.
 
 ### Finance leases and specified leases
 
@@ -278,6 +278,7 @@
 - Section EX 21(13)﻿(dc): inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(13)﻿(f): amended (with effect on 1 April 2011), on 17 July 2013, by section 51(a) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 21(13)﻿(f): amended (with effect on 1 April 2011), on 17 July 2013, by section 51(b) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EX 21(14)﻿(a): amended, on 1 April 2018, by section 83(1) (and see section 83(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 21(15): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 161(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(15): amended (with effect on 1 April 2008), on 6 October 2009, by section 161(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(16) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -289,6 +290,7 @@
 - Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(11)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(26): amended (with effect on 1 April 2008), on 7 December 2009, by section 26(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21(28): amended, on 1 April 2014, by section 52 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EX 21(29): amended, on 1 April 2018, by section 83(2) (and see section 83(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 21(31): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 23(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21(32)﻿(b): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(12) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(33)﻿(b): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(13) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

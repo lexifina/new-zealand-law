@@ -41,8 +41,7 @@
 
 ### Petroleum net losses
 
-- **(8)** The general rules do not apply to a petroleum mining company’s net loss to the extent to which the net loss relates to a permit area.
-  The provisions that deal with this net loss are sections IS 5, IZ 2, and IZ 3 (which relate to petroleum mining companies’ use of loss balances).
+- **(8)**
 
 ### Amounts remitted
 
@@ -52,7 +51,7 @@
 
 - **(10)** The general rules do not apply to a multi-rate PIE's net loss when the PIE does not calculate and pay tax using the provisional tax calculation option under section HM 44 (Provisional tax calculation option).
 
-*Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, loss balance, mineral miner, multi-rate PIE, net loss, pay, permit area, petroleum mining company, PIE, provisional tax, ring-fenced tax loss, tax, tax loss component*
+*Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, loss balance, mineral miner, multi-rate PIE, net loss, pay, permit area, PIE, provisional tax, ring-fenced tax loss, tax, tax loss component*
 
 ## History
 
@@ -70,6 +69,8 @@
 - Section IA 7(7): amended, on 1 April 2014, by section 94(1)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7(7): amended, on 1 April 2014, by section 94(1)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7(7): amended, on 1 April 2014, by section 94(1)﻿(c) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IA 7(8) heading: repealed, on 1 April 2018, pursuant to section 143(1) (and see section 143(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 7(8): repealed, on 1 April 2018, by section 143(1) (and see section 143(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IA 7(9) heading: repealed, on 30 March 2017, pursuant to section 149(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14)..
 - Section IA 7(9): repealed, on 30 March 2017, by section 149(3) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 7(10) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 296(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -84,6 +85,7 @@
 - Section IA 7 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 296(6)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *new start grant*: repealed, on 30 March 2017, by section 149(4) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 7 list of defined terms *non-resident mining operator*: repealed, on 1 April 2014, by section 94(2)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IA 7 list of defined terms *petroleum mining company*: repealed, on 1 April 2018, by section 143(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IA 7 list of defined terms *PIE*: inserted, on 1 April 2010, by section 296(6)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *policyholder net loss*: repealed, on 1 July 2010, by section 296(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 296(6)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

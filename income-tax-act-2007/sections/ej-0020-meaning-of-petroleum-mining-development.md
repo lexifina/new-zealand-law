@@ -14,7 +14,7 @@
 
   - **(c)** processing, storing, or transmitting petroleum before its dispatch to a buyer, consumer, processor, refinery, or user:
 
-  - **(d)** removal or restoration operations.
+  - **(d)** decommissioning.
 
 ### Activities: exclusions
 
@@ -32,8 +32,11 @@
 
   - **(c)** it is not treatment at the production facilities.
 
-*Defined in this Act: permit area, petroleum, removal or restoration operations*
+*Defined in this Act: decommissioning, permit area, petroleum*
 
 ## History
 
 - Section EJ 20: substituted (with effect on 1 April 2008), on 6 October 2009, by section 131(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 20(2)﻿(d): amended, on 1 April 2018, by section 75(1) (and see section 75(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EJ 20 list of defined terms *decommissioning*: inserted, on 1 April 2018, by section 75(2)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EJ 20 list of defined terms *removal or restoration operations*: repealed, on 1 April 2018, by section 75(2)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

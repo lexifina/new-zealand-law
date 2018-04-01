@@ -28,6 +28,8 @@
 
   - **(i)** section LS 4 (Tax credits for certain exiting investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 
+  - **(ib)** subpart LT (Tax credits for petroleum miners):
+
   - **(j)** section LU 1 (Tax credits for mineral miners).
 
 ### Use of credits
@@ -63,6 +65,7 @@
 - Section LA 6(1)﻿(g): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)﻿(h): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)﻿(i): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LA 6(1)﻿(ib): inserted, on 1 April 2018, by section 152(1) (and see section 152(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LA 6(1)﻿(j): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 102(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section LA 6(2)﻿(d): amended, on 29 March 2018 (with effect on 1 April 2017), by section 152(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LA 6 compare note: amended (with effect on 1 April 2008), on 17 July 2013, by section 68(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -22,7 +22,7 @@
 
     - **(iii)** when the person retires from employment; or
 
-    - **(iv)** as a result of a retrospective increase in salary or wages, but only to the extent described in subsection (2); and
+    - **(iv)** as a result of a retrospective increase in salary or wages, but only to the extent to which it accrues from the start of the increase until the start of the first pay period in which the increase is included in salary or wages; and
 
   - **(bb)** includes a benefit under section CE 2(2) or (4) (Value and timing of benefits under share purchase agreements) in relation to which the employer has made an election under section RD 7B to withhold an amount of tax; and
 
@@ -32,11 +32,7 @@
 
 ### Limit on retrospective increase in salary or wages
 
-- **(2)** A payment described in subsection (1)﻿(b)﻿(iv) is included in extra pay only to the extent to which,—
-
-  - **(a)** it accrues from the start of the increase until the start of the first pay period in which the increase is included in salary or wages; and
-
-  - **(b)** when a week ends with a Saturday, the total of the increase for the week, and of the salary or wages for the week excluding the increase, and of any other salary or wages that the person earns for the week, is more than $4.
+- **(2)**
 
 ### Remedial payments for certain entitlements
 
@@ -65,7 +61,10 @@
 
 ## History
 
+- Section RD 7(1)﻿(b)﻿(iv): replaced, on 1 April 2018, by section 193(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(1)﻿(bb): inserted, on 1 April 2017, by section 56(1) (and see section 56(3)) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 7(2) heading: repealed, on 1 April 2018, pursuant to section 193(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(2): repealed, on 1 April 2018, by section 193(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(3) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by section 194(1) (and see section 194(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(3): inserted, on 29 March 2018 (with effect on 1 April 2008), by section 194(1) (and see section 194(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(4) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by section 194(1) (and see section 194(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

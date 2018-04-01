@@ -30,6 +30,35 @@
 
 - **(5)** The person may estimate their provisional tax liability for the tax year under section RC 7.
 
+### AIM method
+
+- **(5B)** A person must use the AIM method under section RC 7B to determine their provisional tax liability for the tax year (the *current tax year*), other than a transitional year, if the person—
+
+  - **(a)** has chosen to use the AIM method for the current tax year on or before the first instalment date for them under the AIM method, and the current tax year is not a transitional year; and
+
+  - **(b)** has an AIM-capable accounting system that is up-to-date for relevant tax law for the corresponding income year and for determinations under section 91AAX of the Tax Administration Act 1994 for the corresponding income year; and
+
+  - **(c)** has—
+
+    - **(i)** annual gross income of $5,000,000 or less for the tax year before the current tax year:
+
+    - **(ii)** annual gross income of $5,000,000 or less for the first tax year for which the person used the AIM method, and the Commissioner has approved under section 15Z of the Tax Administration Act 1994 the person’s continued use of an AIM-capable accounting system for tax years in which the person has annual gross income of more than $5,000,000:
+
+    - **(iii)** a large business AIM-capable system; and
+
+  - **(d)** has not been liable, in 1 of the last 4 tax years before the current tax year, for a shortfall penalty in relation to their use of the AIM method and an approved AIM provider’s AIM-capable accounting system; and
+
+  - **(e)** has not returned tax liabilities using the AIM method with the sole purpose or effect of consistently, year-on-year, reducing their tax liabilities below the amounts of reasonably accurate assessments; and
+
+  - **(f)** is not a member of a class of taxpayers that the Commissioner has determined, under section 91AAY of the Tax Administration Act 1994, must not use the AIM method; and
+
+  - **(g)** for the current tax year, has not failed more than twice to give the Commissioner information in the prescribed form, as provided by section 45 of the Tax Administration Act 1994.
+
+### AIM method: exception
+
+- **(5C)** A person who does not meet the requirements of subsection (5B) can not use the AIM method for the current tax year.
+  If they can not use the AIM method for the current year because part-way through the corresponding income year the person stops meeting the requirements of subsection (5B), the person is treated as using the estimation method for the whole of the current tax year.
+
 ### GST ratio method
 
 - **(6)** A person who is eligible under section RC 16 and not excluded by section RC 17 may choose to use a goods and services tax (GST) ratio under section RC 8 to determine their provisional tax liability for the tax year.
@@ -44,10 +73,20 @@
 - **(8)** A person who carries on a business of providing life insurance and who is liable for income tax under the life insurance rules, must at the time they determine their provisional tax liability provide the Commissioner with details of the calculation of that liability.
   In particular, they must detail the extent to which the amount of provisional tax relates to the policyholder base.
 
-*Defined in this Act: amount, business, Commissioner, corresponding income year, GST ratio, income tax, instalment date, life insurance, life insurance rules, notify, pay, policyholder base, provisional tax, residual income tax, return of income, tax year*
+*Defined in this Act: AIM-capable accounting system, amount, annual gross income, business, Commissioner, corresponding income year, GST ratio, income tax, instalment date, large business AIM-capable system, life insurance, life insurance rules, notify, pay, policyholder base, provisional tax, residual income tax, return of income, shortfall penalty, tax year, taxpayer, transitional year*
 
 ## History
 
 - Section RC 5(4): amended (with effect on 1 October 2010), on 21 December 2010, by section 121 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RC 5(4): amended, on 1 October 2010, by section 25 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 5(4): amended, on 1 October 2008, by section 39 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RC 5(5B) heading: inserted, on 1 April 2018, by section 35(1) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 5(5B): inserted, on 1 April 2018, by section 35(1) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 5(5C) heading: inserted, on 1 April 2018, by section 35(1) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 5(5C): inserted, on 1 April 2018, by section 35(1) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 5 list of defined terms *AIM-capable accounting system*: inserted, on 1 April 2018, by section 35(2) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
+- Section RC 5 list of defined terms *annual gross income*: inserted, on 1 April 2018, by section 35(2) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
+- Section RC 5 list of defined terms *large business AIM-capable system*: inserted, on 1 April 2018, by section 35(2) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
+- Section RC 5 list of defined terms *shortfall penalty*: inserted, on 1 April 2018, by section 35(2) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
+- Section RC 5 list of defined terms *taxpayer*: inserted, on 1 April 2018, by section 35(2) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
+- Section RC 5 list of defined terms *transitional year*: inserted, on 1 April 2018, by section 35(2) (and see section 35(3) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)

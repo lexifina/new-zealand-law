@@ -42,10 +42,11 @@
 ### Relationship with other petroleum mining provisions
 
 - **(9)** Sections EJ 13 to EJ 16 override subsection (3).
-  Sections DT 7, DT 8, DT 10, DT 11, DT 16, and IS 5 (which relate to petroleum miners) override this section.
+  Sections DT 7, DT 8, DT 10, DT 11, and DT 16 (which relate to petroleum miners) override this section.
 
 *Defined in this Act: amount, deduction, income year, permit area, petroleum development expenditure, petroleum miner, petroleum mining development*
 
 ## History
 
 - Section EJ 12B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 127(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 12B(9): amended, on 1 April 2018, by section 71(1) (and see section 71(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

@@ -32,7 +32,7 @@
 
   - **(c)** processing, storing, or transmitting petroleum before its dispatch to a buyer, consumer, processor, refinery, or user:
 
-  - **(d)** removal or restoration operations.
+  - **(d)** decommissioning.
 
 ### Activities: exclusions
 
@@ -50,8 +50,11 @@
 
   - **(c)** it is not treatment at the production facilities.
 
-*Defined in this Act: land, permit area, petroleum, petroleum miner, petroleum mining asset, petroleum permit, removal or restoration operations*
+*Defined in this Act: decommissioning, land, permit area, petroleum, petroleum miner, petroleum mining asset, petroleum permit*
 
 ## History
 
 - Section CT 7(2): replaced, on 30 June 2014, by section 21 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CT 7(3)﻿(d): amended, on 1 April 2018, by section 30(1) (and see section 30(3) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CT 7 list of defined terms *decommissioning*: inserted, on 1 April 2018, by section 30(2)﻿(a) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CT 7 list of defined terms *removal or restoration operations*: repealed, on 1 April 2018, by section 30(2)﻿(b) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

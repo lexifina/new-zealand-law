@@ -22,7 +22,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5):
 Part 2
 
-Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): sections 53, 54
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): sections 48, 50, 52–56
 
 Land Transport Amendment Act 2017 (2017 No 34): section 110(3)
 
@@ -40,8 +40,6 @@ Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): section 
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): subpart 1 of Part 1, subpart 1 of Part 2, subpart 1 of Part 3
-
-Income Tax (Minimum Family Tax Credit) Order 2016 (LI 2016/282): clause 3
 
 Taxation (Thresholds for Community Housing Entities) Regulations 2016
 
@@ -133,8 +131,6 @@ Part 1
 
 Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34):
 Part 1
-
-Income Tax (Family Tax Credit) Order 2011 (SR 2011/403): clause 3
 
 Local Government Borrowing Act 2011 (2011 No 77): section 14
 
