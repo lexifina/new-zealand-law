@@ -16,7 +16,7 @@
 
 - **(4)** If sections DD 1 to DD 3 of the Income Tax Act 2007 apply to limit the deduction under that Act for expenditure or loss (including depreciation loss) that a registered person is allowed in the course of or furtherance of a taxable activity with respect to entertainment, as described by section DD 2 of that Act,—
 
-  - **(a)** the registered person is treated as having supplied entertainment for a consideration in money equal to the amount of the deduction prevented by sections DD 1 and DD 2 of that Act; and
+  - **(a)** the registered person is treated as having supplied entertainment with a value equal to the amount of the deduction prevented by sections DD 1 and DD 2 of that Act; and
 
   - **(b)** unless subsection (4B) applies, the time of the supply is treated as being the earlier of—
 
@@ -40,6 +40,7 @@
 - Section 21I(3): substituted, on 27 March 2001, by section 68(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 21I(4): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 21I(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 21I(4)﻿(a): amended, on 1 April 2018, by section 361 of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 21I(4)﻿(b): amended, on 20 May 2010, by section 50(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 21I(4B): inserted, on 20 May 2010, by section 50(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 21I(5): amended (with effect on 1 April 2005), on 6 October 2009, by section 712 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
