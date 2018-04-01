@@ -19,4 +19,4 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Hurunui/Kaikōura Earthquakes Emergency Relief Act 2016 (2016 No 97): section 14(1)
+Hurunui/Kaikōura Earthquakes Emergency Relief Act 2016 (2016 No 97): sections 14(1), 25
