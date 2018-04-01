@@ -1,11 +1,7 @@
 # Section 19: Order to add Acts revoked if not approved by House
 
-- **(1)** An Order in Council under section 18 is revoked (unless it is earlier revoked) on the expiry of the relevant period if no motion to approve the order is agreed to by the House of Representatives within that period.
+*[repealed]*
 
-- **(2)** The **relevant period** is the longer of the following:
+## History
 
-  - **(a)** the period of 10 sitting days of the House of Representatives after the date on which the Order in Council is made:
-
-  - **(b)** the period of 28 days after the date on which notice that the Order in Council has been made is given in the *Gazette*.
-
-- **(3)** An order under section 7 that relates to an Act specified by an Order in Council under section 18 that is revoked under subsection (1) is also revoked at the same time.
+- Section 19: repealed, on 1 April 2018, by section 23(1).

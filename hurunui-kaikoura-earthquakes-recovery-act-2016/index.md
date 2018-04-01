@@ -16,32 +16,40 @@
 
 ### Part 2: Orders in Council
 
-- [Section 7: Governor-General may make Orders in Council](sections/0007-governor-general-may-make-orders-in-council.md)
+> Heading: repealed, on 1 April 2018, pursuant to section 23(1).
+
+> Heading: repealed, on 1 April 2018, pursuant to section 23(1).
+
+> Heading: repealed, on 1 April 2018, pursuant to section 23(1).
+
+> Heading: repealed, on 1 April 2018, pursuant to section 23(1).
+
+- [Section 7: Governor-General may make Orders in Council](sections/0007-governor-general-may-make-orders-in-council.md) *(repealed)*
 
 *Key restrictions on orders*
 
-- [Section 8: Relevant Minister may recommend order only for purposes of Act, etc](sections/0008-relevant-minister-may-recommend-order-only-for-purposes-of-act-etc.md)
-- [Section 9: Engagement about proposal](sections/0009-engagement-about-proposal.md)
-- [Section 10: Reasons for order](sections/0010-reasons-for-order.md)
-- [Section 11: Further restrictions on orders](sections/0011-further-restrictions-on-orders.md)
+- [Section 8: Relevant Minister may recommend order only for purposes of Act, etc](sections/0008-relevant-minister-may-recommend-order-only-for-purposes-of-act-etc.md) *(repealed)*
+- [Section 9: Engagement about proposal](sections/0009-engagement-about-proposal.md) *(repealed)*
+- [Section 10: Reasons for order](sections/0010-reasons-for-order.md) *(repealed)*
+- [Section 11: Further restrictions on orders](sections/0011-further-restrictions-on-orders.md) *(repealed)*
 
 *Hurunui/Kaikōura Earthquakes Recovery Review Panel*
 
-- [Section 12: Hurunui/Kaikōura Earthquakes Recovery Review Panel](sections/0012-hurunui-kaikoura-earthquakes-recovery-review-panel.md)
-- [Section 13: Panel may act by division](sections/0013-panel-may-act-by-division.md)
-- [Section 14: Functions of Panel](sections/0014-functions-of-panel.md)
+- [Section 12: Hurunui/Kaikōura Earthquakes Recovery Review Panel](sections/0012-hurunui-kaikoura-earthquakes-recovery-review-panel.md) *(repealed)*
+- [Section 13: Panel may act by division](sections/0013-panel-may-act-by-division.md) *(repealed)*
+- [Section 14: Functions of Panel](sections/0014-functions-of-panel.md) *(repealed)*
 
 *Further provisions about orders*
 
-- [Section 15: Orders revoked on 31 March 2018](sections/0015-orders-revoked-on-31-march-2018.md)
-- [Section 16: Validity of orders](sections/0016-validity-of-orders.md)
-- [Section 17: Actions taken before determination of invalidity](sections/0017-actions-taken-before-determination-of-invalidity.md)
+- [Section 15: Orders revoked on 31 March 2018](sections/0015-orders-revoked-on-31-march-2018.md) *(repealed)*
+- [Section 16: Validity of orders](sections/0016-validity-of-orders.md) *(repealed)*
+- [Section 17: Actions taken before determination of invalidity](sections/0017-actions-taken-before-determination-of-invalidity.md) *(repealed)*
 
 *Other orders*
 
-- [Section 18: Order in Council may specify additional Acts](sections/0018-order-in-council-may-specify-additional-acts.md)
-- [Section 19: Order to add Acts revoked if not approved by House](sections/0019-order-to-add-acts-revoked-if-not-approved-by-house.md)
-- [Section 20: Reasons for order](sections/0020-reasons-for-order.md)
+- [Section 18: Order in Council may specify additional Acts](sections/0018-order-in-council-may-specify-additional-acts.md) *(repealed)*
+- [Section 19: Order to add Acts revoked if not approved by House](sections/0019-order-to-add-acts-revoked-if-not-approved-by-house.md) *(repealed)*
+- [Section 20: Reasons for order](sections/0020-reasons-for-order.md) *(repealed)*
 
 *Application of Legislation Act 2012*
 
@@ -58,4 +66,4 @@
 ### Schedules
 
 - [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
-- [Schedule 2: Enactments to which order may relate](schedules/0002-enactments-to-which-order-may-relate.md)
+- [Schedule 2: Enactments to which order may relate](schedules/0002-enactments-to-which-order-may-relate.md) *(repealed)*

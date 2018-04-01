@@ -1,13 +1,7 @@
 # Section 13: Panel may act by division
 
-- **(1)** The convener may determine that the Panel may act in separate divisions of the Panel in relation to any matter or class of matters.
+*[repealed]*
 
-- **(2)** A division must consist of—
+## History
 
-  - **(a)** the convener; and
-
-  - **(b)** at least 3 other members of the Panel selected by the convener.
-
-- **(3)** Subsection (2) is subject to section 12(5) and (6).
-
-- **(4)** For the purposes of acting in relation to any matter or class of matters referred to a division of the Panel, the Panel consists of the division and section 14 applies with any necessary modifications.
+- Section 13: repealed, on 1 April 2018, by section 23(1).
