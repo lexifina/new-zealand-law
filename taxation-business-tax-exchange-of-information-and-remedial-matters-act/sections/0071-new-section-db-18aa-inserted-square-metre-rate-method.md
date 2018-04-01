@@ -1,6 +1,6 @@
 # Section 71: New section DB 18AA inserted (Square metre rate method)
 
-- **(1)** Before section DB 18A, insert:
+- **(1)** Before section DB 18A, insert:
 
 ## DB 18AA: Square metre rate method
 

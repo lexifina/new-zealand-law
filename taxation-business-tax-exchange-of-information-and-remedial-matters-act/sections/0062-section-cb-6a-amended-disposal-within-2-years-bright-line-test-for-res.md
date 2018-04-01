@@ -1,6 +1,6 @@
 # Section 62: Section CB 6A amended (Disposal within 2 years: bright-line test for residential land)
 
-- **(1)** After section CB 6A(4), insert:
+- **(1)** After section CB 6A(4), insert:
 
 ### Start of 2-year period for transfers by registration if trustees change
 

@@ -4,7 +4,7 @@
 
   - **(ab)** interest on amounts used to fund, directly or indirectly, expenditure the person incurs for the business use of a motor vehicle, if the person is a close company that has chosen to apply this subpart instead of the FBT rules, in accordance with section CX 17(4B)﻿(c) (Benefits provided to employees who are shareholders or investors):
 
-- **(2)** After section DE 2(1), insert:
+- **(2)** After section DE 2(1), insert:
 
 ### Costs method or kilometre rate method
 
@@ -18,10 +18,10 @@
 
     - **(b)** by using the kilometre rate method described in section DE 12.
 
-- **(3)** In section DE 2(3), replace DE 3 to DE 12 with DE 3 to DE 11.
+- **(3)** In section DE 2(3), replace DE 3 to DE 12 with DE 3 to DE 11.
 
-- **(4)** In section DE 2(6)﻿(b), replace DE 3 to DE 12 with DE 3 to DE 11.
+- **(4)** In section DE 2(6)﻿(b), replace DE 3 to DE 12 with DE 3 to DE 11.
 
-- **(5)** In section DE 2(12)﻿(b), replace DE 3 to DE 12 with DE 3 to DE 11.
+- **(5)** In section DE 2(12)﻿(b), replace DE 3 to DE 12 with DE 3 to DE 11.
 
 - **(6)** This section applies for the 2017–18 and later income years.

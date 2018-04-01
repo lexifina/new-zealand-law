@@ -1,8 +1,8 @@
 # Section 68: Section CX 17 amended (Benefits provided to employees who are shareholders or investors)
 
-- **(1)** In the title to section CX 17(3), replace *Exclusion* with *Exclusion: benefit provided to non-executive director*.
+- **(1)** In the title to section CX 17(3), replace *Exclusion* with *Exclusion: benefit provided to non-executive director*.
 
-- **(2)** After section CX 17(4), insert:
+- **(2)** After section CX 17(4), insert:
 
 ### Exclusion: election by close company
 
@@ -34,14 +34,14 @@
 
     - **(b)** the day on which the close company disposes of the motor vehicle.
 
-- **(3)** In the title to section CX 17(5), replace *election* with *election under subsection (2)*.
+- **(3)** In the title to section CX 17(5), replace *election* with *election under subsection (2)*.
 
-- **(4)** After section CX 17(5), insert:
+- **(4)** After section CX 17(5), insert:
 
 ### Notice of election under subsection (4B)
 
   - **(5B)** The close company must give notice to the Commissioner of an election referred to in subsection (4B) in the time allowed for filing a return of income for the income year in which the election was made.
 
-- **(5)** In section CX 17, in the list of defined terms, insert business use, close company, income year, motor vehicle, return of income, and shareholder-employee.
+- **(5)** In section CX 17, in the list of defined terms, insert business use, close company, income year, motor vehicle, return of income, and shareholder-employee.
 
 - **(6)** This section applies for the 2017–18 and later income years.

@@ -1,6 +1,6 @@
 # Section 80: Section EE 49 amended (Amount of depreciation recovery income when item partly used for business)
 
-- **(1)** After section EE 49(2), insert:
+- **(1)** After section EE 49(2), insert:
 
 ### No depreciation recovery income
 

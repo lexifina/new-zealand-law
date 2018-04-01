@@ -1,6 +1,6 @@
 # Section 74: New section DE 2B inserted (Election to use kilometre rate method or costs method)
 
-- **(1)** After section DE 2, insert:
+- **(1)** After section DE 2, insert:
 
 ## DE 2B: Election to use kilometre rate method or costs method
 

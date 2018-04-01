@@ -50,7 +50,7 @@
 #### Subpart 1: Amendments to Income Tax Act 2007
 
 - [Section 31: Income Tax Act 2007 amended](sections/0031-income-tax-act-2007-amended.md)
-- [Section 32: Section LA 6 amended (Remaining refundable credits: PAYE, RWT, and certain other items)](sections/0032-section-la-6-amended-remaining-refundable-credits-paye-rwt-and-certain.md)
+- [Section 32: Section LA 6 amended (Remaining refundable credits: PAYE, RWT, and certain other items)](sections/0032-section-la-6-amended-remaining-refundable-credits-paye-rwt-and-certain.md) *(repealed)*
 - [Section 33: Section RA 14 amended (Payment dates for provisional tax)](sections/0033-section-ra-14-amended-payment-dates-for-provisional-tax.md)
 - [Section 34: Section RC 1 amended (What this subpart does)](sections/0034-section-rc-1-amended-what-this-subpart-does.md)
 - [Section 35: Section RC 5 amended (Methods for calculating provisional tax liability)](sections/0035-section-rc-5-amended-methods-for-calculating-provisional-tax-liability.md)
@@ -78,7 +78,7 @@
 - [Section 54: New section 120KBC inserted (Interest for AIM method provisional taxpayers)](sections/0054-new-section-120kbc-inserted-interest-for-aim-method-provisional-taxpay.md)
 - [Section 55: Section 120KC amended (Residual income tax of new provisional taxpayer)](sections/0055-section-120kc-amended-residual-income-tax-of-new-provisional-taxpayer.md)
 - [Section 56: Section 120KE amended (Provisional tax and rules on use of money interest)](sections/0056-section-120ke-amended-provisional-tax-and-rules-on-use-of-money-intere.md)
-- [Section 57: New section 120LB inserted (Meaning of unpaid tax and overpaid tax for tax credit transferees under AIM method)](sections/0057-new-section-120lb-inserted-meaning-of-unpaid-tax-and-overpaid-tax-for.md)
+- [Section 57: New section 120LB inserted (Meaning of unpaid tax and overpaid tax for tax credit transferees under AIM method)](sections/0057-new-section-120lb-inserted-meaning-of-unpaid-tax-and-overpaid-tax-for.md) *(repealed)*
 - [Section 58: New section 120VB inserted (Interest on overpaid AIM method provisional tax)](sections/0058-new-section-120vb-inserted-interest-on-overpaid-aim-method-provisional.md)
 - [Section 59: Section 141 amended (Tax shortfalls)](sections/0059-section-141-amended-tax-shortfalls.md)
 - [Section 60: Section 141B amended (Unacceptable tax position)](sections/0060-section-141b-amended-unacceptable-tax-position.md)

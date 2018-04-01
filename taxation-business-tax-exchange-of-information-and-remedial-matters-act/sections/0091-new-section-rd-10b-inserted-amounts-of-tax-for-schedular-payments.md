@@ -1,6 +1,6 @@
 # Section 91: New section RD 10B inserted (Amounts of tax for schedular payments)
 
-After section RD 10, insert:
+After section RD 10, insert:
 
 ## RD 10B: Amounts of tax for schedular payments
 

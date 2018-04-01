@@ -1,8 +1,8 @@
 # Section 6: Section HC 26 amended (Foreign-sourced amounts: resident trustees)
 
-- **(1)** In section HC 26(1)﻿(b)﻿(ii), replace year). with year); and.
+- **(1)** In section HC 26(1)﻿(b)﻿(ii), replace year). with year); and.
 
-- **(2)** After section HC 26(1)﻿(b), insert:
+- **(2)** After section HC 26(1)﻿(b), insert:
 
   - **(c)** for a foreign trust for which a resident trustee applies for registration within the period (the *application period*) given by section 59C of the Tax Administration Act 1994 and that is registered by the end of the income year (the *post-deadline year*) beginning next after the end of the application period,—
 
@@ -26,7 +26,7 @@
 
     - **(iv)** the trustee complies with the requirements under sections 22, 59B, 59C, and 59D of the Tax Administration Act 1994 that the trustee must meet during the income year.
 
-- **(3)** After section HC 26(1), insert:
+- **(3)** After section HC 26(1), insert:
 
 ### Time for compliance with requirements
 
@@ -36,4 +36,4 @@
 
     - **(b)** satisfy the Commissioner that the trustee made reasonable efforts in the income year to comply with the requirements referred to in the subparagraph and corrected the failure to comply within a reasonable period of time after the trustee became aware of the failure.
 
-- **(4)** Repeal section HC 26(2), (3), and (4).
+- **(4)** Repeal section HC 26(2), (3), and (4).
