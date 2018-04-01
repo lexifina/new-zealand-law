@@ -423,7 +423,7 @@
 
 - [Section 61H: Rates of benefits, etc, may be increased by Order in Council](sections/0061h-rates-of-benefits-etc-may-be-increased-by-order-in-council.md)
 - [Section 61HA: Annual CPI adjustment of rates of certain benefits](sections/0061ha-annual-cpi-adjustment-of-rates-of-certain-benefits.md)
-- [Section 61I: Areas for accommodation supplement purposes may be altered by Order in Council](sections/0061i-areas-for-accommodation-supplement-purposes-may-be-altered-by-order-in.md)
+- [Section 61I: Regulations defining accommodation supplement areas](sections/0061i-regulations-defining-accommodation-supplement-areas.md)
 - [Section 61IA: Orders are confirmable instruments](sections/0061ia-orders-are-confirmable-instruments.md)
 
 *Miscellaneous provisions as to monetary benefits*

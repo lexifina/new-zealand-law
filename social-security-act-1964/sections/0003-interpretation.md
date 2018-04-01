@@ -10,6 +10,12 @@
 
   **application** means an application for a benefit
 
+  **Area 1, Area 2, Area 3, and Area 4**—
+
+  - **(a)** are defined in regulations made under section 61I for the purposes of Part 1K and Schedule 18 (accommodation supplement); but
+
+  - **(b)** until the commencement of the first regulations made under that section, refer to the terms defined in clause 1 of Part 1 of Schedule 18
+
   **average wage** means, at any time, the before tax average ordinary time weekly wage (all sectors, male and female combined) as specified in—
 
   - **(a)** the latest Quarterly Employment Survey published by Statistics New Zealand; or
@@ -706,6 +712,7 @@
 - Section 3(1) *activity in the community*: inserted, on 2 July 2007, by section 4(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) *Appeal Authority* or *Authority*: inserted, on 1 May 1974, by section 2(1) of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 3(1) *application*: replaced, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) *Area 1, Area 2, Area 3, and Area 4*: inserted, on 1 April 2018, by section 76 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 3(1) *assessable income*: repealed, on 1 April 1992, by section 2 of the Social Security Amendment Act (No 4) 1991 (1991 No 124).
 - Section 3(1) *average wage*: inserted, on 1 April 1997, by section 2(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) *beneficiary* proviso: repealed, on 1 April 1991, by section 2(1) of the Social Security Amendment Act 1991 (1991 No 1).
