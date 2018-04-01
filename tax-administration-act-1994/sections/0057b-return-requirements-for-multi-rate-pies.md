@@ -37,7 +37,7 @@
 
 - **(7)** For a tax year, the PIE must file a return in the prescribed form in relation to information prescribed by the Commissioner—
 
-  - **(a)** by the 31 May after the end of the tax year if—
+  - **(a)** by the 15 May after the end of the tax year if—
 
     - **(i)** the PIE has a corresponding income year that does not end after the end of the tax year; and
 
@@ -66,4 +66,5 @@
 - Section 57B: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by section 626(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 57(5B): inserted, on 2 November 2012, by section 188 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 57B(7)﻿(a): replaced, on 1 April 2011, by section 149 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 57B(7)﻿(a): amended, on 1 April 2018 (applying for the 2018–19 and later tax years), by section 325(4) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 57B(7)﻿(ab): inserted, on 1 April 2011, by section 149 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

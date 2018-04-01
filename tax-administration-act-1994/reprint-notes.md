@@ -33,7 +33,7 @@ Intelligence and Security Act 2017 (2017 No 10): section 334
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3):
-Part 1 subpart 2, Part 3 subpart 2
+Part 1 subpart 2, Part 2 subpart 2, Part 3 subpart 2
 
 District Court Act 2016 (2016 No 49): section 261
 

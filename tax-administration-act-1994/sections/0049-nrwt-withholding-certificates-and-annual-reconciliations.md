@@ -6,7 +6,7 @@
 
   - **(b)** pays to, or is required to pay to, the Commissioner under section RF 10 of the Income Tax Act 2007 NRWT for non-resident passive income that is a dividend.
 
-- **(1B)** The person must prepare and provide to the Commissioner, no later than 31 May in the following year, in the form approved by the Commissioner,—
+- **(1B)** The person must prepare and provide to the Commissioner, no later than 15 May in the following year, in the form approved by the Commissioner,—
 
   - **(a)** an NRWT withholding certificate for all NRWT withheld or paid in relation to each recipient during the year; and
 
@@ -50,11 +50,13 @@
 
 - **(4C)** A company must furnish to the Commissioner the withholding certificates and annual reconciliation statement required under this section for a year—
 
-  - **(a)** by not later than 31 May in the year following the year to which the certificates and statement relate, if paragraphs (b) and (c) do not apply; or
+  - **(a)** by not later than 15 May in the year following the year to which the certificates and statement relate, if paragraphs (b) and (c) do not apply; or
 
   - **(b)** before the date that is 40 working days after the end of the month referred to in subsection (4), if that subsection applies and paragraph (c) does not apply; or
 
   - **(c)** before the date that is 3 months after the time of emigration, if the company is an emigrating company.
+
+- **(4D)** Despite subsections (1B) and (4C)﻿(a), the information required to be provided for a royalty paid to a non-resident person must be provided by 31 May after the end of the tax year.
 
 - **(5)** The Commissioner may vary any of the requirements of this section in relation to any person or class of persons in such cases and to such extent as the Commissioner thinks fit, and where the Commissioner does so this section shall apply as so varied.
 
@@ -64,6 +66,7 @@
 - Section 49 heading: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 49(1): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 49(1B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 49(1B): amended, on 1 April 2018 (applying for the 2018–19 and 2019–20 tax years), by section 317(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 49(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 49(2)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 49(2)﻿(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -78,4 +81,6 @@
 - Section 49(4B)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 49(4C): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by section 219(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 49(4C): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 49(4C)﻿(a): amended, on 1 April 2018 (applying for the 2018–19 and 2019–20 tax years), by section 317(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 49(4C)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 49(4D): inserted, on 1 April 2018, by section 317(3) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

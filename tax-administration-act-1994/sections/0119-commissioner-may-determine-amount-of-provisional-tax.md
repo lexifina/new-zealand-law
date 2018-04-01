@@ -8,6 +8,8 @@
 
   - **(c)** the Commissioner has reason to believe that the person, although the person has not furnished a return, is a provisional taxpayer; or
 
+  - **(cb)** the taxpayer is using the AIM method and the approved AIM provider’s product that they are using calculates tax liabilities that are not reasonably accurate assessments of tax liabilities for the relevant income and expenditure; or
+
   - **(d)** the Commissioner considers that any estimate of residual income tax furnished by a taxpayer pursuant to section RC 7 of the Income Tax Act 2007 was not fair and reasonable—
 
     - **(i)** at the time the estimate was furnished; or
@@ -37,6 +39,7 @@
 - Section 119(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 119(1)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 119(1)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(1)﻿(cb): inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by section 53(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 119(1)﻿(d): replaced, on 23 September 1997 (applying to 1998–99 and subsequent income years), by section 80(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 119(1)﻿(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 119(1)﻿(d)﻿(ii): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 241(1)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

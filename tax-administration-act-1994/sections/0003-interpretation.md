@@ -706,6 +706,24 @@
 
   **standard-cost household service** means a service that is a standard-cost household service under a determination that is made by the Commissioner under section 91AA
 
+  **START tax type** means—
+
+  - **(a)** GST:
+
+  - **(b)** FBT:
+
+  - **(c)** RWT:
+
+  - **(d)** NRWT:
+
+  - **(e)** approved issuer levy:
+
+  - **(f)** RLWT:
+
+  - **(g)** gaming-machine duty:
+
+  - **(h)** income tax liability of portfolio investment entities to which section HM 42 or HM 43 of the Income Tax Act 2007 applies
+
   **status ruling** means a ruling made under section 91GA
 
   **student allowance** means an allowance paid under regulations made under section 303 of the Education Act 1989
@@ -887,6 +905,8 @@
   - **(j)** the balance of a tax account or memorandum account of any type or description, or a debit or credit to such an account:
 
   - **(k)** the estimation of the provisional tax payable:
+
+  - **(kb)** the use of the AIM method for provisional tax and the software product of an approved AIM provider:
 
   - **(l)** whether the taxpayer must request an income statement or respond to an income statement issued by the Commissioner:
 
@@ -1264,6 +1284,7 @@
 - Section 3(1) *specified rate of additional tax*: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(58) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *specified rate of interest*: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(59) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *standard-cost household service*: inserted, on 25 November 2003, by section 103(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 3(1) *START tax type*: inserted, on 1 April 2018, by section 261(23) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) *status ruling*: inserted, on 20 May 1999 (applying on or after 20 May 1999), by section 62(1)﻿(g) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *student allowance*: inserted, on 21 December 2004, by section 88(9) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *tax*: replaced, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(60) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1326,6 +1347,7 @@
 - Section 3(1) *tax position* paragraph (h): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax position* paragraph (j): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax position* paragraph (k): inserted, on 23 September 1997 (applying to 1998–99 and subsequent income years), by section 68(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 3(1) *tax position* paragraph (kb): inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by section 49(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) *tax position* paragraph (l): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(d) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *tax position* paragraph (m): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(d) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *tax position* paragraph (m): amended, on 1 April 2016, by section 170(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

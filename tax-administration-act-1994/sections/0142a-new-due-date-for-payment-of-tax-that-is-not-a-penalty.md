@@ -1,5 +1,7 @@
 # Section 142A: New due date for payment of tax that is not a penalty
 
+- **(1A)** This section applies for the transitional period described in subsection (10).
+
 - **(1)** Subsection (2) applies for a transfer concession tax type if the Commissioner makes for a taxpayer, other than by an assessment (an **electronic default assessment**) made in the absence of a return and to which section 106(2) applies,—
 
   - **(a)** an assessment (the **new assessment**) of tax for the taxpayer, if the taxpayer has not been assessed earlier for the tax, except by an electronic default assessment:
@@ -80,9 +82,14 @@
 
   - **(b)** *tax* does not include a civil penalty.
 
+- **(10)** For the purposes of subsection (1), the transitional period is the period of co-existence of 2 Inland Revenue software platforms that starts on the date on which the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 receives the Royal assent and ends on the date by which the last Order in Council made under section 142AB(5) brings that section into force for a particular tax type.
+
+- **(11)** Section 142AB overrides this section, but this section continues to apply for an amount of tax in relation to which an incremental late payment penalty is payable under section 139B.
+
 ## History
 
 - Section 142A: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 142A(1A): inserted, on 1 April 2018, by section 358(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 142A(1): replaced, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(1): amended (with effect on 5 February 2017), on 21 February 2017, by section 123(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 142A(1): amended (with effect on 6 October 2009), on 30 June 2014, by section 173(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -99,3 +106,5 @@
 - Section 142A(7): inserted (with effect on 5 February 2017), on 21 February 2017, by section 123(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 142A(8): inserted (with effect on 5 February 2017), on 21 February 2017, by section 123(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 142A(9): inserted (with effect on 5 February 2017), on 21 February 2017, by section 123(2) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 142A(10): inserted, on 1 April 2018, by section 358(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 142A(11): inserted, on 1 April 2018, by section 358(2) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).

@@ -55,6 +55,8 @@
 
 > Heading: inserted, on 6 October 2009, by section 598(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Heading: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by section 50(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
 > Heading: repealed (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
@@ -84,6 +86,15 @@
 - [Section 15R: Fitness of applicants](sections/0015r-fitness-of-applicants.md)
 - [Section 15S: Requirements for applications to establish tax pooling accounts](sections/0015s-requirements-for-applications-to-establish-tax-pooling-accounts.md)
 - [Section 15T: Winding up tax pooling accounts](sections/0015t-winding-up-tax-pooling-accounts.md)
+
+*AIM method*
+
+- [Section 15U: Approval of approved AIM providers](sections/0015u-approval-of-approved-aim-providers.md)
+- [Section 15V: Revocation of approval of AIM providers: Commissioner](sections/0015v-revocation-of-approval-of-aim-providers-commissioner.md)
+- [Section 15W: Revocation of approval of AIM providers: provider](sections/0015w-revocation-of-approval-of-aim-providers-provider.md)
+- [Section 15X: Publication of approval, revocation, etc](sections/0015x-publication-of-approval-revocation-etc.md)
+- [Section 15Y: AIM method: approval of large business AIM-capable system](sections/0015y-aim-method-approval-of-large-business-aim-capable-system.md)
+- [Section 15Z: AIM method: approval of person over $5,000,000](sections/0015z-aim-method-approval-of-person-over-5-000-000.md)
 - [Section 15U: Requirements for applications to establish tax pooling accounts](sections/0015u-requirements-for-applications-to-establish-tax-pooling-accounts.md) *(repealed)*
 - [Section 15V: Winding up tax pooling accounts](sections/0015v-winding-up-tax-pooling-accounts.md) *(repealed)*
 
@@ -184,7 +195,7 @@
 - [Section 26: Records to be kept for RWT purposes](sections/0026-records-to-be-kept-for-rwt-purposes.md)
 - [Section 27: Provision of tax file numbers](sections/0027-provision-of-tax-file-numbers.md)
 - [Section 28: Recipient of resident passive income to provide tax file number when RWT not withheld](sections/0028-recipient-of-resident-passive-income-to-provide-tax-file-number-when-r.md)
-- [Section 28B: Notification of investors’ tax rates](sections/0028b-notification-of-investors-tax-rates.md)
+- [Section 28B: Notification of investors’ tax file numbers](sections/0028b-notification-of-investors-tax-file-numbers.md)
 - [Section 28C: Person advising retirement savings scheme of retirement scheme prescribed rate](sections/0028c-person-advising-retirement-savings-scheme-of-retirement-scheme-prescri.md)
 - [Section 28D: Information required from notified foreign investors](sections/0028d-information-required-from-notified-foreign-investors.md)
 - [Section 29: Shareholder dividend statement to be provided by company](sections/0029-shareholder-dividend-statement-to-be-provided-by-company.md)
@@ -263,6 +274,8 @@
 - [Section 44B: Special returns for financial arrangements](sections/0044b-special-returns-for-financial-arrangements.md)
 - [Section 44C: Certificates about trees](sections/0044c-certificates-about-trees.md)
 - [Section 44D: Natural product dealer certificate](sections/0044d-natural-product-dealer-certificate.md)
+- [Section 45: AIM method information: taxpayers](sections/0045-aim-method-information-taxpayers.md)
+- [Section 45B: AIM method information: approved AIM providers](sections/0045b-aim-method-information-approved-aim-providers.md)
 - [Section 45: New Zealand superannuitant to estimate other income](sections/0045-new-zealand-superannuitant-to-estimate-other-income.md) *(repealed)*
 - [Section 46: Employers to make returns as to employees](sections/0046-employers-to-make-returns-as-to-employees.md)
 - [Section 46A: Accident Rehabilitation and Compensation Insurance Corporation to provide information as to recipients of weekly compensation](sections/0046a-accident-rehabilitation-and-compensation-insurance-corporation-to-prov.md)
@@ -497,6 +510,8 @@
 
 > Heading: inserted, on 21 February 2017, by section 14 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
+> Heading: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by section 52(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
 - [Section 90: Determinations in relation to financial arrangements](sections/0090-determinations-in-relation-to-financial-arrangements.md)
 - [Section 90AA: Application of determinations made under section 90](sections/0090aa-application-of-determinations-made-under-section-90.md)
 - [Section 90AB: Application for determination](sections/0090ab-application-for-determination.md)
@@ -559,6 +574,12 @@
 - [Section 91AAU: Participating jurisdictions for CRS applied standard](sections/0091aau-participating-jurisdictions-for-crs-applied-standard.md)
 - [Section 91AAV: Suspension of reportable jurisdictions for CRS applied standard](sections/0091aav-suspension-of-reportable-jurisdictions-for-crs-applied-standard.md)
 - [Section 91AAW: Non-reporting financial institutions and excluded accounts for CRS applied standard](sections/0091aaw-non-reporting-financial-institutions-and-excluded-accounts-for-crs-app.md)
+
+*Determinations relating to AIM method*
+
+- [Section 91AAX: Accounting and rate determinations relating to AIM method](sections/0091aax-accounting-and-rate-determinations-relating-to-aim-method.md)
+- [Section 91AAY: Class of taxpayers that must not use AIM method](sections/0091aay-class-of-taxpayers-that-must-not-use-aim-method.md)
+- [Section 91AAZ: AIM method information](sections/0091aaz-aim-method-information.md)
 
 ### Part 5A: Binding rulings
 
@@ -716,10 +737,12 @@
 - [Section 120K: Instalments of and due dates for provisional tax](sections/0120k-instalments-of-and-due-dates-for-provisional-tax.md) *(repealed)*
 - [Section 120KB: Provisional tax instalments and due dates generally](sections/0120kb-provisional-tax-instalments-and-due-dates-generally.md)
 - [Section 120KBB: Interest for most standard method and some estimation method provisional taxpayers](sections/0120kbb-interest-for-most-standard-method-and-some-estimation-method-provision.md)
+- [Section 120KBC: Interest for AIM method provisional taxpayers](sections/0120kbc-interest-for-aim-method-provisional-taxpayers.md)
 - [Section 120KC: Residual income tax of new provisional taxpayer](sections/0120kc-residual-income-tax-of-new-provisional-taxpayer.md)
 - [Section 120KD: Provisional tax instalments in transitional years](sections/0120kd-provisional-tax-instalments-in-transitional-years.md)
 - [Section 120KE: Provisional tax and rules on use of money interest](sections/0120ke-provisional-tax-and-rules-on-use-of-money-interest.md)
 - [Section 120L: Meaning of unpaid tax and overpaid tax for provisional tax purposes](sections/0120l-meaning-of-unpaid-tax-and-overpaid-tax-for-provisional-tax-purposes.md)
+- [Section 120LB: Meaning of unpaid tax and overpaid tax for certain transferees under AIM method](sections/0120lb-meaning-of-unpaid-tax-and-overpaid-tax-for-certain-transferees-under-a.md)
 - [Section 120M: Where provisional tax paid by company does not count as overpaid tax](sections/0120m-where-provisional-tax-paid-by-company-does-not-count-as-overpaid-tax.md)
 - [Section 120N: Variation to definition of date interest starts for provisional tax](sections/0120n-variation-to-definition-of-date-interest-starts-for-provisional-tax.md)
 - [Section 120O: Variation to definition of date interest starts](sections/0120o-variation-to-definition-of-date-interest-starts.md)
@@ -735,9 +758,10 @@
 - [Section 120T: Interest on deferrable tax](sections/0120t-interest-on-deferrable-tax.md)
 - [Section 120U: Bond provided for obligation to withhold or deduct amount of tax](sections/0120u-bond-provided-for-obligation-to-withhold-or-deduct-amount-of-tax.md)
 - [Section 120V: Interest on overpaid RWT](sections/0120v-interest-on-overpaid-rwt.md)
+- [Section 120VB: Interest on overpaid AIM method provisional tax](sections/0120vb-interest-on-overpaid-aim-method-provisional-tax.md)
 - [Section 120VC: Interest on some provisional tax](sections/0120vc-interest-on-some-provisional-tax.md)
 - [Section 120W: Commissioner's official opinions](sections/0120w-commissioner-s-official-opinions.md)
-- [Section 120X: Petroleum miners’ tax losses](sections/0120x-petroleum-miners-tax-losses.md)
+- [Section 120X: Petroleum miners’ tax losses](sections/0120x-petroleum-miners-tax-losses.md) *(repealed)*
 - [Section 121: Interest to be charged where residual income tax exceeds provisional tax](sections/0121-interest-to-be-charged-where-residual-income-tax-exceeds-provisional-t.md) *(repealed)*
 - [Section 122: Interest on tax overpaid](sections/0122-interest-on-tax-overpaid.md) *(repealed)*
 - [Section 123: Amount in nature of interest to be added to fringe benefit tax paid on annual or income year basis](sections/0123-amount-in-nature-of-interest-to-be-added-to-fringe-benefit-tax-paid-on.md) *(repealed)*
@@ -847,6 +871,7 @@
 - [Section 141L: Duty of Commissioner to report on application of penalties](sections/0141l-duty-of-commissioner-to-report-on-application-of-penalties.md)
 - [Section 142: Due date for payment of late filing penalty](sections/0142-due-date-for-payment-of-late-filing-penalty.md)
 - [Section 142A: New due date for payment of tax that is not a penalty](sections/0142a-new-due-date-for-payment-of-tax-that-is-not-a-penalty.md)
+- [Section 142AB: New due date for new and increased assessments](sections/0142ab-new-due-date-for-new-and-increased-assessments.md)
 - [Section 142B: Due date for shortfall penalties](sections/0142b-due-date-for-shortfall-penalties.md)
 - [Section 142C: Due date for payments by officers](sections/0142c-due-date-for-payments-by-officers.md)
 - [Section 142D: Due date for repayment of excess refund or credit of tax](sections/0142d-due-date-for-repayment-of-excess-refund-or-credit-of-tax.md)
@@ -1141,6 +1166,8 @@
 
 - [Section 227: Transitional provisions and savings](sections/0227-transitional-provisions-and-savings.md)
 - [Section 227B: Regulations providing for transitional exemptions and other matters](sections/0227b-regulations-providing-for-transitional-exemptions-and-other-matters.md)
+- [Section 227C: Transitional provision: voluntary application of employment income information provisions](sections/0227c-transitional-provision-voluntary-application-of-employment-income-info.md)
+- [Section 227D: Transitional provision for certain filing requirements of employers](sections/0227d-transitional-provision-for-certain-filing-requirements-of-employers.md)
 - [Section 228: Commissioner and department](sections/0228-commissioner-and-department.md)
 - [Section 229: References to department, etc](sections/0229-references-to-department-etc.md)
 

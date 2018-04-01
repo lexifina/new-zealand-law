@@ -102,7 +102,7 @@
 
 - **(13)** In this section, **tax** does not include a civil penalty.
 
-- **(14)** For the purposes of determining the amount of a tax shortfall in relation to an instalment date and a provisional taxpayer, the tax shortfall shall be the difference between—
+- **(14)** For the purposes of determining the amount of a tax shortfall in relation to an instalment date and a provisional taxpayer other than a date and taxpayer using the AIM method, the tax shortfall shall be the difference between—
 
   - **(a)** the lesser of—
 
@@ -132,4 +132,5 @@
 - Section 141(12A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 141(12A): amended, on 26 March 2003 (applying to an arrangement that a taxpayer enters into on or after 26 March 2003), by section 123(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141(14): inserted (with effect on 1 April 1997), on 23 September 1997, by section 92(4) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141(14): amended, on 1 April 2018 (applying for the 2018–19 and later income years), by section 59(1) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 141(14)﻿(a)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
