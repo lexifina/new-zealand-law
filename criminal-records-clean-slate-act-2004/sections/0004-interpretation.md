@@ -18,6 +18,8 @@ In this Act, unless the context otherwise requires,—
 
 **conceal** means to protect the criminal record or information about the criminal record of an eligible individual from disclosure to a person, body, or agency (including, without limitation, a government department or law enforcement agency) for which there is no lawful authority under this Act to disclose the criminal record or any information about the criminal record
 
+**controlling public office** has the meaning given in section 4 of the Public Records Act 2005
+
 **conviction**—
 
 - **(a)** means a conviction entered by a court in New Zealand for an offence, including a conviction for a traffic offence; and
@@ -38,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in relation to a request for disclosure or an obligation to conceal,—
 
-  - **(i)** any official record (including, without limitation, an electronic record) that is kept by, or on behalf of, the Crown of—
+  - **(i)** any public record (including, without limitation, an electronic public record) that is kept by, or on behalf of, the Crown of—
 
     - **(A)** charges that result in conviction; and
 
@@ -79,6 +81,8 @@ In this Act, unless the context otherwise requires,—
 **prison officer** means a person who is an officer as defined in section 3(1) of the Corrections Act 2004
 
 **probation officer** has the same meaning as in section 4(1) of the Sentencing Act 2002
+
+**public record** has the meaning given in section 4 of the Public Records Act 2005
 
 **registrar** means a registrar of the District Court; and includes a deputy registrar of the District Court
 
@@ -216,12 +220,15 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *controlling public office*: inserted, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 - Section 4 *conviction* paragraph (b): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 4 *criminal record* paragraph (b)﻿(i): amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 - Section 4 *criminal record* paragraph (b)﻿(ii): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 4 *criminal record* paragraph (b)﻿(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 *non-custodial sentence*: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 *offence*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4 *prison officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 4 *public record*: inserted, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 - Section 4 *registrar*: amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 4 *security officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4 *specified offence*: substituted, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).

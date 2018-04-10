@@ -15,6 +15,8 @@
 
 ### Part 2: Clean slate scheme
 
+> Heading: amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+
 - [Section 6: Application of clean slate scheme](sections/0006-application-of-clean-slate-scheme.md)
 - [Section 7: Who is eligible under clean slate scheme](sections/0007-who-is-eligible-under-clean-slate-scheme.md)
 - [Section 8: Effect of further conviction on eligibility](sections/0008-effect-of-further-conviction-on-eligibility.md)
@@ -28,10 +30,10 @@
 
 - [Section 14: Effect of clean slate scheme on eligible individual](sections/0014-effect-of-clean-slate-scheme-on-eligible-individual.md)
 
-*Effect of clean slate scheme on government departments and law enforcement agencies that hold or have access to criminal records*
+*Effect of clean slate scheme on controlling public offices that hold or have access to criminal records*
 
 - [Section 15: Responsibility of chief executives](sections/0015-responsibility-of-chief-executives.md)
-- [Section 16: Effect of clean slate scheme on government departments, law enforcement agencies, employees, and contractors](sections/0016-effect-of-clean-slate-scheme-on-government-departments-law-enforcement.md)
+- [Section 16: Effect of clean slate scheme on controlling public offices, employees, and contractors](sections/0016-effect-of-clean-slate-scheme-on-controlling-public-offices-employees-a.md)
 
 *Offences*
 
@@ -53,7 +55,7 @@
 *Miscellaneous*
 
 - [Section 22: Rules](sections/0022-rules.md)
-- [Section 23: Application of Legal Services Act 2000](sections/0023-application-of-legal-services-act-2000.md)
+- [Section 23: Application of Legal Services Act 2011](sections/0023-application-of-legal-services-act-2011.md)
 
 *Transitional provision*
 

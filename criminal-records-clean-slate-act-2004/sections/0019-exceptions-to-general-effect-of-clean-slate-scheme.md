@@ -2,7 +2,7 @@
 
 - **(1)** An eligible individual must state that he or she has a criminal record if subsection (3) applies.
 
-- **(2)** A government department or law enforcement agency, or an employee or contractor of a government department or law enforcement agency, that holds or has access to criminal records may disclose the criminal record or information about the criminal record of an eligible individual if subsection (3) applies.
+- **(2)** A controlling public office, or an employee or contractor of a controlling public office, that holds or has access to criminal records may disclose the criminal record or information about the criminal record of an eligible individual if subsection (3) applies.
 
 - **(3)** This subsection applies if—
 
@@ -30,12 +30,14 @@
 
   - **(f)** the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to an investigation under section 17 of the Oranga Tamariki Act 1989 of a report of ill-treatment or neglect of a child or young person or in relation to any procedure under Part 2 of that Act arising from an investigation of that kind (including, without limitation, holding a family group conference or the Family Court’s consideration of an application for a declaration that a child or young person is in need of care or protection); or
 
-  - **(g)** the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to the undertaking of research that requires access to criminal history information to be given to any employee or person contracted to a government department or law enforcement agency or to any person undertaking research approved by a government department or law enforcement agency.
+  - **(g)** the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to the undertaking of research that requires access to criminal history information to be given to any employee or person contracted to a controlling public office or to any person undertaking research approved by a controlling public office.
 
 ## History
 
+- Section 19(2): amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 - Section 19(3)﻿(a)﻿(iii): amended, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 19(3)﻿(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 19(3)﻿(d)﻿(iii): amended, on 1 October 2008, by section 123(2) of the Policing Act 2008 (2008 No 72).
 - Section 19(3)﻿(f): amended, on 14 July 2017, by section 149 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 19(3)﻿(f): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
+- Section 19(3)﻿(g): amended, on 10 April 2018, by section 24(2) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7): section 24
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Intelligence and Security Act 2017 (2017 No 10): section 335
@@ -45,4 +47,4 @@ Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Corrections Act 2004 (2004 No 50): section 206
 
-Criminal Records (Clean Slate) Act Commencement Order 2004 (SR 2004/377)
+Criminal Records (Clean Slate) Act Commencement Order 2004
