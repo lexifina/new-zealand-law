@@ -4,7 +4,7 @@
 
   - **(a)** report (jointly with each of the other chief executives of the children’s agencies) to the responsible Minister, by a date in each year specified by the responsible Minister, on whether the agency has, or on the extent to which the agency has, before that date (and after the periods covered by all earlier reports, if any, under this paragraph), implemented the plan while it has been in force and the progress that has been made in achieving the outcomes set out in the plan; and
 
-  - **(b)** ensure that a copy of every implementation report required by paragraph (a) is included in the agency's next annual report (under section 43 of the Public Finance Act 1989 or another enactment) and is available on an Internet site maintained by or on behalf of the agency.
+  - **(b)** ensure that a copy of every implementation report required by paragraph (a) is included in the agency's next annual report (under section 43 of the Public Finance Act 1989 or another enactment) and is available on an Internet site maintained by or on behalf of the agency.
 
 - **(2)** The vulnerable children’s plan—
 
@@ -18,7 +18,7 @@
 
     - **(iv)** affect the interpretation of any enactment or the operation of a rule of law; and
 
-  - **(b)** is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012, and does not have to be presented to the House of Representatives under section 41 of that Act.
+  - **(b)** is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012, and does not have to be presented to the House of Representatives under section 41 of that Act.
 
 - **(3)** Subsection (2) overrides section 13(1).
 

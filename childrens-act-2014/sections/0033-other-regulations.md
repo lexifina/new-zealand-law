@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may, by Order in Council, make regulations for any of the following purposes:
 
-  - **(a)** amending (subject to subsections (2) and (3)) Schedule 1 by—
+  - **(a)** amending (subject to subsections (2) and (3)) Schedule 1 by—
 
     - **(i)** adding any new regulated service; or
 

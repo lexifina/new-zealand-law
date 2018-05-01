@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 2(2): Part 3 brought into force, on 1 July 2015, by the Vulnerable Children Act Commencement Order 2015 (LI 2015/107).
+- Section 2(2): Part 3 brought into force, on 1 July 2015, by section 2 of the Vulnerable Children Act Commencement Order 2015 (LI 2015/107).

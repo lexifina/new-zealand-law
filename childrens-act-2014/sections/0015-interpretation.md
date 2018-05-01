@@ -48,11 +48,11 @@
 
   **school board** means a board or body that is, or 1 or more managers who are,—
 
-  - **(a)** a board as defined in section 60, and for the purposes of Part 7 (control and management of State schools), of the Education Act 1989; or
+  - **(a)** a board as defined in section 60, and for the purposes of Part 7 (control and management of State schools), of the Education Act 1989; or
 
   - **(b)** a sponsor of a partnership school kura hourua (as those terms are defined in section 2(1) of that Act); or
 
-  - **(c)** the manager or managers of a private school that is registered under section 35A of that Act.
+  - **(c)** the manager or managers of a private school that is registered under section 35A of that Act.
 
 - **(2)** The Governor-General may, by Order in Council, prescribe, for the purposes of paragraph (c)﻿(ii) of the definition of children's services in subsection (1), classes, descriptions, or kinds of services—
 

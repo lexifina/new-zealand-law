@@ -28,7 +28,7 @@
 
   - **(e)** the department responsible for the administration of the Oranga Tamariki Act 1989
 
-  **local authority** means a local authority, as defined in section 2(1) of the Local Government Official Information and Meetings Act 1987, to which Parts 1 to 6 of that Act apply
+  **local authority** means a local authority, as defined in section 2(1) of the Local Government Official Information and Meetings Act 1987, to which Parts 1 to 6 of that Act apply
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 

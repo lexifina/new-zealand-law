@@ -12,4 +12,4 @@ A child protection policy—
 
   - **(iv)** affect the interpretation of any enactment or the operation of a rule of law; and
 
-- **(b)** is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012, and does not have to be presented to the House of Representatives under section 41 of that Act.
+- **(b)** is neither a legislative instrument nor a disallowable instrument for the purposes of the Legislation Act 2012, and does not have to be presented to the House of Representatives under section 41 of that Act.

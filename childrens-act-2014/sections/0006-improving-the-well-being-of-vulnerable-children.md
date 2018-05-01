@@ -1,6 +1,6 @@
 # Section 6: Improving the well-being of vulnerable children
 
-In this Part, **improving the well-being of vulnerable children**, in relation to the setting of Government priorities under section 7 and the preparation of the vulnerable children’s plan under section 8, means promoting the best interests of vulnerable children (having regard to the whole of their lives), including (without limitation) taking measures aimed at—
+In this Part, **improving the well-being of vulnerable children**, in relation to the setting of Government priorities under section 7 and the preparation of the vulnerable children’s plan under section 8, means promoting the best interests of vulnerable children (having regard to the whole of their lives), including (without limitation) taking measures aimed at—
 
 - **(a)** protecting them from abuse and neglect:
 

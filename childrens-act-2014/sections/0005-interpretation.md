@@ -30,7 +30,7 @@
 
   **responsible Minister** means the Minister of the Crown for the time being designated by the Prime Minister as the responsible Minister for the purpose of this Part
 
-  **vulnerable children** means children of the kind or kinds (that may be or, as the case requires, have been and are currently) identified as vulnerable in the setting of Government priorities under section 7
+  **vulnerable children** means children of the kind or kinds (that may be or, as the case requires, have been and are currently) identified as vulnerable in the setting of Government priorities under section 7
 
   **vulnerable children’s plan** means the plan prepared, approved, published, and from time to time amended or replaced, under this Part.
 

@@ -36,4 +36,4 @@
 
 - **(10)** A specified organisation that contravenes subsection (4), (5), (6), or (7) commits an offence and is liable on conviction to a fine not exceeding $50,000.
 
-- **(11)** Subsection (8)﻿(a) does not limit or affect the Wages Protection Act 1983.
+- **(11)** Subsection (8)﻿(a) does not limit or affect the Wages Protection Act 1983.
