@@ -230,7 +230,7 @@
 - Section 4(1) *deal with*: substituted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *designated terrorist entity*: inserted, on 20 November 2007, by section 5 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) *duly authorised military device*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
-- Section 4(1) *duly authorised military device*: amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 4(1) *duly authorised military device*: amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 4(1) *financing of terrorism* paragraph (a): amended, on 22 June 2005, by section 3 of the Terrorism Suppression Amendment Act 2005 (2005 No 83).
 - Section 4(1) *intelligence and security agency* paragraph (c): repealed, on 28 September 2017, by section 335 of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4(1) *manufacture*: inserted, on 18 January 2004, by section 4(1) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).

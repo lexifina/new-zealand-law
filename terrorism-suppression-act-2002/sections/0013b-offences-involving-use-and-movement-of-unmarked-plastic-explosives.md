@@ -32,4 +32,4 @@
 - Section 13B(2)﻿(a): amended, on 1 December 2017, by section 55 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 13B(2)﻿(b): repealed, on 1 December 2017, by section 55 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 13B(3)﻿(a): amended, on 1 December 2017, by section 55 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 13B(3)﻿(a): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 13B(3)﻿(a): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).

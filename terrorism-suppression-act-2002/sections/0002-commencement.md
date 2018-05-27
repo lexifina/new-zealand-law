@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2(2): sections 18, 63–66, 68, 69, 76, 79, and 80 brought into force, on 5 December 2002, by the Terrorism Suppression Act Commencement Order 2002 (SR 2002/353).
+- Section 2(2): sections 18, 63–66, 68, 69, 76, 79, and 80 brought into force, on 5 December 2002, by clause 2 of the Terrorism Suppression Act Commencement Order 2002 (SR 2002/353).

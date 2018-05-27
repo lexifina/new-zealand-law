@@ -14,3 +14,5 @@
 - [Clause *8*](0008.md)
 - [Clause *9*](0009.md)
 - [Clause *10*](0010.md)
+- [Clause *11*](0011.md)
+- [Clause *12*](0012.md)
