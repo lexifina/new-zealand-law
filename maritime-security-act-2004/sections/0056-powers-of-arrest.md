@@ -8,7 +8,9 @@
 
   - **(c)** section 45 of the Arms Act 1983 (which relates to unlawful carriage of firearms or explosives):
 
-  - **(d)** section 4 of the Maritime Crimes Act 1999 (which relates to crimes relating to ships).
+  - **(d)** any of sections 4, 4A, 4B, and 4C of the Maritime Crimes Act 1999 (which relate to offences relating to ships):
+
+  - **(e)** section 6 of the Maritime Crimes Act 1999 (in relation to causing death or injury in connection with an offence against any of sections 4, 4A, 4B, and 4C of that Act).
 
 - **(2)** A person may, in good faith, assist an authorised person in arresting any person if called upon to do so by that authorised person.
 
@@ -26,5 +28,7 @@
 
 ## History
 
+- Section 56(1)﻿(d): replaced, on 27 May 2018, by section 24 of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 56(1)﻿(e): inserted, on 27 May 2018, by section 24 of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 56(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 56(5): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
