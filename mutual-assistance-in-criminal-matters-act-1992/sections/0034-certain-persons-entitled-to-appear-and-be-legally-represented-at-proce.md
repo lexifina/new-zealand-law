@@ -1,6 +1,6 @@
 # Section 34: Certain persons entitled to appear and be legally represented at proceedings
 
-- **(1)** The following persons may appear, and may be represented by counsel, at any hearing held under subsection (3) or subsection (4) of section 31:
+- **(1)** The following persons may appear, and may be represented by counsel, at any hearing held under subsection (3) of section 31:
 
   - **(a)** the person to whom the proceedings in the foreign country relate:
 

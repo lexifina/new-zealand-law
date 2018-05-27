@@ -68,12 +68,18 @@
 | 11The Protocol for the Suppression of Unlawful Acts of Violence at Airports Serving International Civil Aviation, done at Montreal on 24 February 1988 |  | An offence against the following section of the Aviation Crimes Act 1972: |  |  |
 |  | *section* |  | *subject matter* |  |
 |  | 5A |  | crimes relating to international airports |  |
-| 12The Convention for the Suppression of Unlawful Acts Against the Safety of Maritime Navigation, done at Rome on 10 March 1988 |  | An offence against the following section of the Maritime Crimes Act 1999: |  |  |
+| 12The Convention for the Suppression of Unlawful Acts Against the Safety of Maritime Navigation, done at Rome on 10 March 1988*or*12AThe Protocol of 2005 to the Convention for the Suppression of Unlawful Acts Against the Safety of Maritime Navigation, done at London on 14 October 2005 |  | An offence against any of the following sections of the Maritime Crimes Act 1999: |  |  |
 |  | *section* |  | *subject matter* |  |
-|  | 4 |  | crimes relating to ships |  |
-| 13The Protocol for the Suppression of Unlawful Acts Against the Safety of Fixed Platforms Located on the Continental Shelf, done at Rome on 10 March 1988 |  | An offence against the following section of the Maritime Crimes Act 1999: |  |  |
+|  | 4 |  | offences relating to ships |  |
+| 4A |  | further offences relating to ships |  |  |
+| 4B |  | transportation of weapons and nuclear material and equipment by ship |  |  |
+| 4C |  | transportation of fugitives by ship |  |  |
+| 6 |  | causing death or injury in connection with offence against section 4, 4A, 4B, or 4C of that Act |  |  |
+| 13The Protocol for the Suppression of Unlawful Acts Against the Safety of Fixed Platforms Located on the Continental Shelf, done at Rome on 10 March 1988*or*13AThe Protocol of 2005 to the Protocol for the Suppression of Unlawful Acts Against the Safety of Fixed Platforms Located on the Continental Shelf, done at London on 14 October 2005 |  | An offence against any of the following sections of the Maritime Crimes Act 1999: |  |  |
 |  | *section* |  | *subject matter* |  |
-|  | 5 |  | crimes relating to fixed platforms |  |
+|  | 5 |  | offences relating to fixed platforms |  |
+| 5A |  | further offences relating to fixed platforms |  |  |
+| 6 |  | causing death or injury in connection with offence against section 5 or 5A of that Act |  |  |
 | 14The Convention on Combating Bribery of Foreign Public Officials in International Business Transactions, done at Paris on 17 December 1997 |  | An offence against any of the following sections of the Crimes Act 1961: |  |  |
 |  | *section* |  | *subject matter* |  |
 |  | 105C |  | bribery of foreign public official |  |
@@ -180,6 +186,14 @@
 |  |  | 8 |  | receiving secret reward for procuring contracts an offence |
 
 > Schedule 1 item 4: amended, on 22 June 2005, by section 23 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+
+> Schedule 1 item 12: replaced, on 27 May 2018, by section 24 of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+
+> Schedule 1 item 12A: inserted, on 27 May 2018, by section 24 of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+
+> Schedule 1 item 13: replaced, on 27 May 2018, by section 24 of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+
+> Schedule 1 item 13A: inserted, on 27 May 2018, by section 24 of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 
 > Schedule 1 item 20: added, on 29 September 2003, by section 15 of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
 

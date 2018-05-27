@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Maritime Crimes Amendment Act 2017 (2017 No 49): section 24
+
 Mutual Assistance in Criminal Matters Amendment Act 2015
 
 Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): section 47
