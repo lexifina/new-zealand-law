@@ -1,6 +1,6 @@
-# Section 4: Crimes relating to ships
+# Section 4: Offences relating to ships
 
-- **(1)** A person commits a crime who intentionally—
+- **(1)** A person commits an offence who intentionally—
 
   - **(a)** by force or by threat of force or by any other form of intimidation seizes or exercises control over a ship; or
 
@@ -18,14 +18,18 @@
 
   - **(h)** endangers the safe navigation of a ship by communicating to another person information which the person communicating the information knows to be false.
 
-- **(2)** A person commits a crime who intentionally—
+- **(2)**
 
-  - **(a)** causes the death of any person in connection with the commission or attempted commission of any of the crimes against subsection (1) in circumstances where the conduct concerned is the same as conduct described as murder or manslaughter under sections 158, 160, 167, 168, and 171 of the Crimes Act 1961; or
-
-  - **(b)** injures any person in connection with the commission or attempted commission of any of the crimes against subsection (1) or paragraph (a) of this subsection.
-
-- **(3)** A person commits a crime who threatens to do, in relation to a ship, any act that is a crime against any of paragraphs (b) to (d) or paragraph (g) of subsection (1) if the threat—
+- **(3)** A person commits an offence who threatens to do, in relation to a ship, any act that is an offence against any of paragraphs (b) to (d) or paragraph (g) of subsection (1) if the threat—
 
   - **(a)** is in order to compel any other person to do or abstain from doing any act; and
 
   - **(b)** is likely to endanger the safe navigation of the ship.
+
+## History
+
+- Section 4 heading: amended, on 27 May 2018, by section 9(1) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 4(1): amended, on 27 May 2018, by section 9(2) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 4(2): repealed, on 27 May 2018, by section 9(3) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 4(3): amended, on 27 May 2018, by section 9(2) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 4 compare note: inserted, on 27 May 2018, by section 9(4) of the Maritime Crimes Amendment Act 2017 (2017 No 49).

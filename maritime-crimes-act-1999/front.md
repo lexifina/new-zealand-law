@@ -1,3 +1,3 @@
 # Maritime Crimes Act 1999: long title
 
-An Act to give effect to the provisions of the Rome Convention for the Suppression of Unlawful Acts Against the Safety of Maritime Navigation and the Rome Protocol for the Suppression of Unlawful Acts Against the Safety of Fixed Platforms Located on the Continental Shelf
+> Title: repealed, on 27 May 2018, by section 4 of the Maritime Crimes Amendment Act 2017 (2017 No 49).

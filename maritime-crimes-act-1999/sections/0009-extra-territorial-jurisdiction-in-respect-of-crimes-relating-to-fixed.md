@@ -1,11 +1,7 @@
 # Section 9: Extra-territorial jurisdiction in respect of crimes relating to fixed platforms
 
-Section 5 applies in respect of acts or omissions that occur outside New Zealand if—
+*[repealed]*
 
-- **(a)** the act or omission is—
+## History
 
-  - **(i)** by a person on a fixed platform that is located on the continental shelf of New Zealand; or
-
-  - **(ii)** by a New Zealand citizen or a person ordinarily resident in New Zealand; or
-
-- **(b)** the alleged offender is present in New Zealand.
+- Section 9: repealed, on 27 May 2018, by section 13 of the Maritime Crimes Amendment Act 2017 (2017 No 49).
