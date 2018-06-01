@@ -12,6 +12,8 @@
 
   - **(c)** the civil defence emergency management necessary to manage the hazards and risks described under paragraph (b):
 
+  - **(ca)** the strategic planning for recovery from the hazards and risks referred to in paragraph (b):
+
   - **(d)** the objectives of the plan and the relationship of each objective to the national civil defence emergency management strategy:
 
   - **(da)** the area of the Group:
@@ -19,6 +21,8 @@
   - **(e)** the apportionment between local authorities of liability for the provision of financial and other resources for the activities of the Group, and the basis for that apportionment:
 
   - **(f)** the arrangements for declaring a state of emergency:
+
+  - **(fa)** the arrangements for giving notice of a local transition period:
 
   - **(g)** the arrangements for co-operation and co-ordination with other Groups:
 
@@ -31,5 +35,7 @@
 ## History
 
 - Section 49(1A): inserted, at 9.59 pm on 29 November 2016, by section 19(1) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 49(2)﻿(ca): inserted, on 1 June 2018, by section 19(2) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 49(2)﻿(da): inserted, at 9.59 pm on 29 November 2016, by section 19(3) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 49(2)﻿(f): amended, at 9.59 pm on 29 November 2016, by section 19(4) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 49(2)﻿(fa): inserted, on 1 June 2018, by section 19(5) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
