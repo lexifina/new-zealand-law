@@ -1,99 +1,96 @@
 # Section 342: Interpretation
 
-In this Part, unless the context otherwise requires,—
+- **(1)** In this Part, unless the context otherwise requires,—
 
-**bunker oil** means—
+  **bunker oil** means—
 
-- **(a)** any hydrocarbon mineral oil used, or intended to be used, for the operation or propulsion of a ship; and
+  - **(a)** any hydrocarbon mineral oil used, or intended to be used, for the operation or propulsion of a ship; and
 
-- **(b)** any residues of that oil
+  - **(b)** any residues of that oil
 
-**Bunker Oil Convention**—
+  **Bunker Oil Convention**—
 
-- **(a)** means the International Convention on Civil Liability for Bunker Oil Pollution Damage done at London on 23 March 2001; and
+  - **(a)** means the International Convention on Civil Liability for Bunker Oil Pollution Damage done at London on 23 March 2001; and
 
-- **(b)** includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
+  - **(b)** includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
 
-**Bunker Oil Convention ship** means a ship registered in, or (if unregistered) flying the flag of, a Bunker Oil Convention State
+  **Bunker Oil Convention ship** means a ship registered in, or (if unregistered) flying the flag of, a Bunker Oil Convention State
 
-**Bunker Oil Convention State** means any State that is a party to the Bunker Oil Convention
+  **Bunker Oil Convention State** means any State that is a party to the Bunker Oil Convention
 
-**Civil Liability Convention** or **CLC** means the International Convention on Civil Liability for Oil Pollution Damage, 1969; and includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
+  **Civil Liability Convention** or **CLC** means the International Convention on Civil Liability for Oil Pollution Damage, 1969; and includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
 
-**CLC owner** means,—
+  **CLC owner** means,—
 
-- **(a)** in the case of a registered CLC ship, the person registered as the owner of that ship; or
+  - **(a)** in the case of a registered CLC ship, the person registered as the owner of that ship; or
 
-- **(b)** in the case of an unregistered CLC ship, the person who owns the ship; or
+  - **(b)** in the case of an unregistered CLC ship, the person who owns the ship; or
 
-- **(c)** in the case of a CLC ship owned by a State and operated by a person registered as the ship’s operator, the person registered as its operator
+  - **(c)** in the case of a CLC ship owned by a State and operated by a person registered as the ship’s operator, the person registered as its operator
 
-**CLC ship** means—
+  **CLC ship** has the same meaning as ship has in the Civil Liability Convention
 
-- **(a)** any ship carrying oil in bulk as cargo; or
+  **CLC State** means any State that is a party to the Civil Liability Convention
 
-- **(b)** any ship on a voyage immediately following a voyage where that ship was carrying oil in bulk as cargo (unless it is proved that it has no residues of the carriage of oil in bulk aboard),—
+  **harmful substance** means—
 
-if the ship is registered in, or (if unregistered) flying the flag of, a CLC State
+  - **(a)** any substance specified as a harmful substance for the purposes of section 225 by the marine protection rules:
 
-**CLC State** means any State that is a party to the Civil Liability Convention
+  - **(b)** oil:
 
-**harmful substance** means—
+  - **(c)** bunker oil
 
-- **(a)** any substance specified as a harmful substance for the purposes of section 225 by the marine protection rules:
+  **insurance** means public liability insurance
 
-- **(b)** oil:
+  **marine agency** means the Authority, a regional council, or the operator of a port facility
 
-- **(c)** bunker oil
+  **marine structure** means an offshore installation, a pipeline, or any facility, site, structure, or thing used to transfer a harmful substance to or from a ship or offshore installation
 
-**insurance** means public liability insurance
+  **oil** means any persistent hydrocarbon mineral oil
 
-**marine agency** means the Authority, a regional council, or the operator of a port facility
+  **oil tanker** means a ship carrying oil in bulk as cargo
 
-**marine structure** means an offshore installation, a pipeline, or any facility, site, structure, or thing used to transfer a harmful substance to or from a ship or offshore installation
+  **pollution damage** means damage or loss of any kind caused by or resulting from the escape or discharge of a harmful substance from a ship and —
 
-**oil** means any persistent hydrocarbon mineral oil
+  - **(a)** includes the cost of any reasonable preventive measures taken to prevent or reduce pollution damage and any damage or loss occurring as a result of those measures; and
 
-**oil tanker** means a ship carrying oil in bulk as cargo
+  - **(b)** includes the costs of reasonable measures of reinstatement of the environment that are undertaken or to be undertaken; and
 
-**pollution damage** means damage or loss of any kind caused by or resulting from the escape or discharge of a harmful substance from a ship and —
+  - **(c)** includes losses of profit from impairment of the environment; but
 
-- **(a)** includes the cost of any reasonable preventive measures taken to prevent or reduce pollution damage and any damage or loss occurring as a result of those measures; and
+  - **(d)** does not include any costs in relation to the impairment of the environment other than the costs referred to in paragraphs (b) and (c)
 
-- **(b)** includes the costs of reasonable measures of reinstatement of the environment that are undertaken or to be undertaken; and
+  **regulated foreign oil tanker** means a regulated oil tanker that is not a New Zealand ship
 
-- **(c)** includes losses of profit from impairment of the environment; but
+  **regulated New Zealand oil tanker** means a regulated oil tanker that is a New Zealand ship
 
-- **(d)** does not include any costs in relation to the impairment of the environment other than the costs referred to in paragraphs (b) and (c)
+  **regulated New Zealand ship** means a regulated oil tanker or a regulated ship that is a New Zealand ship
 
-**regulated foreign oil tanker** means a regulated oil tanker that is not a New Zealand ship
+  **regulated oil tanker** means an oil tanker, wherever registered and of whatever nationality, carrying a quantity of oil in bulk in excess of 2 000 tonnes or such other quantity as may be fixed for the purpose from time to time by the Governor-General by Order in Council
 
-**regulated New Zealand oil tanker** means a regulated oil tanker that is a New Zealand ship
+  **regulated ship** means a New Zealand or foreign ship of 400 gross tonnage or more other than a regulated oil tanker
 
-**regulated New Zealand ship** means a regulated oil tanker or a regulated ship that is a New Zealand ship
+  **tonnage**, in relation to any ship,—
 
-**regulated oil tanker** means an oil tanker, wherever registered and of whatever nationality, carrying a quantity of oil in bulk in excess of 2 000 tonnes or such other quantity as may be fixed for the purpose from time to time by the Governor-General by Order in Council
+  - **(a)** has the meaning defined in any regulations or maritime rules made under this Act that apply to the ship, unless the term is defined differently for different purposes, or is not defined, by such regulations or rules:
 
-**regulated ship** means a New Zealand or foreign ship of 400 gross tonnage or more other than a regulated oil tanker
+  - **(b)** where the tonnage cannot be ascertained under paragraph (a), means the gross tonnage calculated in accordance with the tonnage measurement regulations contained in Annex I of the International Convention on Tonnage Measurement of Ships, 1969.
 
-**tonnage**, in relation to any ship,—
-
-- **(a)** has the meaning defined in any regulations or maritime rules made under this Act that apply to the ship, unless the term is defined differently for different purposes, or is not defined, by such regulations or rules:
-
-- **(b)** where the tonnage cannot be ascertained under paragraph (a), means the gross tonnage calculated in accordance with the tonnage measurement regulations contained in Annex I of the International Convention on Tonnage Measurement of Ships, 1969.
+- **(2)** In the Civil Liability Convention, **ship** means any sea-going vessel and seaborne craft of any type whatsoever constructed or adapted for the carriage of oil in bulk as cargo, provided that a ship capable of carrying oil and other cargoes shall be regarded as a ship only when it is actually carrying oil in bulk as cargo and during any voyage following such carriage unless it is proved that it has no residues of such carriage of oil in bulk aboard.
 
 ## History
 
-- Section 342 *bunker oil*: inserted, on 1 October 2014, by section 92(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 *Bunker Oil Convention*: inserted, on 1 October 2014, by section 92(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 *Bunker Oil Convention ship*: inserted, on 1 October 2014, by section 92(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 *Bunker Oil Convention State*: inserted, on 1 October 2014, by section 92(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 *Civil Liability Convention*: amended, on 23 October 2013, by section 54(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 *CLC ship*: substituted, on 25 June 1999, by section 3(1) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 342 *harmful substance*: replaced, on 1 October 2014, by section 92(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 *oil*: substituted, on 25 June 1999, by section 3(3) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 342 *pollution damage*: substituted, on 25 June 1999, by section 3(4) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 342 *pollution damage*: amended, on 23 October 2013, by section 54(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 *regulated offshore installation*: repealed, on 23 October 2013, by section 54(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 *regulated ship*: replaced, on 23 October 2013, by section 54(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 *tonnage* paragraph (b): substituted, on 25 June 1999, by section 3(5) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 342(1) *bunker oil*: inserted, on 1 October 2014, by section 92(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) *Bunker Oil Convention*: inserted, on 1 October 2014, by section 92(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) *Bunker Oil Convention ship*: inserted, on 1 October 2014, by section 92(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) *Bunker Oil Convention State*: inserted, on 1 October 2014, by section 92(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) *Civil Liability Convention*: amended, on 23 October 2013, by section 54(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) *CLC ship*: replaced, on 15 June 2018, by section 10(1) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 342(1) *harmful substance*: replaced, on 1 October 2014, by section 92(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) *oil*: substituted, on 25 June 1999, by section 3(3) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 342(1) *pollution damage*: substituted, on 25 June 1999, by section 3(4) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 342(1) *pollution damage*: amended, on 23 October 2013, by section 54(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) *regulated offshore installation*: repealed, on 23 October 2013, by section 54(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) *regulated ship*: replaced, on 23 October 2013, by section 54(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) *tonnage* paragraph (b): substituted, on 25 June 1999, by section 3(5) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 342(2): inserted, on 15 June 2018, by section 10(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).

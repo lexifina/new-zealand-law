@@ -8,7 +8,7 @@
 
 - **(4)**
 
-- **(5)** For the purposes of Articles 6 and 7 of the LLMC Convention,—
+- **(5)** For the purposes of Articles 6 and 7 of the LLMC Convention (as amended by the LLMC Protocol),—
 
   - **(a)**
 
@@ -28,6 +28,7 @@
 - Section 87(2): repealed, on 23 October 2013, by section 27(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 87(3): repealed, on 23 October 2013, by section 27(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 87(4): repealed, on 23 October 2013, by section 27(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 87(5): amended, on 15 June 2018, by section 8 of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 87(5): amended, on 23 October 2013, by section 27(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 87(5)﻿(a): repealed, on 23 October 2013, by section 27(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 87(5)﻿(b): repealed, on 23 October 2013, by section 27(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).

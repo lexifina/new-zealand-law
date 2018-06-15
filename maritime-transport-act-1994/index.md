@@ -9,6 +9,7 @@
 ### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Application of this Act](sections/0004-application-of-this-act.md)
 - [Section 4A: Application of Parts 3 and 5](sections/0004a-application-of-parts-3-and-5.md)
@@ -887,30 +888,36 @@
 - [Section 368: Application of admiralty jurisdiction](sections/0368-application-of-admiralty-jurisdiction.md)
 - [Section 369: Reciprocal enforcement of judgments](sections/0369-reciprocal-enforcement-of-judgments.md)
 
-### Part 26: Compensation from International Oil Pollution Compensation Fund for pollution damage
+### Part 26: Compensation from International Oil Pollution Compensation Fund and Supplementary Fund for pollution damage
+
+> Heading: amended, on 15 June 2018, by section 11 of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+> Heading: amended, on 15 June 2018, by section 13 of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+> Heading: amended, on 15 June 2018, by section 19 of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 > Heading: repealed, on 25 June 1999, pursuant to section 17 of the Maritime Transport Amendment Act 1998 (1998 No 53).
 
 - [Section 370: Interpretation](sections/0370-interpretation.md)
 
-*Compensation and indemnity from International Oil Pollution Fund*
+*Compensation and indemnity from International Oil Pollution Fund and Supplementary Fund*
 
-- [Section 371: International Oil Pollution Fund to have legal personality](sections/0371-international-oil-pollution-fund-to-have-legal-personality.md)
-- [Section 372: Compensation from International Oil Pollution Fund for certain pollution damage](sections/0372-compensation-from-international-oil-pollution-fund-for-certain-polluti.md)
-- [Section 373: Maximum amount of liability of International Oil Pollution Fund](sections/0373-maximum-amount-of-liability-of-international-oil-pollution-fund.md)
+- [Section 371: International Oil Pollution Fund and Supplementary Fund declared to be legal entities](sections/0371-international-oil-pollution-fund-and-supplementary-fund-declared-to-be.md)
+- [Section 372: Compensation from International Oil Pollution Fund and Supplementary Fund for certain pollution damage](sections/0372-compensation-from-international-oil-pollution-fund-and-supplementary-f.md)
+- [Section 373: Maximum amount of liability of International Oil Pollution Fund and Supplementary Fund](sections/0373-maximum-amount-of-liability-of-international-oil-pollution-fund-and-su.md)
 - [Section 374: International Oil Pollution Fund’s liability for compensation avoided or limited in certain cases](sections/0374-international-oil-pollution-funds-liability-for-compensation-avoided-o.md)
 - [Section 375: Several claims for compensation from International Oil Pollution Fund](sections/0375-several-claims-for-compensation-from-international-oil-pollution-fund.md)
 - [Section 376: International Oil Pollution Fund to indemnify certain shipowners](sections/0376-international-oil-pollution-fund-to-indemnify-certain-shipowners.md) *(repealed)*
 - [Section 377: International Oil Pollution Fund’s liability to indemnify limited or avoided in certain cases](sections/0377-international-oil-pollution-funds-liability-to-indemnify-limited-or-av.md) *(repealed)*
 
-*Provisions in respect of proceedings against International Oil Pollution Fund*
+*Provisions in respect of proceedings against International Oil Pollution Fund or Supplementary Fund*
 
-- [Section 378: Time for bringing proceedings against International Oil Pollution Fund](sections/0378-time-for-bringing-proceedings-against-international-oil-pollution-fund.md)
-- [Section 379: Jurisdiction of court in respect of claims against International Oil Pollution Fund](sections/0379-jurisdiction-of-court-in-respect-of-claims-against-international-oil-p.md)
-- [Section 380: Notice of proceedings against International Oil Pollution Fund](sections/0380-notice-of-proceedings-against-international-oil-pollution-fund.md)
-- [Section 381: Notice to and joining of International Oil Pollution Fund in certain proceedings](sections/0381-notice-to-and-joining-of-international-oil-pollution-fund-in-certain-p.md)
-- [Section 382: Reciprocal enforcement of judgments against International Oil Pollution Fund](sections/0382-reciprocal-enforcement-of-judgments-against-international-oil-pollutio.md)
-- [Section 383: Rights of subrogation of International Oil Pollution Fund](sections/0383-rights-of-subrogation-of-international-oil-pollution-fund.md)
+- [Section 378: Time for bringing proceedings against International Oil Pollution Fund or Supplementary Fund](sections/0378-time-for-bringing-proceedings-against-international-oil-pollution-fund.md)
+- [Section 379: Jurisdiction of court in respect of claims against International Oil Pollution Fund or Supplementary Fund](sections/0379-jurisdiction-of-court-in-respect-of-claims-against-international-oil-p.md)
+- [Section 380: Notice of proceedings against International Oil Pollution Fund or Supplementary Fund](sections/0380-notice-of-proceedings-against-international-oil-pollution-fund-or-supp.md)
+- [Section 381: Notice to and joining of International Oil Pollution Fund and Supplementary Fund in certain proceedings](sections/0381-notice-to-and-joining-of-international-oil-pollution-fund-and-suppleme.md)
+- [Section 382: Reciprocal enforcement of judgments against International Oil Pollution Fund or Supplementary Fund](sections/0382-reciprocal-enforcement-of-judgments-against-international-oil-pollutio.md)
+- [Section 383: Rights of subrogation of International Oil Pollution Fund or Supplementary Fund](sections/0383-rights-of-subrogation-of-international-oil-pollution-fund-or-supplemen.md)
 
 *Miscellaneous provisions relating to International Oil Pollution Fund*
 
@@ -1127,6 +1134,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Provisions relating to Maritime New Zealand](schedules/0001-provisions-relating-to-maritime-new-zealand/index.md)
 - [Schedule 2: Provisions applying in respect of Maritime Appeal Authority](schedules/0002-provisions-applying-in-respect-of-maritime-appeal-authority.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)

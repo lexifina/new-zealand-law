@@ -4,7 +4,7 @@
 
 - **(2)**
 
-- **(3)** The limitation of liability under the LLMC Convention also—
+- **(3)** The limitation of liability under the LLMC Convention (as amended by the LLMC Protocol)—
 
   - **(a)**
 
@@ -24,6 +24,7 @@
 
 - Section 86(1): repealed, on 23 October 2013, by section 26(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 86(2): repealed, on 23 October 2013, by section 26(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 86(3): amended, on 15 June 2018, by section 7 of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 86(3): amended, on 23 October 2013, by section 26(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 86(3)﻿(a): repealed, on 23 October 2013, by section 26(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 86(3)﻿(b): repealed, on 23 October 2013, by section 26(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).

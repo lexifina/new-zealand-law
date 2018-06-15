@@ -1,8 +1,10 @@
 # Section 385: Levies on oil imports
 
-- **(1)** For the purpose of complying with the requirements of Articles 10, 11, 12, 13, 14, and 15 of the Fund Convention, the Governor-General may from time to time, by Order in Council, impose a levy on oil carried by sea and landed from a ship in any port or oil transfer site in New Zealand (whether or not landed from a country outside New Zealand).
+- **(1)** For the purpose of complying with the requirements of Articles 10, 12, 13, 14, and 15 of the Fund Convention, the Governor-General may, by Order in Council, impose a levy on oil carried by sea and landed from a ship in any port or oil transfer site in New Zealand (whether or not landed from a country outside New Zealand).
 
-- **(2)** Without limiting anything in subsection (1), any such Order in Council may prescribe all or any of the following matters:
+- **(1A)** For the purpose of complying with the requirements of Articles 10 to 15 of the Supplementary Fund Protocol, the Governor-General may, by Order in Council, impose a levy on oil carried by sea and landed from a ship in any port or oil transfer site in New Zealand (whether or not landed from a country outside New Zealand).
+
+- **(2)** Without limiting anything in subsections (1) and (1A), an Order in Council under this section may prescribe all or any of the following matters:
 
   - **(a)** the rate of the levy, and the basis on which it is to be assessed in any one calendar year, whether for that year or the preceding calendar year or for any other calendar year:
 
@@ -19,3 +21,10 @@
   - **(a)** crude oil, namely, any liquid hydrocarbon mixture occurring naturally in the earth, whether or not treated to render it suitable for transportation; and includes crude oils from which certain distillate fractions have been removed (topped crudes) or to which certain distillate fractions have been added (spiked or reconstituted crudes):
 
   - **(b)** fuel oil, namely, heavy distillates or residues from crude oil, or blends of such materials, intended for use as a fuel for the production of heat or power of a quality equivalent to or heavier than the American Society for Testing and Materials’ Specification for Number Four Fuel Oil (Designation D396-69).
+
+## History
+
+- Section 385(1): amended, on 15 June 2018, by section 26(1)﻿(a) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 385(1): amended, on 15 June 2018, by section 26(1)﻿(b) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 385(1A): inserted, on 15 June 2018, by section 26(2) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 385(2): amended, on 15 June 2018, by section 26(3) of the Maritime Transport Amendment Act 2017 (2017 No 48).
