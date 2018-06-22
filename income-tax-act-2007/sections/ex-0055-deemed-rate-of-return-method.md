@@ -126,6 +126,6 @@
 
 ## History
 
-- Section EX 55(4)﻿(b): 6.28% is the deemed rate applying for the 2016–17 income year, on 4 August 2017, by clause 2 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017 (LI 2017/178).
-- Section EX 55(6)﻿(c): 6.28% is the deemed rate applying for the 2016–17 income year, on 4 August 2017, by clause 2 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017 (LI 2017/178).
+- Section EX 55(4)﻿(b): 6.44% is the deemed rate applying for the 2017–18 income year, on 22 June 2018, by clause 2 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018 (LI 2018/100).
+- Section EX 55(6)﻿(c): 6.44% is the deemed rate applying for the 2017–18 income year, on 22 June 2018, by clause 2 of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018 (LI 2018/100).
 - Section EX 55(8)﻿(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

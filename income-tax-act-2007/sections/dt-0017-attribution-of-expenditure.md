@@ -14,7 +14,7 @@
 
 ### Relationship between subpart and section GB 20
 
-- **(3)** This section applies for the purposes of this subpart, sections GB 20 (Arrangements involving petroleum and mineral mining) and section 91 of the Tax Administration Act 1994.
+- **(3)** This section applies for the purposes of this subpart, section GB 20 (Arrangements involving petroleum and mineral mining), and section 91 of the Tax Administration Act 1994.
 
 *Defined in this Act: permit area, petroleum permit*
 

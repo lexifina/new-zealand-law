@@ -16,7 +16,7 @@
 
   - **(b)** having been paid the market value, on the date of disposal, of the accrued entitlement, multiplied by the proportion of their owner’s interests or partner’s interests in the financial arrangement in their non-private capacity.
 
-*Defined in this Act: dispose, financial arrangement, partner, partner’s interests*
+*Defined in this Act: dispose, financial arrangement, owner’s interests, partner, partner’s interests*
 
 ## History
 
