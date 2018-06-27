@@ -29,7 +29,7 @@
 ## History
 
 - Section 58(1): substituted, on 1 November 2009, by section 8 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 58(1)﻿(b): amended, on 9 August 2011, by section 12(3) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 58(1)﻿(b): amended, on 9 August 2011, by section 12(3) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 58(1A): inserted, on 1 November 2009, by section 8 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 58(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 58(3A): inserted, on 16 January 2006, by section 32(3) of the Land Transport Amendment Act 2005 (2005 No 77).

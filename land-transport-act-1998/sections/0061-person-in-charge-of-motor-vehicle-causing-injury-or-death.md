@@ -46,7 +46,7 @@
 - Section 61(1): amended, on 16 January 2006, by section 34(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(2): substituted, on 1 November 2009, by section 11 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 61(2)﻿(b): amended, on 9 August 2011, by section 12(4) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 61(2)﻿(b): amended, on 9 August 2011, by section 12(4) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 61(2)﻿(b): amended, on 10 May 2011, by section 27(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(2)﻿(c): added, on 10 May 2011, by section 27(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(2A): inserted, on 1 November 2009, by section 11 of the Land Transport Amendment Act 2009 (2009 No 17).

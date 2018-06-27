@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): section 8
+
 Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274): clause 3
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42):
@@ -48,7 +50,7 @@ Land Transport (Speed Limits Validation and Other Matters) Act 2015 (2015 No 64
 
 Land Transport Amendment Act 2015
 
-Land Transport Amendment Act (No 2) 2014
+Land Transport Amendment Act (No 2) 2014
 
 Land Transport Amendment Act 2014
 
@@ -64,7 +66,7 @@ Road User Charges Act 2012 (2012 No 1): section 94
 
 Criminal Procedure Act 2011 (2011 No 81): sections 393, 413
 
-Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): section 12
+Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): section 12
 
 Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227): clause 8(2)
 
@@ -84,7 +86,7 @@ Public Transport Management Act 2008 (2008 No 87): section 63(2)
 
 Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), (vii), (b), (d), 124, 130(1)
 
-Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1), clause 40(2) Schedule 2
+Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1), Schedule 2 clause 40(2)
 
 Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): section 18
 
@@ -94,7 +96,7 @@ Sentencing Amendment Act 2007 (2007 No 27): section 58
 
 Evidence Act 2006 (2006 No 69): section 216
 
-Land Transport Amendment Act (No 2) 2006
+Land Transport Amendment Act (No 2) 2006
 
 Summary Proceedings Amendment Act 2006 (2006 No 13): section 35
 
@@ -126,7 +128,7 @@ Land Transport (Road Safety Enforcement) Amendment Act 2001
 
 New Zealand Public Health and Disability Act 2000 (2000 No 91): section 111(1)
 
-Land Transport (Commencement of Repeals) Order (No 2) 1999
+Land Transport (Commencement of Repeals) Order (No 2) 1999
 
 Land Transport (Commencement of Provisions) Order 1999
 

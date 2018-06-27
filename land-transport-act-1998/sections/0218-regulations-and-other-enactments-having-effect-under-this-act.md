@@ -26,7 +26,7 @@
 
   - **(a)**
 
-  - **(b)** the Transport (Breath Tests) Notice (No 2) 1989 (SR 1989/389):
+  - **(b)** the Transport (Breath Tests) Notice (No 2) 1989 (SR 1989/389):
 
   - **(c)**
 
