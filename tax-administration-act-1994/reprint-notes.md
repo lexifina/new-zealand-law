@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16):
+Part 2
+
 Taxation (New Due Date for New and Increased Assessments) Commencement Order 2018
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5):

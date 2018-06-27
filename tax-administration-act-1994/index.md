@@ -142,6 +142,7 @@
 - [Section 20F: Person must disclose tax contextual information from tax advice document](sections/0020f-person-must-disclose-tax-contextual-information-from-tax-advice-docume.md)
 - [Section 20G: Challenge to claim that document is tax advice document](sections/0020g-challenge-to-claim-that-document-is-tax-advice-document.md)
 - [Section 21: Information requisitions in relation to offshore payments](sections/0021-information-requisitions-in-relation-to-offshore-payments.md)
+- [Section 21BA: Information required to be provided by large multinational group](sections/0021ba-information-required-to-be-provided-by-large-multinational-group.md)
 
 *Taxpayer's obligations to keep records*
 
@@ -350,6 +351,7 @@
 - [Section 78D: Evidential requirements for tax credits](sections/0078d-evidential-requirements-for-tax-credits.md)
 - [Section 78E: Information for underlying foreign credits](sections/0078e-information-for-underlying-foreign-credits.md) *(repealed)*
 - [Section 78F: Time for providing information in relation to underlying foreign credits](sections/0078f-time-for-providing-information-in-relation-to-underlying-foreign-credi.md) *(repealed)*
+- [Section 78G: Country-by-country report from large multinational group](sections/0078g-country-by-country-report-from-large-multinational-group.md)
 - [Section 79: Other annual returns](sections/0079-other-annual-returns.md)
 - [Section 80: Commissioner may require other returns to be made](sections/0080-commissioner-may-require-other-returns-to-be-made.md)
 
@@ -832,6 +834,7 @@
 - [Section 139A: Late filing penalty for certain returns](sections/0139a-late-filing-penalty-for-certain-returns.md)
 - [Section 139AAA: Late filing penalty for GST returns](sections/0139aaa-late-filing-penalty-for-gst-returns.md)
 - [Section 139AA: Non-electronic filing penalty](sections/0139aa-non-electronic-filing-penalty.md)
+- [Section 139AB: Penalty for member of large multinational group failing to provide information](sections/0139ab-penalty-for-member-of-large-multinational-group-failing-to-provide-inf.md)
 - [Section 139B: Late payment penalty](sections/0139b-late-payment-penalty.md)
 - [Section 139BA: Imposition of late payment penalties when financial relief sought](sections/0139ba-imposition-of-late-payment-penalties-when-financial-relief-sought.md)
 - [Section 139C: Late payment penalty and provisional tax](sections/0139c-late-payment-penalty-and-provisional-tax.md)

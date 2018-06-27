@@ -14,6 +14,8 @@
 
   - **(b)** a law of a foreign country that relates to the secrecy of information must be ignored.
 
+- **(1CB)** For the purpose of subsection (1) and sections 139AB, 143(2) and 143A(2), information or a document is treated as being in the knowledge, possession, or control of a member of a large multinational group in an income year, disregarding any law of a foreign country relating to the secrecy of information, if the information or document is relevant to the taxation of the large multinational group and is in the knowledge, possession, or control of the member or another member of the large multinational group.
+
 - **(1D)** If information is required, or documents must be produced, the Commissioner may require that the information be furnished, or the documents be produced, to a particular office of the department.
 
 - **(2)**
@@ -36,6 +38,7 @@
 - Section 17(1C): inserted, on 26 March 2003, by section 85 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 17(1C): amended, on 25 November 2003, by section 105(2)﻿(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 17(1C)﻿(a): replaced, on 1 April 2010, by section 599(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 17(1CB): inserted, on 27 June 2018, by section 56 of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section 17(1D): inserted, on 26 March 2003, by section 85 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 17(1D): amended, on 2 June 2016, by section 81(2) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 17(1D): amended, on 29 August 2011, by section 146(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
