@@ -20,6 +20,6 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 2 *historical Treaty claim*: inserted, on 13 December 2006, by section 4 of the Treaty of Waitangi Amendment Act 2006 (2006 No 77).
+- Section 2 *historical Treaty claim*: inserted, on 13 December 2006, by section 4 of the Treaty of Waitangi Amendment Act 2006 (2006 No 77).
 - Section 2 *private land*: inserted, on 20 August 1993, by section 2 of the Treaty of Waitangi Amendment Act 1993 (1993 No 92).
 - Section 2 *submit*: inserted, on 13 December 2006, by section 4 of the Treaty of Waitangi Amendment Act 2006 (2006 No 77).

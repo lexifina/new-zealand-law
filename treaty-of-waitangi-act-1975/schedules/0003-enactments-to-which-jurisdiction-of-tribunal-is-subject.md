@@ -6,6 +6,8 @@ Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008, section 13(3) and (4
 
 Central North Island Forests Land Collective Settlement Act 2008, section 7
 
+Heretaunga Tamatea Claims Settlement Act 2018, sections 15(4) and (5), 90, and 93
+
 Hineuru Claims Settlement Act 2016, section 15(4) and (5)
 
 Maraeroa A and B Blocks Claims Settlement Act 2012, section 14(4) and (5)
@@ -68,7 +70,7 @@ Ngāti Whare Claims Settlement Act 2012, section 13(3) to (6)
 
 Ngāti Whātua o Kaipara Claims Settlement Act 2013, section 14(4) and (5)
 
-Ngāti Whātua Ōrākei Claims Settlement Act 2012, section 13(4) and (5)
+Ngāti Whātua Ōrākei Claims Settlement Act 2012, section 13(4) and (5)
 
 Ngatikahu ki Whangaroa Claims Settlement Act 2017, section 15(4) to (6)
 
@@ -111,6 +113,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 27 June 2018, by section 16(2) of the Heretaunga Tamatea Claims Settlement Act 2018 (2018 No 14).
 
 > Schedule 3: amended, on 22 August 2017, by section 16(2) of the Ngatikahu ki Whangaroa Claims Settlement Act 2017 (2017 No 41).
 
@@ -186,9 +190,9 @@ Waitaha Claims Settlement Act 2013, section 12(4) and (5)
 
 > Schedule 3: amended, on 6 April 2012, by section 14 of the Ngāti Manawa Claims Settlement Act 2012 (2012 No 27).
 
-> Schedule 3: amended, on 16 December 2010, by section 14 of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
+> Schedule 3: amended, on 16 December 2010, by section 14 of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
 
-> Schedule 3: amended, on 25 November 2010, by section 96 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24).
+> Schedule 3: amended, on 25 November 2010, by section 96 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24).
 
 > Schedule 3: amended, on 5 August 2009, by section 11 of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 

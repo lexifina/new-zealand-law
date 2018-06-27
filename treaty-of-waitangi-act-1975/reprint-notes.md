@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Heretaunga Tamatea Claims Settlement Act 2018 (2018 No 14): section 16
+
 Ngatikahu ki Whangaroa Claims Settlement Act 2017 (2017 No 41): section 16
 
 Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39): section 16
@@ -93,9 +95,9 @@ Ngāti Whare Claims Settlement Act 2012 (2012 No 28): section 14
 
 Ngāti Manawa Claims Settlement Act 2012 (2012 No 27): section 14
 
-Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129): section 14
+Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129): section 14
 
-Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24): section 96
+Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24): section 96
 
 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26): section 11
 
@@ -117,7 +119,7 @@ State Sector Amendment Act 2003 (2003 No 41): section 14(1)
 
 Treaty of Waitangi Amendment Act 2003
 
-Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): section 4(1)
+Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): section 4(1)
 
 Cadastral Survey Act 2002 (2002 No 12): sections 68(2), 69(1)
 
@@ -155,4 +157,4 @@ Treaty of Waitangi Amendment Act 1985 (1985 No 148)
 
 Judicature Amendment Act 1979 (1979 No 124): section 12
 
-Government Superannuation Fund Amendment Act 1976 (1976 No 30): section 3(3)
+Government Superannuation Fund Amendment Act 1976 (1976 No 30): section 3(3)

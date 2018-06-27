@@ -4,7 +4,7 @@
 
   - **(a)** to inquire into and make recommendations upon, in accordance with this Act, any claim submitted to the Tribunal under section 6:
 
-  - **(aa)** to make recommendations, in accordance with section 8D, that land or interests in land be no longer subject to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 212 of the Education Act 1989:
+  - **(aa)** to make recommendations, in accordance with section 8D, that land or interests in land be no longer subject to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 212 of the Education Act 1989:
 
   - **(ab)** to make any recommendation or determination that the Tribunal is required or empowered to make under Schedule 1 of the Crown Forest Assets Act 1989:
 
