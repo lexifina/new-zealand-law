@@ -39,6 +39,7 @@
 | KiwiSaver Act 2006 |  | 65(1) |
 | Land Transport Act 1998 |  | 269 and 270—restriction: only if the regulations prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the Land Transport Management Act 2003 |
 | Land Transport Act 1998 |  | 269A and 270—restriction: only if the regulations prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the Land Transport Management Act 2003 |
+| Land Transport Management Act 2003 |  | 65ZJ(1) |
 | Maritime Security Act 2004 |  | 78(4)﻿(b) |
 | National Animal Identification and Tracing Act 2012 |  | 62 |
 | National Animal Identification and Tracing Act 2012 |  | 67(2) |
@@ -60,6 +61,8 @@
 | Veterans' Support Act 2014 |  | 190(2) |
 | Waste Minimisation Act 2008 |  | 41(1)﻿(e) |
 | Wine Act 2003 |  | 89 |
+
+> Schedule 2: amended, on 27 June 2018, by section 9(2) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 
 > Schedule 2: amended, on 1 September 2017, by section 347 of the Contract and Commercial Law Act 2017 (2017 No 5).
 

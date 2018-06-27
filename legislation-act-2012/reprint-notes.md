@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): section 9
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 Senior Courts Act 2016 (2016 No 48): section 183(b)
