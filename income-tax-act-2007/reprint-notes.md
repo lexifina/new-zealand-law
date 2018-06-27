@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16):
+Part 1
+
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018 (LI 2018/100): clause 2
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5):

@@ -40,7 +40,7 @@
 
 ### Overriding effect
 
-- **(4)** Despite anything in this Act, except subsection (5) or (5B) or section BG 1 (Tax avoidance), or in any other Inland Revenue Act or the Official Information Act 1982 or the Privacy Act 1993, a double tax agreement has effect in relation to—
+- **(4)** Despite anything in this Act, except subsection (5), or section RF 11C (Interest paid by non-resident companies to non-residents) or (5B) or section BG 1 (Tax avoidance), or in any other Inland Revenue Act or the Official Information Act 1982 or the Privacy Act 1993, a double tax agreement has effect in relation to—
 
   - **(a)** income tax:
 
@@ -70,6 +70,7 @@
 
 - Section BH 1(1)﻿(b)﻿(i): amended (with effect on 21 October 2013), on 21 February 2017, by section 4 of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section BH 1(3): replaced, on 30 March 2017, by section 6(1) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section BH 1(4): amended (with effect on 1 April 2008), on 27 June 2018, by section 4(1) (and see section 4(3) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section BH 1(4): amended, on 30 March 2017, by section 6(2) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section BH 1(5B) heading: inserted, on 1 July 2014, by section 6(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section BH 1(5B): inserted, on 1 July 2014, by section 6(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

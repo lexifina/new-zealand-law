@@ -3416,6 +3416,14 @@ Canterbury earthquake relief) for the purposes of that section
 
 **large business AIM-capable system** means an AIM-capable accounting system approved by the Commissioner under section 15Y of the Tax Administration Act 1994 for use by an approved class of taxpayers with annual gross income of more than $5,000,000
 
+**large multinational group**, for an income year or a period set by the Commissioner under section 78G of the Tax Administration Act 1994, means a consolidated accounting group that, in the income year or period,—
+
+- **(a)** has a member resident in New Zealand or income with a source in New Zealand; and
+
+- **(b)** has a member resident in a country or territory other than New Zealand; and
+
+- **(c)** in the preceding income year or period, has annual consolidated group revenue equal to or exceeding the exemption threshold referred to in paragraph 5.53 of the OECD transfer pricing guidelines
+
 **late balance date** has the meaning given in section YE 1(7) (References to balance dates and years)
 
 **lease**—
@@ -4076,7 +4084,7 @@ Canterbury earthquake relief) for the purposes of that section
 
   - **(iii)** neither collapsible nor capable of being folded down
 
-**minimum family tax credit** is defined in section MA8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**minimum family tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **minimum market value interest**—
 
@@ -7715,6 +7723,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *large budget screen production grant*: repealed, on 1 January 2010, by section 557(108) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *large business AIM-capable system*: inserted, on 1 April 2018, by section 46(4) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 *large business AIM-capable system*: amended, on 1 April 2018, by section 288(58) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 *large multinational group*: inserted, on 27 June 2018, by section 49(15) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 *lease* paragraph (d): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(23) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *lease* paragraph (d)﻿(v): replaced, on 1 April 2015, by section 144(25) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *lease* paragraph (d)﻿(vi): amended (with effect on 1 April 2008), on 7 December 2009, by section 118(9) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
