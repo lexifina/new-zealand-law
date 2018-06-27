@@ -20,11 +20,11 @@
 - Section 18A(2): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 18A(2): amended, on 13 June 2013, by section 19(3)﻿(a) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18A(2): amended, on 13 June 2013, by section 19(3)﻿(b) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 18A(2): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 18A(2): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 18A(3): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 18A(3): amended, on 13 June 2013, by section 19(4)﻿(a) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 18A(3): amended, on 13 June 2013, by section 19(4)﻿(b) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 18A(3): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 18A(3): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 18A(4): added, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 18A(4): amended, on 13 June 2013, by section 19(5) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 18A(4)﻿(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 18A(4)﻿(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

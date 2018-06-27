@@ -138,7 +138,7 @@
 
   **land transport options and alternatives** includes land transport demand management options and alternatives
 
-  **land transport revenue** has the meaning given to it by section 6
+  **land transport revenue** has the meaning given to it by section 6
 
   **large passenger service vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
