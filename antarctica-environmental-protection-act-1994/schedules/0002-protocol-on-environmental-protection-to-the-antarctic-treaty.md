@@ -50,7 +50,7 @@
 | 1. | Definitions |  |
 | 2. | Cases of emergency |  |
 | 3. | Protection of native fauna and flora |  |
-| 4. | Introduction of non-native species, parasites and diseases |  |
+| 4. | Introduction of non-native species and diseases |  |
 | 5. | Information |  |
 | 6. | Exchange of information |  |
 | 7. | Relationship with other agreements outside the Antarctic Treaty system |  |
@@ -58,8 +58,6 @@
 | 9. | Amendment or modification |  |
 |  | *Appendices to the Annex* |  |
 | A. | Specially protected species |  |
-| B. | Importation of animals and plants |  |
-| C. | Precautions to prevent introduction of micro-organisms |  |
 |  | *Annex III**Waste disposal and waste management* |  |
 | 1. | General obligations |  |
 | 2. | Waste disposal by removal from the Antarctic Treaty area |  |
@@ -670,33 +668,35 @@ Any decision on whether a proposed activity, to which Article 3 applies, should 
 
 ### Conservation of Antarctic fauna and flora
 
+> Schedule 2 Annex II: replaced, on 28 June 2018, by clause 3(2) of the Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85).
+
 ### Article 1: Definitions
 
 For the purposes of this Annex:
 
-- **(a)** native mammal means any member of any species belonging to the Class Mammalia, indigenous to the Antarctic Treaty area or occurring there seasonally through natural migrations;
+- **(a)** native mammal means any member of any species belonging to the Class Mammalia, indigenous to the Antarctic Treaty area or occurring there naturally through migrations;
 
-- **(b)** native bird means any member, at any stage of its life cycle (including eggs), of any species of the Class Aves indigenous to the Antarctic Treaty area or occurring there seasonally through natural migrations;
+- **(b)** native bird means any member, at any stage of its life cycle (including eggs), of any species of the Class Aves indigenous to the Antarctic Treaty area or occurring there naturally through migrations;
 
-- **(c)** native plant means any terrestrial or freshwater vegetation, including bryophytes, lichens, fungi and algae, at any stage of its life cycle (including seeds, and other propagules), indigenous to the Antarctic Treaty area;
+- **(c)** native plant means any member of any species of terrestrial or freshwater vegetation, including bryophytes, lichens, fungi and algae, at any stage of its life cycle (including seeds, and other propagules), indigenous to the Antarctic Treaty area;
 
-- **(d)** native invertebrate means any terrestrial or freshwater invertebrate, at any stage of its life cycle, indigenous to the Antarctic Treaty area;
+- **(d)** native invertebrate means any member of any species of terrestrial or freshwater invertebrate, at any stage of its life cycle, indigenous to the Antarctic Treaty area;
 
-- **(e)** appropriate authority means any person or agency authorized by a Party to issue permits under this Annex;
+- **(e)** appropriate authority means any person or agency authorised by a Party to issue permits under this Annex;
 
 - **(f)** permit means a formal permission in writing issued by an appropriate authority;
 
-- **(g)** take or taking means to kill, injure, capture, handle or molest, a native mammal or bird, or to remove or damage such quantities of native plants that their local distribution or abundance would be significantly affected;
+- **(g)** take or taking means to kill, injure, capture, handle or molest a native mammal or bird, or to remove or damage such quantities of native plants or invertebrates that their local distribution or abundance would be significantly affected;
 
 - **(h)** harmful interference means:
 
-  - **(i)** flying or landing helicopters or other aircraft in a manner that disturbs concentrations of birds and seals;
+  - **(i)** flying or landing helicopters or other aircraft in a manner that disturbs concentrations of native birds or seals;
 
-  - **(ii)** using vehicles or vessels, including hovercraft and small boats, in a manner that disturbs concentrations of birds and seals;
+  - **(ii)** using vehicles or vessels, including hovercraft and small boats, in a manner that disturbs concentrations of native birds or seals;
 
-  - **(iii)** using explosives or firearms in a manner that disturbs concentrations of birds and seals;
+  - **(iii)** using explosives or firearms in a manner that disturbs concentrations of native birds or seals;
 
-  - **(iv)** wilfully disturbing breeding or moulting birds or concentrations of birds and seals by persons on foot;
+  - **(iv)** wilfully disturbing breeding or moulting native birds or concentrations of native birds or seals by persons on foot;
 
   - **(v)** significantly damaging concentrations of native terrestrial plants by landing aircraft, driving vehicles, or walking on them, or by other means; and
 
@@ -704,113 +704,149 @@ For the purposes of this Annex:
 
 - **(i)** International Convention for the Regulation of Whaling means the Convention done at Washington on 2 December 1946.
 
+- **(j)** Agreement on the Conservation of Albatrosses and Petrels means the Agreement done at Canberra on 19 June 2001.
+
+> Schedule 2 Annex II Article 1: replaced, on 28 June 2018, by clause 3(2) of the Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85).
+
 ### Article 2: Cases of emergency
 
 - **(1.)** This Annex shall not apply in cases of emergency relating to the safety of human life or of ships, aircraft, or equipment and facilities of high value, or the protection of the environment.
 
-- **(2.)** Notice of activities undertaken in cases of emergency shall be circulated immediately to all Parties and to the Committee.
+- **(2.)** Notice of activities undertaken in cases of emergency that result in any taking or harmful interference shall be circulated immediately to all Parties and to the Committee.
+
+> Schedule 2 Annex II Article 2: replaced, on 28 June 2018, by clause 3(2) of the Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85).
 
 ### Article 3: Protection of native fauna and flora
 
 - **(1.)** Taking or harmful interference shall be prohibited, except in accordance with a permit.
 
-- **(2.)** Such permits shall specify the authorized activity, including when, where and by whom it is to be conducted and shall be issued only in the following circumstances:
+- **(2.)** Such permits shall specify the authorised activity, including when, where and by whom it is to be conducted and shall be issued only in the following circumstances:
 
   - **(a)** to provide specimens for scientific study or scientific information;
 
-  - **(b)** to provide specimens for museums, herbaria, zoological and botanical gardens, or other educational or cultural institutions or uses; and
+  - **(b)** to provide specimens for museums, herbaria and botanical gardens, or other educational institutions or uses;
 
-  - **(c)** to provide for unavoidable consequences of scientific activities not otherwise authorized under sub-paragraphs (a) or (b) above, or of the construction and operation of scientific support facilities.
+  - **(c)** to provide specimens for zoological gardens but, in respect of native mammals or birds, only if such specimens cannot be obtained from existing captive collections elsewhere, or if there is a compelling conservation requirement; and
+
+  - **(d)** to provide for unavoidable consequences of scientific activities not otherwise authorised under sub-paragraphs (a), (b) or (c) above, or of the construction and operation of scientific support facilities.
 
 - **(3.)** The issue of such permits shall be limited so as to ensure that:
 
-  - **(a)** no more native mammals, birds or plants are taken than are strictly necessary to meet the purposes set forth in paragraph 2 above;
+  - **(a)** no more native mammals, birds, plants or invertebrates are taken than are strictly necessary to meet the purposes set forth in paragraph 2 above;
 
-  - **(b)** only small numbers of native mammals or birds are killed and in no case more native mammals or birds are killed from local populations than can, in combination with other permitted takings, normally be replaced by natural reproduction in the following season; and
+  - **(b)** only small numbers of native mammals or birds are killed, and in no case more are killed from local populations than can, in combination with other permitted takings, normally be replaced by natural reproduction in the following season; and
 
   - **(c)** the diversity of species, as well as the habitats essential to their existence, and the balance of the ecological systems existing within the Antarctic Treaty area are maintained.
 
-- **(4.)** Any species of native mammals, birds and plants listed in Appendix A to this Annex shall be designated Specially Protected Species, and shall be accorded special protection by the Parties.
+- **(4.)** Any species of native mammals, birds, plants and invertebrates listed in Appendix A to this Annex shall be designated Specially Protected Species, and shall be accorded special protection by the Parties.
 
-- **(5.)** A permit shall not be issued to take a Specially Protected Species unless the taking:
+- **(5.)** Designation of a species as a Specially Protected Species shall be undertaken according to agreed procedures and criteria adopted by the ATCM.
 
-  - **(a)** is for a compelling scientific purpose;
+- **(6.)** The Committee shall review and provide advice on the criteria for proposing native mammals, birds, plants or invertebrates for designation as a Specially Protected Species.
 
-  - **(b)** will not jeopardize the survival or recovery of that species or local population; and
+- **(7.)** Any Party, the Committee, the Scientific Committee on Antarctic Research or the Commission for the Conservation of Antarctic Marine Living Resources may propose a species for designation as a Specially Protected Species by submitting a proposal with justification to the ATCM.
 
-  - **(c)** uses non-lethal techniques where appropriate.
+- **(8.)** A permit shall not be issued to a Specially Protected Species unless the taking:
 
-- **(6.)** All taking of native mammals and birds shall be done in the manner that involves the least degree of pain and suffering practicable.
+  - **(a)** is for a compelling scientific purpose; and
 
-### Article 4: Introduction of non-native species, parasites and diseases
+  - **(b)** will not jeopardise the survival or recovery of that species or local population;
 
-- **(1.)** No species of animal or plant not native to the Antarctic Treaty area shall be introduced onto land or ice shelves, or into water in the Antarctic Treaty area except in accordance with a permit.
+- **(9.)** The use of lethal techniques on Specially Protected Species shall only be permitted where there is no suitable alternative technique.
 
-- **(2.)** Dogs shall not be introduced onto land or ice shelves and dogs currently in those areas shall be removed by April 1, 1994.
+- **(10.)** Proposals for the designation of a species as a Specially Protected Species shall be forwarded to the Committee, the Scientific Committee on Antarctic Research and, for native mammals and birds, the Commission for the Conservation of Antarctic Marine Living Resources, and as appropriate, the Meeting of the Parties to the Agreement on the Conservation of Albatrosses and Petrels and other organisations.
+  In formulating its advice to the ATCM on whether a species should be designated as a Specially Protected Species, the Committee shall take into account any comments provided by the Scientific Committee on Antarctic Research, and, for native mammals and birds, the Commission for the Conservation of Antarctic Marine Living Resources, and as appropriate, the Meeting of the Parties to the Agreement on the Conservation of Albatrosses and Petrels and other organisations.
 
-- **(3.)** Permits under paragraph 1 above shall be issued to allow the importation only of the animals and plants listed in Appendix B to this Annex and shall specify the species, numbers and, if appropriate, age and sex and precautions to be taken to prevent escape or contact with native fauna and flora.
+- **(11.)** All taking of native mammals and birds shall be done in the manner that involves the least degree of pain and suffering practicable.
 
-- **(4.)** Any plant or animal for which a permit has been issued in accordance with paragraphs 1 and 3 above, shall, prior to expiration of the permit, be removed from the Antarctic Treaty area or be disposed of by incineration or equally effective means that eliminates risk to native fauna or flora.
+> Schedule 2 Annex II Article 3: replaced, on 28 June 2018, by clause 3(2) of the Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85).
+
+### Article 4: Introduction of non-native species and diseases
+
+- **(1.)** No species of living organisms not native to the Antarctic Treaty area shall be introduced onto land or ice shelves, or into water, in the Antarctic Treaty area except in accordance with a permit.
+
+- **(2.)** Dogs shall not be introduced onto land, ice shelves or sea ice.
+
+- **(3.)** Permits under paragraph 1 above shall:
+
+  - **(a)** be issued to allow the importation only of cultivated plants and their reproductive propagules for controlled use, and species of living organisms for controlled experimental use; and
+
+  - **(b)** specify the species numbers and, if appropriate, age and sex of the species to be introduced, along with a rationale, justifying the introduction and precautions to be taken to prevent escape or contact with fauna or flora.
+
+- **(4.)** Any species for which a permit has been issued in accordance with paragraphs 1 and 3 above shall, prior to expiration of the permit, be removed from the Antarctic Treaty area or be disposed of by incineration or equally effective means that eliminates risk to native fauna or flora.
   The permit shall specify this obligation.
-  Any other plant or animal introduced into the Antarctic Treaty area not native to that area, including any progeny, shall be removed or disposed of, by incineration or by equally effective means, so as to be rendered sterile, unless it is determined that they pose no risk to native flora or fauna.
 
-- **(5.)** Nothing in this Article shall apply to the importation of food into the Antarctic Treaty area provided that no live animals are imported for this purpose and all plants and animal parts and products are kept under carefully controlled conditions and disposed of in accordance with Annex III to the Protocol and Appendix C to this Annex.
+- **(5.)** Any species, including progeny, not native to the Antarctic Treaty area that is introduced into that area without a permit that has been issued in accordance with paragraph 1 and 3 above, shall be removed or disposed of whenever feasible, unless the removal or disposal would result in a greater adverse environmental impact.
+  Such removal or disposal may include by incineration or by equally effective means, so as to be rendered sterile, unless it is determined that they pose no risk to native flora or fauna.
+  In addition, all reasonable steps shall be taken to control the consequences of that introduction to avoid harm to native fauna or flora.
 
-- **(6.)** Each Party shall require that precautions, including those listed in Appendix C to this Annex, be taken to prevent the introduction of micro-organisms (e.g., viruses, bacteria, parasites, yeasts, fungi) not present in the native fauna and flora.
+- **(6.)** Nothing in this Article shall apply to the importation of food into the Antarctic Treaty area provided that no live animals are imported for this purpose and all plants and animal parts and products are kept under carefully controlled conditions and disposed of in accordance with Annex III to the Protocol.
+
+- **(7.)** Each Party shall require that precautions are taken to prevent the accidental introduction of micro-organisms (e.g., viruses, bacteria, yeasts, fungi) not present naturally in the Antarctic Treaty area.
+
+- **(8.)** No live poultry or other living birds shall be brought into the Antarctic Treaty area.
+  All appropriate efforts shall be made to ensure that poultry or avian products imported into Antarctica are free from contamination by diseases (such as Newcastle’s Disease, tuberculosis, and yeast infection) which might be harmful to native flora and fauna.
+  Any poultry or avian products not consumed shall be removed from the Antarctic Treaty area or disposed of by incineration or equivalent means that eliminates the risks of introduction of micro-organisms (e.g. viruses, bacteria, yeasts, fungi) to native flora and fauna.
+
+- **(9.)** The deliberate introduction of non-sterile soil into the Antarctic Treaty area is prohibited.
+  Parties should, to the maximum extent practicable, ensure that non-sterile soil is not unintentionally imported into the Antarctic Treaty area.
+
+> Schedule 2 Annex II Article 4: replaced, on 28 June 2018, by clause 3(2) of the Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85).
 
 ### Article 5: Information
 
-Each Party shall prepare and make available information setting forth, in particular, prohibited activities and providing lists of Specially Protected Species and relevant Protected Areas to all those persons present in or intending to enter the Antarctic Treaty area with a view to ensuring that such persons understand and observe the provisions of this Annex.
+Each Party shall make publicly available information on prohibited activities and Specially Protected Species to all those persons present in or intending to enter the Antarctic Treaty area with a view to ensuring that such persons understand and observe the provisions of this Annex.
+
+> Schedule 2 Annex II Article 5: replaced, on 28 June 2018, by clause 3(2) of the Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85).
 
 ### Article 6: Exchange of information
 
 - **(1.)** The Parties shall make arrangements for:
 
-  - **(a)** collecting and exchanging records (including records of permits) and statistics concerning the numbers or quantities of each species of native mammal, bird or plant taken annually in the Antarctic Treaty area;
+  - **(a)** collecting and annually exchanging records (including records of permits) and statistics concerning the numbers or quantities of each species of native mammal, bird, plant or invertebrate taken in the Antarctic Treaty area; and
 
-  - **(b)** obtaining and exchanging information as to the status of native mammals, birds, plants, and invertebrates in the Antarctic Treaty area, and the extent to which any species or population needs protection;
+  - **(b)** obtaining and exchanging information as to the status of native mammals, birds, plants, and invertebrates in the Antarctic Treaty area, and the extent to which any species or population needs protection.
 
-  - **(c)** establishing a common form in which this information shall be submitted by Parties in accordance with paragraph 2 below.
+- **(2.)** As early as possible, after the end of each austral summer season, but in all cases before 1 October of each year, the Parties shall inform the other Parties as well as the Committee of any step taken pursuant to paragraph 1 above and of the number and nature of permits issued under this Annex in the preceding period of 1 April to 31 March.
 
-- **(2.)** Each Party shall inform the other Parties as well as the Committee before the end of November of each year of any step taken pursuant to paragraph 1 above and of the number and nature of permits issued under this Annex in the preceding period of 1st July to 30th June.
+> Schedule 2 Annex II Article 6: replaced, on 28 June 2018, by clause 3(2) of the Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85).
 
 ### Article 7: Relationship with other agreements outside the Antarctic Treaty system
 
 Nothing in this Annex shall derogate from the rights and obligations of Parties under the International Convention for the Regulation of Whaling.
 
+> Schedule 2 Annex II Article 7: replaced, on 28 June 2018, by clause 3(2) of the Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85).
+
 ### Article 8: Review
 
 The Parties shall keep under continuing review measures for the conservation of Antarctic fauna and flora, taking into account any recommendations from the Committee.
 
+> Schedule 2 Annex II Article 8: replaced, on 28 June 2018, by clause 3(2) of the Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85).
+
 ### Article 9: Amendment or modification
 
-- **(1.)** This Annex may be amended or modified by a measure adopted in accordance with Article IX(1) of the Antarctic Treaty.
+- **(1.)** This Annex may be amended or modified by a measure adopted in accordance with Article IX (1) of the Antarctic Treaty.
   Unless the measure specifies otherwise, the amendment or modification shall be deemed to have been approved, and shall become effective, one year after the close of the Antarctic Treaty Consultative Meeting at which it was adopted, unless one or more of the Antarctic Treaty Consultative Parties notifies the Depositary, within that time period, that it wishes an extension of that period or that it is unable to approve the measure.
 
-- **(2.)** Any amendment or modification of this Annex which becomes effective in accordance with paragraph 1 above shall thereafter become effective as to any other Party when notice of approval by it has been received by the Depositary.
+- **(2.)** Any amendment or modification of this Annex which becomes effective in accordance with paragraph 1 above shall thereafter become effective as to any other Party when notice of approval by it has been received by the Depositary.
+
+> Schedule 2 Annex II Article 9: replaced, on 28 June 2018, by clause 3(2) of the Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85).
 
 ### Appendices to the Annex
 
 ### Appendix A: Specially protected species
 
-All species of the genus *Arctocephalus*, Fur Seals. *Ommatophoca rossii*, Ross Seal.
+*Ommatophoca rossii*, Ross Seal.
+
+> Schedule 2 Annex II Appendix A: replaced, on 28 June 2018, by clause 3(2) of the Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85).
 
 ### Appendix B: Importation of animals and plants
 
-The following animals and plants may be imported into the Antarctic Treaty area in accordance with permits issued under Article 4 of this Annex:
-
-- **(a)** domestic plants; and
-
-- **(b)** laboratory animals and plants including viruses, bacteria, yeasts and fungi.
+> Schedule 2 Annex II Appendix B: repealed, on 28 June 2018, by clause 3(2) of the Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85).
 
 ### Appendix C: Precautions to prevent introduction of micro-organisms
 
-- **(1)** Poultry.
-  No live poultry of other living birds shall be brought into the Antarctic Treaty area.
-  Before dressed poultry is packaged for shipment to the Antarctic Treaty area, it shall be inspected for evidence of disease, such as Newcastle's Disease, tuberculosis, and yeast infection.
-  Any poultry or parts not consumed shall be removed from the Antarctic Treaty area or disposed of by incineration or equivalent means that eliminates risks to native flora and fauna.
-
-- **(2)** The importation of non-sterile soil shall be avoided to the maximum extent practicable.
+> Schedule 2 Annex II Appendix C: repealed, on 28 June 2018, by clause 3(2) of the Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85).
 
 ### Annex III to the Protocol on Environmental Protection to the Antarctic Treaty
 

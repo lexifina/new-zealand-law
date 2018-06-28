@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85): clause 3
+
 District Court Act 2016 (2016 No 49): section 261
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
