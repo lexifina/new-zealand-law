@@ -1,6 +1,6 @@
 # Schedule 4: Amendments to other Acts
 
-*Made under s 62*
+*Made under s 62*
 
 ### Ombudsmen Act 1975 (1975 No 9)
 
