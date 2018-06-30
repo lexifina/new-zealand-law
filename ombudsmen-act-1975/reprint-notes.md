@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Families Commission Act Repeal Act 2018 (2018 No 10): section 11
+
 Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017
 
 Ombudsmen Act (Schedule 1—Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017
@@ -200,8 +202,6 @@ New Zealand Symphony Orchestra Act 2004 (2004 No 20): section 36
 Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14): section 7(b)
 
 State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87): clause 4
-
-Families Commission Act 2003 (2003 No 128): section 62
 
 Children's Commissioner Act 2003 (2003 No 121): section 37
 

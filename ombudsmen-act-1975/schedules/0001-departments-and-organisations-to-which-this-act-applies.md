@@ -344,8 +344,6 @@ Environmental Protection Authority
 
 External Reporting Board
 
-Families Commission
-
 Financial Markets Authority
 
 Fire and Emergency New Zealand
@@ -714,7 +712,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 External Reporting Board: inserted, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
-> Schedule 1 Part 2 Families Commission: inserted, on 1 July 2004, by section 62 of the Families Commission Act 2003 (2003 No 128).
+> Schedule 1 Part 2 Families Commission: repealed, on 30 June 2018, by section 11 of the Families Commission Act Repeal Act 2018 (2018 No 10).
 
 > Schedule 1 Part 2 Financial Markets Authority: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
