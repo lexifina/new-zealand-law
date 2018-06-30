@@ -2,4 +2,4 @@
 
 - **(1)** Repeal section 18(2) to (4).
 
-- **(2)** In section 18(5)(b), replace Commissioners with members.
+- **(2)** In section 18(5)﻿(b), replace Commissioners with members.

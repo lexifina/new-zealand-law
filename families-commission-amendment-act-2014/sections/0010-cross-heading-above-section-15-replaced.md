@@ -3,5 +3,3 @@
 Replace the cross-heading above section 15 with:
 
 ### Members of Commission
-
-.

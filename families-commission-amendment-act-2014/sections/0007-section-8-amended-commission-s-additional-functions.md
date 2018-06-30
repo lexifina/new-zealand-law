@@ -8,8 +8,6 @@
 
   - **(ba)** to prepare and publish an annual Families Status Report that measures and monitors the well-being of New Zealand families:
 
-  .
-
 - **(4)** In section 8, insert as subsections (2) and (3):
 
   - **(2)** The advocacy function does not include acting as an advocate for the interests of a particular family or particular families in connection with a particular case or issue.
