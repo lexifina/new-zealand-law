@@ -28,7 +28,7 @@
 
     - **(ii)** the entities in the group have in common at least 1 significant characteristic that relates to the direction (for example, the characteristic could relate to the Crown entities' asset holdings or presence in a region).
 
-- **(2A)** For the purposes of subsection (2)﻿(a) and (c), companies named in Schedule 4A of the Public Finance Act 1989 may be treated as a category of Crown entities.
+- **(2A)** For the purposes of subsection (2)﻿(a) and (c), companies named in Schedule 4A of the Public Finance Act 1989 may be treated as a category of Crown entities.
 
 - **(3)** No direction may be given under this section to Crown entity subsidiaries.
 

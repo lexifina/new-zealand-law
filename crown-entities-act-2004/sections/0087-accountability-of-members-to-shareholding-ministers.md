@@ -6,7 +6,7 @@
 
   - **(b)** the individual duty (in section 95); and
 
-  - **(c)** any directions applicable to the company under subpart 1 of Part 3.
+  - **(c)** any directions applicable to the company under subpart 1 of Part 3.
 
 - **(2)** Members are accountable to the shareholding Ministers for performing their duties as members under this Act.
 

@@ -11,7 +11,7 @@
 | Section 135 (but only in respect of office holders and employees of tertiary education institutions and Crown entity subsidiaries) |  | Officials for the purposes of sections of the Crimes Act 1961 |
 | Section 136 |  | Interpretation for Part 4 |
 | Section 137 |  | Application of subpart 2 of Part 4 |
-| Section 154, as amended by the Education Act 1989 section 220(2)–(2B), in Schedule 6 |  | Financial statements |
+| Section 154, as amended by the Education Act 1989 section 220(2)–(2B), in Schedule 6 |  | Financial statements |
 | Section 155, as modified by the Education Act 1989, section 220(2AA)﻿(a) |  | Statement of responsibility for financial statements |
 | Section 156, as modified by the Education Act 1989, section 220(2B) |  | Audit report |
 | Section 156A, as modified by the Education Act 1989, section 220(2AA)﻿(b) |  | Application of subpart 2 of Part 4 to Crown entity groups |

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Families Commission Act Repeal Act 2018 (2018 No 10): section 11
+
 Education (Update) Amendment Act 2017 (2017 No 20): section 161(2)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): section 197

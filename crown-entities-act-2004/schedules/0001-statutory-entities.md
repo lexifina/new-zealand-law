@@ -52,7 +52,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 1 Electricity Commission: repealed, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
 
-> Schedule 1 Part 1 Environmental Protection Authority: inserted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+> Schedule 1 Part 1 Environmental Protection Authority: inserted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 > Schedule 1 Part 1 Fire and Emergency New Zealand: inserted, on 1 July 2017, by section 197 of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
@@ -60,13 +60,13 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 1 Health Promotion Agency: inserted, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
-> Schedule 1 Part 1 Health Quality and Safety Commission: inserted, on 9 November 2010, by section 28 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+> Schedule 1 Part 1 Health Quality and Safety Commission: inserted, on 9 November 2010, by section 28 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 > Schedule 1 Part 1 Health Sponsorship Council: repealed, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 > Schedule 1 Part 1 Land Transport New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Schedule 1 Part 1 Legal Services Agency: repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+> Schedule 1 Part 1 Legal Services Agency: repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 
 > Schedule 1 Part 1 Maritime New Zealand: amended, on 1 July 2005, pursuant to section 11(1)﻿(a) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 
@@ -76,7 +76,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 1 New Zealand Walking Access Commission: inserted, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 
-> Schedule 1 Part 1 Real Estate Agents Authority: inserted, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
+> Schedule 1 Part 1 Real Estate Agents Authority: inserted, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
 
 > Schedule 1 Part 1 Residual Health Management Unit: repealed, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 
@@ -92,7 +92,6 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Accreditation Council |  |  |  |  |  |  |  |
 | Arts Council of New Zealand Toi Aotearoa |  |  |  |  |  |  | ✓ |
 | Broadcasting Commission |  |  |  |  |  |  |  |
-| Families Commission |  |  |  |  |  |  |  |
 | Government Superannuation Fund Authority |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Guardians of New Zealand Superannuation |  |  |  |  |  |  |  |
 | Heritage New Zealand Pouhere Taonga |  |  |  |  |  |  | ✓ |
@@ -114,7 +113,9 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
-> Schedule 1 Part 2 Environmental Risk Management Authority: repealed, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+> Schedule 1 Part 2 Environmental Risk Management Authority: repealed, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
+> Schedule 1 Part 2 Families Commission: repealed, on 30 June 2018, by section 11 of the Families Commission Act Repeal Act 2018 (2018 No 10).
 
 > Schedule 1 Part 2 Heritage New Zealand Pouhere Taonga: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
@@ -155,7 +156,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 3 table heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 Part 3 Accounting Standards Review Board: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+> Schedule 1 Part 3 Accounting Standards Review Board: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 > Schedule 1 Part 3 Drug Free Sport New Zealand: inserted, on 1 July 2007, by section 61 of the Sports Anti-Doping Act 2006 (2006 No 58).
 
@@ -165,7 +166,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 3 Electricity Commission: repealed, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
 
-> Schedule 1 Part 3 External Reporting Board: inserted, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+> Schedule 1 Part 3 External Reporting Board: inserted, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
 > Schedule 1 Part 3 Financial Markets Authority: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
