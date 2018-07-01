@@ -24,7 +24,7 @@
 
 - **(4)** Without limiting any right of an employee to take a period of leave otherwise than by virtue of this Act, and subject to section 9(2), nothing in subsection (3) of this section shall entitle an employee to extend any period of parental leave with the result that,—
 
-  - **(a)** in the case of a period of primary carer leave, the period of primary carer leave exceeds 18 weeks:
+  - **(a)** in the case of a period of primary carer leave, the period of primary carer leave exceeds 22 weeks:
 
   - **(b)** in the case of a period of partner’s leave, the duration of partner’s leave exceeds—
 
@@ -40,8 +40,8 @@
 - Section 45(1)﻿(c): replaced, on 1 April 2016, by section 41(1) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 45(1)﻿(d): repealed, on 1 April 2016, by section 41(1) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 45(2): replaced, on 1 April 2016, by section 41(2) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 45(4)﻿(a): amended, on 1 July 2018, by section 10 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Section 45(4)﻿(a): amended, on 1 April 2016, by section 41(3) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 45(4)﻿(a): amended, on 1 April 2016, by section 26 of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 45(4)﻿(b): replaced, on 1 April 2016, by section 41(4) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 45(4)﻿(c): replaced, on 1 April 2016, by section 41(4) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 -

@@ -44,7 +44,7 @@ Holidays Amendment Act 2010 (2010 No 126): section 18
 
 Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
 
-Income Tax Act 2007 (2007 No 97): sections ZA 1(1), ZA 2(1)
+Income Tax Act 2007 (2007 No 97): sections ZA 1(1), ZA 2(1)
 
 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006
 

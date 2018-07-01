@@ -14,7 +14,7 @@
 
   - **(c)** 52 weeks, if one meets the 12-month employment test and the other meets the 6-month employment test (in which case the person who meets the 6-month employment test may not take more than 26 weeks of extended leave out of the combined total entitlement of 52 weeks).
 
-- **(3)** If an employee takes primary carer leave in respect of a child, the period of extended leave to which the employee and his or her spouse or partner are entitled in respect of the child is the relevant period specified in subsection (1) or (2) reduced by the total period of primary carer leave taken, excluding any period of primary carer leave in excess of 18 weeks taken under section 9(2).
+- **(3)** If an employee takes primary carer leave in respect of a child, the period of extended leave to which the employee and his or her spouse or partner are entitled in respect of the child is the relevant period specified in subsection (1) or (2) reduced by the total period of primary carer leave taken, excluding any period of primary carer leave in excess of 22 weeks taken under section 9(2).
 
 - **(4)** If a female employee takes special leave under section 15, the period of extended leave to which that female employee or her spouse or partner is entitled in accordance with this Act is not reduced.
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 26: replaced, on 1 April 2016, by section 33 of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 26(3): amended, on 1 July 2018, by section 8 of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
