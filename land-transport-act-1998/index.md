@@ -233,7 +233,11 @@
 
 ### Part 6: Driving offences involving drink or drugs, and penalties and procedures
 
-> Heading: amended, on 10 May 2011, by section 29(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+> Heading: replaced, on 1 July 2018, by section 24 of the Land Transport Amendment Act 2017 (2017 No 34).
+
+> Heading: inserted, on 1 July 2018, by section 26 of the Land Transport Amendment Act 2017 (2017 No 34).
+
+> Heading: inserted, on 1 July 2018, by section 26 of the Land Transport Amendment Act 2017 (2017 No 34).
 
 > Heading: repealed, on 5 March 2012, pursuant to section 393 of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -255,11 +259,27 @@
 
 - [Section 64: Defences](sections/0064-defences.md)
 
-*Repeat offences and certain first time offences*
+*Mandatory disqualification and assessment for repeat offences*
 
-- [Section 65: Mandatory penalties for repeat offences involving use of alcohol or drugs](sections/0065-mandatory-penalties-for-repeat-offences-involving-use-of-alcohol-or-dr.md)
-- [Section 65A: Alcohol interlock requirements for repeat offences or certain first time offences involving use of alcohol](sections/0065a-alcohol-interlock-requirements-for-repeat-offences-or-certain-first-ti.md)
-- [Section 65B: Mandatory zero alcohol requirements for repeat offences involving use of alcohol](sections/0065b-mandatory-zero-alcohol-requirements-for-repeat-offences-involving-use.md)
+- [Section 65: Mandatory disqualification and assessment for repeat offences](sections/0065-mandatory-disqualification-and-assessment-for-repeat-offences.md)
+- [Section 65A: Alcohol interlock requirements for repeat offences or certain first time offences involving use of alcohol](sections/0065a-alcohol-interlock-requirements-for-repeat-offences-or-certain-first-ti.md) *(repealed)*
+
+*Mandatory alcohol interlock sentence for repeat offences and certain first offences*
+
+- [Section 65AB: Qualifying offences](sections/0065ab-qualifying-offences.md)
+- [Section 65AC: Alcohol interlock sentence](sections/0065ac-alcohol-interlock-sentence.md)
+- [Section 65AD: Injury or death](sections/0065ad-injury-or-death.md)
+- [Section 65AE: Period of disqualification](sections/0065ae-period-of-disqualification.md)
+- [Section 65AF: Alcohol interlock sentence disqualifies person from driving except under alcohol interlock licence](sections/0065af-alcohol-interlock-sentence-disqualifies-person-from-driving-except-und.md)
+- [Section 65AG: Alcohol interlock licence requirements](sections/0065ag-alcohol-interlock-licence-requirements.md)
+- [Section 65AH: When court may take alcohol interlock sentence into account](sections/0065ah-when-court-may-take-alcohol-interlock-sentence-into-account.md)
+- [Section 65AI: Exceptions: persons who are not to be given alcohol interlock sentence](sections/0065ai-exceptions-persons-who-are-not-to-be-given-alcohol-interlock-sentence.md)
+- [Section 65AJ: Effect of subsequent qualifying offences on alcohol interlock sentence](sections/0065aj-effect-of-subsequent-qualifying-offences-on-alcohol-interlock-sentence.md)
+- [Section 65AK: Effect of other subsequent offences on alcohol interlock licence](sections/0065ak-effect-of-other-subsequent-offences-on-alcohol-interlock-licence.md)
+
+*Mandatory zero alcohol requirements for repeat offences*
+
+- [Section 65B: Mandatory zero alcohol requirements for repeat offences and certain first offences](sections/0065b-mandatory-zero-alcohol-requirements-for-repeat-offences-and-certain-fi.md)
 
 *Name suppression*
 
@@ -357,7 +377,7 @@
 *Disqualification*
 
 - [Section 80: General penalty of disqualification may be imposed if offence involves road safety](sections/0080-general-penalty-of-disqualification-may-be-imposed-if-offence-involves.md)
-- [Section 81: Provisions relating to mandatory disqualification](sections/0081-provisions-relating-to-mandatory-disqualification.md)
+- [Section 81: Mandatory disqualification: court’s discretion if special reasons relating to offence](sections/0081-mandatory-disqualification-courts-discretion-if-special-reasons-relati.md)
 - [Section 82: Effect of disqualification](sections/0082-effect-of-disqualification.md)
 - [Section 82A: Application for reinstatement if suspended for any period (other than under section 95), or disqualified for period not exceeding 12 months](sections/0082a-application-for-reinstatement-if-suspended-for-any-period-other-than-u.md)
 - [Section 82B: Transitional provision concerning application of section 82A](sections/0082b-transitional-provision-concerning-application-of-section-82a.md)
@@ -433,7 +453,9 @@
 - [Section 99: Court may reduce disqualification](sections/0099-court-may-reduce-disqualification.md)
 - [Section 99A: Agency may approve programmes](sections/0099a-agency-may-approve-programmes.md)
 - [Section 100: Agency to remove certain disqualifications](sections/0100-agency-to-remove-certain-disqualifications.md)
-- [Section 100A: Agency to remove alcohol interlock requirements](sections/0100a-agency-to-remove-alcohol-interlock-requirements.md)
+- [Section 100A: Agency may authorise removal of alcohol interlock device and certify that requirements of alcohol interlock sentence have been fulfilled](sections/0100a-agency-may-authorise-removal-of-alcohol-interlock-device-and-certify-t.md)
+- [Section 100B: Court may cancel alcohol interlock sentence and disqualify driver instead](sections/0100b-court-may-cancel-alcohol-interlock-sentence-and-disqualify-driver-inst.md)
+- [Section 100C: Court may impose alcohol interlock sentence if exception no longer applies](sections/0100c-court-may-impose-alcohol-interlock-sentence-if-exception-no-longer-app.md)
 
 *Removal of licence suspension and return of impounded vehicles*
 
@@ -450,7 +472,7 @@
 
 - [Section 106: General right of appeal to District Court](sections/0106-general-right-of-appeal-to-district-court.md)
 - [Section 107: Appeals against court orders relating to disqualification or grant of limited licence, and deferral of disqualification](sections/0107-appeals-against-court-orders-relating-to-disqualification-or-grant-of.md)
-- [Section 108: Appeal against Agency’s refusal to remove disqualification](sections/0108-appeal-against-agencys-refusal-to-remove-disqualification.md)
+- [Section 108: Appeal against Agency’s refusal to remove disqualification or replace alcohol interlock licence with zero alcohol licence](sections/0108-appeal-against-agencys-refusal-to-remove-disqualification-or-replace-a.md)
 - [Section 109: Appeal against refusal of Agency to remove suspension of driver licence](sections/0109-appeal-against-refusal-of-agency-to-remove-suspension-of-driver-licenc.md)
 - [Section 110: Appeal against refusal of Police to direct release of impounded vehicle](sections/0110-appeal-against-refusal-of-police-to-direct-release-of-impounded-vehicl.md)
 - [Section 111: Procedure](sections/0111-procedure.md)

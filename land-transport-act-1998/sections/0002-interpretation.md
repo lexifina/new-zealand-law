@@ -12,9 +12,11 @@
 
   - **(b)** uses breathalyser technology to determine whether the starting system should start the motor vehicle; and
 
-  - **(c)** is, for the purposes of section 65A, approved by the Minister of Transport (after consulting the Science Minister) by notice in the *Gazette*
+  - **(c)** is, for the purposes of sections 65AB to 65AK, approved by the Minister of Transport (after consulting the Science Minister) by notice in the *Gazette*
 
-  **alcohol interlock licence** means a driver licence issued to a person who has been authorised to obtain an alcohol interlock licence by an order of a court made under section 65A(2)
+  **alcohol interlock licence** means a driver licence issued to a person who has been authorised to obtain an alcohol interlock licence by an order of a court made under section 65AC
+
+  **alcohol interlock sentence** has the meaning given in section 65AC
 
   **alternative fuel system** means a fuel storage and conducting system that is used to provide liquid petroleum gas, compressed natural gas, or any other pressurised liquid or gaseous fuel (other than petrol or diesel) for the purpose of propulsion of a vehicle
 
@@ -75,6 +77,14 @@
   **Commissioner** means the Commissioner of Police
 
   **compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice in the *Gazette*, to determine whether a person’s capacity to drive is impaired
+
+  **concurrent offence** means an offence—
+
+  - **(a)** that is not a qualifying offence; and
+
+  - **(b)** that occurred as part of the same series of events as the facts that gave rise to the person’s conviction for a qualifying offence; and
+
+  - **(c)** for which the offender may or must be disqualified from holding or obtaining a driver licence under this Act or under section 124 of the Sentencing Act 2002
 
   **control**, in relation to a transport service, means direct or indirect control of the management of the whole or part of the transport service by a shareholding or the holding of any position (however described) in the management of the whole or part of the transport service that gives the person a significant influence on the operation of the whole or part of the service (whether or not other persons are also involved)
 
@@ -384,6 +394,12 @@
 
   - **(d)** a toll offence
 
+  **non-serviced area** means an area that is identified on an Internet site maintained by or on behalf of the Agency and—
+
+  - **(a)** is 70 km or more from an approved provider’s service centre or is on an island without an approved provider’s service centre; and
+
+  - **(b)** is not able to be serviced by an approved provider via remote technology
+
   **novice driver** has the meaning specified by the rules
 
   **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
@@ -581,6 +597,8 @@
     - **(ii)** any prescription medicine; but
 
   - **(c)** excludes any substance, preparation, mixture, or article specified in paragraph (a) or (b)﻿(i) if it is excluded by regulations made under this Act
+
+  **qualifying offence** is an offence described in section 65AB(1)
 
   **rail operator** has the same meaning as in section 4(1) of the Railways Act 2005
 
@@ -872,7 +890,7 @@
 
   **zero alcohol licence** means a licence that—
 
-  - **(a)** is issued to a person who is authorised to obtain the licence by a court order made under section 65B(2); and
+  - **(a)** is issued to a person who is authorised to obtain the licence by a court order referred to in section 65B(1); and
 
   - **(b)** authorises the person to drive on the condition that neither the person’s breath nor the person’s blood contains alcohol.
 
@@ -910,7 +928,10 @@
 
 - Section 2(1) *Agency*: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *alcohol interlock device*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *alcohol interlock device* paragraph (c): amended, on 1 July 2018, by section 5(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *alcohol interlock licence*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *alcohol interlock licence*: amended, on 1 July 2018, by section 5(2) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) *alcohol interlock sentence*: inserted, on 1 July 2018, by section 5(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *approved provider*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *approved taxi organisation*: repealed, on 1 October 2017, by section 61(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *assessment centre*: amended, on 11 August 2017, by section 89(1) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -924,6 +945,7 @@
 - Section 2(1) *commercial public transport service*: repealed, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2(1) *compulsory impairment test*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *conclusive evidential breath-testing device*: repealed, on 29 December 2001, by section 4(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 2(1) *concurrent offence*: inserted, on 1 July 2018, by section 5(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *control*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *control*: amended, on 1 October 2017, by section 61(2)﻿(a) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *control*: amended, on 1 October 2017, by section 61(2)﻿(b) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -1005,6 +1027,7 @@
 - Section 2(1) *moving vehicle offence* paragraph (c): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *moving vehicle offence* paragraph (d): added, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *national land transport strategy* or *strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *non-serviced area*: inserted, on 1 July 2018, by section 5(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *nurse*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *optometrist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *organised criminal activity*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1033,6 +1056,7 @@
 - Section 2(1) *qualifying bylaw*: amended, on 10 May 2011, by section 4(10)﻿(b) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *qualifying drug*: inserted, on 1 November 2009, by section 4(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *qualifying drug* paragraph (a)﻿(i): amended, on 9 August 2011, by section 12(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 2(1) *qualifying offence*: inserted, on 1 July 2018, by section 5(4) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) *rail operator*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *rail participant*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *rail service operator*: repealed, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
@@ -1092,6 +1116,7 @@
 - Section 2(1) *vehicle recovery service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *work time*: substituted, on 10 May 2011, by section 4(16) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *zero alcohol licence*: added, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *zero alcohol licence* paragraph (a): amended, on 1 July 2018, by section 5(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1A): inserted, on 1 October 2007, by section 4(13) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(2): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 2(2): amended, on 10 May 2011, by section 4(19) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

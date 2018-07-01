@@ -14,6 +14,8 @@
 
 - **(3)** No order may be made under subsection (1) if the applicant concerned is subject to an order made under section 65 that has been in force less than 1 year and 1 day.
 
+- **(4)** If the Agency decides not to remove the disqualification under subsection (1), the Agency must refer the applicant to the right of appeal under section 108.
+
 ## History
 
 - Section 100 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -24,3 +26,4 @@
 - Section 100(1)﻿(b): repealed, on 16 January 2006, by section 55(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 100(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 100(3): amended, on 16 January 2006, by section 55(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 100(4): inserted, on 1 July 2018, by section 33 of the Land Transport Amendment Act 2017 (2017 No 34).

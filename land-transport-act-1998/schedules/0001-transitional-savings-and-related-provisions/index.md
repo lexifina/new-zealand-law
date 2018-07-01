@@ -7,9 +7,18 @@
 
 ### Part 1: Provisions relating to Land Transport Amendment Act 2017
 
+> Heading: inserted, on 1 July 2018, by section 109(2) of the Land Transport Amendment Act 2017 (2017 No 34).
+
 > Heading: inserted, on 1 October 2017, by section 109(3) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 - [Clause 1: Interpretation](0001-interpretation.md)
+
+*Alcohol interlock sentences*
+
+- [Clause 2: Pre-existing alcohol interlock orders, licences, and applications for alcohol interlock licences unaffected by subpart 1 of Part 1 of amendment Act](0002-pre-existing-alcohol-interlock-orders-licences-and-applications-for-al.md)
+- [Clause 3: Pre-existing alcohol interlock order](0003-pre-existing-alcohol-interlock-order.md)
+- [Clause 4: Effect of subsequent offence on pre-existing alcohol interlock licence](0004-effect-of-subsequent-offence-on-pre-existing-alcohol-interlock-licence.md)
+- [Clause 5: Existing zero alcohol licences and applications for zero alcohol licences unaffected by subpart 1 of Part 1 of amendment Act](0005-existing-zero-alcohol-licences-and-applications-for-zero-alcohol-licen.md)
 
 *Heavy vehicles*
 

@@ -8,4 +8,10 @@
 
   the court must order the person to be disqualified from holding or obtaining a driver licence for a period of 6 months, unless the court for special reasons relating to the offence thinks fit to order otherwise or the court makes an order under section 94.
 
+- **(1A)** Subsection (1) does not apply if an alcohol interlock sentence is ordered under section 65AC(1).
+
 - **(2)** Nothing in subsection (1) restricts the power of the court to impose any other penalty specified for the offence, and the imposition of a penalty under that subsection does not limit or affect any duty or power of the court to order a longer period of disqualification.
+
+## History
+
+- Section 86(1A): inserted, on 1 July 2018, by section 29 of the Land Transport Amendment Act 2017 (2017 No 34).

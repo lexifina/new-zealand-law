@@ -60,7 +60,7 @@
 
 - **(6)** If a court makes an order under this section and the person to whom it applies is, before the end of the period for which the original order of disqualification was made, convicted of an offence for which the applicant is liable for disqualification, the court must, whether or not it imposes a penalty for that offence, order that the applicant be disqualified from holding or obtaining a driver licence for the balance of the disqualification period specified in the original order.
 
-- **(7)** No application or order under this section may be made by or apply to a person who is subject to an order made under section 65 disqualifying the person from holding or obtaining a driver licence.
+- **(7)** No application or order under this section may be made by or apply to a person who is subject to an alcohol interlock sentence or to an order made under section 65 disqualifying the person from holding or obtaining a driver licence.
 
 ## History
 
@@ -77,3 +77,4 @@
 - Section 99(3)﻿(d): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 99(5): amended, on 1 March 2017, by section 261 of the District Court Act 2016 (2016 No 49).
 - Section 99(5): amended, on 16 January 2006, by section 53(7) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(7): amended, on 1 July 2018, by section 32 of the Land Transport Amendment Act 2017 (2017 No 34).

@@ -14,9 +14,13 @@
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-- **(3)** The imposition of a mandatory disqualification under this section is subject to section 81.
+- **(2A)** If an offence against subsection (1) or (1A) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (2)﻿(b) is the period of disqualification for the purposes of section 65AE(d) (*see* section 65AH(3)﻿(a)).
+
+- **(3)** The imposition of a mandatory disqualification under this section is subject to section 81 (which allows a court not to order disqualification for special reasons relating to the offence).
 
 ## History
 
 - Section 38(1A): inserted, on 22 June 2005, by section 25(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 38(2): amended, on 22 June 2005, by section 25(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 38(2A): inserted, on 1 July 2018, by section 12(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 38(3): replaced, on 1 July 2018, by section 12(2) of the Land Transport Amendment Act 2017 (2017 No 34).

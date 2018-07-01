@@ -36,9 +36,13 @@
 
 - **(3B)** Subsection (3A) does not apply if an order is made under section 65.
 
+- **(3BA)** If an alcohol interlock sentence is ordered under section 65AC(1) for an offence against subsection (1) or (2)﻿(a) that is a qualifying offence, then the mandatory disqualification in subsection (3)﻿(b), (3AA)﻿(b), or (3A) (whichever applies) is the period of disqualification for the purposes of section 65AE(d) (*see* section 65AD).
+
+- **(3BB)** If an offence against subsection (2) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (3)﻿(b), (3AA)﻿(b), or (3A) (whichever applies) is the period of disqualification for the purposes of section 65AE(d) (*see* section 65AH(3)﻿(a)).
+
 - **(3C)** For the purposes of this section, a conviction for an offence against a provision of the Transport Act 1962 corresponding to an offence specified in subsection (3A) is to be treated as a conviction for an offence specified in that subsection.
 
-- **(4)** The imposition of a mandatory disqualification under this section is subject to section 81.
+- **(4)** The imposition of a mandatory disqualification under this section is subject to section 81 (which allows a court not to order disqualification for special reasons relating to the offence).
 
 ## History
 
@@ -57,4 +61,7 @@
 - Section 61(3A): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(3A): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(3B): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 61(3BA): inserted, on 1 July 2018, by section 21(1) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 61(3BB): inserted, on 1 July 2018, by section 21(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 61(3C): inserted, on 10 May 2011, by section 27(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 61(4): replaced, on 1 July 2018, by section 21(2) of the Land Transport Amendment Act 2017 (2017 No 34).

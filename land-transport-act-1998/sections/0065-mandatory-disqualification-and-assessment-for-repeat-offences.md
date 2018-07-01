@@ -1,4 +1,4 @@
-# Section 65: Mandatory penalties for repeat offences involving use of alcohol or drugs
+# Section 65: Mandatory disqualification and assessment for repeat offences
 
 - **(1)** This section applies to offences against any of sections 56 to 62.
 
@@ -18,17 +18,24 @@
 
   - **(b)** an offence against section 59 or section 60 (which relate to failing to remain or to accompany or to permit a blood specimen to be taken for the purposes of the administration of breath tests and blood tests).
 
+- **(3A)** The mandatory disqualification in subsection (2) is replaced by any alcohol interlock sentence ordered under section 65AC(1) (whether or not the alcohol interlock sentence is ordered at the same time as, or after, the order made under subsection (2)).
+
 - **(4)** The court must make an order that requires a person to attend an assessment centre and that disqualifies that person from holding or obtaining a driver licence until the Agency removes that disqualification under section 100 if—
 
   - **(a)** the court convicts that person of a third or subsequent offence to which this section applies; and
 
   - **(b)** the 2 or more previous offences were committed within 5 years of the date of the commission of the offence being dealt with by the court.
 
+- **(4A)** The mandatory disqualification in subsection (4) is replaced by any alcohol interlock sentence ordered under section 65AC(1) (whether or not the alcohol interlock sentence is ordered at the same time as, or after, the order made under subsection (4)).
+
 - **(5)** For the purposes of this section, a conviction for an offence against a provision of the Transport Act 1962 corresponding to an offence to which this section applies is to be treated as a conviction for an offence specified in subsection (1).
 
 ## History
 
+- Section 65 heading: replaced, on 1 July 2018, by section 25(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65(2): substituted, on 10 May 2011, by section 29(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 65(3): amended, on 10 May 2011, by section 29(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 65(3A): inserted, on 1 July 2018, by section 25(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65(4): substituted, on 16 January 2006, by section 36 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 65(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65(4A): inserted, on 1 July 2018, by section 25(3) of the Land Transport Amendment Act 2017 (2017 No 34).

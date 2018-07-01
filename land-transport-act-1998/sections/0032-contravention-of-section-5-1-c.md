@@ -24,15 +24,19 @@
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
+- **(3A)** If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (3)﻿(b) does not apply and section 65AH(3)﻿(b) applies.
+
 - **(4)** If a person is convicted of a third or subsequent offence against subsection (1) (whether or not of the same kind of offence as the previous offences),—
 
   - **(a)** the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
+- **(4A)** If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (4)﻿(b) does not apply and section 65AH(3)﻿(b) applies.
+
 - **(5)** For the purposes of this section, a conviction for an offence against a provision of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or the Transport Act 1962 corresponding to an offence specified in subsection (1) is to be treated as a conviction for an offence specified in that subsection.
 
-- **(6)** The imposition of a mandatory disqualification under this section is subject to section 81.
+- **(6)** The imposition of a mandatory disqualification under this section is subject to section 81 (which allows a court not to order disqualification for special reasons relating to the offence).
 
 ## History
 
@@ -43,4 +47,7 @@
 - Section 32(2)﻿(b): amended, on 16 January 2006, by section 21(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 32(2)﻿(b)﻿(i): substituted, on 16 January 2006, by section 21(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 32(2)﻿(b)﻿(ii): substituted, on 16 January 2006, by section 21(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 32(3A): inserted, on 1 July 2018, by section 6(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 32(4): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 32(4A): inserted, on 1 July 2018, by section 6(2) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 32(6): replaced, on 1 July 2018, by section 6(3) of the Land Transport Amendment Act 2017 (2017 No 34).

@@ -40,6 +40,8 @@
 
   - **(a)** section 63 or section 65 applies; or
 
+  - **(aa)** an alcohol interlock sentence has been ordered under section 65AC(1); or
+
   - **(b)** the offender is prohibited from applying for a limited licence under section 103(2)﻿(a), (b), or (d).
 
 ## History
@@ -49,3 +51,4 @@
 - Section 94(3A): inserted, on 16 January 2006, by section 48(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 94(3A): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 94(4): substituted, on 16 January 2006, by section 48(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 94(4)﻿(aa): inserted, on 1 July 2018, by section 31 of the Land Transport Amendment Act 2017 (2017 No 34).

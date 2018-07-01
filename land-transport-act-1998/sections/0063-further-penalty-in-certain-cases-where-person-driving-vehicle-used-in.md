@@ -4,4 +4,8 @@
 
 - **(2)** This section does not limit the power of a court under any other provision of this Act to disqualify a person for a period exceeding 10 years.
 
-- **(3)** This section overrides section 94 (which relates to community-based sentences).
+- **(3)** This section overrides section 94 (which allows a court to substitute disqualification with a community-based sentence).
+
+## History
+
+- Section 63(3): amended, on 1 July 2018, by section 23 of the Land Transport Amendment Act 2017 (2017 No 34).

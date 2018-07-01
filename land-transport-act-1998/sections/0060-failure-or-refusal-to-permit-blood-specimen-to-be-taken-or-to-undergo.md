@@ -16,13 +16,23 @@
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
+- **(2A)** The mandatory disqualification in subsection (2)﻿(b) does not apply if—
+
+  - **(a)** an order is made under section 65; or
+
+  - **(b)** an alcohol interlock sentence is ordered under section 65AC(1).
+
 - **(3)** If a person is convicted of a third or subsequent offence against subsection (1) or any of sections 56(1), 56(2), 57A(1), 58(1), and 61(1) and (2) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
   - **(a)** the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
-- **(3A)** Subsection (3)﻿(b) does not apply if an order is made under section 65.
+- **(3A)** The mandatory disqualification in subsection (3)﻿(b) does not apply if—
+
+  - **(a)** an order is made under section 65; or
+
+  - **(b)** an alcohol interlock sentence is ordered under section 65AC(1).
 
 - **(3B)** Subsection (3C) applies to a person who—
 
@@ -34,7 +44,7 @@
 
 - **(4)** For the purposes of this section, a conviction for an offence against a provision of the Transport Act 1962 corresponding to an offence specified in subsection (3) is to be treated as a conviction for an offence specified in that subsection.
 
-- **(5)** The imposition of a mandatory disqualification under this section is subject to section 81.
+- **(5)** The imposition of a mandatory disqualification under this section is subject to section 81 (which allows a court not to order disqualification for special reasons relating to the offence).
 
 ## History
 
@@ -43,7 +53,9 @@
 - Section 60(1)﻿(c): amended, on 1 November 2009, by section 10(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 60(1)﻿(c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 60(1)﻿(d): added, on 1 November 2009, by section 10(2) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 60(2A): inserted, on 1 July 2018, by section 20(1) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 60(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 60(3A): inserted, on 16 January 2006, by section 33(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 60(3A): replaced, on 1 July 2018, by section 20(2) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 60(3B): inserted, on 1 December 2014, by section 6 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 60(3C): inserted, on 1 December 2014, by section 6 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 60(5): replaced, on 1 July 2018, by section 20(3) of the Land Transport Amendment Act 2017 (2017 No 34).

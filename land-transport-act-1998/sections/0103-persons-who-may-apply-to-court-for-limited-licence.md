@@ -28,9 +28,9 @@
 
   - **(e)** a person who—
 
-    - **(i)** is subject to the requirements of an alcohol interlock licence; or
+    - **(i)** is subject to an alcohol interlock sentence under section 65AC; or
 
-    - **(ii)** is subject to an order under section 65A but is yet to obtain an alcohol interlock licence:
+    - **(ii)** would have been subject to an alcohol interlock sentence but an exception described in section 65AB(2) applied:
 
   - **(f)** a person in respect of whom a driver licence stop order is in effect.
 
@@ -39,5 +39,5 @@
 - Section 103(2)﻿(d)﻿(ii): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 103(2)﻿(d)﻿(iii): amended, on 22 June 2005, by section 57 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 103(2)﻿(d)﻿(iv): added, on 22 June 2005, by section 57 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 103(2)﻿(e): inserted, on 10 September 2012, by section 64 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 103(2)﻿(e): replaced, on 1 July 2018, by section 35 of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 103(2)﻿(f): inserted, on 1 November 2013, by section 10 of the Land Transport Amendment Act 2011 (2011 No 31).
