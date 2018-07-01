@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7): section 24
 
+Land Transport Amendment Act 2017 (2017 No 34): section 110(1)
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): section 149
 
 Intelligence and Security Act 2017 (2017 No 10): section 335

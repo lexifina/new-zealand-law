@@ -14,6 +14,10 @@
 
   - **(f)** in the case of a court having ordered the individual to pay costs or compensation under section 106, section 108, or section 110 of the Sentencing Act 2002 (or a corresponding provision of an earlier enactment), the amount owing has been paid in full or has been deemed to have been remitted; and
 
-  - **(g)** no order has ever been made disqualifying him or her from holding or obtaining a driver licence under section 65 of the Land Transport Act 1998 or a driver's licence under section 30A of the Transport Act 1962.
+  - **(g)** no order has ever been made about him or her under section 65 of the Land Transport Act 1998 or under section 30A of the Transport Act 1962.
 
 - **(2)** An individual in relation to whom a disqualification order has been made under either of the sections referred to in subsection (1)﻿(g) does not become eligible to have the clean slate scheme apply to him or her as a consequence of the Director removing, or having removed, the disqualification under section 100 of the Land Transport Act 1998 or section 30C of the Transport Act 1962.
+
+## History
+
+- Section 7(1)﻿(g): replaced, on 1 July 2018, by section 110(1) of the Land Transport Amendment Act 2017 (2017 No 34).
