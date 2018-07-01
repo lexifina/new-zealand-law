@@ -18,9 +18,13 @@
 
     - **(v)** an accommodation supplement payable under section 61EA of that Act; or
 
-    - **(vi)** a special benefit fixed under section 61G of that Act; or
+    - **(va)** a winter energy payment payable under Part 1KA of that Act; or
+
+    - **(vi)** temporary additional support payable under section 61G of that Act; or
 
     - **(vii)** a disability allowance payable under section 69C of that Act; and
+
+  - **(ca)** excludes a special benefit continued under section 23 of the Social Security (Working for Families) Amendment Act 2004; and
 
   - **(d)** excludes any payment payable under a welfare programme approved by the Minister under section 124(1)﻿(d) of the Social Security Act 1964; but
 
@@ -31,3 +35,6 @@
 ## History
 
 - Schedule 1 clause 2(1)﻿(c): amended, on 15 July 2013, by section 138 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule 1 clause 2(1)﻿(c)﻿(va): inserted, on 1 July 2018, by section 68 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Schedule 1 clause 2(1)﻿(c)﻿(vi): replaced, on 1 July 2018, by section 68 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Schedule 1 clause 2(1)﻿(ca): inserted, on 1 July 2018, by section 68 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
