@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): section 41
+
 Contract and Commercial Law Act 2017 (2017 No 5): section 347
 
 District Court Act 2016 (2016 No 49): section 261
@@ -48,8 +50,6 @@ Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): section 9(1)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
-
-Taxation (Working for Families) Act 2004 (2004 No 52): section 23(1)
 
 Income Tax Act 2004 (2004 No 35): section YA 2
 
