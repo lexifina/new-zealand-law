@@ -30,6 +30,8 @@
 
     - **(ii)** section ME 1 of that Act, if the person is entitled to the minimum family tax credit:
 
+    - **(iii)** section MG 1 of that Act, if the person is entitled to the Best Start tax credit:
+
   - **(b)** **final instalment** is the amount of the final instalment received by the person in the tax year:
 
   - **(c)** **parental tax credit** is the amount of any parental tax credit that is included in the final instalment received by the person in the tax year.
@@ -52,6 +54,8 @@
 
     - **(ii)** section ME 1 of that Act, if the person is entitled to the minimum family tax credit:
 
+    - **(iii)** section MG 1 of that Act, if the person is entitled to the Best Start tax credit:
+
   - **(b)** **parental tax credit** is the total amount of parental tax credit to which the person is entitled for the tax year calculated under section MD 12 of the Income Tax Act 2007.
 
 ## History
@@ -63,9 +67,11 @@
 - Section 80KW(2)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 80KW(4)﻿(a)﻿(i): amended, on 1 April 2008, by section 219(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KW(4)﻿(a)﻿(ii): amended, on 1 April 2008, by section 219(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KW(4)﻿(a)﻿(iii): inserted, on 1 July 2018, by section 37(1) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KW(5)﻿(b): replaced, on 1 April 2008, by section 219(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KW(5)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 80KW(6) formula: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 80KW(7)﻿(a)﻿(i): amended, on 1 April 2008, by section 219(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KW(7)﻿(a)﻿(ii): amended, on 1 April 2008, by section 219(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KW(7)﻿(a)﻿(iii): inserted, on 1 July 2018, by section 37(2) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KW(7)﻿(b): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

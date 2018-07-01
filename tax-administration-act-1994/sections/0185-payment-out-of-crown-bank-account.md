@@ -10,7 +10,7 @@
 
   - **(d)**
 
-  - **(e)** by way of credits of tax under subparts MA to MF and MZ of the Income Tax Act 2007; or
+  - **(e)** by way of credits of tax under the family scheme; or
 
   - **(f)** in accordance with section RM 8 of that Act; or
 
@@ -29,7 +29,7 @@
 - Section 185(1)﻿(c): replaced, on 26 July 1996, by section 63 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 185(1)﻿(c): amended (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 24 February 2016, by section 270(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 185(1)﻿(d): repealed, on 26 July 1996, by section 63 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 185(1)﻿(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 185(1)﻿(e): amended, on 1 July 2018, by section 40 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 185(1)﻿(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 185(1)﻿(g): inserted, on 3 April 2006, by section 263 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 185(1)﻿(g): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

@@ -261,7 +261,7 @@
 - [Section 39: Consequential adjustments on change in balance date](sections/0039-consequential-adjustments-on-change-in-balance-date.md)
 - [Section 39B: Changes in return dates: taxpayers with provisional tax and GST liabilities](sections/0039b-changes-in-return-dates-taxpayers-with-provisional-tax-and-gst-liabili.md)
 - [Section 40: General requirements for returns](sections/0040-general-requirements-for-returns.md)
-- [Section 41: Annual returns by persons who receive family assistance credit](sections/0041-annual-returns-by-persons-who-receive-family-assistance-credit.md)
+- [Section 41: Annual returns by persons who receive credit under family scheme](sections/0041-annual-returns-by-persons-who-receive-credit-under-family-scheme.md)
 - [Section 41A: Returns by persons with tax credits for charitable or other public benefit gifts](sections/0041a-returns-by-persons-with-tax-credits-for-charitable-or-other-public-ben.md)
 - [Section 41B: Return by person applying for tax credit on redundancy payment](sections/0041b-return-by-person-applying-for-tax-credit-on-redundancy-payment.md)
 - [Section 42: Returns by joint venturers, partners, and partnerships](sections/0042-returns-by-joint-venturers-partners-and-partnerships.md)
@@ -402,7 +402,7 @@
 
 - [Section 80KI: Payment of tax credit by instalment by Commissioner](sections/0080ki-payment-of-tax-credit-by-instalment-by-commissioner.md)
 - [Section 80KJ: Delay in providing notice of entitlement](sections/0080kj-delay-in-providing-notice-of-entitlement.md)
-- [Section 80KK: Payment by instalment of family tax credit (without abatement)](sections/0080kk-payment-by-instalment-of-family-tax-credit-without-abatement.md)
+- [Section 80KK: Payment by instalment of family tax credit and Best Start tax credit (without abatement)](sections/0080kk-payment-by-instalment-of-family-tax-credit-and-best-start-tax-credit-w.md)
 - [Section 80KL: Payment of instalments into accounts](sections/0080kl-payment-of-instalments-into-accounts.md)
 - [Section 80KLB: Recovery of excess tax credits](sections/0080klb-recovery-of-excess-tax-credits.md)
 - [Section 80KM: Summary of instalments paid](sections/0080km-summary-of-instalments-paid.md)
@@ -445,7 +445,7 @@
 - [Section 85GB: Government Actuary to provide information to Commissioner for purpose of administration of KiwiSaver Act 2006](sections/0085gb-government-actuary-to-provide-information-to-commissioner-for-purpose.md) *(repealed)*
 - [Section 85GC: Use of information supplied under section 85GB](sections/0085gc-use-of-information-supplied-under-section-85gb.md) *(repealed)*
 - [Section 85H: Disclosure of information for purposes of Parental Leave and Employment Protection Act 1987](sections/0085h-disclosure-of-information-for-purposes-of-parental-leave-and-employmen.md)
-- [Section 85I: Use of Parental Leave and Employment Protection Act 1987 and parental tax credit information to determine entitlement](sections/0085i-use-of-parental-leave-and-employment-protection-act-1987-and-parental.md)
+- [Section 85I: Use of Parental Leave and Employment Protection Act 1987, Best Start tax credit, and parental tax credit information to determine entitlement](sections/0085i-use-of-parental-leave-and-employment-protection-act-1987-best-start-ta.md)
 - [Section 85J: Disclosure of information for administration of Australian wine producer rebate](sections/0085j-disclosure-of-information-for-administration-of-australian-wine-produc.md)
 - [Section 85K: New Zealand Police and Ministry of Justice to provide information concerning sex offences for purposes of child support exemptions](sections/0085k-new-zealand-police-and-ministry-of-justice-to-provide-information-conc.md)
 - [Section 85L: Use of information supplied under section 85K](sections/0085l-use-of-information-supplied-under-section-85k.md)
@@ -881,6 +881,7 @@
 - [Section 142E: Due dates for payment of imputation penalty tax](sections/0142e-due-dates-for-payment-of-imputation-penalty-tax.md)
 - [Section 142F: Due date for payment of deferrable tax](sections/0142f-due-date-for-payment-of-deferrable-tax.md)
 - [Section 142G: Due date for payment of non-electronic filing penalty](sections/0142g-due-date-for-payment-of-non-electronic-filing-penalty.md)
+- [Section 142GB: Due date for payment of penalty by member of large multinational group](sections/0142gb-due-date-for-payment-of-penalty-by-member-of-large-multinational-group.md)
 - [Section 142H: Failures of financial institutions to meet requirements under Part 11B and CRS applied standard](sections/0142h-failures-of-financial-institutions-to-meet-requirements-under-part-11b.md)
 - [Section 142I: Failures to meet requirements under Part 11B to provide information, including self-certifications](sections/0142i-failures-to-meet-requirements-under-part-11b-to-provide-information-in.md)
 

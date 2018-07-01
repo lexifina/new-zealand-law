@@ -30,7 +30,7 @@
 
   - **(b)** subsection (6) and sections 24G and 24H.
 
-- **(5)** An employee’s entitlement under subparts MA to MF and MZ of the Income Tax Act 2007 is not taken into account in setting a special tax code.
+- **(5)** An employee’s entitlement under the family scheme is not taken into account in setting a special tax code.
 
 - **(5B)** This section does not apply to an employee who is a non-resident seasonal worker.
 
@@ -59,6 +59,7 @@
 - Section 24F(2)﻿(a): amended, on 2 June 2016, by section 89(6) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(3): amended, on 2 June 2016, by section 89(7) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(4): replaced, on 2 June 2016, by section 89(8) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(5): amended, on 1 July 2018, by section 26 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 24F(5): amended, on 2 June 2016, by section 89(9) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(5B): inserted (with effect on 1 April 2009), on 6 October 2009 (applying for 2009–10 and later income years), by section 608(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 24F(6): replaced, on 2 June 2016, by section 89(10) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).

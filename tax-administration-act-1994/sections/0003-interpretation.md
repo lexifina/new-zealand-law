@@ -326,7 +326,9 @@
 
   **exploratory well expenditure**, in section 91(1), has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **family notice of entitlement**, in relation to any person, means a notice issued by the Commissioner under section 80KD for the estimated entitlement of the person to a tax credit under the family scheme in subparts MA to MF and MZ of the Income Tax Act 2007
+  **family notice of entitlement**, in relation to any person, means a notice issued by the Commissioner under section 80KD for the estimated entitlement of the person to a tax credit under the family scheme
+
+  **family scheme** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **family trust** is defined in section 173M(5) for the purpose of that section
 
@@ -1114,6 +1116,8 @@
 - Section 3(1) *exploratory well expenditure*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *family certificate of entitlement*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *family notice of entitlement*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *family notice of entitlement*: amended, on 1 July 2018, by section 25(a) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 3(1) *family scheme*: inserted, on 1 July 2018, by section 25(b) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 3(1) *family support certificate of entitlement*: repealed, on 1 July 1996, by section 2 of the Tax Administration Amendment Act 1996 (1996 No 19).
 - Section 3(1) *family support credit of tax*: repealed, on 1 July 1996, by section 2 of the Tax Administration Amendment Act 1996 (1996 No 19).
 - Section 3(1) *family tax credit*: repealed, on 24 May 1999 (applying on and after 1 October 1999), by section 15 of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).

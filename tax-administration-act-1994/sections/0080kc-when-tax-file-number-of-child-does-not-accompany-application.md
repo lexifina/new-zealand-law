@@ -10,7 +10,7 @@
 
   - **(a)** provide the person with a notice of entitlement; and
 
-  - **(b)** pay to the person instalments of a tax credit under section MA 1 or, as applicable, sections MB 1 and ME 1 of the Income Tax Act 2007 for a period of 56 days.
+  - **(b)** pay to the person instalments of a tax credit under the family scheme for a period of 56 days.
 
 - **(3)** Subsection (4) applies when the person or their spouse, civil union partner, or de facto partner does not provide the tax file number of a child for whom an entitlement to a tax credit arises within the 56-day period.
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 80KC: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 80KC(2)﻿(b): amended, on 1 July 2018, by section 29 of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
